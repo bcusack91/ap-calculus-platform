@@ -175,7 +175,7 @@ You have mastered:
 - ✅ Can I distinguish inverse trig from $u$-sub cases?
 - ✅ Do I verify answers by differentiating?
 
-$$\\boxed{\\text{Integration is the REVERSE of differentiation — always check by differentiating!}}$$`
+**Integration is the REVERSE of differentiation — always check by differentiating!**`
     }
   ]
 };

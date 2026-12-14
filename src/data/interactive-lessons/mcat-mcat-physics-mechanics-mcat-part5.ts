@@ -39,6 +39,39 @@ $A_1 v_1 = A_2 v_2$ — a narrower pipe forces faster flow, which (by Bernoulli)
 Volume flow rate $Q = Av$ ties continuity to units ($\\text{m}^3/\\text{s}$) and to physiology passages about blood flow.`
     },
     {
+      id: 'pm5-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Fluids** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Blood flows through an artery that narrows. In the narrow section, compared to the wide section:`,
+            options: [`Velocity increases and pressure decreases`, `Both velocity and pressure increase`, `Velocity decreases and pressure increases`, `Both decrease`],
+            correctAnswer: 0,
+            explanation: `By continuity ($A_1 v_1 = A_2 v_2$), smaller area means faster flow. By Bernoulli, faster flow means lower pressure. This Venturi effect explains how aneurysms expand (wider → slower → higher wall pressure).`
+          },
+          {
+            question: `At the same depth in the same fluid, pressure is primarily determined by:`,
+            options: [`Depth only (plus the surface pressure)`, `Container shape`, `Fluid velocity only`, `Object mass in the fluid`],
+            correctAnswer: 0,
+            explanation: `Hydrostatic pressure follows $P = P_0 + \\rho g h$, so at equal depth in the same fluid the pressure is identical regardless of container shape.`
+          },
+          {
+            question: `A hydraulic lift has a small piston of area $0.01\\;\\text{m}^2$ and a large piston of area $0.50\\;\\text{m}^2$. A $100\\;\\text{N}$ push on the small piston lifts a load of:`,
+            options: [`5000 N`, `2 N`, `100 N`, `500 N`],
+            correctAnswer: 0,
+            explanation: `Pascal's principle: $F_2 = F_1(A_2/A_1) = 100(0.50/0.01) = 100 \\times 50 = 5000\\;\\text{N}$. The lift multiplies force by the area ratio.`
+          },
+          {
+            question: `Water flows through a pipe whose cross-sectional area is halved. The flow speed in the narrow section:`,
+            options: [`Doubles`, `Halves`, `Stays the same`, `Quadruples`],
+            correctAnswer: 0,
+            explanation: `Continuity $A_1 v_1 = A_2 v_2$: if $A$ is halved, $v$ must double so the volume flow rate stays constant.`
+          }
+        ]
+      }
+    },
+    {
       id: 'pm5-worked',
       type: 'text' as const,
       content: `### Worked Example — Buoyant Force on a Submerged Object
@@ -60,40 +93,16 @@ $F_b = 1000 \\times 0.002 \\times 10 = 20\\;\\text{N}$
 The buoyant force depends only on the displaced fluid, NOT on the block's own density. To decide whether it floats or sinks, compare this $20\\;\\text{N}$ buoyant force with the block's weight $mg$: if the weight is larger, it sinks.`
     },
     {
-      id: 'pm5-quiz1',
+      id: 'pm5-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Fluids** 🎯`,
+      content: `**Quick check: Buoyant Force on a Submerged Object** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Blood flows through an artery that narrows. In the narrow section, compared to the wide section:`,
-            options: [`Velocity increases and pressure decreases`, `Both velocity and pressure increase`, `Velocity decreases and pressure increases`, `Both decrease`],
-            correctAnswer: 0,
-            explanation: `By continuity ($A_1 v_1 = A_2 v_2$), smaller area means faster flow. By Bernoulli, faster flow means lower pressure. This Venturi effect explains how aneurysms expand (wider → slower → higher wall pressure).`
-          },
           {
             question: `A block of wood ($\\rho = 600\\;\\text{kg/m}^3$) floats in water ($\\rho = 1000\\;\\text{kg/m}^3$). What fraction is submerged?`,
             options: [`60%`, `40%`, `100%`, `50%`],
             correctAnswer: 0,
             explanation: `For a floating object, $V_{submerged}/V_{total} = \\rho_{object}/\\rho_{fluid} = 600/1000 = 0.60$, so 60% is submerged.`
-          },
-          {
-            question: `At the same depth in the same fluid, pressure is primarily determined by:`,
-            options: [`Depth only (plus the surface pressure)`, `Container shape`, `Fluid velocity only`, `Object mass in the fluid`],
-            correctAnswer: 0,
-            explanation: `Hydrostatic pressure follows $P = P_0 + \\rho g h$, so at equal depth in the same fluid the pressure is identical regardless of container shape.`
-          },
-          {
-            question: `A hydraulic lift has a small piston of area $0.01\\;\\text{m}^2$ and a large piston of area $0.50\\;\\text{m}^2$. A $100\\;\\text{N}$ push on the small piston lifts a load of:`,
-            options: [`5000 N`, `2 N`, `100 N`, `500 N`],
-            correctAnswer: 0,
-            explanation: `Pascal's principle: $F_2 = F_1(A_2/A_1) = 100(0.50/0.01) = 100 \\times 50 = 5000\\;\\text{N}$. The lift multiplies force by the area ratio.`
-          },
-          {
-            question: `Water flows through a pipe whose cross-sectional area is halved. The flow speed in the narrow section:`,
-            options: [`Doubles`, `Halves`, `Stays the same`, `Quadruples`],
-            correctAnswer: 0,
-            explanation: `Continuity $A_1 v_1 = A_2 v_2$: if $A$ is halved, $v$ must double so the volume flow rate stays constant.`
           },
           {
             question: `How deep in water ($\\rho = 1000\\;\\text{kg/m}^3$, $g = 10\\;\\text{m/s}^2$) does the gauge pressure reach $2.0 \\times 10^4\\;\\text{Pa}$?`,

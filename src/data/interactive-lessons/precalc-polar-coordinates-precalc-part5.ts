@@ -162,7 +162,7 @@ For $r = 2 + 4\\cos\\theta$:
       id: 'p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

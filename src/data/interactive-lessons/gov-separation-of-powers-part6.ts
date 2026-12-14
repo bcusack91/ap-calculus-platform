@@ -34,7 +34,12 @@ export const govSeparationOfPowersPart6Data = {
 | **3. Apply the relevant constitutional principle** | Separation of powers, checks and balances, judicial review (Marbury), federalism (EK 1.6.A, 1.7.A) | Truman: no statute authorized the seizure and Congress had declined to grant that power, so the President exceeded his authority |
 | **4. Identify the practical political response** | What can the OTHER branches actually do? | Truman: Court ordered return of mills; Congress could appropriate response; impeachment unlikely |
 | **5. Predict the outcome and significance** | What does this case tell us about the balance of branches in this era? | Truman: Established judicial limit on executive emergency authority |
-
+      `
+    },
+    {
+      id: 'govsep6-content-2',
+      type: 'text' as const,
+      content: `
 ## Worked Example — Obama's Immigration Executive Actions (2014-2016)
 
 The CED lists "Congressional response to the Obama administration's executive actions on immigration" as an illustrative example for Topic 1.6.
@@ -55,7 +60,73 @@ The CED lists "Congressional response to the Obama administration's executive ac
 **Step 4 — Practical political response:** The House defunding vote failed in the Senate, so the decisive check came from the courts — showing how MULTIPLE ACCESS POINTS let opponents who lose in one branch win in another (EK 1.6.B.1). States used federalism as a second avenue.
 
 **Step 5 — Significance:** Executive action can move faster than Congress, but it is fragile: courts can block it, and the next president can reverse it. The episode illustrates the CED's point that separation of powers constrains national policymaking (EK 2.15.B.2).
-
+      `
+    },
+    {
+      id: 'govsep6-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Doctrinal Application** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "In the 2014-2016 dispute over President Obama's immigration executive actions, which event was a JUDICIAL check on the executive branch?",
+            options: [
+              "A federal district court blocked the program from taking effect, and an evenly divided Supreme Court left that order in place in 2016",
+              "The House of Representatives voted to deny funding for carrying out the President's immigration program",
+              "President Obama announced the program through executive action after immigration reform stalled in Congress",
+              "The Senate held confirmation hearings for the President's nominee to lead Homeland Security"
+            ],
+            correctAnswer: 0,
+            explanation: 'Judicial check (EK 1.6.A.1, 1.6.B.1): after Texas and 25 other states sued, federal courts blocked the program, and the 4-4 Supreme Court split left the block in place — the courts limited the executive. The House defunding vote was a LEGISLATIVE check; the announcement was the executive action being checked; confirmation hearings are a Senate check on appointments, not on this program.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep6-input',
+      type: 'input-boxes' as const,
+      content: `**Quick recall — apply the framework**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "A presidential directive that manages the federal government, implied by the President's vested executive power — the tool Truman used in 1948 to desegregate the armed forces: an executive ___.",
+            answer: 'order',
+            acceptableAnswers: ['order', 'orders', 'executive order', 'executive action'],
+            hint: 'EK 2.4.A.2.iv.'
+          },
+          {
+            prompt: "The 1993 law Congress passed to modify the impact of a Supreme Court free-exercise ruling (a CED illustrative example for checks and balances): the Religious Freedom ___ Act.",
+            answer: 'Restoration',
+            acceptableAnswers: ['Restoration', 'restoration'],
+            hint: 'RFRA — Congress checking the Court by statute (EK 2.11.B.1.i).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep6-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — Argumentative Essay**`,
+      exercise: {
+        questions: [
+          {
+            question: "AP scenario: After failing to stop a presidential immigration program in Congress, a coalition of states and interest groups won a court order blocking it. Which concept does this sequence best illustrate?",
+            options: [
+              "Separation of powers creates multiple access points for stakeholders seeking to influence policy, so those who lose in one branch can try another",
+              "Federalism requires the states to approve every federal executive action before it can take effect",
+              "Judicial restraint bars federal courts from reviewing any action that the President takes under Article II, even when states sue",
+              "The Supremacy Clause lets states nullify any federal policy their legislatures oppose"
+            ],
+            correctAnswer: 0,
+            explanation: 'EK 1.6.B.1: separation of powers and checks and balances create MULTIPLE ACCESS POINTS for stakeholders and institutions to influence public policy. Opponents who lost in Congress turned to the courts and won. States do not approve federal executive actions, courts do review executive actions, and the Supremacy Clause makes valid federal law supreme over state law, not the reverse.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep6-content-3',
+      type: 'text' as const,
+      content: `
 ## Required AP Gov Foundational Documents (9 of the 13)
 
 The other four required documents — Federalist No. 39, the Emancipation Proclamation, the Gettysburg Address, and the core principles of Adam Smith's *Wealth of Nations* — bear less directly on separation of powers.
@@ -87,22 +158,11 @@ The other four required documents — Federalist No. 39, the Emancipation Procla
       `
     },
     {
-      id: 'govsep6-quiz',
+      id: 'govsep6-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Doctrinal Application** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "In the 2014-2016 dispute over President Obama's immigration executive actions, which event was a JUDICIAL check on the executive branch?",
-            options: [
-              "A federal district court blocked the program from taking effect, and an evenly divided Supreme Court left that order in place in 2016",
-              "The House of Representatives voted to deny funding for carrying out the President's immigration program",
-              "President Obama announced the program through executive action after immigration reform stalled in Congress",
-              "The Senate held confirmation hearings for the President's nominee to lead Homeland Security"
-            ],
-            correctAnswer: 0,
-            explanation: 'Judicial check (EK 1.6.A.1, 1.6.B.1): after Texas and 25 other states sued, federal courts blocked the program, and the 4-4 Supreme Court split left the block in place — the courts limited the executive. The House defunding vote was a LEGISLATIVE check; the announcement was the executive action being checked; confirmation hearings are a Senate check on appointments, not on this program.'
-          },
           {
             question: "A student argues that presidents need broad authority to act quickly through executive orders when Congress is gridlocked. Which required foundational document best supports this argument?",
             options: [
@@ -118,28 +178,16 @@ The other four required documents — Federalist No. 39, the Emancipation Procla
       }
     },
     {
-      id: 'govsep6-input',
+      id: 'govsep6-input-2',
       type: 'input-boxes' as const,
       content: `**Quick recall — apply the framework**`,
       exercise: {
         questions: [
           {
-            prompt: "A presidential directive that manages the federal government, implied by the President's vested executive power — the tool Truman used in 1948 to desegregate the armed forces: an executive ___.",
-            answer: 'order',
-            acceptableAnswers: ['order', 'orders', 'executive order', 'executive action'],
-            hint: 'EK 2.4.A.2.iv.'
-          },
-          {
             prompt: "The Federalist Paper in which Hamilton defended judicial review and described the judiciary as the 'least dangerous branch.'",
             answer: 'Federalist 78',
             acceptableAnswers: ['Federalist 78', 'Federalist No. 78', 'Federalist No 78', 'No. 78', 'no 78', 'federalist 78'],
             hint: 'Hamilton\'s argument: courts have neither force nor will, only judgment.'
-          },
-          {
-            prompt: "The 1993 law Congress passed to modify the impact of a Supreme Court free-exercise ruling (a CED illustrative example for checks and balances): the Religious Freedom ___ Act.",
-            answer: 'Restoration',
-            acceptableAnswers: ['Restoration', 'restoration'],
-            hint: 'RFRA — Congress checking the Court by statute (EK 2.11.B.1.i).'
           }
         ]
       }
@@ -171,7 +219,7 @@ The other four required documents — Federalist No. 39, the Emancipation Procla
       }
     },
     {
-      id: 'govsep6-applied',
+      id: 'govsep6-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — Argumentative Essay**`,
       exercise: {
@@ -186,17 +234,6 @@ The other four required documents — Federalist No. 39, the Emancipation Procla
             ],
             correctAnswer: 0,
             explanation: 'Full-credit AP essay: THESIS = clear claim + reasoning. EVIDENCE 1 = primary source (Federalist 51 "ambition counteract ambition"). EVIDENCE 2 = specific examples (DACA 2012, travel ban 2017, student-loan forgiveness 2022) + statistical trend (~50 EOs/year on substantive policy) + judicial response (courts blocking DAPA 2015-16). ALTERNATIVE PERSPECTIVE: gridlock necessitates EOs. REBUTTAL: polarization partly product of EO bypass (parties expect to govern from White House regardless of Congress). Framers tolerated inefficiency to force inter-branch deliberation.'
-          },
-          {
-            question: "AP scenario: After failing to stop a presidential immigration program in Congress, a coalition of states and interest groups won a court order blocking it. Which concept does this sequence best illustrate?",
-            options: [
-              "Separation of powers creates multiple access points for stakeholders seeking to influence policy, so those who lose in one branch can try another",
-              "Federalism requires the states to approve every federal executive action before it can take effect",
-              "Judicial restraint bars federal courts from reviewing any action that the President takes under Article II, even when states sue",
-              "The Supremacy Clause lets states nullify any federal policy their legislatures oppose"
-            ],
-            correctAnswer: 0,
-            explanation: 'EK 1.6.B.1: separation of powers and checks and balances create MULTIPLE ACCESS POINTS for stakeholders and institutions to influence public policy. Opponents who lost in Congress turned to the courts and won. States do not approve federal executive actions, courts do review executive actions, and the Supremacy Clause makes valid federal law supreme over state law, not the reverse.'
           }
         ]
       }

@@ -39,6 +39,36 @@ $\\sin 45^\\circ = \\cos 45^\\circ \\approx 0.7$
 $\\sin 53^\\circ \\approx 0.8, \\quad \\cos 53^\\circ \\approx 0.6$`
     },
     {
+      id: 'kin3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Projectiles & Free Fall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `At the highest point of its arc, a projectile launched at an angle has a velocity that is:`,
+            options: [`Purely horizontal and nonzero`, `Zero`, `Purely vertical`, `Equal to its launch velocity`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Only $v_y$ passes through zero at the apex; $v_x = v_0\\cos\\theta$ never changes. Velocity is zero at the top only for a perfectly vertical throw. It cannot equal the launch velocity, because the vertical component has vanished.`
+          },
+          {
+            question: `One bullet is dropped and another is fired horizontally from the same height at the same instant (level ground, no air resistance). Which lands first?`,
+            options: [`The dropped bullet`, `The fired bullet`, `They land at the same time`, `It depends on the speed`],
+            correctAnswer: 2,
+            yield: 'ULTRA_HIGH',
+            explanation: `Vertical motion is identical for both: same initial $v_y = 0$, same $g$. Horizontal velocity is irrelevant to fall time, however fast the second bullet is fired — the signature fact of projectile independence.`
+          },
+          {
+            question: `Over level ground, a launch angle of $20^\\circ$ gives the same range as a launch angle of:`,
+            options: [`$40^\\circ$`, `$45^\\circ$`, `$140^\\circ$`, `$70^\\circ$`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Complementary angles ($20^\\circ + 70^\\circ = 90^\\circ$) give equal ranges because $R = v_0^2\\sin(2\\theta)/g$ and $\\sin 40^\\circ = \\sin 140^\\circ$. The higher angle spends longer in the air but covers ground more slowly. Choosing $140^\\circ$ applies that identity to $\\theta$ instead of $2\\theta$ (and would aim the launch backward); $40^\\circ$ doubles the angle instead of complementing it; $45^\\circ$ is the maximum-range angle, which no other angle matches.`
+          }
+        ]
+      }
+    },
+    {
       id: 'kin3-worked',
       type: 'text' as const,
       content: `### Worked Example — Angled Launch (3-4-5 numbers)
@@ -77,9 +107,9 @@ $v = \\sqrt{20^2 + 30^2} = \\sqrt{400 + 900} = \\sqrt{1300} \\approx 36\\;\\text
 On the MCAT, estimate: $\\sqrt{1300}$ is a bit more than $\\sqrt{1225} = 35$.`
     },
     {
-      id: 'kin3-quiz1',
+      id: 'kin3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Projectiles & Free Fall** 🎯`,
+      content: `**Quick check: Angled Launch (3-4-5 numbers)** 🎯`,
       exercise: {
         questions: [
           {
@@ -90,32 +120,11 @@ On the MCAT, estimate: $\\sqrt{1300}$ is a bit more than $\\sqrt{1225} = 35$.`
             explanation: `Fall time: $y = 5t^2$ with $y = 5$ m gives $t = 1$ s. Horizontal distance: $x = (10)(1) = 10$ m. The horizontal speed does not affect the fall time. The 5 m answer just repeats the height, 20 m doubles the correct distance, and 1 m confuses the fall time with a distance.`
           },
           {
-            question: `At the highest point of its arc, a projectile launched at an angle has a velocity that is:`,
-            options: [`Purely horizontal and nonzero`, `Zero`, `Purely vertical`, `Equal to its launch velocity`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Only $v_y$ passes through zero at the apex; $v_x = v_0\\cos\\theta$ never changes. Velocity is zero at the top only for a perfectly vertical throw. It cannot equal the launch velocity, because the vertical component has vanished.`
-          },
-          {
-            question: `One bullet is dropped and another is fired horizontally from the same height at the same instant (level ground, no air resistance). Which lands first?`,
-            options: [`The dropped bullet`, `The fired bullet`, `They land at the same time`, `It depends on the speed`],
-            correctAnswer: 2,
-            yield: 'ULTRA_HIGH',
-            explanation: `Vertical motion is identical for both: same initial $v_y = 0$, same $g$. Horizontal velocity is irrelevant to fall time, however fast the second bullet is fired — the signature fact of projectile independence.`
-          },
-          {
             question: `A projectile is launched at $40\\;\\text{m/s}$ at $30^\\circ$ above horizontal ($g = 10\\;\\text{m/s}^2$). Its total flight time over level ground is:`,
             options: [`2 s`, `4 s`, `8 s`, `7 s`],
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `$v_{y0} = 40\\sin 30^\\circ = 20$ m/s, so $t_{up} = 20/10 = 2$ s and total $T = 4$ s. Answering 2 s counts only the rise; 8 s doubles twice; 7 s swaps sine and cosine ($40\\cos 30^\\circ \\approx 35$ m/s gives $T \\approx 7$ s).`
-          },
-          {
-            question: `Over level ground, a launch angle of $20^\\circ$ gives the same range as a launch angle of:`,
-            options: [`$40^\\circ$`, `$45^\\circ$`, `$140^\\circ$`, `$70^\\circ$`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Complementary angles ($20^\\circ + 70^\\circ = 90^\\circ$) give equal ranges because $R = v_0^2\\sin(2\\theta)/g$ and $\\sin 40^\\circ = \\sin 140^\\circ$. The higher angle spends longer in the air but covers ground more slowly. Choosing $140^\\circ$ applies that identity to $\\theta$ instead of $2\\theta$ (and would aim the launch backward); $40^\\circ$ doubles the angle instead of complementing it; $45^\\circ$ is the maximum-range angle, which no other angle matches.`
           }
         ]
       }

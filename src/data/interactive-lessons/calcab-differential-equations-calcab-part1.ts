@@ -93,7 +93,7 @@ $$\\boxed{y = \\int f(x)\\,dx + C}$$
 
 When given $\\frac{d^2y}{dx^2} = f(x)$ with two conditions:
 
-$$\\boxed{\\text{Integrate twice, using one condition each time}}$$
+**Integrate twice, using one condition each time**
 
 **Example:** $f''(x) = 12x$, $f'(0) = -2$, $f(0) = 5$.
 

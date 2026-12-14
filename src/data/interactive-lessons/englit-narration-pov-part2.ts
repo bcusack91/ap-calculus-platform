@@ -45,6 +45,28 @@ Two consequences follow:
 `
     },
     {
+      id: 'englitna2-grid-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A passage reads: "He waited by the door. I suppose he was afraid of what the letter would say." The most precise description of this narration is`,
+            options: [
+              `third person omniscient, since it reports another character's private fear`,
+              `third person limited to the man, since it centers on his fear of the letter`,
+              `first person, with the narrator only inferring another character's thoughts`,
+              `first person with access to many minds, since it reports another's feelings`
+            ],
+            correctAnswer: 2,
+            explanation: `The "I" makes this first person, and "I suppose" is one of the seams the lesson says show that a first-person narrator's claims about other minds are inference. Person does not settle access: this narrator does not see directly into the man's mind.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna2-firstperson',
       type: 'text' as const,
       content: `
@@ -63,23 +85,6 @@ The opening is all Ishmael: his poverty, his boredom, his offhand voice ("never 
 > I, Ishmael, was one of that crew; my shouts had gone up with the rest; my oath had been welded with theirs; and stronger I shouted, and more did I hammer and clinch my oath, because of the dread in my soul. A wild, mystical, sympathetical feeling was in me; Ahab's quenchless feud seemed mine.
 
 "Seemed" is the retrospective narrator's word. The young sailor felt the feud as his own; the older teller knows it was borrowed. And he shouted louder "because of the dread in my soul," a motive a crowd never sees. The witness position lets Melville show Ahab's power from inside the crowd he sways.
-
-### Watson: a witness who admires
-
-> To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler.
->
-> — Arthur Conan Doyle, "A Scandal in Bohemia," 1891 (collected in *The Adventures of Sherlock Holmes*, 1892)
-
-Watson cannot enter Holmes's mind, so he reports what he has heard ("I have seldom heard him mention her") and what he concludes. A few lines later he calls Holmes "the most perfect reasoning and observing machine that the world has seen," and hedges it with "I take it." Watson's admiration shapes everything we see of Holmes, and his limited access is what keeps Holmes mysterious.
-
-### Comparing the two roles
-
-| | Protagonist narrator | Witness narrator |
-|---|---|---|
-| Whose story? | The narrator's own | Someone else's, seen from nearby |
-| Access | The narrator's mind; others only by inference | The narrator's mind; the central figure only from outside |
-| Typical effect | Intimacy, self-justification, growth seen from within | Mystery or grandeur around the central figure; the narrator's values color the portrait |
-| Examples | Huck Finn; Pip in *Great Expectations* | Watson; Lockwood and Nelly Dean in *Wuthering Heights*; Nick Carraway in *The Great Gatsby* |
 `
     },
     {
@@ -100,7 +105,40 @@ Watson cannot enter Holmes's mind, so he reports what he has heard ("I have seld
             ],
             correctAnswer: 0,
             explanation: `The breezy aside waves away the date because what matters to Ishmael is why he went to sea. Nothing suggests he has forgotten the voyage, that he fears blame, or that he plants clues to the year.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitna2-firstperson-2',
+      type: 'text' as const,
+      content: `
+### Watson: a witness who admires
+
+> To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler.
+>
+> — Arthur Conan Doyle, "A Scandal in Bohemia," 1891 (collected in *The Adventures of Sherlock Holmes*, 1892)
+
+Watson cannot enter Holmes's mind, so he reports what he has heard ("I have seldom heard him mention her") and what he concludes. A few lines later he calls Holmes "the most perfect reasoning and observing machine that the world has seen," and hedges it with "I take it." Watson's admiration shapes everything we see of Holmes, and his limited access is what keeps Holmes mysterious.
+
+### Comparing the two roles
+
+| | Protagonist narrator | Witness narrator |
+|---|---|---|
+| Whose story? | The narrator's own | Someone else's, seen from nearby |
+| Access | The narrator's mind; others only by inference | The narrator's mind; the central figure only from outside |
+| Typical effect | Intimacy, self-justification, growth seen from within | Mystery or grandeur around the central figure; the narrator's values color the portrait |
+| Examples | Huck Finn; Pip in *Great Expectations* | Watson; Lockwood and Nelly Dean in *Wuthering Heights*; Nick Carraway in *The Great Gatsby* |
+`
+    },
+    {
+      id: 'englitna2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `Watson's phrase "I take it," attached to his praise of Holmes as a reasoning machine, primarily signals that`,
             options: [
@@ -144,7 +182,34 @@ Do not confuse second-person narration with a first-person narrator who **addres
 > — Mark Twain, *Adventures of Huckleberry Finn*, 1884
 
 The "you" here is the **narratee**, the listener the narrator imagines. Huck is still the "I" who acts. Narratees matter: a narrator who is confessing, boasting or pleading to someone tells the story differently.
-
+`
+    },
+    {
+      id: 'englitna2-second-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In Huck's opening sentence, the "you" in "You don't know about me" is best understood as`,
+            options: [
+              `the character who performs the story's actions, as in second-person narration`,
+              `Huck speaking to himself, divided between the one who acts and one who watches`,
+              `Tom Sawyer, whom Huck reproaches for leaving him out of the earlier book`,
+              `an imagined listener whom Huck addresses, while Huck remains the one who acts`
+            ],
+            correctAnswer: 3,
+            explanation: `The lesson calls this "you" the narratee, the listener the narrator imagines, and notes that Huck is still the "I" who acts. Treating the line as second-person narration is the confusion the lesson warns against.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitna2-second-2',
+      type: 'text' as const,
+      content: `
 ## Third Person: How Much Access?
 
 Here is one moment written six ways. All six sentences are written for this lesson so you can compare them.
@@ -164,7 +229,12 @@ Here is one moment written six ways. All six sentences are written for this less
 | **Effaced omniscient** | Knows every mind but rarely calls attention to itself | Moves between characters' thoughts without an "I"; reports what no single character knows |
 | **Limited** | Stays with one character's perceptions and thoughts | Only one mind is entered; others are read from outside |
 | **Objective** | Reports only what a camera and microphone could record | No thoughts; meaning carried by dialogue, gesture and detail. Ernest Hemingway's "Hills Like White Elephants" (1927) is the classic example. |
-
+`
+    },
+    {
+      id: 'englitna2-second-3',
+      type: 'text' as const,
+      content: `
 ### An intrusive omniscient narrator: Thackeray
 
 Thackeray opens *Vanity Fair* with a preface in which the narrator steps on stage as a showman:

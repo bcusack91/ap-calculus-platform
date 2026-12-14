@@ -24,9 +24,12 @@ The primary transcript (pre-mRNA, hnRNA) is processed co-transcriptionally insid
 - Cleavage is signalled by the sequence AAUAAA, ~10-30 nt upstream of the cut. Histone mRNAs are the famous exception: they have no tail.
 <!-- /yield -->
 
-3. **Splicing**: introns are removed and exons are **joined**. The joined exons leave the nucleus as mRNA; the introns are degraded.
-
-### Splicing Mechanics
+3. **Splicing**: introns are removed and exons are **joined**. The joined exons leave the nucleus as mRNA; the introns are degraded.`
+    },
+    {
+      id: 'txn2-intro-2',
+      type: 'text' as const,
+      content: `### Splicing Mechanics
 
 - Carried out by the **spliceosome**: **snRNPs** ("snurps," small nuclear RNA + protein) assembled on the intron.
 
@@ -63,6 +66,36 @@ The primary transcript (pre-mRNA, hnRNA) is processed co-transcriptionally insid
 <!-- /yield -->`
     },
     {
+      id: 'txn2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**mRNA Processing** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `The 5' cap of eukaryotic mRNA is distinctive because it is attached through:`,
+            options: [`A standard 3'-5' phosphodiester bond`, `A peptide bond to the first amino acid`, `Hydrogen bonds pairing it with the poly-A tail`, `An inverted 5'-to-5' triphosphate linkage`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `The cap is added "backwards": the 7-methylguanosine's 5' carbon connects through three phosphates to the 5' end of the mRNA — a 5'-to-5' bridge found nowhere else in the molecule. This odd geometry is functional: 5' exonucleases cannot engage it (stability), and the cap-binding initiation factor eIF4E recognizes it specifically to begin ribosome loading. The standard 3'-5' phosphodiester bond describes the backbone everywhere EXCEPT the cap.`
+          },
+          {
+            question: `Poly-A polymerase adds roughly 200 adenosines to cleaved pre-mRNA. This synthesis is unusual among nucleic acid polymerizations because it:`,
+            options: [`Occurs in the cytoplasm before splicing`, `Proceeds with no nucleic acid template`, `Proceeds in the 3' to 5' direction`, `Requires a short DNA primer`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Search the gene for 200 consecutive T's and you will not find them: the tail is added untemplated after cleavage at the AAUAAA signal. (Synthesis is still chemically 5' to 3' — additions to a free 3'-OH.) Exam relevance is practical too: oligo-dT primers exploit the tail to reverse-transcribe mRNA selectively into cDNA, and tail shortening in the cytoplasm times mRNA decay. Processing happens in the nucleus, and histone mRNAs are the tail-less exception.`
+          },
+          {
+            question: `During splicing, the intron is released as a lariat. The loop of the lariat forms when:`,
+            options: [`The branch-point A's 2'-OH attacks the 5' splice site`, `Exon 1's free 3'-OH attacks the 3' splice site`, `A guanosine cofactor attacks the 5' splice site`, `DNA ligase circularizes the excised intron`],
+            correctAnswer: 0,
+            yield: 'LOW',
+            explanation: `First transesterification: the branch A — using the 2'-OH that only RNA possesses — attacks the GU donor site, looping the intron's 5' end back onto the branch point via a 2'-5' phosphodiester bond. The second transesterification then joins the exons and releases the lariat. Note the chemistry lesson embedded here: RNA's "destabilizing" 2'-OH is precisely what makes splicing (and ribozymes generally) possible. An exogenous guanosine attacking the 5' splice site is group I self-splicing, which releases a linear intron rather than a lariat, and exon 1's 3'-OH attacking the 3' splice site is the SECOND step, which joins exons rather than closing the loop.`
+          }
+        ]
+      }
+    },
+    {
       id: 'txn2-worked',
       type: 'text' as const,
       content: `### Worked Example — A Splicing Mutation Passage
@@ -93,32 +126,11 @@ The primary transcript (pre-mRNA, hnRNA) is processed co-transcriptionally insid
 <!-- /yield -->`
     },
     {
-      id: 'txn2-quiz1',
+      id: 'txn2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**mRNA Processing** 🎯`,
+      content: `**Quick check: Worked Example: A Splicing Mutation Passage** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `The 5' cap of eukaryotic mRNA is distinctive because it is attached through:`,
-            options: [`A standard 3'-5' phosphodiester bond`, `A peptide bond to the first amino acid`, `Hydrogen bonds pairing it with the poly-A tail`, `An inverted 5'-to-5' triphosphate linkage`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `The cap is added "backwards": the 7-methylguanosine's 5' carbon connects through three phosphates to the 5' end of the mRNA — a 5'-to-5' bridge found nowhere else in the molecule. This odd geometry is functional: 5' exonucleases cannot engage it (stability), and the cap-binding initiation factor eIF4E recognizes it specifically to begin ribosome loading. The standard 3'-5' phosphodiester bond describes the backbone everywhere EXCEPT the cap.`
-          },
-          {
-            question: `Poly-A polymerase adds roughly 200 adenosines to cleaved pre-mRNA. This synthesis is unusual among nucleic acid polymerizations because it:`,
-            options: [`Occurs in the cytoplasm before splicing`, `Proceeds with no nucleic acid template`, `Proceeds in the 3' to 5' direction`, `Requires a short DNA primer`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Search the gene for 200 consecutive T's and you will not find them: the tail is added untemplated after cleavage at the AAUAAA signal. (Synthesis is still chemically 5' to 3' — additions to a free 3'-OH.) Exam relevance is practical too: oligo-dT primers exploit the tail to reverse-transcribe mRNA selectively into cDNA, and tail shortening in the cytoplasm times mRNA decay. Processing happens in the nucleus, and histone mRNAs are the tail-less exception.`
-          },
-          {
-            question: `During splicing, the intron is released as a lariat. The loop of the lariat forms when:`,
-            options: [`The branch-point A's 2'-OH attacks the 5' splice site`, `Exon 1's free 3'-OH attacks the 3' splice site`, `A guanosine cofactor attacks the 5' splice site`, `DNA ligase circularizes the excised intron`],
-            correctAnswer: 0,
-            yield: 'LOW',
-            explanation: `First transesterification: the branch A — using the 2'-OH that only RNA possesses — attacks the GU donor site, looping the intron's 5' end back onto the branch point via a 2'-5' phosphodiester bond. The second transesterification then joins the exons and releases the lariat. Note the chemistry lesson embedded here: RNA's "destabilizing" 2'-OH is precisely what makes splicing (and ribozymes generally) possible. An exogenous guanosine attacking the 5' splice site is group I self-splicing, which releases a linear intron rather than a lariat, and exon 1's 3'-OH attacking the 3' splice site is the SECOND step, which joins exons rather than closing the loop.`
-          },
           {
             question: `A single human gene produces one protein isoform in muscle and a different, shorter isoform in liver. Genomic DNA from both tissues is identical. The most likely mechanism is:`,
             options: [`A somatic mutation present only in liver`, `Two different promoters transcribing two different genes`, `Alternative splicing of the same pre-mRNA`, `Faster mRNA degradation in muscle`],
@@ -132,6 +144,13 @@ The primary transcript (pre-mRNA, hnRNA) is processed co-transcriptionally insid
             correctAnswer: 1,
             yield: 'LOW',
             explanation: `New splice-site consensus sequences arising within introns can compete with the real ones: a new acceptor AG with a new donor GU downstream of it outlines an exon-shaped block in mid-intron, so the spliceosome joins the authentic donor to the new AG and the new GU to the authentic acceptor, stitching that block into the mature mRNA as a pseudo-exon. Extra sequence brings frameshifts and premature stops — typically triggering nonsense-mediated decay. The lesson generalizes: intron interiors are usually silent, EXCEPT where a mutation creates splicing signals; boundaries and branch points are always critical.`
+          },
+          {
+            question: `A patient has a G-to-A change at the final base of an intron in an otherwise normal gene. What is the most likely consequence?`,
+            options: [`The AG acceptor site is destroyed, so this intron is spliced abnormally`, `Nothing changes, because intron sequences are removed and discarded`, `Transcription halts at the altered base, so no pre-mRNA is completed`, `The 5' cap cannot be added, so the transcript is degraded at once`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Introns end with an invariant AG at the 3' acceptor site; changing the G makes it AA, so the spliceosome must skip the site, use a cryptic site or skip an exon. Intron middles are expendable but their boundaries are functional sequence. The change does not stop RNA polymerase, and capping happens at the 5' end, unrelated to this base.`
           }
         ]
       }

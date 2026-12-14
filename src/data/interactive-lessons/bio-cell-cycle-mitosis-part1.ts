@@ -1,3 +1,5 @@
+import { cellCycleFig } from './bio-figures'
+
 export const bioCellCyclePart1Data = {
   topicSlug: 'cell-cycle-mitosis',
   sections: [
@@ -16,6 +18,7 @@ A typical mammalian cell cycle lasts about **24 hours**, though this varies enor
     },
     {
       id: 'cc1-phases',
+      figure: cellCycleFig,
       type: 'text' as const,
       content: `
 ### Phases of the Cell Cycle

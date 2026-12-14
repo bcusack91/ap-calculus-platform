@@ -659,12 +659,12 @@ Solve each. *(Decimals/fractions ok.)*
         type: 'text' as const,
         content: `## You're Ready
 
-That's every tool: test a proportion, cross-multiply, distribute through binomials, and model word problems. Finish strong with the three-question Exit Quiz below.`,
+That's every tool: test a proportion, cross-multiply, distribute through binomials, and model word problems. Finish strong with the three-question Part Check below.`,
       },
       {
         id: 'prop5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

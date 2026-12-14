@@ -19,9 +19,12 @@ The MCAT rarely asks "name this group" directly. It asks how a group's chemistry
 | Triacylglycerols | Alcohol (glycerol) + fatty acids | Ester x3 | **Ester** (saponifiable by base) |
 | Nucleic acids | Phosphate + sugar OH | Phosphodiester | **Phosphoester** (backbone negative charge) |
 
-Notice the pattern: every polymerization is a **condensation** (lose water; an OH or NH bonds to a carbonyl carbon, an anomeric carbon or a phosphorus), and every digestion is a **hydrolysis** running the same linkage backward.
-
-### Group Chemistry → Biological Property
+Notice the pattern: every polymerization is a **condensation** (lose water; an OH or NH bonds to a carbonyl carbon, an anomeric carbon or a phosphorus), and every digestion is a **hydrolysis** running the same linkage backward.`
+    },
+    {
+      id: 'fgrp4-intro-2',
+      type: 'text' as const,
+      content: `### Group Chemistry → Biological Property
 
 - **Phosphates**: a phosphate monoester (phosphoserine, a nucleotide's terminal phosphate) ionizes twice (pKa ~1-2 and ~6-7)
 - Each phosphodiester in DNA keeps one acidic OH (pKa ~1-2), so the backbone carries one negative charge per nucleotide → binds $Mg^{2+}$ and histone lysines/arginines (ammonium/guanidinium cations)
@@ -46,6 +49,29 @@ Notice the pattern: every polymerization is a **condensation** (lose water; an O
 3. **Electrophiles vs nucleophiles**: carbonyls, Michael acceptors, alkyl halides = electrophilic; thiols, amines, alkoxides = nucleophilic
 4. **Hydrolyzable linkages** (ester > amide; acetal in acid) — predicts metabolism and prodrug activation
 5. Then read the questions — most answers are now pre-computed`
+    },
+    {
+      id: 'fgrp4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Biomolecule Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `N-ethylmaleimide (NEM), a Michael acceptor, abolishes the activity of an enzyme, and pretreatment with substrate protects it. The residue most likely modified is:`,
+            options: [`A phenylalanine in the hydrophobic core`, `A backbone amide nitrogen`, `An active-site cysteine's thiol`, `A serine hydroxyl in the active site`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Michael acceptors are trapped by soft nucleophiles, and the thiol(ate) of cysteine is the cell's premier soft nucleophile: it adds to NEM's electrophilic alkene. Substrate protection localizes the modified residue to the active site. Backbone amides and the phenylalanine side chain are non-nucleophilic, and Ser-OH (pKa ~13) is a hard, weak nucleophile at pH 7; NEM is thiol-selective.`
+          },
+          {
+            question: `The arginine side chain (guanidinium, pKa ~12.5) is ideally suited to bind DNA phosphates because it:`,
+            options: [`Is hydrophobic and intercalates between bases`, `Forms disulfide bonds with the phosphate backbone`, `Loses its proton at physiological pH to become neutral`, `Stays protonated with a resonance-delocalized charge`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `pKa 12.5 means the cation persists across every biological pH (far above pH 7.4, so it does not lose its proton), and resonance spreads the positive charge over three nitrogens so the group hydrogen-bonds a phosphate oxygen pair in a planar, bidentate clamp. The charged guanidinium is hydrophilic rather than an intercalator, and only cysteine thiols form disulfides. This charge complementarity (with lysine) underlies histone-DNA packaging — electrostatics from Part 2 of this lesson plus pKa logic from Part 3.`
+          }
+        ]
+      }
     },
     {
       id: 'fgrp4-worked-examples',
@@ -84,9 +110,35 @@ Glycosidases pass through an oxocarbenium-like transition state, and each enzyme
 
 **(c) Protein.** **Amides**, cleaved by proteases (pepsin, trypsin, chymotrypsin): acyl substitution through a tetrahedral intermediate. Amides are so stabilized that the enzyme needs covalent (Ser) or acid-base (Asp) catalysis.
 
-**(d) Common thread.** All three digestions are hydrolyses of carbonyl- or acetal-family linkages. Identify the linkage first; the mechanism class follows.
-
-**Problem 3.** A protein runs as one 100 kDa band on non-reducing SDS-PAGE, but as two bands (60 + 40 kDa) after treatment with 2-mercaptoethanol.
+**(d) Common thread.** All three digestions are hydrolyses of carbonyl- or acetal-family linkages. Identify the linkage first; the mechanism class follows.`
+    },
+    {
+      id: 'fgrp4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Passage Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Hot aqueous NaOH is applied separately to a triacylglycerol and to sucrose. Which bonds are cleaved?`,
+            options: [`Both the esters and the glycosidic bond`, `Only the triacylglycerol's ester bonds`, `Only sucrose's glycosidic acetal bond`, `Neither the esters nor the glycosidic bond`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Esters saponify in base (irreversibly, to carboxylates), so the triacylglycerol is cleaved. Sucrose's glycosidic (acetal) linkage is base-stable: acetals have no carbonyl to attack and no acidic proton — they are cleaved by aqueous ACID or enzymes, not base. Matching each biological linkage to its cleavage conditions is a straight functional-group question.`
+          },
+          {
+            question: `A prodrug contains an ester that must be cleaved to release the active carboxylic acid drug. Compared with an amide analog, the ester was chosen because it:`,
+            options: [`Is more resistant to hydrolysis than the amide`, `Is cleaved readily by esterases, unlike the amide`, `Carries a charge that blocks membrane crossing`, `Ionizes at physiological pH, like the free acid`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `On the acyl-reactivity ladder, esters sit well above amides: less resonance donation, better leaving group. Esterases (and chemical hydrolysis) cleave them within minutes; amides are too resonance-stabilized to release the drug on a useful timescale and need proteases with specific recognition or harsh conditions. Bonus: masking the acid as a neutral ester — it has no ionizable proton and carries no charge — also improves membrane permeability before cleavage.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fgrp4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** A protein runs as one 100 kDa band on non-reducing SDS-PAGE, but as two bands (60 + 40 kDa) after treatment with 2-mercaptoethanol.
 
 - **(a)** What does 2-mercaptoethanol do?
 - **(b)** What was the 100 kDa species?
@@ -114,25 +166,11 @@ Glycosidases pass through an oxocarbenium-like transition state, and each enzyme
 **(c) The peptide.** Negative Benedict's, a near-neutral solution of zwitterions and no precipitate with mild acid. Each assignment used one group property: hemiacetal redox, carboxylate ionization, amide inertness.`
     },
     {
-      id: 'fgrp4-quiz1',
+      id: 'fgrp4-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Biomolecule Integration** 🎯`,
+      content: `**Quick check: Passage Integration** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Hot aqueous NaOH is applied separately to a triacylglycerol and to sucrose. Which bonds are cleaved?`,
-            options: [`Both the esters and the glycosidic bond`, `Only the triacylglycerol's ester bonds`, `Only sucrose's glycosidic acetal bond`, `Neither the esters nor the glycosidic bond`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Esters saponify in base (irreversibly, to carboxylates), so the triacylglycerol is cleaved. Sucrose's glycosidic (acetal) linkage is base-stable: acetals have no carbonyl to attack and no acidic proton — they are cleaved by aqueous ACID or enzymes, not base. Matching each biological linkage to its cleavage conditions is a straight functional-group question.`
-          },
-          {
-            question: `N-ethylmaleimide (NEM), a Michael acceptor, abolishes the activity of an enzyme, and pretreatment with substrate protects it. The residue most likely modified is:`,
-            options: [`A phenylalanine in the hydrophobic core`, `A backbone amide nitrogen`, `An active-site cysteine's thiol`, `A serine hydroxyl in the active site`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Michael acceptors are trapped by soft nucleophiles, and the thiol(ate) of cysteine is the cell's premier soft nucleophile: it adds to NEM's electrophilic alkene. Substrate protection localizes the modified residue to the active site. Backbone amides and the phenylalanine side chain are non-nucleophilic, and Ser-OH (pKa ~13) is a hard, weak nucleophile at pH 7; NEM is thiol-selective.`
-          },
           {
             question: `Sucrose gives a negative Benedict's test, but its hydrolysate (glucose + fructose) gives a positive one. This is because hydrolysis:`,
             options: [`Frees hemiacetal and hemiketal anomeric carbons`, `Oxidizes both anomeric carbons to carboxylic acids`, `Removes phosphate groups blocking the anomeric carbons`, `Doubles the number of glycosidic acetal linkages`],
@@ -141,18 +179,11 @@ Glycosidases pass through an oxocarbenium-like transition state, and each enzyme
             explanation: `In sucrose, BOTH anomeric carbons are tied into the glycosidic acetal — no ring can open, so nothing reduces the copper reagent. Hydrolysis frees each monosaccharide's anomeric center as a hemiacetal (glucose) or hemiketal (fructose), restoring the open-chain equilibrium and the reactive, oxidizable carbonyl. Hydrolysis is not an oxidation (a sugar already oxidized to an acid could not reduce the reagent), sucrose carries no phosphate groups, and hydrolysis breaks the glycosidic linkage rather than adding more.`
           },
           {
-            question: `The arginine side chain (guanidinium, pKa ~12.5) is ideally suited to bind DNA phosphates because it:`,
-            options: [`Is hydrophobic and intercalates between bases`, `Forms disulfide bonds with the phosphate backbone`, `Loses its proton at physiological pH to become neutral`, `Stays protonated with a resonance-delocalized charge`],
+            question: `A drug's carboxylic acid group has pKa 4.4. At blood pH 7.4, what is the approximate ratio of carboxylate to neutral acid?`,
+            options: [`About 3 : 1, mostly carboxylate`, `About 1 : 1000, mostly neutral acid`, `About 1 : 3, mostly neutral acid`, `About 1000 : 1, mostly carboxylate`],
             correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `pKa 12.5 means the cation persists across every biological pH (far above pH 7.4, so it does not lose its proton), and resonance spreads the positive charge over three nitrogens so the group hydrogen-bonds a phosphate oxygen pair in a planar, bidentate clamp. The charged guanidinium is hydrophilic rather than an intercalator, and only cysteine thiols form disulfides. This charge complementarity (with lysine) underlies histone-DNA packaging — electrostatics from Part 2 of this lesson plus pKa logic from Part 3.`
-          },
-          {
-            question: `A prodrug contains an ester that must be cleaved to release the active carboxylic acid drug. Compared with an amide analog, the ester was chosen because it:`,
-            options: [`Is more resistant to hydrolysis than the amide`, `Is cleaved readily by esterases, unlike the amide`, `Carries a charge that blocks membrane crossing`, `Ionizes at physiological pH, like the free acid`],
-            correctAnswer: 1,
             yield: 'HIGH',
-            explanation: `On the acyl-reactivity ladder, esters sit well above amides: less resonance donation, better leaving group. Esterases (and chemical hydrolysis) cleave them within minutes; amides are too resonance-stabilized to release the drug on a useful timescale and need proteases with specific recognition or harsh conditions. Bonus: masking the acid as a neutral ester — it has no ionizable proton and carries no charge — also improves membrane permeability before cleavage.`
+            explanation: `pH is 3 units above the pKa, so $[\\text{A}^-]/[\\text{HA}] = 10^{3}$, about 1000 : 1, and the carboxylate dominates. A ratio of 3 : 1 uses the pH difference itself instead of ten raised to it, and the ratios favoring the neutral acid would require a pH below the pKa.`
           }
         ]
       }

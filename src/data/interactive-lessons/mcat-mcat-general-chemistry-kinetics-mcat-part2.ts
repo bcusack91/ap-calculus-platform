@@ -34,9 +34,35 @@ $$t_{1/2} = \\frac{\\ln 2}{k} = \\frac{0.693}{k}$$
 
 Half-life is **constant** — independent of $[\\text{A}]_0$. This is the hallmark of 1st-order kinetics.
 
-**Applications:** Radioactive decay, drug elimination from the body.
-
-### Second-Order Integrated Rate Law
+**Applications:** Radioactive decay, drug elimination from the body.`
+    },
+    {
+      id: 'kin2-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Integrated Rate Laws & Half-Life** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A drug follows first-order elimination with $k = 0.231\\text{ hr}^{-1}$. What is the half-life?`,
+            options: [`0.5 hr`, `1.0 hr`, `2.0 hr`, `3.0 hr`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `$t_{1/2} = 0.693/k = 0.693/0.231 = \\mathbf{3.0\\text{ hr}}$. Each shorter half-life would need a larger $k$: 2.0 hr needs $k \\approx 0.35\\text{ hr}^{-1}$, 1.0 hr needs $0.693\\text{ hr}^{-1}$ and 0.5 hr needs $1.39\\text{ hr}^{-1}$.`
+          },
+          {
+            question: `A radioactive isotope has a half-life of 5 days. A patient receives an injection of 800 mg. How much remains after 20 days?`,
+            options: [`400 mg`, `200 mg`, `100 mg`, `50 mg`],
+            correctAnswer: 3,
+            yield: 'ULTRA_HIGH',
+            explanation: `Radioactive decay is first-order. $n = 20/5 = 4$ half-lives. Amount remaining $= 800 \\times (1/2)^4 = 800/16 = \\mathbf{50\\text{ mg}}$. 400, 200 and 100 mg are what remain after one, two and three half-lives (5, 10 and 15 days).`
+          }
+        ]
+      }
+    },
+    {
+      id: 'kin2-intro-2',
+      type: 'text' as const,
+      content: `### Second-Order Integrated Rate Law
 
 $$\\frac{1}{[\\text{A}]_t} = \\frac{1}{[\\text{A}]_0} + kt$$
 
@@ -95,22 +121,14 @@ $$\\text{fraction remaining} = (1/2)^3 = 1/8 = 12.5\\%$$
 |--------------------------|-------|
 | $[\\text{A}]$ vs $t$ | 0th |
 | $\\ln[\\text{A}]$ vs $t$ | 1st |
-| $1/[\\text{A}]$ vs $t$ | 2nd |
-`
+| $1/[\\text{A}]$ vs $t$ | 2nd |`
     },
     {
-      id: 'kin2-quiz',
+      id: 'kin2-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Integrated Rate Laws & Half-Life** 🎯`,
+      content: `**Quick check: Second-Order Integrated Rate Law** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A drug follows first-order elimination with $k = 0.231\\text{ hr}^{-1}$. What is the half-life?`,
-            options: [`0.5 hr`, `1.0 hr`, `2.0 hr`, `3.0 hr`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `$t_{1/2} = 0.693/k = 0.693/0.231 = \\mathbf{3.0\\text{ hr}}$. Each shorter half-life would need a larger $k$: 2.0 hr needs $k \\approx 0.35\\text{ hr}^{-1}$, 1.0 hr needs $0.693\\text{ hr}^{-1}$ and 0.5 hr needs $1.39\\text{ hr}^{-1}$.`
-          },
           {
             question: `A first-order reaction has $t_{1/2} = 20$ min. What fraction of the original reactant remains after 60 minutes?`,
             options: [`1/2`, `1/4`, `1/8`, `1/16`],
@@ -141,13 +159,6 @@ $$\\text{fraction remaining} = (1/2)^3 = 1/8 = 12.5\\%$$
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `2nd-order half-life $= 1/(k[\\text{A}]_0)$. If $[\\text{A}]_0$ doubles, $t_{1/2}$ is **halved** — inverse relationship. Contrast with 1st order where half-life is constant. A half-life that doubles with $[\\text{A}]_0$ is the zero-order pattern, $[\\text{A}]_0/(2k)$; quadrupling fits no simple order.`
-          },
-          {
-            question: `A radioactive isotope has a half-life of 5 days. A patient receives an injection of 800 mg. How much remains after 20 days?`,
-            options: [`400 mg`, `200 mg`, `100 mg`, `50 mg`],
-            correctAnswer: 3,
-            yield: 'ULTRA_HIGH',
-            explanation: `Radioactive decay is first-order. $n = 20/5 = 4$ half-lives. Amount remaining $= 800 \\times (1/2)^4 = 800/16 = \\mathbf{50\\text{ mg}}$. 400, 200 and 100 mg are what remain after one, two and three half-lives (5, 10 and 15 days).`
           },
           {
             question: `Which statement is TRUE about first-order reactions?`,

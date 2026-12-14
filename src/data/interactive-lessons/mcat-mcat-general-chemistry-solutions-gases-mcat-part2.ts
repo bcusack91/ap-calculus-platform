@@ -44,9 +44,35 @@ $$\\text{Zn} + 2\\text{HCl} \\to \\text{ZnCl}_2 + \\text{H}_2$$
 **(b) Mole ratio.** One $\\text{H}_2$ forms per Zn, so the 0.100 mol from (a) gives 0.100 mol $\\text{H}_2$.
 
 **(c) Volume.** Convert to kelvin, $T = 27 + 273 = 300$ K, then with 0.100 mol from (b):
-$$V = \\frac{nRT}{P} = \\frac{0.100 \\times 0.0821 \\times 300}{1.00} = \\mathbf{2.46\\text{ L}}$$
-
-## Dalton's Law of Partial Pressures
+$$V = \\frac{nRT}{P} = \\frac{0.100 \\times 0.0821 \\times 300}{1.00} = \\mathbf{2.46\\text{ L}}$$`
+    },
+    {
+      id: 'st4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Gas Laws** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A gas occupies 4.0 L at 2.0 atm. At constant temperature, what pressure is needed to compress it to 1.0 L?`,
+            options: [`0.5 atm`, `2.0 atm`, `4.0 atm`, `8.0 atm`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Boyle's law: $P_1V_1 = P_2V_2$. $P_2 = P_1V_1/V_2 = (2.0)(4.0)/1.0 = \\mathbf{8.0\\text{ atm}}$. 0.5 atm inverts the volume ratio, 2.0 atm leaves the pressure unchanged, and 4.0 atm only doubles the pressure; squeezing the gas to a quarter of its volume quadruples its pressure.`
+          },
+          {
+            question: `A gas at 300 K and 1.0 atm occupies 5.0 L. What volume does it occupy at 600 K and 2.0 atm?`,
+            options: [`1.25 L`, `5.0 L`, `10.0 L`, `20.0 L`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Combined gas law: $V_2 = V_1 \\times (P_1/P_2) \\times (T_2/T_1) = 5.0 \\times (1.0/2.0) \\times (600/300) = 5.0 \\times 0.5 \\times 2 = \\mathbf{5.0\\text{ L}}$. The pressure doubling and temperature doubling exactly cancel. The value 10.0 L applies only the temperature change; 20.0 L applies it but inverts the pressure ratio, and 1.25 L inverts the temperature ratio instead.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'st4-intro-2',
+      type: 'text' as const,
+      content: `## Dalton's Law of Partial Pressures
 
 $$P_{\\text{total}} = P_A + P_B + P_C + \\cdots$$
 
@@ -92,29 +118,14 @@ $$\\text{mol } e^- = \\frac{2.00 \\times 1930}{96{,}500} = \\frac{3860}{96{,}500
 $$\\text{mol Cu} = \\frac{0.0400}{2} = 0.0200\\text{ mol}$$
 
 **(c) Mass of copper.** With 0.0200 mol from (b):
-$$\\text{mass Cu} = 0.0200 \\times 63.5 = \\mathbf{1.27\\text{ g}}$$
-`
+$$\\text{mass Cu} = 0.0200 \\times 63.5 = \\mathbf{1.27\\text{ g}}$$`
     },
     {
-      id: 'st4-quiz1',
+      id: 'st4-quiz2',
       type: 'multiple-choice' as const,
-      content: `**Gas Laws** 🎯`,
+      content: `**Faraday's Law & Graham's Law** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A gas occupies 4.0 L at 2.0 atm. At constant temperature, what pressure is needed to compress it to 1.0 L?`,
-            options: [`0.5 atm`, `2.0 atm`, `4.0 atm`, `8.0 atm`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Boyle's law: $P_1V_1 = P_2V_2$. $P_2 = P_1V_1/V_2 = (2.0)(4.0)/1.0 = \\mathbf{8.0\\text{ atm}}$. 0.5 atm inverts the volume ratio, 2.0 atm leaves the pressure unchanged, and 4.0 atm only doubles the pressure; squeezing the gas to a quarter of its volume quadruples its pressure.`
-          },
-          {
-            question: `A gas at 300 K and 1.0 atm occupies 5.0 L. What volume does it occupy at 600 K and 2.0 atm?`,
-            options: [`1.25 L`, `5.0 L`, `10.0 L`, `20.0 L`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Combined gas law: $V_2 = V_1 \\times (P_1/P_2) \\times (T_2/T_1) = 5.0 \\times (1.0/2.0) \\times (600/300) = 5.0 \\times 0.5 \\times 2 = \\mathbf{5.0\\text{ L}}$. The pressure doubling and temperature doubling exactly cancel. The value 10.0 L applies only the temperature change; 20.0 L applies it but inverts the pressure ratio, and 1.25 L inverts the temperature ratio instead.`
-          },
           {
             question: `A mixture contains 0.50 mol $\\text{N}_2$, 0.30 mol $\\text{O}_2$, and 0.20 mol $\\text{CO}_2$. Total pressure = 800 mmHg. What is the partial pressure of $\\text{O}_2$?`,
             options: [`160 mmHg`, `240 mmHg`, `400 mmHg`, `560 mmHg`],
@@ -128,6 +139,13 @@ $$\\text{mass Cu} = 0.0200 \\times 63.5 = \\mathbf{1.27\\text{ g}}$$
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `$T = 273 + 273 = 546$ K, so $n = PV/RT = (2.0 \\times 10.0)/(0.0821 \\times 546) = 20.0/44.8 \\approx \\mathbf{0.45\\text{ mol}}$. The value 0.89 mol uses 273 K, forgetting to add 273 to the Celsius temperature; 0.22 mol halves the pressure, and 1.79 mol doubles the 273 K mistake.`
+          },
+          {
+            question: `How long must a current of 5.00 A flow to deposit 2.16 g of silver ($M = 108$ g/mol) from $\\text{AgNO}_3$ solution? ($\\text{Ag}^+ + e^- \\to \\text{Ag}$; $F = 96{,}500$ C/mol)`,
+            options: [`38.6 s`, `386 s`, `1930 s`, `9650 s`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Moles $\\text{Ag} = 2.16/108 = 0.0200\\text{ mol}$. Since $n=1$ electron per Ag, mol $e^- = 0.0200$. Charge $= 0.0200 \\times 96{,}500 = 1930$ C. Time $= Q/I = 1930/5.00 = \\mathbf{386\\text{ s}}$. The value 1930 s stops at the charge in coulombs without dividing by the current, 9650 s multiplies by the current instead, and 38.6 s slips a decimal place.`
           }
         ]
       }
@@ -161,18 +179,11 @@ On the MCAT, you don't calculate with van der Waals, but you must identify when 
 `
     },
     {
-      id: 'st4-quiz2',
+      id: 'st4-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Faraday's Law & Graham's Law** 🎯`,
+      content: `**Quick check: Graham's Law of Effusion** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `How long must a current of 5.00 A flow to deposit 2.16 g of silver ($M = 108$ g/mol) from $\\text{AgNO}_3$ solution? ($\\text{Ag}^+ + e^- \\to \\text{Ag}$; $F = 96{,}500$ C/mol)`,
-            options: [`38.6 s`, `386 s`, `1930 s`, `9650 s`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Moles $\\text{Ag} = 2.16/108 = 0.0200\\text{ mol}$. Since $n=1$ electron per Ag, mol $e^- = 0.0200$. Charge $= 0.0200 \\times 96{,}500 = 1930$ C. Time $= Q/I = 1930/5.00 = \\mathbf{386\\text{ s}}$. The value 1930 s stops at the charge in coulombs without dividing by the current, 9650 s multiplies by the current instead, and 38.6 s slips a decimal place.`
-          },
           {
             question: `Gas A (molar mass 4 g/mol) and Gas B (molar mass 36 g/mol) are placed in adjacent chambers separated by a porous barrier. Which effuses faster, and by what factor?`,
             options: [

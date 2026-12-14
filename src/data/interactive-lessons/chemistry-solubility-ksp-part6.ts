@@ -44,7 +44,7 @@ This workshop features multi-step problems that mirror the AP Chemistry exam for
       id: 'sk6-problem1',
       type: 'input-boxes' as const,
       content: `
-**Problem 1: Finding K_sp from Solubility** 🧮
+**Problem 1: Finding $K_{\\text{sp}}$ from Solubility** 🧮
 
 The molar solubility of $\\text{Ag}_2\\text{CO}_3$ is $1.3 \\times 10^{-4}$ M.
 
@@ -134,25 +134,25 @@ $K_{sp} = (s)(0.10 + 2s)^2 \\approx (s)(0.10)^2$
       exercise: {
         dropdowns: [
           {
-            label: '"Find K_sp given that 0.0015 mol dissolves per liter" — this is a',
-            options: ['precipitation problem', 'common ion problem', 'K_sp from solubility problem', 'selective precipitation problem']
+            label: '"Find $K_{\\text{sp}}$ given that 0.0015 mol dissolves per liter" — this is a',
+            options: ['precipitation problem', 'common ion problem', '$K_{\\text{sp}}$ from solubility problem', 'selective precipitation problem']
           },
           {
             label: '"Will $BaSO_{4}$ precipitate when mixing $BaCl_{2}$ and $Na_{2}SO_{4}$?" — this requires',
-            options: ['calculating molar solubility', 'comparing Q_sp to K_sp', 'finding K_sp', 'selective precipitation analysis']
+            options: ['calculating molar solubility', 'comparing $Q_{\\text{sp}}$ to $K_{\\text{sp}}$', 'finding $K_{\\text{sp}}$', 'selective precipitation analysis']
           },
           {
             label: '"Find the solubility of $PbCl_{2}$ in 0.50 M NaCl" — this involves',
-            options: ['precipitation prediction', 'finding K_sp', 'the common ion effect', 'selective precipitation']
+            options: ['precipitation prediction', 'finding $K_{\\text{sp}}$', 'the common ion effect', 'selective precipitation']
           },
           {
             label: '"Separate $Ag^{+}$ from $Cu^{2+}$ using NaCl" — this is',
-            options: ['a molar solubility problem', 'a K_sp determination', 'a common ion problem', 'selective precipitation']
+            options: ['a molar solubility problem', 'a $K_{\\text{sp}}$ determination', 'a common ion problem', 'selective precipitation']
           }
         ],
         correctAnswers: [
-          'K_sp from solubility problem',
-          'comparing Q_sp to K_sp',
+          '$K_{\\text{sp}}$ from solubility problem',
+          'comparing $Q_{\\text{sp}}$ to $K_{\\text{sp}}$',
           'the common ion effect',
           'selective precipitation'
         ],
@@ -166,7 +166,7 @@ $K_{sp} = (s)(0.10 + 2s)^2 \\approx (s)(0.10)^2$
       id: 'sk6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Workshop** ✅
+**Part Check: Workshop** ✅
       `,
       exercise: {
         questions: [

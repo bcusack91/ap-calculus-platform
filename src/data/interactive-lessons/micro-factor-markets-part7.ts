@@ -18,7 +18,7 @@ export const microFactorMarketsPart7Data = {
 | What Each Change Does |
 | Mixed Review |
 
-> 🔑 **Key Concept:** Every factor-market question reduces to **one rule**: employ a factor until its **MRP equals its MFC**. The product market tells you how to compute MRP (MP × P or MP × MR). The factor market tells you how to compute MFC (the wage, or the change in total labor cost). The supply curve tells a monopsony what wage to pay. With two inputs, the same rule becomes MRP_L/P_L = MRP_K/P_K = 1.
+> 🔑 **Key Concept:** Every factor-market question reduces to **one rule**: employ a factor until its **MRP equals its MFC**. The product market tells you how to compute MRP (MP × P or MP × MR). The factor market tells you how to compute MFC (the wage, or the change in total labor cost). The supply curve tells a monopsony what wage to pay. With two inputs, the same rule becomes $\\text{MRP}_L$/$P_L$ = $\\text{MRP}_K$/$P_K$ = 1.
 `
     },
     {
@@ -41,8 +41,8 @@ export const microFactorMarketsPart7Data = {
 | Marginal revenue product | MRP = MP × MR = ΔTR ÷ ΔL | 1, 2 |
 | Marginal factor cost | MFC = ΔTLC ÷ ΔL | 3, 5 |
 | Hiring rule (any factor) | MRP = MFC | 1, 3 |
-| Least-cost combination | MP_L/P_L = MP_K/P_K | 4 |
-| Profit-maximizing combination | MRP_L/P_L = MRP_K/P_K = 1 | 4 |
+| Least-cost combination | $\\text{MP}_L$/$P_L$ = $\\text{MP}_K$/$P_K$ | 4 |
+| Profit-maximizing combination | $\\text{MRP}_L$/$P_L$ = $\\text{MRP}_K$/$P_K$ = 1 | 4 |
 | Monopsony wage | Read from supply at L where MRP = MFC | 5 |
 
 ### Competitive Labor Market vs. Monopsony
@@ -52,9 +52,9 @@ export const microFactorMarketsPart7Data = {
 | Firm's labor supply | Horizontal at the market wage | Upward-sloping market supply |
 | MFC | Equal to W | Above W, steeper than supply |
 | Employment | Where MRP = W | Where MRP = MFC (fewer workers) |
-| Wage | Market wage | From supply at L_m (lower) |
+| Wage | Market wage | From supply at $L_m$ (lower) |
 | Efficiency | Efficient | Deadweight loss |
-| Binding minimum wage | Lowers employment | Can raise employment (if set between W_m and W_c) |
+| Binding minimum wage | Lowers employment | Can raise employment (if set between $W_m$ and $W_c$) |
 
 ## A Five-Step Checklist
 1. **Identify both markets.** Is the firm a price taker for its output? A wage taker for its labor?
@@ -84,7 +84,7 @@ export const microFactorMarketsPart7Data = {
             explanation: 'As a monopolist it must cut its price to sell more, so MRP = MP × MR. As a wage taker it pays the market wage for each extra worker, so MFC = W. MFC above the wage would describe a monopsony.'
           },
           {
-            question: 'A firm is at its least-cost combination of labor and capital, and MRP_L/P_L = MRP_K/P_K = 0.8. To maximize profit, it should',
+            question: 'A firm is at its least-cost combination of labor and capital, and $\\text{MRP}_L$/$P_L$ = $\\text{MRP}_K$/$P_K$ = 0.8. To maximize profit, it should',
             options: [
               'use less of both inputs',
               'use more of both inputs, since the ratios are equal',
@@ -123,7 +123,7 @@ export const microFactorMarketsPart7Data = {
 | Market labor supply rises (wage falls) | Unchanged | Moves down | Rises: movement along MRP |
 | Market labor supply falls (wage rises) | Unchanged | Moves up | Falls: movement along MRP |
 | Product market becomes a monopoly | Lower and steeper (MP × MR) | Unchanged | Falls |
-| Minimum wage between W_m and W_c (monopsony) | Unchanged | MFC becomes flat at W_min | Rises |
+| Minimum wage between $W_m$ and $W_c$ (monopsony) | Unchanged | MFC becomes flat at $W_{\\text{min}}$ | Rises |
 
 ### Five Errors That Cost the Most Points
 1. Using **MP × P** for a firm whose price falls as it sells more.
@@ -150,8 +150,8 @@ export const microFactorMarketsPart7Data = {
         correctAnswers: ['48', '32', '20'],
         hint1: 'MRP = MP × P for a price taker.',
         hint2: 'Total labor cost goes from 5 × \\$20 to 6 × \\$22.',
-        hint3: 'At least cost, 18 ÷ \\$6 must equal 60 ÷ P_K.',
-        explanation: '1) 12 × \\$4 = \\$48. 2) Total labor cost rises from \\$100 to \\$132, so MFC = \\$32: the new worker\'s \\$22 plus a \\$2 raise for each of the other 5. 3) Labor gives 18 ÷ \\$6 = 3 units per dollar, so 60 ÷ P_K = 3 and P_K = \\$20.'
+        hint3: 'At least cost, 18 ÷ \\$6 must equal 60 ÷ $P_K$.',
+        explanation: '1) 12 × \\$4 = \\$48. 2) Total labor cost rises from \\$100 to \\$132, so MFC = \\$32: the new worker\'s \\$22 plus a \\$2 raise for each of the other 5. 3) Labor gives 18 ÷ \\$6 = 3 units per dollar, so 60 ÷ $P_K$ = 3 and $P_K$ = \\$20.'
       }
     },
     {

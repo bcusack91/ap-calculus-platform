@@ -50,6 +50,28 @@ In a closed form, the predictable pattern develops relationships among ideas (CE
 `
     },
     {
+      id: 'englitpo2-blocks-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A sonnet spends lines 1 through 8 describing a lover's faults and lines 9 through 14 explaining why the speaker loves her anyway. A student analyzing it should pay special attention to line 9 chiefly because`,
+            options: [
+              `the exam is likely to ask the student to name the sonnet's rhyme scheme`,
+              `line 9 opens the final couplet, which sums up the poem's earlier images`,
+              `the octave's lines are end-stopped and so carry less of the poem's meaning`,
+              `the shift in thought there is the turn, where the poem asks for attention`
+            ],
+            correctAnswer: 3,
+            explanation: `The lesson says the turn, or volta, often comes at line 9 and that the place where a pattern shifts is where the poem asks for attention. The exam does not ask students to name a rhyme scheme, and the final couplet is lines 13 and 14, not line 9.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo2-73',
       type: 'text' as const,
       content: `

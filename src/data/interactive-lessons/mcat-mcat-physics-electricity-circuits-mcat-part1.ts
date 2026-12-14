@@ -52,6 +52,33 @@ Two useful facts about parallel:
 - **Loop rule**: voltage gains equal voltage drops around any closed loop (conservation of energy).`
     },
     {
+      id: 'ci1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Current, Voltage & Resistance** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `If $6.0\\;\\text{C}$ of charge passes through a resistor in $2.0\\;\\text{s}$, the current is:`,
+            options: [`$12\\;\\text{A}$`, `$0.33\\;\\text{A}$`, `$3.0\\;\\text{A}$`, `$6.0\\;\\text{A}$`],
+            correctAnswer: 2,
+            explanation: `$I = Q/t = 6.0/2.0 = 3.0\\;\\text{A}$.`
+          },
+          {
+            question: `A wire is stretched so its length doubles while its cross-sectional area halves. Its resistance:`,
+            options: [`Quadruples`, `Doubles`, `Is unchanged`, `Halves`],
+            correctAnswer: 0,
+            explanation: `$R = \\rho L/A$: doubling $L$ doubles $R$, and halving $A$ doubles it again — a factor of $4$ total.`
+          },
+          {
+            question: `Three currents meet at a junction: $5\\;\\text{A}$ and $3\\;\\text{A}$ flow in. The current flowing out must be:`,
+            options: [`$2\\;\\text{A}$`, `$15\\;\\text{A}$`, `$8\\;\\text{A}$`, `Cannot be determined`],
+            correctAnswer: 2,
+            explanation: `Kirchhoff's junction rule (conservation of charge): in = out, so $5 + 3 = 8\\;\\text{A}$ leaves the node.`
+          }
+        ]
+      }
+    },
+    {
       id: 'ci1-worked',
       type: 'text' as const,
       content: `### Worked Example — A Simple Series Circuit
@@ -89,23 +116,11 @@ $I_3 = \\frac{12}{3} = 4\\;\\text{A}, \\quad I_6 = \\frac{12}{6} = 2\\;\\text{A}
 **Step 3 — Junction check.** Total $I = 4 + 2 = 6\\;\\text{A}$, and indeed $V/R_{eq} = 12/2 = 6\\;\\text{A}$. More current takes the easier (lower-resistance) path, in exact inverse proportion.`
     },
     {
-      id: 'ci1-quiz1',
+      id: 'ci1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Current, Voltage & Resistance** 🎯`,
+      content: `**Quick check: A Simple Series Circuit** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `If $6.0\\;\\text{C}$ of charge passes through a resistor in $2.0\\;\\text{s}$, the current is:`,
-            options: [`$12\\;\\text{A}$`, `$0.33\\;\\text{A}$`, `$3.0\\;\\text{A}$`, `$6.0\\;\\text{A}$`],
-            correctAnswer: 2,
-            explanation: `$I = Q/t = 6.0/2.0 = 3.0\\;\\text{A}$.`
-          },
-          {
-            question: `A wire is stretched so its length doubles while its cross-sectional area halves. Its resistance:`,
-            options: [`Quadruples`, `Doubles`, `Is unchanged`, `Halves`],
-            correctAnswer: 0,
-            explanation: `$R = \\rho L/A$: doubling $L$ doubles $R$, and halving $A$ doubles it again — a factor of $4$ total.`
-          },
           {
             question: `In a series circuit, which quantity is the same for every resistor?`,
             options: [`Voltage drop`, `Power dissipated`, `Resistance`, `Current`],
@@ -117,12 +132,6 @@ $I_3 = \\frac{12}{3} = 4\\;\\text{A}, \\quad I_6 = \\frac{12}{6} = 2\\;\\text{A}
             options: [`$16\\;\\Omega$`, `$3\\;\\Omega$`, `$8\\;\\Omega$`, `$48\\;\\Omega$`],
             correctAnswer: 1,
             explanation: `Product over sum: $(4)(12)/(4+12) = 48/16 = 3\\;\\Omega$. Sanity check: parallel equivalent must be less than $4\\;\\Omega$, which eliminates every other choice. $16\\;\\Omega$ is the series answer.`
-          },
-          {
-            question: `Three currents meet at a junction: $5\\;\\text{A}$ and $3\\;\\text{A}$ flow in. The current flowing out must be:`,
-            options: [`$2\\;\\text{A}$`, `$15\\;\\text{A}$`, `$8\\;\\text{A}$`, `Cannot be determined`],
-            correctAnswer: 2,
-            explanation: `Kirchhoff's junction rule (conservation of charge): in = out, so $5 + 3 = 8\\;\\text{A}$ leaves the node.`
           }
         ]
       }

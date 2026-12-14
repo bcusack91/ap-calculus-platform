@@ -27,7 +27,7 @@ Taylor and Maclaurin series convert functions into polynomials, making them usef
 | $\\ln(1+x)$ | $\\sum_{n=1}^\\infty \\frac{(-1)^{n+1} x^n}{n}$ | $(-1, 1]$ |
 | $\\arctan x$ | $\\sum_{n=0}^\\infty \\frac{(-1)^n x^{2n+1}}{2n+1}$ | $[-1, 1]$ |
 
-$$\\boxed{\\text{Memorize these six — series questions build on them}}$$`
+**Memorize these six — series questions build on them**`
     },
     {
       id: 'sa1-approx',

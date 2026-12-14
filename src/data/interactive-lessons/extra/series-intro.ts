@@ -974,7 +974,7 @@ You started the unit asking "can infinitely many numbers add to a finite total?"
       {
         id: 'si7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

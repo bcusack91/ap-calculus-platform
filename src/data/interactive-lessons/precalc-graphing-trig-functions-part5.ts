@@ -183,7 +183,7 @@ The depth of water at a dock is $D(t) = 7 + 3\\sin\\left(\\dfrac{\\pi}{6}(t - 2)
       id: 'sf5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
 
 Both questions use the temperature model from Part 4: $T(t) = 55 - 15\\cos\\left(\\dfrac{\\pi}{12}(t - 4)\\right)$ degrees Fahrenheit, $t$ hours after midnight, $0 \\le t \\le 24$.
       `,

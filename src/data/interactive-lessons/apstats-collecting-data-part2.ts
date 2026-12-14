@@ -1,8 +1,11 @@
+import { samplingMethodsFig } from './stats-figures'
+
 export const apStatsCollectingDataPart2Data = {
   topicSlug: 'collecting-data-apstats',
   sections: [
     {
       id: 'apstats-collectingdata-p2-intro',
+      figure: samplingMethodsFig,
       type: 'text' as const,
       content: `# 🎲 Sampling Methods
 

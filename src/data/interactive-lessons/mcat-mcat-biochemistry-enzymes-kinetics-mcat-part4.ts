@@ -16,9 +16,35 @@ Allosteric enzymes are typically multi-subunit proteins whose velocity curve is 
 - **Heterotropic** effectors: other molecules binding regulatory sites. Activators shift toward R; inhibitors shift toward T.
 - Because the curve is sigmoidal, we speak of $K_{0.5}$ rather than $K_m$; small changes in substrate near $K_{0.5}$ produce large rate changes — allosteric enzymes are metabolic **switches**, not dimmers.
 
-**Hemoglobin logic transfers directly:** the oxygen saturation curve is sigmoidal for the same reason, and 2,3-BPG, H$^+$, and CO$_2$ act as heterotropic T-state stabilizers (right shift).
-
-### Covalent Modification & Zymogens
+**Hemoglobin logic transfers directly:** the oxygen saturation curve is sigmoidal for the same reason, and 2,3-BPG, H$^+$, and CO$_2$ act as heterotropic T-state stabilizers (right shift).`
+    },
+    {
+      id: 'ek4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Regulation & Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An enzyme shows a sigmoidal plot of $v_0$ versus $[S]$. This most strongly suggests that the enzyme:`,
+            options: [`Obeys simple Michaelis-Menten kinetics`, `Binds substrate cooperatively`, `Is competitively inhibited by its product`, `Has a very low $K_m$ for substrate`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Sigmoidal kinetics indicate cooperativity: substrate binding to one subunit increases the others' affinity (T to R shift). That points to an enzyme with multiple subunits and cooperative substrate binding. Michaelis-Menten enzymes give hyperbolic curves regardless of their $K_m$, and competitive product inhibition raises the apparent $K_m$ without turning the hyperbola into a sigmoid.`
+          },
+          {
+            question: `In a biosynthetic pathway, the end product inhibits the first committed enzyme. Kinetic analysis shows the inhibitor binds a site distinct from the active site and shifts the enzyme toward its T state. This regulation is best described as:`,
+            options: [`Homotropic allosteric activation`, `Heterotropic allosteric inhibition`, `Homotropic allosteric inhibition`, `Heterotropic allosteric activation`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `A molecule other than the substrate (heterotropic effector) binding a regulatory site and stabilizing the low-affinity T state is allosteric feedback inhibition. It is heterotropic, not homotropic, because the end product is not the enzyme's own substrate. It is inhibition, not activation, because shifting the enzyme toward the low-affinity T state lowers its activity; an activator would shift it toward the R state.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ek4-intro-2',
+      type: 'text' as const,
+      content: `### Covalent Modification & Zymogens
 
 | Mechanism | Example | Key point |
 |-----------|---------|-----------|
@@ -47,31 +73,34 @@ In a pathway $A \\rightarrow B \\rightarrow C \\rightarrow D$, the end product D
 4. Watch for assays run at a single substrate concentration — changes there can reflect either affinity or turnover; you cannot tell without a full curve.`
     },
     {
-      id: 'ek4-quiz1',
+      id: 'ek4-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — MCAT-Style Integration
+
+**Problem 1.** In *E. coli*, ATCase (aspartate transcarbamoylase) catalyzes the committed step of pyrimidine synthesis. Adding CTP shifts its sigmoidal curve right (higher $K_{0.5}$); adding ATP shifts it left.
+
+- **(a)** What does a right shift versus a left shift of the curve mean?
+- **(b)** Why would the cell want CTP to inhibit the enzyme?
+- **(c)** Why would ATP activate it, and where do CTP and ATP bind?
+
+**(a) Reading the shifts.** A right shift (higher $K_{0.5}$) is inhibition: more substrate is needed, and the T state is favored. A left shift is activation: the R state is favored.
+
+**(b) CTP.** CTP is the pathway's END PRODUCT: high CTP means pyrimidines are plentiful, so CTP feedback-inhibits by stabilizing the T state. That is feedback economy.
+
+**(c) ATP and the sites.** ATP is a purine: high ATP signals abundant energy and a need to balance purine and pyrimidine pools, so ATP activates via the R state. Both bind heterotropically at regulatory subunits; neither touches the catalytic site.`
+    },
+    {
+      id: 'ek4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Regulation & Integration** 🎯`,
+      content: `**Quick check: MCAT-Style Integration** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `An enzyme shows a sigmoidal plot of $v_0$ versus $[S]$. This most strongly suggests that the enzyme:`,
-            options: [`Obeys simple Michaelis-Menten kinetics`, `Binds substrate cooperatively`, `Is competitively inhibited by its product`, `Has a very low $K_m$ for substrate`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Sigmoidal kinetics indicate cooperativity: substrate binding to one subunit increases the others' affinity (T to R shift). That points to an enzyme with multiple subunits and cooperative substrate binding. Michaelis-Menten enzymes give hyperbolic curves regardless of their $K_m$, and competitive product inhibition raises the apparent $K_m$ without turning the hyperbola into a sigmoid.`
-          },
           {
             question: `Pancreatic proteases are synthesized as zymogens primarily to:`,
             options: [`Increase their catalytic efficiency after secretion`, `Keep them from digesting the pancreas itself`, `Allow allosteric regulation by ATP`, `Enable reversible switching between active and inactive forms`],
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Zymogens are inactive precursors, so the proteases stay inactive until they reach the intestine and cannot digest the pancreas itself on the way. They are activated by proteolytic cleavage only at their site of action (e.g., trypsinogen activated by intestinal enteropeptidase). This protects the producing tissue — premature activation causes pancreatitis. Cleavage is irreversible, not a reversible switch.`
-          },
-          {
-            question: `In a biosynthetic pathway, the end product inhibits the first committed enzyme. Kinetic analysis shows the inhibitor binds a site distinct from the active site and shifts the enzyme toward its T state. This regulation is best described as:`,
-            options: [`Homotropic allosteric activation`, `Heterotropic allosteric inhibition`, `Homotropic allosteric inhibition`, `Heterotropic allosteric activation`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `A molecule other than the substrate (heterotropic effector) binding a regulatory site and stabilizing the low-affinity T state is allosteric feedback inhibition. It is heterotropic, not homotropic, because the end product is not the enzyme's own substrate. It is inhibition, not activation, because shifting the enzyme toward the low-affinity T state lowers its activity; an activator would shift it toward the R state.`
           },
           {
             question: `Glycogen phosphorylase is activated when a kinase phosphorylates it; glycogen synthase is inactivated by phosphorylation. A hormone that triggers this kinase cascade would cause the cell to:`,
@@ -91,23 +120,9 @@ In a pathway $A \\rightarrow B \\rightarrow C \\rightarrow D$, the end product D
       }
     },
     {
-      id: 'ek4-worked-examples',
+      id: 'ek4-worked-examples-2',
       type: 'text' as const,
-      content: `### Worked Examples — MCAT-Style Integration
-
-**Problem 1.** In *E. coli*, ATCase (aspartate transcarbamoylase) catalyzes the committed step of pyrimidine synthesis. Adding CTP shifts its sigmoidal curve right (higher $K_{0.5}$); adding ATP shifts it left.
-
-- **(a)** What does a right shift versus a left shift of the curve mean?
-- **(b)** Why would the cell want CTP to inhibit the enzyme?
-- **(c)** Why would ATP activate it, and where do CTP and ATP bind?
-
-**(a) Reading the shifts.** A right shift (higher $K_{0.5}$) is inhibition: more substrate is needed, and the T state is favored. A left shift is activation: the R state is favored.
-
-**(b) CTP.** CTP is the pathway's END PRODUCT: high CTP means pyrimidines are plentiful, so CTP feedback-inhibits by stabilizing the T state. That is feedback economy.
-
-**(c) ATP and the sites.** ATP is a purine: high ATP signals abundant energy and a need to balance purine and pyrimidine pools, so ATP activates via the R state. Both bind heterotropically at regulatory subunits; neither touches the catalytic site.
-
-**Problem 2.** Mutant enzyme M has normal $k_{cat}$ but 10-fold higher $K_m$ than wild type. Drug D halves wild-type $V_{max}$ without changing $K_m$. A patient homozygous for M is treated with D.
+      content: `**Problem 2.** Mutant enzyme M has normal $k_{cat}$ but 10-fold higher $K_m$ than wild type. Drug D halves wild-type $V_{max}$ without changing $K_m$. A patient homozygous for M is treated with D.
 
 - **(a)** What does mutation M change?
 - **(b)** What kind of inhibitor is drug D?

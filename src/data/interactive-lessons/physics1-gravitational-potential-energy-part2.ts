@@ -1,3 +1,5 @@
+import { pathIndependenceFig } from './physics1-figures'
+
 export const physics1GravitationalPotentialEnergyPart2Data = {
   topicSlug: 'gravitational-potential-energy',
   sections: [
@@ -40,6 +42,7 @@ A force is conservative if:
     {
       id: 'gp2-gravity-path',
       type: 'text' as const,
+      figure: pathIndependenceFig,
       content: `
 ## Gravity: Path Independence
 
@@ -142,7 +145,7 @@ Because friction is non-conservative, **we cannot define a "friction potential e
       content: `
 **Conservative Force Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A 3 kg ball is carried from the ground to a height of 5 m via a winding staircase. What is the work done by gravity (in J)?
 
@@ -198,7 +201,7 @@ Use $g = 10$ $m/s^{2}$.
       id: 'gp2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Conservative Forces** ✅
+**Part Check: Conservative Forces** ✅
       `,
       exercise: {
         questions: [

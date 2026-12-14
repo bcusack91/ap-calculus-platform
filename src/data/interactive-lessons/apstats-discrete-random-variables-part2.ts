@@ -1,8 +1,11 @@
+import { balancePointFig } from './stats-figures'
+
 export const apStatsDiscreteRVPart2Data = {
   topicSlug: 'discrete-random-variables-apstats',
   sections: [
     {
       id: 'discreterandomvariables-p2-intro',
+      figure: balancePointFig,
       type: 'text' as const,
       content: `# 🎯 Expected Value (Mean of a Random Variable)
 

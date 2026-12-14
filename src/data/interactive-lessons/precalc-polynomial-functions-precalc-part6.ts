@@ -212,7 +212,7 @@ Expanded: $p(x) = x^3 - 6x^2 + 13x - 20$
       id: 'p6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Building Polynomials** ✅
+**Part Check: Building Polynomials** ✅
       `,
       exercise: {
         questions: [

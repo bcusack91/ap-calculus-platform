@@ -103,7 +103,7 @@ In triangle ABC, angle A $= (x + 15)°$, angle B $= (2x)°$, and the exterior an
           },
           {
             question: 'A circle has a radius of 13, and a chord of the circle is 24 units long. What is the distance from the center of the circle to the chord?',
-            options: ['5', '11', '12', '$\\sqrt{313}$'],
+            options: ['$5$', '$11$', '$12$', '$\\sqrt{313}$'],
             correctAnswer: 0,
             explanation: `The perpendicular from the center bisects the chord, making a right triangle with hypotenuse 13 (a radius) and leg 12 (half the chord), so the distance is $\\sqrt{169 - 144} = 5$. The value 12 is the half-chord itself, and 11 is $24 - 13$. Adding the squares gives $\\sqrt{313}$, which treats the radius as a leg.`
           },
@@ -177,13 +177,13 @@ In triangle ABC, angle A $= (x + 15)°$, angle B $= (2x)°$, and the exterior an
         questions: [
           {
             question: 'A regular hexagon has sides of length 4. What is its area?',
-            options: ['$4\\sqrt{3}$', '$24\\sqrt{3}$', '48', '24'],
+            options: ['$4\\sqrt{3}$', '$24\\sqrt{3}$', '$48$', '$24$'],
             correctAnswer: 1,
             explanation: `A regular hexagon splits into 6 equilateral triangles with side 4, each with area $\\frac{\\sqrt{3}}{4}(16) = 4\\sqrt{3}$, so the hexagon's area is $24\\sqrt{3}$. The value $4\\sqrt{3}$ is only one triangle. Using the side 4 as each triangle's height gives $6 \\times \\frac{1}{2} \\times 4 \\times 4 = 48$, but the height is $2\\sqrt{3}$. The value 24 is the hexagon's perimeter.`
           },
           {
             question: 'In right triangle ABC, angle C is the right angle, AC = 12, and BC = 9. Point D lies on AC and point E lies on AB so that DE is parallel to BC. If AD = 8, what is the length of AE?',
-            options: ['5', '6', '10', '$\\sqrt{145}$'],
+            options: ['$5$', '$6$', '$10$', '$\\sqrt{145}$'],
             correctAnswer: 2,
             explanation: `First, AB $= \\sqrt{144 + 81} = 15$. Triangle ADE is similar to triangle ACB with scale factor $\\frac{AD}{AC} = \\frac{8}{12} = \\frac{2}{3}$, so AE $= \\frac{2}{3}(15) = 10$. The value 6 is DE ($\\frac{2}{3}$ of 9), and 5 is EB, the leftover piece of AB. The value $\\sqrt{145}$ treats AD and BC as legs of one right triangle, but they are not in the same triangle.`
           },

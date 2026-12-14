@@ -53,7 +53,34 @@ export const apushDemocracyExpansionPart3Data = {
 - **Intended audience:** Congress, which was about to debate a removal bill, and sympathetic white Americans, especially northern evangelicals who read the petitions.
 - **Purpose:** To prove the Cherokee had a legal and moral right to their land and to block the removal bill.
 - **Point of view:** The leaders of the Cherokee Nation, which had a written constitution (1827), a bilingual newspaper and a syllabary. They wrote in the language of American law and Christianity to reach their audience.
-
+      `
+    },
+    {
+      id: 'apushdem3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Source Check** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'The Cherokee memorial in Source A most directly reflects which of the following strategies?',
+            options: [
+              'Armed resistance modeled on Tecumseh\'s earlier pan-Indian alliance',
+              'Appeals to American law, treaties and Christian values to keep their homeland',
+              'Moving west voluntarily in exchange for payment and new lands in Arkansas',
+              'Alliance with Spain to block the expansion of Georgia\'s settlements'
+            ],
+            correctAnswer: 1,
+            explanation: 'The Cherokee petitioned Congress, published in their own newspaper, and sued in federal court, using the language of rights and Christianity to win support. Armed resistance was the path of the Seminole, not the Cherokee leadership in 1829–30.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushdem3-removal-2',
+      type: 'text' as const,
+      content: `
 > **Source B. President Andrew Jackson, Second Annual Message to Congress, December 6, 1830**
 >
 > "It gives me pleasure to announce to Congress that the benevolent policy of the Government, steadily pursued for nearly 30 years, in relation to the removal of the Indians beyond the white settlements is approaching to a happy consummation."
@@ -69,6 +96,7 @@ export const apushDemocracyExpansionPart3Data = {
 - **Point of view:** A Tennessee planter, land speculator and former general whose fame came from wars against the Creek and Seminole.
 
 ### Reading the Two Together
+
 | Question | Cherokee Memorial | Jackson's Message |
 |---|---|---|
 | Who owns the land? | The Cherokee, by inheritance "from time immemorial" | The nation as a whole, which will make better use of it |
@@ -77,7 +105,7 @@ export const apushDemocracyExpansionPart3Data = {
       `
     },
     {
-      id: 'apushdem3-quiz1',
+      id: 'apushdem3-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Source Check** 🎯
@@ -94,17 +122,6 @@ export const apushDemocracyExpansionPart3Data = {
             ],
             correctAnswer: 1,
             explanation: 'The Removal Act had passed the House by only five votes, and northern critics called it unjust, so Jackson framed removal as kind and nearly complete. The Court had not approved removal, and the Cherokee already had a written constitution.'
-          },
-          {
-            question: 'The Cherokee memorial in Source A most directly reflects which of the following strategies?',
-            options: [
-              'Armed resistance modeled on Tecumseh\'s earlier pan-Indian alliance',
-              'Appeals to American law, treaties and Christian values to keep their homeland',
-              'Moving west voluntarily in exchange for payment and new lands in Arkansas',
-              'Alliance with Spain to block the expansion of Georgia\'s settlements'
-            ],
-            correctAnswer: 1,
-            explanation: 'The Cherokee petitioned Congress, published in their own newspaper, and sued in federal court, using the language of rights and Christianity to win support. Armed resistance was the path of the Seminole, not the Cherokee leadership in 1829–30.'
           }
         ]
       }
@@ -124,10 +141,17 @@ The Cherokee took their case to the Supreme Court twice. The two cases are often
 | Significance | Defined the Cherokee as a nation under federal protection but denied them a remedy | Upheld Cherokee sovereignty within their treaty lands |
 
 ### Why Worcester Did Not Stop Removal
+
 - Georgia ignored the ruling, and Jackson declined to press Georgia to obey it. The famous line "John Marshall has made his decision; now let him enforce it" was attributed to Jackson later and is probably not his actual words, but it reflects his position.
 - Jackson was busy with the Nullification Crisis and did not want Georgia to join South Carolina. Worcester was released in 1833 after a negotiated pardon.
-
+      `
+    },
+    {
+      id: 'apushdem3-cases-2',
+      type: 'text' as const,
+      content: `
 ### Timeline to the Trail of Tears
+
 | Year | Event |
 |---|---|
 | 1830 | Indian Removal Act; Choctaw Treaty of Dancing Rabbit Creek, the first removal treaty under the act |
@@ -174,11 +198,18 @@ The Cherokee took their case to the Supreme Court twice. The two cases are often
 ## Nullification: Union Against State Sovereignty
 
 ### Background
+
 - The **Tariff of 1828** ("Tariff of Abominations") raised duties sharply. South Carolina planters, who sold cotton abroad and bought manufactured goods, said it enriched northern manufacturers at their expense.
 - Vice President **John C. Calhoun** secretly wrote the *South Carolina Exposition and Protest* (1828), arguing, like the Kentucky Resolutions of 1798, that a state could nullify an unconstitutional federal law.
 - In the Senate in January 1830, Robert Hayne of South Carolina defended state sovereignty. **Daniel Webster** of Massachusetts answered that the Constitution came from the people, not the states, closing with: "Liberty and Union, now and for ever, one and inseparable!"
-
+      `
+    },
+    {
+      id: 'apushdem3-nullification-2',
+      type: 'text' as const,
+      content: `
 ### The Crisis (1832–33)
+
 1. The Tariff of 1832 lowered some rates but kept protection. In November 1832 a South Carolina convention passed an **Ordinance of Nullification** declaring the 1828 and 1832 tariffs void in the state after February 1, 1833.
 2. Jackson answered with a **Proclamation to the People of South Carolina** (December 10, 1832).
 3. Calhoun resigned as vice president and entered the Senate to defend his state.

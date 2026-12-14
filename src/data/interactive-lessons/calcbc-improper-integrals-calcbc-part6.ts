@@ -57,10 +57,10 @@ Classify each integral before computing:
       type: 'text' as const,
       content: `### Decision Flowchart
 
-$$\\text{Is the interval infinite?} \\xrightarrow{\\text{Yes}} \\text{Type I}$$
-$$\\text{Is }f\\text{ undefined at any point in }[a,b]\\text{?} \\xrightarrow{\\text{Yes}} \\text{Type II}$$
-$$\\text{Infinite on both ends?} \\xrightarrow{\\text{Yes}} \\text{Split; both halves must converge}$$
-$$\\text{Then: find the antiderivative and take the limit}$$
+1. Is the interval infinite? **Yes → Type I.**
+2. Is $f$ undefined at any point in $[a,b]$? **Yes → Type II.**
+3. Infinite on both ends? **Yes → split; both halves must converge.**
+4. Then find the antiderivative and take the limit.
 
 **Direct Computation Steps:**
 1. Replace the problematic bound with a limit variable

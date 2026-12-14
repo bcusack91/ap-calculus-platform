@@ -29,7 +29,12 @@ export const englangLogicalFallaciesPart6Data = {
 ## 📖 Passage: Franklin, "On the Slave Trade" (1790)
 
 **Situation.** In February 1790, antislavery petitions, including one signed by Benjamin Franklin as president of the Pennsylvania abolition society, reached the new Congress. Congressman James Jackson of Georgia answered them with a speech defending slavery. Less than a month before his death, Franklin replied in a Philadelphia newspaper under the pen name "Historicus." He claimed that Jackson's speech reminded him of one given about a century earlier by "Sidi Mehemet Ibrahim," an official in Algiers, against a petition from a sect called the "erika, or purists," who wanted Algiers to stop enslaving captured Christian sailors. The Algerian speech is Franklin's invention. At the time, American sailors were themselves being held captive in Algiers.
-
+`
+    },
+    {
+      id: 'englangl6-passage-2',
+      type: 'text' as const,
+      content: `
 Franklin introduces the speech this way:
 
 > If therefore, some of its reasonings are to be found in his eloquent speech, it may only show, that men's interests operate, and are operated on, with surprising similarity, in all countries and climates, whenever they are under similar circumstances.
@@ -45,7 +50,12 @@ Four excerpts from the invented speech follow, in order. The text follows the 18
 > **[4]** *The council's resolution, as Franklin reports it:* "That the doctrine, that the plundering and enslaving the christians is unjust, is at best problematical; but that it is the interest of this state to continue the practice is clear; therefore, let the petition be rejected."
 >
 > — Benjamin Franklin ("Historicus"), "On the Slave Trade," March 1790
-
+`
+    },
+    {
+      id: 'englangl6-passage-3',
+      type: 'text' as const,
+      content: `
 ### Mapping the Speaker's Reasoning
 
 | Excerpt | The speaker's move | Why it fails as an answer to "Is this unjust?" |
@@ -212,7 +222,34 @@ The argument rubric awards up to 6 points: **Row A** thesis (0–1), **Row B** e
 | Attack on opponents | "just naive" | Dismisses the other side instead of answering it |
 
 A paragraph like this one would likely keep the essay in the lower Row B range: the evidence is general, and there is little commentary explaining how it supports the claim.
-
+`
+    },
+    {
+      id: 'englangl6-quiz3',
+      type: 'multiple-choice' as const,
+      content: `
+**Exam Practice: The Rubric** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'The weaker paragraph\'s final sentence, "People who disagree are just naive," weakens the essay chiefly because it',
+            options: [
+              'uses informal diction that is out of place in an academic essay',
+              'dismisses an opposing view by insulting it instead of answering it',
+              'introduces a counterargument without giving evidence to support it',
+              'restates the thesis instead of moving the line of reasoning forward'
+            ],
+            correctAnswer: 1,
+            explanation: 'Calling opponents naive attacks the people rather than their reasons, which leaves the opposing view unanswered and costs the writer credibility. The diction is informal, but that is a smaller problem; the sentence presents no counterargument and does not restate a thesis.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangl6-model-2',
+      type: 'text' as const,
+      content: `
 ### A Stronger Body Paragraph (Row B: 4)
 
 > **(1)** Self-interest distorts moral judgment most effectively when people cannot see it working in themselves. **(2)** Benjamin Franklin understood this in 1790, when he answered a congressman's defense of slavery not by contradicting it but by placing the same arguments in the mouth of an invented Algerian official who defends enslaving Christian sailors. **(3)** The official's council concludes that the injustice of the practice "is at best problematical; but that it is the interest of this state to continue the practice is clear." **(4)** American readers, whose own sailors were then held captive in Algiers, could see at once that interest had decided the question for the Algerians. **(5)** The satire works because it removes the reader's stake: reasoning that seems sensible when it protects one's own property looks like naked self-interest when someone else profits from it. **(6)** The lesson is not that people cannot judge morally, but that judgment requires the distance self-interest takes away.
@@ -227,14 +264,10 @@ A paragraph like this one would likely keep the essay in the lower Row B range: 
 | (6) | Commentary that returns to the thesis | Answers the prompt directly |
 
 Row B at 4 points requires specific evidence that supports **all** claims in a line of reasoning and commentary that **consistently** explains how the evidence supports it. Sentences (4) through (6) earn that credit; the weaker paragraph has no sentence like them.
-
-### Where Row C Comes From
-
-The thesis already holds a tension: self-interest is powerful, **and** it can be overcome. If a later paragraph shows principle winning (for example, Britain's 1807 abolition of its slave trade over the warnings of merchants and planters), the essay explores that tension instead of asserting one side. That is the "complexities or tensions" the sophistication point rewards. Row C is earned across the whole essay, not by one sentence.
 `
     },
     {
-      id: 'englangl6-quiz3',
+      id: 'englangl6-quiz3-2',
       type: 'multiple-choice' as const,
       content: `
 **Exam Practice: The Rubric** 🎯
@@ -251,20 +284,18 @@ The thesis already holds a tension: self-interest is powerful, **and** it can be
             ],
             correctAnswer: 0,
             explanation: 'Sentence 5 explains the mechanism by which the satire changes judgment, which is the commentary Row B rewards. Sentences 2 and 3 supply evidence, and sentence 1 states the claim without explaining any evidence.'
-          },
-          {
-            question: 'The weaker paragraph\'s final sentence, "People who disagree are just naive," weakens the essay chiefly because it',
-            options: [
-              'uses informal diction that is out of place in an academic essay',
-              'dismisses an opposing view by insulting it instead of answering it',
-              'introduces a counterargument without giving evidence to support it',
-              'restates the thesis instead of moving the line of reasoning forward'
-            ],
-            correctAnswer: 1,
-            explanation: 'Calling opponents naive attacks the people rather than their reasons, which leaves the opposing view unanswered and costs the writer credibility. The diction is informal, but that is a smaller problem; the sentence presents no counterargument and does not restate a thesis.'
           }
         ]
       }
+    },
+    {
+      id: 'englangl6-model-3',
+      type: 'text' as const,
+      content: `
+### Where Row C Comes From
+
+The thesis already holds a tension: self-interest is powerful, **and** it can be overcome. If a later paragraph shows principle winning (for example, Britain's 1807 abolition of its slave trade over the warnings of merchants and planters), the essay explores that tension instead of asserting one side. That is the "complexities or tensions" the sophistication point rewards. Row C is earned across the whole essay, not by one sentence.
+`
     }
   ]
 };

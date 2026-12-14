@@ -149,7 +149,7 @@ Flowchart:
       id: 'p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Final** ✅
+**Part Check: Final** ✅
       `,
       exercise: {
         questions: [

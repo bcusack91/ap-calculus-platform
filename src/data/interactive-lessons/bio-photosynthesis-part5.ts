@@ -1,3 +1,5 @@
+import { lightCurveFig } from './bio-figures'
+
 export const bioPhotosynthesisPart5Data = {
   topicSlug: 'photosynthesis',
   sections: [
@@ -19,6 +21,7 @@ The three main **limiting factors** are:
     },
     {
       id: 'ps5-light',
+      figure: lightCurveFig,
       type: 'text' as const,
       content: `
 ### Light Intensity

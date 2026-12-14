@@ -20,8 +20,28 @@ export const govMediaTechnologyPart4Data = {
 | Media × bureaucracy (regulatory coverage + agency oversight + leaks + whistleblowers) |
 | Media × judiciary (SCOTUS coverage + confirmation battles + landmark case coverage) |
 
-> 🔑 Key idea: MEDIA + TECHNOLOGY connect to virtually every other AP Government topic — × ELECTIONS (campaign coverage horse race ~70% Patterson 1993 + advertising ~\\$11B 2024 cycle broadcast TV under half for first time + debates Trump-Biden June 27 2024 disastrous Biden led to July 21 withdrawal/Trump-Harris Sept 10 2024/VP Walz-Vance Oct 1 2024 + endorsements Beyoncé/Taylor Swift/Joe Rogan Nov 4 2024 + alternative media outreach manosphere podcast circuit Trump Rogan 3-hour Oct 25 2024 ~40M+ views); × PUBLIC OPINION (agenda-setting McCombs + Shaw 1972 Chapel Hill + framing Entman 1993 + priming Iyengar + Kinder 1987 News That Matters + polarization amplification Iyengar 2012 affective + Levendusky 2013 partisan media accelerates + Stroud 2011 Niche News + Sides + Tausanovitch + Vavreck 2022 Bitter End); × POLITICAL PARTIES (party media ecosystem with conservative Fox + talk radio + websites + Substack + Truth Social vs liberal MSNBC + Pod Save America + Vox + The Atlantic + candidate selection invisible primary media coverage Cohen + Karol + Noel + Zaller 2008 The Party Decides + Hill committees DCCC/DSCC/NRCC/NRSC press operations); × INTEREST GROUPS (PR campaigns Edelman/Burson Cohn + Wolfe + advocacy advertising NRA/AARP/Sierra Club/AIPAC ratings + grassroots mobilization MoveOn + Indivisible + Heritage Action + Tea Party 2009-10 + Trump rallies); × BUREAUCRACY (regulatory coverage SEC/EPA/FDA/FAA + agency oversight investigative journalism Boeing 737 MAX FAA capture exposé + leaks Snowden 2013 NSA + Reality Winner 2017 + Daniel Hale 2019 + whistleblowers Eric Ciaramella 2019 Ukraine impeachment + Bradley/Chelsea Manning 2010 WikiLeaks); × JUDICIARY (SCOTUS coverage limited cameras + leaked Dobbs draft May 2022 + confirmation battles Bork 1987 + Thomas 1991 + Kavanaugh 2018 + Barrett 2020 + Jackson 2022 + landmark case coverage Brown 1954 + Roe 1973 + Dobbs 2022 + Citizens United 2010 + Obergefell 2015 + Bostock 2020 + Trump v. United States 2024 immunity).
+> 🔑 Key idea: The media connect to almost every other part of the course. In ELECTIONS, coverage stresses the horse race, and debates, advertising, endorsements and podcast interviews shape campaigns. In PUBLIC OPINION, agenda-setting, framing and priming affect which issues people care about and how they judge leaders. For PARTIES, partisan outlets and early coverage of candidates (the invisible primary) shape nominations. INTEREST GROUPS use advertising, ratings and grassroots mobilization to reach the public. For the BUREAUCRACY, investigative reporting checks agencies, as when reporters exposed the FAA's weak oversight of the Boeing 737 MAX, and leaks and whistleblowers bring hidden actions to light. For the JUDICIARY, coverage of confirmation fights and major rulings, such as the leaked draft opinion in Dobbs (2022), shapes how the public sees the Court.
       `
+    },
+    {
+      id: 'govmedia4-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: media connections**`,
+      exercise: {
+        questions: [
+          {
+            question: "Which example from the overview shows the media connecting to the BUREAUCRACY rather than to elections or the courts?",
+            options: [
+                "Coverage of the June 2024 presidential debate between Trump and Biden",
+                "Investigative reporting on the FAA's oversight of the Boeing 737 MAX",
+                "Coverage of the leaked draft opinion in Dobbs in May of 2022",
+                "Coverage of celebrity endorsements in the final days of the 2024 race"
+            ],
+            correctAnswer: 1,
+            explanation: "Under the BUREAUCRACY, the overview lists investigative reporting that exposed the FAA's weak oversight of the Boeing 737 MAX. Debate coverage and celebrity endorsements fall under media and elections, and the leaked Dobbs draft falls under media and the judiciary."
+          }
+        ]
+      }
     },
     {
       id: 'govmedia4-content',
@@ -31,12 +51,12 @@ export const govMediaTechnologyPart4Data = {
 
 | Connection | Examples |
 |---|---|
-| **CAMPAIGN COVERAGE** | HORSE RACE ~70% (Patterson 1993 Out of Order); polls + strategy not policy; debates + gaffes amplified |
-| **ADVERTISING** | ~\\$11B 2024 cycle (AdImpact); broadcast TV fell below half of ad spending for first time 2024; Meta + Google + YouTube dominant |
-| **DEBATES** | Trump-Biden June 27 2024 (disastrous Biden led to July 21 withdrawal) + Trump-Harris Sept 10 2024 + VP Walz-Vance Oct 1 2024 |
-| **ENDORSEMENTS** | Newspaper endorsements (NYT Harris + WaPo declined to endorse for first time since 1976 Trump-related controversy) + celebrity (Beyoncé/Taylor Swift/Roe Rogan Nov 4) |
-| **ALTERNATIVE MEDIA** | Trump 2024 podcast circuit (Rogan 3-hour Oct 25 2024 ~40M+ views + Theo Von + Lex Fridman + Logan Paul + Andrew Schulz + Adin Ross — manosphere); Harris (Call Her Daddy + Howard Stern + Charlamagne + Roy Wood Jr.) |
-| **MEDIA EFFECTS** | Limited but real (DellaVigna + Kaplan 2007 Fox News effect + Allcott + Gentzkow 2017 fake news + Sides + Tausanovitch + Vavreck 2022 Bitter End) |
+| **CAMPAIGN COVERAGE** | HORSE-RACE emphasis (Patterson 1993 Out of Order): polls + strategy over policy; debates + gaffes amplified |
+| **ADVERTISING** | ~\\$11B in the 2024 cycle (AdImpact); broadcast TV's share fell below half for the first time as digital ads grew |
+| **DEBATES** | Huge audiences; after the June 27 2024 debate, Biden withdrew (July 21); Trump-Harris Sept 10 2024; vice-presidential debate Oct 1 2024 |
+| **ENDORSEMENTS** | Newspaper endorsements matter less than before (in 2024 the Washington Post and Los Angeles Times declined to endorse a presidential candidate); celebrity endorsements draw coverage |
+| **ALTERNATIVE MEDIA** | Both 2024 campaigns courted podcast and influencer audiences (Trump: Joe Rogan, Theo Von; Harris: Call Her Daddy, Howard Stern) |
+| **MEDIA EFFECTS** | Limited but real (DellaVigna + Kaplan 2007 Fox News effect + Allcott + Gentzkow 2017 fake news) |
 
 ## Media × Public Opinion
 
@@ -49,24 +69,51 @@ export const govMediaTechnologyPart4Data = {
 | **PARTISAN MEDIA** | Stroud 2011 Niche News + Levendusky 2013 partisan media accelerates polarization |
 | **HOSTILE MEDIA EFFECT** | Vallone + Ross + Lepper 1985; partisans see same coverage as biased against their side |
 
+## Media × Presidency
+
+Presidents use the **bully pulpit** (Theodore Roosevelt's term) to go directly to the public through national coverage. The televised State of the Union address and other national addresses tell the public which policies the president thinks matter most (EK 2.7.A.1.ii).
+      `
+    },
+    {
+      id: 'govmedia4-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each MEDIA CONNECTION to its CASE/EXAMPLE.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "MEDIA × PUBLIC OPINION — Heavy news coverage leads voters to rank an issue as more important _______:",
+            options: ['Podcast circuit: candidates sit for long interviews on popular podcasts and online shows', 'Agenda setting: heavy coverage tells people which issues to think about', 'Invisible primary: early coverage and elite support shape who becomes the frontrunner', 'Investigative journalism: reporters expose weak oversight by a federal agency', 'Bully pulpit: presidents use national addresses to focus attention on their priorities']
+          },
+          {
+            label: "MEDIA × PRESIDENCY — Presidents speak directly to the nation to rally support for their policy priorities _______:",
+            options: ['Podcast circuit: candidates sit for long interviews on popular podcasts and online shows', 'Agenda setting: heavy coverage tells people which issues to think about', 'Invisible primary: early coverage and elite support shape who becomes the frontrunner', 'Investigative journalism: reporters expose weak oversight by a federal agency', 'Bully pulpit: presidents use national addresses to focus attention on their priorities']
+          }
+        ],
+        correctAnswers: ['Agenda setting: heavy coverage tells people which issues to think about', 'Bully pulpit: presidents use national addresses to focus attention on their priorities'],
+        hint1: 'Agenda-setting (McCombs and Shaw, 1972): in their Chapel Hill study, voters ranked issues as important in line with how much coverage those issues received. The media tell people what to think about, not what to think.',
+        hint2: 'Media and the presidency: the State of the Union and the bully pulpit let presidents use national coverage to tell the public which policies matter most (EK 2.7.A.1.ii).'
+      }
+    },
+    {
+      id: 'govmedia4-content-2',
+      type: 'text' as const,
+      content: `
 ## Media × Political Parties
 
-### Party Media Ecosystem
+### Partisan Media Ecosystems
 
-| Republican | Democratic |
+| Outlets with mostly right-leaning audiences | Outlets with mostly left-leaning audiences |
 |---|---|
-| Fox News (#1 cable) | MSNBC + CNN |
-| Talk radio (~1,500 stations) | Pod Save America + Lovett or Leave It |
-| Daily Wire + Breitbart + Federalist | Vox + The Atlantic + New Republic |
-| Joe Rogan + Theo Von + Lex Fridman + manosphere | Crooked Media + Pod Save the World |
-| Substack (Bari Weiss + Andrew Sullivan + Glenn Greenwald) | Substack (Heather Cox Richardson + Robert Reich) |
-| Truth Social (Trump-affiliated) | Bluesky + Threads |
-| X (post-Musk Oct 2022 acquisition) | Bluesky migration |
+| Fox News | MSNBC |
+| Conservative talk radio (~1,500 stations) | Progressive podcasts (e.g., Pod Save America) |
+| Sites such as the Daily Wire and Breitbart | Sites such as Vox and The New Republic |
+
+Audiences lean toward one side, though most outlets are independent of the party organizations.
 
 ### Candidate Selection
-- **INVISIBLE PRIMARY** — media coverage shapes early frontrunner status (Cohen + Karol + Noel + Zaller 2008 The Party Decides)
-- **PARTY DECIDES** challenged by Trump 2016 (won despite GOP elite + media opposition; "free media" \\$5B+)
-- **MEDIA AS GATEKEEPER** — declining as alternative media bypasses
+- **INVISIBLE PRIMARY**: early media coverage and elite endorsements shape who becomes a frontrunner (Cohen + Karol + Noel + Zaller 2008 The Party Decides)
+- **CHALLENGE TO "THE PARTY DECIDES"**: Trump won the 2016 nomination with little early support from party leaders, helped by heavy earned (free) media coverage
+- **MEDIA AS GATEKEEPER**: weaker now that candidates can reach voters directly online
 
 ### Hill Committees + Party Press
 - **DCCC** (Democratic Congressional Campaign Committee) press operations
@@ -79,51 +126,84 @@ export const govMediaTechnologyPart4Data = {
 
 | Tactic | Examples |
 |---|---|
-| **PR CAMPAIGNS** | Edelman + Burson Cohn + Wolfe + FleishmanHillard PR firms; corporate communications + crisis management |
-| **ADVOCACY ADVERTISING** | NRA "guns don't kill people" + AARP Medicare/SS + Chamber of Commerce + Sierra Club climate + AIPAC pro-Israel + Planned Parenthood + Heritage Action + AFL-CIO |
-| **GRASSROOTS MOBILIZATION** | MoveOn (1998) + Indivisible (2017) + Heritage Action (2010) + Tea Party (2009-10) + Trump rallies + Women's March 2017/Black Lives Matter 2020/March for Our Lives 2018 |
-| **RATINGS** | NRA A-F + ACU + ADA + LCV + NEA — communicated to members + voters |
-| **EXPERT TESTIMONY** | Congressional testimony amplified through media; ALEC model bills + Heritage Foundation + Brookings + AEI |
-
+| **PR CAMPAIGNS** | Groups and corporations hire public relations firms for messaging and crisis management |
+| **ADVOCACY ADVERTISING** | Issue ads by groups such as the NRA, AARP, Sierra Club, Chamber of Commerce and AFL-CIO |
+| **GRASSROOTS MOBILIZATION** | Groups on the left (MoveOn, Indivisible) and right (Tea Party groups, Heritage Action) use media to mobilize members; mass marches such as the Women's March (2017) and March for Our Lives (2018) |
+| **RATINGS** | NRA grades + ACU + ADA + LCV + NEA scorecards communicated to members + voters |
+| **EXPERT TESTIMONY** | Think tanks (Heritage Foundation, Brookings, AEI) and groups testify before Congress and amplify it through the media |
+      `
+    },
+    {
+      id: 'govmedia4-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each MEDIA CONNECTION to its CASE/EXAMPLE.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "MEDIA × ELECTIONS: in 2024, candidates reached audiences who skip network news through long interviews with popular hosts _______:",
+            options: ['Podcast circuit: candidates sit for long interviews on popular podcasts and online shows', 'Agenda setting: heavy coverage tells people which issues to think about', 'Invisible primary: early coverage and elite support shape who becomes the frontrunner', 'Investigative journalism: reporters expose weak oversight by a federal agency', 'Bully pulpit: presidents use national addresses to focus attention on their priorities']
+          }
+        ],
+        correctAnswers: ['Podcast circuit: candidates sit for long interviews on popular podcasts and online shows'],
+        hint1: 'In 2024 Trump gave long interviews to podcast hosts such as Joe Rogan and Theo Von, and Harris appeared on shows such as Call Her Daddy, to reach younger audiences who rarely watch network news.'
+      }
+    },
+    {
+      id: 'govmedia4-content-3',
+      type: 'text' as const,
+      content: `
 ## Media × Bureaucracy
 
 | Connection | Examples |
 |---|---|
-| **REGULATORY COVERAGE** | SEC + EPA + FDA + FAA + FTC + CFPB; specialized journalists (Politico Pro + Bloomberg + Inside EPA) |
-| **AGENCY OVERSIGHT** | Investigative journalism Boeing 737 MAX FAA capture exposé (NYT + WaPo + ProPublica + Seattle Times); FDA + pharmaceutical industry; SEC + Wall Street |
-| **LEAKS** | Pentagon Papers 1971 (Daniel Ellsberg) + Snowden 2013 NSA + Reality Winner 2017 NSA + Daniel Hale 2019 drones + Eric Ciaramella 2019 Ukraine + Manning 2010 WikiLeaks + recent Pentagon leaks Discord 2023 |
-| **WHISTLEBLOWERS** | WHISTLEBLOWER PROTECTION ACT 1989 + 2012 amendments + INSPECTORS GENERAL ACT 1978; modern protections still imperfect |
-| **FOIA REQUESTS** | FOIA 1966 + 1974 amendments; routine investigative tool; 800,000+ requests/year |
-| **REGULATORY CAPTURE** | Stigler 1971 Theory of Economic Regulation; revolving door + industry expertise + information asymmetry; FAA-Boeing capture documented |
+| **REGULATORY COVERAGE** | Specialized reporters cover agencies such as the SEC, EPA, FDA and FAA |
+| **AGENCY OVERSIGHT** | Investigative reporting after the 2018-19 Boeing 737 MAX crashes (Seattle Times and others) exposed the FAA's weak oversight and possible regulatory capture |
+| **LEAKS** | Pentagon Papers 1971 (Daniel Ellsberg) + NSA surveillance programs 2013 (Edward Snowden) |
+| **WHISTLEBLOWERS** | Whistleblower Protection Act 1989 + 2012 amendments + Inspector General Act 1978; protections remain imperfect |
+| **FOIA REQUESTS** | FOIA 1966 + 1974 amendments; a routine reporting tool; hundreds of thousands of requests a year |
+| **REGULATORY CAPTURE** | Stigler 1971: agencies can come to serve the industries they regulate (revolving door + industry expertise + information asymmetry) |
 
 ## Media × Judiciary
 
 | Connection | Examples |
 |---|---|
-| **SCOTUS COVERAGE** | Limited cameras (no live broadcast; audio only since 2020); Linda Greenhouse (NYT) + Adam Liptak (NYT) + Nina Totenberg (NPR) + Marcia Coyle + Joan Biskupic (CNN); SCOTUSblog + Empirical SCOTUS |
-| **CONFIRMATION BATTLES** | Bork 1987 (rejected 58-42; spawned "to bork") + Thomas 1991 (Anita Hill testimony) + Kavanaugh 2018 (Christine Blasey Ford) + Barrett 2020 (Garland precedent reversal) + Jackson 2022 (Sotomayor + Kagan + Jackson 3 Black women) |
-| **LANDMARK CASE COVERAGE** | Brown 1954 + Roe 1973 + Citizens United 2010 + Obergefell 2015 + Dobbs 2022 + Bostock 2020 + Trump v. United States 2024 immunity |
-| **CRITICISM OF SCOTUS** | Politicization concerns + ethics revelations (ProPublica Clarence Thomas/Harlan Crow gifts 2023 + Alito flag controversy 2024) + court packing debates + life tenure debates |
+| **SCOTUS COVERAGE** | No cameras in the courtroom; live audio of oral arguments since 2020; specialist reporters and SCOTUSblog explain rulings |
+| **CONFIRMATION BATTLES** | Bork 1987 (rejected 58-42; spawned "to bork") + Thomas 1991 (Anita Hill testimony) + Kavanaugh 2018 (Christine Blasey Ford testimony) + Barrett 2020 (confirmed eight days before a presidential election) + Jackson 2022 (first Black woman on the Court) |
+| **LANDMARK CASE COVERAGE** | Brown 1954 + Roe 1973 + Citizens United 2010 + Obergefell 2015 + Bostock 2020 + Dobbs 2022 (draft leaked May 2022) + Trump v. United States 2024 (presidential immunity) |
+| **LEGITIMACY DEBATES** | Public approval of the Court fell in the 2020s; 2023 reporting on gifts to justices preceded the Court's first formal code of conduct (Nov 2023); proposals for term limits or a larger Court are debated |
 
 ## Modern Cross-Cutting Examples
 
-### January 6, 2021 + Aftermath
-- **MEDIA × ELECTIONS** — 2020 election fraud claims (Stop the Steal) + Trump rally
-- **MEDIA × PUBLIC OPINION** — partisan divergence in coverage + interpretation
-- **MEDIA × PARTIES** — Republican/Trump media defense + Democratic accountability
-- **MEDIA × BUREAUCRACY** — January 6 Committee hearings + DOJ investigation
-- **MEDIA × JUDICIARY** — Trump indictments + January 6 prosecution + Trump v. United States 2024
+### January 6, 2021
+- **MEDIA × ELECTIONS**: claims of widespread fraud in the 2020 election, rejected by courts and election officials, spread widely online
+- **MEDIA × PUBLIC OPINION**: partisan outlets covered and interpreted the events very differently
+- **MEDIA × CONGRESS + BUREAUCRACY**: televised House committee hearings + DOJ investigations
+- **MEDIA × JUDICIARY**: later prosecutions + Trump v. United States (2024)
 
-### Trump Indictments 2023-24
-- **4 CRIMINAL CASES** — NYC Hush Money (convicted May 30 2024 34 counts) + Federal Mar-a-Lago documents + Federal January 6 + Georgia state RICO
-- **EXTENSIVE COVERAGE** + **POLARIZED INTERPRETATION** + **TRUMP FUNDRAISING** (\\$200M+ on indictments)
-
-### Musk × Twitter/X (Oct 2022 - present)
-- **MEDIA × CAMPAIGNS** — Musk endorsed Trump July 13 2024 + America PAC (about \\$240M from Musk)
-- **MEDIA × INTEREST GROUPS** — content moderation rollback + verified blue check changes
-- **MEDIA × COURTS** — multiple lawsuits + content moderation litigation
-
-> 🔑 Key takeaway: MEDIA + TECHNOLOGY connect to virtually every other AP Government topic — × ELECTIONS (horse race ~70% Patterson 1993 + advertising ~\\$11B 2024 broadcast under half first time + debates Trump-Biden June 27 2024 disastrous → July 21 withdrawal/Trump-Harris Sept 10 2024/Walz-Vance Oct 1 2024 + endorsements WaPo declined for first time since 1976 + Beyoncé/Taylor/Rogan Nov 4 + alternative media manosphere podcast circuit Trump Rogan 3-hour Oct 25 2024 ~40M+ + Harris Call Her Daddy/Stern/Charlamagne); × PUBLIC OPINION (agenda-setting McCombs + Shaw 1972 + framing Entman 1993 + priming Iyengar + Kinder 1987 + affective polarization Iyengar 2012 + partisan media Stroud 2011/Levendusky 2013 + Sides + Tausanovitch + Vavreck 2022 + hostile media Vallone + Ross + Lepper 1985); × PARTIES (party ecosystems Fox/talk radio/Daily Wire/Federalist/Substack/Truth Social/X vs MSNBC/CNN/Pod Save America/Vox/Atlantic/Bluesky + invisible primary Cohen + Karol + Noel + Zaller 2008 challenged by Trump 2016 free media \\$5B+ + Hill committees DCCC/DSCC/NRCC/NRSC press operations); × INTEREST GROUPS (PR firms Edelman/Burson + advocacy advertising NRA/AARP/Chamber/Sierra/AIPAC/Planned Parenthood/Heritage Action/AFL-CIO + grassroots MoveOn 1998/Indivisible 2017/Heritage Action 2010/Tea Party 2009-10/Trump rallies/Women's March 2017/BLM 2020/March for Our Lives 2018 + ratings NRA/ACU/ADA/LCV/NEA + expert testimony ALEC/Heritage/Brookings/AEI); × BUREAUCRACY (regulatory coverage Politico Pro + agency oversight Boeing 737 MAX FAA capture NYT/WaPo/ProPublica/Seattle Times + leaks Pentagon Papers 1971/Snowden 2013/Winner 2017/Hale 2019/Ciaramella 2019/Manning 2010/Pentagon Discord 2023 + whistleblower protections WPA 1989/2012 + IG Act 1978 + FOIA 1966/1974 800,000+/year + capture Stigler 1971); × JUDICIARY (SCOTUS limited cameras + audio since 2020 + Greenhouse/Liptak/Totenberg/Coyle/Biskupic + Dobbs draft leak May 2 2022 Politico + confirmation battles Bork 1987/Thomas 1991 Hill/Kavanaugh 2018 Ford/Barrett 2020 Garland reversal/Jackson 2022 + landmark cases Brown 1954/Roe 1973/Citizens United 2010/Obergefell 2015/Dobbs 2022/Bostock 2020/Trump v US 2024 immunity + criticism politicization + ProPublica Thomas/Crow gifts 2023/Alito flag 2024); MODERN CROSS-CUTTING examples — Jan 6 2021 + aftermath; Trump 4 indictments 2023-24 + NYC conviction May 30 2024 34 counts + \\$200M+ fundraising; Musk × Twitter/X Oct 2022 + Trump endorsement July 13 2024 + America PAC (about \\$240M from Musk).
+### Platform Ownership
+- After Elon Musk bought Twitter (Oct 2022, \\$44B; renamed X), it loosened moderation rules, and Musk became a major 2024 campaign donor, raising questions about private control of a major forum for political debate
+      `
+    },
+    {
+      id: 'govmedia4-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Media role of holding officials accountable by monitoring government and exposing misconduct: the ___ role.",
+            answer: 'watchdog',
+            acceptableAnswers: ['watchdog', 'Watchdog', 'watch dog', 'watchdog role'],
+            hint: 'Investigative journalism such as Watergate reporting is the classic example (EK 5.12.A.1).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govmedia4-content-4',
+      type: 'text' as const,
+      content: `
+> 🔑 Key takeaway: The media act as a link among institutions, not a separate topic. They set the campaign agenda and reward horse-race storylines; they shape public opinion through agenda-setting, framing and priming, and partisan outlets add to affective polarization; they help parties and interest groups mobilize supporters; they serve as a watchdog on agencies through investigative reporting, leaks and FOIA requests; and they shape the Court's public image through coverage of confirmations and landmark rulings. Presidents also use the media directly: the bully pulpit and the State of the Union let them focus national attention on their priorities (EK 2.7.A.1). On an FRQ, connect a media concept to a specific institution and explain the effect.
       `
     },
     {
@@ -147,17 +227,11 @@ export const govMediaTechnologyPart4Data = {
       }
     },
     {
-      id: 'govmedia4-input',
+      id: 'govmedia4-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
-          {
-            prompt: "Media role of holding officials accountable by monitoring government and exposing misconduct: the ___ role.",
-            answer: 'watchdog',
-            acceptableAnswers: ['watchdog', 'Watchdog', 'watch dog', 'watchdog role'],
-            hint: 'Investigative journalism such as Watergate reporting is the classic example (EK 5.12.A.1).'
-          },
           {
             prompt: "Theodore Roosevelt's term for the president's platform for using the media to set the public agenda (EK 2.7.A.1.ii): the bully ___.",
             answer: 'pulpit',
@@ -174,38 +248,13 @@ export const govMediaTechnologyPart4Data = {
       }
     },
     {
-      id: 'govmedia4-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each MEDIA CONNECTION to its CASE/EXAMPLE.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "MEDIA × ELECTIONS — Trump 2024 alternative media outreach _______:",
-            options: ['PODCAST CIRCUIT (Joe Rogan 3-hour Oct 25, 2024 ~40M+ views + Theo Von + Lex Fridman + Logan Paul + Andrew Schulz + Adin Ross — manosphere outreach to young male voters; rejected 60 Minutes)', 'AGENDA-SETTING (McCombs + Shaw 1972 Chapel Hill — media tells people what to think about, issue salience)', 'INVISIBLE PRIMARY (Cohen + Karol + Noel + Zaller 2008 The Party Decides — party elites control nominations through pre-primary endorsements + fundraising + media)', 'INVESTIGATIVE JOURNALISM (Boeing 737 MAX FAA capture exposé — NYT + WaPo + ProPublica + Seattle Times documented agency capture by regulated industry)', 'STATE OF THE UNION + BULLY PULPIT (presidents use nationally broadcast addresses to tell the public which issues matter most — EK 2.7.A.1.ii)']
-          },
-          {
-            label: "MEDIA × PUBLIC OPINION — Heavy news coverage leads voters to rank an issue as more important _______:",
-            options: ['PODCAST CIRCUIT (Joe Rogan 3-hour Oct 25, 2024 ~40M+ views + Theo Von + Lex Fridman + Logan Paul + Andrew Schulz + Adin Ross — manosphere outreach to young male voters; rejected 60 Minutes)', 'AGENDA-SETTING (McCombs + Shaw 1972 Chapel Hill — media tells people what to think about, issue salience)', 'INVISIBLE PRIMARY (Cohen + Karol + Noel + Zaller 2008 The Party Decides — party elites control nominations through pre-primary endorsements + fundraising + media)', 'INVESTIGATIVE JOURNALISM (Boeing 737 MAX FAA capture exposé — NYT + WaPo + ProPublica + Seattle Times documented agency capture by regulated industry)', 'STATE OF THE UNION + BULLY PULPIT (presidents use nationally broadcast addresses to tell the public which issues matter most — EK 2.7.A.1.ii)']
-          },
-          {
-            label: "MEDIA × PRESIDENCY — Presidents speak directly to the nation to rally support for their policy priorities _______:",
-            options: ['PODCAST CIRCUIT (Joe Rogan 3-hour Oct 25, 2024 ~40M+ views + Theo Von + Lex Fridman + Logan Paul + Andrew Schulz + Adin Ross — manosphere outreach to young male voters; rejected 60 Minutes)', 'AGENDA-SETTING (McCombs + Shaw 1972 Chapel Hill — media tells people what to think about, issue salience)', 'INVISIBLE PRIMARY (Cohen + Karol + Noel + Zaller 2008 The Party Decides — party elites control nominations through pre-primary endorsements + fundraising + media)', 'INVESTIGATIVE JOURNALISM (Boeing 737 MAX FAA capture exposé — NYT + WaPo + ProPublica + Seattle Times documented agency capture by regulated industry)', 'STATE OF THE UNION + BULLY PULPIT (presidents use nationally broadcast addresses to tell the public which issues matter most — EK 2.7.A.1.ii)']
-          }
-        ],
-        correctAnswers: ['PODCAST CIRCUIT (Joe Rogan 3-hour Oct 25, 2024 ~40M+ views + Theo Von + Lex Fridman + Logan Paul + Andrew Schulz + Adin Ross — manosphere outreach to young male voters; rejected 60 Minutes)', 'AGENDA-SETTING (McCombs + Shaw 1972 Chapel Hill — media tells people what to think about, issue salience)', 'STATE OF THE UNION + BULLY PULPIT (presidents use nationally broadcast addresses to tell the public which issues matter most — EK 2.7.A.1.ii)'],
-        hint1: 'MEDIA × ELECTIONS — Trump 2024 PODCAST CIRCUIT — Joe Rogan 3-hour interview Oct 25, 2024 (~40M+ views) + Theo Von + Lex Fridman + Logan Paul + Andrew Schulz + Adin Ross — MANOSPHERE outreach to young male voters; REJECTED 60 Minutes interview + traditional mainstream media; instead opted for alternative media + podcast circuit; HARRIS countered with Call Her Daddy + Howard Stern + Charlamagne + Roy Wood Jr. but with less success; OUTCOME — young men split ~evenly in exit polls (Trump 49-48) after favoring Biden in 2020; Latino men 54% + Black men 21%; central case for modern alternative media campaigning.',
-        hint2: 'MEDIA × PUBLIC OPINION — AGENDA-SETTING (McCombs + Shaw 1972 Chapel Hill study) — landmark research establishing MEDIA AGENDA-SETTING function — media tells people WHAT to THINK ABOUT (issue salience), NOT necessarily WHAT to think; methodology — surveyed undecided voters in 1968 presidential campaign + content-analyzed news coverage + found strong correlation between issues media emphasized + issues voters considered important; 100+ subsequent studies confirmed; FOUNDATION for modern media effects research; connects to PRIMING (Iyengar + Kinder 1987 News That Matters) + FRAMING (Entman 1993); modern applications — climate change + immigration + crime + economic news + scandals; social media amplifies via trending + algorithms + viral content.',
-        hint3: 'MEDIA × PRESIDENCY — the State of the Union and the bully pulpit use the media to influence public views about which policies are most important (EK 2.7.A.1.ii).'
-      }
-    },
-    {
       id: 'govmedia4-applied',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice**`,
       exercise: {
         questions: [
           {
-            question: "An AP FRQ asks students to ANALYZE how MEDIA + TECHNOLOGY have TRANSFORMED American politics by CONNECTING to (1) ELECTIONS (Trump 2024 podcast circuit), (2) PUBLIC OPINION (affective polarization), (3) PARTIES (party media ecosystems), (4) INTEREST GROUPS (PR + advocacy advertising), (5) BUREAUCRACY (regulatory coverage + leaks), and (6) JUDICIARY (Dobbs leak + confirmation battles + ProPublica Thomas exposé). Which response BEST CAPTURES the COMPREHENSIVE CONNECTIONS?",
+            question: "An AP FRQ asks students to ANALYZE how MEDIA + TECHNOLOGY have TRANSFORMED American politics by CONNECTING to (1) ELECTIONS (Trump 2024 podcast circuit), (2) PUBLIC OPINION (affective polarization), (3) PARTIES (party media ecosystems), (4) INTEREST GROUPS (PR + advocacy advertising), (5) BUREAUCRACY (regulatory coverage + leaks), and (6) JUDICIARY (Dobbs leak + confirmation battles + reporting on justices' ethics). Which response BEST CAPTURES the COMPREHENSIVE CONNECTIONS?",
             options: [
               "It ties podcasts to elections, partisan feeds to affective polarization, party media to parties, and leaks and coverage to courts and agencies, each with an example.",
               "It ties media only to elections, arguing that public opinion, parties, interest groups, bureaucracy and courts are untouched by technology or press coverage of any kind.",
@@ -213,7 +262,7 @@ export const govMediaTechnologyPart4Data = {
               "It lists the six institutions, from party ecosystems to affective polarization, but never shows how media changed any of them.",
             ],
             correctAnswer: 0,
-            explanation: 'MEDIA + TECHNOLOGY connect to all institutions: (1) ELECTIONS — Trump 2024 PODCAST CIRCUIT (Rogan 3-hour Oct 25 2024 ~40M+ + Theo Von + Lex Fridman + Logan Paul + Andrew Schulz + Adin Ross manosphere); Harris TikTok/Charli XCX brat/Walz weird/Beyoncé/Taylor; ads ~\\$11B (broadcast under half first time); debate Trump-Biden June 27 → July 21 withdrawal; horse race Patterson 1993 ~70%; (2) PUBLIC OPINION — AFFECTIVE POLARIZATION (Iyengar 2012 thermometers 50° 1980 → 20° 2024 + Mason 2018 mega-identity); cable parallel universes; filter bubbles (Pariser 2011) + echo chambers (Sunstein 2001/2017); Stroud 2011 + Levendusky 2013; agenda-setting (McCombs + Shaw 1972) + framing (Entman 1993) + priming (Iyengar + Kinder 1987); R trust collapse ~47% (2000) → ~12% (2024); (3) PARTIES — Republican (Fox + talk radio + Daily Wire + Breitbart + podcasts + Substack + Truth Social + X) vs Democratic (MSNBC + CNN + Pod Save America + Vox + Atlantic + Crooked + Bluesky); invisible primary Cohen + Karol + Noel + Zaller 2008 challenged Trump 2016 free \\$5B; Hill committees; (4) INTEREST GROUPS — PR Edelman/Burson + advocacy NRA/AARP/Chamber/Sierra/AIPAC/Heritage Action/AFL-CIO + grassroots MoveOn/Indivisible/Tea Party/rallies/Women\'s March/BLM/March for Our Lives + ratings + expert testimony; (5) BUREAUCRACY — Politico Pro + Boeing/FAA capture + leaks Pentagon Papers/Snowden/Winner/Hale/Ciaramella/Manning/Discord 2023 + WPA 1989/2012 + IG 1978 + FOIA 800,000+/year + Stigler 1971 capture; (6) JUDICIARY — Dobbs leak May 2 2022 + Marshal Curley inconclusive Jan 2023 + Roske June 8 2022 + confirmations Bork/Thomas/Kavanaugh/Barrett/Jackson + landmarks Brown/Roe/Citizens United/Obergefell/Dobbs/Trump v US 2024 + ProPublica Thomas/Crow 2023 + Alito flag May 2024 + record-low ~40% Gallup approval 2021/2023. SIGNIFICANCE — cascading effects across all institutions; opportunities (broader voice + transparency + watchdog) + challenges (misinformation + polarization + foreign interference + accountability gaps); FUTURE — Section 230 reform + EU DSA 2022 + Moody/Paxton 2024 + algorithmic transparency + nonprofit news + media literacy.'
+            explanation: 'The strongest response names a media link for each institution and gives an example: podcasts and debates for elections, partisan feeds for affective polarization, party-aligned media for parties, advocacy advertising for interest groups, leaks and investigative reporting for agencies, and coverage of confirmations and rulings for the courts. The other responses fail the prompt. Limiting media to elections ignores the watchdog and agenda-setting roles in every other institution. Claiming technology insulated institutions gets the evidence backward, since social media spread leaks and partisan content faster. Listing the six institutions without showing how media changed each one describes but does not analyze.'
           }
         ]
       }

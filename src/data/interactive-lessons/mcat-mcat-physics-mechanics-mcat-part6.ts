@@ -37,27 +37,6 @@ $x_{cm} = \\frac{\\sum m_i x_i}{\\sum m_i}$
 Choose a pivot that eliminates an unknown force (often a support point) so the torque equation simplifies quickly.`
     },
     {
-      id: 'pm6-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Balancing a Seesaw
-
-A child of weight $300\\;\\text{N}$ sits $2.0\\;\\text{m}$ left of a seesaw's pivot. Where must a $400\\;\\text{N}$ child sit on the right to balance it?
-
-**Step 1 — Write the rotational equilibrium condition.** For balance the counterclockwise and clockwise torques are equal:
-
-$\\tau_{left} = \\tau_{right} \\Rightarrow F_1 d_1 = F_2 d_2$
-
-**Step 2 — Plug in the known values.**
-
-$(300)(2.0) = (400)(d_2)$
-
-**Step 3 — Solve for the distance.**
-
-$d_2 = \\frac{600}{400} = 1.5\\;\\text{m}$
-
-The heavier child sits closer to the pivot ($1.5\\;\\text{m}$ vs. $2.0\\;\\text{m}$). This is the lever balance condition $F_1 d_1 = F_2 d_2$ — a staple of MCAT torque questions.`
-    },
-    {
       id: 'pm6-quiz1',
       type: 'multiple-choice' as const,
       content: `**Torque & Equilibrium** 🎯`,
@@ -86,7 +65,37 @@ The heavier child sits closer to the pivot ($1.5\\;\\text{m}$ vs. $2.0\\;\\text{
             options: [`Requires you to apply the force over a greater distance`, `Reduces the total work needed`, `Creates extra energy`, `Eliminates friction entirely`],
             correctAnswer: 0,
             explanation: `Machines trade force for distance. Since work $W = Fd$ is conserved (ideally), a smaller force must act over a longer distance.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'pm6-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Balancing a Seesaw
+
+A child of weight $300\\;\\text{N}$ sits $2.0\\;\\text{m}$ left of a seesaw's pivot. Where must a $400\\;\\text{N}$ child sit on the right to balance it?
+
+**Step 1 — Write the rotational equilibrium condition.** For balance the counterclockwise and clockwise torques are equal:
+
+$\\tau_{left} = \\tau_{right} \\Rightarrow F_1 d_1 = F_2 d_2$
+
+**Step 2 — Plug in the known values.**
+
+$(300)(2.0) = (400)(d_2)$
+
+**Step 3 — Solve for the distance.**
+
+$d_2 = \\frac{600}{400} = 1.5\\;\\text{m}$
+
+The heavier child sits closer to the pivot ($1.5\\;\\text{m}$ vs. $2.0\\;\\text{m}$). This is the lever balance condition $F_1 d_1 = F_2 d_2$ — a staple of MCAT torque questions.`
+    },
+    {
+      id: 'pm6-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Balancing a Seesaw** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Two masses sit on a massless rod: 2 kg at $x = 0$ and 4 kg at $x = 3\\;\\text{m}$. The center of mass is at:`,
             options: [`$x = 2\\;\\text{m}$`, `$x = 1.5\\;\\text{m}$`, `$x = 1\\;\\text{m}$`, `$x = 2.5\\;\\text{m}$`],

@@ -1,8 +1,11 @@
+import { deviationsFig } from './stats-figures'
+
 export const apStatsDistributionsPart4Data = {
   topicSlug: 'describing-distributions-apstats',
   sections: [
     {
       id: 'apstats-describing-distributions-p4-intro',
+      figure: deviationsFig,
       type: 'text' as const,
       content: `# 📈 Standard Deviation
 
@@ -170,7 +173,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n-1}}$$
       id: 'apstats-describing-distributions-p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Standard Deviation** ✅
+**Part Check: Standard Deviation** ✅
       `,
       exercise: {
         questions: [

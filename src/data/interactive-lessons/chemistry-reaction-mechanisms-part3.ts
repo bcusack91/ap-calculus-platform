@@ -189,7 +189,7 @@ Mechanism:
         correctAnswers: ['N2O2', '2', '2,1'],
         hint1: 'Rate = $k_{2}$[$N_{2}O_{2}$][$O_{2}$]. $N_{2}O_{2}$ is the intermediate (produced in Step 1, consumed in Step 2).',
         hint2: 'Keq = [$N_{2}O_{2}$]/[NO]$ {}^{2}$. So [$N_{2}O_{2}$] = Keq[NO]$ {}^{2}$. Power of [NO] is 2.',
-        hint3: 'Rate = $k_{2}Keq$[NO]$ {}^{2}$[$O_{2}$] = k_obs[NO]$ {}^{2}$[$O_{2}$]. So n = 2, m = 1.',
+        hint3: 'Rate = $k_{2}Keq$[NO]$ {}^{2}$[$O_{2}$] = $k_{\\text{obs}}$[NO]$ {}^{2}$[$O_{2}$]. So n = 2, m = 1.',
         explanation: '1) $N_{2}O_{2}$ is the intermediate. 2) Keq = [$N_{2}O_{2}$]/[NO]$ {}^{2}$ → [$N_{2}O_{2}$] = Keq[NO]$ {}^{2}$. 3) Rate = $k_{2}Keq$[NO]$ {}^{2}$[$O_{2}$], so n = 2, m = 1. Overall third order.'
       }
     },
@@ -229,7 +229,7 @@ Mechanism:
       id: 'rm3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Rate-Determining Step** ✅
+**Part Check: Rate-Determining Step** ✅
       `,
       exercise: {
         questions: [
@@ -253,7 +253,7 @@ Mechanism:
               'rate = k[A][B][C]'
             ],
             correctAnswer: 1,
-            explanation: 'Step 2 (slow): rate = $k_{2}$[C]. But C is an intermediate. From equilibrium: [C] = Keq[A][B]. Substituting: rate = $k_{2}Keq$[A][B] = k_obs[A][B].'
+            explanation: 'Step 2 (slow): rate = $k_{2}$[C]. But C is an intermediate. From equilibrium: [C] = Keq[A][B]. Substituting: rate = $k_{2}Keq$[A][B] = $k_{\\text{obs}}$[A][B].'
           }
         ]
       }

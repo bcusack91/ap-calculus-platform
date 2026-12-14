@@ -172,7 +172,7 @@ Enter the correct term for each description.
       id: 'cs7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Cell Structure & Organelles** ✅
+**Part Check: Cell Structure & Organelles** ✅
       `,
       exercise: {
         questions: [
@@ -196,7 +196,7 @@ Enter the correct term for each description.
               'It is halved'
             ],
             correctAnswer: 1,
-            explanation: 'Original cell: SA = $6(10^{2})$ = 600 $\\mu m^{2}$. Each small cell: SA = $6(5^{2})$ = 150 $\\mu m^{2}$. Total for 8 cells: 8 × 150 = 1,200 $\\mu m^{2}$. That is exactly double (1,200/600 = 2). This is why dividing into smaller cells increases total surface area available for exchange — a key biological advantage.'
+            explanation: 'Original cell: SA = $6(10^{2})$ = 600 $\\mu\\text{m}^{2}$. Each small cell: SA = $6(5^{2})$ = 150 $\\mu\\text{m}^{2}$. Total for 8 cells: 8 × 150 = 1,200 $\\mu\\text{m}^{2}$. That is exactly double (1,200/600 = 2). This is why dividing into smaller cells increases total surface area available for exchange — a key biological advantage.'
           }
         ]
       }

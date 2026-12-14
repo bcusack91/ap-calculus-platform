@@ -41,6 +41,28 @@ Use these six questions on any passage. Each one points back to an earlier part 
 `
     },
     {
+      id: 'englitna7-checklist-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student's annotation reads, "Fortunato thinks he is going to taste wine; we know he is going to his grave." This note answers which checklist question?`,
+            options: [
+              `What does the reader know, compared with the characters?`,
+              `How far can the reader trust the account we are given?`,
+              `Who tells, and how much can the teller actually access?`,
+              `To whom is the story told, and on what occasion is it?`
+            ],
+            correctAnswer: 0,
+            explanation: `The note compares what the reader knows with what Fortunato knows, which is question 5 and the source of dramatic irony. It says nothing about whether Montresor's account can be trusted, so question 4 does not fit.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna7-opening',
       type: 'text' as const,
       content: `
@@ -51,7 +73,12 @@ Use these six questions on any passage. Each one points back to an earlier part 
 > It must be understood, that neither by word nor deed had I given Fortunato cause to doubt my good will. I continued, as was my wont, to smile in his face, and he did not perceive that my smile now was at the thought of his immolation.
 >
 > — Edgar Allan Poe, "The Cask of Amontillado," 1846
-
+`
+    },
+    {
+      id: 'englitna7-opening-2',
+      type: 'text' as const,
+      content: `
 ### Walking the checklist
 
 | Question | Evidence | Reading |
@@ -176,7 +203,12 @@ Fortunato, chained in a niche, cries out as the last stones go in:
 > ...There came forth in return only a jingling of the bells. My heart grew sick—on account of the dampness of the catacombs. I hastened to make an end of my labor. I forced the last stone into its position; I plastered it up. Against the new masonry I re-erected the old rampart of bones. For the half of a century no mortal has disturbed them. In pace requiescat!
 >
 > — Edgar Allan Poe, "The Cask of Amontillado," 1846 (this edition spells the name "Montressor" in Fortunato's cry)
-
+`
+    },
+    {
+      id: 'englitna7-ending-2',
+      type: 'text' as const,
+      content: `
 ### Reading the reliability of the last lines
 
 | Detail | Question it raises |
@@ -192,35 +224,6 @@ The ending supports more than one defensible reading:
 - **A confession:** an old man telling the story at last, to someone who knows his soul, perhaps a priest. The heart that "grew sick" and the prayer for the dead suggest that the crime has never left him.
 
 A strong essay does not need to choose blindly. It can argue that the **narration itself** stages the conflict: a voice built to sound controlled keeps letting slip the signs of what it will not admit. That is the kind of tension that can earn the sophistication point.
-`
-    },
-    {
-      id: 'englitna7-table',
-      type: 'text' as const,
-      content: `
-## The Whole Topic in One Table
-
-| Concept | Definition | Example from this topic |
-|---|---|---|
-| Grammatical person | Who says "I," "you" or "he/she" | Ishmael's "Call me Ishmael" |
-| Access | How many minds the narration can enter | Watson can only infer what Holmes thinks |
-| Protagonist vs. witness | Teller of his own story vs. observer of another's | Montresor vs. Watson |
-| Intrusive vs. effaced omniscient | All-knowing narrator who comments vs. one who stays out of sight | Thackeray's "manager of the Performance" |
-| Narratee | The listener the narrator addresses | Huck's "you"; Montresor's "you" |
-| Point of view vs. perspective | Position vs. lens | Lockwood and Nelly Dean: same person, different lens |
-| Report vs. interpretation | What the narrator observes vs. what he concludes | Lockwood's rabbits and "favourites" |
-| Naive narrator | Honest reporter who misjudges | Huck praising Emmeline's ode; condemning himself in Chapter 31 |
-| Knowledge control | Reader knows less, the same, or more than a character | Watson in the dark; Emma's charade; Amelia at Waterloo |
-| Function | What the narration makes the reader see or feel | "The narrator makes the reader the only one who knows" |
-
-### Final misconceptions check
-
-- The pronoun is the beginning of a description, not the end. Add access, role and stance.
-- Every narrator has a perspective, including third-person ones.
-- Unreliable, naive and lying are different relationships between narrator and truth.
-- Withholding is a technique, not a flaw.
-
-> 🔑 **AP Connection:** On exam day, the checklist above becomes a habit. In Section I, it helps you eliminate answers that treat a narrator's view as plain fact. In Q2, question 6 ("So what?") turns your notes on narration into a thesis.
 `
     },
     {
@@ -252,7 +255,47 @@ A strong essay does not need to choose blindly. It can argue that the **narratio
             ],
             correctAnswer: 2,
             explanation: `Fortunato never learns what injury he is being punished for, and Montresor still needs to tell the story fifty years later, so by his own rule the success of the revenge is in doubt. The principle has no bearing on wine, the motto or the carnival.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitna7-table',
+      type: 'text' as const,
+      content: `
+## The Whole Topic in One Table
+
+| Concept | Definition | Example from this topic |
+|---|---|---|
+| Grammatical person | Who says "I," "you" or "he/she" | Ishmael's "Call me Ishmael" |
+| Access | How many minds the narration can enter | Watson can only infer what Holmes thinks |
+| Protagonist vs. witness | Teller of his own story vs. observer of another's | Montresor vs. Watson |
+| Intrusive vs. effaced omniscient | All-knowing narrator who comments vs. one who stays out of sight | Thackeray's "manager of the Performance" |
+| Narratee | The listener the narrator addresses | Huck's "you"; Montresor's "you" |
+| Point of view vs. perspective | Position vs. lens | Lockwood and Nelly Dean: same person, different lens |
+| Report vs. interpretation | What the narrator observes vs. what he concludes | Lockwood's rabbits and "favourites" |
+| Naive narrator | Honest reporter who misjudges | Huck praising Emmeline's ode; condemning himself in Chapter 31 |
+| Knowledge control | Reader knows less, the same, or more than a character | Watson in the dark; Emma's charade; Amelia at Waterloo |
+| Function | What the narration makes the reader see or feel | "The narrator makes the reader the only one who knows" |
+
+### Final misconceptions check
+
+- The pronoun is the beginning of a description, not the end. Add access, role and stance.
+- Every narrator has a perspective, including third-person ones.
+- Unreliable, naive and lying are different relationships between narrator and truth.
+- Withholding is a technique, not a flaw.
+
+> 🔑 **AP Connection:** On exam day, the checklist above becomes a habit. In Section I, it helps you eliminate answers that treat a narrator's view as plain fact. In Q2, question 6 ("So what?") turns your notes on narration into a thesis.
+`
+    },
+    {
+      id: 'englitna7-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Mixed Review** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `Which statement best distinguishes Montresor from Huck Finn as narrators?`,
             options: [

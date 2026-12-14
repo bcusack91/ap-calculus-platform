@@ -40,27 +40,6 @@ $U = k\\frac{q_1 q_2}{r} = qV$
 Moving along an equipotential surface requires no work by the electric field because $\\Delta V = 0$.`
     },
     {
-      id: 'pe1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Coulomb's Law in a Membrane
-
-Two ions carrying charges $q_1 = +2e$ and $q_2 = -e$ sit $r = 2.0 \\times 10^{-9}\\;\\text{m}$ apart across a cell membrane. What is the magnitude of the electrostatic force between them?
-
-**Step 1 — Convert charges to coulombs.**
-
-$q_1 = 2(1.6 \\times 10^{-19}) = 3.2 \\times 10^{-19}\\;\\text{C}$ and $q_2 = 1.6 \\times 10^{-19}\\;\\text{C}$ (use magnitudes for force size).
-
-**Step 2 — Apply Coulomb's law.**
-
-$F = k\\frac{q_1 q_2}{r^2} = (8.99 \\times 10^9)\\frac{(3.2 \\times 10^{-19})(1.6 \\times 10^{-19})}{(2.0 \\times 10^{-9})^2}$
-
-**Step 3 — Evaluate the pieces.** The numerator product of charges is $5.12 \\times 10^{-38}$ and $r^2 = 4.0 \\times 10^{-18}\\;\\text{m}^2$, so
-
-$F = (8.99 \\times 10^9)\\frac{5.12 \\times 10^{-38}}{4.0 \\times 10^{-18}} \\approx 1.2 \\times 10^{-10}\\;\\text{N}$
-
-The force is attractive (opposite signs). On the MCAT, notice you rarely need an exact decimal — estimating powers of ten and confirming the **direction** (attractive vs. repulsive) is usually enough.`
-    },
-    {
       id: 'pe1-quiz1',
       type: 'multiple-choice' as const,
       content: `**Electrostatics** 🎯`,
@@ -71,12 +50,6 @@ The force is attractive (opposite signs). On the MCAT, notice you rarely need an
             options: [`1/9 of the original (inverse square law)`, `1/3 of the original`, `3 times the original`, `9 times the original`],
             correctAnswer: 0,
             explanation: `Coulomb's law: $F \\propto 1/r^2$. If $r \\to 3r$ then $F \\to F/(3^2) = F/9$.`
-          },
-          {
-            question: `The electric field between two large parallel plates (capacitor) is:`,
-            options: [`Uniform (same magnitude everywhere between plates)`, `Stronger near the positive plate`, `Zero`, `Inversely proportional to distance`],
-            correctAnswer: 0,
-            explanation: `Between parallel plates, $E = V/d$ is uniform. This is why parallel-plate capacitors appear in many MCAT problems — the uniform field simplifies calculations.`
           },
           {
             question: `Electric field lines around a positive point charge point:`,
@@ -101,6 +74,42 @@ The force is attractive (opposite signs). On the MCAT, notice you rarely need an
             options: [`Doubles`, `Halves`, `Quadruples`, `Is unchanged`],
             correctAnswer: 0,
             explanation: `$U = kq_1q_2/r$, so $U \\propto 1/r$. Halving $r$ doubles $U$ (note this differs from force, which goes as $1/r^2$ and would quadruple).`
+          }
+        ]
+      }
+    },
+    {
+      id: 'pe1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Coulomb's Law in a Membrane
+
+Two ions carrying charges $q_1 = +2e$ and $q_2 = -e$ sit $r = 2.0 \\times 10^{-9}\\;\\text{m}$ apart across a cell membrane. What is the magnitude of the electrostatic force between them?
+
+**Step 1 — Convert charges to coulombs.**
+
+$q_1 = 2(1.6 \\times 10^{-19}) = 3.2 \\times 10^{-19}\\;\\text{C}$ and $q_2 = 1.6 \\times 10^{-19}\\;\\text{C}$ (use magnitudes for force size).
+
+**Step 2 — Apply Coulomb's law.**
+
+$F = k\\frac{q_1 q_2}{r^2} = (8.99 \\times 10^9)\\frac{(3.2 \\times 10^{-19})(1.6 \\times 10^{-19})}{(2.0 \\times 10^{-9})^2}$
+
+**Step 3 — Evaluate the pieces.** The numerator product of charges is $5.12 \\times 10^{-38}$ and $r^2 = 4.0 \\times 10^{-18}\\;\\text{m}^2$, so
+
+$F = (8.99 \\times 10^9)\\frac{5.12 \\times 10^{-38}}{4.0 \\times 10^{-18}} \\approx 1.2 \\times 10^{-10}\\;\\text{N}$
+
+The force is attractive (opposite signs). On the MCAT, notice you rarely need an exact decimal — estimating powers of ten and confirming the **direction** (attractive vs. repulsive) is usually enough.`
+    },
+    {
+      id: 'pe1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Coulomb's Law in a Membrane** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `The electric field between two large parallel plates (capacitor) is:`,
+            options: [`Uniform (same magnitude everywhere between plates)`, `Stronger near the positive plate`, `Zero`, `Inversely proportional to distance`],
+            correctAnswer: 0,
+            explanation: `Between parallel plates, $E = V/d$ is uniform. This is why parallel-plate capacitors appear in many MCAT problems — the uniform field simplifies calculations.`
           }
         ]
       }

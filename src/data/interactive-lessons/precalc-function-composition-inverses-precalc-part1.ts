@@ -175,7 +175,7 @@ Let $f(x)=2x-1, g(x)=x+5$.
       id: 'p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

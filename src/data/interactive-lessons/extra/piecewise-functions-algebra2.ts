@@ -633,7 +633,7 @@ The $\\le$ on the first piece makes sure a $12$-year-old gets the kids' price, a
       {
         id: 'pw5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

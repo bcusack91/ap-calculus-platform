@@ -254,7 +254,7 @@ Given: $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{NH}_3(g) \\quad \\
       id: 'eh2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Enthalpy** ✅
+**Part Check: Enthalpy** ✅
       `,
       exercise: {
         questions: [

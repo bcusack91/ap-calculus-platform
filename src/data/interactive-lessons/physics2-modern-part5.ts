@@ -194,7 +194,7 @@ The mass of a $^{4}_{2}\\text{He}$ nucleus is 4.0015 u. Use $m_p = 1.0073$ u, $m
       id: 'mp5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Nuclear Physics**
+**Part Check: Nuclear Physics**
       `,
       exercise: {
         questions: [

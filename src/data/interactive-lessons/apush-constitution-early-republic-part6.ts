@@ -40,7 +40,12 @@ export const apushConstitutionEarlyRepublicPart6Data = {
 > "The latent causes of faction are thus sown in the nature of man... A republic, by which I mean a government in which the scheme of representation takes place... promises the cure for which we are seeking."
 
 - **HIPP:** Essay published in New York newspapers in 1787 as part of the campaign to ratify the proposed Constitution; intended audience is New York voters and ratifying conventions; purpose is to refute the Anti-Federalist objection that a large republic cannot survive by arguing that an extended republic actually controls factionalism better than a small one; POV is Madison writing under the pseudonym "Publius" alongside Hamilton and Jay.
-
+      `
+    },
+    {
+      id: 'apushcon6-content-2',
+      type: 'text' as const,
+      content: `
 > **2. James Madison, *Federalist No. 51* (1788)**
 > "Ambition must be made to counteract ambition... If men were angels, no government would be necessary."
 
@@ -50,7 +55,32 @@ export const apushConstitutionEarlyRepublicPart6Data = {
 > "In a republic, the manners, sentiments, and interests of the people should be similar... In so extensive a republic, the great officers of government would soon become above the controul of the people."
 
 - **HIPP:** Anti-Federalist essay published in New York newspapers in 1787 in direct response to the Federalist case for ratification; intended audience is the same New York voters and ratifiers; purpose is to argue that the proposed Constitution would create a consolidated national government too distant from the people to be controlled, drawing on classical republican theory that republics must remain small; POV is an Anti-Federalist drawing on the Whig and classical republican tradition that the Federalists were attacking.
-
+      `
+    },
+    {
+      id: 'apushcon6-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Document Sourcing** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best identifies the point of view of *Brutus No. 1* (1787)?",
+            options: [
+              "A Federalist who believed an extended republic would best control faction",
+              "A southern planter who objected mainly to the slave-trade compromise",
+              "A former Loyalist who wanted the states to rejoin the British Empire",
+              "An Anti-Federalist who believed a free republic had to be small"
+            ],
+            correctAnswer: 3,
+            explanation: 'Brutus drew on classical republican theory: a republic works only when its people share "manners, sentiments, and interests," so a vast consolidated republic would escape popular control. That is the opposite of Madison\'s extended-republic argument.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcon6-content-3',
+      type: 'text' as const,
+      content: `
 > **4. George Washington, *Farewell Address* (1796)**
 > "The name of American, which belongs to you in your national capacity, must always exalt the just pride of patriotism more than any appellation derived from local discriminations... Let me now take a more comprehensive view, and warn you in the most solemn manner against the baneful effects of the spirit of party generally."
 
@@ -60,7 +90,38 @@ export const apushConstitutionEarlyRepublicPart6Data = {
 > "We are all republicans — we are all federalists. If there be any among us who would wish to dissolve this Union or to change its republican form, let them stand undisturbed, as monuments of the safety with which error of opinion may be tolerated, where reason is left free to combat it."
 
 - **HIPP:** Inaugural address delivered after Jefferson's narrow 1800 victory over Adams (resolved by the House of Representatives in 1801); intended audience is the American public, the defeated Federalists, and foreign governments watching the first peaceful interparty transfer of power; purpose is to lower partisan tensions, reassure Federalists that their basic institutions were safe, and articulate Republican principles; POV is the incoming Democratic-Republican president framing the "Revolution of 1800" as continuity rather than rupture.
-
+      `
+    },
+    {
+      id: 'apushcon6-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each document to the HIPP element it most directly tests.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Knowing Washington's 1796 Farewell Address appeared just as the Federalist-Republican division was hardening is most useful for: ___",
+            options: ['historical context', 'intended audience', 'purpose', 'point of view']
+          },
+          {
+            label: "Knowing Jefferson's 1801 Inaugural Address followed the contested 1800 election (decided in the House) is most useful for: ___",
+            options: ['historical context', 'intended audience', 'purpose', 'point of view']
+          },
+          {
+            label: "Knowing *Brutus* and the Federalist Papers were both targeted at New York voters and ratifiers is most useful for: ___",
+            options: ['historical context', 'intended audience', 'purpose', 'point of view']
+          }
+        ],
+        correctAnswers: ['historical context', 'historical context', 'intended audience'],
+        hint1: 'Hardening partisan division situates the moment — that is context.',
+        hint2: 'Following a contested election decided in the House situates the moment — that is context.',
+        hint3: 'New York voters and ratifiers names the rhetorical target — that is audience.',
+        explanation: 'Two situational facts (partisan moment, post-election moment) are context; the named target audience is audience.'
+      }
+    },
+    {
+      id: 'apushcon6-content-4',
+      type: 'text' as const,
+      content: `
 ## AP SAQ Structure
 
 From May 2027 all three SAQs are required and all three are sourced: Q1 gives a secondary text, Q2 a primary text, and Q3 a primary or secondary non-text source, each from a different period. A typical three-part question on a 1787–1800 source asks you to:
@@ -83,7 +144,7 @@ From May 2027 all three SAQs are required and all three are sourced: Q1 gives a 
       `
     },
     {
-      id: 'apushcon6-quiz',
+      id: 'apushcon6-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Document Sourcing** 🎯`,
       exercise: {
@@ -98,17 +159,6 @@ From May 2027 all three SAQs are required and all three are sourced: Q1 gives a 
             ],
             correctAnswer: 1,
             explanation: 'Madison wrote as "Publius" in New York newspapers in late 1787, answering Anti-Federalists such as Brutus during the ratification campaign. The convention met in secret and published no speeches, and the Bill of Rights and the Whiskey Rebellion came later.'
-          },
-          {
-            question: "Which best identifies the point of view of *Brutus No. 1* (1787)?",
-            options: [
-              "A Federalist who believed an extended republic would best control faction",
-              "A southern planter who objected mainly to the slave-trade compromise",
-              "A former Loyalist who wanted the states to rejoin the British Empire",
-              "An Anti-Federalist who believed a free republic had to be small"
-            ],
-            correctAnswer: 3,
-            explanation: 'Brutus drew on classical republican theory: a republic works only when its people share "manners, sentiments, and interests," so a vast consolidated republic would escape popular control. That is the opposite of Madison\'s extended-republic argument.'
           }
         ]
       }
@@ -138,32 +188,6 @@ From May 2027 all three SAQs are required and all three are sourced: Q1 gives a 
             hint: 'Four laws: three on immigrants and non-citizens, one on criticism of the government.'
           }
         ]
-      }
-    },
-    {
-      id: 'apushcon6-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each document to the HIPP element it most directly tests.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "Knowing Washington's 1796 Farewell Address appeared just as the Federalist-Republican division was hardening is most useful for: ___",
-            options: ['historical context', 'intended audience', 'purpose', 'point of view']
-          },
-          {
-            label: "Knowing Jefferson's 1801 Inaugural Address followed the contested 1800 election (decided in the House) is most useful for: ___",
-            options: ['historical context', 'intended audience', 'purpose', 'point of view']
-          },
-          {
-            label: "Knowing *Brutus* and the Federalist Papers were both targeted at New York voters and ratifiers is most useful for: ___",
-            options: ['historical context', 'intended audience', 'purpose', 'point of view']
-          }
-        ],
-        correctAnswers: ['historical context', 'historical context', 'intended audience'],
-        hint1: 'Hardening partisan division situates the moment — that is context.',
-        hint2: 'Following a contested election decided in the House situates the moment — that is context.',
-        hint3: 'New York voters and ratifiers names the rhetorical target — that is audience.',
-        explanation: 'Two situational facts (partisan moment, post-election moment) are context; the named target audience is audience.'
       }
     },
     {

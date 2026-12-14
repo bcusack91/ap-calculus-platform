@@ -19,9 +19,12 @@ export const mcatPsychDevPart3Data = {
 | Adolescence | **Identity vs. role confusion** | A coherent self across roles |
 | Young adult | **Intimacy vs. isolation** | Deep bonds, which require a formed identity first |
 | Middle adult | **Generativity vs. stagnation** | Investing in the next generation |
-| Late adult | **Integrity vs. despair** | Accepting the life lived |
-
-<!-- yield:low -->
+| Late adult | **Integrity vs. despair** | Accepting the life lived |`
+    },
+    {
+      id: 'dev3-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - Erikson named a "virtue" for each favorable resolution, in order: hope, will, purpose, competence, fidelity, love, care, wisdom.
 <!-- /yield -->
 
@@ -50,6 +53,36 @@ Either verdict ("steal" or "don't steal") can be argued at ANY stage — items t
 - Erikson's last crises (generativity, then integrity) frame midlife mentoring and late-life review`
     },
     {
+      id: 'dev3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Psychosocial Stages, Moral Reasoning & Identity** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A 16-year-old cycles through bands, clubs, political causes, and possible careers, telling her parents she is "figuring out who I actually am." Erikson locates her central developmental task as:`,
+            options: [`Industry versus inferiority`, `Intimacy versus isolation`, `Generativity versus stagnation`, `Identity versus role confusion`],
+            correctAnswer: 3,
+            yield: 'ULTRA_HIGH',
+            explanation: `Adolescence in Erikson's scheme centers on constructing a coherent identity across roles; her deliberate sampling of selves is that crisis in action (and, in Marcia's terms, moratorium). Industry precedes it in the school years, and intimacy — which Erikson argued REQUIRES a settled identity — is the young-adult crisis that follows.`
+          },
+          {
+            question: `Two employees discuss whether to report a coworker who padded his expense account. One says yes, "because if nobody followed company rules, the whole place would fall apart"; the other says no, "because he covered for me last month, so I owe him one." Kohlberg would score them as:`,
+            options: [`Both conventional, since both cite an obligation`, `Stage 4 and Stage 2, respectively`, `Stage 3 and Stage 5, respectively`, `Unscorable, since their verdicts differ`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Justification is everything: keeping rules because the organization depends on them is Stage 4 law-and-order (conventional); repaying a favor is Stage 2 instrumental exchange (preconventional). The obligations they cite differ in kind, so "both conventional" misreads the second, and "Stage 3 and Stage 5" mistakes rule-keeping for approval-seeking and a traded favor for a social contract. Opposite verdicts are fully scorable — any conclusion can be argued at any stage, which is precisely why conclusion-based options are traps.`
+          },
+          {
+            question: `A college freshman announces he will be a cardiologist "because everyone in my family is one — I've never really considered anything else," and reports no distress about the choice. Marcia's identity-status framework classifies him as:`,
+            options: [`Foreclosure, since he adopted his family's choice`, `Identity diffusion, since he reports no distress`, `Moratorium, since he is still a freshman`, `Identity achievement, since he has firmly committed`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Marcia crosses exploration with commitment: this student is fully committed but the commitment was inherited, never examined — foreclosure. Diffusion lacks both exploration and commitment; moratorium is exploration without yet committing; achievement requires commitment FOLLOWING genuine exploration. Foreclosed identities are stable until challenged, then brittle.`
+          }
+        ]
+      }
+    },
+    {
       id: 'dev3-worked',
       type: 'text' as const,
       content: `### Worked Example — A Moral-Reasoning Study, Fully Read
@@ -76,9 +109,35 @@ Either verdict ("steal" or "don't steal") can be argued at ANY stage — items t
 
 **(b) Gilligan.** The response expresses a mature ethic of care, an alternative moral voice rather than a lower stage. Recognizing that the SAME response scores differently under the two frameworks is the passage's payoff.
 
-**(c) A scoring bias.** This is Gilligan's exact objection: a scheme built on justice reasoning files care-based justifications at Stage 3 — a bias in the scoring's orientation, not a female deficit.
-
-**Problem 3.** Two more responses from the same study. Response C: "He should steal — a good husband is expected to protect his family, and people would think badly of him otherwise." Response D: "He shouldn't steal — if everyone broke laws whenever they had a reason, society couldn't function."
+**(c) A scoring bias.** This is Gilligan's exact objection: a scheme built on justice reasoning files care-based justifications at Stage 3 — a bias in the scoring's orientation, not a female deficit.`
+    },
+    {
+      id: 'dev3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: A Moral-Reasoning Study, Fully Read** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An infant whose caregivers respond promptly and predictably to distress comes to treat new situations and people as fundamentally safe. Erikson would say the infant has favorably resolved:`,
+            options: [`Autonomy versus shame and doubt in toddlerhood`, `Trust versus mistrust, the first crisis`, `Initiative versus guilt in the preschool years`, `Integrity versus despair in late adulthood`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The first psychosocial crisis (birth to ~1 year) turns on whether care is reliable enough to ground basic trust — Erikson's psychosocial parallel to secure attachment. Autonomy is the toddler crisis (self-control, choice), initiative the preschool crisis, and integrity belongs to late life.`
+          },
+          {
+            question: `A 17-year-old texts while driving, explaining that crashes "happen to other people — I know what I'm doing." Elkind's account of adolescent egocentrism labels this belief, and its standard developmental explanation, as:`,
+            options: [`The imaginary audience, caused by conventional moral reasoning`, `Identity diffusion, caused by authoritarian parenting practices`, `Concrete operational thought, caused by early prefrontal maturation`, `The personal fable, linked to a lagging prefrontal control system`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Believing one's own experience is so special that ordinary risks do not apply is the personal fable, the component of adolescent egocentrism tied to risk-taking. The imaginary audience is the separate belief that everyone is watching and judging. The neurodevelopmental account — limbic reward maturing ahead of prefrontal control — is the standard biological complement.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'dev3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Two more responses from the same study. Response C: "He should steal — a good husband is expected to protect his family, and people would think badly of him otherwise." Response D: "He shouldn't steal — if everyone broke laws whenever they had a reason, society couldn't function."
 
 - **(a)** At which stage does Response C reason?
 - **(b)** At which stage does Response D reason?
@@ -101,50 +160,6 @@ Either verdict ("steal" or "don't steal") can be argued at ANY stage — items t
 **(b) Not universal endpoints.** Many adults never move past Stage 4, so the top stages are not universal endpoints — Kohlberg himself conceded Stage 6 is rare. Sequence and universality claims are separable; the data support the first more than the second.
 
 **(c) A measurement question.** The scoring may privilege Western, verbal, principle-citing argument styles — a measurement-validity issue — rather than showing that whole cultures reason "lower."`
-    },
-    {
-      id: 'dev3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Psychosocial Stages, Moral Reasoning & Identity** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A 16-year-old cycles through bands, clubs, political causes, and possible careers, telling her parents she is "figuring out who I actually am." Erikson locates her central developmental task as:`,
-            options: [`Industry versus inferiority`, `Intimacy versus isolation`, `Generativity versus stagnation`, `Identity versus role confusion`],
-            correctAnswer: 3,
-            yield: 'ULTRA_HIGH',
-            explanation: `Adolescence in Erikson's scheme centers on constructing a coherent identity across roles; her deliberate sampling of selves is that crisis in action (and, in Marcia's terms, moratorium). Industry precedes it in the school years, and intimacy — which Erikson argued REQUIRES a settled identity — is the young-adult crisis that follows.`
-          },
-          {
-            question: `Two employees discuss whether to report a coworker who padded his expense account. One says yes, "because if nobody followed company rules, the whole place would fall apart"; the other says no, "because he covered for me last month, so I owe him one." Kohlberg would score them as:`,
-            options: [`Both conventional, since both cite an obligation`, `Stage 4 and Stage 2, respectively`, `Stage 3 and Stage 5, respectively`, `Unscorable, since their verdicts differ`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Justification is everything: keeping rules because the organization depends on them is Stage 4 law-and-order (conventional); repaying a favor is Stage 2 instrumental exchange (preconventional). The obligations they cite differ in kind, so "both conventional" misreads the second, and "Stage 3 and Stage 5" mistakes rule-keeping for approval-seeking and a traded favor for a social contract. Opposite verdicts are fully scorable — any conclusion can be argued at any stage, which is precisely why conclusion-based options are traps.`
-          },
-          {
-            question: `A college freshman announces he will be a cardiologist "because everyone in my family is one — I've never really considered anything else," and reports no distress about the choice. Marcia's identity-status framework classifies him as:`,
-            options: [`Foreclosure, since he adopted his family's choice`, `Identity diffusion, since he reports no distress`, `Moratorium, since he is still a freshman`, `Identity achievement, since he has firmly committed`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Marcia crosses exploration with commitment: this student is fully committed but the commitment was inherited, never examined — foreclosure. Diffusion lacks both exploration and commitment; moratorium is exploration without yet committing; achievement requires commitment FOLLOWING genuine exploration. Foreclosed identities are stable until challenged, then brittle.`
-          },
-          {
-            question: `An infant whose caregivers respond promptly and predictably to distress comes to treat new situations and people as fundamentally safe. Erikson would say the infant has favorably resolved:`,
-            options: [`Autonomy versus shame and doubt in toddlerhood`, `Trust versus mistrust, the first crisis`, `Initiative versus guilt in the preschool years`, `Integrity versus despair in late adulthood`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `The first psychosocial crisis (birth to ~1 year) turns on whether care is reliable enough to ground basic trust — Erikson's psychosocial parallel to secure attachment. Autonomy is the toddler crisis (self-control, choice), initiative the preschool crisis, and integrity belongs to late life.`
-          },
-          {
-            question: `A 17-year-old texts while driving, explaining that crashes "happen to other people — I know what I'm doing." Elkind's account of adolescent egocentrism labels this belief, and its standard developmental explanation, as:`,
-            options: [`The imaginary audience, caused by conventional moral reasoning`, `Identity diffusion, caused by authoritarian parenting practices`, `Concrete operational thought, caused by early prefrontal maturation`, `The personal fable, linked to a lagging prefrontal control system`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Believing one's own experience is so special that ordinary risks do not apply is the personal fable, the component of adolescent egocentrism tied to risk-taking. The imaginary audience is the separate belief that everyone is watching and judging. The neurodevelopmental account — limbic reward maturing ahead of prefrontal control — is the standard biological complement.`
-          }
-        ]
-      }
     },
     {
       id: 'dev3-summary',

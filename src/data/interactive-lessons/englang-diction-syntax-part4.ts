@@ -94,7 +94,12 @@ Notice the dashes in Roosevelt's opening from Part 2: "Yesterday, December 7th, 
 | **Purpose** | To persuade readers that their lives are crowded with things that do not matter, and that a simpler life is a fuller one |
 
 **A note on diction:** Thoreau uses "meanly" and "meanness" in the older sense of *poorly, in a low or petty way*, not *cruelly*.
-
+`
+    },
+    {
+      id: 'englangd4-situation-2',
+      type: 'text' as const,
+      content: `
 ## Long Sentences, Short Sentences
 
 > I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.
@@ -156,7 +161,12 @@ Roosevelt's anaphora makes each attack sound like a new blow in the same rhythm,
 > Simplify, simplify. Instead of three meals a day, if it be necessary eat but one; instead of a hundred dishes, five; and reduce other things in proportion.
 
 "Instead of a hundred dishes, five" leaves out the verb ("eat" is understood). The sentence simplifies itself as it recommends simplifying. Even the command "Simplify, simplify" is shorter than "Simplicity, simplicity, simplicity!"
-
+`
+    },
+    {
+      id: 'englangd4-repetition-2',
+      type: 'text' as const,
+      content: `
 ## The Semicolon That Turns an Idea Around
 
 > We do not ride on the railroad; it rides upon us. Did you ever think what those sleepers are that underlie the railroad? Each one is a man, an Irishman, or a Yankee man.

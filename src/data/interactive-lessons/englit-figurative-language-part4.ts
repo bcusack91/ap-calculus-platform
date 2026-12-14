@@ -43,6 +43,39 @@ You will not know every allusion on the exam. Section I questions that hinge on 
 `
     },
     {
+      id: 'englitfi4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The speaker's rejection of travel "charioted by Bacchus and his pards" in favor of "the viewless wings of Poesy" suggests that he`,
+            options: [
+              `fears that wine will make him ill`,
+              `prefers imagination to drunkenness as a means of escape`,
+              `believes that the classical gods are angry with him`,
+              `wants the nightingale to carry him away on its own wings`
+            ],
+            correctAnswer: 1,
+            explanation: `Bacchus is the god of wine, so the speaker turns from the wine he longed for in stanza two to the "wings of Poesy," poetry and imagination. Illness, the gods' anger and the bird's own wings play no part in the choice.`
+          },
+          {
+            question: `The phrase "the true, the blushful Hippocrene" is best described as`,
+            options: [
+              `a literal description of a spring the speaker once visited`,
+              `a biblical allusion to wine at a wedding`,
+              `a playful classical name for red wine`,
+              `an allusion to the tears of the exiled Ruth`
+            ],
+            correctAnswer: 2,
+            explanation: `The Hippocrene was the Muses' spring, whose water inspired poets; making it "blushful" turns it into red wine, so the speaker half-jokes that red wine is a source of poetic inspiration. It is classical, not biblical, the speaker has never been to the spring, and Ruth appears only later.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitfi4-ruth',
       type: 'text' as const,
       content: `
@@ -85,7 +118,7 @@ In the seventh stanza the speaker imagines that the nightingale's song has been 
 `
     },
     {
-      id: 'englitfi4-quiz1',
+      id: 'englitfi4-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
@@ -102,28 +135,6 @@ In the seventh stanza the speaker imagines that the nightingale's song has been 
             ],
             correctAnswer: 0,
             explanation: `Keats chooses Ruth weeping in a foreign field, so the immortal song is heard by an exile far from home, as the speaker feels exiled from the bird's world. The stanza mentions no journey, avoids the story's happy ending and makes no factual claim about birds.`
-          },
-          {
-            question: `The speaker's rejection of travel "charioted by Bacchus and his pards" in favor of "the viewless wings of Poesy" suggests that he`,
-            options: [
-              `fears that wine will make him ill`,
-              `prefers imagination to drunkenness as a means of escape`,
-              `believes that the classical gods are angry with him`,
-              `wants the nightingale to carry him away on its own wings`
-            ],
-            correctAnswer: 1,
-            explanation: `Bacchus is the god of wine, so the speaker turns from the wine he longed for in stanza two to the "wings of Poesy," poetry and imagination. Illness, the gods' anger and the bird's own wings play no part in the choice.`
-          },
-          {
-            question: `The phrase "the true, the blushful Hippocrene" is best described as`,
-            options: [
-              `a literal description of a spring the speaker once visited`,
-              `a biblical allusion to wine at a wedding`,
-              `a playful classical name for red wine`,
-              `an allusion to the tears of the exiled Ruth`
-            ],
-            correctAnswer: 2,
-            explanation: `The Hippocrene was the Muses' spring, whose water inspired poets; making it "blushful" turns it into red wine, so the speaker half-jokes that red wine is a source of poetic inspiration. It is classical, not biblical, the speaker has never been to the spring, and Ruth appears only later.`
           }
         ]
       }
@@ -141,7 +152,34 @@ T. S. Eliot's "The Love Song of J. Alfred Prufrock" (first published in *Poetry*
 The poem opens with six lines in Italian from Dante's *Inferno* (Canto 27). They are spoken by Guido da Montefeltro, a soul burning inside a flame in hell, who agrees to tell his story only because he believes no one ever returns from that pit to repeat it. In paraphrase: if I thought I were answering someone who could go back to the world, this flame would stop moving; but since no one ever returns alive from this depth, I can answer you without fear of disgrace.
 
 **Function.** Before Prufrock speaks a word, the epigraph frames what follows as a confession made in a private hell, by someone who speaks only because he thinks no one will hear. The "you" of "Let us go then, you and I" inherits the role of Dante, the listener who should not exist.
-
+`
+    },
+    {
+      id: 'englitfi4-prufrock-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `According to the lesson, the "you" of "Let us go then, you and I" inherits Dante's role. This reading implies that the poem's reader is`,
+            options: [
+              `invited to judge Prufrock as sternly as Dante judges the souls in hell`,
+              `placed as a listener to a confession meant never to be repeated`,
+              `assumed to be a guest at the evening party Prufrock is attending`,
+              `cast as the woman to whom Prufrock means to put his question`
+            ],
+            correctAnswer: 1,
+            explanation: `Guido speaks only because he thinks no listener will return to the world, and the lesson says the "you" takes the place of that listener who "should not exist," so the reader overhears a private confession. The lesson stresses secrecy, not judgment: the speaker is frank only because he expects no exposure.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitfi4-prufrock-2',
+      type: 'text' as const,
+      content: `
 ### The Allusions in Order
 
 | Line | Source | What the source carries | How Prufrock's world twists it |

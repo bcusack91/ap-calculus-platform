@@ -137,7 +137,7 @@ A monatomic ideal gas goes from state A ($1.0$ L, $200$ kPa) to state B ($4.0$ L
       id: 'tl4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

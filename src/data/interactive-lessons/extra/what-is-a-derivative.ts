@@ -863,7 +863,7 @@ a single number that is the **tangent slope**, the **instantaneous rate of chang
       {
         id: 'wiad7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

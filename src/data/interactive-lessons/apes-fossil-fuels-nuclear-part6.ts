@@ -65,9 +65,9 @@ Use Table 1. Enter numbers only.
         boxes: 3,
         correctAnswers: ['40', '360', '12'],
         hint1: '(36 − 60) ÷ 60 × 100, then report the size of the decrease.',
-        hint2: 'Convert 36 million t to grams (× 10^6 t, × 10^6 g per t), then divide by 100 billion (10^11) kWh.',
+        hint2: 'Convert 36 million t to grams (× $10^{6}$ t, × $10^{6}$ g per t), then divide by 100 billion ($10^{11}$) kWh.',
         hint3: 'Subtract the 2015 share from the 2025 share.',
-        explanation: '1) −24 ÷ 60 × 100 = −40 percent, a 40 percent decrease. 2) 3.6 × 10^13 g ÷ 10^11 kWh = 360 g per kWh. 3) 24 − 12 = 12 percentage points.'
+        explanation: '1) −24 ÷ 60 × 100 = −40 percent, a 40 percent decrease. 2) $3.6 \\times 10^{13}$ g ÷ $10^{11}$ kWh = 360 g per kWh. 3) 24 − 12 = 12 percentage points.'
       }
     },
     {

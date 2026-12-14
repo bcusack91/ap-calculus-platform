@@ -1,3 +1,5 @@
+import { catalystProfileFig } from './chem-figures'
+
 export const chemActivationEnergyArrheniusPart6Data = {
   topicSlug: 'activation-energy-arrhenius',
   sections: [
@@ -30,6 +32,7 @@ export const chemActivationEnergyArrheniusPart6Data = {
     },
     {
       id: 'ae6-how-catalysts-work',
+      figure: catalystProfileFig,
       type: 'text' as const,
       content: `
 ## 🔧 How Catalysts Work
@@ -256,7 +259,7 @@ A catalyst is added to a reaction at constant temperature. For each quantity, ty
       id: 'ae6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Catalysts** ✅
+**Part Check: Catalysts** ✅
       `,
       exercise: {
         questions: [

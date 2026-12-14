@@ -17,7 +17,7 @@ const questions: EntranceQuizQuestion[] = [
   {
     id: 'cip-ent-1b', partNumber: 1, partTitle: 'TCP/IP, HTTP, and How the Internet Works',
     question: 'IPv4 addresses are 32 bits long and IPv6 addresses are 128 bits long. Moving from IPv4 to IPv6 multiplies the number of possible addresses by',
-    options: ['4', '96', '$2^{4}$', '$2^{96}$'],
+    options: ['$4$', '$96$', '$2^{4}$', '$2^{96}$'],
     correctIndex: 3,
     explanation: 'Each extra bit doubles the number of addresses, and IPv6 has 96 more bits, so the count is multiplied by $2^{96}$.',
   },

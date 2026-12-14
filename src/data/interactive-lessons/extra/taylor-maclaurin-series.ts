@@ -618,7 +618,7 @@ Use the Ratio Test.
         type: 'text' as const,
         content: `# 🌀 Taylor & Maclaurin Series
 
-**Part 7 of 7 — Mixed Mastery & Exit Quiz**
+**Part 7 of 7 — Mixed Mastery & Part Check**
 
 ---
 
@@ -690,7 +690,7 @@ Let $f(x) = \\cos x$, center $a = 0$.
       {
         id: 'tms7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

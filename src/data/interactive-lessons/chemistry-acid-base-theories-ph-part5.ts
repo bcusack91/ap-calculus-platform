@@ -273,7 +273,7 @@ $$pH = -\\log(0.025) = 1.60$$
       id: 'ab5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Strong Acid/Base pH** ✅
+**Part Check: Strong Acid/Base pH** ✅
       `,
       exercise: {
         questions: [

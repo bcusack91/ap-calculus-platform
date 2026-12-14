@@ -45,41 +45,6 @@ export const apushColonialSocietyConflictsPart6Data = {
 > Summary: Mather argues that God has allowed the Native peoples to rise against New England as a judgment for the colonists' sins, so that the colonists will repent and return to Him. (Our summary of Mather's argument, not his exact words.)
 
 - **HIPP:** Puritan minister's published narrative of King Philip's War (1675–76) between New England colonists and the Wampanoag-Narragansett alliance led by Metacom (King Philip); intended audience is the New England Puritan community and the Crown; purpose is to interpret the war as a divine providential test of the Puritan covenant and justify the brutal suppression of Indigenous nations; POV is Puritan minister writing within the providential interpretive framework of New England covenantal theology.
-
-> **3. Cotton Mather, *The Wonders of the Invisible World* (Boston, 1693 imprint; written in 1692)**
-> "The New-Englanders are a People of God settled in those, which were once the Devil's Territories; and it may easily be supposed that the Devil was exceedingly disturbed, when he perceived such a People here..."
-
-- **HIPP:** Puritan minister's defense of the Salem Witch Trials, written in fall 1692 at the request of Governor William Phips as the trials were ending; intended audience is Puritan readers in New England and skeptical readers in England; purpose is to defend the legitimacy of the court that sent 19 people to the gallows, while Mather privately urged caution about spectral evidence; POV is leading Puritan minister with a personal and family stake in defending judicial decisions made by Puritan magistrates.
-
-> **4. Anonymous, "An Account of the Negroe Insurrection in South Carolina" (1739)**
-> "Some Angola Negroes assembled, to the number of Twenty; and one who was called Jemmy was their Captain... Several Negroes joyned them, they calling out Liberty, marched on with Colours displayed, and two Drums beating..."
-
-- **HIPP:** Anonymous report on the largest slave uprising in the British mainland colonies, probably written in Georgia in October 1739 and sent to the colony's Trustees in London (sometimes attributed to James Oglethorpe); intended audience is the Georgia Trustees and imperial officials; purpose is to report the danger and blame Spanish Florida, whose offer of freedom to runaways drew the rebels south; POV is a white colonial official allied with South Carolina's planters; the absence of any first-person Stono rebel voice is itself a sourcing fact about whose perspective survives.
-
-> **5. Jonathan Edwards, *Sinners in the Hands of an Angry God* (1741)**
-> "The God that holds you over the pit of hell, much as one holds a spider, or some loathsome insect, over the fire... is dreadfully provoked."
-
-- **HIPP:** Sermon preached at Enfield, Connecticut at the height of the First Great Awakening; intended audience is congregants and a wider New England Protestant readership; purpose is to provoke a personal conversion experience by emphasizing the immediacy of divine judgment; POV is Congregationalist "New Light" minister attempting to revive what he saw as a spiritually declining New England church.
-
-## AP SAQ Structure
-
-From May 2027, all three SAQs are **required** and all are **sourced**: Q1 uses a secondary text, Q2 a primary text, and Q3 a primary or secondary non-text source (map, image or chart), each from a different period between 1491 and 2001. A conflict document like those above could anchor Q2. Typical tasks:
-
-- **A. Identify or describe** the author's point of view, purpose or argument
-- **B. Explain** how a specific conflict (Pueblo Revolt, King Philip's War, Bacon's Rebellion, Salem, Stono) shaped later colonial policy or society
-- **C. Explain** how an Indigenous, enslaved or dissenting perspective supports or complicates the source's account
-
-## Common AP Traps
-
-| Trap | Why It Costs Points |
-|---|---|
-| Treating Indigenous nations as monolithic | Wampanoag, Narragansett, Pueblo, Iroquois had distinct interests and alliances |
-| Treating the Salem Witch Trials as just superstition | They reflect specific gender, generational, and economic tensions in 1692 Massachusetts |
-| Forgetting the Stono Rebellion | It was the largest pre-Revolutionary slave uprising; led to Negro Act of 1740 |
-| Treating the Pueblo Revolt as a footnote | It is often called the most successful Native expulsion of European colonists in early American history: the Spanish stayed out of New Mexico for twelve years |
-| Quoting documents without HIPP | Required for the complexity point |
-
-> 🔑 Key takeaway: Every conflict-era document was written by someone with a stake in the outcome. The Spanish governor, the Puritan minister, the South Carolina elite — they each had reasons to frame the conflict the way they did. HIPP recovers those positions; complexity points require naming them.
       `
     },
     {
@@ -98,7 +63,31 @@ From May 2027, all three SAQs are **required** and all are **sourced**: Q1 uses 
             ],
             correctAnswer: 1,
             explanation: "Otermín was the Spanish governor who fled Santa Fe in 1680, and his reports to Spanish authorities tended to blame a few leaders such as Popé rather than mission and labor abuses. The other options describe Pueblo, Puritan and French perspectives on different events."
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcol6-content-2',
+      type: 'text' as const,
+      content: `
+> **3. Cotton Mather, *The Wonders of the Invisible World* (Boston, 1693 imprint; written in 1692)**
+> "The New-Englanders are a People of God settled in those, which were once the Devil's Territories; and it may easily be supposed that the Devil was exceedingly disturbed, when he perceived such a People here..."
+
+- **HIPP:** Puritan minister's defense of the Salem Witch Trials, written in fall 1692 at the request of Governor William Phips as the trials were ending; intended audience is Puritan readers in New England and skeptical readers in England; purpose is to defend the legitimacy of the court that sent 19 people to the gallows, while Mather privately urged caution about spectral evidence; POV is leading Puritan minister with a personal and family stake in defending judicial decisions made by Puritan magistrates.
+
+> **4. Anonymous, "An Account of the Negroe Insurrection in South Carolina" (1739)**
+> "Some Angola Negroes assembled, to the number of Twenty; and one who was called Jemmy was their Captain... Several Negroes joyned them, they calling out Liberty, marched on with Colours displayed, and two Drums beating..."
+
+- **HIPP:** Anonymous report on the largest slave uprising in the British mainland colonies, probably written in Georgia in October 1739 and sent to the colony's Trustees in London (sometimes attributed to James Oglethorpe); intended audience is the Georgia Trustees and imperial officials; purpose is to report the danger and blame Spanish Florida, whose offer of freedom to runaways drew the rebels south; POV is a white colonial official allied with South Carolina's planters; the absence of any first-person Stono rebel voice is itself a sourcing fact about whose perspective survives.
+      `
+    },
+    {
+      id: 'apushcol6-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Document Sourcing** 🎯`,
+      exercise: {
+        questions: [
           {
             question: "Which best describes the point of view of the 1739 account of the Stono Rebellion?",
             options: [
@@ -109,33 +98,6 @@ From May 2027, all three SAQs are **required** and all are **sourced**: Q1 uses 
             ],
             correctAnswer: 0,
             explanation: "The anonymous author wrote from the colonists' side, likely from Georgia for the Trustees, and stressed Spain's offer of freedom to runaways. No rebel's own account survives, which is itself an important sourcing fact."
-          }
-        ]
-      }
-    },
-    {
-      id: 'apushcol6-input',
-      type: 'input-boxes' as const,
-      content: `**Term Sprint — name each conflict**`,
-      exercise: {
-        questions: [
-          {
-            question: 'The 1680 Indigenous uprising in New Mexico led by Popé that expelled the Spanish for over a decade.',
-            answer: 'Pueblo Revolt',
-            acceptableAnswers: ['Pueblo Revolt', "Popé's Rebellion", "Pope's Rebellion", 'Pueblo Rebellion'],
-            hint: 'Pueblo peoples held Santa Fe until the Spanish returned under Diego de Vargas in 1692.'
-          },
-          {
-            question: "The 1675–76 New England conflict between colonists and the Wampanoag-Narragansett alliance led by Metacom.",
-            answer: "King Philip's War",
-            acceptableAnswers: ["King Philip's War", "King Philips War", "Metacom's War", "Metacoms War", 'Metacom War'],
-            hint: 'English colonists called Metacom "King Philip"; one of the deadliest per-capita wars in American history.'
-          },
-          {
-            question: 'The 1739 South Carolina slave uprising that led to the Negro Act of 1740.',
-            answer: 'Stono Rebellion',
-            acceptableAnswers: ['Stono Rebellion', 'Stono Uprising', 'Stono', 'Stono Revolt'],
-            hint: 'Largest slave rebellion in British North America before the American Revolution.'
           }
         ]
       }
@@ -164,6 +126,63 @@ From May 2027, all three SAQs are **required** and all are **sourced**: Q1 uses 
         hint2: "Puritan minister within providential covenantal framework names the writer's position — that is POV.",
         hint3: 'Writing for the Trustees in London names the readers — that is audience.',
         explanation: 'Each HIPP element does different work: situation → context; identity/framework → POV; rhetorical target → audience.'
+      }
+    },
+    {
+      id: 'apushcol6-content-3',
+      type: 'text' as const,
+      content: `
+> **5. Jonathan Edwards, *Sinners in the Hands of an Angry God* (1741)**
+> "The God that holds you over the pit of hell, much as one holds a spider, or some loathsome insect, over the fire... is dreadfully provoked."
+
+- **HIPP:** Sermon preached at Enfield, Connecticut at the height of the First Great Awakening; intended audience is congregants and a wider New England Protestant readership; purpose is to provoke a personal conversion experience by emphasizing the immediacy of divine judgment; POV is Congregationalist "New Light" minister attempting to revive what he saw as a spiritually declining New England church.
+
+## AP SAQ Structure
+
+From May 2027, all three SAQs are **required** and all are **sourced**: Q1 uses a secondary text, Q2 a primary text, and Q3 a primary or secondary non-text source (map, image or chart), each from a different period between 1491 and 2001. A conflict document like those above could anchor Q2. Typical tasks:
+
+- **A. Identify or describe** the author's point of view, purpose or argument
+- **B. Explain** how a specific conflict (Pueblo Revolt, King Philip's War, Bacon's Rebellion, Salem, Stono) shaped later colonial policy or society
+- **C. Explain** how an Indigenous, enslaved or dissenting perspective supports or complicates the source's account
+
+## Common AP Traps
+
+| Trap | Why It Costs Points |
+|---|---|
+| Treating Indigenous nations as monolithic | Wampanoag, Narragansett, Pueblo, Iroquois had distinct interests and alliances |
+| Treating the Salem Witch Trials as just superstition | They reflect specific gender, generational, and economic tensions in 1692 Massachusetts |
+| Forgetting the Stono Rebellion | It was the largest pre-Revolutionary slave uprising; led to Negro Act of 1740 |
+| Treating the Pueblo Revolt as a footnote | It is often called the most successful Native expulsion of European colonists in early American history: the Spanish stayed out of New Mexico for twelve years |
+| Quoting documents without HIPP | Required for the complexity point |
+
+> 🔑 Key takeaway: Every conflict-era document was written by someone with a stake in the outcome. The Spanish governor, the Puritan minister, the South Carolina elite — they each had reasons to frame the conflict the way they did. HIPP recovers those positions; complexity points require naming them.
+      `
+    },
+    {
+      id: 'apushcol6-input',
+      type: 'input-boxes' as const,
+      content: `**Term Sprint — name each conflict**`,
+      exercise: {
+        questions: [
+          {
+            question: 'The 1680 Indigenous uprising in New Mexico led by Popé that expelled the Spanish for over a decade.',
+            answer: 'Pueblo Revolt',
+            acceptableAnswers: ['Pueblo Revolt', "Popé's Rebellion", "Pope's Rebellion", 'Pueblo Rebellion'],
+            hint: 'Pueblo peoples held Santa Fe until the Spanish returned under Diego de Vargas in 1692.'
+          },
+          {
+            question: "The 1675–76 New England conflict between colonists and the Wampanoag-Narragansett alliance led by Metacom.",
+            answer: "King Philip's War",
+            acceptableAnswers: ["King Philip's War", "King Philips War", "Metacom's War", "Metacoms War", 'Metacom War'],
+            hint: 'English colonists called Metacom "King Philip"; one of the deadliest per-capita wars in American history.'
+          },
+          {
+            question: 'The 1739 South Carolina slave uprising that led to the Negro Act of 1740.',
+            answer: 'Stono Rebellion',
+            acceptableAnswers: ['Stono Rebellion', 'Stono Uprising', 'Stono', 'Stono Revolt'],
+            hint: 'Largest slave rebellion in British North America before the American Revolution.'
+          }
+        ]
       }
     },
     {

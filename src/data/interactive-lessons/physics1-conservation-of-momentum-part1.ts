@@ -198,7 +198,7 @@ The lighter skater moves **faster** in the opposite direction — but the total 
       id: 'cm1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Isolated Systems** ✅
+**Part Check: Isolated Systems** ✅
       `,
       exercise: {
         questions: [

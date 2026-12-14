@@ -188,7 +188,7 @@ $g(x) = 2f(x-3)+1$ is really $g = T \\circ f$ where $T(y) = 2y+1$ and the input 
       id: 'p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

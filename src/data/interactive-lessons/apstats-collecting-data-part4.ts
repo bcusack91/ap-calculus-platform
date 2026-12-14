@@ -1,8 +1,11 @@
+import { crdSixtyFig } from './stats-figures'
+
 export const apStatsCollectingDataPart4Data = {
   topicSlug: 'collecting-data-apstats',
   sections: [
     {
       id: 'apstats-collectingdata-p4-intro',
+      figure: crdSixtyFig,
       type: 'text' as const,
       content: `# 🔬 Principles of Experimental Design
 

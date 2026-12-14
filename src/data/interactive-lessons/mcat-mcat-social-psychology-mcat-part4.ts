@@ -62,34 +62,7 @@ The **jigsaw classroom** is the canonical application (interdependent cooperatio
 
 **(b) The dislike.** A negative feeling or attitude → prejudice (affective).
 
-**(c) The refusal.** Differential treatment → discrimination (behavioral). Match the verb to the component: believe = stereotype, feel = prejudice, act = discrimination.
-
-**Problem 2.** A teacher expects students from a stereotyped group to do poorly, gives them less attention, and they indeed score lower.
-
-- **(a)** What does the teacher's expectation change first?
-- **(b)** How does that change lead to the lower scores?
-- **(c)** What is this mechanism called, and why does it keep stereotypes alive?
-- **(d)** Is this stereotype threat?
-
-**(a) The first change.** The teacher's BEHAVIOR: the stereotype-based expectation leads to less attention and encouragement.
-
-**(b) The result.** The altered treatment depresses the students' performance, which seems to "confirm" the expectation.
-
-**(c) The name.** Self-fulfilling prophecy: the false belief produced its own confirmation, so the stereotype perpetuates itself independent of any real group difference.
-
-**(d) Not threat.** No. Stereotype threat is the students' own fear of confirming a stereotype; here the drop runs through the teacher's expectation and treatment.
-
-**Problem 3.** Two departments of a newly merged company distrust each other. One manager proposes casual "mixer" events. Another proposes joint project teams in which one department's staff direct the other's work.
-
-- **(a)** Why might the mixers fail to reduce prejudice?
-- **(b)** Which of Allport's conditions does the joint-team plan still violate?
-- **(c)** What would an intervention meeting all of Allport's conditions look like?
-
-**(a) The mixer's flaw.** A casual mixer lacks interdependence and common goals. Contact without those conditions can fail or backfire, reinforcing stereotypes, especially if it turns competitive.
-
-**(b) The missing condition.** Equal status. Shared projects supply common goals and cooperation, but one group directing the other recreates a status gap. The full list: equal status, common goals, intergroup cooperation (not competition), and the support of authorities.
-
-**(c) A better design.** Mixed teams with equal roles work toward a SHARED goal that requires COOPERATION, with explicit leadership support: a jigsaw-style structure. Contact alone is insufficient; the conditions are what make it work.`
+**(c) The refusal.** Differential treatment → discrimination (behavioral). Match the verb to the component: believe = stereotype, feel = prejudice, act = discrimination.`
     },
     {
       id: 'sp4-quiz1',
@@ -120,6 +93,36 @@ The **jigsaw classroom** is the canonical application (interdependent cooperatio
           }
         ]
       }
+    },
+    {
+      id: 'sp4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A teacher expects students from a stereotyped group to do poorly, gives them less attention, and they indeed score lower.
+
+- **(a)** What does the teacher's expectation change first?
+- **(b)** How does that change lead to the lower scores?
+- **(c)** What is this mechanism called, and why does it keep stereotypes alive?
+- **(d)** Is this stereotype threat?
+
+**(a) The first change.** The teacher's BEHAVIOR: the stereotype-based expectation leads to less attention and encouragement.
+
+**(b) The result.** The altered treatment depresses the students' performance, which seems to "confirm" the expectation.
+
+**(c) The name.** Self-fulfilling prophecy: the false belief produced its own confirmation, so the stereotype perpetuates itself independent of any real group difference.
+
+**(d) Not threat.** No. Stereotype threat is the students' own fear of confirming a stereotype; here the drop runs through the teacher's expectation and treatment.
+
+**Problem 3.** Two departments of a newly merged company distrust each other. One manager proposes casual "mixer" events. Another proposes joint project teams in which one department's staff direct the other's work.
+
+- **(a)** Why might the mixers fail to reduce prejudice?
+- **(b)** Which of Allport's conditions does the joint-team plan still violate?
+- **(c)** What would an intervention meeting all of Allport's conditions look like?
+
+**(a) The mixer's flaw.** A casual mixer lacks interdependence and common goals. Contact without those conditions can fail or backfire, reinforcing stereotypes, especially if it turns competitive.
+
+**(b) The missing condition.** Equal status. Shared projects supply common goals and cooperation, but one group directing the other recreates a status gap. The full list: equal status, common goals, intergroup cooperation (not competition), and the support of authorities.
+
+**(c) A better design.** Mixed teams with equal roles work toward a SHARED goal that requires COOPERATION, with explicit leadership support: a jigsaw-style structure. Contact alone is insufficient; the conditions are what make it work.`
     },
     {
       id: 'sp4-summary',

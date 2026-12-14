@@ -55,37 +55,6 @@ Beyond $\\theta_c$, no light escapes: it is ALL reflected back inside. Requireme
 $n$ varies slightly with wavelength (higher for violet than red in glass), so a prism fans white light into a spectrum — violet bent most, red least. Same physics paints the rainbow.`
     },
     {
-      id: 'opt1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Snell's Law into Glass
-
-**Problem.** A ray in air strikes a glass block ($n = 1.5$) at $30^\\circ$ from the normal. The block's far face is parallel to its near face.
-
-- **(a)** What is the refraction angle inside the glass?
-- **(b)** Does the ray bend toward or away from the normal, and why?
-- **(c)** At what angle does the ray leave the far face, and how does its exit path compare with its original path?
-
-**(a) Snell's law.** $(1.00)\\sin 30^\\circ = (1.5)\\sin\\theta_2$, so $\\sin\\theta_2 = \\frac{0.5}{1.5} = 0.33$ and $\\theta_2 \\approx 19^\\circ$.
-
-**(b) Direction.** With $\\theta_2 \\approx 19^\\circ$ from (a), smaller than $30^\\circ$, the ray bends toward the normal, as entering a denser (higher-$n$) medium demands.
-
-**(c) Exit.** Parallel faces share the same normal direction, so the ray meets the far face at $19^\\circ$ again, and Snell's law run in reverse bends it back to $30^\\circ$: displaced sideways but parallel to its original path.
-
-### Worked Example — The Critical Angle of an Optical Fiber
-
-**Problem.** Light travels inside glass ($n = 1.5$) toward a boundary with air ($n = 1.00$).
-
-- **(a)** What is the critical angle?
-- **(b)** Which rays are trapped inside the glass, and how does that let a fiber carry light around bends?
-- **(c)** Could light going from air INTO glass ever be totally reflected?
-
-**(a) Critical angle.** $\\sin\\theta_c = \\frac{n_2}{n_1} = \\frac{1.00}{1.5} = 0.67$, so $\\theta_c \\approx 42^\\circ$.
-
-**(b) Trapped rays.** With $\\theta_c \\approx 42^\\circ$ from (a), any ray meeting the wall at MORE than $42^\\circ$ from the normal (a glancing hit) reflects totally, losing nothing. A fiber's gentle curves keep every bounce beyond critical, so the beam ricochets down kilometers of glass or around the bends of an endoscope.
-
-**(c) Discrimination check.** Never: entering a denser medium bends rays toward the normal, so the refracted ray always exists. TIR is strictly a dense-to-rare phenomenon.`
-    },
-    {
       id: 'opt1-quiz1',
       type: 'multiple-choice' as const,
       content: `**Light, Reflection & Refraction** 🎯`,
@@ -128,6 +97,37 @@ $n$ varies slightly with wavelength (higher for violet than red in glass), so a 
           }
         ]
       }
+    },
+    {
+      id: 'opt1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Snell's Law into Glass
+
+**Problem.** A ray in air strikes a glass block ($n = 1.5$) at $30^\\circ$ from the normal. The block's far face is parallel to its near face.
+
+- **(a)** What is the refraction angle inside the glass?
+- **(b)** Does the ray bend toward or away from the normal, and why?
+- **(c)** At what angle does the ray leave the far face, and how does its exit path compare with its original path?
+
+**(a) Snell's law.** $(1.00)\\sin 30^\\circ = (1.5)\\sin\\theta_2$, so $\\sin\\theta_2 = \\frac{0.5}{1.5} = 0.33$ and $\\theta_2 \\approx 19^\\circ$.
+
+**(b) Direction.** With $\\theta_2 \\approx 19^\\circ$ from (a), smaller than $30^\\circ$, the ray bends toward the normal, as entering a denser (higher-$n$) medium demands.
+
+**(c) Exit.** Parallel faces share the same normal direction, so the ray meets the far face at $19^\\circ$ again, and Snell's law run in reverse bends it back to $30^\\circ$: displaced sideways but parallel to its original path.
+
+### Worked Example — The Critical Angle of an Optical Fiber
+
+**Problem.** Light travels inside glass ($n = 1.5$) toward a boundary with air ($n = 1.00$).
+
+- **(a)** What is the critical angle?
+- **(b)** Which rays are trapped inside the glass, and how does that let a fiber carry light around bends?
+- **(c)** Could light going from air INTO glass ever be totally reflected?
+
+**(a) Critical angle.** $\\sin\\theta_c = \\frac{n_2}{n_1} = \\frac{1.00}{1.5} = 0.67$, so $\\theta_c \\approx 42^\\circ$.
+
+**(b) Trapped rays.** With $\\theta_c \\approx 42^\\circ$ from (a), any ray meeting the wall at MORE than $42^\\circ$ from the normal (a glancing hit) reflects totally, losing nothing. A fiber's gentle curves keep every bounce beyond critical, so the beam ricochets down kilometers of glass or around the bends of an endoscope.
+
+**(c) Discrimination check.** Never: entering a denser medium bends rays toward the normal, so the refracted ray always exists. TIR is strictly a dense-to-rare phenomenon.`
     },
     {
       id: 'opt1-summary',

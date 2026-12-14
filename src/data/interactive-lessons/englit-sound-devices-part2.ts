@@ -109,7 +109,12 @@ Consonants and vowels fall into families according to how the mouth makes them. 
 | **Short or clipped vowels** | as in *tick, bit, flick* | The vowel is cut off quickly | Quickness, lightness, smallness |
 
 > ⚠️ **The table is a set of tendencies, not a code.** A sibilant can soothe (a mother's "hush") or threaten (a snake's hiss). The words around a sound tell you which. Always start from the **sense** of the line and ask how the sound supports it, never the other way round.
-
+`
+    },
+    {
+      id: 'englitso2-families-2',
+      type: 'text' as const,
+      content: `
 ## Euphony and Cacophony: Tennyson and Owen
 
 > Myriads of rivulets hurrying through the lawn,

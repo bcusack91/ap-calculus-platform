@@ -38,6 +38,27 @@ For EVERY wrong answer, ask:
 - Confusing what the author says vs. what someone else says in the passage`
     },
     {
+      id: 'cs7-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**CARS Strategy Review** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `The single most effective way to improve CARS performance over 3 months is:`,
+            options: [`Daily practice with careful review of every wrong answer`, `Memorizing a list of CARS strategies and tricks`, `Reading science journal articles in place of CARS passages`, `Spending all study time on CARS and ignoring other sections`],
+            correctAnswer: 0,
+            explanation: `CARS improvement comes from consistent, deliberate practice with thorough review. Understanding WHY you got questions wrong is more valuable than doing more passages. Quality > quantity.`
+          },
+          {
+            question: `When reviewing a missed CARS question, the MOST important step is to:`,
+            options: [`Diagnose why the trap tempted you and cite text for the right answer`, `Note the correct letter so you remember it, then move on`, `Count your total misses and compare that number with earlier sections`, `Judge whether the question was unfair and discard it if it was`],
+            correctAnswer: 0,
+            explanation: `Deep review means diagnosing the trap (e.g., too extreme, out of scope) and grounding the right answer in specific text. This turns each miss into a transferable lesson. Merely recording the correct letter teaches nothing for future passages.`
+          }
+        ]
+      }
+    },
+    {
       id: 'cs7-worked',
       type: 'text' as const,
       content: `### Worked Example — A Review Protocol That Actually Builds Skill
@@ -61,23 +82,11 @@ Doing passages without rigorous review is how scores plateau. The growth happens
 **Takeaway:** For every miss, name the wrong-answer type, cite the text that proves the right answer, diagnose why the trap tempted you, and log a rule. Let the error log steer what you practice next.`
     },
     {
-      id: 'cs7-quiz1',
+      id: 'cs7-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**CARS Strategy Review** 🎯`,
+      content: `**Quick check: Worked Example: A Review Protocol That Actually Builds Skill** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `The single most effective way to improve CARS performance over 3 months is:`,
-            options: [`Daily practice with careful review of every wrong answer`, `Memorizing a list of CARS strategies and tricks`, `Reading science journal articles in place of CARS passages`, `Spending all study time on CARS and ignoring other sections`],
-            correctAnswer: 0,
-            explanation: `CARS improvement comes from consistent, deliberate practice with thorough review. Understanding WHY you got questions wrong is more valuable than doing more passages. Quality > quantity.`
-          },
-          {
-            question: `When reviewing a missed CARS question, the MOST important step is to:`,
-            options: [`Diagnose why the trap tempted you and cite text for the right answer`, `Note the correct letter so you remember it, then move on`, `Count your total misses and compare that number with earlier sections`, `Judge whether the question was unfair and discard it if it was`],
-            correctAnswer: 0,
-            explanation: `Deep review means diagnosing the trap (e.g., too extreme, out of scope) and grounding the right answer in specific text. This turns each miss into a transferable lesson. Merely recording the correct letter teaches nothing for future passages.`
-          },
           {
             question: `Keeping an "error log" that tallies your wrong answers by type is valuable because it:`,
             options: [`Reveals patterns, so you can target your most frequent mistake`, `Guarantees you will never again miss a question of that same kind`, `Replaces the need to keep practicing full, timed passages`, `Tracks how fast you read each passage from week to week`],

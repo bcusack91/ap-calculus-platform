@@ -223,7 +223,7 @@ For each scenario, identify the precipitate formed (write formula) or type **NR*
       id: 'ni7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Net Ionic Equations Mastery** ✅
+**Part Check: Net Ionic Equations Mastery** ✅
       `,
       exercise: {
         questions: [

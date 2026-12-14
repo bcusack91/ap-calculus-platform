@@ -64,7 +64,7 @@ On the AP exam, most gravitation questions test **proportional reasoning** — n
 - $g$ — local gravitational field strength, varies with location
 
 ### Mistake 3: Thinking astronauts are "outside gravity"
-- The ISS at 400 km altitude: $g \\approx 8.7$ $m/s^{2}$ (only 11% less than surface!)
+- The ISS at 400 km altitude: $g \\approx 8.7$ $\\text{m/s}^{2}$ (only 11% less than surface!)
 - Astronauts float because they\'re in **free fall**, not because gravity is absent
 
 ### Mistake 4: Wrong proportional reasoning with $v$ and $T$
@@ -205,7 +205,7 @@ No. The moon\'s mass cancels in the derivation (Step 2 above). Orbital propertie
       id: 'ug7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Universal Gravitation** ✅
+**Part Check: Universal Gravitation** ✅
       `,
       exercise: {
         questions: [

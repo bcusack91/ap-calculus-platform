@@ -183,7 +183,7 @@ Since $P(\\text{Promoted}|\\text{Degree}) = P(\\text{Promoted}|\\text{No Degree}
       id: 'apstats-probability-rules-p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Independence** ✅
+**Part Check: Independence** ✅
       `,
       exercise: {
         questions: [

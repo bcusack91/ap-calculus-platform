@@ -256,7 +256,7 @@ From **weakest to strongest**:
     {
       id: 'sm6-exit-quiz',
       type: 'multiple-choice' as const,
-      title: 'Workshop Exit Quiz',
+      title: 'Part Check',
       content: 'Final comprehensive check on predicting properties from IMFs.',
       exercise: {
         questions: [

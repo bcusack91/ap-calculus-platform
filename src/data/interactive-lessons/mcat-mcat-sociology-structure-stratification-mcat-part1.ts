@@ -18,9 +18,12 @@ Every sociological theory operates at a characteristic scale. **Macro** theories
 |----------|-------|---------------|----------------|
 | **Functionalism** (Durkheim, Parsons, Merton) | Macro | An organism of interdependent parts, each serving a function that maintains stability | Manifest/latent function, dysfunction, social facts, equilibrium |
 | **Conflict theory** (Marx, Weber's extensions) | Macro | An arena where groups compete for scarce resources; institutions preserve the advantage of the powerful | Class conflict, power, inequality, dominant ideology |
-| **Symbolic interactionism** (Mead, Blumer, Goffman) | Micro | An ongoing product of everyday interactions; people act toward things based on the MEANINGS those things carry, meanings negotiated through interaction | Symbols, meaning, definition of the situation, labeling |
-
-### Functionalism's Precision Tools
+| **Symbolic interactionism** (Mead, Blumer, Goffman) | Micro | An ongoing product of everyday interactions; people act toward things based on the MEANINGS those things carry, meanings negotiated through interaction | Symbols, meaning, definition of the situation, labeling |`
+    },
+    {
+      id: 'strat1-intro-2',
+      type: 'text' as const,
+      content: `### Functionalism's Precision Tools
 
 - **Manifest function**: the intended, recognized consequence of a structure (schools transmit knowledge).
 - **Latent function**: the unintended, unrecognized consequence (schools provide childcare and matchmaking).
@@ -43,38 +46,6 @@ Society has no existence apart from repeated interactions. The **Thomas theorem*
 ### How the MCAT Tests This
 
 Passages rarely name the paradigm. They describe a researcher's CLAIM, and you infer the lens: talk of stability, cohesion, and purpose = functionalism; talk of power, competing interests, and who benefits = conflict; talk of meanings, labels, and situated interaction = symbolic interactionism. Scale + vocabulary = paradigm.`
-    },
-    {
-      id: 'strat1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — One Institution, Three Readings
-
-**Problem 1.** Researcher A says admissions testing persists because it sorts students by ability and keeps the education system coordinated and stable. Researcher B says it persists because affluent families buy prep that turns money into "merit," passing position to their children.
-
-- **(a)** At what scale does Researcher A argue, and through which paradigm?
-- **(b)** Which paradigm does Researcher B use, and how does B treat "merit"?
-- **(c)** Could Researcher A accept Researcher B's data without abandoning A's own paradigm?
-
-**(a) Macro functionalism.** Macro: the account concerns an institution and the system as a whole. The argument form is persistence-because-function (sorting, coordination, stability), and the institution serves the SYSTEM, not any particular group.
-
-**(b) Conflict theory.** The same institution is re-read as a mechanism of social reproduction organized by "who benefits?" "Merit" is analyzed as ideology that legitimizes inherited advantage: it makes a purchased outcome look earned.
-
-**(c) Paradigms as frames.** Yes. A functionalist would classify inequality transmission as a **latent dysfunction** of testing, without abandoning the claim that sorting is its manifest function. Paradigms are interpretive frames, not disjoint facts.
-
-**Problem 2.** Researcher C finds a low score changes how students talk about themselves ("I'm just not a math person"), shaping the courses they attempt. Researcher D finds students prep only while admission benefits exceed study-time costs, quitting once admission is guaranteed.
-
-- **(a)** At what scale does Researcher C work, what is the causal engine, and which paradigm is it?
-- **(b)** Which principle from this part does C's score-to-courses chain put into action?
-- **(c)** Which theory does Researcher D's account express?
-- **(d)** What separates C's account from D's?
-
-**(a) Micro interactionism.** Micro, and the engine is MEANING: a score becomes a label, the label is internalized into self-concept, and the redefined self alters behavior. That makes Researcher C a **symbolic interactionist**.
-
-**(b) Thomas theorem.** A situation defined as real ("I'm not a math person") becomes real in its consequences: the student attempts fewer math courses.
-
-**(c) Exchange logic.** That cost-benefit ledger is **social exchange / rational choice**: behavior continues while rewards exceed costs and stops when the payoff disappears.
-
-**(d) Different engines.** Both are micro, but D's is driven by calculated utility rather than negotiated meaning. Distinguishing those two neighbors is a favorite MCAT discrimination.`
     },
     {
       id: 'strat1-quiz1',
@@ -102,7 +73,33 @@ Passages rarely name the paradigm. They describe a researcher's CLAIM, and you i
             correctAnswer: 0,
             yield: 'MEDIUM',
             explanation: `The theorem's point is that the DEFINITION of the situation — not its objective accuracy — drives behavior and thus produces real outcomes: a false belief empties real clinics. Side effects at the expected rate are a biological fact with no definitional component, clinic density is structural inequality, and the school mandate is behavior driven by formal sanction rather than by a collectively held definition.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'strat1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — One Institution, Three Readings
+
+**Problem 1.** Researcher A says admissions testing persists because it sorts students by ability and keeps the education system coordinated and stable. Researcher B says it persists because affluent families buy prep that turns money into "merit," passing position to their children.
+
+- **(a)** At what scale does Researcher A argue, and through which paradigm?
+- **(b)** Which paradigm does Researcher B use, and how does B treat "merit"?
+- **(c)** Could Researcher A accept Researcher B's data without abandoning A's own paradigm?
+
+**(a) Macro functionalism.** Macro: the account concerns an institution and the system as a whole. The argument form is persistence-because-function (sorting, coordination, stability), and the institution serves the SYSTEM, not any particular group.
+
+**(b) Conflict theory.** The same institution is re-read as a mechanism of social reproduction organized by "who benefits?" "Merit" is analyzed as ideology that legitimizes inherited advantage: it makes a purchased outcome look earned.
+
+**(c) Paradigms as frames.** Yes. A functionalist would classify inequality transmission as a **latent dysfunction** of testing, without abandoning the claim that sorting is its manifest function. Paradigms are interpretive frames, not disjoint facts.`
+    },
+    {
+      id: 'strat1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: One Institution, Three Readings** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A researcher documents that occupational-licensing laws, publicly justified as consumer protection, were historically written by incumbent practitioners and consistently restrict market entry by poorer workers. The theoretical framework organizing this analysis is:`,
             options: [`Functionalism, because licensing coordinates the labor market`, `Rational choice theory, because workers weigh licensing costs`, `Conflict theory, because the rationale masks group interests`, `Symbolic interactionism, because licenses are symbols of competence`],
@@ -119,6 +116,24 @@ Passages rarely name the paradigm. They describe a researcher's CLAIM, and you i
           }
         ]
       }
+    },
+    {
+      id: 'strat1-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Researcher C finds a low score changes how students talk about themselves ("I'm just not a math person"), shaping the courses they attempt. Researcher D finds students prep only while admission benefits exceed study-time costs, quitting once admission is guaranteed.
+
+- **(a)** At what scale does Researcher C work, what is the causal engine, and which paradigm is it?
+- **(b)** Which principle from this part does C's score-to-courses chain put into action?
+- **(c)** Which theory does Researcher D's account express?
+- **(d)** What separates C's account from D's?
+
+**(a) Micro interactionism.** Micro, and the engine is MEANING: a score becomes a label, the label is internalized into self-concept, and the redefined self alters behavior. That makes Researcher C a **symbolic interactionist**.
+
+**(b) Thomas theorem.** A situation defined as real ("I'm not a math person") becomes real in its consequences: the student attempts fewer math courses.
+
+**(c) Exchange logic.** That cost-benefit ledger is **social exchange / rational choice**: behavior continues while rewards exceed costs and stops when the payoff disappears.
+
+**(d) Different engines.** Both are micro, but D's is driven by calculated utility rather than negotiated meaning. Distinguishing those two neighbors is a favorite MCAT discrimination.`
     },
     {
       id: 'strat1-summary',

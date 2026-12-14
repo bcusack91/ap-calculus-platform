@@ -596,7 +596,7 @@ Using the pendulum-style formula $T = 2\\sqrt{L}$ (period $T$ in seconds, length
       {
         id: 're5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

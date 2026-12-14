@@ -25,9 +25,12 @@ $f$ is the emitted frequency, $f'$ the frequency heard and $v$ the speed of soun
 **Why it happens.** A moving SOURCE chases its own wavefronts, bunching them ahead (shorter $\\lambda$) and spreading them behind; the air still carries them at $v$, so $f = v/\\lambda$ rises ahead. A moving OBSERVER leaves $\\lambda$ untouched but meets wavefronts more often. The speed of sound never changes.
 
 - Only motion along the line joining source and listener counts; motion straight across that line gives no shift at that instant.
-- **Slow-motion shortcut**: for a relative approach speed $u \\ll v$, the fractional shift is $\\Delta f/f \\approx u/v$.
-
-### Echoes Off a Moving Target: The Double Shift
+- **Slow-motion shortcut**: for a relative approach speed $u \\ll v$, the fractional shift is $\\Delta f/f \\approx u/v$.`
+    },
+    {
+      id: 'ws4-intro-2',
+      type: 'text' as const,
+      content: `### Echoes Off a Moving Target: The Double Shift
 
 Bounce sound off a moving target and two Doppler shifts happen in sequence: the target first RECEIVES the sound as a moving observer, then RE-EMITS it as a moving source. For a target moving at speed $u$ (much slower than sound), the echo's shift is about twice the one-way shift:
 
@@ -75,13 +78,6 @@ Approach, so the answer must exceed $600$: the minus sign was chosen to make tha
             correctAnswer: 2,
             yield: 'HIGH',
             explanation: `An approaching observer adds her speed in the numerator: $f' = 680(340 + 17)/340 = 680(1.05) = 714\\;\\text{Hz}$. $646\\;\\text{Hz}$ uses the receding sign, and $680\\;\\text{Hz}$ assumes only a moving source causes a shift. $697\\;\\text{Hz}$ adds the speed directly to the frequency, mixing units.`
-          },
-          {
-            question: `A stationary Doppler ultrasound probe is aimed along a vein in which blood flows directly away from it. Compared with the transmitted frequency, the echo from the moving red blood cells is shifted:`,
-            options: [`Up, by about twice the one-way shift`, `Down, by about the one-way shift`, `Down, by about twice the one-way shift`, `Up, by about the one-way shift`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Receding red blood cells lower the frequency twice: once as moving observers receiving the beam, and again as moving sources sending the echo back. The result is a downward shift of about $2fu/v$. An upward shift would mean the blood approached, and a single shift forgets that reflection involves two Doppler steps.`
           }
         ]
       }
@@ -115,9 +111,35 @@ Typical choices (approximate; no need to memorize the numbers):
 - Neighbouring soft tissues differ only slightly, so they return the weak echoes that build up the image.
 - Tissue and bone differ more: bone reflects strongly and casts an acoustic shadow behind it, as do gallstones.
 - Tissue and air differ enormously, so an air gap reflects almost all the sound: gas-filled lungs and bowel block the view, and even a thin film of air under the probe would.
-- Ultrasound uses no ionizing radiation, which is why it is the imaging method of choice in pregnancy.
-
-<!-- yield:low -->
+- Ultrasound uses no ionizing radiation, which is why it is the imaging method of choice in pregnancy.`
+    },
+    {
+      id: 'ws4-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Ultrasound, Stenosis & Shock Waves** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A stationary Doppler ultrasound probe is aimed along a vein in which blood flows directly away from it. Compared with the transmitted frequency, the echo from the moving red blood cells is shifted:`,
+            options: [`Up, by about twice the one-way shift`, `Down, by about the one-way shift`, `Down, by about twice the one-way shift`, `Up, by about the one-way shift`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Receding red blood cells lower the frequency twice: once as moving observers receiving the beam, and again as moving sources sending the echo back. The result is a downward shift of about $2fu/v$. An upward shift would mean the blood approached, and a single shift forgets that reflection involves two Doppler steps.`
+          },
+          {
+            question: `An echo from the surface of a kidney returns $65\\;\\mu\\text{s}$ after the pulse leaves the probe. Taking the speed of sound in tissue as $1540\\;\\text{m/s}$, how deep is the kidney's surface?`,
+            options: [`$100\\;\\text{mm}$`, `$25\\;\\text{mm}$`, `$50\\;\\text{mm}$`, `$200\\;\\text{mm}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The round trip is $vt = (1540)(6.5 \\times 10^{-5}) \\approx 0.10\\;\\text{m}$, and the depth is half of that: $0.050\\;\\text{m} = 50\\;\\text{mm}$. $100\\;\\text{mm}$ forgets that the echo travels there and back, and $200\\;\\text{mm}$ doubles instead of halving. $25\\;\\text{mm}$ halves the round trip twice.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ws4-ultrasound-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - The fraction of intensity reflected at a boundary is $\\left(\\frac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$.
 <!-- /yield -->
 
@@ -129,9 +151,12 @@ Typical choices (approximate; no need to memorize the numbers):
 - Only the velocity component along the beam counts: at beam-to-flow angle $\\theta$, $\\Delta f = 2fu\\cos\\theta/v$. A perpendicular beam gives zero shift, so the probe is tilted along the vessel; in a ratio of two shifts taken at the same angle, $\\theta$ cancels.
 - The shifts are typically a few kilohertz, which is audible: Doppler machines play them as the familiar whooshing pulse.
 
-**Grading a stenosis.** A **stenosis** is a narrowing of a vessel's **lumen**, the open channel the blood flows through. Continuity gives $A_1u_1 = A_2u_2$ ($u$ = blood speed; the *Fluids in Motion* lesson writes it as $v$), so blood speeds up where the lumen narrows, and the Doppler shift is proportional to that speed. A stenosis therefore shows up as a local jump in the shift, and the shift ratio gives the area ratio.
-
-<!-- yield:low -->
+**Grading a stenosis.** A **stenosis** is a narrowing of a vessel's **lumen**, the open channel the blood flows through. Continuity gives $A_1u_1 = A_2u_2$ ($u$ = blood speed; the *Fluids in Motion* lesson writes it as $v$), so blood speeds up where the lumen narrows, and the Doppler shift is proportional to that speed. A stenosis therefore shows up as a local jump in the shift, and the shift ratio gives the area ratio.`
+    },
+    {
+      id: 'ws4-ultrasound-3',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - Colour Doppler displays flow toward the probe in red and away in blue (remembered as "BART": blue away, red toward).
 <!-- /yield -->
 
@@ -149,6 +174,29 @@ When the source moves FASTER than sound ($v_s > v$), it outruns its own wavefron
 <!-- /yield -->`
     },
     {
+      id: 'ws4-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Shock Waves and Sonic Booms** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A $2.0\\;\\text{MHz}$ Doppler probe is aimed along an artery in which blood moves directly toward it at $0.77\\;\\text{m/s}$. The speed of sound in tissue is $1540\\;\\text{m/s}$. By about how much is the echo's frequency shifted?`,
+            options: [`$1000\\;\\text{Hz}$`, `$2000\\;\\text{Hz}$`, `$500\\;\\text{Hz}$`, `$0\\;\\text{Hz}$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `For a reflection, $\\Delta f \\approx 2fu/v = 2(2.0 \\times 10^{6})(0.77)/1540 = 2000\\;\\text{Hz}$, an upward shift. $1000\\;\\text{Hz}$ is the one-way shift, forgetting that the moving cells both receive and re-emit. $500\\;\\text{Hz}$ halves instead of doubling, borrowing the factor of 2 from the echo-depth rule. $0\\;\\text{Hz}$ assumes a stationary probe cannot detect a shift, but the moving blood cells create it.`
+          },
+          {
+            question: `A sonographer switches from a $3\\;\\text{MHz}$ probe to a $12\\;\\text{MHz}$ probe. Compared with the $3\\;\\text{MHz}$ beam, the $12\\;\\text{MHz}$ beam gives:`,
+            options: [`Coarser resolution, but deeper penetration`, `Finer resolution and deeper penetration`, `Coarser resolution and less penetration`, `Finer resolution, but shallower penetration`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Four times the frequency in the same tissue gives one-quarter the wavelength, so finer detail can be resolved. Absorption rises with frequency, so the beam fades sooner and penetrates less. Believing a higher frequency also reaches deeper ignores attenuation, and coarser resolution would require a longer wavelength, which needs a lower frequency.`
+          }
+        ]
+      }
+    },
+    {
       id: 'ws4-worked',
       type: 'text' as const,
       content: `### Worked Example — Depth, Frequency and a Stenosis
@@ -163,9 +211,12 @@ When the source moves FASTER than sound ($v_s > v$), it outruns its own wavefron
 
 **(b) Halve it.** The $0.20\\;\\text{m}$ from (a) covers the depth twice: $d \\approx 0.10\\;\\text{m} = 10\\;\\text{cm}$.
 
-**(c) Run it backward.** The round trip is $2(0.02) = 0.04\\;\\text{m}$, so $t = 0.04/1540 \\approx 26\\;\\mu\\text{s}$.
-
-**Problem 2 — Which probe?** A sonographer must image a carotid artery about $2\\;\\text{cm}$ deep and a liver $10\\;\\text{cm}$ deep, with a $12\\;\\text{MHz}$ or a $3\\;\\text{MHz}$ probe ($v = 1540\\;\\text{m/s}$).
+**(c) Run it backward.** The round trip is $2(0.02) = 0.04\\;\\text{m}$, so $t = 0.04/1540 \\approx 26\\;\\mu\\text{s}$.`
+    },
+    {
+      id: 'ws4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2 — Which probe?** A sonographer must image a carotid artery about $2\\;\\text{cm}$ deep and a liver $10\\;\\text{cm}$ deep, with a $12\\;\\text{MHz}$ or a $3\\;\\text{MHz}$ probe ($v = 1540\\;\\text{m/s}$).
 
 - **(a)** What wavelength does the $12\\;\\text{MHz}$ probe give, and is it fine enough for the carotid wall?
 - **(b)** What wavelength does the $3\\;\\text{MHz}$ probe give?
@@ -193,32 +244,11 @@ When the source moves FASTER than sound ($v_s > v$), it outruns its own wavefron
 **(d) Interpret.** Beyond the stenosis, turbulence widens the spread of shifts. The pressure and resistance consequences of the narrowing (Bernoulli and Poiseuille) are in the *Fluids in Motion* lesson.`
     },
     {
-      id: 'ws4-quiz2',
+      id: 'ws4-quiz2-3',
       type: 'multiple-choice' as const,
-      content: `**Practice: Ultrasound, Stenosis & Shock Waves** 🎯`,
+      content: `**Quick check: Depth, Frequency and a Stenosis** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A $2.0\\;\\text{MHz}$ Doppler probe is aimed along an artery in which blood moves directly toward it at $0.77\\;\\text{m/s}$. The speed of sound in tissue is $1540\\;\\text{m/s}$. By about how much is the echo's frequency shifted?`,
-            options: [`$1000\\;\\text{Hz}$`, `$2000\\;\\text{Hz}$`, `$500\\;\\text{Hz}$`, `$0\\;\\text{Hz}$`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `For a reflection, $\\Delta f \\approx 2fu/v = 2(2.0 \\times 10^{6})(0.77)/1540 = 2000\\;\\text{Hz}$, an upward shift. $1000\\;\\text{Hz}$ is the one-way shift, forgetting that the moving cells both receive and re-emit. $500\\;\\text{Hz}$ halves instead of doubling, borrowing the factor of 2 from the echo-depth rule. $0\\;\\text{Hz}$ assumes a stationary probe cannot detect a shift, but the moving blood cells create it.`
-          },
-          {
-            question: `An echo from the surface of a kidney returns $65\\;\\mu\\text{s}$ after the pulse leaves the probe. Taking the speed of sound in tissue as $1540\\;\\text{m/s}$, how deep is the kidney's surface?`,
-            options: [`$100\\;\\text{mm}$`, `$25\\;\\text{mm}$`, `$50\\;\\text{mm}$`, `$200\\;\\text{mm}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The round trip is $vt = (1540)(6.5 \\times 10^{-5}) \\approx 0.10\\;\\text{m}$, and the depth is half of that: $0.050\\;\\text{m} = 50\\;\\text{mm}$. $100\\;\\text{mm}$ forgets that the echo travels there and back, and $200\\;\\text{mm}$ doubles instead of halving. $25\\;\\text{mm}$ halves the round trip twice.`
-          },
-          {
-            question: `A sonographer switches from a $3\\;\\text{MHz}$ probe to a $12\\;\\text{MHz}$ probe. Compared with the $3\\;\\text{MHz}$ beam, the $12\\;\\text{MHz}$ beam gives:`,
-            options: [`Coarser resolution, but deeper penetration`, `Finer resolution and deeper penetration`, `Coarser resolution and less penetration`, `Finer resolution, but shallower penetration`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Four times the frequency in the same tissue gives one-quarter the wavelength, so finer detail can be resolved. Absorption rises with frequency, so the beam fades sooner and penetrates less. Believing a higher frequency also reaches deeper ignores attenuation, and coarser resolution would require a longer wavelength, which needs a lower frequency.`
-          },
           {
             question: `With the same probe, frequency and beam angle, the Doppler shift from blood inside a carotid stenosis is three times the shift measured just upstream. Treating blood as incompressible, the lumen's cross-sectional area inside the stenosis, compared with upstream, is:`,
             options: [`One-ninth as large`, `One-third as large`, `Two-thirds as large`, `Three times as large`],

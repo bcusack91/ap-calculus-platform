@@ -18,7 +18,7 @@ export const govSeparationOfPowersPart7Data = {
 | Sprint terms |
 | AP free-response strategy |
 
-> 🔑 Key idea: Separation of powers anchors the foundational unit of AP Gov. Mastery of the framework documents (Federalist 10, 51, 70, 78) and required cases (Marbury) is essential for high performance.
+> 🔑 Key idea: Separation of powers gives each branch its own job, and checks and balances give each branch ways to limit the others. This review connects Federalist No. 51 ("ambition must be made to counteract ambition"), Federalist No. 70 and No. 78 on the executive and judiciary, *Marbury v. Madison*, impeachment and removal, and the multiple access points the design creates.
       `
     },
     {
@@ -61,7 +61,27 @@ export const govSeparationOfPowersPart7Data = {
 | Case | Year | Holding | Branch direction |
 |---|---|---|---|
 | ***Marbury v. Madison*** | 1803 | Establishes judicial review of federal acts | Judicial ↑ |
-
+      `
+    },
+    {
+      id: 'govsep7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — name the year**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year of *United States v. Nixon* — Court orders Nixon to turn over Oval Office tapes; Nixon resigns 16 days later.",
+            answer: '1974',
+            acceptableAnswers: ['1974'],
+            hint: 'Same year as Budget Act and Federal Election Campaign Act amendments; Nixon resigned August 9, 1974.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep7-content-2',
+      type: 'text' as const,
+      content: `
 ## Other Cases (Not Required Unless Marked)
 
 If the exam uses a non-required case, it supplies the facts and holding.
@@ -102,19 +122,6 @@ If the exam uses a non-required case, it supplies the facts and holding.
 | **Federalist 70** | Hamilton on energetic unitary executive |
 | **Federalist 78** | Hamilton on judicial independence; "least dangerous branch" |
 | **Brutus No. 1** | Anti-Federalist warning against expansive federal authority |
-
-## AP Free-Response Strategy
-
-> ⚡ Sample concept-application prompt:
-> *"In 1990 the Supreme Court ruled that a neutral, generally applicable law does not violate the free exercise clause even if it burdens a religious practice. In 1993 Congress passed the Religious Freedom Restoration Act (RFRA), requiring government to meet a much higher standard before substantially burdening religious exercise. In 1997 the Court ruled that RFRA could not be applied to state governments. (A) Describe the power Congress used when it passed RFRA. (B) Explain how this sequence illustrates checks and balances. (C) Explain one other way Congress could respond to the 1997 ruling."*
-
-| Part | Approach |
-|---|---|
-| **(A) Describe the power** | Congress passed LEGISLATION TO MODIFY THE IMPACT OF A PRIOR SUPREME COURT DECISION (EK 2.11.B.1.i). RFRA is a CED illustrative example for Topic 1.6 |
-| **(B) Explain checks and balances** | Each branch used its own tool: the Court interpreted the Constitution; Congress answered with a statute; the Court then used JUDICIAL REVIEW to limit that statute. No branch had the final word alone — separation of powers channels conflict rather than ending it (EK 1.6.A.1) |
-| **(C) Another response** | Congress could propose a CONSTITUTIONAL AMENDMENT (2/3 of both houses, then 3/4 of the states — EK 1.5.A.2, 2.11.B.1.ii); the Senate could weigh nominees' views on religious liberty in CONFIRMATIONS (EK 2.11.B.1.iii); or advocates could use other ACCESS POINTS — many states passed their own RFRAs (EK 1.6.B.1) |
-
-> 🔑 Key takeaway: Mastery of the AP Gov separation-of-powers content (Federalist 10/51/70/78 + required Marbury case + impeachment and removal + multiple access points + Watergate-era restoration + modern executive-order debates) anchors strong unit-1 + unit-2 performance.
       `
     },
     {
@@ -123,17 +130,6 @@ If the exam uses a non-required case, it supplies the facts and holding.
       content: `**Concept Check — Required Documents & Cases** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes the role of Marbury v. Madison (1803) in the AP Gov separation-of-powers framework?",
-            options: [
-              "It established judicial review, letting the Court void acts of the other branches that violate the Constitution and making the judiciary a coequal check",
-              "It established executive privilege, letting the President withhold documents from the courts during criminal investigations",
-              "It established the Court's power to appoint federal judges, removing the Senate from the confirmation process",
-              "It established that Congress may expand the Court's original jurisdiction by ordinary statute"
-            ],
-            correctAnswer: 0,
-            explanation: 'Marbury v. Madison (1803) = SINGLE required AP Gov SCOTUS case on separation of powers + foundational decision establishing judicial review. Marshall: Court has constitutional authority to review acts of Congress (+ executive) for conformity with Constitution + declare void if conflict. Grounded in: (1) Art III judicial power over "cases arising under this Constitution"; (2) Supremacy Clause "supreme Law of the Land"; (3) written-constitution structure ("constitution set aside by ordinary legislation = no constitution"). Implicit but universally accepted since 1803 — foundational mechanism for ALL subsequent constitutional litigation.'
-          },
           {
             question: "Which best describes the relationship among Federalist 10, 51, 70, and 78 as foundational AP Gov documents?",
             options: [
@@ -149,7 +145,7 @@ If the exam uses a non-required case, it supplies the facts and holding.
       }
     },
     {
-      id: 'govsep7-input',
+      id: 'govsep7-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz — name the year**`,
       exercise: {
@@ -165,12 +161,6 @@ If the exam uses a non-required case, it supplies the facts and holding.
             answer: '1951',
             acceptableAnswers: ['1951'],
             hint: 'EK 2.6.A.2 — six years after FDR\'s death in his fourth term.'
-          },
-          {
-            prompt: "Year of *United States v. Nixon* — Court orders Nixon to turn over Oval Office tapes; Nixon resigns 16 days later.",
-            answer: '1974',
-            acceptableAnswers: ['1974'],
-            hint: 'Same year as Budget Act and Federal Election Campaign Act amendments; Nixon resigned August 9, 1974.'
           }
         ]
       }
@@ -216,7 +206,7 @@ If the exam uses a non-required case, it supplies the facts and holding.
               "Presidents can now amend the Constitution by executive order, bypassing Article V, the states, and Congress entirely, which the framers never permitted or anticipated at the founding"
             ],
             correctAnswer: 0,
-            explanation: 'Modern presidency exceeds framers\' design: (1) admin state ~2M civilians + ~430 agencies → regulatory authority over virtually all American life beyond limited federal scope framers envisioned; (2) post-1945 national-security executive (NSC + CIA + DoD) → unilateral war-making (War Powers Resolution 1973 routinely flouted); (3) executive orders substitute for legislation under both parties (DACA 2012, travel ban 2017, student-loan 2022) → bypasses deliberative legislative process; (4) unitary-executive theory gained ground in the White House and among judges; (5) congressional polarization weakened legislative check. Framers (who rejected monarchy) would not recognize.'
+            explanation: 'Modern presidency exceeds framers\' design: (1) admin state ~2M civilians + ~430 agencies → regulatory authority over virtually all American life beyond limited federal scope framers envisioned; (2) post-1945 national-security executive (NSC + CIA + DoD) → unilateral war-making (presidents have often disputed the limits set by the War Powers Resolution); (3) executive orders substitute for legislation under both parties (DACA 2012, travel ban 2017, student-loan 2022) → bypasses deliberative legislative process; (4) unitary-executive theory gained ground in the White House and among judges; (5) congressional polarization weakened legislative check. Framers (who rejected monarchy) would not recognize.'
           },
           {
             question: "What is the strongest counter-argument that the modern presidency does NOT exceed the framers' design?",
@@ -228,6 +218,44 @@ If the exam uses a non-required case, it supplies the facts and holding.
             ],
             correctAnswer: 0,
             explanation: 'Counter (modern presidency NOT exceeding framers\' design): (1) framers DELIBERATELY created energetic unitary executive (Federalist 70 Hamilton: "energy in the executive = leading character in good government"); presidency expected to grow with country. (2) admin state operates per CONGRESSIONAL DELEGATION — Congress retains ultimate authority through statutes/appropriations/oversight. (3) modern war-making via AUMF 2001 + 2002 — Congress acquiesced, not bypassed. (4) executive orders struck when exceeding (DACA partial, Trump travel ban v1/v2, Biden student-loan). (5) courts actively check executive action (e.g., blocking DAPA 2015-16). (6) impeachment available (Trump 2x impeached, not convicted). Framers\' design adapting while preserving balance.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep7-content-3',
+      type: 'text' as const,
+      content: `
+## AP Free-Response Strategy
+
+> ⚡ Sample concept-application prompt:
+> *"In 1990 the Supreme Court ruled that a neutral, generally applicable law does not violate the free exercise clause even if it burdens a religious practice. In 1993 Congress passed the Religious Freedom Restoration Act (RFRA), requiring government to meet a much higher standard before substantially burdening religious exercise. In 1997 the Court ruled that RFRA could not be applied to state governments. (A) Describe the power Congress used when it passed RFRA. (B) Explain how this sequence illustrates checks and balances. (C) Explain one other way Congress could respond to the 1997 ruling."*
+
+| Part | Approach |
+|---|---|
+| **(A) Describe the power** | Congress passed LEGISLATION TO MODIFY THE IMPACT OF A PRIOR SUPREME COURT DECISION (EK 2.11.B.1.i). RFRA is a CED illustrative example for Topic 1.6 |
+| **(B) Explain checks and balances** | Each branch used its own tool: the Court interpreted the Constitution; Congress answered with a statute; the Court then used JUDICIAL REVIEW to limit that statute. No branch had the final word alone — separation of powers channels conflict rather than ending it (EK 1.6.A.1) |
+| **(C) Another response** | Congress could propose a CONSTITUTIONAL AMENDMENT (2/3 of both houses, then 3/4 of the states — EK 1.5.A.2, 2.11.B.1.ii); the Senate could weigh nominees' views on religious liberty in CONFIRMATIONS (EK 2.11.B.1.iii); or advocates could use other ACCESS POINTS — many states passed their own RFRAs (EK 1.6.B.1) |
+
+> 🔑 Key takeaway: The framers expected officials to defend their own branch's powers, so ambition in one branch would check ambition in another. The result is a system that protects liberty and creates many access points for citizens and groups, but also makes quick action difficult. When one branch expands its power, such as through executive orders, the others respond through legislation, funding decisions, lawsuits or, in extreme cases, impeachment.
+      `
+    },
+    {
+      id: 'govsep7-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Required Documents & Cases** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the role of Marbury v. Madison (1803) in the AP Gov separation-of-powers framework?",
+            options: [
+              "It established judicial review, letting the Court void acts of the other branches that violate the Constitution and making the judiciary a coequal check",
+              "It established executive privilege, letting the President withhold documents from the courts during criminal investigations",
+              "It established the Court's power to appoint federal judges, removing the Senate from the confirmation process",
+              "It established that Congress may expand the Court's original jurisdiction by ordinary statute"
+            ],
+            correctAnswer: 0,
+            explanation: 'Marbury v. Madison (1803) = SINGLE required AP Gov SCOTUS case on separation of powers + foundational decision establishing judicial review. Marshall: Court has constitutional authority to review acts of Congress (+ executive) for conformity with Constitution + declare void if conflict. Grounded in: (1) Art III judicial power over "cases arising under this Constitution"; (2) Supremacy Clause "supreme Law of the Land"; (3) written-constitution structure ("constitution set aside by ordinary legislation = no constitution"). Implicit but universally accepted since 1803 — foundational mechanism for ALL subsequent constitutional litigation.'
           }
         ]
       }

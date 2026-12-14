@@ -221,7 +221,7 @@ Use: $f(1)=3, f(2)=5, f(3)=7, f(4)=9$
       id: 'p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

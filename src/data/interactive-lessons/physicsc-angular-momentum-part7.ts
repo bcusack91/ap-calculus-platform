@@ -94,10 +94,10 @@ The rod swings past horizontal!`
     {
       id: 'am7-mcq4',
       type: 'mcq' as const,
-      question: 'A turntable ($I_T = 0.5$ $kg\\cdot m^{2}$) rotates at $2$ rad/s. A person ($I_P = 1.5$ $kg\\cdot m^{2}$, initially rotating with the turntable) starts walking so that her angular velocity relative to the ground is $1$ rad/s in the opposite direction. The turntable\'s new angular speed is:',
+      question: 'A turntable ($I_T = 0.5$ $\\text{kg·m}^{2}$) rotates at $2$ rad/s. A person ($I_P = 1.5$ $\\text{kg·m}^{2}$, initially rotating with the turntable) starts walking so that her angular velocity relative to the ground is $1$ rad/s in the opposite direction. The turntable\'s new angular speed is:',
       options: ['$11$ rad/s', '$5$ rad/s', '$8$ rad/s', '$2.75$ rad/s'],
       correctAnswer: 0,
-      explanation: 'No external torque: $L_i = (0.5 + 1.5)(2) = 4$ $kg\\cdot m^{2}/s$. After, $0.5\\,\\omega_T + 1.5(-1) = 4$, so $\\omega_T = 5.5/0.5 = 11$ rad/s. Dropping the minus sign on the person\'s term gives 5 rad/s.'
+      explanation: 'No external torque: $L_i = (0.5 + 1.5)(2) = 4$ $\\text{kg·m}^{2}/\\text{s}$. After, $0.5\\,\\omega_T + 1.5(-1) = 4$, so $\\omega_T = 5.5/0.5 = 11$ rad/s. Dropping the minus sign on the person\'s term gives 5 rad/s.'
     },
     {
       id: 'am7-mcq5',

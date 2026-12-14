@@ -19,9 +19,12 @@ where $Q$ is the reaction quotient (products over reactants; solid electrodes ar
 
 - Products pile up ($Q$ rises) → $E$ FALLS. Every battery dies this way.
 - Reactants enriched ($Q < 1$, $\\log Q < 0$) → $E$ climbs ABOVE $E^\\circ$.
-- At equilibrium, $Q = K$ and $E = 0$: a dead battery is a cell at equilibrium.
-
-### Concentration Cells
+- At equilibrium, $Q = K$ and $E = 0$: a dead battery is a cell at equilibrium.`
+    },
+    {
+      id: 'echem3-intro-2',
+      type: 'text' as const,
+      content: `### Concentration Cells
 
 Build a cell from two IDENTICAL half-cells — same metal, same ion — differing only in concentration. Then $E^\\circ_{cell} = 0$: all the driving force is entropic, pushing the two concentrations toward equality.
 
@@ -46,40 +49,6 @@ A battery is one or more galvanic cells packaged with practical trade-offs:
 **Recharging = running the cell as an electrolytic cell**: the charger overpowers the cell's own EMF and forces current backward, regenerating reactants. Each electrode keeps its polarity sign, but its ROLE swaps (the discharge cathode becomes the charging anode).
 
 Link back to circuits: a battery's internal resistance makes its terminal voltage sag under load ($V = \\varepsilon - Ir$), as the *Circuits Part 3: EMF & Capacitance* lesson shows — chemistry supplies the EMF, physics collects the tax.`
-    },
-    {
-      id: 'echem3-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Copper Concentration Cell
-
-**Problem 1.** Two copper electrodes sit in $\\text{Cu}^{2+}$ solutions of $0.010\\;\\text{M}$ and $1.0\\;\\text{M}$, joined by wire and salt bridge.
-
-- **(a)** Which beaker holds the cathode, and what happens at the other electrode?
-- **(b)** What is the cell voltage?
-- **(c)** How do the two solutions change as the cell runs, and when does the current stop?
-
-**(a) Assign the electrodes.** Reduction runs in the CONCENTRATED ($1.0\\;\\text{M}$) beaker — that side is the cathode. The dilute side oxidizes its copper electrode, releasing more $\\text{Cu}^{2+}$.
-
-**(b) Voltage.** With $n = 2$ and a $100$-fold ratio:
-
-$E = \\frac{0.0592}{2}\\log\\frac{1.0}{0.010} = (0.0296)(2) = 0.0592\\;\\text{V}$
-
-About $59\\;\\text{mV}$ — real but tiny; concentration cells are weak batteries.
-
-**(c) Endgame.** The concentrated side dilutes, the dilute side concentrates; at equal concentrations, $E = 0$ and the current stops.
-
-### Worked Example — Reading a Dying Battery with Nernst
-
-**Problem 1.** A Daniell cell ($E^\\circ = 1.10\\;\\text{V}$, $n = 2$, $Q = [\\text{Zn}^{2+}]/[\\text{Cu}^{2+}]$) has run until $[\\text{Zn}^{2+}] = 1.0\\;\\text{M}$ and $[\\text{Cu}^{2+}] = 0.01\\;\\text{M}$.
-
-- **(a)** What is the reaction quotient, and what is the cell potential now?
-- **(b)** Why has the voltage dropped, and where does the decline end?
-
-**(a) Nernst correction.** $Q = 1.0/0.01 = 100$, so:
-
-$E = 1.10 - \\frac{0.0592}{2}\\log(100) = 1.10 - (0.0296)(2) = 1.10 - 0.06 = 1.04\\;\\text{V}$
-
-**(b) Interpret.** Product ion accumulating and reactant ion depleting shaved $0.06\\;\\text{V}$ off the standard voltage — and the slide continues until equilibrium ($E = 0$, battery dead).`
     },
     {
       id: 'echem3-quiz1',
@@ -124,6 +93,40 @@ $E = 1.10 - \\frac{0.0592}{2}\\log(100) = 1.10 - (0.0296)(2) = 1.10 - 0.06 = 1.0
           }
         ]
       }
+    },
+    {
+      id: 'echem3-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Copper Concentration Cell
+
+**Problem 1.** Two copper electrodes sit in $\\text{Cu}^{2+}$ solutions of $0.010\\;\\text{M}$ and $1.0\\;\\text{M}$, joined by wire and salt bridge.
+
+- **(a)** Which beaker holds the cathode, and what happens at the other electrode?
+- **(b)** What is the cell voltage?
+- **(c)** How do the two solutions change as the cell runs, and when does the current stop?
+
+**(a) Assign the electrodes.** Reduction runs in the CONCENTRATED ($1.0\\;\\text{M}$) beaker — that side is the cathode. The dilute side oxidizes its copper electrode, releasing more $\\text{Cu}^{2+}$.
+
+**(b) Voltage.** With $n = 2$ and a $100$-fold ratio:
+
+$E = \\frac{0.0592}{2}\\log\\frac{1.0}{0.010} = (0.0296)(2) = 0.0592\\;\\text{V}$
+
+About $59\\;\\text{mV}$ — real but tiny; concentration cells are weak batteries.
+
+**(c) Endgame.** The concentrated side dilutes, the dilute side concentrates; at equal concentrations, $E = 0$ and the current stops.
+
+### Worked Example — Reading a Dying Battery with Nernst
+
+**Problem 1.** A Daniell cell ($E^\\circ = 1.10\\;\\text{V}$, $n = 2$, $Q = [\\text{Zn}^{2+}]/[\\text{Cu}^{2+}]$) has run until $[\\text{Zn}^{2+}] = 1.0\\;\\text{M}$ and $[\\text{Cu}^{2+}] = 0.01\\;\\text{M}$.
+
+- **(a)** What is the reaction quotient, and what is the cell potential now?
+- **(b)** Why has the voltage dropped, and where does the decline end?
+
+**(a) Nernst correction.** $Q = 1.0/0.01 = 100$, so:
+
+$E = 1.10 - \\frac{0.0592}{2}\\log(100) = 1.10 - (0.0296)(2) = 1.10 - 0.06 = 1.04\\;\\text{V}$
+
+**(b) Interpret.** Product ion accumulating and reactant ion depleting shaved $0.06\\;\\text{V}$ off the standard voltage — and the slide continues until equilibrium ($E = 0$, battery dead).`
     },
     {
       id: 'echem3-summary',

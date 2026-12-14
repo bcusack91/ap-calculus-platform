@@ -27,9 +27,35 @@ Access is not one barrier but a cascade; disparities compound at each step:
 | Navigating care | Health literacy, language access, fragmented referrals, paperwork burdens |
 | Staying in care | Follow-up capacity, childcare, trust after bad experiences |
 
-**Underinsurance** matters as much as uninsurance on modern exams: coverage that shifts costs to patients suppresses BOTH unnecessary and necessary care — patients cannot tell which is which (the classic insurance-experiment finding), so cost barriers cut preventive and essential use, disproportionately among the poor and sick.
-
-### The Clinical Encounter — Micro-Sociology with Vital Signs
+**Underinsurance** matters as much as uninsurance on modern exams: coverage that shifts costs to patients suppresses BOTH unnecessary and necessary care — patients cannot tell which is which (the classic insurance-experiment finding), so cost barriers cut preventive and essential use, disproportionately among the poor and sick.`
+    },
+    {
+      id: 'hdis2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Access, Encounters & Treatment Disparities** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A patient with well-controlled diabetes describes feeling "completely fine" and skips medications, while a patient with medically unexplained fatigue feels profoundly unwell but is told "nothing is wrong with you." The disease/illness distinction clarifies these cases as:`,
+            options: [`Disease and illness are synonyms used differently by specialty`, `Illness without disease in the first; disease without illness in the second`, `Disease without illness in the first; illness without disease in the second`, `Both have disease, but only the second has illness experience`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Disease is the biological pathology; illness is the lived experience of being unwell — and they dissociate in both directions, exactly as these cases show. The social consequences differ too: contested, disease-less illness struggles for sick-role legitimacy (being believed and excused), a core disparity in whose suffering institutions validate. The first patient has documented disease but feels fine (no illness), while the second feels unwell with no identified disease, so any reading that swaps or merges the two cases misclassifies them.`
+          },
+          {
+            question: `A landmark insurance experiment found that higher cost-sharing reduced patients' use of BOTH ineffective care and clearly needed care, with health harms concentrated among low-income patients with chronic conditions. The sociological lesson is that:`,
+            options: [`Cost barriers cut needed care too, hurting the poor and sick most`, `Cost-sharing improves care quality by making patients choosier`, `Insurance design affects spending but has no measurable health effects`, `Low-income patients underuse care mainly because they value health less`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `The finding's force is the NON-selectivity: deterrence worked, but indiscriminately, because judging medical necessity requires exactly the expertise patients lack. Harms therefore landed where necessary care was most needed and budgets tightest — underinsurance functioning as an access barrier. The choosier-patients reading assumes the selective discrimination between care types that the data specifically refuted, the documented harms rule out no health effect, and attributing underuse to low-income patients valuing health less converts a cost barrier into a trait explanation.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'hdis2-intro-2',
+      type: 'text' as const,
+      content: `### The Clinical Encounter — Micro-Sociology with Vital Signs
 
 - **Paternalistic model**: physician decides, patient complies; **informative/consumer model**: physician supplies facts, patient decides alone; **shared decision-making**: deliberation toward a choice consistent with patient values — the contemporary ideal. Know them as ideal types the exam asks you to classify from dialogue.
 - Power asymmetries structure the encounter: knowledge gaps, time rationing, institutional scripts (the 15-minute visit), and **interruption patterns** — recorded encounters show physicians redirect patient openings within seconds, and redirection is patterned by patient class, race, and gender.
@@ -45,6 +71,29 @@ Access is not one barrier but a cascade; disparities compound at each step:
 <!-- yield:low -->
 - The US emergency mandate is EMTALA (1986): emergency departments must screen and stabilize every patient regardless of ability to pay.
 <!-- /yield -->`
+    },
+    {
+      id: 'hdis2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: The Clinical Encounter: Micro-Sociology with Vital Signs** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In recorded consultations, a physician asks a patient's goals, explains two guideline-supported options with their tradeoffs, elicits the patient's values about side effects versus convenience, and they select a treatment together. This encounter exemplifies:`,
+            options: [`The paternalistic (physician-decides) model`, `The informative (consumer-choice) model`, `The sick role's patient obligations`, `The shared decision-making model`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `The defining features are all present: information flows both ways, the physician actively elicits values rather than just dispensing facts, and the decision is joint. Paternalism would decide FOR the patient; the informative model would hand over facts and leave the choosing entirely to the patient. The sick role's obligations (seek help, cooperate) describe patient duties, not a model of how a decision is reached. Classifying encounter models from dialogue is a standard discrete-question format.`
+          },
+          {
+            question: `Physicians reviewing identical case files recommend strong analgesia less often for minority patients, but only when rushed between other tasks; given time to deliberate, the same physicians show no gap. The construct best explaining the pattern is:`,
+            options: [`Explicit prejudice concealed from researchers`, `Implicit bias operating on clinical judgment`, `Institutional discrimination in hospital policy`, `The sick role's obligation to seek help`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `A gap that appears under time pressure and disappears with deliberation is the signature of automatic processing: implicit bias operating on clinical judgment, which slow, effortful review can override. Identical files rule out clinical differences between patients. Concealed explicit prejudice would persist when physicians have time to act on their beliefs, so it does not fit a gap that vanishes with deliberation; institutional discrimination in hospital policy cannot explain different behavior by the same physicians on the same files; and the sick role's obligation to seek help describes patient duties, not physician decisions. The pattern also points to the remedy: structured, protocol-based decisions.`
+          }
+        ]
+      }
     },
     {
       id: 'hdis2-worked',
@@ -75,9 +124,35 @@ Researchers investigate why Group M patients in a metropolitan area die of Disea
 
 **(b) Implicit, not explicit.** The null result locates the mechanism at the implicit, automatic level: discrimination without self-reported prejudice (the audit logic from the groups lesson).
 
-**(c) Decision-level redesign.** Not new hospitals and not outreach (those fit distance and trust barriers), but standardized protocols that reduce discretionary judgment, decision support triggered by clinical criteria, and audit feedback to clinicians.
-
-**Problem 3.** Geographic audit: hospitals capable of the procedure average 4 miles from Group N neighborhoods and 11 miles from Group M neighborhoods; two Group M-area hospitals closed in the past decade.
+**(c) Decision-level redesign.** Not new hospitals and not outreach (those fit distance and trust barriers), but standardized protocols that reduce discretionary judgment, decision support triggered by clinical criteria, and audit feedback to clinicians.`
+    },
+    {
+      id: 'hdis2-quiz1-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Finding the Disparity's Location** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An uninsured worker's leg infection is stabilized in an emergency department, but he cannot obtain the follow-up wound care or antibiotics course, re-presents septic, and accrues medical debt that costs him his apartment — worsening his health further. Which concept BEST captures the debt-and-housing spiral at the end?`,
+            options: [`The mortality-morbidity paradox`, `Medicalization of social problems`, `The sick role and its exemptions`, `The concept of second sickness`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Second sickness names the layer of suffering ADDED to biological disease by unjust social arrangements — here, an emergency-only mandate producing discontinuous care, then medical debt destroying the housing that health depends on. The system treats, then harms. The paradox concerns gendered mortality/morbidity patterns; medicalization concerns definitional expansion of medicine's jurisdiction, and the sick role concerns the exemptions and duties granted to the ill, none of which describes this spiral.`
+          },
+          {
+            question: `After matching patients on insurance, disease stage and comorbidities, one group still receives a recommended procedure less often. What can this observational finding NOT establish on its own?`,
+            options: [`That the gap persists among clinically comparable patients`, `That coverage differences are not the whole explanation`, `That stage at diagnosis does not account for the gap`, `That clinicians' decisions cause the remaining gap`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Matching removes the usual explanations (sicker or worse-covered patients) and shows the gap persists among comparable patients, but unmeasured differences can survive matching, so it cannot prove that clinicians cause the gap. Establishing that cause needs an experiment, such as randomizing group signals on identical case files.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'hdis2-worked-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Geographic audit: hospitals capable of the procedure average 4 miles from Group N neighborhoods and 11 miles from Group M neighborhoods; two Group M-area hospitals closed in the past decade.
 
 - **(a)** What kind of barrier is this, and does it require a biased individual?
 - **(b)** Can it explain the vignette study's gap between identical files?
@@ -100,50 +175,6 @@ Researchers investigate why Group M patients in a metropolitan area die of Disea
 **(b) Victim blaming.** The pattern is downstream of PRIOR institutional behavior. Calling it "noncompliance" converts an institutionally produced pattern into a trait attribution.
 
 **(c) Health literacy.** Uncertainty about which symptoms matter is an illness-interpretation barrier: health literacy acting as a navigation barrier. Outreach fits this layer.`
-    },
-    {
-      id: 'hdis2-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Access, Encounters & Treatment Disparities** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A patient with well-controlled diabetes describes feeling "completely fine" and skips medications, while a patient with medically unexplained fatigue feels profoundly unwell but is told "nothing is wrong with you." The disease/illness distinction clarifies these cases as:`,
-            options: [`Disease and illness are synonyms used differently by specialty`, `Illness without disease in the first; disease without illness in the second`, `Disease without illness in the first; illness without disease in the second`, `Both have disease, but only the second has illness experience`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Disease is the biological pathology; illness is the lived experience of being unwell — and they dissociate in both directions, exactly as these cases show. The social consequences differ too: contested, disease-less illness struggles for sick-role legitimacy (being believed and excused), a core disparity in whose suffering institutions validate. The first patient has documented disease but feels fine (no illness), while the second feels unwell with no identified disease, so any reading that swaps or merges the two cases misclassifies them.`
-          },
-          {
-            question: `A landmark insurance experiment found that higher cost-sharing reduced patients' use of BOTH ineffective care and clearly needed care, with health harms concentrated among low-income patients with chronic conditions. The sociological lesson is that:`,
-            options: [`Cost barriers cut needed care too, hurting the poor and sick most`, `Cost-sharing improves care quality by making patients choosier`, `Insurance design affects spending but has no measurable health effects`, `Low-income patients underuse care mainly because they value health less`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `The finding's force is the NON-selectivity: deterrence worked, but indiscriminately, because judging medical necessity requires exactly the expertise patients lack. Harms therefore landed where necessary care was most needed and budgets tightest — underinsurance functioning as an access barrier. The choosier-patients reading assumes the selective discrimination between care types that the data specifically refuted, the documented harms rule out no health effect, and attributing underuse to low-income patients valuing health less converts a cost barrier into a trait explanation.`
-          },
-          {
-            question: `In recorded consultations, a physician asks a patient's goals, explains two guideline-supported options with their tradeoffs, elicits the patient's values about side effects versus convenience, and they select a treatment together. This encounter exemplifies:`,
-            options: [`The paternalistic (physician-decides) model`, `The informative (consumer-choice) model`, `The sick role's patient obligations`, `The shared decision-making model`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `The defining features are all present: information flows both ways, the physician actively elicits values rather than just dispensing facts, and the decision is joint. Paternalism would decide FOR the patient; the informative model would hand over facts and leave the choosing entirely to the patient. The sick role's obligations (seek help, cooperate) describe patient duties, not a model of how a decision is reached. Classifying encounter models from dialogue is a standard discrete-question format.`
-          },
-          {
-            question: `Physicians reviewing identical case files recommend strong analgesia less often for minority patients, but only when rushed between other tasks; given time to deliberate, the same physicians show no gap. The construct best explaining the pattern is:`,
-            options: [`Explicit prejudice concealed from researchers`, `Implicit bias operating on clinical judgment`, `Institutional discrimination in hospital policy`, `The sick role's obligation to seek help`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `A gap that appears under time pressure and disappears with deliberation is the signature of automatic processing: implicit bias operating on clinical judgment, which slow, effortful review can override. Identical files rule out clinical differences between patients. Concealed explicit prejudice would persist when physicians have time to act on their beliefs, so it does not fit a gap that vanishes with deliberation; institutional discrimination in hospital policy cannot explain different behavior by the same physicians on the same files; and the sick role's obligation to seek help describes patient duties, not physician decisions. The pattern also points to the remedy: structured, protocol-based decisions.`
-          },
-          {
-            question: `An uninsured worker's leg infection is stabilized in an emergency department, but he cannot obtain the follow-up wound care or antibiotics course, re-presents septic, and accrues medical debt that costs him his apartment — worsening his health further. Which concept BEST captures the debt-and-housing spiral at the end?`,
-            options: [`The mortality-morbidity paradox`, `Medicalization of social problems`, `The sick role and its exemptions`, `The concept of second sickness`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Second sickness names the layer of suffering ADDED to biological disease by unjust social arrangements — here, an emergency-only mandate producing discontinuous care, then medical debt destroying the housing that health depends on. The system treats, then harms. The paradox concerns gendered mortality/morbidity patterns; medicalization concerns definitional expansion of medicine's jurisdiction, and the sick role concerns the exemptions and duties granted to the ill, none of which describes this spiral.`
-          }
-        ]
-      }
     },
     {
       id: 'hdis2-summary',

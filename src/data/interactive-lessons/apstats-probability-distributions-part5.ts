@@ -1,8 +1,11 @@
+import { samplingNarrowsFig } from './stats-figures'
+
 export const apStatsProbDistPart5Data = {
   topicSlug: 'probability-distributions-apstats',
   sections: [
     {
       id: 'probdistributions-p5-intro',
+      figure: samplingNarrowsFig,
       type: 'text' as const,
       content: `# 📊 Sampling Distributions
 

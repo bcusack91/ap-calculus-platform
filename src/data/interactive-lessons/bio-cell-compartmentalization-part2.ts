@@ -1,3 +1,5 @@
+import { foldingAreaFig } from './bio-figures'
+
 export const bioCellCompartmentPart2Data = {
   topicSlug: 'cell-compartmentalization',
   sections: [
@@ -26,6 +28,7 @@ The pattern is the same in every row: **more membrane means more copies of the e
     },
     {
       id: 'bio-cell-compartmentalization-p2-s2-folding',
+      figure: foldingAreaFig,
       type: 'text' as const,
       content: `
 ### Folding adds area without adding much volume

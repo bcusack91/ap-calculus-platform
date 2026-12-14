@@ -27,7 +27,7 @@ $\\frac{11}{4} = 2\\frac{3}{4}$ (11 ÷ 4 = 2 R 3)
 
 **Convert $3\\frac{2}{5}$ to improper:** $3 \\times 5 + 2 = 17 \\Rightarrow \\frac{17}{5}$ ✅
 
-**Convert $\\frac{13}{4}$ to mixed:** $13 ÷ 4 = 3$ R $1 \\Rightarrow 3\\frac{1}{4}$ ✅
+**Convert $\\frac{13}{4}$ to mixed:** $13 \\div 4 = 3$ R $1 \\Rightarrow 3\\frac{1}{4}$ ✅
     
     `
     },
@@ -120,7 +120,7 @@ $\\frac{11}{4} = 2\\frac{3}{4}$ (11 ÷ 4 = 2 R 3)
                               "$6\\frac{2}{3}$"
                     ],
                     "correctAnswer": 0,
-                    "explanation": "$17 ÷ 3 = 5$ R $2$."
+                    "explanation": "$17 \\div 3 = 5$ R $2$."
           }
 ]
       }

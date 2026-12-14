@@ -19,7 +19,7 @@ export const govPublicOpinionPart5Data = {
 | Abortion opinion (stable ~60% pro-Roe 1973-2022 → Dobbs reaction 2022) |
 | Trust in government decline (~73% in 1958 → ~20% post-Watergate sustained low) |
 
-> 🔑 Key idea: Public opinion CHANGES OVER TIME — sometimes dramatically (gay marriage transformed in ~20 years from majority opposed to majority supportive), sometimes minimally (abortion stable ~60% pro-Roe for 50 years until Dobbs 2022 + post-Dobbs mobilization), sometimes one-direction (declining trust in government from ~73% in 1958 to ~20% after Watergate sustained low). POLLING METHODOLOGY EVOLVED to track these changes — Literary Digest 1936 failure → Gallup scientific era → telephone (RDD) → cellphone-inclusive → online probability panels (Pew ATP, NORC AmeriSpeak) + opt-in panels with weighting. CIVIL RIGHTS OPINION transformed dramatically (1942 only 32% supported school integration → 1995 90%; 1958 only 4% approved interracial marriage → 2021 94%); GAY RIGHTS revolution faster (1996 27% supported same-sex marriage → 2024 69%); ABORTION stable until Dobbs reaction; TRUST IN GOVERNMENT plummeted post-Watergate + Vietnam + Iran-Contra + Iraq + financial crisis + COVID + Trump-era + sustained at historic lows.
+> 🔑 Key idea: Public opinion changes over time, but not at one speed. Some views shift dramatically: support for same-sex marriage rose from about 12 percent in 1988 to about 69 percent in 2024, and approval of interracial marriage climbed even further over sixty years. Others hold steady, such as the roughly 60 percent who supported Roe for decades. Trust in the federal government has fallen sharply since the 1960s and stayed low. This part traces those trends and the history of the polling that measured them, from the Literary Digest's 1936 failure to today's online panels.
       `
     },
     {
@@ -45,7 +45,7 @@ export const govPublicOpinionPart5Data = {
 
 - 1936 Literary Digest sent 10M postcards (received 2.4M responses); predicted ALF LANDON landslide
 - FDR won 46-2 states (60.8%)
-- GEORGE GALLUP using ~1,500 random sample correctly predicted FDR
+- GEORGE GALLUP, using a far smaller, demographically balanced sample (about 50,000), correctly predicted FDR
 - LITERARY DIGEST FOLDED soon after
 - Gallup + Roper + Crossley pioneered SCIENTIFIC POLLING era
 - Demonstrated SAMPLE QUALITY > SAMPLE SIZE
@@ -69,7 +69,32 @@ export const govPublicOpinionPart5Data = {
 - RANDOM DIGIT DIAL (RDD) phone polling dominant
 - NETWORK NEWS polls — CBS/NYT, ABC/WaPo, NBC/WSJ partnerships
 - 2000 election + Florida exit poll fiasco — networks called Florida for Gore early, then retracted, then called for Bush; Bush v Gore SCOTUS (Bush won by 537 votes)
-
+      `
+    },
+    {
+      id: 'govpubli5-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: lessons from polling history**`,
+      exercise: {
+        questions: [
+          {
+            question: "What lesson did pollsters draw from the Literary Digest's failed 1936 prediction and George Gallup's correct one?",
+            options: [
+                "A smaller sample built to mirror the electorate can beat a huge biased one",
+                "Mail-in polls are more accurate than polls built on random samples",
+                "Polls should stop several weeks before Election Day to avoid bias",
+                "A larger sample will always produce a more accurate prediction of results"
+            ],
+            correctAnswer: 0,
+            explanation: "In 1936 the Literary Digest's 2.4 million mail-in responses from subscribers, car owners and telephone listings predicted a Landon landslide, while Gallup's far smaller, demographically balanced sample correctly predicted FDR: SAMPLE QUALITY matters more than SAMPLE SIZE. The 1948 Truman-Dewey failure exposed the problems with quota sampling and with stopping polling weeks before the election."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli5-content-2',
+      type: 'text' as const,
+      content: `
 ### 2000s-2010s: Cellphone Challenge
 
 - Cellphone-only households grew (especially young + minority + lower income)
@@ -134,7 +159,32 @@ export const govPublicOpinionPart5Data = {
 - 1970s+ INCREASED majority support for desegregation + equal rights
 - BUT continued partisan + regional + age divisions on AFFIRMATIVE ACTION + REPARATIONS + POLICE REFORM + race-related issues
 - George Floyd murder + BLM protests 2020 produced TEMPORARY surge in Dem support for racial reform; Rep opposition + 2021-24 backlash
-
+      `
+    },
+    {
+      id: 'govpubli5-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
+          {
+            question: "Why have POLLS UNDERESTIMATED TRUMP SUPPORT in 2016 + 2020, and what METHODOLOGICAL REFORMS did the polling industry adopt by 2024?",
+            options: [
+              "Nonresponse among low-trust and non-college voters skewed samples, so pollsters began weighting by education and past vote and blending phone, text and online modes.",
+              "Polls were too small, too old and too slow to measure Trump support, so by 2024 pollsters simply doubled their sample sizes and kept landline-only methods.",
+              "Trump voters lied to pollsters in large numbers, so the industry banned online polling and returned to door-to-door interviews by 2024.",
+              "Polls overestimated Trump in 2016 and 2020, so pollsters reduced the weight given to rural and non-college voters in their 2024 samples.",
+            ],
+            correctAnswer: 0,
+            explanation: 'In 2016 national polls were close (Clinton led by about 3 and won the popular vote by 2.1), but state polls in Michigan, Pennsylvania and Wisconsin missed Trump\'s narrow wins. In 2020 polls had Biden up about 8; he won by 4.5. The main cause was nonresponse: voters with low trust in institutions, many without college degrees, were less likely to answer, and many pollsters had not weighted by education. By 2024 most pollsters weighted by education and often by past vote, calibrated samples to voter files and mixed phone, text and online modes and the 2024 polls were more accurate. Samples were not just too small, online polling was not banned, and polls underestimated Trump rather than overestimating him.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli5-content-3',
+      type: 'text' as const,
+      content: `
 ## Gay Rights Opinion Revolution
 
 | Year | % Support Same-Sex Marriage |
@@ -176,8 +226,8 @@ REMARKABLY STABLE for 50 years until Dobbs 2022 reaction:
 - 2022 KS (red state) referendum 59% rejected abortion ban
 - 2022 KY referendum rejected abortion ban
 - 2023 OH referendum 57% protected abortion rights
-- 2024: AZ + MO + MD + NV + NY + CO + MT + FL + NE + SD voted on abortion measures (most pro-choice prevailed)
-- TRUMP 2024 endorsed STATE-BY-STATE approach + avoided national ban call
+- 2024: AZ + MO + MD + NV + NY + CO + MT + FL + NE + SD voted on abortion measures (abortion-rights side prevailed in most; measures failed in FL, NE and SD)
+- 2024: Trump said abortion law should be left to the states
 
 ## Gun Control Opinion
 
@@ -198,54 +248,7 @@ INTENSITY MISMATCH — opponents (NRA + gun rights advocates) much more INTENSE 
 | 2010 | ~50% (lower among Reps) |
 | 2024 | ~70% Americans + ~95% scientists |
 
-PARTISAN GAP MASSIVE: 78% Dems urgent action vs 23% Reps urgent action (largest partisan gap of any issue).
-
-## Trust in Government
-
-| Year | % Trust Federal Government Always/Most of Time |
-|---|---|
-| 1958 | 73% |
-| 1964 | 77% (peak) |
-| 1972 | 53% |
-| 1976 | 33% (Watergate) |
-| 1980 | 27% (Carter) |
-| 1986 | 44% (Reagan recovery) |
-| 1994 | 21% (Clinton/GOP Revolution) |
-| 2001 | 60% (post-9/11 spike) |
-| 2008 | 17% (Iraq + financial crisis) |
-| 2014 | 24% (Obama) |
-| 2024 | 22% (2023 low: 16%) |
-
-DRAMATIC DECLINE since 1960s — driven by:
-- VIETNAM WAR credibility gap
-- WATERGATE 1972-74
-- ECONOMIC STAGFLATION 1970s
-- IRAN HOSTAGE CRISIS 1979-81
-- IRAN-CONTRA 1986-87
-- BUSH I broken "no new taxes" 1990
-- CLINTON IMPEACHMENT 1998-99
-- IRAQ WAR + faulty WMD claims 2003+
-- FINANCIAL CRISIS 2008-09 + bank bailouts
-- COVID + ECONOMIC + GOVERNMENT DYSFUNCTION 2020+
-- TRUMP-ERA polarization + January 6 + election denial
-- CONGRESSIONAL APPROVAL routinely below 20%
-
-CIVIC ENGAGEMENT (Putnam BOWLING ALONE 2000) declined alongside trust — fewer civic associations + church + bowling leagues + local newspapers + community ties; SOCIAL CAPITAL eroded.
-
-## Other Major Opinion Trends
-
-| Issue | Direction | Magnitude |
-|---|---|---|
-| Marijuana legalization | Up | 1969 12% → 2024 68% |
-| Capital punishment | Down then up then down | 80% 1990s → 53% 2024 |
-| Confidence in police | Down (esp post-Floyd 2020) | 64% 1990s → 43% 2023 |
-| Confidence in Supreme Court | Down (post-Dobbs) | 50%+ historically → ~30% 2024 (Gallup confidence) |
-| Confidence in Congress | Sustained low | <20% routinely |
-| Confidence in scientists | Bipartisan high → polarized post-COVID | Reps now skeptical |
-| Confidence in higher education | Bipartisan high → Reps now negative | 60% Reps negative view 2024 |
-| Confidence in corporations | Sustained low | <30% |
-
-> 🔑 Key takeaway: Public opinion CHANGES OVER TIME — sometimes dramatically (gay marriage 12%→71% by 2022-23; interracial marriage 4%→94% in 60 years), sometimes stably (abortion ~60% pro-Roe stable 50 years until Dobbs reaction), sometimes one-direction (trust in government ~73% 1958 → ~16-22% sustained low). POLLING HISTORY: 1824 first straw poll → Literary Digest 1916-32 success → 1936 failure + Gallup scientific era → 1948 Truman-Dewey + quota sampling abandoned → 1950s-70s telephone + ANES → 1980s-2000s RDD network polls + 2000 FL exit poll fiasco → 2000s-2010s cellphone challenge → 2010s+ online era (Pew ATP + NORC AmeriSpeak) → 2016 + 2020 underestimating Trump → reforms → 2024 improved accuracy. CIVIL RIGHTS opinion transformed (32%→90%+ school integration; 4%→94% interracial marriage); GAY RIGHTS revolutionary fast (visibility + contact + generational replacement + court rulings + Obama "evolved" 2012); ABORTION stable then post-Dobbs mobilization; GUN CONTROL persistent intensity mismatch (80%+ background checks failed); CLIMATE CHANGE largest partisan gap (78 vs 23); TRUST IN GOVERNMENT declined dramatically (Vietnam + Watergate + stagflation + Iran + Iran-Contra + Iraq + financial crisis + COVID + Trump-era); BOWLING ALONE (Putnam 2000) social capital decline alongside trust.
+PARTISAN GAP MASSIVE: 78% of Dems vs 23% of Reps call climate change a major threat (Pew, 2023), among the largest partisan gaps on any issue.
       `
     },
     {
@@ -263,13 +266,92 @@ CIVIC ENGAGEMENT (Putnam BOWLING ALONE 2000) declined alongside trust — fewer 
               "Religious leaders united behind same-sex marriage in the 1990s, and both parties endorsed it before any state legalized it in 2003.",
             ],
             correctAnswer: 0,
-            explanation: 'SAME-SEX MARRIAGE OPINION TRANSFORMATION (12% 1988 → 69% 2024; record 71% 2022-23) — fastest opinion shifts in American history. DRIVERS: (1) VISIBILITY — Will & Grace (1998-2006), Modern Family (2009-2020), Ellen (1997 banned by affiliates → cultural moment), Glee, Queer Eye, Game of Thrones; celebrity coming out (Ellen 1997); Milk 2008. (2) INTERPERSONAL CONTACT — Allport CONTACT HYPOTHESIS (1954); coming out → straight Americans knew gay family/friends/colleagues; replaced abstraction with personal relationships; even Republican families (Cheney + daughter Mary 2004; Portman + son 2013). (3) GENERATIONAL REPLACEMENT — Silent strongly opposed; Boomers split; Gen X mostly supportive; Millennials + Gen Z overwhelming; ~50% of total shift. (4) COURT RULINGS — Massachusetts Goodridge (2003 first state); Lawrence v. Texas (2003 sodomy); Windsor (2013 DOMA); Obergefell (2015 nationwide); courts often LED but public opinion caught up. (5) ELITE LEADERSHIP — Obama "EVOLVED" 2012 (after Biden Meet the Press May 2012); Clinton evolved; Dem near-unanimity; even Rep leaders personal shifts. (6) COUNTERMOBILIZATION FAILED — DOMA 1996 bipartisan; CA Prop 8 2008; 30+ state amendments 2004-2012; collapsed post-Obergefell. (7) ECONOMIC ALLIES — Apple + Google + Microsoft + Disney + Coca-Cola amicus briefs; Pride Month commercialization. (8) MILITARY — DADT 1993 → repealed 2010; trans Trump 2017 → Biden 2021 → Trump II 2025. (9) FRAMING SHIFT — "marriage equality" emphasized equal love + family + traditional values applying. (10) RELIGIOUS LIBERTY COUNTERMOB — Hobby Lobby 2014 + Masterpiece Cakeshop 2018 + 303 Creative 2023. (11) TRANS RIGHTS now most contested — athletes in women\'s sports + youth gender-affirming care + bathrooms + military service; backlash paralleling earlier gay marriage shift but slower.'
+            explanation: 'Support for same-sex marriage rose from about 12 percent in 1988 to a majority in 2011 and about 69 percent in 2024. Several forces worked together. As more gay Americans came out, more people knew gay friends, relatives and coworkers, and that personal contact reduced opposition. Younger, more supportive cohorts replaced older, more opposed ones. Visibility in popular culture grew. Court rulings (Goodridge in 2003, Windsor in 2013, Obergefell in 2015) and leaders\' changing positions, such as President Obama\'s in 2012, reinforced the trend. Younger cohorts did not grow more opposed, no 1988 ruling created the shift, and religious leaders and both parties did not unite in support before 2003.'
           }
         ]
       }
     },
     {
       id: 'govpubli5-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "1996 federal law (signed by Bill Clinton + bipartisan majorities) defining MARRIAGE federally as ONE MAN + ONE WOMAN + permitting states to refuse recognition of other states' same-sex marriages.",
+            answer: 'Defense of Marriage Act',
+            acceptableAnswers: ['Defense of Marriage Act', 'DOMA', 'Defense of Marriage Act (DOMA)'],
+            hint: 'DOMA passed Congress with bipartisan supermajorities (House 342-67; Senate 85-14); signed by Clinton September 1996; reflected anti-gay-marriage majority public opinion at time; Section 3 (federal definition) struck by Windsor 2013; entire act effectively superseded by Obergefell 2015; Respect for Marriage Act 2022 formally repealed DOMA + codified federal recognition of same-sex marriage.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli5-content-4',
+      type: 'text' as const,
+      content: `
+## Trust in Government
+
+| Year | % Trust Federal Government Always/Most of Time |
+|---|---|
+| 1958 | 73% |
+| 1964 | 77% (peak) |
+| 1972 | 53% |
+| 1976 | 33% (Watergate) |
+| 1980 | 27% (Carter) |
+| 1986 | 44% (Reagan recovery) |
+| 1994 | 21% (Clinton/GOP Revolution) |
+| 2001 | 60% (post-9/11 spike) |
+| 2008 | 17% (Iraq + financial crisis) |
+| 2014 | 24% (Obama) |
+| 2024 | 22% (Pew; 2023 low: 16%) |
+
+DRAMATIC DECLINE since 1960s — driven by:
+- VIETNAM WAR credibility gap
+- WATERGATE 1972-74
+- ECONOMIC STAGFLATION 1970s
+- IRAN HOSTAGE CRISIS 1979-81
+- IRAN-CONTRA 1986-87
+- BUSH I broken "no new taxes" 1990
+- CLINTON IMPEACHMENT 1998-99
+- IRAQ WAR + faulty WMD claims 2003+
+- FINANCIAL CRISIS 2008-09 + bank bailouts
+- COVID + ECONOMIC + GOVERNMENT DYSFUNCTION 2020+
+- Sharp partisan polarization and disputes over the 2020 election
+- CONGRESSIONAL APPROVAL routinely below 20%
+
+CIVIC ENGAGEMENT (Putnam BOWLING ALONE 2000) declined alongside trust — fewer civic associations + church + bowling leagues + local newspapers + community ties; SOCIAL CAPITAL eroded.
+
+## Other Major Opinion Trends
+
+| Issue | Direction | Magnitude |
+|---|---|---|
+| Marijuana legalization | Up | 1969 12% → 2024 68% |
+| Capital punishment | Down then up then down | 80% 1990s → 53% 2024 |
+| Confidence in police | Down (esp post-Floyd 2020) | 64% 1990s → 43% 2023 |
+| Confidence in Supreme Court | Down (post-Dobbs) | 50%+ historically → ~30% 2024 (Gallup confidence) |
+| Confidence in Congress | Sustained low | <20% routinely |
+| Confidence in scientists | Bipartisan high → polarized post-COVID | Reps now skeptical |
+| Confidence in higher education | Bipartisan high → Reps now negative | 60% Reps negative view 2024 |
+| Confidence in corporations | Sustained low | <30% |
+
+      `
+    },
+    {
+      id: 'govpubli5-content-5',
+      type: 'text' as const,
+      content: `
+## Two Terms to Know
+
+**POLITICAL EFFICACY** is a citizen's belief that their participation can make a difference. *Internal* efficacy is confidence in one's own ability to understand and influence politics; *external* efficacy is the belief that government will respond to people like you. Efficacy tends to fall as trust in government declines, and people with low efficacy are less likely to vote or take part in politics.
+
+Campaigns measure change with **TRACKING POLLS**: the same questions asked again and again, often daily with a rolling sample, to follow how views of a candidate rise or fall over the course of a campaign. Each result is compared against the **benchmark poll** taken at the campaign's start.
+
+> 🔑 Key takeaway: Opinion change has several causes. On same-sex marriage, visibility, personal contact, generational replacement, court rulings and elite cues worked together to produce one of the fastest shifts on record. Abortion opinion stayed remarkably stable, and after Dobbs several state referendums, including in Republican-leaning states, favored abortion rights. Gun policy shows how an intense minority can block a large but less engaged majority. Trust in the federal government fell from about 73 percent in 1958 to about 22 percent in 2024, and low trust tends to lower political efficacy and participation. Campaigns follow these shifts with tracking polls, and polling methods keep adapting, though the 2016 and 2020 misses show that nonresponse can still skew results.
+      `
+    },
+    {
+      id: 'govpubli5-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
@@ -285,12 +367,6 @@ CIVIC ENGAGEMENT (Putnam BOWLING ALONE 2000) declined alongside trust — fewer 
             answer: 'tracking poll',
             acceptableAnswers: ['tracking poll', 'Tracking poll', 'tracking', 'tracking polls'],
             hint: 'Often a rolling daily sample; compare with a benchmark poll at the campaign\'s start.'
-          },
-          {
-            prompt: "1996 federal law (signed by Bill Clinton + bipartisan majorities) defining MARRIAGE federally as ONE MAN + ONE WOMAN + permitting states to refuse recognition of other states' same-sex marriages.",
-            answer: 'Defense of Marriage Act',
-            acceptableAnswers: ['Defense of Marriage Act', 'DOMA', 'Defense of Marriage Act (DOMA)'],
-            hint: 'DOMA passed Congress with bipartisan supermajorities (House 342-67; Senate 85-14); signed by Clinton September 1996; reflected anti-gay-marriage majority public opinion at time; Section 3 (federal definition) struck by Windsor 2013; entire act effectively superseded by Obergefell 2015; Respect for Marriage Act 2022 formally repealed DOMA + codified federal recognition of same-sex marriage.'
           }
         ]
       }
@@ -318,26 +394,6 @@ CIVIC ENGAGEMENT (Putnam BOWLING ALONE 2000) declined alongside trust — fewer 
         hint1: '1964 PEAK — 77% trusted federal government always or most of the time; reflected post-WWII consensus + Eisenhower-Kennedy era + Civil Rights Act 1964 + Great Society programs; high faith in institutions; before Vietnam credibility gap (CIA Pentagon Papers 1971; LBJ Tonkin Resolution exaggeration revealed); subsequent decline almost continuous (with rare upticks).',
         hint2: '1976 WATERGATE AFTERMATH — 33% trusted federal government; collapsed from 77% in 1964 to 33% within 12 years; Nixon Watergate scandal 1972-74 + resignation August 1974; Vietnam War end 1975 (Saigon falls); economic stagflation 1973-75 oil shock + 1979 Iran shock; 1976 Carter elected on outsider/honest message; never recovered to mid-60s levels.',
         hint3: '2001 POST-9/11 SPIKE — 60% briefly recovered after September 11 2001 attacks (rally-around-the-flag effect); Bush approval reached 90%+; major bipartisan legislation (PATRIOT Act, Iraq Authorization, NCLB); but quickly declined as Iraq War + faulty WMD claims + Hurricane Katrina + financial crisis tanked trust again; 2008 trust at 17% during financial crisis; never returned to post-9/11 levels; mostly ~15-25% range since 2008.'
-      }
-    },
-    {
-      id: 'govpubli5-applied',
-      type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
-      exercise: {
-        questions: [
-          {
-            question: "Why have POLLS UNDERESTIMATED TRUMP SUPPORT in 2016 + 2020, and what METHODOLOGICAL REFORMS did the polling industry adopt by 2024?",
-            options: [
-              "Nonresponse among low-trust and non-college voters skewed samples, so pollsters began weighting by education and past vote and blending phone, text and online modes.",
-              "Polls were too small, too old and too slow to measure Trump support, so by 2024 pollsters simply doubled their sample sizes and kept landline-only methods.",
-              "Trump voters lied to pollsters in large numbers, so the industry banned online polling and returned to door-to-door interviews by 2024.",
-              "Polls overestimated Trump in 2016 and 2020, so pollsters reduced the weight given to rural and non-college voters in their 2024 samples.",
-            ],
-            correctAnswer: 0,
-            explanation: 'POLLS UNDERESTIMATED TRUMP 2016 + 2020 + REFORMS BY 2024: (1) 2016 — National polls Clinton +3 (actual +2.1 within MOE); Rust Belt state polls all called for Clinton (MI/PA/WI Trump won by ~1 pt); 538 gave Trump 28.6% (most 1-15%); Trump 304-227. (2) 2020 — National polls Biden +8 (actual +4.5 outside MOE); state polls underestimated Trump in FL + IA + OH + TX + NC; Biden 306-232. (3) CAUSES — (a) NON-RESPONSE BIAS — Trump voters less likely to participate (distrust media/establishment); (b) EDUCATION WEIGHTING — historically didn\'t weight by education; non-college Whites underrepresented; (c) "SHY TRUMP VOTER" — social desirability (controversial); (d) COVID 2020 — Trump voters less home; (e) STATE POLLING CUTS + reliance on lower-quality online opt-in; (f) HOUSE EFFECTS visible; (g) LIKELY VOTER MODELS imperfect for unprecedented turnout. (4) REFORMS BY 2024 — (a) cellphone/mobile inclusion improved; ABS + online; (b) WEIGHTING BY EDUCATION — most pollsters now weight White non-college; (c) RECALL VOTE WEIGHTING — by reported 2020 vote (controversial); (d) VOTER FILE CALIBRATION — NGP VAN + i360 + Catalist; (e) MULTI-MODE — phone + online + text + ABS; (f) METHODOLOGICAL TRANSPARENCY — Pew + NYT/Siena + ABC/WaPo; (g) PROBABILISTIC MODELS — Silver Bulletin + NYT Upshot + Economist + 538 (before closure). (5) 2024 IMPROVED — close race within MOE; TRAFALGAR + INSIDER ADVANTAGE Trump-friendly more accurate; POLYMARKET + KALSHI showed Trump favored ~55-62% election day; Trump +1.5% popular + 312-226 EC. (6) REMAINING CHALLENGES — declining response rates; demographic representation (Hispanic + Asian + young + rural + non-college); partisan hostility toward pollsters; AI-enabled polling tools; pollster consolidation; "shy voter" phenomenon risk; prediction markets serious competitors (manipulation risk).'
-          }
-        ]
       }
     }
   ]

@@ -22,9 +22,12 @@ Three classic accounts, ordered by where the filter sits:
 |-------|-----------------|--------------------------|
 | **Broadbent's early filter** | Before meaning is analyzed | No — a strict early filter should block the name |
 | **Treisman's attenuation** | Early, but *turns down* rather than blocks; low-threshold items (your name, "fire") break through | Yes — the standard MCAT answer |
-| **Late selection** | After meaning analysis, at response stage | Yes, but predicts more unattended processing than data show |
-
-### What Unattended Really Costs
+| **Late selection** | After meaning analysis, at response stage | Yes, but predicts more unattended processing than data show |`
+    },
+    {
+      id: 'cog1-intro-2',
+      type: 'text' as const,
+      content: `### What Unattended Really Costs
 
 - **Inattentional blindness**: fully visible events go unseen when attention is engaged elsewhere (the gorilla walking through the basketball passers)
 - **Change blindness**: large changes across a visual disruption go unnoticed — perception keeps far less than it seems to
@@ -42,38 +45,6 @@ Three classic accounts, ordered by where the filter sits:
 
 - Reaction-time (RT) increases that are *linear in the number of items* suggest serial search; flat RT curves suggest parallel/automatic processing ("pop-out" of a red item among greens)
 - Practice shifts a task from the serial to the flat pattern — that shift, plus Stroop-like intrusions, is how passages *measure* automaticity`
-    },
-    {
-      id: 'cog1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — An Attention Passage, Fully Read
-
-**Problem 1.** Participants shadow a story in the right ear while a word list plays in the left. Later recognition of left-ear words is at chance, yet skin conductance rises to fear-conditioned left-ear words, and 34% of participants detect their own name there.
-
-- **(a)** What does chance recognition say about the unattended words?
-- **(b)** What do the skin-conductance rise and the name detection add?
-- **(c)** Which filter model fits the whole pattern?
-- **(d)** What would late selection predict here, and does the data fit?
-
-**(a) Explicit memory.** Chance recognition says the unattended content never reached explicit memory: on this finding alone, the left ear looks fully blocked.
-
-**(b) Some meaning got in.** A skin-conductance response to conditioned words, and the name breakthrough, show that meaning was analyzed at least shallowly for select, low-threshold items. That is too much analysis for a filter that blocks everything before meaning.
-
-**(c) Treisman's attenuation.** Broadbent's strict early filter cannot pass any meaning. Treisman's filter is early but turns the channel down rather than off, so most words are lost while low-threshold items (one's name, danger words) still break through. That is exactly the pattern in (a) and (b).
-
-**(d) Too much processing predicted.** Late selection predicts widespread semantic processing of the unattended ear, so recognition of those words should be well above chance. The data do not fit: recognition is at chance. Cite attenuation, not late selection.
-
-**Problem 2.** In Experiment 2, novices and expert typists type while repeating aloud a spoken passage: novices' accuracy collapses, experts' barely changes. In Experiment 3, experts show large interference when the spoken passage is replaced by a second manual task (sorting cards by suit).
-
-- **(a)** Why do experts type well while shadowing when novices cannot?
-- **(b)** Why does interference return for experts in Experiment 3?
-- **(c)** Hazard monitoring in traffic is controlled. What does the pattern predict about hands-free phone use while driving?
-
-**(a) Automatic vs. controlled.** For experts, typing has become automatic: it no longer consumes the central resources that speech shadowing needs, so the two proceed in parallel. Novice typing is controlled processing, and two controlled tasks overload capacity.
-
-**(b) Resource-specific automaticity.** Automaticity is not absolute. Two MANUAL tasks compete for the same motor and spatial resources, restoring interference even in experts. This is the multiple-resource refinement the MCAT loves: automatic does not mean cost-free under every pairing.
-
-**(c) Hands-free still costs.** Interference persists, because conversation and hazard monitoring compete for central attention, not for hands. It is the novice-typist logic transferred to the road.`
     },
     {
       id: 'cog1-quiz1',
@@ -101,7 +72,36 @@ Three classic accounts, ordered by where the filter sits:
             correctAnswer: 0,
             yield: 'MEDIUM',
             explanation: `Practiced highway driving runs largely automatically, leaving capacity for talk. Novel, unpredictable demands revert driving to controlled processing, and two controlled tasks exceed central capacity — conversation performance and hazard response both suffer. The other options leave the demand structure unchanged or reduce load.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'cog1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — An Attention Passage, Fully Read
+
+**Problem 1.** Participants shadow a story in the right ear while a word list plays in the left. Later recognition of left-ear words is at chance, yet skin conductance rises to fear-conditioned left-ear words, and 34% of participants detect their own name there.
+
+- **(a)** What does chance recognition say about the unattended words?
+- **(b)** What do the skin-conductance rise and the name detection add?
+- **(c)** Which filter model fits the whole pattern?
+- **(d)** What would late selection predict here, and does the data fit?
+
+**(a) Explicit memory.** Chance recognition says the unattended content never reached explicit memory: on this finding alone, the left ear looks fully blocked.
+
+**(b) Some meaning got in.** A skin-conductance response to conditioned words, and the name breakthrough, show that meaning was analyzed at least shallowly for select, low-threshold items. That is too much analysis for a filter that blocks everything before meaning.
+
+**(c) Treisman's attenuation.** Broadbent's strict early filter cannot pass any meaning. Treisman's filter is early but turns the channel down rather than off, so most words are lost while low-threshold items (one's name, danger words) still break through. That is exactly the pattern in (a) and (b).
+
+**(d) Too much processing predicted.** Late selection predicts widespread semantic processing of the unattended ear, so recognition of those words should be well above chance. The data do not fit: recognition is at chance. Cite attenuation, not late selection.`
+    },
+    {
+      id: 'cog1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: An Attention Passage, Fully Read** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `In a visual search study, time to find a target increases by roughly 40 ms for every added distractor in one condition, but stays flat regardless of distractor count in another. The most defensible interpretation is that search was:`,
             options: [`Parallel in both conditions, differing only in speed`, `Serial in the flat condition and parallel in the rising one`, `Abandoned partway through in the linear condition`, `Serial when RT rose; parallel pop-out when RT was flat`],
@@ -118,6 +118,21 @@ Three classic accounts, ordered by where the filter sits:
           }
         ]
       }
+    },
+    {
+      id: 'cog1-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In Experiment 2, novices and expert typists type while repeating aloud a spoken passage: novices' accuracy collapses, experts' barely changes. In Experiment 3, experts show large interference when the spoken passage is replaced by a second manual task (sorting cards by suit).
+
+- **(a)** Why do experts type well while shadowing when novices cannot?
+- **(b)** Why does interference return for experts in Experiment 3?
+- **(c)** Hazard monitoring in traffic is controlled. What does the pattern predict about hands-free phone use while driving?
+
+**(a) Automatic vs. controlled.** For experts, typing has become automatic: it no longer consumes the central resources that speech shadowing needs, so the two proceed in parallel. Novice typing is controlled processing, and two controlled tasks overload capacity.
+
+**(b) Resource-specific automaticity.** Automaticity is not absolute. Two MANUAL tasks compete for the same motor and spatial resources, restoring interference even in experts. This is the multiple-resource refinement the MCAT loves: automatic does not mean cost-free under every pairing.
+
+**(c) Hands-free still costs.** Interference persists, because conversation and hazard monitoring compete for central attention, not for hands. It is the novice-typist logic transferred to the road.`
     },
     {
       id: 'cog1-summary',

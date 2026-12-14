@@ -43,6 +43,33 @@ The lipid bilayer is a capacitor (an insulator separating two conducting solutio
 A defibrillator charges a capacitor slowly (small current, several seconds), then dumps $U = \\frac{1}{2}CV^2$ through the chest in milliseconds. Same energy, wildly different power — power is energy per TIME. That asymmetry (slow charge, fast discharge) is the whole point of using a capacitor.`
     },
     {
+      id: 'ci4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**MCAT Integration: Circuits** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A patch of membrane has resistance $R_m = 2 \\times 10^6\\;\\Omega$ and capacitance $C_m = 5 \\times 10^{-9}\\;\\text{F}$. Its time constant is:`,
+            options: [`$1\\;\\text{ms}$`, `$10\\;\\text{ms}$`, `$100\\;\\text{ms}$`, `$1\\;\\text{s}$`],
+            correctAnswer: 1,
+            explanation: `$\\tau = R_mC_m = (2 \\times 10^6)(5 \\times 10^{-9}) = 10^{-2}\\;\\text{s} = 10\\;\\text{ms}$ — the membrane voltage needs about this long to respond to a current step.`
+          },
+          {
+            question: `Household outlets are wired in parallel rather than series primarily because parallel wiring ensures that:`,
+            options: [`Each appliance receives the full line voltage and runs independently of the others`, `The total resistance of the house is maximized`, `The current through every appliance is identical`, `Less total power is drawn from the grid`],
+            correctAnswer: 0,
+            explanation: `Parallel branches all see the full supply voltage, and switching one off does not break the others' circuit. Identical current everywhere describes series — where unplugging one lamp would kill them all.`
+          },
+          {
+            question: `Long after a switch closes in a DC circuit, a fully charged capacitor behaves like:`,
+            options: [`A wire with zero resistance`, `An open switch — no current flows in its branch`, `A resistor equal to $1/C$`, `A source of steadily increasing current`],
+            correctAnswer: 1,
+            explanation: `At full charge the capacitor voltage balances whatever drives its branch, so current there is zero — treat the branch as removed. (It acts most like a plain wire only at the FIRST instant, while uncharged.)`
+          }
+        ]
+      }
+    },
+    {
       id: 'ci4-worked',
       type: 'text' as const,
       content: `### Worked Example — A Two-Step Network (Passage Style)
@@ -78,9 +105,9 @@ $E = 0.8 \\times 200 = 160\\;\\text{J}, \\quad P = \\frac{160\\;\\text{J}}{10^{-
 Sixteen kilowatts — from a device that draws only a few hundred watts from the wall while charging. The capacitor is a power amplifier by time compression, not an energy source.`
     },
     {
-      id: 'ci4-quiz1',
+      id: 'ci4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**MCAT Integration: Circuits** 🎯`,
+      content: `**Quick check: A Two-Step Network (Passage Style)** 🎯`,
       exercise: {
         questions: [
           {
@@ -90,28 +117,10 @@ Sixteen kilowatts — from a device that draws only a few hundred watts from the
             explanation: `Two equal $4\\;\\Omega$ resistors in parallel make $2\\;\\Omega$; total $R = 3 + 2 = 5\\;\\Omega$; $I = 10/5 = 2.0\\;\\text{A}$. ($1.4\\;\\text{A}$ comes from wrongly using $3 + 4 = 7\\;\\Omega$.)`
           },
           {
-            question: `A patch of membrane has resistance $R_m = 2 \\times 10^6\\;\\Omega$ and capacitance $C_m = 5 \\times 10^{-9}\\;\\text{F}$. Its time constant is:`,
-            options: [`$1\\;\\text{ms}$`, `$10\\;\\text{ms}$`, `$100\\;\\text{ms}$`, `$1\\;\\text{s}$`],
-            correctAnswer: 1,
-            explanation: `$\\tau = R_mC_m = (2 \\times 10^6)(5 \\times 10^{-9}) = 10^{-2}\\;\\text{s} = 10\\;\\text{ms}$ — the membrane voltage needs about this long to respond to a current step.`
-          },
-          {
             question: `A defibrillator capacitor of $200\\;\\mu\\text{F}$ charged to $1000\\;\\text{V}$ stores:`,
             options: [`$50\\;\\text{J}$`, `$200\\;\\text{J}$`, `$100\\;\\text{J}$`, `$400\\;\\text{J}$`],
             correctAnswer: 2,
             explanation: `$U = \\frac{1}{2}CV^2 = \\frac{1}{2}(2 \\times 10^{-4})(10^6) = 100\\;\\text{J}$. Forgetting the $\\frac{1}{2}$ gives $200\\;\\text{J}$.`
-          },
-          {
-            question: `Household outlets are wired in parallel rather than series primarily because parallel wiring ensures that:`,
-            options: [`Each appliance receives the full line voltage and runs independently of the others`, `The total resistance of the house is maximized`, `The current through every appliance is identical`, `Less total power is drawn from the grid`],
-            correctAnswer: 0,
-            explanation: `Parallel branches all see the full supply voltage, and switching one off does not break the others' circuit. Identical current everywhere describes series — where unplugging one lamp would kill them all.`
-          },
-          {
-            question: `Long after a switch closes in a DC circuit, a fully charged capacitor behaves like:`,
-            options: [`A wire with zero resistance`, `An open switch — no current flows in its branch`, `A resistor equal to $1/C$`, `A source of steadily increasing current`],
-            correctAnswer: 1,
-            explanation: `At full charge the capacitor voltage balances whatever drives its branch, so current there is zero — treat the branch as removed. (It acts most like a plain wire only at the FIRST instant, while uncharged.)`
           }
         ]
       }

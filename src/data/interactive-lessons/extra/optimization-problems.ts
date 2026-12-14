@@ -394,7 +394,7 @@ The concept check confirmed the *shape*; now run the full calculus on a fresh nu
 A rectangular garden is enclosed on **all four sides** with $60$ ft of fencing.
 
 **1)** Using $A(x) = x(30 - x)$, the maximizing side length is $x = \\,?$ ft
-**2)** The maximum area is $\\,?$ $ft^{2}$`,
+**2)** The maximum area is $\\,?$ $\\text{ft}^{2}$`,
         exercise: {
           boxes: 2,
           correctAnswers: ['15', '225'],
@@ -421,7 +421,7 @@ Change the geometry and the answer changes. With one side along a river, only **
 A farmer has $120$ ft of fence and a river along one side (no fence needed there). Let $y$ be each side perpendicular to the river, so $x = 120 - 2y$ is the side parallel to it.
 
 **1)** The maximizing perpendicular side is $y = \\,?$ ft
-**2)** The maximum enclosed area is $\\,?$ $ft^{2}$`,
+**2)** The maximum enclosed area is $\\,?$ $\\text{ft}^{2}$`,
         exercise: {
           boxes: 2,
           correctAnswers: ['30', '1800'],
@@ -944,7 +944,7 @@ You've practiced every family of optimization problem — area, volume, distance
       {
         id: 'opt7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

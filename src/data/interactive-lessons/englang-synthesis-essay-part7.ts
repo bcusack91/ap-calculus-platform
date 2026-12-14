@@ -33,7 +33,12 @@ export const englangSynthesisEssayPart7Data = {
 | **3. Commit to a position and plan by claims** | End of reading period | Thesis with reasons; one claim per body paragraph; sources assigned to claims; pressure on each claim noted | A, B | Parts 2, 3 |
 | **4. Draft** | About 30 minutes | Short, exact evidence; commentary after every piece; counter-sources conceded, refuted, qualified, or reframed | B, C | Parts 3, 4, 5 |
 | **5. Check** | Last 3–5 minutes | Is every claim supported by specific evidence? Is every source attributed and represented fairly? Does the conclusion show what follows? | B, C | Parts 3, 5 |
-
+`
+    },
+    {
+      id: 'englangs7-stages-2',
+      type: 'text' as const,
+      content: `
 ## A Decision Table for the Moments That Matter
 
 | When this happens... | Do this | Not this |

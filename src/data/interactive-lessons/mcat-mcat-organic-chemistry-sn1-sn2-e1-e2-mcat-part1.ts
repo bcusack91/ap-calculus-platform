@@ -31,9 +31,12 @@ Note that the same species (e.g., hydroxide) can act as nucleophile OR base — 
 | E1 | 2 | $\\text{rate} = k[\\text{RX}]$ | Carbocation |
 
 - The "2" means **bimolecular**: two species in the rate-determining step.
-- The "1" means **unimolecular**: only the substrate appears in the rate law, because the slow step is the substrate ionizing on its own.
-
-### Substrate Classification
+- The "1" means **unimolecular**: only the substrate appears in the rate law, because the slow step is the substrate ionizing on its own.`
+    },
+    {
+      id: 'sn1-intro-2',
+      type: 'text' as const,
+      content: `### Substrate Classification
 
 Count the carbons attached to the carbon bearing the leaving group:
 
@@ -67,6 +70,29 @@ $I^- > Br^- > Cl^- >> F^-$
 On the MCAT, an alcohol + strong acid (HBr, $H_2SO_4$) passage is a signal that the OH has been converted into a viable leaving group.`
     },
     {
+      id: 'sn1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**The Four Mechanisms: Core Concepts** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which is the best leaving group?`,
+            options: [`$F^-$`, `$HO^-$`, `$I^-$`, `$H_2N^-$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Good leaving groups are weak bases. Iodide is a very weak base (conjugate of the strong acid HI), so it leaves readily. Hydroxide, amide, and fluoride are all much stronger bases and poor leaving groups.`
+          },
+          {
+            question: `In a reaction where methoxide ($CH_3O^-$) removes a beta-hydrogen from an alkyl halide, methoxide is functioning as a:`,
+            options: [`Nucleophile`, `Base`, `Leaving group`, `Catalyst`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Attacking carbon = nucleophile; removing a proton = base. Beta-H removal with loss of the leaving group is elimination, so methoxide is acting as a base (E2 pathway).`
+          }
+        ]
+      }
+    },
+    {
       id: 'sn1-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Core Concepts
@@ -93,9 +119,35 @@ On the MCAT, an alcohol + strong acid (HBr, $H_2SO_4$) passage is a signal that 
 
 **(b) The tosylate.** Converting the alcohol to a tosylate replaces OH with OTs. The tosylate anion is resonance-stabilized (charge spread over three oxygens of the sulfonate), so it is an excellent leaving group.
 
-**(c) SN2 by iodide.** Iodide performs SN2 at C1 → 1-iodobutane; C1 is not a stereocenter here. At a stereocenter, the two steps give one net inversion: (R)-2-butanol → tosylate (configuration retained, the C-O bond untouched) → $I^-$ SN2 → (S)-2-iodobutane.
-
-**Problem 3.** For R-Br + NaCN, tripling [NaCN] triples the rate, and tripling [R-Br] also triples the rate. The product is a nitrile.
+**(c) SN2 by iodide.** Iodide performs SN2 at C1 → 1-iodobutane; C1 is not a stereocenter here. At a stereocenter, the two steps give one net inversion: (R)-2-butanol → tosylate (configuration retained, the C-O bond untouched) → $I^-$ SN2 → (S)-2-iodobutane.`
+    },
+    {
+      id: 'sn1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Core Concepts** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which substrate is essentially incapable of undergoing SN2?`,
+            options: [`$CH_3Br$`, `$CH_3CH_2Br$`, `$(CH_3)_2CHBr$`, `$(CH_3)_3CBr$`],
+            correctAnswer: 3,
+            yield: 'ULTRA_HIGH',
+            explanation: `Tertiary substrates are too sterically hindered for backside attack. SN2 reactivity: methyl > 1° > 2° >> 3°. The tertiary substrate instead favors SN1/E1 (stable carbocation) or E2 with strong base.`
+          },
+          {
+            question: `Why does an alcohol fail to undergo substitution with NaBr alone, but react when HBr is used?`,
+            options: [`Protonated $-OH$ leaves as neutral water`, `HBr is a stronger nucleophile than $Br^-$`, `NaBr cannot dissolve in alcohols, so no bromide is present`, `HBr deprotonates the alcohol, activating it toward attack`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `$HO^-$ is a poor leaving group — far too strong a base to leave. Protonation by HBr converts -OH into $-OH_2^+$, which departs as neutral water — one of the most common MCAT setups for substitution on alcohols. Solubility is not the issue: dissolved bromide still cannot displace hydroxide. The nucleophile is $Br^-$ in both cases (neutral HBr is not a better nucleophile), and HBr protonates the alcohol rather than deprotonating it.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'sn1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** For R-Br + NaCN, tripling [NaCN] triples the rate, and tripling [R-Br] also triples the rate. The product is a nitrile.
 
 - **(a)** What rate law do the data give?
 - **(b)** Which mechanism is operating?
@@ -120,9 +172,9 @@ On the MCAT, an alcohol + strong acid (HBr, $H_2SO_4$) passage is a signal that 
 **(c) Benzylic resonance.** Benzyl bromide ionizes to a **benzylic cation**, its positive charge delocalized into the ring (shared over the ortho and para positions). Stabilized cation → faster ionization → faster solvolysis. When a "primary" substrate reacts by SN1, look for allylic or benzylic resonance.`
     },
     {
-      id: 'sn1-quiz1',
+      id: 'sn1-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**The Four Mechanisms: Core Concepts** 🎯`,
+      content: `**Quick check: Core Concepts** 🎯`,
       exercise: {
         questions: [
           {
@@ -133,39 +185,11 @@ On the MCAT, an alcohol + strong acid (HBr, $H_2SO_4$) passage is a signal that 
             explanation: `SN1 rate law is $\\text{rate} = k[\\text{RX}]$ — the slow step is ionization of the substrate, so the nucleophile concentration does not appear. In SN2, rate depends on both substrate and nucleophile. E2 is also second order (substrate and base) and gives an alkene, not a substitution product. The rate data are not ambiguous: zero order in nucleophile is exactly the signature of a unimolecular, carbocation pathway.`
           },
           {
-            question: `Which substrate is essentially incapable of undergoing SN2?`,
-            options: [`$CH_3Br$`, `$CH_3CH_2Br$`, `$(CH_3)_2CHBr$`, `$(CH_3)_3CBr$`],
-            correctAnswer: 3,
-            yield: 'ULTRA_HIGH',
-            explanation: `Tertiary substrates are too sterically hindered for backside attack. SN2 reactivity: methyl > 1° > 2° >> 3°. The tertiary substrate instead favors SN1/E1 (stable carbocation) or E2 with strong base.`
-          },
-          {
-            question: `Which is the best leaving group?`,
-            options: [`$F^-$`, `$HO^-$`, `$I^-$`, `$H_2N^-$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Good leaving groups are weak bases. Iodide is a very weak base (conjugate of the strong acid HI), so it leaves readily. Hydroxide, amide, and fluoride are all much stronger bases and poor leaving groups.`
-          },
-          {
             question: `A benzylic carbocation is unusually stable compared to an ordinary primary carbocation because of:`,
             options: [`Resonance delocalization into the ring`, `Stronger C-H bonds`, `Aromaticity of the cation itself`, `Hydrogen bonding with the solvent`],
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `Benzylic (and allylic) cations delocalize the positive charge by resonance into the adjacent pi system. This is why benzylic/allylic substrates can undergo SN1 even when they are formally primary. C-H bond strength has nothing to do with cation stability; the ring is aromatic, but the cation is not an aromatic ion itself, it borrows the ring's pi system; and solvent hydrogen bonding would stabilize any cation, so it cannot explain the benzylic advantage.`
-          },
-          {
-            question: `Why does an alcohol fail to undergo substitution with NaBr alone, but react when HBr is used?`,
-            options: [`Protonated $-OH$ leaves as neutral water`, `HBr is a stronger nucleophile than $Br^-$`, `NaBr cannot dissolve in alcohols, so no bromide is present`, `HBr deprotonates the alcohol, activating it toward attack`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `$HO^-$ is a poor leaving group — far too strong a base to leave. Protonation by HBr converts -OH into $-OH_2^+$, which departs as neutral water — one of the most common MCAT setups for substitution on alcohols. Solubility is not the issue: dissolved bromide still cannot displace hydroxide. The nucleophile is $Br^-$ in both cases (neutral HBr is not a better nucleophile), and HBr protonates the alcohol rather than deprotonating it.`
-          },
-          {
-            question: `In a reaction where methoxide ($CH_3O^-$) removes a beta-hydrogen from an alkyl halide, methoxide is functioning as a:`,
-            options: [`Nucleophile`, `Base`, `Leaving group`, `Catalyst`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Attacking carbon = nucleophile; removing a proton = base. Beta-H removal with loss of the leaving group is elimination, so methoxide is acting as a base (E2 pathway).`
           }
         ]
       }

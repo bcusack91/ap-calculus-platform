@@ -189,7 +189,7 @@ Never distribute $\\ln$ across addition: $\\ln(a + b) \\neq \\ln a + \\ln b$. Lo
       id: 'p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

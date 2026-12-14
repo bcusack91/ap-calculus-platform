@@ -135,7 +135,7 @@ Work can be negative, so power can be too. A force that points **opposite** the 
       content: `
 **Power Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A crane lifts a 500 kg load 20 m in 25 s. What is the average power output (in W)?
 
@@ -191,12 +191,12 @@ Use $g = 10$ $m/s^{2}$.
       id: 'wk5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Power** ✅
+**Part Check: Power** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A 70 kg person runs up a 5 m staircase in 4 s. Their average power output is approximately ($g = 10$ $m/s^{2}$):',
+            question: 'A 70 kg person runs up a 5 m staircase in 4 s. Their average power output is approximately ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '87.5 W',
               '3500 W',

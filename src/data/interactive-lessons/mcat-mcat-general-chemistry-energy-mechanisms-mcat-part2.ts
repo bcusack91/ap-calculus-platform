@@ -24,9 +24,12 @@ Termolecular steps are rare, because three particles seldom collide at the same 
 
 ## Rate-Determining Step (RDS)
 
-The **slowest elementary step** controls the overall rate. The rate law for the overall reaction reflects the stoichiometry of the RDS, once any intermediate in it is rewritten in terms of reactants (worked example below).
-
-## Checking a Proposed Mechanism
+The **slowest elementary step** controls the overall rate. The rate law for the overall reaction reflects the stoichiometry of the RDS, once any intermediate in it is rewritten in terms of reactants (worked example below).`
+    },
+    {
+      id: 'kin4-intro-2',
+      type: 'text' as const,
+      content: `## Checking a Proposed Mechanism
 
 1. Steps must sum to give the **overall balanced equation** (intermediates cancel)
 2. The rate law from the RDS must match the **experimentally determined rate law**
@@ -59,9 +62,54 @@ The **slowest elementary step** controls the overall rate. The rate law for the 
 
 **(c) Predicted rate law.** Step 1 is the RDS and elementary, bimolecular in NO₂, so rate $= k[\\text{NO}_2]^2$. CO reacts only after the bottleneck, so it does not appear.
 
-**(d) Consistency.** Yes: the steps sum to the overall equation from (a), and the predicted rate law from (c), $k[\\text{NO}_2]^2$, matches experiment. Consistent means supported, not proven.
-
-**Problem 2.** Proposed mechanism: Step 1 (fast, reversible; $k_1$ forward, $k_{-1}$ reverse) $\\text{NO} + \\text{Br}_2 \\rightleftharpoons \\text{NOBr}_2$; Step 2 (slow, $k_2$) $\\text{NOBr}_2 + \\text{NO} \\to 2\\text{NOBr}$.
+**(d) Consistency.** Yes: the steps sum to the overall equation from (a), and the predicted rate law from (c), $k[\\text{NO}_2]^2$, matches experiment. Consistent means supported, not proven.`
+    },
+    {
+      id: 'kin4-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Mechanisms, RDS & Catalysis** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A proposed mechanism has Step 1 (fast): $\\text{A} \\rightleftharpoons \\text{B}$ and Step 2 (slow): $\\text{B} + \\text{C} \\to \\text{D}$. What is the expected overall rate law?`,
+            options: [
+              `rate = $k[\\text{A}]$`,
+              `rate = $k[\\text{A}][\\text{C}]$`,
+              `rate = $k[\\text{B}][\\text{C}]$`,
+              `rate = $k[\\text{C}]$`
+            ],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `RDS is Step 2: rate = $k_2[\\text{B}][\\text{C}]$. But B is an intermediate — it must be expressed in terms of initial reactants. From Step 1 equilibrium: $K_1 = [\\text{B}]/[\\text{A}] = k_1/k_{-1}$ → $[\\text{B}] = K_1[\\text{A}]$. So rate = $k_2 K_1[\\text{A}][\\text{C}] = k_{\\text{obs}}[\\text{A}][\\text{C}]$. Rate = $\\mathbf{k[\\text{A}][\\text{C}]}$. Keeping $[\\text{B}]$ leaves an intermediate in the rate law; $k[\\text{A}]$ drops C, which enters the slow step; $k[\\text{C}]$ drops the A that sets $[\\text{B}]$.`
+          },
+          {
+            question: `Which of the following is an intermediate in the mechanism below?
+Step 1: A + B → C + D
+Step 2: C + E → F + A`,
+            options: [`A`, `B`, `C`, `D`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `An intermediate is **produced** in one step and **consumed** in another. C is produced in Step 1 and consumed in Step 2. Note that A is a catalyst (consumed in Step 1, regenerated in Step 2). B is a reactant that is only consumed, and D is a product that is only formed; both appear in the overall equation, $\\text{B} + \\text{E} \\to \\text{D} + \\text{F}$.`
+          },
+          {
+            question: `A proposed two-step mechanism gives the rate law rate = $k[\\text{X}]^2$, but the experimental rate law is rate = $k[\\text{X}]$. What can you conclude?`,
+            options: [
+              `The mechanism is confirmed`,
+              `The mechanism is inconsistent with the experimental data`,
+              `The rate law must come from the balanced equation`,
+              `The mechanism is valid because steps can be adjusted`
+            ],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `A valid mechanism must predict a rate law that **matches** the experimental rate law. Predicted rate = $k[\\text{X}]^2$, but observed = $k[\\text{X}]$. These are different — the proposed mechanism is **inconsistent** with experimental data and must be rejected. A mismatch can never confirm a mechanism; rate laws come from experiment, not the balanced equation; and a mechanism is judged as proposed, not rescued by adjusting it after the fact (a revised mechanism is a new proposal to test).`
+          }
+        ]
+      }
+    },
+    {
+      id: 'kin4-intro-3',
+      type: 'text' as const,
+      content: `**Problem 2.** Proposed mechanism: Step 1 (fast, reversible; $k_1$ forward, $k_{-1}$ reverse) $\\text{NO} + \\text{Br}_2 \\rightleftharpoons \\text{NOBr}_2$; Step 2 (slow, $k_2$) $\\text{NOBr}_2 + \\text{NO} \\to 2\\text{NOBr}$.
 
 - **(a)** What is the overall reaction, and which species is the intermediate?
 - **(b)** What rate law does the slow step give?
@@ -107,27 +155,14 @@ Enzymes are protein catalysts:
 |---------------|--------------------------|----------------|
 | Competitive | Unchanged | Increases (less apparent affinity) |
 | Noncompetitive | Decreases | Unchanged |
-| Uncompetitive | Decreases | Decreases |
-`
+| Uncompetitive | Decreases | Decreases |`
     },
     {
-      id: 'kin4-quiz',
+      id: 'kin4-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Mechanisms, RDS & Catalysis** 🎯`,
+      content: `**Quick check: Kinetics: Energy, Catalysis & Mechanisms** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A proposed mechanism has Step 1 (fast): $\\text{A} \\rightleftharpoons \\text{B}$ and Step 2 (slow): $\\text{B} + \\text{C} \\to \\text{D}$. What is the expected overall rate law?`,
-            options: [
-              `rate = $k[\\text{A}]$`,
-              `rate = $k[\\text{A}][\\text{C}]$`,
-              `rate = $k[\\text{B}][\\text{C}]$`,
-              `rate = $k[\\text{C}]$`
-            ],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `RDS is Step 2: rate = $k_2[\\text{B}][\\text{C}]$. But B is an intermediate — it must be expressed in terms of initial reactants. From Step 1 equilibrium: $K_1 = [\\text{B}]/[\\text{A}] = k_1/k_{-1}$ → $[\\text{B}] = K_1[\\text{A}]$. So rate = $k_2 K_1[\\text{A}][\\text{C}] = k_{\\text{obs}}[\\text{A}][\\text{C}]$. Rate = $\\mathbf{k[\\text{A}][\\text{C}]}$. Keeping $[\\text{B}]$ leaves an intermediate in the rate law; $k[\\text{A}]$ drops C, which enters the slow step; $k[\\text{C}]$ drops the A that sets $[\\text{B}]$.`
-          },
           {
             question: `In enzyme kinetics, a competitive inhibitor is added. How does this affect $V_{\\text{max}}$ and $K_m$?`,
             options: [
@@ -141,15 +176,6 @@ Enzymes are protein catalysts:
             explanation: `Competitive inhibitors compete with substrate for the active site. With excess substrate they can be overcome — so $V_{\\text{max}}$ is **unchanged**. However, more substrate is needed to reach $V_{\\text{max}}/2$, meaning $K_m$ **increases** (apparent affinity decreases). A lower $V_{\\text{max}}$ with $K_m$ unchanged is noncompetitive inhibition; a lower $K_m$ would mean the inhibitor helps substrate bind, which a competitor cannot do.`
           },
           {
-            question: `Which of the following is an intermediate in the mechanism below?
-Step 1: A + B → C + D
-Step 2: C + E → F + A`,
-            options: [`A`, `B`, `C`, `D`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `An intermediate is **produced** in one step and **consumed** in another. C is produced in Step 1 and consumed in Step 2. Note that A is a catalyst (consumed in Step 1, regenerated in Step 2). B is a reactant that is only consumed, and D is a product that is only formed; both appear in the overall equation, $\\text{B} + \\text{E} \\to \\text{D} + \\text{F}$.`
-          },
-          {
             question: `Platinum metal catalyzes the reaction $\\text{H}_2 + \\text{Cl}_2 \\to 2\\text{HCl}$. The reactant gases adsorb onto the solid Pt surface, react, and the product desorbs. This is an example of:`,
             options: [
               `Homogeneous catalysis`,
@@ -160,18 +186,6 @@ Step 2: C + E → F + A`,
             correctAnswer: 2,
             yield: 'MEDIUM',
             explanation: `The catalyst (solid Pt) and reactants (gases) are in different phases — solid and gas. This defines **heterogeneous catalysis**. Homogeneous catalysis needs catalyst and reactants in one phase, enzymatic catalysis needs a protein catalyst, and acid-base catalysis works by proton transfer, typically in solution; none fits a bare metal surface.`
-          },
-          {
-            question: `A proposed two-step mechanism gives the rate law rate = $k[\\text{X}]^2$, but the experimental rate law is rate = $k[\\text{X}]$. What can you conclude?`,
-            options: [
-              `The mechanism is confirmed`,
-              `The mechanism is inconsistent with the experimental data`,
-              `The rate law must come from the balanced equation`,
-              `The mechanism is valid because steps can be adjusted`
-            ],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `A valid mechanism must predict a rate law that **matches** the experimental rate law. Predicted rate = $k[\\text{X}]^2$, but observed = $k[\\text{X}]$. These are different — the proposed mechanism is **inconsistent** with experimental data and must be rejected. A mismatch can never confirm a mechanism; rate laws come from experiment, not the balanced equation; and a mechanism is judged as proposed, not rescued by adjusting it after the fact (a revised mechanism is a new proposal to test).`
           }
         ]
       }

@@ -268,7 +268,7 @@ Classify each substance as **strong**, **weak**, or **non** (electrolyte).
       id: 'ni1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Molecular Equations** ✅
+**Part Check: Molecular Equations** ✅
       `,
       exercise: {
         questions: [

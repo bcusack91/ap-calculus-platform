@@ -28,7 +28,7 @@ const questions: EntranceQuizQuestion[] = [
   { id: 'alg1-ent-5b', question: 'What does it mean graphically when a system of equations has no solution?', options: ['The lines intersect at the origin', 'The lines are parallel (never intersect)', 'The lines are the same line', 'The lines intersect at two points'], correctIndex: 1, explanation: 'A system with no solution means the lines are parallel — they have the same slope but different y-intercepts and never cross.', partNumber: 5, partTitle: 'Systems of Equations' },
 
   // Part 6: Polynomials & Factoring
-  { id: 'alg1-ent-6a', question: 'Factor completely: $x^{2}$ − 9', options: ['$(x - 3)^{2}$', '(x + 3)(x − 3)', '(x − 9)(x + 1)', '(x + 9)(x − 1)'], correctIndex: 1, explanation: '$x^{2}$ − 9 is a difference of squares: $a^{2}$ − $b^{2}$ = (a + b)(a − b), so $x^{2}$ − 9 = (x + 3)(x − 3).', partNumber: 6, partTitle: 'Polynomials & Factoring' },
+  { id: 'alg1-ent-6a', question: 'Factor completely: $x^{2}$ − 9', options: ['$(x - 3)^{2}$', '$(x + 3)(x - 3)$', '$(x - 9)(x + 1)$', '$(x + 9)(x - 1)$'], correctIndex: 1, explanation: '$x^{2}$ − 9 is a difference of squares: $a^{2}$ − $b^{2}$ = (a + b)(a − b), so $x^{2}$ − 9 = (x + 3)(x − 3).', partNumber: 6, partTitle: 'Polynomials & Factoring' },
   { id: 'alg1-ent-6b', question: 'Factor: $x^{2}$ + 5x + 6', options: ['(x + 1)(x + 6)', '(x + 2)(x + 3)', '(x + 5)(x + 1)', '(x − 2)(x − 3)'], correctIndex: 1, explanation: 'Find two numbers that multiply to 6 and add to 5: 2 × 3 = 6 and 2 + 3 = 5. So $x^{2}$ + 5x + 6 = (x + 2)(x + 3).', partNumber: 6, partTitle: 'Polynomials & Factoring' },
 
   // Part 7: Quadratics & Functions Intro

@@ -1,8 +1,11 @@
+import { blockDesignFig } from './stats-figures'
+
 export const apStatsExpDesignPart3Data = {
   topicSlug: 'experimental-design-apstats',
   sections: [
     {
       id: 'experimentaldesign-p3-intro',
+      figure: blockDesignFig,
       type: 'text' as const,
       content: `# 🧱 Blocking
 

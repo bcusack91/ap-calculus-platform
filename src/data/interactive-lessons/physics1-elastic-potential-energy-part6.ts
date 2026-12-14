@@ -1,3 +1,5 @@
+import { springRampFig } from './physics1-figures'
+
 export const physics1ElasticPotentialEnergyPart6Data = {
   topicSlug: 'elastic-potential-energy',
   sections: [
@@ -35,6 +37,7 @@ $$\\frac{1}{2}mv_i^2 + mgh_i + \\frac{1}{2}kx_i^2 = \\frac{1}{2}mv_f^2 + mgh_f +
     {
       id: 'ep6-worked-example',
       type: 'text' as const,
+      figure: springRampFig,
       content: `
 ## Worked Example: Spring Launcher on a Ramp
 
@@ -75,7 +78,7 @@ $$d = 4 \\text{ m up the ramp}$$
             explanation: '$\\frac{1}{2}mv^2 = \\frac{1}{2}kx^2$. $\\frac{1}{2}(2)(9) = \\frac{1}{2}(200)x^2$. $9 = 100x^2$. $x^2 = 0.09$. $x = 0.30$ m. Stopping at $x^2 = 0.09$ forgets the square root; dropping the $\\frac{1}{2}$ on only one side gives 0.21 m or 0.42 m.'
           },
           {
-            question: 'A spring ($k = 800$ N/m) compressed by 0.1 m launches a 0.4 kg ball vertically. The ball rises to a maximum height of ($g = 10$ $m/s^{2}$):',
+            question: 'A spring ($k = 800$ N/m) compressed by 0.1 m launches a 0.4 kg ball vertically. The ball rises to a maximum height of ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '10 m',
               '1.0 m',
@@ -86,7 +89,7 @@ $$d = 4 \\text{ m up the ramp}$$
             explanation: '$\\frac{1}{2}kx^2 = mgh$. $\\frac{1}{2}(800)(0.01) = 0.4(10)h$. $4 = 4h$. $h = 1.0$ m. Dropping the $\\frac{1}{2}$ gives 2.0 m, leaving out $g$ gives 10 m, and using the force $kx$ instead of the energy gives 20 m.'
           },
           {
-            question: 'A 1 kg block is dropped from 2 m above a vertical spring ($k = 1000$ N/m, $g = 10$ $m/s^{2}$). The maximum compression of the spring is closest to:',
+            question: 'A 1 kg block is dropped from 2 m above a vertical spring ($k = 1000$ N/m, $g = 10$ $\\text{m/s}^{2}$). The maximum compression of the spring is closest to:',
             options: [
               '0.15 m',
               '0.20 m',
@@ -105,7 +108,7 @@ $$d = 4 \\text{ m up the ramp}$$
       content: `
 **Workshop Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A spring ($k = 480$ N/m) compressed by 0.05 m launches a 0.3 kg ball on a frictionless horizontal surface. What is the ball\'s speed (in m/s)?
 
@@ -134,25 +137,25 @@ Use $g = 10$ $m/s^{2}$.
         dropdowns: [
           {
             label: 'A ball launched by a spring on a horizontal surface: the energy conversion is:',
-            options: ['KE → PE_s', 'PE_s → KE', 'PE_g → KE', 'KE → PE_g'],
+            options: ['KE → $\\text{PE}_s$', '$\\text{PE}_s$ → KE', '$\\text{PE}_g$ → KE', 'KE → $\\text{PE}_g$'],
             correctIndex: 1,
             explanation: 'The spring releases its stored energy, converting $PE_s$ to $KE$ of the ball.'
           },
           {
             label: 'A ball sliding into and compressing a spring: the energy conversion is:',
-            options: ['PE_s → KE', 'KE → PE_s', 'KE → PE_g', 'PE_g → PE_s'],
+            options: ['$\\text{PE}_s$ → KE', 'KE → $\\text{PE}_s$', 'KE → $\\text{PE}_g$', '$\\text{PE}_g$ → $\\text{PE}_s$'],
             correctIndex: 1,
             explanation: 'The ball\'s KE is stored as spring PE as the spring compresses.'
           },
           {
             label: 'A ball dropped onto a vertical spring: the energy conversion is:',
-            options: ['PE_g → KE only', 'PE_g → PE_s', 'PE_s → PE_g', 'KE → PE_g'],
+            options: ['$\\text{PE}_g$ → KE only', '$\\text{PE}_g$ → $\\text{PE}_s$', '$\\text{PE}_s$ → $\\text{PE}_g$', 'KE → $\\text{PE}_g$'],
             correctIndex: 1,
             explanation: 'At maximum compression, all gravitational PE has converted to spring PE (KE = 0 at that instant).'
           },
           {
             label: 'A spring launches a ball against friction. Some energy becomes:',
-            options: ['PE_g', 'More PE_s', 'Thermal energy', 'Sound only'],
+            options: ['$\\text{PE}_g$', 'More $\\text{PE}_s$', 'Thermal energy', 'Sound only'],
             correctIndex: 2,
             explanation: 'Friction converts mechanical energy to thermal energy: $PE_s \\to KE \\to E_{\\text{thermal}}$.'
           }
@@ -163,12 +166,12 @@ Use $g = 10$ $m/s^{2}$.
       id: 'ep6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Spring Workshop** ✅
+**Part Check: Spring Workshop** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A 0.5 kg block is launched by a spring ($k = 200$ N/m, compressed 0.2 m) up a frictionless $30°$ incline. How far along the incline does it travel ($g = 10$ $m/s^{2}$)?',
+            question: 'A 0.5 kg block is launched by a spring ($k = 200$ N/m, compressed 0.2 m) up a frictionless $30°$ incline. How far along the incline does it travel ($g = 10$ $\\text{m/s}^{2}$)?',
             options: [
               '0.8 m',
               '1.6 m',

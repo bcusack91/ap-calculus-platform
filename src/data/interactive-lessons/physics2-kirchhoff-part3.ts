@@ -175,7 +175,7 @@ A single loop contains:
       id: 'kl3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

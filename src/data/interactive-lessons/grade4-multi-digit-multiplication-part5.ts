@@ -42,7 +42,7 @@ $24 \\times 28 = 24(20) + 24(8) = 480 + 192 = 672$ ✅
                               "$6 \\times 14$",
                               "$6 + 14$",
                               "$14 - 6$",
-                              "$14 ÷ 6$"
+                              "$14 \\div 6$"
                     ],
                     "correctAnswer": 0,
                     "explanation": "\"Each shelf has 14\" means multiply: 6 × 14."

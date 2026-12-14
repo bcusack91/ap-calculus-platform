@@ -73,6 +73,28 @@ The first section is a **setup**. Before any conflict appears, the story plants 
 `
     },
     {
+      id: 'englitsh4-before-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The repetition in Laura's thought "Not a bit, not an atom" chiefly suggests`,
+            options: [
+              `an insistence so emphatic that it invites the reader to doubt it`,
+              `a calm certainty that the story will go on to confirm in the end`,
+              `her irritation at the workmen for being slow to raise the marquee`,
+              `the narrator's direct statement of the story's central theme`
+            ],
+            correctAnswer: 0,
+            explanation: `Protesting twice that she feels no class distinctions makes the claim sound like a performance, which fits the lesson's note that the story plants a value it will test. Calm certainty misreads both the tone and the setup, since the claim is one the story will challenge.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh4-event',
       type: 'text' as const,
       content: `

@@ -1,3 +1,5 @@
+import { parallelWiresFig } from './physicsc-em-figures'
+
 export const physCEMMagForcePart4Data = {
   topicSlug: "magnetic-forces-physics-c-em",
   sections: [
@@ -74,6 +76,7 @@ $$\\vec{L}_{\\text{net}} = 2R\\hat{x} \\quad \\Rightarrow \\quad \\vec{F} = I(2R
     {
       id: 'magf4-parallel',
       type: 'text' as const,
+      figure: parallelWiresFig,
       content: `### Force Between Parallel Wires
 
 Two long parallel wires separated by distance $d$, carrying currents $I_1$ and $I_2$:

@@ -244,7 +244,7 @@ $g(x) = -f(x + 2) + 4$ passes through the point $(1, 6)$. Recover the matching p
       id: 'p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

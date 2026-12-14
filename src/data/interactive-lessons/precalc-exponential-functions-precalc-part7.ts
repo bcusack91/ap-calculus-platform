@@ -191,7 +191,7 @@ $1.25 = (1.01127)^t \\implies t = \\frac{\\ln 1.25}{\\ln 1.01127} \\approx \\fra
       id: 'p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Exponential Functions** ✅
+**Part Check: Exponential Functions** ✅
       `,
       exercise: {
         questions: [

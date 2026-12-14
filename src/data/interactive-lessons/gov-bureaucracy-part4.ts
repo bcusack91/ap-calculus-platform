@@ -19,7 +19,7 @@ export const govBureaucracyPart4Data = {
 | Bureaucracy × Interest groups + media |
 | Bureaucracy × Federalism |
 
-> 🔑 Key idea: The federal bureaucracy SITS AT THE CENTER of multiple cross-branch interactions. Congress CREATES + FUNDS + OVERSEES agencies; President APPOINTS + DIRECTS via OMB + executive orders; Courts REVIEW agency action when affected parties sue; Interest groups + media engage through IRON TRIANGLES + ISSUE NETWORKS; State/local governments execute many federal programs through GRANT-IN-AID arrangements.
+> 🔑 Key idea: The bureaucracy sits where every other part of the political system meets. Congress creates, funds and oversees agencies; the president appoints their leaders and directs them through the Office of Management and Budget and executive orders; courts review agency actions when affected parties sue; interest groups and the media try to shape agency decisions; and state and local governments carry out many federal programs with federal grants.
       `
     },
     {
@@ -47,11 +47,11 @@ Congress's relationships with agencies:
 | Tool | Description |
 |---|---|
 | **APPOINTMENT + REMOVAL** | President nominates ~1,200 PAS positions; appoints another ~3,000-4,000 political officials; can remove most political appointees AT WILL |
-| **EXECUTIVE ORDERS + MEMORANDA** | Direct agencies on policy (within statutory limits); president can REVERSE prior EOs (Biden Day 1 = 17 EOs reversing Trump policies; Trump Day 1 2025 = 26+ EOs reversing Biden) |
+| **EXECUTIVE ORDERS + MEMORANDA** | Direct agencies on policy (within statutory limits); president can REVERSE prior EOs (both Biden in 2021 and Trump in 2025 used first-day executive actions to reverse many of their predecessor's policies) |
 | **OMB CONTROL** | Office of Management and Budget (part of the Executive Office of the President) reviews agency budget requests + major regulations so they match the president's agenda |
 | **AGENDA SETTING** | President prioritizes administration goals + signals to agencies through speeches, memoranda, executive actions |
-| **REORGANIZATION** | Limited authority to reorganize (Reorganization Act expired 1984); Trump Executive Reorganization (2017-2020) reduced regulations + restructured |
-| **PARDON POWER** | Can pardon individuals subject to agency criminal referrals (e.g., Trump pardons of immigration officials) |
+| **REORGANIZATION** | Limited authority to reorganize (Reorganization Act expired 1984); presidents can propose restructuring, but most major reorganizations now need an act of Congress |
+| **PARDON POWER** | Can pardon people convicted of federal crimes, including cases that began as agency criminal referrals |
 | **EXECUTIVE PRIVILEGE** | Can shield communications + advice from disclosure (US v. Nixon 1974 qualified) |
 
 ## Bureaucracy × Courts
@@ -61,8 +61,68 @@ Congress's relationships with agencies:
 | **LAWSUITS OVER STATUTORY AUTHORITY** | Affected parties may sue, arguing an agency rule goes beyond what Congress authorized; courts can set the rule aside |
 | **CONSTITUTIONAL CHALLENGES** | Suits challenge agency action under 1st Am, 4th Am, 5th Am, due process, etc.; e.g., suits against Trump immigration orders |
 | **VACATUR + REMAND** | Court can VACATE agency action (set aside) + REMAND to agency for further proceedings |
-| **NATIONWIDE INJUNCTIONS** | Single district court can enjoin agency action nationwide (controversial; growing use 2017+; *Trump v. CASA* 2025 limited) |
-
+| **NATIONWIDE INJUNCTIONS** | Single district court can enjoin agency action nationwide (debated; used against administrations of both parties since 2017; *Trump v. CASA* (2025) limited universal injunctions) |
+      `
+    },
+    {
+      id: 'govburea4-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes how Congress oversees the federal bureaucracy?",
+            options: [
+              "Congress uses appropriations, reauthorizations, oversight hearings and Senate confirmation to monitor and shape agencies",
+              "Congress uses executive orders, pardons, signing statements and recess appointments to monitor and shape agencies",
+              "Congress uses judicial review, injunctions, and advisory opinions to strike down agency rules it dislikes",
+              "Congress relies on the President to oversee agencies, holding hearings only during impeachment proceedings"
+            ],
+            correctAnswer: 0,
+            explanation: 'Congressional oversight tools: (1) APPROPRIATIONS — annual + supplemental funding via 12 bills; "power of the purse"; (2) AUTHORIZATION — periodic reauthorization (FAA ~5yr); (3) OVERSIGHT HEARINGS — ~3,000+/yr; (4) GAO investigations; (5) CASEWORK; (6) CONFIRMATION — ~1,200 PAS; (7) SUBPOENAS + CONTEMPT; (8) STATUTORY OVERRIDE. Executive orders, pardons and signing statements are presidential tools; judicial review belongs to the courts.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govburea4-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Congress's ability to check the bureaucracy by appropriating or withholding funds is called the power of the ___.",
+            answer: 'purse',
+            acceptableAnswers: ['purse', 'power of the purse', 'the purse'],
+            hint: 'EK 2.14.A.1 — the money tool.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govburea4-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each oversight mechanism to the branch of government that exercises it.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Annual appropriations + oversight hearings + GAO investigations + Senate confirmation of agency heads: ___",
+            options: ['Congress', 'President', 'Courts', 'Interest groups']
+          },
+          {
+            label: "Rulings that an agency rule exceeds its statute or violates the Constitution: ___",
+            options: ['Congress', 'President', 'Courts', 'Interest groups']
+          }
+        ],
+        correctAnswers: ['Congress', 'Courts'],
+        hint1: 'Congress = create + fund + oversee; appropriations + GAO + hearings + subpoenas + statutory override.',
+        hint2: 'Courts = review + interpret; they act only when someone sues over an agency action.'
+      }
+    },
+    {
+      id: 'govburea4-content-2',
+      type: 'text' as const,
+      content: `
 ## Bureaucracy × Interest Groups + Media
 
 | Channel | Description |
@@ -89,26 +149,15 @@ The federal bureaucracy implements MANY federal programs through state + local g
 | **STATE IMPLEMENTATION OF FEDERAL LAW** | Many federal programs administered by state agencies (e.g., state OSHA-equivalents, state environmental agencies for Clean Water Act permits) |
 | **INTERGOVERNMENTAL LOBBYING** | National Governors Association, US Conference of Mayors, NACo (National Association of Counties) lobby federal agencies |
 
-> 🔑 Key takeaway: Bureaucracy = nexus of cross-branch interactions — Congress (creation + appropriations + oversight hearings + confirmation), President (appointments + EOs + OMB + reorganization), Courts (lawsuits over statutory authority + constitutional challenges), interest groups + media (notice-and-comment + revolving door + iron triangles + issue networks + capture), federalism (categorical/block grants + mandates + crossover sanctions + preemption + cooperative federalism + state implementation).
+> 🔑 Key takeaway: No single branch controls the bureaucracy. Congress holds the purse, writes the statutes that limit agency discretion, and holds oversight hearings; the president controls appointments and sets priorities; courts decide whether agencies stayed within their legal authority. Outside government, interest groups work through iron triangles and issue networks, and states administer much federal policy through grants and mandates. This web of checks is why an agency's actual behavior often reflects compromise among several principals.
       `
     },
     {
-      id: 'govburea4-quiz',
+      id: 'govburea4-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes how Congress oversees the federal bureaucracy?",
-            options: [
-              "Congress uses appropriations, reauthorizations, oversight hearings and Senate confirmation to monitor and shape agencies",
-              "Congress uses executive orders, pardons, signing statements and recess appointments to monitor and shape agencies",
-              "Congress uses judicial review, injunctions, and advisory opinions to strike down agency rules it dislikes",
-              "Congress relies on the President to oversee agencies, holding hearings only during impeachment proceedings"
-            ],
-            correctAnswer: 0,
-            explanation: 'Congressional oversight tools: (1) APPROPRIATIONS — annual + supplemental funding via 12 bills; "power of the purse"; (2) AUTHORIZATION — periodic reauthorization (FAA ~5yr); (3) OVERSIGHT HEARINGS — ~3,000+/yr; (4) GAO investigations; (5) CASEWORK; (6) CONFIRMATION — ~1,200 PAS; (7) SUBPOENAS + CONTEMPT; (8) STATUTORY OVERRIDE. Executive orders, pardons and signing statements are presidential tools; judicial review belongs to the courts.'
-          },
           {
             question: "Which best describes the IRON TRIANGLE concept and its modern variant ISSUE NETWORKS?",
             options: [
@@ -124,17 +173,11 @@ The federal bureaucracy implements MANY federal programs through state + local g
       }
     },
     {
-      id: 'govburea4-input',
+      id: 'govburea4-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
-          {
-            prompt: "Congress's ability to check the bureaucracy by appropriating or withholding funds is called the power of the ___.",
-            answer: 'purse',
-            acceptableAnswers: ['purse', 'power of the purse', 'the purse'],
-            hint: 'EK 2.14.A.1 — the money tool.'
-          },
           {
             prompt: "Term for a temporary coalition of groups, experts, and officials that forms to promote a common issue or agenda.",
             answer: 'issue network',
@@ -151,28 +194,18 @@ The federal bureaucracy implements MANY federal programs through state + local g
       }
     },
     {
-      id: 'govburea4-dropdown',
+      id: 'govburea4-dropdown-2',
       type: 'dropdown-select' as const,
       content: `**Match each oversight mechanism to the branch of government that exercises it.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Annual appropriations + oversight hearings + GAO investigations + Senate confirmation of agency heads: ___",
-            options: ['Congress', 'President', 'Courts', 'Interest groups']
-          },
-          {
             label: "Appointments + executive orders + OMB budget review + reorganization authority: ___",
-            options: ['Congress', 'President', 'Courts', 'Interest groups']
-          },
-          {
-            label: "Rulings that an agency rule exceeds its statute or violates the Constitution: ___",
             options: ['Congress', 'President', 'Courts', 'Interest groups']
           }
         ],
-        correctAnswers: ['Congress', 'President', 'Courts'],
-        hint1: 'Congress = create + fund + oversee; appropriations + GAO + hearings + subpoenas + statutory override.',
-        hint2: 'President = appoint + direct + restructure; nominations + EOs + OMB + reorganization.',
-        hint3: 'Courts = review + interpret; they act only when someone sues over an agency action.'
+        correctAnswers: ['President'],
+        hint1: 'President = appoint + direct + restructure; nominations + EOs + OMB + reorganization.'
       }
     },
     {

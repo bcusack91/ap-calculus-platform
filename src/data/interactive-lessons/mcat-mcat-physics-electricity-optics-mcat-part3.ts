@@ -17,9 +17,12 @@ Mirrors form images by reflection; refraction forms them too, and the same two e
 - **Converging** (convex, thicker in the middle): $f > 0$. Brings parallel rays to a real focus.
 - **Diverging** (concave, thinner in the middle): $f < 0$. Spreads parallel rays as if from a virtual focus.
 
-Note the vocabulary flip from Part 2: here the CONVEX element is the converging one. Ray diagrams use three principal rays, as in Part 2, except that the third passes straight through the middle of the lens: parallel → through the far $F$; through the near $F$ → parallel; through the middle → undeviated.
-
-### Thin-Lens Equation
+Note the vocabulary flip from Part 2: here the CONVEX element is the converging one. Ray diagrams use three principal rays, as in Part 2, except that the third passes straight through the middle of the lens: parallel → through the far $F$; through the near $F$ → parallel; through the middle → undeviated.`
+    },
+    {
+      id: 'opt3-intro-2',
+      type: 'text' as const,
+      content: `### Thin-Lens Equation
 
 Same machinery as in Part 2:
 
@@ -53,6 +56,36 @@ Cornea plus crystalline lens (about $+60$ D combined, cornea doing most of it) f
 Memory anchor: the SIGN of the prescription names the problem — negative diopters = myopia, positive = hyperopia/presbyopia.`
     },
     {
+      id: 'opt3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Thin Lenses, Diopters & the Eye** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A converging lens has a focal length of $25\\;\\text{cm}$. Its power is:`,
+            options: [`$+25\\;\\text{D}$`, `$+0.04\\;\\text{D}$`, `$+4\\;\\text{D}$`, `$+0.25\\;\\text{D}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Convert to meters first: $P = 1/f = 1/0.25 = +4\\;\\text{D}$. Forgetting the unit conversion gives $0.04$, quoting the focal length in meters without taking the reciprocal gives $0.25$, and $25$ is the focal length in centimeters. The sign is positive because the lens converges.`
+          },
+          {
+            question: `Nearsightedness (myopia) is corrected with:`,
+            options: [`A diverging lens of negative power`, `A converging lens of positive power`, `A plane mirror`, `A lens of zero power but high index`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The myopic eye focuses distant light in FRONT of the retina; a diverging (minus) lens weakens the system so the focus lands on the retina. Converging lenses correct hyperopia and presbyopia. A lens of zero power cannot move the focus, whatever its index, and a plane mirror redirects light away from the eye rather than refocusing it.`
+          },
+          {
+            question: `Two thin lenses in contact have powers $+3\\;\\text{D}$ and $-1\\;\\text{D}$. The focal length of the combination is:`,
+            options: [`$2\\;\\text{m}$`, `$0.33\\;\\text{m}$`, `$0.5\\;\\text{m}$`, `$0.25\\;\\text{m}$`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Powers add for lenses in contact: $P = 3 - 1 = +2\\;\\text{D}$, so $f = 1/P = 0.5\\;\\text{m}$. $2\\;\\text{m}$ reads the power as the focal length, $0.33\\;\\text{m}$ ignores the diverging lens, and $0.25\\;\\text{m}$ adds the magnitudes ($3 + 1 = 4\\;\\text{D}$). Working in focal lengths directly would require reciprocals — diopters exist to avoid that.`
+          }
+        ]
+      }
+    },
+    {
       id: 'opt3-worked',
       type: 'text' as const,
       content: `### Worked Example — Projector Geometry
@@ -84,25 +117,11 @@ Memory anchor: the SIGN of the prescription names the problem — negative diopt
 **(c) Read it.** $P = -2\\;\\text{D}$ ($f = -0.5\\;\\text{m}$): a diverging lens, negative power, exactly the sign myopia demands. A $+2$ D answer choice is the trap for the farsighted case.`
     },
     {
-      id: 'opt3-quiz1',
+      id: 'opt3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Thin Lenses, Diopters & the Eye** 🎯`,
+      content: `**Quick check: Projector Geometry** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A converging lens has a focal length of $25\\;\\text{cm}$. Its power is:`,
-            options: [`$+25\\;\\text{D}$`, `$+0.04\\;\\text{D}$`, `$+4\\;\\text{D}$`, `$+0.25\\;\\text{D}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Convert to meters first: $P = 1/f = 1/0.25 = +4\\;\\text{D}$. Forgetting the unit conversion gives $0.04$, quoting the focal length in meters without taking the reciprocal gives $0.25$, and $25$ is the focal length in centimeters. The sign is positive because the lens converges.`
-          },
-          {
-            question: `Nearsightedness (myopia) is corrected with:`,
-            options: [`A diverging lens of negative power`, `A converging lens of positive power`, `A plane mirror`, `A lens of zero power but high index`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The myopic eye focuses distant light in FRONT of the retina; a diverging (minus) lens weakens the system so the focus lands on the retina. Converging lenses correct hyperopia and presbyopia. A lens of zero power cannot move the focus, whatever its index, and a plane mirror redirects light away from the eye rather than refocusing it.`
-          },
           {
             question: `An object placed at exactly TWICE the focal length of a converging lens forms an image that is:`,
             options: [`Virtual, upright, and enlarged, on the object's side`, `Real, inverted, and the same size, at $2f$ on the other side`, `Real, upright, and reduced, between $f$ and $2f$`, `At infinity, since the rays leave the lens parallel`],
@@ -116,13 +135,6 @@ Memory anchor: the SIGN of the prescription names the problem — negative diopt
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `Inside the focal length the lens cannot form a real image; instead it yields a virtual, UPRIGHT, enlarged one on the object's side — the only upright option a single converging lens offers.`
-          },
-          {
-            question: `Two thin lenses in contact have powers $+3\\;\\text{D}$ and $-1\\;\\text{D}$. The focal length of the combination is:`,
-            options: [`$2\\;\\text{m}$`, `$0.33\\;\\text{m}$`, `$0.5\\;\\text{m}$`, `$0.25\\;\\text{m}$`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Powers add for lenses in contact: $P = 3 - 1 = +2\\;\\text{D}$, so $f = 1/P = 0.5\\;\\text{m}$. $2\\;\\text{m}$ reads the power as the focal length, $0.33\\;\\text{m}$ ignores the diverging lens, and $0.25\\;\\text{m}$ adds the magnitudes ($3 + 1 = 4\\;\\text{D}$). Working in focal lengths directly would require reciprocals — diopters exist to avoid that.`
           }
         ]
       }

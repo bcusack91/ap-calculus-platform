@@ -55,6 +55,28 @@ Sorting sources by **which part of the question they speak to** is the first ste
 `
     },
     {
+      id: 'englangs2-question-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which position best responds to a prompt asking for "the extent to which" cities should prioritize parks in their most crowded neighborhoods?`,
+            options: [
+              `Cities should build parks, since green space improves health and safety`,
+              `Parks bring both benefits and costs to a city's most crowded neighborhoods`,
+              `Crowded areas should come first, but only if new parks protect tenants`,
+              `Cities should not build parks, since the money could fund housing instead`
+            ],
+            correctAnswer: 2,
+            explanation: `"The extent to which" invites a position on a scale, such as "first, but not only" or "only when," and this answer gives a qualified priority. Saying parks bring benefits and costs takes no position at all, and the plain yes and no answers ignore the scale.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs2-intro-line',
       type: 'text' as const,
       content: `
@@ -69,7 +91,12 @@ Each source in a set begins with an identifying note: author, title, publication
 | **Publication or venue** | Intended audience | Who was meant to read or hear this, and what did they already believe? |
 | **Date** | Context and currency | What did people know, and what was happening, when this appeared? |
 | **Genre** | Purpose and evidence type | Is this a lecture, a memoir, journalism, a report, a data table? |
-
+`
+    },
+    {
+      id: 'englangs2-intro-line-2',
+      type: 'text' as const,
+      content: `
 ### Predicting From Introduction Lines
 
 Here are the introduction lines for the six-source set this topic uses in Parts 3–6. Four are real historical texts; two are **practice sources written for this lesson**.
@@ -192,7 +219,12 @@ The limits column is what separates a synthesis writer from a summarizer. A limi
 - **Date:** conditions, science, or costs that have changed
 - **Evidence type:** an anecdote standing in for a pattern
 - **Silence:** a part of the question the source never addresses
-
+`
+    },
+    {
+      id: 'englangs2-log-2',
+      type: 'text' as const,
+      content: `
 ## Positions Are a Spectrum
 
 | Position | Signal words in the source | Example |

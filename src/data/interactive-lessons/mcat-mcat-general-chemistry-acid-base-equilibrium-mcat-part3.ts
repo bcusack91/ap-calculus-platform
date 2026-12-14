@@ -39,9 +39,40 @@ $$\\text{OH}^- + \\text{HA} \\to \\text{A}^- + \\text{H}_2\\text{O}$$
 
 $$\\text{pH} = 4.74 + \\log\\frac{0.08}{0.12} = 4.74 + (\\log 2 - \\log 3) = 4.74 - 0.18 = 4.56$$
 
-**(d) Without the buffer.** In water $[\\text{H}^+] = 0.020$ M, so $\\text{pH} = 2 - \\log 2 = 1.70$: a drop of more than 5 units from pH 7, against 0.18 units for the buffer.
-
-**Problem 2.** The same $0.020$ mol HCl is added instead to one litre of a weaker buffer: $0.010$ mol acetic acid and $0.010$ mol sodium acetate ($\\text{p}K_a = 4.74$).
+**(d) Without the buffer.** In water $[\\text{H}^+] = 0.020$ M, so $\\text{pH} = 2 - \\log 2 = 1.70$: a drop of more than 5 units from pH 7, against 0.18 units for the buffer.`
+    },
+    {
+      id: 'ab3-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Buffers & Physiological Chemistry** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A buffer contains 0.20 mol acetic acid and 0.20 mol sodium acetate ($pK_{a}$ = 4.74). When 0.010 mol NaOH is added, which component changes and in which direction?`,
+            options: [
+              `[HA] decreases, [$A^{-}$] increases`,
+              `[HA] increases, [$A^{-}$] decreases`,
+              `Both [HA] and [$A^{-}$] decrease`,
+              `Both [HA] and [$A^{-}$] increase`
+            ],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `$\\text{OH}^- + \\text{HA} \\to \\text{A}^- + \\text{H}_2\\text{O}$. Adding NaOH converts weak acid to conjugate base: $[\\text{HA}]$ **decreases** and $[\\text{A}^-]$ **increases**, by the same amount. The new ratio = 0.21/0.19, and pH = 4.74 + log(0.21/0.19) ≈ 4.78 — barely changed. The buffer does not make the base vanish; it turns one component into the other.`
+          },
+          {
+            question: `One litre of a buffer holds 0.30 mol HA and 0.10 mol $\\text{A}^-$ ($\\text{p}K_a = 5.00$). After 0.10 mol NaOH is added and reacts completely, what is the pH?`,
+            options: [`$4.52$`, `$5.48$`, `$5.00$`, `$13.00$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The added $\\text{OH}^-$ converts 0.10 mol HA into $\\text{A}^-$, leaving 0.20 mol HA and 0.20 mol $\\text{A}^-$. Equal amounts make the log term zero, so $\\text{pH} = \\text{p}K_a = 5.00$. A pH of 4.52 is the starting value, before the base reacts; 5.48 flips the ratio; 13.00 treats the NaOH as if no buffer were present.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ab3-intro-2',
+      type: 'text' as const,
+      content: `**Problem 2.** The same $0.020$ mol HCl is added instead to one litre of a weaker buffer: $0.010$ mol acetic acid and $0.010$ mol sodium acetate ($\\text{p}K_a = 4.74$).
 
 - **(a)** How much $\\text{A}^-$ is there to absorb the added $\\text{H}^+$?
 - **(b)** What is left in solution after the reaction?
@@ -90,27 +121,14 @@ Normal blood: $\\text{pH} = 7.40$, $[\\text{HCO}_3^-] = 24\\text{ mM}$, $P_{\\te
 | Respiratory acidosis | ↓ | ↑$\\text{CO}_2$ | Kidney retains $\\text{HCO}_3^-$ |
 | Respiratory alkalosis | ↑ | ↓$\\text{CO}_2$ | Kidney excretes $\\text{HCO}_3^-$ |
 | Metabolic acidosis | ↓ | ↓$\\text{HCO}_3^-$ | Hyperventilation |
-| Metabolic alkalosis | ↑ | ↑$\\text{HCO}_3^-$ | Hypoventilation |
-`
+| Metabolic alkalosis | ↑ | ↑$\\text{HCO}_3^-$ | Hypoventilation |`
     },
     {
-      id: 'ab3-quiz',
+      id: 'ab3-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Buffers & Physiological Chemistry** 🎯`,
+      content: `**Quick check: Acids, Bases & Buffers** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A buffer contains 0.20 mol acetic acid and 0.20 mol sodium acetate ($pK_{a}$ = 4.74). When 0.010 mol NaOH is added, which component changes and in which direction?`,
-            options: [
-              `[HA] decreases, [$A^{-}$] increases`,
-              `[HA] increases, [$A^{-}$] decreases`,
-              `Both [HA] and [$A^{-}$] decrease`,
-              `Both [HA] and [$A^{-}$] increase`
-            ],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `$\\text{OH}^- + \\text{HA} \\to \\text{A}^- + \\text{H}_2\\text{O}$. Adding NaOH converts weak acid to conjugate base: $[\\text{HA}]$ **decreases** and $[\\text{A}^-]$ **increases**, by the same amount. The new ratio = 0.21/0.19, and pH = 4.74 + log(0.21/0.19) ≈ 4.78 — barely changed. The buffer does not make the base vanish; it turns one component into the other.`
-          },
           {
             question: `Which buffer is best suited to maintain pH = 9.0?`,
             options: [

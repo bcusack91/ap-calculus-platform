@@ -24,9 +24,12 @@ Fertilization by more than one sperm produces a nonviable triploid zygote, so th
 | Fast block | Seconds | **Depolarization** of the oocyte membrane (ion influx) repels additional sperm | Transient |
 | Slow block | Minutes | **Cortical reaction**: Ca²⁺ wave triggers cortical granule exocytosis; enzymes harden the zona pellucida into the **fertilization envelope** | Permanent |
 
-The sperm-triggered Ca²⁺ wave is also the **egg-activation signal**: it releases the oocyte from its metaphase II arrest so it completes **meiosis II**; only then do the two pronuclei combine their chromosomes on the first spindle, forming the diploid **zygote**.
-
-### Cleavage: Division Without Growth
+The sperm-triggered Ca²⁺ wave is also the **egg-activation signal**: it releases the oocyte from its metaphase II arrest so it completes **meiosis II**; only then do the two pronuclei combine their chromosomes on the first spindle, forming the diploid **zygote**.`
+    },
+    {
+      id: 'emb1-intro-2',
+      type: 'text' as const,
+      content: `### Cleavage: Division Without Growth
 
 Cleavage is a series of **rapid mitotic divisions with NO overall growth**: the embryo stays roughly the same size while cell number climbs, so individual cells (**blastomeres**) get progressively **smaller** and the **nuclear-to-cytoplasmic (N:C) ratio rises**. Cell cycles are fast because G1 and G2 are largely skipped.
 
@@ -49,35 +52,6 @@ Cleavage is a series of **rapid mitotic divisions with NO overall growth**: the 
 
 - **Dizygotic (fraternal)** twins: two eggs, two sperm — always two chorions and two amnions; genetically ordinary siblings.
 - **Monozygotic (identical)** twins: one zygote splits. Concept-level rule: the **later** the split, the **more structures are shared**. A very early split (before trophoblast commitment) gives separate chorions and amnions; a split after the blastocyst forms gives a shared chorion; a still later split gives a shared chorion AND amnion.`
-    },
-    {
-      id: 'emb1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Reading a Fertilization Experiment
-
-**Problem 1.** In Condition A, mouse oocytes are mixed with sperm taken straight from the epididymis: almost no eggs are fertilized. In Condition B, sperm first incubated for several hours in oviduct-like fluid fertilize untreated oocytes normally.
-
-- **(a)** Which preparatory step have the Condition A sperm missed?
-- **(b)** Which event at the zona pellucida therefore fails?
-- **(c)** Is the defect in the sperm or in the egg, and how does Condition B show it?
-
-**(a) The missing step.** Capacitation: biochemical maturation (membrane changes, hyperactivated motility) that happens normally in the female tract (in a dish, in capacitating medium). The Condition A sperm never had that exposure.
-
-**(b) The zona step.** Without capacitation, sperm cannot undergo a productive acrosome reaction at the zona pellucida, so no enzymes digest a path through it and no sperm reaches the oocyte membrane.
-
-**(c) Sperm or egg?** The sperm. Untreated oocytes are fertilized normally once the sperm have been incubated (Condition B), so the eggs are competent; only the sperm's readiness differs.
-
-**Problem 2.** In Condition C, sperm prepared as in Condition B are added to oocytes pretreated with a drug that blocks Ca²⁺ release from the endoplasmic reticulum. Fertilization occurs, but polyspermy rises sharply and the eggs arrest early.
-
-- **(a)** Which block to polyspermy depends on the Ca²⁺ the drug withholds?
-- **(b)** Does the other block still work? How do extra sperm get in?
-- **(c)** Why do these eggs fail to develop even though fertilization occurred?
-
-**(a) The block that needs Ca²⁺.** The slow block. The Ca²⁺ wave triggers the cortical reaction: cortical granules exocytose enzymes that harden the zona into the fertilization envelope. With no wave, the envelope never forms.
-
-**(b) The fast block.** It still fires, because membrane depolarization does not need the Ca²⁺ wave. But it is transient, so sperm arriving after it fades get in. Fast block intact, slow block broken: the MCAT's test that the two blocks are separate mechanisms.
-
-**(c) Why development stops.** Each extra sperm adds a paternal chromosome set, so the zygote is triploid or worse (3n = 69 in a human) and nonviable. The Ca²⁺ wave is also how sperm fusion activates the egg to finish meiosis II, so blocking it stalls development too.`
     },
     {
       id: 'emb1-quiz1',
@@ -105,7 +79,33 @@ Cleavage is a series of **rapid mitotic divisions with NO overall growth**: the 
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `The ICM becomes the embryo itself (plus amnion and yolk sac contributions), while the outer trophoblast becomes the chorion and the fetal side of the placenta and secretes hCG. Reversing the two lineages is the classic error. The amnion and yolk sac come from the ICM, not the trophoblast, and the decidua is MATERNAL uterine tissue that neither embryonic lineage builds — the trophoblast invades it.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'emb1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Reading a Fertilization Experiment
+
+**Problem 1.** In Condition A, mouse oocytes are mixed with sperm taken straight from the epididymis: almost no eggs are fertilized. In Condition B, sperm first incubated for several hours in oviduct-like fluid fertilize untreated oocytes normally.
+
+- **(a)** Which preparatory step have the Condition A sperm missed?
+- **(b)** Which event at the zona pellucida therefore fails?
+- **(c)** Is the defect in the sperm or in the egg, and how does Condition B show it?
+
+**(a) The missing step.** Capacitation: biochemical maturation (membrane changes, hyperactivated motility) that happens normally in the female tract (in a dish, in capacitating medium). The Condition A sperm never had that exposure.
+
+**(b) The zona step.** Without capacitation, sperm cannot undergo a productive acrosome reaction at the zona pellucida, so no enzymes digest a path through it and no sperm reaches the oocyte membrane.
+
+**(c) Sperm or egg?** The sperm. Untreated oocytes are fertilized normally once the sperm have been incubated (Condition B), so the eggs are competent; only the sperm's readiness differs.`
+    },
+    {
+      id: 'emb1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Reading a Fertilization Experiment** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Monozygotic twins are found to share a single chorion but have two separate amnions. Compared with monozygotic twins who have two chorions and two amnions, the single-chorion twins' embryo most likely split:`,
             options: [`Earlier, at the two-cell stage before the morula formed`, `Later, after the trophoblast lineage was set`, `At fertilization, when two sperm entered one egg`, `Never, since one shared chorion means dizygotic twins`],
@@ -122,6 +122,21 @@ Cleavage is a series of **rapid mitotic divisions with NO overall growth**: the 
           }
         ]
       }
+    },
+    {
+      id: 'emb1-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In Condition C, sperm prepared as in Condition B are added to oocytes pretreated with a drug that blocks Ca²⁺ release from the endoplasmic reticulum. Fertilization occurs, but polyspermy rises sharply and the eggs arrest early.
+
+- **(a)** Which block to polyspermy depends on the Ca²⁺ the drug withholds?
+- **(b)** Does the other block still work? How do extra sperm get in?
+- **(c)** Why do these eggs fail to develop even though fertilization occurred?
+
+**(a) The block that needs Ca²⁺.** The slow block. The Ca²⁺ wave triggers the cortical reaction: cortical granules exocytose enzymes that harden the zona into the fertilization envelope. With no wave, the envelope never forms.
+
+**(b) The fast block.** It still fires, because membrane depolarization does not need the Ca²⁺ wave. But it is transient, so sperm arriving after it fades get in. Fast block intact, slow block broken: the MCAT's test that the two blocks are separate mechanisms.
+
+**(c) Why development stops.** Each extra sperm adds a paternal chromosome set, so the zygote is triploid or worse (3n = 69 in a human) and nonviable. The Ca²⁺ wave is also how sperm fusion activates the egg to finish meiosis II, so blocking it stalls development too.`
     },
     {
       id: 'emb1-summary',

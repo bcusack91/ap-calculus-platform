@@ -53,6 +53,28 @@ Step 5 is where the best synthesis comes from. The Eastport row shows that "near
 `
     },
     {
+      id: 'englangs4-five-steps-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes, "Source E proves that Eastport residents breathe the hottest air all summer long." Steps 2 and 3 show that the sentence overclaims because the table`,
+            options: [
+              `reports income rather than temperature for the Eastport neighborhood`,
+              `measures surface heat, not air, and only on a single July afternoon`,
+              `shows that Eastport has more park access than the Mill District does`,
+              `lists Northgate's tree cover, which proves shade does not affect heat`
+            ],
+            correctAnswer: 1,
+            explanation: `Step 2 notes the temperatures are of the surface, not the air, and Step 3 notes a single satellite reading on one afternoon, so "air" and "all summer" go beyond the data. Eastport's park access is true but concerns Step 5's exception, not this overclaim.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs4-support',
       type: 'text' as const,
       content: `
@@ -126,7 +148,12 @@ Quantitative evidence is not limited to the visual source. Prose sources often c
 | How many? | 48 boys, one school |
 | What it shows | In this class, only 3 of 48 (about 6%) had been to Central Park |
 | What it does not show | How many poor children citywide had been, or why the others had not gone |
-
+`
+    },
+    {
+      id: 'englangs4-prose-numbers-2',
+      type: 'text' as const,
+      content: `
 ### Addams's Court Figures (Source C, a different chapter)
 
 > ...during the year which ended last December, more than twenty-five thousand young people under the age of twenty-five passed through the Juvenile and Municipal Courts of Chicago—approximately one out of every eighty of the entire population, or one out of every fifty-two of those under twenty-five years of age.

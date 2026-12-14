@@ -1,3 +1,5 @@
+import { endosymbiosisFig } from './bio-figures'
+
 export const bioCellCompartmentPart5Data = {
   topicSlug: 'cell-compartmentalization',
   sections: [
@@ -83,6 +85,7 @@ Prokaryotic cells are usually about 1 to 5 μm across, while many eukaryotic cel
     },
     {
       id: 'bio-cell-compartmentalization-p5-s4-endosymbiosis',
+      figure: endosymbiosisFig,
       type: 'text' as const,
       content: `
 ### The endosymbiont model

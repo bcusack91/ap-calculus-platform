@@ -221,7 +221,7 @@ $g(0) = a\\log_b(0 - h) + k = a\\log_b(-h) + k$
       id: 'p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

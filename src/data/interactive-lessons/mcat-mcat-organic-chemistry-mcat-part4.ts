@@ -73,12 +73,6 @@ The best leaving group generally determines the direction and feasibility of int
             options: [`Sulfur donates less by resonance than oxygen`, `Sulfur donates more by resonance than oxygen`, `Sulfur is more electronegative than oxygen`, `Sulfur donates by resonance about as well as oxygen`],
             correctAnswer: 0,
             explanation: `In an ordinary ester, the oxygen lone pair donates into the carbonyl, stabilizing it. Sulfur's 3p orbitals overlap poorly with the carbonyl carbon's 2p, so this resonance stabilization is weak. The thioester is therefore "activated" — more electrophilic — which is why acetyl-CoA readily transfers its acetyl group in metabolism. Stronger donation would make it LESS reactive, and equal donation would make thioesters and esters equally reactive; sulfur is also less electronegative than oxygen, not more.`
-          },
-          {
-            question: `An amide is the least reactive carboxylic acid derivative largely because:`,
-            options: [`The nitrogen lone pair donates into the carbonyl`, `Nitrogen is a more electronegative atom than chlorine`, `The amide carbonyl carbon is more electron-poor than an ester's`, `The carbonyl carbon carries a full negative charge`],
-            correctAnswer: 0,
-            explanation: `Nitrogen donates electron density into the carbonyl by resonance (giving partial C–N double-bond character), reducing electrophilicity, and amide nitrogen would have to leave as the strongly basic $\\text{NH}_2^-$ — a terrible leaving group. Both factors make amides (e.g., peptide bonds) remarkably stable. That donation makes the amide carbonyl carbon LESS electron-poor than an ester's, nitrogen is less electronegative than chlorine, and the carbonyl carbon is partially positive.`
           }
         ]
       }
@@ -155,9 +149,27 @@ CH₃-C(=O)-OCH₃  +  C₆H₅NH₂  →  ?
 **Biochemistry connection**: Peptides are made this way in lab (activating carboxylic acids), and the resulting amide bonds resist hydrolysis because $NH_{2}^{-}$ is a terrible leaving group. This stability is why enzymes are required to break peptide bonds in the body.
 
 **MCAT Strategy**: Ester → Amide is thermodynamically favorable because the resulting amide is so unreactive (stability of product).
-</details>
-
-<details>
+</details>`
+    },
+    {
+      id: 'oc4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Carboxylic Acid Derivatives** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An amide is the least reactive carboxylic acid derivative largely because:`,
+            options: [`The nitrogen lone pair donates into the carbonyl`, `Nitrogen is a more electronegative atom than chlorine`, `The amide carbonyl carbon is more electron-poor than an ester's`, `The carbonyl carbon carries a full negative charge`],
+            correctAnswer: 0,
+            explanation: `Nitrogen donates electron density into the carbonyl by resonance (giving partial C–N double-bond character), reducing electrophilicity, and amide nitrogen would have to leave as the strongly basic $\\text{NH}_2^-$ — a terrible leaving group. Both factors make amides (e.g., peptide bonds) remarkably stable. That donation makes the amide carbonyl carbon LESS electron-poor than an ester's, nitrogen is less electronegative than chlorine, and the carbonyl carbon is partially positive.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'oc4-worked-examples-2',
+      type: 'text' as const,
+      content: `<details>
 <summary><b>Example 3: Saponification (base hydrolysis) of an ester</b></summary>
 
 **Question:** A triglyceride (fat with 3 ester groups) is treated with excess NaOH in ethanol (soap-making process). What happens?
@@ -187,9 +199,12 @@ CH₃-C(=O)-OCH₃  +  C₆H₅NH₂  →  ?
 - Very thermodynamically favorable
 
 **MCAT Strategy**: Saponification = ester hydrolysis in basic conditions. Always produces carboxylate salt + alcohol. Often appears with triglycerides or phospholipids in biochemistry passages.
-</details>
-
-<details>
+</details>`
+    },
+    {
+      id: 'oc4-worked-examples-3',
+      type: 'text' as const,
+      content: `<details>
 <summary><b>Example 4: Why amides are resistant to hydrolysis (the amide resonance effect)</b></summary>
 
 **Question:** Explain why peptide bonds (amides) require enzymatic hydrolysis in the body, while esters can be hydrolyzed chemically. Use resonance to justify your answer.

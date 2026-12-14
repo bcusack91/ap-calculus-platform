@@ -69,7 +69,7 @@ At 298 K, $RT \\approx 2.5$ kJ/mol. Every change of about **5.7 kJ/mol** in $\\D
               'K is much less than 1'
             ],
             correctAnswer: 1,
-            explanation: 'ΔG° is positive but smaller than RT (about 2.5 kJ/mol), so K is a little below 1: K = e^(−1500/2478) ≈ 0.55. A K far from 1 would require a ΔG° many times larger than RT, and K is never zero.'
+            explanation: 'ΔG° is positive but smaller than RT (about 2.5 kJ/mol), so K is a little below 1: K = $e^{-1500/2478}$ ≈ 0.55. A K far from 1 would require a ΔG° many times larger than RT, and K is never zero.'
           },
           {
             question: 'Which value of ΔG° at 298 K corresponds to the LARGEST equilibrium constant?',
@@ -80,7 +80,7 @@ At 298 K, $RT \\approx 2.5$ kJ/mol. Every change of about **5.7 kJ/mol** in $\\D
               '−30 kJ/mol'
             ],
             correctAnswer: 3,
-            explanation: 'The more negative ΔG° is, the larger K is. −30 kJ/mol gives K ≈ 10^5, while −5 kJ/mol gives K ≈ 7, 0 gives K = 1, and +25 kJ/mol gives K far below 1.'
+            explanation: 'The more negative ΔG° is, the larger K is. −30 kJ/mol gives K ≈ $10^{5}$, while −5 kJ/mol gives K ≈ 7, 0 gives K = 1, and +25 kJ/mol gives K far below 1.'
           },
           {
             question: 'A reaction has ΔG° = −57 kJ/mol at 298 K. Roughly how large is K?',
@@ -91,7 +91,7 @@ At 298 K, $RT \\approx 2.5$ kJ/mol. Every change of about **5.7 kJ/mol** in $\\D
               'About $10^{57}$'
             ],
             correctAnswer: 2,
-            explanation: 'Each 5.7 kJ/mol of ΔG° changes K by a factor of 10 at 298 K, so −57 kJ/mol corresponds to K ≈ 10^10. Treating each kJ/mol as a power of ten gives 10^57, and the smaller values badly underestimate the effect of a large negative ΔG°.'
+            explanation: 'Each 5.7 kJ/mol of ΔG° changes K by a factor of 10 at 298 K, so −57 kJ/mol corresponds to K ≈ $10^{10}$. Treating each kJ/mol as a power of ten gives $10^{57}$, and the smaller values badly underestimate the effect of a large negative ΔG°.'
           }
         ]
       }
@@ -207,7 +207,7 @@ An unfavorable process can also be driven by energy from outside the system (CED
       id: 'gf5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Free Energy and Equilibrium** ✅
+**Part Check: Free Energy and Equilibrium** ✅
       `,
       exercise: {
         questions: [
@@ -231,7 +231,7 @@ An unfavorable process can also be driven by energy from outside the system (CED
               'The reverse reaction occurs, because K < 1'
             ],
             correctAnswer: 1,
-            explanation: 'K = e^(−20,000/2478) ≈ 3 × 10^−4, which is small but not zero. With only reactants, Q = 0 < K, so a small amount of product forms until Q = K. A positive ΔG° means reactants are favored at equilibrium, not that no reaction occurs; Q = 0 does not force completion, and there is no product to react in reverse.'
+            explanation: 'K = $e^{-20,000/2478}$ ≈ $3 \\times 10^{-4}$, which is small but not zero. With only reactants, Q = 0 < K, so a small amount of product forms until Q = K. A positive ΔG° means reactants are favored at equilibrium, not that no reaction occurs; Q = 0 does not force completion, and there is no product to react in reverse.'
           }
         ]
       }

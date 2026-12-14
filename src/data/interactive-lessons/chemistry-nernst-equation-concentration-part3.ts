@@ -1,3 +1,5 @@
+import { concentrationCellFig } from './chem-figures'
+
 export const chemNernstEquationConcentrationPart3Data = {
   topicSlug: 'nernst-equation-concentration',
   sections: [
@@ -106,6 +108,7 @@ Because $Q < 1$ and $E° = 0$, the qualitative Nernst equation gives $E > 0$: th
     },
     {
       id: 'ne3-worked-example',
+      figure: concentrationCellFig,
       type: 'text' as const,
       content: `
 ## 🧪 Worked Example — Copper Concentration Cell
@@ -190,7 +193,7 @@ The potential of a concentration cell depends on **how different** the two conce
       id: 'ne3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Concentration Cells** ✅
+**Part Check: Concentration Cells** ✅
       `,
       exercise: {
         questions: [

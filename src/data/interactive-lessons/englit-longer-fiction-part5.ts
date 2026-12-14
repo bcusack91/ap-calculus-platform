@@ -45,6 +45,28 @@ Tracking a symbol means making a **timeline**: where it appears, who notices it,
 `
     },
     {
+      id: 'englitlo5-grow-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In an imagined novel, a girl treasures a locket as proof of her mother's love, while readers, told earlier that the mother bought it to hide a betrayal, see it as a mark of deceit. This development of the symbol is best described as`,
+            options: [
+              `accumulation, since each return of the locket adds a new meaning on top of the old ones`,
+              `a shift in perspective, since the locket means one thing to her and another to readers`,
+              `reversal, since the locket loses its power and turns into its opposite at a turning point`,
+              `an image only, since the locket is a sensory detail confined to one passage of the book`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson defines shift in perspective as a symbol meaning one thing to a character and another to the reader, which is the gap here between love and deceit. Nothing shows the locket losing its power at a turning point, so reversal does not fit.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitlo5-clocks',
       type: 'text' as const,
       content: `
@@ -65,14 +87,6 @@ Everything around her has decayed in place: a shoe "once white, now yellow," a b
 | 17 | Pip feels "as if the stopping of the clocks had stopped Time in that mysterious place, and, while I and everything else outside it grew older, it stood still" | The house becomes a place outside time, and it keeps Pip "ashamed of home" |
 | 22 | Herbert explains that Miss Havisham received the letter breaking off her marriage "at the hour and minute... at which she afterwards stopped all the clocks" | The clocks are her act of will: grief turned into a monument |
 | 29 | Pip imagines Miss Havisham means him to "set the clocks a-going and the cold hearths a-blazing... do all the shining deeds of the young Knight of romance, and marry the Princess" | Pip writes himself into a fairy tale in which he restarts time |
-
-### Reading the motif
-
-- **For Miss Havisham**, the stopped clocks are refusal: she freezes the moment of betrayal and lives inside it.
-- **For Pip**, they become a romance. He imagines himself as the knight who will restart the clocks and win Estella. That fantasy is wrong: Miss Havisham is not his patron, and she has been raising Estella to break hearts.
-- **For the reader**, the motif warns that Pip is at risk of the same arrested life: a person who builds himself around one disappointed hope.
-
-**Theme statement built from the motif:** *Great Expectations* suggests that a life organized around a single fixed dream, whether revenge on men or marriage to Estella, stops a person's growth as surely as Miss Havisham's clocks stopped time.
 `
     },
     {
@@ -107,6 +121,19 @@ Everything around her has decayed in place: a shoe "once white, now yellow," a b
           }
         ]
       }
+    },
+    {
+      id: 'englitlo5-clocks-2',
+      type: 'text' as const,
+      content: `
+### Reading the motif
+
+- **For Miss Havisham**, the stopped clocks are refusal: she freezes the moment of betrayal and lives inside it.
+- **For Pip**, they become a romance. He imagines himself as the knight who will restart the clocks and win Estella. That fantasy is wrong: Miss Havisham is not his patron, and she has been raising Estella to break hearts.
+- **For the reader**, the motif warns that Pip is at risk of the same arrested life: a person who builds himself around one disappointed hope.
+
+**Theme statement built from the motif:** *Great Expectations* suggests that a life organized around a single fixed dream, whether revenge on men or marriage to Estella, stops a person's growth as surely as Miss Havisham's clocks stopped time.
+`
     },
     {
       id: 'englitlo5-green',

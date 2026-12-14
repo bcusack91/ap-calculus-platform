@@ -22,9 +22,35 @@ Disparities are quantitative claims; know the units they are made of:
 Segregation is not merely correlated with health; it ORGANIZES the exposure package:
 
 - Concentrates poverty, and with it: **food deserts** (low geographic access to affordable nutritious food), pollution sources and hazardous land uses (**environmental injustice** — siting follows the path of least political resistance), housing quality hazards (lead, mold, crowding), violence exposure and its chronic-stress sequelae, under-resourced schools (looping back through education → SES → health), and provider shortages/hospital closures.
-- Because segregation bundles exposures, naive models that "control for" each downstream factor one at a time can make segregation's coefficient vanish while its causal role remains — you cannot adjust away the variable that ASSIGNED the other variables. Recognizing this over-adjustment logic is a tested skill.
-
-### Discrimination as a Measurable Exposure
+- Because segregation bundles exposures, naive models that "control for" each downstream factor one at a time can make segregation's coefficient vanish while its causal role remains — you cannot adjust away the variable that ASSIGNED the other variables. Recognizing this over-adjustment logic is a tested skill.`
+    },
+    {
+      id: 'hdis3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Measurement, Segregation & Discrimination** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `After an effective new therapy converts Disease K from rapidly fatal to a manageable chronic condition, surveillance shows the disease's prevalence tripling over a decade while incidence stays flat. The correct interpretation is:`,
+            options: [`An epidemic is now producing more new cases each year`, `The surveillance system is double-counting old cases`, `Prevention programs have failed, since prevalence rose`, `Longer survival enlarged the pool of living cases`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Prevalence approximates incidence times average duration; therapy that extends survival lengthens duration, multiplying prevalence with zero change in the rate of NEW cases (flat incidence rules out an epidemic and indicts nothing about prevention, and a known survival-extending therapy accounts for the rise without invoking counting error). Rising prevalence after treatment advances is a success signature, and misreading it as worsening burden is the classic trap this measure pair sets.`
+          },
+          {
+            question: `District A's crude mortality rate is LOWER than District B's, but after age adjustment, District A's rate is substantially HIGHER. The best explanation is that District A:`,
+            options: [`Has a younger population masking higher age-specific rates`, `Has an older population inflating its crude death rate`, `Recorded fewer deaths than actually occurred there`, `Has better healthcare and longer life expectancy than B`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Crude rates blend age-specific rates with the population's age mix; a young population generates few deaths overall even when its residents die at higher rates AT EVERY AGE. Adjustment strips the age-mix advantage and reveals the underlying excess — the direction of the crude-to-adjusted flip diagnoses the age structure. An older population would push the crude rate UP, not down; underreporting would depress crude and adjusted rates alike; and better care or longer life expectancy is contradicted by the higher adjusted rate.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'hdis3-intro-2',
+      type: 'text' as const,
+      content: `### Discrimination as a Measurable Exposure
 
 Modern disparities research treats discrimination the way toxicology treats a toxin — with dose, duration, and mechanism:
 
@@ -60,9 +86,35 @@ A health department reports on Disease Z in City Q's two districts: North, histo
 
 **(b) Age structure.** Older populations accumulate deaths. South's older population inflates its crude rate, and North's younger one deflates its own; adjustment removes both distortions. A question asking "why did adjustment increase North's relative rate?" is answered by age structure, not data error.
 
-**(c) About 2.4 times.** $110/45 \\approx 2.4$: with age structure held equal, North's Disease Z death rate is roughly 2.4 times South's.
-
-**Problem 2.** City Q also reports (per 100,000):
+**(c) About 2.4 times.** $110/45 \\approx 2.4$: with age structure held equal, North's Disease Z death rate is roughly 2.4 times South's.`
+    },
+    {
+      id: 'hdis3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Auditing a Disparities Data Table** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which finding would MOST directly support the weathering hypothesis over an explanation based purely on current income differences?`,
+            options: [`Preterm birth rates are equal across groups at all ages`, `The disparity widens with maternal age and persists at high income`, `The disparity is constant across ages and vanishes at high income`, `Disparities disappear after controlling for education and income`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Weathering posits cumulative physiological wear from chronic discrimination and disadvantage — so its unique predictions are dose-by-time (disparities growing with age as exposure accumulates) and persistence despite economic success (high SES does not eliminate the exposure). A pure current-income account predicts neither the age-widening nor the high-income residual. A gap that is flat across ages and vanishes at high income, or one erased by SES controls, is exactly what income-based accounts explain comfortably.`
+          },
+          {
+            question: `First-generation immigrants from Country V show better health than their new country's native-born population despite lower incomes, but their grandchildren's health profiles converge downward toward those of similarly situated disadvantaged native groups. This pattern is strong evidence that:`,
+            options: [`Health gaps reflect social exposure, not fixed group biology`, `The immigrants' genes deteriorated across generations`, `Healthcare in Country V is superior to the new country's`, `Selective migration of the healthiest fully explains the gap`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Genetic endowment is constant across the three generations; what changed is duration of exposure to the receiving society's diet, stressors, discrimination, and neighborhood conditions — and health changed with it. This immigrant-paradox trajectory is a natural experiment separating ancestry from environment, the standard rebuttal to biological readings of racialized health gaps. Selective migration can explain the first generation's advantage, but not why grandchildren converge specifically toward disadvantaged native profiles — that target tracks shared exposure, not ancestry; and origin-country healthcare cannot reach grandchildren raised in the new country at all.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'hdis3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** City Q also reports (per 100,000):
 
 | Measure | North | South |
 |---------|-------|-------|
@@ -98,25 +150,11 @@ A columnist: "South's higher prevalence proves the burden falls on the affluent,
 **(d) How, not whether.** Adjusting for mediators answers "how does the disparity operate?", never "is there a disparity?"`
     },
     {
-      id: 'hdis3-quiz1',
+      id: 'hdis3-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Measurement, Segregation & Discrimination** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `After an effective new therapy converts Disease K from rapidly fatal to a manageable chronic condition, surveillance shows the disease's prevalence tripling over a decade while incidence stays flat. The correct interpretation is:`,
-            options: [`An epidemic is now producing more new cases each year`, `The surveillance system is double-counting old cases`, `Prevention programs have failed, since prevalence rose`, `Longer survival enlarged the pool of living cases`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Prevalence approximates incidence times average duration; therapy that extends survival lengthens duration, multiplying prevalence with zero change in the rate of NEW cases (flat incidence rules out an epidemic and indicts nothing about prevention, and a known survival-extending therapy accounts for the rise without invoking counting error). Rising prevalence after treatment advances is a success signature, and misreading it as worsening burden is the classic trap this measure pair sets.`
-          },
-          {
-            question: `District A's crude mortality rate is LOWER than District B's, but after age adjustment, District A's rate is substantially HIGHER. The best explanation is that District A:`,
-            options: [`Has a younger population masking higher age-specific rates`, `Has an older population inflating its crude death rate`, `Recorded fewer deaths than actually occurred there`, `Has better healthcare and longer life expectancy than B`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Crude rates blend age-specific rates with the population's age mix; a young population generates few deaths overall even when its residents die at higher rates AT EVERY AGE. Adjustment strips the age-mix advantage and reveals the underlying excess — the direction of the crude-to-adjusted flip diagnoses the age structure. An older population would push the crude rate UP, not down; underreporting would depress crude and adjusted rates alike; and better care or longer life expectancy is contradicted by the higher adjusted rate.`
-          },
           {
             question: `A study finds that children in more segregated neighborhoods have higher asthma rates. Which variable is a confounder the analysts should adjust for, rather than a mediator through which segregation acts?`,
             options: [`Air pollution levels near each child's home`, `Mold and pest levels in each child's housing`, `Each child's age at the time asthma is measured`, `Distance from each home to the nearest clinic`],
@@ -125,18 +163,11 @@ A columnist: "South's higher prevalence proves the burden falls on the affluent,
             explanation: `A confounder exists independently of the exposure while shaping the outcome: a child's age changes asthma risk, and age structures differ across neighborhoods, yet segregation cannot change how old a child is. Air pollution near the home, mold and pest levels in the housing, and distance to the nearest clinic are all ASSIGNED by segregation, so they are mediators downstream of it. Controlling for them would shrink segregation's coefficient by construction and explain how it acts, never whether it acts: the over-adjustment fallacy.`
           },
           {
-            question: `Which finding would MOST directly support the weathering hypothesis over an explanation based purely on current income differences?`,
-            options: [`Preterm birth rates are equal across groups at all ages`, `The disparity widens with maternal age and persists at high income`, `The disparity is constant across ages and vanishes at high income`, `Disparities disappear after controlling for education and income`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Weathering posits cumulative physiological wear from chronic discrimination and disadvantage — so its unique predictions are dose-by-time (disparities growing with age as exposure accumulates) and persistence despite economic success (high SES does not eliminate the exposure). A pure current-income account predicts neither the age-widening nor the high-income residual. A gap that is flat across ages and vanishes at high income, or one erased by SES controls, is exactly what income-based accounts explain comfortably.`
-          },
-          {
-            question: `First-generation immigrants from Country V show better health than their new country's native-born population despite lower incomes, but their grandchildren's health profiles converge downward toward those of similarly situated disadvantaged native groups. This pattern is strong evidence that:`,
-            options: [`Health gaps reflect social exposure, not fixed group biology`, `The immigrants' genes deteriorated across generations`, `Healthcare in Country V is superior to the new country's`, `Selective migration of the healthiest fully explains the gap`],
+            question: `Two districts have nearly equal incidence of a treatable disease, but age-adjusted death rates of 110 and 45 per 100,000. Which conclusion is best supported?`,
+            options: [`Residents fall ill at similar rates but survive unequally`, `Residents of the high-death district catch the disease more`, `The low-death district carries the larger disease burden`, `Differences in age structure explain the gap in deaths`],
             correctAnswer: 0,
             yield: 'HIGH',
-            explanation: `Genetic endowment is constant across the three generations; what changed is duration of exposure to the receiving society's diet, stressors, discrimination, and neighborhood conditions — and health changed with it. This immigrant-paradox trajectory is a natural experiment separating ancestry from environment, the standard rebuttal to biological readings of racialized health gaps. Selective migration can explain the first generation's advantage, but not why grandchildren converge specifically toward disadvantaged native profiles — that target tracks shared exposure, not ancestry; and origin-country healthcare cannot reach grandchildren raised in the new country at all.`
+            explanation: `Equal incidence means people get the disease at similar rates, so the mortality gap reflects survival after diagnosis, pointing to detection and treatment access. The rates are age-adjusted, so age structure cannot explain the difference. Nothing here indicates that the low-death district bears more of the burden.`
           }
         ]
       }

@@ -189,7 +189,7 @@ The loop rule is the reason parallel branches share the same potential differenc
       id: 'kl2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

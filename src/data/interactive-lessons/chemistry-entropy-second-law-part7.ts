@@ -169,7 +169,7 @@ This comprehensive review connects every concept from Parts 1–6 with AP-style 
       id: 'en7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Entropy Mastery** ✅
+**Part Check: Entropy Mastery** ✅
       `,
       exercise: {
         questions: [

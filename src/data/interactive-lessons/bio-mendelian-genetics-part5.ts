@@ -1,3 +1,5 @@
+import { pedigreeFig } from './bio-figures'
+
 export const bioMendelianPart5Data = {
   topicSlug: 'mendelian-genetics',
   sections: [
@@ -65,6 +67,7 @@ Most AP pedigree questions ask you to distinguish among these three patterns. Le
     },
     {
       id: 'mgp5-worked-pedigree',
+      figure: pedigreeFig,
       type: 'text' as const,
       content: `
 ### Worked Example: Deducing the Mode of Inheritance

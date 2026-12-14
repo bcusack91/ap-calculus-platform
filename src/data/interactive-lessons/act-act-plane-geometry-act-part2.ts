@@ -196,19 +196,19 @@ A 13-foot ladder reaches 12 feet up a vertical wall. How far is its foot from th
         questions: [
           {
             question: 'A right triangle has a hypotenuse of 34 and one leg of 16. What is the length of the other leg?',
-            options: ['$3\\sqrt{2}$', '$5\\sqrt{2}$', '30', '$2\\sqrt{353}$'],
+            options: ['$3\\sqrt{2}$', '$5\\sqrt{2}$', '$30$', '$2\\sqrt{353}$'],
             correctAnswer: 2,
             explanation: `Subtract the squares to find a leg: $\\sqrt{34^2 - 16^2} = \\sqrt{1156 - 256} = \\sqrt{900} = 30$, the 8-15-17 triple doubled. Adding the squares gives $\\sqrt{1412} = 2\\sqrt{353}$, which treats 34 as a leg. Subtracting or adding the sides before taking the root gives $\\sqrt{34 - 16} = 3\\sqrt{2}$ or $\\sqrt{34 + 16} = 5\\sqrt{2}$; the theorem squares each side first.`
           },
           {
             question: 'An isosceles right triangle has a hypotenuse of length 12. What is the length of each leg?',
-            options: ['$6\\sqrt{2}$', '$12\\sqrt{2}$', '6', '$6\\sqrt{3}$'],
+            options: ['$6\\sqrt{2}$', '$12\\sqrt{2}$', '$6$', '$6\\sqrt{3}$'],
             correctAnswer: 0,
             explanation: `An isosceles right triangle is a 45-45-90 triangle, so each leg is the hypotenuse divided by $\\sqrt{2}$: $\\frac{12}{\\sqrt{2}} = 6\\sqrt{2}$. Multiplying by $\\sqrt{2}$ gives $12\\sqrt{2}$, which would be longer than the hypotenuse. A leg of 6 halves the hypotenuse, which is the 30-60-90 rule for the short leg, and $6\\sqrt{3}$ is the 30-60-90 long leg.`
           },
           {
             question: 'An equilateral triangle has an area of $36\\sqrt{3}$ square units. What is the length of each side?',
-            options: ['$6\\sqrt{2}$', '$6\\sqrt{3}$', '144', '12'],
+            options: ['$6\\sqrt{2}$', '$6\\sqrt{3}$', '$144$', '$12$'],
             correctAnswer: 3,
             explanation: `Set $\\frac{\\sqrt{3}}{4}s^2 = 36\\sqrt{3}$. Then $s^2 = 144$ and $s = 12$. The value 144 is $s^2$, not the side. Using $\\frac{\\sqrt{3}}{2}$, the height coefficient, in place of $\\frac{\\sqrt{3}}{4}$ gives $s^2 = 72$ and $6\\sqrt{2}$. The value $6\\sqrt{3}$ is the height of an equilateral triangle with side 12, not its side.`
           },

@@ -37,8 +37,8 @@ export const apesEarthSystemsPart7Data = {
 |---|---|
 | Percent change | (new − old) ÷ old × 100, with the sign |
 | ppm to percent | divide by 10,000 |
-| Area | 1 ha = 10,000 $m^{2}$; 1 $km^{2}$ = 1,000,000 $m^{2}$ |
-| Rain volume | depth (m) × area ($m^{2}$) = $m^{3}$; 1 $m^{3}$ = 1,000 L |
+| Area | 1 ha = 10,000 $\\text{m}^{2}$; 1 $\\text{km}^{2}$ = 1,000,000 $\\text{m}^{2}$ |
+| Rain volume | depth (m) × area ($m^{2}$) = $m^{3}$; 1 $\\text{m}^{3}$ = 1,000 L |
 | Rates | infiltration in cm/hr; erosion in t/ha/yr; plate motion in cm/yr |
 | Absorbed sunlight | incoming × (1 − albedo) |
 | Temperature with altitude | about 6.5 °C cooler per km in the troposphere |
@@ -108,8 +108,8 @@ Many Unit 4 ideas connect in a single chain. Follow it from the sun to a fishing
 Illustrative values: a coastal watershed in northern Peru normally receives 20 mm of rain in January. During a strong El Niño it receives 180 mm.
 
 1. Percent change: $\\dfrac{180 - 20}{20} \\times 100 = +800\\%$
-2. On 1 $km^{2}$ ($10^{6}\\ m^{2}$), 180 mm (0.180 m) of rain is $0.180 \\times 10^{6} = 1.8 \\times 10^{5}\\ m^{3}$ of water.
-3. If 40% of it runs off: $1.8 \\times 10^{5} \\times 0.40 = 7.2 \\times 10^{4}\\ m^{3}$ per square kilometer.
+2. On 1 $\\text{km}^{2}$ ($10^{6}\\ m^{2}$), 180 mm (0.180 m) of rain is $0.180 \\times 10^{6} = 1.8 \\times 10^{5}\\ \\text{m}^{3}$ of water.
+3. If 40% of it runs off: $1.8 \\times 10^{5} \\times 0.40 = 7.2 \\times 10^{4}\\ \\text{m}^{3}$ per square kilometer.
       `
     },
     {
@@ -120,7 +120,7 @@ Illustrative values: a coastal watershed in northern Peru normally receives 20 m
 
 1) January rainfall rises from 30 mm to 120 mm. What is the percent change?
 
-2) Sunlight of 600 $W/m^{2}$ strikes a forest with albedo 0.15. How many $W/m^{2}$ does it absorb?
+2) Sunlight of 600 $\\text{W/m}^{2}$ strikes a forest with albedo 0.15. How many $\\text{W/m}^{2}$ does it absorb?
 
 3) A hiker starts at 500 m elevation where it is 20 °C. Using 6.5 °C per km, what is the temperature at 2,500 m, in °C?
       `,

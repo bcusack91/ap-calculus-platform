@@ -1,3 +1,5 @@
+import { dipoleTorqueFig } from './physicsc-em-figures'
+
 export const physCEMElecFieldPart5Data = {
   topicSlug: "electric-fields-physics-c-em",
   sections: [
@@ -102,6 +104,7 @@ The axial field is **twice** the equatorial field at the same distance.`
     {
       id: 'ef5-torque',
       type: 'text' as const,
+      figure: dipoleTorqueFig,
       content: `## Dipole in a Uniform External Field
 
 A dipole with moment $\\vec{p}$ in a uniform field $\\vec{E}$ experiences:

@@ -66,9 +66,9 @@ export const physics2ThermoProcPart6Data = {
 
 **Problem:** A monatomic ideal gas ($n = 1$ mol) undergoes a rectangular cycle on a PV diagram:
 
-- A → B: Isobaric expansion at $P = 3 \\times 10^5$ Pa from $V = 0.01$ $m^{3}$ to $V = 0.03$ $m^{3}$
-- B → C: Isochoric cooling at $V = 0.03$ $m^{3}$ from $P = 3 \\times 10^5$ Pa to $P = 1 \\times 10^5$ Pa
-- C → D: Isobaric compression at $P = 1 \\times 10^5$ Pa from $V = 0.03$ $m^{3}$ to $V = 0.01$ $m^{3}$
+- A → B: Isobaric expansion at $P = 3 \\times 10^5$ Pa from $V = 0.01$ $\\text{m}^{3}$ to $V = 0.03$ $\\text{m}^{3}$
+- B → C: Isochoric cooling at $V = 0.03$ $\\text{m}^{3}$ from $P = 3 \\times 10^5$ Pa to $P = 1 \\times 10^5$ Pa
+- C → D: Isobaric compression at $P = 1 \\times 10^5$ Pa from $V = 0.03$ $\\text{m}^{3}$ to $V = 0.01$ $\\text{m}^{3}$
 - D → A: Isochoric heating
 
 Find the work done, heat absorbed, and efficiency.

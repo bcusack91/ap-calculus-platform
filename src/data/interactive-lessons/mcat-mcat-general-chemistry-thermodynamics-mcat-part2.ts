@@ -28,9 +28,45 @@ Count the moles of gas first; then look at phase, temperature and volume.
 | Gas is produced ($\\Delta n_{\\text{gas}} > 0$) | Gas is consumed ($\\Delta n_{\\text{gas}} < 0$, e.g. 3 mol gas → 1 mol gas) |
 | A solid melts, a liquid vaporizes, a solid dissolves to aqueous ions | A liquid freezes, a gas condenses, a solute crystallizes |
 | Temperature rises (any substance) | Complex molecules form from simpler ones (polymerization) |
-| Substances mix; a gas expands into a larger volume | A gas is compressed into a smaller volume |
-
-## Laws of Thermodynamics
+| Substances mix; a gas expands into a larger volume | A gas is compressed into a smaller volume |`
+    },
+    {
+      id: 'thermo2-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Entropy & Laws of Thermodynamics** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `For the reaction $\\text{CaCO}_3(s) \\to \\text{CaO}(s) + \\text{CO}_2(g)$, what is the sign of $\\Delta S$?`,
+            options: [
+              `$\\Delta S < 0$ — two solids form`,
+              `$\\Delta S > 0$ — a gas forms`,
+              `$\\Delta S = 0$ — no net change in moles`,
+              `Cannot be determined without data`
+            ],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `A gas ($\\text{CO}_2$) is produced from a solid. Gas has far more entropy than solid phases. $\\Delta n_{\\text{gas}} = +1 \\Rightarrow \\mathbf{\\Delta S > 0}$. Focusing on the two solids ignores the gas, which dominates; the moles do change (1 mol of solid becomes 2 mol of products, one of them a gas); and no data are needed, because the sign follows from the change in moles of gas.`
+          },
+          {
+            question: `Which process has $\\Delta S < 0$?`,
+            options: [
+              `$\\text{H}_2\\text{O}(l) \\to \\text{H}_2\\text{O}(g)$`,
+              `$\\text{NaCl}(s) \\to \\text{Na}^+(aq) + \\text{Cl}^-(aq)$`,
+              `$\\text{N}_2(g) + 3\\text{H}_2(g) \\to 2\\text{NH}_3(g)$`,
+              `$\\text{H}_2\\text{O}(s) \\to \\text{H}_2\\text{O}(l)$`
+            ],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$\\text{N}_2 + 3\\text{H}_2 \\to 2\\text{NH}_3$: 4 moles of gas → 2 moles of gas. $\\Delta n_{\\text{gas}} = -2$. Entropy **decreases** ($\\Delta S < 0$). Vaporizing water, dissolving NaCl into aqueous ions and melting ice all increase disorder.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'thermo2-intro-2',
+      type: 'text' as const,
+      content: `## Laws of Thermodynamics
 
 **Zeroth Law:** If A is in thermal equilibrium with B, and B with C, then A is in equilibrium with C. (Defines temperature)
 
@@ -63,9 +99,45 @@ The physics section writes the First Law with work done BY the system: $\\Delta 
 - **Heat transfer:** conduction (direct contact), convection (bulk flow of a fluid) and radiation (electromagnetic waves, no medium needed).
 - **Thermal expansion:** a solid's length changes by $\\Delta L = \\alpha L_0 \\Delta T$.
 - **Bomb calorimetry:** a sealed, constant-volume calorimeter allows no $P\\Delta V$ work, so it measures $q_v = \\Delta U$; a coffee cup at constant pressure measures $q_p = \\Delta H$.
-- **Units:** $1$ cal $= 4.184$ J.
-
-## Standard Molar Entropy ($S°$)
+- **Units:** $1$ cal $= 4.184$ J.`
+    },
+    {
+      id: 'thermo2-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Laws of Thermodynamics** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `For the freezing of water at exactly 0°C and 1 atm, which statement is correct?`,
+            options: [
+              `$\\Delta S_{\\text{sys}} > 0$; freezing is spontaneous`,
+              `$\\Delta S_{\\text{sys}} < 0$; the ice melts instead`,
+              `$\\Delta S_{\\text{sys}} < 0$; ice and water are at equilibrium`,
+              `$\\Delta S_{\\text{universe}} < 0$; freezing cannot occur`
+            ],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `At the freezing point (0°C), liquid water and ice are in equilibrium: $\\Delta G = 0$, so neither freezing nor melting is favored. Freezing decreases disorder, so $\\Delta S_{\\text{sys}} < 0$. However, the heat released to the surroundings increases $\\Delta S_{\\text{surr}}$ by exactly the same amount, so $\\Delta S_{\\text{universe}} = 0$, not negative. Freezing is spontaneous only below 0°C, and melting only above it.`
+          },
+          {
+            question: `An ideal gas expands isothermally, doing $300$ J of work on its surroundings. Using the physics form $\\Delta U = Q - W$, what are $\\Delta U$ and the heat $Q$ added to the gas?`,
+            options: [
+              `$\\Delta U = +300$ J; $Q = 0$`,
+              `$\\Delta U = -300$ J; $Q = 0$`,
+              `$\\Delta U = 0$; $Q = +300$ J`,
+              `$\\Delta U = 0$; $Q = -300$ J`
+            ],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `An ideal gas's internal energy depends only on its temperature, so an isothermal process has $\\Delta U = 0$. Then $Q = W = +300$ J: the gas absorbs as much heat as the work it does. $\\Delta U = -300$ J with $Q = 0$ describes an adiabatic expansion, $Q = -300$ J gets the sign of the work backwards, and $\\Delta U = +300$ J ignores the constant temperature.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'thermo2-intro-3',
+      type: 'text' as const,
+      content: `## Standard Molar Entropy ($S°$)
 
 $S° > 0$ for all pure substances (third law). More complex molecules have higher $S°$ values.
 
@@ -100,27 +172,14 @@ A process is **spontaneous** if it can proceed without continuous external input
 | − | + | Always spontaneous |
 | + | − | Never spontaneous |
 | − | − | Depends on T (low T favors) |
-| + | + | Depends on T (high T favors) |
-`
+| + | + | Depends on T (high T favors) |`
     },
     {
-      id: 'thermo2-quiz',
+      id: 'thermo2-quiz-3',
       type: 'multiple-choice' as const,
-      content: `**Entropy & Laws of Thermodynamics** 🎯`,
+      content: `**Quick check: Standard Molar Entropy ($S°$)** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `For the reaction $\\text{CaCO}_3(s) \\to \\text{CaO}(s) + \\text{CO}_2(g)$, what is the sign of $\\Delta S$?`,
-            options: [
-              `$\\Delta S < 0$ — two solids form`,
-              `$\\Delta S > 0$ — a gas forms`,
-              `$\\Delta S = 0$ — no net change in moles`,
-              `Cannot be determined without data`
-            ],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `A gas ($\\text{CO}_2$) is produced from a solid. Gas has far more entropy than solid phases. $\\Delta n_{\\text{gas}} = +1 \\Rightarrow \\mathbf{\\Delta S > 0}$. Focusing on the two solids ignores the gas, which dominates; the moles do change (1 mol of solid becomes 2 mol of products, one of them a gas); and no data are needed, because the sign follows from the change in moles of gas.`
-          },
           {
             question: `The Second Law of Thermodynamics states that:`,
             options: [
@@ -134,18 +193,6 @@ A process is **spontaneous** if it can proceed without continuous external input
             explanation: `The **Second Law**: $\\Delta S_{\\text{universe}} > 0$ for spontaneous processes. "Energy cannot be created or destroyed" is the First Law; zero entropy for a perfect crystal at 0 K is the Third Law; the negative-enthalpy requirement is incorrect — spontaneity requires $\\Delta G < 0$, not just $\\Delta H < 0$.`
           },
           {
-            question: `Which process has $\\Delta S < 0$?`,
-            options: [
-              `$\\text{H}_2\\text{O}(l) \\to \\text{H}_2\\text{O}(g)$`,
-              `$\\text{NaCl}(s) \\to \\text{Na}^+(aq) + \\text{Cl}^-(aq)$`,
-              `$\\text{N}_2(g) + 3\\text{H}_2(g) \\to 2\\text{NH}_3(g)$`,
-              `$\\text{H}_2\\text{O}(s) \\to \\text{H}_2\\text{O}(l)$`
-            ],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `$\\text{N}_2 + 3\\text{H}_2 \\to 2\\text{NH}_3$: 4 moles of gas → 2 moles of gas. $\\Delta n_{\\text{gas}} = -2$. Entropy **decreases** ($\\Delta S < 0$). Vaporizing water, dissolving NaCl into aqueous ions and melting ice all increase disorder.`
-          },
-          {
             question: `A reaction has $\\Delta H = +50$ kJ and $\\Delta S = +100$ J/K. At what temperature does the reaction become spontaneous?`,
             options: [
               `T > 0 K`,
@@ -156,30 +203,6 @@ A process is **spontaneous** if it can proceed without continuous external input
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Spontaneous when $\\Delta G < 0$: $\\Delta G = \\Delta H - T\\Delta S < 0$. $+50{,}000 - T(100) < 0$ (converting kJ and J consistently). $T > 50{,}000/100 = \\mathbf{500\\text{ K}}$. Dividing $50$ kJ by $100$ J/K without converting gives $0.5$ K. With $\\Delta H$ and $\\Delta S$ both positive, the reaction is spontaneous only above a crossover, so it is neither spontaneous at every $T$ nor never spontaneous.`
-          },
-          {
-            question: `For the freezing of water at exactly 0°C and 1 atm, which statement is correct?`,
-            options: [
-              `$\\Delta S_{\\text{sys}} > 0$; freezing is spontaneous`,
-              `$\\Delta S_{\\text{sys}} < 0$; the ice melts instead`,
-              `$\\Delta S_{\\text{sys}} < 0$; ice and water are at equilibrium`,
-              `$\\Delta S_{\\text{universe}} < 0$; freezing cannot occur`
-            ],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `At the freezing point (0°C), liquid water and ice are in equilibrium: $\\Delta G = 0$, so neither freezing nor melting is favored. Freezing decreases disorder, so $\\Delta S_{\\text{sys}} < 0$. However, the heat released to the surroundings increases $\\Delta S_{\\text{surr}}$ by exactly the same amount, so $\\Delta S_{\\text{universe}} = 0$, not negative. Freezing is spontaneous only below 0°C, and melting only above it.`
-          },
-          {
-            question: `An ideal gas expands isothermally, doing $300$ J of work on its surroundings. Using the physics form $\\Delta U = Q - W$, what are $\\Delta U$ and the heat $Q$ added to the gas?`,
-            options: [
-              `$\\Delta U = +300$ J; $Q = 0$`,
-              `$\\Delta U = -300$ J; $Q = 0$`,
-              `$\\Delta U = 0$; $Q = +300$ J`,
-              `$\\Delta U = 0$; $Q = -300$ J`
-            ],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `An ideal gas's internal energy depends only on its temperature, so an isothermal process has $\\Delta U = 0$. Then $Q = W = +300$ J: the gas absorbs as much heat as the work it does. $\\Delta U = -300$ J with $Q = 0$ describes an adiabatic expansion, $Q = -300$ J gets the sign of the work backwards, and $\\Delta U = +300$ J ignores the constant temperature.`
           }
         ]
       }

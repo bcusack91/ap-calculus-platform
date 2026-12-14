@@ -31,9 +31,12 @@ export const mcatPsychBehavPart4Data = {
 - **Nativist** (Chomsky): an innate **language acquisition device** lets children extract grammar from limited input, with a critical period for acquisition.
 - **Learning / behaviorist** (Skinner): language is learned through operant conditioning, as caregivers reinforce sounds and words that approximate adult speech.
 - **Interactionist**: biology and social interaction work together; children learn language because they want to communicate with others.
-- **Sapir–Whorf hypothesis (linguistic relativity)**: the language we speak shapes how we perceive and think about the world (the strong form, that language determines thought, is not supported).
-
-### Consciousness & Sleep
+- **Sapir–Whorf hypothesis (linguistic relativity)**: the language we speak shapes how we perceive and think about the world (the strong form, that language determines thought, is not supported).`
+    },
+    {
+      id: 'pb4-intro-2',
+      type: 'text' as const,
+      content: `### Consciousness & Sleep
 
 **Sleep Stages**:
 
@@ -124,9 +127,12 @@ Piaget argued that children build **schemas** (mental frameworks) and update the
 3. Conclusion: **concrete operational.** The child reasons logically about concrete, present objects but not yet about abstractions.
 
 **Key idea:** Conservation = concrete operational; abstract/hypothetical reasoning = formal operational. The presence of one and absence of the other pins the stage.
-</details>
-
-<details>
+</details>`
+    },
+    {
+      id: 'pb4-worked-examples-2',
+      type: 'text' as const,
+      content: `<details>
 <summary><b>Example 2: Identify the sleep stage from EEG data</b></summary>
 
 **Question:** A sleep-lab EEG shows low-amplitude, high-frequency activity resembling the awake state, the EMG shows near-complete loss of skeletal muscle tone, and the participant's eyes are darting under closed lids. When woken, they report a vivid narrative dream. What stage is this?

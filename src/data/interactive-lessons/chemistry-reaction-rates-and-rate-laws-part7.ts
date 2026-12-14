@@ -100,13 +100,13 @@ $2\\text{N}_2\\text{O}_5(g) \\rightarrow 4\\text{NO}_2(g) + \\text{O}_2(g)$
           {
             question: 'What is the value of k?',
             options: [
-              '$2.4 \\times 10^{-4}$ $s^{-1}$',
+              '$2.4 \\times 10^{-4}$ $\\text{s}^{-1}$',
               '$4.8 \\times 10^{-6}$ M/s',
               '$2.4 \\times 10^{-4}$ $M^{-1}s^{-1}$',
-              '$1.2 \\times 10^{-4}$ $s^{-1}$'
+              '$1.2 \\times 10^{-4}$ $\\text{s}^{-1}$'
             ],
             correctAnswer: 0,
-            explanation: 'Rate = k[$N_{2}O_{5}$]. k = Rate/[$N_{2}O_{5}$] = $4.8 \\times 10^{-6}/0.020$ = $2.4 \\times 10^{-4}$ $s^{-1}$. Units are $s^{-1}$ (first-order).'
+            explanation: 'Rate = k[$N_{2}O_{5}$]. k = Rate/[$N_{2}O_{5}$] = $4.8 \\times 10^{-6}/0.020$ = $2.4 \\times 10^{-4}$ $\\text{s}^{-1}$. Units are $\\text{s}^{-1}$ (first-order).'
           },
           {
             question: 'What is the half-life of this reaction?',
@@ -230,22 +230,22 @@ A reaction has rate law Rate = k[A]$ {}^{2}$[B] with k = 0.50 $M^{-2}s^{-1}$.
 
 **2)** If [A] is tripled while [B] is halved, by what factor does the rate change? (to 3 significant figures)
 
-**3)** What are the units of the rate constant for a reaction that is first-order overall? (enter just the exponent of s: e.g., for $s^{-1}$ enter −1)
+**3)** What are the units of the rate constant for a reaction that is first-order overall? (enter just the exponent of s: e.g., for $\\text{s}^{-1}$ enter −1)
       `,
       exercise: {
         boxes: 3,
         correctAnswers: ['0.048', '4.5', '-1'],
         hint1: 'Rate = $0.50(0.40)^{2}(0.60)$ = 0.50(0.16)(0.60) = 0.048.',
         hint2: 'Factor = $(3)^{2}(0.5)$ = 9(0.5) = 4.5.',
-        hint3: 'First-order: k has units $s^{-1}$, exponent = −1.',
-        explanation: '1) Rate = 0.50(0.16)(0.60) = 0.048 M/s. 2) [A] → 3[A]: factor $(3)^{2}$ = 9. [B] → 0.5[B]: factor 0.5. Net = 9 × 0.5 = 4.5. 3) First-order overall → k in $s^{-1}$ → exponent is −1.'
+        hint3: 'First-order: k has units $\\text{s}^{-1}$, exponent = −1.',
+        explanation: '1) Rate = 0.50(0.16)(0.60) = 0.048 M/s. 2) [A] → 3[A]: factor $(3)^{2}$ = 9. [B] → 0.5[B]: factor 0.5. Net = 9 × 0.5 = 4.5. 3) First-order overall → k in $\\text{s}^{-1}$ → exponent is −1.'
       }
     },
     {
       id: 'rr7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Rate Laws Complete Review** ✅
+**Part Check: Rate Laws Complete Review** ✅
       `,
       exercise: {
         questions: [
@@ -261,7 +261,7 @@ A reaction has rate law Rate = k[A]$ {}^{2}$[B] with k = 0.50 $M^{-2}s^{-1}$.
             explanation: 'Overall order = 2 + 1 = 3. Note that the orders do NOT match the stoichiometric coefficients (which would give 2 + 2 = 4).'
           },
           {
-            question: 'A first-order reaction has k = $6.93 \\times 10^{-2}$ $s^{-1}$. How long does it take for 75% of the reactant to decompose?',
+            question: 'A first-order reaction has k = $6.93 \\times 10^{-2}$ $\\text{s}^{-1}$. How long does it take for 75% of the reactant to decompose?',
             options: [
               '10.0 s',
               '15.0 s',

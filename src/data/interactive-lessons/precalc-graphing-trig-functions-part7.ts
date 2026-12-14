@@ -184,7 +184,7 @@ Use $T(m) = 24\\cos\\left(\\dfrac{\\pi}{6}(m - 7)\\right) + 56$ from the data ex
       id: 'sf7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

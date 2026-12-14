@@ -1,3 +1,5 @@
+import { meselsonStahlFig } from './bio-figures'
+
 export const bioDnaReplicationPart2Data = {
   topicSlug: 'dna-replication',
   sections: [
@@ -19,6 +21,7 @@ The **Meselson-Stahl experiment** (1958) elegantly determined which model is cor
     },
     {
       id: 'dr2-meselson',
+      figure: meselsonStahlFig,
       type: 'text' as const,
       content: `
 ### The Meselson-Stahl Experiment

@@ -22,9 +22,35 @@ Why does stratification exist at all? The functionalist answer is the **Davis-Mo
   - **Economic capital**: wealth and income.
   - **Cultural capital**: knowledge, tastes, manners, credentials that signal belonging in advantaged settings (knowing how to talk to a professor at office hours).
   - **Social capital**: resources accessed through networks — who you know and what they can do for you.
-  - The conversion insight: families convert one capital into another (money buys elite schooling; schooling yields networks), which is HOW advantage reproduces without any formal inheritance of rank.
-
-### Mobility — The Full Vocabulary
+  - The conversion insight: families convert one capital into another (money buys elite schooling; schooling yields networks), which is HOW advantage reproduces without any formal inheritance of rank.`
+    },
+    {
+      id: 'strat3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Stratification & Mobility** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A first-generation college student is academically strong but does not know that professors expect office-hours visits, how to request recommendation letters, or which extracurriculars signal "leadership" to admissions committees. Bourdieu would say she lacks:`,
+            options: [`Human capital`, `Social capital`, `Cultural capital`, `Achieved status`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Cultural capital is precisely this unwritten institutional fluency — tastes, manners, and know-how transmitted in advantaged families that institutions silently reward. It is distinct from skills (human capital), from money, and from network connections (social capital). Achieved status is not a capital at all: it is a social position earned through one's own actions, not a resource she lacks. Her academic strength shows that ability and achievement are present; what is missing is the embodied knowledge that converts ability into institutional recognition.`
+          },
+          {
+            question: `Weber's multidimensional view of stratification improves on a purely economic model MOST clearly in which case?`,
+            options: [`A CEO with high income, high prestige, and political power`, `Two janitors with identical wages and identical prestige`, `A subsistence farmer with no income, prestige, or power`, `A state judge with a modest salary but high prestige and power`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Weber separated class (economic), status (prestige), and power precisely because they can DIVERGE; the judge — middling on the economic axis but high on prestige and power — is invisible to a one-axis economic model. The CEO and the farmer are consistent across all three dimensions, so a single economic axis would rank them just as well; identical janitors discriminate between nothing.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'strat3-intro-2',
+      type: 'text' as const,
+      content: `### Mobility — The Full Vocabulary
 
 | Term | Meaning |
 |------|---------|
@@ -53,6 +79,29 @@ Place is a stratification variable: **residential segregation** concentrates pov
 ### Global Stratification
 
 Inequality also ranks nations (high-, middle-, low-income). Note the level-of-analysis discipline: explanations of BETWEEN-nation inequality (colonial extraction, trade dependency) are not interchangeable with explanations of WITHIN-nation inequality — passages sometimes swap levels to see if you notice.`
+    },
+    {
+      id: 'strat3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Mobility: The Full Vocabulary** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `When a nation's agricultural sector mechanizes, millions of farm laborers' children end up in urban service jobs of lower standing than their parents held, regardless of individual talent. This intergenerational, downward movement is best classified as an example of:`,
+            options: [`Structural mobility, because economic change moved a whole stratum`, `Social reproduction, because the lower stratum re-created itself`, `Horizontal mobility, because the children changed economic sectors`, `Meritocratic sorting, because talent determined each child's outcome`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Comparing children's positions with their parents' makes this intergenerational mobility; the question asks what further kind of movement it is. The defining feature of structural mobility is that shifts in the occupational structure itself, not individual attributes, move entire groups up or down, which is what mechanization did here. The stem severs outcomes from talent, ruling out meritocratic sorting. The children ended up lower than their parents, so the movement is vertical rather than horizontal, and positions were not re-created across generations, so it is not social reproduction.`
+          },
+          {
+            question: `A family in a wealthy country has stable housing, sufficient food, and a television, yet cannot afford internet access, school trips, or transportation to most jobs, cutting them off from ordinary participation in their society. This situation is best described as:`,
+            options: [`Absolute poverty, because participation is a basic need`, `Relative poverty, judged against their society's norms`, `Neither form of poverty, because subsistence needs are met`, `The feminization of poverty among single-mother households`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Relative poverty is measured against the prevailing standards of one's own society: subsistence is covered, but full social participation is not — which is exactly the scenario. Absolute poverty requires deprivation below subsistence. Calling it neither form of poverty mistakenly assumes poverty has only the absolute definition, and nothing here concerns the gendered distribution of poverty.`
+          }
+        ]
+      }
     },
     {
       id: 'strat3-worked',
@@ -84,9 +133,35 @@ Inequality also ranks nations (high-, middle-, low-income). Note the level-of-an
 
 **(c) Conversion.** Within the constrained structure, the families that still climbed held non-economic capitals. This is Bourdieu's conversion machinery: those capitals buffered a family against economic restructuring.
 
-**(d) The passage's variables.** An answer that says only "they had more money" misses the passage's actual variables: education and networks, not income.
-
-**Problem 3.** In the same city, interviewed Cohort 2 members who stayed in manual work overwhelmingly attributed their position to personal failure ("I didn't apply myself"), even though upward mobility had fallen from 40 to 12 percent.
+**(d) The passage's variables.** An answer that says only "they had more money" misses the passage's actual variables: education and networks, not income.`
+    },
+    {
+      id: 'strat3-quiz1-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Whose Mobility Is It?** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Researchers find that children from poor families who attend well-funded schools still enter professional jobs at lower rates than wealthy classmates with identical grades, largely because hiring flows through informal referrals from family acquaintances. The capital gap doing the work in this finding is:`,
+            options: [`Social capital, because hiring flowed through referrals`, `Economic capital, because their schools received less funding`, `Cultural capital, because the poor students earned lower grades`, `Human capital, because the poor students were less skilled`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The design holds schooling quality and grades constant — equalizing the usual economic and skill explanations — and the remaining mechanism is who can activate professional networks for referrals: social capital by definition. The economic-capital and cultural-capital options rest on premises that contradict the stated controls (same schools, identical grades), and the human-capital skill claim is likewise ruled out by the grade-matching.`
+          },
+          {
+            question: `A student from a poor family gets a hospital internship because a neighbor who works there recommends her. The resource she drew on is best called:`,
+            options: [`Cultural capital, from fluency with institutions`, `Economic capital, converted from family savings`, `Social capital, reached through her network`, `Structural mobility, from a changing job market`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Social capital is the set of resources reached through who you know, here a neighbor's recommendation. Cultural capital is know-how and fluency that institutions reward, and economic capital is money, neither of which explains the opening. Structural mobility describes shifts in whole job structures, not one person's contact.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'strat3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 3.** In the same city, interviewed Cohort 2 members who stayed in manual work overwhelmingly attributed their position to personal failure ("I didn't apply myself"), even though upward mobility had fallen from 40 to 12 percent.
 
 - **(a)** Which belief is doing the work when people read a structural outcome as a personal one?
 - **(b)** What does a conflict theorist say this belief accomplishes?
@@ -100,50 +175,6 @@ Inequality also ranks nations (high-, middle-, low-income). Note the level-of-an
 **(c) Interactionist reading.** The internalized attribution shapes self-concept ("I didn't apply myself" becomes who I am).
 
 **(d) Wrong altitude.** No. The cohort comparison is a macro claim about opportunity structures, the capitals a meso claim about families, and this a micro claim about attribution. Citing micro self-blame as evidence for the macro decline is the MCAT's favorite wrong answer.`
-    },
-    {
-      id: 'strat3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Stratification & Mobility** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A first-generation college student is academically strong but does not know that professors expect office-hours visits, how to request recommendation letters, or which extracurriculars signal "leadership" to admissions committees. Bourdieu would say she lacks:`,
-            options: [`Human capital`, `Social capital`, `Cultural capital`, `Achieved status`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Cultural capital is precisely this unwritten institutional fluency — tastes, manners, and know-how transmitted in advantaged families that institutions silently reward. It is distinct from skills (human capital), from money, and from network connections (social capital). Achieved status is not a capital at all: it is a social position earned through one's own actions, not a resource she lacks. Her academic strength shows that ability and achievement are present; what is missing is the embodied knowledge that converts ability into institutional recognition.`
-          },
-          {
-            question: `When a nation's agricultural sector mechanizes, millions of farm laborers' children end up in urban service jobs of lower standing than their parents held, regardless of individual talent. This intergenerational, downward movement is best classified as an example of:`,
-            options: [`Structural mobility, because economic change moved a whole stratum`, `Social reproduction, because the lower stratum re-created itself`, `Horizontal mobility, because the children changed economic sectors`, `Meritocratic sorting, because talent determined each child's outcome`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Comparing children's positions with their parents' makes this intergenerational mobility; the question asks what further kind of movement it is. The defining feature of structural mobility is that shifts in the occupational structure itself, not individual attributes, move entire groups up or down, which is what mechanization did here. The stem severs outcomes from talent, ruling out meritocratic sorting. The children ended up lower than their parents, so the movement is vertical rather than horizontal, and positions were not re-created across generations, so it is not social reproduction.`
-          },
-          {
-            question: `A family in a wealthy country has stable housing, sufficient food, and a television, yet cannot afford internet access, school trips, or transportation to most jobs, cutting them off from ordinary participation in their society. This situation is best described as:`,
-            options: [`Absolute poverty, because participation is a basic need`, `Relative poverty, judged against their society's norms`, `Neither form of poverty, because subsistence needs are met`, `The feminization of poverty among single-mother households`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Relative poverty is measured against the prevailing standards of one's own society: subsistence is covered, but full social participation is not — which is exactly the scenario. Absolute poverty requires deprivation below subsistence. Calling it neither form of poverty mistakenly assumes poverty has only the absolute definition, and nothing here concerns the gendered distribution of poverty.`
-          },
-          {
-            question: `Weber's multidimensional view of stratification improves on a purely economic model MOST clearly in which case?`,
-            options: [`A CEO with high income, high prestige, and political power`, `Two janitors with identical wages and identical prestige`, `A subsistence farmer with no income, prestige, or power`, `A state judge with a modest salary but high prestige and power`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Weber separated class (economic), status (prestige), and power precisely because they can DIVERGE; the judge — middling on the economic axis but high on prestige and power — is invisible to a one-axis economic model. The CEO and the farmer are consistent across all three dimensions, so a single economic axis would rank them just as well; identical janitors discriminate between nothing.`
-          },
-          {
-            question: `Researchers find that children from poor families who attend well-funded schools still enter professional jobs at lower rates than wealthy classmates with identical grades, largely because hiring flows through informal referrals from family acquaintances. The capital gap doing the work in this finding is:`,
-            options: [`Social capital, because hiring flowed through referrals`, `Economic capital, because their schools received less funding`, `Cultural capital, because the poor students earned lower grades`, `Human capital, because the poor students were less skilled`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The design holds schooling quality and grades constant — equalizing the usual economic and skill explanations — and the remaining mechanism is who can activate professional networks for referrals: social capital by definition. The economic-capital and cultural-capital options rest on premises that contradict the stated controls (same schools, identical grades), and the human-capital skill claim is likewise ruled out by the grade-matching.`
-          }
-        ]
-      }
     },
     {
       id: 'strat3-summary',

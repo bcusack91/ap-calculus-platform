@@ -1,9 +1,12 @@
+import { orbitEnergyFig } from './physicsc-mech-figures'
+
 export const physCGravitationPart5Data = {
   topicSlug: 'gravitation-physics-c',
   sections: [
     {
       id: 'physicsc-gravitation-p5-intro',
       type: 'text' as const,
+      figure: orbitEnergyFig,
       content: `# 🛰️ Energy of Orbiting Bodies
 
 **Part 5 of 7 — Total Energy in Orbits**

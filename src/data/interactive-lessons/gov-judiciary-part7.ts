@@ -18,7 +18,7 @@ export const govJudiciaryPart7Data = {
 | Sprint terms |
 | AP free-response strategy |
 
-> 🔑 Key idea: The federal judiciary is the LEAST DANGEROUS BRANCH (Federalist 78) but exercises POWERFUL JUDICIAL REVIEW (*Marbury v. Madison* 1803). Mastery of Article III + Federalist 78 + Brutus 1 + the 14 required cases (Marbury, McCulloch, Brown, Baker, Citizens United and the rest) + the EK-named Griswold/Roe/Dobbs anchors strong AP performance.
+> 🔑 Key idea: Hamilton called the judiciary the "least dangerous" branch in Federalist No. 78 because it has neither the purse nor the sword, yet *Marbury v. Madison* (1803) gave it the power of judicial review. This review connects Article III, Federalist No. 78 and Brutus No. 1, the required cases, and the debates over judicial activism, restraint and precedent.
       `
     },
     {
@@ -67,7 +67,62 @@ export const govJudiciaryPart7Data = {
 | 2020 | Barrett confirmed 8 days before election | 6-3 conservative majority cemented |
 | 2022 | *Dobbs v. Jackson Women's Health* | Overruled Roe; no constitutional right to abortion (named in EK 3.9.A.2) |
 | 2023 | *SFFA v. Harvard* | Race-based affirmative action in college admissions struck |
-
+      `
+    },
+    {
+      id: 'govjudic7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — name the year**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year *Brown v. Board of Education* overruled *Plessy* and ended de jure school segregation.",
+            answer: '1954',
+            acceptableAnswers: ['1954'],
+            hint: 'Decided unanimously 9-0 by Warren Court.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic7-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each historic SCOTUS case to its constitutional principle.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Overruled *Plessy v. Ferguson*; ended de jure school segregation (1954): ___",
+            options: ['*Marbury v. Madison*', '*McCulloch v. Maryland*', '*Brown v. Board*', '*Gideon v. Wainwright*']
+          }
+        ],
+        correctAnswers: ['*Brown v. Board*'],
+        hint1: 'Brown 1954 = unanimous 9-0; overruled Plessy 1896; ended de jure school segregation.'
+      }
+    },
+    {
+      id: 'govjudic7-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — Comprehensive Synthesis**`,
+      exercise: {
+        questions: [
+          {
+            question: "AP comprehensive prompt: 'Develop an argument that explains whether the modern Supreme Court has been good or bad for American constitutional democracy.' What is the strongest argument that it has been GOOD?",
+            options: [
+              "Rulings like Brown and Gideon protected minority rights that majorities ignored, fulfilling Hamilton's vision in Federalist 78",
+              "Rulings like Plessy and Korematsu deferred to elected majorities, showing the Court's proper restraint",
+              "Rulings like Lochner and Dred Scott protected property rights against Congress, which Brutus 1 praised as essential to liberty",
+              "The Court has avoided controversial rulings, letting Congress settle every rights question"
+            ],
+            correctAnswer: 0,
+            explanation: 'Pro-modern-Court: (1) RIGHTS REVOLUTION — Warren Court expanded civil rights (Brown 1954, Loving 1967), criminal procedure (Mapp 1961, Gideon 1963, Miranda 1966), reapportionment (Baker 1962, Reynolds 1964 "one person, one vote"). (2) MINORITY-RIGHTS PROTECTION (Federalist 78) — Court protected unpopular minorities (racial minorities Brown; criminal defendants Gideon + Miranda; religious dissenters Engel; same-sex couples Obergefell 2015) when democratic process wouldn\'t. (3) EXECUTIVE OVERREACH CHECK — rulings against presidents, from Truman\'s 1952 steel-mill seizure to Nixon\'s Watergate tapes in 1974. (4) FEDERALISM BALANCE — expansion (Wickard 1942, Heart of Atlanta 1964) + limitation (Lopez 1995, Morrison 2000, NFIB v. Sebelius 2012). (5) INSTITUTIONAL LEGITIMACY — generally trusted; provides constitutional certainty + dispute resolution.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic7-content-2',
+      type: 'text' as const,
+      content: `
 ## Required AP Gov SCOTUS Cases on the Judiciary
 
 | Case | Year | Holding | Significance |
@@ -105,7 +160,48 @@ The CED requires 14 cases. Know each required case's facts, holding, and reasoni
 | *Obergefell v. Hodges* | 2015 | Same-sex marriage | Illustrative |
 | *Dobbs v. Jackson Women's Health* | 2022 | Overruled Roe; left abortion to legislatures | Named in EK 3.9.A.2 |
 | *Students for Fair Admissions v. Harvard* | 2023 | Race-based affirmative action struck | Context for EK 3.13.A.1 |
-
+      `
+    },
+    {
+      id: 'govjudic7-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — name the year**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year *Marbury v. Madison* established judicial review.",
+            answer: '1803',
+            acceptableAnswers: ['1803'],
+            hint: 'Marshall on Court since 1801; 2 years into Jefferson presidency.'
+          },
+          {
+            prompt: "Year *McCulloch v. Maryland* established national supremacy + broad implied powers.",
+            answer: '1819',
+            acceptableAnswers: ['1819'],
+            hint: 'Same year as Adams-Onís Treaty; Marshall Court at peak.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic7-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each historic SCOTUS case to its constitutional principle.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Established national supremacy + broad implied powers via 'necessary and proper' (1819): ___",
+            options: ['*Marbury v. Madison*', '*McCulloch v. Maryland*', '*Gibbons v. Ogden*', '*Citizens United*']
+          }
+        ],
+        correctAnswers: ['*McCulloch v. Maryland*'],
+        hint1: 'McCulloch 1819 = national supremacy + broad implied powers; "the power to tax involves the power to destroy."'
+      }
+    },
+    {
+      id: 'govjudic7-content-3',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms
 
 | Term | Definition |
@@ -129,19 +225,6 @@ The CED requires 14 cases. Know each required case's facts, holding, and reasoni
 | **Amicus Curiae** | 'Friend of the court' brief filed by an interest group to inform the justices (EK 5.6.A.1) |
 | **Limits on the Court** | Statutes modifying a decision, constitutional amendments, appointments, delayed implementation, removing appellate jurisdiction (EK 2.11.B.1) |
 | **Incorporation Doctrine** | 14th Am Due Process incorporates Bill of Rights against states |
-
-## AP Free-Response Strategy
-
-> ⚡ Sample concept-application prompt:
-> *"In 2022, the Supreme Court held in Dobbs v. Jackson Women's Health Organization that the Constitution does not protect a right to abortion, overruling the Court's earlier abortion precedents. (A) Identify the constitutional clause that the Court analyzed in Dobbs. (B) Explain how the majority justified overruling those precedents. (C) Explain how this ruling could affect the relationship between federal and state governments."*
-
-| Part | Approach |
-|---|---|
-| **(A) Constitutional clause** | The 14TH AMENDMENT DUE PROCESS CLAUSE — which provides 'nor shall any State deprive any person of life, liberty, or property, without due process of law' — was the clause analyzed in Dobbs; the question was whether 'liberty' protected by the clause includes a right to abortion under SUBSTANTIVE DUE PROCESS doctrine |
-| **(B) Majority justification** | The MAJORITY (Alito + 4 conservatives) justified overruling the earlier precedents through several arguments: (1) HISTORY AND TRADITION — an abortion right is NOT 'deeply rooted in this Nation's history and tradition' because abortion was criminalized in most states from the founding through 1973; (2) TEXT — the Constitution does not mention abortion; (3) SUBSTANTIVE DUE PROCESS should be used cautiously when recognizing rights the text does not name; (4) DEMOCRATIC LEGITIMACY — abortion involves a moral question on which the people may decide through their elected representatives; (5) STARE DECISIS does not require keeping a precedent the majority considered 'egregiously wrong' from the start |
-| **(C) Effect on federal-state relationship** | Dobbs SHIFTED ABORTION REGULATION FROM FEDERAL CONSTITUTIONAL RIGHT to STATE LEGISLATIVE PREROGATIVE — a major federalism realignment: (1) MORE THAN A DOZEN STATES ENFORCED NEAR-TOTAL ABORTION BANS, while many others kept or expanded access; (2) RESULT — SIGNIFICANT INTERSTATE VARIATION, much like the state-by-state patterns before 1973; (3) NEW FEDERAL-STATE TENSIONS — for example, over federal rules for medication approved by a federal agency and over travel between states; (4) STATE ACCESS POINTS — advocates on both sides shifted to state legislatures, state courts and ballot measures (EK 1.9.A.1) |
-
-> 🔑 Key takeaway: Mastery of the AP Gov Judiciary content (Article III + judicial review + Federalist 78 + Brutus 1 + required cases including Marbury + McCulloch + Brown + Citizens United + EK cases Griswold/Roe/Dobbs + activism vs restraint + stare decisis + limits on the Court + nomination process) anchors strong unit-2 + unit-3 + unit-5 performance.
       `
     },
     {
@@ -160,7 +243,34 @@ The CED requires 14 cases. Know each required case's facts, holding, and reasoni
             ],
             correctAnswer: 0,
             explanation: 'Marbury + McCulloch = TWO of the 14 REQUIRED AP Gov SCOTUS cases; FOUNDATIONAL to Judiciary unit. (1) MARBURY (1803) → JUDICIAL REVIEW; Marshall: "the province and duty of the Judicial Department to say what the law is"; struck Judiciary Act 1789 § 13 as expanding original jurisdiction beyond Art III § 2 cl 2. (2) McCULLOCH (1819) → NATIONAL SUPREMACY + BROAD IMPLIED POWERS; upheld Bank of US via "necessary and proper"; struck MD tax — "the power to tax involves the power to destroy." JOINT: federal judicial power over federal political branches (Marbury) + over states (McCulloch); both by JOHN MARSHALL → Marshall Court nationalist FEDERALIST jurisprudence = foundation of modern American constitutional law.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic7-content-4',
+      type: 'text' as const,
+      content: `
+## AP Free-Response Strategy
+
+> ⚡ Sample concept-application prompt:
+> *"In 2022, the Supreme Court held in Dobbs v. Jackson Women's Health Organization that the Constitution does not protect a right to abortion, overruling the Court's earlier abortion precedents. (A) Identify the constitutional clause that the Court analyzed in Dobbs. (B) Explain how the majority justified overruling those precedents. (C) Explain how this ruling could affect the relationship between federal and state governments."*
+
+| Part | Approach |
+|---|---|
+| **(A) Constitutional clause** | The 14TH AMENDMENT DUE PROCESS CLAUSE — which provides 'nor shall any State deprive any person of life, liberty, or property, without due process of law' — was the clause analyzed in Dobbs; the question was whether 'liberty' protected by the clause includes a right to abortion under SUBSTANTIVE DUE PROCESS doctrine |
+| **(B) Majority justification** | The MAJORITY (Alito + 4 conservatives) justified overruling the earlier precedents through several arguments: (1) HISTORY AND TRADITION — an abortion right is NOT 'deeply rooted in this Nation's history and tradition' because abortion was criminalized in most states from the founding through 1973; (2) TEXT — the Constitution does not mention abortion; (3) SUBSTANTIVE DUE PROCESS should be used cautiously when recognizing rights the text does not name; (4) DEMOCRATIC LEGITIMACY — abortion involves a moral question on which the people may decide through their elected representatives; (5) STARE DECISIS does not require keeping a precedent the majority considered 'egregiously wrong' from the start |
+| **(C) Effect on federal-state relationship** | Dobbs SHIFTED ABORTION REGULATION FROM FEDERAL CONSTITUTIONAL RIGHT to STATE LEGISLATIVE PREROGATIVE — a major federalism realignment: (1) MORE THAN A DOZEN STATES ENFORCED NEAR-TOTAL ABORTION BANS, while many others kept or expanded access; (2) RESULT — SIGNIFICANT INTERSTATE VARIATION, much like the state-by-state patterns before 1973; (3) NEW FEDERAL-STATE TENSIONS — for example, over federal rules for medication approved by a federal agency and over travel between states; (4) STATE ACCESS POINTS — advocates on both sides shifted to state legislatures, state courts and ballot measures (EK 1.9.A.1) |
+
+> 🔑 Key takeaway: Life tenure and judicial review let federal courts check the elected branches, which is why Federalist No. 78 defended judicial independence and Brutus No. 1 feared unaccountable judges. The Court's power is still limited: it depends on the other branches to enforce its rulings, Congress can change its jurisdiction and propose amendments, and presidents and senators shape it through appointments. Shifts in membership explain why precedents are sometimes overturned.
+      `
+    },
+    {
+      id: 'govjudic7-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Required Cases & Documents** 🎯`,
+      exercise: {
+        questions: [
           {
             question: "How does the relationship between Federalist 78 and Brutus 1 frame modern debates about judicial power?",
             options: [
@@ -176,34 +286,7 @@ The CED requires 14 cases. Know each required case's facts, holding, and reasoni
       }
     },
     {
-      id: 'govjudic7-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
-      exercise: {
-        questions: [
-          {
-            prompt: "Year *Marbury v. Madison* established judicial review.",
-            answer: '1803',
-            acceptableAnswers: ['1803'],
-            hint: 'Marshall on Court since 1801; 2 years into Jefferson presidency.'
-          },
-          {
-            prompt: "Year *McCulloch v. Maryland* established national supremacy + broad implied powers.",
-            answer: '1819',
-            acceptableAnswers: ['1819'],
-            hint: 'Same year as Adams-Onís Treaty; Marshall Court at peak.'
-          },
-          {
-            prompt: "Year *Brown v. Board of Education* overruled *Plessy* and ended de jure school segregation.",
-            answer: '1954',
-            acceptableAnswers: ['1954'],
-            hint: 'Decided unanimously 9-0 by Warren Court.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govjudic7-dropdown',
+      id: 'govjudic7-dropdown-3',
       type: 'dropdown-select' as const,
       content: `**Match each historic SCOTUS case to its constitutional principle.**`,
       exercise: {
@@ -211,39 +294,18 @@ The CED requires 14 cases. Know each required case's facts, holding, and reasoni
           {
             label: "Established judicial review (1803): ___",
             options: ['*Marbury v. Madison*', '*McCulloch v. Maryland*', '*Brown v. Board*', '*Dobbs v. Jackson*']
-          },
-          {
-            label: "Established national supremacy + broad implied powers via 'necessary and proper' (1819): ___",
-            options: ['*Marbury v. Madison*', '*McCulloch v. Maryland*', '*Gibbons v. Ogden*', '*Citizens United*']
-          },
-          {
-            label: "Overruled *Plessy v. Ferguson*; ended de jure school segregation (1954): ___",
-            options: ['*Marbury v. Madison*', '*McCulloch v. Maryland*', '*Brown v. Board*', '*Gideon v. Wainwright*']
           }
         ],
-        correctAnswers: ['*Marbury v. Madison*', '*McCulloch v. Maryland*', '*Brown v. Board*'],
-        hint1: 'Marbury 1803 = judicial review; Marshall: "It is emphatically the province and duty of the Judicial Department to say what the law is."',
-        hint2: 'McCulloch 1819 = national supremacy + broad implied powers; "the power to tax involves the power to destroy."',
-        hint3: 'Brown 1954 = unanimous 9-0; overruled Plessy 1896; ended de jure school segregation.'
+        correctAnswers: ['*Marbury v. Madison*'],
+        hint1: 'Marbury 1803 = judicial review; Marshall: "It is emphatically the province and duty of the Judicial Department to say what the law is."'
       }
     },
     {
-      id: 'govjudic7-applied',
+      id: 'govjudic7-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — Comprehensive Synthesis**`,
       exercise: {
         questions: [
-          {
-            question: "AP comprehensive prompt: 'Develop an argument that explains whether the modern Supreme Court has been good or bad for American constitutional democracy.' What is the strongest argument that it has been GOOD?",
-            options: [
-              "Rulings like Brown and Gideon protected minority rights that majorities ignored, fulfilling Hamilton's vision in Federalist 78",
-              "Rulings like Plessy and Korematsu deferred to elected majorities, showing the Court's proper restraint",
-              "Rulings like Lochner and Dred Scott protected property rights against Congress, which Brutus 1 praised as essential to liberty",
-              "The Court has avoided controversial rulings, letting Congress settle every rights question"
-            ],
-            correctAnswer: 0,
-            explanation: 'Pro-modern-Court: (1) RIGHTS REVOLUTION — Warren Court expanded civil rights (Brown 1954, Loving 1967), criminal procedure (Mapp 1961, Gideon 1963, Miranda 1966), reapportionment (Baker 1962, Reynolds 1964 "one person, one vote"). (2) MINORITY-RIGHTS PROTECTION (Federalist 78) — Court protected unpopular minorities (racial minorities Brown; criminal defendants Gideon + Miranda; religious dissenters Engel; same-sex couples Obergefell 2015) when democratic process wouldn\'t. (3) EXECUTIVE OVERREACH CHECK — rulings against presidents, from Truman\'s 1952 steel-mill seizure to Nixon\'s Watergate tapes in 1974. (4) FEDERALISM BALANCE — expansion (Wickard 1942, Heart of Atlanta 1964) + limitation (Lopez 1995, Morrison 2000, NFIB v. Sebelius 2012). (5) INSTITUTIONAL LEGITIMACY — generally trusted; provides constitutional certainty + dispute resolution.'
-          },
           {
             question: "What is the strongest argument that the modern Supreme Court has been BAD for American constitutional democracy?",
             options: [
@@ -253,7 +315,7 @@ The CED requires 14 cases. Know each required case's facts, holding, and reasoni
               "The Court has shrunk federal power so far that Brutus's fears of national dominance were proved wrong"
             ],
             correctAnswer: 0,
-            explanation: 'Counter (modern Court BAD): (1) BRUTUS 1 WARNING REALIZED — the Anti-Federalist warned that life-tenured, unaccountable judges would expand their own power; critics point to rulings that struck down or reversed democratic choices, from Citizens United (2010) to Dobbs (2022). (2) ACCOUNTABILITY — justices are unelected and serve for life, so voters cannot remove them (EK 2.10.A.1). (3) PARTISAN PATTERN — major overrulings such as Dobbs split along ideological lines, so critics call them RESULT-DRIVEN. (4) STARE DECISIS EROSION — overruling a precedent that had stood for nearly 50 years unsettles the law, and public approval of the Court fell afterward. (5) CITIZENS UNITED — critics say it let corporate and union money flood elections. The other choices are wrong: the Court uses judicial review often, federal judges never face reelection, and the Court has not shrunk federal power to nothing.'
+            explanation: 'The strongest argument uses a required document: Brutus No. 1 warned that life-tenured federal judges, answerable to no one, would expand their own power, and justices are in fact unelected and serve for life (EK 2.10.A.1). Critics from different sides cite rulings they see as overriding democratic choices: some point to Roe v. Wade (1973) taking abortion policy away from legislatures, others to Citizens United (2010) striking down spending limits or Dobbs (2022) overruling a long-standing precedent. A full essay would also answer the opposing view that judicial review protects minority rights. The other options fail: the Court uses judicial review often, federal judges never face reelection, and the Court has not shrunk federal power enough to disprove Brutus.'
           }
         ]
       }

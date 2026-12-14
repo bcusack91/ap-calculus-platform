@@ -1,8 +1,11 @@
+import { ciAsTestFig, ciCaptureFig } from './stats-figures'
+
 export const apStatsConfIntPart5Data = {
   topicSlug: 'confidence-intervals-apstats',
   sections: [
     {
       id: 'apstats-confidenceintervals-p5-intro',
+      figure: [ciCaptureFig, ciAsTestFig],
       type: 'text' as const,
       content: `# 📊 Interpreting Confidence Intervals
 
@@ -27,7 +30,7 @@ export const apStatsConfIntPart5Data = {
 
 The AP exam requires this precise language:
 
-$$\\text{"We are [C]\\% confident that the true [parameter in context] is between [lower] and [upper]."}$$
+"We are [C]% confident that the true [parameter in context] is between [lower] and [upper]."
 
 **Breaking it down:**
 
@@ -194,7 +197,7 @@ A 95% CI for $\\mu$ is $(18.2, 24.8)$.
       id: 'apstats-confidenceintervals-p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Interpreting CIs** ✅
+**Part Check: Interpreting CIs** ✅
       `,
       exercise: {
         questions: [

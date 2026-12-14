@@ -28,9 +28,12 @@ export const mcatCellBioPart3Data = {
 | After S | 2n (46) | 4C | 92 (sister chromatids joined) |
 | After mitosis | 2n (46) | 2C | 46 |
 
-**Key insight**: After S phase, the chromosome number does NOT double — sisters are still joined at the centromere. The DNA content doubles (2C → 4C) but chromosome count stays at 46 until anaphase, when the centromeres split and each sister chromatid becomes its own chromosome.
-
-### Mitosis Stages (PMAT)
+**Key insight**: After S phase, the chromosome number does NOT double — sisters are still joined at the centromere. The DNA content doubles (2C → 4C) but chromosome count stays at 46 until anaphase, when the centromeres split and each sister chromatid becomes its own chromosome.`
+    },
+    {
+      id: 'cb3-intro-2',
+      type: 'text' as const,
+      content: `### Mitosis Stages (PMAT)
 
 1. **Prophase**: Chromatin condenses → chromosomes visible. Nuclear envelope breaks down. Centrosomes migrate to poles, spindle begins forming.
 2. **Prometaphase**: Kinetochore microtubules attach to centromeres. Chromosomes move to center.

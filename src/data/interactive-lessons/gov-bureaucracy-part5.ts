@@ -19,7 +19,7 @@ export const govBureaucracyPart5Data = {
 | Reagan-Clinton (1980-2000) — Reform + Reinvention |
 | Modern (2001-present) — Post-9/11 + Presidential Control |
 
-> 🔑 Key idea: The federal bureaucracy has UNDERGONE FIVE MAJOR ERAS — (1) FOUNDING-JACKSONIAN spoils system; (2) PENDLETON-PROGRESSIVE merit civil service after Garfield assassination; (3) NEW DEAL-GREAT SOCIETY bureaucratic expansion; (4) REAGAN-CLINTON regulatory reform + reinventing government; (5) MODERN post-9/11 expansion + partisan fights over presidential control of agencies. Each era reflected broader political + economic transformations.
+> 🔑 Key idea: The federal bureaucracy grew from a small, patronage-based staff into a large professional workforce. As you read, track two questions: how were federal workers chosen (the spoils system versus merit hiring after the Pendleton Act of 1883), and how much policymaking power did Congress delegate to agencies as government took on new tasks in the New Deal, the Great Society and after September 11?
       `
     },
     {
@@ -46,7 +46,62 @@ export const govBureaucracyPart5Data = {
 | **PURE FOOD AND DRUG ACT 1906** | Created FDA predecessor; response to Upton Sinclair's *The Jungle* |
 | **BUDGET AND ACCOUNTING ACT 1921** | Created Bureau of the Budget (now OMB) + GAO; established President's Budget process |
 | **1920s** | Coolidge-Hoover smaller-government rhetoric; bureaucratic growth slowed but did not reverse |
-
+      `
+    },
+    {
+      id: 'govburea5-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the SPOILS SYSTEM and the Pendleton Act's reform?",
+            options: [
+              "Jobs once went to party loyalists, but after Garfield's assassination the 1883 Pendleton Act began merit-based hiring by exam",
+              "Jobs once went by merit exam, but after Lincoln's assassination the 1883 Pendleton Act let presidents reward party loyalists",
+              "Jobs once went to party loyalists, and the 1883 Pendleton Act extended that practice to every federal post",
+              "Jobs were filled by Senate election until the 1939 Hatch Act created the merit system for all federal posts"
+            ],
+            correctAnswer: 0,
+            explanation: 'SPOILS SYSTEM (~1829-1881) — Jackson-era practice of giving federal jobs to political supporters; "TO THE VICTOR BELONG THE SPOILS" (Sen. Marcy 1832); Jackson rotated ~10-20% of workforce. CORRUPTION — Whiskey Ring 1875, Crédit Mobilier 1872 under Grant. CHARLES GUITEAU (disgruntled office-seeker denied Paris consular position) assassinated GARFIELD July 2, 1881; died Sept 19. PENDLETON ACT 1883 (Sen. Pendleton OH-D) — BIPARTISAN CIVIL SERVICE COMMISSION; MERIT via COMPETITIVE EXAMINATION; ~10% initially → ~90% by 1980s (TR aggressively expanded). HATCH ACT 1939 + CSRA 1978 (OPM + MSPB + SES).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govburea5-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year the PENDLETON ACT created the merit-based federal civil service.",
+            answer: '1883',
+            acceptableAnswers: ['1883'],
+            hint: 'Two years after Garfield assassinated by office-seeker Charles Guiteau.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govburea5-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each era to its defining bureaucratic transformation.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "1829-1881 — federal jobs as political rewards under 'to the victor belong the spoils': ___",
+            options: ['Spoils System Era', 'Pendleton-Progressive Era', 'New Deal Era', 'Post-9/11 Security Era']
+          }
+        ],
+        correctAnswers: ['Spoils System Era'],
+        hint1: 'Spoils System ~1829-1881 — Jackson era; Sen. Marcy 1832 quote; ended after Garfield assassination + Pendleton Act 1883.'
+      }
+    },
+    {
+      id: 'govburea5-content-2',
+      type: 'text' as const,
+      content: `
 ## New Deal-Great Society (1933-1969) — Bureaucratic Expansion
 
 | Period | Key developments |
@@ -70,38 +125,14 @@ export const govBureaucracyPart5Data = {
 | **CLEAN AIR ACT AMENDMENTS 1990** | Acid rain cap-and-trade; major EPA program |
 | **AMERICANS WITH DISABILITIES ACT 1990** | New federal regulatory regime; EEOC + DOJ enforcement |
 | **CLINTON 1993-2001** | Reinventing Government (Gore initiative); cut ~377,000 federal employees; welfare reform PRWORA 1996 (TANF block grant); deregulation of telecom (1996 Act) + electricity |
-
-## Modern (2001-Present) — Post-9/11 + Presidential Control
-
-| Period | Key developments |
-|---|---|
-| **9/11 RESPONSE 2001-2005** | TSA 2001, Patriot Act 2001, DHS 2003 (largest reorganization since 1947); ODNI 2004; massive expansion of intelligence + homeland security bureaucracy |
-| **BUSH 43 2001-2009** | Medicare Part D (2003), No Child Left Behind (2002), Iraq War, financial deregulation contributing to 2008 crisis |
-| **OBAMA 2009-2017** | ARRA stimulus 2009, Dodd-Frank 2010 (created CFPB + FSOC), ACA 2010 (Healthcare.gov), Clean Power Plan, immigration EOs (DACA 2012, DAPA 2014); regulatory expansion |
-| **TRUMP 1.0 2017-2021** | Anti-regulatory agenda; EO 13771 'two-for-one'; cabinet appointments + judicial appointments (Gorsuch, Kavanaugh, Barrett); travel ban; immigration enforcement |
-| **BIDEN 2021-2025** | Reversed 80+ Trump EOs Day 1; American Rescue Plan 2021, infrastructure 2021 (IIJA), CHIPS 2022, Inflation Reduction Act 2022 (~\\$370B climate + clean energy) |
-| **TRUMP 2.0 JAN 2025** | DOGE created; mass agency restructuring + firings; immigration enforcement; tariff regime; ongoing legal challenges |
-
-> 🔑 Key takeaway: 5 ERAS — (1) FOUNDING-JACKSONIAN 1789-1881 spoils system; (2) PENDLETON-PROGRESSIVE 1883-1932 merit civil service after Garfield + ICC 1887 first regulatory commission; (3) NEW DEAL-GREAT SOCIETY 1933-1969 alphabet agencies + APA 1946 + National Security Act 1947 + DHEW 1953 + NASA 1958 + Medicare/Medicaid 1965 + DHS-style civil rights enforcement; (4) REAGAN-CLINTON 1980-2000 deregulation + reinventing government; (5) MODERN 2001-present — post-9/11 expansion (DHS 2003) + presidents of each party redirecting agencies by executive order + DOGE.
       `
     },
     {
-      id: 'govburea5-quiz',
+      id: 'govburea5-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes the SPOILS SYSTEM and the Pendleton Act's reform?",
-            options: [
-              "Jobs once went to party loyalists, but after Garfield's assassination the 1883 Pendleton Act began merit-based hiring by exam",
-              "Jobs once went by merit exam, but after Lincoln's assassination the 1883 Pendleton Act let presidents reward party loyalists",
-              "Jobs once went to party loyalists, and the 1883 Pendleton Act extended that practice to every federal post",
-              "Jobs were filled by Senate election until the 1939 Hatch Act created the merit system for all federal posts"
-            ],
-            correctAnswer: 0,
-            explanation: 'SPOILS SYSTEM (~1829-1881) — Jackson-era practice of giving federal jobs to political supporters; "TO THE VICTOR BELONG THE SPOILS" (Sen. Marcy 1832); Jackson rotated ~10-20% of workforce. CORRUPTION — Whiskey Ring 1875, Crédit Mobilier 1872 under Grant. CHARLES GUITEAU (disgruntled office-seeker denied Paris consular position) assassinated GARFIELD July 2, 1881; died Sept 19. PENDLETON ACT 1883 (Sen. Pendleton OH-D) — BIPARTISAN CIVIL SERVICE COMMISSION; MERIT via COMPETITIVE EXAMINATION; ~10% initially → ~90% by 1980s (TR aggressively expanded). HATCH ACT 1939 + CSRA 1978 (OPM + MSPB + SES).'
-          },
           {
             question: "Which best describes the bureaucratic expansion during the New Deal era?",
             options: [
@@ -117,17 +148,44 @@ export const govBureaucracyPart5Data = {
       }
     },
     {
-      id: 'govburea5-input',
+      id: 'govburea5-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each era to its defining bureaucratic transformation.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "1933-1939 — alphabet soup agencies (FDIC, SEC, NLRB, TVA, WPA, FCC, SSA): ___",
+            options: ['Spoils System Era', 'Pendleton-Progressive Era', 'New Deal Era', 'Post-9/11 Security Era']
+          }
+        ],
+        correctAnswers: ['New Deal Era'],
+        hint1: 'New Deal 1933-1939 — FDR; alphabet soup agencies addressing Great Depression; SCOTUS resistance + court-packing + switch in time.'
+      }
+    },
+    {
+      id: 'govburea5-content-3',
+      type: 'text' as const,
+      content: `
+## Modern (2001-Present) — Post-9/11 + Presidential Control
+
+| Period | Key developments |
+|---|---|
+| **9/11 RESPONSE 2001-2005** | TSA 2001, Patriot Act 2001, DHS 2003 (largest reorganization since 1947); ODNI 2004; massive expansion of intelligence + homeland security bureaucracy |
+| **BUSH 43 2001-2009** | Medicare Part D (2003), No Child Left Behind (2002), Iraq War, financial deregulation contributing to 2008 crisis |
+| **OBAMA 2009-2017** | ARRA stimulus 2009, Dodd-Frank 2010 (created CFPB + FSOC), ACA 2010 (Healthcare.gov), Clean Power Plan, immigration EOs (DACA 2012, DAPA 2014); regulatory expansion |
+| **TRUMP 1.0 2017-2021** | Anti-regulatory agenda; EO 13771 'two-for-one'; cabinet appointments + judicial appointments (Gorsuch, Kavanaugh, Barrett); travel ban; immigration enforcement |
+| **BIDEN 2021-2025** | Reversed many predecessor executive orders early in the term; American Rescue Plan 2021, infrastructure 2021 (IIJA), CHIPS 2022, Inflation Reduction Act 2022 (~\\$370B climate + clean energy) |
+| **TRUMP 2.0 JAN 2025** | DOGE initiative; agency workforce reductions and restructuring; immigration enforcement; new tariffs; legal challenges to several actions (as of 2025) |
+
+> 🔑 Key takeaway: Each era of bureaucratic change answered a political problem. Patronage gave way to merit hiring after a disappointed office seeker assassinated President Garfield. Economic crisis and new social programs in the New Deal and Great Society produced many new agencies and broad delegated discretion. Later presidents of both parties tried to shrink, reform or redirect agencies, while new threats after 2001 created the Department of Homeland Security. The constant theme is the tension between a professional, expert civil service and elected officials who want agencies to follow their priorities.
+      `
+    },
+    {
+      id: 'govburea5-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
-          {
-            prompt: "Year the PENDLETON ACT created the merit-based federal civil service.",
-            answer: '1883',
-            acceptableAnswers: ['1883'],
-            hint: 'Two years after Garfield assassinated by office-seeker Charles Guiteau.'
-          },
           {
             prompt: "Term for filling government jobs with political supporters, the practice the merit system replaced.",
             answer: 'patronage',
@@ -144,28 +202,18 @@ export const govBureaucracyPart5Data = {
       }
     },
     {
-      id: 'govburea5-dropdown',
+      id: 'govburea5-dropdown-3',
       type: 'dropdown-select' as const,
       content: `**Match each era to its defining bureaucratic transformation.**`,
       exercise: {
         dropdowns: [
           {
-            label: "1829-1881 — federal jobs as political rewards under 'to the victor belong the spoils': ___",
-            options: ['Spoils System Era', 'Pendleton-Progressive Era', 'New Deal Era', 'Post-9/11 Security Era']
-          },
-          {
-            label: "1933-1939 — alphabet soup agencies (FDIC, SEC, NLRB, TVA, WPA, FCC, SSA): ___",
-            options: ['Spoils System Era', 'Pendleton-Progressive Era', 'New Deal Era', 'Post-9/11 Security Era']
-          },
-          {
             label: "2001-2005 — TSA, DHS, and a vast new homeland-security bureaucracy built after terrorist attacks: ___",
             options: ['Spoils System Era', 'Pendleton-Progressive Era', 'New Deal Era', 'Post-9/11 Security Era']
           }
         ],
-        correctAnswers: ['Spoils System Era', 'New Deal Era', 'Post-9/11 Security Era'],
-        hint1: 'Spoils System ~1829-1881 — Jackson era; Sen. Marcy 1832 quote; ended after Garfield assassination + Pendleton Act 1883.',
-        hint2: 'New Deal 1933-1939 — FDR; alphabet soup agencies addressing Great Depression; SCOTUS resistance + court-packing + switch in time.',
-        hint3: 'Post-9/11 era — TSA 2001, DHS 2003 (largest reorganization since 1947), ODNI 2004.'
+        correctAnswers: ['Post-9/11 Security Era'],
+        hint1: 'Post-9/11 era — TSA 2001, DHS 2003 (largest reorganization since 1947), ODNI 2004.'
       }
     },
     {

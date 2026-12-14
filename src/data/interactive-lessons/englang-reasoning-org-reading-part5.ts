@@ -54,6 +54,28 @@ The concession is not about the **argument**; Henry grants nothing to his oppone
 `
     },
     {
+      id: 'englangr5-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Henry\'s opening praise of "the very worthy gentlemen who have just addressed the House" serves primarily to',
+            options: [
+              'grant the opponents\' good character before disputing their policy',
+              'signal that he largely accepts the policy of the speakers before him',
+              'introduce the record of British conduct on which his case will rest',
+              'flatter the president of the convention in order to win his vote'
+            ],
+            correctAnswer: 0,
+            explanation: 'Henry concedes the patriotism and ability of his opponents, then says his opinions are "very opposite to theirs." He grants their character, not their policy, and the opening contains no evidence about Britain.'
+          }
+        ]
+      }
+    },
+    {
       id: 'englangr5-refutation',
       type: 'text' as const,
       content: `
@@ -82,24 +104,13 @@ Henry was speaking **after** respected delegates had urged caution. A speech tha
 `
     },
     {
-      id: 'englangr5-quiz1',
+      id: 'englangr5-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'Henry\'s opening praise of "the very worthy gentlemen who have just addressed the House" serves primarily to',
-            options: [
-              'grant the opponents\' good character before disputing their policy',
-              'signal that he largely accepts the policy of the speakers before him',
-              'introduce the record of British conduct on which his case will rest',
-              'flatter the president of the convention in order to win his vote'
-            ],
-            correctAnswer: 0,
-            explanation: 'Henry concedes the patriotism and ability of his opponents, then says his opinions are "very opposite to theirs." He grants their character, not their policy, and the opening contains no evidence about Britain.'
-          },
           {
             question: 'Within its unit of the speech, the sentence "They tell us, sir, that we are weak" functions as',
             options: [

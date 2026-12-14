@@ -220,7 +220,7 @@ $\\text{Mg}(s) + \\text{Fe}^{2+}(aq) \\rightarrow \\text{Mg}^{2+}(aq) + \\text{F
       id: 'gc2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Cell Structure** ✅
+**Part Check: Cell Structure** ✅
       `,
       exercise: {
         questions: [

@@ -172,7 +172,7 @@ $C_1 = 4 \\; \\mu\\text{F}$ and $C_2 = 12 \\; \\mu\\text{F}$ are connected in se
       id: 'sp6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Capacitors**
+**Part Check: Capacitors**
       `,
       exercise: {
         questions: [

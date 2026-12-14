@@ -602,7 +602,7 @@ A frequency table of **favorite juice** shows: Apple = 9, Orange = 7, Grape = 5.
       {
         id: 'cad5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

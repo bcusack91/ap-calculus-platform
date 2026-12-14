@@ -43,6 +43,28 @@ Writers do not always use every move, and they do not always use them in this or
 `
     },
     {
+      id: 'englanga5-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'In a problem-solution argument, a writer usually devotes the most evidence to',
+            options: [
+              'convincing the audience that the need is real and serious',
+              'describing the history of the institutions involved',
+              'listing every possible solution that has been tried',
+              'praising the audience for attending to the issue'
+            ],
+            correctAnswer: 0,
+            explanation: 'An audience will not weigh a solution until it believes there is a problem worth solving, so that stage carries most of the evidence. History, surveys of past solutions, and praise for the audience play supporting roles at most.'
+          }
+        ]
+      }
+    },
+    {
       id: 'englanga5-situation',
       type: 'text' as const,
       content: `
@@ -67,7 +89,12 @@ The text below follows the stenographic record; bracketed audience reactions suc
 > — Theodore Roosevelt, "Conservation as a National Duty," May 13, 1908
 
 The thesis about the problem arrives within the first few paragraphs: resources face "exhaustion if we permit the old wasteful methods... longer to continue." The conditional "if" already points toward the solution (stop the wasteful methods), but Roosevelt holds the specific proposal for much later.
-
+`
+    },
+    {
+      id: 'englanga5-situation-2',
+      type: 'text' as const,
+      content: `
 ### Background as Contrast
 
 Before giving any figures, Roosevelt narrates how little the founders needed.
@@ -78,7 +105,7 @@ The last sentence is the hinge of the background section. Felling a tree was onc
 `
     },
     {
-      id: 'englanga5-quiz1',
+      id: 'englanga5-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
@@ -95,17 +122,6 @@ The last sentence is the hinge of the background section. Felling a tree was onc
             ],
             correctAnswer: 1,
             explanation: 'The sentence ends the account of Washington\'s time by stating an attitude the rest of the speech will show to be outdated. It does not praise the pioneers, supply data on the timber supply, or concede any harm from conservation.'
-          },
-          {
-            question: 'In a problem-solution argument, a writer usually devotes the most evidence to',
-            options: [
-              'convincing the audience that the need is real and serious',
-              'describing the history of the institutions involved',
-              'listing every possible solution that has been tried',
-              'praising the audience for attending to the issue'
-            ],
-            correctAnswer: 0,
-            explanation: 'An audience will not weigh a solution until it believes there is a problem worth solving, so that stage carries most of the evidence. History, surveys of past solutions, and praise for the audience play supporting roles at most.'
           }
         ]
       }
@@ -136,7 +152,34 @@ Roosevelt then divides resources into two classes.
 > The natural resources I have enumerated can be divided into two sharply distinguished classes accordingly as they are or are not capable of renewal. Mines if used must necessarily be exhausted.... The second class of resources consists of those which can not only be used in such manner as to leave them undiminished for our children, but can actually be improved by wise use. The soil, the forests, the waterways come in this category.
 
 Classification is not just tidy organization here. It **determines the solution**. For minerals, the only remedy is to use them wisely and delay exhaustion. For forests, soil, and water, the remedy is management that leaves them "undiminished for our children." Two kinds of problem require two kinds of answer, and the classification prepares the audience to accept both.
-
+`
+    },
+    {
+      id: 'englanga5-problem-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the first paragraph, the repeated opening "We began with" primarily serves to`,
+            options: [
+              `set each resource's original abundance as the measure for the loss that follows`,
+              `recall the nation's founding ideals so that the speech sounds patriotic to listeners`,
+              `list the resources in the order in which each was first used up by the nation`,
+              `suggest that the losses were unavoidable given how quickly the nation began`
+            ],
+            correctAnswer: 0,
+            explanation: `The lesson notes that each "We began with" introduces a resource at its original abundance, so the loss ("more than half of the timber is gone") is measured against it. The phrase is not an appeal to founding ideals; the appeal to national pride comes later, with the Centennial year.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englanga5-problem-2',
+      type: 'text' as const,
+      content: `
 ### Answering the Objection
 
 Roosevelt expects the complaint that limits on cutting will cause shortages now. He answers with an analogy.

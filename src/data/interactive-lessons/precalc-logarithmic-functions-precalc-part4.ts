@@ -217,7 +217,7 @@ Exponential inequalities work the same way: $2^x > 32 \\iff x > 5$, while $(0.5)
       id: 'p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

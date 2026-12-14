@@ -66,7 +66,9 @@ As $C$ decreases, $\\frac{1}{\\sqrt{C}}$ increases, so percent ionization increa
 |--------------|---------|-------------|
 | 0.10 M | $1.34 \\times 10^{-3}$ | 1.3% |
 | 0.010 M | $4.24 \\times 10^{-4}$ | 4.2% |
-| 0.0010 M | $1.34 \\times 10^{-4}$ | 13.4% |
+| 0.0010 M | $1.25 \\times 10^{-4}$ | 12.5% |
+
+At 0.0010 M the shortcut $\\sqrt{K_a \\cdot C}$ would give 13.4%, which breaks the 5% rule, so this row uses the exact quadratic solution. The trend is the same: the more dilute the acid, the larger the fraction that ionizes.
       `
     },
     {
@@ -218,7 +220,7 @@ Because each step is so much weaker than the one before, a solution of a weak di
       id: 'wk5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Percent Ionization & Polyprotic Acids** ✅
+**Part Check: Percent Ionization & Polyprotic Acids** ✅
       `,
       exercise: {
         questions: [

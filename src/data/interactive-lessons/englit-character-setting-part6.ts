@@ -42,6 +42,28 @@ Each essay is scored 0–6: **Row A** thesis (0–1), **Row B** evidence and com
 `
     },
     {
+      id: 'englitch6-where-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student is writing a Q2 essay on a passage about a farmer and his failing farm. Which sentence best makes the setting do argumentative rather than descriptive work?`,
+            options: [
+              `The farm has sagging fences, a cracked barn and fields that are full of rocks and weeds.`,
+              `The setting is a farm in a cold and lonely part of the country during a long winter.`,
+              `The author uses imagery and diction to describe the farm where the farmer and his family live.`,
+              `Each fence the farmer leaves sagging marks his shrinking hold over the land he once ruled.`
+            ],
+            correctAnswer: 3,
+            explanation: `Only this sentence makes a claim about the character through the place, linking the unrepaired fences to his loss of control, which is the argumentative work the lesson calls the winning move. The list of sagging fences and a cracked barn is accurate description but argues nothing about the farmer.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitch6-prompt',
       type: 'text' as const,
       content: `
@@ -150,7 +172,34 @@ Use the passage above.
 1. **The land as struggle:** starved trees, slate gasping for air, a house "huddled" against the cold.
 2. **The house as body:** the lost "L" removes warmth and nourishment, as Ethan's life has lost both.
 3. **The limits of the mirror:** "Perhaps" and "side-tracked" show that the comparison is the narrator's, while Ethan offers only a plain fact about the railroad.
-
+`
+    },
+    {
+      id: 'englitch6-thesis-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the line of reasoning, point 3 ("The limits of the mirror") contributes to the planned essay chiefly by`,
+            options: [
+              `developing the thesis's claim that the mirror may be the narrator's own invention`,
+              `summarizing the events of the passage before the analysis of the setting begins`,
+              `turning away from the setting to discuss the narrator's character on its own`,
+              `introducing a new claim about the railroad that the thesis does not prepare`
+            ],
+            correctAnswer: 0,
+            explanation: `The strongest thesis says the narrator admits the mirror "may be his own sympathetic invention," and point 3 supplies that evidence through "Perhaps" and "side-tracked." The railroad appears only as Ethan's plain fact, used to show the limit, not as a new claim.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitch6-thesis-2',
+      type: 'text' as const,
+      content: `
 ### A model body paragraph (for move 2 and 3)
 
 > Wharton makes the farmhouse a portrait of the man who lives in it. The house is "huddled against the white immensities of land and sky," a verb that gives it a body cowering from the cold, and its "thin wooden walls ... seemed to shiver in the wind," as if the building suffered the same winters that Starkfield blames for Ethan's condition. The most telling loss is the "L," which the narrator calls "the actual hearth-stone of the New England farm" because it encloses "the chief sources of warmth and nourishment." Ethan "had to take down" the part of his home that held warmth, and the narrator sees "in the diminished dwelling the image of his own shrunken body": a man with a "lame elbow" lives in a house that has lost a limb. Yet Wharton qualifies the comparison even as she makes it. The narrator concedes that "Perhaps" his own "connection of ideas" made him "hear a wistful note" in words Ethan speaks flatly, and Ethan's own explanation, that the farm is "side-tracked" since the railroad went elsewhere, is economic, not emotional. The house mirrors Ethan most clearly to a sympathetic stranger; to Ethan, it is simply what history left him.

@@ -228,7 +228,7 @@ $$E_{\\pi} \\approx E_{\\text{double}} - E_{\\text{single}} = 614 - 348 = 266 \\
     {
       id: 'hy-5-8',
       type: 'multiple-choice',
-      title: 'Exit Quiz — Multiple Bonds',
+      title: 'Part Check: Multiple Bonds',
       content: 'Test your complete understanding of multiple bonds and hybridization.',
       exercise: {
         questions: [

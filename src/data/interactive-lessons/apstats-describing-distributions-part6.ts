@@ -1,8 +1,11 @@
+import { quizScoresFig } from './stats-figures'
+
 export const apStatsDistributionsPart6Data = {
   topicSlug: 'describing-distributions-apstats',
   sections: [
     {
       id: 'apstats-describing-distributions-p6-intro',
+      figure: quizScoresFig,
       type: 'text' as const,
       content: `# 🛠️ Problem-Solving Workshop
 
@@ -183,7 +186,7 @@ $$\\text{Outlier if } x < Q_1 - 1.5 \\times \\text{IQR} \\text{ or } x > Q_3 + 1
       id: 'apstats-describing-distributions-p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

@@ -46,6 +46,26 @@ English colonization was mostly **private enterprise licensed by the Crown**. Wh
       `
     },
     {
+      id: 'apushcol2-charters-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Why did proprietors such as Lord Baltimore and William Penn promise religious toleration in their colonies?',
+            options: [
+              'The Crown required every proprietary charter to protect all faiths',
+              'Their colonies were royal colonies run by governors who favored it',
+              'They held that every religion deserved equal rights under English law',
+              'They needed land buyers, and their own faiths faced persecution'
+            ],
+            correctAnswer: 3,
+            explanation: 'Proprietors earned income from land sales and rents, so they advertised toleration and cheap land to attract settlers, and Baltimore (a Catholic) and Penn (a Quaker) also wanted protection for their own persecuted faiths. The Crown imposed no such rule, Maryland and Pennsylvania were proprietary rather than royal, and toleration was not a modern belief in equal rights for all religions.'
+          }
+        ]
+      }
+    },
+    {
       id: 'apushcol2-chesapeake',
       type: 'text' as const,
       content: `
@@ -54,32 +74,15 @@ English colonization was mostly **private enterprise licensed by the Crown**. Wh
 The Chesapeake (Virginia and Maryland) is the clearest example of **environment + profit motive + labor system** working together.
 
 ### Step 1: A cash crop
+
 - After the "starving time" of 1609–10, **John Rolfe** planted a milder West Indian strain of tobacco (about 1612). English smokers bought it eagerly.
 - In **1617** Virginia shipped about **20,000 pounds** of tobacco to England. Within a few decades the Chesapeake was exporting millions of pounds a year.
 - Tobacco **exhausts the soil** in a few seasons, so planters constantly needed **new land**, and the Chesapeake's long, navigable rivers let ships load at each planter's own dock. Plantations spread out along the rivers instead of forming towns.
 
 ### Step 2: Land for labor
+
 - Tobacco needs many hands. The **headright system** (1618) gave **50 acres** to anyone who paid a person's passage to Virginia. Planters who imported servants gained both workers and land.
 - Most seventeenth-century migrants to the Chesapeake came as **indentured servants**: young, poor, mostly male English men and women who signed contracts to work **four to seven years** in exchange for passage, food and "freedom dues" at the end.
-
-### Step 3: A harsh demography
-- Malaria, dysentery and typhoid killed many newcomers within a few years. In the early decades men outnumbered women by several to one.
-- Few families formed, so the population grew mainly by **immigration**, not births, for much of the 1600s.
-- Those who survived their terms wanted land of their own, which pushed settlement onto **Powhatan lands** and set up the frontier tensions behind **Bacon's Rebellion (1676)**.
-
-### Step 4: From servants to slaves
-- From the 1660s, fewer English servants came (English wages rose and the population stopped growing), while the **Royal African Company (chartered 1672)** made enslaved Africans easier for planters to buy.
-- By around 1700, enslaved Africans had replaced indentured servants as the Chesapeake's main labor force.
-
-| Feature | Chesapeake by 1700 |
-|---|---|
-| Main export | Tobacco |
-| Settlement pattern | Dispersed plantations along rivers; few towns |
-| Labor | Indentured servants giving way to enslaved Africans |
-| Church | Church of England established by law |
-| Power | Wealthy planters dominate the House of Burgesses and county courts |
-
-**Maryland** followed the same economic path. It differed in founding motive: **Cecilius Calvert, Lord Baltimore**, received the charter in **1632** as a refuge for English Catholics. Protestants soon outnumbered Catholics, which is why the assembly passed the **Act Concerning Religion (1649)** to protect Christians of both faiths (Part 3 reads it closely).
       `
     },
     {
@@ -111,7 +114,44 @@ The Chesapeake (Virginia and Maryland) is the clearest example of **environment 
             ],
             correctAnswer: 0,
             explanation: 'Tobacco wore out the soil quickly and the rivers let ships load at each plantation, so planters spread out rather than gathering in towns. The other options invent policies or place Puritans in the wrong region.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcol2-chesapeake-2',
+      type: 'text' as const,
+      content: `
+### Step 3: A harsh demography
+
+- Malaria, dysentery and typhoid killed many newcomers within a few years. In the early decades men outnumbered women by several to one.
+- Few families formed, so the population grew mainly by **immigration**, not births, for much of the 1600s.
+- Those who survived their terms wanted land of their own, which pushed settlement onto **Powhatan lands** and set up the frontier tensions behind **Bacon's Rebellion (1676)**.
+
+### Step 4: From servants to slaves
+
+- From the 1660s, fewer English servants came (English wages rose and the population stopped growing), while the **Royal African Company (chartered 1672)** made enslaved Africans easier for planters to buy.
+- By around 1700, enslaved Africans had replaced indentured servants as the Chesapeake's main labor force.
+
+| Feature | Chesapeake by 1700 |
+|---|---|
+| Main export | Tobacco |
+| Settlement pattern | Dispersed plantations along rivers; few towns |
+| Labor | Indentured servants giving way to enslaved Africans |
+| Church | Church of England established by law |
+| Power | Wealthy planters dominate the House of Burgesses and county courts |
+
+**Maryland** followed the same economic path. It differed in founding motive: **Cecilius Calvert, Lord Baltimore**, received the charter in **1632** as a refuge for English Catholics. Protestants soon outnumbered Catholics, which is why the assembly passed the **Act Concerning Religion (1649)** to protect Christians of both faiths (Part 3 reads it closely).
+      `
+    },
+    {
+      id: 'apushcol2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check: The Chesapeake** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Which change most directly reduced Chesapeake planters\' reliance on English indentured servants after the 1660s?',
             options: [
@@ -161,6 +201,26 @@ New England reversed almost every Chesapeake feature.
 
 > 🔑 **AP Connection:** The New England model shows the **founding motive** at work. Puritan goals produced towns, schools and congregations; the environment produced mixed farming and seafaring. On the exam, cite both causes, not just religion.
       `
+    },
+    {
+      id: 'apushcol2-newengland-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which factor best explains why New England never developed a single export crop like Chesapeake tobacco?',
+            options: [
+              'Rocky soil, long winters and a short growing season',
+              'Puritan laws that banned the sale of tobacco and sugar',
+              'Navigation Acts that barred all New England exports',
+              'Town grants that were too small for families to farm'
+            ],
+            correctAnswer: 0,
+            explanation: 'New England\'s environment ruled out a staple crop, so families raised grain and livestock and turned to cod, timber, shipbuilding and the West Indies carrying trade. No Puritan law banned those goods, the Navigation Acts actually helped New England shipbuilding, and town grants gave families enough land for mixed farming.'
+          }
+        ]
+      }
     },
     {
       id: 'apushcol2-middle-south',

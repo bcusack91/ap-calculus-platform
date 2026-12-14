@@ -43,24 +43,6 @@ export const englangLogicalFallaciesPart7Data = {
 ### The Five-Question Routine (Part 4)
 
 **Claim → Support → Link → Assumption → Scope.** Most weaknesses sit at the link and the assumption. Use the **negation test**: deny a possible assumption; if the argument collapses, the argument depends on it.
-
-### The Three Cautions (Part 5)
-
-| Caution | In one line |
-|---|---|
-| Do not over-diagnose | A suspicious move is flawed only if it fails the look-alike test |
-| Do not confuse "not shown" with "shown false" | A flawed argument leaves its claim unsupported, not disproved |
-| Separate effective from sound | Persuading an audience and justifying a claim are different achievements |
-
-## What Each Model Text Teaches
-
-| Text | Method | Lesson for your own writing |
-|---|---|---|
-| Lincoln, "A Fragment on Slavery" (c. 1854) | Applies the opponent's rule consistently until it turns on him | Test your own principles by asking whom else they would cover |
-| Plato, *Euthyphro* | Asks for a definition, then shows the answers going in a circle | Define contested key terms; make each paragraph add support |
-| Mill, *The Subjection of Women* (1869) | States when an appeal to custom is legitimate, then shows it is not met; qualifies his own claim | Concede the sound version of an opposing move; claim no more than your evidence shows |
-| Schopenhauer, "The Art of Controversy" | Lists debating tricks, ironically, as if recommending them | Recognize the tricks, including refuting a weak proof and calling the matter settled |
-| Franklin, "On the Slave Trade" (1790) | Moves familiar arguments into a foreign speaker's mouth so readers judge them from outside | Expose an argument by letting readers see it without their own stake |
 `
     },
     {
@@ -81,7 +63,41 @@ export const englangLogicalFallaciesPart7Data = {
             ],
             correctAnswer: 0,
             explanation: 'The argument moves from "traffic fell after the highway opened" to "the highway caused the drop" in a single case, so the precise weakness is the unexamined causal link. It attacks no one, its premise does not contain its conclusion, and it cites no expert.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangl7-overview-2',
+      type: 'text' as const,
+      content: `
+### The Three Cautions (Part 5)
+
+| Caution | In one line |
+|---|---|
+| Do not over-diagnose | A suspicious move is flawed only if it fails the look-alike test |
+| Do not confuse "not shown" with "shown false" | A flawed argument leaves its claim unsupported, not disproved |
+| Separate effective from sound | Persuading an audience and justifying a claim are different achievements |
+
+## What Each Model Text Teaches
+
+| Text | Method | Lesson for your own writing |
+|---|---|---|
+| Lincoln, "A Fragment on Slavery" (c. 1854) | Applies the opponent's rule consistently until it turns on him | Test your own principles by asking whom else they would cover |
+| Plato, *Euthyphro* | Asks for a definition, then shows the answers going in a circle | Define contested key terms; make each paragraph add support |
+| Mill, *The Subjection of Women* (1869) | States when an appeal to custom is legitimate, then shows it is not met; qualifies his own claim | Concede the sound version of an opposing move; claim no more than your evidence shows |
+| Schopenhauer, "The Art of Controversy" | Lists debating tricks, ironically, as if recommending them | Recognize the tricks, including refuting a weak proof and calling the matter settled |
+| Franklin, "On the Slave Trade" (1790) | Moves familiar arguments into a foreign speaker's mouth so readers judge them from outside | Expose an argument by letting readers see it without their own stake |
+`
+    },
+    {
+      id: 'englangl7-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Mixed Practice 1** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Lincoln\'s fragment and Franklin\'s satire both expose flawed reasoning by',
             options: [

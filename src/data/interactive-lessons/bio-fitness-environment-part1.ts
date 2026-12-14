@@ -115,7 +115,9 @@ A parallel rise and fall happened in the American peppered moth near Detroit, wh
 
 **Formula:**
 
-$$w = \\frac{\\text{average breeding offspring of a genotype}}{\\text{average breeding offspring of the most successful genotype}}$$
+$$w = \\frac{\\text{offspring of a genotype}}{\\text{offspring of the best genotype}}$$
+
+Here "offspring" means the average number of offspring that survive to breed, and the best genotype is the most successful one.
 
 The best genotype always has $w = 1$. Every other genotype has a value between 0 and 1.
 

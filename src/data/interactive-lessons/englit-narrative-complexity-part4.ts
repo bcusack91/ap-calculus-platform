@@ -57,7 +57,34 @@ In Part 2 you saw *The Moonstone*'s three layers of time. Its narrators are just
 | First Period (1848) | Gabriel Betteredge, house-steward | Chatty, loyal, consults *Robinson Crusoe* like a prophet |
 | Second Period, narratives 1–8 | Miss Clack, Mr. Bruff the solicitor, Franklin Blake, the journal of Ezra Jennings, Blake again, Sergeant Cuff, a letter from Mr. Candy, Betteredge again | Each in a distinct style: pious, legal, personal, medical, professional |
 | Epilogue | Further short accounts | Brings the Diamond's story full circle |
-
+`
+    },
+    {
+      id: 'englitna4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Franklin Blake's rule that each witness write "as far as our own personal experience extends, and no farther" primarily ensures that`,
+            options: [
+              `Betteredge will narrate the entire novel from start to finish`,
+              `the solution emerges only as the separate accounts add up`,
+              `the narrators will agree with one another on every important point`,
+              `readers learn the solution in the first chapter and watch the rest`
+            ],
+            correctAnswer: 1,
+            explanation: `Limiting every account to what its writer witnessed means no one can tell the whole story, so the solution emerges only as the accounts accumulate. The narrators differ sharply in style and judgment, and Betteredge hands the pen on after the First Period.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitna4-moonstone-2',
+      type: 'text' as const,
+      content: `
 ### Miss Clack: A Narrator Who Exposes Herself
 
 Miss Clack, a poor relation of the family, agrees to write for pay:
@@ -82,24 +109,13 @@ A paragraph later she accuses Blake, in advance, of planning to censor her: "He 
 `
     },
     {
-      id: 'englitna4-quiz1',
+      id: 'englitna4-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: `Franklin Blake's rule that each witness write "as far as our own personal experience extends, and no farther" primarily ensures that`,
-            options: [
-              `Betteredge will narrate the entire novel from start to finish`,
-              `the solution emerges only as the separate accounts add up`,
-              `the narrators will agree with one another on every important point`,
-              `readers learn the solution in the first chapter and watch the rest`
-            ],
-            correctAnswer: 1,
-            explanation: `Limiting every account to what its writer witnessed means no one can tell the whole story, so the solution emerges only as the accounts accumulate. The narrators differ sharply in style and judgment, and Betteredge hands the pen on after the First Period.`
-          },
           {
             question: `Miss Clack's claim that "Christian humility conquered sinful pride" when she accepted payment is best described as`,
             options: [
@@ -125,7 +141,12 @@ Bram Stoker's *Dracula* (1897) opens with an unsigned note:
 > How these papers have been placed in sequence will be made manifest in the reading of them. All needless matters have been eliminated, so that a history almost at variance with the possibilities of later-day belief may stand forth as simple fact. There is throughout no statement of past things wherein memory may err, for all the records chosen are exactly contemporary, given from the standpoints and within the range of knowledge of those who made them.
 
 The papers include Jonathan Harker's journal (marked "Kept in shorthand"), Dr. Seward's diary (recorded on a phonograph), letters, telegrams and newspaper cuttings. Within the story, Mina Harker types and orders them; Seward reports that the Harkers "are knitting together in chronological order every scrap of evidence they have."
-
+`
+    },
+    {
+      id: 'englitna4-dracula-2',
+      type: 'text' as const,
+      content: `
 ### Juxtaposition: The Cut From Chapter IV to Chapter V
 
 Chapter IV ends with Harker trapped in the Count's castle, planning to climb down the wall:

@@ -19,8 +19,28 @@ export const govVotingElectionsPart1Data = {
 | Election types (general + primary — open/closed/blanket + caucus + runoff + recall + initiative + referendum) |
 | Electoral College (538 electors = 435 House + 100 Senate + 3 DC; winner-take-all 48 states + Maine/Nebraska district; 270 to win; faithless electors) |
 
-> 🔑 Key idea: ELECTIONS = central mechanism translating PUBLIC OPINION into POLICY through INSTITUTIONAL DESIGN that reflects MADISONIAN FILTERING. SUFFRAGE has expanded dramatically through 5 constitutional amendments (15th 1870 race + 19th 1920 sex + 23rd 1961 DC + 24th 1964 poll tax + 26th 1971 age 18) + VOTING RIGHTS ACT 1965 (Section 5 preclearance + Section 2 vote dilution + 1970/1975/1982/2006 reauthorizations) — and state election laws (voter ID, registration rules, early and mail voting) still shape access. VOTER TURNOUT varies by election type (~60-67% presidential 2020/2024 vs ~40% midterm vs 25% local) + correlates with EDUCATION (strongest) + AGE + INCOME + party mobilization. FOUR MODELS of voting behavior (EK 5.1.B.1): RATIONAL CHOICE (vote one's perceived best interest); RETROSPECTIVE (judge the party in power by the recent past); PROSPECTIVE (vote on predictions of future performance); STRAIGHT-TICKET (vote for all of one party's candidates). Multiple ELECTION TYPES — general (Nov 1st Tuesday after Mon); primary (closed/open/blanket — Washington/California top-two); caucus (Iowa famous; declining); runoff (Georgia 50%+1); recall (CA Davis 2003 + Newsom 2021); initiative + referendum (24 states; CA Prop 13 1978/Prop 8 2008/Prop 187 1994). ELECTORAL COLLEGE — 538 electors (435 House + 100 Senate + 3 DC per 23rd Am); 270 to win; winner-take-all 48 states + ME/NE district; mismatch with popular vote 5 times (1824 + 1876 + 1888 + 2000 Bush/Gore + 2016 Trump/Clinton); states may penalize faithless electors.
+> 🔑 Key idea: Elections are how public opinion is turned into decisions about who governs. Three questions run through this part. Who can vote? The electorate grew through amendments (the 15th, 1870, barred denying the vote by race; the 19th, 1920, by sex; the 24th, 1964, banned poll taxes in federal elections; the 26th, 1971, set the voting age at 18) and through the Voting Rights Act of 1965, while state rules on ID, registration and early or mail voting still shape access. Who actually votes? Turnout is higher in presidential years than in midterms and rises with education, age and income. How do people decide? The CED names four models: rational choice, retrospective, prospective and straight-ticket voting. Finally, the Electoral College turns state results into a winner, which is why the national popular-vote winner has lost five times.
       `
+    },
+    {
+      id: 'govvotin1-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: suffrage amendments**`,
+      exercise: {
+        questions: [
+          {
+            question: "A state charges citizens a fee before they may vote in a federal election. Which amendment from the overview does this violate?",
+            options: [
+                "The 15th Amendment",
+                "The 24th Amendment",
+                "The 19th Amendment",
+                "The 26th Amendment"
+            ],
+            correctAnswer: 1,
+            explanation: "The overview lists the 24th Amendment (1964) as banning the poll tax. The 15th (1870) bars denying the vote on account of race, the 19th (1920) on account of sex, and the 26th (1971) sets the voting age at 18."
+          }
+        ]
+      }
     },
     {
       id: 'govvotin1-content',
@@ -48,7 +68,32 @@ The American electorate has expanded dramatically over 235 years through CONSTIT
 | **23rd Amendment** | 1961 | DC residents vote in PRESIDENTIAL ELECTIONS (3 electoral votes — minimum of any state); DC still has no voting representation in Congress |
 | **24th Amendment** | 1964 | POLL TAXES PROHIBITED in federal elections; Harper v. Virginia Board of Elections 1966 extended ban to state elections via 14th Amendment Equal Protection |
 | **26th Amendment** | 1971 | Vote cannot be denied based on AGE for those 18+; Vietnam War context ("old enough to fight, old enough to vote"); fastest amendment process in US history (3 months 8 days); expanded electorate by ~11M young voters |
-
+      `
+    },
+    {
+      id: 'govvotin1-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each VOTING-EXPANSION AMENDMENT to its EXPANSION + DATE.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "19th AMENDMENT — vote cannot be denied based on SEX: ___",
+            options: ['1870 (Reconstruction Era; effectively suspended 1877-1965 by Jim Crow)', '1920 (women\'s suffrage; ratified after 72-year campaign Seneca Falls 1848)', '1971 (lowered voting age to 18 during Vietnam War; fastest amendment ever)', '1964 (banned poll taxes in federal elections; extended to states by Harper 1966)', '1961 (DC residents vote in presidential elections; 3 electoral votes)']
+          },
+          {
+            label: "26th AMENDMENT — vote cannot be denied based on AGE for those 18+: ___",
+            options: ['1870 (Reconstruction Era; effectively suspended 1877-1965 by Jim Crow)', '1920 (women\'s suffrage; ratified after 72-year campaign Seneca Falls 1848)', '1971 (lowered voting age to 18 during Vietnam War; fastest amendment ever)', '1964 (banned poll taxes in federal elections; extended to states by Harper 1966)', '1961 (DC residents vote in presidential elections; 3 electoral votes)']
+          }
+        ],
+        correctAnswers: ['1920 (women\'s suffrage; ratified after 72-year campaign Seneca Falls 1848)', '1971 (lowered voting age to 18 during Vietnam War; fastest amendment ever)'],
+        hint1: '19th AMENDMENT (1920) — women\'s suffrage; "the right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of sex"; ratified Aug 18 1920 (Tennessee was 36th state — Harry Burn changed his vote based on his mother\'s letter); culmination of 72-year campaign starting Seneca Falls Convention 1848 (Stanton + Mott Declaration of Sentiments); leaders Susan B. Anthony + Elizabeth Cady Stanton + Carrie Chapman Catt + Alice Paul; NAWSA (mainstream) + NWP (militant).',
+        hint2: '26th AMENDMENT (1971) — lowered voting age from 21 to 18; passed during Vietnam War ("old enough to fight, old enough to vote"); FASTEST amendment process in US history (3 months 8 days from Congress passage to ratification); expanded electorate by ~11M young voters; followed Oregon v. Mitchell 1970 SCOTUS decision that Congress could lower voting age for federal but not state elections (would have created chaos); turnout for 18-29 group has historically been LOWEST.'
+      }
+    },
+    {
+      id: 'govvotin1-content-2',
+      type: 'text' as const,
+      content: `
 ### Voting Rights Act of 1965 (VRA)
 
 THE most important VOTING RIGHTS LAW in US history; signed by LBJ Aug 6 1965 after Selma Bloody Sunday (March 7 1965) + LBJ's "We Shall Overcome" speech (March 15 1965).
@@ -61,19 +106,39 @@ THE most important VOTING RIGHTS LAW in US history; signed by LBJ Aug 6 1965 aft
 
 ### State Voting Laws (EK 5.2.A.2)
 
-- **VOTER ID LAWS** — 36 states have ID requirements (some strict like GA + IN + KS + MS + ND + TN + TX + WI; some less strict like AZ + LA + MO + OH)
-- **VOTER REGISTRATION REQUIREMENTS** — registering in person, online or AUTOMATICALLY (via DMV in 22 states + DC); same-day registration in some states; voter-roll purges
+- **VOTER ID LAWS**: about 36 states request or require ID at the polls (NCSL, 2024); some require photo ID (for example Georgia, Indiana and Tennessee), while others accept non-photo ID
+- **VOTER REGISTRATION REQUIREMENTS** — registering in person, online or AUTOMATICALLY (about two dozen states plus DC, as of 2024); same-day registration in some states; voter-roll purges
 - **EARLY VOTING** — expanded in many states; restricted in others
 - **MAIL + ABSENTEE VOTING** — exploded during 2020 COVID (~69% voted by mail or early, Census); some states later added limits (Georgia SB 202 2021), others expanded
 - **POLLING HOURS + FUNDING** — hours polls are open and funding for polling places and workers vary by state and county
 - **FELON DISENFRANCHISEMENT** — 4.6M Americans cannot vote due to felony conviction (2022 Sentencing Project); FL Amendment 4 2018 restored voting rights to ~1.4M felons (legislature limited via Senate Bill 7066 requiring all fines/fees paid)
-- **ELECTION ADMINISTRATION** — partisan election officials (secretaries of state) controversial post-2020
-
+- **ELECTION ADMINISTRATION**: many chief election officials (secretaries of state) are elected as party candidates, which draws scrutiny when results are disputed
+      `
+    },
+    {
+      id: 'govvotin1-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "1965 federal law that BANNED RACIAL DISCRIMINATION in voting + required PRECLEARANCE in covered jurisdictions; signed by LBJ after Selma Bloody Sunday.",
+            answer: 'Voting Rights Act',
+            acceptableAnswers: ['Voting Rights Act', 'VRA', 'voting rights act', 'Voting Rights Act of 1965', 'Voting Rights Act 1965', 'voting rights act of 1965'],
+            hint: 'VOTING RIGHTS ACT 1965 — THE most important voting rights law in US history; signed by LBJ Aug 6 1965 after Selma Bloody Sunday March 7 1965 + LBJ "We Shall Overcome" speech March 15 1965; SECTION 2 bans vote dilution nationwide (permanent); SECTION 5 required preclearance in covered jurisdictions per SECTION 4(b) coverage formula; REAUTHORIZED 1970, 1975, 1982 (results test), 2006 (25 years).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govvotin1-content-3',
+      type: 'text' as const,
+      content: `
 ### Voter Turnout Patterns
 
 | Election Type | Typical Turnout |
 |---|---|
-| **PRESIDENTIAL** | ~60-67% of voting-age population (66.6% 2020 highest since 1900; ~64% 2024) |
+| **PRESIDENTIAL** | ~60-67% of eligible voters (66.6% in 2020, the highest since 1900; about 64% in 2024) |
 | **MIDTERM CONGRESSIONAL** | ~40-50% (~50% 2018 highest midterm in a century; ~47% 2022) |
 | **PRIMARY** | ~15-25% |
 | **MUNICIPAL/LOCAL** | ~15-25% |
@@ -93,14 +158,34 @@ THE most important VOTING RIGHTS LAW in US history; signed by LBJ Aug 6 1965 aft
 
 ### Why Don't Americans Vote?
 
-- **REGISTRATION BARRIERS** — only US among advanced democracies requires VOTER REGISTRATION (most are automatic); 30-day cutoffs in some states
+- **REGISTRATION BARRIERS**: unlike many democracies where the government registers voters automatically, most US states require citizens to register themselves, some with deadlines up to 30 days before the election
 - **TUESDAY VOTING** — 1845 law set first Tuesday after first Monday in November; not weekend (most other democracies vote Sunday) or holiday
 - **ALIENATION** — distrust government/parties; "doesn't matter" (especially in safe states/districts)
 - **APATHY** — too busy + don't care + don't follow politics
 - **IGNORANCE** — don't know candidates/issues
 - **STRUCTURAL** — gerrymandering makes most House districts uncompetitive; Electoral College makes most states irrelevant ("safe states")
 - **PARADOX OF VOTING** — Downs 1957: rational individual benefit ≈ 0 (one vote rarely decisive); cost > benefit; vote anyway due to civic duty/expressive value
-
+      `
+    },
+    {
+      id: 'govvotin1-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each VOTING-EXPANSION AMENDMENT to its EXPANSION + DATE.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "15th AMENDMENT — vote cannot be denied based on RACE/COLOR/PREVIOUS CONDITION OF SERVITUDE: ___",
+            options: ['1870 (Reconstruction Era; effectively suspended 1877-1965 by Jim Crow)', '1920 (women\'s suffrage; ratified after 72-year campaign Seneca Falls 1848)', '1971 (lowered voting age to 18 during Vietnam War; fastest amendment ever)', '1964 (banned poll taxes in federal elections; extended to states by Harper 1966)', '1961 (DC residents vote in presidential elections; 3 electoral votes)']
+          }
+        ],
+        correctAnswers: ['1870 (Reconstruction Era; effectively suspended 1877-1965 by Jim Crow)'],
+        hint1: '15th AMENDMENT (1870) — Reconstruction-era; "the right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude"; effectively SUSPENDED 1877-1965 by Jim Crow (poll taxes + literacy tests + grandfather clauses + white primaries + Klan/White League violence); enforcement abandoned after Compromise of 1877; revived by VRA 1965.'
+      }
+    },
+    {
+      id: 'govvotin1-content-4',
+      type: 'text' as const,
+      content: `
 ## Models of Voting Behavior (EK 5.1.B.1)
 
 ### 1. Rational Choice
@@ -113,7 +198,7 @@ THE most important VOTING RIGHTS LAW in US history; signed by LBJ Aug 6 1965 aft
 
 - Voters decide whether the party or candidate IN POWER should be REELECTED based on the RECENT PAST (especially the economy)
 - "It's the economy, stupid" (Carville, 1992 Clinton campaign) — voters punished the incumbent for a recession
-- **EXAMPLE** — high inflation in 2022-2024 hurt the incumbent party in 2024
+- **EXAMPLE**: voters unhappy about inflation in 2022-2024 were more likely to vote against the incumbent party in 2024
 
 ### 3. Prospective Voting
 
@@ -135,43 +220,10 @@ THE most important VOTING RIGHTS LAW in US history; signed by LBJ Aug 6 1965 aft
 | **PRIMARY (BLANKET/TOP-TWO)** | All candidates on single ballot; top 2 advance | California + Washington + Louisiana |
 | **CAUCUS** | In-person meetings to select candidates | Iowa famous (Dem caucus 2024 → primary; Rep retained); Nevada + ND + WY; declining |
 | **RUNOFF** | Required when no candidate gets majority | Georgia (50%+1 for federal/state; created 1964 to prevent Black candidate plurality wins); Louisiana |
-| **RECALL** | Voters remove elected official before term ends | CA Davis 2003 (Schwarzenegger); CA Newsom 2021 (failed); 19 states allow |
-| **INITIATIVE** | Voters propose + pass laws/amendments directly | 24 states; CA Prop 13 1978 (property tax cap), Prop 8 2008 (gay marriage ban — overturned), Prop 187 1994 (immigrant services) |
+| **RECALL** | Voters remove elected official before term ends | CA Davis 2003 (Schwarzenegger); CA Newsom 2021 (failed); about 19 states allow for state officials |
+| **INITIATIVE** | Voters propose + pass laws/amendments directly | About 24 states; CA Prop 13 1978 (property tax cap), Prop 8 2008 (gay marriage ban — overturned), Prop 187 1994 (immigrant services) |
 | **REFERENDUM** | Voters approve/reject legislature actions | All 50 states for some matters |
 | **SPECIAL ELECTION** | Fill vacancies + decide ballot measures | High variability |
-
-## Electoral College
-
-THE most distinctive + controversial American electoral institution.
-
-### Structure
-
-- **538 ELECTORS** = 435 House + 100 Senate + 3 DC (per 23rd Amendment 1961)
-- **270 to win** — majority required; if no candidate gets 270, election goes to House (each state delegation gets 1 vote — Tied 1800 Jefferson/Burr → 12th Amendment 1804 separated President + VP ballots; 1824 Adams/Jackson/Crawford/Clay → House chose Adams "corrupt bargain")
-- **WINNER-TAKE-ALL** in 48 states + DC — winner of state's popular vote gets ALL electors
-- **MAINE + NEBRASKA** — 2 electors statewide + 1 per House district (split possible — Obama 2008 NE-2 + Trump 2020 NE-2 + Biden 2020 NE-2; ME-2 split 2016/2020/2024)
-
-### Faithless Electors
-
-- **HISTORICAL** — 165 faithless electors in US history (most votes for losing candidates)
-- **2016 RECORD** — 7 faithless electors (4 WA Clinton → Powell 3 + Faith Spotted Eagle 1; 2 TX Trump → Kasich/Paul; 1 HI Clinton → Sanders)
-- **STATE LAWS** — most states require electors to vote for the winner of the state's popular vote, and may penalize those who do not
-
-### Mismatch with Popular Vote
-
-PRESIDENT WON ELECTORAL COLLEGE BUT LOST POPULAR VOTE 5 TIMES:
-- **1824** — John Quincy Adams (House decision; Andrew Jackson won plurality popular + electoral)
-- **1876** — Rutherford B. Hayes vs Samuel Tilden (Compromise of 1877 ended Reconstruction)
-- **1888** — Benjamin Harrison vs Grover Cleveland
-- **2000** — George W. Bush vs Al Gore (Bush won EC 271-266 after Bush v. Gore SCOTUS 5-4 stopped FL recount)
-- **2016** — Donald Trump vs Hillary Clinton (Clinton won popular by 2.9M; Trump won EC 304-227)
-
-### Electoral College Reform Proposals
-
-- **NATIONAL POPULAR VOTE INTERSTATE COMPACT (NPVIC)** — states agree to give electors to national popular vote winner once states totaling 270 EVs join; currently 17 states + DC = 209 EVs; would not require constitutional amendment but would face SCOTUS challenge
-- **CONSTITUTIONAL AMENDMENT** — never gained 2/3 each chamber + 3/4 states; defenders cite federalism + small state protection + need for broad geographic coalition
-
-> 🔑 Key takeaway: ELECTIONS = central mechanism translating PUBLIC OPINION into POLICY through INSTITUTIONAL DESIGN reflecting MADISONIAN FILTERING. SUFFRAGE expanded through 5 amendments (15th 1870 race + 19th 1920 sex + 23rd 1961 DC + 24th 1964 poll tax + 26th 1971 age 18) + VRA 1965 (Section 5 preclearance + Section 2 vote dilution + reauthorizations 1970/1975/1982 RESULTS test/2006) — state election laws (voter ID, registration, early + mail voting) still shape access. VOTER TURNOUT varies (~60-67% pres + 40-50% midterm + 15-25% primary/local); EDUCATION strongest predictor + age + income + race + gender; non-voting due to registration barriers + Tuesday voting + alienation + apathy + paradox of voting (Downs 1957). FOUR MODELS (EK 5.1.B.1): RATIONAL CHOICE (best interest); RETROSPECTIVE ("it's the economy, stupid"); PROSPECTIVE (future performance); STRAIGHT-TICKET (all one party). ELECTION TYPES — general (Tuesday after Monday Nov 1845 law); primary (closed/open/blanket — CA + WA + LA top-two); caucus (Iowa famous + declining); runoff (Georgia 50%+1); recall (CA Davis 2003 + Newsom 2021); initiative + referendum (24 states; CA Prop 13/8/187). ELECTORAL COLLEGE — 538 (435 House + 100 Senate + 3 DC); 270 to win; winner-take-all 48 states + ME/NE district; popular vote mismatch 5 times (1824 + 1876 + 1888 + 2000 Bush v. Gore + 2016); states may penalize faithless electors.
       `
     },
     {
@@ -195,7 +247,65 @@ explanation: 'EK 5.1.B.1: RETROSPECTIVE VOTING refers to individuals who decide 
       }
     },
     {
-      id: 'govvotin1-input',
+      id: 'govvotin1-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Model of voting behavior in which individuals vote based on predictions of how a party or candidate will perform in the future (EK 5.1.B.1): ___ voting.",
+            answer: 'prospective',
+            acceptableAnswers: ['prospective', 'Prospective', 'prospective voting', 'Prospective voting'],
+            hint: 'The opposite of retrospective voting, which looks back at the recent record of the party in power.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govvotin1-content-5',
+      type: 'text' as const,
+      content: `
+## Electoral College
+
+THE most distinctive + controversial American electoral institution.
+
+### Structure
+
+- **538 ELECTORS** = 435 House + 100 Senate + 3 DC (per 23rd Amendment 1961)
+- **270 to win** — majority required; if no candidate gets 270, election goes to House (each state delegation gets 1 vote — Tied 1800 Jefferson/Burr → 12th Amendment 1804 separated President + VP ballots; 1824 Adams/Jackson/Crawford/Clay → House chose Adams "corrupt bargain")
+- **WINNER-TAKE-ALL** in 48 states + DC — winner of state's popular vote gets ALL electors
+- **MAINE + NEBRASKA** — 2 electors statewide + 1 per House district (splits happen: Obama won NE-2 in 2008, Biden in 2020 and Harris in 2024; Trump won ME-2 in 2016, 2020 and 2024)
+
+### Faithless Electors
+
+- **HISTORICAL** — 165 faithless electors in US history (most votes for losing candidates)
+- **2016**: 7 faithless electoral votes (4 WA Clinton → Powell 3 + Faith Spotted Eagle 1; 2 TX Trump → Kasich/Paul; 1 HI Clinton → Sanders)
+- **STATE LAWS**: most states require electors to vote for the winner of the state's popular vote; *Chiafalo v. Washington* (2020) upheld state power to penalize or replace those who do not
+
+### Mismatch with Popular Vote
+
+PRESIDENT WON ELECTORAL COLLEGE BUT LOST POPULAR VOTE 5 TIMES:
+- **1824** — John Quincy Adams (House decision; Andrew Jackson won plurality popular + electoral)
+- **1876** — Rutherford B. Hayes vs Samuel Tilden (Compromise of 1877 ended Reconstruction)
+- **1888** — Benjamin Harrison vs Grover Cleveland
+- **2000** — George W. Bush vs Al Gore (Bush won EC 271-266 after Bush v. Gore SCOTUS 5-4 stopped FL recount)
+- **2016** — Donald Trump vs Hillary Clinton (Clinton won popular by 2.9M; Trump won EC 304-227)
+      `
+    },
+    {
+      id: 'govvotin1-content-6',
+      type: 'text' as const,
+      content: `
+### Electoral College Reform Proposals
+
+- **NATIONAL POPULAR VOTE INTERSTATE COMPACT (NPVIC)** — states agree to give electors to national popular vote winner once states totaling 270 EVs join; as of 2025, 17 states plus DC with 209 electoral votes have joined; it would not require a constitutional amendment but would likely face a court challenge
+- **CONSTITUTIONAL AMENDMENT** — never gained 2/3 each chamber + 3/4 states; defenders cite federalism + small state protection + need for broad geographic coalition
+
+> 🔑 Key takeaway: Voting rights expanded unevenly. Amendments and the Voting Rights Act removed formal barriers based on race, sex, poll taxes and age, but states still write many election rules, so access remains debated. Turnout is lowest among young, less educated and lower-income citizens, and far lower in midterm and local elections than in presidential ones. Voters decide through rational choice, retrospective, prospective or straight-ticket reasoning, and party identification remains a leading guide. Because 48 states award electors winner-take-all and 270 of 538 electoral votes are needed, campaigns concentrate on competitive states, and the Electoral College can elect a candidate who lost the national popular vote. A constitutional amendment to change it has never passed; the National Popular Vote Interstate Compact is the main alternative.
+      `
+    },
+    {
+      id: 'govvotin1-input-3',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
@@ -204,46 +314,9 @@ explanation: 'EK 5.1.B.1: RETROSPECTIVE VOTING refers to individuals who decide 
             prompt: "Number of ELECTORS in the ELECTORAL COLLEGE = 435 House + 100 Senate + ___ DC (per 23rd Amendment 1961).",
             answer: '3',
             acceptableAnswers: ['3', 'three', 'Three'],
-            hint: 'DC has 3 electoral votes — the MINIMUM number of any state (DC pop ~700K is bigger than VT/WY but gets only 3 EV vs VT/WY 3 EV); 23rd Amendment ratified 1961 gave DC residents PRESIDENTIAL VOTE (still no voting representation in Congress); statehood proposals would expand DC representation but require Congress to admit; total 538 electoral votes; 270 needed to win.'
-          },
-          {
-            prompt: "Model of voting behavior in which individuals vote based on predictions of how a party or candidate will perform in the future (EK 5.1.B.1): ___ voting.",
-            answer: 'prospective',
-            acceptableAnswers: ['prospective', 'Prospective', 'prospective voting', 'Prospective voting'],
-            hint: 'The opposite of retrospective voting, which looks back at the recent record of the party in power.'
-          },
-          {
-            prompt: "1965 federal law that BANNED RACIAL DISCRIMINATION in voting + required PRECLEARANCE in covered jurisdictions; signed by LBJ after Selma Bloody Sunday.",
-            answer: 'Voting Rights Act',
-            acceptableAnswers: ['Voting Rights Act', 'VRA', 'voting rights act', 'Voting Rights Act of 1965', 'Voting Rights Act 1965', 'voting rights act of 1965'],
-            hint: 'VOTING RIGHTS ACT 1965 — THE most important voting rights law in US history; signed by LBJ Aug 6 1965 after Selma Bloody Sunday March 7 1965 + LBJ "We Shall Overcome" speech March 15 1965; SECTION 2 bans vote dilution nationwide (permanent); SECTION 5 required preclearance in covered jurisdictions per SECTION 4(b) coverage formula; REAUTHORIZED 1970, 1975, 1982 (results test), 2006 (25 years).'
+            hint: 'DC has 3 electoral votes, the minimum any state has, under the 23rd Amendment (1961). DC still has no voting member of Congress. Total: 538 electors, so 270 wins.'
           }
         ]
-      }
-    },
-    {
-      id: 'govvotin1-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each VOTING-EXPANSION AMENDMENT to its EXPANSION + DATE.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "15th AMENDMENT — vote cannot be denied based on RACE/COLOR/PREVIOUS CONDITION OF SERVITUDE: ___",
-            options: ['1870 (Reconstruction Era; effectively suspended 1877-1965 by Jim Crow)', '1920 (women\'s suffrage; ratified after 72-year campaign Seneca Falls 1848)', '1971 (lowered voting age to 18 during Vietnam War; fastest amendment ever)', '1964 (banned poll taxes in federal elections; extended to states by Harper 1966)', '1961 (DC residents vote in presidential elections; 3 electoral votes)']
-          },
-          {
-            label: "19th AMENDMENT — vote cannot be denied based on SEX: ___",
-            options: ['1870 (Reconstruction Era; effectively suspended 1877-1965 by Jim Crow)', '1920 (women\'s suffrage; ratified after 72-year campaign Seneca Falls 1848)', '1971 (lowered voting age to 18 during Vietnam War; fastest amendment ever)', '1964 (banned poll taxes in federal elections; extended to states by Harper 1966)', '1961 (DC residents vote in presidential elections; 3 electoral votes)']
-          },
-          {
-            label: "26th AMENDMENT — vote cannot be denied based on AGE for those 18+: ___",
-            options: ['1870 (Reconstruction Era; effectively suspended 1877-1965 by Jim Crow)', '1920 (women\'s suffrage; ratified after 72-year campaign Seneca Falls 1848)', '1971 (lowered voting age to 18 during Vietnam War; fastest amendment ever)', '1964 (banned poll taxes in federal elections; extended to states by Harper 1966)', '1961 (DC residents vote in presidential elections; 3 electoral votes)']
-          }
-        ],
-        correctAnswers: ['1870 (Reconstruction Era; effectively suspended 1877-1965 by Jim Crow)', '1920 (women\'s suffrage; ratified after 72-year campaign Seneca Falls 1848)', '1971 (lowered voting age to 18 during Vietnam War; fastest amendment ever)'],
-        hint1: '15th AMENDMENT (1870) — Reconstruction-era; "the right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude"; effectively SUSPENDED 1877-1965 by Jim Crow (poll taxes + literacy tests + grandfather clauses + white primaries + Klan/White League violence); enforcement abandoned after Compromise of 1877; revived by VRA 1965.',
-        hint2: '19th AMENDMENT (1920) — women\'s suffrage; "the right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of sex"; ratified Aug 18 1920 (Tennessee was 36th state — Harry Burn changed his vote based on his mother\'s letter); culmination of 72-year campaign starting Seneca Falls Convention 1848 (Stanton + Mott Declaration of Sentiments); leaders Susan B. Anthony + Elizabeth Cady Stanton + Carrie Chapman Catt + Alice Paul; NAWSA (mainstream) + NWP (militant).',
-        hint3: '26th AMENDMENT (1971) — lowered voting age from 21 to 18; passed during Vietnam War ("old enough to fight, old enough to vote"); FASTEST amendment process in US history (3 months 8 days from Congress passage to ratification); expanded electorate by ~11M young voters; followed Oregon v. Mitchell 1970 SCOTUS decision that Congress could lower voting age for federal but not state elections (would have created chaos); turnout for 18-29 group has historically been LOWEST.'
       }
     },
     {
@@ -261,7 +334,7 @@ explanation: 'EK 5.1.B.1: RETROSPECTIVE VOTING refers to individuals who decide 
               "Defenders stress that it eliminates swing states and protects federalism, critics stress that it overweights large states, and the Supreme Court can abolish it.",
             ],
             correctAnswer: 0,
-            explanation: 'COMPREHENSIVE EC DEBATE — CRITICS: (1) UNDEMOCRATIC (5 popular vote losses 1824/1876/1888/2000/2016; Clinton won by 2.9M 2016); (2) DISENFRANCHISES MOST STATES (campaigns focus on ~7-10 swing — PA/GA/AZ/NV/WI/MI/NC; voters in safe states CA/TX/NY/AL ignored; depresses safe-state turnout); (3) DISTORTS POLICY (PA fracking + MI auto + IA ethanol + OH coal pandering); (4) WINNER-TAKE-ALL DISTORTION (1% PA win = all 19 EV); (5) SMALL STATE OVERREPRESENTATION (WY 580K/3 EV = 193K per EV; CA 39M/54 EV = 722K per EV; WY 3.7x weight); (6) SLAVERY ORIGINS (3/5 compromise gave South more EV); (7) NPVIC reform (17 states + DC = 209 EV; uses Article II §1 cl 2; no amendment needed; SCOTUS challenges likely). DEFENDERS: (1) FEDERALISM (presidents elected by STATES); (2) SMALL STATE PROTECTION (1787 grand bargain — small states wouldn\'t ratify without; amendment to abolish unlikely); (3) BROAD COALITION (popular vote could win with just megacities NY/LA/Chicago); (4) FINALITY (avoids nationwide recount nightmare); (5) SWING STATE ROTATION (FL/OH/VA → AZ/GA/NV; many states get attention over time); (6) MODERATION (median voter swing state strategy rejects extremism); (7) SEPARATION OF POWERS (Founders feared direct democracy + demagoguery; EC checks). SCHOLARLY — most poli sci favors reform; constitutional amendment requires 2/3 + 3/4 (impossible); NPVIC could change without amendment but legal/political challenges; reflects deep MAJORITARIAN + FEDERALIST tension.'
+            explanation: "The strongest answer presents both sides accurately. Critics point to five presidents who lost the popular vote (most recently 2000 and 2016), campaigns that ignore safe states, and unequal weight per voter (a Wyoming vote carries about 3.7 times the weight of a California vote). Defenders say it protects federalism and small states, forces broad geographic coalitions and confines recounts to single states. Abolition needs a constitutional amendment, so reformers back the National Popular Vote Interstate Compact instead. The other options misstate the facts: the system does not guarantee the popular-vote winner, Congress or the Court cannot abolish it alone, and the debate is not only about who picks electors."
           }
         ]
       }

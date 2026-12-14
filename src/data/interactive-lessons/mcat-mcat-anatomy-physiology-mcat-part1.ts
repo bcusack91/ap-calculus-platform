@@ -16,9 +16,12 @@ export const mcatAnatPhysPart1Data = {
 4. Ca$^{2+}$ binds **troponin C** → tropomyosin shifts off the actin groove → exposes myosin-binding sites.
 5. Myosin heads (pre-cocked by prior ATP hydrolysis) bind actin → **power stroke** pulls actin toward the M-line, releasing ADP + Pi.
 6. New ATP binds myosin → cross-bridge detaches; ATP hydrolysis re-cocks the head → cycle repeats while Ca$^{2+}$ remains elevated.
-7. Relaxation: SERCA pump uses ATP to return Ca$^{2+}$ to the SR → tropomyosin re-covers actin.
-
-### Sarcomere Structure
+7. Relaxation: SERCA pump uses ATP to return Ca$^{2+}$ to the SR → tropomyosin re-covers actin.`
+    },
+    {
+      id: 'ap1-intro-2',
+      type: 'text' as const,
+      content: `### Sarcomere Structure
 
 | Band/Zone | Changes during contraction? | What it contains |
 |-----------|---------------------------|------------------|
@@ -125,9 +128,12 @@ Remodeling is hormonally controlled:
 5. **(c)** SERCA pumps $Ca^{2+}$ back into SR — **requires ATP** — allowing relaxation.
 
 **MCAT note:** ATP is consumed at *two* points: detachment/re-cocking of myosin AND SERCA pumping. This is why rigor mortis (no ATP) locks myosin onto actin. ✓
-</details>
-
-<details>
+</details>`
+    },
+    {
+      id: 'ap1-worked-examples-2',
+      type: 'text' as const,
+      content: `<details>
 <summary><b>Example 2: Predict bands on an electron micrograph</b></summary>
 
 **Question:** A micrograph of relaxed muscle shows an A band of 1.6 µm and an I band of 0.8 µm (sarcomere length 2.4 µm). After contraction, the sarcomere shortens to 2.0 µm. What happens to the A band and I band?

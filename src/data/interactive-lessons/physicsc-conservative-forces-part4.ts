@@ -1,3 +1,5 @@
+import { boundedMotionFig, equilibriumTypesFig } from './physicsc-mech-figures'
+
 export const physCConsForcePart4Data = {
   topicSlug: "conservative-forces-physics-c",
   sections: [
@@ -52,6 +54,7 @@ Maximum speed occurs where $U(x)$ is minimum.`
     {
       id: 'cf4-types',
       type: 'text' as const,
+      figure: equilibriumTypesFig,
       content: `## Types of Equilibrium
 
 At any point where $F = 0$ (equivalently $dU/dx = 0$), we have equilibrium. The type depends on the curvature:
@@ -98,6 +101,7 @@ Think: a ball on a flat table.
     {
       id: 'cf4-bounded',
       type: 'text' as const,
+      figure: boundedMotionFig,
       content: `## Bounded vs Unbounded Motion
 
 By examining where $E$ intersects $U(x)$, we can classify the motion:

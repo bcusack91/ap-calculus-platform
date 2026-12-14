@@ -1,3 +1,5 @@
+import { chiSquareTailFig } from './stats-figures'
+
 export const apStatsChiSquarePart1Data = {
   topicSlug: 'chi-square-tests-apstats',
   sections: [
@@ -88,6 +90,7 @@ $$= 1.960 + 0.556 + 0.133 + 1.960 + 0.556 + 0.133 \\approx 5.30$$
     },
     {
       id: 'apstats-chisquaretests-p1-distribution',
+      figure: chiSquareTailFig,
       type: 'text' as const,
       content: `## 📈 Chi-Square Distributions
 

@@ -19,7 +19,7 @@ export const govPublicOpinionPart1Data = {
 | Types of polls (benchmark, tracking, exit, focus group, push polls) |
 | Demographic patterns in public opinion (race, gender, religion, age, education, region) |
 
-> 🔑 Key idea: PUBLIC OPINION = the AGGREGATE of individual attitudes + beliefs about politics + government + policy held by a defined population at a given time. Three dimensions matter: SALIENCE (importance to respondents), INTENSITY (strength of feeling), STABILITY (durability over time). POLITICAL SOCIALIZATION = the lifelong process by which individuals acquire political beliefs + values + party identification through agents — FAMILY is strongest predictor (~70% children share parents' party identification), then EDUCATION, RELIGION, PEERS, MEDIA, GENERATIONAL EVENTS, GEOGRAPHY, RACE/ETHNICITY/GENDER. POLLS measure public opinion via RANDOM SAMPLING (every member equal probability of selection); MARGIN OF ERROR typically ±3-4% for n≈1000 at 95% confidence; SAMPLING ERROR (random variation from sampling) vs NON-SAMPLING ERROR (selection bias, non-response bias, social desirability bias, question wording effects). POLL TYPES include BENCHMARK polls (campaign baseline), TRACKING polls (daily over time), EXIT polls (post-vote demographic breakdowns), FOCUS GROUPS (small qualitative discussion), PUSH POLLS (negative campaigning disguised as polling — unethical). DEMOGRAPHIC PATTERNS: women +Dem ~4-12 pts since 1980 (gender gap); Black ~85% Dem (most loyal); Hispanic Dem majority eroding (Trump 46% 2024, highest GOP share in modern exit polls); diploma divide central to 2016+ realignment; evangelicals 80% Rep + nones 65%+ Dem; older Rep + Gen Z Dem.
+> 🔑 Key idea: Public opinion is the distribution of political attitudes across a population, and it varies in salience (how important an issue is to people), intensity (how strongly they feel) and stability (how long their views last). People acquire these attitudes through political socialization: the family is the strongest early agent, and school, religion, peers, media and major events add to it over a lifetime. Because no one can ask every citizen, scientific polls question a random sample and report a margin of error, and a poll is only as good as its sampling and its question wording. This part also introduces the main types of polls and the demographic groups whose opinions differ most.
       `
     },
     {
@@ -48,10 +48,35 @@ Public opinion influences policymaking through multiple channels:
 - **AGENDA SETTING** — issues that gain public attention force policy response (e.g., gun control after mass shootings; abortion after Dobbs 2022)
 
 But policy doesn't always follow opinion:
-- **MAJORITY views often lose** — universal background checks for guns 80%+ support but failed; Medicare for All majority support; banning assault weapons majority support
-- **INTENSITY beats numbers** — small intense minorities (NRA, evangelicals, AIPAC) often beat large lukewarm majorities
+- **MAJORITY views often lose**: universal background checks for gun buyers have polled above 80% support for years but have not passed Congress
+- **INTENSITY beats numbers**: small, intense, organized minorities (for example, single-issue groups whose members vote on that issue alone) often beat large lukewarm majorities
 - **INSTITUTIONAL FILTERS** — filibuster (60-vote Senate), Electoral College (2016 + 2000), gerrymandering, judicial independence all filter public preferences
-
+      `
+    },
+    {
+      id: 'govpubli1-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "What is PUBLIC OPINION + its three DIMENSIONS (salience, intensity, stability), and why does public opinion sometimes FAIL to translate into policy outcomes?",
+            options: [
+              "It is the distribution of political attitudes, varying in salience, intensity and stability, and intense minorities or institutions can block majorities.",
+              "It is the single unified view of the majority, measured by turnout, donations and protests, and it always becomes policy once a poll shows 51 percent support.",
+              "It is the official position of each party's platform, ranked by salience, intensity and stability, and courts must follow it when deciding constitutional cases.",
+              "It is the opinion of elected officials and journalists, varying mainly in partisanship, region and age, and it fails only when pollsters rely on small samples.",
+            ],
+            correctAnswer: 0,
+            explanation: 'Public opinion is a distribution of attitudes, not one unified view, and it varies in salience, intensity and stability. It reaches policy through elections, representatives and presidents, yet majorities often lose: an intense, organized minority can outwork a lukewarm majority, and institutions such as the Senate filibuster, the Electoral College and an independent judiciary filter what the public wants. That filtering is Madison\'s design in Federalist 10 and 51. A poll showing 51 percent support does not automatically become law, party platforms and courts are not bound by polls, and public opinion belongs to the whole population, not just officials and journalists.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli1-content-2',
+      type: 'text' as const,
+      content: `
 ## Political Socialization
 
 POLITICAL SOCIALIZATION = the LIFELONG process by which individuals acquire POLITICAL BELIEFS + VALUES + PARTY IDENTIFICATION through interaction with agents in their environment.
@@ -78,7 +103,27 @@ POLITICAL SOCIALIZATION = the LIFELONG process by which individuals acquire POLI
 | **EARLY ADULTHOOD (18-29)** | College/work/military experiences; voting behavior begins; party identification often loosens then re-stabilizes |
 | **MIDDLE ADULTHOOD (30-64)** | Beliefs stabilize; family + workplace + community reinforce; major events can shift but baseline stable |
 | **LATER ADULTHOOD (65+)** | Most stable beliefs; resistant to change; turnout highest; active political engagement |
-
+      `
+    },
+    {
+      id: 'govpubli1-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Strongest agent of POLITICAL SOCIALIZATION — the main reason many children grow up sharing their parents' party identification.",
+            answer: 'family',
+            acceptableAnswers: ['family', 'Family', 'parents', 'Parents'],
+            hint: 'First + most enduring agent; transmits party identification + ideology + religious affiliation; explains why children typically inherit parents\' partisanship; weakened by college experience + generational events + new media environments.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli1-content-3',
+      type: 'text' as const,
+      content: `
 ## Polling Fundamentals
 
 Modern public opinion measurement relies on SCIENTIFIC POLLING using RANDOM SAMPLING. Pioneered by GEORGE GALLUP, who founded the American Institute of Public Opinion (later the Gallup Organization) in 1935 and won national credibility by correctly calling the 1936 election that the Literary Digest got wrong.
@@ -103,7 +148,27 @@ MOE = statistical range around poll result reflecting RANDOM SAMPLING ERROR; typ
 - LARGER samples = SMALLER MOE (but with diminishing returns)
 - 95% confidence = if poll repeated 100 times, 95 results would fall within MOE
 - MOE applies only to RANDOM SAMPLING ERROR — does NOT account for non-sampling error
-
+      `
+    },
+    {
+      id: 'govpubli1-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Statistical range around poll result reflecting RANDOM SAMPLING ERROR; typically ±3-4% for sample of 1000 at 95% confidence.",
+            answer: 'margin of error',
+            acceptableAnswers: ['margin of error', 'Margin of error', 'Margin of Error', 'MOE'],
+            hint: 'For n≈1000: MOE ≈ ±3.1%; for n≈500: MOE ≈ ±4.4%; LARGER samples = SMALLER MOE but diminishing returns; 95% confidence means if poll repeated 100 times, 95 results would fall within MOE; only accounts for sampling error NOT non-sampling error (selection bias, non-response, social desirability, question wording).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli1-content-4',
+      type: 'text' as const,
+      content: `
 ### Sources of Error
 
 | Error Type | Cause | Examples |
@@ -133,67 +198,19 @@ MOE = statistical range around poll result reflecting RANDOM SAMPLING ERROR; typ
 | **DELIBERATIVE POLLS** | Survey before + after informed deliberation | Test how informed citizens would think; James Fishkin innovation |
 | **PUSH POLLS** | Disguised negative campaigning posing as polls | UNETHICAL — used to plant negative info; not real research; banned by AAPOR |
 | **STRAW POLLS** | Non-scientific opinion samples (Iowa GOP straw poll, online polls) | Limited validity; opt-in bias |
-
-## Demographic Patterns in Public Opinion
-
-| Demographic | Pattern |
-|---|---|
-| **GENDER** | Women +Dem ~4-12 pts since 1980 (gender gap); Harris won women 53-45 in 2024; widened post-Dobbs 2022 |
-| **RACE/ETHNICITY** | Black ~85% Dem (most loyal Dem constituency); Hispanic Dem majority eroding (Trump 46% 2024); Asian Dem majority but Trump gains; White college vs non-college diploma divide |
-| **EDUCATION** | DIPLOMA DIVIDE — White college grads → Dem (Harris 53-45 2024); White non-college → Rep (Trump 66-32 2024) |
-| **RELIGION** | White evangelicals 80% Rep (3 Trump elections); Black Protestants 85%+ Dem; Catholics split (Hispanic Dem, White Catholic Rep); Jews 70%+ Dem; Muslims Dem; Mormons heavily Rep; NONES (~25%) heavily Dem |
-| **AGE/GENERATION** | Older voters Rep lean (Silent + Boomer); younger voters Dem (Millennials + Gen Z); but Trump gains with young men 2024 (manosphere podcasts) |
-| **GEOGRAPHY** | Urban (Dem) > suburban (mixed) > rural (Rep ~64% in 2024); coastal metros vs heartland; Sun Belt vs Rust Belt |
-| **INCOME** | Middle income split; high income split (top 1% increasingly Dem; small business + non-billionaire wealthy split); low income Dem lean but Trump gains 2024 |
-| **MARITAL STATUS** | Married more Rep; single + cohabiting more Dem; "marriage gap" |
-| **UNION MEMBERSHIP** | Union households Dem lean but eroding (Trump cracked Reagan Democrat coalition further) |
-
-> 🔑 Key takeaway: PUBLIC OPINION = aggregate of individual attitudes + beliefs about politics; three dimensions = SALIENCE + INTENSITY + STABILITY; matters via elections + representative behavior + presidential decisions + judicial confirmation + agenda-setting; but majority views often lose due to intensity + institutional filters (filibuster + Electoral College + gerrymandering). POLITICAL SOCIALIZATION = lifelong process; AGENTS in order: family (~70% strongest) → education → religion → peers → media → generational events → geography → race/gender. POLLING relies on RANDOM SAMPLING + MOE typically ±3-4% for n≈1000 at 95% confidence; ERROR types include sampling + selection + non-response + social desirability + question wording + question order + house effects; FAMOUS FAILURES: Literary Digest 1936, Truman-Dewey 1948, 2016 + 2020. POLL TYPES: benchmark + tracking + exit + focus groups + deliberative + push polls (unethical) + straw polls.
       `
     },
     {
-      id: 'govpubli1-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "What is PUBLIC OPINION + its three DIMENSIONS (salience, intensity, stability), and why does public opinion sometimes FAIL to translate into policy outcomes?",
-            options: [
-              "It is the distribution of political attitudes, varying in salience, intensity and stability, and intense minorities or institutions can block majorities.",
-              "It is the single unified view of the majority, measured by turnout, donations and protests, and it always becomes policy once a poll shows 51 percent support.",
-              "It is the official position of each party's platform, ranked by salience, intensity and stability, and courts must follow it when deciding constitutional cases.",
-              "It is the opinion of elected officials and journalists, varying mainly in partisanship, region and age, and it fails only when pollsters rely on small samples.",
-            ],
-            correctAnswer: 0,
-            explanation: 'PUBLIC OPINION = aggregate of individual attitudes about politics; DISTRIBUTION not single view. THREE DIMENSIONS: (1) SALIENCE — importance (inflation/immigration/abortion 2024 high; foreign aid small countries low); (2) INTENSITY — strength (pro-life/pro-choice activists very intense; tenured judges weak); (3) STABILITY — durability (party ID + religion stable; presidential approval + economy volatile). INFLUENCES POLICY via elections + reps + presidents + judicial confirmation + agenda-setting. FAILS via: (1) MAJORITY LOSES — universal background checks 80% failed, M4A majority stalled, assault weapons ban majority; (2) INTENSITY BEATS NUMBERS — small intense (NRA/evangelicals/AIPAC) beat lukewarm majorities; (3) INSTITUTIONAL FILTERS — filibuster (60-vote), EC (2000 Bush + 2016 Trump), gerrymandering, judicial independence (Dobbs ended a national abortion right that polls showed most Americans supported), federalism; (4) Madisonian design (F10 + F51) explicitly filters opinion via representation + bicameralism + indirect election + separation + federalism + judicial review.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govpubli1-input',
+      id: 'govpubli1-input-3',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Strongest agent of POLITICAL SOCIALIZATION — the main reason many children grow up sharing their parents' party identification.",
-            answer: 'family',
-            acceptableAnswers: ['family', 'Family', 'parents', 'Parents'],
-            hint: 'First + most enduring agent; transmits party identification + ideology + religious affiliation; explains why children typically inherit parents\' partisanship; weakened by college experience + generational events + new media environments.'
-          },
-          {
             prompt: "Quality of poll-question wording that avoids loaded or leading language, one of the features that makes a poll more precise (EK 4.5.A.2): ___ framing.",
             answer: 'neutral',
             acceptableAnswers: ['neutral', 'neutral framing', 'Neutral', 'neutral wording', 'unbiased'],
             hint: 'Compare "assistance to the poor" with "welfare" — loaded wording shifts answers.'
-          },
-          {
-            prompt: "Statistical range around poll result reflecting RANDOM SAMPLING ERROR; typically ±3-4% for sample of 1000 at 95% confidence.",
-            answer: 'margin of error',
-            acceptableAnswers: ['margin of error', 'Margin of error', 'Margin of Error', 'MOE'],
-            hint: 'For n≈1000: MOE ≈ ±3.1%; for n≈500: MOE ≈ ±4.4%; LARGER samples = SMALLER MOE but diminishing returns; 95% confidence means if poll repeated 100 times, 95 results would fall within MOE; only accounts for sampling error NOT non-sampling error (selection bias, non-response, social desirability, question wording).'
           }
         ]
       }
@@ -220,7 +237,7 @@ MOE = statistical range around poll result reflecting RANDOM SAMPLING ERROR; typ
         correctAnswers: ['Campaign strategy at outset', 'Post-vote demographic breakdowns + election night calls', 'Disguised negative campaigning posing as polls (unethical)'],
         hint1: 'BENCHMARK POLLS — typically conducted at start of campaign to establish "where we stand"; identify voter universe (likely voters by demographic + region + issue), key issues, candidate strengths + weaknesses; used for strategy development + ad targeting + resource allocation.',
         hint2: 'EXIT POLLS — National Election Pool (NEP) consortium of major networks + AP commissions Edison Research; surveys voters at sample precincts; provides DEMOGRAPHIC BREAKDOWNS (race + gender + age + education + income + religion); ELECTION NIGHT NETWORK CALLS based on exit polls + actual returns; sometimes wrong (FL 2000 — networks called for Gore early; later retracted; Bush won by 537 votes; Bush v. Gore 2000).',
-        hint3: 'PUSH POLLS — NOT real research; designed to PLANT negative information about opponent under guise of polling (e.g., "Would you support John McCain knowing he fathered an illegitimate Black child?" — South Carolina GOP primary 2000 push poll smear of McCain); BANNED by American Association for Public Opinion Research (AAPOR) Code of Professional Ethics + Practices; should NOT be confused with legitimate "message testing" research.'
+        hint3: 'PUSH POLLS — NOT real research; designed to PLANT negative information about opponent under guise of polling (e.g., "Would you support John McCain knowing he fathered an illegitimate Black child?" — South Carolina GOP primary 2000 push poll spreading a false rumor about McCain); BANNED by American Association for Public Opinion Research (AAPOR) Code of Professional Ethics + Practices; should NOT be confused with legitimate "message testing" research.'
       }
     },
     {
@@ -238,10 +255,31 @@ MOE = statistical range around poll result reflecting RANDOM SAMPLING ERROR; typ
               "The Digest's editors deliberately falsified results to help Landon, and Gallup succeeded by interviewing Democratic party officials about turnout.",
             ],
             correctAnswer: 0,
-            explanation: 'LITERARY DIGEST 1936: (1) Sent 10M postcards to subscribers + car owners + telephone listings (largest sample ever); 2.4M responses. (2) Predicted Landon landslide ~57-43. (3) FDR won 46-2 states (60.8% + 523-8 EC) — one of the largest landslides in US history. (4) FAILED via SELECTION BIAS — Depression-era subscribers + car/phone owners disproportionately wealthy Republicans; previously worked when class less correlated with vote; only 24% response rate (NON-RESPONSE BIAS). (5) GALLUP — American Institute of Public Opinion 1935; far smaller (~50,000) demographically balanced quota sample; correctly predicted FDR. (6) KEY PRINCIPLE — RANDOM SAMPLING > MASSIVE BIASED SAMPLE; sample QUALITY > size; properly random n=1000 → ±3% MOE regardless of population size. (7) Literary Digest folded; Gallup + Roper + Crossley pioneered SCIENTIFIC POLLING ERA; modern polling traces to 1936. (8) Selection bias remains greatest threat — 2016 + 2020 underestimating Trump are updated versions. (9) Methodology evolved: in-person → RDD → cellphone additions → online probability panels (Pew ATP, NORC AmeriSpeak) + opt-in panels with weighting.'
+            explanation: 'The Digest mailed about 10 million ballots to its subscribers and to car and telephone owners and got about 2.4 million back. During the Depression those lists overrepresented wealthier, Republican-leaning voters, so a huge sample still suffered from selection bias, and most recipients never replied. It predicted a Landon win; Roosevelt carried 46 of 48 states. Gallup used a far smaller sample built to match the electorate and called the race correctly. The lesson: a sample\'s quality matters more than its size, and a properly random sample of about 1,000 gives roughly a 3-point margin of error. The Digest\'s sample was not too small, Landon never withdrew, and no fraud was involved.'
           }
         ]
       }
+    },
+    {
+      id: 'govpubli1-content-5',
+      type: 'text' as const,
+      content: `
+## Demographic Patterns in Public Opinion
+
+| Demographic | Pattern |
+|---|---|
+| **GENDER** | Women +Dem ~4-12 pts since 1980 (gender gap); Harris won women 53-45 in 2024; widened post-Dobbs 2022 |
+| **RACE/ETHNICITY** | Black ~85% Dem (most loyal Dem constituency); Hispanic Dem majority eroding (Trump 46% 2024); Asian Dem majority but Trump gains; White college vs non-college diploma divide |
+| **EDUCATION** | DIPLOMA DIVIDE — White college grads → Dem (Harris 53-45 2024); White non-college → Rep (Trump 66-32 2024) |
+| **RELIGION** | White evangelicals 80% Rep (3 Trump elections); Black Protestants 85%+ Dem; Catholics split (Hispanic Dem, White Catholic Rep); Jews 70%+ Dem; Muslims Dem; Mormons heavily Rep; NONES (~25%) heavily Dem |
+| **AGE/GENERATION** | Older voters Rep lean (Silent + Boomer); younger voters Dem (Millennials + Gen Z); but Trump gained among young men in 2024 |
+| **GEOGRAPHY** | Urban (Dem) > suburban (mixed) > rural (Rep ~64% in 2024); coastal metros vs heartland; Sun Belt vs Rust Belt |
+| **INCOME** | Middle income split; high income split (top 1% increasingly Dem; small business + non-billionaire wealthy split); low income Dem lean but Trump gains 2024 |
+| **MARITAL STATUS** | Married more Rep; single + cohabiting more Dem; "marriage gap" |
+| **UNION MEMBERSHIP** | Union households Dem lean but eroding (Trump cracked Reagan Democrat coalition further) |
+
+> 🔑 Key takeaway: Public opinion shapes policy through elections, representatives and presidents, but majorities do not always win: an intense, organized minority can outwork a lukewarm majority, and institutions such as the Senate filibuster and the Electoral College filter what the public wants. Socialization explains where opinions come from, and the family remains its strongest agent. Good polls depend on random sampling, not size: the Literary Digest's 2.4 million biased responses lost to Gallup's far smaller, representative sample in 1936. The margin of error covers only random sampling error, so selection bias, nonresponse, social desirability and question wording must be judged separately. Benchmark polls set a campaign's baseline, tracking polls follow change over time, and exit polls describe who voted and why.
+      `
     }
   ]
 }

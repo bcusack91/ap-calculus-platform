@@ -98,7 +98,7 @@ $$\\text{If } \\tau_{\\text{net, ext}} = 0: \\quad I_i\\omega_i = I_f\\omega_f$$
         hint1: '$\\tau = \\Delta L/\\Delta t \\Rightarrow \\Delta L = \\tau \\cdot t = 4(5)$',
         hint2: 'For a hoop rolling: $KE = mv^2$ (translational + rotational both equal $\\frac{1}{2}mv^2$)',
         hint3: '$L_i = mvR = 30(4)(2) = 240$. $I_f = \\frac{1}{2}(100)(4) + 30(4) = 200 + 120 = 320$. $\\omega_f = L/I_f$.',
-        explanation: '1) $\\Delta L = \\tau t = 4(5) = 20$ $kg\\cdot m^{2}/s$. 2) Hoop: $KE = \\frac{1}{2}mv^2 + \\frac{1}{2}(mR^2)(v/R)^2 = \\frac{1}{2}mv^2 + \\frac{1}{2}mv^2 = mv^2 = 2(9) = 18$ J. 3) $L_i = 240$ $kg\\cdot m^{2}/s$. $I_f = 200 + 120 = 320$ $kg\\cdot m^{2}$. $\\omega_f = 240/320 = 0.750$ rad/s.'
+        explanation: '1) $\\Delta L = \\tau t = 4(5) = 20$ $\\text{kg·m}^{2}/\\text{s}$. 2) Hoop: $KE = \\frac{1}{2}mv^2 + \\frac{1}{2}(mR^2)(v/R)^2 = \\frac{1}{2}mv^2 + \\frac{1}{2}mv^2 = mv^2 = 2(9) = 18$ J. 3) $L_i = 240$ $\\text{kg·m}^{2}/\\text{s}$. $I_f = 200 + 120 = 320$ $\\text{kg·m}^{2}$. $\\omega_f = 240/320 = 0.750$ rad/s.'
       }
     },
     {
@@ -145,7 +145,7 @@ $$\\text{If } \\tau_{\\text{net, ext}} = 0: \\quad I_i\\omega_i = I_f\\omega_f$$
       exercise: {
         questions: [
           {
-            question: 'A disk ($I = 4$ $kg\\cdot m^{2}$) rotates at 5 rad/s. A torque of 8 N·m acts for 3 seconds in the direction of rotation. The final angular velocity is:',
+            question: 'A disk ($I = 4$ $\\text{kg·m}^{2}$) rotates at 5 rad/s. A torque of 8 N·m acts for 3 seconds in the direction of rotation. The final angular velocity is:',
             options: [
               '7 rad/s',
               '11 rad/s',
@@ -153,7 +153,7 @@ $$\\text{If } \\tau_{\\text{net, ext}} = 0: \\quad I_i\\omega_i = I_f\\omega_f$$
               '17 rad/s'
             ],
             correctAnswer: 1,
-            explanation: '$\\alpha = \\tau/I = 8/4 = 2$ $rad/s^{2}$. $\\omega_f = \\omega_i + \\alpha t = 5 + 2(3) = 11$ rad/s.'
+            explanation: '$\\alpha = \\tau/I = 8/4 = 2$ $\\text{rad/s}^{2}$. $\\omega_f = \\omega_i + \\alpha t = 5 + 2(3) = 11$ rad/s.'
           },
           {
             question: 'Planet A has twice the mass and half the orbital radius of Planet B. Both are in circular orbits around the same star. The ratio $L_A/L_B$ is:',

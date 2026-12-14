@@ -1,3 +1,5 @@
+import { springWorkAreaFig } from './physics1-figures'
+
 export const physics1ElasticPotentialEnergyPart3Data = {
   topicSlug: 'elastic-potential-energy',
   sections: [
@@ -65,6 +67,7 @@ This works because the force increases linearly (the average is the midpoint).
     {
       id: 'ep3-graphical',
       type: 'text' as const,
+      figure: springWorkAreaFig,
       content: `
 ## Graphical Interpretation
 
@@ -194,7 +197,7 @@ Spring constant $k = 400$ N/m for all problems.
       id: 'ep3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Work by Springs** ✅
+**Part Check: Work by Springs** ✅
       `,
       exercise: {
         questions: [

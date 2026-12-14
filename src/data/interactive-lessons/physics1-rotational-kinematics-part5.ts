@@ -1,3 +1,5 @@
+import { twoMassRodFig } from './physics1-figures'
+
 export const physics1RotationalKinematicsPart5Data = {
   topicSlug: 'rotational-kinematics',
   sections: [
@@ -15,6 +17,7 @@ In linear motion, **mass** resists changes in velocity ($F = ma$). In rotational
     {
       id: 'rk5-definition',
       type: 'text' as const,
+      figure: twoMassRodFig,
       content: `
 ## Defining Rotational Inertia
 
@@ -119,11 +122,11 @@ This lets you find $I$ about any axis that is parallel to one through the center
       content: `
 **Rotational Inertia Calculations** 🧮
 
-1) Three masses (2 kg each) are arranged on a light rod at distances 0.1 m, 0.3 m, and 0.5 m from the rotation axis. What is the total rotational inertia? (in $kg\\cdot m^{2}$, round to 3 significant figures)
+1) Three masses (2 kg each) are arranged on a light rod at distances 0.1 m, 0.3 m, and 0.5 m from the rotation axis. What is the total rotational inertia? (in $\\text{kg·m}^{2}$, round to 3 significant figures)
 
-2) A solid disk has mass 4 kg and radius 0.3 m. What is its rotational inertia about its central axis? (in $kg\\cdot m^{2}$)
+2) A solid disk has mass 4 kg and radius 0.3 m. What is its rotational inertia about its central axis? (in $\\text{kg·m}^{2}$)
 
-3) A solid sphere has $I = 0.8$ $kg\\cdot m^{2}$ and radius 0.2 m. What is its mass? (in kg)
+3) A solid sphere has $I = 0.8$ $\\text{kg·m}^{2}$ and radius 0.2 m. What is its mass? (in kg)
       `,
       exercise: {
         boxes: 3,
@@ -131,7 +134,7 @@ This lets you find $I$ about any axis that is parallel to one through the center
         hint1: '$I = 2(0.1)^2 + 2(0.3)^2 + 2(0.5)^2$',
         hint2: '$I = \\frac{1}{2}MR^2 = \\frac{1}{2}(4)(0.09)$',
         hint3: '$I = \\frac{2}{5}MR^2 \\Rightarrow M = 5I/(2R^2)$',
-        explanation: '1) $I = 2(0.01) + 2(0.09) + 2(0.25) = 0.02 + 0.18 + 0.50 = 0.70$ $kg\\cdot m^{2}$. 2) $I = \\frac{1}{2}(4)(0.09) = 0.18$ $kg\\cdot m^{2}$. 3) $M = 5(0.8)/(2 \\times 0.04) = 4.0/0.08 = 50$ kg.'
+        explanation: '1) $I = 2(0.01) + 2(0.09) + 2(0.25) = 0.02 + 0.18 + 0.50 = 0.70$ $\\text{kg·m}^{2}$. 2) $I = \\frac{1}{2}(4)(0.09) = 0.18$ $\\text{kg·m}^{2}$. 3) $M = 5(0.8)/(2 \\times 0.04) = 4.0/0.08 = 50$ kg.'
       }
     },
     {
@@ -167,7 +170,7 @@ This lets you find $I$ about any axis that is parallel to one through the center
       id: 'rk5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Rotational Inertia** ✅
+**Part Check: Rotational Inertia** ✅
       `,
       exercise: {
         questions: [
@@ -185,13 +188,13 @@ This lets you find $I$ about any axis that is parallel to one through the center
           {
             question: 'Using the parallel axis theorem, the rotational inertia of a disk (mass 2 kg, radius 0.1 m) about an axis at its rim is:',
             options: [
-              '0.01 $kg\\cdot m^{2}$',
-              '0.02 $kg\\cdot m^{2}$',
-              '0.03 $kg\\cdot m^{2}$',
-              '0.04 $kg\\cdot m^{2}$'
+              '0.01 $\\text{kg·m}^{2}$',
+              '0.02 $\\text{kg·m}^{2}$',
+              '0.03 $\\text{kg·m}^{2}$',
+              '0.04 $\\text{kg·m}^{2}$'
             ],
             correctAnswer: 2,
-            explanation: '$I = I_{\\text{cm}} + Md^2 = \\frac{1}{2}(2)(0.01) + (2)(0.01) = 0.01 + 0.02 = 0.03$ $kg\\cdot m^{2}$.'
+            explanation: '$I = I_{\\text{cm}} + Md^2 = \\frac{1}{2}(2)(0.01) + (2)(0.01) = 0.01 + 0.02 = 0.03$ $\\text{kg·m}^{2}$.'
           }
         ]
       }

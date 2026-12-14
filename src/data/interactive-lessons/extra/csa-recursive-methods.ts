@@ -914,7 +914,7 @@ You can now (1) identify base and recursive cases, (2) trace the call stack, (3)
       {
         id: 'rec7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

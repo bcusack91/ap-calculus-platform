@@ -49,6 +49,28 @@ A conventional symbol is a starting point, not an answer. Ask what the text does
 `
     },
     {
+      id: 'englitsy2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes that the rose-bush outside the prison door "means love, because roses always mean love." The best revision would`,
+            options: [
+              `drop the rose, since a conventional symbol cannot also carry a meaning specific to this novel`,
+              `start from the shared meaning, then explain what its setting in the story adds to it`,
+              `replace the rose with a symbol the narrator never comments on, so the reading feels original`,
+              `argue that the rose means hate instead, since the novel is about public punishment`
+            ],
+            correctAnswer: 1,
+            explanation: `A conventional symbol is a starting point; the analysis comes from how this text bends it, here by setting beauty and pity on the threshold of punishment. Inverting the meaning without evidence, or discarding the symbol, ignores what the text actually does.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsy2-signals',
       type: 'text' as const,
       content: `
@@ -70,24 +92,13 @@ One signal is a hint. Three or four together are a strong case. When you write, 
 `
     },
     {
-      id: 'englitsy2-quiz1',
+      id: 'englitsy2-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: `A student writes that the rose-bush outside the prison door "means love, because roses always mean love." The best revision would`,
-            options: [
-              `drop the rose, since a conventional symbol cannot also carry a meaning specific to this novel`,
-              `start from the shared meaning, then explain what its setting in the story adds to it`,
-              `replace the rose with a symbol the narrator never comments on, so the reading feels original`,
-              `argue that the rose means hate instead, since the novel is about public punishment`
-            ],
-            correctAnswer: 1,
-            explanation: `A conventional symbol is a starting point; the analysis comes from how this text bends it, here by setting beauty and pity on the threshold of punishment. Inverting the meaning without evidence, or discarding the symbol, ignores what the text actually does.`
-          },
           {
             question: `Which detail would most strongly signal that an object in a story is meant to be read as a symbol?`,
             options: [
@@ -139,6 +150,28 @@ The story then shows that the meaning of the mark depends on who is looking (sig
 
 The key word is **"selecting."** The narrator tells us that Aylmer *chooses* to make the mark a symbol. Hawthorne's story is partly about symbol-making: a man turns a small, living detail into an emblem of everything imperfect, and then sets out to erase it.
 `
+    },
+    {
+      id: 'englitsy2-birthmark-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The detail that the mark vanishes when Georgiana blushes but returns as "a crimson stain upon the snow" when she turns pale most directly suggests that`,
+            options: [
+              `the mark is a sign of hidden guilt that appears whenever she feels shame`,
+              `Aylmer is imagining a flaw that no one else has ever been able to see`,
+              `the mark is bound up with her living blood and cannot be parted from it`,
+              `the mark grows sharper as her love for her husband grows stronger`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson notes that the mark disappears when she is "most alive and feeling" and that it "belongs to her blood," so it is tied to her life itself. A blush can signal shame, but here the mark vanishes during the blush, the reverse of what a guilt reading predicts.`
+          }
+        ]
+      }
     },
     {
       id: 'englitsy2-ending',

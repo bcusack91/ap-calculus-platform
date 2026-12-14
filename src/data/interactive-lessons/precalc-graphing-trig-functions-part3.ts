@@ -178,7 +178,7 @@ For $y = -4\\cos(3x - \\pi) + 2$, give each value exactly (write $\\pi$ as \`pi\
       id: 'sf3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

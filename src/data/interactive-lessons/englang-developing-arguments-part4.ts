@@ -34,6 +34,28 @@ James wrote in the language of 1910, and parts of the essay, including his repea
 `
     },
     {
+      id: 'englangd4-intro-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student arguing for a school phone ban expects resistance from classmates who value staying connected with family. Following James's model, the student should`,
+            options: [
+              `repeat the ban's benefits more forcefully until the opposing students give way`,
+              `grant the value students place on connection and revise the plan to protect it`,
+              `drop the argument, since an audience that disagrees cannot really be persuaded`,
+              `concede a small point briefly, then restate the original ban with no changes`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson says James grants most of what the other side values and arrives at a better claim, so the qualification becomes the argument. A brief concession followed by the unchanged thesis is the protective use of concession that this part moves beyond.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangd4-moves12',
       type: 'text' as const,
       content: `
@@ -114,7 +136,34 @@ The militarists had treated two things as one: **the virtues** (courage, discipl
 > The martial type of character can be bred without war. Strenuous honor and disinterestedness abound elsewhere. Priests and medical men are in a fashion educated to it
 
 The militarist claim was universal: only war produces these virtues. One counterexample is enough to break a universal claim, and James supplies two professions. The phrase "in a fashion" is a careful qualifier: he does not say priests and doctors are soldiers, only that their training develops something similar.
-
+`
+    },
+    {
+      id: 'englangd4-moves345-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The sentence "They are its first form, but that is no reason for supposing them to be its last form" primarily serves to`,
+            options: [
+              `concede that war will always remain the main source of patriotic pride`,
+              `dismiss the competitive passion as a harmful trait that must be removed`,
+              `suggest that a passion first expressed in war could take peaceful forms`,
+              `deny that the martial virtues were ever truly gained through war at all`
+            ],
+            correctAnswer: 2,
+            explanation: `By calling military pride the "first form" of a general competitive passion, James leaves room for later, nonmilitary forms, which sets up his alternative. He does not deny the war origin; he grants that the virtues were "originally gained" through war.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangd4-moves345-2',
+      type: 'text' as const,
+      content: `
 ### Move 5: A Concession That Changes the Claim
 
 > All these beliefs of mine put me squarely into the anti-militarist party. But I do not believe that peace either ought to be or will be permanent on this globe, unless the states pacifically organized preserve some of the old elements of army-discipline.
@@ -124,7 +173,12 @@ This is the most important move in the essay. James's starting claim was "war sh
 > If now—and this is my idea—there were, instead of military conscription a conscription of the whole youthful population to form for a certain number of years a part of the army enlisted against nature, the injustice would tend to be evened out, and numerous other goods to the commonwealth would follow.
 
 The "moral equivalent of war" is a national service in mines, fishing fleets, road-building, and other hard labor, which James claims would give "toughness without callousness." Whatever one thinks of the proposal, notice how it was reached: it could not have been invented by a writer who refused to grant the other side anything.
-
+`
+    },
+    {
+      id: 'englangd4-moves345-3',
+      type: 'text' as const,
+      content: `
 ### A Second Model: Douglass Redefines "Fair Play"
 
 Douglass's "Self-Made Men" (Part 2) uses a related move, **redefinition**. In the 1893 text he first states a blunt rule for how Black Americans should be treated, which sounds like a call for the government to do nothing, and then reopens the key term:
@@ -182,7 +236,12 @@ Each sentence comes from a student essay on whether competition brings out the b
 | **Counterexample** | "If only ___ produced ___, then ___ could not exist; yet ___." | Breaks an absolute claim with one specific case |
 | **Concession that changes the claim** | "I began by thinking ___; but if ___ is true, then the better claim is ___." | An argument that visibly develops, a route to Row C |
 | **Redefinition** | "If ___ means only ___, then ___; but properly understood, ___." | Turns the key term against a too-simple reading |
-
+`
+    },
+    {
+      id: 'englangd4-apply-2',
+      type: 'text' as const,
+      content: `
 ### Applied to the Practice Prompt From Part 2
 
 *Student paragraph written for this lesson, on the extent to which individuals deserve credit for their own success.*

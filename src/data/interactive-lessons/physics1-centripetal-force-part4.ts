@@ -1,3 +1,5 @@
+import { verticalLoopFig } from './physics1-figures'
+
 export const physics1CentripetalForcePart4Data = {
   topicSlug: 'centripetal-force',
   sections: [
@@ -21,6 +23,7 @@ Vertical circles are among the most challenging (and most tested!) topics on the
     {
       id: 'cf4-top-and-bottom',
       type: 'text' as const,
+      figure: verticalLoopFig,
       content: `
 ## Forces at Top and Bottom
 
@@ -99,7 +102,7 @@ Minimum speed (when $T = 0$): $v_{min} = \\sqrt{gr}$ — same result!
       exercise: {
         questions: [
           {
-            question: 'A roller coaster has a loop of radius 10 m. The minimum speed at the top of the loop is ($g = 10$ $m/s^{2}$):',
+            question: 'A roller coaster has a loop of radius 10 m. The minimum speed at the top of the loop is ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '14.1 m/s',
               '10 m/s',
@@ -110,7 +113,7 @@ Minimum speed (when $T = 0$): $v_{min} = \\sqrt{gr}$ — same result!
             explanation: '$v_{min} = \\sqrt{gr} = \\sqrt{10 \\times 10} = \\sqrt{100} = 10$ m/s. Forgetting the square root gives 100 m/s; $\\sqrt{2gr} \\approx 14.1$ m/s and $\\sqrt{5gr} \\approx 22.4$ m/s mix up the top condition with energy results ($\\sqrt{5gr}$ is the minimum speed at the bottom).'
           },
           {
-            question: 'A 50 kg person is on a roller coaster at the bottom of a loop ($r = 20$ m, $v = 15$ m/s). The normal force on the person is ($g = 10$ $m/s^{2}$):',
+            question: 'A 50 kg person is on a roller coaster at the bottom of a loop ($r = 20$ m, $v = 15$ m/s). The normal force on the person is ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '62.5 N',
               '500 N',
@@ -140,7 +143,7 @@ Minimum speed (when $T = 0$): $v_{min} = \\sqrt{gr}$ — same result!
       content: `
 **Vertical Circle Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A 0.5 kg ball on a 1 m string is swung in a vertical circle at 5 m/s at the bottom. What is the string tension at the bottom (in N)?
 
@@ -198,12 +201,12 @@ Use $g = 10$ $m/s^{2}$.
       id: 'cf4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Vertical Circles** ✅
+**Part Check: Vertical Circles** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A ball on a string moves in a vertical circle of radius 0.5 m. The minimum speed at the top is ($g = 10$ $m/s^{2}$):',
+            question: 'A ball on a string moves in a vertical circle of radius 0.5 m. The minimum speed at the top is ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '$\\sqrt{5} \\approx 2.24$ m/s',
               '$\\sqrt{10} \\approx 3.16$ m/s',
@@ -214,7 +217,7 @@ Use $g = 10$ $m/s^{2}$.
             explanation: '$v_{min} = \\sqrt{gr} = \\sqrt{10 \\times 0.5} = \\sqrt{5} \\approx 2.24$ m/s. Using the diameter gives $\\sqrt{10}$; $\\sqrt{4gr} = \\sqrt{20}$ and $\\sqrt{5gr} = 5$ m/s are energy results for the bottom of the circle, not the condition at the top.'
           },
           {
-            question: 'A 60 kg pilot pulls out of a dive along a circular arc of radius 200 m at 50 m/s. The apparent weight (normal force) at the bottom is ($g = 10$ $m/s^{2}$):',
+            question: 'A 60 kg pilot pulls out of a dive along a circular arc of radius 200 m at 50 m/s. The apparent weight (normal force) at the bottom is ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '600 N',
               '750 N',

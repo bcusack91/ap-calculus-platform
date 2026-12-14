@@ -182,7 +182,7 @@ $$\\text{If } P < \\alpha \\Rightarrow \\text{Reject } H_0 \\qquad \\text{If } P
       id: 'apstats-hypothesis-testing-p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Hypothesis Testing Review** ✅
+**Part Check: Hypothesis Testing Review** ✅
       `,
       exercise: {
         questions: [

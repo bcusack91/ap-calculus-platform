@@ -47,70 +47,6 @@ Also: $\\text{ee} = \\%\\text{major} - \\%\\text{minor}$. A 90:10 mixture has $\
 The last row is a law of nature worth internalizing: **you cannot create optical activity from purely achiral starting materials and reagents.** NaBH4 reduction of 2-butanone gives exactly 50:50 (R)- and (S)-2-butanol. Only a pre-existing chiral influence (enzyme, chiral catalyst, chiral center elsewhere in the molecule) can bias the ratio.`
     },
     {
-      id: 'stereo3-worked-examples',
-      type: 'text' as const,
-      content: `### Worked Examples — Optical Activity & Reactions
-
-**Problem 1.** Pure (R)-carvone has $[\\alpha] = -61°$. A carvone sample at $c = 0.050$ g/mL in a $2.0$ dm tube gives $\\alpha_{\\text{obs}} = -3.05°$.
-
-- **(a)** What is the sample's specific rotation?
-- **(b)** What is the sample's enantiomeric excess?
-- **(c)** What percentage of the sample is the (R) enantiomer?
-- **(d)** Check: why do 75% R and 25% S give exactly half the pure rotation?
-
-**(a) Specific rotation.** $[\\alpha] = \\alpha_{\\text{obs}}/(l \\times c) = -3.05/(2.0 \\times 0.050) = -3.05/0.10 = -30.5°$
-
-**(b) Enantiomeric excess.** With $[\\alpha] = -30.5°$ from (a): $\\text{ee} = 30.5/61 \\times 100\\% = 50\\%$
-
-**(c) Composition.** ee = %R − %S, and %R + %S = 100%. With $\\text{ee} = 50\\%$ from (b): %R = (100 + 50)/2 = **75%**, %S = 25%. In general, %major = (100 + ee)/2.
-
-**(d) Check.** The 25% S pairs with 25% of the R as a racemate (no rotation); the remaining 50% R produces half the pure rotation ✓. The polarimeter sees only the unpaired excess.
-
-**Problem 2.** (S)-2-Bromooctane reacts with cyanide by SN2, giving 2-methyloctanenitrile. Separately, the same substrate solvolyzes in ethanol (SN1).
-
-- **(a)** What is the stereochemical outcome of the SN2 reaction, and is its product optically active?
-- **(b)** What is the outcome of the solvolysis?
-- **(c)** What decides whether a product is optically active?
-
-**(a) SN2.** Backside attack, complete inversion → a single enantiomer, (R)-2-methyloctanenitrile (CN takes over bromine's top priority) → **optically active**.
-
-**(b) SN1.** Ethanol captures the planar carbocation from both faces → near-racemic 2-ethoxyoctane → rotation near **zero**.
-
-<!-- yield:low -->
-The residual small rotation in SN1 products comes from ion pairing (a slight excess of inversion).
-<!-- /yield -->
-
-**(c) The mechanism.** "Is the product optically active?" is really a mechanism question. Active = stereospecific pathway (SN2); inactive/racemic = planar intermediate (SN1, radical).
-
-**Problem 3.** (S)-3-Methylhexane undergoes radical bromination selectively at C3, the tertiary position.
-
-- **(a)** What intermediate forms at C3?
-- **(b)** From which face does $Br_2$ deliver the bromine?
-- **(c)** What is the stereochemical outcome, and is the product optically active?
-
-**(a) The radical.** Abstraction of the C3-H gives a tertiary **radical** — sp2, planar (or rapidly inverting).
-
-**(b) Either face.** $Br_2$ delivers Br to either face of the planar radical from (a) with equal probability.
-
-**(c) Outcome.** 3-Bromo-3-methylhexane forms as a **racemic mixture** at C3, so optical activity is lost even though the substrate was a single enantiomer. Planar intermediate = memory loss: carbocations AND radicals erase configuration; concerted mechanisms (SN2, E2, syn additions) transmit it.
-
-**Problem 4.** 2-Butyne is hydrogenated with $H_2$ over Lindlar's catalyst (poisoned Pd), which stops hydrogenation at the alkene stage.
-
-- **(a)** Do the two hydrogens add syn or anti?
-- **(b)** Which alkene forms?
-- **(c)** Is the product optically active?
-
-**(a) Syn addition.** Both hydrogens add to the SAME face of the triple bond (**syn addition**).
-
-**(b) The alkene.** With syn addition from (a), the two methyls end up on the same side → **cis-2-butene** (the Z isomer).
-
-**(c) Optical activity.** None: cis-2-butene is planar and achiral. Addition stereochemistry (syn vs anti) also sets relative configuration when new stereocenters form on a ring.
-
-<!-- yield:low -->
-Na/NH3 dissolved-metal reduction adds the hydrogens anti and gives the trans (E) alkene instead. Pair these: Lindlar = syn = cis alkene; dissolved metal (Na/NH3) = anti = trans alkene.
-<!-- /yield -->`
-    },
-    {
       id: 'stereo3-quiz1',
       type: 'multiple-choice' as const,
       content: `**Optical Activity & Reactions** 🎯`,
@@ -143,7 +79,46 @@ Na/NH3 dissolved-metal reduction adds the hydrogens anti and gives the trans (E)
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Both acid enantiomers form salts, but (R-acid)(S-amine) and (S-acid)(S-amine) are DIASTEREOMERIC — different physical properties, so one crystallizes preferentially. Classic resolution. The amine is a base that neutralizes BOTH acid enantiomers, not just one, and it causes no racemization. The salts are not enantiomers of each other: their mirror images would need the (R)-amine, which is not present.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'stereo3-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — Optical Activity & Reactions
+
+**Problem 1.** Pure (R)-carvone has $[\\alpha] = -61°$. A carvone sample at $c = 0.050$ g/mL in a $2.0$ dm tube gives $\\alpha_{\\text{obs}} = -3.05°$.
+
+- **(a)** What is the sample's specific rotation?
+- **(b)** What is the sample's enantiomeric excess?
+- **(c)** What percentage of the sample is the (R) enantiomer?
+- **(d)** Check: why do 75% R and 25% S give exactly half the pure rotation?
+
+**(a) Specific rotation.** $[\\alpha] = \\alpha_{\\text{obs}}/(l \\times c) = -3.05/(2.0 \\times 0.050) = -3.05/0.10 = -30.5°$
+
+**(b) Enantiomeric excess.** With $[\\alpha] = -30.5°$ from (a): $\\text{ee} = 30.5/61 \\times 100\\% = 50\\%$
+
+**(c) Composition.** ee = %R − %S, and %R + %S = 100%. With $\\text{ee} = 50\\%$ from (b): %R = (100 + 50)/2 = **75%**, %S = 25%. In general, %major = (100 + ee)/2.
+
+**(d) Check.** The 25% S pairs with 25% of the R as a racemate (no rotation); the remaining 50% R produces half the pure rotation ✓. The polarimeter sees only the unpaired excess.
+
+**Problem 2.** (S)-2-Bromooctane reacts with cyanide by SN2, giving 2-methyloctanenitrile. Separately, the same substrate solvolyzes in ethanol (SN1).
+
+- **(a)** What is the stereochemical outcome of the SN2 reaction, and is its product optically active?
+- **(b)** What is the outcome of the solvolysis?
+- **(c)** What decides whether a product is optically active?
+
+**(a) SN2.** Backside attack, complete inversion → a single enantiomer, (R)-2-methyloctanenitrile (CN takes over bromine's top priority) → **optically active**.
+
+**(b) SN1.** Ethanol captures the planar carbocation from both faces → near-racemic 2-ethoxyoctane → rotation near **zero**.`
+    },
+    {
+      id: 'stereo3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Optical Activity & Reactions** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `NaBH4 (achiral) reduces 2-butanone to 2-butanol. The product is:`,
             options: [`Optically active (R)-2-butanol`, `Optically active (S)-2-butanol`, `A racemic mixture`, `A single meso stereoisomer`],
@@ -160,6 +135,43 @@ Na/NH3 dissolved-metal reduction adds the hydrogens anti and gives the trans (E)
           }
         ]
       }
+    },
+    {
+      id: 'stereo3-worked-examples-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
+The residual small rotation in SN1 products comes from ion pairing (a slight excess of inversion).
+<!-- /yield -->
+
+**(c) The mechanism.** "Is the product optically active?" is really a mechanism question. Active = stereospecific pathway (SN2); inactive/racemic = planar intermediate (SN1, radical).
+
+**Problem 3.** (S)-3-Methylhexane undergoes radical bromination selectively at C3, the tertiary position.
+
+- **(a)** What intermediate forms at C3?
+- **(b)** From which face does $Br_2$ deliver the bromine?
+- **(c)** What is the stereochemical outcome, and is the product optically active?
+
+**(a) The radical.** Abstraction of the C3-H gives a tertiary **radical** — sp2, planar (or rapidly inverting).
+
+**(b) Either face.** $Br_2$ delivers Br to either face of the planar radical from (a) with equal probability.
+
+**(c) Outcome.** 3-Bromo-3-methylhexane forms as a **racemic mixture** at C3, so optical activity is lost even though the substrate was a single enantiomer. Planar intermediate = memory loss: carbocations AND radicals erase configuration; concerted mechanisms (SN2, E2, syn additions) transmit it.
+
+**Problem 4.** 2-Butyne is hydrogenated with $H_2$ over Lindlar's catalyst (poisoned Pd), which stops hydrogenation at the alkene stage.
+
+- **(a)** Do the two hydrogens add syn or anti?
+- **(b)** Which alkene forms?
+- **(c)** Is the product optically active?
+
+**(a) Syn addition.** Both hydrogens add to the SAME face of the triple bond (**syn addition**).
+
+**(b) The alkene.** With syn addition from (a), the two methyls end up on the same side → **cis-2-butene** (the Z isomer).
+
+**(c) Optical activity.** None: cis-2-butene is planar and achiral. Addition stereochemistry (syn vs anti) also sets relative configuration when new stereocenters form on a ring.
+
+<!-- yield:low -->
+Na/NH3 dissolved-metal reduction adds the hydrogens anti and gives the trans (E) alkene instead. Pair these: Lindlar = syn = cis alkene; dissolved metal (Na/NH3) = anti = trans alkene.
+<!-- /yield -->`
     },
     {
       id: 'stereo3-summary',

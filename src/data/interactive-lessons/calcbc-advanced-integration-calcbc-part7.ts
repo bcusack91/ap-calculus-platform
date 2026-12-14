@@ -118,7 +118,7 @@ You've mastered:
 - FTC with variable bounds and chain rule
 - AP exam strategies
 
-$$\\boxed{\\int = \\text{pattern recognition + algebraic skill + careful execution}}$$`
+**$\\int =$ pattern recognition + algebraic skill + careful execution**`
     }
   ]
 };

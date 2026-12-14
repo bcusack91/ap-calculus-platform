@@ -233,7 +233,7 @@ Find the oxidation state of the underlined element. Give your answer as a number
       id: 'or1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Oxidation States** ✅
+**Part Check: Oxidation States** ✅
       `,
       exercise: {
         questions: [

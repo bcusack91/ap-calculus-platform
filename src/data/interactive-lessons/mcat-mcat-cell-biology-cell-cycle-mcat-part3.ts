@@ -23,9 +23,12 @@ Accumulated p53 transcribes a triage program:
 | **p21** | CDK inhibition → G$_1$ arrest (pause to repair) |
 | DNA repair genes | Fix the damage |
 | **BAX** and other pro-apoptotic genes | If damage is irreparable → apoptosis |
-| MDM2 (its own ubiquitin ligase) | Negative feedback — the alarm resets once damage clears |
-
-<!-- yield:low -->
+| MDM2 (its own ubiquitin ligase) | Negative feedback — the alarm resets once damage clears |`
+    },
+    {
+      id: 'cc3-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - PUMA is the other classic pro-apoptotic p53 target.
 <!-- /yield -->
 
@@ -133,26 +136,6 @@ Invasion requires loss of **E-cadherin** (epithelial cell-cell adhesion) — par
 - **Synthetic lethality**: PARP inhibitors kill BRCA-mutant cells because losing BOTH single-strand repair (drug) and homologous recombination (mutation) is lethal, while normal cells retain one route`
     },
     {
-      id: 'cc3-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Reading a Tumor's Lesions
-
-**Problem.** Sequencing a colon tumor finds one activated RAS allele beside a normal copy, and loss-of-function mutations in both TP53 alleles. The tumor cells are then treated with a DNA-damaging drug.
-
-- **(a)** Classify each lesion, and explain why one shows a single mutant allele and the other two.
-- **(b)** Would adding back one normal RAS copy, or one wild-type TP53 copy, restore control?
-- **(c)** Will the drug-treated cells arrest in G$_1$ to repair the damage?
-- **(d)** Will the drug kill these cells by apoptosis as well as it kills normal cells?
-
-**(a) Two gene classes.** Activated RAS is an oncogene: a gain of function, a stuck accelerator, so one hyperactive allele is enough. TP53 is a tumor suppressor: a loss of function, a cut brake, so both alleles must go (two hits).
-
-**(b) Add-back.** A normal RAS copy would not help: the hyperactive allele acts dominantly whatever the normal copy does. One wild-type TP53 copy would restore the brake, because tumor-suppressor loss is recessive at the cell level.
-
-**(c) Arrest.** No. Damage normally stabilizes p53, which transcribes p21 to inhibit CDKs and pause the cycle for repair. With no working p53, p21 is not induced, so the cells pass into S phase carrying the damage; only the p53-independent G$_2$/M gate is left.
-
-**(d) Apoptosis.** No. Irreparable damage normally makes p53 transcribe BAX, tipping the Bcl-2 balance toward cytochrome c release. That route is lost, so damaged cells survive. Losing arrest, repair and death at once is why TP53 is the most commonly mutated cancer gene.`
-    },
-    {
       id: 'cc3-quiz2',
       type: 'multiple-choice' as const,
       content: `**Cancer Logic** 🎯`,
@@ -174,6 +157,26 @@ Invasion requires loss of **E-cadherin** (epithelial cell-cell adhesion) — par
           }
         ]
       }
+    },
+    {
+      id: 'cc3-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Reading a Tumor's Lesions
+
+**Problem.** Sequencing a colon tumor finds one activated RAS allele beside a normal copy, and loss-of-function mutations in both TP53 alleles. The tumor cells are then treated with a DNA-damaging drug.
+
+- **(a)** Classify each lesion, and explain why one shows a single mutant allele and the other two.
+- **(b)** Would adding back one normal RAS copy, or one wild-type TP53 copy, restore control?
+- **(c)** Will the drug-treated cells arrest in G$_1$ to repair the damage?
+- **(d)** Will the drug kill these cells by apoptosis as well as it kills normal cells?
+
+**(a) Two gene classes.** Activated RAS is an oncogene: a gain of function, a stuck accelerator, so one hyperactive allele is enough. TP53 is a tumor suppressor: a loss of function, a cut brake, so both alleles must go (two hits).
+
+**(b) Add-back.** A normal RAS copy would not help: the hyperactive allele acts dominantly whatever the normal copy does. One wild-type TP53 copy would restore the brake, because tumor-suppressor loss is recessive at the cell level.
+
+**(c) Arrest.** No. Damage normally stabilizes p53, which transcribes p21 to inhibit CDKs and pause the cycle for repair. With no working p53, p21 is not induced, so the cells pass into S phase carrying the damage; only the p53-independent G$_2$/M gate is left.
+
+**(d) Apoptosis.** No. Irreparable damage normally makes p53 transcribe BAX, tipping the Bcl-2 balance toward cytochrome c release. That route is lost, so damaged cells survive. Losing arrest, repair and death at once is why TP53 is the most commonly mutated cancer gene.`
     },
     {
       id: 'cc3-summary',

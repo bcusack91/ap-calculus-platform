@@ -723,7 +723,7 @@ For $f(x) = \\dfrac{3x + 1}{x - 4}$:
         type: 'text' as const,
         content: `# 📈 Curve Sketching
 
-**Part 7 of 7 — Putting It All Together + Exit Quiz**
+**Part 7 of 7 — Putting It All Together + Part Check**
 
 ---
 
@@ -828,7 +828,7 @@ Still working with $f(x) = x^3 - 12x$.
       {
         id: 'cs7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

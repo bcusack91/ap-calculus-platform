@@ -230,7 +230,7 @@ For: $\\text{PCl}_5(g) \\rightleftharpoons \\text{PCl}_3(g) + \\text{Cl}_2(g)$, 
       id: 'ql4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Pressure and Temperature** ✅
+**Part Check: Pressure and Temperature** ✅
       `,
       exercise: {
         questions: [

@@ -45,6 +45,28 @@ A relationship has nuance when it cannot be summed up in one word. "Ethan loves 
 `
     },
     {
+      id: 'englitch5-signals-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which claim about a relationship best shows the kind of nuance Skill 1.D rewards?`,
+            options: [
+              `The sisters' polite dinner talk masks a rivalry that shows only in who gets the last chair.`,
+              `The sisters dislike each other intensely, and the dinner scene makes that dislike plain.`,
+              `The sisters argue three times in the chapter, each time about a different household chore.`,
+              `The older sister is the more developed character, so readers sympathize with her more.`
+            ],
+            correctAnswer: 0,
+            explanation: `The lesson says a relationship has nuance when it cannot be summed up in one word, and this claim reads the unsaid and the use of space beneath a calm surface. Saying the sisters dislike each other is true but flat, like "Ethan loves Mattie."`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitch5-pickle',
       type: 'text' as const,
       content: `
@@ -57,7 +79,12 @@ With Zeena away overnight, Mattie lays a special supper for Ethan, with "his fav
 > There was no answer, and she continued in a trembling voice: "I went to get those powders I'd put away in father's old spectacle-case, top of the china-closet, where I keep the things I set store by, so's folks shan't meddle with them—" Her voice broke, and two small tears hung on her lashless lids and ran slowly down her cheeks. "It takes the stepladder to get at the top shelf, and I put Aunt Philura Maple's pickle-dish up there o' purpose when we was married, and it's never been down since, 'cept for the spring cleaning, and then I always lifted it with my own hands, so's 't it shouldn't get broke." She laid the fragments reverently on the table. "I want to know who done this," she quavered.
 >
 > — Edith Wharton, *Ethan Frome*, 1911
-
+`
+    },
+    {
+      id: 'englitch5-pickle-2',
+      type: 'text' as const,
+      content: `
 Ethan answers, "The cat done it." Zeena replies that she did not know the cat "was smart enough to pick up the pieces of my pickle-dish and lay 'em edge to edge on the very shelf he knocked 'em off of." Then Mattie speaks: "It wasn't Ethan's fault, Zeena! The cat *did* break the dish; but I got it down from the china-closet, and I'm the one to blame for its getting broken."
 
 | Signal | Detail | Nuance it reveals |
@@ -143,7 +170,34 @@ The relationship that follows is defined against the old one with the coins:
 | "close-locked solitude," "hidden away from the daylight" | "seeking and loving sunshine" |
 | "kept his thoughts in an ever-repeated circle" | "forced his thoughts onward" |
 | "the familiar resisting outline" | "soft warm curls" |
-
+`
+    },
+    {
+      id: 'englitch5-eppie-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the first passage, the contrast between "the hard coin with the familiar resisting outline" and "soft warm curls" chiefly suggests that`,
+            options: [
+              `Silas's weak eyes have left him unable to tell value from worthlessness`,
+              `a living, yielding bond is about to replace a cold and resisting one`,
+              `the child is a reward Silas has earned by guarding his gold so carefully`,
+              `Silas will be bitterly disappointed to find a child in place of his coins`
+            ],
+            correctAnswer: 1,
+            explanation: `The hard, resisting coin gives way to warm, soft curls, and the lesson's table sets the gold's "close-locked solitude" against Eppie's "endless claims," so the touch marks a new kind of relationship. His weak eyes explain the mistake, but the contrast in texture is about what replaces the gold, not his eyesight.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitch5-eppie-2',
+      type: 'text' as const,
+      content: `
 ### The relationship changes his place
 
 Eppie's needs send Silas into the village: to church, to neighbors, to their advice. The narrator says that by "seeking what was needful for Eppie" he "had himself come to appropriate the forms of custom and belief which were the mould of Raveloe life." The outsider of Part 3 becomes a member of the community through a child.

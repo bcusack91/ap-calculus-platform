@@ -41,7 +41,12 @@ The four paragraphs below appear in this order in the address, with other materi
 > **[4]** I am loath to close. We are not enemies, but friends. We must not be enemies. Though passion may have strained, it must not break our bonds of affection. The mystic chords of memory, stretching from every battle-field and patriot grave to every living heart and hearthstone all over this broad land, will yet swell the chorus of the Union when again touched, as surely they will be, by the better angels of our nature.
 >
 > — Abraham Lincoln, First Inaugural Address, March 4, 1861
-
+`
+    },
+    {
+      id: 'englanga6-passage-2',
+      type: 'text' as const,
+      content: `
 ### Reading the Arrangement
 
 | Paragraph | Kind of appeal | Function in the line of reasoning |
@@ -121,6 +126,28 @@ The last change is the most important for structure. The whole speech has argued
 `
     },
     {
+      id: 'englanga6-quiz2',
+      type: 'multiple-choice' as const,
+      content: `
+**Exam Practice: Structure and the Rubric** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Compared with Seward\'s draft, Lincoln\'s phrase "the better angels of our nature" changes the conclusion chiefly by',
+            options: [
+              'placing the hope for peace within the listeners themselves',
+              'adding a religious appeal that the draft had left out entirely',
+              'replacing a familiar image with a more learned classical one',
+              'making the closing longer and more formal than the original'
+            ],
+            correctAnswer: 0,
+            explanation: 'Seward looked to "the guardian angel of the nation," an outside rescuer; Lincoln locates the angels in "our nature," matching the speech\'s claim that the choice lies with the audience. Both versions use angels, the image is not classical, and Lincoln\'s revisions generally shorten and simplify the draft.'
+          }
+        ]
+      }
+    },
+    {
       id: 'englanga6-essay',
       type: 'text' as const,
       content: `
@@ -162,7 +189,34 @@ The AP argument rubric awards up to 6 points: **Row A** thesis (0–1), **Row B*
 > Doubting one's own certainty is valuable when it sends a person back to the evidence, but doubt that never ends in a decision is not humility; it is a way of avoiding responsibility.
 
 This earns Row A because it takes a **defensible position** that responds to the prompt. It also previews the structure: value first, limit second.
-
+`
+    },
+    {
+      id: 'englanga6-model-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student expects readers to distrust doubt as a sign of weakness. Which plan best follows the structure the lesson recommends for that audience?`,
+            options: [
+              `Open with the value readers place on firm conviction, then show what conviction requires`,
+              `Open with the claim that doubt is always valuable, then refute the strongest objection to that claim`,
+              `Open with a thesis and its condition, then give evidence for the value of doubt and for its limit`,
+              `Open by agreeing that doubt is a weakness, then argue that weakness can sometimes be a strength`
+            ],
+            correctAnswer: 0,
+            explanation: `For readers who see doubt as weakness, the lesson recommends a common-ground structure: begin from the value they place on conviction, then show what conviction requires. Refuting an objection to an unqualified claim is the plain classical plan, which suits a writer with no serious exception, not this wary audience.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englanga6-model-2',
+      type: 'text' as const,
+      content: `
 ### Body Paragraph 1 (Row B)
 
 > **(1)** The most valuable doubt is the kind that sends us back to the evidence, because certainty can make even experts blind to what is in front of them. **(2)** In 1847, the physician Ignaz Semmelweis found that when doctors at Vienna's General Hospital washed their hands in a chlorine solution, deaths from childbed fever in his maternity ward fell sharply. **(3)** Yet for years many physicians rejected his findings, unwilling to believe that they themselves had been carrying disease to their patients. **(4)** Their certainty was not a lack of intelligence; it was a refusal to treat their own competence as a question. **(5)** Had they doubted a little of their own infallibility, as Franklin urged, they would have tested the claim instead of dismissing it, and patients would have lived. **(6)** Doubt of this kind does not weaken expertise; it is how expertise corrects itself.
@@ -184,24 +238,13 @@ The thesis already contains a tension: doubt is valuable, **and** doubt can be a
 `
     },
     {
-      id: 'englanga6-quiz2',
+      id: 'englanga6-quiz2-2',
       type: 'multiple-choice' as const,
       content: `
 **Exam Practice: Structure and the Rubric** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'Compared with Seward\'s draft, Lincoln\'s phrase "the better angels of our nature" changes the conclusion chiefly by',
-            options: [
-              'placing the hope for peace within the listeners themselves',
-              'adding a religious appeal that the draft had left out entirely',
-              'replacing a familiar image with a more learned classical one',
-              'making the closing longer and more formal than the original'
-            ],
-            correctAnswer: 0,
-            explanation: 'Seward looked to "the guardian angel of the nation," an outside rescuer; Lincoln locates the angels in "our nature," matching the speech\'s claim that the choice lies with the audience. Both versions use angels, the image is not classical, and Lincoln\'s revisions generally shorten and simplify the draft.'
-          },
           {
             question: 'In the model body paragraph, which sentence does the most to move the paragraph from summary to argument?',
             options: [

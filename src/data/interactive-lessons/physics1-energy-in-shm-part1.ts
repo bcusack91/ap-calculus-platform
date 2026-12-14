@@ -1,3 +1,5 @@
+import { springEnergyPositionFig, springEnergyTimeFig } from './physics1-figures'
+
 export const physics1EnergyInShmPart1Data = {
   topicSlug: 'energy-in-shm',
   sections: [
@@ -40,6 +42,7 @@ At the endpoints, $v = 0$ so all energy is potential. At equilibrium, $x = 0$ so
     {
       id: 'se1-graphs',
       type: 'text' as const,
+      figure: [springEnergyPositionFig, springEnergyTimeFig],
       content: `
 ## Energy vs. Position Graphs
 
@@ -163,7 +166,7 @@ A 0.40 kg block on a spring ($k = 160$ N/m) oscillates with amplitude $A = 0.10$
       id: 'se1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — KE and PE Exchange** ✅
+**Part Check: KE and PE Exchange** ✅
       `,
       exercise: {
         questions: [

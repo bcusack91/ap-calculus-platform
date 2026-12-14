@@ -152,8 +152,8 @@ As more personal information travels over the Internet, more of it is **encrypte
           {
             question: "IPv4 addresses use 32 bits and IPv6 addresses use 128 bits. How many times as many possible addresses does IPv6 provide?",
             options: [
-              "4",
-              "96",
+              "$4$",
+              "$96$",
               "$2^{96}$",
               "$2^{128}$"
             ],

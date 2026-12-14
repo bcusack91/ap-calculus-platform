@@ -38,7 +38,32 @@ Notice two shifts happening together:
 
 - **The target moved** from Parliament to the king. In 1774 colonial leaders still appealed to George III against Parliament. When the king declared the colonies in rebellion (August 1775) and Parliament banned trade with them (Prohibitory Act, December 1775), that appeal collapsed.
 - **The justification moved** from the **rights of Englishmen** under the British constitution to **natural rights** that belong to all people. Natural-rights language let colonists justify leaving the empire altogether.
-
+      `
+    },
+    {
+      id: 'apushrev3-shift-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Why did colonial appeals to George III against Parliament collapse in 1775?',
+            options: [
+              'The king approved the Olive Branch Petition and pardoned its signers',
+              'The king declared them in rebellion, and Parliament banned their trade',
+              'The First Continental Congress voted to declare independence from Britain',
+              'Colonial assemblies agreed to pay for British troops kept in America'
+            ],
+            correctAnswer: 1,
+            explanation: 'In August 1775 George III declared the colonies in rebellion, and the Prohibitory Act of December 1775 banned trade with them, so the hope that the king would protect colonists from Parliament collapsed. The other choices did not happen: Congress declared independence in July 1776, and the assemblies never agreed to fund the army.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushrev3-shift-2',
+      type: 'text' as const,
+      content: `
 ## Source 1: John Dickinson, *Letters from a Farmer in Pennsylvania* (1767–1768)
 
 Parliament passed the **Townshend Acts** in 1767, taxing glass, lead, paint, paper and tea imported into the colonies. Charles Townshend expected colonists to accept them because some colonial writers had objected only to "internal" taxes such as the Stamp Act. Dickinson, a Philadelphia lawyer, published twelve letters in colonial newspapers to explain why these "external" duties were just as unconstitutional.
@@ -173,7 +198,12 @@ Inglis, an Anglican minister in New York, published one of the main Loyalist ans
 > Reconciliation would end a ruinous war, restore the colonies' trade under the protection of the British navy, and preserve the liberty colonists already enjoy under the British constitution. Independence would leave the colonies divided, exposed to foreign powers, and likely to fall into disorder.
 >
 > — Adapted summary of Charles Inglis, 1776
-
+      `
+    },
+    {
+      id: 'apushrev3-paine-2',
+      type: 'text' as const,
+      content: `
 ### Comparing the Two
 
 | Question | Paine | Inglis |

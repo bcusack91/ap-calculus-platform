@@ -227,7 +227,7 @@ An $18$ V battery is in series with $R_1 = 3\\;\\Omega$. The current then splits
       id: 'kl6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

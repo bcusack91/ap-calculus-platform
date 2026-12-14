@@ -1,3 +1,5 @@
+import { restoringForceFig } from './physics1-figures'
+
 export const physics1IntroductionToShmPart1Data = {
   topicSlug: 'introduction-to-shm',
   sections: [
@@ -47,6 +49,7 @@ The resulting motion is **sinusoidal** (sine/cosine waves), which are the fundam
     {
       id: 'sh1-restoring-force',
       type: 'text' as const,
+      figure: restoringForceFig,
       content: `
 ## The Restoring Force
 
@@ -135,7 +138,7 @@ The acceleration is **proportional to displacement** and always directed toward 
         hint1: '$|F| = kx = 200(0.1)$',
         hint2: '$|a| = kx/m = 50(0.3)/2$',
         hint3: '$\\omega = \\sqrt{80/5} = \\sqrt{16}$',
-        explanation: '1) $|F| = 200(0.1) = 20$ N. 2) $|a| = 50(0.3)/2 = 7.5$ $m/s^{2}$. 3) $\\omega = \\sqrt{16} = 4$ rad/s.'
+        explanation: '1) $|F| = 200(0.1) = 20$ N. 2) $|a| = 50(0.3)/2 = 7.5$ $\\text{m/s}^{2}$. 3) $\\omega = \\sqrt{16} = 4$ rad/s.'
       }
     },
     {
@@ -171,7 +174,7 @@ The acceleration is **proportional to displacement** and always directed toward 
       id: 'sh1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Intro to SHM** ✅
+**Part Check: Intro to SHM** ✅
       `,
       exercise: {
         questions: [

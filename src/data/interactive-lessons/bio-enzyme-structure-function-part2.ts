@@ -1,8 +1,11 @@
+import { rateVsSubstrateFig } from './bio-figures'
+
 export const bioEnzymesPart2Data = {
   topicSlug: 'enzyme-structure-function',
   sections: [
     {
       id: 'enzy2-kinetics',
+      figure: rateVsSubstrateFig,
       type: 'text' as const,
       content: `
 ## Enzyme Kinetics

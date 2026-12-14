@@ -151,7 +151,7 @@ If a field line were at an angle to a conductor surface, it would have a compone
           },
           {
             id: 'fl2',
-            label: 'Region A has 12 field lines per $cm^{2}$. Region B has 3 lines per $cm^{2}$. Field strength comparison:',
+            label: 'Region A has 12 field lines per $\\text{cm}^{2}$. Region B has 3 lines per $\\text{cm}^{2}$. Field strength comparison:',
             options: ['A = B', 'A is 4× stronger than B', 'B is 4× stronger than A', 'Cannot determine'],
             correctAnswer: 'A is 4× stronger than B'
           },
@@ -174,7 +174,7 @@ If a field line were at an angle to a conductor surface, it would have a compone
       id: 'ef3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** — Get these right and you're ready for electric potential!
+**Part Check** — Get these right and you're ready for electric potential!
       `,
       exercise: {
         questions: [

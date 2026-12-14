@@ -25,9 +25,12 @@ Interpretation rules: knockouts reveal what a gene is REQUIRED for (but beware d
 
 ### CRISPR-Cas9 — Programmable Cutting
 
-- A **guide RNA** base-pairs with a chosen ~20 bp genomic sequence; **Cas9** makes a double-strand break there. Targeting is by RNA-DNA base pairing — reprogramming means changing a 20-nt RNA, not engineering a new protein.
-
-<!-- yield:low -->
+- A **guide RNA** base-pairs with a chosen ~20 bp genomic sequence; **Cas9** makes a double-strand break there. Targeting is by RNA-DNA base pairing — reprogramming means changing a 20-nt RNA, not engineering a new protein.`
+    },
+    {
+      id: 'biot3-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - The target must sit next to a short PAM motif that Cas9 itself recognizes. Earlier editors (zinc-finger nucleases, TALENs) needed a newly engineered protein for every site, which is why CRISPR displaced them.
 <!-- /yield -->
 
@@ -53,6 +56,36 @@ Interpretation rules: knockouts reveal what a gene is REQUIRED for (but beware d
 - Somatic editing affects the patient only; germline changes are heritable — the ethical bright line passages probe.`
     },
     {
+      id: 'biot3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Gene Manipulation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `CRISPR-Cas9 is retargeted to a new genomic site by:`,
+            options: [`Evolving a new Cas9 protein with different DNA-binding domains`, `Redesigning the ~20-nucleotide guide RNA sequence`, `Methylating the old target site to block Cas9 binding there`, `Swapping in the cutting domain of a different restriction enzyme`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Specificity lives in the guide RNA's Watson-Crick pairing with the target; Cas9 is a constant cutting chassis. Reprogramming is therefore an oligonucleotide-design problem — cheap and fast — where earlier protein-engineering tools required engineering a new PROTEIN for every site. This protein-vs-RNA recognition distinction is the conceptual heart of every CRISPR question; restriction enzymes, with fixed recognition sites, cannot be retargeted at all.`
+          },
+          {
+            question: `After Cas9 creates a double-strand break in a gene, researchers who want a precise point-mutation knock-in must supply a homologous repair template and use dividing cells, because:`,
+            options: [`Cas9 itself writes the new sequence into the break`, `NHEJ needs a donor template and works only in S/G2`, `Precise HDR needs a template and is active mainly in S/G2`, `Non-dividing cells cannot express Cas9 protein`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Cas9 only cuts; the CELL repairs, and the repair pathway decides the product. NHEJ — templateless, active all cycle — glues ends with occasional indels (great for knockouts, useless for precision). HDR copies a provided donor template but essentially requires S/G2, when its machinery and (normally) a sister chromatid are available. This is the DNA-repair lesson operating as an engineering constraint: to control the edit, you must bias the pathway competition.`
+          },
+          {
+            question: `Mice carrying a floxed gene X are crossed with mice that express Cre recombinase only in neurons. In offspring carrying both, gene X is deleted in:`,
+            options: [`Neurons only, where Cre is expressed`, `Every cell, since loxP sites are everywhere`, `Every cell except neurons`, `Only cells that inherit two copies of Cre`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Cre-lox splits the deletion into two parts: the loxP sites flank the gene in every cell, but excision needs Cre recombinase, so the gene is removed only in cells that express Cre — here, neurons. That is the point of conditional systems: when a gene is essential early in development, restricting Cre by promoter (place) and by drug-inducible Cre (time) deletes it only where and when you choose, so the embryo survives. Floxing alone changes nothing, and a single Cre allele is enough to excise.`
+          }
+        ]
+      }
+    },
+    {
       id: 'biot3-worked',
       type: 'text' as const,
       content: `### Worked Example — Designing the Right Perturbation
@@ -67,9 +100,12 @@ Interpretation rules: knockouts reveal what a gene is REQUIRED for (but beware d
 
 **(b) Conditional knockout.** Flox Q, and supply Cre under a cardiomyocyte-specific promoter, so Cre excises Q only in heart muscle.
 
-**(c) Add a time switch.** Yes: a heart-specific promoter alone would still delete Q in the embryonic heart tube. Use a drug-inducible Cre (inactive until the drug is given), so deletion happens only when the adult mouse is dosed. Space and time are separate switches; the design needs both.
-
-<!-- yield:low -->
+**(c) Add a time switch.** Yes: a heart-specific promoter alone would still delete Q in the embryonic heart tube. Use a drug-inducible Cre (inactive until the drug is given), so deletion happens only when the adult mouse is dosed. Space and time are separate switches; the design needs both.`
+    },
+    {
+      id: 'biot3-worked-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 The standard inducible version is **CreER**: Cre fused to a modified estrogen-receptor domain, held outside the nucleus until tamoxifen frees it.
 <!-- /yield -->
 
@@ -104,32 +140,11 @@ The standard inducible version is **CreER**: Cre fused to a modified estrogen-re
 **(b) In fibroblasts.** Q acts in fibroblasts, affecting the heart muscle cell-non-autonomously. Tissue-specific promoters convert a molecular tool into a cell-biology scalpel — and this promoter-defines-place logic is identical for GFP reporters and transgenes.`
     },
     {
-      id: 'biot3-quiz1',
+      id: 'biot3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Gene Manipulation** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `CRISPR-Cas9 is retargeted to a new genomic site by:`,
-            options: [`Evolving a new Cas9 protein with different DNA-binding domains`, `Redesigning the ~20-nucleotide guide RNA sequence`, `Methylating the old target site to block Cas9 binding there`, `Swapping in the cutting domain of a different restriction enzyme`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Specificity lives in the guide RNA's Watson-Crick pairing with the target; Cas9 is a constant cutting chassis. Reprogramming is therefore an oligonucleotide-design problem — cheap and fast — where earlier protein-engineering tools required engineering a new PROTEIN for every site. This protein-vs-RNA recognition distinction is the conceptual heart of every CRISPR question; restriction enzymes, with fixed recognition sites, cannot be retargeted at all.`
-          },
-          {
-            question: `After Cas9 creates a double-strand break in a gene, researchers who want a precise point-mutation knock-in must supply a homologous repair template and use dividing cells, because:`,
-            options: [`Cas9 itself writes the new sequence into the break`, `NHEJ needs a donor template and works only in S/G2`, `Precise HDR needs a template and is active mainly in S/G2`, `Non-dividing cells cannot express Cas9 protein`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Cas9 only cuts; the CELL repairs, and the repair pathway decides the product. NHEJ — templateless, active all cycle — glues ends with occasional indels (great for knockouts, useless for precision). HDR copies a provided donor template but essentially requires S/G2, when its machinery and (normally) a sister chromatid are available. This is the DNA-repair lesson operating as an engineering constraint: to control the edit, you must bias the pathway competition.`
-          },
-          {
-            question: `Mice carrying a floxed gene X are crossed with mice that express Cre recombinase only in neurons. In offspring carrying both, gene X is deleted in:`,
-            options: [`Neurons only, where Cre is expressed`, `Every cell, since loxP sites are everywhere`, `Every cell except neurons`, `Only cells that inherit two copies of Cre`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Cre-lox splits the deletion into two parts: the loxP sites flank the gene in every cell, but excision needs Cre recombinase, so the gene is removed only in cells that express Cre — here, neurons. That is the point of conditional systems: when a gene is essential early in development, restricting Cre by promoter (place) and by drug-inducible Cre (time) deletes it only where and when you choose, so the embryo survives. Floxing alone changes nothing, and a single Cre allele is enough to excise.`
-          },
           {
             question: `In early gene-therapy trials using retroviral vectors, some treated SCID patients later developed leukemia. The mechanistic basis of this adverse outcome was:`,
             options: [`The therapeutic gene product was directly oncogenic`, `Patients rejected the vector immunologically`, `The corrected T cells could not proliferate`, `Insertional mutagenesis activating a proto-oncogene`],

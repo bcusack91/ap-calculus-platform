@@ -1,8 +1,11 @@
+import { inhibitionFig } from './bio-figures'
+
 export const bioEnzymesPart4Data = {
   topicSlug: 'enzyme-structure-function',
   sections: [
     {
       id: 'enzy4-inhibition',
+      figure: inhibitionFig,
       type: 'text' as const,
       content: `
 ## Enzyme Inhibition

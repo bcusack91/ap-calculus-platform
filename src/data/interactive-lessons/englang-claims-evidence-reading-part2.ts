@@ -110,7 +110,12 @@ The writer's background matters to the thesis. A warning about military power me
 ### Passage 2: The Turn
 
 > This conjunction of an immense military establishment and a large arms industry is new in the American experience. The total influence -- economic, political, even spiritual -- is felt in every city, every State house, every office of the Federal government. We recognize the imperative need for this development. Yet we must not fail to comprehend its grave implications. Our toil, resources and livelihood are all involved; so is the very structure of our society.
-
+`
+    },
+    {
+      id: 'englangc2-eisenhower-2',
+      type: 'text' as const,
+      content: `
 ### Passage 3: The Position
 
 > In the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex. The potential for the disastrous rise of misplaced power exists and will persist.

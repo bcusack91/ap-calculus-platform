@@ -125,7 +125,12 @@ Write an essay that argues your position on the extent to which Wilde's claim ab
 |---|---|---|
 | **A** | 1 | Sentences 2 and 3 form a defensible, qualified position on Wilde's claim; the thesis may run across adjacent sentences |
 | Toward **C** | | The thesis names a tension (disobedience needs a kind of obedience) that the essay can explore throughout |
-
+`
+    },
+    {
+      id: 'englangc6-essay-2',
+      type: 'text' as const,
+      content: `
 ### Body Paragraph
 
 > **(4)** Rosa Parks's refusal to give up her bus seat in Montgomery, Alabama, on December 1, 1955, is the kind of disobedience Wilde praises. **(5)** Her refusal broke no moral law, only a city ordinance, and it exposed how unjust that ordinance was. **(6)** But Parks's refusal alone did not desegregate a single bus; others had refused before her and been arrested without changing the law. **(7)** What changed Montgomery was the boycott that followed: for more than a year, tens of thousands of Black residents walked or shared rides rather than ride segregated buses, and the case of *Browder v. Gayle* brought a federal ruling, affirmed by the Supreme Court in 1956, that bus segregation was unconstitutional. **(8)** The boycott required extraordinary obedience, to car-pool schedules, to nonviolence, and to leaders' decisions, from people who could easily have given up. **(9)** Wilde's "rebellion" therefore describes only the spark; the progress came from thousands of people who, having disobeyed the city, obeyed one another.

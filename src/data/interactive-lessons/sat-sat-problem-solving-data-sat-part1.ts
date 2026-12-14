@@ -69,7 +69,7 @@ $$60 \\frac{\\text{miles}}{\\text{hour}} \\times \\frac{1 \\text{ hour}}{60 \\te
 |---|---|
 | **Problem** | "In a mixture, the ratio of water to concentrate is 5:2. If there are 21 total cups, how much water is needed?" |
 | **Total parts** | $5 + 2 = 7$ parts |
-| **Each part** | $21 ÷ 7 = 3$ cups per part |
+| **Each part** | $21 \\div 7 = 3$ cups per part |
 | **Water** | $5 \\times 3 = 15$ cups |
 
 ### Worked Example 2: Unit Conversion Chain

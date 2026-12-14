@@ -50,44 +50,6 @@ $E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode}$
 A spontaneous (galvanic) cell has $E^\\circ_{cell} > 0$, which corresponds to $\\Delta G^\\circ < 0$ via $\\Delta G^\\circ = -nFE^\\circ_{cell}$, where $n$ is the moles of electrons transferred and $F \\approx 96{,}500\\;\\text{C/mol}$ is the Faraday constant. Since $\\Delta G^\\circ = -RT\\ln K$, $E^\\circ_{cell} > 0$ also means $K > 1$. **Never multiply $E^\\circ$ by stoichiometric coefficients**: potential is an intensive property, energy per unit charge, so only $\\Delta G^\\circ$ scales with $n$.`
     },
     {
-      id: 'echem1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Building the Daniell Cell from a Table
-
-**Problem 1.** Zinc and copper half-cells share a wire and a salt bridge. Standard reduction potentials: $\\text{Cu}^{2+}/\\text{Cu}$ $+0.34\\;\\text{V}$; $\\text{Zn}^{2+}/\\text{Zn}$ $-0.76\\;\\text{V}$.
-
-- **(a)** Which metal is the cathode and which is the anode?
-- **(b)** What is the standard cell potential, and is the cell spontaneous?
-- **(c)** Which way do electrons travel in the wire, and which way do the salt bridge's anions move?
-- **(d)** Which electrode loses mass and which gains it?
-
-**(a) Assign the electrodes.** Copper's reduction potential is higher, so copper is REDUCED: copper = cathode, zinc = anode.
-
-**(b) Cell potential.** With copper as the cathode from (a):
-
-$E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode} = 0.34 - (-0.76) = 1.10\\;\\text{V}$
-
-Positive, confirming spontaneity — this is a working battery.
-
-**(c) Trace the movers.** Electrons: zinc strip, through the wire, to the copper strip. Anions in the salt bridge (e.g. $\\text{NO}_3^-$ from a $\\text{KNO}_3$ bridge): toward the zinc (anode) beaker, where fresh $\\text{Zn}^{2+}$ is piling up.
-
-**(d) Mass.** The zinc electrode shrinks as its atoms leave as $\\text{Zn}^{2+}$; the copper electrode grows as $\\text{Cu}^{2+}$ plates onto it.
-
-### Worked Example — Predicting Whether a Reaction Goes
-
-**Problem 1.** A strip of solid silver is placed in a $\\text{Ni}^{2+}$ solution. Standard reduction potentials: $\\text{Ag}^+/\\text{Ag} = +0.80\\;\\text{V}$, $\\text{Ni}^{2+}/\\text{Ni} = -0.25\\;\\text{V}$.
-
-- **(a)** For $\\text{Ni}^{2+}$ to oxidize the silver, which species would take the cathode role and which the anode role?
-- **(b)** What is $E^\\circ_{cell}$ for that proposed reaction, and does it run?
-- **(c)** Which reaction between these two couples does run, and at what potential?
-
-**(a) Proposed roles.** $\\text{Ni}^{2+}$ would be reduced (cathode role); Ag would be oxidized (anode role).
-
-**(b) Compute.** With those roles from (a): $E^\\circ_{cell} = -0.25 - 0.80 = -1.05\\;\\text{V}$. Negative → nonspontaneous. Silver stays untouched in nickel solution.
-
-**(c) The reverse.** Swap the roles: $E^\\circ_{cell} = 0.80 - (-0.25) = +1.05\\;\\text{V}$. That is the reaction that runs: silver ion plates onto nickel metal.`
-    },
-    {
       id: 'echem1-quiz1',
       type: 'multiple-choice' as const,
       content: `**Galvanic Cells & Cell Potential** 🎯`,
@@ -130,6 +92,44 @@ Positive, confirming spontaneity — this is a working battery.
           }
         ]
       }
+    },
+    {
+      id: 'echem1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Building the Daniell Cell from a Table
+
+**Problem 1.** Zinc and copper half-cells share a wire and a salt bridge. Standard reduction potentials: $\\text{Cu}^{2+}/\\text{Cu}$ $+0.34\\;\\text{V}$; $\\text{Zn}^{2+}/\\text{Zn}$ $-0.76\\;\\text{V}$.
+
+- **(a)** Which metal is the cathode and which is the anode?
+- **(b)** What is the standard cell potential, and is the cell spontaneous?
+- **(c)** Which way do electrons travel in the wire, and which way do the salt bridge's anions move?
+- **(d)** Which electrode loses mass and which gains it?
+
+**(a) Assign the electrodes.** Copper's reduction potential is higher, so copper is REDUCED: copper = cathode, zinc = anode.
+
+**(b) Cell potential.** With copper as the cathode from (a):
+
+$E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode} = 0.34 - (-0.76) = 1.10\\;\\text{V}$
+
+Positive, confirming spontaneity — this is a working battery.
+
+**(c) Trace the movers.** Electrons: zinc strip, through the wire, to the copper strip. Anions in the salt bridge (e.g. $\\text{NO}_3^-$ from a $\\text{KNO}_3$ bridge): toward the zinc (anode) beaker, where fresh $\\text{Zn}^{2+}$ is piling up.
+
+**(d) Mass.** The zinc electrode shrinks as its atoms leave as $\\text{Zn}^{2+}$; the copper electrode grows as $\\text{Cu}^{2+}$ plates onto it.
+
+### Worked Example — Predicting Whether a Reaction Goes
+
+**Problem 1.** A strip of solid silver is placed in a $\\text{Ni}^{2+}$ solution. Standard reduction potentials: $\\text{Ag}^+/\\text{Ag} = +0.80\\;\\text{V}$, $\\text{Ni}^{2+}/\\text{Ni} = -0.25\\;\\text{V}$.
+
+- **(a)** For $\\text{Ni}^{2+}$ to oxidize the silver, which species would take the cathode role and which the anode role?
+- **(b)** What is $E^\\circ_{cell}$ for that proposed reaction, and does it run?
+- **(c)** Which reaction between these two couples does run, and at what potential?
+
+**(a) Proposed roles.** $\\text{Ni}^{2+}$ would be reduced (cathode role); Ag would be oxidized (anode role).
+
+**(b) Compute.** With those roles from (a): $E^\\circ_{cell} = -0.25 - 0.80 = -1.05\\;\\text{V}$. Negative → nonspontaneous. Silver stays untouched in nickel solution.
+
+**(c) The reverse.** Swap the roles: $E^\\circ_{cell} = 0.80 - (-0.25) = +1.05\\;\\text{V}$. That is the reaction that runs: silver ion plates onto nickel metal.`
     },
     {
       id: 'echem1-summary',

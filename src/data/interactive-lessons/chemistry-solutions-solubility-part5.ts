@@ -219,7 +219,7 @@ Each alcohol has one O–H group that hydrogen bonds with water. As the nonpolar
       id: 'ss5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Electrolytes and Solubility** ✅
+**Part Check: Electrolytes and Solubility** ✅
       `,
       exercise: {
         questions: [

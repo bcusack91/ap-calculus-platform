@@ -186,7 +186,7 @@ const questions: EntranceQuizQuestion[] = [
     partTitle: "Writing the Argument Essay (FRQ 3)",
   },
 
-  // Part 7 — Synthesis, Mastery & Exit Quiz
+  // Part 7 — Synthesis, Mastery & Part Check
   {
     id: 'englang-rhetorical-analysis-essay-ent-7a',
     question: "Which plan for a rhetorical analysis essay is most likely to earn the sophistication point?",
@@ -199,7 +199,7 @@ const questions: EntranceQuizQuestion[] = [
     correctIndex: 0,
     explanation: "Explaining a tension in the passage, here praise that strengthens criticism, shows the complex understanding Row C rewards. Device lists, big words and long quotations do not.",
     partNumber: 7,
-    partTitle: "Synthesis, Mastery & Exit Quiz",
+    partTitle: "Synthesis, Mastery & Part Check",
   },
   {
     id: 'englang-rhetorical-analysis-essay-ent-7b',
@@ -213,7 +213,7 @@ const questions: EntranceQuizQuestion[] = [
     correctIndex: 1,
     explanation: "A thirty-year supporter cannot easily be written off as hostile to schools, so the record gives the opposition weight. The statement shows no weariness, offers no figures and opposes the budget rather than conceding it.",
     partNumber: 7,
-    partTitle: "Synthesis, Mastery & Exit Quiz",
+    partTitle: "Synthesis, Mastery & Part Check",
   },
 ]
 
@@ -229,6 +229,6 @@ export function getEntranceQuizParts(): { partNumber: number; partTitle: string 
     { partNumber: 4, partTitle: "Thesis & the AP Rubric" },
     { partNumber: 5, partTitle: "Body Paragraphs: Evidence & Commentary" },
     { partNumber: 6, partTitle: "Writing the Argument Essay (FRQ 3)" },
-    { partNumber: 7, partTitle: "Synthesis, Mastery & Exit Quiz" },
+    { partNumber: 7, partTitle: "Synthesis, Mastery & Part Check" },
   ]
 }

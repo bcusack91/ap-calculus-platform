@@ -232,7 +232,7 @@ An uncatalyzed one-step reaction has reactants at 0 kJ, a transition state at 11
       id: 'ae7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Activation Energy & Arrhenius** ✅
+**Part Check: Activation Energy & Arrhenius** ✅
       `,
       exercise: {
         questions: [

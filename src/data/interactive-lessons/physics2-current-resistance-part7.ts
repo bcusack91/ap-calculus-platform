@@ -113,11 +113,11 @@ You've learned about current, resistance, resistivity, Ohm's Law, power and ener
       exercise: {
         boxes: 4,
         correctAnswers: ['11.2', '2.0', '11.2', '1080'],
-        hint1: '$A = \\pi(d/2)^2 = \\pi(2.5 \\times 10^{-4})^2 = 1.96 \\times 10^{-7}$ $m^{2}$. $R = \\rho L/A$.',
+        hint1: '$A = \\pi(d/2)^2 = \\pi(2.5 \\times 10^{-4})^2 = 1.96 \\times 10^{-7}$ $\\text{m}^{2}$. $R = \\rho L/A$.',
         hint2: '$I = \\varepsilon/(R + r) = 12/(5.6 + 0.4)$.',
         hint3: '$V = \\varepsilon - Ir = 12 - (2.0)(0.40)$.',
         hint4: '$E = Pt = 1200 \\times (15 \\times 60) = 1200 \\times 900$ J. Convert to kJ.',
-        explanation: '1) $A = \\pi(2.5 \\times 10^{-4})^2 = 1.96 \\times 10^{-7}$ $m^{2}$. $R = (1.10 \\times 10^{-6})(2.0)/(1.96 \\times 10^{-7}) = 11.2$ $\\Omega$. 2) $I = 12/6.0 = 2.0$ A. 3) $V = 12 - 0.80 = 11.2$ V. 4) $E = 1200 \\times 900 = 1{,}080{,}000$ J $= 1080$ kJ.'
+        explanation: '1) $A = \\pi(2.5 \\times 10^{-4})^2 = 1.96 \\times 10^{-7}$ $\\text{m}^{2}$. $R = (1.10 \\times 10^{-6})(2.0)/(1.96 \\times 10^{-7}) = 11.2$ $\\Omega$. 2) $I = 12/6.0 = 2.0$ A. 3) $V = 12 - 0.80 = 11.2$ V. 4) $E = 1200 \\times 900 = 1{,}080{,}000$ J $= 1080$ kJ.'
       }
     },
     {

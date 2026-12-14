@@ -13,104 +13,142 @@ export const govPartiesInterestGroupsPart3Data = {
 
 | Section |
 |---|
-| Modern Republican coalition (working-class multiracial after 2016/2024 + evangelicals + Sun Belt + small business + rural + populist nationalist) |
-| Modern Democratic coalition (college-educated suburban + minorities + young + urban + public sector + cultural creatives + organized labor declining) |
+| Modern Republican coalition (non-college voters of all races + white evangelicals + Sun Belt + small business + rural) |
+| Modern Democratic coalition (college-educated suburban + Black, Latino and Asian American voters + young + urban + public sector + organized labor) |
 | Major interest group case studies (NRA gun rights; AARP seniors; AIPAC pro-Israel; AFL-CIO labor; Chamber of Commerce business; Sierra Club + LCV environment) |
 | Iron triangles + issue networks (sub-government model; agriculture iron triangle USDA + ag committees + Farm Bureau; defense MIC; Heclo 1978 issue networks) |
 | Pluralism vs elitism vs hyperpluralism debates (Dahl 1961 Who Governs; Mills 1956 Power Elite; Lowi 1969 End of Liberalism; Bachrach + Baratz 1962 Two Faces of Power) |
 
-> 🔑 Key idea: MODERN PARTY COALITIONS reshaped dramatically in 2016/2024. REPUBLICAN COALITION — WORKING-CLASS MULTIRACIAL (non-college voters across races; Latino men 54% Trump 2024; Black men 21% Trump 2024) + EVANGELICALS (~80% Trump 2016/2020/2024) + SUN BELT + SOUTH (since 1968 Nixon Southern Strategy) + RURAL voters (~64% Trump 2024) + SMALL BUSINESS (NFIB) + POPULIST NATIONALIST (anti-immigration + anti-globalization + economic nationalism). DEMOCRATIC COALITION — COLLEGE-EDUCATED SUBURBAN (especially women; White college Harris 53-45) + MINORITIES (Black ~86% though slipping; Latino 51% Harris though slipping; Asian 55% Harris) + YOUNG (18-29 Harris 54-43 though down from Biden +24) + URBAN (cities Harris 60%+) + PUBLIC SECTOR + CULTURAL CREATIVES (academics + media + tech) + ORGANIZED LABOR (declining union density 1955 35% → 2024 10%; private sector 6%; public sector 32%); GENDER GAP — women Harris +8 vs men Trump +12 (~20 pt gap). MAJOR INTEREST GROUP CASE STUDIES — NRA (~4M+ members, self-reported; A-F ratings drove GOP gun rights orthodoxy; Heller v. DC 2008 individual right; financial troubles since 2018 + LaPierre resignation 2024); AARP (~38M members; Social Security + Medicare advocacy; technically nonpartisan); AIPAC (pro-Israel; United Democracy Project ~\\$24M+ 2024 cycle defeated Cori Bush + Jamaal Bowman); AFL-CIO (~12M members; labor coordination; Democratic-aligned; major spending for Harris 2024); US CHAMBER OF COMMERCE (largest business federation; ~3M businesses; Republican-leaning though some Dem support); SIERRA CLUB + LCV (environmental; Democratic-aligned; key endorsements + GOTV). IRON TRIANGLES (with the later issue-network idea of Hugh Heclo 1978) — SUB-GOVERNMENT MODEL where 3 ACTORS dominate policy area: (1) CONGRESSIONAL COMMITTEE (subcommittee actually); (2) BUREAUCRATIC AGENCY; (3) INTEREST GROUP; classic examples — AGRICULTURE iron triangle (USDA + House/Senate Ag committees + Farm Bureau + commodity groups); DEFENSE military-industrial complex (DOD + Armed Services committees + Lockheed/Boeing/RTX); ISSUE NETWORKS (Heclo 1978) — looser groupings of experts + advocates + think tanks + journalists across many topics (broader than iron triangles); NEPLE replaced iron triangles in many areas with ISSUE NETWORKS (more diverse + complex + transparent). PLURALISM vs ELITISM vs HYPERPLURALISM — PLURALISM (Robert Dahl 1961 Who Governs?; James Madison Federalist 10) — multiple competing groups balance each other; democratic + diverse; ELITISM (C. Wright Mills 1956 The Power Elite) — small interlocking elite (corporate + military + political) controls major decisions; HYPERPLURALISM (Theodore Lowi 1969) — too many competing groups paralyzes government + serves no clear public interest; INTEREST GROUP LIBERALISM; CRITICISM (Bachrach + Baratz 1962 Two Faces of Power) — power has 2 faces — visible (decisions made) + invisible (issues kept off agenda); modern political science largely uses MODIFIED PLURALIST framework with awareness of elite dynamics + collective action problems.
+> 🔑 Key idea: This part looks at who supports each party today, which interest groups matter most, and three theories of how group power works. Since 2016 the Republican coalition has grown among working-class voters without college degrees of every race, alongside its base of white evangelicals, rural voters and the South; 2024 exit polls showed gains among Latino and Black men. The Democratic coalition relies on college-educated suburban voters (especially women), Black, Latino and Asian American voters, young and urban voters, public-sector workers and union members. Case studies of the NRA, AARP, the AFL-CIO, the Chamber of Commerce and environmental groups show how groups use members, money and ratings. Iron triangles link a committee, an agency and an interest group in one policy area; issue networks are looser. Pluralists, elite theorists and hyperpluralists disagree about whether group competition serves the public.
       `
+    },
+    {
+      id: 'govparti3-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: modern party coalitions**`,
+      exercise: {
+        questions: [
+          {
+            question: "According to the overview, which group became a growing part of the REPUBLICAN coalition in 2016 and 2024?",
+            options: [
+                "College-educated suburban voters, especially women",
+                "Public-sector workers and union members",
+                "Non-college working-class voters of all races",
+                "Young voters living in large cities"
+            ],
+            correctAnswer: 2,
+            explanation: "The overview describes the modern Republican coalition as WORKING-CLASS MULTIRACIAL: non-college voters across races, with gains among Latino and Black men in 2024. College-educated suburban voters, the public sector and organized labor, and young urban voters are listed as parts of the Democratic coalition."
+          }
+        ]
+      }
     },
     {
       id: 'govparti3-content',
       type: 'text' as const,
       content: `
+Figures are approximate 2024 exit-poll estimates (Edison Research).
+
 ## Modern Republican Coalition (2024)
 
 | Component | Pattern |
 |---|---|
-| **WORKING-CLASS MULTIRACIAL** | Non-college voters across races (~+14 Trump); diploma divide expanded post-2016 |
-| **LATINO** | 46% Trump 2024 historic high; men 54% Trump |
-| **BLACK MEN** | 21% Trump 2024 (exit poll) |
-| **ASIAN** | ~40% Trump 2024 (exit poll) |
-| **EVANGELICALS** | ~80% Trump 2016/2020/2024 |
-| **SUN BELT + SOUTH** | Solid Republican since 1968 Nixon Southern Strategy |
-| **RURAL** | ~64% Trump 2024 (exit poll) |
-| **SMALL BUSINESS** | NFIB-aligned; tax cut + regulatory relief priorities |
-| **POPULIST NATIONALIST** | Anti-immigration + anti-globalization + economic nationalism |
+| **NON-COLLEGE VOTERS** | Leaned Republican across races; education gap widened since 2016 |
+| **LATINO VOTERS** | About 46% Trump; Latino men about 55% |
+| **BLACK MEN** | About 21% Trump |
+| **WHITE EVANGELICALS** | About 80% Republican (2016-2024) |
+| **SUN BELT + SOUTH** | Shifted Republican gradually after the 1960s |
+| **RURAL** | About 64% Trump |
+| **SMALL BUSINESS** | NFIB-aligned; tax and regulatory relief priorities |
+| **ISSUE PRIORITIES** | Immigration enforcement, tariffs, economic nationalism |
 
 ## Modern Democratic Coalition (2024)
 
 | Component | Pattern |
 |---|---|
-| **COLLEGE-EDUCATED SUBURBAN** | Especially women; White college Harris 53-45 |
-| **MINORITIES** | Black ~86% Harris (slipping from ~95% Obama 2008); Latino 51% (slipping); Asian 55% |
-| **YOUNG (18-29)** | Harris 52-46 (down from Biden +24 in 2020) |
-| **URBAN** | Cities Harris 60%+ |
+| **COLLEGE-EDUCATED SUBURBAN** | Especially women; white college graduates about 53-45 Harris |
+| **VOTERS OF COLOR** | Black about 86%, Latino about 52%, Asian American about 54% Harris; margins smaller than in 2020 |
+| **YOUNG (18-29)** | About 54-43 Harris (Biden +24 in 2020) |
+| **URBAN** | Large cities 60%+ Harris |
 | **PUBLIC SECTOR** | Government employees + teachers (NEA + AFT) |
-| **CULTURAL CREATIVES** | Academics + media + tech |
-| **ORGANIZED LABOR** | Declining union density (1955 35% → 2024 10%; private 6%; public 32%) |
-| **GENDER GAP** | Women Harris +8 vs Men Trump +12 (~20 pt total) |
-
+| **ORGANIZED LABOR** | Union density about 35% (1950s) → 10% (2024) |
+| **GENDER GAP** | Women +8 Harris; men +13 Trump |
+      `
+    },
+    {
+      id: 'govparti3-content-2',
+      type: 'text' as const,
+      content: `
 ## Major Interest Group Case Studies
 
 ### NRA (National Rifle Association)
 
-- **MEMBERSHIP** — ~5M (claims; lower verified)
+- **MEMBERSHIP**: about 4 million (self-reported; outside estimates are lower)
 - **FOUNDED** 1871 (originally for marksmanship); political turn ~1977 Cincinnati Revolt
-- **A-F GRADING** — drove GOP gun rights orthodoxy; primary threats to GOP members opposing
-- **LANDMARK CASE** — DC v. Heller (2008) 5-4 Scalia held 2nd Amendment INDIVIDUAL right
-- **MCDONALD v. CHICAGO** (2010) — 2nd Amendment incorporation against states
-- **NY STATE RIFLE & PISTOL ASSN. v. BRUEN** (2022) — Thomas struck NY concealed carry restrictions
+- **A-F GRADING**: its ratings carry weight in Republican primaries and help hold most Republican lawmakers to gun-rights positions
+- **LITIGATION ALLY** — DC v. Heller (2008) individual right; McDonald v. Chicago (2010) incorporation; NYSRPA v. Bruen (2022) carry rights
 - **FINANCIAL TROUBLES** since 2018 — NY AG investigation; Wayne LaPierre resigned 2024; reduced political spending
 
 ### AARP (American Association of Retired Persons)
 
 - **MEMBERSHIP** — ~38M (one of LARGEST interest groups)
-- **SOCIAL SECURITY + MEDICARE** advocacy — fierce defender of program funding
-- **TECHNICALLY NONPARTISAN** — but generally aligned with status quo + program expansion
-- **POWER** — sometimes called "third rail" of politics; politicians fear AARP opposition
-- **2003** — AARP supported Bush Medicare Part D (controversial within own ranks)
-- **2010 ACA** — AARP supported (Medicare changes)
+- **SOCIAL SECURITY + MEDICARE** advocacy: defends program benefits and funding
+- **NONPARTISAN**: does not endorse candidates or give to campaigns
+- **POWER** — Social Security is called the "third rail" of politics; AARP supported both Medicare Part D (2003) and the ACA (2010)
 - **MEMBERSHIP BENEFITS** — magazine + travel + insurance discounts (selective benefits per Olson 1965)
 
 ### AIPAC (American Israel Public Affairs Committee)
 
-- **PRO-ISRAEL** lobby; influential bipartisan
-- **UNITED DEMOCRACY PROJECT** (Super PAC arm) — ~\\$24M+ 2024 cycle
-- **2024 PRIMARY DEFEATS** — Cori Bush (MO-1) + Jamaal Bowman (NY-16) Democratic primaries (both critics of Israel during Gaza war)
-- **CRITICS** allege excessive influence; defenders argue legitimate ethnic/political advocacy
-- **INFRASTRUCTURE** — annual policy conference; congressional trips; bipartisan endorsements
+- **PRO-ISRAEL** lobby with support in both parties
+- **UNITED DEMOCRACY PROJECT** (its super PAC, formed in 2021): spent more than \\$20M in two 2024 Democratic House primaries; both incumbents it opposed, Reps. Cori Bush (MO-1) and Jamaal Bowman (NY-16), lost
+- **DEBATE**: critics argue a national group with large donors has outsized influence in local primaries; supporters argue it is lawful advocacy on an issue many voters care about
 
 ### AFL-CIO
 
 - **MEMBERSHIP** — ~12M (federation of 60 unions)
 - **LABOR COORDINATION** — political endorsements + GOTV + member education
-- **DEMOCRATIC-ALIGNED** — endorsed Harris 2024; major spending
+- **DEMOCRATIC-ALIGNED**: endorses mostly Democrats (Harris in 2024)
 - **DECLINE** — union density 1955 35% → 2024 10%; private sector 6%; public sector 32%
 - **JANUS v. AFSCME (2018)** — struck mandatory union dues for public employees; weakened public sector unions
 
 ### US Chamber of Commerce
 
 - **LARGEST** business federation; ~3M businesses
-- **REPUBLICAN-LEANING** historically; some Dem support
-- **POLICY PRIORITIES** — tax cuts + regulatory relief + free trade + tort reform
+- **REPUBLICAN-LEANING** historically; backs some Democrats
+- **POLICY PRIORITIES**: tax cuts + regulatory relief + free trade + tort reform
 - **STATE CHAMBERS** + local chambers extend influence
-- **2024** — supported some moderate Democrats; tensions with Trump on tariffs
+- **INDEPENDENCE**: has disagreed with presidents of both parties, for example over tariffs
 
 ### Sierra Club + LCV (League of Conservation Voters)
 
 - **SIERRA CLUB** founded 1892 by John Muir; ~3.5M members
 - **LCV** — endorsements + ratings + GOTV; tracks every member of Congress
 - **DEMOCRATIC-ALIGNED** — climate change + clean energy + environmental protection
-- **KEY ENDORSEMENTS** — drives environmental issue salience
-
+      `
+    },
+    {
+      id: 'govparti3-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Approximate UNION DENSITY (% of workers in unions) in US in 2024 — declined from ~35% in 1955.",
+            answer: '10',
+            acceptableAnswers: ['10', '10%', '~10', '~10%', '10 percent'],
+            hint: "About 10% of U.S. wage and salary workers belonged to unions in 2024 (Bureau of Labor Statistics), down from roughly a third in the mid-1950s. The rate is about 6% in the private sector but about 32% in the public sector. Janus v. AFSCME (2018) ended mandatory fees for public-sector workers who choose not to join a union."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govparti3-content-3',
+      type: 'text' as const,
+      content: `
 ## Iron Triangles + Issue Networks
 
 ### Iron Triangles (Sub-Government Model)
 
-**THEODORE LOWI (1969)** — The End of Liberalism — coined "iron triangles"; argued sub-governments dominate policy areas:
+Political scientists call these stable **sub-governments** "iron triangles." Critics such as **Theodore Lowi** (*The End of Liberalism*, 1969) argued that such arrangements let narrow interests dominate a policy area:
 
 \`\`\`
         CONGRESSIONAL COMMITTEE
@@ -152,12 +190,37 @@ export const govPartiesInterestGroupsPart3Data = {
 
 **ISSUE NETWORK ACTORS** — experts + advocates + think tanks + journalists + academics + agency officials + congressional staff + interest groups across many topics; broader than iron triangles; more accurate description of modern complex policy areas
 
-**NEPLE** — many policy areas have moved from iron triangles to issue networks due to:
+**TREND**: many policy areas have moved from iron triangles to issue networks because of:
 - Increased media coverage
 - More interest groups (advocacy explosion since 1970s)
 - More congressional staff + complex policy
 - Sunshine laws + transparency requirements
-
+      `
+    },
+    {
+      id: 'govparti3-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "What is an iron triangle?",
+            options: [
+              "An alliance of an interest group, a congressional committee and an agency",
+              "A temporary coalition of many groups that forms around one issue and then dissolves",
+              "A three-way split in the Supreme Court in which no opinion wins a majority of justices",
+              "A partnership of the president, the Speaker and the Senate majority leader on the budget",
+            ],
+            correctAnswer: 0,
+            explanation: 'EK 2.12.A.1.iv and 5.6.A.2: an IRON TRIANGLE is an alliance of congressional committees, bureaucratic agencies and interest groups that are prominent in a specific policy area (e.g., agriculture committees + USDA + farm groups). A temporary coalition around one issue is an ISSUE NETWORK (EK 2.12.A.1.v). The other two options describe a fractured Court and a leadership summit, neither of which is an iron triangle.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govparti3-content-4',
+      type: 'text' as const,
+      content: `
 ## Pluralism vs Elitism vs Hyperpluralism
 
 ### Pluralism (Robert Dahl 1961)
@@ -199,32 +262,10 @@ Most modern political scientists use a MODIFIED PLURALIST framework:
 - **AGENDA-SETTING POWER** important (Bachrach + Baratz insight)
 - **COLLECTIVE ACTION PROBLEMS** affect group formation (Olson insight)
 - **INTEREST GROUP CAPTURE** of policy by well-funded groups
-
-> 🔑 Key takeaway: MODERN PARTY COALITIONS reshaped dramatically in 2016/2024. REPUBLICAN COALITION — WORKING-CLASS MULTIRACIAL (non-college across races + Latino men 54% Trump 2024 + Black men 21% Trump) + EVANGELICALS (~80% Trump 2016/2020/2024) + SUN BELT + SOUTH (since 1968 Nixon Southern Strategy) + RURAL (~70% Trump) + SMALL BUSINESS NFIB + POPULIST NATIONALIST. DEMOCRATIC COALITION — COLLEGE-EDUCATED SUBURBAN (esp. women; White college Harris 53-45) + MINORITIES (Black ~86% slipping; Latino 51% slipping; Asian 55%) + YOUNG (18-29 Harris 54-43 down from Biden +24) + URBAN (cities 60%+) + PUBLIC SECTOR (NEA + AFT) + CULTURAL CREATIVES (academics + media + tech) + ORGANIZED LABOR (declining 35% 1955 → 10% 2024); GENDER GAP women +8 Harris vs men +12 Trump (~20 pt). MAJOR INTEREST GROUP CASE STUDIES — NRA (~4M+; A-F ratings; Heller 2008 individual right; financial troubles + LaPierre resignation 2024); AARP (~38M; Social Security + Medicare; nonpartisan; "third rail"); AIPAC (United Democracy Project ~\\$24M+ 2024 defeated Bush + Bowman); AFL-CIO (~12M; pro-Harris spending; declining union density); Chamber (~3M; Republican-leaning + some moderate Dem support); Sierra Club + LCV (~3.5M; environmental; Democratic-aligned). IRON TRIANGLES — sub-government model 3 actors: CONGRESSIONAL COMMITTEE + BUREAUCRATIC AGENCY + INTEREST GROUP; classic examples — agriculture (USDA + Ag committees + Farm Bureau); defense MIC (DOD + Armed Services + Lockheed/Boeing); veterans (VA + American Legion); ISSUE NETWORKS (Hugh Heclo 1978) — looser groupings of experts + advocates + think tanks + journalists; many policy areas moved from iron triangles → issue networks due to media + advocacy explosion + congressional staff + sunshine laws. PLURALISM (Dahl 1961 Who Governs + Madison Federalist 10 — multiple competing groups balance) vs ELITISM (Mills 1956 Power Elite — interlocking elite controls; Gilens + Page 2014 confirmed) vs HYPERPLURALISM (Lowi 1969 — too many groups paralyze + serve no public interest); CRITICISM (Bachrach + Baratz 1962 Two Faces of Power — agenda-setting matters); modern political science uses MODIFIED PLURALIST framework with awareness of elite dynamics + collective action problems + asymmetric polarization (Hacker + Pierson).
       `
     },
     {
-      id: 'govparti3-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "What is an iron triangle?",
-            options: [
-              "An alliance of an interest group, a congressional committee and an agency",
-              "A temporary coalition of many groups that forms around one issue and then dissolves",
-              "A three-way split in the Supreme Court in which no opinion wins a majority of justices",
-              "A partnership of the president, the Speaker and the Senate majority leader on the budget",
-            ],
-            correctAnswer: 0,
-            explanation: 'EK 2.12.A.1.iv and 5.6.A.2: an IRON TRIANGLE is an alliance of congressional committees, bureaucratic agencies and interest groups that are prominent in a specific policy area (e.g., agriculture committees + USDA + farm groups). A temporary coalition around one issue is an ISSUE NETWORK (EK 2.12.A.1.v). The other two options describe a fractured Court and a leadership summit, neither of which is an iron triangle.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govparti3-input',
+      id: 'govparti3-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
@@ -240,12 +281,6 @@ Most modern political scientists use a MODIFIED PLURALIST framework:
             answer: 'pluralist',
             acceptableAnswers: ['pluralist', 'Pluralist', 'pluralist democracy', 'pluralism', 'Pluralism'],
             hint: 'Interest groups competing for influence are its clearest modern example.'
-          },
-          {
-            prompt: "Approximate UNION DENSITY (% of workers in unions) in US in 2024 — declined from ~35% in 1955.",
-            answer: '10',
-            acceptableAnswers: ['10', '10%', '~10', '~10%', '10 percent'],
-            hint: '~10% — current union density in US (2024); DRAMATICALLY DECLINED from ~35% in 1955 peak; PRIVATE SECTOR ~6% (lowest in industrialized democracies); PUBLIC SECTOR ~32% (much higher; teachers + government employees); JANUS v. AFSCME (2018) struck mandatory union dues for public employees + weakened public sector unions; AFL-CIO ~12M members; right-to-work laws in 26 states (Michigan repealed 2024); declining labor power major factor in working-class shift toward Republicans + diploma divide expansion.'
           }
         ]
       }
@@ -272,8 +307,15 @@ Most modern political scientists use a MODIFIED PLURALIST framework:
         correctAnswers: ['Multiple competing groups balance each other; democratic + diverse + no dominant group; Robert Dahl 1961 Who Governs + Madison Federalist 10', 'Small interlocking elite (corporate + military + political) controls major decisions; C. Wright Mills 1956 The Power Elite', 'Too many competing groups paralyze government + serve no clear public interest; Theodore Lowi 1969 The End of Liberalism'],
         hint1: 'PLURALISM — Robert Dahl 1961 Who Governs? Democracy and Power in an American City (New Haven study found multiple competing groups + issue-specific influence; no single dominant elite); supports Madisonian Federalist 10 1787 vision of extended republic + diverse factions checking each other; democratic + diverse + multiple access points + groups balance each other; modern pluralism acknowledges INEQUALITIES but maintains MULTIPLE groups + ACCESS POINTS; foundational pluralism text.',
         hint2: 'ELITISM — C. Wright Mills 1956 The Power Elite (landmark sociological text); argued small INTERLOCKING ELITE (corporate + military + political) controls major decisions in American society; evidence: interlocking directorates + revolving door + shared social backgrounds + Yale/Harvard/Princeton networks; modern elitists Bartels Unequal Democracy 2008 + Gilens + Page Affluence + Influence 2014 confirmed empirically (average voter preferences correlate ~0 with policy outcomes vs economic elite strongly).',
-        hint3: 'HYPERPLURALISM — Theodore Lowi 1969 The End of Liberalism; argued TOO MANY COMPETING groups paralyze government + serve NO CLEAR PUBLIC INTEREST; INTEREST GROUP LIBERALISM — government becomes captured by competing demands; cannot prioritize; democratic accountability suffers; bureaucratic discretion expands; coined IRON TRIANGLE concept; critique of pluralism arguing pluralist process produces ineffective + unaccountable government.'
+        hint3: "HYPERPLURALISM: Theodore Lowi's The End of Liberalism (1969) argued that when government tries to satisfy every organized group ('interest group liberalism'), it cannot set priorities or serve a clear public interest, and accountability suffers."
       }
+    },
+    {
+      id: 'govparti3-content-5',
+      type: 'text' as const,
+      content: `
+> 🔑 Key takeaway: Party coalitions are not fixed. Education now divides voters more sharply than in the past, with non-college voters trending Republican and college graduates trending Democratic, but whether 2016 to 2024 is a lasting realignment is still debated. Interest groups gain influence from large memberships (AARP), money (the Chamber of Commerce), or intense, well-organized supporters (the NRA). In stable policy areas an iron triangle of committee, agency and interest group can dominate, but many areas now involve open issue networks instead. Pluralists (Dahl) see competition among many groups as democratic; elite theorists (Mills, and later Gilens and Page) see a small, wealthy set of interests winning most often; and hyperpluralists (Lowi) worry that so many groups make it hard for government to act in the public interest.
+      `
     },
     {
       id: 'govparti3-applied',
@@ -290,7 +332,7 @@ Most modern political scientists use a MODIFIED PLURALIST framework:
               "It describes FDR's and Trump's personalities in detail but never explains which voter groups joined or left either party over time.",
             ],
             correctAnswer: 0,
-            explanation: 'COMPREHENSIVE COALITION EVOLUTION 1932-2024: (1) NEW DEAL COALITION (1932-1968) — FDR coalition: urban workers + Catholics + Jews + Black Americans + Southern whites + farmers + intellectuals + labor; FDR won 4 elections; coalition fractured over civil rights (1948 Dixiecrats; 1964 CRA + 1965 VRA Southern shift; LBJ "lost the South for a generation") + Vietnam (1968 Wallace 13.5%). (2) NIXON SUN BELT (1968-1992) — Southern Strategy + Sun Belt + suburbs + business + religious right; Reagan expanded with evangelicals (Moral Majority Falwell 1979) + neocons + Reagan Democrats; Bush 1988 Atwater Horton. (3) CLINTON/OBAMA (1992-2016) — Clinton DLC Third Way reclaimed Reagan Democrats + added college-educated suburban + minorities; Obama coalition urban + minorities (Black 95%) + young (60%+) + women + college-educated + secular + cultural creatives + "rising American electorate" (Judis + Teixeira 2002). (4) TRUMP (2016-2024) — 2016 Rust Belt (PA/MI/WI flipped); 2024 working-class multiracial (Latino men 54% + Black men 21%); evangelicals ~80%; Sun Belt + South + rural ~64% + NFIB + populist nationalist. (5) DEMOCRATIC 2024 — college-educated suburban (White college Harris 53-45) + minorities (Black ~86% slipping from Obama 93%; Latino 51% slipping; Asian 55%) + young (54-43 down from Biden +24) + urban + public sector + cultural creatives + organized labor declining. (6) REALIGNMENTS — V.O. Key 1955 + Burnham 1970 + Mayhew 2002 critique + Levendusky 2009 sorting + Wattenberg 1996 dealignment; major realignments 1860/1896/1932/1968/2024? (7) DIPLOMA DIVIDE — ~30+ pt White swing since 1992. (8) GENDER GAP — 1980 Reagan emergence → 2024 ~20 pt (margins). (9) Federalist 10 + 78. CONSEQUENCES — sorted/polarized; nationalization; ticket-splitting RARE (1960 ~75% → 2024 ~95%); negative partisanship Abramowitz; 2024 may be NEW REALIGNMENT or cyclical; 2026 midterms test.'
+            explanation: "The best response traces change over time. FDR's New Deal coalition joined urban workers, Catholics, Jews, Black Americans, white Southerners and organized labor. The civil rights laws of 1964 and 1965 split it: over the following decades white Southerners moved toward the Republicans while Black voters became strongly Democratic. From 2016 to 2024, Republicans gained among non-college white voters and, in 2024, among some Latino voters, while college-educated suburbanites moved toward the Democrats. The New Deal coalition was Democratic, not Republican, and it did not stay unchanged; Black voters moved toward the Democrats, not away from them; and a description of personalities that never names voter groups does not analyze coalitions."
           }
         ]
       }

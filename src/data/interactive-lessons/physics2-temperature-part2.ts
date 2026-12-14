@@ -152,7 +152,7 @@ Complete each statement about thermal equilibrium and heat flow.
       id: 'te2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

@@ -149,7 +149,7 @@ Argon atoms ($m = 6.6 \\times 10^{-26}$ kg) move at $400$ m/s perpendicular to a
       id: 'te3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

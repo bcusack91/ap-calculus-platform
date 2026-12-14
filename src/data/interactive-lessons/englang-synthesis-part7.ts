@@ -128,7 +128,12 @@ export const englangSynthesisPart7Data = {
 - Have I explained **how** this evidence supports my claim, in my own words?
 - Does a second source in the paragraph corroborate, qualify, complicate, or extend this one?
 - If the source cuts against me, have I conceded and responded rather than leaving it out?
-
+`
+    },
+    {
+      id: 'englangs7-checklist-2',
+      type: 'text' as const,
+      content: `
 ## Transfer: New Pairings in the Parks Set
 
 The relationships in Part 3 are not the only ones. Strong writers keep finding links. Three more:

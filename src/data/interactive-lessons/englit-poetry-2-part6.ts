@@ -47,6 +47,28 @@ A single sophisticated sentence in the conclusion rarely earns the point. Reader
 `
     },
     {
+      id: 'englitpo6-rowc-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student's essay on "Up-Hill" includes a paragraph of Rossetti's biography that never returns to the poem's lines. According to the lesson, this paragraph`,
+            options: [
+              `earns Row C, since any broader context counts toward sophistication`,
+              `earns Row C only if it is moved to the essay's final paragraph`,
+              `costs the Row A point, since the thesis no longer answers the prompt`,
+              `falls into the trap of history that is not tied back to the text`
+            ],
+            correctAnswer: 3,
+            explanation: `The lesson lists "a paragraph of history or biography that is not tied back to the text" as the trap on the broader-context route. Context earns the point only when it is woven into the argument about the poem, so it does not count automatically.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo6-poem',
       type: 'text' as const,
       content: `
@@ -86,6 +108,39 @@ A single sophisticated sentence in the conclusion rarely earns the point. Reader
 `
     },
     {
+      id: 'englitpo6-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The answers in "Up-Hill" are best characterized as`,
+            options: [
+              `brief and certain, yet reticent about what lies ahead`,
+              `impatient with the traveler's foolish questions`,
+              `deliberately false, meant to keep the traveler walking`,
+              `uncertain, since the answerer has never made the journey`
+            ],
+            correctAnswer: 0,
+            explanation: `Each reply is short and confident, but none says what the "inn" actually is, so comfort and silence coexist. The tone is patient ("my friend"), nothing marks the answers as lies, and their certainty suggests knowledge, not doubt.`
+          },
+          {
+            question: `The rhyme scheme, in which each answer rhymes with the other answer in its stanza, most likely reinforces`,
+            options: [
+              `the traveler's growing confidence`,
+              `the respondent's settled, steady voice`,
+              `the confusion between the two speakers`,
+              `the poem's shift from night to morning`
+            ],
+            correctAnswer: 1,
+            explanation: `Answers rhyme with answers (end/friend, begin/inn), giving the respondent a voice that echoes itself and sounds settled. The traveler stays anxious, the two voices are clearly distinct, and the poem moves toward night, not morning.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo6-tension',
       type: 'text' as const,
       content: `
@@ -106,24 +161,13 @@ Notice also the **syntax of the voices**. The traveler's questions grow more per
 `
     },
     {
-      id: 'englitpo6-quiz1',
+      id: 'englitpo6-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Reading** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: `The answers in "Up-Hill" are best characterized as`,
-            options: [
-              `brief and certain, yet reticent about what lies ahead`,
-              `impatient with the traveler's foolish questions`,
-              `deliberately false, meant to keep the traveler walking`,
-              `uncertain, since the answerer has never made the journey`
-            ],
-            correctAnswer: 0,
-            explanation: `Each reply is short and confident, but none says what the "inn" actually is, so comfort and silence coexist. The tone is patient ("my friend"), nothing marks the answers as lies, and their certainty suggests knowledge, not doubt.`
-          },
           {
             question: `In context, the line "Of labour you shall find the sum" most likely suggests that`,
             options: [
@@ -134,17 +178,6 @@ Notice also the **syntax of the voices**. The traveler's questions grow more per
             ],
             correctAnswer: 1,
             explanation: `"Sum" can mean a reward equal to the effort or the total of the work itself, now completed; both fit a journey that ends in rest. Money, arithmetic and further labor do not fit the promised "beds."`
-          },
-          {
-            question: `The rhyme scheme, in which each answer rhymes with the other answer in its stanza, most likely reinforces`,
-            options: [
-              `the traveler's growing confidence`,
-              `the respondent's settled, steady voice`,
-              `the confusion between the two speakers`,
-              `the poem's shift from night to morning`
-            ],
-            correctAnswer: 1,
-            explanation: `Answers rhyme with answers (end/friend, begin/inn), giving the respondent a voice that echoes itself and sounds settled. The traveler stays anxious, the two voices are clearly distinct, and the poem moves toward night, not morning.`
           }
         ]
       }

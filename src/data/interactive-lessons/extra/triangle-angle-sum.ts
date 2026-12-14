@@ -38,7 +38,7 @@ export const parts: LessonData[] = [
 
 The **Triangle Angle Sum Theorem** states:
 
-$$\\text{The sum of the interior angles of a triangle is } 180^\\circ.$$
+The sum of the interior angles of a triangle is $180^\\circ$.
 
 If a triangle has angles $A$, $B$, and $C$, then:
 
@@ -577,7 +577,7 @@ Enter each answer in degrees (number only).
       {
         id: 'tas5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

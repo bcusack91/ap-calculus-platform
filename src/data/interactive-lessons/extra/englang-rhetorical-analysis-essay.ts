@@ -649,7 +649,7 @@ A mature argument acknowledges objections. Complete this concession-and-rebuttal
         type: 'text' as const,
         content: `# 🖋️ Rhetorical Analysis & Argument Essays
 
-**Part 7 of 7 — Synthesis, Mastery & Exit Quiz**
+**Part 7 of 7 — Synthesis, Mastery & Part Check**
 
 ---
 
@@ -743,7 +743,7 @@ Fill in each blank with a single word (lowercase).
       {
         id: 'rae7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

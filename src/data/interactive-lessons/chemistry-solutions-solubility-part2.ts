@@ -253,7 +253,7 @@ $$\\chi_{\\text{eth}} = \\frac{0.9985}{0.9985 + 3.996} = \\frac{0.9985}{4.995} =
       id: 'ss2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Molarity and Ions** ✅
+**Part Check: Molarity and Ions** ✅
       `,
       exercise: {
         questions: [

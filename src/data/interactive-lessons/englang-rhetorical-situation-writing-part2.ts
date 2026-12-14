@@ -38,7 +38,34 @@ Three words in skill 2.B do different jobs. Keep them apart, because each one le
 | **Needs** | What must this reader *get from you* before agreeing? | A clear plan for emergencies; proof the ban helps learning | What you must supply: information, reassurance, a workable plan |
 
 A fourth question sits underneath all three: **what does the reader already know?** A school board knows its own budget; a general reader of a newspaper does not. Knowledge decides how much context you supply and how much technical vocabulary you can use.
-
+`
+    },
+    {
+      id: 'englangr2-profile-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writing to a town council about a skate park learns that members "will not vote for anything without a maintenance budget." This fact is best treated as one of the council's`,
+            options: [
+              `beliefs, so the student should prove that skate parks are safe`,
+              `knowledge, so the student should define basic budget terms`,
+              `values, so the student should link the park to their top goal`,
+              `needs, so the student should supply a cost plan before asking`
+            ],
+            correctAnswer: 3,
+            explanation: `A maintenance budget is something the council must get from the writer before agreeing, which the lesson calls a need, answered by supplying a workable plan. Calling it a value confuses what the reader cares about with what the reader requires.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangr2-profile-2',
+      type: 'text' as const,
+      content: `
 ### Beliefs can be argued; values usually cannot
 
 A belief is a claim about the world, so evidence can change it. If parents believe phones keep children safe, you can offer evidence about how schools actually handle emergencies. A value is a priority, and you rarely talk someone out of caring about safety. The skilled move is to **accept the value and argue that your position serves it**: "Because every family wants children safe, the policy keeps a front-office line open during the school day."
@@ -116,7 +143,12 @@ Her audience was a single, powerful man who believed in reason, education, and t
 
 > "Contending for the rights of woman, my main argument is built on this simple principle, that if she be not prepared by education to become the companion of man, she will stop the progress of knowledge and virtue; for truth must be common to all, or it will be inefficacious with respect to its influence on general practice."
 > — Wollstonecraft, same dedication
-
+`
+    },
+    {
+      id: 'englangr2-wollstonecraft-2',
+      type: 'text' as const,
+      content: `
 ### Annotating the choices
 
 | Choice | What she does | Why it fits this audience |

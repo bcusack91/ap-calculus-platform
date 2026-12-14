@@ -186,7 +186,7 @@ An ideal $18$ V battery is connected across two parallel branches; its negative 
       id: 'kl5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

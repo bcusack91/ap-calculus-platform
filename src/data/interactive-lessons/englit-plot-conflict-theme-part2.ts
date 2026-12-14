@@ -57,6 +57,28 @@ Most plots mix all four. The interpretive work lies in asking **which kind of li
 `
     },
     {
+      id: 'englitpl2-causality-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student finds that every turning point in a novel hinges on a lost letter, a sudden storm or a chance meeting. Based on the lesson, this pattern most supports a reading that the novel suggests`,
+            options: [
+              `people help make their own fate through the decisions they reach`,
+              `the world's rules of class and money shape what people can choose`,
+              `actions keep paying out long after the moment they are first done`,
+              `life is unpredictable and any sense of control is an illusion`
+            ],
+            correctAnswer: 3,
+            explanation: `Lost letters, storms and chance meetings are chance links, which the lesson says tend to suggest that life is unpredictable and control is an illusion. Character choice would point toward people making their own fate, but these turning points do not depend on decisions.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpl2-necklace',
       type: 'text' as const,
       content: `
@@ -80,12 +102,6 @@ Mathilde Loisel is married to "a little clerk of the Ministry of Public Instruct
 | 6 | Loisel dictates a letter claiming the clasp is broken; they buy a replacement for 36,000 francs | Fear of being taken for thieves | Choice |
 | 7 | "This life lasted ten years." | They must repay the usurers | Consequence |
 | 8 | Mathilde meets Madame Forestier and learns the truth | A chance meeting on a Sunday walk | Chance, then revelation |
-
-### What the Chain Shows
-
-- **Chance occupies only two links,** and neither one decides the outcome on its own. Losing the necklace is bad luck. The ten years of labor come from the **decision** to hide the loss.
-- **The same motive drives the beginning and the middle.** Mathilde borrows the necklace so as not to look poor; the couple replace it so as not to look dishonest. A fear of how one appears links the borrowing and the cover-up.
-- **Link 4 invites a "because" the story never states.** Mathilde rushes down the stairs to escape notice, and the necklace is missing when she gets home. A careful reader may suggest that her shame caused the loss, but should **qualify** the claim ("may," "seems"), since the text leaves the cause open.
 `
     },
     {
@@ -117,7 +133,29 @@ Mathilde Loisel is married to "a little clerk of the Ministry of Public Instruct
             ],
             correctAnswer: 0,
             explanation: `The invitation disturbs Mathilde's routine of private longing and starts the chain of gown, necklace and ball. The loss is a later turning point, the choice of jewels is rising action, and the meeting with Madame Forestier comes at the end.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitpl2-necklace-2',
+      type: 'text' as const,
+      content: `
+### What the Chain Shows
+
+- **Chance occupies only two links,** and neither one decides the outcome on its own. Losing the necklace is bad luck. The ten years of labor come from the **decision** to hide the loss.
+- **The same motive drives the beginning and the middle.** Mathilde borrows the necklace so as not to look poor; the couple replace it so as not to look dishonest. A fear of how one appears links the borrowing and the cover-up.
+- **Link 4 invites a "because" the story never states.** Mathilde rushes down the stairs to escape notice, and the necklace is missing when she gets home. A careful reader may suggest that her shame caused the loss, but should **qualify** the claim ("may," "seems"), since the text leaves the cause open.
+`
+    },
+    {
+      id: 'englitpl2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `Mathilde "rapidly descended the stairs" so as not to be seen in her shabby wraps, and soon after the necklace is gone. The best inference from this sequence is that`,
             options: [
@@ -150,7 +188,12 @@ Dramatic Structure applied Gustav Freytag's pyramid (1863) to a five-act play. A
 | Resolution, then reversal | The debt is paid, and Mathilde smiles "with a joy that was at once proud and ingenuous"; moments later the last sentence overturns everything |
 
 The pyramid fits the middle of the story, but the ending breaks it. The point of greatest surprise comes in the **final sentence**, with no falling action after it. That is a **twist** shape.
-
+`
+    },
+    {
+      id: 'englitpl2-shapes-2',
+      type: 'text' as const,
+      content: `
 ### Other Shapes Fiction Takes
 
 | Shape | How it moves | Example | What to ask |

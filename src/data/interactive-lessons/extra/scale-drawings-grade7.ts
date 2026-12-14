@@ -716,7 +716,7 @@ Before the exit quiz, run the whole method through your head one last time:
       {
         id: 'sd7-5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

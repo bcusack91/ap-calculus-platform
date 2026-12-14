@@ -19,7 +19,7 @@ export const govIdeologiesPart7Data = {
 | AP FRQ strategy for ideology questions |
 | Sprint terms |
 
-> 🔑 Key idea: Master HIGH-YIELD CONCEPTS — left-right ideological spectrum (radical-liberal-moderate-conservative-reactionary); core American ideologies (modern liberalism, modern conservatism, libertarianism, progressivism, populism); NOLAN CHART 2-D (economic + social axes → 4 quadrants); POLITICAL SOCIALIZATION (family strongest + education + religion + peers + media + generational events + geography + race + gender); POLLING (random sampling + margin of error + Literary Digest 1936 + Truman-Dewey 1948); economic ideologies (Keynesian vs supply-side); ideology and the courts (judicial activism vs restraint; appointments shifting precedent); MAJOR REALIGNMENTS (1932 New Deal, 1964-1980 Southern Shift, 1980 Reagan, 2016 Educational); POLARIZATION (elite vs mass + partisan sorting + affective polarization + Pew typology); REQUIRED FOUNDATIONAL DOCUMENTS (Federalist 10 large republic controls faction; Brutus 1 large republic threatens liberty + Bill of Rights; Letter from Birmingham Jail 1963 nonviolent civil disobedience).
+> 🔑 Key idea: This review part pulls the unit together: the left-right spectrum and the Nolan chart, the core American ideologies, how socialization forms ideology and how polls measure it, how ideology shapes economic policy and the courts, the realignments that built today's party coalitions, and the forms of polarization. It also reviews the foundational documents most useful for ideology arguments (Federalist 10, Brutus 1, the Letter from Birmingham Jail and others) and how to write the argument essay.
       `
     },
     {
@@ -60,7 +60,32 @@ export const govIdeologiesPart7Data = {
 | POPULISM (left-wing) | ACTIVE — anti-elite economic programs | Mixed | Bernie Sanders + Occupy Wall Street |
 | POPULISM (right-wing) | Mixed (anti-elite + anti-globalization) | ACTIVE — traditional values + nationalism | Trump MAGA + Tea Party |
 | SOCIALISM | EXTENSIVE — government ownership/control | Varies | Democratic Socialists of America (DSA) |
-
+      `
+    },
+    {
+      id: 'govideol7-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: the Nolan chart**`,
+      exercise: {
+        questions: [
+          {
+            question: "On the Nolan chart, a voter who wants less government regulation of the economy AND less government regulation of personal behavior belongs in which quadrant?",
+            options: [
+                "The progressive quadrant",
+                "The libertarian quadrant",
+                "The conservative quadrant",
+                "The statist quadrant"
+            ],
+            correctAnswer: 1,
+            explanation: "The Nolan chart's LIBERTARIAN quadrant combines economic freedom with personal freedom (Cato Institute, Libertarian Party). Liberals or progressives pair economic intervention with personal freedom, conservatives pair economic freedom with regulation of personal behavior, and the authoritarian or statist quadrant favors government intervention in both."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govideol7-content-2',
+      type: 'text' as const,
+      content: `
 ### Political Socialization Agents (in order of typical influence)
 
 1. **FAMILY** — strongest predictor of party identification + ideology; ~70% of children share parents' party
@@ -87,7 +112,33 @@ export const govIdeologiesPart7Data = {
 | **KEYNESIAN** | Aggregate demand drives output; recessions = demand failure | Fiscal stimulus + countercyclical spending + monetary easing | LIBERAL — FDR New Deal, Obama ARRA, Biden ARP |
 | **SUPPLY-SIDE / TRICKLE-DOWN** | Tax cuts + deregulation boost investment + work + growth | Cuts to top marginal + corporate + capital gains tax rates + deregulation | CONSERVATIVE — Reagan, Bush 43, Trump TCJA |
 | **MONETARIST** | Inflation = monetary phenomenon (Friedman) | Money supply control via Fed; rules-based monetary policy | LIBERTARIAN/CONSERVATIVE |
-
+      `
+    },
+    {
+      id: 'govideol7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Strongest single AGENT OF POLITICAL SOCIALIZATION — the main reason many children grow up sharing their parents' party identification.",
+            answer: 'family',
+            acceptableAnswers: ['family', 'Family', 'parents', 'Parents'],
+            hint: 'First + most enduring agent; transmits party identification + ideology + religious affiliation; explains why children typically inherit parents\' partisanship; weakened by college experience + generational events + new media environments.'
+          },
+          {
+            prompt: "Polling failure of 1936 — magazine's straw poll predicted Alf Landon would defeat FDR in landslide, but FDR won 46/48 states; biased sample of car/phone owners during Depression.",
+            answer: 'Literary Digest',
+            acceptableAnswers: ['Literary Digest', 'literary digest', 'The Literary Digest', 'Literary Digest 1936'],
+            hint: 'Sent 10 million postcards to subscribers + car owners + telephone listings; received 2.4M responses (massive sample but biased toward wealthier Republicans during Depression); FDR won 46-2 (60.8%); magazine folded soon after; demonstrated importance of RANDOM SAMPLING over LARGE SAMPLE SIZE; replaced by GALLUP + scientific polling.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govideol7-content-3',
+      type: 'text' as const,
+      content: `
 ### Ideology and the Courts
 
 | Concept | Meaning | Example |
@@ -113,7 +164,32 @@ export const govIdeologiesPart7Data = {
 | **PARTISAN SORTING** | Voters' ideology better aligned with party (fewer liberal Reps + conservative Dems) | Strong evidence; Southern Whites realigned; Northeast Republicans rare |
 | **AFFECTIVE POLARIZATION** | Negative feelings toward outparty grow regardless of issues | Strong + accelerating; ANES feeling thermometers; partisan dating + workplace + neighborhood preferences |
 | **PEW POLITICAL TYPOLOGY** | Periodic Pew study of 9 distinct ideological groups (e.g., Faith + Flag Conservatives, Populist Right, Ambivalent Right, Stressed Sideliners, Outsider Left, Democratic Mainstays, Establishment Liberals, Progressive Left) | Reveals intra-party diversity; current Pew typology updated 2021 |
-
+      `
+    },
+    {
+      id: 'govideol7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**AP-Style Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "What are the THREE MAJOR REALIGNMENTS of American politics since 1932 + their coalitional consequences?",
+            options: [
+              "The 1932 New Deal coalition, the post-1964 Southern shift to the GOP, and the 2016 education divide each reordered which groups anchor the two parties.",
+              "The 1932 Republican revival, the post-1964 Northern shift to the Democrats, and the 2016 regional divide each left the parties' core groups unchanged.",
+              "The 1896 Populist wave, the 1912 Bull Moose split, and the 1948 Dixiecrat revolt are the only realignments to reorder party coalitions since 1932.",
+              "The 1932, 1964 and 2016 elections were ordinary swings, since realignments are permanent and no coalition change has lasted since 1932.",
+            ],
+            correctAnswer: 0,
+            explanation: 'Three realignments reordered which groups anchor each party. In 1932 Franklin Roosevelt\'s New Deal built a Democratic coalition of labor, urban Catholic and Jewish voters, Black voters and white Southerners that lasted into the 1960s. After the Civil Rights Act of 1964 and the Voting Rights Act of 1965, white Southerners moved to the Republican Party (Goldwater carried five Deep South states in 1964, and by the 1990s the South was a Republican base), while Black voters became the most loyal Democrats. After 2016 education became a central divide, with college-educated white voters moving Democratic and white voters without a degree moving Republican. The 1932 shift helped Democrats, not Republicans, and these changes have lasted.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govideol7-content-4',
+      type: 'text' as const,
+      content: `
 ## Required AP Foundational Documents (Ideology-Relevant)
 
 | Document | Year | Author | Ideological Significance |
@@ -125,9 +201,34 @@ export const govIdeologiesPart7Data = {
 | **FEDERALIST 70** | 1788 | Hamilton | Energetic single executive necessary; energy + dispatch + responsibility + secrecy |
 | **FEDERALIST 78** | 1788 | Hamilton | Judicial review necessary; judiciary "least dangerous branch" with neither sword nor purse |
 | **BRUTUS 1** | 1787 | Anti-Federalist (likely Robert Yates) | Large republic CANNOT preserve liberty; federal government will absorb states; need Bill of Rights |
-| **LETTER FROM BIRMINGHAM JAIL** | 1963 | MLK Jr. | Defense of nonviolent direct action + civil disobedience; "unjust law is no law at all"; structural injustice critique |
+| **LETTER FROM BIRMINGHAM JAIL** | 1963 | MLK Jr. | Defense of nonviolent direct action + civil disobedience; cites Augustine that "an unjust law is no law at all"; structural injustice critique |
 | **THE WEALTH OF NATIONS** (core principles; added to the required list for 2026-27) | 1776 | Adam Smith | Free enterprise + free markets + limited government role in the economy; the CED ties the core American value of free enterprise to Smith |
-
+      `
+    },
+    {
+      id: 'govideol7-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each REQUIRED AP FOUNDATIONAL DOCUMENT to its key argument.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "BRUTUS 1 (Anti-Federalist Oct 1787) — large republic CANNOT preserve liberty; federal government will absorb states; need Bill of Rights: ___",
+            options: ['Faction', 'Separation of powers + checks', 'Energetic single executive', 'Judicial review', 'Anti-Federalist warning about large republic', 'Civil disobedience + nonviolent direct action']
+          },
+          {
+            label: "LETTER FROM BIRMINGHAM JAIL (MLK Jr. April 16 1963) — defense of nonviolent direct action + 'unjust law is no law at all' (Augustine) + critique of white moderate: ___",
+            options: ['Faction', 'Separation of powers + checks', 'Energetic single executive', 'Judicial review', 'Anti-Federalist warning about large republic', 'Civil disobedience + nonviolent direct action']
+          }
+        ],
+        correctAnswers: ['Anti-Federalist warning about large republic', 'Civil disobedience + nonviolent direct action'],
+        hint1: 'BRUTUS 1 (likely Robert Yates) — Anti-Federalist Oct 18 1787 NY Journal; argued large republic too distant from people, federal taxation crowds out states, standing army threatens liberty, Necessary + Proper + Supremacy expansive readings will absorb states, federal judiciary swallows state courts; demanded BILL OF RIGHTS as ratification condition.',
+        hint2: 'LETTER FROM BIRMINGHAM JAIL — written in margins of newspaper while jailed for violating Birmingham injunction April 16 1963; responded to 8 white moderate clergymen "Call for Unity" criticizing demonstrations; cites Augustine that "an unjust law is no law at all"; argues that waiting for justice means denying it and that injustice in one place threatens justice everywhere.'
+      }
+    },
+    {
+      id: 'govideol7-content-5',
+      type: 'text' as const,
+      content: `
 ## AP FRQ Strategy for Ideology Questions
 
 **ARGUMENT ESSAY (FRQ #4):** Often asks about ideology + foundational documents — typical prompts: "Develop an argument that ___ (e.g., political parties effectively represent voter interests / OR / public opinion has too much influence on policymaking)" + must use at least one foundational document listed in the prompt (drawn from the 13 required documents for 2026-27).
@@ -140,17 +241,37 @@ export const govIdeologiesPart7Data = {
 5. **CONCLUSION** — restate position
 
 **SCAR ARGUMENT TEMPLATE:**
-- **S**tate position
-- **C**ite evidence (with required document)
-- **A**rgue / explain reasoning
-- **R**efute alternative
+- **S**tate a defensible claim that answers the prompt
+- **C**ite specific evidence (at least one required document listed in the prompt)
+- **A**pply the evidence: explain how and why it supports the claim (your reasoning)
+- **R**espond to an opposing or alternative perspective (refute, concede or rebut)
 
 **SCOTUS COMPARISON FRQ (FRQ #3):** Compare a non-required case to a REQUIRED case (14 required cases — Marbury 1803, McCulloch 1819, US v. Lopez 1995, Engel 1962, Wisconsin v. Yoder 1972, Tinker 1969, NYT v. US 1971, Schenck 1919, Gideon 1963, McDonald 2010, Brown 1954, Citizens United 2010, Baker v. Carr 1962, Shaw v. Reno 1993). Identify constitutional clause + comparison + reasoning + impact.
 
 **CONCEPT APPLICATION FRQ (FRQ #1):** Apply political concepts to a specific scenario; identify concept + describe + explain implications.
 
 **QUANTITATIVE ANALYSIS FRQ (FRQ #2):** Interpret data table/chart/map; identify pattern + draw conclusion + connect to political concept.
-
+      `
+    },
+    {
+      id: 'govideol7-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each REQUIRED AP FOUNDATIONAL DOCUMENT to its key argument.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "FEDERALIST 10 (Madison Nov 22 1787) — large republic controls this danger better than small republic by enabling more diverse interests preventing majority oppression: ___",
+            options: ['Faction', 'Separation of powers + checks', 'Energetic single executive', 'Judicial review', 'Anti-Federalist warning about large republic', 'Civil disobedience + nonviolent direct action']
+          }
+        ],
+        correctAnswers: ['Faction'],
+        hint1: 'F10 — defined faction as "a number of citizens, whether amounting to a majority or minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adverse to the rights of other citizens"; cure must NOT remove cause (liberty) but CONTROL effects (large diverse republic).'
+      }
+    },
+    {
+      id: 'govideol7-content-6',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms
 
 - **POLITICAL IDEOLOGY** — coherent set of beliefs about government's proper role + human nature + resource distribution
@@ -171,82 +292,25 @@ export const govIdeologiesPart7Data = {
 - **NOLAN CHART** — 2-D ideological mapping (economic + personal axes; 4 quadrants)
 - **NEW DEAL COALITION** — FDR's urban + labor + Catholic/Jewish + Black + Southern White + Western Dem alliance (1932-1968)
 - **REAGAN DEMOCRATS** — White working-class who switched Dem → Rep starting 1980
-- **TEA PARTY** — right-wing populist movement 2009-2016 that transformed into MAGA
+- **TEA PARTY**: conservative populist movement 2009-2016; much of its base later backed Trump
 - **MAGA** — Make America Great Again; Trump-era populist-nationalist Republican coalition 2016+
 
-> 🔑 Key takeaway: HIGH-YIELD CONCEPTS — left-right spectrum (radical-liberal-moderate-conservative-reactionary); Nolan chart 2-D (4 quadrants: liberal, conservative, libertarian, populist/authoritarian); core American ideologies; political socialization agents (family strongest); polling fundamentals + historical failures (Literary Digest 1936 + Truman-Dewey 1948 + 2016/2020); Keynesian vs supply-side vs monetarist economic policy; judicial activism vs restraint; MAJOR REALIGNMENTS (1932 New Deal, 1964-1980 Southern Shift, 1980 Reagan, 2016 Educational); POLARIZATION (elite + mass + partisan sorting + affective + Pew typology); REQUIRED FOUNDATIONAL DOCUMENTS (Federalist 10/51/70/78, Brutus 1, Letter from Birmingham Jail); AP FRQ strategy (SCAR template + 14 required cases + 13 required documents for 2026-27).
+> 🔑 Key takeaway: Be able to place a position on the spectrum and on the Nolan chart, explain how liberals, conservatives and libertarians differ on the economy and personal freedom, and trace how family, schooling and events form ideology. Know why random sampling matters, how Keynesian and supply-side views differ, and how appointments move the Court between restraint and activism. Explain how the New Deal, the Southern shift and the 2016 education divide reordered the parties, and how elite, partisan and affective polarization differ. For the argument essay, use SCAR: state a defensible claim, cite a required document, apply the evidence with reasoning, and respond to an opposing view.
       `
     },
     {
-      id: 'govideol7-quiz',
-      type: 'multiple-choice' as const,
-      content: `**AP-Style Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "What are the THREE MAJOR REALIGNMENTS of American politics since 1932 + their coalitional consequences?",
-            options: [
-              "The 1932 New Deal coalition, the post-1964 Southern shift to the GOP, and the 2016 education divide each reordered which groups anchor the two parties.",
-              "The 1932 Republican revival, the post-1964 Northern shift to the Democrats, and the 2016 regional divide each left the parties' core groups unchanged.",
-              "The 1896 Populist wave, the 1912 Bull Moose split, and the 1948 Dixiecrat revolt are the only realignments to reorder party coalitions since 1932.",
-              "The 1932, 1964 and 2016 elections were ordinary swings, since realignments are permanent and no coalition change has lasted since 1932.",
-            ],
-            correctAnswer: 0,
-            explanation: 'THREE MAJOR REALIGNMENTS: (1) 1932 NEW DEAL — FDR built urban + labor + Catholic + Jewish + Black + Southern White + Western Dem coalition; ended Republican Era 1860-1932; critical elections 1932 + 1936; durable through LBJ 1964; began fracturing Civil Rights era. (2) 1964-1980 SOUTHERN SHIFT — CRA + VRA + LBJ "we have lost the South for a generation"; Goldwater 1964 carried 5 Deep South + AZ only; Nixon Southern Strategy 1968+1972; Reagan 1980+1984 entire South; permanent by 1990s; ended Solid South (1880-1960s); White South GOP base, Black South most loyal Dem. (3) 1980 REAGAN — added religious right (Moral Majority 1979 Falwell, Christian Coalition 1989 Robertson) + Reagan Democrats (white working-class union switchers); broke labor dominance of Dem coalition. (4) 2016 EDUCATIONAL — diploma divide; White college Dem, White non-college Rep (67-32 Trump 2024); Hispanic 46% 2024 (highest GOP since Bush 2004) + Asian shift; comparable to 1932 + 1964-1980; intersected global populism (Brexit, Le Pen, Meloni, Milei, Bolsonaro, Modi, Erdogan, Orbán). (5) Now: Dems = urban + suburban college whites + Black + Hispanic (eroding) + Asian + LGBTQ+ + secular + young + women; Reps = rural + non-college whites + evangelicals + Hispanic+Asian gains + men + older.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govideol7-input',
+      id: 'govideol7-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Strongest single AGENT OF POLITICAL SOCIALIZATION — the main reason many children grow up sharing their parents' party identification.",
-            answer: 'family',
-            acceptableAnswers: ['family', 'Family', 'parents', 'Parents'],
-            hint: 'First + most enduring agent; transmits party identification + ideology + religious affiliation; explains why children typically inherit parents\' partisanship; weakened by college experience + generational events + new media environments.'
-          },
-          {
             prompt: "Major REALIGNMENT in 1932 when FDR's response to Great Depression built urban + labor + Catholic + Jewish + Black + Southern White + Western Democratic coalition.",
             answer: 'New Deal',
             acceptableAnswers: ['New Deal', 'New Deal Realignment', 'new deal', 'New Deal coalition', '1932 New Deal'],
             hint: 'Ended REPUBLICAN ERA 1860-1932; critical elections 1932 + 1936; durable through Truman 1948 + JFK 1960 + LBJ 1964; began fracturing during Civil Rights era + completed transformation by Trump 2016.'
-          },
-          {
-            prompt: "Polling failure of 1936 — magazine's straw poll predicted Alf Landon would defeat FDR in landslide, but FDR won 46/48 states; biased sample of car/phone owners during Depression.",
-            answer: 'Literary Digest',
-            acceptableAnswers: ['Literary Digest', 'literary digest', 'The Literary Digest', 'Literary Digest 1936'],
-            hint: 'Sent 10 million postcards to subscribers + car owners + telephone listings; received 2.4M responses (massive sample but biased toward wealthier Republicans during Depression); FDR won 46-2 (60.8%); magazine folded soon after; demonstrated importance of RANDOM SAMPLING over LARGE SAMPLE SIZE; replaced by GALLUP + scientific polling.'
           }
         ]
-      }
-    },
-    {
-      id: 'govideol7-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each REQUIRED AP FOUNDATIONAL DOCUMENT to its key argument.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "FEDERALIST 10 (Madison Nov 22 1787) — large republic controls this danger better than small republic by enabling more diverse interests preventing majority oppression: ___",
-            options: ['Faction', 'Separation of powers + checks', 'Energetic single executive', 'Judicial review', 'Anti-Federalist warning about large republic', 'Civil disobedience + nonviolent direct action']
-          },
-          {
-            label: "BRUTUS 1 (Anti-Federalist Oct 1787) — large republic CANNOT preserve liberty; federal government will absorb states; need Bill of Rights: ___",
-            options: ['Faction', 'Separation of powers + checks', 'Energetic single executive', 'Judicial review', 'Anti-Federalist warning about large republic', 'Civil disobedience + nonviolent direct action']
-          },
-          {
-            label: "LETTER FROM BIRMINGHAM JAIL (MLK Jr. April 16 1963) — defense of nonviolent direct action + 'unjust law is no law at all' (Augustine) + critique of white moderate: ___",
-            options: ['Faction', 'Separation of powers + checks', 'Energetic single executive', 'Judicial review', 'Anti-Federalist warning about large republic', 'Civil disobedience + nonviolent direct action']
-          }
-        ],
-        correctAnswers: ['Faction', 'Anti-Federalist warning about large republic', 'Civil disobedience + nonviolent direct action'],
-        hint1: 'F10 — defined faction as "a number of citizens, whether amounting to a majority or minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adverse to the rights of other citizens"; cure must NOT remove cause (liberty) but CONTROL effects (large diverse republic).',
-        hint2: 'BRUTUS 1 (likely Robert Yates) — Anti-Federalist Oct 18 1787 NY Journal; argued large republic too distant from people, federal taxation crowds out states, standing army threatens liberty, Necessary + Proper + Supremacy expansive readings will absorb states, federal judiciary swallows state courts; demanded BILL OF RIGHTS as ratification condition.',
-        hint3: 'LETTER FROM BIRMINGHAM JAIL — written in margins of newspaper while jailed for violating Birmingham injunction April 16 1963; responded to 8 white moderate clergymen "Call for Unity" criticizing demonstrations; "unjust law is no law at all" (Augustine); "justice too long delayed is justice denied"; "injustice anywhere is a threat to justice everywhere."'
       }
     },
     {
@@ -264,7 +328,7 @@ export const govIdeologiesPart7Data = {
               "A defensible thesis using only contemporary examples like January 6, no foundational document as a piece of evidence, sound reasoning, and a summary of the opposing view.",
             ],
             correctAnswer: 0,
-            explanation: 'ARGUMENT ESSAY (POLARIZATION UNDERMINED DEMOCRACY): (1) THESIS — polarization (affective + partisan sorting + elite) since Gingrich 1994 has undermined democracy by eroding bipartisan governance, fueling backsliding, threatening peaceful transfers — even though Madison anticipated faction in F10. (2) EVIDENCE 1 (F10 required document) — Madison defined faction; cure must NOT remove liberty but CONTROL effects via large diverse republic. (3) REASONING 1 — Madison\'s framework presupposed no single faction controls all institutions + ambition counteracts ambition (F51); polarization defeated this via PARTISAN SORTING (fewer cross-cutting cleavages); historic party-line voting (DW-NOMINATE most polarized since Reconstruction); single-party trifectas weaken checks; AFFECTIVE POLARIZATION not anticipated. (4) EVIDENCE 2 (JAN 6 + ELECTION DENIALISM) — Trump lost 2020 by 7M + 232-306 EC; Jan 6 mob attacked Capitol; 5 deaths; Trump impeached + Senate acquitted 57-43; 60+ election lawsuits failed; election denialism mainstream in GOP; secretary of state + governor election deniers 2022+2024; peaceful transfer (Madisonian since Revolution of 1800) contested. (5) REASONING 2 — partisan media (FOX/talk radio/Newsmax/OAN/social media) sustains stolen election narrative; affective polarization willing to overturn outcomes; Levitsky+Ziblatt HOW DEMOCRACIES DIE 2018 lost "mutual toleration" + "institutional forbearance"; mirrors Hungary/Turkey/Venezuela/Brazil/India backsliding. (6) ALT — Madison anticipated faction; checks operate; 2020 respected; 66.8% turnout 2020; Fiorina CULTURE WAR 2005 mass less polarized than elites. (7) REFUTATION — had Pence/states sided with Trump, the outcome could have been overturned; future vulnerable; Madison\'s framework assumed background conditions polarization eroded; Levitsky+Ziblatt central insight = backsliding via incremental norm erosion not coups — exactly Gingrich → Tea Party → MAGA → Trump II pattern. (8) CONCLUSION — polarization substantially undermined; even though formal institutions survived 2020-2021, ongoing threat real.'
+            explanation: 'A strong argument essay earns each rubric point: a defensible thesis, evidence from a listed document, a second piece of evidence, reasoning, and a response to an opposing view. Federalist 10 is useful because Madison expected faction and relied on a large, diverse republic to keep any one faction from dominating. A writer can argue that partisan sorting and affective polarization (for example, the sharp rise since 1960 in partisans who would object to a child marrying across party lines) weaken that safeguard, or argue that the system\'s checks have held. Either thesis is defensible if the reasoning explains how the evidence supports it. The other choices lack a position, a required document, real reasoning or a genuine response.'
           }
         ]
       }

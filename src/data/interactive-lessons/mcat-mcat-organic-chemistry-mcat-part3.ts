@@ -70,12 +70,6 @@ Recognizing whether a leaving group is present is often enough to choose the mec
             explanation: `Because ketones lack a leaving group on the carbonyl carbon, nucleophilic acyl substitution is not available, and the dominant pattern is nucleophilic addition.`
           },
           {
-            question: `In an aldol condensation, the nucleophile that attacks a second carbonyl is the:`,
-            options: [`Enolate from $\\alpha$-deprotonation`, `Carbonyl oxygen's lone pair`, `Hydride from $\\text{NaBH}_4$`, `Carbocation at the $\\alpha$-carbon`],
-            correctAnswer: 0,
-            explanation: `A base removes an acidic $\\alpha$-hydrogen (adjacent to C=O) to generate a resonance-stabilized enolate. The nucleophilic $\\alpha$-carbon then adds to the electrophilic carbonyl carbon of another molecule, forming a $\\beta$-hydroxy carbonyl that can dehydrate to an $\\alpha,\\beta$-unsaturated product. No hydride reagent is involved, a carbocation is an electrophile rather than a nucleophile, and although the carbonyl oxygen has lone pairs, the new C-C bond is made by the enolate's carbon.`
-          },
-          {
             question: `An aldehyde and a ketone of similar size are each attacked by the same nucleophile. The aldehyde generally reacts faster because:`,
             options: [`It is less hindered and more electrophilic`, `It has a leaving group the ketone lacks`, `It has more alkyl donors on the C=O`, `Its carbonyl carbon is negatively charged`],
             correctAnswer: 0,
@@ -149,9 +143,27 @@ CH₃CH₂CH₂CH₂-CH₂-OH  →  CH₃CH₂CH₂CH₂-CHO
 **Product**: Pentanal $(CH_{3}CH_{2}CH_{2}CH_{2}CHO)$ with no over-oxidation
 
 **MCAT Strategy**: "1° alcohol needs to be an aldehyde" → **PCC is your friend**. Practice this memorization: 1° → aldehyde (PCC), 2° → ketone (any oxidizing agent), carboxylic acid (strong oxidation or Jones).
-</details>
-
-<details>
+</details>`
+    },
+    {
+      id: 'oc3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Carbonyl Chemistry** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In an aldol condensation, the nucleophile that attacks a second carbonyl is the:`,
+            options: [`Enolate from $\\alpha$-deprotonation`, `Carbonyl oxygen's lone pair`, `Hydride from $\\text{NaBH}_4$`, `Carbocation at the $\\alpha$-carbon`],
+            correctAnswer: 0,
+            explanation: `A base removes an acidic $\\alpha$-hydrogen (adjacent to C=O) to generate a resonance-stabilized enolate. The nucleophilic $\\alpha$-carbon then adds to the electrophilic carbonyl carbon of another molecule, forming a $\\beta$-hydroxy carbonyl that can dehydrate to an $\\alpha,\\beta$-unsaturated product. No hydride reagent is involved, a carbocation is an electrophile rather than a nucleophile, and although the carbonyl oxygen has lone pairs, the new C-C bond is made by the enolate's carbon.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'oc3-worked-examples-2',
+      type: 'text' as const,
+      content: `<details>
 <summary><b>Example 3: Predict aldol condensation product</b></summary>
 
 **Question:** What is the major product when acetaldehyde $(CH_{3}CHO)$ undergoes an aldol condensation followed by dehydration?

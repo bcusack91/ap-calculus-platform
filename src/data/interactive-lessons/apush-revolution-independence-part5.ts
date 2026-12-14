@@ -41,17 +41,6 @@ Most Native nations that took sides fought with Britain, because the Crown, thro
 - In 1779 the **Sullivan Expedition** burned about forty Haudenosaunee towns and their crops in western New York.
 - The Cherokee attacked frontier settlements in 1776; Patriot militias burned Cherokee towns in reply.
 - The Treaty of Paris (1783) transferred land to the United States without naming any Native nation. Many of the Native peoples living there had never been defeated and did not accept that Britain could give their land away.
-
-### Enslaved and Free Black Americans
-
-| Side | Offer or Role | Result |
-|---|---|---|
-| **British** | **Dunmore's Proclamation** (November 1775) offered freedom to enslaved men of Patriot owners who would fight for the king; the **Philipsburg Proclamation** (1779) promised freedom to any enslaved person of a Patriot owner who fled to British lines | Tens of thousands fled to British lines over the course of the war; about 3,000 Black Loyalists were evacuated from New York in 1783 and recorded in the "Book of Negroes," many later moving from Nova Scotia to Sierra Leone |
-| **Patriot** | After early exclusion, the Continental Army and several states enlisted Black soldiers, including the 1st Rhode Island Regiment | Several thousand Black men served the Patriot cause; some won freedom through service |
-
-For enslaved people, the choice was not between Britain and America in the abstract. It was a calculation about which side offered a realistic path to freedom.
-
-> 🔑 **AP Connection:** The comparison above is a model for an LEQ on **the extent** to which the Revolution changed American society. Each group's experience gives you evidence for "change" and for "continuity."
       `
     },
     {
@@ -72,7 +61,34 @@ For enslaved people, the choice was not between Britain and America in the abstr
             ],
             correctAnswer: 0,
             explanation: 'The Crown had tried to limit settlement with the Proclamation of 1763, while the land-hungry settlers were mostly Patriots. The Treaty of Paris came after the war, Congress did negotiate with some nations, and Spain fought against Britain.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushrev5-groups-2',
+      type: 'text' as const,
+      content: `
+### Enslaved and Free Black Americans
+
+| Side | Offer or Role | Result |
+|---|---|---|
+| **British** | **Dunmore's Proclamation** (November 1775) offered freedom to enslaved men of Patriot owners who would fight for the king; the **Philipsburg Proclamation** (1779) promised freedom to any enslaved person of a Patriot owner who fled to British lines | Tens of thousands fled to British lines over the course of the war; about 3,000 Black Loyalists were evacuated from New York in 1783 and recorded in the "Book of Negroes," many later moving from Nova Scotia to Sierra Leone |
+| **Patriot** | After early exclusion, the Continental Army and several states enlisted Black soldiers, including the 1st Rhode Island Regiment | Several thousand Black men served the Patriot cause; some won freedom through service |
+
+For enslaved people, the choice was not between Britain and America in the abstract. It was a calculation about which side offered a realistic path to freedom.
+
+> 🔑 **AP Connection:** The comparison above is a model for an LEQ on **the extent** to which the Revolution changed American society. Each group's experience gives you evidence for "change" and for "continuity."
+      `
+    },
+    {
+      id: 'apushrev5-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Dunmore\'s Proclamation of 1775 is best understood as which of the following?',
             options: [
@@ -107,7 +123,12 @@ In January 1777 Prince Hall, a free Black Bostonian and leader of the city's Afr
 | **Intended audience** | The Massachusetts legislature, the same body leading resistance to Britain |
 | **Purpose** | To win a law abolishing slavery and freeing enslaved children at age 21 |
 | **Point of view** | Black New Englanders, some free and some enslaved, turning Patriot language back on Patriot leaders |
-
+      `
+    },
+    {
+      id: 'apushrev5-hall-2',
+      type: 'text' as const,
+      content: `
 ### Why the Language Matters
 
 "Natural and unalienable right," "free and Christian country," "compact or agreement": the petitioners used the vocabulary of the Declaration and of Locke. They argued that if colonists could not be bound without consent, neither could enslaved people, who had never agreed to their bondage. The legislature did not act on the petition, but the argument spread.
@@ -183,23 +204,6 @@ In January 1777 Prince Hall, a free Black Bostonian and leader of the city's Afr
 | **Weak executives, strong legislatures** | Pennsylvania (1776) had a one-house legislature and an executive council instead of a governor | Fear of a powerful executive after experience with royal governors |
 | **Wider (but limited) voting** | Property requirements lowered in some states | More white men could vote; most women, Black men and Native peoples could not |
 | **Religious liberty** | Anglican churches disestablished in the South; Virginia Statute for Religious Freedom (written by Jefferson, passed 1786) | Separation of church and state becomes an American principle; New England kept tax support for Congregational churches into the 1800s |
-
-## The Revolution Abroad
-
-The CED notes that American revolutionary ideals influenced movements elsewhere:
-
-- **France (1789):** The Declaration of the Rights of Man and of the Citizen; Lafayette, a veteran of the American war, helped draft it.
-- **Haiti (1791–1804):** Enslaved people in Saint-Domingue rose up, abolished slavery and founded the second independent republic in the Americas.
-- **Latin America (early 1800s):** Independence movements led by figures such as Simón Bolívar drew on American and French examples.
-
-## Common Misconceptions
-
-| Misconception | Correction |
-|---|---|
-| "Colonists were united for independence." | Loyalists were numerous, and many colonists stayed neutral |
-| "The Revolution freed enslaved people." | It began gradual emancipation in the North; slavery continued and expanded in the South |
-| "Native nations stayed out of the war." | Most that took sides fought with Britain, and the war devastated many of them |
-| "Nothing changed for women." | Formal rights changed little, but female education and women's political role expanded through republican motherhood |
       `
     },
     {
@@ -231,7 +235,40 @@ The CED notes that American revolutionary ideals influenced movements elsewhere:
             ],
             correctAnswer: 1,
             explanation: 'Slavery remained legal and central in the South throughout and after the war. The Anglican establishment in Virginia, royal governors and parliamentary control of American trade all ended with independence.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushrev5-women-states-2',
+      type: 'text' as const,
+      content: `
+## The Revolution Abroad
+
+The CED notes that American revolutionary ideals influenced movements elsewhere:
+
+- **France (1789):** The Declaration of the Rights of Man and of the Citizen; Lafayette, a veteran of the American war, helped draft it.
+- **Haiti (1791–1804):** Enslaved people in Saint-Domingue rose up, abolished slavery and founded the second independent republic in the Americas.
+- **Latin America (early 1800s):** Independence movements led by figures such as Simón Bolívar drew on American and French examples.
+
+## Common Misconceptions
+
+| Misconception | Correction |
+|---|---|
+| "Colonists were united for independence." | Loyalists were numerous, and many colonists stayed neutral |
+| "The Revolution freed enslaved people." | It began gradual emancipation in the North; slavery continued and expanded in the South |
+| "Native nations stayed out of the war." | Most that took sides fought with Britain, and the war devastated many of them |
+| "Nothing changed for women." | Formal rights changed little, but female education and women's political role expanded through republican motherhood |
+      `
+    },
+    {
+      id: 'apushrev5-applied-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice: Continuity and Change** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Which revolution most directly drew on both American and French revolutionary ideals to abolish slavery and win independence by 1804?',
             options: [

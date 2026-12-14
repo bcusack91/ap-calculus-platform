@@ -14,9 +14,12 @@ export const mcatDnaReplicationPart1Data = {
 - **Base pairing**: A pairs T via **2 hydrogen bonds**; G pairs C via **3**. Consequence: GC-rich DNA has a **higher melting temperature** ($T_m$) — more heat to separate strands. Every pairing is purine + pyrimidine, keeping helix width constant (~2 nm).
 - **Chargaff's rules**: in double-stranded DNA, %A = %T and %G = %C. A virus with %A different from %T must have **single-stranded** genetic material — a classic trap.
 - **Directionality**: the sugar-phosphate backbone links the 3' hydroxyl of one sugar to the 5' phosphate of the next (**phosphodiester bonds**). The two strands are **antiparallel**: one runs 5' to 3', its partner 3' to 5'. Sequences are written 5' to 3' by convention.
-- **Why DNA and not RNA for storage**: deoxyribose lacks the 2'-OH that makes RNA alkali-labile and prone to self-cleavage; thymine (methylated uracil) lets repair systems recognize deaminated cytosine (which becomes uracil) as damage.
-
-### Helix Geometry & Packaging
+- **Why DNA and not RNA for storage**: deoxyribose lacks the 2'-OH that makes RNA alkali-labile and prone to self-cleavage; thymine (methylated uracil) lets repair systems recognize deaminated cytosine (which becomes uracil) as damage.`
+    },
+    {
+      id: 'dnar1-intro-2',
+      type: 'text' as const,
+      content: `### Helix Geometry & Packaging
 
 - B-DNA: right-handed double helix, major and minor grooves; sequence-specific proteins (transcription factors) mostly read the **major groove**.
 - Eukaryotic packaging: DNA wraps around a **histone octamer** (2 each of H2A, H2B, H3, H4) forming a nucleosome; H1 seals the linker. Histones are **lysine/arginine-rich (positively charged)** to bind the polyanionic backbone — acetylation neutralizes that charge and loosens packing (regulation lesson crossover).
@@ -40,26 +43,6 @@ Three hypotheses were on the table:
 **Meselson and Stahl** settled it with density labeling — the worked example below walks the actual logic, because the MCAT re-runs this experiment constantly with new labels.`
     },
     {
-      id: 'dnar1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Meselson-Stahl, Read Like a Passage
-
-**Problem 1.** E. coli grown for many generations in heavy $^{15}\\text{N}$ medium, so all DNA is "heavy," are switched to light $^{14}\\text{N}$ medium. DNA extracted after each generation is spun in a cesium chloride gradient, where it bands at its density.
-
-- **(a)** Generation 1 shows a single band at **intermediate** (hybrid) density. Which model does this eliminate?
-- **(b)** Does generation 1 distinguish semiconservative from dispersive replication?
-- **(c)** Generation 2 shows two bands, one hybrid and one light, in equal amounts. Which model survives?
-- **(d)** What fractions of hybrid and light DNA should generation 3 show?
-
-**(a) Conservative is out.** Conservative replication predicts TWO bands at generation 1, one heavy and one light. A single hybrid band rules it out.
-
-**(b) Not yet.** Semiconservative and dispersive both predict that every molecule holds old and new material after one round, so both give one hybrid band. Recognizing what an experiment has NOT yet excluded is a signature MCAT move.
-
-**(c) Semiconservative.** Each hybrid molecule separates into one old ($^{15}\\text{N}$) and one new ($^{14}\\text{N}$) template; the old template rebuilds a hybrid, the new one builds an all-light molecule. Dispersive predicts a SINGLE band drifting lighter, never two discrete bands.
-
-**(d) One quarter hybrid.** Hybrid molecules stay constant in number, one per original heavy strand, while light molecules multiply: 1/4 hybrid, 3/4 light. After n generations the hybrid fraction is $1/2^{n-1}$. A BrdU or radioactive-thymidine passage is the same puzzle: draw the strands, mark old vs new, and count.`
-    },
-    {
       id: 'dnar1-quiz1',
       type: 'multiple-choice' as const,
       content: `**DNA Structure & Replication Models** 🎯`,
@@ -80,18 +63,47 @@ Three hypotheses were on the table:
             explanation: `Melting separates the strands by disrupting hydrogen bonding and base stacking; GC pairs (3 H-bonds, stronger stacking) raise the melting temperature. Equal length means equal numbers of phosphodiester bonds — and those covalent backbone bonds are not broken by melting at all. This structure-to-thermodynamics link also predicts that replication origins tend to be AT-rich: easier to open.`
           },
           {
-            question: `In the Meselson-Stahl experiment, the single intermediate-density band observed after one generation ruled out conservative replication but not dispersive. Which later observation eliminated the dispersive model?`,
-            options: [`The intermediate band grew progressively heavier over time`, `All DNA became heavy again when cells were returned to heavy medium`, `Generation 2 showed two discrete bands, hybrid and light`, `The hybrid band disappeared entirely at generation 2`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Dispersive replication scatters old fragments through BOTH daughter strands, so every molecule in every generation would be a uniform blend — one band, drifting lighter each round. Semiconservative replication keeps each old strand intact, producing discrete classes: hybrid molecules (one old strand) and fully light molecules. Two clean bands at generation 2 is exactly the discreteness dispersive cannot produce; the hybrid band persists (it does not disappear), making up 1/2 of molecules at generation 2 and diluting to 1/4 at generation 3.`
-          },
-          {
             question: `A repair enzyme finds a uracil base in one strand of a cell's DNA. This uracil most likely arose from:`,
             options: [`Normal incorporation, since uracil is a standard DNA base`, `Depurination of an adenine residue`, `Methylation of a thymine base`, `Spontaneous deamination of a cytosine base`],
             correctAnswer: 3,
             yield: 'MEDIUM',
             explanation: `Cytosine deaminates spontaneously to uracil, which would pair with adenine and fix a C-to-T mutation at the next replication. Because DNA uses thymine (5-methyluracil) as its standard base, any uracil in DNA is unambiguously damage — this is the accepted rationale for why DNA evolved thymine. Depurination removes a base leaving an abasic site (no uracil appears), and methylating thymine cannot produce uracil — thymine is already 5-methyluracil, and adding a methyl group never removes one.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'dnar1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Meselson-Stahl, Read Like a Passage
+
+**Problem 1.** E. coli grown for many generations in heavy $^{15}\\text{N}$ medium, so all DNA is "heavy," are switched to light $^{14}\\text{N}$ medium. DNA extracted after each generation is spun in a cesium chloride gradient, where it bands at its density.
+
+- **(a)** Generation 1 shows a single band at **intermediate** (hybrid) density. Which model does this eliminate?
+- **(b)** Does generation 1 distinguish semiconservative from dispersive replication?
+- **(c)** Generation 2 shows two bands, one hybrid and one light, in equal amounts. Which model survives?
+- **(d)** What fractions of hybrid and light DNA should generation 3 show?
+
+**(a) Conservative is out.** Conservative replication predicts TWO bands at generation 1, one heavy and one light. A single hybrid band rules it out.
+
+**(b) Not yet.** Semiconservative and dispersive both predict that every molecule holds old and new material after one round, so both give one hybrid band. Recognizing what an experiment has NOT yet excluded is a signature MCAT move.
+
+**(c) Semiconservative.** Each hybrid molecule separates into one old ($^{15}\\text{N}$) and one new ($^{14}\\text{N}$) template; the old template rebuilds a hybrid, the new one builds an all-light molecule. Dispersive predicts a SINGLE band drifting lighter, never two discrete bands.
+
+**(d) One quarter hybrid.** Hybrid molecules stay constant in number, one per original heavy strand, while light molecules multiply: 1/4 hybrid, 3/4 light. After n generations the hybrid fraction is $1/2^{n-1}$. A BrdU or radioactive-thymidine passage is the same puzzle: draw the strands, mark old vs new, and count.`
+    },
+    {
+      id: 'dnar1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Meselson-Stahl, Read Like a Passage** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In the Meselson-Stahl experiment, the single intermediate-density band observed after one generation ruled out conservative replication but not dispersive. Which later observation eliminated the dispersive model?`,
+            options: [`The intermediate band grew progressively heavier over time`, `All DNA became heavy again when cells were returned to heavy medium`, `Generation 2 showed two discrete bands, hybrid and light`, `The hybrid band disappeared entirely at generation 2`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Dispersive replication scatters old fragments through BOTH daughter strands, so every molecule in every generation would be a uniform blend — one band, drifting lighter each round. Semiconservative replication keeps each old strand intact, producing discrete classes: hybrid molecules (one old strand) and fully light molecules. Two clean bands at generation 2 is exactly the discreteness dispersive cannot produce; the hybrid band persists (it does not disappear), making up 1/2 of molecules at generation 2 and diluting to 1/4 at generation 3.`
           },
           {
             question: `One strand of a duplex reads 5'-ATGCCG-3'. Its complementary strand, written in conventional 5' to 3' orientation, is:`,

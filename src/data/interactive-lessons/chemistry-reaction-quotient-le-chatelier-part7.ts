@@ -207,7 +207,7 @@ Current concentrations: $[\\text{PCl}_5] = 0.50$, $[\\text{PCl}_3] = 0.10$, $[\\
       id: 'ql7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

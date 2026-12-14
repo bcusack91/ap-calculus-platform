@@ -184,7 +184,7 @@ A soap film ($n = 1.33$) in air is illuminated with white light.
       id: 'id5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Thin-Film Interference** ✅
+**Part Check: Thin-Film Interference** ✅
       `,
       exercise: {
         questions: [

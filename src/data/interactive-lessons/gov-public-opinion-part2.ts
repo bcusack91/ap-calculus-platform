@@ -19,7 +19,7 @@ export const govPublicOpinionPart2Data = {
 | Aggregate processing of polls (RealClearPolitics, FiveThirtyEight, Silver Bulletin, Polymarket) |
 | Public opinion + policymaking linkages (delegate, trustee, politico models) |
 
-> 🔑 Key idea: Public opinion is FORMED through SOCIALIZATION (lifelong process with stages from childhood through later adulthood), MEASURED through POLLING (evolving methodology from face-to-face → RDD → cellphone → online panels), AGGREGATED + ANALYZED (RealClearPolitics, FiveThirtyEight averages, Silver Bulletin model, Polymarket prediction markets), and TRANSLATED INTO POLICY through representative behavior under different theoretical models (DELEGATE = vote constituent preferences; TRUSTEE = vote informed judgment per Burke; POLITICO = situational mix). Polling METHODOLOGY matters enormously — QUESTION WORDING ('welfare' vs 'assistance to the poor') + FRAMING EFFECTS + HOUSE EFFECTS (pollsters' systematic methodological biases) all shift results. POLL AGGREGATORS reduce variance via averaging; PROBABILISTIC FORECASTING MODELS (Silver, Economist) combine polls + fundamentals; PREDICTION MARKETS (Polymarket, Kalshi) aggregate decentralized betting. Modern polling FAILURES (2016 + 2020 underestimating Trump) reflect non-response bias + state-level methodology issues; 2024 polling more accurate after methodological reforms.
+> 🔑 Key idea: This part follows public opinion from where it comes from to what it does. Socialization works across the whole life cycle, from family influence in childhood to the settled views and high turnout of older adults. Polling methods have moved from door-to-door interviews to phones and online panels, but every method faces the same problems: question wording, framing and each pollster's house effects can all move the results. Aggregators and forecasters average many polls to reduce that noise. Finally, opinion reaches policy through representatives, who may act as delegates, trustees or politicos.
       `
     },
     {
@@ -71,7 +71,27 @@ POLITICAL SOCIALIZATION operates throughout the LIFESPAN with different agents d
 - ACTIVE POLITICAL ENGAGEMENT — phone calls + town halls + AARP + religious community
 - Generational events that shaped them (Depression, WWII, 1960s) continue to color worldview
 - Older voters disproportionately Republican since Reagan; Boomers split
-
+      `
+    },
+    {
+      id: 'govpubli2-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Amendment ratified 1971 lowering voting age from 21 to 18 during Vietnam War; argued 'old enough to fight, old enough to vote.'",
+            answer: '26th Amendment',
+            acceptableAnswers: ['26th Amendment', '26th Am', 'Twenty-Sixth Amendment', '26th', 'Twenty-sixth Amendment'],
+            hint: 'Ratified July 1 1971 in fastest amendment ratification in US history (3 months 8 days); came amid Vietnam War draft + youth protest movement; expanded electorate by ~11M young voters; followed Oregon v. Mitchell 1970 SCOTUS ruling.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli2-content-2',
+      type: 'text' as const,
+      content: `
 ## Polling Methodology Evolution
 
 ### Generation 1: Face-to-Face (1936-1970s)
@@ -114,14 +134,39 @@ POLITICAL SOCIALIZATION operates throughout the LIFESPAN with different agents d
 - LOWER QUALITY but rapidly improving methodology
 - Common in election polling + commercial market research
 - Combined with calibration to Census + voter file data
-
+      `
+    },
+    {
+      id: 'govpubli2-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "How does POLITICAL SOCIALIZATION operate across the LIFECYCLE (childhood → adolescence → early adulthood → middle adulthood → later adulthood), and which AGENTS are dominant at each stage?",
+            options: [
+              "Family and school dominate childhood, peers and media grow in adolescence, college and work reshape early adulthood, and views harden with age as turnout rises.",
+              "Media and peers dominate childhood, family takes over in early adulthood, and views become least stable after 65 as turnout falls among older voters at every level of government.",
+              "Family dominates every stage equally, so schools, peers, media and jobs have no measurable effect on political views at any point in life.",
+              "School and church dominate adolescence, family matters most after retirement, and political views are fixed permanently by age 12 for nearly everyone.",
+            ],
+            correctAnswer: 0,
+            explanation: 'Socialization is lifelong, and different agents lead at different stages. In childhood the family and school dominate, which is why most children who adopt a party share their parents\' party. In adolescence peers and media gain influence. Early adulthood (college, work, the military, and first votes after the 26th Amendment set the voting age at 18) is when party ties loosen and then settle again. In middle adulthood views stabilize, and after 65 they are the most stable of all and turnout is highest. So views are not fixed by age 12, the family does not dominate every stage equally, and older adults\' turnout rises rather than falls.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli2-content-3',
+      type: 'text' as const,
+      content: `
 ## Question Wording + Framing + House Effects
 
 ### Question Wording
 
 Subtle phrasing differences shift responses dramatically:
 - **"WELFARE" vs "ASSISTANCE TO THE POOR"** — same policy, different responses (welfare reads as wasteful; assistance reads as compassionate)
-- **"DEATH TAX" vs "ESTATE TAX"** — Frank Luntz GOP polling guru renamed to make estate tax less popular
+- **"DEATH TAX" vs "ESTATE TAX"**: opponents of the tax popularized "death tax," which draws more opposition than "estate tax"
 - **"BUREAUCRACY" vs "GOVERNMENT AGENCIES"** — bureaucracy negative
 - **"OBAMACARE" vs "AFFORDABLE CARE ACT"** — many polls showed people opposed Obamacare but supported ACA (same law)
 - **"RIGHT TO LIFE" vs "RIGHT TO CHOOSE"** — abortion polling deeply sensitive to wording
@@ -143,41 +188,62 @@ Pollsters' methodology choices SYSTEMATICALLY tilt results:
 - **MODE EFFECTS** — phone vs online vs in-person produce different responses (especially on sensitive topics)
 - **PARTY-WEIGHTING DEBATE** — should pollsters weight by party identification (a CHANGEABLE attitude) or only stable demographics? Most don't but some do
 
-### Famous House Effects
+### Reading House Effects
 
-- **RASMUSSEN REPORTS** consistently lean Republican (3-5 pts more GOP than average)
-- **CIVIQS + DATA FOR PROGRESS + PUBLIC POLICY POLLING** lean Democratic (some auto-lean ~3-4 pts more Dem)
-- **NEW YORK TIMES/SIENA + ABC/Washington Post** generally considered high-quality reference standards
-- **SUFFOLK + EMERSON + UMASS LOWELL + Marist** also generally high-quality
-- TRUMP-ERA polling: emergence of Trump-friendly pollsters (Trafalgar, Insider Advantage, McLaughlin) often closer to actual Trump margins in 2016 + 2020 (controversial — possibly reflecting "shy Trump voter" phenomenon, possibly reflecting selective methodology)
-
+Aggregators measure each pollster's average lean against the final results and adjust for it. Some pollsters' results run a few points more Republican than the average and others a few points more Democratic, and the direction can change from one election to the next. A single poll that differs sharply from the average is more often a house effect or random noise than a real shift in opinion.
+      `
+    },
+    {
+      id: 'govpubli2-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
+          {
+            question: "How do QUESTION WORDING + FRAMING EFFECTS + HOUSE EFFECTS shape POLLING RESULTS, and what implications does this have for interpreting public opinion data?",
+            options: [
+              "Wording and framing can shift answers on the same policy, and house effects make pollsters differ, so readers should compare wording, methods and averages.",
+              "Framing and wording change answers only in online polls, and house effects disappear once a sample passes 1,000, so any single large poll can be trusted as accurate.",
+              "House effects are the margin of error for House races, and framing applies only to focus groups, so wording never matters in national polls.",
+              "Question wording affects only uninformed respondents, and house effects come from interviewers' accents, so the most recent poll is always the best one to read.",
+            ],
+            correctAnswer: 0,
+            explanation: 'Small changes in wording can flip results: "welfare" draws far less support than "assistance to the poor," and "death tax" polls differently from "estate tax," even though each pair names the same policy. Framing works the same way: a loss frame ("800 will die") moves people more than an equivalent gain frame ("200 will be saved"). House effects are a pollster\'s systematic tilt, produced by its choices about weighting, turnout models and survey mode. They do not vanish in large samples and have nothing to do with House races or interviewers\' accents. The practical lesson is to compare question wording and methods and to rely on polling averages rather than any single poll.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli2-content-4',
+      type: 'text' as const,
+      content: `
 ## Poll Aggregation + Forecasting
 
 ### Poll Aggregators
 
-- **REALCLEARPOLITICS (RCP)** — simple average of recent polls; widely cited; doesn't weight for quality
-- **FIVETHIRTYEIGHT (Nate Silver, originally; ABC News post-2023)** — weighted average accounting for pollster quality + recency + sample size; pioneered probabilistic forecasting; absorbed by ABC after Silver departed 2023; closed 2025
-- **SILVER BULLETIN** — Nate Silver's post-538 forecasting Substack
-- **NEW YORK TIMES UPSHOT** — quality polling + analysis
-- **THE ECONOMIST FORECAST** — Andrew Gelman + Merlin Heidemanns probabilistic model
-- **DECISION DESK HQ + RACE TO THE WH** — newer entrants
+- **REALCLEARPOLITICS (RCP)**: simple average of recent polls; doesn't weight for quality
+- **WEIGHTED AVERAGES AND FORECASTS** (FiveThirtyEight until it closed in 2025, Nate Silver's Silver Bulletin, the New York Times, The Economist): weight polls by pollster quality, recency and sample size
 
 ### Probabilistic Forecasting
 
-Combines polls + FUNDAMENTALS (economy, incumbency, approval) into probabilistic forecast:
-- "70% chance Biden wins" type predictions
-- 538 famously gave Trump 28.6% chance of winning 2016 (most aggregators gave 1-15%); Trump won
-- 2020 forecasts more confident in Biden (~89% 538) — Biden won but narrower than expected
-- 2024 forecasts close to coin-flip (~50-60% Harris); Trump won decisively
+Combines polls + FUNDAMENTALS (economy, incumbency, approval) into a probability ("70% chance of winning"):
+- 538 gave Trump a 28.6% chance in 2016 (most models gave 1-15%); Trump won
+- 2024 forecasts were close to a coin flip; Trump won
 
 ### Prediction Markets
 
-- **POLYMARKET** (crypto-based; long barred to U.S. residents) + **KALSHI** (CFTC-regulated US legal as of 2024)
-- Real-money betting on election outcomes
-- Aggregate decentralized information
-- 2024: Polymarket consistently higher Trump probability than poll aggregators; Trump won
-- Controversial: subject to manipulation by large bettors + insider information advantages
+- **POLYMARKET** and **KALSHI** let people bet real money on outcomes, aggregating decentralized information
+- Critics warn that large bettors can move prices
 
+### Campaign Polls: Benchmark and Tracking
+
+Campaigns also run their own polls in a set order. A **BENCHMARK POLL** comes first, early in the campaign: it creates a baseline view of the candidate (name recognition, strengths, weaknesses and the issues voters care about) that the campaign uses to plan its strategy. **TRACKING POLLS** follow, repeated daily or weekly, often as a rolling sample, to measure how support changes against that baseline as the race goes on.
+      `
+    },
+    {
+      id: 'govpubli2-content-5',
+      type: 'text' as const,
+      content: `
 ## Public Opinion → Policymaking: Three Models
 
 | Model | Theory | Behavior | Example |
@@ -199,31 +265,11 @@ Burke famously rejected delegate model: "Your representative owes you, not his i
 - INDEPENDENT TRUSTEE position — strict trustee independence — also rare
 - Most members emphasize CONSTITUENT SERVICE + RESPONSIVENESS while exercising judgment on technical/non-salient votes
 
-> 🔑 Key takeaway: POLITICAL SOCIALIZATION operates across LIFECYCLE — childhood (family + school primary), adolescence (peers + first opinions), early adulthood (college + voting begins, beliefs loosen + restabilize), middle adulthood (stabilization), later adulthood (most stable + highest turnout). POLLING METHODOLOGY EVOLVED — Gen 1 face-to-face (Gallup 1936-1970s) → Gen 2 RDD phone (1970s-2000s) → Gen 3 cellphone-inclusive (2000s-2010s) → Gen 4 online probability panels (Pew ATP, NORC AmeriSpeak — current high-quality standard) + Gen 5 online opt-in weighted (YouGov, Morning Consult). QUESTION WORDING + FRAMING + HOUSE EFFECTS all shift results — "welfare" vs "assistance," "death tax" vs "estate tax," "Obamacare" vs "ACA," gain vs loss framing (Tversky + Kahneman). POLL AGGREGATION: RealClearPolitics (simple average), 538 (weighted, closed 2025), Silver Bulletin, NYT Upshot, Economist Forecast, Decision Desk HQ; PREDICTION MARKETS Polymarket + Kalshi. THREE MODELS of representation: DELEGATE (vote constituent preferences), TRUSTEE (vote informed judgment per Burke 1774), POLITICO (situational mix — most common in practice).
+> 🔑 Key takeaway: Political views form early in the family, shift most in early adulthood, and harden with age, when turnout is highest. Online probability panels are now the standard for high-quality polling, yet no method escapes wording and framing effects: calling the same program "welfare" or "assistance to the poor" changes the answers. Read polls as averages rather than single results, and check each poll's wording, sample and pollster. Campaigns begin with a benchmark poll and then follow change with tracking polls. When opinion reaches Congress, a delegate follows constituents, a trustee follows their own judgment (Burke, 1774), and most members act as politicos, choosing a role issue by issue.
       `
     },
     {
-      id: 'govpubli2-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "How does POLITICAL SOCIALIZATION operate across the LIFECYCLE (childhood → adolescence → early adulthood → middle adulthood → later adulthood), and which AGENTS are dominant at each stage?",
-            options: [
-              "Family and school dominate childhood, peers and media grow in adolescence, college and work reshape early adulthood, and views harden with age as turnout rises.",
-              "Media and peers dominate childhood, family takes over in early adulthood, and views become least stable after 65 as turnout falls among older voters at every level of government.",
-              "Family dominates every stage equally, so schools, peers, media and jobs have no measurable effect on political views at any point in life.",
-              "School and church dominate adolescence, family matters most after retirement, and political views are fixed permanently by age 12 for nearly everyone.",
-            ],
-            correctAnswer: 0,
-            explanation: 'POLITICAL SOCIALIZATION LIFECYCLE: (1) CHILDHOOD (0-12) — FAMILY (most children who adopt a party share their parents\' party) + SCHOOL civic education + Pledge; primary orientations form; "benevolent leader" research (Easton + Hess 1960s — weakened in polarized era). (2) ADOLESCENCE (13-17) — peers grow + can challenge family; current events awareness; first opinions; generational differences emerge (Gen Z = COVID + Trump + climate + social media). (3) EARLY ADULTHOOD (18-29) — 26th Am 1971 voting at 18 ("old enough to fight"); college/work/military expose; party ID loosens then restabilizes; marriage + children → conservative shift; "emerging adulthood" (Arnett); LOWEST TURNOUT ~50% vs 70%+ for 65+. (4) MIDDLE ADULTHOOD (30-64) — beliefs stabilize; occupation reinforces (lawyers + academics Dem; small business + military Rep); home + children → conservative shift; baseline stable. (5) LATER ADULTHOOD (65+) — MOST STABLE; HIGHEST TURNOUT (~70%+ pres; age gap widest in midterms); active engagement (phone + town halls + AARP); generational events continue coloring; older Rep since Reagan + Boomers split.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govpubli2-input',
+      id: 'govpubli2-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
@@ -233,12 +279,6 @@ Burke famously rejected delegate model: "Your representative owes you, not his i
             answer: 'trustee',
             acceptableAnswers: ['trustee', 'Trustee', 'trustee model', 'trustee role'],
             hint: 'Contrast with the delegate (votes constituents\' interests) and the politico (a mix of both).'
-          },
-          {
-            prompt: "Amendment ratified 1971 lowering voting age from 21 to 18 during Vietnam War; argued 'old enough to fight, old enough to vote.'",
-            answer: '26th Amendment',
-            acceptableAnswers: ['26th Amendment', '26th Am', 'Twenty-Sixth Amendment', '26th', 'Twenty-sixth Amendment'],
-            hint: 'Ratified July 1 1971 in fastest amendment ratification in US history (3 months 8 days); came amid Vietnam War draft + youth protest movement; expanded electorate by ~11M young voters; followed Oregon v. Mitchell 1970 SCOTUS ruling.'
           },
           {
             prompt: "Type of poll taken early in a campaign to create a baseline view of a candidate (EK 4.5.A.1).",
@@ -272,26 +312,6 @@ Burke famously rejected delegate model: "Your representative owes you, not his i
         hint1: 'DELEGATE — populist/Jeffersonian/Anti-Federalist tradition; representatives surveys district preferences + votes accordingly; close to PURE DEMOCRACY ideal; common in safe partisan districts where representative\'s own preferences align with constituents; populist candidates like 2016 Trump claimed to be delegate of "forgotten" voters.',
         hint2: 'TRUSTEE — Federalist/Hamiltonian/Madisonian tradition; represented in Federalist 10 (Madison rejected pure democracy + favored REPRESENTATIVE REPUBLIC where representatives "refine and enlarge" public views); Burke 1774 rejected delegate model; lost re-election 1780 over independent votes; Senate (6-year terms, broader perspective) more often trustee than House.',
         hint3: 'POLITICO — most common in practice; situational mix; HIGH-SALIENCE local issue (e.g., votes on military bases, agricultural subsidies in farm districts) → DELEGATE; LOW-SALIENCE technical issue (e.g., obscure regulatory matters) → TRUSTEE; depends on issue + visibility + electoral pressure + member\'s confidence in own expertise + party leadership pressure.'
-      }
-    },
-    {
-      id: 'govpubli2-applied',
-      type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
-      exercise: {
-        questions: [
-          {
-            question: "How do QUESTION WORDING + FRAMING EFFECTS + HOUSE EFFECTS shape POLLING RESULTS, and what implications does this have for interpreting public opinion data?",
-            options: [
-              "Wording and framing can shift answers on the same policy, and house effects make pollsters differ, so readers should compare wording, methods and averages.",
-              "Framing and wording change answers only in online polls, and house effects disappear once a sample passes 1,000, so any single large poll can be trusted as accurate.",
-              "House effects are the margin of error for House races, and framing applies only to focus groups, so wording never matters in national polls.",
-              "Question wording affects only uninformed respondents, and house effects come from interviewers' accents, so the most recent poll is always the best one to read.",
-            ],
-            correctAnswer: 0,
-            explanation: 'POLLING METHODOLOGY: (1) QUESTION WORDING — "welfare" vs "assistance to poor" (opposite responses); "death tax" vs "estate tax" (Frank Luntz GOP renamed); "Obamacare" vs "ACA" (same law different responses); "right to life" vs "right to choose"; "tax breaks for wealthy" vs "tax relief for job creators"; "climate change" vs "global warming." (2) FRAMING — gain frame ("save 200 lives") vs loss frame ("let 800 die") same outcome but loss more compelling (Tversky + Kahneman 1981 PROSPECT THEORY 2002 Nobel); episodic vs thematic; priming. (3) HOUSE EFFECTS — weighting by party ID vs stable demographics; turnout models; mode effects (phone/online/in-person); RASMUSSEN leans Rep; CIVIQS + DFP + PPP lean Dem; NYT/Siena + ABC/WaPo reference standards; Suffolk + Emerson + UMass Lowell + Marist quality; Trump-era TRAFALGAR + INSIDER ADVANTAGE + McLAUGHLIN closer to Trump margins 2016 + 2020 (controversial — "shy Trump voter" or selective methodology). (4) IMPLICATIONS — don\'t trust single polls; check wording + sample + house effects; use AGGREGATORS (RCP, 538, Silver Bulletin, NYT Upshot, Economist); be skeptical of dramatic changes (statistical noise + wording); pollsters/media/politicians use polling strategically. (5) REFORMS post-2016 + 2020 underestimating Trump — better cellphone/mobile inclusion + non-college White representation + voter file calibration + recall checks; 2024 more accurate (Trump +1.5% popular; close race within MOE).'
-          }
-        ]
       }
     }
   ]

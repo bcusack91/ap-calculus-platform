@@ -42,6 +42,28 @@ A useful habit: draw the layers as nested boxes before you analyze. Each box is 
 `
     },
     {
+      id: 'englitna3-layers-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A novel opens with travelers at an inn listening to an old soldier's tale; the tale fills the rest of the book, which ends without returning to the inn. Which description is most accurate?`,
+            options: [
+              `The travelers are the embedded narrators, and the frame is closed.`,
+              `The soldier is the frame narrator, and the frame is closed.`,
+              `The travelers are the internal audience, and the frame is closed.`,
+              `The soldier is the embedded narrator, and the frame is open.`
+            ],
+            correctAnswer: 3,
+            explanation: `The soldier tells the inner tale, so he is the embedded narrator, and because the outer story never comes back, the frame is open. The travelers are indeed an internal audience, but the frame would be closed only if the inn scene returned at the end.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna3-conrad',
       type: 'text' as const,
       content: `
@@ -65,7 +87,12 @@ The speaker is an unnamed member of the group ("We four affectionately watched h
 | 2 | The unnamed frame narrator on the *Nellie* | Uses "we"; describes Marlow and the listeners |
 | 3 | Marlow, telling his story aloud | Each paragraph of his tale opens with a quotation mark |
 | 4 | People Marlow quotes: the brickmaker, the manager, Kurtz, Kurtz's Intended | Their words reach us in single quotation marks inside his double ones |
-
+`
+    },
+    {
+      id: 'englitna3-conrad-2',
+      type: 'text' as const,
+      content: `
 ### The Frame Narrator Teaches Us How to Read
 
 Before Marlow's tale begins, the frame narrator explains how Marlow differs from ordinary sailors:
@@ -138,6 +165,28 @@ And Marlow himself turns to his hearers:
 
 **Why the audience matters.** Marlow's hearers are a company director, a lawyer and an accountant: men of business and empire. He tells a story about the trading company's brutality to the kind of men who profit from such trade. The frame turns the tale into a kind of test of its listeners, and of us. (Chinua Achebe's 1975 lecture "An Image of Africa," published in 1977, argued that the novella itself dehumanizes Africans. That critique is part of the broader context an essay can address.)
 `
+    },
+    {
+      id: 'englitna3-interrupt-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Given the lesson's point about who Marlow's hearers are, the growled "Try to be civil, Marlow" most likely reflects`,
+            options: [
+              `resistance from men who profit from the kind of trade the tale exposes`,
+              `a listener's objection to Marlow's coarse words about his own crew`,
+              `the frame narrator's own impatience with the slow pace of the story`,
+              `a sign that most of the listeners have fallen asleep in the dark`
+            ],
+            correctAnswer: 0,
+            explanation: `Marlow's hearers are a company director, a lawyer and an accountant, "the kind of men who profit from such trade," and the lesson reads the growl as the tale being resisted. The frame narrator separates himself from the speaker ("at least one listener awake besides myself"), so the growl is not his.`
+          }
+        ]
+      }
     },
     {
       id: 'englitna3-james',

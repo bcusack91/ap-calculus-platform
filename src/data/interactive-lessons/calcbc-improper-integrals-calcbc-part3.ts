@@ -94,7 +94,7 @@ This shows the $p$-test has a sharp threshold: the tiniest push above $p = 1$ ma
 | $\\int_1^{b} \\frac{1}{x}\\,dx$ | $\\ln x$ | $\\ln b \\to \\infty$ (diverges) |
 | $\\int_e^{b} \\frac{1}{x\\ln x}\\,dx$ | $\\ln(\\ln x)$ | $\\ln(\\ln b) \\to \\infty$ (diverges) |
 
-$$\\boxed{\\text{Every verdict comes from an antiderivative and a limit}}$$
+**Every verdict comes from an antiderivative and a limit**
 
 > **Exam scope:** the AP exam decides improper integrals by evaluating the limit (LIM-6.A.2). Comparison tests belong to series (Unit 10), not to improper integrals.`
     },

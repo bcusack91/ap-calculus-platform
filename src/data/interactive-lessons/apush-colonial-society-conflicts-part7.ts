@@ -51,7 +51,32 @@ export const apushColonialSocietyConflictsPart7Data = {
 | Slave rebellion | Stono 1739 | Brutality of SC slave regime | Negro Act 1740 — harsher slave codes |
 | Religious-judicial crisis | Salem 1692 | Gender + generational + economic tensions | Discredits spectral evidence + Puritan judicial authority |
 | Religious revival | First Great Awakening 1730s–40s | Spiritual decline + evangelical preaching | Splits denominations; democratizes religious authority |
-
+      `
+    },
+    {
+      id: 'apushcol7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — High-Yield Recall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which conflict drove European colonists out of an entire colony for more than a decade?',
+            options: [
+              'The Powhatan attack led by Opechancanough in Virginia in 1622',
+              'The Pueblo Revolt led by Popé in New Mexico in 1680',
+              'The Pequot War fought by the Pequot in Connecticut in 1636',
+              'The Yamasee War fought by the Yamasee in Carolina in 1715'
+            ],
+            correctAnswer: 1,
+            explanation: 'Pueblo peoples expelled the Spanish from New Mexico in 1680, and Spain did not return until 1692. The Powhatan attacks, the Pequot War and the Yamasee War inflicted heavy losses but never drove the English out of their colonies.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcol7-content-2',
+      type: 'text' as const,
+      content: `
 ## CCOT Framework (Colonial Conflict 1607–1754)
 
 | Continuity | Change |
@@ -83,22 +108,11 @@ export const apushColonialSocietyConflictsPart7Data = {
       `
     },
     {
-      id: 'apushcol7-quiz',
+      id: 'apushcol7-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — High-Yield Recall** 🎯`,
       exercise: {
         questions: [
-          {
-            question: 'Which conflict drove European colonists out of an entire colony for more than a decade?',
-            options: [
-              'The Powhatan attack led by Opechancanough in Virginia in 1622',
-              'The Pueblo Revolt led by Popé in New Mexico in 1680',
-              'The Pequot War fought by the Pequot in Connecticut in 1636',
-              'The Yamasee War fought by the Yamasee in Carolina in 1715'
-            ],
-            correctAnswer: 1,
-            explanation: 'Pueblo peoples expelled the Spanish from New Mexico in 1680, and Spain did not return until 1692. The Powhatan attacks, the Pequot War and the Yamasee War inflicted heavy losses but never drove the English out of their colonies.'
-          },
           {
             question: 'Which was the largest uprising of enslaved people in the British mainland colonies before the American Revolution?',
             options: [

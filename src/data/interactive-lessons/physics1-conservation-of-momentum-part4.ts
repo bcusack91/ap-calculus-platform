@@ -1,3 +1,5 @@
+import { twoDCollisionFig } from './physics1-figures'
+
 export const physics1ConservationOfMomentumPart4Data = {
   topicSlug: 'conservation-of-momentum',
   sections: [
@@ -48,6 +50,7 @@ On the AP Physics 1 exam, 2D momentum is treated semiquantitatively: you set up 
     {
       id: 'cm4-example',
       type: 'text' as const,
+      figure: twoDCollisionFig,
       content: `
 ## Example: 2D Collision
 
@@ -191,7 +194,7 @@ Ball A (2 kg) moves at 4 m/s in the $+x$ direction. Ball B (3 kg) moves at 3 m/s
       id: 'cm4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — 2D Conservation** ✅
+**Part Check: 2D Conservation** ✅
       `,
       exercise: {
         questions: [

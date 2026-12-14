@@ -38,9 +38,35 @@ Five basic tastes, two mechanisms:
 - Receptor family names: sweet and umami receptors are T1R pairs that share the T1R3 subunit (sweet = T1R2 + T1R3, umami = T1R1 + T1R3); bitter receptors are the T2R family.
 <!-- /yield -->
 
-Taste cells are modified epithelial cells (not neurons) in taste buds; all five tastes are detected across the whole tongue — the "tongue map" is a myth. The gustatory pathway DOES relay through the thalamus.
-
-### Pain Modulation
+Taste cells are modified epithelial cells (not neurons) in taste buds; all five tastes are detected across the whole tongue — the "tongue map" is a myth. The gustatory pathway DOES relay through the thalamus.`
+    },
+    {
+      id: 'sen4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Chemical Senses & Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which statement about the olfactory pathway is correct?`,
+            options: [`Olfactory signals relay through the lateral geniculate nucleus before reaching cortex`, `Olfactory neurons synapse in the bulb, bypassing the thalamus en route to cortex`, `Each olfactory receptor neuron expresses hundreds of different receptor types`, `Olfactory transduction uses mechanically gated ion channels in the cilia`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Olfaction is the lone thalamus-bypassing sense: receptor neurons synapse in the olfactory bulb, and information reaches olfactory/limbic cortex without a thalamic relay (the LGN is VISUAL). Each neuron expresses essentially ONE receptor type — the combinatorial code arises across neurons — and transduction is via GPCRs, not mechanogated channels.`
+          },
+          {
+            question: `A drug blocks all taste-cell GPCR signaling but leaves ion channels untouched. Which tastes remain detectable?`,
+            options: [`Sweet and umami`, `Bitter only`, `Salty and sour`, `None of the five`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Salty (direct Na+ entry) and sour (H+ acting on proton-sensitive channels) are ION-CHANNEL tastes and survive. Sweet, umami, and bitter are GPCR-mediated and are lost. The two-mechanism split is the single most tested gustation fact.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'sen4-intro-2',
+      type: 'text' as const,
+      content: `### Pain Modulation
 
 - **Gate control theory** (concept level): non-painful mechanosensory input (rubbing a bumped elbow) activates inhibitory interneurons in the spinal dorsal horn that dampen ascending pain transmission — touch "closes the gate" on pain
 - Descending pathways from the brain (endorphin/enkephalin systems) also suppress pain at the spinal level
@@ -59,6 +85,29 @@ Taste cells are modified epithelial cells (not neurons) in taste buds; all five 
 <!-- yield:low -->
 - The clinical test names: the Rinne test compares air vs. bone conduction in one ear; in the Weber test (fork on the midline of the skull), sound lateralizes TOWARD a conductively blocked ear, which loses competing background noise, and AWAY from an ear with sensorineural damage.
 <!-- /yield -->`
+    },
+    {
+      id: 'sen4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Pain Modulation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Rubbing the skin around a stubbed toe reduces the pain. Gate control theory explains this as:`,
+            options: [`Rubbing depletes stored neurotransmitter from nociceptor terminals`, `Mechanoreceptor activity destroys the local pain receptors`, `Touch input distracts the cortex, which stops attending to pain`, `Touch afferents activate spinal inhibitory interneurons`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `The gate is in the SPINAL dorsal horn: large-fiber touch input drives inhibitory interneurons that dampen the pain-projection neurons — a circuit-level interaction, not transmitter depletion, receptor damage, or a purely cortical attention effect (descending modulation exists too, but gate control is the spinal mechanism).`
+          },
+          {
+            question: `A patient with profound hearing loss from destroyed cochlear hair cells (but an intact auditory nerve) would be best helped by a cochlear implant rather than a hearing aid because the implant:`,
+            options: [`Stimulates spiral ganglion neurons electrically`, `Amplifies sound enough to activate the remaining hair cells`, `Regenerates hair cells by delivering growth factors`, `Transmits sound through the skull by bone conduction`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `With hair cells gone, NO amount of amplification (hearing aid) or bone conduction can produce transduction — the transducers are dead. The implant substitutes for them, exciting the surviving nerve fibers along the tonotopic map so high-frequency electrodes stimulate basal positions. It exploits labeled lines; it does not repair biology.`
+          }
+        ]
+      }
     },
     {
       id: 'sen4-worked',
@@ -83,9 +132,35 @@ Taste cells are modified epithelial cells (not neurons) in taste buds; all five 
 
 **(b) Bitter.** Yes. Bitter avoidance is INTACT because bitter receptors are a separate GPCR family.
 
-**(c) Salty and sour.** Yes. They use ion channels, not GPCRs at all. Losing two tastes while three persist is the signature of a shared-subunit knockout.
-
-**Problem 3.** Mice lacking a heat- and capsaicin-gated cation channel in nociceptor endings are placed on a 50 degrees C hotplate, given capsaicin, and tested for smell, taste and light touch.
+**(c) Salty and sour.** Yes. They use ion channels, not GPCRs at all. Losing two tastes while three persist is the signature of a shared-subunit knockout.`
+    },
+    {
+      id: 'sen4-quiz1-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: A Knockout Passage Across Two Senses** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `During cardiac ischemia, patients often feel pain in the left arm and jaw rather than the heart. The best explanation is that:`,
+            options: [`Cardiac nociceptors physically extend into the arm`, `Visceral and somatic afferents converge on shared spinal neurons`, `The heart lacks nociceptors, so arm receptors respond instead`, `Ischemia lowers the threshold of all nociceptors equally`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Referred pain is a convergence problem: cardiac afferents enter the same spinal segments as afferents from the left arm/jaw dermatomes, and the brain — accustomed to somatic input from those neurons — mislocalizes the pain. Cardiac nociceptors exist and stay in the heart; arm receptors are not responding in their place, and no diffuse threshold change is required.`
+          },
+          {
+            question: `Mice lack the G protein alpha subunit that is expressed only in olfactory receptor neurons. Which result is expected?`,
+            options: [`They lose smell and sweet taste but still avoid bitter quinine`, `They find buried food normally, since odorants open ion channels`, `They fail to find buried food but still avoid bitter quinine`, `They lose smell and also withdraw slowly from a hot plate`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Odorant receptors are GPCRs, so without their G protein odorant binding cannot be transduced and the mice become anosmic. Taste cells use different G proteins and nociception is unrelated, so bitter avoidance and hot-plate withdrawal stay normal. The deficit is specific to the pathway that uses the missing protein.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'sen4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Mice lacking a heat- and capsaicin-gated cation channel in nociceptor endings are placed on a 50 degrees C hotplate, given capsaicin, and tested for smell, taste and light touch.
 
 - **(a)** How do they respond to the hotplate?
 - **(b)** How do they respond to capsaicin?
@@ -103,50 +178,6 @@ Taste cells are modified epithelial cells (not neurons) in taste buds; all five 
 <!-- yield:low -->
 - The real proteins: Problem 1's missing subunit is Galpha-olf, Problem 2's is T1R3, and Problem 3's channel is TRPV1.
 <!-- /yield -->`
-    },
-    {
-      id: 'sen4-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Chemical Senses & Integration** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `Which statement about the olfactory pathway is correct?`,
-            options: [`Olfactory signals relay through the lateral geniculate nucleus before reaching cortex`, `Olfactory neurons synapse in the bulb, bypassing the thalamus en route to cortex`, `Each olfactory receptor neuron expresses hundreds of different receptor types`, `Olfactory transduction uses mechanically gated ion channels in the cilia`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Olfaction is the lone thalamus-bypassing sense: receptor neurons synapse in the olfactory bulb, and information reaches olfactory/limbic cortex without a thalamic relay (the LGN is VISUAL). Each neuron expresses essentially ONE receptor type — the combinatorial code arises across neurons — and transduction is via GPCRs, not mechanogated channels.`
-          },
-          {
-            question: `A drug blocks all taste-cell GPCR signaling but leaves ion channels untouched. Which tastes remain detectable?`,
-            options: [`Sweet and umami`, `Bitter only`, `Salty and sour`, `None of the five`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Salty (direct Na+ entry) and sour (H+ acting on proton-sensitive channels) are ION-CHANNEL tastes and survive. Sweet, umami, and bitter are GPCR-mediated and are lost. The two-mechanism split is the single most tested gustation fact.`
-          },
-          {
-            question: `Rubbing the skin around a stubbed toe reduces the pain. Gate control theory explains this as:`,
-            options: [`Rubbing depletes stored neurotransmitter from nociceptor terminals`, `Mechanoreceptor activity destroys the local pain receptors`, `Touch input distracts the cortex, which stops attending to pain`, `Touch afferents activate spinal inhibitory interneurons`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `The gate is in the SPINAL dorsal horn: large-fiber touch input drives inhibitory interneurons that dampen the pain-projection neurons — a circuit-level interaction, not transmitter depletion, receptor damage, or a purely cortical attention effect (descending modulation exists too, but gate control is the spinal mechanism).`
-          },
-          {
-            question: `A patient with profound hearing loss from destroyed cochlear hair cells (but an intact auditory nerve) would be best helped by a cochlear implant rather than a hearing aid because the implant:`,
-            options: [`Stimulates spiral ganglion neurons electrically`, `Amplifies sound enough to activate the remaining hair cells`, `Regenerates hair cells by delivering growth factors`, `Transmits sound through the skull by bone conduction`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `With hair cells gone, NO amount of amplification (hearing aid) or bone conduction can produce transduction — the transducers are dead. The implant substitutes for them, exciting the surviving nerve fibers along the tonotopic map so high-frequency electrodes stimulate basal positions. It exploits labeled lines; it does not repair biology.`
-          },
-          {
-            question: `During cardiac ischemia, patients often feel pain in the left arm and jaw rather than the heart. The best explanation is that:`,
-            options: [`Cardiac nociceptors physically extend into the arm`, `Visceral and somatic afferents converge on shared spinal neurons`, `The heart lacks nociceptors, so arm receptors respond instead`, `Ischemia lowers the threshold of all nociceptors equally`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Referred pain is a convergence problem: cardiac afferents enter the same spinal segments as afferents from the left arm/jaw dermatomes, and the brain — accustomed to somatic input from those neurons — mislocalizes the pain. Cardiac nociceptors exist and stay in the heart; arm receptors are not responding in their place, and no diffuse threshold change is required.`
-          }
-        ]
-      }
     },
     {
       id: 'sen4-summary',

@@ -1,9 +1,12 @@
+import { radianArcFig } from './physics1-figures'
+
 export const physCRotationPart1Data = {
   topicSlug: "rotational-dynamics-physics-c",
   sections: [
     {
       id: 'physicsc-rotational-dynamics-p1-intro',
       type: 'text' as const,
+      figure: radianArcFig,
       content: `
 # ⚛️ Angular Kinematics
 
@@ -27,7 +30,7 @@ For constant $\\alpha$:
       content: `
 ## Worked Example
 
-**A wheel accelerates from rest at $\\alpha = 4$ $rad/s^{2}$. Find $\\omega$ at $t = 3$ s.**
+**A wheel accelerates from rest at $\\alpha = 4$ $\\text{rad/s}^{2}$. Find $\\omega$ at $t = 3$ s.**
 
 $\\omega = \\omega_0 + \\alpha t = 0 + 4(3) = 12$ rad/s ✅
     
@@ -61,11 +64,11 @@ $\\omega = \\omega_0 + \\alpha t = 0 + 4(3) = 12$ rad/s ✅
       content: `
 **Angular Kinematics** 🧮
 
-1) A wheel starts from rest with $\\alpha = 4$ $rad/s^{2}$. Angular velocity (rad/s) at $t = 3$ s?
+1) A wheel starts from rest with $\\alpha = 4$ $\\text{rad/s}^{2}$. Angular velocity (rad/s) at $t = 3$ s?
 
 2) Same wheel: angular displacement (rad) in 3 s?
 
-3) A wheel has $\\omega_0 = 2$ rad/s, $\\alpha = 4$ $rad/s^{2}$. Find $\\omega$ (rad/s) at $t = 2$ s.
+3) A wheel has $\\omega_0 = 2$ rad/s, $\\alpha = 4$ $\\text{rad/s}^{2}$. Find $\\omega$ (rad/s) at $t = 2$ s.
     
     `,
       exercise: {

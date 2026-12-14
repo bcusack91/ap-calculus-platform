@@ -1,8 +1,11 @@
+import { tVersusZFig } from './stats-figures'
+
 export const apStatsMeansInfPart1Data = {
   topicSlug: 'means-inference-apstats',
   sections: [
     {
       id: 'meansinference-p1-intro',
+      figure: tVersusZFig,
       type: 'text' as const,
       content: `# 📊 Inference for Means
 

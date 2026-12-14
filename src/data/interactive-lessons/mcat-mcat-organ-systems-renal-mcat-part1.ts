@@ -25,9 +25,35 @@ Far more than "making urine": regulation of **volume and blood pressure**, **osm
 | Collecting duct | Cortex → deep medulla | Hormone-controlled water and Na$^+$/K$^+$ final decisions |
 
 - **Juxtamedullary nephrons** (long loops, deep into the medulla) build the concentration gradient; cortical nephrons (most of them) have short loops.
-- A double capillary bed — a **portal system**: afferent arteriole → **glomerulus** → **efferent arteriole** → peritubular capillaries/**vasa recta**. Two arterioles bracketing the glomerulus is what makes its pressure adjustable.
-
-### Filtration — A Starling Problem at High Pressure
+- A double capillary bed — a **portal system**: afferent arteriole → **glomerulus** → **efferent arteriole** → peritubular capillaries/**vasa recta**. Two arterioles bracketing the glomerulus is what makes its pressure adjustable.`
+    },
+    {
+      id: 'ren1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Nephron & Filtration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Blood in the renal circulation passes through two capillary beds in series. The vessel connecting them is:`,
+            options: [`The efferent arteriole, leading to the peritubular capillaries`, `The renal vein, which redistributes glomerular blood to the tubules`, `The afferent arteriole, which supplies both beds simultaneously`, `The vasa recta, linking the glomerulus directly to the loop of Henle`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The renal portal arrangement runs afferent arteriole → glomerulus → EFFERENT ARTERIOLE → peritubular capillaries (and vasa recta for juxtamedullary nephrons): the efferent arteriole drains the glomerulus and feeds the second bed. An arteriole downstream of a capillary bed is rare and is exactly what keeps glomerular pressure high and adjustable. The vasa recta are part of the second bed, not the connector, and the renal vein drains the kidney after both beds.`
+          },
+          {
+            question: `A patient with failing kidneys develops anemia even though their bone marrow is healthy. Which lost kidney function best explains the anemia?`,
+            options: [`Release of renin, which signals marrow to make red cells`, `Activation of vitamin D, which builds new hemoglobin`, `Excretion of urea, which would otherwise lyse red cells`, `Secretion of erythropoietin, the red-cell hormone`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `The kidney secretes erythropoietin (EPO), the hormone that stimulates red-cell production, so failing kidneys cause anemia even with healthy marrow. Renin regulates blood pressure, and vitamin D activation concerns calcium, not hemoglobin. Retained urea is a waste problem, not the reason red-cell production falls.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ren1-intro-2',
+      type: 'text' as const,
+      content: `### Filtration — A Starling Problem at High Pressure
 
 The filtration barrier has three layers: **fenestrated endothelium** → **basement membrane** (negatively charged) → **podocyte slit diaphragms**. It filters by **size and charge**: water, ions, glucose, amino acids, urea pass; cells and plasma proteins (albumin — large AND negative) stay.
 
@@ -72,9 +98,35 @@ Every renal question is one of these four words. Reabsorption = tubule → blood
 
 **(c) Back to baseline.** Inflow falls, glomerular pressure normalizes and GFR returns toward baseline. The myogenic stretch response of the afferent wall acts in the same direction, faster.
 
-**(d) Classify the loop.** Sensor = macula densa; effector = afferent arteriole; defended variable = GFR, with NaCl delivery as its proxy. It is a textbook negative-feedback loop.
-
-**Problem 2.** Plasma glucose is 90 mg/dL (0.9 mg/mL) and GFR is 125 mL/min.
+**(d) Classify the loop.** Sensor = macula densa; effector = afferent arteriole; defended variable = GFR, with NaCl delivery as its proxy. It is a textbook negative-feedback loop.`
+    },
+    {
+      id: 'ren1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Examples: Filtration Logic** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A toxin selectively destroys podocytes and strips the negative charge from the glomerular basement membrane. The most likely urinary finding is:`,
+            options: [`Large amounts of glucose and amino acids in the urine`, `Many red and white blood cells in the urine`, `Large amounts of albumin in the urine`, `Markedly elevated urea concentration in the urine`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The barrier excludes albumin by BOTH size (podocyte slit diaphragms) and charge (the anionic basement membrane repels negatively charged albumin). Damaging both lets albumin through — proteinuria, the hallmark of glomerular injury (nephrotic syndrome). Glucose, amino acids and urea are freely filtered normally (the intact PCT still reclaims all the glucose and amino acids), and cells require far grosser structural damage to pass.`
+          },
+          {
+            question: `Compared with plasma, the fluid in Bowman's space of a healthy nephron contains:`,
+            options: [`Similar concentrations of all solutes including proteins`, `Similar concentrations of glucose and sodium, but almost no protein`, `No glucose, because it is reabsorbed during filtration`, `A higher concentration of urea, because urea is secreted at the glomerulus`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Filtration is passive bulk flow through a size/charge sieve: small solutes (glucose, Na$^+$, urea, amino acids) pass at plasma concentrations, while proteins and cells are retained. Glucose reabsorption happens LATER, in the PCT — not during filtration — and nothing is secreted at the glomerulus itself.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ren1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Plasma glucose is 90 mg/dL (0.9 mg/mL) and GFR is 125 mL/min.
 
 - **(a)** How much glucose is filtered per minute?
 - **(b)** How much glucose appears in normal urine?
@@ -98,36 +150,6 @@ Every renal question is one of these four words. Reabsorption = tubule → blood
 <!-- yield:low -->
 - The macula densa's paracrine signal to the afferent arteriole is adenosine (derived from released ATP).
 <!-- /yield -->`
-    },
-    {
-      id: 'ren1-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Nephron & Filtration** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A toxin selectively destroys podocytes and strips the negative charge from the glomerular basement membrane. The most likely urinary finding is:`,
-            options: [`Large amounts of glucose and amino acids in the urine`, `Many red and white blood cells in the urine`, `Large amounts of albumin in the urine`, `Markedly elevated urea concentration in the urine`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The barrier excludes albumin by BOTH size (podocyte slit diaphragms) and charge (the anionic basement membrane repels negatively charged albumin). Damaging both lets albumin through — proteinuria, the hallmark of glomerular injury (nephrotic syndrome). Glucose, amino acids and urea are freely filtered normally (the intact PCT still reclaims all the glucose and amino acids), and cells require far grosser structural damage to pass.`
-          },
-          {
-            question: `Blood in the renal circulation passes through two capillary beds in series. The vessel connecting them is:`,
-            options: [`The efferent arteriole, leading to the peritubular capillaries`, `The renal vein, which redistributes glomerular blood to the tubules`, `The afferent arteriole, which supplies both beds simultaneously`, `The vasa recta, linking the glomerulus directly to the loop of Henle`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The renal portal arrangement runs afferent arteriole → glomerulus → EFFERENT ARTERIOLE → peritubular capillaries (and vasa recta for juxtamedullary nephrons): the efferent arteriole drains the glomerulus and feeds the second bed. An arteriole downstream of a capillary bed is rare and is exactly what keeps glomerular pressure high and adjustable. The vasa recta are part of the second bed, not the connector, and the renal vein drains the kidney after both beds.`
-          },
-          {
-            question: `Compared with plasma, the fluid in Bowman's space of a healthy nephron contains:`,
-            options: [`Similar concentrations of all solutes including proteins`, `Similar concentrations of glucose and sodium, but almost no protein`, `No glucose, because it is reabsorbed during filtration`, `A higher concentration of urea, because urea is secreted at the glomerulus`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Filtration is passive bulk flow through a size/charge sieve: small solutes (glucose, Na$^+$, urea, amino acids) pass at plasma concentrations, while proteins and cells are retained. Glucose reabsorption happens LATER, in the PCT — not during filtration — and nothing is secreted at the glomerulus itself.`
-          }
-        ]
-      }
     },
     {
       id: 'ren1-summary',

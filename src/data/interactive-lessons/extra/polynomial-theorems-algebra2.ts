@@ -638,7 +638,7 @@ These let you **sanity-check** your roots without fully multiplying out — or e
       {
         id: 'pt5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

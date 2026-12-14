@@ -29,7 +29,12 @@ export const englangClaimsEvidenceReadingPart6Data = {
 ## 📖 The Passage: Du Bois, "Of Mr. Booker T. Washington and Others," 1903
 
 **Situation:** W. E. B. Du Bois, a Harvard-trained historian and sociologist, published this essay as the third chapter of *The Souls of Black Folk* (1903). Booker T. Washington, founder of the Tuskegee Institute, was then the most influential Black leader in the United States. In an 1895 address in Atlanta he had urged Black Southerners to focus on industrial training and economic progress rather than on political agitation. Du Bois's audience included white and Black readers, many of whom admired Washington.
-
+`
+    },
+    {
+      id: 'englangc6-passage-2',
+      type: 'text' as const,
+      content: `
 **A note on language:** Du Bois uses the word *Negro*, standard in 1903, and British spellings such as *programme* and *criticise*. The passage is quoted as published.
 
 > **[1]** Easily the most striking thing in the history of the American Negro since 1876 is the ascendancy of Mr. Booker T. Washington. It began at the time when war memories and ideals were rapidly passing; a day of astonishing commercial development was dawning; a sense of doubt and hesitation overtook the freedmen's sons, -- then it was that his leading began.
@@ -181,7 +186,12 @@ export const englangClaimsEvidenceReadingPart6Data = {
 **Student thesis (Row A, 1 point):** *Writing for readers who revere Washington, Du Bois first honors his rise and promises a courteous critique, then lets the record of what conciliation has cost speak for him, so that his final "emphatic No" sounds less like an attack on a man than a conclusion forced by history.*
 
 The thesis earns Row A because it is **defensible**, it **analyzes choices** rather than summarizing, and it names the **purpose** and **audience** the choices serve. It also previews the line of reasoning: honor, then evidence, then conclusion.
-
+`
+    },
+    {
+      id: 'englangc6-model-2',
+      type: 'text' as const,
+      content: `
 ### Student Model: Row B, 4 level
 
 > **(1)** Having earned his readers' patience, Du Bois lets the evidence carry the criticism by turning a question into a ledger. **(2)** He asks what "the return" has been for Washington's "tender of the palm-branch," and the answer arrives as a numbered list: disfranchisement, "a distinct status of civil inferiority," and "the steady withdrawal of aid" from higher education. **(3)** The image of the palm branch casts Washington's program as a peace offering, so the list reads as the other side's reply, and each item takes back one of the very things Washington asked Black Americans to give up: political power, civil rights and higher education. **(4)** Numbering the losses makes them look like entries in an account rather than complaints, which suits readers who might dismiss an angry critic but cannot dismiss a record. **(5)** Du Bois then refuses to overstate his case, admitting these were "not, to be sure, direct results" of Washington's teaching, and that restraint is strategic: by conceding what an admirer would object to, he makes his remaining charge, that the program "helped their speedier accomplishment," harder to reject. **(6)** The ledger leaves readers to draw the conclusion Du Bois will soon state outright: conciliation has been answered with loss.
@@ -194,7 +204,34 @@ The thesis earns Row A because it is **defensible**, it **analyzes choices** rat
 | 4 | Commentary tied to audience | Explains **why** this form suits readers who admire Washington |
 | 5 | Evidence and commentary | Analyzes the qualification as a strategic choice, not a weakness |
 | 6 | Link to line of reasoning | Connects the paragraph to the "emphatic No" the thesis promised |
-
+`
+    },
+    {
+      id: 'englangc6-model-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Sentence 3 of the student model goes beyond paraphrase chiefly because it`,
+            options: [
+              `explains why readers who admire Washington would accept a ledger`,
+              `shows how the palm-branch image makes each loss a reply to an offer`,
+              `links the paragraph to the "emphatic No" promised in the thesis`,
+              `restates each item of the numbered list in the student's own words`
+            ],
+            correctAnswer: 1,
+            explanation: `Sentence 3 connects the "palm-branch" image to the list, so each loss reads as the other side's answer to what Washington gave up; that is commentary, not summary. Explaining why the ledger suits Washington's admirers is the work of sentence 4, not sentence 3.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangc6-model-3',
+      type: 'text' as const,
+      content: `
 ### What Row B Rewards Here
 
 The paragraph does not stop at naming devices ("Du Bois uses a list"). Every piece of evidence is followed by an explanation of what it does **for this audience**. That consistent commentary is the difference between a 3 and a 4.

@@ -4,7 +4,7 @@ export const chemSolubilityKspPart4Data = {
     {
       id: 'sk4-intro',
       type: 'text' as const,
-      content: `# 💎 Predicting Precipitation — Q vs K_sp
+      content: `# 💎 Predicting Precipitation — Q vs $K_{\\text{sp}}$
 
 **Part 4 of 7 — Will a Precipitate Form?**
 
@@ -14,8 +14,8 @@ export const chemSolubilityKspPart4Data = {
 
 | Section |
 |---------|
-| ⚛️ The Ion Product, Q_sp |
-| Comparing Q_sp to K_sp |
+| ⚛️ The Ion Product, $Q_{\\text{sp}}$ |
+| Comparing $Q_{\\text{sp}}$ to $K_{\\text{sp}}$ |
 | Key Steps |
 | 📌 Don't Forget Dilution! |
 
@@ -32,7 +32,7 @@ export const chemSolubilityKspPart4Data = {
       id: 'sk4-qsp',
       type: 'text' as const,
       content: `
-## ⚛️ The Ion Product, Q_sp
+## ⚛️ The Ion Product, $Q_{\\text{sp}}$
 
 $Q_{sp}$ is calculated exactly like $K_{sp}$, but using the **actual** (non-equilibrium) ion concentrations in solution:
 
@@ -41,7 +41,7 @@ $$\\boxed{Q_{sp} = [\\text{M}^{n+}]^a_{\\text{actual}}[\\text{X}^{m-}]^b_{\\text
 
 ---
 
-### Comparing Q_sp to K_sp
+### Comparing $Q_{\\text{sp}}$ to $K_{\\text{sp}}$
 
 | Condition | Meaning | Result |
 |-----------|---------|--------|
@@ -88,7 +88,7 @@ $[\\text{Pb}^{2+}] = \\frac{0.0020 \\times 50.0}{100.0} = 0.0010$ M
 
 $[\\text{Cl}^-] = \\frac{0.0040 \\times 50.0}{100.0} = 0.0020$ M
 
-**Step 2: Calculate Q_sp**
+**Step 2: Calculate $Q_{\\text{sp}}$**
 
 $Q_{sp} = [\\text{Pb}^{2+}][\\text{Cl}^-]^2 = (0.0010)(0.0020)^2 = (0.0010)(4.0 \\times 10^{-6}) = 4.0 \\times 10^{-9}$
 
@@ -167,27 +167,27 @@ $K_{sp}(\\text{AgCl}) = 1.8 \\times 10^{-10}$
       exercise: {
         dropdowns: [
           {
-            label: 'Q_sp is calculated using',
-            options: ['equilibrium concentrations', 'actual ion concentrations in solution', 'the mass of solid initially added', 'the K_sp value itself']
+            label: '$Q_{\\text{sp}}$ is calculated using',
+            options: ['equilibrium concentrations', 'actual ion concentrations in solution', 'the mass of solid initially added', 'the $K_{\\text{sp}}$ value itself']
           },
           {
             label: 'When mixing solutions, you must account for',
             options: ['the temperature change on mixing', 'dilution of both solutions', 'the molar masses of the salts', 'the color of the precipitate']
           },
           {
-            label: 'If Q_sp < K_sp, the solution is',
+            label: 'If $Q_{\\text{sp}}$ < $K_{\\text{sp}}$, the solution is',
             options: ['supersaturated — a precipitate forms', 'unsaturated — more can dissolve', 'at equilibrium with the solid', 'saturated — no more can dissolve']
           },
           {
             label: 'Precipitation continues until',
-            options: ['all solid is gone', 'Q_sp = K_sp', 'Q_sp = 0', 'all ions are removed']
+            options: ['all solid is gone', '$Q_{\\text{sp}}$ = $K_{\\text{sp}}$', '$Q_{\\text{sp}}$ = 0', 'all ions are removed']
           }
         ],
         correctAnswers: [
           'actual ion concentrations in solution',
           'dilution of both solutions',
           'unsaturated — more can dissolve',
-          'Q_sp = K_sp'
+          '$Q_{\\text{sp}}$ = $K_{\\text{sp}}$'
         ],
         hint1: '$Q_{sp}$ uses the actual (current) concentrations, not equilibrium values.',
         hint2: 'Total volume increases when you mix, diluting both solutions.',
@@ -199,7 +199,7 @@ $K_{sp}(\\text{AgCl}) = 1.8 \\times 10^{-10}$
       id: 'sk4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Precipitation** ✅
+**Part Check: Precipitation** ✅
       `,
       exercise: {
         questions: [

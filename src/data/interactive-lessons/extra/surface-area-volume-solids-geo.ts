@@ -664,7 +664,7 @@ A grain silo is a cylinder ($r=4$, $h=12$) with a cone roof ($r=4$, $h=3$). You 
       {
         id: 'savs5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

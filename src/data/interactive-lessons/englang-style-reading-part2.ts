@@ -131,7 +131,12 @@ Many tones combine two attitudes: **amused but affectionate**, **critical yet sy
 > We are now in the mountains and they are in us, kindling enthusiasm, making every nerve quiver, filling every pore and cell of us. Our flesh-and-bone tabernacle seems transparent as glass to the beauty about us, as if truly an inseparable part of it, thrilling with the air and trees, streams and rocks, in the waves of the sun,—a part of all nature, neither old nor young, sick nor well, but immortal. Just now I can hardly conceive of any bodily condition dependent on food or breath any more than the ground or the sky. How glorious a conversion, so complete and wholesome it is, scarce memory enough of old bondage days left as a standpoint to view it from! In this newness of life we seem to have been so always.
 >
 > — John Muir, *My First Summer in the Sierra* (1911), entry for June 6
-
+`
+    },
+    {
+      id: 'englangs2-muir1-2',
+      type: 'text' as const,
+      content: `
 ### How the Choices Add Up
 
 | Choice | Example | Contribution to tone |
@@ -144,6 +149,28 @@ Many tones combine two attitudes: **amused but affectionate**, **critical yet sy
 
 **Tone:** exuberant and reverent. The joy is intense (exuberant), and the vocabulary of worship gives it the weight of awe (reverent). Neither word alone captures it; together they do.
 `
+    },
+    {
+      id: 'englangs2-muir1-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The phrase "neither old nor young, sick nor well, but immortal" contributes to the passage chiefly by`,
+            options: [
+              `admitting that driving the sheep has left Muir worn out and ill`,
+              `contrasting the writer's own youth with the age of the mountains`,
+              `raising doubt about whether the rapture he feels can truly last`,
+              `suggesting the mountains have lifted Muir past bodily limits`
+            ],
+            correctAnswer: 3,
+            explanation: `The paired opposites cancel the ordinary states of a body, and the next sentence confirms that he can hardly imagine depending on "food or breath." The phrase expresses certainty, not doubt; the passage ends with "we seem to have been so always."`
+          }
+        ]
+      }
     },
     {
       id: 'englangs2-muir2',
@@ -160,7 +187,12 @@ One day later, Muir turns from the mountains to the man hired to tend the flock.
 > Of all Nature's voices baa is about all he hears. Even the howls and ki-yis of coyotes might be blessings if well heard, but he hears them only through a blur of mutton and wool, and they do him no good.
 >
 > — John Muir, *My First Summer in the Sierra* (1911), entry for June 7
-
+`
+    },
+    {
+      id: 'englangs2-muir2-2',
+      type: 'text' as const,
+      content: `
 ### Same Writer, Different Tone
 
 | Feature | June 6 | June 7 |

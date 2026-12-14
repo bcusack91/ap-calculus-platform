@@ -16,9 +16,12 @@ Real MCAT questions rarely hand you one clean spectrum. They combine fragments o
 - **2. IR for functional groups.** Carbonyl? Broad O-H? N-H spikes? Nitrile? Partition the formula into fragments.
 - **3. $^1H$ NMR for the carbon skeleton.** Scale integrations to the formula, spot signature patterns (ethyl, isopropyl, para-aromatic); shifts place fragments next to O, N or C=O.
 - **4. $^{13}C$ / symmetry check.** Signal count vs carbon count flags symmetry.
-- **5. Assemble and verify.** Every atom, degree of unsaturation and spectral feature must be accounted for; one contradiction kills a candidate.
-
-### Confirming a Reaction Happened
+- **5. Assemble and verify.** Every atom, degree of unsaturation and spectral feature must be accounted for; one contradiction kills a candidate.`
+    },
+    {
+      id: 'spect4-intro-2',
+      type: 'text' as const,
+      content: `### Confirming a Reaction Happened
 
 Passages love "which spectral change confirms the product?" Answer with the band or signal that **changes**:
 
@@ -52,25 +55,11 @@ Passages love "which spectral change confirms the product?" Answer with the band
       exercise: {
         questions: [
           {
-            question: `A student oxidizes benzyl alcohol with PCC and wants to confirm benzaldehyde formed. Which IR observation is most conclusive?`,
-            options: [`No O-H band; new bands at ~1705 and ~2720/2850`, `O-H band still present; new band at 1000-1300`, `Aromatic C-H above 3000 persists; fingerprint pattern changes`, `A sharp new band near 2250`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Confirmation requires the features that CHANGE: the broad alcohol O-H (3200-3550) must vanish and the aldehyde signature (conjugated C=O near 1705 plus the weak aldehydic C-H pair at 2720/2850) must appear. A persisting O-H means alcohol remains, and a strong 1000-1300 C-O stretch belongs to the alcohol starting material rather than the aldehyde. Aromatic C-H persists in both compounds, the fingerprint region is never interpreted band-by-band, and a sharp band near 2250 would signal a nitrile, not an aldehyde.`
-          },
-          {
             question: `Which pair of compounds CANNOT be distinguished by any routine spectroscopic method (IR, NMR, UV-Vis, MS)?`,
             options: [`Cis- and trans-2-butene`, `(R)- and (S)-2-butanol`, `Butanal and 2-butanone`, `1-Chloropropane and 1-bromopropane`],
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Enantiomers have identical physical properties in an achiral environment — identical spectra by every routine method. They differ only in optical rotation or when placed in a chiral environment. Cis/trans alkenes are diastereomers (distinguishable by NMR), the aldehyde/ketone pair differs in IR and NMR, and the halides differ in MS isotope patterns and mass.`
-          },
-          {
-            question: `An unknown has $M^{+}$ = 88, IR shows strong 1740 and 1200 bands with no O-H, and the 1H NMR shows a 3H singlet at 3.7 ppm. The compound class and one structural detail are:`,
-            options: [`A carboxylic acid with a methyl group on the alpha carbon`, `A ketone with a methyl group on the carbonyl carbon`, `An ester with a methyl group on the ester oxygen`, `An ether with a methyl group bonded to the oxygen`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `C=O at 1740 + strong C-O + no O-H = ester. A 3H singlet at 3.7 ppm is a methyl on oxygen (O-CH3) with no neighbors — a methyl ester. MW 88 fits methyl propanoate (C4H8O2). An acid would show the O-H smear; a methyl ketone would lack the strong C-O band and its CH3 would sit near 2.1, not 3.7; a simple ether has no C=O band at all.`
           },
           {
             question: `Two candidate structures for an unknown are 1-bromobutane and 2-bromo-2-methylpropane. The fastest spectroscopic discriminator is:`,
@@ -126,9 +115,35 @@ Passages love "which spectral change confirms the product?" Answer with the band
 
 **(d) Ranking.** From (a)-(c): **IR > MS > polarimetry**.
 
-**MCAT Strategy:** Before reaching for stereochemical tools, check whether the substrate is even chiral. Passage writers plant achiral substrates to punish reflexive "measure the rotation" answers.
-
-**Problem 3.** An unknown C8H8O shows C=O at 1685, aromatic signals at 7.4-7.9 (5H) and a 3H singlet at 2.6 ppm. A student concludes "amide, because the C=O is below 1700."
+**MCAT Strategy:** Before reaching for stereochemical tools, check whether the substrate is even chiral. Passage writers plant achiral substrates to punish reflexive "measure the rotation" answers.`
+    },
+    {
+      id: 'spect4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Full Elucidation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A student oxidizes benzyl alcohol with PCC and wants to confirm benzaldehyde formed. Which IR observation is most conclusive?`,
+            options: [`No O-H band; new bands at ~1705 and ~2720/2850`, `O-H band still present; new band at 1000-1300`, `Aromatic C-H above 3000 persists; fingerprint pattern changes`, `A sharp new band near 2250`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Confirmation requires the features that CHANGE: the broad alcohol O-H (3200-3550) must vanish and the aldehyde signature (conjugated C=O near 1705 plus the weak aldehydic C-H pair at 2720/2850) must appear. A persisting O-H means alcohol remains, and a strong 1000-1300 C-O stretch belongs to the alcohol starting material rather than the aldehyde. Aromatic C-H persists in both compounds, the fingerprint region is never interpreted band-by-band, and a sharp band near 2250 would signal a nitrile, not an aldehyde.`
+          },
+          {
+            question: `An unknown has $M^{+}$ = 88, IR shows strong 1740 and 1200 bands with no O-H, and the 1H NMR shows a 3H singlet at 3.7 ppm. The compound class and one structural detail are:`,
+            options: [`A carboxylic acid with a methyl group on the alpha carbon`, `A ketone with a methyl group on the carbonyl carbon`, `An ester with a methyl group on the ester oxygen`, `An ether with a methyl group bonded to the oxygen`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `C=O at 1740 + strong C-O + no O-H = ester. A 3H singlet at 3.7 ppm is a methyl on oxygen (O-CH3) with no neighbors — a methyl ester. MW 88 fits methyl propanoate (C4H8O2). An acid would show the O-H smear; a methyl ketone would lack the strong C-O band and its CH3 would sit near 2.1, not 3.7; a simple ether has no C=O band at all.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'spect4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** An unknown C8H8O shows C=O at 1685, aromatic signals at 7.4-7.9 (5H) and a 3H singlet at 2.6 ppm. A student concludes "amide, because the C=O is below 1700."
 
 - **(a)** What is wrong with the student's conclusion?
 - **(b)** How many degrees of unsaturation are there, and what uses them?

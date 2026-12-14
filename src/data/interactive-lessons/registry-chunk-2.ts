@@ -625,7 +625,7 @@ export const registryChunk2: Record<string, InteractiveTopicConfig> = {
     completionDestination: 'competitive',
     parts: [
       { title: 'L\u2019H\u00f4pital\u2019s Rule Review', loader: () => import('./calcbc-lhopitals-advanced-calcbc-part1').then(m => m.calcbcLHopPart1Data) },
-      { title: 'Indeterminate Forms 0·∞, ∞ − ∞, 1^∞, 0^0, ∞^0', loader: () => import('./calcbc-lhopitals-advanced-calcbc-part2').then(m => m.calcbcLHopPart2Data) },
+      { title: 'Indeterminate Forms 0·∞, ∞ − ∞, 1^∞, 0⁰, ∞⁰', loader: () => import('./calcbc-lhopitals-advanced-calcbc-part2').then(m => m.calcbcLHopPart2Data) },
       { title: 'Series, Improper Integrals, and Tricky Limits', loader: () => import('./calcbc-lhopitals-advanced-calcbc-part3').then(m => m.calcbcLHopPart3Data) },
       { title: 'When L\'Hôpital Fails or Is Misapplied', loader: () => import('./calcbc-lhopitals-advanced-calcbc-part4').then(m => m.calcbcLHopPart4Data) },
       { title: 'Maximizing Points', loader: () => import('./calcbc-lhopitals-advanced-calcbc-part5').then(m => m.calcbcLHopPart5Data) },

@@ -117,7 +117,7 @@ Variable acceleration problems are prone to algebra errors. Use **dimensional an
 
 ### Rules
 
-- $[a] = $ $m/s^{2}$
+- $[a] = $ $\\text{m/s}^{2}$
 - $[v] = $ m/s
 - $[x] = $ m
 - $[t] = $ s

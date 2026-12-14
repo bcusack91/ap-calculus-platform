@@ -30,9 +30,12 @@ Capacitors combine by rules that are the exact REVERSE of the resistor rules fro
 **Why series capacitors share charge.** The inner plates of neighboring capacitors are joined to each other and to nothing else, so that isolated metal stays neutral: $+Q$ on one inner plate forces $-Q$ on its partner. Every series capacitor carries the same $Q$, the voltages add ($V = Q/C_1 + Q/C_2$), and the reciprocal rule follows. Stacked gaps act like one wider gap, so capacitance falls.
 
 - **Shortcut, two in series:** $C_{\\text{eq}} = \\dfrac{C_1 C_2}{C_1 + C_2}$ ("product over sum", the resistor algebra applied to the opposite arrangement)
-- **Shortcut, $N$ identical capacitors:** $C/N$ in series, $NC$ in parallel
-
-### Worked Example — Series Capacitors Share Charge, Not Voltage
+- **Shortcut, $N$ identical capacitors:** $C/N$ in series, $NC$ in parallel`
+    },
+    {
+      id: 'ec3-intro-2',
+      type: 'text' as const,
+      content: `### Worked Example — Series Capacitors Share Charge, Not Voltage
 
 **Problem.** A $3.0\\;\\mu\\text{F}$ and a $6.0\\;\\mu\\text{F}$ capacitor are in series across a $12\\;\\text{V}$ battery.
 
@@ -99,9 +102,12 @@ The bridge between them: **a capacitor's voltage cannot change instantly**, beca
 1. Delete every capacitor branch (treat it as open).
 2. Solve the remaining resistor network with the tools from the *Circuits Part 2: Kirchhoff's Rules & Power* lesson.
 3. Find $V_C$ as the potential difference between the two points the capacitor connects. A resistor in series with the capacitor carries no current, so it drops no voltage and can be ignored.
-4. Then $Q = CV_C$ and $U = \\frac{1}{2}CV_C^2$.
-
-### The Time Constant
+4. Then $Q = CV_C$ and $U = \\frac{1}{2}CV_C^2$.`
+    },
+    {
+      id: 'ec3-dc-2',
+      type: 'text' as const,
+      content: `### The Time Constant
 
 How fast does a capacitor charge through a resistor? The scale is the **time constant**:
 
@@ -125,6 +131,29 @@ Intuition for $\\tau = RC$: a bigger $R$ lets less current flow to deliver the c
 <!-- yield:low -->
 - The time to reach half of the final charge (or to lose half while discharging) is about $0.69\\tau$.
 <!-- /yield -->`
+    },
+    {
+      id: 'ec3-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**DC Capacitor Circuits & the Time Constant** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In a simple pacemaker model, a capacitor charges through a resistor from a fixed battery; each time its voltage reaches a set threshold, it fires a pulse and resets. Which change would LENGTHEN the interval between pulses?`,
+            options: [`Increase the resistance in the charging path`, `Use a smaller timing capacitor`, `Increase the EMF of the charging battery`, `Add a second, identical capacitor in series`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The interval scales with $\\tau = RC$, so a larger $R$ slows charging and delays each threshold crossing. A smaller timing capacitor shortens $\\tau$, and so does adding an identical capacitor in series: two equal capacitors in series have half the capacitance, so $\\tau$ halves. A higher EMF does not change $\\tau$, but it makes the voltage climb toward a higher final value, so the fixed threshold is reached SOONER, which shortens the interval.`
+          },
+          {
+            question: `A battery charges an initially uncharged capacitor through a resistor. Which description matches a graph of the CURRENT in the circuit against time?`,
+            options: [`Rises quickly at first, then levels off at a maximum`, `Increases at a steady rate for as long as it charges`, `Starts at its maximum, then decays toward zero`, `Stays constant until the capacitor is fully charged`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `At $t = 0$ the empty capacitor acts like a wire, so the current starts at its largest value, $\\varepsilon/R$; as the capacitor's voltage builds and opposes the battery, the current dies away toward zero. "Rises and levels off" is the right shape for the capacitor's CHARGE or VOLTAGE, not its current. Neither quantity changes linearly or stays constant.`
+          }
+        ]
+      }
     },
     {
       id: 'ec3-worked',
@@ -154,9 +183,9 @@ $$I_0 = \\frac{12}{4.0} = 3.0\\;\\text{A}$$
 **(e) Charge and energy.** With $V_C = 8.0\\;\\text{V}$ from (d): $Q = CV_C = (5.0\\;\\mu\\text{F})(8.0\\;\\text{V}) = 40\\;\\mu\\text{C}$, and $U = \\frac{1}{2}(5.0 \\times 10^{-6})(8.0)^2 = 1.6 \\times 10^{-4}\\;\\text{J}$. The series resistor $R_3$ shapes HOW FAST the capacitor charges, not the final voltage it reaches.`
     },
     {
-      id: 'ec3-quiz2',
+      id: 'ec3-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**DC Capacitor Circuits & the Time Constant** 🎯`,
+      content: `**Quick check: Steady-State Voltage Across a Capacitor** 🎯`,
       exercise: {
         questions: [
           {
@@ -174,25 +203,11 @@ $$I_0 = \\frac{12}{4.0} = 3.0\\;\\text{A}$$
             explanation: `$\\tau = RC = (2.0 \\times 10^3)(5.0 \\times 10^{-5}) = 0.10\\;\\text{s}$, and "essentially full" takes about $5\\tau = 0.50\\;\\text{s}$. After only $0.10\\;\\text{s}$ (one time constant) the capacitor holds about 63% of its final charge. The value $100\\;\\text{s}$ comes from dropping the kilo and micro prefixes.`
           },
           {
-            question: `In a simple pacemaker model, a capacitor charges through a resistor from a fixed battery; each time its voltage reaches a set threshold, it fires a pulse and resets. Which change would LENGTHEN the interval between pulses?`,
-            options: [`Increase the resistance in the charging path`, `Use a smaller timing capacitor`, `Increase the EMF of the charging battery`, `Add a second, identical capacitor in series`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The interval scales with $\\tau = RC$, so a larger $R$ slows charging and delays each threshold crossing. A smaller timing capacitor shortens $\\tau$, and so does adding an identical capacitor in series: two equal capacitors in series have half the capacitance, so $\\tau$ halves. A higher EMF does not change $\\tau$, but it makes the voltage climb toward a higher final value, so the fixed threshold is reached SOONER, which shortens the interval.`
-          },
-          {
             question: `An ideal $10\\;\\text{V}$ battery, an open switch, a $5.0\\;\\Omega$ resistor and an uncharged capacitor are connected in series. Immediately after the switch closes, what are the current and the capacitor voltage?`,
             options: [`$I = 0$ and $V_C = 10\\;\\text{V}$`, `$I = 2\\;\\text{A}$ and $V_C = 0$`, `$I = 1\\;\\text{A}$ and $V_C = 5\\;\\text{V}$`, `$I = 2\\;\\text{A}$ and $V_C = 10\\;\\text{V}$`],
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `An uncharged capacitor has no voltage and cannot gain charge instantly, so at $t = 0$ it acts like a wire: the full $10\\;\\text{V}$ appears across the resistor and $I = 10/5.0 = 2\\;\\text{A}$. Splitting the voltage evenly between resistor and capacitor describes no particular moment. Zero current with $10\\;\\text{V}$ on the capacitor is the steady-state picture, reached only after several time constants.`
-          },
-          {
-            question: `A battery charges an initially uncharged capacitor through a resistor. Which description matches a graph of the CURRENT in the circuit against time?`,
-            options: [`Rises quickly at first, then levels off at a maximum`, `Increases at a steady rate for as long as it charges`, `Starts at its maximum, then decays toward zero`, `Stays constant until the capacitor is fully charged`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `At $t = 0$ the empty capacitor acts like a wire, so the current starts at its largest value, $\\varepsilon/R$; as the capacitor's voltage builds and opposes the battery, the current dies away toward zero. "Rises and levels off" is the right shape for the capacitor's CHARGE or VOLTAGE, not its current. Neither quantity changes linearly or stays constant.`
           }
         ]
       }

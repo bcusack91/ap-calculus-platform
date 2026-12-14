@@ -1,9 +1,12 @@
+import { parallelPlateFig } from './physicsc-em-figures'
+
 export const physCEMCapacitorsPart2Data = {
   topicSlug: "capacitors-dielectrics-physics-c-em",
   sections: [
     {
       id: 'physicsc-em-capacitors-p2-intro',
       type: 'text' as const,
+      figure: parallelPlateFig,
       content: `
 # ⚡ Parallel-Plate Capacitors
 

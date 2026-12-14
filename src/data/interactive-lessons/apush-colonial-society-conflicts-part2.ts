@@ -166,33 +166,64 @@ export const apushColonialSocietyConflictsPart2Data = {
 ## The Pueblo Revolt and Spanish Accommodation
 
 ### Causes
+
 - **Religious suppression:** Franciscan missionaries banned kachina dances, raided kivas and destroyed sacred objects.
 - **Labor and tribute:** Pueblo communities owed corn, cloth and labor to Spanish encomenderos, missions and officials.
 - **Drought, famine and raids:** In the 1660s and 1670s, crop failures and Apache raids devastated the Pueblos, and Spanish rule seemed to offer no protection.
 - **The 1675 crackdown:** Governor Juan Francisco Treviño arrested **47 Pueblo religious leaders**, hanged several and whipped others, including **Popé**, a Tewa leader from Ohkay Owingeh (San Juan Pueblo).
 
 ### The revolt (August 1680)
+
 Popé and other leaders coordinated a rising among Pueblos that spoke different languages and were spread over hundreds of miles. They killed about 400 colonists, including 21 Franciscan priests, besieged Santa Fe, and drove roughly 2,000 survivors south to El Paso.
 
 ### The return and the change
+
 Spanish forces under **Diego de Vargas** reconquered New Mexico beginning in **1692**. Afterward Spanish rule changed: officials **eased forced labor**, missionaries **tolerated some traditional practices**, and Spaniards and Pueblos became **allies against Apache and Comanche raiders**. CED KC 2.1 cites this as an example of Spanish **accommodation** after resistance.
 
 ---
-
+      `
+    },
+    {
+      id: 'apushcol2-pueblo-iroquois-2',
+      type: 'text' as const,
+      content: `
 ## Native Diplomacy: The Iroquois and the Southeast
 
 ### The Iroquois Confederacy
+
 - The **Five Nations** (Mohawk, Oneida, Onondaga, Cayuga and Seneca; the Tuscarora joined in the early 1720s) controlled the region between New France and the English colonies.
 - In the **Beaver Wars** of the mid-1600s, the Iroquois, armed through Dutch and later English trade, attacked rival nations to control the fur trade.
 - They allied with the English through the **Covenant Chain** (from 1677), then made peace with the French and their allies in the **Great Peace of Montreal (1701)**. From then until the 1750s, the Iroquois practiced **play-off diplomacy**, staying neutral and trading with both empires to protect their own independence.
 
 ### The Southeast: the Indian slave trade and the Yamasee War
+
 - From the 1670s, Carolina traders bought Native captives taken in raids by allied nations and sold them, many to the West Indies. Historians estimate that **tens of thousands** of Native people were enslaved this way by 1715.
 - The **Yamasee War (1715–1717)**: the Yamasee, Creek and other nations, angered by trader abuses, debts and slave raiding, attacked South Carolina and nearly destroyed it. Afterward the Native slave trade declined, and South Carolina relied even more on enslaved Africans.
 
 ### Pennsylvania: the Walking Purchase (1737)
+
 Even Quaker Pennsylvania, known for Penn's fair dealings with the **Lenape**, changed course. In 1737 Penn's sons used a disputed old deed that granted land "as far as a man can walk in a day and a half." They hired trained runners on a cleared path, who covered more than 60 miles, and the Lenape lost well over a million acres.
       `
+    },
+    {
+      id: 'apushcol2-pueblo-iroquois-2-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'From the Great Peace of Montreal (1701) until the 1750s, the Iroquois protected their independence mainly by',
+            options: [
+              'staying neutral and trading with both the French and the English',
+              'allying permanently with New France against the English colonies',
+              'selling most of their land to Pennsylvania in exchange for protection',
+              'joining the Yamasee and the Creek in a war against Carolina traders'
+            ],
+            correctAnswer: 0,
+            explanation: 'After making peace with the French in 1701 while keeping the Covenant Chain with the English, the Iroquois practiced play-off diplomacy, staying neutral and trading with both empires. They did not ally with one side, the Walking Purchase took Lenape (not Iroquois) land, and the Yamasee War was a Southeastern conflict.'
+          }
+        ]
+      }
     },
     {
       id: 'apushcol2-causation',

@@ -1,3 +1,5 @@
+import { capNetworkFig } from './physicsc-em-figures'
+
 export const physCEMCapacitorsPart6Data = {
   topicSlug: "capacitors-dielectrics-physics-c-em",
   sections: [
@@ -21,6 +23,7 @@ export const physCEMCapacitorsPart6Data = {
     {
       id: 'physicsc-em-capacitors-p6-worked',
       type: 'text' as const,
+      figure: capNetworkFig,
       content: `
 ## Worked Example
 

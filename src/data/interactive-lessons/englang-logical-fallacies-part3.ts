@@ -67,14 +67,6 @@ Lincoln's first sentence states the principle the rest of the note applies: a so
 | 3 | Interest: "if you make it your interest you have the right" | "if he can make it his interest he has the right to enslave you" | The rule reduces "right" to whatever a person wants, so it protects no one |
 
 The method is simple to describe: **accept the opponent's premise for the sake of argument, apply it consistently, and arrive at a conclusion the opponent must reject.** (Logicians call this reducing an argument to absurdity.) A rule that justifies far more than its user intends is said to **prove too much**.
-
-### Small Words Doing Large Work
-
-- **"Take care."** The two-word warning, repeated as "Take care again," treats the defender as someone about to walk into his own trap. The tone is calm, almost courteous, which makes the trap more effective.
-- **"You do not mean colour exactly?"** Lincoln voices the opponent's retreat as a question. Each paragraph shows the defender abandoning one rule for another, which itself suggests that the conclusion came first and the reasons were found afterward.
-- **"Very well."** The third paragraph drops "Take care." Lincoln simply grants the premise and reverses it in one sentence. The shortest paragraph answers the barest justification: once "right" means only interest, nothing is left to argue about.
-
-> 🔑 **AP Connection:** Lincoln never says "your argument is a fallacy." He shows that the defender's reasons, applied consistently, would endanger the defender himself. When you write about a passage that tests an opposing argument, describe the **method** (applying the rule consistently, following the premise to its consequence) and its **effect on the audience** (the opponent is refuted by his own principles).
 `
     },
     {
@@ -95,7 +87,31 @@ The method is simple to describe: **accept the opponent's premise for the sake o
             ],
             correctAnswer: 0,
             explanation: 'Replacing people with letters makes the argument symmetrical, so B can "snatch the same argument" that A uses. Lincoln\'s position is plain, he goes on to settle the question practically, and the note\'s direct "you" is not the style of a legal document.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangl3-lincoln-reading-2',
+      type: 'text' as const,
+      content: `
+### Small Words Doing Large Work
+
+- **"Take care."** The two-word warning, repeated as "Take care again," treats the defender as someone about to walk into his own trap. The tone is calm, almost courteous, which makes the trap more effective.
+- **"You do not mean colour exactly?"** Lincoln voices the opponent's retreat as a question. Each paragraph shows the defender abandoning one rule for another, which itself suggests that the conclusion came first and the reasons were found afterward.
+- **"Very well."** The third paragraph drops "Take care." Lincoln simply grants the premise and reverses it in one sentence. The shortest paragraph answers the barest justification: once "right" means only interest, nothing is left to argue about.
+
+> 🔑 **AP Connection:** Lincoln never says "your argument is a fallacy." He shows that the defender's reasons, applied consistently, would endanger the defender himself. When you write about a passage that tests an opposing argument, describe the **method** (applying the rule consistently, following the premise to its consequence) and its **effect on the audience** (the opponent is refuted by his own principles).
+`
+    },
+    {
+      id: 'englangl3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding: Lincoln** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'The repeated sentence "By this rule you are to be slave to the first man you meet..." works chiefly by',
             options: [
@@ -149,7 +165,12 @@ Euthyphro then offers a definition: "Piety, then, is that which is dear to the g
 After the definition is revised to "what all the gods love," Socrates asks the dialogue's most famous question:
 
 > SOCRATES: The point which I should first wish to understand is whether the pious or holy is beloved by the gods because it is holy, or holy because it is beloved of the gods.
-
+`
+    },
+    {
+      id: 'englangl3-euthyphro-2',
+      type: 'text' as const,
+      content: `
 Euthyphro agrees that the holy is loved **because** it is holy. But "dear to the gods" simply means "loved by the gods." So "dear to the gods" cannot explain what holiness **is**; it only names something that happens to holy things. Euthyphro, frustrated, complains:
 
 > EUTHYPHRO: For somehow or other our arguments, on whatever ground we rest them, seem to turn round and walk away from us.

@@ -118,8 +118,8 @@ When excess nitrogen $(NO_{3}^{-})$ and phosphorus $(PO_{4}^{3-})$ from agricult
 
 | Location | Size | Primary Cause |
 |----------|------|---------------|
-| Gulf of Mexico | ~16,000 $km^{2}$ | Mississippi River agricultural runoff |
-| Baltic Sea | ~60,000 $km^{2}$ | Agricultural and industrial runoff |
+| Gulf of Mexico | ~16,000 $\\text{km}^{2}$ | Mississippi River agricultural runoff |
+| Baltic Sea | ~60,000 $\\text{km}^{2}$ | Agricultural and industrial runoff |
 | Chesapeake Bay | Variable | Agricultural and urban runoff |
 | Lake Erie | Seasonal | Phosphorus from agriculture |
 
@@ -190,7 +190,7 @@ $$CO_2 + H_2O \\rightarrow H_2CO_3 \\rightarrow HCO_3^- + H^+$$
         hint1: 'Brazil\'s Amazon deforestation is driven by agriculture — especially beef and soy exports.',
         hint2: 'When dissolved oxygen drops below 2 mg/L, most aquatic organisms cannot survive.',
         hint3: '$CO_{2}$ dissolving in ocean water makes it harder for organisms to precipitate $CaCO_{3}$.',
-        explanation: 'Amazon deforestation is primarily driven by cattle ranching (~80%) and soy farming. Eutrophication creates hypoxic dead zones where most aquatic life cannot survive. Ocean acidification dissolves calcium carbonate $(CaCO_{3})$ structures like coral reefs and mollusk shells. The Gulf of Mexico dead zone (~16,000 $km^{2}$) is one of the largest in the world, fed by agricultural runoff from the vast Mississippi watershed.'
+        explanation: 'Amazon deforestation is primarily driven by cattle ranching (~80%) and soy farming. Eutrophication creates hypoxic dead zones where most aquatic life cannot survive. Ocean acidification dissolves calcium carbonate $(CaCO_{3})$ structures like coral reefs and mollusk shells. The Gulf of Mexico dead zone (~16,000 $\\text{km}^{2}$) is one of the largest in the world, fed by agricultural runoff from the vast Mississippi watershed.'
       }
     }
   ]

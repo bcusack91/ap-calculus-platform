@@ -1,8 +1,11 @@
+import { marblesCdfFig } from './stats-figures'
+
 export const apStatsDiscreteRVPart4Data = {
   topicSlug: 'discrete-random-variables-apstats',
   sections: [
     {
       id: 'discreterandomvariables-p4-intro',
+      figure: marblesCdfFig,
       type: 'text' as const,
       content: `# ⚖️ Cumulative Distributions and Simulation
 

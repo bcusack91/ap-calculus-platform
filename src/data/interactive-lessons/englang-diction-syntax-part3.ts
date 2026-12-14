@@ -108,6 +108,28 @@ Balance suggests control and judgment. A writer who weighs one clause against an
 `
     },
     {
+      id: 'englangd3-balance-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes, "The council promised a park; it delivered a parking lot." The structure of this sentence chiefly works as`,
+            options: [
+              `antithesis, setting promise against result in matching form`,
+              `a tricolon, building through three elements toward a climax`,
+              `inversion, placing the object first to stress what was built`,
+              `simple parallelism, listing equal ideas so neither stands out`
+            ],
+            correctAnswer: 0,
+            explanation: `The two clauses share the same form (subject, verb, object) but contrast the promise with the result, which is antithesis. It is not inversion, because both clauses keep normal subject-verb-object order.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangd3-situation',
       type: 'text' as const,
       content: `
@@ -148,7 +170,34 @@ The first sentence is long and loaded with subordinate material ("since I waited
 ### Sentence 3: The Question That Saves Its Sting for the End
 
 The question builds a picture of a drowning man and then delivers its point in the last three words: "encumbers him with help." "Help" should be welcome; "encumbers" makes it a burden. Because the sentence is periodic in effect, holding its main point to the end, the irony lands last and hardest.
-
+`
+    },
+    {
+      id: 'englangd3-reading-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In context, the sentence about the shepherd in Virgil who "found him a native of the rocks" most directly suggests that`,
+            options: [
+              `the Dictionary will last as long as the rocks of the old poems`,
+              `Johnson worked on his book in a remote and rocky country place`,
+              `Johnson still feels affection for the patron who neglected him`,
+              `patronage, once Johnson came to know it, proved hard as stone`
+            ],
+            correctAnswer: 3,
+            explanation: `Placed between the account of being "repulsed from your door" and the drowning-man question, the image says that Love, once met, turned out to be hard and unfeeling, as Johnson found his patron to be. Reading it as lingering affection misses the irony: the shepherd's discovery is a disappointment, not a comfort.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangd3-reading-2',
+      type: 'text' as const,
+      content: `
 ### Sentence 4: Antithesis and a Climactic Tricolon
 
 | Clause | Structure | Meaning |

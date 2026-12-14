@@ -39,6 +39,29 @@ The **net** work (by all forces together) equals the change in kinetic energy. B
 This theorem is the fastest route whenever a question links **force, distance, and speed** without mentioning time.`
     },
     {
+      id: 'wke1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Work & the Work-Energy Theorem** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A waiter carries a tray horizontally across a room at constant velocity. The work done on the tray by his upward supporting force is:`,
+            options: [`Positive`, `Negative`, `Zero`, `Equal to $mgd$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The support force is vertical; the displacement is horizontal. $W = Fd\\cos 90^\\circ = 0$. Muscular fatigue is not mechanical work.`
+          },
+          {
+            question: `If a car's speed doubles, its kinetic energy:`,
+            options: [`Doubles`, `Quadruples`, `Halves`, `Stays the same`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `$KE = \\tfrac{1}{2}mv^2 \\propto v^2$, so $2v$ gives $4\\times$ the KE — and roughly $4\\times$ the braking distance, since the brakes must remove it over distance.`
+          }
+        ]
+      }
+    },
+    {
       id: 'wke1-worked',
       type: 'text' as const,
       content: `### Worked Example — Pulling a Sled
@@ -62,31 +85,17 @@ This theorem is the fastest route whenever a question links **force, distance, a
 **(e) The sign logic.** Net work would be $400 - 325 = 75\\;\\text{J}$, so $75 = \\tfrac{1}{2}(6)v^2 \\Rightarrow v^2 = 25 \\Rightarrow v = 5\\;\\text{m/s}$. Positive net work speeds an object up, and more negative work from friction leaves less of it.`
     },
     {
-      id: 'wke1-quiz1',
+      id: 'wke1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Work & the Work-Energy Theorem** 🎯`,
+      content: `**Quick check: Pulling a Sled** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A waiter carries a tray horizontally across a room at constant velocity. The work done on the tray by his upward supporting force is:`,
-            options: [`Positive`, `Negative`, `Zero`, `Equal to $mgd$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The support force is vertical; the displacement is horizontal. $W = Fd\\cos 90^\\circ = 0$. Muscular fatigue is not mechanical work.`
-          },
           {
             question: `A $20\\;\\text{N}$ force pushes a box $5\\;\\text{m}$ in the direction of the force. The work done by the force is:`,
             options: [`$100\\;\\text{J}$`, `$4\\;\\text{J}$`, `$25\\;\\text{J}$`, `$50\\;\\text{J}$`],
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `$W = Fd\\cos 0^\\circ = (20)(5)(1) = 100$ J. Dividing force by distance gives $4$ J, adding them gives $25$ J, and borrowing the $\\tfrac{1}{2}$ from kinetic energy gives $50$ J; work is simply force times distance.`
-          },
-          {
-            question: `If a car's speed doubles, its kinetic energy:`,
-            options: [`Doubles`, `Quadruples`, `Halves`, `Stays the same`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `$KE = \\tfrac{1}{2}mv^2 \\propto v^2$, so $2v$ gives $4\\times$ the KE — and roughly $4\\times$ the braking distance, since the brakes must remove it over distance.`
           },
           {
             question: `A net work of how many joules is required to accelerate a $2\\;\\text{kg}$ object from $3\\;\\text{m/s}$ to $5\\;\\text{m/s}$?`,

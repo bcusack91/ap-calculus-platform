@@ -205,7 +205,7 @@ Type the formula of the requested product (no charges needed for neutral compoun
       id: 'rt2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Precipitation & Acid–Base** ✅
+**Part Check: Precipitation & Acid–Base** ✅
       `,
       exercise: {
         questions: [

@@ -53,7 +53,7 @@ Time to tackle complex gravitation problems that combine multiple concepts: Newt
 
 Use $G = 6.67 \\times 10^{-11}$, $M_E = 6.0 \\times 10^{24}$ kg, $R_E = 6.4 \\times 10^6$ m.
 
-1) A satellite orbits Earth at twice Earth's radius from Earth's center. What is the gravitational field strength at that location (in $m/s^{2}$, round to 3 significant figures)?
+1) A satellite orbits Earth at twice Earth's radius from Earth's center. What is the gravitational field strength at that location (in $\\text{m/s}^{2}$, round to 3 significant figures)?
 
 2) What is the orbital speed at that altitude (in m/s, round to nearest 100)?
 
@@ -65,7 +65,7 @@ Use $G = 6.67 \\times 10^{-11}$, $M_E = 6.0 \\times 10^{24}$ kg, $R_E = 6.4 \\ti
         hint1: '$g = GM/(2R_E)^2 = GM/(4R_E^2) = g_0/4$.',
         hint2: '$v = \\sqrt{GM/r} = \\sqrt{GM/(2R_E)}$.',
         hint3: '$T = 2\\pi r/v$. Convert to hours.',
-        explanation: '1) $g = GM_E/(2R_E)^2 = (6.67 \\times 10^{-11})(6.0 \\times 10^{24})/(1.28 \\times 10^7)^2 = 4.0 \\times 10^{14}/1.64 \\times 10^{14} = 2.44$ $m/s^{2}$, one quarter of the surface value. 2) $v = \\sqrt{GM_E/r} = \\sqrt{4.0 \\times 10^{14}/1.28 \\times 10^7} = \\sqrt{3.125 \\times 10^7} = 5590 \\approx 5600$ m/s. 3) $T = 2\\pi r/v = 2\\pi(1.28 \\times 10^7)/5590 = 8.04 \\times 10^7/5590 = 14{,}380$ s $= 4.00$ hours. Check: $T \\propto r^{3/2}$, and a low orbit near $r = R_E$ takes about 85 min, so $85 \\times 2^{3/2} \\approx 240$ min $= 4.0$ h.'
+        explanation: '1) $g = GM_E/(2R_E)^2 = (6.67 \\times 10^{-11})(6.0 \\times 10^{24})/(1.28 \\times 10^7)^2 = 4.0 \\times 10^{14}/1.64 \\times 10^{14} = 2.44$ $\\text{m/s}^{2}$, one quarter of the surface value. 2) $v = \\sqrt{GM_E/r} = \\sqrt{4.0 \\times 10^{14}/1.28 \\times 10^7} = \\sqrt{3.125 \\times 10^7} = 5590 \\approx 5600$ m/s. 3) $T = 2\\pi r/v = 2\\pi(1.28 \\times 10^7)/5590 = 8.04 \\times 10^7/5590 = 14{,}380$ s $= 4.00$ hours. Check: $T \\propto r^{3/2}$, and a low orbit near $r = R_E$ takes about 85 min, so $85 \\times 2^{3/2} \\approx 240$ min $= 4.0$ h.'
       }
     },
     {
@@ -85,7 +85,7 @@ Use $G = 6.67 \\times 10^{-11}$, $M_E = 6.0 \\times 10^{24}$ kg, $R_E = 6.4 \\ti
               '$3.2 \\times 10^{32}$ kg'
             ],
             correctAnswer: 1,
-            explanation: '$M = 4\\pi^2 r^3/(GT^2)$. $T = 20 \\times 86400 = 1.728 \\times 10^6$ s, so $T^2 = 2.986 \\times 10^{12}$ $s^{2}$. $r^3 = 1.25 \\times 10^{26}$ $m^{3}$. $M = (39.48)(1.25 \\times 10^{26})/[(6.67 \\times 10^{-11})(2.986 \\times 10^{12})] = 4.935 \\times 10^{27}/199.2 \\approx 2.5 \\times 10^{25}$ kg. Dropping the $\\pi^2$ gives $2.5 \\times 10^{24}$ kg; dropping $4\\pi^2$ entirely gives $6.3 \\times 10^{23}$ kg; leaving $T$ in hours gives $3.2 \\times 10^{32}$ kg.'
+            explanation: '$M = 4\\pi^2 r^3/(GT^2)$. $T = 20 \\times 86400 = 1.728 \\times 10^6$ s, so $T^2 = 2.986 \\times 10^{12}$ $\\text{s}^{2}$. $r^3 = 1.25 \\times 10^{26}$ $\\text{m}^{3}$. $M = (39.48)(1.25 \\times 10^{26})/[(6.67 \\times 10^{-11})(2.986 \\times 10^{12})] = 4.935 \\times 10^{27}/199.2 \\approx 2.5 \\times 10^{25}$ kg. Dropping the $\\pi^2$ gives $2.5 \\times 10^{24}$ kg; dropping $4\\pi^2$ entirely gives $6.3 \\times 10^{23}$ kg; leaving $T$ in hours gives $3.2 \\times 10^{32}$ kg.'
           },
           {
             question: 'Satellite A has orbital radius $r$ and satellite B has orbital radius $3r$ around the same planet. The ratio of their speeds $v_A/v_B$ is:',
@@ -120,7 +120,7 @@ Use $G = 6.67 \\times 10^{-11}$, $M_E = 6.0 \\times 10^{24}$ kg, $R_E = 6.4 \\ti
 
 Use $G = 6.67 \\times 10^{-11}$.
 
-1) A planet has surface gravity $g = 20$ $m/s^{2}$ and radius $R = 8 \\times 10^6$ m. What is the planet's mass (in kg, express as $X \\times 10^{25}$ — give $X$ to 3 significant figures)?
+1) A planet has surface gravity $g = 20$ $\\text{m/s}^{2}$ and radius $R = 8 \\times 10^6$ m. What is the planet's mass (in kg, express as $X \\times 10^{25}$ — give $X$ to 3 significant figures)?
 
 2) Using the planet from problem 1, what is the escape velocity from its surface (in km/s, round to 3 significant figures)?
 
@@ -168,7 +168,7 @@ Use $G = 6.67 \\times 10^{-11}$.
       id: 'ug6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

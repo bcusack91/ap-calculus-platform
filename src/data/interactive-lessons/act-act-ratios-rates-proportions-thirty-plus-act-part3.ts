@@ -66,7 +66,7 @@ Translate the words exactly, find $k$ from the given values, then substitute.
 
 When a question asks only how $y$ **changes**, skip $k$. Replace each variable by its multiplier and simplify. For $y = \\frac{kx}{w^2}$, multiplying $x$ by 5 and halving $w$ multiplies $y$ by $\\frac{5}{(1/2)^2} = 20$. With an inverse square alone, tripling $d$ multiplies $y$ by $\\frac{1}{9}$ and halving $d$ multiplies it by 4.
 
-To test a table, compute the quantity the words say is constant: for $y = \\frac{k}{d^2}$, the product $yd^2$ is the same in every row.
+To test a table, compute the quantity the words say is constant: for $y = \\frac{k}{d^2}$, the product $\\text{yd}^{2}$ is the same in every row.
 
 ### Solving for a variable inside a square
 

@@ -176,7 +176,7 @@ A conducting rod of length 0.8 m slides at 5 m/s along rails connected to a 4 Ω
       id: 'ei4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Motional EMF** ✅
+**Part Check: Motional EMF** ✅
       `,
       exercise: {
         questions: [

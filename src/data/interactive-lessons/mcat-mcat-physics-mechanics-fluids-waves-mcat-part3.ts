@@ -42,35 +42,6 @@ $f_{obs} = f_{src}\\,\\frac{v \\pm v_{obs}}{v \\mp v_{src}}$
 Sign ritual: choose each sign so that **approach raises** $f_{obs}$ **and recession lowers it** — top sign for approach in both numerator and denominator. A moving SOURCE physically compresses the wavelength ahead of it; a moving OBSERVER meets wavefronts more often but leaves $\\lambda$ untouched.`
     },
     {
-      id: 'flw3-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Closed Organ Pipe
-
-A pipe $0.85\\;\\text{m}$ long is closed at one end ($v_{sound} = 340\\;\\text{m/s}$).
-
-**Step 1 — Fundamental.** A closed pipe fits a quarter wavelength: $\\lambda_1 = 4L = 3.4\\;\\text{m}$.
-
-$f_1 = \\frac{v}{4L} = \\frac{340}{3.4} = 100\\;\\text{Hz}$
-
-**Step 2 — Next harmonic.** Closed pipes skip even harmonics, so the next is the THIRD: $f_3 = 3f_1 = 300\\;\\text{Hz}$. (An open pipe of the same length would give $f_1 = 200\\;\\text{Hz}$ with the full series $200, 400, 600, ...$)
-
-### Worked Example — Decibel Arithmetic Without a Calculator
-
-A monitor alarm measures $40\\;\\text{dB}$ at a nurse's station and $70\\;\\text{dB}$ beside the patient.
-
-$\\Delta\\beta = 30\\;\\text{dB} \\Rightarrow \\frac{I_2}{I_1} = 10^{30/10} = 10^3 = 1000$
-
-Thirty decibels is three factors of ten. Never treat dB differences as ratios ($70/40$) — the scale is logarithmic.
-
-### Worked Example — Doppler Direction Check
-
-An ambulance siren at $600\\;\\text{Hz}$ approaches a stationary pedestrian at $34\\;\\text{m/s}$ ($v = 340\\;\\text{m/s}$):
-
-$f_{obs} = 600\\,\\frac{340}{340 - 34} = 600\\,\\frac{340}{306} \\approx 667\\;\\text{Hz}$
-
-Approach, so the answer must exceed $600$ — the minus sign in the denominator is chosen to make that happen. After it passes, the denominator flips to $374$ and the pitch drops to about $545\\;\\text{Hz}$: the classic drive-by pitch fall.`
-    },
-    {
       id: 'flw3-quiz1',
       type: 'multiple-choice' as const,
       content: `**Waves & Sound** 🎯`,
@@ -108,6 +79,35 @@ Approach, so the answer must exceed $600$ — the minus sign in the denominator 
           }
         ]
       }
+    },
+    {
+      id: 'flw3-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Closed Organ Pipe
+
+A pipe $0.85\\;\\text{m}$ long is closed at one end ($v_{sound} = 340\\;\\text{m/s}$).
+
+**Step 1 — Fundamental.** A closed pipe fits a quarter wavelength: $\\lambda_1 = 4L = 3.4\\;\\text{m}$.
+
+$f_1 = \\frac{v}{4L} = \\frac{340}{3.4} = 100\\;\\text{Hz}$
+
+**Step 2 — Next harmonic.** Closed pipes skip even harmonics, so the next is the THIRD: $f_3 = 3f_1 = 300\\;\\text{Hz}$. (An open pipe of the same length would give $f_1 = 200\\;\\text{Hz}$ with the full series $200, 400, 600, ...$)
+
+### Worked Example — Decibel Arithmetic Without a Calculator
+
+A monitor alarm measures $40\\;\\text{dB}$ at a nurse's station and $70\\;\\text{dB}$ beside the patient.
+
+$\\Delta\\beta = 30\\;\\text{dB} \\Rightarrow \\frac{I_2}{I_1} = 10^{30/10} = 10^3 = 1000$
+
+Thirty decibels is three factors of ten. Never treat dB differences as ratios ($70/40$) — the scale is logarithmic.
+
+### Worked Example — Doppler Direction Check
+
+An ambulance siren at $600\\;\\text{Hz}$ approaches a stationary pedestrian at $34\\;\\text{m/s}$ ($v = 340\\;\\text{m/s}$):
+
+$f_{obs} = 600\\,\\frac{340}{340 - 34} = 600\\,\\frac{340}{306} \\approx 667\\;\\text{Hz}$
+
+Approach, so the answer must exceed $600$ — the minus sign in the denominator is chosen to make that happen. After it passes, the denominator flips to $374$ and the pitch drops to about $545\\;\\text{Hz}$: the classic drive-by pitch fall.`
     },
     {
       id: 'flw3-summary',

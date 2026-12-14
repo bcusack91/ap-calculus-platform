@@ -257,7 +257,7 @@ Use the reduction potentials: $Ag^{+}/Ag$ = +0.80 V, $Fe^{2+}/Fe$ = −0.45 V, $
       id: 'or7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Redox Mastery** ✅
+**Part Check: Redox Mastery** ✅
       `,
       exercise: {
         questions: [

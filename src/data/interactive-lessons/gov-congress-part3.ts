@@ -18,7 +18,7 @@ export const govCongressPart3Data = {
 | Apportionment + redistricting + gerrymandering |
 | Incumbency advantage |
 
-> 🔑 Key idea: Congressional output reflects the political coalitions of each era — major legislation usually requires unified government + presidential leadership + broad coalitions able to get past the Senate filibuster.
+> 🔑 Key idea: Congressional output reflects the political coalitions of each era: major legislation usually requires unified government + presidential leadership + broad coalitions able to get past the Senate filibuster.
       `
     },
     {
@@ -37,7 +37,32 @@ export const govCongressPart3Data = {
 | **Obama era (2009-10)** | American Recovery and Reinvestment Act 2009, Affordable Care Act 2010 (passed the Senate with exactly 60 votes), Dodd-Frank 2010 | Democratic supermajority Jan 2009-Feb 2010 (briefly 60 senators) |
 | **Trump era (2017-19)** | Tax Cuts and Jobs Act 2017 (party-line), USMCA 2020, First Step Act 2018, CARES Act 2020 (bipartisan COVID) | Republican Congress 2017-19 + Trump |
 | **Biden era (2021-22)** | American Rescue Plan 2021 (party-line), Infrastructure Investment and Jobs Act 2021 (bipartisan), CHIPS and Science Act 2022, Inflation Reduction Act 2022 (party-line) | Democratic narrow majority (50-50 Senate + Harris VP tie-breaker) |
-
+      `
+    },
+    {
+      id: 'govcong3-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Major Legislation Patterns** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the political conditions enabling the Great Society legislation of 1964-66?",
+            options: [
+              "Huge Democratic majorities after the 1964 landslide, momentum from Kennedy's assassination, and Johnson's legislative skill let major programs pass quickly",
+              "Divided government after 1964 forced Republicans and Democrats to compromise on Medicare, civil rights, and education programs",
+              "A Republican Congress elected in 1964 passed the Great Society legislation to block more radical proposals from President Johnson",
+              "The Supreme Court ordered Congress to create Medicare and Medicaid after ruling that health care is a constitutional right"
+            ],
+            correctAnswer: 0,
+            explanation: 'Great Society 1964-66: (1) MASSIVE Democratic majorities (1964 election: 295 House + 68 Senate); (2) JFK assassination Nov 1963 momentum; (3) LBJ legislative mastery (Senate Majority Leader experience — "the treatment"); (4) Civil rights movement pressure (March on Washington 1963, Birmingham 1963, Selma 1965); (5) postwar economic growth. Result: Civil Rights Act 1964, VRA 1965, Medicare + Medicaid 1965, ESEA 1965, Immigration Act 1965, Higher Education Act 1965 — most significant since New Deal.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcong3-content-2',
+      type: 'text' as const,
+      content: `
 ## Landmark Congressional Powers Cases
 
 *McCulloch*, *Lopez*, and *Shaw* are required cases; the others are context, and the exam supplies the facts if it uses them.
@@ -51,7 +76,52 @@ export const govCongressPart3Data = {
 | *NFIB v. Sebelius* | 2012 | ACA individual mandate exceeded Commerce Clause but valid as tax; Medicaid expansion coercive | Major modern test of federal regulatory + spending power |
 | *Wesberry v. Sanders* | 1964 | "One person, one vote" applies to congressional districts | Equal-population House districts |
 | *Shaw v. Reno* (REQUIRED) | 1993 | Race-based congressional redistricting violates Equal Protection if race is predominant factor | Limits racial gerrymandering |
-
+      `
+    },
+    {
+      id: 'govcong3-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Major Legislation Patterns** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the constitutional significance of United States v. Lopez (1995)?",
+            options: [
+              "It was the first ruling since 1937 to strike down a federal law as exceeding the commerce power, signaling limits on federal authority",
+              "It was the first ruling to incorporate the Second Amendment against the states, striking down a state ban on carrying guns near schools",
+              "It upheld the Gun-Free School Zones Act, which confirmed that the commerce power covers any activity with an indirect link to interstate trade",
+              "It held that Congress may regulate guns only through its taxing power, striking down the federal ban on firearms possession near schools"
+            ],
+            correctAnswer: 0,
+            explanation: 'US v. Lopez (1995, Rehnquist 5-4): struck Gun-Free School Zones Act 1990 as exceeding Commerce Clause. Gun possession near schools NOT economic activity; refused chain (guns → poor education → productivity → commerce). FIRST Commerce Clause case since 1937 "switch in time" to strike federal statute → modern federalism revival. Followed by Morrison 2000 (VAWA partly struck) + NFIB 2012 (ACA mandate exceeded Commerce, valid as tax). Signaled modification of post-1937 unlimited federal commerce.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcong3-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each landmark case to its holding.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Necessary and Proper Clause supports broad implied powers (Bank of the United States): ___",
+            options: ['McCulloch v. Maryland (1819)', 'Gibbons v. Ogden (1824)', 'United States v. Lopez (1995)', 'NFIB v. Sebelius (2012)']
+          },
+          {
+            label: "Gun-Free School Zones Act exceeded Commerce Clause; first Commerce Clause case since 1937: ___",
+            options: ['McCulloch v. Maryland (1819)', 'NLRB v. Jones & Laughlin Steel (1937)', 'United States v. Lopez (1995)', 'NFIB v. Sebelius (2012)']
+          }
+        ],
+        correctAnswers: ['McCulloch v. Maryland (1819)', 'United States v. Lopez (1995)'],
+        hint1: 'Marshall: "Let the end be legitimate...all means which are appropriate...are constitutional."',
+        hint2: 'Rehnquist 5-4: gun possession near schools is not economic activity.'
+      }
+    },
+    {
+      id: 'govcong3-content-3',
+      type: 'text' as const,
+      content: `
 ## Apportionment + Redistricting + Gerrymandering
 
 | Concept | Definition | Significance |
@@ -89,37 +159,6 @@ EK 2.3.A.2: gerrymandering and unequal representation have been partially addres
       `
     },
     {
-      id: 'govcong3-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check — Major Legislation Patterns** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "Which best describes the political conditions enabling the Great Society legislation of 1964-66?",
-            options: [
-              "Huge Democratic majorities after the 1964 landslide, momentum from Kennedy's assassination, and Johnson's legislative skill let major programs pass quickly",
-              "Divided government after 1964 forced Republicans and Democrats to compromise on Medicare, civil rights, and education programs",
-              "A Republican Congress elected in 1964 passed the Great Society legislation to block more radical proposals from President Johnson",
-              "The Supreme Court ordered Congress to create Medicare and Medicaid after ruling that health care is a constitutional right"
-            ],
-            correctAnswer: 0,
-            explanation: 'Great Society 1964-66: (1) MASSIVE Democratic majorities (1964 election: 295 House + 68 Senate); (2) JFK assassination Nov 1963 momentum; (3) LBJ legislative mastery (Senate Majority Leader experience — "the treatment"); (4) Civil rights movement pressure (March on Washington 1963, Birmingham 1963, Selma 1965); (5) postwar economic growth. Result: Civil Rights Act 1964, VRA 1965, Medicare + Medicaid 1965, ESEA 1965, Immigration Act 1965, Higher Education Act 1965 — most significant since New Deal.'
-          },
-          {
-            question: "Which best describes the constitutional significance of United States v. Lopez (1995)?",
-            options: [
-              "It was the first ruling since 1937 to strike down a federal law as exceeding the commerce power, signaling limits on federal authority",
-              "It was the first ruling to incorporate the Second Amendment against the states, striking down a state ban on carrying guns near schools",
-              "It upheld the Gun-Free School Zones Act, which confirmed that the commerce power covers any activity with an indirect link to interstate trade",
-              "It held that Congress may regulate guns only through its taxing power, striking down the federal ban on firearms possession near schools"
-            ],
-            correctAnswer: 0,
-            explanation: 'US v. Lopez (1995, Rehnquist 5-4): struck Gun-Free School Zones Act 1990 as exceeding Commerce Clause. Gun possession near schools NOT economic activity; refused chain (guns → poor education → productivity → commerce). FIRST Commerce Clause case since 1937 "switch in time" to strike federal statute → modern federalism revival. Followed by Morrison 2000 (VAWA partly struck) + NFIB 2012 (ACA mandate exceeded Commerce, valid as tax). Signaled modification of post-1937 unlimited federal commerce.'
-          }
-        ]
-      }
-    },
-    {
       id: 'govcong3-input',
       type: 'input-boxes' as const,
       content: `**Identification — practices and concepts**`,
@@ -147,28 +186,18 @@ EK 2.3.A.2: gerrymandering and unequal representation have been partially addres
       }
     },
     {
-      id: 'govcong3-dropdown',
+      id: 'govcong3-dropdown-2',
       type: 'dropdown-select' as const,
       content: `**Match each landmark case to its holding.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Necessary and Proper Clause supports broad implied powers (Bank of the United States): ___",
-            options: ['McCulloch v. Maryland (1819)', 'Gibbons v. Ogden (1824)', 'United States v. Lopez (1995)', 'NFIB v. Sebelius (2012)']
-          },
-          {
-            label: "Gun-Free School Zones Act exceeded Commerce Clause; first Commerce Clause case since 1937: ___",
-            options: ['McCulloch v. Maryland (1819)', 'NLRB v. Jones & Laughlin Steel (1937)', 'United States v. Lopez (1995)', 'NFIB v. Sebelius (2012)']
-          },
-          {
             label: "District lines drawn mainly on the basis of race can violate the Equal Protection Clause: ___",
             options: ['McCulloch v. Maryland (1819)', 'NLRB v. Jones & Laughlin Steel (1937)', 'United States v. Lopez (1995)', 'Shaw v. Reno (1993)']
           }
         ],
-        correctAnswers: ['McCulloch v. Maryland (1819)', 'United States v. Lopez (1995)', 'Shaw v. Reno (1993)'],
-        hint1: 'Marshall: "Let the end be legitimate...all means which are appropriate...are constitutional."',
-        hint2: 'Rehnquist 5-4: gun possession near schools is not economic activity.',
-        hint3: 'North Carolina\'s oddly shaped majority-minority district (required case).'
+        correctAnswers: ['Shaw v. Reno (1993)'],
+        hint1: 'North Carolina\'s oddly shaped majority-minority district (required case).'
       }
     },
     {

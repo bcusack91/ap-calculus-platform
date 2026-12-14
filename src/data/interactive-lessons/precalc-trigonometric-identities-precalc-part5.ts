@@ -239,7 +239,7 @@ The period is $\\pi$, **half** the period of $\\sin x$: squaring makes every neg
       id: 'p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

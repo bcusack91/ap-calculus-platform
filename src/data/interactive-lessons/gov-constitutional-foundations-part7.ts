@@ -18,7 +18,7 @@ export const govConstitutionalFoundationsPart7Data = {
 | Sprint terms |
 | AP free-response strategy |
 
-> 🔑 Key idea: The Constitution\'s structure (drafted 1787, effective 1789) and its 27 amendments encode 230+ years of negotiated political settlement — a living architecture that continues to shape every contested policy question in American politics.
+> 🔑 Key idea: The Constitution (drafted in 1787, in effect since 1789) and its 27 amendments set the rules for every later political conflict. This review gathers the principles behind it (natural rights, popular sovereignty, limited government), the compromises that produced it, and the required documents and cases you will cite on the exam.
       `
     },
     {
@@ -66,7 +66,33 @@ export const govConstitutionalFoundationsPart7Data = {
 | 2010 | *Citizens United v. FEC* | Corporate political spending = protected speech |
 | 2015 | *Obergefell v. Hodges* | Same-sex marriage as fundamental right |
 | 2022 | *Dobbs v. Jackson Women\'s Health* | *Roe* overruled |
-
+      `
+    },
+    {
+      id: 'govconst7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — name the year**`,
+      exercise: {
+        questions: [
+          {
+            prompt: 'Year the U.S. Constitution became effective and the first federal government began under it.',
+            answer: '1789',
+            acceptableAnswers: ['1789'],
+            hint: 'March 4 — also Washington\'s first inauguration (April 30 in NYC).'
+          },
+          {
+            prompt: 'Year the 14th Amendment was ratified (citizenship, due process, equal protection).',
+            answer: '1868',
+            acceptableAnswers: ['1868'],
+            hint: 'Reconstruction Amendments: 13th (1865), 14th (1868), 15th (1870).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govconst7-content-2',
+      type: 'text' as const,
+      content: `
 ## Required Supreme Court Cases (AP Gov 14)
 
 | Case | Year | Holding | Constitutional Hook |
@@ -87,7 +113,73 @@ export const govConstitutionalFoundationsPart7Data = {
 | ***Baker v. Carr*** | 1962 | "One person, one vote" — apportionment justiciable | 14th Amendment Equal Protection |
 
 *Roe v. Wade* (1973) is NOT on the 2026 required list. The CED names its holding in EK 3.9.A.2, together with *Griswold v. Connecticut* (1965) and *Dobbs v. Jackson Women's Health Organization* (2022), which overruled it — know those holdings, but they are not required cases.
-
+      `
+    },
+    {
+      id: 'govconst7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Required Cases & Documents** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which best describes the relationship between the 14th Amendment (1868) and the required AP cases that depend on it?',
+            options: [
+              "Its Equal Protection Clause underlies Brown v. Board and Shaw v. Reno, and its Due Process Clause carries Gideon v. Wainwright and McDonald v. Chicago",
+              "Its Equal Protection Clause underlies Gideon v. Wainwright and McDonald v. Chicago, and its Due Process Clause carries Brown v. Board and Shaw v. Reno",
+              "Its Equal Protection Clause underlies Marbury v. Madison and McCulloch v. Maryland, and its Due Process Clause carries Schenck",
+              "Its Citizenship Clause underlies Engel v. Vitale and Wisconsin v. Yoder, which apply the 14th Amendment directly to religious practice in public life and in schools"
+            ],
+            correctAnswer: 0,
+            explanation: '14th Amendment hook for required AP cases: Equal Protection → Brown 1954 + Shaw v. Reno 1993 + Baker v. Carr 1962. Due Process (selective incorporation) → Gideon 1963 (6th counsel) + McDonald 2010 (2nd). Largest single source of required cases. (Roe v. Wade, a due process case overruled by Dobbs in 2022, is named in the EK but is not a required case.)'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govconst7-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — name the year**`,
+      exercise: {
+        questions: [
+          {
+            prompt: 'Year of *Marbury v. Madison* (the case that established judicial review).',
+            answer: '1803',
+            acceptableAnswers: ['1803'],
+            hint: 'Chief Justice John Marshall\'s most consequential opinion.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govconst7-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each required AP case to its constitutional doctrine.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: 'The 1803 case establishing judicial review of acts of Congress: ___',
+            options: ['Marbury v. Madison', 'McCulloch v. Maryland', 'Brown v. Board of Education', 'United States v. Lopez']
+          },
+          {
+            label: 'The 1819 case establishing implied federal powers and supremacy over conflicting state action: ___',
+            options: ['Marbury v. Madison', 'McCulloch v. Maryland', 'Brown v. Board of Education', 'United States v. Lopez']
+          },
+          {
+            label: 'The 1995 case marking the first commerce-clause limit on Congress since 1937: ___',
+            options: ['Marbury v. Madison', 'McCulloch v. Maryland', 'Brown v. Board of Education', 'United States v. Lopez']
+          }
+        ],
+        correctAnswers: ['Marbury v. Madison', 'McCulloch v. Maryland', 'United States v. Lopez'],
+        hint1: 'Judicial review = Marshall, 1803.',
+        hint2: 'Implied powers + supremacy = Marshall, 1819.',
+        hint3: 'First commerce-clause limit since New Deal = Rehnquist, 1995 — gun-free school zones.',
+        explanation: 'Marshall Court foundational cases: Marbury (1803, judicial review), McCulloch (1819, implied powers + supremacy). Modern federalism revival: Lopez (1995, first commerce-clause limit since 1937).'
+      }
+    },
+    {
+      id: 'govconst7-content-3',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms
 
 | Term | Definition |
@@ -118,7 +210,32 @@ export const govConstitutionalFoundationsPart7Data = {
 | **Federalist No. 10** | Madison: extended-republic cures faction |
 | **Federalist No. 51** | Madison: ambition counteracts ambition |
 | **Brutus No. 1** | Anti-Federalist: large republic + consolidation threaten liberty |
-
+      `
+    },
+    {
+      id: 'govconst7-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Required Cases & Documents** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which best contrasts *Marbury v. Madison* (1803) and *McCulloch v. Maryland* (1819)?',
+            options: [
+              "Marbury established judicial review by voiding part of a federal law, while McCulloch upheld broad implied federal power and barred state taxation of the bank",
+              "Marbury upheld broad implied federal power to charter a bank, while McCulloch established judicial review by voiding part of the Judiciary Act",
+              "Marbury struck down a state law under the Supremacy Clause, while McCulloch struck down a federal law for exceeding the commerce power and the enumerated powers of Congress",
+              "Both cases limited federal power, with Marbury restricting the President and McCulloch restricting Congress"
+            ],
+            correctAnswer: 0,
+            explanation: 'Marbury vs. McCulloch contrast: BOTH = Marshall Court foundational. Marbury (1803) established judicial review against Congress (§ 13 Judiciary Act 1789 unconstitutional). McCulloch (1819) USED judicial review to UPHOLD federal power vs. states (Necessary and Proper → Bank; Supremacy → no state tax — "power to tax is power to destroy").'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govconst7-content-4',
+      type: 'text' as const,
+      content: `
 ## AP Free-Response Strategy
 
 > ⚡ Sample argumentative-essay prompt:
@@ -136,92 +253,8 @@ export const govConstitutionalFoundationsPart7Data = {
 
 5. **Alternative perspective:** Acknowledge that polarization has intensified the structural problem (DW-NOMINATE polarization measures show the highest congressional polarization since Reconstruction) — but argue that the structure produced gridlock even under less polarized historical periods (e.g., Truman\'s "Do-Nothing 80th Congress" 1947–48), so the structural cause is more fundamental.
 
-> 🔑 Key takeaway: Mastery of foundational constitutional content + the 14 required SCOTUS cases + the 13 required documents (this unit covers 8 of them, including Federalist No. 39 and the Gettysburg Address, both added for 2026–27) is the foundation for the entire AP Gov course. Every later unit builds on these structures.
+> 🔑 Key takeaway: The founding debate set the terms that the rest of the course uses. Federalists wanted a stronger national government with internal checks (Federalist No. 10 and No. 51); Anti-Federalists feared distant power and won the Bill of Rights (Brutus No. 1). Eight of the 13 required documents belong to Unit 1, including Federalist No. 39 and the Gettysburg Address, which were added for the May 2027 exam. Every later unit applies these principles.
       `
-    },
-    {
-      id: 'govconst7-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check — Required Cases & Documents** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: 'Which best contrasts *Marbury v. Madison* (1803) and *McCulloch v. Maryland* (1819)?',
-            options: [
-              "Marbury established judicial review by voiding part of a federal law, while McCulloch upheld broad implied federal power and barred state taxation of the bank",
-              "Marbury upheld broad implied federal power to charter a bank, while McCulloch established judicial review by voiding part of the Judiciary Act",
-              "Marbury struck down a state law under the Supremacy Clause, while McCulloch struck down a federal law for exceeding the commerce power and the enumerated powers of Congress",
-              "Both cases limited federal power, with Marbury restricting the President and McCulloch restricting Congress"
-            ],
-            correctAnswer: 0,
-            explanation: 'Marbury vs. McCulloch contrast: BOTH = Marshall Court foundational. Marbury (1803) established judicial review against Congress (§ 13 Judiciary Act 1789 unconstitutional). McCulloch (1819) USED judicial review to UPHOLD federal power vs. states (Necessary and Proper → Bank; Supremacy → no state tax — "power to tax is power to destroy").'
-          },
-          {
-            question: 'Which best describes the relationship between the 14th Amendment (1868) and the required AP cases that depend on it?',
-            options: [
-              "Its Equal Protection Clause underlies Brown v. Board and Shaw v. Reno, and its Due Process Clause carries Gideon v. Wainwright and McDonald v. Chicago",
-              "Its Equal Protection Clause underlies Gideon v. Wainwright and McDonald v. Chicago, and its Due Process Clause carries Brown v. Board and Shaw v. Reno",
-              "Its Equal Protection Clause underlies Marbury v. Madison and McCulloch v. Maryland, and its Due Process Clause carries Schenck",
-              "Its Citizenship Clause underlies Engel v. Vitale and Wisconsin v. Yoder, which apply the 14th Amendment directly to religious practice in public life and in schools"
-            ],
-            correctAnswer: 0,
-            explanation: '14th Amendment hook for required AP cases: Equal Protection → Brown 1954 + Shaw v. Reno 1993 + Baker v. Carr 1962. Due Process (selective incorporation) → Gideon 1963 (6th counsel) + McDonald 2010 (2nd). Largest single source of required cases. (Roe v. Wade, a due process case overruled by Dobbs in 2022, is named in the EK but is not a required case.)'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govconst7-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
-      exercise: {
-        questions: [
-          {
-            prompt: 'Year the U.S. Constitution became effective and the first federal government began under it.',
-            answer: '1789',
-            acceptableAnswers: ['1789'],
-            hint: 'March 4 — also Washington\'s first inauguration (April 30 in NYC).'
-          },
-          {
-            prompt: 'Year of *Marbury v. Madison* (the case that established judicial review).',
-            answer: '1803',
-            acceptableAnswers: ['1803'],
-            hint: 'Chief Justice John Marshall\'s most consequential opinion.'
-          },
-          {
-            prompt: 'Year the 14th Amendment was ratified (citizenship, due process, equal protection).',
-            answer: '1868',
-            acceptableAnswers: ['1868'],
-            hint: 'Reconstruction Amendments: 13th (1865), 14th (1868), 15th (1870).'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govconst7-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each required AP case to its constitutional doctrine.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: 'The 1803 case establishing judicial review of acts of Congress: ___',
-            options: ['Marbury v. Madison', 'McCulloch v. Maryland', 'Brown v. Board of Education', 'United States v. Lopez']
-          },
-          {
-            label: 'The 1819 case establishing implied federal powers and supremacy over conflicting state action: ___',
-            options: ['Marbury v. Madison', 'McCulloch v. Maryland', 'Brown v. Board of Education', 'United States v. Lopez']
-          },
-          {
-            label: 'The 1995 case marking the first commerce-clause limit on Congress since 1937: ___',
-            options: ['Marbury v. Madison', 'McCulloch v. Maryland', 'Brown v. Board of Education', 'United States v. Lopez']
-          }
-        ],
-        correctAnswers: ['Marbury v. Madison', 'McCulloch v. Maryland', 'United States v. Lopez'],
-        hint1: 'Judicial review = Marshall, 1803.',
-        hint2: 'Implied powers + supremacy = Marshall, 1819.',
-        hint3: 'First commerce-clause limit since New Deal = Rehnquist, 1995 — gun-free school zones.',
-        explanation: 'Marshall Court foundational cases: Marbury (1803, judicial review), McCulloch (1819, implied powers + supremacy). Modern federalism revival: Lopez (1995, first commerce-clause limit since 1937).'
-      }
     },
     {
       id: 'govconst7-applied',

@@ -1,3 +1,5 @@
+import { vaporPressureFig } from './chem-figures'
+
 export const chemPropertiesStatesMatterPart3Data = {
   topicSlug: 'properties-states-matter',
   sections: [
@@ -237,6 +239,7 @@ The height a liquid rises in a capillary tube depends on:
     },
     {
       id: 'sm3-vapor-pressure',
+      figure: vaporPressureFig,
       type: 'text' as const,
       title: 'Vapor Pressure',
       content: `

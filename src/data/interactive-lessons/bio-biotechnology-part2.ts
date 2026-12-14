@@ -1,3 +1,5 @@
+import { gelLadderFig } from './bio-figures'
+
 export const bioBiotechPart2Data = {
   topicSlug: 'biotechnology',
   sections: [
@@ -73,6 +75,7 @@ The CED says gel electrophoresis separates DNA fragments **by size and charge**.
     },
     {
       id: 'bio-biotechnology-p2-s3-reading',
+      figure: gelLadderFig,
       type: 'text' as const,
       content: `## Reading a Gel: Ladders, Sizes and Brightness
 

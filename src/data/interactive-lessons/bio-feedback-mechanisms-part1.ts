@@ -1,3 +1,5 @@
+import { feedbackLoopFig } from './bio-figures'
+
 export const bioFeedbackPart1Data = {
   topicSlug: 'feedback-mechanisms',
   sections: [
@@ -25,6 +27,7 @@ The words "positive" and "negative" describe **direction**, not value. Negative 
     },
     {
       id: 'bio-feedback-mechanisms-p1-s2-components',
+      figure: feedbackLoopFig,
       type: 'text' as const,
       content: `
 ### The five parts of every feedback loop

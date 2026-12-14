@@ -182,7 +182,7 @@ If one speaker is wired backward, the waves leave **half a cycle apart**. Every 
       id: 'id1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Wave Superposition** ✅
+**Part Check: Wave Superposition** ✅
       `,
       exercise: {
         questions: [

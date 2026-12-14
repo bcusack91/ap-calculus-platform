@@ -1,9 +1,12 @@
+import { rcGraphsFig } from './physicsc-em-figures'
+
 export const physCEMCircuitsPart4Data = {
   topicSlug: 'dc-circuits-physics-c-em',
   sections: [
     {
       id: 'physicsc-dc-circuits-em-p4-intro',
       type: 'text' as const,
+      figure: rcGraphsFig,
       content: `# RC Circuits
 
 **Part 4 of 7 — Charging and Discharging Capacitors**

@@ -159,7 +159,7 @@ For a **uniform** beam, the weight acts at the **center of mass** (geometric cen
       id: 'te3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Rotational Equilibrium** ✅
+**Part Check: Rotational Equilibrium** ✅
       `,
       exercise: {
         questions: [

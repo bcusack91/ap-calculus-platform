@@ -174,7 +174,7 @@ $f\\left(\\frac{3x+1}{x-2}\\right) = \\frac{2 \\cdot \\frac{3x+1}{x-2}+1}{\\frac
       id: 'p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

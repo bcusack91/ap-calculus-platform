@@ -37,7 +37,7 @@ export const apesBiogeochemicalCyclesPart7Data = {
 | Concentration ↔ mass | 1 ppm $CO_{2}$ ≈ 2.12 Gt C |
 | Residence time | amount in reservoir ÷ rate of outflow |
 | Fertilizer | kg of product = kg of nutrient needed ÷ (percent nutrient as a decimal) |
-| Rain volume | 1 mm on 1 $m^{2}$ = 1 L |
+| Rain volume | 1 mm on 1 $\\text{m}^{2}$ = 1 L |
 | Percent change | (new − old) ÷ old × 100 |
 | Rule of 70 | doubling time ≈ 70 ÷ percent growth rate |
       `

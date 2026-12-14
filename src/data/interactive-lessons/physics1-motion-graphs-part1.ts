@@ -1,3 +1,5 @@
+import { tangentSecantFig, xtLinesFig } from './physics1-figures'
+
 export const physics1MotionGraphsPart1Data = {
   topicSlug: 'motion-graphs',
   sections: [
@@ -44,6 +46,7 @@ The steeper the line, the faster the object moves.
     {
       id: 'mg1-constant-velocity',
       type: 'text' as const,
+      figure: xtLinesFig,
       content: `
 ## Constant Velocity on $x$-$t$ Graphs
 
@@ -72,6 +75,7 @@ $$v = \\frac{14 - 2}{4 - 0} = \\frac{12}{4} = 3 \\text{ m/s}$$
     {
       id: 'mg1-curved',
       type: 'text' as const,
+      figure: tangentSecantFig,
       content: `
 ## Curved Lines: Non-Constant Velocity
 
@@ -192,7 +196,7 @@ A position-time graph shows a straight line passing through the points $(t=0, x=
       id: 'mg1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Position-Time Graphs** ✅
+**Part Check: Position-Time Graphs** ✅
       `,
       exercise: {
         questions: [

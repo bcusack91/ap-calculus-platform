@@ -171,7 +171,7 @@ On the AP Physics 1 exam, relative-velocity problems are limited to motion along
       id: 'td3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Relative Motion** ✅
+**Part Check: Relative Motion** ✅
       `,
       exercise: {
         questions: [

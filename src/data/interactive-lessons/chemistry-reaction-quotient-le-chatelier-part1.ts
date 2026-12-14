@@ -198,7 +198,7 @@ Current concentrations: $[\\text{H}_2] = 0.10$ M, $[\\text{I}_2] = 0.10$ M, $[\\
       id: 'ql1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Reaction Quotient** ✅
+**Part Check: Reaction Quotient** ✅
       `,
       exercise: {
         questions: [

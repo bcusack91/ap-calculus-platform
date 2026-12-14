@@ -1,3 +1,5 @@
+import { pcrDoublingFig } from './bio-figures'
+
 export const bioBiotechPart3Data = {
   topicSlug: 'biotechnology',
   sections: [
@@ -101,6 +103,7 @@ This is a clear case of **structure determining function**, and of evolution: th
     },
     {
       id: 'bio-biotechnology-p3-s4-math',
+      figure: pcrDoublingFig,
       type: 'text' as const,
       content: `## The Math of Doubling
 
@@ -140,19 +143,19 @@ Assume perfect doubling each cycle. Enter numbers only (no commas needed).`,
           {
             question: 'A reaction starts with 1 copy of a target. How many copies are present after 5 cycles?',
             answer: '32',
-            explanation: '1 × 2^5 = 32 copies.'
+            explanation: '1 × $2^{5}$ = 32 copies.'
           },
           {
             question: 'A reaction starts with 20 copies of a target. How many copies are present after 8 cycles?',
             answer: '5120',
             acceptableAnswers: ['5,120'],
-            explanation: '20 × 2^8 = 20 × 256 = 5,120 copies.'
+            explanation: '20 × $2^{8}$ = 20 × 256 = 5,120 copies.'
           },
           {
             question: 'How many cycles are needed to turn 50 copies into 3,200 copies?',
             answer: '6',
             acceptableAnswers: ['six'],
-            explanation: '3,200 ÷ 50 = 64 = 2^6, so 6 cycles.'
+            explanation: '3,200 ÷ 50 = 64 = $2^{6}$, so 6 cycles.'
           }
         ]
       }
@@ -225,7 +228,7 @@ A clinic tests swabs for a bacterial pathogen using PCR with primers specific to
               '1,280 copies'
             ],
             correctAnswer: 1,
-            explanation: 'Each cycle doubles the number of copies: 10 × 2^6 = 10 × 64 = 640. Multiplying 10 by 6 treats PCR as adding a fixed amount per cycle, and 320 and 1,280 are the counts after 5 and 7 cycles.'
+            explanation: 'Each cycle doubles the number of copies: 10 × $2^{6}$ = 10 × 64 = 640. Multiplying 10 by 6 treats PCR as adding a fixed amount per cycle, and 320 and 1,280 are the counts after 5 and 7 cycles.'
           },
           {
             question: 'The clinic redesigns its primers so they bind farther apart on the pathogen\'s gene. How will the PCR product change?',

@@ -24,13 +24,13 @@ export const physCNewtonPart6Data = {
       content: `
 ## Worked Example
 
-**A 5 kg block is pushed with 40 N along a surface with $\\mu_k = 0.2$. Find the acceleration. ($g = 10$ $m/s^{2}$)**
+**A 5 kg block is pushed with 40 N along a surface with $\\mu_k = 0.2$. Find the acceleration. ($g = 10$ $\\text{m/s}^{2}$)**
 
 $N = mg = 50$ N, $f_k = 0.2 \\times 50 = 10$ N
 
 $\\sum F = 40 - 10 = 30$ N
 
-$a = 30/5 = 6$ $m/s^{2}$ ✅
+$a = 30/5 = 6$ $\\text{m/s}^{2}$ ✅
     
     `
     },
@@ -62,11 +62,11 @@ $a = 30/5 = 6$ $m/s^{2}$ ✅
       content: `
 **Problem-Solving Workshop** 🧮
 
-1) A 5 kg block is pushed with 40 N on a surface ($\\mu_k = 0.2$, $g = 10$ $m/s^{2}$). What is the acceleration $(m/s^{2})$?
+1) A 5 kg block is pushed with 40 N on a surface ($\\mu_k = 0.2$, $g = 10$ $\\text{m/s}^{2}$). What is the acceleration $(m/s^{2})$?
 
 2) Net force on a 3 kg object is 12 N. What is the acceleration $(m/s^{2})$?
 
-3) A 10 kg object accelerates at 2 $m/s^{2}$ while a 15 N friction force opposes its motion. What horizontal applied force (N) acts on it?
+3) A 10 kg object accelerates at 2 $\\text{m/s}^{2}$ while a 15 N friction force opposes its motion. What horizontal applied force (N) acts on it?
     
     `,
       exercise: {
@@ -75,7 +75,7 @@ $a = 30/5 = 6$ $m/s^{2}$ ✅
         hint1: "$f_k = 0.2 \\times 5 \\times 10 = 10$ N. $a = (40-10)/5$.",
         hint2: "$a = F/m$.",
         hint3: "$F_{app} - f = ma$, so $F_{app} = ma + f$.",
-        explanation: "1) $a = (40-10)/5 = 6$ $m/s^{2}$. 2) $12/3 = 4$ $m/s^{2}$. 3) $F_{app} = 10(2)+15 = 35$ N."
+        explanation: "1) $a = (40-10)/5 = 6$ $\\text{m/s}^{2}$. 2) $12/3 = 4$ $\\text{m/s}^{2}$. 3) $F_{app} = 10(2)+15 = 35$ N."
       }
     },
     {

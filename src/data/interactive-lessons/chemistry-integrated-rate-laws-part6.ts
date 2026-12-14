@@ -76,7 +76,7 @@ Use the appropriate integrated rate law to find:
 
 **1)** What is the order of the reaction? (enter 0, 1, or 2)
 
-**2)** What is k? (in $min^{-1}$, to 3 significant figures)
+**2)** What is k? (in $\\text{min}^{-1}$, to 3 significant figures)
 
 **3)** What is [A] at t = 50 min? (in M, to 3 significant figures)
       `,
@@ -84,9 +84,9 @@ Use the appropriate integrated rate law to find:
         boxes: 3,
         correctAnswers: ['1', '0.0693', '0.0250'],
         hint1: 'Check: $t_{1}/_{2}$ from 0.800→0.400 = 10 min. From 0.400→0.200 = 10 min. Constant → first-order.',
-        hint2: 'k = $0.693/t_{1}/_{2}$ = 0.693/10 = 0.0693 $min^{-1}$.',
+        hint2: 'k = $0.693/t_{1}/_{2}$ = 0.693/10 = 0.0693 $\\text{min}^{-1}$.',
         hint3: '[A] = 0.800 × $e^{-0.0693 \\times 50}$ = 0.800 × $e^{-3.465}$ = 0.800 × 0.0313 = 0.0250 M (50 min is exactly 5 half-lives).',
-        explanation: '1) Constant half-lives (10 min each) → first-order. 2) k = 0.693/10 = 0.0693 $min^{-1}$. 3) 50 min is exactly 5 half-lives, so [A] = $0.800 \\times (1/2)^{5}$ = 0.0250 M (the same as $0.800e^{-0.0693\\times 50}$).'
+        explanation: '1) Constant half-lives (10 min each) → first-order. 2) k = 0.693/10 = 0.0693 $\\text{min}^{-1}$. 3) 50 min is exactly 5 half-lives, so [A] = $0.800 \\times (1/2)^{5}$ = 0.0250 M (the same as $0.800e^{-0.0693\\times 50}$).'
       }
     },
     {
@@ -119,12 +119,12 @@ Use the appropriate integrated rate law to find:
             question: 'What is k?',
             options: [
               '0.020 M/s',
-              '0.020 $s^{-1}$',
+              '0.020 $\\text{s}^{-1}$',
               '0.020 $M^{-1}s^{-1}$',
               '0.020 $M^{-2}s^{-1}$'
             ],
             correctAnswer: 2,
-            explanation: 'Slope = Δ(1/[B])/Δt = 1.00/50 = 0.020 $M^{-1}s^{-1}$. For second-order, slope = +k, and the units of k are $M^{-1}s^{-1}$. M/s belongs to zero-order, $s^{-1}$ to first-order and $M^{-2}s^{-1}$ to third-order.'
+            explanation: 'Slope = Δ(1/[B])/Δt = 1.00/50 = 0.020 $M^{-1}s^{-1}$. For second-order, slope = +k, and the units of k are $M^{-1}s^{-1}$. M/s belongs to zero-order, $\\text{s}^{-1}$ to first-order and $M^{-2}s^{-1}$ to third-order.'
           },
           {
             question: 'Using the integrated rate law, at what time will [B] reach 0.100 M?',
@@ -148,7 +148,7 @@ Use the appropriate integrated rate law to find:
 
 A first-order reaction has a half-life of 25.0 minutes. The initial concentration is 1.20 M.
 
-**1)** What is k? (in $min^{-1}$, to 3 significant figures)
+**1)** What is k? (in $\\text{min}^{-1}$, to 3 significant figures)
 
 **2)** What is [A] after 75.0 minutes? (in M, to 3 significant figures)
 
@@ -157,10 +157,10 @@ A first-order reaction has a half-life of 25.0 minutes. The initial concentratio
       exercise: {
         boxes: 3,
         correctAnswers: ['0.0277', '0.15', '89.7'],
-        hint1: 'k = 0.693/25.0 = 0.0277 $min^{-1}$.',
+        hint1: 'k = 0.693/25.0 = 0.0277 $\\text{min}^{-1}$.',
         hint2: '75 min = 3 half-lives. [A] = 1.20 × $(1/2)^{3}$ = 1.20/8 = 0.15 M.',
         hint3: 'ln(0.10/1.20) = −0.0277t. ln(0.0833) = −2.485 = −0.0277t. t = 89.7 min.',
-        explanation: '1) k = 0.693/25.0 = 0.0277 $min^{-1}$. 2) 75/25 = 3 half-lives: 1.20 × $(1/2)^{3}$ = 0.15 M. 3) t = −ln(0.10/1.20)/0.0277 = 2.485/0.0277 = 89.7 min.'
+        explanation: '1) k = 0.693/25.0 = 0.0277 $\\text{min}^{-1}$. 2) 75/25 = 3 half-lives: 1.20 × $(1/2)^{3}$ = 0.15 M. 3) t = −ln(0.10/1.20)/0.0277 = 2.485/0.0277 = 89.7 min.'
       }
     },
     {
@@ -222,7 +222,7 @@ A certain reaction is second-order with $k = 0.10$ $M^{-1}s^{-1}$ and $[A]_0 = 2
       id: 'ir6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

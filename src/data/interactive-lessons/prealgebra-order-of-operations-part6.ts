@@ -79,7 +79,7 @@ $3^2 + 2 \\times 5 = 9 + 10 = 19$ ✅
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"\"The sum of 4 and 3\" requires","options":["Parentheses to group the addition","No grouping","Multiplication first","Subtraction"]},{"label":"\"5 squared\" means","options":["$5^{2}$ = 25","5 × 2 = 10","$\\sqrt{5}$","5 + 5"]}],
+        dropdowns: [{"label":"\"The sum of 4 and 3\" requires","options":["Parentheses to group the addition","No grouping","Multiplication first","Subtraction"]},{"label":"\"5 squared\" means","options":["$5^{2}$ = 25","$5 \\times 2 = 10$","$\\sqrt{5}$","$5 + 5$"]}],
         correctAnswers: ["Parentheses to group the addition","$5^{2}$ = 25"],
         hint1: "Sum means add → group it.",
         hint2: "Squared = power of 2.",

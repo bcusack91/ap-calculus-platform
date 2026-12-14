@@ -186,7 +186,7 @@ Cell: $\\text{Cu}(s) + 2\\text{Ag}^{+}(aq) \\rightarrow \\text{Cu}^{2+}(aq) + 2\
       id: 'ne2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Concentration Changes** ✅
+**Part Check: Concentration Changes** ✅
       `,
       exercise: {
         questions: [

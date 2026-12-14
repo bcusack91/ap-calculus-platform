@@ -56,6 +56,28 @@ Autobiography often has a **retrospective narrator**: an adult writing about her
 `
     },
     {
+      id: 'englangs5-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A memoirist writes, "At seven I thought the city would be all lights and music; I know now what it asked of a child." The shift in this sentence is best described as a move from`,
+            options: [
+              `hyperbole about the city to understatement about its many dangers`,
+              `the child's eager belief to the adult narrator's grieving judgment`,
+              `the adult writer's judgment back to the child's remembered feeling`,
+              `situational irony to a dramatic irony that the narrator shares`
+            ],
+            correctAnswer: 1,
+            explanation: `The change in time ("At seven" to "I know now") marks a move between the two voices of a retrospective narrator, from the child's excitement to the adult's sober judgment. The direction matters: the sentence moves toward the adult's view, not back to the child's.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs5-situation',
       type: 'text' as const,
       content: `
@@ -73,6 +95,28 @@ Her challenge was delicate. An angry attack might have been dismissed by the ver
 
 **A note on language:** Zitkala-Ša uses *paleface* for white people and repeats the phrase *red man* from her era. We quote her accurately.
 `
+    },
+    {
+      id: 'englangs5-situation-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Given her audience, Zitkala-Ša's choice of irony and understatement over open anger most likely`,
+            options: [
+              `shows that she largely shared her readers' approval of the boarding schools`,
+              `reflects strict rules that *The Atlantic Monthly* set for all of its essayists`,
+              `let readers who admired the schools reach her indictment without dismissing it`,
+              `protected her from criticism by Native readers who still supported the schools`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson says an angry attack might have been dismissed by the very readers she wanted to reach, so a calm tone lets her indict the system to people who saw the schools as generous. A calm surface does not mean agreement; her stated purpose is to show what the schools cost the children.`
+          }
+        ]
+      }
     },
     {
       id: 'englangs5-passage1',
@@ -97,7 +141,12 @@ Days later, after the long train ride, she arrives at the school.
 > I had arrived in the wonderful land of rosy skies, but I was not happy, as I had thought I should be.
 >
 > — Zitkala-Ša, "The School Days of an Indian Girl," *The Atlantic Monthly* (1900)
-
+`
+    },
+    {
+      id: 'englangs5-passage1-2',
+      type: 'text' as const,
+      content: `
 ### Close Reading
 
 | Choice | Example | Effect |
@@ -172,7 +221,12 @@ At the end of "An Indian Teacher Among Indians," the adult writer, now a teacher
 > In this fashion many have passed idly through the Indian schools during the last decade, afterward to boast of their charity to the North American Indian. But few there are who have paused to question whether real life or long-lasting death lies beneath this semblance of civilization.
 >
 > — Zitkala-Ša, "An Indian Teacher Among Indians," *The Atlantic Monthly* (1900)
-
+`
+    },
+    {
+      id: 'englangs5-passage2-2',
+      type: 'text' as const,
+      content: `
 ### How the Irony Works
 
 | Choice | Example | Effect |

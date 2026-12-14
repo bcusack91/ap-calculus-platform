@@ -307,7 +307,7 @@ is **positive** for counter-clockwise vertices and **negative** for clockwise ve
     {
       id: 'rt1-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `### Part 1 Exit Quiz`,
+      content: `### Part 1 Check`,
       exercise: {
         questions: [
           {

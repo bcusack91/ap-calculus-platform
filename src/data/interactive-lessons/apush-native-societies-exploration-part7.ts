@@ -49,33 +49,6 @@ export const apushNativeSocietiesExplorationPart7Data = {
 | Indigenous policy | Conquest + forced conversion + intermarriage (mestizaje) | Alliance + cultural exchange + intermarriage (métis) | Land displacement + treaty + warfare |
 | Religion | Catholic (Dominican, Franciscan friars) | Catholic (Jesuit missionaries) | Protestant (Anglican, Puritan, Quaker) |
 | Demographic pattern | Few Spaniards rule large Indigenous populations | Few French traders embedded in Indigenous societies | Many English families displace Indigenous peoples |
-
-## CCOT Framework (1491–1607)
-
-| Continuity | Change |
-|---|---|
-| Indigenous diversity (hundreds of distinct societies) | But populations devastated by disease — up to 90% mortality in some regions |
-| Maize-bean-squash agricultural complex across the Americas | But European livestock and crops transform Indigenous and European diets alike |
-| Atlantic Ocean as a barrier between hemispheres | Becomes a corridor for goods, people (forced and voluntary), pathogens, and ideas |
-| European Christianity centered in Europe | Spreads to the Americas via Spanish/French missions; becomes hemispheric |
-| African societies in West/Central Africa | But Atlantic slave trade begins to draw Africans into the Americas |
-
-## Sprint Terms (Last-Minute Drill)
-
-- **Columbian Exchange** — Transatlantic transfer of plants, animals, people, pathogens, and ideas after 1492
-- **Encomienda** — Spanish royal grant of Indigenous labor and tribute to a conquistador
-- **Repartimiento** — Modified labor draft replacing encomienda after the New Laws of 1542
-- **Mestizaje** — Spanish-Indigenous racial and cultural mixing in Spanish America
-- **Mission system** — Spanish/French Catholic religious settlements that incorporated Indigenous peoples
-- **Cahokia** — Mississippian city near present-day St. Louis with up to 20,000 people pre-1300
-- **Three Sisters** — Maize, beans, and squash; Indigenous polyculture across eastern North America
-- **Pueblo** — Adobe-dwelling Indigenous societies of the Southwest
-- **Iroquois Confederacy** — Five Nations political alliance in the Northeast
-- **Black Legend** — Anti-Spanish propaganda emphasizing Spanish cruelty (used by English Protestants)
-- **Tordesillas (1494)** — Spanish/Portuguese treaty dividing the non-European world, revising the 1493 papal line
-- **Casta system** — Spanish American racial hierarchy based on European/Indigenous/African ancestry
-
-> 🔑 Key takeaway: If you only memorize ten dates from Period 1, make them: 1491 (eve of contact), 1492 (Columbus), 1494 (Tordesillas), 1518 (smallpox), 1521 (Tenochtitlán falls), 1532 (Inca falls), 1542 (New Laws), 1565 (St. Augustine), 1587 (Roanoke), 1607 (Jamestown).
       `
     },
     {
@@ -103,6 +76,38 @@ export const apushNativeSocietiesExplorationPart7Data = {
           }
         ]
       }
+    },
+    {
+      id: 'apushnat7-content-2',
+      type: 'text' as const,
+      content: `
+## CCOT Framework (1491–1607)
+
+| Continuity | Change |
+|---|---|
+| Indigenous diversity (hundreds of distinct societies) | But populations devastated by disease — up to 90% mortality in some regions |
+| Maize-bean-squash agricultural complex across the Americas | But European livestock and crops transform Indigenous and European diets alike |
+| Atlantic Ocean as a barrier between hemispheres | Becomes a corridor for goods, people (forced and voluntary), pathogens, and ideas |
+| European Christianity centered in Europe | Spreads to the Americas via Spanish/French missions; becomes hemispheric |
+| African societies in West/Central Africa | But Atlantic slave trade begins to draw Africans into the Americas |
+
+## Sprint Terms (Last-Minute Drill)
+
+- **Columbian Exchange** — Transatlantic transfer of plants, animals, people, pathogens, and ideas after 1492
+- **Encomienda** — Spanish royal grant of Indigenous labor and tribute to a conquistador
+- **Repartimiento** — Modified labor draft replacing encomienda after the New Laws of 1542
+- **Mestizaje** — Spanish-Indigenous racial and cultural mixing in Spanish America
+- **Mission system** — Spanish/French Catholic religious settlements that incorporated Indigenous peoples
+- **Cahokia** — Mississippian city near present-day St. Louis with up to 20,000 people pre-1300
+- **Three Sisters** — Maize, beans, and squash; Indigenous polyculture across eastern North America
+- **Pueblo** — Adobe-dwelling Indigenous societies of the Southwest
+- **Iroquois Confederacy** — Five Nations political alliance in the Northeast
+- **Black Legend** — Anti-Spanish propaganda emphasizing Spanish cruelty (used by English Protestants)
+- **Tordesillas (1494)** — Spanish/Portuguese treaty dividing the non-European world, revising the 1493 papal line
+- **Casta system** — Spanish American racial hierarchy based on European/Indigenous/African ancestry
+
+> 🔑 Key takeaway: If you only memorize ten dates from Period 1, make them: 1491 (eve of contact), 1492 (Columbus), 1494 (Tordesillas), 1518 (smallpox), 1521 (Tenochtitlán falls), 1532 (Inca falls), 1542 (New Laws), 1565 (St. Augustine), 1587 (Roanoke), 1607 (Jamestown).
+      `
     },
     {
       id: 'apushnat7-input',

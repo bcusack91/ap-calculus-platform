@@ -82,7 +82,7 @@ Total drop: $8 + 3 = 11$ degrees ✅
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"Integers include","options":["Positive numbers, negative numbers, and zero","Only positive numbers","Only fractions","Only whole numbers"]},{"label":"A debt of $30 is represented as","options":["−30","+30","30","0"]}],
+        dropdowns: [{"label":"Integers include","options":["Positive numbers, negative numbers, and zero","Only positive numbers","Only fractions","Only whole numbers"]},{"label":"A debt of \\$30 is represented as","options":["−30","+30","30","0"]}],
         correctAnswers: ["Positive numbers, negative numbers, and zero","−30"],
         hint1: "Integers go in both directions.",
         hint2: "Debt is negative.",

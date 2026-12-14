@@ -18,7 +18,7 @@ export const govBureaucracyPart7Data = {
 | Sprint terms |
 | AP free-response strategy |
 
-> 🔑 Key idea: The federal bureaucracy is the EXECUTIVE BRANCH WORKFORCE that implements federal laws — ~2.1M civil servants + ~4,000 political appointees in 15 CABINET DEPARTMENTS + INDEPENDENT EXECUTIVE AGENCIES (EPA, NASA, CIA, SSA) + INDEPENDENT REGULATORY COMMISSIONS (Fed, SEC, FCC, NLRB, FTC, NRC, CPSC) + GOVERNMENT CORPORATIONS (USPS, Amtrak, TVA, FDIC). Mastery of Article II § 2 + Federalist 51 + Pendleton Act 1883 + delegated discretion + congressional oversight anchors strong AP performance.
+> 🔑 Key idea: The federal bureaucracy is the executive-branch workforce that carries out federal law. It is organized into four types of units: cabinet departments, independent executive agencies, independent regulatory commissions and government corporations. Most employees are merit-hired civil servants, while a few thousand top officials are political appointees. This review pulls together how agencies get their authority (delegated discretion from Congress), how they use it (rulemaking and enforcement), and how the other branches hold them accountable.
       `
     },
     {
@@ -77,7 +77,32 @@ export const govBureaucracyPart7Data = {
 | 2012 | DACA | Obama immigration EO |
 | 2017 | EO 13771 'two-for-one' (Trump) | Anti-regulatory agenda |
 | 2025 | DOGE (Trump Jan) | Major bureaucratic restructuring + legal challenges |
-
+      `
+    },
+    {
+      id: 'govburea7-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each example to the accountability tool it illustrates.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "House committees subpoena EPA records and question officials about mismanaged Superfund cleanups (1982-83): ___",
+            options: ['Investigation and hearings', 'Executive order', 'Power of the purse', 'Judicial review']
+          },
+          {
+            label: "President Johnson's 1965 directive requiring federal contractors to adopt affirmative action plans: ___",
+            options: ['Investigation and hearings', 'Executive order', 'Power of the purse', 'Judicial review']
+          }
+        ],
+        correctAnswers: ['Investigation and hearings', 'Executive order'],
+        hint1: 'EK 2.14.A.1.ii — committees investigate and hold hearings on bureaucratic activity.',
+        hint2: 'Executive Order 11246 (1965) — a CED illustrative example of presidential direction of agencies.'
+      }
+    },
+    {
+      id: 'govburea7-content-2',
+      type: 'text' as const,
+      content: `
 ## Required AP Gov Foundational Documents on the Bureaucracy
 
 | Document | Application to bureaucracy |
@@ -89,7 +114,32 @@ export const govBureaucracyPart7Data = {
 | **Federalist 51 (Madison)** | 'Ambition must be made to counteract ambition' — separation of powers framework that includes bureaucratic oversight by all three branches |
 | **Federalist 78 (Hamilton)** | Independent, life-tenured judges can rule that an agency exceeded its legal authority without fear of political retaliation |
 | **Federalist 70 (Hamilton)** | 'Energy in the executive' — a single, energetic executive justifies presidential direction of the agencies that carry out the laws (EK 2.6.A.1) |
-
+      `
+    },
+    {
+      id: 'govburea7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — High-Yield Doctrine** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best explains how Federalist 78's argument for an independent judiciary applies to the federal bureaucracy?",
+            options: [
+              "Life-tenured judges can rule that an agency exceeded its legal authority without fear of losing their jobs over the decision",
+              "Hamilton argued that agencies, not courts, should have the final word on what federal laws mean",
+              "Hamilton called the judiciary the most dangerous branch, so courts should stay out of every case involving agencies",
+              "Hamilton argued that judges should face regular elections so that their rulings reflect public opinion"
+            ],
+            correctAnswer: 0,
+            explanation: 'Federalist 78 argues that an INDEPENDENT judiciary, protected by LIFE TENURE, is needed to check the other branches (EK 2.8.A.1). Agencies are part of the executive branch, so when someone sues claiming an agency rule goes beyond the statute or violates the Constitution, judges can rule against the agency without fearing for their jobs. Hamilton called the judiciary the LEAST dangerous branch, defended the courts\' role in interpreting the laws, and supported appointment with life tenure rather than election.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govburea7-content-3',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms
 
 | Term | Definition |
@@ -119,52 +169,8 @@ export const govBureaucracyPart7Data = {
 | **Issue Network** | Looser, more fluid web of multiple actors (Heclo 1978) |
 | **Revolving Door** | Movement of personnel between agencies, Congress, lobbying, regulated industries |
 | **Regulatory Capture** | Phenomenon where regulated industry effectively controls agency (Stigler 1971) |
-| **DOGE (Department of Government Efficiency)** | Trump Jan 2025 advisory body for mass restructuring |
-
-## AP Free-Response Strategy
-
-> ⚡ Sample concept-application prompt:
-> *"The Department of Education issued new rules explaining how schools that receive federal funds must comply with Title IX. Members of the House Education Committee who opposed the rules held hearings, questioned the Secretary of Education, and added a provision to the department's appropriations bill barring it from enforcing the rules. (A) Describe the power the Department of Education used when it issued the rules. (B) Explain how the committee's actions illustrate congressional oversight of the bureaucracy. (C) Explain how the president could respond to support the department."*
-
-| Part | Approach |
-|---|---|
-| **(A) Describe the agency's power** | The department used DISCRETIONARY RULEMAKING AUTHORITY delegated by Congress (EK 2.13.A.1): Title IX states a broad goal, and the department writes and enforces the specific regulations that carry it out. The Department of Education is one of the agencies the CED names |
-| **(B) Explain congressional oversight** | The committee used two oversight tools from EK 2.14.A.1: (1) INVESTIGATION AND COMMITTEE HEARINGS — questioning the Secretary puts the agency's choices on the record and pressures it to change course; (2) the POWER OF THE PURSE — barring the use of appropriated funds stops enforcement without repealing Title IX. Link the tool to its effect: the agency cannot enforce rules it has no money to enforce |
-| **(C) Explain a presidential response** | The president could VETO the appropriations bill containing the funding restriction (Congress then needs a 2/3 vote in both chambers to override, EK 2.4.A.2.i); issue an EXECUTIVE ORDER or directive backing the department's approach (EK 2.5.A.3); or use the BULLY PULPIT to build public support (EK 2.7.A.1). Each response reflects how presidential ideology and authority shape what agencies do (EK 2.14.B.1) |
-
-> 🔑 Key takeaway: Mastery of AP Gov BUREAUCRACY content (Article II § 2 + Federalist 51 + 70 + 78 + Pendleton Act 1883 + merit vs patronage + four agency types + discretionary rulemaking authority + oversight + power of the purse + compliance monitoring) anchors strong Unit 2 (Interactions Among Branches of Government) performance.
+| **DOGE (Department of Government Efficiency)** | Initiative created in January 2025 to cut and restructure federal agencies |
       `
-    },
-    {
-      id: 'govburea7-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check — High-Yield Doctrine** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "Which best explains how Federalist 78's argument for an independent judiciary applies to the federal bureaucracy?",
-            options: [
-              "Life-tenured judges can rule that an agency exceeded its legal authority without fear of losing their jobs over the decision",
-              "Hamilton argued that agencies, not courts, should have the final word on what federal laws mean",
-              "Hamilton called the judiciary the most dangerous branch, so courts should stay out of every case involving agencies",
-              "Hamilton argued that judges should face regular elections so that their rulings reflect public opinion"
-            ],
-            correctAnswer: 0,
-            explanation: 'Federalist 78 argues that an INDEPENDENT judiciary, protected by LIFE TENURE, is needed to check the other branches (EK 2.8.A.1). Agencies are part of the executive branch, so when someone sues claiming an agency rule goes beyond the statute or violates the Constitution, judges can rule against the agency without fearing for their jobs. Hamilton called the judiciary the LEAST dangerous branch, defended the courts\' role in interpreting the laws, and supported appointment with life tenure rather than election.'
-          },
-          {
-            question: "The Department of Transportation audits states each year to confirm that federal highway grants were spent only on approved projects and that federal safety rules were followed. Which concept does this best illustrate?",
-            options: [
-              "Compliance monitoring, which checks that money is used properly and regulations are obeyed",
-              "Judicial review, which lets the department decide whether the grant program is constitutional",
-              "Logrolling, which lets members of Congress trade votes so projects in their districts get funded",
-              "Revenue sharing, which gives states federal money with almost no restrictions on how it is used"
-            ],
-            correctAnswer: 0,
-            explanation: 'EK 2.14.B.2: COMPLIANCE MONITORING ensures that funds are being used properly and regulations are being followed, and it can pose a challenge to policy implementation (paperwork, delays, state-federal friction). Agencies do not exercise judicial review; logrolling is vote-trading in Congress; revenue sharing is the least-restricted form of federal funding (EK 1.7.A.5), the opposite of a grant with conditions to monitor.'
-          }
-        ]
-      }
     },
     {
       id: 'govburea7-input',
@@ -194,28 +200,18 @@ export const govBureaucracyPart7Data = {
       }
     },
     {
-      id: 'govburea7-dropdown',
+      id: 'govburea7-dropdown-2',
       type: 'dropdown-select' as const,
       content: `**Match each example to the accountability tool it illustrates.**`,
       exercise: {
         dropdowns: [
           {
-            label: "House committees subpoena EPA records and question officials about mismanaged Superfund cleanups (1982-83): ___",
-            options: ['Investigation and hearings', 'Executive order', 'Power of the purse', 'Judicial review']
-          },
-          {
-            label: "President Johnson's 1965 directive requiring federal contractors to adopt affirmative action plans: ___",
-            options: ['Investigation and hearings', 'Executive order', 'Power of the purse', 'Judicial review']
-          },
-          {
             label: "Congress refuses to fund an agency program it believes is being carried out improperly: ___",
             options: ['Investigation and hearings', 'Executive order', 'Power of the purse', 'Judicial review']
           }
         ],
-        correctAnswers: ['Investigation and hearings', 'Executive order', 'Power of the purse'],
-        hint1: 'EK 2.14.A.1.ii — committees investigate and hold hearings on bureaucratic activity.',
-        hint2: 'Executive Order 11246 (1965) — a CED illustrative example of presidential direction of agencies.',
-        hint3: 'EK 2.14.A.1.iii — appropriating or withholding funds.'
+        correctAnswers: ['Power of the purse'],
+        hint1: 'EK 2.14.A.1.iii — appropriating or withholding funds.'
       }
     },
     {
@@ -245,6 +241,44 @@ export const govBureaucracyPart7Data = {
             ],
             correctAnswer: 0,
             explanation: 'Counter (modern bureaucracy INCONSISTENT): (1) FOURTH BRANCH — agencies combine LEGISLATIVE-LIKE (rulemaking) + EXECUTIVE-LIKE (enforcement) + JUDICIAL-LIKE (adjudication) power — the Constitution SEPARATES these in Articles I, II and III, and Federalist 51 relies on that separation; (2) DEMOCRATIC ACCOUNTABILITY DEFICIT — unelected career officials make consequential policy through delegated discretion; (3) BRUTUS 1 — the Anti-Federalist warned that a large, distant national government would grow EXPANSIVE and hard to hold accountable. Agencies do not hold elections, levy taxes or declare war; Congress and the president both exercise real control, and Federalist 51 checks do not stop agencies from acting.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govburea7-content-4',
+      type: 'text' as const,
+      content: `
+## AP Free-Response Strategy
+
+> ⚡ Sample concept-application prompt:
+> *"The Department of Education issued new rules explaining how schools that receive federal funds must comply with Title IX. Members of the House Education Committee who opposed the rules held hearings, questioned the Secretary of Education, and added a provision to the department's appropriations bill barring it from enforcing the rules. (A) Describe the power the Department of Education used when it issued the rules. (B) Explain how the committee's actions illustrate congressional oversight of the bureaucracy. (C) Explain how the president could respond to support the department."*
+
+| Part | Approach |
+|---|---|
+| **(A) Describe the agency's power** | The department used DISCRETIONARY RULEMAKING AUTHORITY delegated by Congress (EK 2.13.A.1): Title IX states a broad goal, and the department writes and enforces the specific regulations that carry it out. The Department of Education is one of the agencies the CED names |
+| **(B) Explain congressional oversight** | The committee used two oversight tools from EK 2.14.A.1: (1) INVESTIGATION AND COMMITTEE HEARINGS — questioning the Secretary puts the agency's choices on the record and pressures it to change course; (2) the POWER OF THE PURSE — barring the use of appropriated funds stops enforcement without repealing Title IX. Link the tool to its effect: the agency cannot enforce rules it has no money to enforce |
+| **(C) Explain a presidential response** | The president could VETO the appropriations bill containing the funding restriction (Congress then needs a 2/3 vote in both chambers to override, EK 2.4.A.2.i); issue an EXECUTIVE ORDER or directive backing the department's approach (EK 2.5.A.3); or use the BULLY PULPIT to build public support (EK 2.7.A.1). Each response reflects how presidential ideology and authority shape what agencies do (EK 2.14.B.1) |
+
+> 🔑 Key takeaway: The bureaucracy has real policymaking power because Congress delegates discretion to experts, but that power is checked from every side: Congress through oversight and the power of the purse, the president through appointments and executive orders, and the courts through judicial review. Merit hiring under the Pendleton Act protects expertise, while political appointees connect agencies to elected leaders. Expect AP questions to ask how one of these checks shapes a specific agency's behavior.
+      `
+    },
+    {
+      id: 'govburea7-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — High-Yield Doctrine** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "The Department of Transportation audits states each year to confirm that federal highway grants were spent only on approved projects and that federal safety rules were followed. Which concept does this best illustrate?",
+            options: [
+              "Compliance monitoring, which checks that money is used properly and regulations are obeyed",
+              "Judicial review, which lets the department decide whether the grant program is constitutional",
+              "Logrolling, which lets members of Congress trade votes so projects in their districts get funded",
+              "Revenue sharing, which gives states federal money with almost no restrictions on how it is used"
+            ],
+            correctAnswer: 0,
+            explanation: 'EK 2.14.B.2: COMPLIANCE MONITORING ensures that funds are being used properly and regulations are being followed, and it can pose a challenge to policy implementation (paperwork, delays, state-federal friction). Agencies do not exercise judicial review; logrolling is vote-trading in Congress; revenue sharing is the least-restricted form of federal funding (EK 1.7.A.5), the opposite of a grant with conditions to monitor.'
           }
         ]
       }

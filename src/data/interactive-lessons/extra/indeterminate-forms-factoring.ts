@@ -790,7 +790,7 @@ $f(x) = \\dfrac{x^2 - x - 6}{x - 3}$ has a hole. Find its coordinates.
         type: 'text' as const,
         content: `# 🧩 Indeterminate Forms & Factoring
 
-**Part 7 of 7 — Mixed Mastery & Exit Quiz**
+**Part 7 of 7 — Mixed Mastery & Part Check**
 
 ---
 
@@ -883,7 +883,7 @@ One of each technique. Cancel, then substitute. Fractions fine.
       {
         id: 'iff7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

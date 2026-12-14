@@ -1,3 +1,5 @@
+import { continuityPipeFig } from './physics1-figures'
+
 export const physics1FluidsContinuityPart2Data = {
   topicSlug: 'fluids-continuity',
   sections: [
@@ -21,6 +23,7 @@ For an incompressible fluid in a closed pipe, no fluid is created or destroyed: 
     {
       id: 'fc2-equation',
       type: 'text' as const,
+      figure: continuityPipeFig,
       content: `
 ## Continuity Equation
 
@@ -89,7 +92,7 @@ Continuity compares the **same** pipe at two places; it says nothing about how f
       content: `
 **Continuity Calculations** 🧮
 
-1) Water flows at 4 m/s in a pipe of area $0.020$ $m^{2}$. Speed in a narrower section of area $0.0050$ $m^{2}$ (m/s)?
+1) Water flows at 4 m/s in a pipe of area $0.020$ $\\text{m}^{2}$. Speed in a narrower section of area $0.0050$ $\\text{m}^{2}$ (m/s)?
 
 2) A pipe of radius 5 cm carries water at 1 m/s. Pipe narrows to radius 2 cm. New speed (m/s)?
 
@@ -101,7 +104,7 @@ Continuity compares the **same** pipe at two places; it says nothing about how f
         hint1: '$v_2 = v_1 A_1/A_2$.',
         hint2: '$v_2 = v_1 (r_1/r_2)^2$.',
         hint3: '$v_2 = v_1 A_1/A_2$.',
-        explanation: '1) $v_2 = 4 \\times 0.020/0.0050 = 4 \\times 4 = 16$ m/s. 2) $v_2 = 1 \\times (5/2)^2 = 6.25$ m/s. 3) $A_1 = 320$ $m^{2}$, $A_2 = 40$ $m^{2}$, ratio = 8 → $v_2 = 2.5 \\times 8 = 20$ m/s.'
+        explanation: '1) $v_2 = 4 \\times 0.020/0.0050 = 4 \\times 4 = 16$ m/s. 2) $v_2 = 1 \\times (5/2)^2 = 6.25$ m/s. 3) $A_1 = 320$ $\\text{m}^{2}$, $A_2 = 40$ $\\text{m}^{2}$, ratio = 8 → $v_2 = 2.5 \\times 8 = 20$ m/s.'
       }
     },
     {
@@ -143,7 +146,7 @@ Continuity compares the **same** pipe at two places; it says nothing about how f
       id: 'fc2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Continuity** ✅
+**Part Check: Continuity** ✅
       `,
       exercise: {
         questions: [
@@ -159,7 +162,7 @@ Continuity compares the **same** pipe at two places; it says nothing about how f
             explanation: 'Area ratio = $(4/2)^2 = 4$. Speed × 4 = 8 m/s.'
           },
           {
-            question: 'Two pipes of areas 0.01 $m^{2}$ and 0.02 $m^{2}$ merge into a single pipe of area 0.015 $m^{2}$. Speeds in the inlets are 3 m/s and 1 m/s. Speed in the outlet?',
+            question: 'Two pipes of areas 0.01 $\\text{m}^{2}$ and 0.02 $\\text{m}^{2}$ merge into a single pipe of area 0.015 $\\text{m}^{2}$. Speeds in the inlets are 3 m/s and 1 m/s. Speed in the outlet?',
             options: [
               '$\\dfrac{3}{10}$ m/s',
               '2 m/s',
@@ -167,7 +170,7 @@ Continuity compares the **same** pipe at two places; it says nothing about how f
               '4 m/s'
             ],
             correctAnswer: 2,
-            explanation: '$Q_{total} = 0.01(3) + 0.02(1) = 0.05$ $m^{3}/s$. $v_{out} = 0.05/0.015 = 10/3 ≈ 3.33$ m/s. Adding the speeds gives 4 m/s, averaging them gives 2 m/s, and $A/Q$ gives 3/10 m/s.'
+            explanation: '$Q_{total} = 0.01(3) + 0.02(1) = 0.05$ $\\text{m}^{3}/\\text{s}$. $v_{out} = 0.05/0.015 = 10/3 ≈ 3.33$ m/s. Adding the speeds gives 4 m/s, averaging them gives 2 m/s, and $A/Q$ gives 3/10 m/s.'
           }
         ]
       }

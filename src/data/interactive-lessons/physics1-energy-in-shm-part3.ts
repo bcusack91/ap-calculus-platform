@@ -172,7 +172,7 @@ A 2.0 kg block on a spring ($k = 200$ N/m) oscillates with amplitude $A = 0.20$ 
       id: 'se3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Energy at Any Position** ✅
+**Part Check: Energy at Any Position** ✅
       `,
       exercise: {
         questions: [

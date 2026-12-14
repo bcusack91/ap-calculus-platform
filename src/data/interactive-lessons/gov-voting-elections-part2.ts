@@ -17,10 +17,30 @@ export const govVotingElectionsPart2Data = {
 | Congressional elections (House every 2 years 435 seats + Senate 1/3 every 2 years; redistricting + gerrymandering; incumbency advantage 90%+ House + 80%+ Senate) |
 | Campaign finance system (FECA 1971 + Buckley v. Valeo 1976 + BCRA 2002 + Citizens United 2010 + SpeechNow 2010 + McCutcheon 2014 — hard money limits + Super PACs + 501(c)(4) dark money) |
 | Campaign organization + strategy (consultants + pollsters + ad buys + field organization + GOTV + microtargeting + data analytics) |
-| 2024 election dynamics (Biden withdrawal July 21 + Harris ascension + Trump assassination attempt July 13 + Vance VP + Walz VP + debate Sept 10 + GA/PA/MI/WI/AZ/NV swing) |
+| The 2024 election as a case study (an incumbent's withdrawal, the nominating process, debates and swing states) |
 
-> 🔑 Key idea: AMERICAN ELECTIONS run on COMPLEX PROCESSES — PRESIDENTIAL NOMINATION takes 2+ years (invisible primary → primary calendar starting IA + NH + NV + SC → Super Tuesday → state-by-state primaries → conventions July-Aug → general election → debates → EC vote Dec → Jan 6 Congress count per ECRA 2022 → Jan 20 inauguration); CONGRESSIONAL ELECTIONS occur every 2 years (House 435 seats; Senate 1/3 every 2 yrs = 33-34 seats); REDISTRICTING (every 10 years post-Census) + GERRYMANDERING (partisan + racial) shape House outcomes; INCUMBENCY ADVANTAGE (90%+ House + 80%+ Senate) due to name recognition + casework + franking + fundraising + scared-off challengers; CAMPAIGN FINANCE governed by patchwork — FECA 1971 (created FEC + disclosure + contribution limits) + Buckley v. Valeo 1976 (struck spending limits as 1st Am violation but upheld contribution limits) + BCRA 2002 McCain-Feingold (banned soft money to parties) + Citizens United 2010 (corporate/union independent expenditures protected speech) + SpeechNow 2010 (created SUPER PACs — unlimited contributions to independent expenditure-only committees) + McCutcheon 2014 (struck aggregate individual contribution limits); 501(c)(4) DARK MONEY allows undisclosed donations; HARD MONEY (regulated direct contributions) vs SOFT MONEY (independent expenditures); CAMPAIGNS run by professional CONSULTANTS + POLLSTERS + AD BUYERS + FIELD ORGANIZERS using DATA ANALYTICS + MICROTARGETING + GOTV operations; 2024 election featured BIDEN WITHDRAWAL July 21 (after disastrous June 27 debate) + HARRIS ascension + TRUMP first assassination attempt July 13 Butler PA + Vance VP + Walz VP + Trump-Harris debate Sept 10 + Trump second attempted assassination Sept 15 West Palm Beach + Trump win 312-226 + popular vote ~1.5%.
+> 🔑 Key idea: Winning federal office runs through a long, rule-bound process. Presidential candidates compete first in an "invisible primary" for money and endorsements, then in state primaries and caucuses that award delegates, then at the national conventions, and finally in the general election; electors vote in December and Congress counts their votes on January 6. Every House seat and a third of the Senate are on the ballot every two years, and incumbents usually win. Money is regulated by a patchwork: FECA (1971) set limits and disclosure, Buckley v. Valeo (1976) struck spending limits, BCRA (2002) banned soft money (unlimited "party-building" donations) to national parties, Citizens United (2010) protected corporate and union independent expenditures, and SpeechNow.org v. FEC (2010) created super PACs, which raise unlimited sums but cannot coordinate with candidates.
       `
+    },
+    {
+      id: 'govvotin2-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: campaign finance**`,
+      exercise: {
+        questions: [
+          {
+            question: "According to the overview, what did SpeechNow.org v. FEC (2010) make possible?",
+            options: [
+                "Direct corporate contributions to candidates, with no limits at all",
+                "Public financing of campaigns that caps each candidate's spending",
+                "A ban on soft-money donations to the national party committees",
+                "Super PACs, which take unlimited money but spend only independently"
+            ],
+            correctAnswer: 3,
+            explanation: "The overview says SpeechNow (2010) created SUPER PACs, independent expenditure-only committees that may accept unlimited contributions. Direct corporate contributions to candidates remain banned, public financing was not the subject of SpeechNow, and the soft-money ban came from BCRA (McCain-Feingold, 2002)."
+          }
+        ]
+      }
     },
     {
       id: 'govvotin2-content',
@@ -48,15 +68,21 @@ export const govVotingElectionsPart2Data = {
 ### 3. Conventions (July/August)
 
 - **NATIONAL CONVENTIONS** — Republican (Milwaukee July 15-18 2024) + Democratic (Chicago Aug 19-22 2024)
-- **TRUMP-VANCE TICKET** announced first day after Trump assassination attempt July 13
+- **TRUMP-VANCE TICKET**: Trump announced Senator J.D. Vance as his running mate on July 15, the convention's first day
 - **HARRIS-WALZ TICKET** — Harris selected MN Governor Tim Walz Aug 6
-- **PARTY PLATFORMS** adopted; speeches; symbolic moments (Hulk Hogan + Trump 2024; Obama 2024)
+- **PARTY PLATFORMS** adopted; nominee and running-mate acceptance speeches
 - **CONVENTION BOUNCES** — historically 5-8 pts; declining in modern era
 
+      `
+    },
+    {
+      id: 'govvotin2-content-general',
+      type: 'text' as const,
+      content: `
 ### 4. General Election (Sept-Nov)
 
-- **DEBATES** organized by Commission on Presidential Debates (since 1988); 2024: Biden-Trump June 27 (Biden disaster); Trump-Harris Sept 10; VP Vance-Walz Oct 1
-- **AD BUYS** — billions spent (~\\$16B 2024 election cycle total)
+- **DEBATES** organized by Commission on Presidential Debates (since 1988); 2024: Biden-Trump June 27 (Biden withdrew from the race on July 21); Trump-Harris Sept 10; VP Vance-Walz Oct 1
+- **AD BUYS**: billions spent (the whole 2024 federal cycle cost about \\$16B, by OpenSecrets' estimate)
 - **FIELD ORGANIZATION** — door-knocking + phone banks + GOTV in swing states
 - **EARLY VOTING + MAIL VOTING** — ~50%+ vote before Election Day
 - **ELECTION DAY** — first Tuesday after first Monday in November (Nov 5 2024)
@@ -64,18 +90,43 @@ export const govVotingElectionsPart2Data = {
 ### 5. Post-Election
 
 - **STATE CERTIFICATION** — within weeks of election
-- **ELECTORAL COLLEGE VOTE** — meets in state capitals first Monday after second Wednesday in December (Dec 16 2024)
+- **ELECTORAL COLLEGE VOTE**: electors meet in their state capitals on the first Tuesday after the second Wednesday in December (Tuesday, December 17, 2024), the date set by the Electoral Count Reform Act of 2022
 - **CONGRESSIONAL COUNTING** — Jan 6 — Vice President presides over joint session counting EC votes (per 12th Amendment + ECRA 2022)
 - **INAUGURATION** — Jan 20 (per 20th Amendment 1933) — president sworn in at noon
-
+      `
+    },
+    {
+      id: 'govvotin2-check-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: the nomination process**`,
+      exercise: {
+        questions: [
+          {
+            question: "Which statement about the presidential nomination process is supported by the lesson?",
+            options: [
+                "Outsiders have contended for nominations despite party elites",
+                "Democrats award all of a state's delegates to its primary winner",
+                "The Iowa caucus is the nation's first primary under state law",
+                "Conventions now pick nominees after several rounds of voting"
+            ],
+            correctAnswer: 0,
+            explanation: "The lesson notes that the Party Decides thesis (party elites coordinate to pick the nominee) was challenged by Trump in 2016 and Sanders in 2016 and 2020, outsiders who won or contended despite party opposition. Democrats allocate delegates proportionally (15% threshold), New Hampshire holds the first primary by state law, and nominees are usually clinched by April, well before the conventions."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govvotin2-content-2',
+      type: 'text' as const,
+      content: `
 ## Congressional Elections
 
 ### House Elections (every 2 years)
 
-- **435 SEATS** — apportioned every 10 years per Census; varies by state population (CA 52 + TX 38 + FL 28 + NY 26 + PA 17 down to WY/VT/AK/ND/SD/DE/MT 1)
+- **435 SEATS**: apportioned every 10 years per Census; after the 2020 Census, CA 52, TX 38, FL 28, NY 26, PA 17, down to 1 each for AK, DE, ND, SD, VT and WY
 - **2-YEAR TERMS** — short cycle creates close attention to constituents
 - **SINGLE-MEMBER DISTRICTS** — uniform federal law since 1842
-- **REDISTRICTING** — drawn by state legislatures (most), independent commissions (CA + AZ + WA + MI + CO since 2018), or courts; lawsuits common (Allen v. Milligan 2023; Moore v. Harper 2023 rejected independent state legislature theory)
+- **REDISTRICTING** — drawn by state legislatures (most), independent commissions (for example CA, AZ, WA, MI and CO), or courts; lawsuits common (Allen v. Milligan 2023; Moore v. Harper 2023 rejected independent state legislature theory)
 
 ### Senate Elections (1/3 every 2 years)
 
@@ -83,7 +134,7 @@ export const govVotingElectionsPart2Data = {
 - **6-YEAR TERMS** — longer terms designed to insulate from public passions (Federalist 71)
 - **CLASSES I, II, III** — divided so 1/3 elected every 2 years
 - **17TH AMENDMENT** (1913) — direct election (replaced state legislature selection)
-- **2024 SENATE** — Reps gained majority 53-47 (flipped MT + OH + PA + WV; held NE + TX + FL)
+- **2024 SENATE**: Republicans won a 53-47 majority (flipping seats in MT, OH, PA and WV)
 
 ### Gerrymandering
 
@@ -92,15 +143,41 @@ export const govVotingElectionsPart2Data = {
 - **TECHNIQUES** — PACKING (concentrating opponents in few districts) + CRACKING (splitting opponents across many districts)
 - **PARTISAN GERRYMANDERING** — Rucho v. Common Cause (2019) — SCOTUS held partisan gerrymandering NON-JUSTICIABLE political question (federal courts cannot decide); state courts can apply state constitutions
 - **RACIAL GERRYMANDERING** — Shaw v. Reno (1993) — race CANNOT be PREDOMINANT factor; Allen v. Milligan (2023) — Section 2 VRA still requires majority-minority districts where appropriate
-- **EFFECT** — most House seats safe (~80%+); only ~30 competitive districts in any cycle; Texas 25 R-13 D split despite Trump winning by ~14% in 2024
+- **EFFECT**: most House seats are safe; only a few dozen districts are competitive in a typical cycle; seat shares can outrun vote shares on both sides (in 2024 Republicans won 25 of Texas's 38 seats with about 56% of its presidential vote, and Democrats won 14 of Illinois's 17 seats with about 54% of its presidential vote)
 
 ### Incumbency Advantage
 
-- **HOUSE** — 90%+ reelection rate (97% in 2024)
+- **HOUSE**: 90%+ reelection rate in nearly every cycle
 - **SENATE** — 80%+ reelection rate
-- **SOURCES** — name recognition + casework + franking privilege (free mail) + fundraising advantage ($$$ from PACs/lobbyists) + scared-off challengers + safe districts via gerrymandering + congressional staff providing constituent service
+- **SOURCES** — name recognition + casework + franking privilege (free mail) + fundraising advantage (PAC and donor money) + scared-off challengers + safe districts via gerrymandering + congressional staff providing constituent service
 - **DECLINE** — slightly less true in modern era due to nationalization of politics + party-line voting
-
+      `
+    },
+    {
+      id: 'govvotin2-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Term coined from MA Governor Elbridge GERRY's 1812 SALAMANDER-shaped DISTRICT for partisan advantage.",
+            answer: 'gerrymander',
+            acceptableAnswers: ['gerrymander', 'Gerrymander', 'gerrymandering', 'Gerrymandering', 'gerry-mander'],
+            hint: 'GERRYMANDER: from Governor Elbridge Gerry plus "salamander," after a Massachusetts district drawn in 1812 for partisan advantage. Techniques are packing (concentrating opponents in a few districts) and cracking (splitting them across many).'
+          },
+          {
+            prompt: "Number of HOUSE SEATS apportioned to states every 10 years (after Census).",
+            answer: '435',
+            acceptableAnswers: ['435', '435 seats'],
+            hint: 'The House has been fixed at 435 seats since the Reapportionment Act of 1929; seats are reapportioned among the states after each Census, and 218 is a majority.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govvotin2-content-3',
+      type: 'text' as const,
+      content: `
 ## Campaign Finance System
 
 ### Pre-FECA Era (Pre-1971)
@@ -118,7 +195,7 @@ export const govVotingElectionsPart2Data = {
 
 - **BIPARTISAN CAMPAIGN REFORM ACT 2002** — sponsored by McCain (R-AZ) + Feingold (D-WI); signed by Bush 2002
 - **BANNED SOFT MONEY to parties** (unlimited contributions for "party building" — used as workaround for hard money limits)
-- **BANNED ISSUE ADS** mentioning candidates within 30 days of primary/60 days of general
+- **LIMITED ISSUE ADS**: barred corporate- and union-funded "electioneering communications" (broadcast ads naming a candidate) within 30 days of a primary or 60 days of a general election
 - **CHALLENGED IMMEDIATELY** — McConnell v. FEC (2003) upheld most provisions
 
 ### Citizens United v. FEC (2010)
@@ -126,130 +203,8 @@ export const govVotingElectionsPart2Data = {
 - **5-4 KENNEDY MAJORITY** — struck down BCRA restrictions on CORPORATE/UNION INDEPENDENT EXPENDITURES; CORPORATIONS HAVE 1ST AMENDMENT SPEECH RIGHTS
 - **REASONING** — government cannot restrict political speech based on speaker identity; corporate "speech" matters in marketplace of ideas
 - **EFFECT** — unleashed corporate spending; combined with SpeechNow created SUPER PAC era
-- **CONTROVERSIAL** — most-disliked SCOTUS decision in modern polling; Obama criticized in 2010 SOTU (Alito mouthed "not true")
-
-### SpeechNow.org v. FEC (2010)
-
-- **DC Circuit decision** — 2 months after Citizens United
-- **CREATED SUPER PACs** — independent expenditure-only political action committees with UNLIMITED individual + corporate + union contributions; cannot coordinate with candidates
-- **EFFECT** — billionaire mega-donors (Adelson, Soros, Bloomberg, Musk, Mercer, Koch network) became major political players
-- **DARK MONEY** — 501(c)(4) "social welfare" organizations can spend on politics without disclosing donors; Crossroads GPS + various groups
-
-### McCutcheon v. FEC (2014)
-
-- **5-4 ROBERTS MAJORITY** — struck AGGREGATE LIMITS on individual contributions to candidates/committees
-- **EFFECT** — wealthy individuals can give to many candidates simultaneously up to per-recipient limits
-
-### Current Contribution Limits (2024)
-
-| To Candidates per Election | \\$3,300 |
-| To National Party Committee | \\$41,300 |
-| To State Party Committee | \\$10,000 |
-| To Multicandidate PAC | \\$5,000 |
-| Super PAC | UNLIMITED |
-| 501(c)(4) | UNLIMITED + UNDISCLOSED |
-
-### 2024 Spending
-
-- **TOTAL SPENT** — ~\\$15 BILLION federal election cycle (record)
-- **PRESIDENTIAL** — Harris ~\\$1.5B (raised + spent); Trump ~\\$1.2B; Super PAC spending ~\\$2B+
-- **MUSK** — gave ~\\$290M to Trump-aligned groups (Future Coalition + America PAC)
-- **HARRIS GROUND GAME** — much larger traditional field operation than Trump's
-- **TRUMP MEDIA STRATEGY** — relied on free media + podcast circuit (Joe Rogan + manosphere)
-
-## 2024 Election Dynamics
-
-### Pre-2024 Setup
-
-- **BIDEN ANNOUNCED REELECTION** April 25 2023; faced age concerns from start
-- **TRUMP DOMINANT REPUBLICAN PRIMARY** — DeSantis collapse + Haley resilience + Vance VP selection
-- **FOUR INDICTMENTS** of Trump (federal documents + federal Jan 6 + GA Fulton election + NY Stormy Daniels) — convicted on NY (felony May 30 2024); GA + federal cases delayed/dismissed by Cannon
-
-### June 27 Debate Disaster
-
-- **CNN DEBATE** Atlanta — Biden visibly struggled (slow speech, lost train of thought, looked frail)
-- **TRIGGERED PARTY ELITE PANIC** — donors + congressional Dems + Pelosi + Schumer + Obama signaled Biden should withdraw
-- **POLLS COLLAPSED** — Biden -3 to -4 nationally; lost in all swing states
-- **FOUR WEEKS OF UNCERTAINTY** — Biden initially defiant; then COVID + reflection
-
-### July 13 Trump Assassination Attempt
-
-- **BUTLER, PA RALLY** — 20-year-old Thomas Crooks fired 8 shots; bullet grazed Trump's right ear; rally-goer Corey Comperatore killed; Trump bloody fist pump iconic image
-- **REPUBLICAN UNIFICATION** — Trump-Vance announcement next day at Milwaukee convention
-- **POLLS BUMP** for Trump
-
-### July 21 Biden Withdrawal
-
-- **BIDEN ENDORSED HARRIS** in same statement; declined to run for reelection
-- **HARRIS RAPID CONSOLIDATION** — locked up endorsements within 24-48 hours; party elites + delegates
-- **VIRTUAL ROLL CALL** Aug 1-5 ratified Harris
-- **WALZ VP** announced Aug 6 — Harris chose MN Governor over PA Gov Shapiro + AZ Sen Kelly + NC Gov Cooper
-- **HARRIS SURGE** — polls moved D+3 to +5 within weeks; donors flooded (~\\$200M in first week)
-
-### August-October Campaign
-
-- **DNC CHICAGO** Aug 19-22 — Obamas + Clintons + Walz + Harris speeches; party unification
-- **TRUMP-HARRIS DEBATE** Sept 10 — Harris widely seen as winning; Trump erratic ("they're eating the dogs")
-- **VANCE-WALZ DEBATE** Oct 1 — substantive + civil; Vance better received than expected
-- **SECOND TRUMP ASSASSINATION ATTEMPT** Sept 15 West Palm Beach golf course — Ryan Routh apprehended before shooting
-- **HURRICANE HELENE** Sept 26-29 hit NC + SC + GA + TN + FL — Trump exploited disaster response complaints
-
-### November 5 Result
-
-- **TRUMP WON** EC 312-226 (winning all 7 swing states: PA + GA + AZ + NV + WI + MI + NC); popular vote +1.5% (~75M to 73M)
-- **TRUMP BECAME** first president since Cleveland 1892 to serve non-consecutive terms; oldest first-term president (78); first president with felony conviction
-- **DEMOCRATIC POSTMORTEM** — Latino men shift to Trump (~+10 pts); young men shift to Trump; economy + inflation primary issues; immigration secondary; Harris underperformed Biden 2020 in nearly every demographic
-- **REPUBLICANS WON HOUSE + SENATE** — TRIFECTA government
-
-> 🔑 Key takeaway: AMERICAN ELECTIONS run on COMPLEX PROCESSES. PRESIDENTIAL NOMINATION takes 2+ years — invisible primary (PARTY DECIDES thesis Cohen+Karol+Noel+Zaller 2008 vs Trump/Sanders 2016 challenges) → primary calendar (IA + NH + NV + SC early states; Super Tuesday) → conventions (Milwaukee + Chicago 2024) → general election → DEBATES (CPD since 1988) → Election Day Tuesday after Monday Nov → Electoral College vote first Mon after 2nd Wed Dec → Jan 6 Congress count per ECRA 2022 → Jan 20 inauguration per 20th Am 1933. CONGRESSIONAL ELECTIONS — House 435 seats every 2 yrs (2-year terms create attention to constituents); Senate 100 seats 1/3 every 2 yrs (6-yr terms per Federalist 71 insulation); REDISTRICTING (every 10 years post-Census) shapes outcomes; GERRYMANDERING (term from Elbridge Gerry 1812; PACKING + CRACKING; Rucho v. Common Cause 2019 made partisan gerrymandering nonjusticiable in federal court; Shaw v. Reno 1993 + Allen v. Milligan 2023 limit racial gerrymandering); INCUMBENCY ADVANTAGE 90%+ House + 80%+ Senate (name recognition + casework + franking + fundraising + scared-off challengers). CAMPAIGN FINANCE — patchwork of FECA 1971 (FEC + disclosure + contribution limits + public financing) + Buckley v. Valeo 1976 ("money = speech"; struck spending limits but upheld contribution limits + disclosure) + BCRA 2002 McCain-Feingold (banned soft money to parties + issue ads near elections) + Citizens United 2010 (corporate independent expenditures protected) + SpeechNow 2010 (created SUPER PACs unlimited contributions) + McCutcheon 2014 (struck aggregate individual limits); HARD MONEY (regulated direct) vs SOFT MONEY/independent expenditures; 501(c)(4) DARK MONEY undisclosed; current limits \\$3,300 to candidates/election but UNLIMITED to Super PACs/501(c)(4)s; 2024 ~\\$16B total spent; Musk gave ~\\$290M to Trump groups. CAMPAIGNS run by professional CONSULTANTS + POLLSTERS + AD BUYERS + FIELD ORGANIZERS; DATA ANALYTICS + MICROTARGETING + GOTV. 2024 ELECTION featured BIDEN DEBATE DISASTER June 27 → withdrawal July 21 → HARRIS ascension + Walz VP Aug 6 → TRUMP ASSASSINATION ATTEMPT July 13 Butler PA Crooks 8 shots; bullet grazed ear → Vance VP → Trump-Harris debate Sept 10 (Harris won) → second Trump assassination attempt Sept 15 West Palm Beach → Trump won EC 312-226 sweeping all 7 swing states + popular vote +1.5%; first president since Cleveland 1892 non-consecutive terms; oldest 1st-term (78); first felony conviction; Republicans won trifecta.
+- **CONTROVERSIAL**: a 2010 Washington Post-ABC News poll found about 80% of Americans opposed it; President Obama criticized it in his 2010 State of the Union address, while defenders praised it as a free-speech ruling
       `
-    },
-    {
-      id: 'govvotin2-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "Which 2010 SUPREME COURT DECISION held that CORPORATIONS + UNIONS have FIRST AMENDMENT RIGHT to make INDEPENDENT EXPENDITURES in elections?",
-            options: [
-              "Citizens United v. FEC, striking limits on corporate and union independent spending",
-              "Buckley v. Valeo, upholding contribution limits and striking limits on independent spending by individuals",
-              "McConnell v. FEC, upholding the soft-money ban and limits on corporate and union electioneering ads",
-              "McCutcheon v. FEC, striking aggregate limits on what one donor may give to candidates, parties and PACs",
-            ],
-            correctAnswer: 0,
-            explanation: 'CITIZENS UNITED v. FEC (2010) — 5-4 Kennedy struck BCRA restrictions on corporate/union independent expenditures; corporations have 1st Am speech rights; reasoning: government cannot restrict speech based on speaker identity; effect: unleashed corporate spending + combined with SpeechNow v. FEC 2010 (DC Circuit) created SUPER PAC era (unlimited contributions to independent expenditure-only PACs not coordinating with candidates); billionaire mega-donors (Adelson + Soros + Bloomberg + Musk 2024 ~\\$290M + Mercer + Koch network); 501(c)(4) DARK MONEY undisclosed (Crossroads GPS); most-disliked SCOTUS decision in modern polling; Obama criticized in 2010 SOTU (Alito mouthed "not true").'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govvotin2-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
-      exercise: {
-        questions: [
-          {
-            prompt: "Type of political action committee that may raise and spend unlimited sums on independent expenditures but may not coordinate with candidates (EK 5.11.A.3).",
-            answer: 'super PAC',
-            acceptableAnswers: ['super PAC', 'Super PAC', 'super pac', 'superPAC', 'Super PACs', 'super PACs', 'independent expenditure-only committee'],
-            hint: 'Grew out of Citizens United v. FEC (2010) and a lower-court ruling that same year; Elon Musk\'s America PAC was one in 2024.'
-          },
-          {
-            prompt: "Term coined from MA Governor Elbridge GERRY's 1812 SALAMANDER-shaped DISTRICT for partisan advantage.",
-            answer: 'gerrymander',
-            acceptableAnswers: ['gerrymander', 'Gerrymander', 'gerrymandering', 'Gerrymandering', 'gerry-mander'],
-            hint: 'GERRYMANDER (1812) — portmanteau of "GERRY" + "salamander"; MA Governor Elbridge Gerry signed bill creating salamander-shaped district for partisan advantage; cartoonist Elkanah Tisdale + Boston Gazette popularized term; PACKING (concentrating opponents in few districts) + CRACKING (splitting opponents across many districts); Rucho v. Common Cause 2019 made partisan gerrymandering NONJUSTICIABLE in federal court; state courts can apply state constitutions.'
-          },
-          {
-            prompt: "Number of HOUSE SEATS apportioned to states every 10 years (after Census).",
-            answer: '435',
-            acceptableAnswers: ['435', '435 seats'],
-            hint: '435 House SEATS — fixed by Reapportionment Act 1929; before that Congress increased size with population (started at 65); apportioned every 10 years after Census; varies by state (CA 52 + TX 38 + FL 28 + NY 26 + PA 17 down to WY/VT/AK/ND/SD/DE/MT 1); 218 needed for House majority; 2-year terms designed for close attention to constituents per Federalist 52 (Madison).'
-          }
-        ]
-      }
     },
     {
       id: 'govvotin2-dropdown',
@@ -259,21 +214,72 @@ export const govVotingElectionsPart2Data = {
         dropdowns: [
           {
             label: "FECA 1971 + 1974 amendments — created _______:",
-            options: ['Federal Election Commission + disclosure + contribution limits + public financing for presidential elections', 'Banned soft money to parties + banned issue ads within 30 days of primary/60 days of general (McCain-Feingold)', 'Created Super PACs — independent expenditure-only PACs with unlimited contributions (cannot coordinate)', 'Struck down aggregate limits on individual contributions to multiple candidates/committees', 'Held corporations have 1st Amendment right to make independent expenditures in elections']
+            options: ['Federal Election Commission + disclosure + contribution limits + public financing for presidential elections', 'Banned soft money to national parties + limited corporate- and union-funded issue ads close to elections (McCain-Feingold)', 'Created Super PACs: independent expenditure-only PACs with unlimited contributions (cannot coordinate)', 'Struck down aggregate limits on individual contributions to multiple candidates/committees', 'Held corporations have 1st Amendment right to make independent expenditures in elections']
           },
           {
             label: "BCRA 2002 (McCain-Feingold) _______:",
-            options: ['Federal Election Commission + disclosure + contribution limits + public financing for presidential elections', 'Banned soft money to parties + banned issue ads within 30 days of primary/60 days of general (McCain-Feingold)', 'Created Super PACs — independent expenditure-only PACs with unlimited contributions (cannot coordinate)', 'Struck down aggregate limits on individual contributions to multiple candidates/committees', 'Held corporations have 1st Amendment right to make independent expenditures in elections']
+            options: ['Federal Election Commission + disclosure + contribution limits + public financing for presidential elections', 'Banned soft money to national parties + limited corporate- and union-funded issue ads close to elections (McCain-Feingold)', 'Created Super PACs: independent expenditure-only PACs with unlimited contributions (cannot coordinate)', 'Struck down aggregate limits on individual contributions to multiple candidates/committees', 'Held corporations have 1st Amendment right to make independent expenditures in elections']
           },
           {
             label: "Citizens United v. FEC 2010 (required case) _______:",
-            options: ['Federal Election Commission + disclosure + contribution limits + public financing for presidential elections', 'Banned soft money to parties + banned issue ads within 30 days of primary/60 days of general (McCain-Feingold)', 'Created Super PACs — independent expenditure-only PACs with unlimited contributions (cannot coordinate)', 'Struck down aggregate limits on individual contributions to multiple candidates/committees', 'Held corporations have 1st Amendment right to make independent expenditures in elections']
+            options: ['Federal Election Commission + disclosure + contribution limits + public financing for presidential elections', 'Banned soft money to national parties + limited corporate- and union-funded issue ads close to elections (McCain-Feingold)', 'Created Super PACs: independent expenditure-only PACs with unlimited contributions (cannot coordinate)', 'Struck down aggregate limits on individual contributions to multiple candidates/committees', 'Held corporations have 1st Amendment right to make independent expenditures in elections']
           }
         ],
-        correctAnswers: ['Federal Election Commission + disclosure + contribution limits + public financing for presidential elections', 'Banned soft money to parties + banned issue ads within 30 days of primary/60 days of general (McCain-Feingold)', 'Held corporations have 1st Amendment right to make independent expenditures in elections'],
-        hint1: 'FEDERAL ELECTION CAMPAIGN ACT 1971 + post-Watergate 1974 amendments — created FEDERAL ELECTION COMMISSION (FEC); required disclosure of contributions/spending; set CONTRIBUTION LIMITS (originally \\$1000 individual; now \\$3500 for 2025-26, indexed for inflation); set spending limits (struck by Buckley); created PUBLIC FINANCING for presidential elections (last used by major candidate McCain 2008 + Obama 2008 used in primary not general); landmark response to Watergate scandals.',
-        hint2: 'BCRA / McCAIN-FEINGOLD (2002) — Bipartisan Campaign Reform Act sponsored by McCain (R-AZ) + Feingold (D-WI); signed by Bush 2002; banned SOFT MONEY to parties (unlimited contributions for "party building" used as workaround); banned ELECTIONEERING COMMUNICATIONS (issue ads mentioning candidates) within 30 days of primary/60 days of general; immediately challenged in McConnell v. FEC 2003 which upheld most provisions; later partially struck by Citizens United 2010 + Wisconsin Right to Life 2007.',
+        correctAnswers: ['Federal Election Commission + disclosure + contribution limits + public financing for presidential elections', 'Banned soft money to national parties + limited corporate- and union-funded issue ads close to elections (McCain-Feingold)', 'Held corporations have 1st Amendment right to make independent expenditures in elections'],
+        hint1: 'FECA (1971) and its post-Watergate 1974 amendments created the Federal Election Commission, required disclosure, set contribution limits (indexed for inflation; \\$3,500 per candidate per election in 2025-26) and set up public financing for presidential campaigns. Buckley v. Valeo (1976) struck its spending limits.',
+        hint2: 'BCRA, or McCain-Feingold (2002), banned soft money (unlimited party-building donations) to the national parties and limited corporate- and union-funded issue ads close to elections. McConnell v. FEC (2003) upheld most of it; Citizens United (2010) later struck the limits on corporate and union independent spending.',
         hint3: 'CITIZENS UNITED v. FEC (2010) — required case; 5-4 Kennedy majority held that political spending by corporations, associations and labor unions is protected speech under the First Amendment, striking BCRA limits on their independent expenditures (EK 5.11.A.1.ii).'
+      }
+    },
+    {
+      id: 'govvotin2-content-4',
+      type: 'text' as const,
+      content: `
+### SpeechNow.org v. FEC (2010)
+
+- **DC Circuit decision** — 2 months after Citizens United
+- **CREATED SUPER PACs** — independent expenditure-only political action committees with UNLIMITED individual + corporate + union contributions; cannot coordinate with candidates
+- **EFFECT**: very wealthy donors on both sides (for example Adelson, Soros, Bloomberg, Musk, Mercer and the Koch network) became major political players
+- **DARK MONEY**: 501(c)(4) "social welfare" organizations can spend on politics without disclosing donors (for example Crossroads GPS on the right and Majority Forward on the left)
+
+### McCutcheon v. FEC (2014)
+
+- **5-4 ROBERTS MAJORITY** — struck AGGREGATE LIMITS on individual contributions to candidates/committees
+- **EFFECT** — wealthy individuals can give to many candidates simultaneously up to per-recipient limits
+
+### Contribution Limits (2023-24 cycle; indexed for inflation, so they rise each cycle)
+
+| Recipient | Limit |
+|---|---|
+| To Candidates per Election | \\$3,300 (\\$3,500 in 2025-26) |
+| To National Party Committee | \\$41,300 |
+| To State Party Committee | \\$10,000 |
+| To Multicandidate PAC | \\$5,000 |
+| Super PAC | UNLIMITED |
+| 501(c)(4) | UNLIMITED + UNDISCLOSED |
+
+### 2024 Spending
+
+- **TOTAL SPENT**: about \\$16 billion in the federal cycle, a record (OpenSecrets estimate)
+- **PRESIDENTIAL**: Harris and her committees raised about \\$1.5B; Trump about \\$1.2B; outside groups spent billions more
+- **MUSK**: gave more than \\$250M to groups backing Trump, mostly his own America PAC (about \\$240M)
+- **HARRIS STRATEGY**: larger paid advertising budget and a traditional campaign-run field operation
+- **TRUMP STRATEGY**: relied more on allied groups (such as America PAC) for door-knocking and on earned media, including long podcast interviews
+      `
+    },
+    {
+      id: 'govvotin2-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Type of political action committee that may raise and spend unlimited sums on independent expenditures but may not coordinate with candidates (EK 5.11.A.3).",
+            answer: 'super PAC',
+            acceptableAnswers: ['super PAC', 'Super PAC', 'super pac', 'superPAC', 'Super PACs', 'super PACs', 'independent expenditure-only committee'],
+            hint: 'Grew out of Citizens United v. FEC (2010) and a lower-court ruling that same year; Elon Musk\'s America PAC was one in 2024.'
+          }
+        ]
       }
     },
     {
@@ -291,10 +297,62 @@ export const govVotingElectionsPart2Data = {
               "Money has no measurable effect at any level, so campaign finance limits and super PAC spending are irrelevant to modern election outcomes.",
             ],
             correctAnswer: 0,
-            explanation: 'COMPREHENSIVE 2024 MONEY EVIDENCE: (1) NECESSARY BUT NOT SUFFICIENT — minimum threshold for competitive then diminishing returns; Trump won despite being outspent by Harris and her allies; in 2016 Clinton\'s side also outspent Trump\'s. (2) MORE in DOWN-BALLOT than presidential. (3) MUSK (more than \\$250M, mostly through his America PAC) unprecedented; funded swing-state ground game; first tech billionaire openly aligned at this scale. (4) DARK MONEY — 501(c)(4) groups spend large sums without disclosing donors. (5) SUPER PACs spend billions and transformed the structure; coordination violations rarely prosecuted. (6) HARRIS raised ~\\$1.5B in 3-4 months — record speed; donor energy can replace org lead time. (7) Trump via Musk vs traditional party ground game gambled successfully. (8) MEDIA STRATEGY mattered more for Trump — manosphere podcasts (Rogan + Von + Schulz + Fridman + Ryan + Ross + Nelk + Bet-David + Carlson + Paul) free + reached millions; FREE + SOCIAL + PARTISAN MEDIA reduce paid ad reliance. (9) INEQUALITY — small donors supply a minority of federal fundraising, while a tiny share of very large donors supplies a large share of the money. (10) RESEARCH CONSENSUS — money matters at margins + buys attention but can\'t overcome rejected candidates (Bloomberg 2020 spent \\$1B in 4 months + won American Samoa); partisan ID + economy + quality + time determine. (11) CONSTITUTIONAL CONSTRAINTS — Citizens United + SpeechNow + McCutcheon; reform requires amendment; DISCLOSE Act + small donor matching + public financing face filibuster. (12) LEGITIMACY CONCERNS — transparency more achievable than spending limits.'
+            explanation: "Research on campaign money finds it is necessary to compete but shows diminishing returns once a candidate is well known. In 2024 Harris and her allies outspent Trump's side, yet Trump won, as Trump also did when outspent in 2016; fundamentals such as views of the economy and party identification mattered more. Musk's spending shows how super PACs let one donor play a large role, but it did not give Trump an overall spending edge. Money tends to matter more in lower-profile races where voters know less about the candidates, not less. And campaign finance rules clearly shape how money flows, through super PACs and dark-money groups, so it is wrong to call them irrelevant."
           }
         ]
       }
+    },
+    {
+      id: 'govvotin2-content-5',
+      type: 'text' as const,
+      content: `
+## The 2024 Election: A Case Study
+
+### Nominations
+- **INCUMBENT WITHDRAWAL**: President Biden won the 2024 Democratic primaries, then withdrew on July 21 after a June 27 debate raised concerns about his age; he endorsed Vice President Harris, and delegates confirmed her in a virtual roll call in early August
+- **REPUBLICAN NOMINATION**: Donald Trump won the Republican primaries after early challenges from Ron DeSantis and Nikki Haley, and chose Senator J.D. Vance as his running mate
+- **RUNNING MATES**: Harris chose Minnesota Governor Tim Walz on August 6
+- **LEGAL CASES**: Trump faced four criminal cases; a New York jury convicted him on 34 felony counts in May 2024, and the other three cases did not go to trial before the election
+
+### Campaign Events
+- **ASSASSINATION ATTEMPTS**: Trump was wounded at a July 13 rally in Butler, Pennsylvania (a rally-goer, Corey Comperatore, was killed), and an armed man was arrested near Trump's Florida golf course on September 15
+- **DEBATES**: Trump and Harris debated once (September 10); Vance and Walz debated on October 1
+- **SWING STATES**: both campaigns concentrated their visits and ads on seven states: PA, GA, NC, MI, WI, AZ and NV
+
+### Result (November 5)
+- **ELECTORAL COLLEGE**: Trump won 312-226, carrying all seven swing states
+- **POPULAR VOTE**: Trump won about 49.8% to 48.3%, the first Republican popular-vote win since 2004
+- **NON-CONSECUTIVE TERMS**: Trump became the second president, after Grover Cleveland, to serve non-consecutive terms
+- **ISSUES AND COALITIONS**: exit polls ranked the economy and inflation as top concerns (retrospective voting) and showed Republican gains among Latino and young voters compared with 2020
+- **UNIFIED GOVERNMENT**: Republicans also won the House and Senate, giving them a trifecta for the 2025-27 Congress
+      `
+    },
+    {
+      id: 'govvotin2-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which 2010 SUPREME COURT DECISION held that CORPORATIONS + UNIONS have FIRST AMENDMENT RIGHT to make INDEPENDENT EXPENDITURES in elections?",
+            options: [
+              "Citizens United v. FEC, striking limits on corporate and union independent spending",
+              "Buckley v. Valeo, upholding contribution limits and striking limits on independent spending by individuals",
+              "McConnell v. FEC, upholding the soft-money ban and limits on corporate and union electioneering ads",
+              "McCutcheon v. FEC, striking aggregate limits on what one donor may give to candidates, parties and PACs",
+            ],
+            correctAnswer: 0,
+            explanation: "Citizens United v. FEC (2010), a required case, held 5-4 that the First Amendment protects independent political spending by corporations and unions, striking BCRA's limits on it. Buckley v. Valeo (1976) upheld contribution limits and struck spending limits but did not decide corporate rights. McConnell v. FEC (2003) went the other way, upholding BCRA's soft-money ban and limits on corporate electioneering ads. McCutcheon v. FEC (2014) dealt with aggregate limits on individual donors, not corporate spending."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govvotin2-content-6',
+      type: 'text' as const,
+      content: `
+> 🔑 Key takeaway: The nomination system gives primary voters, not party bosses, the final say, though party elites still shape the field early. In House races, district lines and incumbency often matter more than campaigns: gerrymandering by packing and cracking can create safe seats, Shaw v. Reno (1993) limits districts drawn mainly by race, and Rucho v. Common Cause (2019) left partisan gerrymandering to states and Congress. Campaign finance law separates hard money (limited, disclosed contributions to candidates and parties) from independent expenditures (spending not coordinated with a campaign). Since Citizens United and SpeechNow, independent spending by super PACs and undisclosed "dark money" groups has grown fastest, while soft money to national parties remains banned. The 2024 race showed both the importance and the limits of money: the better-funded side lost.
+      `
     }
   ]
 }

@@ -93,7 +93,12 @@ The speech had to satisfy a demand for moral judgment without feeding a desire f
 > With malice toward none, with charity for all, with firmness in the right as God gives us to see the right, let us strive on to finish the work we are in, to bind up the nation's wounds, to care for him who shall have borne the battle and for his widow and his orphan, to do all which may achieve and cherish a just and lasting peace among ourselves and with all nations.
 >
 > — Abraham Lincoln, Second Inaugural Address, March 4, 1865
-
+`
+    },
+    {
+      id: 'englangr5-lincoln-2',
+      type: 'text' as const,
+      content: `
 ### How the Choices Manage the Division
 
 | Choice | What it does for each audience |

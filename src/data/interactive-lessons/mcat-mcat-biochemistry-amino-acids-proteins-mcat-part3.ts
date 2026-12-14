@@ -14,9 +14,12 @@ Peptide bonds form by **condensation (dehydration)** between one residue's carbo
 
 - **Partial double-bond character** from resonance → the bond is planar and rigid; rotation occurs only around the flanking $\\phi$ and $\\psi$ backbone bonds.
 - Almost always **trans** configuration (side chains on opposite sides) to avoid steric clash; proline is the notable exception that tolerates cis.
-- Hydrolysis is thermodynamically favorable but kinetically slow — proteases (and strong acid + heat) provide the catalysis.
-
-### The Four Levels of Structure
+- Hydrolysis is thermodynamically favorable but kinetically slow — proteases (and strong acid + heat) provide the catalysis.`
+    },
+    {
+      id: 'aa3-intro-2',
+      type: 'text' as const,
+      content: `### The Four Levels of Structure
 
 | Level | Stabilized by | Description |
 |-------|---------------|-------------|
@@ -52,6 +55,36 @@ Denaturation destroys 2°-4° structure while leaving the primary sequence intac
 Misfolding has clinical stakes: aggregated $\\beta$-sheet-rich conformers underlie amyloid diseases and prion pathology.`
     },
     {
+      id: 'aa3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Protein Structure & Folding** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `The planarity of the peptide bond results from:`,
+            options: [`Steric hindrance between neighboring side chains`, `Partial double-bond character in the C-N bond`, `Hydrogen bonding between neighboring backbone atoms`, `The tetrahedral geometry around the alpha-carbon`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Resonance is the cause: the amide nitrogen's lone pair delocalizes into the carbonyl, giving the C-N bond roughly 40% double-bond character. Rotation about it is restricted, forcing the six atoms of the peptide unit into a plane.`
+          },
+          {
+            question: `The principal thermodynamic driving force for the folding of a globular protein in water is:`,
+            options: [`The decrease in conformational entropy of the polypeptide`, `The entropy gain of water freed from nonpolar surfaces`, `The enthalpy released by forming peptide bonds`, `Hydrogen bonding within the protein backbone`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `Folding costs conformational entropy (unfavorable), but sequestering hydrophobic side chains frees ordered water shells, and that solvent entropy gain dominates. Peptide bonds already exist before folding, so no bond-forming enthalpy is involved. Backbone hydrogen bonds largely replace hydrogen bonds those same groups already made with water, so their net contribution is small compared with the hydrophobic effect.`
+          },
+          {
+            question: `Hemoglobin's cooperative oxygen binding depends on communication between its four subunits. Cooperativity is therefore a property of which structural level?`,
+            options: [`Primary`, `Secondary`, `Tertiary`, `Quaternary`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Cooperativity requires multiple subunits whose conformational changes influence one another (T to R state shifts) — by definition quaternary structure. Myoglobin, a single chain with tertiary structure only, binds oxygen without cooperativity.`
+          }
+        ]
+      }
+    },
+    {
       id: 'aa3-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Structure & Denaturation Logic
@@ -66,9 +99,35 @@ Misfolding has clinical stakes: aggregated $\\beta$-sheet-rich conformers underl
 
 **(b) Still folded.** A native-like CD spectrum means the monomers keep their secondary structure: each chain is still folded, and only the assembly falls apart.
 
-**(c) Quaternary.** With the salt bridge between chains (a) and each chain folded (b), **quaternary structure** is disrupted. Ask "within one chain or between chains?": the same interaction can be tertiary or quaternary depending on where it acts.
-
-**Problem 2.** An enzyme retains activity in 8 M urea but loses activity when $\\beta$-mercaptoethanol is added along with the urea. Activity does not return on dilution.
+**(c) Quaternary.** With the salt bridge between chains (a) and each chain folded (b), **quaternary structure** is disrupted. Ask "within one chain or between chains?": the same interaction can be tertiary or quaternary depending on where it acts.`
+    },
+    {
+      id: 'aa3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Structure & Denaturation Logic** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Treating a protein with urea and $\\beta$-mercaptoethanol, then removing both, sometimes allows full recovery of activity. This supports the conclusion that:`,
+            options: [`Quaternary structure is covalently maintained`, `The primary sequence encodes the native fold`, `Chaperones are required for all protein folding`, `Denaturation cleaves peptide bonds reversibly`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `This is the logic of Anfinsen's experiment: if a fully denatured, reduced protein refolds spontaneously to an active conformation, the sequence itself must contain the information needed to specify the native fold. Denaturants do not break peptide bonds, and chaperones prevent aggregation rather than specify folds.`
+          },
+          {
+            question: `Which interaction is disrupted by dithiothreitol (DTT) but NOT by urea?`,
+            options: [`Hydrogen bonds between backbone atoms`, `Hydrophobic packing of the core`, `Disulfide bonds between cysteines`, `Salt bridges between Lys and Asp`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `DTT (like $\\beta$-mercaptoethanol) is a reducing agent that specifically reduces covalent disulfide bonds to free thiols. Urea disrupts noncovalent interactions (H-bonds, hydrophobic effect) but cannot reduce disulfides.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'aa3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** An enzyme retains activity in 8 M urea but loses activity when $\\beta$-mercaptoethanol is added along with the urea. Activity does not return on dilution.
 
 - **(a)** What does stability in urea alone suggest?
 - **(b)** What does the loss of activity with $\\beta$-mercaptoethanol reveal?
@@ -91,50 +150,6 @@ Misfolding has clinical stakes: aggregated $\\beta$-sheet-rich conformers underl
 **(b) Segment 2.** It is loaded with Pro (rigid, no N-H for helix H-bonding) and Gly (too flexible); this Pro-Gly-rich pattern is collagen-like.
 
 **(c) The helix former.** **Segment 1.** Two facts suffice: Pro and Gly disfavor $\\alpha$-helices, and Ala is the prototypical helix former.`
-    },
-    {
-      id: 'aa3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Protein Structure & Folding** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `The planarity of the peptide bond results from:`,
-            options: [`Steric hindrance between neighboring side chains`, `Partial double-bond character in the C-N bond`, `Hydrogen bonding between neighboring backbone atoms`, `The tetrahedral geometry around the alpha-carbon`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Resonance is the cause: the amide nitrogen's lone pair delocalizes into the carbonyl, giving the C-N bond roughly 40% double-bond character. Rotation about it is restricted, forcing the six atoms of the peptide unit into a plane.`
-          },
-          {
-            question: `Treating a protein with urea and $\\beta$-mercaptoethanol, then removing both, sometimes allows full recovery of activity. This supports the conclusion that:`,
-            options: [`Quaternary structure is covalently maintained`, `The primary sequence encodes the native fold`, `Chaperones are required for all protein folding`, `Denaturation cleaves peptide bonds reversibly`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `This is the logic of Anfinsen's experiment: if a fully denatured, reduced protein refolds spontaneously to an active conformation, the sequence itself must contain the information needed to specify the native fold. Denaturants do not break peptide bonds, and chaperones prevent aggregation rather than specify folds.`
-          },
-          {
-            question: `Which interaction is disrupted by dithiothreitol (DTT) but NOT by urea?`,
-            options: [`Hydrogen bonds between backbone atoms`, `Hydrophobic packing of the core`, `Disulfide bonds between cysteines`, `Salt bridges between Lys and Asp`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `DTT (like $\\beta$-mercaptoethanol) is a reducing agent that specifically reduces covalent disulfide bonds to free thiols. Urea disrupts noncovalent interactions (H-bonds, hydrophobic effect) but cannot reduce disulfides.`
-          },
-          {
-            question: `The principal thermodynamic driving force for the folding of a globular protein in water is:`,
-            options: [`The decrease in conformational entropy of the polypeptide`, `The entropy gain of water freed from nonpolar surfaces`, `The enthalpy released by forming peptide bonds`, `Hydrogen bonding within the protein backbone`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `Folding costs conformational entropy (unfavorable), but sequestering hydrophobic side chains frees ordered water shells, and that solvent entropy gain dominates. Peptide bonds already exist before folding, so no bond-forming enthalpy is involved. Backbone hydrogen bonds largely replace hydrogen bonds those same groups already made with water, so their net contribution is small compared with the hydrophobic effect.`
-          },
-          {
-            question: `Hemoglobin's cooperative oxygen binding depends on communication between its four subunits. Cooperativity is therefore a property of which structural level?`,
-            options: [`Primary`, `Secondary`, `Tertiary`, `Quaternary`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Cooperativity requires multiple subunits whose conformational changes influence one another (T to R state shifts) — by definition quaternary structure. Myoglobin, a single chain with tertiary structure only, binds oxygen without cooperativity.`
-          }
-        ]
-      }
     },
     {
       id: 'aa3-summary',

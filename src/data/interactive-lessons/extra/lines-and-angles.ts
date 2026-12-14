@@ -730,7 +730,7 @@ You've learned a lot in this lesson. Before the final quiz, here's your three-st
       {
         id: 'la5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson!`,
         exercise: {

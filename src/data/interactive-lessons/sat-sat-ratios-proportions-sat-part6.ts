@@ -59,7 +59,7 @@ $$28 = 0.50(40 + x) \\implies 28 = 20 + 0.5x \\implies x = 16 \\text{ mL}$$
 | A does in 3 hrs | $3/10$ of the job |
 | Remaining | $1 - 3/10 = 7/10$ |
 | Combined rate | $1/10 + 1/15 = 5/30 = 1/6$ |
-| Time for rest | $(7/10) ÷ (1/6) = 42/10 = 4.2$ hours |`
+| Time for rest | $(7/10) \\div (1/6) = 42/10 = 4.2$ hours |`
     },
     {
       id: 'rp6-quiz1',
@@ -130,7 +130,7 @@ The drain slows down the filling but doesn't stop it (fill rate > drain rate).`
             question: 'Person A completes a job in 6 hours, Person B in 12 hours. After A works alone for 2 hours, both finish together. What total time does it take?',
             options: ['$4\\frac{2}{3}$ hours', '$2\\frac{2}{3}$ hours', '$6$ hours', '$4$ hours'],
             correctAnswer: 0,
-            explanation: 'A does $2/6 = 1/3$ alone. Remaining: $2/3$. Combined: $1/6 + 1/12 = 3/12 = 1/4$. Time: $(2/3) ÷ (1/4) = 8/3$ hrs. Total: $2 + 8/3 = 14/3 = 4\\frac{2}{3}$ hrs. ($2\\frac{2}{3}$ hours is only the shared stretch; $4$ hours is how long the pair would need for the whole job.)'
+            explanation: 'A does $2/6 = 1/3$ alone. Remaining: $2/3$. Combined: $1/6 + 1/12 = 3/12 = 1/4$. Time: $(2/3) \\div (1/4) = 8/3$ hrs. Total: $2 + 8/3 = 14/3 = 4\\frac{2}{3}$ hrs. ($2\\frac{2}{3}$ hours is only the shared stretch; $4$ hours is how long the pair would need for the whole job.)'
           },
           {
             question: 'A 10% acid solution and a 40% acid solution are mixed to create 30 ounces of 20% acid. How much of the 10% solution is used?',
@@ -142,7 +142,7 @@ The drain slows down the filling but doesn't stop it (fill rate > drain rate).`
             question: 'A pool is filled by Hose A in 3 hours and Hose B in 6 hours. A drain empties the full pool in 4 hours. With all three open, how long to fill?',
             options: ['$4$ hours', '$12$ hours', '$6$ hours', 'Never fills'],
             correctAnswer: 0,
-            explanation: 'Net rate: $1/3 + 1/6 - 1/4 = 4/12 + 2/12 - 3/12 = 3/12 = 1/4$ tank/hr. Time $= 1 ÷ (1/4) = 4$ hours.'
+            explanation: 'Net rate: $1/3 + 1/6 - 1/4 = 4/12 + 2/12 - 3/12 = 3/12 = 1/4$ tank/hr. Time $= 1 \\div (1/4) = 4$ hours.'
           }
         ]
       }
@@ -162,7 +162,7 @@ The drain slows down the filling but doesn't stop it (fill rate > drain rate).`
         hint1: 'Add rates (not times) for combined work: $1/a + 1/b = 1/t$.',
         hint2: 'Amount of substance from each part equals amount in the mixture.',
         hint3: 'Drain works against the fill — subtract its rate.',
-        explanation: 'Work: add rates → $1/8 + 1/12 = 1/t$. Mixture: total substance = sum of parts. Fill & drain: subtract drain rate. Workers: total work (worker-days) stays constant → $3 × 14 = 7 × d$.'
+        explanation: 'Work: add rates → $1/8 + 1/12 = 1/t$. Mixture: total substance = sum of parts. Fill & drain: subtract drain rate. Workers: total work (worker-days) stays constant → $3 \\times 14 = 7 \\times d$.'
       }
     },
     {

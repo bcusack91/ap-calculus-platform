@@ -4,7 +4,7 @@ export const chemSolubilityKspPart1Data = {
     {
       id: 'sk1-intro',
       type: 'text' as const,
-      content: `# 💎 Dissolution Equilibrium and K_sp
+      content: `# 💎 Dissolution Equilibrium and $K_{\\text{sp}}$
 
 **Part 1 of 7 — The Solubility Product Constant**
 
@@ -15,9 +15,9 @@ export const chemSolubilityKspPart1Data = {
 | Section |
 |---------|
 | ⚖️ Dissolution as an Equilibrium |
-| The K_sp Expression |
+| The $K_{\\text{sp}}$ Expression |
 | General Form |
-| 📌 Common K_sp Expressions |
+| 📌 Common $K_{\\text{sp}}$ Expressions |
 | Key Points |
 
 > 🔑 **Key Concept:** Mastering this material will strengthen your foundation for both the AP Chemistry exam and more advanced chemistry topics.
@@ -46,7 +46,7 @@ $$\\text{AgCl}(s) \\rightleftharpoons \\text{Ag}^+(aq) + \\text{Cl}^-(aq)$$
 
 ---
 
-### The K_sp Expression
+### The $K_{\\text{sp}}$ Expression
 
 Since the solid has a constant concentration (pure solid activity = 1), it is **excluded** from the equilibrium expression:
 
@@ -70,7 +70,7 @@ $$\\boxed{K_{sp} = [\\text{M}^{b+}]^a[\\text{X}^{a-}]^b}$$
       id: 'sk1-examples',
       type: 'text' as const,
       content: `
-## 📌 Common K_sp Expressions
+## 📌 Common $K_{\\text{sp}}$ Expressions
 
 | Compound | Dissolution | $K_{sp}$ Expression |
 |----------|-------------|---------------------|
@@ -97,7 +97,7 @@ $$\\boxed{K_{sp} = [\\text{M}^{b+}]^a[\\text{X}^{a-}]^b}$$
       id: 'sk1-concept-quiz',
       type: 'multiple-choice' as const,
       content: `
-**K_sp Expressions** 🎯
+**$K_{\\text{sp}}$ Expressions** 🎯
       `,
       exercise: {
         questions: [
@@ -141,7 +141,7 @@ $$\\boxed{K_{sp} = [\\text{M}^{b+}]^a[\\text{X}^{a-}]^b}$$
       id: 'sk1-practice',
       type: 'input-boxes' as const,
       content: `
-**Writing K_sp Expressions** 🧮
+**Writing $K_{\\text{sp}}$ Expressions** 🧮
 
 Write the $K_{sp}$ expression for each compound. Count the total number of ion concentration terms (including exponents) that appear.
 
@@ -164,31 +164,31 @@ Write the $K_{sp}$ expression for each compound. Count the total number of ion c
       id: 'sk1-dropdown-check',
       type: 'dropdown-select' as const,
       content: `
-**K_sp Fundamentals** 🔍
+**$K_{\\text{sp}}$ Fundamentals** 🔍
       `,
       exercise: {
         dropdowns: [
           {
-            label: 'K_sp applies only to',
+            label: '$K_{\\text{sp}}$ applies only to',
             options: ['all ionic compounds, including very soluble ones', 'slightly soluble ionic compounds at saturation', 'molecular compounds that dissolve without ionizing', 'gases dissolving in water at a fixed partial pressure']
           },
           {
             label: 'The solid in a dissolution equilibrium is',
-            options: ['included in K_sp', 'excluded from K_sp', 'equal to K_sp', 'absent at equilibrium']
+            options: ['included in $K_{\\text{sp}}$', 'excluded from $K_{\\text{sp}}$', 'equal to $K_{\\text{sp}}$', 'absent at equilibrium']
           },
           {
             label: 'Coefficients in the balanced dissolution become',
-            options: ['multipliers in K_sp', 'exponents in K_sp', 'subscripts in K_sp', 'ignored in K_sp']
+            options: ['multipliers in $K_{\\text{sp}}$', 'exponents in $K_{\\text{sp}}$', 'subscripts in $K_{\\text{sp}}$', 'ignored in $K_{\\text{sp}}$']
           },
           {
-            label: 'A smaller K_sp means the compound is',
+            label: 'A smaller $K_{\\text{sp}}$ means the compound is',
             options: ['more soluble', 'less soluble', 'equally soluble', 'insoluble']
           }
         ],
         correctAnswers: [
           'slightly soluble ionic compounds at saturation',
-          'excluded from K_sp',
-          'exponents in K_sp',
+          'excluded from $K_{\\text{sp}}$',
+          'exponents in $K_{\\text{sp}}$',
           'less soluble'
         ],
         hint1: '$K_{sp}$ describes the saturated-solution equilibrium of sparingly soluble compounds.',
@@ -201,7 +201,7 @@ Write the $K_{sp}$ expression for each compound. Count the total number of ion c
       id: 'sk1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — K_sp Basics** ✅
+**Part Check: $K_{\\text{sp}}$ Basics** ✅
       `,
       exercise: {
         questions: [

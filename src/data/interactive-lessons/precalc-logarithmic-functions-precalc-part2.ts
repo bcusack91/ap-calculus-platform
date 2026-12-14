@@ -203,7 +203,7 @@ $$\\boxed{3\\ln a - \\frac{1}{2}\\ln b + \\ln c = \\ln\\left(\\frac{a^3 c}{\\sqr
       id: 'p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

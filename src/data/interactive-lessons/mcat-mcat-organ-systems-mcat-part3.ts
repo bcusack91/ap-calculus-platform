@@ -35,7 +35,7 @@ Mouth → Esophagus → Stomach → Small intestine (duodenum → jejunum → il
 Proteases are secreted as **inactive zymogens** and activated only in the gut lumen:
 
 $$\\text{Enteropeptidase (duodenum)} \\to \\text{Trypsinogen} \\to \\textbf{Trypsin}$$
-$$\\textbf{Trypsin} \\to \\text{activates chymotrypsinogen, procarboxypeptidase, and MORE trypsinogen}$$
+**Trypsin** then activates chymotrypsinogen, procarboxypeptidase, and MORE trypsinogen.
 
 Trypsin is the master activator (autocatalytic). Premature intra-pancreatic activation causes **acute pancreatitis** (the pancreas digests itself) — a classic clinical correlate.
 

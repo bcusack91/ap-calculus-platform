@@ -16,9 +16,12 @@ Binary fission copies genes **vertically** (parent to daughter, clonal). Bacteri
 |-----------|---------|------------------------------|------------------------|-----------------|
 | Transformation | Naked environmental DNA | **Yes** | No | No |
 | Transduction | Phage capsid | No | No | **Yes** |
-| Conjugation | Plasmid via sex pilus | No | **Yes** | No |
-
-### Transformation
+| Conjugation | Plasmid via sex pilus | No | **Yes** | No |`
+    },
+    {
+      id: 'bac3-intro-2',
+      type: 'text' as const,
+      content: `### Transformation
 
 **Competent** cells import naked DNA fragments released by lysed neighbors and recombine them into the chromosome. Griffith's experiment (heat-killed smooth + live rough pneumococci → live smooth) discovered it; Avery-MacLeod-McCarty proved the transforming principle was **DNA** (DNase, but not protease or RNase, abolished transformation). Lab transformation with plasmids is the backbone of molecular cloning.
 
@@ -51,50 +54,6 @@ Variations:
 **Transposons** ("jumping genes") hop between chromosome and plasmids, ferrying resistance cassettes onto conjugative vehicles. And remember why bacteria adapt so fast: genes sit in **operons** under single promoters (the lac operon logic), so one regulatory event retunes a whole pathway — combine that with horizontal transfer and generation times in minutes, and populations remodel their genomes on human timescales.`
     },
     {
-      id: 'bac3-worked-examples',
-      type: 'text' as const,
-      content: `### Worked Examples — Transfer Experiments
-
-**Problem 1.** Strain A (streptomycin-resistant) transfers its resistance to strain B in mixed culture. A three-condition experiment will identify the mechanism.
-
-- **(a)** What does adding DNase to the co-culture do to each mechanism?
-- **(b)** What does separating the strains with a 0.2 micron filter (U-tube) do to each mechanism?
-- **(c)** What does a cell-free filtrate of strain A do to strain B under conjugation, and under transduction?
-- **(d)** What is the full conjugation signature?
-
-**(a) DNase.** Transformation is abolished (its DNA is naked); conjugation (DNA protected inside the pilus) and transduction (DNA inside the capsid) are unaffected.
-
-**(b) Filter.** Conjugation is ABOLISHED (contact required); transformation and transduction persist.
-
-**(c) Filtrate.** Conjugation gives NO transfer (a filtrate has no cells); transduction would, because phage particles pass filters.
-
-**(d) Signature.** Transfer in mixed culture only, DNase-resistant, filter-blocked, filtrate-negative. Memorize the 3 × 3 grid of mechanism vs DNase/filter/filtrate — nearly every gene-transfer passage is one cell of that grid.
-
-**Problem 2.** In an Hfr cross, recipients acquire azi-r at 9 min, ton-r at 11 min, lac+ at 18 min and gal+ at 25 min. A different Hfr strain (same species, different F integration site) transfers gal+ first.
-
-- **(a)** What do the entry times measure?
-- **(b)** Why does the second strain transfer genes in a different order?
-- **(c)** What do several Hfr strains' maps add up to?
-
-**(a) Distance from the origin.** Entry time is proportional to each gene's DISTANCE from the F integration point (the transfer origin): the time axis is literally a map axis, and minutes became the E. coli map unit.
-
-**(b) A different start.** A different integration site (or orientation) changes the starting point and direction, so the ORDER of entry changes, but the relative SPACING between genes stays consistent.
-
-**(c) One circle.** Combining several Hfr strains' data yields one circular chromosome map — an early proof of chromosome circularity. Time-of-entry = genetic distance; different Hfr strains = different clock-start positions on the same circle.
-
-**Problem 3.** An F' lac+ cell mates with an F-minus lac-minus recipient.
-
-- **(a)** What is the recipient's genotype afterward?
-- **(b)** What is its phenotype, and what is such a cell used for?
-- **(c)** How does an Hfr cross transferring lac+ differ?
-
-**(a) Partial diploid.** F' transfer moves the whole plasmid efficiently: the recipient becomes F' lac+ / lac-minus — a partial diploid (merodiploid) carrying two lac copies, and it can now donate too.
-
-**(b) Lac+, cis/trans tests.** Lac+, because the plasmid copy complements. Merodiploids are the tool that defined cis vs trans action in the lac operon (e.g., lacI works in trans, the operator only in cis).
-
-**(c) Hfr contrast.** Chromosomal lac+ arrives as a linear fragment that must RECOMBINE to be kept; the recipient stays F-minus and no stable diploid forms. F' = stable partial diploid; Hfr = recombination required.`
-    },
-    {
       id: 'bac3-quiz1',
       type: 'multiple-choice' as const,
       content: `**Gene Transfer Mechanisms** 🎯`,
@@ -120,7 +79,36 @@ Variations:
             correctAnswer: 0,
             yield: 'MEDIUM',
             explanation: `The phage's OWN genome carries the toxin gene, expressed while it sits as a prophage — lysogenic conversion (diphtheria and cholera toxins are classic examples). In generalized transduction the phage instead carries a random piece of a PREVIOUS host's chromosome.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'bac3-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — Transfer Experiments
+
+**Problem 1.** Strain A (streptomycin-resistant) transfers its resistance to strain B in mixed culture. A three-condition experiment will identify the mechanism.
+
+- **(a)** What does adding DNase to the co-culture do to each mechanism?
+- **(b)** What does separating the strains with a 0.2 micron filter (U-tube) do to each mechanism?
+- **(c)** What does a cell-free filtrate of strain A do to strain B under conjugation, and under transduction?
+- **(d)** What is the full conjugation signature?
+
+**(a) DNase.** Transformation is abolished (its DNA is naked); conjugation (DNA protected inside the pilus) and transduction (DNA inside the capsid) are unaffected.
+
+**(b) Filter.** Conjugation is ABOLISHED (contact required); transformation and transduction persist.
+
+**(c) Filtrate.** Conjugation gives NO transfer (a filtrate has no cells); transduction would, because phage particles pass filters.
+
+**(d) Signature.** Transfer in mixed culture only, DNase-resistant, filter-blocked, filtrate-negative. Memorize the 3 × 3 grid of mechanism vs DNase/filter/filtrate — nearly every gene-transfer passage is one cell of that grid.`
+    },
+    {
+      id: 'bac3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Examples: Transfer Experiments** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Generalized and specialized transduction differ in that generalized transduction:`,
             options: [`Occurs only with temperate phages integrating site-specifically`, `Transfers only genes adjacent to the phage integration site`, `Requires a sex pilus for DNA transfer`, `Can package and transfer essentially any host gene`],
@@ -137,7 +125,35 @@ Variations:
           }
         ]
       }
-    },    {
+    },
+    {
+      id: 'bac3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In an Hfr cross, recipients acquire azi-r at 9 min, ton-r at 11 min, lac+ at 18 min and gal+ at 25 min. A different Hfr strain (same species, different F integration site) transfers gal+ first.
+
+- **(a)** What do the entry times measure?
+- **(b)** Why does the second strain transfer genes in a different order?
+- **(c)** What do several Hfr strains' maps add up to?
+
+**(a) Distance from the origin.** Entry time is proportional to each gene's DISTANCE from the F integration point (the transfer origin): the time axis is literally a map axis, and minutes became the E. coli map unit.
+
+**(b) A different start.** A different integration site (or orientation) changes the starting point and direction, so the ORDER of entry changes, but the relative SPACING between genes stays consistent.
+
+**(c) One circle.** Combining several Hfr strains' data yields one circular chromosome map — an early proof of chromosome circularity. Time-of-entry = genetic distance; different Hfr strains = different clock-start positions on the same circle.
+
+**Problem 3.** An F' lac+ cell mates with an F-minus lac-minus recipient.
+
+- **(a)** What is the recipient's genotype afterward?
+- **(b)** What is its phenotype, and what is such a cell used for?
+- **(c)** How does an Hfr cross transferring lac+ differ?
+
+**(a) Partial diploid.** F' transfer moves the whole plasmid efficiently: the recipient becomes F' lac+ / lac-minus — a partial diploid (merodiploid) carrying two lac copies, and it can now donate too.
+
+**(b) Lac+, cis/trans tests.** Lac+, because the plasmid copy complements. Merodiploids are the tool that defined cis vs trans action in the lac operon (e.g., lacI works in trans, the operator only in cis).
+
+**(c) Hfr contrast.** Chromosomal lac+ arrives as a linear fragment that must RECOMBINE to be kept; the recipient stays F-minus and no stable diploid forms. F' = stable partial diploid; Hfr = recombination required.`
+    },
+    {
       id: 'bac3-summary',
       type: 'text' as const,
       content: `### Key Takeaways — Part 3

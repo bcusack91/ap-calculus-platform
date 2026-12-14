@@ -639,7 +639,7 @@ $\\triangle ABC \\sim \\triangle DEF$ with scale factor $k$ (from $ABC$ to $DEF$
       {
         id: 'sim5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

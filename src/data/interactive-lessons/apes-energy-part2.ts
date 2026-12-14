@@ -170,10 +170,10 @@ Enter numbers only.
       exercise: {
         boxes: 3,
         correctAnswers: ['80', '25', '3'],
-        hint1: 'Divide the energy by 5 × 10^7 people, then convert J to GJ.',
+        hint1: 'Divide the energy by $5 \\times 10^{7}$ people, then convert J to GJ.',
         hint2: '(1,000 − 800) ÷ 800 × 100.',
         hint3: 'Compare its share of energy to its share of people.',
-        explanation: '1) 4.0 × 10^18 ÷ 5.0 × 10^7 = 8.0 × 10^10 J = 80 GJ. 2) 200 ÷ 800 × 100 = 25 percent. 3) 6 ÷ 2 = 3 times the average.'
+        explanation: '1) $4.0 \\times 10^{18}$ ÷ $5.0 \\times 10^{7}$ = $8.0 \\times 10^{10}$ J = 80 GJ. 2) 200 ÷ 800 × 100 = 25 percent. 3) 6 ÷ 2 = 3 times the average.'
       }
     },
     {

@@ -1,3 +1,5 @@
+import { thickWireFig } from './physicsc-em-figures'
+
 export const physCEMMagFieldsPart4Data = {
   topicSlug: 'magnetic-fields-physics-c-em',
   sections: [
@@ -51,6 +53,7 @@ The two pieces match at the surface ($r = a$), where the field peaks at $\\frac{
     {
       id: 'physicsc-magnetic-fields-em-p4-worked',
       type: 'text' as const,
+      figure: thickWireFig,
       content: `### Worked Example — Field Inside a Thick Wire
 
 A long cylindrical wire of radius $a = 2.0\\text{ mm}$ carries a total current $I = 8.0\\text{ A}$ distributed **uniformly** over its cross-section. Find $B$ at $r = 1.0\\text{ mm}$ (inside the wire).

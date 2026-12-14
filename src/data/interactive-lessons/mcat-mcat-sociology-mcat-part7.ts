@@ -18,9 +18,12 @@ export const mcatSociologyPart7Data = {
 | **Geography** | Rural areas lack specialists, hospitals, and transportation |
 
 - **Health disparities:** preventable differences in health burden between groups.
-- **Health equity:** the goal — fair opportunity for everyone to be healthy (vs. mere equality of resources).
-
-### The Three Paradigms on Health & Medicine
+- **Health equity:** the goal — fair opportunity for everyone to be healthy (vs. mere equality of resources).`
+    },
+    {
+      id: 'so7-intro-2',
+      type: 'text' as const,
+      content: `### The Three Paradigms on Health & Medicine
 
 | Paradigm | Level | View of health/medicine |
 |----------|-------|--------------------------|

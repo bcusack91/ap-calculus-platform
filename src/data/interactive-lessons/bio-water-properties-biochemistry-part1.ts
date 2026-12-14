@@ -1,3 +1,5 @@
+import { waterHBondFig } from './bio-figures'
+
 export const bioWaterPropertiesPart1Data = {
   topicSlug: 'water-properties-biochemistry',
   sections: [
@@ -52,6 +54,7 @@ Water is the most abundant molecule in living organisms, making up 60-70% of you
     },
     {
       id: 'wate1-polarity',
+      figure: waterHBondFig,
       type: 'text' as const,
       content: `
 ## Polarity & Hydrogen Bonding

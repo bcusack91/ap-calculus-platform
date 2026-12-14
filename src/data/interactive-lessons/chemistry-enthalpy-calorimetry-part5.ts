@@ -1,3 +1,5 @@
+import { hessCycleFig } from './chem-figures'
+
 export const chemEnthalpyCalorimetryPart5Data = {
   topicSlug: 'enthalpy-calorimetry',
   sections: [
@@ -55,6 +57,7 @@ $$\\boxed{\\Delta H_{\\text{overall}} = \\Delta H_1 + \\Delta H_2 + \\Delta H_3 
     },
     {
       id: 'eh5-strategy',
+      figure: hessCycleFig,
       type: 'text' as const,
       content: `
 ## 🛠️ Problem-Solving Strategy
@@ -202,7 +205,7 @@ Find $\\Delta H$ for: $2\\text{S}(s) + 3\\text{O}_2(g) \\rightarrow 2\\text{SO}_
       id: 'eh5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Hess's Law** ✅
+**Part Check: Hess's Law** ✅
       `,
       exercise: {
         questions: [

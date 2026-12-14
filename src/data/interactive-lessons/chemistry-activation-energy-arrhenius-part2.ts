@@ -1,3 +1,5 @@
+import { energyDiagramAnatomyFig, exoEndoProfilesFig } from './chem-figures'
+
 export const chemActivationEnergyArrheniusPart2Data = {
   topicSlug: 'activation-energy-arrhenius',
   sections: [
@@ -31,6 +33,7 @@ export const chemActivationEnergyArrheniusPart2Data = {
     },
     {
       id: 'ae2-energy-diagram',
+      figure: energyDiagramAnatomyFig,
       type: 'text' as const,
       content: `
 ## 🏗️ Anatomy of an Energy Diagram
@@ -65,6 +68,7 @@ $$\\boxed{\\Delta H = E_a(\\text{forward}) - E_a(\\text{reverse})}$$
     },
     {
       id: 'ae2-exo-endo',
+      figure: exoEndoProfilesFig,
       type: 'text' as const,
       content: `
 ## 📌 Exothermic vs. Endothermic Diagrams
@@ -239,7 +243,7 @@ An energy diagram shows:
       id: 'ae2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Energy Diagrams** ✅
+**Part Check: Energy Diagrams** ✅
       `,
       exercise: {
         questions: [

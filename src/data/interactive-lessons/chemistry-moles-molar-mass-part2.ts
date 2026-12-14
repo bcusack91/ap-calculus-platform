@@ -243,7 +243,7 @@ $$M = 40.08 + 2(16.00 + 1.008) = 40.08 + 2(17.008) = 40.08 + 34.02 = 74.10 \\tex
       id: 'mm2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Molar Mass** ✅
+**Part Check: Molar Mass** ✅
       `,
       exercise: {
         questions: [

@@ -49,7 +49,7 @@ $$\\boxed{\\Delta G°_{\\text{rxn}} = \\sum n \\cdot \\Delta G°_f(\\text{produc
 
 ### Key Rule
 
-$$\\boxed{\\Delta G°_f = 0 \\text{ for all elements in their standard states}}$$
+**$\\Delta G°_f = 0$ for all elements in their standard states**
 
 > 🔑 **Key Concept:** Same convention as $\\Delta H°_f$ — elements in their standard states are the reference point.
 
@@ -233,7 +233,7 @@ Both methods give the same answer at 25°C.
       id: 'gf3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Standard Free Energy** ✅
+**Part Check: Standard Free Energy** ✅
       `,
       exercise: {
         questions: [

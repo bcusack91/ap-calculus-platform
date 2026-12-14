@@ -206,7 +206,7 @@ $$1.0 \\times 10^{-6} = \\frac{x^2}{0.50}$$
       id: 'ic4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — 5% Approximation** ✅
+**Part Check: 5% Approximation** ✅
       `,
       exercise: {
         questions: [

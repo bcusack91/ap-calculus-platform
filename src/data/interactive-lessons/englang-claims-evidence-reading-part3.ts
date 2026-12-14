@@ -41,6 +41,28 @@ A Southern president asking Congress to override Southern registration practices
 `
     },
     {
+      id: 'englangc3-situation-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `According to the lesson's account of Johnson's mixed audience, evidence drawn from the nation's founding documents would most directly answer the need of listeners who`,
+            options: [
+              `needed concrete facts about how Southern officials kept citizens from voting`,
+              `needed to feel that the violence in Selma concerned them personally`,
+              `needed assurance that Congress could pass the bill before its next recess`,
+              `had to be shown that resisting the bill meant rejecting ideals they claimed`
+            ],
+            correctAnswer: 3,
+            explanation: `The lesson says some listeners "needed to be shown that opposing the bill meant opposing the nation's own principles," and founding documents supply exactly those principles. Concrete facts about voting barriers answer a different group, the listeners who "needed facts."`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangc3-passage1',
       type: 'text' as const,
       content: `
@@ -55,7 +77,12 @@ A Southern president asking Congress to override Southern registration practices
 > For the fact is that the only way to pass these barriers is to show a white skin.
 >
 > — Lyndon B. Johnson, address to Congress, March 15, 1965
-
+`
+    },
+    {
+      id: 'englangc3-passage1-2',
+      type: 'text' as const,
+      content: `
 ### Mapping Claim and Evidence
 
 | Sentence | Role |

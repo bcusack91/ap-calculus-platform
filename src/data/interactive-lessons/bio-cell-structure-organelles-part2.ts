@@ -1,3 +1,5 @@
+import { proVsEukCellFig } from './bio-figures'
+
 export const bioCellStructurePart2Data = {
   topicSlug: 'cell-structure-organelles',
   sections: [
@@ -22,6 +24,7 @@ export const bioCellStructurePart2Data = {
     },
     {
       id: 'cs2-comparison',
+      figure: proVsEukCellFig,
       type: 'text' as const,
       content: `
 ## 📊 Side-by-Side Comparison
@@ -188,7 +191,7 @@ Enter the correct term for each description.
       id: 'cs2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Prokaryotes vs. Eukaryotes** ✅
+**Part Check: Prokaryotes vs. Eukaryotes** ✅
       `,
       exercise: {
         questions: [

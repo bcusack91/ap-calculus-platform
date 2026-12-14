@@ -170,7 +170,7 @@ Each resistor carries one-quarter of the total current.
       id: 'sp2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Parallel Circuits**
+**Part Check: Parallel Circuits**
       `,
       exercise: {
         questions: [

@@ -197,7 +197,7 @@ $P(10) = 5000(1.06)^{10} = 5000(1.7908...) \\approx 8{,}954$
       id: 'p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

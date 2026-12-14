@@ -603,7 +603,7 @@ Divide $2x^2 + 5x - 1$ by $x + 3$ and express as $Q(x) + \\dfrac{R}{x+3}$.
       {
         id: 'pdiv5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

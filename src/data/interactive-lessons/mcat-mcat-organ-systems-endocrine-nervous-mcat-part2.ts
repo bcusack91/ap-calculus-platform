@@ -32,9 +32,35 @@ $$E_{ion} = \\frac{61}{z} \\log_{10} \\frac{[ion]_{out}}{[ion]_{in}} \\text{ (mV
 
 - **All-or-none:** amplitude never grades with stimulus strength — **intensity is coded as frequency** of firing (and number of neurons recruited).
 - **Absolute refractory period** (Na$^+$ channels inactivated): no second spike, no matter what; caps maximum firing rate and forces one-way propagation. **Relative refractory** (during hyperpolarization): only a stronger stimulus fires.
-- **Myelin** (oligodendrocytes in CNS, Schwann cells in PNS) insulates internodes; channels cluster at **nodes of Ranvier** → **saltatory conduction** (fast, energy-cheap). Demyelination (multiple sclerosis, Guillain–Barré) slows or blocks conduction. Speed ↑ with myelination and axon diameter.
-
-### The Chemical Synapse
+- **Myelin** (oligodendrocytes in CNS, Schwann cells in PNS) insulates internodes; channels cluster at **nodes of Ranvier** → **saltatory conduction** (fast, energy-cheap). Demyelination (multiple sclerosis, Guillain–Barré) slows or blocks conduction. Speed ↑ with myelination and axon diameter.`
+    },
+    {
+      id: 'endn2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Neurons & Synapses** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A toxin selectively prevents the inactivation of voltage-gated sodium channels. Its immediate effect on a neuron's action potential is:`,
+            options: [`Failure to reach threshold, silencing the neuron`, `Prolonged depolarization with impaired repolarization`, `Faster repolarization from enhanced potassium efflux`, `Deeper hyperpolarization following each spike`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `Repolarization requires BOTH Na$^+$-channel inactivation (stopping the inward rush) and delayed K$^+$ efflux. If Na$^+$ channels stay open, inward current persists and the membrane lingers near the sodium equilibrium potential — a prolonged spike (the mechanism of several natural neurotoxins). The refractory period, which depends on inactivation, is also lost.`
+          },
+          {
+            question: `Suppose a resting neuron's membrane suddenly became far more permeable to Na+ than to K+. Its membrane potential would move toward:`,
+            options: [`About +60 mV, the sodium equilibrium potential`, `About -90 mV, the potassium equilibrium potential`, `About -55 mV, the threshold for firing a spike`, `Exactly 0 mV, where neither ion has a gradient`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The membrane potential moves toward the equilibrium potential of the ion it is most permeable to, so dominant Na+ permeability drives it toward the sodium equilibrium potential, about +60 mV. That is what happens in the rising phase of an action potential. The potassium potential applies at rest, threshold is only a trigger point, and the gradients do not disappear at 0 mV.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'endn2-intro-2',
+      type: 'text' as const,
+      content: `### The Chemical Synapse
 
 1. Action potential reaches the terminal → voltage-gated **Ca$^{2+}$ channels** open.
 2. Ca$^{2+}$ influx triggers vesicle fusion (SNAREs) → neurotransmitter exocytosed into the cleft.
@@ -76,9 +102,35 @@ At the **neuromuscular junction**, ACh on nicotinic receptors always excites mus
 
 **(c) Early excitability.** The cell now sits closer to threshold, so it is initially hyperexcitable.
 
-**(d) Sustained depolarization.** Lasting depolarization inactivates Na$^+$ channels, ultimately making the cell UNexcitable. This biphasic logic is why potassium disturbances cause both arrhythmias and cardiac arrest.
-
-**Problem 2.** In a resting subject, vagal tone dominates the SA node. Predict heart rate after each of three drugs.
+**(d) Sustained depolarization.** Lasting depolarization inactivates Na$^+$ channels, ultimately making the cell UNexcitable. This biphasic logic is why potassium disturbances cause both arrhythmias and cardiac arrest.`
+    },
+    {
+      id: 'endn2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Examples: Membranes to Circuits** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An inhibitory synapse opens chloride channels on the postsynaptic dendrite. This inhibits firing because chloride entry:`,
+            options: [`Depolarizes the axon hillock, inactivating its sodium channels`, `Blocks calcium channels in the presynaptic terminal`, `Holds the membrane near or below rest, opposing EPSPs`, `Destroys excitatory neurotransmitter in the cleft`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Cl$^-$ influx produces an IPSP — a graded hyperpolarization (or clamping near rest) that algebraically subtracts from concurrent EPSPs during spatial summation, so summed EPSPs are less likely to reach threshold. The axon hillock's ledger determines firing; inhibition works by keeping that sum under the ~-55 mV threshold, not by depolarizing the hillock, acting on the presynaptic cell, or destroying the transmitter itself.`
+          },
+          {
+            question: `Both sympathetic and parasympathetic preganglionic neurons release the same neurotransmitter onto the same receptor type. That signal is:`,
+            options: [`Acetylcholine on nicotinic receptors`, `Norepinephrine on beta-1 receptors`, `Acetylcholine on muscarinic receptors`, `Epinephrine on alpha receptors`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Every autonomic ganglion — sympathetic or parasympathetic — is a cholinergic NICOTINIC synapse (as is the neuromuscular junction). The branches diverge only at the final effector synapse: sympathetic postganglionics release norepinephrine onto adrenergic receptors, parasympathetic postganglionics release ACh onto MUSCARINIC receptors. A ganglionic nicotinic blocker therefore silences both divisions at once.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'endn2-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In a resting subject, vagal tone dominates the SA node. Predict heart rate after each of three drugs.
 
 - **(a)** What does atropine, a muscarinic blocker, do to heart rate?
 - **(b)** What does propranolol, a beta blocker, do to heart rate?
@@ -104,36 +156,6 @@ At the **neuromuscular junction**, ACh on nicotinic receptors always excites mus
 **(b) Losing myelin.** It forces continuous regeneration along leaky membrane, which is slow, and current may dissipate below threshold between former nodes (conduction block).
 
 **(c) The insulation.** Axon and synapse are healthy; the deficit is purely in the cable's insulation. That is the pattern of multiple sclerosis (CNS oligodendrocytes) or Guillain-Barré (PNS Schwann cells).`
-    },
-    {
-      id: 'endn2-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Neurons & Synapses** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A toxin selectively prevents the inactivation of voltage-gated sodium channels. Its immediate effect on a neuron's action potential is:`,
-            options: [`Failure to reach threshold, silencing the neuron`, `Prolonged depolarization with impaired repolarization`, `Faster repolarization from enhanced potassium efflux`, `Deeper hyperpolarization following each spike`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `Repolarization requires BOTH Na$^+$-channel inactivation (stopping the inward rush) and delayed K$^+$ efflux. If Na$^+$ channels stay open, inward current persists and the membrane lingers near the sodium equilibrium potential — a prolonged spike (the mechanism of several natural neurotoxins). The refractory period, which depends on inactivation, is also lost.`
-          },
-          {
-            question: `An inhibitory synapse opens chloride channels on the postsynaptic dendrite. This inhibits firing because chloride entry:`,
-            options: [`Depolarizes the axon hillock, inactivating its sodium channels`, `Blocks calcium channels in the presynaptic terminal`, `Holds the membrane near or below rest, opposing EPSPs`, `Destroys excitatory neurotransmitter in the cleft`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Cl$^-$ influx produces an IPSP — a graded hyperpolarization (or clamping near rest) that algebraically subtracts from concurrent EPSPs during spatial summation, so summed EPSPs are less likely to reach threshold. The axon hillock's ledger determines firing; inhibition works by keeping that sum under the ~-55 mV threshold, not by depolarizing the hillock, acting on the presynaptic cell, or destroying the transmitter itself.`
-          },
-          {
-            question: `Both sympathetic and parasympathetic preganglionic neurons release the same neurotransmitter onto the same receptor type. That signal is:`,
-            options: [`Acetylcholine on nicotinic receptors`, `Norepinephrine on beta-1 receptors`, `Acetylcholine on muscarinic receptors`, `Epinephrine on alpha receptors`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Every autonomic ganglion — sympathetic or parasympathetic — is a cholinergic NICOTINIC synapse (as is the neuromuscular junction). The branches diverge only at the final effector synapse: sympathetic postganglionics release norepinephrine onto adrenergic receptors, parasympathetic postganglionics release ACh onto MUSCARINIC receptors. A ganglionic nicotinic blocker therefore silences both divisions at once.`
-          }
-        ]
-      }
     },
     {
       id: 'endn2-summary',

@@ -56,6 +56,48 @@ $$T = \\frac{\\Delta H}{\\Delta S}$$
 `
     },
     {
+      id: 'gc5-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Thermodynamics: ΔG, ΔH, ΔS** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A reaction has $\\Delta H = +30$ kJ/mol and $\\Delta S = +100$ J/(mol·K). At what temperature does it become spontaneous?`,
+            options: [
+              `Above 300 K`,
+              `Below 300 K`,
+              `At all temperatures`,
+              `Never spontaneous`
+            ],
+            correctAnswer: 0,
+            explanation: `$\\Delta G = 0$ at $T = \\Delta H / \\Delta S = 30{,}000 \\text{ J/mol} / 100 \\text{ J/(mol}\\cdot\\text{K)} = 300$ K. Above 300 K, $T\\Delta S > \\Delta H$, so $\\Delta G < 0$ (spontaneous). Watch units: convert kJ to J!`
+          },
+          {
+            question: `The dissolution of $\\text{KNO}_3$ in water is endothermic ($\\Delta H > 0$) but spontaneous at room temperature. This is explained by:`,
+            options: [
+              `The large increase in entropy ($\\Delta S \\gg 0$) overcoming the unfavorable enthalpy`,
+              `The large decrease in entropy compensating for the enthalpy`,
+              `A negative enthalpy change`,
+              `A decrease in volume`
+            ],
+            correctAnswer: 0,
+            explanation: `When $\\Delta H > 0$ and $\\Delta S > 0$, spontaneity depends on temperature. At room temperature, $T\\Delta S$ is large enough that $\\Delta G = \\Delta H - T\\Delta S < 0$. Dissolution creates significant disorder (entropy increase).`
+          },
+          {
+            question: `For the reaction $\\text{N}_2(g) + 3\\text{H}_2(g) \\to 2\\text{NH}_3(g)$, the sign of $\\Delta S$ is:`,
+            options: [
+              `Positive (more product moles)`,
+              `Negative (4 mol gas → 2 mol gas)`,
+              `Zero (all gases)`,
+              `Cannot be determined`
+            ],
+            correctAnswer: 1,
+            explanation: `4 moles of gaseous reactants become 2 moles of gaseous products. Fewer moles of gas = less freedom of motion = lower entropy → $\\Delta S < 0$.`
+          }
+        ]
+      }
+    },
+    {
       id: 'gc5-spontaneity-table',
       type: 'text' as const,
       content: `## Spontaneity Analysis — The Four Cases
@@ -89,59 +131,6 @@ When $Q < K$: $\\Delta G < 0$ (forward reaction spontaneous)
 When $Q > K$: $\\Delta G > 0$ (reverse reaction spontaneous)  
 When $Q = K$: $\\Delta G = 0$ (equilibrium)
 `
-    },
-    {
-      id: 'gc5-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Thermodynamics: ΔG, ΔH, ΔS** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A reaction has $\\Delta H = +30$ kJ/mol and $\\Delta S = +100$ J/(mol·K). At what temperature does it become spontaneous?`,
-            options: [
-              `Above 300 K`,
-              `Below 300 K`,
-              `At all temperatures`,
-              `Never spontaneous`
-            ],
-            correctAnswer: 0,
-            explanation: `$\\Delta G = 0$ at $T = \\Delta H / \\Delta S = 30{,}000 \\text{ J/mol} / 100 \\text{ J/(mol}\\cdot\\text{K)} = 300$ K. Above 300 K, $T\\Delta S > \\Delta H$, so $\\Delta G < 0$ (spontaneous). Watch units: convert kJ to J!`
-          },
-          {
-            question: `If $K_{eq} > 1$ at standard conditions, then $\\Delta G°$ is:`,
-            options: [
-              `Negative`,
-              `Positive`,
-              `Zero`,
-              `Cannot be determined`
-            ],
-            correctAnswer: 0,
-            explanation: `$\\Delta G° = -RT\\ln K$. If $K > 1$, then $\\ln K > 0$, so $-RT\\ln K < 0$ → $\\Delta G° < 0$.`
-          },
-          {
-            question: `The dissolution of $\\text{KNO}_3$ in water is endothermic ($\\Delta H > 0$) but spontaneous at room temperature. This is explained by:`,
-            options: [
-              `The large increase in entropy ($\\Delta S \\gg 0$) overcoming the unfavorable enthalpy`,
-              `The large decrease in entropy compensating for the enthalpy`,
-              `A negative enthalpy change`,
-              `A decrease in volume`
-            ],
-            correctAnswer: 0,
-            explanation: `When $\\Delta H > 0$ and $\\Delta S > 0$, spontaneity depends on temperature. At room temperature, $T\\Delta S$ is large enough that $\\Delta G = \\Delta H - T\\Delta S < 0$. Dissolution creates significant disorder (entropy increase).`
-          },
-          {
-            question: `For the reaction $\\text{N}_2(g) + 3\\text{H}_2(g) \\to 2\\text{NH}_3(g)$, the sign of $\\Delta S$ is:`,
-            options: [
-              `Positive (more product moles)`,
-              `Negative (4 mol gas → 2 mol gas)`,
-              `Zero (all gases)`,
-              `Cannot be determined`
-            ],
-            correctAnswer: 1,
-            explanation: `4 moles of gaseous reactants become 2 moles of gaseous products. Fewer moles of gas = less freedom of motion = lower entropy → $\\Delta S < 0$.`
-          }
-        ]
-      }
     },
     {
       id: 'gc5-equilibrium',
@@ -190,6 +179,17 @@ $$Q = \\frac{[\\text{products (current)}]}{[\\text{reactants (current)}]}$$
       content: `**Equilibrium & Le Chatelier** 🎯`,
       exercise: {
         questions: [
+          {
+            question: `If $K_{eq} > 1$ at standard conditions, then $\\Delta G°$ is:`,
+            options: [
+              `Negative`,
+              `Positive`,
+              `Zero`,
+              `Cannot be determined`
+            ],
+            correctAnswer: 0,
+            explanation: `$\\Delta G° = -RT\\ln K$. If $K > 1$, then $\\ln K > 0$, so $-RT\\ln K < 0$ → $\\Delta G° < 0$.`
+          },
           {
             question: `For the equilibrium $\\text{N}_2\\text{O}_4(g) \\rightleftharpoons 2\\text{NO}_2(g)$, increasing pressure at constant temperature will:`,
             options: [

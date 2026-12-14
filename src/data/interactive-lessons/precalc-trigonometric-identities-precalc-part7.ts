@@ -207,7 +207,7 @@ $$x = \\frac{\\pi}{3},\\ \\pi,\\ \\frac{5\\pi}{3}$$
       id: 'p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

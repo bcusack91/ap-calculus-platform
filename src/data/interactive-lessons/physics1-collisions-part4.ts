@@ -1,3 +1,5 @@
+import { momentumTimeFig } from './physics1-figures'
+
 export const physics1CollisionsPart4Data = {
   topicSlug: 'collisions',
   sections: [
@@ -92,6 +94,7 @@ If they stick, they move off at $+4$ m/s. If they bounce apart instead, they sti
     {
       id: 'co4-impulse-pairs',
       type: 'text' as const,
+      figure: momentumTimeFig,
       content: `
 ## Equal and Opposite Impulses
 
@@ -168,7 +171,7 @@ A 1500 kg car moving at $+20$ m/s rear-ends a 1000 kg car moving at $+10$ m/s. R
       id: 'co4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Center of Mass and Impulse Pairs** ✅
+**Part Check: Center of Mass and Impulse Pairs** ✅
       `,
       exercise: {
         questions: [

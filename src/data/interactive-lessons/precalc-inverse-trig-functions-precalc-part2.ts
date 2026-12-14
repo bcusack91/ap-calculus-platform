@@ -237,7 +237,7 @@ Write each answer as a multiple of $\\pi$ and enter the **coefficient** (type \`
       id: 'p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

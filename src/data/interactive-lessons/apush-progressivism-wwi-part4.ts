@@ -112,7 +112,12 @@ Germany answered the blockade with **U-boats**, which could not follow the old r
 - **March:** U-boats sank several American merchant ships, and a revolution in Russia overthrew the tsar, so the Allies could now be described as a league of democracies.
 - **April 2:** Wilson asked Congress for war: "The world must be made safe for democracy."
 - **April 6:** Congress declared war; the Senate voted 82 to 6 and the House 373 to 50.
-
+      `
+    },
+    {
+      id: 'apushpro4-cause-2',
+      type: 'text' as const,
+      content: `
 ### Sorting the Causes
 
 | Type | Cause | Why It Mattered |
@@ -179,7 +184,12 @@ Use the standard name or number.
 | **Committee on Public Information** | George Creel | Posters, films and "Four-Minute Men" speakers sold the war |
 | **Liberty Bonds** | Treasury | Raised most of the war's cost through loans from citizens; the new income tax raised the rest |
 | **National War Labor Board** (1918) | William Howard Taft and Frank Walsh | Settled labor disputes; won the eight-hour day in many industries in exchange for no strikes |
-
+      `
+    },
+    {
+      id: 'apushpro4-homefront-2',
+      type: 'text' as const,
+      content: `
 ### Social Changes
 
 | Group | Wartime Change | Lasting Effect |
@@ -191,6 +201,26 @@ Use the standard name or number.
 
 > 🔑 **AP Connection:** The War Industries Board, the Railroad Administration and the War Labor Board are evidence for **continuity** between Progressive reform and the war: experts and federal agencies managing the economy. The New Deal later borrowed these models.
       `
+    },
+    {
+      id: 'apushpro4-homefront-2-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which wartime development most directly helped lead to racial violence such as the East St. Louis riot of 1917?',
+            options: [
+              'The waiver of the literacy test for Mexican farm workers',
+              'The navy\'s decision to enlist women as yeomen in wartime',
+              'Pressure on German Americans to give up their language',
+              'Black Southerners moving North in the Great Migration'
+            ],
+            correctAnswer: 3,
+            explanation: 'About half a million Black Southerners moved North for war jobs and to escape Jim Crow, and racial violence followed as Black communities grew, as in East St. Louis. The other changes were real but affected Mexican immigrants, women and German Americans rather than producing that riot.'
+          }
+        ]
+      }
     },
     {
       id: 'apushpro4-dissent',

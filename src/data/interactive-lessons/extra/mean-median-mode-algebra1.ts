@@ -574,7 +574,7 @@ On a test, measures of center usually arrive *dressed up* as a story: a missing 
       {
         id: 'mmm5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

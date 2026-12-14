@@ -100,7 +100,7 @@ $$\\boxed{\\frac{1}{[A]} = kt + \\frac{1}{[A]_0}}$$
             question: 'The units of k for a second-order reaction are:',
             options: [
               'M/s',
-              '$s^{-1}$',
+              '$\\text{s}^{-1}$',
               '$M^{-1}s^{-1}$',
               '$M^{-2}s^{-1}$'
             ],
@@ -175,7 +175,7 @@ A second-order reaction has $k = 0.50$ $M^{-1}s^{-1}$ and $[A]_0 = 0.80$ M.
 | Linear plot | $[A]$ vs $t$ | $\\ln[A]$ vs $t$ | $1/[A]$ vs $t$ |
 | Slope | $-k$ | $-k$ | $+k$ |
 | Half-life | Not constant | **Constant**: $0.693/k$ | Not constant |
-| Units of $k$ | M/s | $s^{-1}$ | $M^{-1}s^{-1}$ |
+| Units of $k$ | M/s | $\\text{s}^{-1}$ | $M^{-1}s^{-1}$ |
 
 > 💡 **Tip:** Only second-order has a **positive** slope in its linear plot. Zero and first-order both have slope $= -k$.
       `
@@ -216,7 +216,7 @@ A second-order reaction has $k = 0.50$ $M^{-1}s^{-1}$ and $[A]_0 = 0.80$ M.
       id: 'ir3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Second-Order Integrated Rate Law** ✅
+**Part Check: Second-Order Integrated Rate Law** ✅
       `,
       exercise: {
         questions: [
@@ -240,7 +240,7 @@ A second-order reaction has $k = 0.50$ $M^{-1}s^{-1}$ and $[A]_0 = 0.80$ M.
               'None of the three'
             ],
             correctAnswer: 2,
-            explanation: '1/[A] = 1.25, 2.50 and 5.00 $M^{-1}$ at 0, 100 and 300 s: it rises 1.25 in the first 100 s and 2.50 in the next 200 s, the same 0.0125 $M^{-1}s^{-1}$ each time, so 1/[A] vs t is linear (second order). ln[A] falls by 0.693 in 100 s and then by 0.693 in 200 s, so the half-life is not constant and ln[A] vs t curves; [A] drops 0.40 M in 100 s and then only 0.20 M in 200 s, so [A] vs t curves too.'
+            explanation: '1/[A] = 1.25, 2.50 and 5.00 $\\text{M}^{-1}$ at 0, 100 and 300 s: it rises 1.25 in the first 100 s and 2.50 in the next 200 s, the same 0.0125 $M^{-1}s^{-1}$ each time, so 1/[A] vs t is linear (second order). ln[A] falls by 0.693 in 100 s and then by 0.693 in 200 s, so the half-life is not constant and ln[A] vs t curves; [A] drops 0.40 M in 100 s and then only 0.20 M in 200 s, so [A] vs t curves too.'
           }
         ]
       }

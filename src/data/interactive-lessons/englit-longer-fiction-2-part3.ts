@@ -193,28 +193,6 @@ Notice the narrator's distance. Hardy reports the omen as Tess's superstition ("
 `
     },
     {
-      id: 'englitlo3-overreading',
-      type: 'text' as const,
-      content: `
-## Reading Foreshadowing Without Overreading
-
-| Do | Don't |
-|---|---|
-| Connect an early detail to a specific later event | Call every dark detail "foreshadowing" without saying what it foreshadows |
-| Explain what the connection **means** (fate, choice, repetition, irony) | Stop at "this foreshadows the ending" |
-| Notice when a character, the narrator or the plot treats a sign differently | Assume that every omen a character sees is reliable |
-| Use foreshadowing as evidence for a claim about structure or theme | Treat it as a prediction game |
-
-### Common Misconceptions
-
-- **"Foreshadowing means predicting the plot."** It is a structural link that shapes meaning, not a puzzle to solve.
-- **"Foreshadowing is always ominous."** Early hints can prepare a happy resolution too, such as a quiet moment of kindness that anticipates a later reconciliation.
-- **"If the ending is foreshadowed, there is no suspense."** Knowing that something is coming often **increases** suspense, as Hitchcock's bomb shows.
-
-> 🔑 **AP Connection:** In Section I, a question may ask how an early detail in a passage "anticipates" or "prepares for" a later moment. In an essay, foreshadowing becomes strong evidence when you explain what the link between beginning and end suggests about the work as a whole.
-`
-    },
-    {
       id: 'englitlo3-quiz2',
       type: 'multiple-choice' as const,
       content: `
@@ -243,7 +221,40 @@ Notice the narrator's distance. Hardy reports the omen as Tess's superstition ("
             ],
             correctAnswer: 2,
             explanation: `The narrator keeps the omen at a distance as Tess's superstition, yet the story that follows bears it out, so the reader must weigh both. The narrator does not mock her, the prick is called accidental, and the narrator's tone is more detached than hers.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitlo3-overreading',
+      type: 'text' as const,
+      content: `
+## Reading Foreshadowing Without Overreading
+
+| Do | Don't |
+|---|---|
+| Connect an early detail to a specific later event | Call every dark detail "foreshadowing" without saying what it foreshadows |
+| Explain what the connection **means** (fate, choice, repetition, irony) | Stop at "this foreshadows the ending" |
+| Notice when a character, the narrator or the plot treats a sign differently | Assume that every omen a character sees is reliable |
+| Use foreshadowing as evidence for a claim about structure or theme | Treat it as a prediction game |
+
+### Common Misconceptions
+
+- **"Foreshadowing means predicting the plot."** It is a structural link that shapes meaning, not a puzzle to solve.
+- **"Foreshadowing is always ominous."** Early hints can prepare a happy resolution too, such as a quiet moment of kindness that anticipates a later reconciliation.
+- **"If the ending is foreshadowed, there is no suspense."** Knowing that something is coming often **increases** suspense, as Hitchcock's bomb shows.
+
+> 🔑 **AP Connection:** In Section I, a question may ask how an early detail in a passage "anticipates" or "prepares for" a later moment. In an essay, foreshadowing becomes strong evidence when you explain what the link between beginning and end suggests about the work as a whole.
+`
+    },
+    {
+      id: 'englitlo3-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `Anna's memory in Part 7 of "the man crushed by the train the day she had first met Vronsky" chiefly serves to`,
             options: [

@@ -178,7 +178,7 @@ $$\\text{Domain: } (-\\infty, -1) \\cup (-1, 0) \\cup (0, 1) \\cup (1, \\infty)$
       id: 'p1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Domain & Excluded Values** ✅
+**Part Check: Domain & Excluded Values** ✅
       `,
       exercise: {
         questions: [

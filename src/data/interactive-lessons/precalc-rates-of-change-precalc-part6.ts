@@ -165,7 +165,7 @@ On $[0, 4]$, the quadratic $f(x) = x^2 - 2x$ has its global minimum $-1$ at the 
       id: 'p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

@@ -239,7 +239,7 @@ Classify each reaction. Type **acid-base**, **redox**, or **precipitation**.
       id: 'rt7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Reaction Types Mastery** ✅
+**Part Check: Reaction Types Mastery** ✅
       `,
       exercise: {
         questions: [

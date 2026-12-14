@@ -50,6 +50,28 @@ The key-term question has already produced a distinction, and the test case will
 `
     },
     {
+      id: 'englangd6-intro-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the student's invention notes, the Darwin test case is most useful because it`,
+            options: [
+              `shows great effort where necessity was absent, which tests Douglass's rule`,
+              `proves that wealth always strengthens effort, which reverses Douglass's rule`,
+              `confirms that comfort weakens character, which supports Douglass's rule`,
+              `defines the prompt's key term, which settles what "do most for" means`
+            ],
+            correctAnswer: 0,
+            explanation: `Darwin was born wealthy and never needed a salary, yet worked on one problem for decades, so his case puts pressure on Douglass's claim that necessity is "the mainspring of exertion." One case cannot prove that wealth always strengthens effort; the notes treat it as a test, which is why they ask what makes the difference.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangd6-model',
       type: 'text' as const,
       content: `
@@ -67,7 +89,34 @@ The key-term question has already produced a distinction, and the test case will
 | 2 | Grants the claim's strongest form (Part 4's Move 2) | Complexity begins |
 | 3 | Draws a **distinction** inside the key phrase | Development through definition (Part 2) |
 | 4 | **Thesis**: a defensible position of degree, with conditions | **Row A** |
-
+`
+    },
+    {
+      id: 'englangd6-model-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In sentence 4, the clause "provided the person has found a purpose that ease cannot supply" primarily serves to`,
+            options: [
+              `concede that Douglass's warning about comfort holds true in every case`,
+              `set a condition that limits when comfort can strengthen effort`,
+              `introduce the specific evidence that the body paragraph will develop`,
+              `repeat the distinction from sentence 3 in different and simpler words`
+            ],
+            correctAnswer: 1,
+            explanation: `The thesis is described as "a defensible position of degree, with conditions," and this clause is the condition: comfort strengthens effort only when a purpose is already in place. It does not concede Douglass's point in every case, since the sentence's aim is to show when comfort does not weaken effort.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangd6-model-2',
+      type: 'text' as const,
+      content: `
 ### Body Paragraph
 
 > (5) Charles Darwin is the clearest case of advantage serving effort. (6) Born in 1809 into a wealthy family, he never needed a salary; when he sailed on HMS Beagle in 1831 as an unpaid naturalist, his father's money paid his expenses. (7) By Douglass's rule, such a man should have done little, and many sons of the same class did exactly that. (8) Darwin instead spent more than twenty years testing his theory before publishing *On the Origin of Species* in 1859, including about eight years on a minute study of barnacles. (9) His wealth did not give him a reason to work; his question did that. (10) What the money removed was everything else: the need to earn a living, to please an employer, or to publish early. (11) Douglass is right that ease without purpose makes a person "least," but Darwin shows that ease joined to purpose can make possible a kind of patience that necessity rarely allows. (12) The question, then, is not how much a person is given but whether what they are given leaves them something they still must do.

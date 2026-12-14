@@ -206,7 +206,7 @@ $$2\\text{H}_2\\text{O}(l) \\rightarrow 2\\text{H}_2(g) + \\text{O}_2(g)$$
       id: 'ef1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Electrolysis Basics** ✅
+**Part Check: Electrolysis Basics** ✅
       `,
       exercise: {
         questions: [

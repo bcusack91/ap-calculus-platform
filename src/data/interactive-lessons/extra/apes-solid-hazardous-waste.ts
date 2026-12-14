@@ -329,7 +329,7 @@ Landfill gas is roughly **50% methane $(CH_{4})$** and **50% carbon dioxide $(CO
           hint1: 'Half of the landfill gas is methane.',
           hint2: '$800{,}000 \\times 0.50 = 400{,}000$ cubic meters of $CH_{4}$.',
           hint3: 'Multiply the methane mass by its warming factor: $100 \\times 30 = 3000$.',
-          explanation: '1) $800{,}000 \\times 0.50 = 400{,}000$ $m^{3}$ of methane. 2) $100 \\text{ tons} \\times 30 = 3000$ tons of $CO_{2}$-equivalent. This is why capturing landfill methane has such a large climate payoff.',
+          explanation: '1) $800{,}000 \\times 0.50 = 400{,}000$ $\\text{m}^{3}$ of methane. 2) $100 \\text{ tons} \\times 30 = 3000$ tons of $CO_{2}$-equivalent. This is why capturing landfill methane has such a large climate payoff.',
         },
       },
     ],
@@ -462,7 +462,7 @@ Suppose an incinerator reduces waste **volume by 90%**.
           hint1: 'Reducing volume by 90% leaves 10% behind.',
           hint2: '$5000 \\times 0.10 = 500$ cubic meters remain.',
           hint3: 'If 90% is gone, the remainder is 100% − 90% = 10%.',
-          explanation: '1) 10% of 5000 = 500 $m^{3}$ of ash remain. 2) That remaining ash is 10% of the original volume. Incineration is unmatched for shrinking waste volume — but the concentrated ash still needs disposal.',
+          explanation: '1) 10% of 5000 = 500 $\\text{m}^{3}$ of ash remain. 2) That remaining ash is 10% of the original volume. Incineration is unmatched for shrinking waste volume — but the concentrated ash still needs disposal.',
         },
       },
     ],
@@ -747,7 +747,7 @@ The danger is concentrated in **informal recycling**, often in developing nation
 The **Love Canal** disaster (Niagara Falls, NY) is the textbook case:
 
 - In the 1940s–50s, a company buried ~**21,000 tons of toxic chemical waste** in an old canal, then capped it.
-- The land was later sold (for **$1**) and a **school and neighborhood** were built on top.
+- The land was later sold (for **\\$1**) and a **school and neighborhood** were built on top.
 - By the 1970s, chemicals were **oozing into basements and yards**; residents reported high rates of illness and birth defects.
 - President Carter declared a federal emergency; hundreds of families were **evacuated**.
 - The outrage led Congress to pass **CERCLA (Superfund) in 1980**, and Love Canal became one of the first sites on the National Priorities List.
@@ -1072,7 +1072,7 @@ A city of 50,000 people generates 100,000 tons of MSW per year.
       {
         id: 'apesw7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

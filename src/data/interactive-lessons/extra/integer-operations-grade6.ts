@@ -671,7 +671,7 @@ $$30 + 3 \\times (-12) = 30 + (-36) = -6 \\quad\\Rightarrow\\quad \\text{a balan
       {
         id: 'int5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

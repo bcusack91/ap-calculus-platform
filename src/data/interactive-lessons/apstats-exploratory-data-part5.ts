@@ -1,8 +1,11 @@
+import { shapeGalleryFiveFig } from './stats-figures'
+
 export const apStatsEDAPart5Data = {
   topicSlug: 'exploratory-data-apstats',
   sections: [
     {
       id: 'exploratorydata-p5-intro',
+      figure: shapeGalleryFiveFig,
       type: 'text' as const,
       content: `# 📈 Shape and Outliers
 

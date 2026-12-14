@@ -48,6 +48,28 @@ Then write one sentence that links the answers: *how* the telling shapes *what* 
 `
     },
     {
+      id: 'englitna7-toolkit-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Annotating a new passage, a student notes that the narrator is an old woman writing about her girlhood and that her letters are introduced by an unnamed editor. These notes answer which workflow questions?`,
+            options: [
+              `Voices, for what she fails to see, and Openness, for where two readings meet`,
+              `Order, for when she tells the story, and Layers, for the editor who presents it`,
+              `Layers, for when she tells the story, and Order, for the editor who presents it`,
+              `Order, for when she tells the story, and Voices, for the editor who presents it`
+            ],
+            correctAnswer: 1,
+            explanation: `The Order question asks when the narrator is telling the story and when it happened, and the Layers question asks whether there is "a frame, a listener or a compiler," which the editor is. The Voices question concerns what the teller knows and fails to see, not who passes the account on.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna7-passage',
       type: 'text' as const,
       content: `

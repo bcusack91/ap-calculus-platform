@@ -216,7 +216,7 @@ That's $3 + 2 = 5$ factors of $2$ in total. ✓
             },
             {
               question: 'Which product can you NOT combine into a single power?',
-              options: ['$a^3 \\cdot b^4$', '$a^3 \\cdot a^4$', '$7^2 \\cdot 7^5$', '$m \\cdot m^6$'],
+              options: ['$a^3 \\cdot b^4$', '$a^3 \\cdot a^4$', '$7^2 \\cdot 7^5$', '$\\text{m·m}^{6}$'],
               correctAnswer: 0,
               explanation: '$a^3 \\cdot b^4$ has different bases ($a$ and $b$), so it stays as $a^3 b^4$. The others all share a base and combine.',
             },
@@ -641,7 +641,7 @@ Simplify or evaluate. For 1-2, enter the exponent of the result. For 3, enter th
       {
         id: 'exp5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

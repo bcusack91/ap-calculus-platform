@@ -179,7 +179,7 @@ As $x \\to \\pm\\infty$, $\\frac{-3}{x+2} \\to 0$, so the **slant asymptote** is
       id: 'p4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Simplification** ✅
+**Part Check: Simplification** ✅
       `,
       exercise: {
         questions: [

@@ -188,7 +188,7 @@ All answers should be exact. Use sqrt for square roots and fractions (e.g., $\\s
       id: 'p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

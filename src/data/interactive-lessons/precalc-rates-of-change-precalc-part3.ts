@@ -284,7 +284,7 @@ For $f(x) = x^2$ near $x = 4$:
       id: 'p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

@@ -51,6 +51,28 @@ Row B carries most of the score. Its two halves are **evidence** (Skill 7.D: spe
 `
     },
     {
+      id: 'englitsh6-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'A line of reasoning in a Q2 essay is best described as',
+            options: [
+              'a list of devices in the order they appear in the passage',
+              'a sequence of linked claims that develops the thesis',
+              'a summary of the passage from its opening to its end',
+              'a set of quotations arranged without any commentary'
+            ],
+            correctAnswer: 1,
+            explanation: 'A line of reasoning is the chain of claims that carries the argument from paragraph to paragraph. Organizing by device or by plot often produces a list or a summary instead of an argument.'
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh6-passage',
       type: 'text' as const,
       content: `
@@ -67,7 +89,12 @@ In the cottage, Laura is shown the body:
 > There lay a young man, fast asleep—sleeping so soundly, so deeply, that he was far, far away from them both. Oh, so remote, so peaceful. He was dreaming. Never wake him up again. His head was sunk in the pillow, his eyes were closed; they were blind under the closed eyelids. He was given up to his dream. What did garden-parties and baskets and lace frocks matter to him? He was far from all those things. He was wonderful, beautiful.
 >
 > — Katherine Mansfield, "The Garden Party," 1922
-
+`
+    },
+    {
+      id: 'englitsh6-passage-2',
+      type: 'text' as const,
+      content: `
 ### Reading the Prompt
 
 The key word is **complexity**. The prompt is telling you that Laura's response is not one thing. Before writing, find the tension: she is moved, and she is also self-absorbed; she sees the dead man, and she also turns him into something beautiful.
@@ -82,7 +109,7 @@ The key word is **complexity**. The prompt is telling you that Laura's response 
 `
     },
     {
-      id: 'englitsh6-quiz1',
+      id: 'englitsh6-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
@@ -99,17 +126,6 @@ The key word is **complexity**. The prompt is telling you that Laura's response 
             ],
             correctAnswer: 0,
             explanation: 'The key makes a specific, arguable claim about the passage. One option restates the prompt, one summarizes the plot, and one asserts something the passage does not support.'
-          },
-          {
-            question: 'A line of reasoning in a Q2 essay is best described as',
-            options: [
-              'a list of devices in the order they appear in the passage',
-              'a sequence of linked claims that develops the thesis',
-              'a summary of the passage from its opening to its end',
-              'a set of quotations arranged without any commentary'
-            ],
-            correctAnswer: 1,
-            explanation: 'A line of reasoning is the chain of claims that carries the argument from paragraph to paragraph. Organizing by device or by plot often produces a list or a summary instead of an argument.'
           },
           {
             question: 'The sentence "She had no room for anything else" suggests that',
@@ -152,6 +168,28 @@ The strongest thesis does not just name a feeling. It describes a **movement** (
 `
     },
     {
+      id: 'englitsh6-thesis-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student's thesis for another story reads, "The author shows that the boy is lonely." Based on the thesis ladder, which revision best adds a movement and a tension?`,
+            options: [
+              `The author uses imagery and diction to show that the boy feels very lonely.`,
+              `The boy goes to the fair with his family, then goes home and sits alone.`,
+              `From loud fair to silent room, the boy both fears and seeks being alone.`,
+              `The author shows that the boy is lonely because he has no friends at school.`
+            ],
+            correctAnswer: 2,
+            explanation: `This revision traces a movement, fair to room, and a tension, fearing and seeking solitude, the two features the lesson says make the strongest thesis. Adding a cause, as in the version about friends at school, keeps the claim simple and sets up no line of reasoning.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh6-model',
       type: 'text' as const,
       content: `
@@ -164,7 +202,12 @@ The strongest thesis does not just name a feeling. It describes a **movement** (
 ### Body Paragraph 2
 
 > As Laura enters the lane, Mansfield shifts the imagery from light to shadow so that Laura sees herself, for the first time, through the eyes of the people below the hill. The lane is "smoky and dark," and the only movement inside the cottages is "a shadow, crab-like," crossing a window, an image that makes the poor seem strange and almost inhuman to her. Yet the same darkness makes Laura visible: "How her frock shone!" An exclamation that earlier in the day would have expressed delight now expresses alarm, as her clothing becomes a light she cannot put out. The hat her family praised now shames her: "if only it was another hat!" Mansfield then lets the questions pile up ("Were the people looking at her? They must be.") so that Laura's conscience arrives first as self-consciousness. She is learning how she looks to others before she has learned what she owes them, which is why, at this point in the walk, her sympathy is still more about her own exposure than about the grieving family.
-
+`
+    },
+    {
+      id: 'englitsh6-model-2',
+      type: 'text' as const,
+      content: `
 ### How the Paragraph Earns Its Points
 
 | Sentence | Move | Rubric |

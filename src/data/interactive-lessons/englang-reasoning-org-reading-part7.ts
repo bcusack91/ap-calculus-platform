@@ -41,7 +41,12 @@ export const englangReasoningOrgReadingPart7Data = {
 | 5.A | It reasons inductively from "the lamp of experience" to the prediction that petitions will keep failing |
 | 5.B | It is organized in refutation units ("They tell us... But when shall we be stronger?"), each turning an opponent's claim into a step of Henry's case |
 | 5.C | It develops its case through evidence from past events (the petitions) and moves to declaration at the close |
-
+`
+    },
+    {
+      id: 'englangr7-map-2',
+      type: 'text' as const,
+      content: `
 ## Key Vocabulary
 
 | Term | Meaning |

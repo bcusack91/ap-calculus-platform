@@ -26,7 +26,7 @@ AP Environmental Science free-response questions are scored point by point, and 
 | **Identify** | A specific term or value, no explanation needed | "Identify the trophic level of the heron." → "Tertiary consumer (level 4)." |
 | **Describe** | The relevant characteristics of something | "Describe how energy moves between levels." |
 | **Explain** | A cause-and-effect link: what happens **and why** | "Explain why less energy reaches level 3 than level 2." |
-| **Calculate** | Setup with units, then the answer with units | "Calculate the NPP." → "25,000 − 16,000 = 9,000 $kcal/m^{2}/yr$" |
+| **Calculate** | Setup with units, then the answer with units | "Calculate the NPP." → "25,000 − 16,000 = 9,000 $\\text{kcal/m}^{2}/\\text{yr}$" |
 | **Justify** | Evidence or reasoning that supports a claim | "Justify your prediction with one piece of data." |
 | **Propose a solution** | A specific, realistic action that addresses the stated problem | "Propose one way to reduce the loss of marsh productivity." |
 
@@ -39,9 +39,9 @@ AP Environmental Science free-response questions are scored point by point, and 
       content: `
 ## Free-Response Practice: A Salt Marsh Energy Budget
 
-Researchers studied a coastal salt marsh that covers **3.0 $km^{2}$**. The table shows the energy measured at each trophic level.
+Researchers studied a coastal salt marsh that covers **3.0 $\\text{km}^{2}$**. The table shows the energy measured at each trophic level.
 
-| Trophic level | Organisms | Energy ($kcal/m^{2}/yr$) |
+| Trophic level | Organisms | Energy ($\\text{kcal/m}^{2}/\\text{yr}$) |
 |---|---|---|
 | Producers, gross productivity | Cordgrass, algae | GPP = 30,000 |
 | Producers, respiration | Cordgrass, algae | R = 18,000 |
@@ -72,7 +72,7 @@ Try (a)–(c) in the boxes below before reading the model answers.
       content: `
 **Calculate It** 🧮
 
-1) (a) NPP, in $kcal/m^{2}/yr$ (no commas):
+1) (a) NPP, in $\\text{kcal/m}^{2}/\\text{yr}$ (no commas):
 
 2) (b) Transfer efficiency from NPP to primary consumers, in percent:
 
@@ -84,7 +84,7 @@ Try (a)–(c) in the boxes below before reading the model answers.
         hint1: 'NPP = GPP − respiration.',
         hint2: 'Divide the primary consumer energy by the NPP, then multiply by 100.',
         hint3: '3.0 square kilometers is 3,000,000 square meters. Multiply by the NPP, then divide by one billion.',
-        explanation: '(a) 30,000 − 18,000 = 12,000. (b) 1,320 ÷ 12,000 = 0.11, or 11 percent. (c) 12,000 × 3,000,000 = 3.6 × 10^10 kcal per year, which is 36 billion.'
+        explanation: '(a) 30,000 − 18,000 = 12,000. (b) 1,320 ÷ 12,000 = 0.11, or 11 percent. (c) 12,000 × 3,000,000 = $3.6 \\times 10^{10}$ kcal per year, which is 36 billion.'
       }
     },
     {
@@ -93,7 +93,7 @@ Try (a)–(c) in the boxes below before reading the model answers.
       content: `
 ## Model Answers
 
-**(a)** NPP = GPP − R $= 30{,}000 - 18{,}000 = 12{,}000$ $kcal/m^{2}/yr$
+**(a)** NPP = GPP − R $= 30{,}000 - 18{,}000 = 12{,}000$ $\\text{kcal/m}^{2}/\\text{yr}$
 
 **(b)** Efficiency $= \\dfrac{1{,}320}{12{,}000} \\times 100 = 11\\%$
 

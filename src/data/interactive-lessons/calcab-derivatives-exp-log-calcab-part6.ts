@@ -122,7 +122,7 @@ export const calcabDerivExpLogPart6Data = {
     {
       "id": "del6-exit",
       "type": "multiple-choice" as const,
-      "content": "**Exit Quiz** ✅",
+      "content": "**Part Check** ✅",
       "exercise": {
         "questions": [
           {

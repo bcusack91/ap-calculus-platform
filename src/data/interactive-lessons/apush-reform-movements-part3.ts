@@ -46,7 +46,32 @@ By 1830 about 319,000 free African Americans lived in the United States, more th
 - **Ohio's Black Laws** (1804, 1807) required free Black migrants to post a bond.
 
 Free Black communities built their own institutions, including the **African Methodist Episcopal (AME) Church** (organized 1816 under Richard Allen), newspapers such as *Freedom's Journal* (1827), and a national **Colored Conventions** movement (from 1830).
-
+      `
+    },
+    {
+      id: 'apushref3-walker-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which example best shows that freedom for Black Northerners was limited before 1840?',
+            options: [
+              'Free Black leaders met at Philadelphia\'s Bethel Church in 1817',
+              'Richard Allen organized the African Methodist Episcopal Church',
+              'New York required Black men alone to own \\$250 in property to vote',
+              'Freedom\'s Journal began publishing in New York City in 1827'
+            ],
+            correctAnswer: 2,
+            explanation: 'In 1821 New York dropped property requirements for white men but kept a \\$250 requirement for Black voters, a clear legal limit on Black freedom. The Bethel Church meeting, the AME Church and Freedom\'s Journal show free Black communities organizing their own institutions, not limits placed on them.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushref3-walker-2',
+      type: 'text' as const,
+      content: `
 ## Source 1: David Walker, *Appeal to the Coloured Citizens of the World* (1829)
 
 Walker, a free Black clothing dealer in Boston who was born in North Carolina, addressed his pamphlet to Black readers. Sailors smuggled copies into Southern ports.
@@ -126,7 +151,12 @@ Angelina Grimké and her sister Sarah grew up in a slaveholding family in Charle
 | **Point of view** | A Southern-born woman who rejected her family's slaveholding; her insider status made the argument harder to dismiss |
 
 Charleston officials reportedly warned that Grimké would be arrested if she returned to the city, and copies of the pamphlet were burned there.
-
+      `
+    },
+    {
+      id: 'apushref3-grimke-2',
+      type: 'text' as const,
+      content: `
 ## The Backlash, 1835–1838
 
 | Event | Year | What Happened |
@@ -184,7 +214,12 @@ On February 6, 1837, Senator John C. Calhoun of South Carolina spoke against rec
 | Southern churches included some antislavery voices | Ministers defended slavery from the Bible; Methodists (1844) and Baptists (1845) split along sectional lines |
 
 > 🔑 **AP Connection:** Calhoun's speech is a **response** to abolitionist petitions. Pairing it with Grimké or Walker shows causation running both ways: immediatism provoked a sharper proslavery ideology, which in turn convinced more Northerners that a "Slave Power" threatened their liberties.
-
+      `
+    },
+    {
+      id: 'apushref3-calhoun-2',
+      type: 'text' as const,
+      content: `
 ## Source 4: Frederick Douglass, "What to the Slave Is the Fourth of July?" (1852)
 
 Douglass gave this speech in Rochester, New York, on July 5, 1852, to the Rochester Ladies' Anti-Slavery Society, two years after the Fugitive Slave Act.

@@ -126,42 +126,6 @@ Notice that the minor premise is left unstated. Garrison's audience could not de
 ### Excerpt 2: A Public Recantation
 
 Garrison confesses that he himself once supported gradual abolition. For a writer about to demand that others change their minds, admitting his own change is a powerful ethos move: it shows honesty and models the conversion he wants. The tricolon of judgment, "timidity, injustice, and absurdity," also works as logos, naming three distinct faults in the gradualist position. "My brethren, the poor slaves" adds pathos and claims kinship with the enslaved.
-
-### Excerpt 3: The Defense of Harshness
-
-| Choice | Ethos | Pathos | Logos |
-|---|---|---|---|
-| "as harsh as truth, and as uncompromising as justice" | aligns his harshness with virtues | moral intensity | defines harshness as accuracy |
-| The burning house, the threatened wife, the child in the fire | presents him as the only sane responder to an emergency | terror and urgency | **analogy**: moderation is absurd in an emergency, and slavery is an emergency |
-| "I will not equivocate--I will not excuse--I will not retreat" | a persona of unbending integrity | defiance | each verb rejects one form of compromise |
-| "AND I WILL BE HEARD." | determination | climax, conveyed even by capital letters | the conclusion of the case against moderation |
-
-The analogy is the logical center. Critics said his language should be moderate. Garrison answers that moderation is the right response only to moderate problems, and he makes the reader feel the absurdity of a "moderate alarm."
-
-### Kairos
-
-The editorial appeared in the first issue of a new paper on the first day of a new year. A founding moment invites a statement of principles, and Garrison's absolute promises ("I will not retreat a single inch") fit an occasion that asks what the paper will stand for.
-
-### Appeals Depend on the Audience
-
-Many Northern readers found Garrison's vehemence alienating; to committed abolitionists, the same vehemence proved his sincerity. Whether an appeal "works" is always a question about a **particular** audience.
-`
-    },
-    {
-      id: 'englange5-misconceptions',
-      type: 'text' as const,
-      content: `
-## Seven Misconceptions About the Appeals
-
-| Misconception | Correction |
-|---|---|
-| **Every rhetorical analysis must discuss ethos, pathos, and logos.** | The CED and rubrics reward explaining how choices serve a purpose. The appeals are optional lenses. |
-| **Each sentence uses exactly one appeal.** | Most strong sentences work on several levels, as Garrison's analogy does. |
-| **Pathos is manipulation.** | Emotion that fits the facts, such as horror at slavery, is a legitimate part of judgment. Pathos is a problem only when it replaces or distorts reasons. |
-| **Ethos means credentials.** | Garrison had none; his ethos comes from candor, conviction, and shared values. |
-| **Logos means statistics.** | Garrison's syllogism and analogy contain no numbers and are intensely logical. |
-| **More appeals named means a better essay.** | Listing appeals is identification, not analysis. One choice explained well beats five labeled. |
-| **An appeal works or fails for everyone.** | Effectiveness depends on the audience: the same harshness repelled some readers and inspired others. |
 `
     },
     {
@@ -193,7 +157,42 @@ Many Northern readers found Garrison's vehemence alienating; to committed abolit
             ],
             correctAnswer: 0,
             explanation: 'Admitting his own error displays honesty and shows readers that conversion is possible. He blames no audience or church, and the recantation signals firmness, not future wavering.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englange5-reading-2',
+      type: 'text' as const,
+      content: `
+### Excerpt 3: The Defense of Harshness
+
+| Choice | Ethos | Pathos | Logos |
+|---|---|---|---|
+| "as harsh as truth, and as uncompromising as justice" | aligns his harshness with virtues | moral intensity | defines harshness as accuracy |
+| The burning house, the threatened wife, the child in the fire | presents him as the only sane responder to an emergency | terror and urgency | **analogy**: moderation is absurd in an emergency, and slavery is an emergency |
+| "I will not equivocate--I will not excuse--I will not retreat" | a persona of unbending integrity | defiance | each verb rejects one form of compromise |
+| "AND I WILL BE HEARD." | determination | climax, conveyed even by capital letters | the conclusion of the case against moderation |
+
+The analogy is the logical center. Critics said his language should be moderate. Garrison answers that moderation is the right response only to moderate problems, and he makes the reader feel the absurdity of a "moderate alarm."
+
+### Kairos
+
+The editorial appeared in the first issue of a new paper on the first day of a new year. A founding moment invites a statement of principles, and Garrison's absolute promises ("I will not retreat a single inch") fit an occasion that asks what the paper will stand for.
+
+### Appeals Depend on the Audience
+
+Many Northern readers found Garrison's vehemence alienating; to committed abolitionists, the same vehemence proved his sincerity. Whether an appeal "works" is always a question about a **particular** audience.
+`
+    },
+    {
+      id: 'englange5-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'The images of the burning house and the child in the fire serve primarily as',
             options: [
@@ -218,6 +217,23 @@ Many Northern readers found Garrison's vehemence alienating; to committed abolit
           }
         ]
       }
+    },
+    {
+      id: 'englange5-misconceptions',
+      type: 'text' as const,
+      content: `
+## Seven Misconceptions About the Appeals
+
+| Misconception | Correction |
+|---|---|
+| **Every rhetorical analysis must discuss ethos, pathos, and logos.** | The CED and rubrics reward explaining how choices serve a purpose. The appeals are optional lenses. |
+| **Each sentence uses exactly one appeal.** | Most strong sentences work on several levels, as Garrison's analogy does. |
+| **Pathos is manipulation.** | Emotion that fits the facts, such as horror at slavery, is a legitimate part of judgment. Pathos is a problem only when it replaces or distorts reasons. |
+| **Ethos means credentials.** | Garrison had none; his ethos comes from candor, conviction, and shared values. |
+| **Logos means statistics.** | Garrison's syllogism and analogy contain no numbers and are intensely logical. |
+| **More appeals named means a better essay.** | Listing appeals is identification, not analysis. One choice explained well beats five labeled. |
+| **An appeal works or fails for everyone.** | Effectiveness depends on the audience: the same harshness repelled some readers and inspired others. |
+`
     }
   ]
 };

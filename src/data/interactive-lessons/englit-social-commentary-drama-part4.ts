@@ -50,6 +50,28 @@ Dramatic irony was introduced in Dramatic Structure Part 5; here the question is
 `
     },
     {
+      id: 'englitso4-how-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In a comedy, a mayor delivers a long speech on the town's honor and then trips into a horse trough. The satire here works chiefly through`,
+            options: [
+              `inversion, treating the mayor's vice as a respectable virtue`,
+              `mistaken identity, testing how people behave toward power`,
+              `exaggeration, pushing a real fault past realistic limits`,
+              `deflation, puncturing a grand pose with something physical`
+            ],
+            correctAnswer: 3,
+            explanation: `A dignified speech collapses in one low, physical moment, which fits the lesson's quick test for deflation. Nothing vicious is defended as respectable, so inversion does not apply.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitso4-kinds',
       type: 'text' as const,
       content: `
@@ -94,26 +116,6 @@ The Governor then orders clean night-caps for the hospital patients and tells th
 > **GOVERNOR.** H'm. Bribes are bribes, whether puppies or anything else.
 
 The judge proudly announces his bribe-taking and then splits hairs about the kind of bribe: **inversion**, since honesty about corruption is offered as a virtue. Later, scolding a police sergeant for stealing a whole bolt of cloth, the Governor sums up the town's ethic: "Don't graft higher than your rank." Bribery here has etiquette, like a uniform.
-
-### Exaggeration and deflation
-
-At dinner, Khlestakov realizes the officials think he is important and begins to boast:
-
-> **KHLESTAKOV.** ... In an instant the streets were packed full with couriers, nothing but couriers and couriers—thirty-five thousand of them, imagine! ... When I went through the offices of my department, it was a regular earthquake, Everyone trembled and shook like a leaf. *[The Governor and the rest tremble with fright. Khlestakov works himself up more and more as he speaks.]* Oh, I don't like to joke. I got all of them thoroughly scared, I tell you. ... Tomorrow they are going to make me a field-marsh—
-> 
-> *He slips and almost falls, but is respectfully held up by the officials.*
-> — Act 3
-
-The thirty-five thousand couriers are **exaggeration**; the officials trembling as he describes others trembling is **irony** (the audience knows his servant has just called him "a common copying clerk"); and the slip in the middle of "field-marshal" is **deflation**, a fall cut off mid-word. Most damning of all, the officials hold him up "respectfully." Their deference does not depend on who he is, only on who they think he is.
-
-### The ending: the satire turns on the audience
-
-When the truth comes out, the Governor rages that some writer will put him "into a comedy" and then says:
-
-> **GOVERNOR.** ... And everybody will grin and clap his hands. What are you laughing at? You are laughing at yourself, oh you!
-> — Act 5
-
-A gendarme then announces that the real official has arrived, and the cast freezes in a "silent scene" that the final stage direction says should last "almost a minute and a half." Gogol's notes for actors insist that the last word "must strike all at once, suddenly, like an electric shock." The play's satire begins Horatian, with bumbling officials and comic echoes, and ends close to Juvenalian: the laughter stops, everyone is caught, and the line about "laughing at yourself" can reach past the stage to the audience.
 `
     },
     {
@@ -145,7 +147,43 @@ A gendarme then announces that the real official has arrived, and the cast freez
             ],
             correctAnswer: 0,
             explanation: `The judge inverts values, presenting his candor and the "kind" of bribe as if they excused corruption; the Governor's reply, "Bribes are bribes," exposes the dodge. Poverty, the Governor supplying dogs and lawful conduct are not in the text.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitso4-inspector-2',
+      type: 'text' as const,
+      content: `
+### Exaggeration and deflation
+
+At dinner, Khlestakov realizes the officials think he is important and begins to boast:
+
+> **KHLESTAKOV.** ... In an instant the streets were packed full with couriers, nothing but couriers and couriers—thirty-five thousand of them, imagine! ... When I went through the offices of my department, it was a regular earthquake, Everyone trembled and shook like a leaf. *[The Governor and the rest tremble with fright. Khlestakov works himself up more and more as he speaks.]* Oh, I don't like to joke. I got all of them thoroughly scared, I tell you. ... Tomorrow they are going to make me a field-marsh—
+> 
+> *He slips and almost falls, but is respectfully held up by the officials.*
+> — Act 3
+
+The thirty-five thousand couriers are **exaggeration**; the officials trembling as he describes others trembling is **irony** (the audience knows his servant has just called him "a common copying clerk"); and the slip in the middle of "field-marshal" is **deflation**, a fall cut off mid-word. Most damning of all, the officials hold him up "respectfully." Their deference does not depend on who he is, only on who they think he is.
+
+### The ending: the satire turns on the audience
+
+When the truth comes out, the Governor rages that some writer will put him "into a comedy" and then says:
+
+> **GOVERNOR.** ... And everybody will grin and clap his hands. What are you laughing at? You are laughing at yourself, oh you!
+> — Act 5
+
+A gendarme then announces that the real official has arrived, and the cast freezes in a "silent scene" that the final stage direction says should last "almost a minute and a half." Gogol's notes for actors insist that the last word "must strike all at once, suddenly, like an electric shock." The play's satire begins Horatian, with bumbling officials and comic echoes, and ends close to Juvenalian: the laughter stops, everyone is caught, and the line about "laughing at yourself" can reach past the stage to the audience.
+`
+    },
+    {
+      id: 'englitso4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `The Governor's line "What are you laughing at? You are laughing at yourself" is significant mainly because it`,
             options: [
@@ -174,7 +212,34 @@ George Bernard Shaw's *Pygmalion* (first performed 1913) satirizes the English c
 > — George Bernard Shaw, *Pygmalion*, Act 1 (1913)
 
 The **target** is a society that sorts people by their vowels. The **norm** implied is that worth should not depend on accent. The **method** includes a neat inversion: Higgins jokes that a shop job "requires better English" than a duchess's party, as if being a duchess were the easier performance. If class can be taught in three months, it was never a matter of blood or merit.
-
+`
+    },
+    {
+      id: 'englitso4-pygmalion-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Shaw's line from the preface, "It is impossible for an Englishman to open his mouth without making some other Englishman hate or despise him," contributes to the satire chiefly by`,
+            options: [
+              `suggesting that the English dislike talking with strangers at all`,
+              `mocking Higgins as a rude teacher who looks down on his students`,
+              `naming speech as the sign by which the English sort and judge others`,
+              `implying that an accent cannot be changed, whatever the training`
+            ],
+            correctAnswer: 2,
+            explanation: `The line identifies speech as the audible mark of class that makes one person despise another, which is the target the lesson names: a society that sorts people by their vowels. The claim that accents cannot change contradicts Higgins's bet, which the play's premise depends on.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitso4-pygmalion-2',
+      type: 'text' as const,
+      content: `
 ### Doolittle and middle class morality
 
 Eliza's father, Alfred Doolittle, a dustman, turns up to get money out of Higgins:

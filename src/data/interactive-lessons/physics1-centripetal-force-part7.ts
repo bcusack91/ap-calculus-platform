@@ -130,7 +130,7 @@ It wouldn't! Mass cancels from all equations. The minimum height is independent 
       content: `
 **AP-Style Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A car ($m = 1000$ kg) rounds a flat curve ($r = 50$ m, $\\mu_s = 0.6$). What is the maximum speed (in m/s, round to 3 significant figures)?
 
@@ -180,7 +180,7 @@ Use $g = 10$ $m/s^{2}$.
       id: 'cf7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Centripetal Force** ✅
+**Part Check: Centripetal Force** ✅
       `,
       exercise: {
         questions: [

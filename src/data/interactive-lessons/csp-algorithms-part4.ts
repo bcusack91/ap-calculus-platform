@@ -114,18 +114,18 @@ A recommendation algorithm that always returns the most-clicked content reinforc
         dropdowns: [
           {
             label: "Linear search on n items needs at most ___ comparisons",
-            options: ["n", "$\\log_{2}(n)$", "$n^{2}$", "1"]
+            options: ["$n$", "$\\log_{2}(n)$", "$n^{2}$", "$1$"]
           },
           {
             label: "Binary search on n items needs about ___ comparisons",
-            options: ["$\\log_{2}(n)$", "n", "$\\sqrt{n}$", "2n"]
+            options: ["$\\log_{2}(n)$", "$n$", "$\\sqrt{n}$", "$2n$"]
           },
           {
             label: "For n = 1,048,576 (≈ 1 million), binary search uses about ___ comparisons",
             options: ["20", "1000", "1", "500,000"]
           }
         ],
-        correctAnswers: ["n", "$\\log_{2}(n)$", "20"],
+        correctAnswers: ["$n$", "$\\log_{2}(n)$", "20"],
         hint1: "Worst case checks every element.",
         hint2: "Each step halves the remaining range.",
         hint3: "$\\log_{2}(2^{20})$ = 20.",

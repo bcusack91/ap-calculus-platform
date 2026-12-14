@@ -125,7 +125,12 @@ Ben Jonson's son Benjamin died in 1603 at the age of seven. The poem is written 
 | Speaker | A father, who names himself in line 10 as "Ben Jonson" |
 | Listener | Changes: the dead son ("thou," lines 1-4), then no one in particular as the speaker reasons with himself (lines 5-8), then the son again, asked to speak for his own grave (lines 9-12) |
 | Occasion | The burial of a seven-year-old; the poem takes the form of a tomb inscription |
-
+`
+    },
+    {
+      id: 'englitto3-jonson-2',
+      type: 'text' as const,
+      content: `
 ### A Worked Reading of the Tone
 
 | Lines | Evidence | Tone |
@@ -211,7 +216,12 @@ For more than a hundred lines the speaker seems to be alone, meditating on the l
 > The heart that loved her
 >
 > — William Wordsworth, "Lines Written a Few Miles above Tintern Abbey," *Lyrical Ballads*, 1798
-
+`
+    },
+    {
+      id: 'englitto3-tintern-2',
+      type: 'text' as const,
+      content: `
 ### What the Late-Revealed Listener Does
 
 | Feature | Evidence | Effect on tone |

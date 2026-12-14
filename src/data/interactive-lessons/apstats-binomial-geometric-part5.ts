@@ -1,3 +1,5 @@
+import { countToProportionFig } from './stats-figures'
+
 export const apStatsBinomGeomPart5Data = {
   topicSlug: 'binomial-geometric-apstats',
   sections: [
@@ -52,6 +54,7 @@ Sampling **without replacement** makes trials slightly dependent. If the sample 
       }
     },    {
       id: 'binomialgeometric-p5-bridge',
+      figure: countToProportionFig,
       type: 'text' as const,
       content: `### From Counts to Proportions
 

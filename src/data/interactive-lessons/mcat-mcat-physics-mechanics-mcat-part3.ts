@@ -34,6 +34,33 @@ $P = \\frac{W}{t} = Fv$ — measured in watts (W), where $1\\;\\text{W} = 1\\;\\
 When friction is present, include the non-conservative work in the energy balance.`
     },
     {
+      id: 'pm3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Work & Energy** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A force of 100 N pushes a box 5 m at a 60° angle to the displacement. The work done is:`,
+            options: [`250 J`, `500 J`, `433 J`, `0 J`],
+            correctAnswer: 0,
+            explanation: `$W = Fd\\cos\\theta = 100(5)\\cos 60° = 500(0.5) = 250$ J.`
+          },
+          {
+            question: `If kinetic friction does -40 J of work on a block, the block's mechanical energy changes by:`,
+            options: [`-40 J`, `+40 J`, `0 J`, `Depends only on mass`],
+            correctAnswer: 0,
+            explanation: `Negative non-conservative work removes 40 J of mechanical energy from the system (converted to heat).`
+          },
+          {
+            question: `Power can be written as $P = Fv$ when:`,
+            options: [`Force is parallel to velocity`, `Force is perpendicular to velocity`, `Velocity is zero`, `Motion is circular only`],
+            correctAnswer: 0,
+            explanation: `Instantaneous power is the dot product $P = \\vec{F}\\cdot\\vec{v} = Fv\\cos\\theta$. The simple scalar form $Fv$ assumes the vectors are parallel.`
+          }
+        ]
+      }
+    },
+    {
       id: 'pm3-worked',
       type: 'text' as const,
       content: `### Worked Example — Speed at the Bottom of a Ramp
@@ -55,9 +82,9 @@ $v = 6\\;\\text{m/s}$
 The mass dropped out, which is why $v = \\sqrt{2gh}$ is worth memorizing. If friction did, say, $10\\;\\text{J}$ of negative work, you would instead write $mgh - 10 = \\tfrac{1}{2}mv^2$ and solve for a smaller speed.`
     },
     {
-      id: 'pm3-quiz1',
+      id: 'pm3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Work & Energy** 🎯`,
+      content: `**Quick check: Speed at the Bottom of a Ramp** 🎯`,
       exercise: {
         questions: [
           {
@@ -67,24 +94,6 @@ The mass dropped out, which is why $v = \\sqrt{2gh}$ is worth memorizing. If fri
             explanation: `Conservation of energy: $mgh = \\tfrac{1}{2}mv^2 \\Rightarrow v = \\sqrt{2gh} = \\sqrt{2(10)(5)} = \\sqrt{100} = 10$ m/s. The mass cancels.`
           },
           {
-            question: `A force of 100 N pushes a box 5 m at a 60° angle to the displacement. The work done is:`,
-            options: [`250 J`, `500 J`, `433 J`, `0 J`],
-            correctAnswer: 0,
-            explanation: `$W = Fd\\cos\\theta = 100(5)\\cos 60° = 500(0.5) = 250$ J.`
-          },
-          {
-            question: `If kinetic friction does -40 J of work on a block, the block's mechanical energy changes by:`,
-            options: [`-40 J`, `+40 J`, `0 J`, `Depends only on mass`],
-            correctAnswer: 0,
-            explanation: `Negative non-conservative work removes 40 J of mechanical energy from the system (converted to heat).`
-          },
-          {
-            question: `Power can be written as $P = Fv$ when:`,
-            options: [`Force is parallel to velocity`, `Force is perpendicular to velocity`, `Velocity is zero`, `Motion is circular only`],
-            correctAnswer: 0,
-            explanation: `Instantaneous power is the dot product $P = \\vec{F}\\cdot\\vec{v} = Fv\\cos\\theta$. The simple scalar form $Fv$ assumes the vectors are parallel.`
-          },
-          {
             question: `A motor lifts a $50\\;\\text{kg}$ load $4\\;\\text{m}$ in $10\\;\\text{s}$ at constant speed ($g = 10\\;\\text{m/s}^2$). Its power output is:`,
             options: [`200 W`, `2000 W`, `500 W`, `20 W`],
             correctAnswer: 0,
@@ -92,7 +101,7 @@ The mass dropped out, which is why $v = \\sqrt{2gh}$ is worth memorizing. If fri
           },
           {
             question: `Doubling the speed of a moving object changes its kinetic energy by a factor of:`,
-            options: [`4`, `2`, `8`, `$\\sqrt{2}$`],
+            options: [`$4$`, `$2$`, `$8$`, `$\\sqrt{2}$`],
             correctAnswer: 0,
             explanation: `$KE = \\tfrac{1}{2}mv^2 \\propto v^2$. Doubling $v$ multiplies KE by $2^2 = 4$.`
           }

@@ -1,3 +1,5 @@
+import { vectorAddSubtractFig } from './physics1-figures'
+
 export const physics1TwoDimensionalMotionPart2Data = {
   topicSlug: 'two-dimensional-motion',
   sections: [
@@ -15,6 +17,7 @@ In physics, we constantly need to add vectors — combining displacements, addin
     {
       id: 'td2-graphical',
       type: 'text' as const,
+      figure: vectorAddSubtractFig[0],
       content: `
 ## Graphical Method: Tip-to-Tail
 
@@ -70,6 +73,7 @@ $$\\theta = \\tan^{-1}(6/2) = \\tan^{-1}(3) = 71.6°$$
     {
       id: 'td2-subtraction',
       type: 'text' as const,
+      figure: vectorAddSubtractFig[1],
       content: `
 ## Vector Subtraction
 
@@ -185,7 +189,7 @@ This is vector subtraction — you can't just subtract the magnitudes if the dir
       id: 'td2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Vector Addition** ✅
+**Part Check: Vector Addition** ✅
       `,
       exercise: {
         questions: [

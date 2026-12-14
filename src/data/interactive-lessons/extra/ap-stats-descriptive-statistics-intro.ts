@@ -920,7 +920,7 @@ Use the ordered data set $2, 4, 4, 6, 9$ for all three parts.
       {
         id: 'dsi7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

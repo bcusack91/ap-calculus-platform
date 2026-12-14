@@ -46,6 +46,28 @@ export const englangClaimsEvidenceWritingPart2Data = {
 `
     },
     {
+      id: 'englangc2-rowa-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes a defensible thesis at the end of the introduction, but the body paragraphs mostly summarize the sources. Under the rules in the lesson, the student`,
+            options: [
+              `loses the thesis point, because a thesis counts only when the body supports it`,
+              `still earns the thesis point, because that point is scored apart from the body`,
+              `earns the thesis point only if the claim is repeated in the conclusion as well`,
+              `earns the thesis point only after a reader confirms the evidence is specific`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson states that Row A is independent: a good thesis earns the point even if the essay that follows is weak. The summarizing body paragraphs cost points in Row B, not the thesis point.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangc2-prompts',
       type: 'text' as const,
       content: `
@@ -61,7 +83,34 @@ export const englangClaimsEvidenceWritingPart2Data = {
 | "There are good arguments on both sides of Roosevelt's claim." | 0 | Refuses to take a position |
 | "Roosevelt is right that doers deserve more credit than critics, because action requires risk." | 1 | Defensible position with a reason |
 | "Roosevelt is right to honor those who risk failure, but he wrongly dismisses critics, whose judgment is what makes the arena's risks worth taking." | 1 | Defensible, qualified, and previews a two-part line of reasoning |
-
+`
+    },
+    {
+      id: 'englangc2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Does It Earn Row A?** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which thesis would earn the Row A point on the Roosevelt argument prompt?',
+            options: [
+              'Roosevelt believed that people who act deserve more credit than critics.',
+              'Critics matter most when they have once stood in the arena themselves.',
+              'Many people have opinions about critics and about people who act.',
+              'Roosevelt gave his famous speech about the arena in Paris in 1910.'
+            ],
+            correctAnswer: 1,
+            explanation: 'Claiming that critics matter most when they have acted themselves takes an arguable position on Roosevelt\'s claim. The other choices restate Roosevelt\'s view, name the topic, or state a fact, none of which requires defense.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangc2-prompts-2',
+      type: 'text' as const,
+      content: `
 ### Question 2: Rhetorical Analysis
 
 **Prompt:** In 1755, after years of work on his *Dictionary of the English Language*, Samuel Johnson wrote to the Earl of Chesterfield, a nobleman to whom Johnson had addressed his plan for the dictionary years earlier, who had then given him almost no support, and who praised the dictionary in print just before it appeared. Write an essay that analyzes the rhetorical choices Johnson makes to decline Chesterfield's belated patronage.
@@ -84,24 +133,13 @@ export const englangClaimsEvidenceWritingPart2Data = {
 `
     },
     {
-      id: 'englangc2-quiz1',
+      id: 'englangc2-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Does It Earn Row A?** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'Which thesis would earn the Row A point on the Roosevelt argument prompt?',
-            options: [
-              'Roosevelt believed that people who act deserve more credit than critics.',
-              'Critics matter most when they have once stood in the arena themselves.',
-              'Many people have opinions about critics and about people who act.',
-              'Roosevelt gave his famous speech about the arena in Paris in 1910.'
-            ],
-            correctAnswer: 1,
-            explanation: 'Claiming that critics matter most when they have acted themselves takes an arguable position on Roosevelt\'s claim. The other choices restate Roosevelt\'s view, name the topic, or state a fact, none of which requires defense.'
-          },
           {
             question: 'A student writes for the Johnson prompt: "In his letter, Johnson argues that Chesterfield\'s help comes too late to matter." Why would this thesis most likely fail to earn Row A?',
             options: [

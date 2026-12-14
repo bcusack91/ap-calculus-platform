@@ -134,7 +134,7 @@ $$= -965.1 + 74.8 = -890.3 \\text{ kJ}$$
             options: [
               'Because products always have more energy than reactants',
               'It is an arbitrary convention chosen by IUPAC',
-              'Products are the final state, and ΔH = H_final − H_initial',
+              'Products are the final state, and ΔH = $H_{\\text{final}}$ − $H_{\\text{initial}}$',
               'Because reactants are defined as having zero enthalpy'
             ],
             correctAnswer: 2,
@@ -208,7 +208,7 @@ $$= -965.1 + 74.8 = -890.3 \\text{ kJ}$$
       id: 'eh6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Formation Enthalpies** ✅
+**Part Check: Formation Enthalpies** ✅
       `,
       exercise: {
         questions: [

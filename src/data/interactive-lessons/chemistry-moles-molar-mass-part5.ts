@@ -213,7 +213,7 @@ $$n = \\frac{M_{\\text{mol}}}{M_{\\text{emp}}} = \\frac{180.2 \\text{ g/mol}}{30
       id: 'mm5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Empirical & Molecular Formulas** ✅
+**Part Check: Empirical & Molecular Formulas** ✅
       `,
       exercise: {
         questions: [

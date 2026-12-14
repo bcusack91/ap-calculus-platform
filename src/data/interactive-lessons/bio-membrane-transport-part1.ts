@@ -1,3 +1,5 @@
+import { bilayerFig } from './bio-figures'
+
 export const bioMembraneTransportPart1Data = {
   topicSlug: 'membrane-transport',
   sections: [
@@ -16,6 +18,7 @@ The modern model of membrane structure is the **fluid mosaic model**: a phosphol
     },
     {
       id: 'mt1-phospholipids',
+      figure: bilayerFig,
       type: 'text' as const,
       content: `
 ### Phospholipid Bilayer

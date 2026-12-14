@@ -1,3 +1,5 @@
+import { indicatorChoiceFig } from './chem-figures'
+
 export const chemAcidBaseTitrationsPart5Data = {
   topicSlug: 'acid-base-titrations',
   sections: [
@@ -69,6 +71,7 @@ The indicator changes color over approximately **2 pH units** centered on its $p
     },
     {
       id: 'at5-common-indicators',
+      figure: indicatorChoiceFig,
       type: 'text' as const,
       content: `
 ## 📌 Common Indicators
@@ -235,7 +238,7 @@ Alternatively, plot the **first derivative** ($\\Delta pH/\\Delta V$ vs. $V$). T
       id: 'at5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Indicators** ✅
+**Part Check: Indicators** ✅
       `,
       exercise: {
         questions: [

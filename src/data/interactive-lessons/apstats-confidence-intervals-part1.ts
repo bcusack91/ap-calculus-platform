@@ -1,8 +1,11 @@
+import { criticalValuesFig } from './stats-figures'
+
 export const apStatsConfIntPart1Data = {
   topicSlug: 'confidence-intervals-apstats',
   sections: [
     {
       id: 'apstats-confidenceintervals-p1-intro',
+      figure: criticalValuesFig,
       type: 'text' as const,
       content: `# 📐 Introduction to Confidence Intervals
 

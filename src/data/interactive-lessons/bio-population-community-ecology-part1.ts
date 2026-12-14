@@ -152,7 +152,7 @@ A biologist counts yeast cells in a flask of fresh medium every 2 hours:
       exercise: {
         questions: [
           {
-            question: 'A rabbit population introduced to a predator-free island has r_max = 0.8 per year. At the moment the population reaches N = 500, what is the population growth rate dN/dt?',
+            question: 'A rabbit population introduced to a predator-free island has $r_{\\text{max}}$ = 0.8 per year. At the moment the population reaches N = 500, what is the population growth rate dN/dt?',
             options: [
               '400 rabbits per year',
               '0.8 rabbits per year',
@@ -160,7 +160,7 @@ A biologist counts yeast cells in a flask of fresh medium every 2 hours:
               '500 rabbits per year'
             ],
             correctAnswer: 0,
-            explanation: 'Apply dN/dt = r_max × N = 0.8 × 500 = 400 rabbits per year. The trap "0.8 rabbits per year" confuses the per-capita rate r_max (0.8 per individual per year) with the whole-population growth rate; you must multiply by N. The "625" trap comes from dividing N by r_max (500/0.8) — a nonsensical operation for this model.'
+            explanation: 'Apply dN/dt = $r_{\\text{max}}$ × N = 0.8 × 500 = 400 rabbits per year. The trap "0.8 rabbits per year" confuses the per-capita rate $r_{\\text{max}}$ (0.8 per individual per year) with the whole-population growth rate; you must multiply by N. The "625" trap comes from dividing N by $r_{\\text{max}}$ (500/0.8) — a nonsensical operation for this model.'
           },
           {
             question: 'Which set of conditions is REQUIRED for a population to exhibit true exponential (J-shaped) growth?',
@@ -171,18 +171,18 @@ A biologist counts yeast cells in a flask of fresh medium every 2 hours:
               'High predation pressure that keeps the population small'
             ],
             correctAnswer: 1,
-            explanation: 'Exponential growth requires idealized conditions — unlimited food and space and no checks on reproduction — so that r stays at r_max. The "near carrying capacity" choice is the trap: that scenario produces the OPPOSITE result (logistic leveling), because density-dependent factors near K drive the growth rate toward zero, not toward a J-curve.'
+            explanation: 'Exponential growth requires idealized conditions — unlimited food and space and no checks on reproduction — so that r stays at $r_{\\text{max}}$. The "near carrying capacity" choice is the trap: that scenario produces the OPPOSITE result (logistic leveling), because density-dependent factors near K drive the growth rate toward zero, not toward a J-curve.'
           },
           {
-            question: 'Two populations of the same insect have identical per-capita rates r_max = 0.3 per day. Population A has N = 50; Population B has N = 5,000. Which statement is correct?',
+            question: 'Two populations of the same insect have identical per-capita rates $r_{\\text{max}}$ = 0.3 per day. Population A has N = 50; Population B has N = 5,000. Which statement is correct?',
             options: [
               'Population A adds individuals faster because smaller populations grow more quickly',
-              'Both populations add individuals at the same rate because r_max is identical',
+              'Both populations add individuals at the same rate because $r_{\\text{max}}$ is identical',
               'Population B adds individuals 100 times faster because dN/dt is proportional to N',
               'Population B has a higher per-capita growth rate than Population A'
             ],
             correctAnswer: 2,
-            explanation: 'Because dN/dt = r_max × N, Population B (N = 5,000) adds 0.3 × 5000 = 1,500/day while A adds 0.3 × 50 = 15/day — exactly 100× faster. The trap "both add at the same rate" confuses the equal PER-CAPITA rate with the POPULATION growth rate; identical r does not mean identical dN/dt when N differs. The "higher per-capita growth rate" option is also wrong: r_max is stated as identical, so neither has a higher per-capita rate.'
+            explanation: 'Because dN/dt = $r_{\\text{max}}$ × N, Population B (N = 5,000) adds 0.3 × 5000 = 1,500/day while A adds 0.3 × 50 = 15/day — exactly 100× faster. The trap "both add at the same rate" confuses the equal PER-CAPITA rate with the POPULATION growth rate; identical r does not mean identical dN/dt when N differs. The "higher per-capita growth rate" option is also wrong: $r_{\\text{max}}$ is stated as identical, so neither has a higher per-capita rate.'
           }
         ]
       }

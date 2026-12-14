@@ -20,9 +20,9 @@ For a polar function $r = f(\\theta)$, the distance from the point $(f(\\theta),
 | negative | decreasing | growing (e.g. $-1 \\to -3$) | **increasing** |
 | negative | increasing | shrinking (e.g. $-3 \\to -1$) | **decreasing** |
 
-$$\\boxed{\\text{Same direction (positive and increasing, or negative and decreasing)} \\implies \\text{moving away from the origin}}$$
+**Same direction (positive and increasing, or negative and decreasing) ⟹ moving away from the origin**
 
-$$\\boxed{\\text{Opposite direction (positive and decreasing, or negative and increasing)} \\implies \\text{moving toward the origin}}$$
+**Opposite direction (positive and decreasing, or negative and increasing) ⟹ moving toward the origin**
 
 ### Relative Extrema
 
@@ -166,7 +166,7 @@ A polar function has $f\\left(\\frac{\\pi}{4}\\right) = 5$ and $f\\left(\\frac{\
       id: 'p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

@@ -4,9 +4,9 @@ export const chemSolubilityKspPart2Data = {
     {
       id: 'sk2-intro',
       type: 'text' as const,
-      content: `# 💎 Calculating Molar Solubility from K_sp
+      content: `# 💎 Calculating Molar Solubility from $K_{\\text{sp}}$
 
-**Part 2 of 7 — From K_sp to Dissolved Concentration**
+**Part 2 of 7 — From $K_{\\text{sp}}$ to Dissolved Concentration**
 
 ---
 
@@ -171,19 +171,19 @@ $$\\boxed{s = \\sqrt[3]{\\frac{1.7 \\times 10^{-5}}{4}} = \\sqrt[3]{4.25 \\times
       exercise: {
         dropdowns: [
           {
-            label: 'For a 1:1 salt, K_sp = ',
-            options: ['s', '$s^{2}$', '$4s^{3}$', '$27s^{4}$']
+            label: 'For a 1:1 salt, $K_{\\text{sp}}$ = ',
+            options: ['$s$', '$s^{2}$', '$4s^{3}$', '$27s^{4}$']
           },
           {
-            label: 'For a 1:2 salt $(MX_{2})$, K_sp = ',
+            label: 'For a 1:2 salt $(MX_{2})$, $K_{\\text{sp}}$ = ',
             options: ['$s^{2}$', '$2s^{3}$', '$4s^{3}$', '$8s^{3}$']
           },
           {
             label: 'Molar solubility is defined as',
-            options: ['grams of solute dissolved per liter of saturated solution', 'moles dissolved per liter in a saturated solution', 'the same as K_sp, in moles per liter, for every salt', 'moles of ions (all kinds) per liter of saturated solution']
+            options: ['grams of solute dissolved per liter of saturated solution', 'moles dissolved per liter in a saturated solution', 'the same as $K_{\\text{sp}}$, in moles per liter, for every salt', 'moles of ions (all kinds) per liter of saturated solution']
           },
           {
-            label: 'Comparing K_sp directly to rank solubility works only for',
+            label: 'Comparing $K_{\\text{sp}}$ directly to rank solubility works only for',
             options: ['all ionic compounds', 'compounds with the same formula type', 'compounds with the same cation', 'any two compounds']
           }
         ],
@@ -203,7 +203,7 @@ $$\\boxed{s = \\sqrt[3]{\\frac{1.7 \\times 10^{-5}}{4}} = \\sqrt[3]{4.25 \\times
       id: 'sk2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Molar Solubility** ✅
+**Part Check: Molar Solubility** ✅
       `,
       exercise: {
         questions: [

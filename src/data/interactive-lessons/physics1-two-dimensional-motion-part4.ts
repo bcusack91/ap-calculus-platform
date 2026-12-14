@@ -1,3 +1,5 @@
+import { dropVsLaunchFig } from './physics1-figures'
+
 export const physics1TwoDimensionalMotionPart4Data = {
   topicSlug: 'two-dimensional-motion',
   sections: [
@@ -42,6 +44,7 @@ When an object moves in two dimensions (like a projectile), the motion in the **
     {
       id: 'td4-demo',
       type: 'text' as const,
+      figure: dropVsLaunchFig,
       content: `
 ## The Classic Demonstration
 
@@ -113,7 +116,7 @@ The horizontal motion of Ball B is completely separate from its vertical free fa
       content: `
 **Independence of Motion Practice** 🧮
 
-A ball is launched horizontally at 15 m/s from the top of a 20 m tall building. Use $g = 10$ $m/s^{2}$.
+A ball is launched horizontally at 15 m/s from the top of a 20 m tall building. Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) How long does it take to reach the ground? (in seconds)
 
@@ -146,13 +149,13 @@ A ball is launched horizontally at 15 m/s from the top of a 20 m tall building. 
           },
           {
             label: 'For a horizontally launched projectile, $v_{0y}$ equals:',
-            options: ['$v_0$', '$v_0\\cos\\theta$', '$v_0\\sin\\theta$', '0'],
+            options: ['$v_0$', '$v_0\\cos\\theta$', '$v_0\\sin\\theta$', '$0$'],
             correctIndex: 3,
             explanation: 'A horizontal launch means all initial velocity is horizontal. The initial vertical velocity is zero.'
           },
           {
             label: 'The horizontal acceleration of a projectile (ignoring air resistance) is:',
-            options: ['$g$', '$-g$', '0', 'depends on the angle'],
+            options: ['$g$', '$-g$', '$0$', 'depends on the angle'],
             correctIndex: 2,
             explanation: 'With no air resistance, there is no force in the horizontal direction, so $a_x = 0$ and horizontal velocity is constant.'
           }
@@ -163,7 +166,7 @@ A ball is launched horizontally at 15 m/s from the top of a 20 m tall building. 
       id: 'td4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Independence of Motion** ✅
+**Part Check: Independence of Motion** ✅
       `,
       exercise: {
         questions: [
@@ -179,7 +182,7 @@ A ball is launched horizontally at 15 m/s from the top of a 20 m tall building. 
             explanation: 'The horizontal velocity stays constant at 100 m/s because there is no horizontal acceleration. Gravity only affects the vertical component.'
           },
           {
-            question: 'A bullet is fired horizontally from a height of 1.25 m. Using $g = 10$ $m/s^{2}$, how long until it hits the ground?',
+            question: 'A bullet is fired horizontally from a height of 1.25 m. Using $g = 10$ $\\text{m/s}^{2}$, how long until it hits the ground?',
             options: [
               '0.25 s',
               '0.35 s',

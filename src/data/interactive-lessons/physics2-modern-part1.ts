@@ -194,7 +194,7 @@ A sodium surface has work function $\\phi = 2.28$ eV. Ultraviolet light of wavel
       id: 'mp1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Photon Model**
+**Part Check: Photon Model**
       `,
       exercise: {
         questions: [

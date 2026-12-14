@@ -37,27 +37,6 @@ $\\varepsilon = -\\frac{\\Delta\\Phi_B}{\\Delta t}$ where magnetic flux $\\Phi_B
 Flux can change because the field strength, the loop area, or the orientation relative to the field changes.`
     },
     {
-      id: 'pe3-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Radius in a Mass Spectrometer
-
-A proton ($m = 1.67 \\times 10^{-27}\\;\\text{kg}$, $q = 1.6 \\times 10^{-19}\\;\\text{C}$) enters a $0.50\\;\\text{T}$ field perpendicular to its velocity at $v = 2.0 \\times 10^{6}\\;\\text{m/s}$. What is the radius of its circular path?
-
-**Step 1 — Use the circular-motion result.**
-
-$r = \\frac{mv}{qB}$
-
-**Step 2 — Substitute the values.**
-
-$r = \\frac{(1.67 \\times 10^{-27})(2.0 \\times 10^{6})}{(1.6 \\times 10^{-19})(0.50)}$
-
-**Step 3 — Evaluate.** Numerator $= 3.34 \\times 10^{-21}$; denominator $= 8.0 \\times 10^{-20}$.
-
-$r = \\frac{3.34 \\times 10^{-21}}{8.0 \\times 10^{-20}} \\approx 0.042\\;\\text{m} \\approx 4.2\\;\\text{cm}$
-
-This is exactly how a mass spectrometer separates ions: heavier or faster ions curve with a larger radius, while a stronger field $B$ tightens the curve.`
-    },
-    {
       id: 'pe3-quiz1',
       type: 'multiple-choice' as const,
       content: `**Magnetism** 🎯`,
@@ -101,6 +80,27 @@ This is exactly how a mass spectrometer separates ions: heavier or faster ions c
           }
         ]
       }
+    },
+    {
+      id: 'pe3-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Radius in a Mass Spectrometer
+
+A proton ($m = 1.67 \\times 10^{-27}\\;\\text{kg}$, $q = 1.6 \\times 10^{-19}\\;\\text{C}$) enters a $0.50\\;\\text{T}$ field perpendicular to its velocity at $v = 2.0 \\times 10^{6}\\;\\text{m/s}$. What is the radius of its circular path?
+
+**Step 1 — Use the circular-motion result.**
+
+$r = \\frac{mv}{qB}$
+
+**Step 2 — Substitute the values.**
+
+$r = \\frac{(1.67 \\times 10^{-27})(2.0 \\times 10^{6})}{(1.6 \\times 10^{-19})(0.50)}$
+
+**Step 3 — Evaluate.** Numerator $= 3.34 \\times 10^{-21}$; denominator $= 8.0 \\times 10^{-20}$.
+
+$r = \\frac{3.34 \\times 10^{-21}}{8.0 \\times 10^{-20}} \\approx 0.042\\;\\text{m} \\approx 4.2\\;\\text{cm}$
+
+This is exactly how a mass spectrometer separates ions: heavier or faster ions curve with a larger radius, while a stronger field $B$ tightens the curve.`
     },
     {
       id: 'pe3-summary',

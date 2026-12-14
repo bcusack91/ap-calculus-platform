@@ -235,7 +235,7 @@ Use $R = 0.0821$ L·atm/(mol·K). Round to appropriate significant figures.
       id: 'gl3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — The Ideal Gas Law** ✅
+**Part Check: The Ideal Gas Law** ✅
       `,
       exercise: {
         questions: [

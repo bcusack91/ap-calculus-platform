@@ -48,6 +48,28 @@ export const englangStyleReadingPart6Data = {
 `
     },
     {
+      id: 'englangs6-stems-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student finds that one choice accurately describes the passage as a whole but says nothing true about the quoted words in the stem. Following the routine, the student should`,
+            options: [
+              `keep it, since a claim true of the passage tends to be the best answer`,
+              `eliminate it, since it fits the whole passage but not the quoted words`,
+              `keep it only if its tone word is stronger than those in the other choices`,
+              `reread the full passage from the start before deciding about this choice`
+            ],
+            correctAnswer: 1,
+            explanation: `Step 3 tells students to eliminate choices that are true of the passage but not of these words. Keeping it because it is accurate about the passage is exactly the trap the routine warns against.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs6-passage',
       type: 'text' as const,
       content: `
@@ -219,7 +241,12 @@ Before answering, reread paragraphs 9 to 11. Notice how paragraph 9 changes the 
 > — Zitkala-Ša, "The School Days of an Indian Girl," *The Atlantic Monthly* (1900)
 
 (*Consumption* is tuberculosis, which killed many children at boarding schools.)
-
+`
+    },
+    {
+      id: 'englangs6-q2-2',
+      type: 'text' as const,
+      content: `
 ### A Thesis That Earns Row A
 
 > Zitkala-Ša recasts the boarding school as a machine and its pupils as animals in harness, and by pairing that bitter imagery with a fair, even pitying portrait of her teacher, she leads her *Atlantic* readers to see that the system itself, not one cruel person, was crushing the children it claimed to civilize.
@@ -245,7 +272,34 @@ Row B awards 0 to 4 points for evidence and commentary. In summary: a **4** supp
 | Commentary restates the evidence | "This shows that the school was very strict" |
 | Vague tone word | "a negative tone" |
 | No link to purpose or audience | Never says why *Atlantic* readers needed to see this |
-
+`
+    },
+    {
+      id: 'englangs6-paragraphs-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the final paragraph of the passage, the description "the hard-working, well-meaning, ignorant woman" primarily serves to`,
+            options: [
+              `show that the speaker has by now fully forgiven the teacher`,
+              `reveal that the teacher secretly shared the children's pain`,
+              `temper the speaker's blame by granting the teacher good intent`,
+              `intensify the attack by listing the teacher's worst qualities`
+            ],
+            correctAnswer: 2,
+            explanation: `Two of the three adjectives credit the teacher's effort and motives, so the blame lands on her ignorance and the system rather than on cruelty, matching the thesis's "fair, even pitying portrait." Full forgiveness overstates it, since the speaker still says she "blamed" the woman.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs6-paragraphs-2',
+      type: 'text' as const,
+      content: `
 ### Paragraph 2: Likely Row B = 4
 
 > **(a)** Zitkala-Ša's figurative language turns the school day into a mechanism that runs regardless of the children inside it. **(b)** The "loud-clamoring bell" and the "small hand bell" give the schedule a voice of its own, and the teacher's pencil, which "relentlessly" black-marks every absence, seems to act without her. **(c)** The writer then names the system outright as "the civilizing machine," and the phrase is pointedly ironic: a process that claims to civilize simply goes about "its day's buzzing," with "only time enough to mark the tardiness" of a child slowed by "the painful cough of slow consumption." **(d)** In that machine the children become animals; she "trudged in the day's harness heavy-footed, like a dumb sick brute," and "dumb" carries both of its meanings, since she explains that it was "inbred in me to suffer in silence." **(e)** For *Atlantic* readers who pictured these schools as acts of charity, the images move the question from whether teachers were kind to what the system did to children who could not speak up. **(f)** Even her angriest sentence ends with a balanced triad, "hard-working, well-meaning, ignorant," which aims the criticism at the institution rather than at one woman and makes the indictment harder for those readers to dismiss as a personal grievance.

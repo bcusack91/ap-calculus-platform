@@ -149,7 +149,7 @@ Even in a wire with no current, the free electrons move rapidly in random direct
       id: 'cr1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

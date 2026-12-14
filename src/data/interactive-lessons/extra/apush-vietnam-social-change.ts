@@ -783,7 +783,7 @@ Short answers about the era's legal landmarks.
         type: 'text' as const,
         content: `# 🕊️ Vietnam & Social Change
 
-**Part 7 of 7 — Synthesis, Mastery & Exit Quiz**
+**Part 7 of 7 — Synthesis, Mastery & Part Check**
 
 ---
 
@@ -912,7 +912,7 @@ You've traced the whole journey: from **containment** and the **domino theory**,
       {
         id: 'apvsc7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

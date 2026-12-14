@@ -1,8 +1,11 @@
+import { categoricalVsQuantFig } from './stats-figures'
+
 export const apStatsEDAPart1Data = {
   topicSlug: 'exploratory-data-apstats',
   sections: [
     {
       id: 'exploratorydata-p1-intro',
+      figure: categoricalVsQuantFig,
       type: 'text' as const,
       content: `# 🔍 Exploratory Data Analysis
 

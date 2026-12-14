@@ -22,9 +22,12 @@ export const mcatRespSubPart3Data = {
 | Receptor | Location | Senses | Notes |
 |----------|----------|--------|-------|
 | **Central** | Medulla | H$^+$ in brain CSF, generated from CO2 that crosses the blood–brain barrier | **Cannot sense O2**; provides the dominant minute-to-minute drive |
-| **Peripheral** | Carotid bodies, aortic bodies | Low arterial $P_{O_2}$ (significant only below ~60 mmHg), plus ↑CO2 and ↑H$^+$ | The ONLY sensors of hypoxemia; also respond to arterial pH directly |
-
-<!-- yield:low -->
+| **Peripheral** | Carotid bodies, aortic bodies | Low arterial $P_{O_2}$ (significant only below ~60 mmHg), plus ↑CO2 and ↑H$^+$ | The ONLY sensors of hypoxemia; also respond to arterial pH directly |`
+    },
+    {
+      id: 'rsp3-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - The carotid bodies signal via the glossopharyngeal nerve (CN IX), the aortic bodies via the vagus (CN X).
 <!-- /yield -->
 
@@ -67,6 +70,29 @@ Gas exchange needs air AND blood at the same alveolus. $V/Q$ = alveolar ventilat
 <!-- /yield -->`
     },
     {
+      id: 'rsp3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Control & V/Q** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An anxious student hyperventilates for several minutes and begins to feel lightheaded with tingling fingers. Their arterial blood shows:`,
+            options: [`Low CO2 and elevated pH (acute respiratory alkalosis)`, `High CO2 and low pH (respiratory acidosis)`, `Low O2 and low pH (hypoxemic acidosis)`, `Normal gases — the symptoms are purely psychological`],
+            correctAnswer: 0,
+            yield: 'ULTRA_HIGH',
+            explanation: `Ventilation exceeding metabolic CO2 production blows off CO2; by $CO_2 + H_2O \\rightleftharpoons H^+ + HCO_3^-$, losing CO2 pulls the equilibrium left and H$^+$ falls — respiratory alkalosis, and an ACUTE one: minutes are far too short for renal compensation, so bicarbonate is still near normal. Alkalosis increases calcium binding to albumin, producing the classic tingling; cerebral vasoconstriction from low CO2 causes the lightheadedness. O2 was never the problem — the plateau of the Hb curve keeps saturation near-maximal.`
+          },
+          {
+            question: `A patient's central chemoreceptors are the dominant regulators of resting ventilation. These receptors directly detect:`,
+            options: [`Falling arterial oxygen partial pressure`, `Hydrogen ions in CSF, produced from diffused CO2`, `Arterial hydrogen ions crossing into the medulla`, `Stretch of the carotid sinus and aortic arch walls`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Central chemoreceptors sense CSF pH. Charged H$^+$ crosses the blood-brain barrier poorly, but neutral CO2 diffuses freely and is hydrated (carbonic anhydrase) to carbonic acid in the CSF — so CSF H$^+$ is effectively a CO2 readout. They are blind to O2 (falling arterial oxygen is sensed by the peripheral carotid/aortic bodies), and stretch of the carotid sinus and aortic arch is sensed by BAROreceptors, blood-pressure sensors.`
+          }
+        ]
+      }
+    },
+    {
       id: 'rsp3-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Control & Matching
@@ -81,9 +107,12 @@ Gas exchange needs air AND blood at the same alveolus. $V/Q$ = alveolar ventilat
 
 **(b) Respiratory compensation.** If low CO2 were the PRIMARY problem, pH would be HIGH (respiratory alkalosis). It isn't — so the low CO2 is **respiratory compensation**: chemoreceptors sense H$^+$ and drive Kussmaul hyperventilation.
 
-**(c) Partial only.** pH approaches but does not reach 7.4; definitive correction requires treating the ketoacidosis (and renal acid excretion). Rule of thumb: the abnormality that EXPLAINS the pH direction is primary; the other value moving the "wrong way" is compensation.
-
-**Problem 2.** A lobe filled with pneumonia exudate is perfused but unventilated. Supplemental 100% O2 barely raises the patient's arterial O2 content.
+**(c) Partial only.** pH approaches but does not reach 7.4; definitive correction requires treating the ketoacidosis (and renal acid excretion). Rule of thumb: the abnormality that EXPLAINS the pH direction is primary; the other value moving the "wrong way" is compensation.`
+    },
+    {
+      id: 'rsp3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A lobe filled with pneumonia exudate is perfused but unventilated. Supplemental 100% O2 barely raises the patient's arterial O2 content.
 
 - **(a)** What happens to blood passing through the shunted lobe?
 - **(b)** What does extra O2 do for blood leaving the healthy alveoli?
@@ -111,31 +140,24 @@ Gas exchange needs air AND blood at the same alveolus. $V/Q$ = alveolar ventilat
 **(d) The hypoxia contrast.** Low O2 stimulates ONLY peripheral chemoreceptors, and only once $P_{O_2}$ nears ~60 mmHg; the resulting hyperventilation then LOWERS CO2, partially braking its own drive.`
     },
     {
-      id: 'rsp3-quiz1',
+      id: 'rsp3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Control & V/Q** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `An anxious student hyperventilates for several minutes and begins to feel lightheaded with tingling fingers. Their arterial blood shows:`,
-            options: [`Low CO2 and elevated pH (acute respiratory alkalosis)`, `High CO2 and low pH (respiratory acidosis)`, `Low O2 and low pH (hypoxemic acidosis)`, `Normal gases — the symptoms are purely psychological`],
-            correctAnswer: 0,
-            yield: 'ULTRA_HIGH',
-            explanation: `Ventilation exceeding metabolic CO2 production blows off CO2; by $CO_2 + H_2O \\rightleftharpoons H^+ + HCO_3^-$, losing CO2 pulls the equilibrium left and H$^+$ falls — respiratory alkalosis, and an ACUTE one: minutes are far too short for renal compensation, so bicarbonate is still near normal. Alkalosis increases calcium binding to albumin, producing the classic tingling; cerebral vasoconstriction from low CO2 causes the lightheadedness. O2 was never the problem — the plateau of the Hb curve keeps saturation near-maximal.`
-          },
-          {
-            question: `A patient's central chemoreceptors are the dominant regulators of resting ventilation. These receptors directly detect:`,
-            options: [`Falling arterial oxygen partial pressure`, `Hydrogen ions in CSF, produced from diffused CO2`, `Arterial hydrogen ions crossing into the medulla`, `Stretch of the carotid sinus and aortic arch walls`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Central chemoreceptors sense CSF pH. Charged H$^+$ crosses the blood-brain barrier poorly, but neutral CO2 diffuses freely and is hydrated (carbonic anhydrase) to carbonic acid in the CSF — so CSF H$^+$ is effectively a CO2 readout. They are blind to O2 (falling arterial oxygen is sensed by the peripheral carotid/aortic bodies), and stretch of the carotid sinus and aortic arch is sensed by BAROreceptors, blood-pressure sensors.`
-          },
           {
             question: `A pulmonary embolus completely blocks blood flow to a lung region that remains ventilated. That region now represents:`,
             options: [`A shunt, with V/Q approaching zero`, `Normal V/Q matching maintained by bronchial circulation`, `Alveolar dead space, with V/Q approaching infinity`, `A region of increased gas exchange due to unopposed ventilation`],
             correctAnswer: 2,
             yield: 'HIGH',
             explanation: `Ventilation without perfusion is wasted air — dead space (V/Q → ∞ as Q → 0). No blood arrives to collect the O2, so exchange in that region ceases. A shunt is the mirror image (perfusion without ventilation, V/Q → 0), the trap answer here. Local bronchoconstriction and hypocapnia partially redirect air away, mirroring hypoxic vasoconstriction on the blood side.`
+          },
+          {
+            question: `A lung region is still perfused but no longer ventilated. Giving the patient 100% oxygen barely raises arterial O2 content. Why?`,
+            options: [`Pure oxygen slows breathing, so healthy alveoli receive less gas`, `Shunt blood misses alveolar gas, and the rest is nearly saturated`, `High oxygen denatures hemoglobin, so less O2 is bound overall`, `Oxygen dissolves poorly at high pressure, so little enters plasma`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Blood through the unventilated region keeps its venous O2 content no matter what is inspired, while blood from healthy alveoli is already about 98% saturated and can gain only a little dissolved O2. Mixing the two leaves arterial content low, the hallmark of a shunt. Henry's law says dissolved O2 rises with partial pressure, and oxygen does not denature hemoglobin.`
           }
         ]
       }

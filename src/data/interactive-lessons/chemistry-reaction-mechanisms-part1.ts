@@ -226,7 +226,7 @@ Consider the mechanism:
       id: 'rm1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Elementary Steps** ✅
+**Part Check: Elementary Steps** ✅
       `,
       exercise: {
         questions: [

@@ -48,35 +48,6 @@ For any multi-gene cross with independent assortment, decompose into single-gene
 An individual heterozygous at $n$ independently assorting loci produces $2^n$ genetically distinct gamete classes (assuming the loci are unlinked). AaBBCc → heterozygous at 2 loci → $2^2 = 4$ gamete types.`
     },
     {
-      id: 'men1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Trihybrid Cross Without a 64-Box Grid
-
-**Problem 1.** In a plant, purple flowers (P) are dominant to white (p), tall stems (T) to short (t), and smooth seeds (S) to rough (s). All three genes assort independently. Cross: $PpTtSs \\times PpTtss$.
-
-- **(a)** What fraction of offspring have purple flowers?
-- **(b)** What fraction are short?
-- **(c)** What fraction have smooth seeds?
-- **(d)** What fraction are purple, short **and** smooth?
-
-**(a) Flower color.** $Pp \\times Pp$ is a monohybrid cross: $P(\\text{purple, i.e., } P\\_) = \\tfrac{3}{4}$.
-
-**(b) Height.** $Tt \\times Tt$ gives $P(\\text{short, } tt) = \\tfrac{1}{4}$.
-
-**(c) Seed coat.** $Ss \\times ss$ is a test-cross pattern: $\\tfrac{1}{2}\\ Ss$ (smooth), $\\tfrac{1}{2}\\ ss$ (rough). So $P(\\text{smooth}) = \\tfrac{1}{2}$.
-
-**(d) Product rule.** The genes are independent, so multiply (a), (b) and (c): $P = \\frac{3}{4} \\times \\frac{1}{4} \\times \\frac{1}{2} = \\frac{3}{32}$. A full trihybrid Punnett square has $8 \\times 8 = 64$ cells; decompose-and-multiply takes 20 seconds.
-
-**Problem 2.** Use the same cross, $PpTtSs \\times PpTtss$, with complete dominance at all three independently assorting genes.
-
-- **(a)** What fraction of offspring are dominant for all three traits (purple, tall, smooth)?
-- **(b)** What fraction show at least one recessive phenotype?
-
-**(a) All three dominant.** Multiply the single-gene chances: $\\tfrac{3}{4} \\times \\tfrac{3}{4} \\times \\tfrac{1}{2} = \\tfrac{9}{32}$.
-
-**(b) Complement rule.** "At least one recessive" is every outcome except "dominant for all three", so with $\\tfrac{9}{32}$ from (a): $1 - P(\\text{dominant for all three}) = 1 - \\tfrac{9}{32} = \\tfrac{23}{32}$. The complement turns any "at least one" question into one subtraction.`
-    },
-    {
       id: 'men1-quiz1',
       type: 'multiple-choice' as const,
       content: `**Mendel's Laws & Probability** 🎯`,
@@ -119,6 +90,35 @@ An individual heterozygous at $n$ independently assorting loci produces $2^n$ ge
           }
         ]
       }
+    },
+    {
+      id: 'men1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Trihybrid Cross Without a 64-Box Grid
+
+**Problem 1.** In a plant, purple flowers (P) are dominant to white (p), tall stems (T) to short (t), and smooth seeds (S) to rough (s). All three genes assort independently. Cross: $PpTtSs \\times PpTtss$.
+
+- **(a)** What fraction of offspring have purple flowers?
+- **(b)** What fraction are short?
+- **(c)** What fraction have smooth seeds?
+- **(d)** What fraction are purple, short **and** smooth?
+
+**(a) Flower color.** $Pp \\times Pp$ is a monohybrid cross: $P(\\text{purple, i.e., } P\\_) = \\tfrac{3}{4}$.
+
+**(b) Height.** $Tt \\times Tt$ gives $P(\\text{short, } tt) = \\tfrac{1}{4}$.
+
+**(c) Seed coat.** $Ss \\times ss$ is a test-cross pattern: $\\tfrac{1}{2}\\ Ss$ (smooth), $\\tfrac{1}{2}\\ ss$ (rough). So $P(\\text{smooth}) = \\tfrac{1}{2}$.
+
+**(d) Product rule.** The genes are independent, so multiply (a), (b) and (c): $P = \\frac{3}{4} \\times \\frac{1}{4} \\times \\frac{1}{2} = \\frac{3}{32}$. A full trihybrid Punnett square has $8 \\times 8 = 64$ cells; decompose-and-multiply takes 20 seconds.
+
+**Problem 2.** Use the same cross, $PpTtSs \\times PpTtss$, with complete dominance at all three independently assorting genes.
+
+- **(a)** What fraction of offspring are dominant for all three traits (purple, tall, smooth)?
+- **(b)** What fraction show at least one recessive phenotype?
+
+**(a) All three dominant.** Multiply the single-gene chances: $\\tfrac{3}{4} \\times \\tfrac{3}{4} \\times \\tfrac{1}{2} = \\tfrac{9}{32}$.
+
+**(b) Complement rule.** "At least one recessive" is every outcome except "dominant for all three", so with $\\tfrac{9}{32}$ from (a): $1 - P(\\text{dominant for all three}) = 1 - \\tfrac{9}{32} = \\tfrac{23}{32}$. The complement turns any "at least one" question into one subtraction.`
     },
     {
       id: 'men1-summary',

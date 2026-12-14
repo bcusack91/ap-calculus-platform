@@ -18,9 +18,12 @@ Part 1 of this lesson collapsed networks that stay put. Now predict how a networ
 - **Remove (open) a branch:** the reverse. $R_{eq}$ rises, the total current falls, the series resistor drops less voltage, and the remaining branches get MORE voltage and more current.
 - **Short one branch of a parallel bank:** that zero-resistance branch shorts the WHOLE bank, because every branch shares the same two nodes; all of them now have $0\\;\\text{V}$ across them and carry no current.
 - **Short a resistor:** its voltage and current drop to zero, $R_{eq}$ falls, and everything left in series with it carries more current.
-- **Add a resistor in series:** $R_{eq}$ rises and the current through every element in that path falls.
-
-### Electrical Power
+- **Add a resistor in series:** $R_{eq}$ rises and the current through every element in that path falls.`
+    },
+    {
+      id: 'dc4-intro-2',
+      type: 'text' as const,
+      content: `### Electrical Power
 
 Each coulomb that moves through a potential drop $\\Delta V$ gives up energy $q\\Delta V$, and the current $I$ is the number of coulombs per second. So the power delivered to an element (energy per time) is:
 
@@ -115,9 +118,35 @@ A burned-out bulb is an open circuit.
 - **Mixed circuit** (bulb A in series with a parallel pair B and C): if C burns out, $R_{eq}$ rises, the total current falls, and A DIMS. With less voltage across A, more is left for B, so B BRIGHTENS.
 - **Adding a bulb in series** dims every bulb in that path. **Adding one in parallel** directly across the source leaves the others unchanged but raises the total power drawn.
 
-**Household wiring is parallel.** Every outlet gets the full line voltage, and appliances run independently. Each appliance switched on adds a branch, lowering $R_{eq}$ and raising the total current in the supply wire. A fuse or circuit breaker, in SERIES with that branch circuit, opens when the total current gets too large, which is why too many appliances on one circuit "trips the breaker".
-
-### Electricity and the Body
+**Household wiring is parallel.** Every outlet gets the full line voltage, and appliances run independently. Each appliance switched on adds a branch, lowering $R_{eq}$ and raising the total current in the supply wire. A fuse or circuit breaker, in SERIES with that branch circuit, opens when the total current gets too large, which is why too many appliances on one circuit "trips the breaker".`
+    },
+    {
+      id: 'dc4-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Brightness, Safety & Ratios** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Identical bulb A is in series with a parallel pair of identical bulbs B and C, all across an ideal battery. Bulb C burns out. What happens to bulbs A and B?`,
+            options: [`A brightens while B dims`, `A goes dark and B brightens`, `A dims and B brightens`, `A and B both stay the same`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Losing C raises $R_{eq}$ from $1.5R$ to $2R$, so the total current falls and A dims. A now takes half the battery voltage instead of two-thirds, so B gets more voltage (half instead of one-third) and brightens. A stays lit, because its path through B is still complete.`
+          },
+          {
+            question: `In an experiment on a warming blanket, the voltage across its heating element is tripled and the element is replaced with one of twice the resistance. The power dissipated changes by a factor of:`,
+            options: [`$3/2$`, `$18$`, `$6$`, `$9/2$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Both $V$ and $R$ are specified, so use $P = V^2/R$: the factor is $3^2/2 = 9/2$. The value $3/2$ forgets to square the voltage, and $18$ multiplies by the resistance factor instead of dividing.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'dc4-bulbs-2',
+      type: 'text' as const,
+      content: `### Electricity and the Body
 
 **Current, not voltage, does the harm.** What disrupts nerve and heart tissue is the current through it, $I = V/R_{body}$; voltage matters only because it drives that current. Most of the body's resistance is in dry skin; the salty, ionic interior conducts well.
 
@@ -171,9 +200,9 @@ Passage questions reward ratios over arithmetic; most "which element dissipates 
 **(d) The danger.** The wet case: its $0.12\\;\\text{A}$ from (b) is above the threshold. The voltage never changed, only the resistance.`
     },
     {
-      id: 'dc4-quiz2',
+      id: 'dc4-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Brightness, Safety & Ratios** 🎯`,
+      content: `**Quick check: Which Bulb Is Brighter, and How Big Is the Shock?** 🎯`,
       exercise: {
         questions: [
           {
@@ -184,25 +213,11 @@ Passage questions reward ratios over arithmetic; most "which element dissipates 
             explanation: `In series each bulb gets $V/2$, so its power is $(V/2)^2/R = P_0/4$; in parallel each gets the full $V$ and dissipates $P_0$. The ratio is $4$. Answering $2$ halves the power along with the voltage, forgetting that power goes as $V^2$.`
           },
           {
-            question: `Identical bulb A is in series with a parallel pair of identical bulbs B and C, all across an ideal battery. Bulb C burns out. What happens to bulbs A and B?`,
-            options: [`A brightens while B dims`, `A goes dark and B brightens`, `A dims and B brightens`, `A and B both stay the same`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Losing C raises $R_{eq}$ from $1.5R$ to $2R$, so the total current falls and A dims. A now takes half the battery voltage instead of two-thirds, so B gets more voltage (half instead of one-third) and brightens. A stays lit, because its path through B is still complete.`
-          },
-          {
             question: `A passage states that a hand-to-hand body path has a resistance of about $1 \\times 10^5\\;\\Omega$ with dry skin and $1 \\times 10^3\\;\\Omega$ with wet skin, and that currents above roughly $0.1\\;\\text{A}$ across the chest can trigger fibrillation. A worker with wet hands grips a $120\\;\\text{V}$ conductor with one hand and a grounded pipe with the other. Which is correct?`,
             options: [`About 0.12 A flows, 100 times the dry-skin current`, `About 1.2 mA flows, the same as with dry skin`, `About 12 A flows, since wet skin acts as a wire`, `About 0.12 mA flows, too little to be harmful`],
             correctAnswer: 0,
             yield: 'MEDIUM',
             explanation: `$I = V/R = 120/10^3 = 0.12\\;\\text{A}$, above the stated threshold and 100 times the dry-skin value of $1.2\\;\\text{mA}$. Assuming the dry-skin current ignores that $I = V/R$ rises when $R$ falls. Wet skin lowers resistance but is nowhere near a zero-resistance wire.`
-          },
-          {
-            question: `In an experiment on a warming blanket, the voltage across its heating element is tripled and the element is replaced with one of twice the resistance. The power dissipated changes by a factor of:`,
-            options: [`$3/2$`, `$18$`, `$6$`, `$9/2$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Both $V$ and $R$ are specified, so use $P = V^2/R$: the factor is $3^2/2 = 9/2$. The value $3/2$ forgets to square the voltage, and $18$ multiplies by the resistance factor instead of dividing.`
           }
         ]
       }

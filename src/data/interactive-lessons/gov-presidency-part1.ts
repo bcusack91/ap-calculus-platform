@@ -18,7 +18,7 @@ export const govPresidencyPart1Data = {
 | Constitutional qualifications + selection + succession |
 | Federalist 70 + the unitary executive |
 
-> 🔑 Key idea: The Presidency combines **constitutional Article II grants** (commander-in-chief, treaty negotiation, appointment, veto, pardon, take-care) with **informal powers** (bargaining, executive orders, signing statements, agenda-setting, going public) — producing the most significant single office in modern American government.
+> 🔑 Key idea: The Presidency combines **constitutional Article II grants** (commander-in-chief, treaty negotiation, appointment, veto, pardon, take-care) with **informal powers** (bargaining, executive orders, signing statements, agenda-setting, going public): producing the most significant single office in modern American government.
       `
     },
     {
@@ -63,7 +63,53 @@ export const govPresidencyPart1Data = {
 |---|---|
 | Impeachment | "shall be removed from Office on Impeachment for, and Conviction of, Treason, Bribery, or other high Crimes and Misdemeanors" |
 | Process | House majority impeaches; Senate 2/3 convicts (Chief Justice presides for presidential trials) |
-
+      `
+    },
+    {
+      id: 'govpres1-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — Article II provisions**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Number of years a presidential candidate must have been a U.S. resident per Article II § 1 (numeric).",
+            answer: '14',
+            acceptableAnswers: ['14', 'fourteen'],
+            hint: 'Same number as years of Resident requirement.'
+          },
+          {
+            prompt: "Article + section of the Take Care Clause requiring the President to faithfully execute the laws (e.g., 'I § 8').",
+            answer: 'II § 3',
+            acceptableAnswers: ['II § 3', 'II Section 3', 'Article II Section 3', 'Article II § 3', 'Art II § 3', 'II 3', 'Article 2 Section 3', 'Article II, Section 3', 'Art. II, Sec. 3', 'Art. II § 3', 'Article II, § 3'],
+            hint: 'Same Article + section that includes State of the Union, recommendation, and receive ambassadors clauses.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres1-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — Selection & Term Limits**`,
+      exercise: {
+        questions: [
+          {
+            question: "AP scenario: 'In a hypothetical 2028 election, no candidate receives a majority of Electoral College votes (270 of 538). What constitutional process determines the next president?'",
+            options: [
+              "The House picks the President from the top three electoral vote-getters, with each state delegation casting one vote",
+              "The Senate picks the President from the top two electoral vote-getters, with each senator casting one vote",
+              "House members pick the President from the top five candidates in the national popular vote, each member casting one vote",
+              "The Supreme Court breaks the deadlock by ordering a new nationwide popular vote between the top two candidates"
+            ],
+            correctAnswer: 0,
+            explanation: '12th Amendment (1804) contingent election: HOUSE selects President from TOP 3 Electoral College vote-getters; STATE DELEGATION CASTS ONE VOTE (CA 52 = 1 vote; WY 1 = 1 vote); 26 states needed. SENATE separately selects VP from top 2 vice-presidential vote-getters; each senator votes individually; 51 needed. Historical: 1800 (Jefferson over Burr after 36 House ballots) + 1824 (Adams over Jackson plurality — "corrupt bargain" → Jackson 1828 revenge).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres1-content-2',
+      type: 'text' as const,
+      content: `
 ## Formal vs. Informal Powers
 
 | Type | Examples |
@@ -93,7 +139,7 @@ export const govPresidencyPart1Data = {
 | **SUPPORT** — adequate salary + resources | Presidential salary (\\$400K + housing) + EOP staff (~1,800) + Cabinet support |
 | **COMPETENT POWERS** — sufficient constitutional authority | Article II grants + Necessary and Proper extension via Take Care Clause |
 
-> 🔑 Key takeaway: The Presidency derives ENERGY from unitary structure, fixed term, and constitutional grants — but operates within a system of checks (impeachment, override, judicial review, advice and consent, appropriations). Modern presidents combine FORMAL constitutional powers with INFORMAL bargaining + public persuasion to govern in a system of shared powers.
+> 🔑 Key takeaway: The Presidency derives ENERGY from unitary structure, fixed term, and constitutional grants: but operates within a system of checks (impeachment, override, judicial review, advice and consent, appropriations). Modern presidents combine FORMAL constitutional powers with INFORMAL bargaining + public persuasion to govern in a system of shared powers.
       `
     },
     {
@@ -128,28 +174,16 @@ export const govPresidencyPart1Data = {
       }
     },
     {
-      id: 'govpres1-input',
+      id: 'govpres1-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz — Article II provisions**`,
       exercise: {
         questions: [
           {
-            prompt: "Number of years a presidential candidate must have been a U.S. resident per Article II § 1 (numeric).",
-            answer: '14',
-            acceptableAnswers: ['14', 'fourteen'],
-            hint: 'Same number as years of Resident requirement.'
-          },
-          {
             prompt: "Constitutional fraction of senators required to ratify a treaty per Article II § 2 (e.g., '3/5').",
             answer: '2/3',
             acceptableAnswers: ['2/3', 'two-thirds', 'two thirds'],
             hint: 'Supermajority — same fraction as required to override a veto.'
-          },
-          {
-            prompt: "Article + section of the Take Care Clause requiring the President to faithfully execute the laws (e.g., 'I § 8').",
-            answer: 'II § 3',
-            acceptableAnswers: ['II § 3', 'II Section 3', 'Article II Section 3', 'Article II § 3', 'Art II § 3', 'II 3', 'Article 2 Section 3', 'Article II, Section 3', 'Art. II, Sec. 3', 'Art. II § 3', 'Article II, § 3'],
-            hint: 'Same Article + section that includes State of the Union, recommendation, and receive ambassadors clauses.'
           }
         ]
       }
@@ -180,22 +214,11 @@ export const govPresidencyPart1Data = {
       }
     },
     {
-      id: 'govpres1-applied',
+      id: 'govpres1-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — Selection & Term Limits**`,
       exercise: {
         questions: [
-          {
-            question: "AP scenario: 'In a hypothetical 2028 election, no candidate receives a majority of Electoral College votes (270 of 538). What constitutional process determines the next president?'",
-            options: [
-              "The House picks the President from the top three electoral vote-getters, with each state delegation casting one vote",
-              "The Senate picks the President from the top two electoral vote-getters, with each senator casting one vote",
-              "House members pick the President from the top five candidates in the national popular vote, each member casting one vote",
-              "The Supreme Court breaks the deadlock by ordering a new nationwide popular vote between the top two candidates"
-            ],
-            correctAnswer: 0,
-            explanation: '12th Amendment (1804) contingent election: HOUSE selects President from TOP 3 Electoral College vote-getters; STATE DELEGATION CASTS ONE VOTE (CA 52 = 1 vote; WY 1 = 1 vote); 26 states needed. SENATE separately selects VP from top 2 vice-presidential vote-getters; each senator votes individually; 51 needed. Historical: 1800 (Jefferson over Burr after 36 House ballots) + 1824 (Adams over Jackson plurality — "corrupt bargain" → Jackson 1828 revenge).'
-          },
           {
             question: "AP scenario: 'Franklin Roosevelt won four presidential elections (1932-1944). Six years after his death, the states ratified the 22nd Amendment.' Which best explains the purpose of that amendment?",
             options: [

@@ -20,9 +20,12 @@ The cycle is driven by **CDKs** — serine/threonine kinases that are inactive a
 | G$_1$ progression | Cyclin D-CDK4/6 | Phosphorylates Rb (below) — responds to growth factors |
 | G$_1$/S commitment | Cyclin E-CDK2 | Completes Rb phosphorylation; fires the restriction point |
 | S phase | Cyclin A-CDK2 | Activates replication origins; blocks re-licensing |
-| G$_2$/M | Cyclin B-CDK1 (= **MPF**) | Chromosome condensation, nuclear envelope breakdown, spindle assembly |
-
-### The Restriction Point: Rb and E2F
+| G$_2$/M | Cyclin B-CDK1 (= **MPF**) | Chromosome condensation, nuclear envelope breakdown, spindle assembly |`
+    },
+    {
+      id: 'cc2-intro-2',
+      type: 'text' as const,
+      content: `### The Restriction Point: Rb and E2F
 
 1. **Rb** (retinoblastoma protein) binds and silences **E2F** transcription factors in early G$_1$
 2. Growth factors → Ras-MAPK → **cyclin D** synthesis → CDK4/6 begins phosphorylating Rb
@@ -120,26 +123,6 @@ Temperature-sensitive **cdc** (cell division cycle) yeast mutants arrest at a *u
 <!-- /yield -->`
     },
     {
-      id: 'cc2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Predicting a Checkpoint Mutant
-
-**Problem.** A cell line carries a mutant Cdc25 that still removes CDK1's inhibitory phosphates but can no longer be inhibited by the damage-activated checkpoint kinases. Separate cultures are irradiated in G$_1$ or in G$_2$.
-
-- **(a)** Do the G$_1$-irradiated cells still arrest, and through which pathway?
-- **(b)** In the cells irradiated in G$_2$, does cyclin B still accumulate?
-- **(c)** Do the G$_2$-irradiated cells hold at the G$_2$/M border or enter mitosis, and why?
-- **(d)** What does the pair of results show about the two damage checkpoints?
-
-**(a) G$_1$ damage.** Yes. The G$_1$ arrest does not run through Cdc25: damage stabilizes p53, which induces p21, and p21 inhibits the G$_1$/S CDKs, so Rb stays hypophosphorylated and E2F stays silent.
-
-**(b) Cyclin B.** Yes. Cyclin levels are set by synthesis and ubiquitin-mediated destruction, and the mutation touches neither; it changes only the control of CDK1's inhibitory phosphates.
-
-**(c) G$_2$ damage.** With cyclin B present (b), they enter mitosis. Checkpoint kinases normally block mitosis by inhibiting Cdc25. This Cdc25 ignores them and keeps removing CDK1's inhibitory phosphates, so cyclin B-CDK1 (MPF) switches on with the damage unrepaired.
-
-**(d) Separate gates.** The G$_1$/S arrest runs through p53 and p21, the G$_2$/M arrest through Cdc25, so one mutation can break the second gate while sparing the first.`
-    },
-    {
       id: 'cc2-quiz2',
       type: 'multiple-choice' as const,
       content: `**Checkpoint Machinery** 🎯`,
@@ -161,6 +144,26 @@ Temperature-sensitive **cdc** (cell division cycle) yeast mutants arrest at a *u
           }
         ]
       }
+    },
+    {
+      id: 'cc2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Predicting a Checkpoint Mutant
+
+**Problem.** A cell line carries a mutant Cdc25 that still removes CDK1's inhibitory phosphates but can no longer be inhibited by the damage-activated checkpoint kinases. Separate cultures are irradiated in G$_1$ or in G$_2$.
+
+- **(a)** Do the G$_1$-irradiated cells still arrest, and through which pathway?
+- **(b)** In the cells irradiated in G$_2$, does cyclin B still accumulate?
+- **(c)** Do the G$_2$-irradiated cells hold at the G$_2$/M border or enter mitosis, and why?
+- **(d)** What does the pair of results show about the two damage checkpoints?
+
+**(a) G$_1$ damage.** Yes. The G$_1$ arrest does not run through Cdc25: damage stabilizes p53, which induces p21, and p21 inhibits the G$_1$/S CDKs, so Rb stays hypophosphorylated and E2F stays silent.
+
+**(b) Cyclin B.** Yes. Cyclin levels are set by synthesis and ubiquitin-mediated destruction, and the mutation touches neither; it changes only the control of CDK1's inhibitory phosphates.
+
+**(c) G$_2$ damage.** With cyclin B present (b), they enter mitosis. Checkpoint kinases normally block mitosis by inhibiting Cdc25. This Cdc25 ignores them and keeps removing CDK1's inhibitory phosphates, so cyclin B-CDK1 (MPF) switches on with the damage unrepaired.
+
+**(d) Separate gates.** The G$_1$/S arrest runs through p53 and p21, the G$_2$/M arrest through Cdc25, so one mutation can break the second gate while sparing the first.`
     },
     {
       id: 'cc2-summary',

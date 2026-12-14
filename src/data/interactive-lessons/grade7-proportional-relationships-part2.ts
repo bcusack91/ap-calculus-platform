@@ -110,7 +110,7 @@ $\\text{Cost} = 0.50 \\times n$ → $C = 0.50n$, so $k = 0.50$ ✅
       exercise: {
         questions: [
           {
-                    "question": "If 3 items cost $12, the constant of proportionality is:",
+                    "question": "If 3 items cost \\$12, the constant of proportionality is:",
                     "options": [
                               "4",
                               "3",

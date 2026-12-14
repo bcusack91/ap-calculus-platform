@@ -14,9 +14,12 @@ The pipeline so far: stimulus → transduction → thalamus (except smell) → p
 
 - **Perceptual set**: expectations prime one interpretation of an ambiguous input (the same figure reads as "13" in a number series and "B" in a letter series)
 - **Priming and motivation** act on interpretation and on the *response criterion* — recall from Part 1 that expectations move β, not $d'$
-- **Context effects**: identical gray patches look different in different surrounds — the brain reports its *inference* about the object, not the raw receptor output (this is lightness constancy doing its job)
-
-### The Two Cortical Visual Streams
+- **Context effects**: identical gray patches look different in different surrounds — the brain reports its *inference* about the object, not the raw receptor output (this is lightness constancy doing its job)`
+    },
+    {
+      id: 'sp4-intro-2',
+      type: 'text' as const,
+      content: `### The Two Cortical Visual Streams
 
 | Stream | Path | Specialty | Lesion signature |
 |--------|------|-----------|------------------|
@@ -41,6 +44,36 @@ A patient who can describe an object but cannot reach for it accurately (or vice
 - **Weber's Law** is about *proportional* change; never answer with a constant absolute increment`
     },
     {
+      id: 'sp4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Integration: Streams, SDT & Psychophysics Data** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `After a stroke, a patient names and describes objects accurately but consistently misreaches for them and cannot judge their motion. The lesion most likely lies in the:`,
+            options: [`Dorsal stream, from occipital to parietal cortex`, `Ventral stream, from occipital to temporal cortex`, `Optic radiations, from thalamus to occipital cortex`, `Arcuate fasciculus, from temporal to frontal cortex`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Intact identification with impaired localization, reaching, and motion judgment dissociates the spared ventral "what" pathway from a damaged dorsal "where/how" pathway (occipital to parietal). A ventral lesion would produce the reverse — agnosia with preserved spatial guidance. An optic-radiation lesion produces visual-field cuts, and arcuate fasciculus damage causes conduction aphasia — neither produces this dissociation.`
+          },
+          {
+            question: `A researcher wants to show that reduced responding to a repeated odor in adults reflects receptor-level sensory adaptation rather than a learned central process. The MOST diagnostic finding would be that responsiveness:`,
+            options: [`Recovers when an unexpected sound is presented, even while the odor continues`, `Depends on how personally meaningful the odor is to the participant`, `Declines faster when participants are paid to ignore the odor`, `Returns only after the odor is removed, not after a novel stimulus`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Dishabituation — recovery after an unrelated novel stimulus — is the marker of central, learned habituation; its ABSENCE, with recovery governed only by stimulus removal and receptor kinetics, points to peripheral adaptation. Meaningfulness and incentive effects would indicate top-down, central involvement, the opposite of the claim.`
+          },
+          {
+            question: `Cochlear implants restore hearing by placing an electrode array along the cochlea and stimulating different positions to convey different pitches. This design depends most directly on:`,
+            options: [`Frequency theory, since electrodes fire at the tone's exact rate for all pitches`, `Place theory, since each cochlear position codes a different frequency`, `Gate control theory, since spinal gates filter auditory input`, `Opponent-process theory, since paired channels code pitch`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Mapping pitch onto electrode POSITION is place coding: each cochlear location (base = high frequency, apex = low) normally responds to its characteristic frequency, so stimulating that place evokes that pitch. Pure rate/frequency coding cannot cover high pitches (neurons cannot fire tens of thousands of times per second), and gate control and opponent processing belong to pain and color vision respectively.`
+          }
+        ]
+      }
+    },
+    {
       id: 'sp4-worked',
       type: 'text' as const,
       content: `### Worked Example — An Expectation-and-Detection Passage, Fully Read
@@ -58,9 +91,35 @@ A patient who can describe an object but cannot reach for it accurately (or vice
 
 **(c) A liberal criterion shift.** Hits and false alarms rising together while $d'$ stays flat is a liberal criterion shift. The trainees did not become better discriminators; they became more willing to say "nodule."
 
-**(d) Wrong on the numbers.** No. Improved sensitivity, a lowered absolute threshold or sharper perception would raise hits without the matching rise in false alarms, and $d'$ would grow.
-
-**Problem 2.** An extension item on the same passage asks: "Which change would most likely increase $d'$ rather than shift the criterion?"
+**(d) Wrong on the numbers.** No. Improved sensitivity, a lowered absolute threshold or sharper perception would raise hits without the matching rise in false alarms, and $d'$ would grow.`
+    },
+    {
+      id: 'sp4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: An Expectation-and-Detection Passage, Fully Read** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In a tone-detection study, participants switch to headphones that make a faint tone stand out more clearly from the background noise. Their hit rate rises from 60% to 75%, and their false-alarm rate falls from 20% to 10%. The change most directly altered the participants':`,
+            options: [`Response criterion, made more liberal by the clearer tone`, `Rate of habituation, slowed because the tone sounded novel`, `Perceptual sensitivity ($d'$), as hits rose while false alarms fell`, `Absolute threshold, raised so that faint tones went unheard`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Hits rising while false alarms FALL is the signature of greater sensitivity: the clearer tone lets listeners separate signal from noise, so $d'$ grows (from about 1.1 to about 2.0). A more liberal criterion would raise hits and false alarms together, so the falling false-alarm rate rules it out. A raised absolute threshold would lower hits, not raise them. Habituation reduces responding to a repeated stimulus; it cannot raise hits and cut false alarms at once.`
+          },
+          {
+            question: `Two identical gray squares are judged very different in lightness when one is shown inside a depicted shadow. This illusion is best interpreted as evidence that:`,
+            options: [`Retinal photoreceptors respond differently to the identical light`, `The participants have low visual acuity for gray shades`, `Perception infers surface lightness after discounting illumination`, `The absolute threshold for gray differs across the visual field`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The two patches send identical signals from the retina; the difference is constructed by the brain's lightness-constancy computation, which discounts the inferred shadow to estimate surface reflectance. That is the definitional divide between sensation (identical here) and perception (different here) — and the reason constancies are classified as top-down.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'sp4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** An extension item on the same passage asks: "Which change would most likely increase $d'$ rather than shift the criterion?"
 
 - **(a)** Which kinds of intervention move only the criterion?
 - **(b)** Which kinds of intervention can raise $d'$?
@@ -83,50 +142,6 @@ A patient who can describe an object but cannot reach for it accurately (or vice
 **(b) Downstream of sensation.** With equal input, the different reports arose at the decision and interpretation stage, not at the receptors.
 
 **(c) Sensation vs. perception.** The passage localizes the effect downstream of sensation: Part 1's sensation-versus-perception distinction, now measured.`
-    },
-    {
-      id: 'sp4-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Integration: Streams, SDT & Psychophysics Data** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `In a tone-detection study, participants switch to headphones that make a faint tone stand out more clearly from the background noise. Their hit rate rises from 60% to 75%, and their false-alarm rate falls from 20% to 10%. The change most directly altered the participants':`,
-            options: [`Response criterion, made more liberal by the clearer tone`, `Rate of habituation, slowed because the tone sounded novel`, `Perceptual sensitivity ($d'$), as hits rose while false alarms fell`, `Absolute threshold, raised so that faint tones went unheard`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Hits rising while false alarms FALL is the signature of greater sensitivity: the clearer tone lets listeners separate signal from noise, so $d'$ grows (from about 1.1 to about 2.0). A more liberal criterion would raise hits and false alarms together, so the falling false-alarm rate rules it out. A raised absolute threshold would lower hits, not raise them. Habituation reduces responding to a repeated stimulus; it cannot raise hits and cut false alarms at once.`
-          },
-          {
-            question: `After a stroke, a patient names and describes objects accurately but consistently misreaches for them and cannot judge their motion. The lesion most likely lies in the:`,
-            options: [`Dorsal stream, from occipital to parietal cortex`, `Ventral stream, from occipital to temporal cortex`, `Optic radiations, from thalamus to occipital cortex`, `Arcuate fasciculus, from temporal to frontal cortex`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Intact identification with impaired localization, reaching, and motion judgment dissociates the spared ventral "what" pathway from a damaged dorsal "where/how" pathway (occipital to parietal). A ventral lesion would produce the reverse — agnosia with preserved spatial guidance. An optic-radiation lesion produces visual-field cuts, and arcuate fasciculus damage causes conduction aphasia — neither produces this dissociation.`
-          },
-          {
-            question: `A researcher wants to show that reduced responding to a repeated odor in adults reflects receptor-level sensory adaptation rather than a learned central process. The MOST diagnostic finding would be that responsiveness:`,
-            options: [`Recovers when an unexpected sound is presented, even while the odor continues`, `Depends on how personally meaningful the odor is to the participant`, `Declines faster when participants are paid to ignore the odor`, `Returns only after the odor is removed, not after a novel stimulus`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Dishabituation — recovery after an unrelated novel stimulus — is the marker of central, learned habituation; its ABSENCE, with recovery governed only by stimulus removal and receptor kinetics, points to peripheral adaptation. Meaningfulness and incentive effects would indicate top-down, central involvement, the opposite of the claim.`
-          },
-          {
-            question: `Cochlear implants restore hearing by placing an electrode array along the cochlea and stimulating different positions to convey different pitches. This design depends most directly on:`,
-            options: [`Frequency theory, since electrodes fire at the tone's exact rate for all pitches`, `Place theory, since each cochlear position codes a different frequency`, `Gate control theory, since spinal gates filter auditory input`, `Opponent-process theory, since paired channels code pitch`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Mapping pitch onto electrode POSITION is place coding: each cochlear location (base = high frequency, apex = low) normally responds to its characteristic frequency, so stimulating that place evokes that pitch. Pure rate/frequency coding cannot cover high pitches (neurons cannot fire tens of thousands of times per second), and gate control and opponent processing belong to pain and color vision respectively.`
-          },
-          {
-            question: `Two identical gray squares are judged very different in lightness when one is shown inside a depicted shadow. This illusion is best interpreted as evidence that:`,
-            options: [`Retinal photoreceptors respond differently to the identical light`, `The participants have low visual acuity for gray shades`, `Perception infers surface lightness after discounting illumination`, `The absolute threshold for gray differs across the visual field`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The two patches send identical signals from the retina; the difference is constructed by the brain's lightness-constancy computation, which discounts the inferred shadow to estimate surface reflectance. That is the definitional divide between sensation (identical here) and perception (different here) — and the reason constancies are classified as top-down.`
-          }
-        ]
-      }
     },
     {
       id: 'sp4-summary',

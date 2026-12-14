@@ -48,6 +48,28 @@ A **subplot** is a secondary line of action with its own characters and conflict
 `
     },
     {
+      id: 'englitlo2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In *King Lear*, the Gloucester subplot, in which another father trusts the wrong child, chiefly functions as a`,
+            options: [
+              `comic relief that lightens the main plot`,
+              `mirror that turns Lear's error into a pattern`,
+              `flashback that explains Lear's early life`,
+              `distraction that delays the main climax`
+            ],
+            correctAnswer: 1,
+            explanation: `Gloucester's misjudgment repeats Lear's in a second family, so the error looks like part of a larger pattern. The subplot is anything but comic, it does not show Lear's past, and it intensifies rather than delays the tragedy.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitlo2-anna',
       type: 'text' as const,
       content: `
@@ -80,24 +102,13 @@ The contrast is not simply "bad Anna, good Levin." Levin is irritable, jealous a
 `
     },
     {
-      id: 'englitlo2-quiz1',
+      id: 'englitlo2-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: `In *King Lear*, the Gloucester subplot, in which another father trusts the wrong child, chiefly functions as a`,
-            options: [
-              `comic relief that lightens the main plot`,
-              `mirror that turns Lear's error into a pattern`,
-              `flashback that explains Lear's early life`,
-              `distraction that delays the main climax`
-            ],
-            correctAnswer: 1,
-            explanation: `Gloucester's misjudgment repeats Lear's in a second family, so the error looks like part of a larger pattern. The subplot is anything but comic, it does not show Lear's past, and it intensifies rather than delays the tragedy.`
-          },
           {
             question: `Tolstoy's choice to end *Anna Karenina* with Levin rather than with Anna most likely serves to`,
             options: [
@@ -132,7 +143,12 @@ The **web** is the novel's model of structure: no thread moves without tugging t
 | Lydgate's career | The young doctor Lydgate, his wife Rosamond Vincy | Can a reformer survive the pull of money and marriage? |
 | Fred and Mary | Fred Vincy, Mary Garth | Can a careless young man earn a steady love? |
 | Bulstrode's secret | The banker Bulstrode and a man from his past, Raffles | Can respectability bury an old wrong? |
-
+`
+    },
+    {
+      id: 'englitlo2-middlemarch-2',
+      type: 'text' as const,
+      content: `
 ### The narrator predicts the crossing
 
 Early on, Lydgate and Dorothea barely notice each other. The narrator comments:

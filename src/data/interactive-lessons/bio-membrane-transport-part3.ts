@@ -1,3 +1,5 @@
+import { tonicityFig } from './bio-figures'
+
 export const bioMembraneTransportPart3Data = {
   topicSlug: 'membrane-transport',
   sections: [
@@ -20,6 +22,7 @@ Osmosis is technically a special case of facilitated diffusion (when aquaporins 
     },
     {
       id: 'mt3-tonicity',
+      figure: tonicityFig,
       type: 'text' as const,
       content: `
 ### Tonicity: Predicting Water Movement

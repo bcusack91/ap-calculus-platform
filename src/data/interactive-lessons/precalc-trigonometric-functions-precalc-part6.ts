@@ -220,7 +220,7 @@ The table gives values of a sinusoidal function $f$ at equally spaced inputs. Us
       id: 'p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

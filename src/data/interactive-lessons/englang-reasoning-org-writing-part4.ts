@@ -40,7 +40,12 @@ Readers follow a paragraph most easily when each sentence **begins with somethin
 | **Repeated key term** ("faults") | The new idea of sentence 2 becomes the subject of sentence 3 |
 | **Old-before-new order** | Each sentence opens on known information and ends on new information |
 | **A logical transition** ("but") | Marks the turn from the cost of the record to its benefit |
-
+`
+    },
+    {
+      id: 'englangr4-oldnew-2',
+      type: 'text' as const,
+      content: `
 ### The bare "this" problem
 
 Writers often start a sentence with "This shows..." after a long quotation. "This" could mean the quotation, the writer's choice, or the whole paragraph. Name it: **"This contrast shows..."**, **"This admission shows..."** Naming the antecedent forces you to decide what your commentary is about, which also improves the commentary.

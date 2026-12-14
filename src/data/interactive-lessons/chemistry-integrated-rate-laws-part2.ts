@@ -1,3 +1,5 @@
+import { halfLifeFig } from './chem-figures'
+
 export const chemIntegratedRateLawsPart2Data = {
   topicSlug: 'integrated-rate-laws',
   sections: [
@@ -91,13 +93,13 @@ $$\\boxed{[A] = [A]_0 e^{-kt}}$$
           {
             question: 'If a plot of ln[A] vs t gives a straight line with slope −0.035, what is k?',
             options: [
-              '0.035 $s^{-1}$',
-              '−0.035 $s^{-1}$',
+              '0.035 $\\text{s}^{-1}$',
+              '−0.035 $\\text{s}^{-1}$',
               '28.6 s',
               '0.035 M/s'
             ],
             correctAnswer: 0,
-            explanation: 'Slope = −k, so k = −(−0.035) = 0.035 $s^{-1}$. The rate constant is always positive; the units $s^{-1}$ confirm first-order.'
+            explanation: 'Slope = −k, so k = −(−0.035) = 0.035 $\\text{s}^{-1}$. The rate constant is always positive; the units $\\text{s}^{-1}$ confirm first-order.'
           },
           {
             question: 'For [A] = [A]$ {}_{0}e^{-kt}$, the concentration:',
@@ -115,6 +117,7 @@ $$\\boxed{[A] = [A]_0 e^{-kt}}$$
     },
     {
       id: 'ir2-half-life',
+      figure: halfLifeFig,
       type: 'text' as const,
       content: `
 ## 📌 First-Order Half-Life
@@ -159,7 +162,7 @@ where $\\lambda$ is the decay constant (equivalent to $k$).
       content: `
 **First-Order Calculations** 🧮
 
-A first-order reaction has $k = 0.0100$ $s^{-1}$ and $[A]_0 = 2.00$ M.
+A first-order reaction has $k = 0.0100$ $\\text{s}^{-1}$ and $[A]_0 = 2.00$ M.
 
 **1)** What is the half-life? (in seconds, 3 significant figures)
 
@@ -194,18 +197,18 @@ A first-order reaction has $k = 0.0100$ $s^{-1}$ and $[A]_0 = 2.00$ M.
           },
           {
             label: 'The units of a first-order rate constant are',
-            options: ['M/s', '$s^{-1}$', '$M^{-1}s^{-1}$', '$M^{-2}s^{-1}$']
+            options: ['M/s', '$\\text{s}^{-1}$', '$M^{-1}s^{-1}$', '$M^{-2}s^{-1}$']
           },
           {
             label: 'A first-order [A] vs t curve is',
             options: ['linear', 'exponential decay', 'parabolic', 'sigmoidal']
           }
         ],
-        correctAnswers: ['1', '1/8', '$s^{-1}$', 'exponential decay'],
+        correctAnswers: ['1', '1/8', '$\\text{s}^{-1}$', 'exponential decay'],
         hint1: '$t_{1}/_{2}$ = 0.693/k — does not contain [A]$ {}_{0}$.',
         hint2: '$(1/2)^{3}$ = 1/8.',
-        hint3: 'k = Rate/[A] = (M/s)/M = $s^{-1}$.',
-        explanation: 'First-order $t_{1}/_{2}$ is independent of [A]$ {}_{0}$. After n half-lives: fraction = $(1/2)^{n}$ = 1/8 for n = 3. k has units $s^{-1}$. [A] vs t shows exponential decay.'
+        hint3: 'k = Rate/[A] = (M/s)/M = $\\text{s}^{-1}$.',
+        explanation: 'First-order $t_{1}/_{2}$ is independent of [A]$ {}_{0}$. After n half-lives: fraction = $(1/2)^{n}$ = 1/8 for n = 3. k has units $\\text{s}^{-1}$. [A] vs t shows exponential decay.'
       }
     },
     {
@@ -239,20 +242,20 @@ $$\\frac{[A]_t}{[A]_0} = e^{-kt}$$
       id: 'ir2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — First-Order Integrated Rate Law** ✅
+**Part Check: First-Order Integrated Rate Law** ✅
       `,
       exercise: {
         questions: [
           {
             question: 'Carbon-14 has a half-life of 5,730 years. What is its decay constant?',
             options: [
-              '$1.21 \\times 10^{-4}$ $yr^{-1}$',
-              '$8.27 \\times 10^{3}$ $yr^{-1}$',
-              '$5.73 \\times 10^{3}$ $yr^{-1}$',
-              '$3.83 \\times 10^{-3}$ $yr^{-1}$'
+              '$1.21 \\times 10^{-4}$ $\\text{yr}^{-1}$',
+              '$8.27 \\times 10^{3}$ $\\text{yr}^{-1}$',
+              '$5.73 \\times 10^{3}$ $\\text{yr}^{-1}$',
+              '$3.83 \\times 10^{-3}$ $\\text{yr}^{-1}$'
             ],
             correctAnswer: 0,
-            explanation: 'k = $0.693/t_{1}/_{2}$ = 0.693/5730 = $1.21 \\times 10^{-4}$ $yr^{-1}$.'
+            explanation: 'k = $0.693/t_{1}/_{2}$ = 0.693/5730 = $1.21 \\times 10^{-4}$ $\\text{yr}^{-1}$.'
           },
           {
             question: 'A first-order reaction is 87.5% complete. How many half-lives have passed?',

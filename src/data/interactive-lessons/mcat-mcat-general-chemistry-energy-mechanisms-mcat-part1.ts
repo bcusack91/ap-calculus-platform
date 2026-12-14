@@ -40,9 +40,40 @@ A **catalyst** lowers $E_a$ (provides an alternative pathway) without changing $
 
 **(c) Catalyzed barriers.** The catalyst lowers the single peak by 20 kJ/mol, so BOTH barriers fall by 20: $E_a(\\text{fwd}) = 60$ kJ/mol and $E_a(\\text{rev}) = 110 - 20 = 90$ kJ/mol.
 
-**(d) Thermodynamics.** No. With the barriers from (c), $\\Delta H = 60 - 90 = -30$ kJ/mol, unchanged: the plateaus never move. Both directions speed up equally, so equilibrium arrives sooner with the same $K$.
-
-## Transition State Theory
+**(d) Thermodynamics.** No. With the barriers from (c), $\\Delta H = 60 - 90 = -30$ kJ/mol, unchanged: the plateaus never move. Both directions speed up equally, so equilibrium arrives sooner with the same $K$.`
+    },
+    {
+      id: 'kin3-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Activation Energy, Arrhenius & Transition State** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A catalyst is added to a reaction. Which of the following is TRUE?`,
+            options: [
+              `$\\Delta H$ falls, so the reaction releases more heat`,
+              `$E_a$ falls; $\\Delta H$ is unchanged`,
+              `$E_a$ and $\\Delta H$ both fall by the same amount`,
+              `The equilibrium constant $K$ rises, favoring products`
+            ],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `A catalyst provides an alternative pathway with lower $E_a$, but it does not change the thermodynamics of the reaction — $\\Delta H$ and $K$ are unchanged. Only the kinetics are affected. The reactant and product energies do not move, so neither $\\Delta H$ alone nor $\\Delta H$ together with $E_a$ can fall, and since forward and reverse rates rise equally, $K$ cannot shift toward products.`
+          },
+          {
+            question: `A reaction has $E_a(\\text{fwd}) = 50$ kJ/mol and $E_a(\\text{rev}) = 20$ kJ/mol. What is $\\Delta H$, and is the reaction exothermic or endothermic?`,
+            options: [`$-30$ kJ/mol; exothermic`, `$+70$ kJ/mol; endothermic`, `$-70$ kJ/mol; exothermic`, `$+30$ kJ/mol; endothermic`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `$\\Delta H = E_a(\\text{fwd}) - E_a(\\text{rev}) = 50 - 20 = +30$ kJ/mol. A positive $\\Delta H$ means the products sit 30 kJ/mol above the reactants, so the reaction is endothermic. Subtracting in the other order gives $-30$, and 70 kJ/mol adds the two barriers instead of taking their difference.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'kin3-intro-2',
+      type: 'text' as const,
+      content: `## Transition State Theory
 
 The **transition state** (activated complex) is at the peak of the reaction coordinate diagram. It is not a stable product and cannot be isolated.
 
@@ -79,73 +110,14 @@ $$\\ln k = \\ln A - \\frac{E_a}{R}\\cdot\\frac{1}{T}$$
 
 $$\\ln\\frac{k_2}{k_1} = \\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$$
 
-**Qualitative Rule of Thumb:** for many reactions near room temperature, a **10°C rise in temperature approximately doubles the rate constant** (though the precise factor depends on $E_a$).
-
-## Worked Example — Arrhenius and a Fever
-
-**Problem.** A reaction with $E_a = 50$ kJ/mol runs at body temperature, 37 °C; a fever raises it to 40 °C. ($R = 8.314$ J/mol·K)
-
-- **(a)** What are the two temperatures in kelvin?
-- **(b)** What is $\\ln(k_2/k_1)$?
-- **(c)** By what factor does $k$ rise?
-
-**(a) Kelvin.** $T_1 = 37 + 273 = 310$ K and $T_2 = 40 + 273 = 313$ K. Arrhenius always needs absolute temperature.
-
-**(b) Two-temperature form.** With the temperatures from (a):
-
-$$\\ln\\frac{k_2}{k_1} = \\frac{50{,}000}{8.314}\\left(\\frac{1}{310} - \\frac{1}{313}\\right) = 6014 \\times 3.09 \\times 10^{-5} \\approx 0.186$$
-
-**(c) Factor.** $k_2/k_1 = e^{0.186} \\approx 1.20$ (for small $x$, $e^x \\approx 1 + x$): about 20% faster, although the absolute temperature rose by only 1%. That exponential sensitivity is why small temperature changes matter so much.
-
-## Effect of Temperature on Rate
-
-| Factor | Effect on $k$ |
-|--------|--------------|
-| Increase $T$ | Increases $k$ (exponentially) |
-| Decrease $T$ | Decreases $k$ |
-| Lower $E_a$ (catalyst) | Increases $k$ |
-| Higher $E_a$ | Decreases $k$ |
-
-**MCAT application:** The Arrhenius equation explains why biological enzymes are so effective — they dramatically lower $E_a$ for biochemical reactions.
-
-## Kinetic vs. Thermodynamic Control
-
-When one reactant can form two products, the **kinetic product** has the LOWER $E_a$ (it forms faster), while the **thermodynamic product** is the more STABLE one, whatever its barrier. Barrier height is kinetics; product energy is thermodynamics.
-
-- **Kinetic control:** at low temperature, over short times, or when the steps are irreversible, neither product can revert, so the faster-forming product wins.
-- **Thermodynamic control:** when the steps are reversible (higher temperature, long times), the mixture equilibrates and the more stable product wins.
-`
+**Qualitative Rule of Thumb:** for many reactions near room temperature, a **10°C rise in temperature approximately doubles the rate constant** (though the precise factor depends on $E_a$).`
     },
     {
-      id: 'kin3-quiz',
+      id: 'kin3-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Activation Energy, Arrhenius & Transition State** 🎯`,
+      content: `**Quick check: Transition State Theory** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A catalyst is added to a reaction. Which of the following is TRUE?`,
-            options: [
-              `$\\Delta H$ falls, so the reaction releases more heat`,
-              `$E_a$ falls; $\\Delta H$ is unchanged`,
-              `$E_a$ and $\\Delta H$ both fall by the same amount`,
-              `The equilibrium constant $K$ rises, favoring products`
-            ],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `A catalyst provides an alternative pathway with lower $E_a$, but it does not change the thermodynamics of the reaction — $\\Delta H$ and $K$ are unchanged. Only the kinetics are affected. The reactant and product energies do not move, so neither $\\Delta H$ alone nor $\\Delta H$ together with $E_a$ can fall, and since forward and reverse rates rise equally, $K$ cannot shift toward products.`
-          },
-          {
-            question: `For a reaction with $E_a = 50$ kJ/mol, temperature increases from 300 K to 310 K. Using the Arrhenius equation (assume $R = 8.314$ J/mol·K), how does $k$ change?`,
-            options: [
-              `$k$ nearly doubles, to about 1.9 times`,
-              `$k$ rises about 3%, as $T$ does`,
-              `$k$ stays the same`,
-              `$k$ rises about 50-fold`
-            ],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `$\\ln(k_2/k_1) = (E_a/R)(1/T_1 - 1/T_2) = (50{,}000/8.314)(1/300 - 1/310) = 6014 \\times 1.075 \\times 10^{-4} \\approx 0.65$. $k_2/k_1 = e^{0.65} \\approx 1.9 \\approx \\mathbf{2\\times}$. This confirms the "doubling per 10°C" rule. A 3% rise treats $k$ as proportional to $T$, but $k$ depends exponentially on $1/T$; a 50-fold jump would need a far larger $E_a$.`
-          },
           {
             question: `An energy diagram shows two humps (transition states) with a valley between them. What occupies the valley between the two humps?`,
             options: [
@@ -181,6 +153,64 @@ When one reactant can form two products, the **kinetic product** has the LOWER $
             correctAnswer: 2,
             yield: 'HIGH',
             explanation: `The fraction $f = e^{-E_a/RT}$ increases when the exponent $(-E_a/RT)$ becomes less negative — either by decreasing $E_a$ (catalyst) or **increasing $T$**. More thermal energy means more molecules exceed the activation energy threshold. More reactant raises the NUMBER of collisions per second, and so the rate, but not the fraction that clears $E_a$. A higher $E_a$, or removing a catalyst (which restores the higher barrier), shrinks that fraction.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'kin3-intro-3',
+      type: 'text' as const,
+      content: `## Worked Example — Arrhenius and a Fever
+
+**Problem.** A reaction with $E_a = 50$ kJ/mol runs at body temperature, 37 °C; a fever raises it to 40 °C. ($R = 8.314$ J/mol·K)
+
+- **(a)** What are the two temperatures in kelvin?
+- **(b)** What is $\\ln(k_2/k_1)$?
+- **(c)** By what factor does $k$ rise?
+
+**(a) Kelvin.** $T_1 = 37 + 273 = 310$ K and $T_2 = 40 + 273 = 313$ K. Arrhenius always needs absolute temperature.
+
+**(b) Two-temperature form.** With the temperatures from (a):
+
+$$\\ln\\frac{k_2}{k_1} = \\frac{50{,}000}{8.314}\\left(\\frac{1}{310} - \\frac{1}{313}\\right) = 6014 \\times 3.09 \\times 10^{-5} \\approx 0.186$$
+
+**(c) Factor.** $k_2/k_1 = e^{0.186} \\approx 1.20$ (for small $x$, $e^x \\approx 1 + x$): about 20% faster, although the absolute temperature rose by only 1%. That exponential sensitivity is why small temperature changes matter so much.
+
+## Effect of Temperature on Rate
+
+| Factor | Effect on $k$ |
+|--------|--------------|
+| Increase $T$ | Increases $k$ (exponentially) |
+| Decrease $T$ | Decreases $k$ |
+| Lower $E_a$ (catalyst) | Increases $k$ |
+| Higher $E_a$ | Decreases $k$ |
+
+**MCAT application:** The Arrhenius equation explains why biological enzymes are so effective — they dramatically lower $E_a$ for biochemical reactions.
+
+## Kinetic vs. Thermodynamic Control
+
+When one reactant can form two products, the **kinetic product** has the LOWER $E_a$ (it forms faster), while the **thermodynamic product** is the more STABLE one, whatever its barrier. Barrier height is kinetics; product energy is thermodynamics.
+
+- **Kinetic control:** at low temperature, over short times, or when the steps are irreversible, neither product can revert, so the faster-forming product wins.
+- **Thermodynamic control:** when the steps are reversible (higher temperature, long times), the mixture equilibrates and the more stable product wins.`
+    },
+    {
+      id: 'kin3-quiz-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Arrhenius and a Fever** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `For a reaction with $E_a = 50$ kJ/mol, temperature increases from 300 K to 310 K. Using the Arrhenius equation (assume $R = 8.314$ J/mol·K), how does $k$ change?`,
+            options: [
+              `$k$ nearly doubles, to about 1.9 times`,
+              `$k$ rises about 3%, as $T$ does`,
+              `$k$ stays the same`,
+              `$k$ rises about 50-fold`
+            ],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `$\\ln(k_2/k_1) = (E_a/R)(1/T_1 - 1/T_2) = (50{,}000/8.314)(1/300 - 1/310) = 6014 \\times 1.075 \\times 10^{-4} \\approx 0.65$. $k_2/k_1 = e^{0.65} \\approx 1.9 \\approx \\mathbf{2\\times}$. This confirms the "doubling per 10°C" rule. A 3% rise treats $k$ as proportional to $T$, but $k$ depends exponentially on $1/T$; a 50-fold jump would need a far larger $E_a$.`
           },
           {
             question: `A reactant can form either product P₁, through the lower activation barrier, or product P₂, which is lower in energy but has the higher barrier. The reaction is run cold, for a short time, under conditions where neither step reverses. Which product dominates?`,

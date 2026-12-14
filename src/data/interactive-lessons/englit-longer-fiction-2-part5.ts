@@ -41,6 +41,28 @@ export const englitLongerFiction2Part5Data = {
 `
     },
     {
+      id: 'englitlo5-kinds-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A novel opens with a boy watching ships leave a harbor and ends forty years later with the same man on the same pier. Which question from the lesson's table best fits this ending?`,
+            options: [
+              `Whose expectations are overturned by the way things turn out?`,
+              `What has changed between the two appearances of the harbor?`,
+              `Why might the writer refuse to answer the central question?`,
+              `What does the long view of the characters' later lives add?`
+            ],
+            correctAnswer: 1,
+            explanation: `Returning to the opening's image and place makes this a circular ending, and the table's question for that kind is what has changed between the two appearances. The long-view question belongs to a finale or epilogue, which jumps forward to show what became of characters.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitlo5-tess',
       type: 'text' as const,
       content: `
@@ -122,7 +144,12 @@ The novel's heroine, Dorothea Brooke, is one of those later Theresas. She does n
 | "unvisited tombs" | A quiet, final image: honor without fame |
 
 The ending is both a **finale** (it reports what became of the characters) and an **argument**. Readers can debate its tone: is it consolation for a life narrowed by its time, or a sincere celebration of ordinary goodness? A strong essay can hold both readings at once.
-
+`
+    },
+    {
+      id: 'englitlo5-middlemarch-2',
+      type: 'text' as const,
+      content: `
 ## *Anna Karenina*: An Ending That Belongs to Someone Else
 
 Anna dies at the end of Part 7. Part 8 continues for many chapters and closes with Levin, alone, reflecting on the faith he has found:

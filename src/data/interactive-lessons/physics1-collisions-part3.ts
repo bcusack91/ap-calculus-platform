@@ -194,7 +194,7 @@ A 4 kg ball at +5 m/s hits a 2 kg ball at rest. After collision, the 4 kg ball m
       id: 'co3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Inelastic Collisions** ✅
+**Part Check: Inelastic Collisions** ✅
       `,
       exercise: {
         questions: [

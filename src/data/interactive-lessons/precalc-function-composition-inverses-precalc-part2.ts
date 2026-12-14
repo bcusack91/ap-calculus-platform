@@ -183,7 +183,7 @@ $f^{-1}(x) = \\sqrt{x}$ (the principal square root)
       id: 'p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

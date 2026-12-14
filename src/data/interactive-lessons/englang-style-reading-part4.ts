@@ -60,6 +60,28 @@ A detail can do the work of a claim without stating it. A writer who says "the c
 `
     },
     {
+      id: 'englangs4-situation-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Given the situation table, London's decision to document destitution "at the center of the British Empire" most likely aims to`,
+            options: [
+              `show that the Empire's distant colonies were governed better than its capital`,
+              `establish London's authority as a trained economist of the imperial system`,
+              `deny comfortable readers the belief that such poverty exists only far away`,
+              `suggest that the East End poor had chosen their condition by their conduct`
+            ],
+            correctAnswer: 2,
+            explanation: `His audience is comfortable readers who "rarely saw such poverty"; finding it in the capital of the richest power removes the excuse that destitution belongs to remote places. Nothing in the table presents London as an economist; his authority comes from living among the poor.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs4-passage1',
       type: 'text' as const,
       content: `
@@ -80,7 +102,12 @@ A local guide, a worker London calls "the sweated one," offers to show him "one 
 > — Jack London, *The People of the Abyss* (1903), Chapter VI
 
 (Gustave Doré was a French artist famous for nightmarish engravings, including illustrations of Dante's *Inferno* and of London's slums.)
-
+`
+    },
+    {
+      id: 'englangs4-passage1-2',
+      type: 'text' as const,
+      content: `
 ### How the Detail Works
 
 | Choice | Example | Effect |
@@ -153,7 +180,12 @@ Later London walks along Mile End Road with two homeless men he calls the Carter
 > *From the slimy, spittle-drenched, sidewalk, they were picking up bits of orange peel, apple skin, and grape stems, and, they were eating them. The pits of greengage plums they cracked between their teeth for the kernels inside. They picked up stray bits of bread the size of peas, apple cores so black and dirty one would not take them to be apple cores, and these things these two men took into their mouths, and chewed them, and swallowed them; and this, between six and seven o'clock in the evening of August 20, year of our Lord 1902, in the heart of the greatest, wealthiest, and most powerful empire the world has ever seen.*
 >
 > — Jack London, *The People of the Abyss* (1903), Chapter VIII
-
+`
+    },
+    {
+      id: 'englangs4-passage2-2',
+      type: 'text' as const,
+      content: `
 ### Close Reading
 
 **Delayed recognition.** London first misreads the scene ("I thought it was cigar and cigarette stumps"), so the reader discovers the truth when he does. The italics mark the moment of recognition.

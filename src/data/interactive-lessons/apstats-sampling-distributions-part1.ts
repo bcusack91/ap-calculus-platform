@@ -1,8 +1,11 @@
+import { cltFig } from './stats-figures'
+
 export const apStatsSamplingDistPart1Data = {
   topicSlug: 'sampling-distributions-apstats',
   sections: [
     {
       id: 'apstats-samplingdistributions-p1-intro',
+      figure: cltFig,
       type: 'text' as const,
       content: `# 🎯 The Central Limit Theorem
 

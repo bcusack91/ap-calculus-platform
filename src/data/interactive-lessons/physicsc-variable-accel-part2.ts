@@ -25,7 +25,7 @@ $$v(t) = v(t_0) + \\int_{t_0}^t a(t')\\,dt'$$
     {
       id: 'varaccel2-mcq1',
       type: 'mcq' as const,
-      question: 'A particle has $a(t) = 6 - 4t$ $m/s^{2}$ and $v(0) = 2$ m/s. At what time does the particle reach maximum velocity?',
+      question: 'A particle has $a(t) = 6 - 4t$ $\\text{m/s}^{2}$ and $v(0) = 2$ m/s. At what time does the particle reach maximum velocity?',
       options: ['$t = 1.5$ s', '$t = 3$ s', '$t = 0.5$ s', '$t = 2$ s'],
       correctAnswer: 0,
       explanation: 'Maximum $v$ occurs when $a(t) = 0$: $6 - 4t = 0 \\implies t = 1.5$ s. Since $a$ goes from positive to negative, $v$ has a maximum here.'
@@ -64,7 +64,7 @@ As $t \\to \\infty$: $v \\to 9$ m/s (terminal velocity).`
     {
       id: 'varaccel2-mcq2',
       type: 'mcq' as const,
-      question: 'An object starts with $v(0) = -10$ m/s and has $a(t) = 4$ $m/s^{2}$ (constant). When does it first stop?',
+      question: 'An object starts with $v(0) = -10$ m/s and has $a(t) = 4$ $\\text{m/s}^{2}$ (constant). When does it first stop?',
       options: ['$t = 2.5$ s', '$t = 5$ s', '$t = 10$ s', '$t = 0.4$ s'],
       correctAnswer: 0,
       explanation: '$v(t) = -10 + 4t = 0 \\implies t = 10/4 = 2.5$ s.'
@@ -81,8 +81,8 @@ $$\\Delta v = \\int_{t_1}^{t_2} a\\,dt = \\text{area under } a\\text{-}t \\text{
 ### Example: Piecewise Linear Acceleration
 
 Suppose the $a$-$t$ graph shows:
-- $a = 4$ $m/s^{2}$ for $0 \\le t \\le 3$
-- $a = -2$ $m/s^{2}$ for $3 < t \\le 9$
+- $a = 4$ $\\text{m/s}^{2}$ for $0 \\le t \\le 3$
+- $a = -2$ $\\text{m/s}^{2}$ for $3 < t \\le 9$
 
 With $v(0) = 0$:
 

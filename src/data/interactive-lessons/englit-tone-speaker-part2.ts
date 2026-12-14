@@ -51,6 +51,28 @@ Because the question asks about the speaker or narrator, the answer must be an a
 `
     },
     {
+      id: 'englitto2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A narrator describes a family quarrel in calm, precise, almost scientific language, while readers finish the passage feeling shaken. Which statement best describes this situation?`,
+            options: [
+              `The tone is clinical, while the mood created is distressing.`,
+              `The tone is distressing, because readers are left shaken.`,
+              `The mood is clinical, since the narrator never shows emotion.`,
+              `The tone and mood are the same, since both come from the quarrel.`
+            ],
+            correctAnswer: 0,
+            explanation: `Tone belongs to the narrator's attitude, here cool and exact; mood is what the reader feels. Reading the reader's distress back into the narrator, or calling the narrator's detachment the mood, confuses the two terms.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitto2-families',
       type: 'text' as const,
       content: `
@@ -92,24 +114,13 @@ The second word should qualify the first, not repeat it. *Sad and sorrowful* nam
 `
     },
     {
-      id: 'englitto2-quiz1',
+      id: 'englitto2-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: `A narrator describes a family quarrel in calm, precise, almost scientific language, while readers finish the passage feeling shaken. Which statement best describes this situation?`,
-            options: [
-              `The tone is clinical, while the mood created is distressing.`,
-              `The tone is distressing, because readers are left shaken.`,
-              `The mood is clinical, since the narrator never shows emotion.`,
-              `The tone and mood are the same, since both come from the quarrel.`
-            ],
-            correctAnswer: 0,
-            explanation: `Tone belongs to the narrator's attitude, here cool and exact; mood is what the reader feels. Reading the reader's distress back into the narrator, or calling the narrator's detachment the mood, confuses the two terms.`
-          },
           {
             question: `A speaker remembers a childhood home with fondness and regret, and concludes that she can never return to it. Her attitude is best described as`,
             options: [
@@ -159,6 +170,28 @@ Two further tools are worth naming because they produce tone by holding back:
 `
     },
     {
+      id: 'englitto2-sources-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A narrator describes a mayor's long speech only by noting that he checked his watch eleven times. The narrator's attitude toward the mayor arises chiefly from`,
+            options: [
+              `syntax, since broken and hurried sentences reveal the narrator's impatience`,
+              `selection of detail, which passes judgment without any evaluative word`,
+              `imagery, since a vivid sensory picture of the watch creates disgust`,
+              `understatement, since the narrator presents a disaster as a small matter`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson's example of the rich man's twelve carriages shows that choosing one detail and leaving out the rest can create attitude with no evaluative word, which is what the eleven glances at the watch do. Nothing in the description is broken or hurried, so syntax is not the source.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitto2-housman',
       type: 'text' as const,
       content: `
@@ -204,7 +237,12 @@ The speaker, a townsman, addresses a young runner who has died and is being carr
 > — A. E. Housman, "To an Athlete Dying Young," *A Shropshire Lad*, 1896
 
 **Glossary:** *chaired* = carried aloft in triumph; *betimes* = early; *laurel* = the victor's wreath; *rout* = crowd; *lintel* = the beam over a doorway.
-
+`
+    },
+    {
+      id: 'englitto2-housman-2',
+      type: 'text' as const,
+      content: `
 ### Tracing the Tone, Source by Source
 
 | Source | Evidence | What it contributes |

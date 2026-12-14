@@ -18,10 +18,30 @@ export const govMediaTechnologyPart3Data = {
 | Partisan media exposure patterns (Stroud 2011 Niche News + Levendusky 2013) |
 | Social media usage demographics (Pew Research 2024 + age/race/ed/income) |
 | Trust in media decline (Gallup 1972-2024; ~30% trust from ~70%; partisan gap massive) |
-| Specific case studies (Rogan + Carlson + Maddow + Limbaugh + Hannity + Colbert) |
+| Specific case studies of ideologically oriented programming (talk radio, cable hosts, podcasts, satire) |
 
-> 🔑 Key idea: PATTERNS + EXAMPLES of modern media + technology politics — CABLE NEWS POLARIZATION (Fox News 1996 ~2.4M primetime heavily R + MSNBC 1996 ~1.2M heavily D + CNN 1980 ~700K declining centrist) creates PARALLEL POLITICAL UNIVERSES; FILTER BUBBLES (Eli Pariser 2011 The Filter Bubble — algorithmic personalization isolates users in customized information environments) + ECHO CHAMBERS (Cass Sunstein 2001 Republic.com + 2017 #Republic — selective exposure to ideologically congruent information amplifies polarization); PARTISAN MEDIA EXPOSURE PATTERNS (Natalie Stroud 2011 Niche News — partisan selective exposure increases participation BUT polarization; Matthew Levendusky 2013 How Partisan Media Polarize America — partisan media accelerates affective polarization); SOCIAL MEDIA USAGE DEMOGRAPHICS (Pew Research 2024 — Facebook ~70% adults; YouTube ~83%; Instagram ~47%; TikTok ~33%; X ~22%; LinkedIn ~30%; AGE GAPS — TikTok 18-29 ~62% vs 50+ ~14%; YouTube universal; Facebook age-stable but younger declining; INCOME/EDUCATION patterns; RACIAL patterns); TRUST IN MEDIA DECLINE (Gallup tracking 1972-2024 ~30% trust mainstream media down from ~70% 1970s with MASSIVE PARTISAN GAP — Democrats ~54% Republicans ~12% in 2024); SPECIFIC CASE STUDIES (JOE ROGAN #1 podcast + Trump 3-hour Oct 25 2024 ~40M+ views + Spotify deal renewed 2024 (reported up to \\$250M); TUCKER CARLSON ~3.5M Fox primetime + fired April 24 2023 after Dominion + moved to X then Tucker Carlson Network + Putin interview Feb 2024; RACHEL MADDOW MSNBC ~3M Trump-era peak, lower since; RUSH LIMBAUGH d. Feb 2021 talk radio pioneer ~15M weekly; SEAN HANNITY Fox + close to Trump; STEPHEN COLBERT The Late Show + previous Daily Show/Colbert Report Comedy Central).
+> 🔑 Key idea: This part shows the patterns that more media choice has produced. Cable news split into outlets with distinct audiences (Fox News on the right, MSNBC on the left, CNN nearer the center), so partisans can live in parallel information worlds. FILTER BUBBLES (Pariser, 2011) arise when algorithmic personalization isolates users in customized information environments; ECHO CHAMBERS (Sunstein) arise when people choose agreeable sources themselves. Research by Stroud and Levendusky links partisan media to higher participation but also to stronger dislike of the other party. Social media use differs sharply by age (Pew, 2024): young adults lean on Instagram, TikTok and Snapchat, while older adults favor Facebook. Trust in the mass media fell from about 72% in 1976 to about 31% in 2024 (Gallup), with a wide gap between Democrats and Republicans. Short case studies show ideologically oriented programming at work.
       `
+    },
+    {
+      id: 'govmedia3-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: filter bubbles and echo chambers**`,
+      exercise: {
+        questions: [
+          {
+            question: "Without the user choosing it, an app's algorithm personalizes a news feed so the user sees mostly content that matches what they already engage with. Which concept from the overview describes this?",
+            options: [
+                "An echo chamber",
+                "Media agenda-setting",
+                "Horse-race coverage",
+                "A filter bubble"
+            ],
+            correctAnswer: 3,
+            explanation: "The overview defines FILTER BUBBLES (Pariser 2011) as algorithmic personalization that isolates users in customized information environments. An echo chamber (Sunstein) stresses people's own selective exposure to agreeable information, agenda-setting is media shaping which issues seem important, and horse-race coverage treats elections as poll contests."
+          }
+        ]
+      }
     },
     {
       id: 'govmedia3-content',
@@ -31,12 +51,12 @@ export const govMediaTechnologyPart3Data = {
 
 | Network | Founded | Audience (2024) | Lean |
 |---|---|---|---|
-| **CNN** | 1980 (Ted Turner) | ~700K primetime 2024 (down from peak) | Centrist (declining) |
-| **Fox News** | 1996 (Murdoch + Roger Ailes) | ~2.4M primetime 2024 (#1 cable) | Right (Hannity + Carlson era + Watters + Bartiromo + Pirro + Ingraham) |
-| **MSNBC** | 1996 (NBC + Microsoft) | ~1.2M primetime (2024) | Left (Maddow + Reid + Wallace + O'Donnell + Velshi) |
-| **NewsNation** | 2020 | ~150K primetime | Centrist |
-| **Newsmax** | 2014 | ~250K | Right (post-Trump fraud claims) |
-| **OAN** | 2013 | ~50K | Far right (post-Trump fraud claims) |
+| **CNN** | 1980 (Ted Turner) | ~700K primetime 2024 (down from peak) | Center |
+| **Fox News** | 1996 (Murdoch + Roger Ailes) | ~2.4M primetime 2024 (#1 cable) | Right-leaning opinion lineup |
+| **MSNBC** | 1996 (NBC + Microsoft) | ~1.2M primetime (2024) | Left-leaning opinion lineup |
+| **NewsNation** | 2020 | ~150K primetime | Center |
+| **Newsmax** | 2014 | ~250K | Right |
+| **OAN** | 2013 | ~50K | Right |
 
 **PARALLEL POLITICAL UNIVERSES** — Fox + MSNBC viewers see different stories + framings + facts; **Pew 2014** found <8% of regular Fox or MSNBC viewers regularly watch the other; **Stroud 2011** documented partisan selective exposure; **Levendusky 2013** showed partisan media accelerates AFFECTIVE POLARIZATION.
 
@@ -58,7 +78,52 @@ export const govMediaTechnologyPart3Data = {
 | **Bakshy + Messing + Adamic 2015** | Facebook study; user choice + algorithm both contribute to filter bubbles; users self-select more than algorithm |
 | **Boxell + Gentzkow + Shapiro 2017** | Polarization GREATEST among demographics LEAST LIKELY to use internet (older Americans); challenges pure filter bubble thesis |
 | **Allcott + Gentzkow 2017** | "Social Media and Fake News in the 2016 Election"; Pro-Trump fake news shared 30M times + Pro-Hillary 8M; but most exposure on Facebook + likely small effect on outcome |
-
+      `
+    },
+    {
+      id: 'govmedia3-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Programming aimed at audiences with a particular political leaning, which the CED says affects democratic debate (EK 5.13.A.3.ii): ideologically ___ programming.",
+            answer: 'oriented',
+            acceptableAnswers: ['oriented', 'Oriented', 'ideologically oriented'],
+            hint: 'Prime-time cable opinion shows and many podcasts are examples.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govmedia3-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each example to the CED factor that affects democratic debate (EK 5.13.A.3).**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Prime-time cable opinion shows aimed at partisan audiences: ___",
+            options: ['Ideologically oriented programming', 'Technologies that reinforce existing beliefs', 'Uncertainty over the credibility of news sources', 'Increased media choices', 'Agenda setting']
+          },
+          {
+            label: "Social media feeds that keep showing users posts like the ones they already liked: ___",
+            options: ['Ideologically oriented programming', 'Technologies that reinforce existing beliefs', 'Uncertainty over the credibility of news sources', 'Increased media choices', 'Agenda setting']
+          },
+          {
+            label: "Viral fake stories and doctored videos that leave readers unsure what is true: ___",
+            options: ['Ideologically oriented programming', 'Technologies that reinforce existing beliefs', 'Uncertainty over the credibility of news sources', 'Increased media choices', 'Agenda setting']
+          }
+        ],
+        correctAnswers: ['Ideologically oriented programming', 'Technologies that reinforce existing beliefs', 'Uncertainty over the credibility of news sources'],
+        hint1: 'EK 5.13.A.3.ii — programming built for one ideological audience.',
+        hint2: 'EK 5.13.A.3.iii — consumer-driven outlets and algorithms that reinforce beliefs.',
+        hint3: 'EK 5.13.A.3.iv — doubt about which sources and information can be trusted.'
+      }
+    },
+    {
+      id: 'govmedia3-content-2',
+      type: 'text' as const,
+      content: `
 ## Partisan Media Exposure Patterns
 
 | Study | Finding |
@@ -95,49 +160,44 @@ export const govMediaTechnologyPart3Data = {
 | **2016** | ~32% | ~51% | ~30% | ~14% |
 | **2024** | ~31% | ~54% | ~27% | ~12% |
 
-**MASSIVE PARTISAN GAP** — Democrats ~54% trust + Republicans ~12% trust 2024; **REPUBLICAN TRUST COLLAPSE** since Trump era (~14% in 2016 + ~12% in 2024); led to ALTERNATIVE MEDIA explosion + DECLINING SHARED FACTS.
+**PARTISAN GAP**: in 2024 about 54% of Democrats but only about 12% of Republicans trusted the mass media. Republican trust fell sharply after 2015 (32% in 2015, 14% in 2016). Low trust feeds demand for alternative outlets and leaves fewer facts that both sides accept.
+      `
+    },
+    {
+      id: 'govmedia3-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Type of online news site accused of slanting coverage toward one party, a focus of debates over media bias (EK 5.13.A.2): ___ news sites.",
+            answer: 'partisan',
+            acceptableAnswers: ['partisan', 'Partisan', 'partisan news'],
+            hint: 'Debates over bias and ownership grew as ideologically diverse audiences demanded more outlets.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govmedia3-content-3',
+      type: 'text' as const,
+      content: `
+## Specific Case Studies: Ideologically Oriented Programming
 
-## Specific Case Studies
-
-### Joe Rogan
-- **Joe Rogan Experience** founded 2009; #1 podcast
-- **Spotify ~\\$200M deal** 2020 (reported) + renewed up to \\$250M 2024
-- Notable interviews — Elon Musk + Bernie Sanders + Trump (3-hour Oct 25 2024 ~40M+ views) + Vance + RFK Jr.
-- Endorsed Trump Nov 4 2024 (day before election)
-- Center of MANOSPHERE / podcast politics
-
-### Tucker Carlson
-- **Fox News primetime** ~3.5M peak; fired April 24 2023 (post-Dominion settlement)
-- Moved to X (Twitter) + later Tucker Carlson Network
-- Putin interview Feb 2024 + dismissed by mainstream as propaganda
-- Continues podcast circuit + RFK Jr. campaign appearance
-
-### Rachel Maddow
-- MSNBC primetime ~3M Trump-era peak; ~1.2M in 2024
-- Reduced to weekly show 2022 + Ultra podcast
-- Liberal anchor MSNBC
-
-### Rush Limbaugh
-- TALK RADIO pioneer 1988-2021; ~15M weekly listeners peak
-- DIED Feb 17 2021; talk radio fragmentation since
-- Replaced by Clay Travis + Buck Sexton + others
-
-### Sean Hannity
-- Fox News primetime ~2.4M (2024); close to Trump (advised + appeared at rallies)
-- Talk radio show + TV show
-
-### Stephen Colbert
-- The Late Show CBS since 2015
-- Previous Daily Show + Colbert Report Comedy Central
-- Liberal late-night satire
-
-### Other Notable
-- **Don Lemon** — fired CNN April 2023 (same day as Carlson Fox firing)
-- **Megyn Kelly** — Fox → NBC → SiriusXM podcast
-- **Katie Couric** — pioneer female anchor; Today + CBS Evening News + Yahoo
-- **Anderson Cooper** — CNN longest-tenured prime anchor
-
-> 🔑 Key takeaway: PATTERNS + EXAMPLES of modern media + technology politics — CABLE NEWS POLARIZATION (Fox 1996 ~2.4M primetime heavily R + MSNBC 1996 ~1.2M heavily D + CNN 1980 ~700K declining + NewsNation 2020 + Newsmax 2014 + OAN 2013) creates PARALLEL POLITICAL UNIVERSES; <8% Fox or MSNBC viewers regularly watch other (Pew 2014); FILTER BUBBLES (Pariser 2011 algorithmic personalization isolates users) + ECHO CHAMBERS (Sunstein 2001 Republic.com + 2017 #Republic; group polarization Stoner 1961 + Myers + Lamm 1976); modern research (Bakshy + Messing + Adamic 2015 Facebook user choice + algorithm both; Boxell + Gentzkow + Shapiro 2017 polarization greatest among LEAST internet users challenging filter bubble thesis; Allcott + Gentzkow 2017 fake news in 2016 election); PARTISAN MEDIA EXPOSURE (Stroud 2011 Niche News + Levendusky 2013 How Partisan Media Polarize America + Iyengar + Hahn 2009 Red Media Blue Media + Sides/Tausanovitch/Vavreck 2022 Bitter End); SOCIAL MEDIA USAGE Pew 2024 (YouTube ~83% all + ~93% young + ~70% old; Facebook ~68% age-stable; Instagram ~47% all + ~78% young + ~25% old; TikTok ~33% all + ~62% young + ~14% old; X ~22% + ~42% young + ~10% old; LinkedIn ~30%; education/income/race/gender patterns); TRUST IN MEDIA Gallup 1976 ~72% → 2024 ~31% with MASSIVE PARTISAN GAP (D ~54% + R ~12%); REPUBLICAN TRUST COLLAPSE since Trump era (~14% 2016 → ~12% 2024) led to ALTERNATIVE MEDIA explosion + declining shared facts; CASE STUDIES (Rogan #1 podcast + Spotify up to \\$250M 2024 + Trump 3-hour Oct 25 2024 ~40M+ views + endorsed Trump Nov 4; Carlson ~3.5M Fox + fired April 24 2023 + Tucker Carlson Network + Putin Feb 2024; Maddow MSNBC ~3M peak → lower since; Limbaugh d. Feb 17 2021 + 15M weekly peak; Hannity Fox close to Trump; Colbert Late Show CBS since 2015 + Daily Show/Colbert Report Comedy Central; Lemon fired April 2023; Kelly + Couric + Cooper).
+| Example | What it shows |
+|---|---|
+| **Rush Limbaugh** (national talk radio, 1988-2021) | After the Fairness Doctrine ended in 1987, conservative talk radio built a national audience (about 15 million weekly listeners at its peak) |
+| **Prime-time cable hosts** (e.g., Sean Hannity on Fox News, Rachel Maddow on MSNBC) | Opinion shows aimed at one side's audience draw cable news's largest ratings |
+| **The Joe Rogan Experience** (2009-) | Long-form podcasts reach audiences who skip traditional news; in 2024 candidates of both parties gave long podcast interviews (Trump and Vance on Rogan's show; Harris on Call Her Daddy) |
+| **Tucker Carlson** | After leaving Fox News in 2023 he moved to X and his own subscription network, showing how hosts can now bypass traditional outlets |
+| **Stephen Colbert** (The Colbert Report, The Late Show) | Political satire and late-night comedy are a news source for many younger viewers |
+      `
+    },
+    {
+      id: 'govmedia3-content-4',
+      type: 'text' as const,
+      content: `
+> 🔑 Key takeaway: More choice has fragmented the audience. Cable, talk radio, podcasts and personalized feeds let people pick sources that match their views, through their own selective exposure (echo chambers) and through algorithms (filter bubbles). Research suggests the effect is real but limited: users' own choices matter more than algorithms, and polarization has grown fastest among older Americans, who use the internet least. Partisan media raise participation and also deepen dislike of the other side. Trust in the mass media has fallen to about 31% (Gallup, 2024), with Republicans far less trusting than Democrats, which feeds demand for alternative outlets and leaves fewer shared facts. These are the CED's factors that affect democratic debate: increased choices, ideologically oriented programming, belief-reinforcing technology and uncertain credibility (EK 5.13.A.3).
       `
     },
     {
@@ -161,7 +221,7 @@ export const govMediaTechnologyPart3Data = {
       }
     },
     {
-      id: 'govmedia3-input',
+      id: 'govmedia3-input-3',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
@@ -170,46 +230,9 @@ export const govMediaTechnologyPart3Data = {
             prompt: "GALLUP TRUST in MASS MEDIA among REPUBLICANS in 2024 (approximate percentage):",
             answer: "12",
             acceptableAnswers: ["12", "12%", "~12%", "~12", "10-15", "10-15%"],
-            hint: "~12% — REPUBLICAN TRUST in mass media 2024 (Gallup tracking); compared to ~54% Democrats + ~27% Independents 2024 + ~31% all adults; MASSIVE PARTISAN GAP — Republicans MUCH lower than Democrats; REPUBLICAN TRUST COLLAPSE since the Trump era — 32% (2015) → 14% (2016) → 12% (2024); led to ALTERNATIVE MEDIA explosion (Fox News + Newsmax + OAN + podcasts + alternative sites) + declining shared facts; DEMOCRATIC TRUST higher but volatile (2016 ~51% → 68-76% 2017-22 → 2024 ~54%); central data point for understanding modern media-politics relationship + polarization + alternative media + Republican distrust of mainstream media; informed Trump's 'fake news' rhetoric + media bashing as political strategy."
-          },
-          {
-            prompt: "Programming aimed at audiences with a particular political leaning, which the CED says affects democratic debate (EK 5.13.A.3.ii): ideologically ___ programming.",
-            answer: 'oriented',
-            acceptableAnswers: ['oriented', 'Oriented', 'ideologically oriented'],
-            hint: 'Prime-time cable opinion shows and many podcasts are examples.'
-          },
-          {
-            prompt: "Type of online news site accused of slanting coverage toward one party, a focus of debates over media bias (EK 5.13.A.2): ___ news sites.",
-            answer: 'partisan',
-            acceptableAnswers: ['partisan', 'Partisan', 'partisan news'],
-            hint: 'Debates over bias and ownership grew as ideologically diverse audiences demanded more outlets.'
+            hint: "About 12%. In Gallup's 2024 survey, 12% of Republicans, 27% of independents and 54% of Democrats trusted the mass media a great deal or a fair amount (31% of all adults). Republican trust had been 32% in 2015, one of the steepest partisan shifts in the series."
           }
         ]
-      }
-    },
-    {
-      id: 'govmedia3-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each example to the CED factor that affects democratic debate (EK 5.13.A.3).**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "Prime-time cable opinion shows aimed at partisan audiences: ___",
-            options: ['Ideologically oriented programming', 'Technologies that reinforce existing beliefs', 'Uncertainty over the credibility of news sources', 'Increased media choices', 'Agenda setting']
-          },
-          {
-            label: "Social media feeds that keep showing users posts like the ones they already liked: ___",
-            options: ['Ideologically oriented programming', 'Technologies that reinforce existing beliefs', 'Uncertainty over the credibility of news sources', 'Increased media choices', 'Agenda setting']
-          },
-          {
-            label: "Viral fake stories and doctored videos that leave readers unsure what is true: ___",
-            options: ['Ideologically oriented programming', 'Technologies that reinforce existing beliefs', 'Uncertainty over the credibility of news sources', 'Increased media choices', 'Agenda setting']
-          }
-        ],
-        correctAnswers: ['Ideologically oriented programming', 'Technologies that reinforce existing beliefs', 'Uncertainty over the credibility of news sources'],
-        hint1: 'EK 5.13.A.3.ii — programming built for one ideological audience.',
-        hint2: 'EK 5.13.A.3.iii — consumer-driven outlets and algorithms that reinforce beliefs.',
-        hint3: 'EK 5.13.A.3.iv — doubt about which sources and information can be trusted.'
       }
     },
     {
@@ -227,7 +250,7 @@ export const govMediaTechnologyPart3Data = {
               "It cites the Gallup trend numbers but never explains causes, links to affective polarization, or consequences for democratic debate.",
             ],
             correctAnswer: 0,
-            explanation: 'REPUBLICAN MEDIA TRUST COLLAPSE (Gallup) — 32% (2015) → 14% (2016, Trump\'s emergence) → 12% (2024); Democrats higher but volatile (51% in 2016, 76% in 2018, 54% in 2024); MASSIVE PARTISAN GAP defines modern media-politics. CAUSES — (1) RISE conservative alternative media (Fox 1996 Murdoch/Ailes #1 ~2.4M 2024; talk radio Limbaugh d. Feb 2021 ~15M peak + Hannity + Levin + Beck + ~1,500 stations; websites Drudge 1995 + Breitbart 2007 + Daily Wire 2015; Substack; Truth Social 2022; X Musk Oct 2022 \\$44B + endorsed Trump July 2024 + America PAC (about \\$240M from Musk); Newsmax 2014 + OAN 2013); (2) Trump media-bashing ("fake news" + "enemies of the people" + ~2,000+ tweets; 2024 rejected 60 Minutes for Rogan 3-hour Oct 25 ~40M+); (3) AFFECTIVE POLARIZATION (Iyengar + Sood + Lelkes 2012 + Mason 2018 mega-identity; out-party thermometers 50° 1980 → 20° 2024); (4) Stroud 2011 + Levendusky 2013 partisan media accelerates polarization; (5) partisan gatekeeping (Limbaugh + Carlson + Kirk + Shapiro + Rogan + Bannon + Carlson Network + Federalist + Daily Wire); (6) mainstream missteps (Hunter Biden laptop + COVID lab leak + Trump indictment coverage). CONSEQUENCES — declining shared facts; challenges deliberative democracy (Habermas + Sunstein); election acceptance erosion (Stop the Steal + Dominion Fox \\$787.5M April 2023 + Jan 6); political violence (Trump July 13 + Sept 15 2024 + Pelosi 2022 + Whitmer 2020 + Scalise 2017); foreign interference (Russia 2016 IRA Mueller 2019 + 2024 Russia/China/Iran). REFORM — Section 230 (EARN IT/PACT/KOSA) + EU DSA 2022 + Moody/Paxton 2024 + algorithmic transparency + nonprofit news ~440+ + media literacy.'
+            explanation: 'The strongest response explains causes, links them to polarization and states the democratic consequence. Gallup found Republican trust fell from 32% (2015) to 12% (2024). Likely causes include repeated attacks on the press by political leaders, conservative alternatives (Fox News, talk radio, podcasts, newer platforms) and selective exposure that confirms distrust. Partisan media deepen affective polarization (dislike of the other party), and when the two sides trust different sources they share fewer facts, which weakens deliberation and acceptance of results. The other responses fail: newspaper prices do not explain the trend, polarization pushed partisans toward different outlets, Republican trust fell rather than rose, and citing numbers without causes or consequences does not analyze.'
           }
         ]
       }

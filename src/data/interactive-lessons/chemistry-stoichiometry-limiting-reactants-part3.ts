@@ -1,3 +1,5 @@
+import { limitingReactantParticlesFig } from './chem-figures'
+
 export const chemStoichiometryLimitingReactantsPart3Data = {
   topicSlug: 'stoichiometry-limiting-reactants',
   sections: [
@@ -54,6 +56,7 @@ If you have **10 slices of bread** and **7 slices of cheese**:
     },
     {
       id: 'sl3-method',
+      figure: limitingReactantParticlesFig,
       type: 'text' as const,
       content: `
 ## ⚖️ Finding the Limiting Reactant
@@ -225,7 +228,7 @@ You start with **2.0 mol $N_{2}$** and **5.0 mol $H_{2}$**.
       id: 'sl3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Limiting Reactant** ✅
+**Part Check: Limiting Reactant** ✅
       `,
       exercise: {
         questions: [

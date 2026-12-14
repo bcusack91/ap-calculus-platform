@@ -267,7 +267,7 @@ Then combine the two inner angles. The whole expression collapses to one term yo
       id: 'p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

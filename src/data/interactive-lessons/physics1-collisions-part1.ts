@@ -190,7 +190,7 @@ A 2 kg ball at +6 m/s hits a 2 kg ball at rest. After collision: Ball 1 stops, B
       id: 'co1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Elastic Collisions** ✅
+**Part Check: Elastic Collisions** ✅
       `,
       exercise: {
         questions: [

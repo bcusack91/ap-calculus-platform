@@ -196,7 +196,7 @@ If $f$ has $x$-intercepts $-4$ and $8$ and a graph of the same shape has $x$-int
       id: 'p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

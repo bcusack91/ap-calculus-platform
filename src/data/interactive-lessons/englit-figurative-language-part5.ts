@@ -42,6 +42,28 @@ export const englitFigurativeLanguagePart5Data = {
 `
     },
     {
+      id: 'englitfi5-prose-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In a novel, a banker's daughter thinks of a stranger's coat as "cheap as a cut-rate loan." The lesson's first question for prose suggests that this simile chiefly reveals`,
+            options: [
+              `the daughter's way of seeing, shaped by her family's world of money`,
+              `the narrator's settled judgment of the stranger's character and worth`,
+              `a pattern that cannot mean anything until it recurs later in the book`,
+              `the author's own opinion of the social class to which the stranger belongs`
+            ],
+            correctAnswer: 0,
+            explanation: `The first question asks whose comparison it is, and a vehicle drawn from lending is one a banker's daughter would think of, so it reveals her perspective. Treating it as the narrator's or the author's verdict ignores that a figure in prose may belong to a character.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitfi5-chopin',
       type: 'text' as const,
       content: `
@@ -127,7 +149,12 @@ Early in the novel, as Edna begins to stir, the narrator pauses over the sea:
 > — *The Awakening*, Chapter VI
 
 The sea is **personified**: it has a voice, it whispers and clamors, and it "invites." The verbs are those of a lover or tempter ("seductive"), and the invitation is to solitude and inward thought. In the final chapter, when Edna returns alone to the beach, the sentence comes back almost word for word: "The voice of the sea is seductive, never ceasing, whispering, clamoring, murmuring, inviting the soul to wander in abysses of solitude." The repetition turns a description into a pattern, and the second time the invitation into the "abysses of solitude" sounds far more dangerous.
-
+`
+    },
+    {
+      id: 'englitfi5-sea-birds-2',
+      type: 'text' as const,
+      content: `
 ### The Bird That Would Soar
 
 The pianist Mademoiselle Reisz, an independent artist, feels Edna's shoulder blades "to see if my wings were strong" and tells her:
@@ -191,7 +218,12 @@ Edith Wharton's *The House of Mirth* (1905) follows Lily Bart, a beautiful, unma
 > — Edith Wharton, *The House of Mirth*, 1905, Book I, Chapter I
 
 **A comparison the character revises.** Selden thinks of Lily as a manufactured object ("cost a great deal to make") and then as pottery: a "fine glaze" over "vulgar clay." But he tests his own figure and rejects it, because a coarse clay "will not take a high finish." His revised version is sadder: fine material "fashioned" into "a futile shape." The figure tells us about Selden (a connoisseur who appraises her like a collector) and about Lily (perhaps fine underneath, but shaped by her world for no good use).
-
+`
+    },
+    {
+      id: 'englitfi5-wharton-2',
+      type: 'text' as const,
+      content: `
 ### The Pattern Across the Novel
 
 | Comparison | Where | What it suggests |

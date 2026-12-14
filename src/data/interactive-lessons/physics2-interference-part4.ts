@@ -123,7 +123,7 @@ White light containing wavelengths from 400 nm (violet) to 700 nm (red) falls on
       id: 'id4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Diffraction Gratings** ✅
+**Part Check: Diffraction Gratings** ✅
       `,
       exercise: {
         questions: [

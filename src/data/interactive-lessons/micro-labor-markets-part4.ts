@@ -88,20 +88,20 @@ Use the packaging-plant tables above.
 
 Many AP-style problems give linear schedules. In a city's market for warehouse workers:
 
-- Labor demand: **L_d = 900 − 25W**
-- Labor supply: **L_s = 50W − 300**
+- Labor demand: **$L_d$ = 900 − 25W**
+- Labor supply: **$L_s$ = 50W − 300**
 
 (W in dollars per hour, L in workers.)
 
 ### Solve
-Set L_d = L_s: 900 − 25W = 50W − 300, so 1,200 = 75W and **W = \\$16**. Then L = 900 − 25(16) = **500** workers.
+Set $L_d$ = $L_s$: 900 − 25W = 50W − 300, so 1,200 = 75W and **W = \\$16**. Then L = 900 − 25(16) = **500** workers.
 
 Check with supply: 50(16) − 300 = 500 ✓.
 
 **Wage income** (the total paid to workers) is W × L = \\$16 × 500 = **\\$8,000** an hour.
 
 ### A Demand Shift
-New scanning equipment makes each warehouse worker more productive, so MRP rises. Labor demand becomes **L_d = 1,050 − 25W**.
+New scanning equipment makes each warehouse worker more productive, so MRP rises. Labor demand becomes **$L_d$ = 1,050 − 25W**.
 
 1,050 − 25W = 50W − 300, so 1,350 = 75W and **W = \\$18**. L = 1,050 − 25(18) = **600**.
 
@@ -123,7 +123,7 @@ A rightward demand shift raises both the wage and employment, as the graph predi
       exercise: {
         questions: [
           {
-            question: 'In a competitive labor market, L_d = 1,200 − 30W and L_s = 20W + 200. What are the equilibrium wage and employment?',
+            question: 'In a competitive labor market, $L_d$ = 1,200 − 30W and $L_s$ = 20W + 200. What are the equilibrium wage and employment?',
             options: [
               '\\$20 and 600 workers',
               '\\$25 and 450 workers',
@@ -169,8 +169,8 @@ Employment is set by the **short side** of the market: firms hire only 400 at \\
 
 ### With the Equations (Warehouse Workers)
 A minimum wage of **\\$18** is above the \\$16 equilibrium.
-- Employment: L_d = 900 − 25(18) = **450** (down 50).
-- Labor supplied: L_s = 50(18) − 300 = **600**.
+- Employment: $L_d$ = 900 − 25(18) = **450** (down 50).
+- Labor supplied: $L_s$ = 50(18) − 300 = **600**.
 - Surplus of labor: 600 − 450 = **150**.
 - Wage income: \\$18 × 450 = **\\$8,100**, up from \\$8,000.
 - Deadweight loss: the 50 lost jobs form a triangle between demand and supply. At L = 450, demand's wage is \\$18 and supply's wage is (450 + 300) ÷ 50 = \\$15, so DWL = ½ × 50 × (\\$18 − \\$15) = **\\$75** an hour.
@@ -192,7 +192,7 @@ Wage income is W × L, just like total revenue is P × Q. Measure the percentage
       exercise: {
         questions: [
           {
-            question: 'In the warehouse market (L_d = 900 − 25W, L_s = 50W − 300), a minimum wage of \\$20 is set. How many workers are unemployed in the sense of a labor surplus?',
+            question: 'In the warehouse market ($L_d$ = 900 − 25W, $L_s$ = 50W − 300), a minimum wage of \\$20 is set. How many workers are unemployed in the sense of a labor surplus?',
             options: [
               '300',
               '100',
@@ -200,7 +200,7 @@ Wage income is W × L, just like total revenue is P × Q. Measure the percentage
               '700'
             ],
             correctAnswer: 0,
-            explanation: 'At \\$20, L_d = 900 − 500 = 400 and L_s = 1,000 − 300 = 700, so the surplus is 700 − 400 = 300. 100 is only the drop in employment from 500, and 400 is the number employed.'
+            explanation: 'At \\$20, $L_d$ = 900 − 500 = 400 and $L_s$ = 1,000 − 300 = 700, so the surplus is 700 − 400 = 300. 100 is only the drop in employment from 500, and 400 is the number employed.'
           },
           {
             question: 'A binding minimum wage raises total wage income in a competitive labor market. What does that tell you about labor demand over that range?',

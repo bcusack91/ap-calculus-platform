@@ -237,7 +237,7 @@ Give exact values; use \`sqrt\` for square roots (e.g. \`-4sqrt2\`, \`sqrt(3)/2\
       id: 'p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

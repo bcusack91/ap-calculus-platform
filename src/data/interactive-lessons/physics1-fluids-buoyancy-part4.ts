@@ -1,3 +1,5 @@
+import { submergedFbdFig } from './physics1-figures'
+
 export const physics1FluidsBuoyancyPart4Data = {
   topicSlug: 'fluids-buoyancy',
   sections: [
@@ -21,6 +23,7 @@ Now we'll work problems where the object is FULLY submerged — held under, tied
     {
       id: 'fb4-fbd',
       type: 'text' as const,
+      figure: submergedFbdFig,
       content: `
 ## Submerged Free-Body Diagram
 
@@ -66,7 +69,7 @@ If $W < F_b$ → impossible to rest (would float up).
             explanation: 'Apparent weight = $W - F_b = 30 - 8 = 22$ N.'
           },
           {
-            question: 'A buoy of density 200 $kg/m^{3}$ is tied to the bottom of a 10 m deep pool. The rope tension points:',
+            question: 'A buoy of density 200 $\\text{kg/m}^{3}$ is tied to the bottom of a 10 m deep pool. The rope tension points:',
             options: ['Up, since the buoy is trying to rise', 'Down, toward the anchor', 'Sideways, along the pool floor', 'Nowhere; the tension is zero'],
             correctAnswer: 1,
             explanation: 'The buoy wants to rise (low density). The rope pulls down on the buoy (and up on the bottom anchor) to keep it submerged.'
@@ -91,11 +94,11 @@ If $W < F_b$ → impossible to rest (would float up).
       content: `
 **Submerged Calculations** 🧮 (g = 10, $\\rho_w = 1000$)
 
-1) A solid metal ball of mass 4.0 kg and volume $5.0\\times10^{-4}$ $m^{3}$ is fully submerged. Apparent weight on a spring scale (N)?
+1) A solid metal ball of mass 4.0 kg and volume $5.0\\times10^{-4}$ $\\text{m}^{3}$ is fully submerged. Apparent weight on a spring scale (N)?
 
-2) A foam buoy of mass 2.0 kg and volume 0.020 $m^{3}$ is held under water by a rope. Tension in rope (N)?
+2) A foam buoy of mass 2.0 kg and volume 0.020 $\\text{m}^{3}$ is held under water by a rope. Tension in rope (N)?
 
-3) A 50 N weight rests on a pool bottom. It displaces $2.0\\times10^{-3}$ $m^{3}$. Normal force from the pool bottom (N)?
+3) A 50 N weight rests on a pool bottom. It displaces $2.0\\times10^{-3}$ $\\text{m}^{3}$. Normal force from the pool bottom (N)?
       `,
       exercise: {
         boxes: 3,
@@ -133,7 +136,7 @@ If $W < F_b$ → impossible to rest (would float up).
             explanation: 'An air-filled balloon has very low average density → $F_b \\gg W$ → strong net upward force. Pressure is greater on its bottom (deeper), which is exactly where the upward buoyant force comes from.'
           },
           {
-            label: 'A 1 kg block fully submerged with $V = 0.001$ $m^{3}$ in water — its apparent weight (g = 10):',
+            label: 'A 1 kg block fully submerged with $V = 0.001$ $\\text{m}^{3}$ in water — its apparent weight (g = 10):',
             options: ['0 N', '9 N', '10 N', '20 N'],
             correctIndex: 0,
             explanation: '$W = mg = 10$ N. $F_b = 1000(10)(0.001) = 10$ N. $W_{app} = W - F_b = 0$: its density matches water exactly → neutrally buoyant. 10 N ignores buoyancy, 20 N adds it, and 9 N comes from leaving $g$ out of $F_b$.'
@@ -145,12 +148,12 @@ If $W < F_b$ → impossible to rest (would float up).
       id: 'fb4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Submerged Objects** ✅
+**Part Check: Submerged Objects** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A 6.0-kg copper block ($V = 6.7\\times10^{-4}$ $m^{3}$) hangs from a string in water. Tension in the string (g = 10)?',
+            question: 'A 6.0-kg copper block ($V = 6.7\\times10^{-4}$ $\\text{m}^{3}$) hangs from a string in water. Tension in the string (g = 10)?',
             options: [
               '60 N',
               '53.3 N',
@@ -161,7 +164,7 @@ If $W < F_b$ → impossible to rest (would float up).
             explanation: '$T = W - F_b = 60 - 1000(10)(6.7\\times10^{-4}) = 60 - 6.7 = 53.3$ N.'
           },
           {
-            question: 'A 0.50-kg air-filled ball of volume $5.0\\times10^{-3}$ $m^{3}$ is held under water by a string anchored to the bottom. Tension in the string (g = 10)?',
+            question: 'A 0.50-kg air-filled ball of volume $5.0\\times10^{-3}$ $\\text{m}^{3}$ is held under water by a string anchored to the bottom. Tension in the string (g = 10)?',
             options: [
               '5 N',
               '45 N',

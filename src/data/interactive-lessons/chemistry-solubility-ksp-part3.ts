@@ -185,15 +185,15 @@ $K_{sp} = (s)(0.050 + s) \\approx (s)(0.050)$
         dropdowns: [
           {
             label: 'A common ion is one that',
-            options: ['is present in the original solid only', 'appears in both the solution and the dissolving salt', 'is always a cation, never an anion', 'lowers K_sp for the dissolving salt']
+            options: ['is present in the original solid only', 'appears in both the solution and the dissolving salt', 'is always a cation, never an anion', 'lowers $K_{\\text{sp}}$ for the dissolving salt']
           },
           {
             label: 'The common ion effect always',
-            options: ['increases solubility', 'decreases solubility', 'has no effect', 'changes K_sp']
+            options: ['increases solubility', 'decreases solubility', 'has no effect', 'changes $K_{\\text{sp}}$']
           },
           {
             label: 'When using the approximation with a common ion, we assume',
-            options: ['s is large compared with the common-ion concentration', 's is tiny next to the common-ion concentration', 'K_sp drops in proportion to the added common ion', 'the common-ion concentration is negligible next to s']
+            options: ['s is large compared with the common-ion concentration', 's is tiny next to the common-ion concentration', '$K_{\\text{sp}}$ drops in proportion to the added common ion', 'the common-ion concentration is negligible next to s']
           }
         ],
         correctAnswers: [
@@ -211,7 +211,7 @@ $K_{sp} = (s)(0.050 + s) \\approx (s)(0.050)$
       id: 'sk3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Common Ion Effect** ✅
+**Part Check: Common Ion Effect** ✅
       `,
       exercise: {
         questions: [

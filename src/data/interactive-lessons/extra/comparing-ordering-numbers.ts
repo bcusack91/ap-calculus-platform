@@ -587,7 +587,7 @@ You can now (1) read big numbers using place value, (2) compare two numbers with
       {
         id: 'con5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

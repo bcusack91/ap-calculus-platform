@@ -1,8 +1,11 @@
+import { normalForwardBackwardFig } from './stats-figures'
+
 export const apStatsNormalDistPart3Data = {
   topicSlug: 'normal-distribution-apstats',
   sections: [
     {
       id: 'apstats-normaldistribution-p3-intro',
+      figure: normalForwardBackwardFig,
       type: 'text' as const,
       content: `# 🔢 Normal Probability Calculations
 

@@ -185,7 +185,7 @@ $$f(x) = \\frac{3(x - 1)}{x + 2}$$
       id: 'p7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Rational Functions** ✅
+**Part Check: Rational Functions** ✅
       `,
       exercise: {
         questions: [

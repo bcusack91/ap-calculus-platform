@@ -16,11 +16,31 @@ export const govPartiesInterestGroupsPart7Data = {
 | High-yield concepts table (party functions + interest group categories + lobbying tactics + electoral tactics) |
 | Foundational documents table (required: Federalist 10 + 51 + 70 + 78 + Brutus 1 + Constitution) |
 | Key Supreme Court cases (required: Citizens United; enrichment: Buckley + SpeechNow + McCutcheon) |
-| SCAR template for FRQ structure (State + Cite + Apply + Reasoning) |
+| SCAR template for FRQ structure (State + Cite + Apply + Respond) |
 | Sprint terms vocabulary list (50+ key terms) |
 
-> 🔑 Key idea: AP REVIEW for political parties + interest groups — HIGH-YIELD CONCEPTS (party functions: recruitment + nomination + platform + organization + GOTV; interest group categories: economic + public interest + single-issue + ideological + foreign policy; lobbying tactics: direct + grassroots + coalition + revolving door + expert testimony + PAC contributions; electoral tactics: PACs + Super PACs + 501(c)(4)s + endorsements + ratings + GOTV + issue ads); FOUNDATIONAL DOCUMENTS (Federalist 10 factions/extended republic; Federalist 51 ambition counter ambition/separation of powers; Federalist 70 energetic executive; Federalist 78 judicial review; Brutus 1 Anti-Federalist critique); KEY CASES, of which only Citizens United is AP-required (Buckley v. Valeo 1976 money=speech; Citizens United v. FEC 2010 corporate independent expenditures; SpeechNow.org v. FEC 2010 DC Circuit Super PACs; McCutcheon v. FEC 2014 aggregate limits;) SCAR TEMPLATE for FRQ structure (STATE clear claim/argument; CITE specific evidence/case/document; APPLY evidence to claim with explicit logical connection; REASONING articulate broader significance/implications); SPRINT TERMS vocabulary (50+ key terms including faction + iron triangle + issue network + collective action problem + free rider + selective benefits + Duverger's Law + The Party Decides + invisible primary + Super Tuesday + closed/open/semi-closed primaries + soft money + electioneering communications + Super PAC + 501(c)(4) + dark money + ALEC + revolving door + agency capture + amicus brief + class action + iron triangle + issue network + critical election + realignment + dealignment + party loyalty + ticket-splitting + affective polarization + partisan sort + negative partisanship + diploma divide + gender gap + working-class multiracial coalition + Sun Belt + New Deal coalition + Reagan Democrats + rising American electorate + manosphere + Joe Rogan circuit + AIPAC United Democracy Project).
+> 🔑 Key idea: This review gathers the unit's high-yield ideas: what parties do (recruit, nominate, write platforms, organize, mobilize voters), the types of interest groups, the tactics groups use in lobbying, courts and elections, and the campaign finance rules that govern money. The required case is Citizens United v. FEC (2010); Buckley v. Valeo, SpeechNow.org v. FEC and McCutcheon v. FEC are useful context. The key foundational documents are Federalist 10 on factions and Federalist 51 on checks and balances, with Brutus 1 as the Anti-Federalist counterpoint. For free-response answers, use the SCAR template: State a defensible claim, Cite specific evidence, Apply the evidence by explaining with an explicit logical link how and why it supports the claim, and Respond to an opposing or alternative perspective. A sprint list of key terms closes the part.
       `
+    },
+    {
+      id: 'govparti7-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: the SCAR template**`,
+      exercise: {
+        questions: [
+          {
+            question: "In the SCAR template described in the overview, what does the A step require?",
+            options: [
+                "Stating a clear claim or argument at the start of the response",
+                "Citing specific evidence such as a case or a document",
+                "Applying evidence to the claim with an explicit logical link",
+                "Explaining the broader significance and implications of the claim"
+            ],
+            correctAnswer: 2,
+            explanation: "In the overview's SCAR template, A stands for APPLY: explain how and why the evidence supports the claim, with an explicit logical link. Stating a clear claim is the S step and citing specific evidence is the C step. Explaining broader significance is not one of the four steps; the R step asks you to respond to an opposing or alternative perspective."
+          }
+        ]
+      }
     },
     {
       id: 'govparti7-content',
@@ -81,16 +101,38 @@ export const govPartiesInterestGroupsPart7Data = {
 
 ### Modern Coalitions
 
+Approximate figures from the 2024 national exit poll:
+
 | Component | Republican (Trump 2024) | Democratic (Harris 2024) |
 |---|---|---|
-| **EDUCATION** | Non-college (diploma divide) | College-educated suburban |
-| **RACE/ETHNICITY** | Working-class multiracial (Latino men 54% + Black men 21% + White non-college) | Black ~86% + Latino 51% + Asian 55% (all slipping) + White college |
-| **GENDER** | Men +12 Trump | Women +8 Harris |
-| **AGE** | 65+ Trump | 18-29 Harris (down from Biden +24) |
-| **GEOGRAPHY** | Rural ~70% + Sun Belt + small towns | Urban cities 60%+ + suburbs |
-| **RELIGION** | Evangelicals ~80% + Catholics shift | Religiously unaffiliated + Jews + Muslims |
-| **VALUES** | Populist nationalist + traditional + economic nationalism | Cosmopolitan + progressive + abortion rights + climate |
-
+| **EDUCATION** | Non-college voters (diploma divide) | College-educated suburban voters |
+| **RACE/ETHNICITY** | White non-college; gains among Latino and Black men | Black, Latino and Asian American majorities (smaller than in 2020) |
+| **GENDER** | Men about +13 Trump | Women about +8 Harris |
+| **AGE** | Narrowed the gap among voters under 30 | Won voters 18-29 |
+| **GEOGRAPHY** | Rural + small towns + much of the Sun Belt | Large cities + many suburbs |
+| **RELIGION** | White evangelicals; gains among Catholics | Religiously unaffiliated; Jewish voters |
+| **ISSUE PRIORITIES** | Immigration, inflation, tariffs, traditional values | Abortion rights, climate, health care, democracy |
+      `
+    },
+    {
+      id: 'govparti7-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each campaign finance LAW, CASE or ORGANIZATION to its description (EK 5.11).**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "SUPER PAC — _______:",
+            options: ['Banned soft money to national parties and added the "I approve this message" disclaimer to campaign ads', 'Corporations, associations and labor unions have a First Amendment right to make independent political expenditures', 'Committee that may raise unlimited sums for independent expenditures but may not coordinate with candidates', 'Created the Federal Election Commission and the first contribution limits after Watergate', 'Banned all corporate and union spending in federal elections']
+          }
+        ],
+        correctAnswers: ['Committee that may raise unlimited sums for independent expenditures but may not coordinate with candidates'],
+        hint1: 'SUPER PAC — independent-expenditure-only committee; grew out of Citizens United and a 2010 lower-court ruling; a type of PAC (EK 5.11.A.3).'
+      }
+    },
+    {
+      id: 'govparti7-content-2',
+      type: 'text' as const,
+      content: `
 ## Foundational Documents
 
 | Document | Author | Year | Key Argument |
@@ -117,26 +159,46 @@ export const govPartiesInterestGroupsPart7Data = {
 
 When responding to AP FRQs on parties + interest groups, use SCAR:
 
-### S — STATE
+### S: STATE
 
-State a clear claim or argument:
+State a defensible claim that answers the prompt:
 > "Citizens United v. FEC (2010) significantly expanded interest group electoral influence by enabling unlimited corporate independent expenditures."
 
-### C — CITE
+### C: CITE
 
-Cite specific evidence (case + document + theory):
+Cite specific evidence (a required case or document, plus course concepts):
 > "In Citizens United v. FEC (2010), the Supreme Court held that corporations have 1st Amendment speech rights for independent political expenditures, striking BCRA Section 203."
 
-### A — APPLY
+### A: APPLY
 
-Apply evidence to claim with explicit logical connection:
-> "This decision enabled the creation of Super PACs (via SpeechNow.org v. FEC 2010) and dark money 501(c)(4) groups, which collectively spent over \\$2 billion in the 2024 election cycle. AIPAC's United Democracy Project, for example, spent ~\\$24M to defeat Cori Bush and Jamaal Bowman in Democratic primaries."
+Explain with an explicit logical link how and why the evidence supports the claim:
+> "Because the ruling removed limits on independent spending, it opened the way for super PACs (SpeechNow.org v. FEC, 2010) and for 501(c)(4) groups that spend without naming donors. Influence therefore shifted toward groups able to raise unlimited sums."
 
-### R — REASONING
+### R: RESPOND
 
-Articulate broader significance/implications:
-> "This transformation challenges Madison's vision in Federalist 10 of multiple competing factions checking each other, since wealthy donors and well-organized interest groups now have disproportionate influence in shaping political outcomes. The 0.01% of donors providing roughly 25-40% of disclosed political money suggests an elitist (Mills 1956 + Gilens + Page 2014) rather than purely pluralist (Dahl 1961) interpretation of modern American politics."
-
+Respond to an opposing or alternative perspective (refute, concede or rebut):
+> "Pluralists (Dahl 1961) might reply that super PACs exist on every side, so competition among groups still balances influence, as Madison hoped in Federalist 10. But a very small share of donors supplies a large share of disclosed political money, so that competition is weighted toward the wealthy, the pattern elite theorists (Mills 1956; Gilens and Page 2014) predict."
+      `
+    },
+    {
+      id: 'govparti7-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each campaign finance LAW, CASE or ORGANIZATION to its description (EK 5.11).**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "CITIZENS UNITED v. FEC (2010, required case) — _______:",
+            options: ['Banned soft money to national parties and added the "I approve this message" disclaimer to campaign ads', 'Corporations, associations and labor unions have a First Amendment right to make independent political expenditures', 'Committee that may raise unlimited sums for independent expenditures but may not coordinate with candidates', 'Created the Federal Election Commission and the first contribution limits after Watergate', 'Banned all corporate and union spending in federal elections']
+          }
+        ],
+        correctAnswers: ['Corporations, associations and labor unions have a First Amendment right to make independent political expenditures'],
+        hint1: 'CITIZENS UNITED v. FEC (2010) — 5-4 Kennedy; political spending by corporations, associations and unions is protected speech (EK 5.11.A.1.ii).'
+      }
+    },
+    {
+      id: 'govparti7-content-3',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms Vocabulary List
 
 ### Faction + Interest Group Theory
@@ -144,7 +206,7 @@ Articulate broader significance/implications:
 - **Pluralism** — Dahl 1961; multiple competing groups balance each other
 - **Elitism** — Mills 1956; interlocking elite controls major decisions
 - **Hyperpluralism** — Lowi 1969; too many groups paralyze government
-- **Iron triangle** — Lowi 1969; committee + agency + interest group sub-government
+- **Iron triangle**: committee + agency + interest group sub-government in one policy area (EK 2.12.A.1.iv)
 - **Issue network** — Heclo 1978; looser groupings of experts + advocates
 - **Collective action problem** — Olson 1965; rational individuals don't contribute
 - **Free rider** — Olson 1965; benefits without costs
@@ -160,7 +222,7 @@ Articulate broader significance/implications:
 - **Closed primary** — only registered party members vote
 - **Open primary** — any voter (including independents) votes
 - **Semi-closed primary** — partisans + independents vote
-- **Caucus** — public neighborhood meetings (IA + ND + WY + Idaho)
+- **Caucus**: party members meet in person to choose delegates (used by some state parties, for example the Iowa Republicans)
 - **Critical election** — V.O. Key 1955; sudden durable shift
 - **Realignment** — Burnham 1970; periodic ~30-40 years
 - **Dealignment** — Wattenberg 1996; voters detach from parties
@@ -176,13 +238,39 @@ Articulate broader significance/implications:
 
 ### Modern Coalitions
 - **Diploma divide** — college-educated D vs non-college R; ~30+ pt White swing since 1992
-- **Gender gap** — women D vs men R; ~25 pt 2024
-- **Working-class multiracial coalition** — Trump 2024 (Latino men 54% + Black men 21%)
+- **Gender gap**: women lean D, men lean R; about 20 points in 2024 exit polls
+- **Working-class multiracial coalition**: Republican gains among non-college voters of all races, 2016-2024
 - **Sun Belt** — Nixon 1968 strategy; Republican South + Southwest
 - **New Deal coalition** — FDR 1932-1968 (urban workers + Catholics + Jews + Black + Southern + labor)
 - **Reagan Democrats** — White working-class breaking from FDR coalition
 - **Rising American electorate** — Judis + Teixeira 2002; Obama coalition (minorities + young + women + college)
-
+      `
+    },
+    {
+      id: 'govparti7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Voting system used in most U.S. elections in which the candidate with the most votes wins the entire district or all of a state's electors (EK 5.5.A.1, 5.8.B.1).",
+            answer: 'winner-take-all',
+            acceptableAnswers: ['winner-take-all', 'winner take all', 'Winner-take-all', 'Winner take all', 'winner-takes-all', 'plurality', 'first past the post', 'first-past-the-post'],
+            hint: 'A structural barrier to third parties, compared with proportional systems.'
+          },
+          {
+            prompt: "1965 BOOK by MANCUR OLSON arguing rational individuals would NOT contribute to collective action without SELECTIVE BENEFITS or SMALL GROUP coordination:",
+            answer: 'The Logic of Collective Action',
+            acceptableAnswers: ['The Logic of Collective Action', 'Logic of Collective Action', 'logic of collective action', 'LOGIC OF COLLECTIVE ACTION'],
+            hint: "The Logic of Collective Action (Mancur Olson, 1965) argues that rational individuals will not pay toward a shared benefit unless the group is small or offers selective benefits only members receive (AARP discounts, AAA roadside help). This free-rider problem is why concentrated interests such as an industry often organize more easily than diffuse ones such as consumers or taxpayers."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govparti7-content-4',
+      type: 'text' as const,
+      content: `
 ### Campaign Finance
 - **Tillman Act 1907** — banned corporate contributions
 - **FECA 1971/74** — disclosure + limits + FEC creation
@@ -199,17 +287,16 @@ Articulate broader significance/implications:
 - **ALEC** — American Legislative Exchange Council; model bills
 
 ### Modern Politics Players
-- **AIPAC United Democracy Project** — ~\\$24M+ 2024; defeated Bush + Bowman
-- **AFL-CIO** — major spending for Harris 2024; declining union density
-- **NRA** — A-F ratings; financial troubles + LaPierre resignation 2024
-- **AARP** — ~38M members; Social Security + Medicare; nonpartisan
-- **Joe Rogan podcast circuit** — Trump 3-hour Oct 2024 ~40M+ views
-- **Manosphere** — Theo Von + Lex Fridman + Rogan; pivotal Trump 2024 male outreach
-- **America PAC** — Musk for Trump 2024, about \\$240M (Musk spent more than \\$250M in all)
+- **AIPAC United Democracy Project**: pro-Israel super PAC; spent heavily in 2024 Democratic House primaries
+- **AFL-CIO**: labor federation; endorses mostly Democrats; declining union density
+- **NRA**: A-F ratings; financial troubles + LaPierre resignation 2024
+- **AARP**: ~38M members; Social Security + Medicare; nonpartisan
+- **Podcast campaigning**: in 2024 both presidential campaigns used long-form podcast interviews to reach voters outside traditional news
+- **America PAC**: super PAC backing Trump in 2024, funded mainly by about \\$240M from Elon Musk
 - **Crossroads GPS** — Karl Rove dark money
 - **Americans for Prosperity** — Koch network
 
-> 🔑 Key takeaway: AP REVIEW for political parties + interest groups — HIGH-YIELD CONCEPTS (party functions: recruitment + nomination + platform + organization + GOTV; interest group categories: economic + public interest + single-issue + ideological + foreign policy + professional; lobbying tactics: direct + grassroots + coalition + revolving door + expert testimony + PAC contributions; electoral tactics: PACs + Super PACs + 501(c)(4)s + endorsements + ratings + GOTV + issue ads); FOUNDATIONAL DOCUMENTS (Federalist 10 factions/extended republic; Federalist 51 ambition counter ambition/separation of powers; Federalist 70 energetic executive; Federalist 78 judicial review; Brutus 1 Anti-Federalist critique); KEY CASES, of which only Citizens United is AP-required (Buckley v. Valeo 1976 money=speech + struck spending/upheld contribution limits; Citizens United v. FEC 2010 corporate independent expenditures + struck BCRA Section 203 + reversed Austin 1990; SpeechNow.org v. FEC 2010 DC Circuit Super PACs unlimited individual contributions; McCutcheon v. FEC 2014 struck aggregate individual contribution limits); SCAR TEMPLATE for FRQ structure (STATE clear claim; CITE specific evidence/case/document; APPLY evidence to claim with logical connection; REASONING articulate broader significance/implications); SPRINT TERMS 50+ vocabulary covering faction theory + party system concepts + polarization + modern coalitions + campaign finance + modern political players.
+> 🔑 Key takeaway: Parties seek power through elections, so their core jobs are recruiting, nominating and mobilizing; interest groups seek influence, so they lobby, litigate and spend in elections. Campaign finance rules decide how that money can flow: contributions to candidates are limited and disclosed, soft money to national parties is banned, and, after Citizens United v. FEC (2010), independent spending by corporations, unions and super PACs is unlimited as long as it is not coordinated with a campaign. On the exam, connect these facts to Federalist 10 (many competing factions) and Federalist 51 (checks and balances), and build each argument with SCAR: state a claim, cite evidence, apply it, and respond to an opposing view.
       `
     },
     {
@@ -233,34 +320,22 @@ Articulate broader significance/implications:
       }
     },
     {
-      id: 'govparti7-input',
+      id: 'govparti7-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Voting system used in most U.S. elections in which the candidate with the most votes wins the entire district or all of a state's electors (EK 5.5.A.1, 5.8.B.1).",
-            answer: 'winner-take-all',
-            acceptableAnswers: ['winner-take-all', 'winner take all', 'Winner-take-all', 'Winner take all', 'winner-takes-all', 'plurality', 'first past the post', 'first-past-the-post'],
-            hint: 'A structural barrier to third parties, compared with proportional systems.'
-          },
-          {
-            prompt: "1965 BOOK by MANCUR OLSON arguing rational individuals would NOT contribute to collective action without SELECTIVE BENEFITS or SMALL GROUP coordination:",
-            answer: 'The Logic of Collective Action',
-            acceptableAnswers: ['The Logic of Collective Action', 'Logic of Collective Action', 'logic of collective action', 'LOGIC OF COLLECTIVE ACTION'],
-            hint: 'THE LOGIC OF COLLECTIVE ACTION: Public Goods and the Theory of Groups (Mancur Olson 1965) — landmark book on interest group formation; argued RATIONAL INDIVIDUALS would NOT CONTRIBUTE to COLLECTIVE ACTION (paying for shared benefits) without (1) SELECTIVE BENEFITS (member-only benefits like AAA roadside assistance + AARP magazine + Sierra Club outings + NRA insurance) or (2) SMALL GROUP coordination (where individual contribution makes visible difference); FREE RIDER PROBLEM — beneficiaries who do not contribute; explains why CONCENTRATED INTERESTS (small groups + business + producers) are BETTER ORGANIZED than DIFFUSE INTERESTS (consumers + taxpayers + general public); foundation for understanding interest group politics + collective action problems + free rider; Janus v. AFSCME 2018 created free rider problem for public sector unions.'
-          },
-          {
             prompt: "Approximate TOTAL SPENDING on 2024 FEDERAL ELECTIONS in BILLIONS USD per OpenSecrets, to the nearest billion (record cycle):",
             answer: '16',
             acceptableAnswers: ['16', '16B', '\\$16B', '\\$16 billion', '~\\$16B', '\\$16', '16 billion', '15.9', '\\$15.9B', '\\$15.9 billion'],
-            hint: '~\\$16B (OpenSecrets projected \\$15.9B) — TOTAL 2024 FEDERAL ELECTION SPENDING (record); INCLUDES presidential + congressional races (state + local races not counted); outside groups (mostly Super PACs) projected to top \\$5B; MUSK ~\\$290M (mostly via America PAC) for Trump; HARRIS campaign ~\\$1.5B in 15 weeks + Future Forward + others; AD SPENDING ~\\$11B (AdImpact), with broadcast TV under half of it for the first time; 2020 was ~\\$14B; 2016 was ~\\$6.5B; rapid increase enabled by Citizens United + SpeechNow + McCutcheon trio post-2010.'
+            hint: "OpenSecrets projected about \\$15.9 billion for 2024 federal races (presidential and congressional), a record, up from about \\$14 billion in 2020. Outside groups, mostly super PACs, spent more than \\$5 billion. Growth since 2010 reflects Citizens United, SpeechNow and McCutcheon."
           }
         ]
       }
     },
     {
-      id: 'govparti7-dropdown',
+      id: 'govparti7-dropdown-3',
       type: 'dropdown-select' as const,
       content: `**Match each campaign finance LAW, CASE or ORGANIZATION to its description (EK 5.11).**`,
       exercise: {
@@ -268,20 +343,10 @@ Articulate broader significance/implications:
           {
             label: "BIPARTISAN CAMPAIGN REFORM ACT (2002) — _______:",
             options: ['Banned soft money to national parties and added the "I approve this message" disclaimer to campaign ads', 'Corporations, associations and labor unions have a First Amendment right to make independent political expenditures', 'Committee that may raise unlimited sums for independent expenditures but may not coordinate with candidates', 'Created the Federal Election Commission and the first contribution limits after Watergate', 'Banned all corporate and union spending in federal elections']
-          },
-          {
-            label: "CITIZENS UNITED v. FEC (2010, required case) — _______:",
-            options: ['Banned soft money to national parties and added the "I approve this message" disclaimer to campaign ads', 'Corporations, associations and labor unions have a First Amendment right to make independent political expenditures', 'Committee that may raise unlimited sums for independent expenditures but may not coordinate with candidates', 'Created the Federal Election Commission and the first contribution limits after Watergate', 'Banned all corporate and union spending in federal elections']
-          },
-          {
-            label: "SUPER PAC — _______:",
-            options: ['Banned soft money to national parties and added the "I approve this message" disclaimer to campaign ads', 'Corporations, associations and labor unions have a First Amendment right to make independent political expenditures', 'Committee that may raise unlimited sums for independent expenditures but may not coordinate with candidates', 'Created the Federal Election Commission and the first contribution limits after Watergate', 'Banned all corporate and union spending in federal elections']
           }
         ],
-        correctAnswers: ['Banned soft money to national parties and added the "I approve this message" disclaimer to campaign ads', 'Corporations, associations and labor unions have a First Amendment right to make independent political expenditures', 'Committee that may raise unlimited sums for independent expenditures but may not coordinate with candidates'],
-        hint1: 'BCRA (McCain-Feingold) 2002 — an effort to ban soft money and reduce attack ads with the "Stand by Your Ad" provision (EK 5.11.A.1.i).',
-        hint2: 'CITIZENS UNITED v. FEC (2010) — 5-4 Kennedy; political spending by corporations, associations and unions is protected speech (EK 5.11.A.1.ii).',
-        hint3: 'SUPER PAC — independent-expenditure-only committee; grew out of Citizens United and a 2010 lower-court ruling; a type of PAC (EK 5.11.A.3).'
+        correctAnswers: ['Banned soft money to national parties and added the "I approve this message" disclaimer to campaign ads'],
+        hint1: 'BCRA (McCain-Feingold) 2002 — an effort to ban soft money and reduce attack ads with the "Stand by Your Ad" provision (EK 5.11.A.1.i).'
       }
     },
     {
@@ -299,7 +364,7 @@ Articulate broader significance/implications:
               "It argues Madison's design works only in part, but it summarizes each case's facts and vote count without connecting the cases to factions or parties.",
             ],
             correctAnswer: 0,
-            explanation: 'COMPREHENSIVE SCAR ANALYSIS: STATE — Madison\'s Federalist 10 + 51 vision PARTIALLY REALIZED but SIGNIFICANTLY CHALLENGED by modern party system + interest groups + campaign finance jurisprudence. CITE — Federalist 10 (faction + extended republic + representation); Federalist 51 (ambition counter ambition + SoP + double security); Buckley 1976 (money=speech); Citizens United 2010 (corporate independent expenditures); SpeechNow 2010 (Super PACs); McCutcheon 2014 (aggregate limits struck); Dahl 1961 pluralism + Mills 1956 elitism + Gilens + Page 2014 + Lowi 1969 hyperpluralism + Iyengar 2012 affective polarization + Levendusky 2009 partisan sort + Party Decides 2008. APPLY — extended republic produced ~25,000+ interest groups (REALIZES); BUT post-Citizens United era enabled unlimited Super PAC + dark money + mega-donors (\\$16B 2024; a tiny share of donors gives a large share of the money; Adelson/Soros/Mercer/Koch/Bloomberg/Musk ~\\$290M); AIPAC UDP ~\\$24M+ defeated Bush + Bowman; affective polarization + partisan sorting + party loyalty 95% + mega-identity (Mason 2018) suggest CONSOLIDATION into 2 mega-factions; SoP under strain (filibuster eliminated 2013/2017 nominations; executive action expanded); judicial polarization; Janus 2018 strategic litigation. REASONING — Madison framework LARGELY SUCCESSFUL 235+ years (longest continuously functioning constitutional republic); BUT did NOT anticipate — (1) parties; (2) mass/social media (Rogan circuit); (3) globalization driving realignment (Latino men 54% + Black men 21% Trump 2024); (4) campaign finance concentration; (5) professional advocacy (Skocpol 2003); (6) asymmetric polarization (Hacker + Pierson 2005); (7) legitimacy concerns (Jan 6 2021 + Trump assassination attempts July/Sept 2024 + Pelosi 2022 + Whitmer 2020 + Scalise 2017). REFORM — DISCLOSE + Freedom to Vote + amendment + RCV + redistricting + primary reform + fusion + media literacy. CONCLUSION — modified pluralist framework needed; reform difficult given SCOTUS + amendment difficulty + gridlock.'
+            explanation: "A strong SCAR answer: STATE that Madison's design still works in part but is under strain. CITE Federalist 10 (an extended republic of many competing factions), Federalist 51 (ambition counteracting ambition), and Buckley v. Valeo, Citizens United v. FEC, SpeechNow and McCutcheon, which removed limits on independent spending and on total giving. APPLY: thousands of groups still compete and the branches still check each other, but unlimited outside money and sorted, nationalized parties concentrate influence. RESPOND: pluralists reply that money flows to all sides and voters still decide. The option saying those cases ended outside money reverses them, Federalist 51 bans nothing, and summarizing facts without linking them to factions is not analysis."
           }
         ]
       }

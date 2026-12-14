@@ -591,7 +591,7 @@ You can now (1) plot and test points, (2) compute slope, (3) graph from $y = mx 
       {
         id: 'gle5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

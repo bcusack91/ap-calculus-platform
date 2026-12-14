@@ -19,7 +19,7 @@ export const govCongressPart4Data = {
 | Congress × Federalism: preemption, conditional spending, grants |
 | Congress × Parties: polarization, leadership |
 
-> 🔑 Key idea: Congress's relationship with each other branch and with state governments has been transformed by polarization — modern Congress acts more as a partisan body than as a deliberative legislative branch.
+> 🔑 Key idea: Congress interacts with every other branch and with the states through its constitutional powers: lawmaking, the purse, confirmations, oversight and impeachment. Rising polarization since the 1990s has made many of these interactions more party-line.
       `
     },
     {
@@ -41,13 +41,93 @@ export const govCongressPart4Data = {
 
 | Function | Description |
 |---|---|
-| **Court structure** | Congress establishes lower federal courts (Art III § 1); SCOTUS size set by statute (currently 9 since 1869) |
+| **Court structure** | Congress establishes lower federal courts (Art III § 1); SCOTUS size set by statute (9 since 1869) |
 | **Jurisdiction** | Congress can regulate Supreme Court appellate jurisdiction (Art III § 2 cl. 2) — used in Reconstruction (Ex parte McCardle 1869) |
 | **Confirmations** | Senate confirms federal judges + SCOTUS justices (Art II § 2); life tenure makes these the president's longest-lasting influence (EK 2.5.A.2) |
 | **Statutory override** | Congress can pass new statute to override Court's statutory (not constitutional) interpretation — e.g., Lilly Ledbetter Fair Pay Act 2009 overrode Ledbetter v. Goodyear 2007 |
 | **Constitutional override** | Constitutional amendment overrides Court's constitutional decision — 11th (overruled Chisholm v. Georgia 1793), 14th § 1 (overruled Dred Scott 1857), 16th (overruled Pollock 1895), 26th (overruled Oregon v. Mitchell 1970) |
 | **Impeachment** | House can impeach federal judges (Art II § 4); 8 federal judges removed in U.S. history; 0 SCOTUS justices removed |
-
+      `
+    },
+    {
+      id: 'govcong4-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Inter-Branch Relations** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the modern dynamics of Congressional war powers?",
+            options: [
+              "Congress has not declared war since World War II, so military action now rests on force authorizations and the President's commander-in-chief power",
+              "Congress must declare war before any deployment, as the War Powers Resolution requires for every use of troops abroad",
+              "Congress has declared war several times since Vietnam, so the President rarely acts without a formal declaration",
+              "Congress has given up its war power by constitutional amendment after Vietnam, transferring it to the President"
+            ],
+            correctAnswer: 0,
+            explanation: 'Congressional war powers eroded: (1) NO formal declaration since WWII (Dec 1941); (2) Korea, Vietnam, Gulf, Afghanistan, Iraq, Libya, Syria, Ukraine = AUMFs or executive; (3) War Powers Resolution 1973 (48-hr notification, 60-90 day withdrawal) whose limits presidents often dispute; (4) Post-9/11 AUMFs (2001 al-Qaeda + 2002 Iraq) still in force 20+ years, used far beyond original scope; (5) Congress unable to pass replacements despite bipartisan recognition.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcong4-input',
+      type: 'input-boxes' as const,
+      content: `**Identification — institutions + practices**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "The 1973 statute requiring the President to notify Congress within 48 hours of deploying troops and to withdraw within 60-90 days absent congressional authorization. Three words.",
+            answer: 'War Powers Resolution',
+            acceptableAnswers: ['War Powers Resolution', 'war powers resolution', 'War Powers Act'],
+            hint: 'Watergate-era reform; passed over Nixon\'s veto; presidents have often disputed its limits, but it has never been repealed.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcong4-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each interaction to its constitutional or statutory basis.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Senate role in confirming presidential nominations and ratifying treaties: ___",
+            options: ['Article I § 7 (presentment)', 'Article II § 2 (advice and consent)', 'Article III § 1 (judicial vesting)', 'Tenth Amendment (reserved powers)']
+          },
+          {
+            label: "Constitutional source of Congress's oversight authority over the executive branch: ___",
+            options: ['Article II § 3 (take care clause)', 'Article I § 8 (enumerated powers)', 'Implied power (inherent in lawmaking)', 'Tenth Amendment (reserved powers)']
+          }
+        ],
+        correctAnswers: ['Article II § 2 (advice and consent)', 'Implied power (inherent in lawmaking)'],
+        hint1: '"He shall nominate, and by and with the Advice and Consent of the Senate..."',
+        hint2: 'Inherent in legislative authority; needed to inform legislation.'
+      }
+    },
+    {
+      id: 'govcong4-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
+          {
+            question: "What is the relationship between Senate confirmation and judicial polarization?",
+            options: [
+              "Once-bipartisan confirmations have become party-line fights, and ending the filibuster for nominees let narrow majorities confirm judges",
+              "Confirmations have become more bipartisan since the Bork hearings, as senators now defer to the President's judicial choices",
+              "Judicial polarization comes from judges' own elections, so Senate confirmation plays no role in shaping the ideological makeup of the federal courts",
+              "The Senate now confirms judges by a two-thirds vote, which forces Presidents to pick moderates acceptable to both parties"
+            ],
+            correctAnswer: 0,
+            explanation: 'Senate confirmation drives judicial polarization: (1) HISTORICAL NORM bipartisan through ~1980 (Scalia 98-0 1986, Ginsburg 96-3 1993, Breyer 87-9 1994); (2) ESCALATION (Bork 42-58 1987, Thomas 52-48 1991, Alito 58-42 2006); (3) NUCLEAR OPTIONS (2013 Reid eliminated filibuster executive + lower courts; 2017 McConnell eliminated for SCOTUS → Gorsuch 54-45); (4) GARLAND BLOCKADE (2016 McConnell refused 11 months); (5) PARTY-LINE (Kavanaugh 50-48 2018, Barrett 52-48 2020, Jackson 53-47 2022). Presidential elections partly judicial-confirmation elections.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcong4-content-2',
+      type: 'text' as const,
+      content: `
 ## Congress × Bureaucracy
 
 | Mechanism | Description |
@@ -75,26 +155,19 @@ export const govCongressPart4Data = {
 | 1970-1990 | Rising | Realignment + Reagan revolution |
 | 1990-PRESENT | Very high | Newt Gingrich (Speaker 1995-99) introduced confrontational party tactics; modern parties internally homogeneous + ideologically distant |
 
-> 🔑 Polarization → reduced cross-party cooperation → partisan voting + gridlock (EK 2.3.A.1) → reliance on executive orders → institutional dysfunction (frequent shutdowns, debt-ceiling crises, impeachments).
+> 🔑 Polarization → reduced cross-party cooperation → partisan voting + gridlock (EK 2.3.A.1) → reliance on executive orders → more frequent shutdowns and debt-ceiling standoffs.
+
+## Pork-Barrel Spending and Earmarks
+
+Members also use the power of the purse to serve their own districts. **Pork-barrel spending** is federal money for a local project in a member's district, such as a bridge or a research center. It is usually added to a larger appropriations bill as an **earmark**, a provision that directs funds to a specific project or recipient. Members value it because it helps them win reelection, and they often trade votes to pass it (**logrolling**, EK 2.2.A.5).
       `
     },
     {
-      id: 'govcong4-quiz',
+      id: 'govcong4-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Inter-Branch Relations** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes the modern dynamics of Congressional war powers?",
-            options: [
-              "Congress has not declared war since World War II, so military action now rests on force authorizations and the President's commander-in-chief power",
-              "Congress must declare war before any deployment, as the War Powers Resolution requires for every use of troops abroad",
-              "Congress has declared war several times since Vietnam, so the President rarely acts without a formal declaration",
-              "Congress has given up its war power by constitutional amendment after Vietnam, transferring it to the President"
-            ],
-            correctAnswer: 0,
-            explanation: 'Congressional war powers eroded: (1) NO formal declaration since WWII (Dec 1941); (2) Korea, Vietnam, Gulf, Afghanistan, Iraq, Libya, Syria, Ukraine = AUMFs or executive; (3) War Powers Resolution 1973 (48-hr notification, 60-90 day withdrawal) routinely flouted; (4) Post-9/11 AUMFs (2001 al-Qaeda + 2002 Iraq) still in force 20+ years, used far beyond original scope; (5) Congress unable to pass replacements despite bipartisan recognition.'
-          },
           {
             question: "How does modern partisan polarization affect Congress's institutional functioning?",
             options: [
@@ -104,23 +177,17 @@ export const govCongressPart4Data = {
               "Polarization has little effect on Congress, since the Constitution requires bipartisan majorities for all bills, nominations, and treaties"
             ],
             correctAnswer: 0,
-            explanation: 'Polarization (highest in measured history per DW-NOMINATE; ~1995+) altered Congress: (1) REDUCED cross-party cooperation; (2) RELIANCE on executive orders (EK 2.5.A.3); (3) FREQUENT SHUTDOWNS (2013, 2018-19) + debt-ceiling crises (2011, 2023); (4) INSTITUTIONAL DYSFUNCTION (Boehner 2015, McCarthy 2023, weeks-long vacancy 2023); (5) IMPEACHMENT POLITICIZATION (4 total: Johnson 1868, Clinton 1998, Trump 2019, 2021; 3 in 30 years; 0 convictions); (6) NORMS EROSION (cloture, conference committees, CRs/omnibus).'
+            explanation: 'Polarization (highest in measured history per DW-NOMINATE; ~1995+) altered Congress: (1) REDUCED cross-party cooperation; (2) RELIANCE on executive orders (EK 2.5.A.3); (3) FREQUENT SHUTDOWNS (2013, 2018-19) + debt-ceiling standoffs (2011, 2023); (4) LEADERSHIP INSTABILITY (Boehner 2015, McCarthy 2023, weeks-long vacancy 2023); (5) IMPEACHMENT POLITICIZATION (4 total: Johnson 1868, Clinton 1998, Trump 2019, 2021; 3 in 30 years; 0 convictions); (6) NORMS EROSION (cloture, conference committees, CRs/omnibus).'
           }
         ]
       }
     },
     {
-      id: 'govcong4-input',
+      id: 'govcong4-input-2',
       type: 'input-boxes' as const,
       content: `**Identification — institutions + practices**`,
       exercise: {
         questions: [
-          {
-            prompt: "The 1973 statute requiring the President to notify Congress within 48 hours of deploying troops and to withdraw within 60-90 days absent congressional authorization. Three words.",
-            answer: 'War Powers Resolution',
-            acceptableAnswers: ['War Powers Resolution', 'war powers resolution', 'War Powers Act'],
-            hint: 'Watergate-era reform; passed over Nixon\'s veto; routinely flouted but never repealed.'
-          },
           {
             prompt: "The congressional agency that audits and investigates federal agencies for Congress (formerly the General Accounting Office). Three letters.",
             answer: 'GAO',
@@ -137,32 +204,22 @@ export const govCongressPart4Data = {
       }
     },
     {
-      id: 'govcong4-dropdown',
+      id: 'govcong4-dropdown-2',
       type: 'dropdown-select' as const,
       content: `**Match each interaction to its constitutional or statutory basis.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Senate role in confirming presidential nominations and ratifying treaties: ___",
-            options: ['Article I § 7 (presentment)', 'Article II § 2 (advice and consent)', 'Article III § 1 (judicial vesting)', 'Tenth Amendment (reserved powers)']
-          },
-          {
             label: "Doctrine under which a valid federal law supersedes a conflicting state law (Supremacy Clause): ___",
             options: ['Preemption', 'Reserved powers', 'Conditional spending', 'Necessary and Proper Clause']
-          },
-          {
-            label: "Constitutional source of Congress's oversight authority over the executive branch: ___",
-            options: ['Article II § 3 (take care clause)', 'Article I § 8 (enumerated powers)', 'Implied power (inherent in lawmaking)', 'Tenth Amendment (reserved powers)']
           }
         ],
-        correctAnswers: ['Article II § 2 (advice and consent)', 'Preemption', 'Implied power (inherent in lawmaking)'],
-        hint1: '"He shall nominate, and by and with the Advice and Consent of the Senate..."',
-        hint2: 'Article VI — federal law is the supreme law of the land (EK 1.8.A.4).',
-        hint3: 'Inherent in legislative authority; needed to inform legislation.'
+        correctAnswers: ['Preemption'],
+        hint1: 'Article VI — federal law is the supreme law of the land (EK 1.8.A.4).'
       }
     },
     {
-      id: 'govcong4-applied',
+      id: 'govcong4-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice**`,
       exercise: {
@@ -177,17 +234,6 @@ export const govCongressPart4Data = {
             ],
             correctAnswer: 0,
             explanation: 'Admin state vs. Art I: (1) DELEGATION — agencies regulate under broad statutory grants (Clean Air 1970, SEA 1934); non-delegation last enforced 1935 (Schechter, Panama Refining); (2) APPROPRIATIONS check; (3) OVERSIGHT — committee hearings, investigations, GAO audits (EK 2.14.A.1); (4) NEW LEGISLATION to rewrite or narrow an agency\'s authority; (5) JUDICIAL CHECK — lawsuits claiming an agency exceeded its statute. Ongoing constitutional renegotiation legislative-executive boundary.'
-          },
-          {
-            question: "What is the relationship between Senate confirmation and judicial polarization?",
-            options: [
-              "Once-bipartisan confirmations have become party-line fights, and ending the filibuster for nominees let narrow majorities confirm judges",
-              "Confirmations have become more bipartisan since the Bork hearings, as senators now defer to the President's judicial choices",
-              "Judicial polarization comes from judges' own elections, so Senate confirmation plays no role in shaping the ideological makeup of the federal courts",
-              "The Senate now confirms judges by a two-thirds vote, which forces Presidents to pick moderates acceptable to both parties"
-            ],
-            correctAnswer: 0,
-            explanation: 'Senate confirmation drives judicial polarization: (1) HISTORICAL NORM bipartisan through ~1980 (Scalia 98-0 1986, Ginsburg 96-3 1993, Breyer 87-9 1994); (2) ESCALATION (Bork 42-58 1987, Thomas 52-48 1991, Alito 58-42 2006); (3) NUCLEAR OPTIONS (2013 Reid eliminated filibuster executive + lower courts; 2017 McConnell eliminated for SCOTUS → Gorsuch 54-45); (4) GARLAND BLOCKADE (2016 McConnell refused 11 months); (5) PARTY-LINE (Kavanaugh 50-48 2018, Barrett 52-48 2020, Jackson 53-47 2022). Presidential elections partly judicial-confirmation elections.'
           }
         ]
       }

@@ -236,7 +236,7 @@ Full $s$ subshell ($ns^2$). An added electron would go into a higher-energy $p$ 
     {
       id: 'pt4-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `### Exit Quiz`,
+      content: `### Part Check`,
       exercise: {
         questions: [
           {

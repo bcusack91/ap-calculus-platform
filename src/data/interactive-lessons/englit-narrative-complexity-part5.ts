@@ -40,6 +40,28 @@ export const englitNarrativeComplexityPart5Data = {
 `
     },
     {
+      id: 'englitna5-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes that a novel is ambiguous because "the ending is unclear and we don't learn much." Based on the lesson, the best revision would`,
+            options: [
+              `replace "ambiguous" with "vague," since both mean the text tells too little`,
+              `argue that one reading is correct and that the other is a careless misreading`,
+              `point to strong evidence for two readings that the text will not let us discard`,
+              `list every detail the ending leaves out so the reader can see what is missing`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson defines ambiguity as strong evidence for two or more readings, neither of which can be thrown away, and says ambiguity is not the same as vagueness. Treating the two words as synonyms repeats the student's error instead of fixing it.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna5-james',
       type: 'text' as const,
       content: `
@@ -58,7 +80,12 @@ Mrs. Grose recognizes him at once:
 > She faltered but a second. "Quint!" she cried.
 
 How could the governess describe a dead valet she never saw, unless she really saw him?
-
+`
+    },
+    {
+      id: 'englitna5-james-2',
+      type: 'text' as const,
+      content: `
 ### Evidence for the Governess's Mind
 
 At the lake, the governess sees Miss Jessel and points. Mrs. Grose sees nothing:

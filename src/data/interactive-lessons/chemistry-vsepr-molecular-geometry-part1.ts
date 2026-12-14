@@ -95,7 +95,7 @@ An **electron domain** (also called an **electron group** or **region of electro
 
 The **steric number** is the total number of electron domains around the central atom. It is calculated as:
 
-$$\\boxed{\\text{Steric Number} = \\text{(number of atoms bonded to central atom)} + \\text{(number of lone pairs on central atom)}}$$
+**Steric Number = (number of atoms bonded to central atom) + (number of lone pairs on central atom)**
 
 The steric number determines the **electron domain geometry** — the arrangement of ALL electron groups (both bonding and lone pairs) in 3D space.
 

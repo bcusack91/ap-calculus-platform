@@ -161,7 +161,7 @@ A converging lens has $f = 12$ cm. An object of height 6.0 cm is placed 18 cm fr
       id: 'ln2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

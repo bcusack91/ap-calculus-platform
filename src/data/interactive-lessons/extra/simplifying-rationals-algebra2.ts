@@ -552,7 +552,7 @@ Simplify $\\dfrac{4x + 12}{x^2 - 9}$ to the form $\\dfrac{A}{x - 3}$.
       {
         id: 'srx5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

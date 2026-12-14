@@ -20,7 +20,7 @@ export const calcbcSeriesPart5Data = {
 | 6 | Similar to $p$-series or geometric? | Try Comparison (DCT/LCT) |
 | 7 | Positive, decreasing, integrable? | Try Integral Test |
 
-$$\\boxed{\\text{No single test works for all series — practice builds intuition.}}$$
+**No single test works for all series — practice builds intuition.**
 
 > **AP Tip:** The exam frequently asks "which test is appropriate?" or "justify your answer using [a specific test]." Know the hypotheses of each test cold.`
     },

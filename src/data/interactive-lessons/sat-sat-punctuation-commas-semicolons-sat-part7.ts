@@ -126,7 +126,7 @@ You've learned all the major comma, semicolon, and colon rules tested on the SAT
       exercise: {
         dropdowns: [
           {
-            label: '"The volunteers, who worked tirelessly, raised over $10,000."',
+            label: '"The volunteers, who worked tirelessly, raised over \\$10,000."',
             options: ['Nonessential clause (paired commas)', 'Comma splice', 'Introductory element', 'Series comma']
           },
           {

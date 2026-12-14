@@ -40,43 +40,7 @@ Energy required to remove one electron from a gaseous atom: $\\text{X}(g) \\to \
 
 **Example — Sodium ($[\\text{Ne}]\\, 3s^1$):** $\\text{IE}_1 \\approx 496$ kJ/mol (remove $3s^1$, easy) but $\\text{IE}_2 \\approx 4{,}562$ kJ/mol (must break into the filled Ne core → huge jump).
 
-**Exceptions to the across-period IE trend:** Group IIA → IIIA dips slightly ($\\text{Mg} > \\text{Al}$), because Al removes a $3p$ electron that the $3s$ pair shields; Group VA → VIA dips slightly ($\\text{P} > \\text{S}$), because S removes a paired $3p$ electron whose extra repulsion makes it easier to lose.
-
-## Electronegativity
-
-Tendency to attract bonding electrons, measured on the Pauling scale. **Trend:** increases across a period, decreases down a group, so F (3.98) is the most electronegative element and Cs/Fr the least.
-
-**Electronegativity difference** predicts bond type:
-- $\\Delta EN < 0.5$: nonpolar covalent
-- $0.5 \\leq \\Delta EN < 1.7$: polar covalent
-- $\\Delta EN \\geq 1.7$: ionic character
-
-## Electron Affinity (EA)
-
-Energy change when a gaseous atom gains one electron: $\\text{X}(g) + e^- \\to \\text{X}^-(g)$
-
-Generally becomes more negative (more exothermic) across a period and up a group.
-
-**Exceptions:** Group IIA (filled $s$ subshell) and Group VA (half-filled $p$ subshell) have EAs less negative than their neighbours' (near zero or positive for Group IIA and for nitrogen), because that extra stability makes electron gain less favorable; noble gases, with a full shell, have positive EA.
-
-**Chlorine, not fluorine,** has the most negative EA ($-349$ vs. $-328$ kJ/mol): fluorine's small $2p$ subshell is so crowded that an added electron meets extra repulsion. Fluorine is still the most electronegative.
-
-## Families and Classes of Elements
-
-A family shares a valence configuration, and so a pattern of behavior:
-
-| Family | Location | Valence configuration | Typical behavior |
-|---|---|---|---|
-| Alkali metals | Group IA (not H) | $ns^1$ | form $+1$ ions; react with water |
-| Alkaline earth metals | Group IIA | $ns^2$ | form $+2$ ions |
-| Halogens | Group VIIA | $ns^2\\, np^5$ | diatomic nonmetals; form $-1$ ions |
-| Noble gases | Group VIIIA | $ns^2\\, np^6$ (He: $1s^2$) | full valence shell; nearly inert |
-| Transition metals | $d$ block | $(n-1)d$ filling | several oxidation states; colored, paramagnetic ions |
-
-- **Metals** (left and center) have low IE and electronegativity: they lose electrons to form cations, conduct heat and electricity, and are malleable and ductile.
-- **Nonmetals** (upper right) have high IE and electronegativity: they gain or share electrons, and are poor conductors.
-- **Metalloids** sit on the staircase between them (B, Si, Ge, As, Sb, Te) and have intermediate properties; silicon and germanium are semiconductors.
-`
+**Exceptions to the across-period IE trend:** Group IIA → IIIA dips slightly ($\\text{Mg} > \\text{Al}$), because Al removes a $3p$ electron that the $3s$ pair shields; Group VA → VIA dips slightly ($\\text{P} > \\text{S}$), because S removes a paired $3p$ electron whose extra repulsion makes it easier to lose.`
     },
     {
       id: 'as2-quiz1',
@@ -126,46 +90,42 @@ A family shares a valence configuration, and so a pattern of behavior:
       }
     },
     {
-      id: 'as2-trends-table',
+      id: 'as2-intro-2',
       type: 'text' as const,
-      content: `## Trend Summary Table
+      content: `## Electronegativity
 
-| Property | Across Period (→) | Down Group (↓) | Reason |
-|----------|------------------|----------------|--------|
-| Atomic radius | Decreases | Increases | $Z_{\\text{eff}}$ vs. more shells |
-| 1st Ionization Energy | Increases* | Decreases | Higher $Z_{\\text{eff}}$ holds $e^{-}$ tighter; a farther $e^{-}$ leaves more easily |
-| Electronegativity | Increases | Decreases | Same logic as IE |
-| Electron Affinity | More negative* | Less negative | Higher $Z_{\\text{eff}}$ attracts an added $e^{-}$ |
-| Metallic character | Decreases | Increases | Inverse of IE |
+Tendency to attract bonding electrons, measured on the Pauling scale. **Trend:** increases across a period, decreases down a group, so F (3.98) is the most electronegative element and Cs/Fr the least.
 
-*With minor exceptions as discussed above.
+**Electronegativity difference** predicts bond type:
+- $\\Delta EN < 0.5$: nonpolar covalent
+- $0.5 \\leq \\Delta EN < 1.7$: polar covalent
+- $\\Delta EN \\geq 1.7$: ionic character
 
-## Worked Example: Predicting Properties
+## Electron Affinity (EA)
 
-**Problem 1.** Without a table, compare the first ionization energies of $\\text{O}$ ($[\\text{He}]\\, 2s^2\\, 2p^4$) and $\\text{F}$ ($[\\text{He}]\\, 2s^2\\, 2p^5$).
+Energy change when a gaseous atom gains one electron: $\\text{X}(g) + e^- \\to \\text{X}^-(g)$
 
-- **(a)** Which atom's $2p$ electrons feel the higher $Z_{\\text{eff}}$, and why?
-- **(b)** Does electron pairing change the comparison?
-- **(c)** Which atom has the higher $\\text{IE}_1$?
+Generally becomes more negative (more exothermic) across a period and up a group.
 
-**(a) Effective nuclear charge.** Both are in Period 2 with the same $1s^2$ core, but F has one more proton, so its $2p$ electrons feel a higher $Z_{\\text{eff}}$.
+**Exceptions:** Group IIA (filled $s$ subshell) and Group VA (half-filled $p$ subshell) have EAs less negative than their neighbours' (near zero or positive for Group IIA and for nitrogen), because that extra stability makes electron gain less favorable; noble gases, with a full shell, have positive EA.
 
-**(b) Pairing.** Both atoms already hold a pair in their $2p$ subshell ($2p^4$ has one pair, $2p^5$ two), so both lose a paired electron: pairing lowers both IEs and cannot reverse the trend. Pairing explains why O is below N (the Period 2 twin of P > S), not how O compares with F.
+**Chlorine, not fluorine,** has the most negative EA ($-349$ vs. $-328$ kJ/mol): fluorine's small $2p$ subshell is so crowded that an added electron meets extra repulsion. Fluorine is still the most electronegative.
 
-**(c) Higher IE.** With the higher $Z_{\\text{eff}}$ from (a) and no exception to offset it, **F has the higher $\\text{IE}_1$**. Check: $\\text{IE}_1(\\text{O}) = 1{,}314$ kJ/mol; $\\text{IE}_1(\\text{F}) = 1{,}681$ kJ/mol.
+## Families and Classes of Elements
 
-**Problem 2.** A Period 3 element has successive ionization energies of $578$, $1{,}817$, $2{,}745$ and $11{,}577$ kJ/mol.
+A family shares a valence configuration, and so a pattern of behavior:
 
-- **(a)** Between which two ionization energies is the large jump?
-- **(b)** How many valence electrons does the element have, and which element is it?
-- **(c)** Where does the fourth electron come from?
+| Family | Location | Valence configuration | Typical behavior |
+|---|---|---|---|
+| Alkali metals | Group IA (not H) | $ns^1$ | form $+1$ ions; react with water |
+| Alkaline earth metals | Group IIA | $ns^2$ | form $+2$ ions |
+| Halogens | Group VIIA | $ns^2\\, np^5$ | diatomic nonmetals; form $-1$ ions |
+| Noble gases | Group VIIIA | $ns^2\\, np^6$ (He: $1s^2$) | full valence shell; nearly inert |
+| Transition metals | $d$ block | $(n-1)d$ filling | several oxidation states; colored, paramagnetic ions |
 
-**(a) Find the jump.** The rises are $+1{,}239$, then $+928$, then $+8{,}832$ kJ/mol: the jump lies between $\\text{IE}_3$ and $\\text{IE}_4$.
-
-**(b) Valence count.** Three electrons come off before the jump from (a), so the element has 3 valence electrons: Group IIIA in Period 3, **aluminum** ($[\\text{Ne}]\\, 3s^2\\, 3p^1$).
-
-**(c) The fourth electron.** After three removals $\\text{Al}^{3+}$ is $[\\text{Ne}]$, so the fourth electron comes from the filled $2p$ core subshell, much closer to the nucleus.
-`
+- **Metals** (left and center) have low IE and electronegativity: they lose electrons to form cations, conduct heat and electricity, and are malleable and ductile.
+- **Nonmetals** (upper right) have high IE and electronegativity: they gain or share electrons, and are poor conductors.
+- **Metalloids** sit on the staircase between them (B, Si, Ge, As, Sb, Te) and have intermediate properties; silicon and germanium are semiconductors.`
     },
     {
       id: 'as2-quiz2',
@@ -206,6 +166,48 @@ A family shares a valence configuration, and so a pattern of behavior:
           }
         ]
       }
+    },
+    {
+      id: 'as2-trends-table',
+      type: 'text' as const,
+      content: `## Trend Summary Table
+
+| Property | Across Period (→) | Down Group (↓) | Reason |
+|----------|------------------|----------------|--------|
+| Atomic radius | Decreases | Increases | $Z_{\\text{eff}}$ vs. more shells |
+| 1st Ionization Energy | Increases* | Decreases | Higher $Z_{\\text{eff}}$ holds $e^{-}$ tighter; a farther $e^{-}$ leaves more easily |
+| Electronegativity | Increases | Decreases | Same logic as IE |
+| Electron Affinity | More negative* | Less negative | Higher $Z_{\\text{eff}}$ attracts an added $e^{-}$ |
+| Metallic character | Decreases | Increases | Inverse of IE |
+
+*With minor exceptions as discussed above.
+
+## Worked Example: Predicting Properties
+
+**Problem 1.** Without a table, compare the first ionization energies of $\\text{O}$ ($[\\text{He}]\\, 2s^2\\, 2p^4$) and $\\text{F}$ ($[\\text{He}]\\, 2s^2\\, 2p^5$).
+
+- **(a)** Which atom's $2p$ electrons feel the higher $Z_{\\text{eff}}$, and why?
+- **(b)** Does electron pairing change the comparison?
+- **(c)** Which atom has the higher $\\text{IE}_1$?
+
+**(a) Effective nuclear charge.** Both are in Period 2 with the same $1s^2$ core, but F has one more proton, so its $2p$ electrons feel a higher $Z_{\\text{eff}}$.
+
+**(b) Pairing.** Both atoms already hold a pair in their $2p$ subshell ($2p^4$ has one pair, $2p^5$ two), so both lose a paired electron: pairing lowers both IEs and cannot reverse the trend. Pairing explains why O is below N (the Period 2 twin of P > S), not how O compares with F.
+
+**(c) Higher IE.** With the higher $Z_{\\text{eff}}$ from (a) and no exception to offset it, **F has the higher $\\text{IE}_1$**. Check: $\\text{IE}_1(\\text{O}) = 1{,}314$ kJ/mol; $\\text{IE}_1(\\text{F}) = 1{,}681$ kJ/mol.
+
+**Problem 2.** A Period 3 element has successive ionization energies of $578$, $1{,}817$, $2{,}745$ and $11{,}577$ kJ/mol.
+
+- **(a)** Between which two ionization energies is the large jump?
+- **(b)** How many valence electrons does the element have, and which element is it?
+- **(c)** Where does the fourth electron come from?
+
+**(a) Find the jump.** The rises are $+1{,}239$, then $+928$, then $+8{,}832$ kJ/mol: the jump lies between $\\text{IE}_3$ and $\\text{IE}_4$.
+
+**(b) Valence count.** Three electrons come off before the jump from (a), so the element has 3 valence electrons: Group IIIA in Period 3, **aluminum** ($[\\text{Ne}]\\, 3s^2\\, 3p^1$).
+
+**(c) The fourth electron.** After three removals $\\text{Al}^{3+}$ is $[\\text{Ne}]$, so the fourth electron comes from the filled $2p$ core subshell, much closer to the nucleus.
+`
     },
     {
       id: 'as2-summary',

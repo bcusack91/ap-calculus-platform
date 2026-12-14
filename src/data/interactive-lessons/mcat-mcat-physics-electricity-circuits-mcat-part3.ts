@@ -57,6 +57,33 @@ Exactly OPPOSITE to resistors: parallel capacitors add because side-by-side plat
 A charging capacitor fills quickly at first, then ever more slowly, with time constant $\\tau = RC$. Once fully charged, NO current flows through its branch — a full capacitor behaves like an open switch, and the rest of the circuit is analyzed without that branch.`
     },
     {
+      id: 'ci3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Capacitors & Dielectrics** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Two identical capacitors, each of capacitance $C$, are connected in parallel. The equivalent capacitance is:`,
+            options: [`$C/2$`, `$C$`, `$4C$`, `$2C$`],
+            correctAnswer: 3,
+            explanation: `Parallel capacitances ADD (opposite of resistors): $C_{eq} = C + C = 2C$. In series the same pair would give $C/2$.`
+          },
+          {
+            question: `If the plate separation of an air-filled parallel-plate capacitor is doubled, its capacitance:`,
+            options: [`Halves`, `Doubles`, `Quadruples`, `Is unchanged`],
+            correctAnswer: 0,
+            explanation: `$C = \\varepsilon_0 A/d$ — capacitance is inversely proportional to separation, so doubling $d$ halves $C$.`
+          },
+          {
+            question: `A dielectric is inserted into a capacitor while it remains connected to a battery. The charge on the plates:`,
+            options: [`Decreases, because the field is partially cancelled`, `Increases, because $C$ rises while $V$ is held fixed`, `Stays the same, because charge is conserved`, `Drops to zero`],
+            correctAnswer: 1,
+            explanation: `Connected battery pins $V$. Since $C$ jumps to $\\kappa C$ and $Q = CV$, the battery drives extra charge on. (Charge stays fixed only in the DISCONNECTED case — there it is $V$ that falls.)`
+          }
+        ]
+      }
+    },
+    {
       id: 'ci3-worked',
       type: 'text' as const,
       content: `### Worked Example — Series Capacitors Share Charge, Not Voltage
@@ -90,9 +117,9 @@ $C_{new} = \\kappa C = 8\\;\\mu\\text{F}, \\quad V_{new} = \\frac{Q}{C_{new}} = 
 **Step 3 — Energy.** Before: $U = \\frac{1}{2}CV^2 = \\frac{1}{2}(2 \\times 10^{-6})(100)^2 = 0.010\\;\\text{J}$. After: $U = \\frac{Q^2}{2C} = 0.0025\\;\\text{J}$ — energy fell by the factor $\\kappa$. The missing energy became the work the field did pulling the slab in.`
     },
     {
-      id: 'ci3-quiz1',
+      id: 'ci3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Capacitors & Dielectrics** 🎯`,
+      content: `**Quick check: Series Capacitors Share Charge, Not Voltage** 🎯`,
       exercise: {
         questions: [
           {
@@ -102,28 +129,10 @@ $C_{new} = \\kappa C = 8\\;\\mu\\text{F}, \\quad V_{new} = \\frac{Q}{C_{new}} = 
             explanation: `$C = Q/V = 24\\;\\mu\\text{C}/12\\;\\text{V} = 2\\;\\mu\\text{F}$. ($0.5\\;\\mu\\text{F}$ is the inverted ratio; $288$ comes from multiplying instead of dividing.)`
           },
           {
-            question: `Two identical capacitors, each of capacitance $C$, are connected in parallel. The equivalent capacitance is:`,
-            options: [`$C/2$`, `$C$`, `$4C$`, `$2C$`],
-            correctAnswer: 3,
-            explanation: `Parallel capacitances ADD (opposite of resistors): $C_{eq} = C + C = 2C$. In series the same pair would give $C/2$.`
-          },
-          {
-            question: `If the plate separation of an air-filled parallel-plate capacitor is doubled, its capacitance:`,
-            options: [`Halves`, `Doubles`, `Quadruples`, `Is unchanged`],
-            correctAnswer: 0,
-            explanation: `$C = \\varepsilon_0 A/d$ — capacitance is inversely proportional to separation, so doubling $d$ halves $C$.`
-          },
-          {
             question: `Doubling the voltage across a given capacitor changes the energy it stores by a factor of:`,
             options: [`$2$`, `$8$`, `$4$`, `$\\sqrt{2}$`],
             correctAnswer: 2,
             explanation: `$U = \\frac{1}{2}CV^2 \\propto V^2$ at fixed $C$, so doubling $V$ quadruples the stored energy (and doubles the stored charge).`
-          },
-          {
-            question: `A dielectric is inserted into a capacitor while it remains connected to a battery. The charge on the plates:`,
-            options: [`Decreases, because the field is partially cancelled`, `Increases, because $C$ rises while $V$ is held fixed`, `Stays the same, because charge is conserved`, `Drops to zero`],
-            correctAnswer: 1,
-            explanation: `Connected battery pins $V$. Since $C$ jumps to $\\kappa C$ and $Q = CV$, the battery drives extra charge on. (Charge stays fixed only in the DISCONNECTED case — there it is $V$ that falls.)`
           }
         ]
       }

@@ -187,7 +187,12 @@ Moments later, as he follows her through the theatre's passages, he recalls that
 - The **chain** supplies *begins as one more trivial episode* and the sturgeon remark that exposes Moscow.
 - The **conflict** supplies the migration from boredom to a reckoning with his whole life.
 - The **outcome** supplies the condition: change within, bondage without.
-
+`
+    },
+    {
+      id: 'englitpl7-theme-2',
+      type: 'text' as const,
+      content: `
 ## Four Stories Side by Side
 
 | | Chain | Main conflict(s) | Resolution | A defensible theme |

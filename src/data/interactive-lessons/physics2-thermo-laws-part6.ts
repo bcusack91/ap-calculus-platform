@@ -128,7 +128,7 @@ Choose the sign of the named quantity for each process of an ideal gas.
       id: 'tl6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

@@ -121,7 +121,7 @@ const questions: EntranceQuizQuestion[] = [
     partNumber: 6,
     partTitle: 'Rights Movements of the Era (Beyond the War)',
   },
-  // Part 7: Synthesis, Mastery & Exit Quiz
+  // Part 7: Synthesis, Mastery & Part Check
   {
     id: 'apushviet-ent-7a',
     question: 'A historian arguing that 1968 was a turning point in American politics would most likely cite which of the following?',
@@ -129,7 +129,7 @@ const questions: EntranceQuizQuestion[] = [
     correctIndex: 1,
     explanation: 'Tet, Johnson\'s withdrawal, the King and Kennedy assassinations and the Chicago convention fractured the Democrats and opened the way for a Republican president. The other events came in 1964, 1966 and 1975.',
     partNumber: 7,
-    partTitle: 'Synthesis, Mastery & Exit Quiz',
+    partTitle: 'Synthesis, Mastery & Part Check',
   },
   {
     id: 'apushviet-ent-7b',
@@ -138,7 +138,7 @@ const questions: EntranceQuizQuestion[] = [
     correctIndex: 0,
     explanation: 'After defeat, heavy losses and broken public trust, leaders and voters hesitated to send American forces into long overseas conflicts. The other choices did not happen.',
     partNumber: 7,
-    partTitle: 'Synthesis, Mastery & Exit Quiz',
+    partTitle: 'Synthesis, Mastery & Part Check',
   },
 ]
 
@@ -154,6 +154,6 @@ export function getEntranceQuizParts(): { partNumber: number; partTitle: string 
     { partNumber: 4, partTitle: 'Nixon, Vietnamization, and the End of the War' },
     { partNumber: 5, partTitle: 'The Antiwar Movement & the Counterculture' },
     { partNumber: 6, partTitle: 'Rights Movements of the Era (Beyond the War)' },
-    { partNumber: 7, partTitle: 'Synthesis, Mastery & Exit Quiz' },
+    { partNumber: 7, partTitle: 'Synthesis, Mastery & Part Check' },
   ]
 }

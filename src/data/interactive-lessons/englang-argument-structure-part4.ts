@@ -105,13 +105,40 @@ The opening sentence states the reader's belief in its own terms, then **agrees 
 `
     },
     {
+      id: 'englanga4-situation-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Given the situation described, Addams's decision not to build her case on equal rights is best explained by the fact that her readers`,
+            options: [
+              `had already joined the suffrage cause and needed no further argument`,
+              `did not yet accept the premise that an equal-rights case depends on`,
+              `were mostly men who controlled whether women could ever vote at all`,
+              `expected a women's magazine to steer clear of political questions`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson says Addams chose a different route because her readers "did not yet accept that premise," believing a woman's duty lay in the home. The idea that they already supported suffrage misreads the audience row, which describes traditional readers who thought voting belonged to men.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englanga4-move2',
       type: 'text' as const,
       content: `
 ## Move 2: Showing the Value Now Requires Something New
 
 > This paper is an attempt to show that many women today are failing to discharge their duties to their own households properly simply because they do not perceive that as society grows more complicated it is necessary that woman shall extend her sense of responsibility to many things outside of her own home if she would continue to preserve the home in its entirety. One could illustrate in many ways. A woman's simplest duty, one would say, is to keep her house clean and wholesome and to feed her children properly. Yet if she lives in a tenement house, as so many of my neighbors do, she cannot fulfill these simple obligations by her own efforts because she is utterly dependent upon the city administration for the conditions which render decent living possible. Her basement will not be dry, her stairways will not be fireproof, her house will not be provided with sufficient windows to give light and air, nor will it be equipped with sanitary plumbing, unless the Public Works Department sends inspectors who constantly insist that these elementary decencies be provided.
-
+`
+    },
+    {
+      id: 'englanga4-move2-2',
+      type: 'text' as const,
+      content: `
 ### What Changes and What Stays
 
 | Stays the same | Changes |
@@ -162,7 +189,34 @@ A traditional reader has one obvious reply: a woman can already shape public lif
 The story concerns a friend, "the mother of four sons and the grandmother of twelve grandsons who are voters," a wealthy woman "of sterling character and clear intelligence" who could "quite fairly be cited as a 'woman of influence.'" On the day of the 1896 election, Addams found her "much disturbed": she had discovered what "the much-vaunted influence of woman was worth." She had "implored each one of her sons and grandsons" to vote for William Jennings Bryan, and each had voted Republican; the most she won was one grandson's promise not to vote at all.
 
 Addams then does something characteristic of common-ground argument: she grants the **men's** side too. She tells her friend that "a woman had no right to persuade a man to vote against his own convictions." Influence, in other words, is not only ineffective but improper. The only respectful way for a woman to register a conviction is her own vote.
-
+`
+    },
+    {
+      id: 'englanga4-move3-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In context, describing the friend as a woman "of sterling character and clear intelligence" with twelve grandsons "who are voters" primarily serves to`,
+            options: [
+              `flatter the magazine's readers by suggesting that they resemble her`,
+              `explain why her sons and grandsons trusted her political judgment`,
+              `show that her wealth gave her more power than most women possessed`,
+              `make her the best possible test of influence, so its failure counts`
+            ],
+            correctAnswer: 3,
+            explanation: `If even an intelligent, respected "woman of influence" with many voting relatives could not move a single vote, the objection that influence works as well as the ballot collapses. The idea that her family trusted her judgment is contradicted by the story, since each of them voted against her wishes.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englanga4-move3-2',
+      type: 'text' as const,
+      content: `
 ### Why a Story Instead of a Rebuttal
 
 | Choice | Effect on a resistant reader |

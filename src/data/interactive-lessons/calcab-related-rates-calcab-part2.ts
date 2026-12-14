@@ -16,7 +16,7 @@ export const calcabRelatedRatesPart2Data = {
       { label: 'A negative rate means the quantity is:', options: ['Decreasing', 'Increasing', 'Constant', 'Undefined'] },
       { label: 'For "how fast does the tip of the shadow move," you find:', options: ['d(x+s)/dt', 'ds/dt only', 'dx/dt only', 'The shadow length'] }
     ], correctAnswers: ['Similar triangles', 'Decreasing', 'd(x+s)/dt'], hint1: 'The lamppost, person, and shadow create similar triangles.', hint2: 'Negative rate = decreasing quantity (e.g., ladder top going down).', hint3: 'The tip position is $x + s$, so you need the rate of the total distance.', explanation: 'Shadow tip = walker position plus shadow length. Similar triangles set up the relationship.' } },
-    { id: 'rr2-exit', type: 'multiple-choice' as const, content: `**Exit Quiz — Part 2** ✅`, exercise: { questions: [
+    { id: 'rr2-exit', type: 'multiple-choice' as const, content: `**Part 2 Check** ✅`, exercise: { questions: [
       { question: 'A spotlight on the ground shines on a wall. As an object moves toward the wall, the shadow:', options: ['Gets shorter', 'Gets taller', 'Stays fixed', 'Disappears'], correctAnswer: 0, explanation: 'As the object approaches the wall, the shadow shrinks toward the object\'s own height; it never disappears.' },
       { question: 'In a two-ship problem, $\\frac{dD}{dt}$ can be negative when:', options: ['The ships are getting closer', 'The ships are moving farther apart', 'One ship is sailing south or west', 'The ships move at the same speed'], correctAnswer: 0, explanation: 'Negative $dD/dt$ means $D$ is decreasing — the ships are getting closer. The compass direction of one ship does not by itself set the sign, and equal speeds can still move the ships apart.' }
     ] } }

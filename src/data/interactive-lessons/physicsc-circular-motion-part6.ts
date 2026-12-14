@@ -1,3 +1,5 @@
+import { beadHoopFig } from './physicsc-mech-figures'
+
 export const physCCircMotionPart6Data = {
   topicSlug: "circular-motion-physics-c",
   sections: [
@@ -22,7 +24,7 @@ export const physCCircMotionPart6Data = {
     {
       id: 'cm6-mcq1',
       type: 'mcq' as const,
-      question: 'A 1000 kg car rounds an unbanked curve of radius 80 m at 25 m/s. If $\\mu_s = 0.9$, what is the ratio of the required centripetal force to the maximum static friction? ($g = 10$ $m/s^{2}$)',
+      question: 'A 1000 kg car rounds an unbanked curve of radius 80 m at 25 m/s. If $\\mu_s = 0.9$, what is the ratio of the required centripetal force to the maximum static friction? ($g = 10$ $\\text{m/s}^{2}$)',
       options: [
         '$\\approx 0.87$ (the car is close to skidding)',
         '$\\approx 0.50$ (well within the limit)',
@@ -71,6 +73,7 @@ For small angles: $T \\approx 2\\pi\\sqrt{L/g}$ (simple pendulum period) — thi
     {
       id: 'cm6-problem3',
       type: 'text' as const,
+      figure: beadHoopFig,
       content: `## Problem 3: Bead on a Rotating Hoop
 
 A bead slides frictionlessly on a circular hoop of radius $R$ that rotates about a vertical axis with angular speed $\\omega$. Find the equilibrium angle $\\theta$ from the bottom of the hoop.

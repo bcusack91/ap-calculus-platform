@@ -49,7 +49,7 @@ Ratio test: $|x| < 1$ → converges. At the endpoints:
 
 So the interval of convergence is $[-1, 1)$.
 
-$$\\boxed{\\text{At endpoints, alternating series often converge conditionally while the positive version diverges.}}$$
+**At endpoints, alternating series often converge conditionally while the positive version diverges.**
 
 > **AP Tip:** When finding intervals of convergence, ALWAYS test endpoints separately. Expect at least one endpoint to involve an alternating series.`
     },

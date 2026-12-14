@@ -22,9 +22,12 @@ export const mcatPsychLearnMemPart2Data = {
 
 - Classify by **effect, not by feel**: a scolding that *increases* calling-out is positive reinforcement (attention was added); a seatbelt chime that stops when you buckle is negative reinforcement, not punishment
 - **Escape** learning terminates an ongoing aversive stimulus; **avoidance** learning prevents it entirely (a warning cue signals the response window) — both are negative reinforcement
-- **Primary reinforcers** satisfy biological needs (food, warmth); **secondary (conditioned) reinforcers** gain value by association (money, tokens, grades); **token economies** apply this clinically
-
-### Shaping and Extinction
+- **Primary reinforcers** satisfy biological needs (food, warmth); **secondary (conditioned) reinforcers** gain value by association (money, tokens, grades); **token economies** apply this clinically`
+    },
+    {
+      id: 'lmem2-intro-2',
+      type: 'text' as const,
+      content: `### Shaping and Extinction
 
 - **Shaping**: reinforce **successive approximations** of a target behavior — how complex behaviors that would never occur spontaneously get built
 - Operant **extinction**: consequence stops → behavior fades, often after a brief **extinction burst** (the vending machine gets hit harder before being abandoned)
@@ -45,50 +48,6 @@ export const mcatPsychLearnMemPart2Data = {
 - **Latent learning** (Tolman): unrewarded rats still built **cognitive maps** of a maze — performance jumped as soon as reward appeared, proving learning had occurred silently. Learning ≠ performance.
 - **Observational learning** (Bandura's Bobo doll): watching a model — attention → retention → reproduction → motivation; **vicarious reinforcement/punishment** modulates imitation; mirror neurons proposed as a substrate
 - **Instinctive drift** (the Brelands): trained behavior degrades toward species-typical fixed patterns (raccoons "washing" tokens instead of depositing them) — biology constrains operant learning just as preparedness constrains classical`
-    },
-    {
-      id: 'lmem2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Reading an Operant Passage's Design
-
-**Problem 1.** Rats lever-press. Group A gets food for every press, Group B on variable-ratio 10, Group C at random times regardless of pressing. Then food stops. A learns fastest but quits first; B presses fastest and persists longest; C stays at baseline.
-
-- **(a)** Why does Group A learn fastest yet quit soonest?
-- **(b)** Why does Group B keep pressing longest after food stops?
-- **(c)** What role does Group C play in the design?
-- **(d)** Could Group C's free food sustain lever-pressing through "superstitious" learning?
-
-**(a) Continuous reinforcement.** Every press pays, so acquisition is fastest, and the moment food stops the change is obvious, so extinction is fast too.
-
-**(b) Partial reinforcement extinction effect.** On a VR schedule long unrewarded runs are normal, so the animal cannot easily detect that the contingency ended. VR also produces the highest steady rate.
-
-**(c) The contingency control.** Food is not a consequence of pressing, so no operant learning of pressing is expected. Group C shows that contingency, not mere food, drives the behavior.
-
-**(d) The superstition distractor.** No. Noncontingent food can produce idiosyncratic repeated behaviors (accidentally reinforced actions), but it cannot sustain the specific trained response at high rates. Do not mistake the control group for a reinforcement schedule.
-
-**Problem 2.** During the same training, the food hopper clicks just before each pellet drops. The rats begin salivating at the click while they keep lever-pressing.
-
-- **(a)** Which paradigm explains the salivation, and what role does the click play?
-- **(b)** Which paradigm explains the lever-pressing?
-- **(c)** How should you handle a passage question that measures both responses?
-
-**(a) Classical.** Salivation is an elicited reflex, and the click is a CS that predicts the food (US).
-
-**(b) Operant.** Lever-pressing is an emitted behavior strengthened by the food that follows it.
-
-**(c) One paradigm per response.** The two kinds of learning run in parallel, and real preparations almost always contain both. Assign each dependent measure to its own paradigm.
-
-**Problem 3.** A salesperson earns a commission each time she closes a deal, which happens after an unpredictable number of calls. A factory pays its workers by the piece, a fixed amount for each set number of items finished.
-
-- **(a)** Which schedule does each arrangement use?
-- **(b)** How do the two response patterns differ?
-- **(c)** If payoffs stopped, which person would keep going longer, and why?
-
-**(a) VR and FR.** The commission is variable ratio (unpredictable count of calls); piecework is fixed ratio (predictable count). Both are ratio schedules.
-
-**(b) Steady vs. paused.** VR yields steady, rapid calling; FR yields a high rate with a brief pause after each reinforcement.
-
-**(c) The salesperson.** Under VR a run of failed calls looks like normal variability, so calling resists extinction. The difference between the schedules is variability, and variability is what buys persistence.`
     },
     {
       id: 'lmem2-quiz1',
@@ -116,7 +75,36 @@ export const mcatPsychLearnMemPart2Data = {
             correctAnswer: 2,
             yield: 'HIGH',
             explanation: `The scallop — pause after reinforcement, then accelerating response as the fixed time window closes — is the fixed-interval signature, because early responses can never pay off and the payoff moment is predictable. Variable schedules produce steady rates precisely because the animal cannot time the next opportunity.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'lmem2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Reading an Operant Passage's Design
+
+**Problem 1.** Rats lever-press. Group A gets food for every press, Group B on variable-ratio 10, Group C at random times regardless of pressing. Then food stops. A learns fastest but quits first; B presses fastest and persists longest; C stays at baseline.
+
+- **(a)** Why does Group A learn fastest yet quit soonest?
+- **(b)** Why does Group B keep pressing longest after food stops?
+- **(c)** What role does Group C play in the design?
+- **(d)** Could Group C's free food sustain lever-pressing through "superstitious" learning?
+
+**(a) Continuous reinforcement.** Every press pays, so acquisition is fastest, and the moment food stops the change is obvious, so extinction is fast too.
+
+**(b) Partial reinforcement extinction effect.** On a VR schedule long unrewarded runs are normal, so the animal cannot easily detect that the contingency ended. VR also produces the highest steady rate.
+
+**(c) The contingency control.** Food is not a consequence of pressing, so no operant learning of pressing is expected. Group C shows that contingency, not mere food, drives the behavior.
+
+**(d) The superstition distractor.** No. Noncontingent food can produce idiosyncratic repeated behaviors (accidentally reinforced actions), but it cannot sustain the specific trained response at high rates. Do not mistake the control group for a reinforcement schedule.`
+    },
+    {
+      id: 'lmem2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Reading an Operant Passage's Design** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Rats allowed to explore a maze for ten days without reward show no improvement, but the day food is introduced at the goal box, their performance immediately matches rats rewarded all along. Tolman argued this shows:`,
             options: [`Shaping by successive approximations to the goal`, `Latent learning of a cognitive map`, `Instinctive drift toward foraging behavior`, `The partial reinforcement extinction effect`],
@@ -133,6 +121,33 @@ export const mcatPsychLearnMemPart2Data = {
           }
         ]
       }
+    },
+    {
+      id: 'lmem2-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** During the same training, the food hopper clicks just before each pellet drops. The rats begin salivating at the click while they keep lever-pressing.
+
+- **(a)** Which paradigm explains the salivation, and what role does the click play?
+- **(b)** Which paradigm explains the lever-pressing?
+- **(c)** How should you handle a passage question that measures both responses?
+
+**(a) Classical.** Salivation is an elicited reflex, and the click is a CS that predicts the food (US).
+
+**(b) Operant.** Lever-pressing is an emitted behavior strengthened by the food that follows it.
+
+**(c) One paradigm per response.** The two kinds of learning run in parallel, and real preparations almost always contain both. Assign each dependent measure to its own paradigm.
+
+**Problem 3.** A salesperson earns a commission each time she closes a deal, which happens after an unpredictable number of calls. A factory pays its workers by the piece, a fixed amount for each set number of items finished.
+
+- **(a)** Which schedule does each arrangement use?
+- **(b)** How do the two response patterns differ?
+- **(c)** If payoffs stopped, which person would keep going longer, and why?
+
+**(a) VR and FR.** The commission is variable ratio (unpredictable count of calls); piecework is fixed ratio (predictable count). Both are ratio schedules.
+
+**(b) Steady vs. paused.** VR yields steady, rapid calling; FR yields a high rate with a brief pause after each reinforcement.
+
+**(c) The salesperson.** Under VR a run of failed calls looks like normal variability, so calling resists extinction. The difference between the schedules is variability, and variability is what buys persistence.`
     },
     {
       id: 'lmem2-summary',

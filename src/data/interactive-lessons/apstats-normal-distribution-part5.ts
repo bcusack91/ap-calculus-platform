@@ -1,8 +1,11 @@
+import { middleNinetyFig, relativePositionFig } from './stats-figures'
+
 export const apStatsNormalDistPart5Data = {
   topicSlug: 'normal-distribution-apstats',
   sections: [
     {
       id: 'apstats-normaldistribution-p5-intro',
+      figure: middleNinetyFig,
       type: 'text' as const,
       content: `# ➕ Intervals, Percentiles and Comparing Relative Position
 
@@ -62,6 +65,7 @@ export const apStatsNormalDistPart5Data = {
     },
     {
       id: 'apstats-normaldistribution-p5-compare',
+      figure: relativePositionFig,
       type: 'text' as const,
       content: `### Comparing Relative Position
 

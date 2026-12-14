@@ -120,6 +120,26 @@ Think of industrialization as a recipe with five ingredients. Remove any one and
       `
     },
     {
+      id: 'apushgil2-tech-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which example best shows two "ingredients" of industrial growth reinforcing each other?',
+            options: [
+              'Mail-order catalogs reached farms, and immigrants worked six-day weeks',
+              'Railroads needed steel, and cheap steel made railroads cheaper to build',
+              'The telephone linked offices, and the Mesabi Range held rich iron ore',
+              'Edison lit city streets, and investors bought shares on stock exchanges'
+            ],
+            correctAnswer: 1,
+            explanation: 'Railroad building created demand for steel, and Bessemer steel lowered the cost of rails, so technology and transportation fed each other. The other pairs list two real developments but show no causal link between them.'
+          }
+        ]
+      }
+    },
+    {
       id: 'apushgil2-corp',
       type: 'text' as const,
       content: `
@@ -191,7 +211,12 @@ Industrial growth was fast but unstable. Two major depressions bracket the era.
 ### Why Prices Fell
 
 The late nineteenth century was an era of **deflation**: prices for crops and many manufactured goods fell for most of the period. Productivity explains part of it, but so does money policy. The government retired Civil War greenbacks, stopped coining silver dollars in 1873, and in 1879 resumed redeeming paper money in gold, putting the country on a de facto **gold standard** (made official in 1900). Falling prices helped wage earners who kept their jobs, but they hurt **debtors**, especially farmers who borrowed in dollars and repaid in dollars that were worth more.
-
+      `
+    },
+    {
+      id: 'apushgil2-finance-2',
+      type: 'text' as const,
+      content: `
 ### J.P. Morgan and Finance Capitalism
 
 Investment bankers became the new power brokers. After the Panic of 1893, J.P. Morgan reorganized bankrupt railroads, placing his partners on their boards; critics called it "Morganization." In 1895 a Morgan-led syndicate sold gold to the Treasury to rescue the dollar, which showed that private bankers could rival the government in financial power.

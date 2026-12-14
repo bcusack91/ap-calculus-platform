@@ -1,3 +1,5 @@
+import { aufbauDiagonalFig } from './chem-figures'
+
 export const chemElectronConfigPart2Data = {
   topicSlug: 'electron-configuration',
   sections: [
@@ -93,6 +95,7 @@ How many electrons can the 3d subshell hold at maximum?`,
     },
     {
       id: 'ec2-aufbau-order',
+      figure: aufbauDiagonalFig,
       type: 'text' as const,
       content: `## 📌 The Aufbau Filling Order
 

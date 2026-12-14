@@ -52,7 +52,7 @@ You now have the full toolkit: density, displaced volume, equilibrium, free-body
       exercise: {
         questions: [
           {
-            question: 'A 12-kg metal block of volume $1.5\\times10^{-3}$ $m^{3}$ is fully submerged in water. Buoyant force (g = 10):',
+            question: 'A 12-kg metal block of volume $1.5\\times10^{-3}$ $\\text{m}^{3}$ is fully submerged in water. Buoyant force (g = 10):',
             options: [
               '1.5 N',
               '15 N',
@@ -65,13 +65,13 @@ You now have the full toolkit: density, displaced volume, equilibrium, free-body
           {
             question: 'In water, a swimmer floats with 4% of body volume above the surface. Body density:',
             options: [
-              '40 $kg/m^{3}$',
-              '1000 $kg/m^{3}$',
-              '960 $kg/m^{3}$',
-              '1040 $kg/m^{3}$'
+              '40 $\\text{kg/m}^{3}$',
+              '1000 $\\text{kg/m}^{3}$',
+              '960 $\\text{kg/m}^{3}$',
+              '1040 $\\text{kg/m}^{3}$'
             ],
             correctAnswer: 2,
-            explanation: '96% submerged ⇒ $\\rho_{body} = 0.96 \\times 1000 = 960$ $kg/m^{3}$. 40 uses the fraction above water, 1040 inverts the ratio (1000/0.96), and 1000 assumes anything floating has water\'s density.'
+            explanation: '96% submerged ⇒ $\\rho_{body} = 0.96 \\times 1000 = 960$ $\\text{kg/m}^{3}$. 40 uses the fraction above water, 1040 inverts the ratio (1000/0.96), and 1000 assumes anything floating has water\'s density.'
           },
           {
             question: 'A submerged object weighs 27 N in water and 30 N in air. Its density $(kg/m^{3})$?',
@@ -82,7 +82,7 @@ You now have the full toolkit: density, displaced volume, equilibrium, free-body
               '$1.0\\times10^{4}$'
             ],
             correctAnswer: 3,
-            explanation: '$F_b = 30 - 27 = 3$ N → $V = 3/(1000 \\cdot 10) = 3.0\\times10^{-4}$ $m^{3}$. Mass = 3.0 kg → $\\rho = 3.0/(3.0\\times10^{-4}) = 1.0\\times10^{4}$ $kg/m^{3}$. Using the apparent weight (27 N) for the mass gives $9.0\\times10^{3}$; 30/27 × 1000 gives $1.1\\times10^{3}$.'
+            explanation: '$F_b = 30 - 27 = 3$ N → $V = 3/(1000 \\cdot 10) = 3.0\\times10^{-4}$ $\\text{m}^{3}$. Mass = 3.0 kg → $\\rho = 3.0/(3.0\\times10^{-4}) = 1.0\\times10^{4}$ $\\text{kg/m}^{3}$. Using the apparent weight (27 N) for the mass gives $9.0\\times10^{3}$; 30/27 × 1000 gives $1.1\\times10^{3}$.'
           }
         ]
       }
@@ -93,11 +93,11 @@ You now have the full toolkit: density, displaced volume, equilibrium, free-body
       content: `
 **AP Synthesis Calculations** 🧮 (g = 10, $\\rho_w = 1000$)
 
-1) An iceberg has total volume 800 $m^{3}$ ($\\rho_{ice} = 917$). Volume above water in fresh water ($m^{3}$, 1 decimal)?
+1) An iceberg has total volume 800 $\\text{m}^{3}$ ($\\rho_{ice} = 917$). Volume above water in fresh water ($m^{3}$, 1 decimal)?
 
 2) A 50-kg log floats with 70% submerged. Volume of the log ($m^{3}$, 4 decimals)?
 
-3) A 4 kg ball with $V = 0.0040$ $m^{3}$ is held by a string at the bottom (submerged). Tension (N)?
+3) A 4 kg ball with $V = 0.0040$ $\\text{m}^{3}$ is held by a string at the bottom (submerged). Tension (N)?
       `,
       exercise: {
         boxes: 3,
@@ -105,7 +105,7 @@ You now have the full toolkit: density, displaced volume, equilibrium, free-body
         hint1: 'Above-fraction = 1 − $\\rho_{ice}/\\rho_w$.',
         hint2: '$V_{sub}=m/\\rho_w$, $V_{obj}=V_{sub}/0.70$.',
         hint3: '$\\rho_{ball} = m/V$. Compare to water.',
-        explanation: '1) Above fraction = $1 - 917/1000 = 0.083$. $V_{above} = 800 \\times 0.083 = 66.4$ $m^{3}$. 2) $V_{sub} = 50/1000 = 0.05$ $m^{3}$ → $V_{obj} = 0.05/0.70 = 0.0714$ $m^{3}$. 3) $\\rho_{ball} = 4/0.004 = 1000$ $kg/m^{3}$ = $\\rho_w$ → neutrally buoyant → $T = 0$.'
+        explanation: '1) Above fraction = $1 - 917/1000 = 0.083$. $V_{above} = 800 \\times 0.083 = 66.4$ $\\text{m}^{3}$. 2) $V_{sub} = 50/1000 = 0.05$ $\\text{m}^{3}$ → $V_{obj} = 0.05/0.70 = 0.0714$ $\\text{m}^{3}$. 3) $\\rho_{ball} = 4/0.004 = 1000$ $\\text{kg/m}^{3}$ = $\\rho_w$ → neutrally buoyant → $T = 0$.'
       }
     },
     {
@@ -147,20 +147,20 @@ You now have the full toolkit: density, displaced volume, equilibrium, free-body
       id: 'fb7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — AP Synthesis** ✅
+**Part Check: AP Synthesis** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A 10-kg cylinder of volume 0.012 $m^{3}$ is fully submerged in water (g = 10). The acceleration of the cylinder when released is:',
+            question: 'A 10-kg cylinder of volume 0.012 $\\text{m}^{3}$ is fully submerged in water (g = 10). The acceleration of the cylinder when released is:',
             options: [
-              '2 $m/s^{2}$ downward',
-              '2 $m/s^{2}$ upward',
-              '12 $m/s^{2}$ upward',
-              '10 $m/s^{2}$ downward'
+              '2 $\\text{m/s}^{2}$ downward',
+              '2 $\\text{m/s}^{2}$ upward',
+              '12 $\\text{m/s}^{2}$ upward',
+              '10 $\\text{m/s}^{2}$ downward'
             ],
             correctAnswer: 1,
-            explanation: '$F_b = 1000(10)(0.012) = 120$ N up. $W = 100$ N. Net = 20 N up. $a = 20/10 = 2$ $m/s^{2}$ upward. Ignoring the weight gives 12 $m/s^{2}$ up; ignoring buoyancy gives free fall, 10 $m/s^{2}$ down.'
+            explanation: '$F_b = 1000(10)(0.012) = 120$ N up. $W = 100$ N. Net = 20 N up. $a = 20/10 = 2$ $\\text{m/s}^{2}$ upward. Ignoring the weight gives 12 $\\text{m/s}^{2}$ up; ignoring buoyancy gives free fall, 10 $\\text{m/s}^{2}$ down.'
           },
           {
             question: 'A small boat plus crew has total mass 500 kg. To safely operate, max safe submerged depth is 0.40 m. The minimum waterline area $(m^{2})$ needed:',
@@ -171,7 +171,7 @@ You now have the full toolkit: density, displaced volume, equilibrium, free-body
               '12.5'
             ],
             correctAnswer: 1,
-            explanation: '$m = \\rho_w A d \\Rightarrow A = m/(\\rho_w d) = 500/(1000 \\cdot 0.40) = 1.25$ $m^{2}$. (0.50 forgets the depth, 0.80 inverts the ratio, 12.5 slips a factor of 10.)'
+            explanation: '$m = \\rho_w A d \\Rightarrow A = m/(\\rho_w d) = 500/(1000 \\cdot 0.40) = 1.25$ $\\text{m}^{2}$. (0.50 forgets the depth, 0.80 inverts the ratio, 12.5 slips a factor of 10.)'
           }
         ]
       }

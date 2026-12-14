@@ -146,7 +146,7 @@ A 0.40 kg block of copper ($c = 390$ J/(kg·°C)) at 250°C is placed in 1.5 kg 
       id: 'ht3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Calorimetry Mastery**
+**Part Check: Calorimetry Mastery**
       `,
       exercise: {
         questions: [

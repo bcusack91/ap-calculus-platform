@@ -226,7 +226,7 @@ $$0.25 = \\frac{x \\cdot x}{1.00 - x} = \\frac{x^2}{1.00 - x}$$
       id: 'ic3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Solving for Equilibrium Concentrations** ✅
+**Part Check: Solving for Equilibrium Concentrations** ✅
       `,
       exercise: {
         questions: [

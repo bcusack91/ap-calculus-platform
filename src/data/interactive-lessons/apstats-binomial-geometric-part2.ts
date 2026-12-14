@@ -1,8 +1,11 @@
+import { binomAtLeastThreeFig } from './stats-figures'
+
 export const apStatsBinomGeomPart2Data = {
   topicSlug: 'binomial-geometric-apstats',
   sections: [
     {
       id: 'binomialgeometric-p2-intro',
+      figure: binomAtLeastThreeFig,
       type: 'text' as const,
       content: `# 🔢 Binomial Calculations
 

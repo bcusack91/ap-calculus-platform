@@ -35,6 +35,36 @@ Set by the **$Na^{+}/K^{+}$-ATPase** (pumps 3 $Na^{+}$ out, 2 $K^{+}$ in) plus $
 - **Relative refractory period:** a stronger-than-normal stimulus can fire (during hyperpolarization).`
     },
     {
+      id: 'bbb1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Neurons & Action Potentials** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A toxin blocks voltage-gated $K^{+}$ channels, while voltage-gated $Na^{+}$ channels keep working normally. The most direct effect on the action potential is that:`,
+            options: [`Repolarization slows, so each spike is prolonged`, `The depolarizing upstroke can no longer occur`, `The resting potential becomes far more negative`, `Spike amplitude shrinks as it travels the axon`],
+            correctAnswer: 0,
+            yield: 'ULTRA_HIGH',
+            explanation: `Repolarization depends on $K^{+}$ flowing OUT through voltage-gated $K^{+}$ channels. With them blocked, the membrane returns toward rest only slowly, so each spike is prolonged (and the undershoot shrinks). The upstroke is driven by voltage-gated $Na^{+}$ channels, which still work, so it still occurs. The resting potential is set mainly by $K^{+}$ leak channels and the pump, so it does not become far more negative. And an AP is regenerated at full, all-or-none size as it travels, so its amplitude does not shrink along the axon.`
+          },
+          {
+            question: `Because of the all-or-none principle, a neuron encodes the INTENSITY of a stimulus by:`,
+            options: [`The frequency of action potentials`, `The amplitude (height) of each action potential`, `The duration of the refractory period`, `The resting membrane potential`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Each action potential is all-or-none: once threshold is crossed, amplitude is fixed regardless of stimulus strength. A stronger stimulus therefore cannot make a bigger spike — instead it produces MORE spikes per unit time, so intensity is coded by firing FREQUENCY.`
+          },
+          {
+            question: `In a demyelinating disease such as multiple sclerosis, conduction velocity decreases because:`,
+            options: [`Saltatory conduction between nodes is disrupted`, `Action potential amplitude increases at each node`, `The $Na^{+}/K^{+}$-ATPase stops working`, `Threshold becomes more negative along the axon`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Myelin insulates the axon and confines voltage-gated channels to nodes of Ranvier, letting the AP "jump" node to node (saltatory conduction). Demyelination forces slow, continuous conduction and current leak, dramatically slowing or blocking signal transmission — the basis of MS symptoms.`
+          }
+        ]
+      }
+    },
+    {
       id: 'bbb1-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Action Potentials
@@ -77,36 +107,6 @@ Set by the **$Na^{+}/K^{+}$-ATPase** (pumps 3 $Na^{+}$ out, 2 $K^{+}$ in) plus $
 **(b) No.** The inactivated $Na^{+}$ channels cannot reopen until the membrane repolarizes, so the region just traversed cannot be re-excited.
 
 **(c) One way only.** Only the unexcited membrane ahead can fire, so the AP travels toward the terminals, never back toward the soma. The refractory period enforces one-way travel; regeneration at each patch keeps the AP non-decremental.`
-    },
-    {
-      id: 'bbb1-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Neurons & Action Potentials** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A toxin blocks voltage-gated $K^{+}$ channels, while voltage-gated $Na^{+}$ channels keep working normally. The most direct effect on the action potential is that:`,
-            options: [`Repolarization slows, so each spike is prolonged`, `The depolarizing upstroke can no longer occur`, `The resting potential becomes far more negative`, `Spike amplitude shrinks as it travels the axon`],
-            correctAnswer: 0,
-            yield: 'ULTRA_HIGH',
-            explanation: `Repolarization depends on $K^{+}$ flowing OUT through voltage-gated $K^{+}$ channels. With them blocked, the membrane returns toward rest only slowly, so each spike is prolonged (and the undershoot shrinks). The upstroke is driven by voltage-gated $Na^{+}$ channels, which still work, so it still occurs. The resting potential is set mainly by $K^{+}$ leak channels and the pump, so it does not become far more negative. And an AP is regenerated at full, all-or-none size as it travels, so its amplitude does not shrink along the axon.`
-          },
-          {
-            question: `Because of the all-or-none principle, a neuron encodes the INTENSITY of a stimulus by:`,
-            options: [`The frequency of action potentials`, `The amplitude (height) of each action potential`, `The duration of the refractory period`, `The resting membrane potential`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Each action potential is all-or-none: once threshold is crossed, amplitude is fixed regardless of stimulus strength. A stronger stimulus therefore cannot make a bigger spike — instead it produces MORE spikes per unit time, so intensity is coded by firing FREQUENCY.`
-          },
-          {
-            question: `In a demyelinating disease such as multiple sclerosis, conduction velocity decreases because:`,
-            options: [`Saltatory conduction between nodes is disrupted`, `Action potential amplitude increases at each node`, `The $Na^{+}/K^{+}$-ATPase stops working`, `Threshold becomes more negative along the axon`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Myelin insulates the axon and confines voltage-gated channels to nodes of Ranvier, letting the AP "jump" node to node (saltatory conduction). Demyelination forces slow, continuous conduction and current leak, dramatically slowing or blocking signal transmission — the basis of MS symptoms.`
-          }
-        ]
-      }
     },
     {
       id: 'bbb1-summary',

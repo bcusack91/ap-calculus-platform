@@ -39,6 +39,28 @@ The literal level never disappears. A strong reading says what the element *is* 
 `
     },
     {
+      id: 'englitsy5-notonly-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes that a character named Hope in a novel "is simply a symbol of optimism and nothing more." Based on the lesson's table, the strongest objection is that the reading`,
+            options: [
+              `treats a name as a symbol, which fiction never allows a name to be`,
+              `gives symbolic meaning to a person, though only objects can be symbols`,
+              `stays too literal, since the character should be read as pure allegory`,
+              `rests on a name alone and erases the character's own choices and self`
+            ],
+            correctAnswer: 3,
+            explanation: `The table warns against building a whole reading on a name alone and against forgetting that a symbolic character also has choices and a self. The lesson's point is that characters and names can carry symbolic meaning, so objecting that they cannot misreads it.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsy5-pearl',
       type: 'text' as const,
       content: `
@@ -62,24 +84,6 @@ So Pearl *is* a symbol: the letter "endowed with life," the living result of Hes
 | Her role is "a messenger of anguish" | In the "Conclusion" she is reported to be "not only alive, but married, and happy, and mindful of her mother" |
 
 **Why both levels matter.** If you read Pearl *only* as a symbol, the ending makes no sense: symbols do not grow up. Hawthorne lets the symbolic role end ("Pearl's errand as a messenger of anguish was all fulfilled") so that the child can become a person. The release of the character from her symbolic function is itself part of the novel's meaning: once the truth is spoken, the living result of the sin is free.
-`
-    },
-    {
-      id: 'englitsy5-places',
-      type: 'text' as const,
-      content: `
-## Symbolic Places: Forest and Settlement
-
-*The Scarlet Letter* sets its scenes in two opposed kinds of place.
-
-| The settlement (market-place, scaffold, governor's hall) | The forest |
-|---|---|
-| Law, church and public judgment | "that wild, heathen Nature of the forest, never subjugated by human law" (Chapter 18) |
-| Everyone watching; the letter must be worn | No witnesses; Hester throws off the letter |
-| Sunshine that exposes "iniquity" | Sunshine that floods in when the letter is gone |
-| Truth spoken in the end, at a cost | Plans made in secret that never happen |
-
-The narrator also calls the forest "the moral wilderness in which she had so long been wandering" (Chapter 16). So the forest is not simply good. It is freedom *and* lawlessness at once. The setting carries the novel's central conflict: the claims of the heart against the claims of the community. This is skill **2.C** at work: each place tests what the characters can say and do there.
 `
     },
     {
@@ -116,6 +120,46 @@ The narrator also calls the forest "the moral wilderness in which she had so lon
       }
     },
     {
+      id: 'englitsy5-places',
+      type: 'text' as const,
+      content: `
+## Symbolic Places: Forest and Settlement
+
+*The Scarlet Letter* sets its scenes in two opposed kinds of place.
+
+| The settlement (market-place, scaffold, governor's hall) | The forest |
+|---|---|
+| Law, church and public judgment | "that wild, heathen Nature of the forest, never subjugated by human law" (Chapter 18) |
+| Everyone watching; the letter must be worn | No witnesses; Hester throws off the letter |
+| Sunshine that exposes "iniquity" | Sunshine that floods in when the letter is gone |
+| Truth spoken in the end, at a cost | Plans made in secret that never happen |
+
+The narrator also calls the forest "the moral wilderness in which she had so long been wandering" (Chapter 16). So the forest is not simply good. It is freedom *and* lawlessness at once. The setting carries the novel's central conflict: the claims of the heart against the claims of the community. This is skill **2.C** at work: each place tests what the characters can say and do there.
+`
+    },
+    {
+      id: 'englitsy5-places-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Based on the table, the contrast between plans made in the forest that "never happen" and truth spoken in the settlement "at a cost" suggests that`,
+            options: [
+              `the novel resolves its conflict through public truth, not private escape`,
+              `the forest is purely evil and the settlement is purely good in the novel`,
+              `the settlement's law is shown to be just and merciful in every case`,
+              `Hester's freedom in the forest exists only in the narrator's imagination`
+            ],
+            correctAnswer: 0,
+            explanation: `The forest's secret plans come to nothing, while the settlement is where truth is finally spoken, so the resolution belongs to public confession, even at a cost. The lesson says the forest is "not simply good," but it is not purely evil either; it is freedom and lawlessness at once.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsy5-bartleby',
       type: 'text' as const,
       content: `
@@ -135,7 +179,12 @@ The lawyer is joking ("unobstructed view," "lurking beauties"). Bartleby's desk 
 | In the office, later | he stands "at his window in his dead-wall revery" | Has stopped copying entirely |
 | In the prison yard (the Tombs) | "his face towards a high wall" | Turns away from the lawyer to face the wall |
 | At his death | "Strangely huddled at the base of the wall" | Dies against the stones |
-
+`
+    },
+    {
+      id: 'englitsy5-bartleby-2',
+      type: 'text' as const,
+      content: `
 ### What the Action Suggests
 
 The repeated action, facing a blank wall, makes visible what Bartleby never explains. Readings that the text supports:

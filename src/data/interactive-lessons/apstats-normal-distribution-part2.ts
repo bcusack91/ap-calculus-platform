@@ -1,8 +1,11 @@
+import { zScoreHeightFig } from './stats-figures'
+
 export const apStatsNormalDistPart2Data = {
   topicSlug: 'normal-distribution-apstats',
   sections: [
     {
       id: 'apstats-normaldistribution-p2-intro',
+      figure: zScoreHeightFig,
       type: 'text' as const,
       content: `# 📏 Z-Scores and the Standard Normal
 

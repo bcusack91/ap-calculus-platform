@@ -19,7 +19,7 @@ export const govPresidencyPart5Data = {
 | Modern presidency (1933-present) | FDR's transformation; rhetorical + administrative + national-security state |
 | Imperial/post-imperial (1945-present) | Limited vs expansive views of the office debated (EK 2.6.A.3); Watergate response; modern reassertion |
 
-> 🔑 Key idea: The presidency has expanded from a limited Article II office to the dominant institution of American government — driven by INTERNAL TRANSFORMATIONS (TR/Wilson/FDR) + EXTERNAL FORCES (industrialization, Cold War, mass media).
+> 🔑 Key idea: The presidency has expanded from a limited Article II office to the dominant institution of American government: driven by INTERNAL TRANSFORMATIONS (TR/Wilson/FDR) + EXTERNAL FORCES (industrialization, Cold War, mass media).
       `
     },
     {
@@ -60,69 +60,6 @@ export const govPresidencyPart5Data = {
 | Blockade of Confederate ports (1861) | Without congressional war declaration; upheld in *Prize Cases* 1863 |
 | Emancipation Proclamation (1863) — required foundational document | Executive war measure freeing enslaved people in states in rebellion; the 13th Amendment (1865) then abolished slavery permanently (EK 3.12.A.1.i) |
 | Habeas Corpus Suspension Act 1863 | Congressional ratification of Lincoln's earlier suspension |
-
-## Progressive Era (1901-21)
-
-| Period | Key developments |
-|---|---|
-| **Theodore Roosevelt (1901-09)** | "STEWARDSHIP THEORY" — president can do whatever Constitution + statutes don't forbid; trust-busting (Northern Securities 1904); Pure Food + Drug 1906; conservation (national parks); Bully Pulpit |
-| **Taft (1909-13)** | "LITERAL CONSTRUCTION THEORY" — president can do only what Constitution + statutes specifically authorize; rejected TR's expansive view; lost 1912 election to Wilson |
-| **Wilson (1913-21)** | RHETORICAL PRESIDENCY — direct appeals to public; Federal Reserve 1913, Federal Trade Commission 1914, Clayton Antitrust 1914, 17th + 18th + 19th + 16th Amendments; WWI mobilization; League of Nations failure |
-
-### Roosevelt vs. Taft on Presidential Power
-
-| Roosevelt | Taft |
-|---|---|
-| Stewardship theory | Literal construction theory |
-| President can do whatever Constitution + statutes don't FORBID | President can do only what Constitution + statutes specifically AUTHORIZE |
-| Result: expansive presidency | Result: limited presidency |
-| Modern legacy: dominant theory in modern era | Modern legacy: minority view among presidents |
-
-## Modern Presidency (1933-present)
-
-| Period | Key developments |
-|---|---|
-| **FDR (1933-45)** | Hundred Days; New Deal; Court-packing failure 1937; WWII mobilization; 4 terms → 22nd Amendment 1951; Brownlow Committee 1937 → EOP 1939; transformed presidency into modern institutional + administrative form |
-| **Truman (1945-53)** | Atomic bomb decision; Marshall Plan; NATO; Korean War (no congressional declaration); steel-mill seizure (*Youngstown* 1952); MacArthur firing |
-| **Eisenhower (1953-61)** | Korean War end; Suez crisis; civil rights enforcement (Little Rock 1957); Eisenhower Doctrine; military-industrial complex warning (1961 Farewell) |
-| **JFK + LBJ (1961-69)** | Cuban Missile Crisis; Civil Rights + Voting Rights + Great Society; Vietnam escalation |
-| **Nixon-Ford-Carter (1969-81)** | Watergate (Imperial Presidency thesis); War Powers 1973; pardon (Ford 1974); Iran hostage crisis |
-| **Reagan-GHW Bush (1981-93)** | Conservative restoration; Cold War end; Gulf War 1991 |
-| **Clinton-GW Bush-Obama (1993-2017)** | Globalization era; 9/11 + War on Terror; financial crisis 2008; ACA 2010 |
-| **Trump-Biden-Trump (2017-)** | Polarization era; impeachment normalization (4 impeachments — none convicted); EO + agreement oscillation; January 6 |
-
-### FDR's Modern-Presidency Transformation
-
-| Innovation | Modern legacy |
-|---|---|
-| Hundred Days legislative blitz | Set template for activist presidency (Reagan 1981, Obama 2009, Trump 2017 + 2025) |
-| Brownlow Committee + EOP 1939 | Created institutional presidency (~1,800 staff modern); centralized policy in White House |
-| Use of radio (Fireside Chats) | Pioneered direct presidential public communication; precursor to TV + social media |
-| 4 terms (1933-45) | Led to 22nd Amendment 1951 limiting to 2 terms |
-| Court-packing failure | But "switch in time" → SCOTUS accepted federal regulatory power; long-term transformation of constitutional doctrine |
-
-## Imperial Presidency Era (1945-present)
-
-### The "Imperial Presidency" Debate (EK 2.6.A.3)
-
-| Element | Description |
-|---|---|
-| **Definition** | Arthur Schlesinger Jr.'s *The Imperial Presidency* (1973) — modern presidency had grown beyond constitutional bounds, particularly in war + national security |
-| **Key drivers** | Cold War + nuclear weapons + intelligence + standing military + EOP growth |
-| **Examples** | Truman Korean War (no declaration); Vietnam escalation; Watergate; Nixon impoundment + secret bombing of Cambodia |
-| **Reaction** | War Powers Resolution 1973, Budget Act 1974, FOIA expansion, FISA 1978, Independent Counsel statute 1978 |
-
-### Modern Presidency's Imperial Resurgence
-
-| Period | Imperial elements |
-|---|---|
-| Reagan-GHW Bush (1981-93) | Iran-Contra; Grenada (1983); Panama (1989); Gulf War 1991 |
-| GW Bush (2001-09) | Post-9/11 AUMF; Iraq War 2003; warrantless wiretapping; enhanced interrogation; military commissions; Guantanamo |
-| Obama (2009-17) | Drone strikes (~500+); Libya 2011 without congressional authorization; Iran nuclear deal as executive agreement |
-| Trump (2017-21, 2025-) | Travel ban (3 versions); border wall via emergency declaration; Soleimani strike 2020; January 6; mass pardons; second-term EO blitz |
-| Biden (2021-25) | Afghanistan withdrawal; student-loan forgiveness by executive action (blocked by the courts in 2023); Israel + Ukraine military aid |
-
-> 🔑 Key takeaway: The presidency has evolved from a LIMITED Article II office (1789-1900) through PROGRESSIVE-ERA EXPANSION (TR + Wilson) to the MODERN PRESIDENCY (FDR onward) characterized by institutional EOP + administrative state + national security state + rhetorical presidency + unilateral action; Schlesinger's Imperial Presidency thesis (1973) captured a critical moment but the underlying expansion has continued and accelerated.
       `
     },
     {
@@ -163,6 +100,66 @@ export const govPresidencyPart5Data = {
       exercise: {
         questions: [
           {
+            prompt: "Year Lincoln issued the Emancipation Proclamation, a required foundational document.",
+            answer: '1863',
+            acceptableAnswers: ['1863'],
+            hint: 'January 1, in the middle of the Civil War; same year as the Gettysburg Address.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres5-content-2',
+      type: 'text' as const,
+      content: `
+## Progressive Era (1901-21)
+
+| Period | Key developments |
+|---|---|
+| **Theodore Roosevelt (1901-09)** | "STEWARDSHIP THEORY" — president can do whatever Constitution + statutes don't forbid; trust-busting (Northern Securities 1904); Pure Food + Drug 1906; conservation (national parks); Bully Pulpit |
+| **Taft (1909-13)** | "LITERAL CONSTRUCTION THEORY" — president can do only what Constitution + statutes specifically authorize; rejected TR's expansive view; lost 1912 election to Wilson |
+| **Wilson (1913-21)** | RHETORICAL PRESIDENCY — direct appeals to public; Federal Reserve 1913, Federal Trade Commission 1914, Clayton Antitrust 1914, 17th + 18th + 19th + 16th Amendments; WWI mobilization; League of Nations failure |
+
+### Roosevelt vs. Taft on Presidential Power
+
+| Roosevelt | Taft |
+|---|---|
+| Stewardship theory | Literal construction theory |
+| President can do whatever Constitution + statutes don't FORBID | President can do only what Constitution + statutes specifically AUTHORIZE |
+| Result: expansive presidency | Result: limited presidency |
+| Modern legacy: dominant theory in modern era | Modern legacy: minority view among presidents |
+
+## Modern Presidency (1933-present)
+
+| Period | Key developments |
+|---|---|
+| **FDR (1933-45)** | Hundred Days; New Deal; Court-packing failure 1937; WWII mobilization; 4 terms → 22nd Amendment 1951; Brownlow Committee 1937 → EOP 1939; transformed presidency into modern institutional + administrative form |
+| **Truman (1945-53)** | Atomic bomb decision; Marshall Plan; NATO; Korean War (no congressional declaration); steel-mill seizure (*Youngstown* 1952); MacArthur firing |
+| **Eisenhower (1953-61)** | Korean War end; Suez crisis; civil rights enforcement (Little Rock 1957); Eisenhower Doctrine; military-industrial complex warning (1961 Farewell) |
+| **JFK + LBJ (1961-69)** | Cuban Missile Crisis; Civil Rights + Voting Rights + Great Society; Vietnam escalation |
+| **Nixon-Ford-Carter (1969-81)** | Watergate (Imperial Presidency thesis); War Powers 1973; pardon (Ford 1974); Iran hostage crisis |
+| **Reagan-GHW Bush (1981-93)** | Conservative restoration; Cold War end; Gulf War 1991 |
+| **Clinton-GW Bush-Obama (1993-2017)** | Globalization era; 9/11 + War on Terror; financial crisis 2008; ACA 2010 |
+| **Trump-Biden-Trump (2017-)** | Polarization era; impeachment used more often (3 of the 4 presidential impeachments since 1998, none convicted); policies reversed by executive order with each change of party |
+
+### FDR's Modern-Presidency Transformation
+
+| Innovation | Modern legacy |
+|---|---|
+| Hundred Days legislative blitz | Set template for activist presidency (Reagan 1981, Obama 2009, Trump 2017 + 2025) |
+| Brownlow Committee + EOP 1939 | Created institutional presidency (~1,800 staff modern); centralized policy in White House |
+| Use of radio (Fireside Chats) | Pioneered direct presidential public communication; precursor to TV + social media |
+| 4 terms (1933-45) | Led to 22nd Amendment 1951 limiting to 2 terms |
+| Court-packing failure | But "switch in time" → SCOTUS accepted federal regulatory power; long-term transformation of constitutional doctrine |
+      `
+    },
+    {
+      id: 'govpres5-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — Presidential evolution dates**`,
+      exercise: {
+        questions: [
+          {
             prompt: "Year of FDR's failed Court-packing plan attempting to add up to 6 SCOTUS justices.",
             answer: '1937',
             acceptableAnswers: ['1937'],
@@ -173,12 +170,6 @@ export const govPresidencyPart5Data = {
             answer: '1951',
             acceptableAnswers: ['1951'],
             hint: 'Two years before Korean War armistice (1953).'
-          },
-          {
-            prompt: "Year Lincoln issued the Emancipation Proclamation, a required foundational document.",
-            answer: '1863',
-            acceptableAnswers: ['1863'],
-            hint: 'January 1, in the middle of the Civil War; same year as the Gettysburg Address.'
           }
         ]
       }
@@ -207,6 +198,34 @@ export const govPresidencyPart5Data = {
         hint2: 'Taft\'s narrow view lost the 1912 election to Wilson + remains minority view among modern presidents.',
         hint3: 'Wilson pioneered direct presidential appeals to public via tours + speeches — modernized via TV (FDR), social media (Trump).'
       }
+    },
+    {
+      id: 'govpres5-content-3',
+      type: 'text' as const,
+      content: `
+## Imperial Presidency Era (1945-present)
+
+### The "Imperial Presidency" Debate (EK 2.6.A.3)
+
+| Element | Description |
+|---|---|
+| **Definition** | Arthur Schlesinger Jr.'s *The Imperial Presidency* (1973) — modern presidency had grown beyond constitutional bounds, particularly in war + national security |
+| **Key drivers** | Cold War + nuclear weapons + intelligence + standing military + EOP growth |
+| **Examples** | Truman Korean War (no declaration); Vietnam escalation; Watergate; Nixon impoundment + secret bombing of Cambodia |
+| **Reaction** | War Powers Resolution 1973, Budget Act 1974, FOIA expansion, FISA 1978, Independent Counsel statute 1978 |
+
+### Modern Presidency's Imperial Resurgence
+
+| Period | Imperial elements |
+|---|---|
+| Reagan-GHW Bush (1981-93) | Iran-Contra; Grenada (1983); Panama (1989); Gulf War 1991 |
+| GW Bush (2001-09) | Post-9/11 AUMF; Iraq War 2003; warrantless wiretapping; enhanced interrogation; military commissions; Guantanamo |
+| Obama (2009-17) | Drone strikes (~500+); Libya 2011 without congressional authorization; Iran nuclear deal as executive agreement |
+| Trump (2017-21, 2025-) | Travel ban (3 versions, upheld in *Trump v. Hawaii*); border wall funding via emergency declaration; Soleimani strike 2020; broad use of the pardon power; many executive orders early in the second term |
+| Biden (2021-25) | Afghanistan withdrawal; student-loan forgiveness by executive action (blocked by the courts in 2023); Israel + Ukraine military aid |
+
+> 🔑 Key takeaway: The presidency has evolved from a LIMITED Article II office (1789-1900) through PROGRESSIVE-ERA EXPANSION (TR + Wilson) to the MODERN PRESIDENCY (FDR onward) characterized by institutional EOP + administrative state + national security state + rhetorical presidency + unilateral action; Schlesinger's Imperial Presidency thesis (1973) captured a critical moment but the underlying expansion has continued and accelerated.
+      `
     },
     {
       id: 'govpres5-applied',

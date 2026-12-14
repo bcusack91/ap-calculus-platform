@@ -44,6 +44,28 @@ A metaphor like "my love is a rose" uses a familiar link: beauty. A conceit surp
 `
     },
     {
+      id: 'englitpo4-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the sentence "The captain ordered all hands on deck," the word "hands" works as`,
+            options: [
+              `metonymy, since something associated with sailors stands for them`,
+              `a conceit, since it compares sailors to something very unlike them`,
+              `personification, since the hands are given human actions to perform`,
+              `synecdoche, since a part of each sailor stands for the whole person`
+            ],
+            correctAnswer: 3,
+            explanation: `Hands are a part of each sailor, so the part stands for the whole, which is synecdoche. Metonymy would use something merely associated with sailors, as "the crown" stands for the monarchy, not a part of the thing itself.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo4-donne',
       type: 'text' as const,
       content: `
@@ -88,7 +110,12 @@ Then the famous conceit:
 > And makes me end, where I begunne.
 >
 > — John Donne, "A Valediction: Forbidding Mourning," published 1633
-
+`
+    },
+    {
+      id: 'englitpo4-donne-2',
+      type: 'text' as const,
+      content: `
 ### Mapping the Conceit
 
 | Compass (vehicle) | Lovers (tenor) |

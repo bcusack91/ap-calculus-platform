@@ -20,9 +20,35 @@ Dalton's law: each gas in a mixture exerts its own partial pressure, $P_x = F_x 
 | Tissues / mixed venous blood | ~40 | ~46 |
 
 - Alveolar $P_{O_2}$ is below atmospheric because inspired air is humidified (water vapor dilutes it) and mixes with CO2-rich residual gas.
-- At the alveolus: O2 moves alveolus → blood; CO2 moves blood → alveolus. At the tissues, both gradients reverse.
-
-### Diffusion Across the Alveolar Membrane
+- At the alveolus: O2 moves alveolus → blood; CO2 moves blood → alveolus. At the tissues, both gradients reverse.`
+    },
+    {
+      id: 'rsp2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Respiratory System** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A diver breathes air at a depth where total pressure is three times sea level. Compared with the surface, the amount of N2 dissolved in her blood is:`,
+            options: [`About three times higher, matching its partial pressure`, `Unchanged, because the body does not use nitrogen at all`, `About one third, since high pressure squeezes gas out`, `Higher only if she breathes faster than she does at rest`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `By Dalton's law the N2 partial pressure triples with total pressure, and by Henry's law dissolved gas is proportional to its partial pressure, so dissolved N2 roughly triples. Whether the body uses a gas does not affect how much dissolves. Pressure drives gas into solution rather than out of it, which is why surfacing too fast forms bubbles.`
+          },
+          {
+            question: `Alveolar PO2 is about 100 mmHg, well below the roughly 160 mmHg of atmospheric air. The main reason is that:`,
+            options: [`Alveolar wall cells consume most of the incoming oxygen`, `The alveoli sit at a lower total pressure than the air`, `Inspired air is humidified and mixed with CO2-rich gas`, `Nitrogen becomes concentrated as air travels inward`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Water vapor added in the airways and mixing with CO2-rich residual gas dilute oxygen, lowering its partial pressure. Alveolar wall cells use only a tiny share of the oxygen. Total pressure in the alveoli is essentially atmospheric between breaths, and nitrogen is not selectively concentrated.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'rsp2-intro-2',
+      type: 'text' as const,
+      content: `### Diffusion Across the Alveolar Membrane
 
 Fick's law of diffusion (for the membrane):
 
@@ -66,6 +92,29 @@ $$CO_2 + H_2O \\rightleftharpoons H_2CO_3 \\rightleftharpoons H^+ + HCO_3^-$$
 - Everything reverses in the lungs: HCO3$^-$ re-enters RBCs, recombines with H$^+$, and carbonic anhydrase regenerates CO2 for exhalation.`
     },
     {
+      id: 'rsp2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Gas Exchange & Transport** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A firefighter with carbon monoxide poisoning has a normal arterial partial pressure of oxygen but severe tissue hypoxia. The best explanation is:`,
+            options: [`CO blocks O2 diffusion across the alveolar membrane, lowering dissolved O2`, `CO occupies heme sites and left-shifts the curve, cutting O2 content`, `CO drives hyperventilation that blows off O2 before tissue delivery`, `CO oxidizes heme iron to the ferric state, forming methemoglobin`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Arterial $P_{O_2}$ measures only DISSOLVED oxygen, which depends on the alveoli — and alveolar exchange is fine, so dissolved O2 is unchanged. CO outcompetes O2 for heme (~250x affinity), slashing O2 content, and shifts remaining sites toward the R state (left shift), impairing unloading as well. (Oxidized Fe$^{3+}$ is methemoglobin — a different lesion, not caused by CO.)`
+          },
+          {
+            question: `Compared with hemoglobin, myoglobin's oxygen-binding curve is:`,
+            options: [`Sigmoidal, with higher O2 affinity than hemoglobin`, `Sigmoidal but right-shifted, favoring O2 release in muscle`, `Hyperbolic, with higher O2 affinity than hemoglobin`, `Hyperbolic, with lower O2 affinity than hemoglobin`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Cooperativity requires multiple interacting subunits; monomeric myoglobin binds one O2 with simple saturable (hyperbolic) kinetics, so no sigmoidal shape is possible. Its affinity is HIGHER than hemoglobin's at every relevant pressure, not lower — that is precisely what lets muscle strip O2 from arriving blood and store it for use when demand spikes.`
+          }
+        ]
+      }
+    },
+    {
       id: 'rsp2-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Curves & Transport
@@ -83,9 +132,35 @@ $$CO_2 + H_2O \\rightleftharpoons H_2CO_3 \\rightleftharpoons H^+ + HCO_3^-$$
 
 **(c) Delivery matches demand.** Acidic microenvironments are exactly where metabolism is fastest (CO2 and lactic acid production), so the shift automatically delivers more O2 where demand is highest.
 
-**(d) Barely.** Loading happens on the flat plateau ($P_{O_2}$ ≈ 100), so a right shift lowers arterial saturation only slightly; blowing off CO2 in the lungs also raises pH and partly undoes the shift.
-
-**Problem 2.** A patient's hemoglobin falls from 15 to 7.5 g/dL (severe anemia), but arterial saturation stays 98%. Use $O_2 \\text{ content} = 1.34 \\times [Hb] \\times S_{a}$ (ignore dissolved gas).
+**(d) Barely.** Loading happens on the flat plateau ($P_{O_2}$ ≈ 100), so a right shift lowers arterial saturation only slightly; blowing off CO2 in the lungs also raises pH and partly undoes the shift.`
+    },
+    {
+      id: 'rsp2-quiz1-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Examples: Curves & Transport** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Most carbon dioxide produced by tissues travels to the lungs:`,
+            options: [`Bound to heme iron, competing with oxygen`, `As CO2 physically dissolved in plasma`, `As carbamino compounds on hemoglobin`, `As bicarbonate ion in the plasma`],
+            correctAnswer: 3,
+            yield: 'ULTRA_HIGH',
+            explanation: `About 70% of CO2 is converted inside RBCs (carbonic anhydrase) to H$^+$ + HCO3$^-$; the bicarbonate is exported to plasma via the chloride shift. Carbamino-Hb (~20%) binds CO2 to GLOBIN amino groups — never to the heme iron, which is oxygen's seat, so CO2 does not compete with O2 for it — and only ~7-10% travels dissolved.`
+          },
+          {
+            question: `During intense exercise, the pH in working muscle falls from 7.4 to 7.2. At the same tissue PO2, hemoglobin passing through that muscle will:`,
+            options: [`Release less O2, because its curve shifts left`, `Bind more O2, because acid raises its affinity`, `Release the same O2, since only PO2 matters`, `Release more O2, because the curve shifts right`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Lower pH shifts the hemoglobin dissociation curve right (the Bohr effect), lowering affinity so that more O2 is unloaded at the same PO2. That delivers extra oxygen where metabolism is fastest. A left shift and raised affinity are the opposite effect, and the curve's position depends on pH as well as on PO2.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'rsp2-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A patient's hemoglobin falls from 15 to 7.5 g/dL (severe anemia), but arterial saturation stays 98%. Use $O_2 \\text{ content} = 1.34 \\times [Hb] \\times S_{a}$ (ignore dissolved gas).
 
 - **(a)** What is the normal O2 content?
 - **(b)** What is the anemic O2 content?
@@ -108,36 +183,6 @@ $$CO_2 + H_2O \\rightleftharpoons H_2CO_3 \\rightleftharpoons H^+ + HCO_3^-$$
 **(b) Conversion to bicarbonate.** Carbonic anhydrase: CO2 + H2O → H2CO3 → H$^+$ + HCO3$^-$. HCO3$^-$ swaps out for Cl$^-$ (chloride shift); deoxy-Hb buffers the H$^+$ (Haldane).
 
 **(c) Reversal in the lungs.** Everything reverses: HCO3$^-$ re-enters, joins H$^+$, and carbonic anhydrase regenerates CO2, which diffuses into the alveolus ($P_{CO_2}$ 46 → 40) and is exhaled.`
-    },
-    {
-      id: 'rsp2-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Gas Exchange & Transport** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A firefighter with carbon monoxide poisoning has a normal arterial partial pressure of oxygen but severe tissue hypoxia. The best explanation is:`,
-            options: [`CO blocks O2 diffusion across the alveolar membrane, lowering dissolved O2`, `CO occupies heme sites and left-shifts the curve, cutting O2 content`, `CO drives hyperventilation that blows off O2 before tissue delivery`, `CO oxidizes heme iron to the ferric state, forming methemoglobin`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Arterial $P_{O_2}$ measures only DISSOLVED oxygen, which depends on the alveoli — and alveolar exchange is fine, so dissolved O2 is unchanged. CO outcompetes O2 for heme (~250x affinity), slashing O2 content, and shifts remaining sites toward the R state (left shift), impairing unloading as well. (Oxidized Fe$^{3+}$ is methemoglobin — a different lesion, not caused by CO.)`
-          },
-          {
-            question: `Compared with hemoglobin, myoglobin's oxygen-binding curve is:`,
-            options: [`Sigmoidal, with higher O2 affinity than hemoglobin`, `Sigmoidal but right-shifted, favoring O2 release in muscle`, `Hyperbolic, with higher O2 affinity than hemoglobin`, `Hyperbolic, with lower O2 affinity than hemoglobin`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Cooperativity requires multiple interacting subunits; monomeric myoglobin binds one O2 with simple saturable (hyperbolic) kinetics, so no sigmoidal shape is possible. Its affinity is HIGHER than hemoglobin's at every relevant pressure, not lower — that is precisely what lets muscle strip O2 from arriving blood and store it for use when demand spikes.`
-          },
-          {
-            question: `Most carbon dioxide produced by tissues travels to the lungs:`,
-            options: [`Bound to heme iron, competing with oxygen`, `As CO2 physically dissolved in plasma`, `As carbamino compounds on hemoglobin`, `As bicarbonate ion in the plasma`],
-            correctAnswer: 3,
-            yield: 'ULTRA_HIGH',
-            explanation: `About 70% of CO2 is converted inside RBCs (carbonic anhydrase) to H$^+$ + HCO3$^-$; the bicarbonate is exported to plasma via the chloride shift. Carbamino-Hb (~20%) binds CO2 to GLOBIN amino groups — never to the heme iron, which is oxygen's seat, so CO2 does not compete with O2 for it — and only ~7-10% travels dissolved.`
-          }
-        ]
-      }
     },
     {
       id: 'rsp2-summary',

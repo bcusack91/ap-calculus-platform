@@ -124,7 +124,32 @@ Two documents written a year apart show opposite American attitudes toward newco
 - Violence followed the law as well as preceding it: at **Rock Springs, Wyoming (1885)**, white miners killed 28 Chinese miners.
 
 > 🔑 **AP Connection:** These two sources make a strong **comparison** pair for an SAQ on responses to immigration (CED Topic 6.9). The Exclusion Act shows nativism written into federal law; Lazarus shows the competing ideal that later immigrants and reformers invoked.
-
+      `
+    },
+    {
+      id: 'apushgil3-door-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which statement best compares the Chinese Exclusion Act (1882) with Emma Lazarus\'s "The New Colossus" (1883)?',
+            options: [
+              'Both were written by Congress to guide immigration officials',
+              'The poem persuaded Congress to repeal the act within the next decade',
+              'Both treated Chinese laborers as a threat to wages and order',
+              'The act turned nativism into law, but the poem welcomed newcomers'
+            ],
+            correctAnswer: 3,
+            explanation: 'The Exclusion Act suspended Chinese labor immigration and barred Chinese immigrants from naturalization, while Lazarus\'s poem, which had no legal force, cast newcomers as refugees to be welcomed. Only the act came from Congress, the act was renewed in 1892 and made permanent in 1902 (repealed in 1943), and the attitudes are reversed in the third choice.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushgil3-door-2',
+      type: 'text' as const,
+      content: `
 ## Source 3: Two Black Strategies in the 1890s
 
 As Southern states passed segregation and disfranchisement laws, Black leaders debated how to respond.
@@ -197,7 +222,12 @@ Bryan, a 36-year-old former congressman from Nebraska, spoke to the Democratic N
 | "brow of labor" | Reaches beyond farmers to wage workers, the coalition Populists had tried to build |
 | "crown of thorns," "crucify" | Religious imagery turns a currency debate into a moral crusade |
 | "cross of gold" | The gold standard itself is the villain: it kept money scarce and crop prices falling |
-
+      `
+    },
+    {
+      id: 'apushgil3-bryan-2',
+      type: 'text' as const,
+      content: `
 ### What Happened Next
 
 - The Populists also nominated Bryan, which ended their independent party, a choice called **fusion**.

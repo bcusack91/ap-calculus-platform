@@ -1,3 +1,5 @@
+import { threePlotZeroOrderFig } from './chem-figures'
+
 export const chemIntegratedRateLawsPart1Data = {
   topicSlug: 'integrated-rate-laws',
   sections: [
@@ -109,7 +111,7 @@ $$y = mx + b$$
               '0.004 M/s',
               '0.008 M/s',
               '0.40 M/s',
-              '$4.0 \\times 10^{-3}$ $s^{-1}$'
+              '$4.0 \\times 10^{-3}$ $\\text{s}^{-1}$'
             ],
             correctAnswer: 0,
             explanation: '[A] = −kt + [A]$ {}_{0}$. 0.40 = −k(100) + 0.80. k(100) = 0.40. k = 0.004 M/s. Note the units are M/s for zero-order.'
@@ -172,7 +174,7 @@ $$t_{\\text{complete}} = \\frac{0.50}{0.010} = 50 \\text{ s}$$
           },
           {
             label: 'The units of k for a zero-order reaction are',
-            options: ['M/s', '$s^{-1}$', '$M^{-1}s^{-1}$', 'unitless']
+            options: ['M/s', '$\\text{s}^{-1}$', '$M^{-1}s^{-1}$', 'unitless']
           }
         ],
         correctAnswers: ['does not change the rate', 'the same amount of A', 't = 10 s', 'M/s'],
@@ -207,6 +209,7 @@ A zero-order reaction has $k = 5.0 \\times 10^{-3}$ M/s and $[A]_0 = 0.60$ M.
     },
     {
       id: 'ir1-identifying-order',
+      figure: threePlotZeroOrderFig,
       type: 'text' as const,
       content: `
 ## 🔧 How to Identify Zero-Order from Data
@@ -244,7 +247,7 @@ $k = 0.050/10 = 0.005$ M/s
       id: 'ir1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Zero-Order Integrated Rate Law** ✅
+**Part Check: Zero-Order Integrated Rate Law** ✅
       `,
       exercise: {
         questions: [

@@ -1,3 +1,5 @@
+import { numberLineFig } from './physics1-figures'
+
 export const physics1OneDimensionalMotionPart1Data = {
   topicSlug: 'one-dimensional-motion',
   sections: [
@@ -20,6 +22,7 @@ In this lesson, we'll distinguish between three foundational concepts:
     {
       id: 'om1-position',
       type: 'text' as const,
+      figure: numberLineFig,
       content: `
 ## Position and Coordinate Systems
 
@@ -195,7 +198,7 @@ Distance equals the magnitude of displacement **only** when the object moves in 
       id: 'om1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Position, Distance & Displacement** ✅
+**Part Check: Position, Distance & Displacement** ✅
       `,
       exercise: {
         questions: [

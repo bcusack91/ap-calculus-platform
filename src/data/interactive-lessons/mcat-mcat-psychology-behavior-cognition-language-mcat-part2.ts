@@ -18,9 +18,12 @@ export const mcatPsychCogLangPart2Data = {
 
 - **Mental set**: persisting with a previously successful strategy after it stops fitting (water-jar problems)
 - **Functional fixedness**: seeing objects only in their usual role — Duncker's candle problem (the tack box is a shelf, once you stop seeing "container")
-- **Confirmation bias**: searching for and weighting evidence that supports the current hypothesis; the reason good experiments try to *falsify*
-
-### The Judgment Heuristics (Kahneman & Tversky — know each signature error)
+- **Confirmation bias**: searching for and weighting evidence that supports the current hypothesis; the reason good experiments try to *falsify*`
+    },
+    {
+      id: 'cog2-intro-2',
+      type: 'text' as const,
+      content: `### The Judgment Heuristics (Kahneman & Tversky — know each signature error)
 
 | Heuristic | Shortcut | Signature error |
 |-----------|----------|-----------------|
@@ -39,41 +42,6 @@ Related distortions: **framing effects** (identical options chosen differently a
 - IQ is a **deviation score**: mean 100, SD 15; the **Flynn effect** is the generational rise in raw scores (environment must matter, since gene pools cannot shift that fast)
 - **Heritability** (proportion of variance in a *population* attributable to genes) is not a fixed individual quantity: it rises in enriched, uniform environments and says nothing about group differences under different conditions
 - **Stereotype threat**: performance drops when a negative group stereotype is made salient — a situational, reversible effect that passages use to probe test-fairness interpretations`
-    },
-    {
-      id: 'cog2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Diagnostic-Reasoning Passage, Fully Read
-
-**Problem 1.** A vignette of a 24-year-old with fatigue and joint pain "closely resembles" a rare autoimmune disease (1 in 10,000) but also fits a common viral syndrome (1 in 20); 71% of residents rank the rare disease first. In Phase 2, residents fresh from an ICU rotation with a fatal case of it rank it first more often.
-
-- **(a)** Which heuristic drives the Phase 1 ranking, and what error does it produce?
-- **(b)** Why should even a strong match to the rare disease usually lose?
-- **(c)** What pushes the Phase 2 rate higher still?
-- **(d)** What changed between Phase 1 and Phase 2, and what stayed the same?
-
-**(a) Representativeness.** Ranking by resemblance to a memorized prototype while ignoring prevalence is the representativeness heuristic, and its signature error is base-rate neglect.
-
-**(b) The base rates.** The viral syndrome is 500 times more common ($\\tfrac{1}{20}$ vs. $\\tfrac{1}{10{,}000}$), so a moderate match to it usually beats a strong match to the 1-in-10,000 disease.
-
-**(c) Availability.** A vivid, recent, emotionally charged case makes the rare disease easier to call to mind, so availability now compounds representativeness.
-
-**(d) Only recall ease changed.** The vignette, and so its resemblance to the prototype, stayed the same in both phases; Phase 2 changed only how easily a case comes to mind. That is why the two heuristics are dissociable.
-
-**Problem 2.** In Phase 3, explicit base-rate information cuts the error nearly in half, and requiring residents to list evidence AGAINST their leading diagnosis cuts it further. One resident orders one more test whose result is expected in the favored diagnosis.
-
-- **(a)** Which heuristic's error does base-rate information attack?
-- **(b)** Which bias does listing contrary evidence attack?
-- **(c)** What is the resident who orders that test displaying?
-- **(d)** What kind of test would a falsification mindset choose instead?
-
-**(a) Base-rate neglect.** Supplying base rates attacks base-rate neglect, the error of the representativeness heuristic: it puts back the prevalence information that resemblance-based judgment ignores.
-
-**(b) Confirmation bias.** Residents otherwise seek features consistent with their leading hypothesis; the consider-the-opposite instruction forces a search the other way. The MCAT rewards matching each intervention to the specific bias it targets, not "education reduces bias" in general.
-
-**(c) Confirmation bias again.** The test was chosen because it fits the favored diagnosis, so the information sought can only support, not challenge, the current hypothesis.
-
-**(d) A discriminating test.** A test whose result differs between the two diagnoses can disconfirm the favored one. Discriminating tests are the clinical version of falsification.`
     },
     {
       id: 'cog2-quiz1',
@@ -101,7 +69,36 @@ Related distortions: **framing effects** (identical options chosen differently a
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Crystallized intelligence (stored knowledge, vocabulary) is age-robust; fluid intelligence (novel, speeded reasoning) peaks early and declines — the standard aging dissociation. A global g decline would drag both down; the reverse pattern contradicts the data, in which knowledge endures while novel speeded reasoning falls; Gardner's model concerns distinct domains, not the knowledge-vs-novelty split.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'cog2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Diagnostic-Reasoning Passage, Fully Read
+
+**Problem 1.** A vignette of a 24-year-old with fatigue and joint pain "closely resembles" a rare autoimmune disease (1 in 10,000) but also fits a common viral syndrome (1 in 20); 71% of residents rank the rare disease first. In Phase 2, residents fresh from an ICU rotation with a fatal case of it rank it first more often.
+
+- **(a)** Which heuristic drives the Phase 1 ranking, and what error does it produce?
+- **(b)** Why should even a strong match to the rare disease usually lose?
+- **(c)** What pushes the Phase 2 rate higher still?
+- **(d)** What changed between Phase 1 and Phase 2, and what stayed the same?
+
+**(a) Representativeness.** Ranking by resemblance to a memorized prototype while ignoring prevalence is the representativeness heuristic, and its signature error is base-rate neglect.
+
+**(b) The base rates.** The viral syndrome is 500 times more common ($\\tfrac{1}{20}$ vs. $\\tfrac{1}{10{,}000}$), so a moderate match to it usually beats a strong match to the 1-in-10,000 disease.
+
+**(c) Availability.** A vivid, recent, emotionally charged case makes the rare disease easier to call to mind, so availability now compounds representativeness.
+
+**(d) Only recall ease changed.** The vignette, and so its resemblance to the prototype, stayed the same in both phases; Phase 2 changed only how easily a case comes to mind. That is why the two heuristics are dissociable.`
+    },
+    {
+      id: 'cog2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: A Diagnostic-Reasoning Passage, Fully Read** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Patients choose an operation described as having "90% one-month survival" far more often than the identical operation described as having "10% one-month mortality." This preference reversal demonstrates:`,
             options: [`A framing effect from gain versus loss wording`, `The gambler's fallacy about survival odds`, `Accurate reasoning about the stated probabilities`, `The testing effect on memory for statistics`],
@@ -118,6 +115,24 @@ Related distortions: **framing effects** (identical options chosen differently a
           }
         ]
       }
+    },
+    {
+      id: 'cog2-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In Phase 3, explicit base-rate information cuts the error nearly in half, and requiring residents to list evidence AGAINST their leading diagnosis cuts it further. One resident orders one more test whose result is expected in the favored diagnosis.
+
+- **(a)** Which heuristic's error does base-rate information attack?
+- **(b)** Which bias does listing contrary evidence attack?
+- **(c)** What is the resident who orders that test displaying?
+- **(d)** What kind of test would a falsification mindset choose instead?
+
+**(a) Base-rate neglect.** Supplying base rates attacks base-rate neglect, the error of the representativeness heuristic: it puts back the prevalence information that resemblance-based judgment ignores.
+
+**(b) Confirmation bias.** Residents otherwise seek features consistent with their leading hypothesis; the consider-the-opposite instruction forces a search the other way. The MCAT rewards matching each intervention to the specific bias it targets, not "education reduces bias" in general.
+
+**(c) Confirmation bias again.** The test was chosen because it fits the favored diagnosis, so the information sought can only support, not challenge, the current hypothesis.
+
+**(d) A discriminating test.** A test whose result differs between the two diagnoses can disconfirm the favored one. Discriminating tests are the clinical version of falsification.`
     },
     {
       id: 'cog2-summary',

@@ -696,12 +696,12 @@ A spinner has $10$ equal sections numbered $1$ to $10$.
 
 That's the whole toolkit: the $0$-to-$1$ scale, theoretical probability from counting, the complement rule, and experimental probability with predictions.
 
-The Exit Quiz below pulls one question from each big idea. Read each carefully and decide which tool fits before you answer.`,
+The Part Check below pulls one question from each big idea. Read each carefully and decide which tool fits before you answer.`,
       },
       {
         id: 'prob5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

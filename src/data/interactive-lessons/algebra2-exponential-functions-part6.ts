@@ -22,7 +22,7 @@ Apply exponential and logarithmic skills:
       content: `
 ## Worked Example
 
-**$1000 at 8% annual. When does it double? (Rule of 72)**
+**\\$1000 at 8% annual. When does it double? (Rule of 72)**
 
 $72 \\div 8 = 9$ years (approximately) ✅
     

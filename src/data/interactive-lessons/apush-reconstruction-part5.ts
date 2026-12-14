@@ -42,6 +42,28 @@ The Ku Klux Klan and similar groups murdered, whipped and terrorized Black voter
       `
     },
     {
+      id: 'apushrec5-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'The breaking of the Klan in the early 1870s is best used as evidence that',
+            options: [
+              'Southern white Democrats had accepted Black political rights by 1871',
+              'federal enforcement could protect Black voters when Washington acted',
+              'state governments in the South were strong enough to end the violence',
+              'the Supreme Court had approved military trials of Klan members'
+            ],
+            correctAnswer: 1,
+            explanation: 'Federal prosecutions and the suspension of habeas corpus in South Carolina broke the Klan, showing what sustained enforcement could do. White resistance continued in new forms, state governments had failed to stop the Klan, and the Court later weakened enforcement.'
+          }
+        ]
+      }
+    },
+    {
       id: 'apushrec5-retreat',
       type: 'text' as const,
       content: `
@@ -69,24 +91,13 @@ Part 6 covers the later cases (*Civil Rights Cases*, 1883; *Plessy v. Ferguson*,
       `
     },
     {
-      id: 'apushrec5-quiz1',
+      id: 'apushrec5-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Concept Check** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'The breaking of the Klan in the early 1870s is best used as evidence that',
-            options: [
-              'Southern white Democrats had accepted Black political rights by 1871',
-              'federal enforcement could protect Black voters when Washington acted',
-              'state governments in the South were strong enough to end the violence',
-              'the Supreme Court had approved military trials of Klan members'
-            ],
-            correctAnswer: 1,
-            explanation: 'Federal prosecutions and the suspension of habeas corpus in South Carolina broke the Klan, showing what sustained enforcement could do. White resistance continued in new forms, state governments had failed to stop the Klan, and the Court later weakened enforcement.'
-          },
           {
             question: 'The Supreme Court\'s ruling in United States v. Cruikshank (1876) most directly affected Reconstruction by',
             options: [
@@ -123,6 +134,26 @@ Part 6 covers the later cases (*Civil Rights Cases*, 1883; *Plessy v. Ferguson*,
 
 > 🔑 **AP Connection:** The Compromise of 1877 did not start the retreat from Reconstruction; it **ended** a retreat that had been under way since 1872. An answer that treats 1877 as the only cause misses the Northern, judicial and Southern forces in the table above.
       `
+    },
+    {
+      id: 'apushrec5-1876-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which statement best describes the Compromise of 1877\'s place in the retreat from Reconstruction?',
+            options: [
+              'It completed a Northern retreat under way since the early 1870s',
+              'It began the retreat by ending federal prosecutions of the Klan',
+              'It reversed the retreat by pledging troops to protect Black voters',
+              'It mattered little, since federal troops had left the South in 1865'
+            ],
+            correctAnswer: 0,
+            explanation: 'Liberal Republicans, scandals, the Panic of 1873, Democratic gains in 1874 and narrow court rulings had already weakened Reconstruction, so the 1877 bargain that withdrew the last troops from Southern statehouses ended a retreat rather than starting one. The Klan prosecutions had ended earlier, the bargain removed troops instead of pledging them, and troops remained in the South until 1877.'
+          }
+        ]
+      }
     },
     {
       id: 'apushrec5-women',
@@ -201,7 +232,12 @@ From May 2027, SAQ 3 always uses a **non-text** source such as a cartoon, map or
 | **Point of view** | Nast was a Republican cartoonist who supported Reconstruction; *Harper's Weekly* was a Republican magazine |
 | **Argument** | Under the White League and the Klan, freedpeople's condition had become "worse than slavery," and the "Lost Cause" was being won by terror |
 | **Purpose** | To rally Northern voters to keep defending Reconstruction at the moment many were abandoning it |
-
+      `
+    },
+    {
+      id: 'apushrec5-nast-2',
+      type: 'text' as const,
+      content: `
 ## How Historians Have Judged Reconstruction
 
 | Interpretation | Main Works | Claim |

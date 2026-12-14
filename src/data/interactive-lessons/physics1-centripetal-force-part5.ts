@@ -1,3 +1,5 @@
+import { bankedCurveFig } from './physics1-figures'
+
 export const physics1CentripetalForcePart5Data = {
   topicSlug: 'centripetal-force',
   sections: [
@@ -21,6 +23,7 @@ On a **banked curve**, the road is tilted at an angle so that a component of the
     {
       id: 'cf5-ideal-bank',
       type: 'text' as const,
+      figure: bankedCurveFig,
       content: `
 ## The Ideal Banking Angle
 
@@ -126,7 +129,7 @@ On the AP Physics 1 exam, banked curves that need friction are analyzed qualitat
       content: `
 **Banking Angle Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A highway curve has radius 200 m. What banking angle is needed for a design speed of 30 m/s (in degrees, round to 3 significant figures)?
 
@@ -175,12 +178,12 @@ Use $g = 10$ $m/s^{2}$.
       id: 'cf5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Banked Curves** ✅
+**Part Check: Banked Curves** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A frictionless banked curve has $\\theta = 45°$ and $r = 50$ m. The design speed is ($g = 10$ $m/s^{2}$):',
+            question: 'A frictionless banked curve has $\\theta = 45°$ and $r = 50$ m. The design speed is ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '$\\sqrt{354} \\approx 18.8$ m/s',
               '$\\sqrt{500} \\approx 22.4$ m/s',

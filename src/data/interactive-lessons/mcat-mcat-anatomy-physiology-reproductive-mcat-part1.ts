@@ -14,9 +14,12 @@ Both sexes convert diploid germ cells into haploid gametes through meiosis, but 
 
 ### Spermatogenesis (continuous from puberty, about two months per cycle)
 
-Location: the **seminiferous tubules** of the testes, which sit in the scrotum because sperm production requires a temperature **2-4 degrees C below core body temperature**.
-
-<!-- yield:low -->
+Location: the **seminiferous tubules** of the testes, which sit in the scrotum because sperm production requires a temperature **2-4 degrees C below core body temperature**.`
+    },
+    {
+      id: 'rep1-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - One full cycle, from spermatogonium to spermatozoon, takes about 64 days.
 <!-- /yield -->
 
@@ -57,6 +60,36 @@ Note the trap: a secondary oocyte is **haploid** even though each chromosome sti
 - **Tail**: a single flagellum (9+2 microtubule axoneme)`
     },
     {
+      id: 'rep1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Gametogenesis** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `At what stage is the oocyte arrested at the moment of ovulation?`,
+            options: [`Prophase I`, `Anaphase I`, `Metaphase II`, `Telophase II`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Primary oocytes arrest in prophase I from fetal life; the LH surge drives completion of meiosis I, and the resulting secondary oocyte arrests in METAPHASE II. It stays there until fertilization triggers completion of meiosis II. Prophase I is the pre-ovulation arrest; anaphase I would mean meiosis I is still under way, and telophase II would mean meiosis II has nearly finished, which happens only after fertilization.`
+          },
+          {
+            question: `In a species whose somatic cells have 2n = 8 chromosomes, which describes the DNA of a secondary spermatocyte?`,
+            options: [`4 chromosomes, each with two sister chromatids`, `8 chromosomes, each with two sister chromatids`, `4 chromosomes, each a single chromatid`, `8 chromosomes, each a single chromatid`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Meiosis I separates homologs, halving ploidy while leaving sister chromatids attached, so a secondary spermatocyte holds n = 4 chromosomes of two chromatids each, 8 chromatids in all (n, 2c). Eight chromosomes of two chromatids each is the primary spermatocyte (2n, 4c) before meiosis I. Four single-chromatid chromosomes is a spermatid, after meiosis II splits the sisters (n, 1c). Eight single-chromatid chromosomes is an unreplicated diploid cell such as a spermatogonium (2n, 2c).`
+          },
+          {
+            question: `Which cell type directly synthesizes testosterone in response to LH?`,
+            options: [`Sertoli cells within the seminiferous tubules`, `Spermatogonia along the basement membrane`, `Gonadotrophs of the anterior pituitary`, `Leydig cells in the testicular interstitium`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Leydig (interstitial) cells carry LH receptors and make testosterone. Sertoli cells are the FSH targets that nurture sperm and secrete inhibin — swapping the two is the most common error. The pituitary makes LH itself, and spermatogonia are the stem cells being supported, not endocrine cells.`
+          }
+        ]
+      }
+    },
+    {
       id: 'rep1-worked',
       type: 'text' as const,
       content: `### Worked Example — Counting Cells and Chromatids in a Fertility Passage
@@ -95,32 +128,11 @@ Note the trap: a secondary oocyte is **haploid** even though each chromosome sti
 **(b) Androgens spared.** Testosterone production by Leydig cells is far less temperature-sensitive, so these men typically keep normal secondary sex characteristics — a classic dissociation the MCAT likes.`
     },
     {
-      id: 'rep1-quiz1',
+      id: 'rep1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Gametogenesis** 🎯`,
+      content: `**Quick check: Worked Example: Counting Cells and Chromatids in a Fertility Passage** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `At what stage is the oocyte arrested at the moment of ovulation?`,
-            options: [`Prophase I`, `Anaphase I`, `Metaphase II`, `Telophase II`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Primary oocytes arrest in prophase I from fetal life; the LH surge drives completion of meiosis I, and the resulting secondary oocyte arrests in METAPHASE II. It stays there until fertilization triggers completion of meiosis II. Prophase I is the pre-ovulation arrest; anaphase I would mean meiosis I is still under way, and telophase II would mean meiosis II has nearly finished, which happens only after fertilization.`
-          },
-          {
-            question: `In a species whose somatic cells have 2n = 8 chromosomes, which describes the DNA of a secondary spermatocyte?`,
-            options: [`4 chromosomes, each with two sister chromatids`, `8 chromosomes, each with two sister chromatids`, `4 chromosomes, each a single chromatid`, `8 chromosomes, each a single chromatid`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Meiosis I separates homologs, halving ploidy while leaving sister chromatids attached, so a secondary spermatocyte holds n = 4 chromosomes of two chromatids each, 8 chromatids in all (n, 2c). Eight chromosomes of two chromatids each is the primary spermatocyte (2n, 4c) before meiosis I. Four single-chromatid chromosomes is a spermatid, after meiosis II splits the sisters (n, 1c). Eight single-chromatid chromosomes is an unreplicated diploid cell such as a spermatogonium (2n, 2c).`
-          },
-          {
-            question: `Which cell type directly synthesizes testosterone in response to LH?`,
-            options: [`Sertoli cells within the seminiferous tubules`, `Spermatogonia along the basement membrane`, `Gonadotrophs of the anterior pituitary`, `Leydig cells in the testicular interstitium`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Leydig (interstitial) cells carry LH receptors and make testosterone. Sertoli cells are the FSH targets that nurture sperm and secrete inhibin — swapping the two is the most common error. The pituitary makes LH itself, and spermatogonia are the stem cells being supported, not endocrine cells.`
-          },
           {
             question: `In oogenesis, each meiotic division gives one daughter cell almost all of the cytoplasm. What is the main consequence of this asymmetry?`,
             options: [`Each polar body stays diploid and is later reabsorbed`, `One well-stocked ovum, with polar bodies that degenerate`, `Two functional eggs, one from each meiotic division`, `Four unequal eggs, all of which can be fertilized`],

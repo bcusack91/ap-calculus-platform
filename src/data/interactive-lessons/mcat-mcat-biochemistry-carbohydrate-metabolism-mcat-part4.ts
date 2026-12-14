@@ -20,9 +20,12 @@ export const mcatCarbMetabPart4Data = {
 | Glycogen | Synthesis (PP1 dephosphorylates) | Breakdown (PKA phosphorylates) |
 | GLUT4 (muscle, adipose) | Translocated to membrane | — |
 
-**Epinephrine** mirrors glucagon (also G$_s$/cAMP in liver and muscle) during stress/exercise — and muscle DOES have epinephrine receptors.
-
-### Glucose Transporters the MCAT Names
+**Epinephrine** mirrors glucagon (also G$_s$/cAMP in liver and muscle) during stress/exercise — and muscle DOES have epinephrine receptors.`
+    },
+    {
+      id: 'cm4-intro-2',
+      type: 'text' as const,
+      content: `### Glucose Transporters the MCAT Names
 
 | Transporter | Tissue | Property |
 |-------------|--------|----------|
@@ -60,6 +63,36 @@ Glucose enters via GLUT2 → glucokinase (high $K_m$, no product inhibition — 
 When a carbohydrate passage shows a knockout, drug, or hormone clamp, ask: (1) Which of the three regulated steps (or transporters) does it touch? (2) What happens to F2,6-BP? (3) Which tissue is being discussed — liver rules blood glucose; muscle keeps its glucose; brain and RBC are entitled consumers.`
     },
     {
+      id: 'cm4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Hormonal Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `During intense exercise, skeletal muscle increases glucose uptake even in the absence of insulin because:`,
+            options: [`Muscle expresses glucagon receptors that recruit GLUT4`, `Contraction itself triggers GLUT4 translocation`, `Muscle switches to high-$K_m$ GLUT2 during exercise`, `SGLT1 is induced in muscle by rising intracellular lactate`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Contraction (via AMPK and Ca$^{2+}$ signaling) recruits GLUT4 vesicles independently of insulin — the basis for exercise as therapy in type 2 diabetes. Muscle has no glucagon receptors, and GLUT2/SGLT are not muscle transporters.`
+          },
+          {
+            question: `Twenty hours into a fast, the majority of hepatic glucose output shifts from glycogenolysis to gluconeogenesis because:`,
+            options: [`Glucagon secretion falls as the fast lengthens`, `Liver glycogen stores are nearly exhausted`, `Muscle glycogen takes over blood glucose maintenance`, `The brain stops using glucose and switches to ketones`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Liver glycogen (~100 g) supports blood glucose for about 12-24 hours. As it empties, gluconeogenesis from lactate, alanine, and glycerol ramps up. Muscle glycogen cannot export glucose (no G6Pase), and the brain still requires substantial glucose early in fasting; its shift toward ketones takes days, not hours.`
+          },
+          {
+            question: `HbA1c reflects average blood glucose over ~3 months because glycation of hemoglobin is:`,
+            options: [`Catalyzed by a glucose-activated kinase`, `Nonenzymatic and persists for the RBC's lifespan`, `Reversed within days by RBC phosphatases`, `Dependent on insulin-stimulated GLUT4 uptake`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Glucose condenses nonenzymatically with hemoglobin amino groups; the modification is essentially irreversible for the cell's life. Since RBCs live ~120 days, the glycated fraction integrates glycemia over that window — no enzyme, no regulation, pure chemistry and time.`
+          }
+        ]
+      }
+    },
+    {
       id: 'cm4-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Integration Passages
@@ -77,9 +110,35 @@ When a carbohydrate passage shows a knockout, drug, or hormone clamp, ask: (1) W
 
 **(c) Liver and severity.** Liver glucokinase is also less active, modestly reducing postprandial glucose uptake. The phenotype is mild because the whole curve shifts rather than collapsing.
 
-**(d) $K_m$ versus $V_{max}$.** A $K_m$ shift in a SENSOR enzyme moves the set point; a $V_{max}$ loss would cap the response. Distinguish those two outcomes whenever a passage mutates glucokinase.
-
-<!-- yield:low -->
+**(d) $K_m$ versus $V_{max}$.** A $K_m$ shift in a SENSOR enzyme moves the set point; a $V_{max}$ loss would cap the response. Distinguish those two outcomes whenever a passage mutates glucokinase.`
+    },
+    {
+      id: 'cm4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Integration Passages** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Pancreatic beta cells use GLUT2 and glucokinase — both with high $K_m$ values — rather than GLUT1 and hexokinase, because high-$K_m$ components:`,
+            options: [`Maximize glucose uptake at all concentrations`, `Let glucose metabolism track blood glucose levels`, `Saturate at fasting glucose to hold insulin steady`, `Are insulin-independent, unlike GLUT1 and hexokinase`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Low-$K_m$ systems saturate at fasting glucose and cannot distinguish 5 mM from 10 mM. High-$K_m$ GLUT2/glucokinase keep flux — and therefore ATP production and insulin secretion — proportional to blood glucose. The sensor must not saturate.`
+          },
+          {
+            question: `A patient with untreated type 1 diabetes has high blood glucose, yet adipose and muscle cells behave as if starved. The single best explanation is:`,
+            options: [`GLUT4 stays intracellular without insulin`, `Glucose is toxic to these tissues`, `Glucagon blocks all glucose transporters`, `Insulin is needed to open GLUT1 channels`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `GLUT4 translocation requires insulin signaling. Without it, muscle and fat starve amid plenty ("starvation in the midst of abundance"), triggering lipolysis, ketogenesis, and muscle proteolysis while the liver adds MORE glucose via unopposed glucagon.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'cm4-worked-examples-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - In clinical terms, heterozygous glucokinase loss is MODY2 (a monogenic form of diabetes).
 <!-- /yield -->
 
@@ -109,50 +168,6 @@ When a carbohydrate passage shows a knockout, drug, or hormone clamp, ask: (1) W
 **(b) Subject B.** With the low rate, subject B is insulin resistant: muscle/adipose GLUT4-mediated uptake responds poorly, and the liver keeps releasing glucose despite insulin.
 
 **(c) Isolating insulin.** Holding glucose constant removes the confound of hyperglycemia driving uptake by mass action, so the infusion rate IS the readout of insulin action. Map "less glucose needed" to "less insulin effect."`
-    },
-    {
-      id: 'cm4-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Hormonal Integration** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `During intense exercise, skeletal muscle increases glucose uptake even in the absence of insulin because:`,
-            options: [`Muscle expresses glucagon receptors that recruit GLUT4`, `Contraction itself triggers GLUT4 translocation`, `Muscle switches to high-$K_m$ GLUT2 during exercise`, `SGLT1 is induced in muscle by rising intracellular lactate`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Contraction (via AMPK and Ca$^{2+}$ signaling) recruits GLUT4 vesicles independently of insulin — the basis for exercise as therapy in type 2 diabetes. Muscle has no glucagon receptors, and GLUT2/SGLT are not muscle transporters.`
-          },
-          {
-            question: `Pancreatic beta cells use GLUT2 and glucokinase — both with high $K_m$ values — rather than GLUT1 and hexokinase, because high-$K_m$ components:`,
-            options: [`Maximize glucose uptake at all concentrations`, `Let glucose metabolism track blood glucose levels`, `Saturate at fasting glucose to hold insulin steady`, `Are insulin-independent, unlike GLUT1 and hexokinase`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Low-$K_m$ systems saturate at fasting glucose and cannot distinguish 5 mM from 10 mM. High-$K_m$ GLUT2/glucokinase keep flux — and therefore ATP production and insulin secretion — proportional to blood glucose. The sensor must not saturate.`
-          },
-          {
-            question: `A patient with untreated type 1 diabetes has high blood glucose, yet adipose and muscle cells behave as if starved. The single best explanation is:`,
-            options: [`GLUT4 stays intracellular without insulin`, `Glucose is toxic to these tissues`, `Glucagon blocks all glucose transporters`, `Insulin is needed to open GLUT1 channels`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `GLUT4 translocation requires insulin signaling. Without it, muscle and fat starve amid plenty ("starvation in the midst of abundance"), triggering lipolysis, ketogenesis, and muscle proteolysis while the liver adds MORE glucose via unopposed glucagon.`
-          },
-          {
-            question: `Twenty hours into a fast, the majority of hepatic glucose output shifts from glycogenolysis to gluconeogenesis because:`,
-            options: [`Glucagon secretion falls as the fast lengthens`, `Liver glycogen stores are nearly exhausted`, `Muscle glycogen takes over blood glucose maintenance`, `The brain stops using glucose and switches to ketones`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Liver glycogen (~100 g) supports blood glucose for about 12-24 hours. As it empties, gluconeogenesis from lactate, alanine, and glycerol ramps up. Muscle glycogen cannot export glucose (no G6Pase), and the brain still requires substantial glucose early in fasting; its shift toward ketones takes days, not hours.`
-          },
-          {
-            question: `HbA1c reflects average blood glucose over ~3 months because glycation of hemoglobin is:`,
-            options: [`Catalyzed by a glucose-activated kinase`, `Nonenzymatic and persists for the RBC's lifespan`, `Reversed within days by RBC phosphatases`, `Dependent on insulin-stimulated GLUT4 uptake`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Glucose condenses nonenzymatically with hemoglobin amino groups; the modification is essentially irreversible for the cell's life. Since RBCs live ~120 days, the glycated fraction integrates glycemia over that window — no enzyme, no regulation, pure chemistry and time.`
-          }
-        ]
-      }
     },
     {
       id: 'cm4-summary',

@@ -157,7 +157,7 @@ Bernoulli tells you HOW the pressure responds (energy).
       id: 'fbe3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Pressure-Speed Trade-off** ✅
+**Part Check: Pressure-Speed Trade-off** ✅
       `,
       exercise: {
         questions: [
@@ -173,7 +173,7 @@ Bernoulli tells you HOW the pressure responds (energy).
             explanation: '$\\Delta P = \\tfrac{1}{2}(1000)(3^2 - 9^2) = \\tfrac{1}{2}(1000)(9 - 81) = -36$ kPa. $P_2 = 200 - 36 = 164$ kPa. A sign slip gives 236 kPa; using $(v_2 - v_1)^2$ instead of $v_2^2 - v_1^2$ gives a drop of only 18 kPa (182 kPa).'
           },
           {
-            question: 'Air ($\\rho = 1.2$ $kg/m^{3}$) streams along one face of a building at 30 m/s; along the opposite face the air is essentially still. The pressure difference (fast-air face minus still-air face) at the same height is approximately:',
+            question: 'Air ($\\rho = 1.2$ $\\text{kg/m}^{3}$) streams along one face of a building at 30 m/s; along the opposite face the air is essentially still. The pressure difference (fast-air face minus still-air face) at the same height is approximately:',
             options: [
               '$+540$ Pa',
               '$-540$ Pa',

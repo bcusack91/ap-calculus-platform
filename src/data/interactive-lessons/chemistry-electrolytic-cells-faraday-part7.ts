@@ -175,7 +175,7 @@ $$q = It \\quad \\text{mol } e^- = \\frac{q}{F} \\quad \\text{mol substance} = \
       id: 'ef7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Electrolysis Mastery** ✅
+**Part Check: Electrolysis Mastery** ✅
       `,
       exercise: {
         questions: [

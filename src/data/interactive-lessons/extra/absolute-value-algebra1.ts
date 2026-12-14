@@ -642,7 +642,7 @@ You've practiced every move: reading $\\lvert x\\rvert$ as distance, splitting i
       {
         id: 'ave5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

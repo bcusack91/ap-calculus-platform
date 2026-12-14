@@ -28,9 +28,12 @@ export const mcatSociologyPart1Data = {
 | Religion | Meaning, social cohesion |
 | Government | Order, resource allocation |
 | Economy | Production and distribution of goods |
-| Healthcare | Disease treatment, public health |
-
-### Durkheim's Concept of Anomie
+| Healthcare | Disease treatment, public health |`
+    },
+    {
+      id: 'so1-intro-2',
+      type: 'text' as const,
+      content: `### Durkheim's Concept of Anomie
 
 - **Anomie**: Normlessness — when social norms break down
 - Occurs during rapid social change

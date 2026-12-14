@@ -31,9 +31,9 @@ $$I = \\sum m_i r_i^2 \\quad \\text{(discrete)} \\qquad I = \\int r^2\\,dm \\qua
       id: 'am2-mcq1',
       type: 'mcq' as const,
       question: 'A solid disk of mass $4$ kg and radius $0.5$ m spins at $\\omega = 10$ rad/s. Its angular momentum is:',
-      options: ['$5$ $kg\\cdot m^{2}/s$', '$10$ $kg\\cdot m^{2}/s$', '$20$ $kg\\cdot m^{2}/s$', '$2.5$ $kg\\cdot m^{2}/s$'],
+      options: ['$5$ $\\text{kg·m}^{2}/\\text{s}$', '$10$ $\\text{kg·m}^{2}/\\text{s}$', '$20$ $\\text{kg·m}^{2}/\\text{s}$', '$2.5$ $\\text{kg·m}^{2}/\\text{s}$'],
       correctAnswer: 0,
-      explanation: '$I = \\frac{1}{2}MR^2 = \\frac{1}{2}(4)(0.25) = 0.5$ $kg\\cdot m^{2}$. $L = I\\omega = 0.5 \\times 10 = 5$ $kg\\cdot m^{2}/s$.'
+      explanation: '$I = \\frac{1}{2}MR^2 = \\frac{1}{2}(4)(0.25) = 0.5$ $\\text{kg·m}^{2}$. $L = I\\omega = 0.5 \\times 10 = 5$ $\\text{kg·m}^{2}/\\text{s}$.'
     },
     {
       id: 'am2-parallel',

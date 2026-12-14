@@ -19,9 +19,12 @@ export const mcatRenalSubPart2Data = {
 | **Collecting duct** | Only with ADH | Principal cells: Na$^+$ in, K$^+$ out (aldosterone), aquaporins (ADH); intercalated cells: H$^+$/HCO3$^-$ | Aldosterone, ADH |
 
 - The engine behind nearly all reabsorption is the basolateral **Na$^+$/K$^+$-ATPase**: it keeps intracellular Na$^+$ low, so apical Na$^+$ entry is downhill and can drag glucose/amino acids (secondary active transport, **SGLT**) — water follows osmotically.
-- The descending/ascending asymmetry (water-only vs. salt-only) is the anatomical trick behind the countercurrent multiplier (Part 3).
-
-### Transport Maximum ($T_m$) — Carriers Saturate
+- The descending/ascending asymmetry (water-only vs. salt-only) is the anatomical trick behind the countercurrent multiplier (Part 3).`
+    },
+    {
+      id: 'ren2-intro-2',
+      type: 'text' as const,
+      content: `### Transport Maximum ($T_m$) — Carriers Saturate
 
 Carrier-mediated reabsorption has a ceiling. For glucose:
 
@@ -49,6 +52,36 @@ $$C_X = \\frac{U_X \\times V}{P_X}$$
 ### Why Creatinine Tracks GFR Inversely
 
 Creatinine is produced by muscle at a constant rate and (approximately) only leaves via filtration. At steady state, production = excretion = $GFR \\times P_{cr}$, so **halving GFR doubles plasma creatinine**. A rising plasma creatinine is the standard clinical flag of falling GFR.`
+    },
+    {
+      id: 'ren2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Transport & Clearance** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A substance is freely filtered at the glomerulus. Its measured clearance is 250 mL/min, while inulin clearance in the same patient is 125 mL/min. The substance must undergo:`,
+            options: [`Net reabsorption from the tubular fluid`, `Net secretion by the tubular epithelium`, `Filtration through a leakier glomerulus`, `Equal secretion and reabsorption`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Inulin clearance defines GFR — the plasma volume cleared by filtration alone. A clearance ABOVE GFR means the kidney removed more of the substance than filtration could deliver; the only route is net tubular secretion (like PAH). Net reabsorption produces clearance BELOW GFR, and secretion balanced by equal reabsorption would leave clearance equal to GFR. A freely filtered substance already enters the filtrate at its plasma concentration, so a leakier glomerulus cannot push its clearance past GFR.`
+          },
+          {
+            question: `The osmolarity of tubular fluid leaving the ascending limb of the loop of Henle, compared with the fluid that entered the descending limb, is:`,
+            options: [`Higher, because the descending limb actively secretes NaCl`, `The same, because the loop only rearranges solutes`, `Lower, because the ascending limb removes salt but not water`, `Lower, because the ascending limb reabsorbs large volumes of water`],
+            correctAnswer: 2,
+            yield: 'ULTRA_HIGH',
+            explanation: `The ascending limb is the "diluting segment": its Na$^+$-K$^+$-2Cl$^-$ cotransporters extract salt while its water-tight epithelium traps the water in the tubule, so fluid exits HYPO-osmotic (~100–150 mOsm/L) relative to plasma. The descending limb concentrates fluid by losing water, not by gaining salt; the ascending limb then strips out salt while reabsorbing no water, so the fluid leaves more dilute than it entered the loop. The removed salt is what makes the medulla salty — dilution of filtrate and concentration of the interstitium are the same event.`
+          },
+          {
+            question: `A patient with untreated diabetes mellitus has a plasma glucose of 400 mg/dL and produces large volumes of glucose-containing urine. The polyuria occurs because:`,
+            options: [`High glucose desensitizes ADH receptors in the collecting duct`, `Glucose directly inhibits the sodium pump in the proximal tubule`, `Insulin deficiency prevents water reabsorption in the loop of Henle`, `Glucose above the transport maximum stays in the tubule, holding water`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `At 400 mg/dL the filtered load far exceeds the SGLT carriers' $T_m$ (~375 mg/min); the unreabsorbed glucose remains in the lumen as an osmotically active solute, opposing water reabsorption along the nephron — an osmotic diuresis. The mechanism is saturation physics, not ADH-receptor damage, sodium-pump inhibition, or a direct insulin effect on the loop; mannitol diuretics exploit the identical principle deliberately.`
+          }
+        ]
+      }
     },
     {
       id: 'ren2-worked-examples',
@@ -90,36 +123,6 @@ Creatinine is produced by muscle at a constant rate and (approximately) only lea
 **(b) Net reabsorption.** With 36 mg/min filtered from (a) but only 24 mg/min excreted, Z undergoes **net reabsorption** of $36 - 24 = 12$ mg/min.
 
 **(c) Clearance check.** $C_Z = 24/0.3 = 80$ mL/min, below GFR (120 mL/min): net reabsorption again. Filtration–excretion mismatches are the whole game.`
-    },
-    {
-      id: 'ren2-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Transport & Clearance** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A substance is freely filtered at the glomerulus. Its measured clearance is 250 mL/min, while inulin clearance in the same patient is 125 mL/min. The substance must undergo:`,
-            options: [`Net reabsorption from the tubular fluid`, `Net secretion by the tubular epithelium`, `Filtration through a leakier glomerulus`, `Equal secretion and reabsorption`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Inulin clearance defines GFR — the plasma volume cleared by filtration alone. A clearance ABOVE GFR means the kidney removed more of the substance than filtration could deliver; the only route is net tubular secretion (like PAH). Net reabsorption produces clearance BELOW GFR, and secretion balanced by equal reabsorption would leave clearance equal to GFR. A freely filtered substance already enters the filtrate at its plasma concentration, so a leakier glomerulus cannot push its clearance past GFR.`
-          },
-          {
-            question: `The osmolarity of tubular fluid leaving the ascending limb of the loop of Henle, compared with the fluid that entered the descending limb, is:`,
-            options: [`Higher, because the descending limb actively secretes NaCl`, `The same, because the loop only rearranges solutes`, `Lower, because the ascending limb removes salt but not water`, `Lower, because the ascending limb reabsorbs large volumes of water`],
-            correctAnswer: 2,
-            yield: 'ULTRA_HIGH',
-            explanation: `The ascending limb is the "diluting segment": its Na$^+$-K$^+$-2Cl$^-$ cotransporters extract salt while its water-tight epithelium traps the water in the tubule, so fluid exits HYPO-osmotic (~100–150 mOsm/L) relative to plasma. The descending limb concentrates fluid by losing water, not by gaining salt; the ascending limb then strips out salt while reabsorbing no water, so the fluid leaves more dilute than it entered the loop. The removed salt is what makes the medulla salty — dilution of filtrate and concentration of the interstitium are the same event.`
-          },
-          {
-            question: `A patient with untreated diabetes mellitus has a plasma glucose of 400 mg/dL and produces large volumes of glucose-containing urine. The polyuria occurs because:`,
-            options: [`High glucose desensitizes ADH receptors in the collecting duct`, `Glucose directly inhibits the sodium pump in the proximal tubule`, `Insulin deficiency prevents water reabsorption in the loop of Henle`, `Glucose above the transport maximum stays in the tubule, holding water`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `At 400 mg/dL the filtered load far exceeds the SGLT carriers' $T_m$ (~375 mg/min); the unreabsorbed glucose remains in the lumen as an osmotically active solute, opposing water reabsorption along the nephron — an osmotic diuresis. The mechanism is saturation physics, not ADH-receptor damage, sodium-pump inhibition, or a direct insulin effect on the loop; mannitol diuretics exploit the identical principle deliberately.`
-          }
-        ]
-      }
     },
     {
       id: 'ren2-summary',

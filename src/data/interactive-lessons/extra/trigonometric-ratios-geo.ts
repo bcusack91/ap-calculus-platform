@@ -658,7 +658,7 @@ Use exact special-angle values: $\\sin 60^\\circ = \\dfrac{\\sqrt 3}{2}\\approx 
       {
         id: 'trg5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

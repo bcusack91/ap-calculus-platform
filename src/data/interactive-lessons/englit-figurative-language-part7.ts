@@ -64,6 +64,28 @@ This is the text as Dickinson's first editors printed it in 1890. Modern edition
 `
     },
     {
+      id: 'englitfi7-poem-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The personification in "the landscape listens, / Shadows hold their breath" chiefly serves to`,
+            options: [
+              `suggest that nature welcomes the light as a relief from the winter cold`,
+              `shift the poem from inner experience to a calm and cheerful landscape`,
+              `show that the speaker alone has noticed the light's arrival that day`,
+              `extend the light's oppressive power from the speaker to the whole scene`
+            ],
+            correctAnswer: 3,
+            explanation: `The light "oppresses" and is called "despair" and "An imperial affliction," and in the last stanza the landscape itself goes still before it, so the weight now presses on the whole scene. Listening and held breath suggest tension and dread, not welcome.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitfi7-reading',
       type: 'text' as const,
       content: `

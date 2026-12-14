@@ -39,6 +39,36 @@ Because $KE = \\tfrac{1}{2}mv^2$ and $W = Fd$:
 - The distance/time contrast above is the classic energy-vs-momentum discrimination — distance pairs with energy, time pairs with momentum (impulse)`
     },
     {
+      id: 'wke4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Energy Integration & Passage Strategy** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `For a block sliding down a frictionless but curving ramp, energy conservation is preferred over kinematics chiefly because:`,
+            options: [`Gravity's work depends only on the height change, not the path shape`, `Energy methods also give the normal force at each point`, `Acceleration is constant along the curve`, `Kinematics cannot handle vertical motion`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Gravity is conservative: $W = mgh$ regardless of the winding route, so $v = \\sqrt{2gh}$ drops out instantly. Kinematics fails here precisely because acceleration is NOT constant on a curve — and energy methods never reveal individual forces such as the normal force. Kinematics handles vertical motion perfectly well (free fall); its limit is a changing acceleration.`
+          },
+          {
+            question: `A car's brakes apply the same force regardless of speed. If the car's speed doubles, its stopping distance:`,
+            options: [`Stays the same`, `Doubles, since $d \\propto v$`, `Increases by $\\sqrt{2}$`, `Quadruples`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Stopping distance $d = KE/F \\propto v^2$: doubling $v$ quadruples $d$. It is the stopping TIME that only doubles, since $t = p/F \\propto v$ — the distance/time, energy/momentum pairing.`
+          },
+          {
+            question: `A $10\\;\\text{kg}$ crate is lowered $2\\;\\text{m}$ at constant velocity ($g = 10\\;\\text{m/s}^2$). The work done by the rope is:`,
+            options: [`$+200\\;\\text{J}$`, `$-200\\;\\text{J}$`, `$0\\;\\text{J}$`, `$-20\\;\\text{J}$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `At constant velocity the tension equals the weight, $T = mg = 100$ N, and it pulls up while the crate moves down: $W = Td\\cos 180^\\circ = -(100)(2) = -200$ J. $+200$ J is gravity's work, not the rope's; $0$ J is the NET work (rope plus gravity, matching $\\Delta KE = 0$); $-20$ J uses the $10$ kg mass as if it were the force.`
+          }
+        ]
+      }
+    },
+    {
       id: 'wke4-worked',
       type: 'text' as const,
       content: `### Worked Example — A Stair-Climb Metabolic Study (Passage Style)
@@ -62,9 +92,9 @@ Because $KE = \\tfrac{1}{2}mv^2$ and $W = Fd$:
 **(e) Passage strategy.** Dividing metabolic by mechanical power gives $2250/450 = 500\\%$, an impossible efficiency that flags the inverted ratio. The stair length overstates the work: gravity counts only the $3\\;\\text{m}$ vertical rise. Label each number *mechanical out* or *metabolic in* first.`
     },
     {
-      id: 'wke4-quiz1',
+      id: 'wke4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Energy Integration & Passage Strategy** 🎯`,
+      content: `**Quick check: A Stair-Climb Metabolic Study (Passage Style)** 🎯`,
       exercise: {
         questions: [
           {
@@ -80,27 +110,6 @@ Because $KE = \\tfrac{1}{2}mv^2$ and $W = Fd$:
             correctAnswer: 2,
             yield: 'MEDIUM',
             explanation: `Input $=$ output/efficiency $= 100/0.2 = 500$ J. Multiplying by $0.2$ (giving $20$ J) runs the efficiency backwards — inputs must exceed outputs. $120$ J just adds $20\\%$ to the output, and $2000$ J treats $20\\%$ as the number $20$ ($100 \\times 20$).`
-          },
-          {
-            question: `For a block sliding down a frictionless but curving ramp, energy conservation is preferred over kinematics chiefly because:`,
-            options: [`Gravity's work depends only on the height change, not the path shape`, `Energy methods also give the normal force at each point`, `Acceleration is constant along the curve`, `Kinematics cannot handle vertical motion`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Gravity is conservative: $W = mgh$ regardless of the winding route, so $v = \\sqrt{2gh}$ drops out instantly. Kinematics fails here precisely because acceleration is NOT constant on a curve — and energy methods never reveal individual forces such as the normal force. Kinematics handles vertical motion perfectly well (free fall); its limit is a changing acceleration.`
-          },
-          {
-            question: `A car's brakes apply the same force regardless of speed. If the car's speed doubles, its stopping distance:`,
-            options: [`Stays the same`, `Doubles, since $d \\propto v$`, `Increases by $\\sqrt{2}$`, `Quadruples`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Stopping distance $d = KE/F \\propto v^2$: doubling $v$ quadruples $d$. It is the stopping TIME that only doubles, since $t = p/F \\propto v$ — the distance/time, energy/momentum pairing.`
-          },
-          {
-            question: `A $10\\;\\text{kg}$ crate is lowered $2\\;\\text{m}$ at constant velocity ($g = 10\\;\\text{m/s}^2$). The work done by the rope is:`,
-            options: [`$+200\\;\\text{J}$`, `$-200\\;\\text{J}$`, `$0\\;\\text{J}$`, `$-20\\;\\text{J}$`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `At constant velocity the tension equals the weight, $T = mg = 100$ N, and it pulls up while the crate moves down: $W = Td\\cos 180^\\circ = -(100)(2) = -200$ J. $+200$ J is gravity's work, not the rope's; $0$ J is the NET work (rope plus gravity, matching $\\Delta KE = 0$); $-20$ J uses the $10$ kg mass as if it were the force.`
           }
         ]
       }

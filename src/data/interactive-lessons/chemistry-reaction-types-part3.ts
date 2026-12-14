@@ -282,7 +282,7 @@ Find the coefficient of $O_{2}$ needed for complete combustion. Enter just the n
       id: 'rt3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Combustion Reactions** ✅
+**Part Check: Combustion Reactions** ✅
       `,
       exercise: {
         questions: [

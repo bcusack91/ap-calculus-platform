@@ -127,7 +127,12 @@ Level 3 is the minimum for good commentary. Level 4 is what helps an essay reach
 > — Gerard Manley Hopkins, "God's Grandeur," written 1877, published 1918
 
 *Glosses:* "charged" means filled with electric energy, and also entrusted with a duty; "shook foil" is shaken metal leaf flashing in light; "reck his rod" means heed God's authority; "shod" means wearing shoes.
-
+`
+    },
+    {
+      id: 'englitso6-prompt-2',
+      type: 'text' as const,
+      content: `
 ### Planning annotations (8-10 minutes)
 
 | Lines | Sound | Meaning it supports |
@@ -189,25 +194,6 @@ This thesis is **defensible** (a reader could argue otherwise), it names a **lin
 | (3)-(4) | Two more sound observations, each tied to a meaning (grime, separation from the earth) | Row B: consistent, specific commentary |
 | (5) | Turns to the sestet and shows the sound changing with the poem's movement | Row B and Row C: a tension between damage and renewal |
 | (6) | Draws the larger interpretation from the sound evidence | Row C: explores the poem's complexity rather than a single mood |
-
-### The same evidence, badly used
-
-> Hopkins uses a lot of sound devices. For example, "seared with trade; bleared, smeared with toil" has internal rhyme, and "World broods with warm breast" has alliteration. These create a powerful effect and help show the theme.
-
-Every quotation here is accurate, and the devices are correctly named. But nothing is explained: no meaning, no movement, no claim. That paragraph would sit at the bottom of Row B.
-
-## Pitfalls and a Planning Checklist
-
-| Pitfall | Fix |
-|---|---|
-| A paragraph per device ("Alliteration," "Assonance," "Imagery") | Organize by **ideas** or by the poem's **movement** |
-| "This creates a mood" | Name the mood and the exact words that create it |
-| Claiming a fixed meaning for a sound ("*s* always means evil") | Let the sense of the line decide what the sound does |
-| Sound evidence with no quotation | Quote the words so the reader can hear them |
-
-**Checklist before you write:** (1) What is the speaker's attitude, and does it change? (2) Which one or two sound patterns change when the poem changes? (3) Can I explain each one in a sentence that starts with meaning?
-
-> 🔑 **AP Connection:** In Section I, wrong answers about sound are often **true but irrelevant** ("the line contains alliteration") or **too absolute** ("the sound reveals that the speaker has lost all hope"). The right answer ties the sound to the specific meaning of those lines.
 `
     },
     {
@@ -239,7 +225,42 @@ Every quotation here is accurate, and the devices are correctly named. But nothi
             ],
             correctAnswer: 0,
             explanation: `The grandeur "gathers to a greatness, like the ooze of oil / Crushed": oil comes out of olives only when they are pressed, and the single heavy word, stopped by the full stop, makes the pressure felt. The grandeur is released, not destroyed; the turn toward hope comes in the sestet; and there are no grapes.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitso6-model-2',
+      type: 'text' as const,
+      content: `
+### The same evidence, badly used
+
+> Hopkins uses a lot of sound devices. For example, "seared with trade; bleared, smeared with toil" has internal rhyme, and "World broods with warm breast" has alliteration. These create a powerful effect and help show the theme.
+
+Every quotation here is accurate, and the devices are correctly named. But nothing is explained: no meaning, no movement, no claim. That paragraph would sit at the bottom of Row B.
+
+## Pitfalls and a Planning Checklist
+
+| Pitfall | Fix |
+|---|---|
+| A paragraph per device ("Alliteration," "Assonance," "Imagery") | Organize by **ideas** or by the poem's **movement** |
+| "This creates a mood" | Name the mood and the exact words that create it |
+| Claiming a fixed meaning for a sound ("*s* always means evil") | Let the sense of the line decide what the sound does |
+| Sound evidence with no quotation | Quote the words so the reader can hear them |
+
+**Checklist before you write:** (1) What is the speaker's attitude, and does it change? (2) Which one or two sound patterns change when the poem changes? (3) Can I explain each one in a sentence that starts with meaning?
+
+> 🔑 **AP Connection:** In Section I, wrong answers about sound are often **true but irrelevant** ("the line contains alliteration") or **too absolute** ("the sound reveals that the speaker has lost all hope"). The right answer ties the sound to the specific meaning of those lines.
+`
+    },
+    {
+      id: 'englitso6-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice: "God's Grandeur"** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `The speaker's attitude toward the natural world, as conveyed by the sound of the sestet, is best described as`,
             options: [

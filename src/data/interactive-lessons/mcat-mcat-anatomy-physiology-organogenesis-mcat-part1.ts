@@ -25,9 +25,35 @@ The placenta is the interface between maternal and fetal circulations. Three fun
 
 1. **Exchange**: O₂, nutrients, and wastes cross by **diffusion** (and carrier transport) across the chorionic villi. **Maternal and fetal blood do NOT mix** — fetal capillaries sit inside villi that are bathed in maternal blood, always separated by cell layers.
 2. **Endocrine**: hCG (first trimester, maintains corpus luteum), then placental **progesterone and estrogen** take over.
-3. **Immunity**: maternal **IgG** crosses the placenta (the only antibody class that does), giving the newborn passive immunity.
-
-### Umbilical Vessels — The Naming Trap
+3. **Immunity**: maternal **IgG** crosses the placenta (the only antibody class that does), giving the newborn passive immunity.`
+    },
+    {
+      id: 'emb3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Membranes, Placenta & Fetal Circulation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A newborn whose mother had measles years earlier is protected against measles for several months, though the baby was never vaccinated or infected. What best explains this?`,
+            options: [`The fetus made anti-measles antibodies in utero`, `Maternal and fetal blood mixed in the placenta`, `Maternal IgG antibodies crossed the placenta`, `The amnion secreted antibodies into its fluid`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `IgG is the only antibody class that crosses the placenta, so the mother's anti-measles IgG gives the newborn passive immunity that fades over months as the borrowed antibodies are broken down. The fetus was never exposed to measles, so it had no reason to make its own antibodies. Maternal and fetal blood never mix: fetal capillaries sit inside villi bathed in maternal blood, always separated by cell layers. The amnion is a fluid-filled cushion, not an antibody source.`
+          },
+          {
+            question: `The first fetal blood cells and the primordial germ cells both originate in the:`,
+            options: [`Yolk sac`, `Amnion`, `Chorion`, `Placenta`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `The yolk sac is the site of earliest hematopoiesis (before the liver and then bone marrow take over) and the origin of primordial germ cells, which later migrate to the developing gonads. The amnion is the fluid cushion, the chorion is the fetal placenta and hCG source — neither makes blood cells. The placenta exchanges blood contents but does not originate these lineages.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'emb3-intro-2',
+      type: 'text' as const,
+      content: `### Umbilical Vessels — The Naming Trap
 
 Vessel names follow direction relative to the FETAL heart, not oxygen content:
 
@@ -69,6 +95,29 @@ Programmed cell death is a normal sculpting tool: the webbing between embryonic 
 <!-- /yield -->`
     },
     {
+      id: 'emb3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Umbilical Vessels: The Naming Trap** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Before birth, blood flows through the foramen ovale from the right atrium into the left. Which condition drives this flow?`,
+            options: [`Left atrial pressure exceeds right, drawing blood across`, `Right atrial pressure exceeds left atrial pressure`, `The ductus arteriosus pumps blood back into the atria`, `Fetal lungs return extra blood to the left atrium`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Blood moves from higher to lower pressure. The right atrium receives all systemic venous return plus the placental stream, while the high-resistance, fluid-filled lungs send little blood back to the left atrium, so right atrial pressure is higher and pushes the flap open toward the left. Higher LEFT pressure is the post-birth state that shuts the flap. The ductus arteriosus is a passive vessel carrying pulmonary artery blood to the aorta, not into the atria. The fetal lungs return LESS blood, not more, which is exactly why left atrial pressure stays low.`
+          },
+          {
+            question: `At birth, the foramen ovale closes primarily because:`,
+            options: [`Rising oxygen tension directly constricts its muscular wall`, `Prostaglandin levels rise sharply once the cord is clamped`, `Clamping the umbilical cord stops all blood flow to the heart`, `Left atrial pressure rises above right, pressing the flap shut`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `The foramen ovale is a one-way flap closed mechanically by a PRESSURE REVERSAL: the first breath opens the pulmonary circuit, venous return to the left atrium surges, and higher left-sided pressure presses the flap against the septum. Oxygen-and-prostaglandin chemistry is how the DUCTUS ARTERIOSUS closes (prostaglandins FALL, not rise). Cord clamping stops placental flow but does not itself shut the flap.`
+          }
+        ]
+      }
+    },
+    {
       id: 'emb3-worked',
       type: 'text' as const,
       content: `### Worked Example — Following One Red Blood Cell Through the Fetus
@@ -86,9 +135,35 @@ Programmed cell death is a normal sculpting tool: the webbing between embryonic 
 
 **(c) Through the heart.** Much of the IVC stream crosses the foramen ovale into the left atrium, bypassing the right ventricle and the high-resistance lungs; then left ventricle → aorta → carotid arteries → brain. The freshest blood is steered to the brain and heart.
 
-**(d) The parallel path.** Into the pulmonary artery, but high pulmonary resistance pushes most of it through the ductus arteriosus into the aorta: a second lung bypass, joining the aorta downstream of the head vessels.
-
-**Problem 2.** After birth, a newborn's ductus arteriosus (fetal flow: pulmonary artery → aorta) fails to close (a patent ductus arteriosus, PDA). The first breath has already inflated the lungs and lowered pulmonary resistance.
+**(d) The parallel path.** Into the pulmonary artery, but high pulmonary resistance pushes most of it through the ductus arteriosus into the aorta: a second lung bypass, joining the aorta downstream of the head vessels.`
+    },
+    {
+      id: 'emb3-quiz1-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Following One Red Blood Cell Through the Fetus** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A woman is exposed to a potent teratogen. Structural malformations of organs (e.g., limb or heart defects) are MOST likely if the exposure occurs during:`,
+            options: [`The two weeks before implantation is complete`, `Weeks 3-8, during organogenesis`, `The third trimester, during rapid fetal growth`, `Late gestation, at labor and delivery`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Weeks 3-8 are when organ systems are being constructed, so an insult derails their architecture — thalidomide, alcohol, and rubella all do their worst here. Very early exposure (pre-implantation) tends to be all-or-none: either the embryo is lost or it recovers completely. Third-trimester exposure mainly impairs growth and CNS function, since the structures already exist.`
+          },
+          {
+            question: `In a fetus, most of the blood that the right ventricle pumps into the pulmonary artery never reaches the lungs. What sends it into the aorta instead?`,
+            options: [`Lung resistance pushing it through the ductus arteriosus`, `Low aortic pressure drawing it across the foramen ovale`, `The ductus venosus steering it around the fetal liver`, `Placental suction drawing it straight into the umbilical vein`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Fluid-filled fetal lungs make pulmonary resistance high, so most pulmonary-artery blood crosses the ductus arteriosus into the aorta. The foramen ovale connects the two atria, not the pulmonary artery and aorta, and the ductus venosus bypasses the liver on the venous side. The umbilical vein carries blood from the placenta to the fetus, so it cannot receive pulmonary-artery blood.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'emb3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** After birth, a newborn's ductus arteriosus (fetal flow: pulmonary artery → aorta) fails to close (a patent ductus arteriosus, PDA). The first breath has already inflated the lungs and lowered pulmonary resistance.
 
 - **(a)** Which way does blood now flow through the ductus?
 - **(b)** What does this do to the pulmonary circuit?
@@ -106,50 +181,6 @@ Programmed cell death is a normal sculpting tool: the webbing between embryonic 
 <!-- /yield -->
 
 **(d) Keeping it open.** When a heart defect makes the ductus temporarily life-saving (in pulmonary atresia, for example, the lungs receive blood only through the ductus), prostaglandin infusion holds it open. Every shunt question reduces to: what does it bypass, which pressures drive the flow, and what reverses at birth.`
-    },
-    {
-      id: 'emb3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Membranes, Placenta & Fetal Circulation** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A newborn whose mother had measles years earlier is protected against measles for several months, though the baby was never vaccinated or infected. What best explains this?`,
-            options: [`The fetus made anti-measles antibodies in utero`, `Maternal and fetal blood mixed in the placenta`, `Maternal IgG antibodies crossed the placenta`, `The amnion secreted antibodies into its fluid`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `IgG is the only antibody class that crosses the placenta, so the mother's anti-measles IgG gives the newborn passive immunity that fades over months as the borrowed antibodies are broken down. The fetus was never exposed to measles, so it had no reason to make its own antibodies. Maternal and fetal blood never mix: fetal capillaries sit inside villi bathed in maternal blood, always separated by cell layers. The amnion is a fluid-filled cushion, not an antibody source.`
-          },
-          {
-            question: `Before birth, blood flows through the foramen ovale from the right atrium into the left. Which condition drives this flow?`,
-            options: [`Left atrial pressure exceeds right, drawing blood across`, `Right atrial pressure exceeds left atrial pressure`, `The ductus arteriosus pumps blood back into the atria`, `Fetal lungs return extra blood to the left atrium`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Blood moves from higher to lower pressure. The right atrium receives all systemic venous return plus the placental stream, while the high-resistance, fluid-filled lungs send little blood back to the left atrium, so right atrial pressure is higher and pushes the flap open toward the left. Higher LEFT pressure is the post-birth state that shuts the flap. The ductus arteriosus is a passive vessel carrying pulmonary artery blood to the aorta, not into the atria. The fetal lungs return LESS blood, not more, which is exactly why left atrial pressure stays low.`
-          },
-          {
-            question: `At birth, the foramen ovale closes primarily because:`,
-            options: [`Rising oxygen tension directly constricts its muscular wall`, `Prostaglandin levels rise sharply once the cord is clamped`, `Clamping the umbilical cord stops all blood flow to the heart`, `Left atrial pressure rises above right, pressing the flap shut`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `The foramen ovale is a one-way flap closed mechanically by a PRESSURE REVERSAL: the first breath opens the pulmonary circuit, venous return to the left atrium surges, and higher left-sided pressure presses the flap against the septum. Oxygen-and-prostaglandin chemistry is how the DUCTUS ARTERIOSUS closes (prostaglandins FALL, not rise). Cord clamping stops placental flow but does not itself shut the flap.`
-          },
-          {
-            question: `The first fetal blood cells and the primordial germ cells both originate in the:`,
-            options: [`Yolk sac`, `Amnion`, `Chorion`, `Placenta`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `The yolk sac is the site of earliest hematopoiesis (before the liver and then bone marrow take over) and the origin of primordial germ cells, which later migrate to the developing gonads. The amnion is the fluid cushion, the chorion is the fetal placenta and hCG source — neither makes blood cells. The placenta exchanges blood contents but does not originate these lineages.`
-          },
-          {
-            question: `A woman is exposed to a potent teratogen. Structural malformations of organs (e.g., limb or heart defects) are MOST likely if the exposure occurs during:`,
-            options: [`The two weeks before implantation is complete`, `Weeks 3-8, during organogenesis`, `The third trimester, during rapid fetal growth`, `Late gestation, at labor and delivery`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Weeks 3-8 are when organ systems are being constructed, so an insult derails their architecture — thalidomide, alcohol, and rubella all do their worst here. Very early exposure (pre-implantation) tends to be all-or-none: either the embryo is lost or it recovers completely. Third-trimester exposure mainly impairs growth and CNS function, since the structures already exist.`
-          }
-        ]
-      }
     },
     {
       id: 'emb3-summary',

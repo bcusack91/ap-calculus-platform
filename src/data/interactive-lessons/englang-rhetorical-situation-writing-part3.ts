@@ -54,6 +54,28 @@ In an argument or synthesis essay, the thesis usually closes the introduction, w
 `
     },
     {
+      id: 'englangr3-openings-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student opens an essay on later school start times with "Have you ever wondered why mornings feel so hard?" and then states the thesis. Based on the lesson, this opening most likely`,
+            options: [
+              `succeeds, because any question engages a reader by inviting a direct response`,
+              `misfires, because a thesis must come before any strategy for opening an essay`,
+              `misfires, because the question is filler rather than a real tension to resolve`,
+              `succeeds, because ending an introduction with the thesis is always required`
+            ],
+            correctAnswer: 2,
+            explanation: `The table says a question opening misfires when it is rhetorical filler such as "Have you ever wondered...?" and fits only when it names a real tension the essay will resolve. Placing the thesis last is a sound default, but the lesson notes the scoring guidelines do not require that placement.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangr3-fdr',
       type: 'text' as const,
       content: `
@@ -63,7 +85,12 @@ In an argument or synthesis essay, the thesis usually closes the introduction, w
 
 > "I am certain that my fellow Americans expect that on my induction into the Presidency I will address them with a candor and a decision which the present situation of our Nation impels. This is preeminently the time to speak the truth, frankly and boldly. Nor need we shrink from honestly facing conditions in our country today. This great Nation will endure as it has endured, will revive and will prosper. So, first of all, let me assert my firm belief that the only thing we have to fear is fear itself—nameless, unreasoning, unjustified terror which paralyzes needed efforts to convert retreat into advance."
 > — Franklin D. Roosevelt, First Inaugural Address (March 4, 1933)
-
+`
+    },
+    {
+      id: 'englangr3-fdr-2',
+      type: 'text' as const,
+      content: `
 ### Annotating the opening
 
 | Words | Choice | How it fits the situation |
@@ -135,7 +162,12 @@ In an argument or synthesis essay, the thesis usually closes the introduction, w
 | "When in the Course of human events, it becomes necessary for one people to dissolve the political bands which have connected them with another, and to assume among the powers of the earth, the separate and equal station to which the Laws of Nature and of Nature's God entitle them, a decent respect to the opinions of mankind requires that they should declare the causes which impel them to the separation." | "When, in the course of human events, it becomes necessary for one portion of the family of man to assume among the people of the earth a position different from that which they have hitherto occupied, but one to which the laws of nature and of nature's God entitle them, a decent respect to the opinions of mankind requires that they should declare the causes that impel them to such a course." |
 | "We hold these truths to be self-evident, that all men are created equal" | "We hold these truths to be self-evident: that all men and women are created equal" |
 | "The history of the present King of Great Britain is a history of repeated injuries and usurpations" | "The history of mankind is a history of repeated injuries and usurpations on the part of man toward woman" |
-
+`
+    },
+    {
+      id: 'englangr3-stanton-2',
+      type: 'text' as const,
+      content: `
 ### Why the echo is an introduction choice
 
 - **It uses the audience's own belief as the premise.** Americans already accepted that the Declaration's principles were true. By adding "and women," Stanton makes the reader choose between rejecting a founding text and accepting her claim.
@@ -200,7 +232,12 @@ A conclusion brings the argument to a **unified end**. Summary is one option, bu
 > — Franklin D. Roosevelt, First Inaugural Address (March 4, 1933)
 
 Roosevelt has just told the nation that he may ask Congress for broad executive power. His conclusion answers a worry that request could raise: he presents that power as something "the people" asked for. The opening promised candor to a frightened audience; the close tells the same audience that the action to come is theirs. Intro and conclusion form a frame around the speech.
-
+`
+    },
+    {
+      id: 'englangr3-conclusions-2',
+      type: 'text' as const,
+      content: `
 ### Student model: introduction and conclusion for an argument essay
 
 *Prompt (paraphrased): Take a position on whether communities should require public apologies from officials who make serious mistakes.*

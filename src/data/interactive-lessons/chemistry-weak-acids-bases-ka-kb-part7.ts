@@ -191,7 +191,7 @@ $$\\boxed{[H^+] = \\sqrt{K_a \\cdot C}} \\qquad \\boxed{K_a \\times K_b = K_w} \
       id: 'wk7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Weak Acids & Bases** ✅
+**Part Check: Weak Acids & Bases** ✅
       `,
       exercise: {
         questions: [

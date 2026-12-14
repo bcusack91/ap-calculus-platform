@@ -25,9 +25,12 @@ Consciousness ranges from alert wakefulness through drowsiness, sleep, and alter
 
 - Cycles run ~90 minutes; **N3 dominates early night, REM periods lengthen toward morning**
 - **REM rebound** after deprivation implies REM serves a needed function; sleep (both SWS and REM) supports **memory consolidation** — the direct bridge to the learning-memory lesson
-- Dream theories: **activation-synthesis** (cortex narrates random brainstem activity) vs. problem-solving/consolidation views; Freudian manifest/latent content is historical context
-
-### Sleep Disorders (differentiate by stage and timing)
+- Dream theories: **activation-synthesis** (cortex narrates random brainstem activity) vs. problem-solving/consolidation views; Freudian manifest/latent content is historical context`
+    },
+    {
+      id: 'cog4-intro-2',
+      type: 'text' as const,
+      content: `### Sleep Disorders (differentiate by stage and timing)
 
 - **Insomnia** (most common); **narcolepsy** (daytime REM intrusions, cataplexy — atonia while awake); **sleep apnea** (breathing stops, O2 drops, daytime fatigue; often no memory of waking)
 
@@ -57,41 +60,6 @@ Reward circuit: mesolimbic **dopamine** pathway (VTA → nucleus accumbens); tol
 4. Sleep studies: self-report diaries vs. polysomnography (EEG) — objective staging beats recall; deprivation designs need a control for general fatigue`
     },
     {
-      id: 'cog4-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Sleep-and-Memory Passage, Fully Read
-
-**Problem 1.** Participants learn a word-pair list at 9 PM. Group A sleeps normally with polysomnography; Group B stays awake until 3 AM, then sleeps; Group C sleeps but is briefly awakened whenever delta activity appears, so it gets almost no N3. At 9 AM, recall is: A 74%, B 51%, C 58%.
-
-- **(a)** What can Group B's deficit show, and what can it not?
-- **(b)** What does Group C's design isolate?
-- **(c)** What does the gap between Groups A and C let you conclude?
-- **(d)** What extra control group would strengthen that conclusion?
-
-**(a) Sleep helps, stage unknown.** Group B still sleeps, but later and for less time, so its deficit mixes timing and duration. It shows sleep helps but cannot say which stage matters.
-
-**(b) A stage, not duration.** Group C sleeps a full night minus N3. Group B alone cannot isolate a stage; Group C's selective N3 removal, compared with Group A, can, because total sleep time is held roughly equal.
-
-**(c) N3 aids declarative recall.** Removing N3 alone cut recall from 74% to 58%, so slow-wave sleep supports consolidation of the word pairs. This selective disruption carries the causal claim.
-
-**(d) A yoked control.** The awakenings themselves stress participants. A group awakened equally often at random times separates N3 loss from disruption, and on the real exam the best experimental-design option is usually that control.
-
-**Problem 2.** Within Group A, recall correlates r = 0.62 with minutes of N3 sleep in the first half of the night. A second task, a mirror-tracing motor skill, shows improvement correlating instead with REM plus N2 spindle density, not N3.
-
-- **(a)** Does the r = 0.62 correlation show that N3 causes better recall?
-- **(b)** How do the two tasks map onto sleep stages and memory systems?
-- **(c)** A drug suppresses REM but preserves N3. Which task should it impair?
-- **(d)** An early alarm cuts the last hours of sleep. Which stage is lost most?
-
-**(a) No.** The correlation within Group A is only correlational: deeper sleepers may differ in ways that also aid memory. The causal claim rests on Group C's selective removal of N3.
-
-**(b) A double dissociation.** Declarative word pairs track N3 slow-wave sleep (early night); procedural mirror tracing tracks REM and N2 spindles. Two tasks with two different stage correlates mirror the explicit/implicit split: different memory systems consolidate in different sleep states.
-
-**(c) Mirror tracing.** The procedural task should suffer while word pairs are spared, read directly off the dissociation in (b).
-
-**(d) REM.** Reason from architecture: REM concentrates late in the night, so early waking preferentially costs REM, and with it the procedural gains.`
-    },
-    {
       id: 'cog4-quiz1',
       type: 'multiple-choice' as const,
       content: `**Consciousness, Sleep & Experimental Reasoning** 🎯`,
@@ -117,7 +85,36 @@ Reward circuit: mesolimbic **dopamine** pathway (VTA → nucleus accumbens); tol
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `Compensatory overshoot after selective deprivation is the standard signature of a regulated need: the brain tracks a REM debt and repays it, implying REM does necessary work (consolidation and emotional processing are leading candidates). Dispensable processes show no rebound. Delta belongs to N3, and circadian pacemaker damage would disorganize timing, not produce selective REM repayment.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'cog4-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Sleep-and-Memory Passage, Fully Read
+
+**Problem 1.** Participants learn a word-pair list at 9 PM. Group A sleeps normally with polysomnography; Group B stays awake until 3 AM, then sleeps; Group C sleeps but is briefly awakened whenever delta activity appears, so it gets almost no N3. At 9 AM, recall is: A 74%, B 51%, C 58%.
+
+- **(a)** What can Group B's deficit show, and what can it not?
+- **(b)** What does Group C's design isolate?
+- **(c)** What does the gap between Groups A and C let you conclude?
+- **(d)** What extra control group would strengthen that conclusion?
+
+**(a) Sleep helps, stage unknown.** Group B still sleeps, but later and for less time, so its deficit mixes timing and duration. It shows sleep helps but cannot say which stage matters.
+
+**(b) A stage, not duration.** Group C sleeps a full night minus N3. Group B alone cannot isolate a stage; Group C's selective N3 removal, compared with Group A, can, because total sleep time is held roughly equal.
+
+**(c) N3 aids declarative recall.** Removing N3 alone cut recall from 74% to 58%, so slow-wave sleep supports consolidation of the word pairs. This selective disruption carries the causal claim.
+
+**(d) A yoked control.** The awakenings themselves stress participants. A group awakened equally often at random times separates N3 loss from disruption, and on the real exam the best experimental-design option is usually that control.`
+    },
+    {
+      id: 'cog4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: A Sleep-and-Memory Passage, Fully Read** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A drug increases synaptic dopamine and norepinephrine; users show elevated heart rate, suppressed appetite, insomnia, and — with heavy use — paranoia. Withdrawal brings fatigue and depressed mood. This profile identifies a:`,
             options: [`Stimulant, such as amphetamine`, `Depressant enhancing GABA`, `Narcotic at opioid receptors`, `Classic hallucinogen like LSD`],
@@ -134,6 +131,24 @@ Reward circuit: mesolimbic **dopamine** pathway (VTA → nucleus accumbens); tol
           }
         ]
       }
+    },
+    {
+      id: 'cog4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Within Group A, recall correlates r = 0.62 with minutes of N3 sleep in the first half of the night. A second task, a mirror-tracing motor skill, shows improvement correlating instead with REM plus N2 spindle density, not N3.
+
+- **(a)** Does the r = 0.62 correlation show that N3 causes better recall?
+- **(b)** How do the two tasks map onto sleep stages and memory systems?
+- **(c)** A drug suppresses REM but preserves N3. Which task should it impair?
+- **(d)** An early alarm cuts the last hours of sleep. Which stage is lost most?
+
+**(a) No.** The correlation within Group A is only correlational: deeper sleepers may differ in ways that also aid memory. The causal claim rests on Group C's selective removal of N3.
+
+**(b) A double dissociation.** Declarative word pairs track N3 slow-wave sleep (early night); procedural mirror tracing tracks REM and N2 spindles. Two tasks with two different stage correlates mirror the explicit/implicit split: different memory systems consolidate in different sleep states.
+
+**(c) Mirror tracing.** The procedural task should suffer while word pairs are spared, read directly off the dissociation in (b).
+
+**(d) REM.** Reason from architecture: REM concentrates late in the night, so early waking preferentially costs REM, and with it the procedural gains.`
     },
     {
       id: 'cog4-summary',

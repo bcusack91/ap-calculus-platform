@@ -24,9 +24,35 @@ export const mcatBiotechnologyPart4Data = {
 
 - **Yeast two-hybrid** asks whether X and Y interact, at screening scale: X and Y are fused to the two halves of a split transcription factor, and their binding reconstitutes it, switching on a reporter gene.
 
-Antibody logic underlies half the table: specificity comes from the antibody; the assay format determines WHAT question (amount, size, place, partner) that specificity answers.
-
-### The Master Decision Tree
+Antibody logic underlies half the table: specificity comes from the antibody; the assay format determines WHAT question (amount, size, place, partner) that specificity answers.`
+    },
+    {
+      id: 'biot4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Technique Selection & Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `HIV testing classically uses an ELISA first and a western blot to confirm positives. The logic of this order is that:`,
+            options: [`A sensitive screen is followed by a more specific confirmation`, `The specific western screens, and the sensitive ELISA confirms`, `ELISA detects viral RNA while the western detects DNA`, `The two tests are identical, and repetition alone improves accuracy`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Screen-then-confirm pairs a high-sensitivity assay (catch every true positive, tolerate false alarms) with a high-specificity one (the western resolves WHICH antigens the antibodies recognize, band by band — cross-reacting sera fail this). The tests are complementary formats of the same antibody detection, not redundant repeats, and neither reads nucleic acid (that is PCR viral load). This sensitivity-before-specificity architecture generalizes to nearly all clinical screening questions.`
+          },
+          {
+            question: `To determine what fraction of a patient's T cells express the surface protein CD4 — and to physically collect those cells alive for culture — the appropriate technique is:`,
+            options: [`Western blot of a whole T cell lysate`, `Flow cytometry with FACS sorting`, `ELISA for soluble CD4 in the patient's serum`, `Southern blot for the CD4 gene in T cell DNA`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `The question demands single-CELL resolution (a fraction of cells) plus live recovery — uniquely flow cytometry's territory: each cell files past a laser, its antibody-bound fluorescence is scored individually, and electrostatic sorting (FACS) deflects chosen cells into tubes, viable. A western or ELISA averages the population into one number and destroys or ignores the cells; a Southern reports a gene every T cell carries regardless of expression. Population-average vs per-cell readout is the discriminator to articulate.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'biot4-intro-2',
+      type: 'text' as const,
+      content: `### The Master Decision Tree
 
 Ask, in order:
 1. **What molecule?** DNA (Southern, PCR, sequencing) / RNA (northern, RT-qPCR, RNA-seq) / protein (western, ELISA, IF, flow).
@@ -61,9 +87,42 @@ Ask, in order:
 
 **(b) Detection.** Wash, then add an enzyme-linked anti-HUMAN-IgG secondary antibody, add substrate, and read the color.
 
-**(c) Controls.** Healthy sera (background) and plates coated with an irrelevant protein (specificity).
-
-**Problem 2.** ELISA-positive patients could carry antibodies that merely bind the receptor without blocking insulin.
+**(c) Controls.** Healthy sera (background) and plates coated with an irrelevant protein (specificity).`
+    },
+    {
+      id: 'biot4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Building a Diagnostic and Testing a Mechanism** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Antibody to kinase K precipitates K from cell lysates, and phosphatase P consistently comes down with it (detected by anti-P western of the precipitate). When the experiment is repeated with an isotype-control antibody, neither protein appears. The supported conclusion is:`,
+            options: [`K directly phosphorylates P inside living cells`, `K and P have identical amino acid sequences`, `P is required to maintain K's stability in cells`, `K and P physically associate in the lysate`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Co-IP demonstrates physical association: pulling K retrieves its binding partners, and the isotype control excludes sticky-bead artifact. But association is silent on catalysis, direction, or necessity — K phosphorylating P is a FUNCTIONAL claim needing a kinase assay, and even "direct" contact is unproven (a third protein may bridge them; purified-protein binding would test directness). Enumerating what a technique cannot claim is worth as many points as knowing what it can.`
+          },
+          {
+            question: `Induced pluripotent stem cells (iPSCs) are generated by expressing a handful of transcription factors in adult skin fibroblasts. The success of this reprogramming is strong evidence that cellular differentiation is based on:`,
+            options: [`Progressive deletion of unused genes from each lineage's genome`, `Irreversible mutations acquired during development`, `Reversible epigenetic states on an unchanged genome`, `Loss of telomeres in differentiated cells`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `If differentiation deleted or mutated genes, no cocktail of transcription factors could resurrect pluripotency — the information would be gone. Reprogramming works because every somatic cell retains the full genome; lineage identity is a pattern of chromatin marks and active regulators, and sufficient force at the top of the regulatory hierarchy rewrites the pattern. The same conclusion flows from SCNT cloning (an adult nucleus directing a whole organism). Genome constant, epigenome decides — a unifying principle across these lessons.`
+          },
+          {
+            question: `A study reports that drug treatment raises gene Z's mRNA fivefold (RT-qPCR) while Z protein levels are unchanged (western), and concludes the qPCR must be erroneous. A better interpretation is that:`,
+            options: [`Western blots cannot resolve fivefold changes in protein`, `The drug interfered with the qPCR reaction itself`, `mRNA and protein are the same molecule measured two ways`, `Both are true; translation or turnover decouples them`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Discordance between RNA and protein is biology, not artifact: the path from transcript to steady-state protein passes translational control (miRNAs, uORFs, eIF2 status) and protein degradation (ubiquitin-proteasome), any of which can flatten a fivefold mRNA rise. The follow-up experiments write themselves — polysome profiling for translation, pulse-chase or proteasome inhibition for turnover. On integration questions, prefer the interpretation that honors ALL data over one that discards an inconvenient figure.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'biot4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** ELISA-positive patients could carry antibodies that merely bind the receptor without blocking insulin.
 
 - **(a)** What experiment distinguishes binding from blocking?
 - **(b)** What downstream readout could show the same thing?
@@ -99,50 +158,6 @@ The blocking anti-insulin-receptor disease is a real, rare syndrome: type B insu
 **(b) Cross-reactivity.** Patient antibodies bind BOTH peptides (ELISA against each).
 
 **(c) Absorption.** Pre-absorbing serum with the viral peptide removes anti-receptor reactivity. Cross-reactivity plus absorption is the standard two-step mimicry argument — technique choice, controls, and immunology reasoning in one arc.`
-    },
-    {
-      id: 'biot4-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Technique Selection & Integration** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `HIV testing classically uses an ELISA first and a western blot to confirm positives. The logic of this order is that:`,
-            options: [`A sensitive screen is followed by a more specific confirmation`, `The specific western screens, and the sensitive ELISA confirms`, `ELISA detects viral RNA while the western detects DNA`, `The two tests are identical, and repetition alone improves accuracy`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Screen-then-confirm pairs a high-sensitivity assay (catch every true positive, tolerate false alarms) with a high-specificity one (the western resolves WHICH antigens the antibodies recognize, band by band — cross-reacting sera fail this). The tests are complementary formats of the same antibody detection, not redundant repeats, and neither reads nucleic acid (that is PCR viral load). This sensitivity-before-specificity architecture generalizes to nearly all clinical screening questions.`
-          },
-          {
-            question: `To determine what fraction of a patient's T cells express the surface protein CD4 — and to physically collect those cells alive for culture — the appropriate technique is:`,
-            options: [`Western blot of a whole T cell lysate`, `Flow cytometry with FACS sorting`, `ELISA for soluble CD4 in the patient's serum`, `Southern blot for the CD4 gene in T cell DNA`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `The question demands single-CELL resolution (a fraction of cells) plus live recovery — uniquely flow cytometry's territory: each cell files past a laser, its antibody-bound fluorescence is scored individually, and electrostatic sorting (FACS) deflects chosen cells into tubes, viable. A western or ELISA averages the population into one number and destroys or ignores the cells; a Southern reports a gene every T cell carries regardless of expression. Population-average vs per-cell readout is the discriminator to articulate.`
-          },
-          {
-            question: `Antibody to kinase K precipitates K from cell lysates, and phosphatase P consistently comes down with it (detected by anti-P western of the precipitate). When the experiment is repeated with an isotype-control antibody, neither protein appears. The supported conclusion is:`,
-            options: [`K directly phosphorylates P inside living cells`, `K and P have identical amino acid sequences`, `P is required to maintain K's stability in cells`, `K and P physically associate in the lysate`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Co-IP demonstrates physical association: pulling K retrieves its binding partners, and the isotype control excludes sticky-bead artifact. But association is silent on catalysis, direction, or necessity — K phosphorylating P is a FUNCTIONAL claim needing a kinase assay, and even "direct" contact is unproven (a third protein may bridge them; purified-protein binding would test directness). Enumerating what a technique cannot claim is worth as many points as knowing what it can.`
-          },
-          {
-            question: `Induced pluripotent stem cells (iPSCs) are generated by expressing a handful of transcription factors in adult skin fibroblasts. The success of this reprogramming is strong evidence that cellular differentiation is based on:`,
-            options: [`Progressive deletion of unused genes from each lineage's genome`, `Irreversible mutations acquired during development`, `Reversible epigenetic states on an unchanged genome`, `Loss of telomeres in differentiated cells`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `If differentiation deleted or mutated genes, no cocktail of transcription factors could resurrect pluripotency — the information would be gone. Reprogramming works because every somatic cell retains the full genome; lineage identity is a pattern of chromatin marks and active regulators, and sufficient force at the top of the regulatory hierarchy rewrites the pattern. The same conclusion flows from SCNT cloning (an adult nucleus directing a whole organism). Genome constant, epigenome decides — a unifying principle across these lessons.`
-          },
-          {
-            question: `A study reports that drug treatment raises gene Z's mRNA fivefold (RT-qPCR) while Z protein levels are unchanged (western), and concludes the qPCR must be erroneous. A better interpretation is that:`,
-            options: [`Western blots cannot resolve fivefold changes in protein`, `The drug interfered with the qPCR reaction itself`, `mRNA and protein are the same molecule measured two ways`, `Both are true; translation or turnover decouples them`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Discordance between RNA and protein is biology, not artifact: the path from transcript to steady-state protein passes translational control (miRNAs, uORFs, eIF2 status) and protein degradation (ubiquitin-proteasome), any of which can flatten a fivefold mRNA rise. The follow-up experiments write themselves — polysome profiling for translation, pulse-chase or proteasome inhibition for turnover. On integration questions, prefer the interpretation that honors ALL data over one that discards an inconvenient figure.`
-          }
-        ]
-      }
     },
     {
       id: 'biot4-summary',

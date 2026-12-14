@@ -1,3 +1,5 @@
+import { threePlotFirstOrderFig } from './chem-figures'
+
 export const chemIntegratedRateLawsPart4Data = {
   topicSlug: 'integrated-rate-laws',
   sections: [
@@ -63,6 +65,7 @@ Given concentration-vs-time data, create:
     },
     {
       id: 'ir4-data-analysis-1',
+      figure: threePlotFirstOrderFig,
       type: 'text' as const,
       content: `
 ## 🧪 Worked Example: Identifying Order
@@ -122,7 +125,7 @@ Given this data:
             question: 'What is the value of k?',
             options: [
               '0.0010 M/s',
-              '0.0010 $s^{-1}$',
+              '0.0010 $\\text{s}^{-1}$',
               '0.0010 $M^{-1}s^{-1}$',
               '0.0010 $M^{-2}s^{-1}$'
             ],
@@ -231,7 +234,7 @@ A student collects concentration-time data and plots all three standard graphs. 
             question: 'What is the rate constant k?',
             options: [
               '0.45 M/s',
-              '0.45 $s^{-1}$',
+              '0.45 $\\text{s}^{-1}$',
               '0.45 $M^{-1}s^{-1}$',
               '−0.45 $M^{-1}s^{-1}$'
             ],
@@ -245,7 +248,7 @@ A student collects concentration-time data and plots all three standard graphs. 
       id: 'ir4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Graphical Analysis** ✅
+**Part Check: Graphical Analysis** ✅
       `,
       exercise: {
         questions: [
@@ -261,7 +264,7 @@ A student collects concentration-time data and plots all three standard graphs. 
             explanation: 'Constant half-lives → first-order. Zero- and second-order reactions do not have a constant half-life.'
           },
           {
-            question: 'A plot of 1/[A] vs t is linear with y-intercept 4.0 $M^{-1}$. What is [A]$ {}_{0}$?',
+            question: 'A plot of 1/[A] vs t is linear with y-intercept 4.0 $\\text{M}^{-1}$. What is [A]$ {}_{0}$?',
             options: [
               '4.0 M',
               '0.25 M',
@@ -269,7 +272,7 @@ A student collects concentration-time data and plots all three standard graphs. 
               '2.0 M'
             ],
             correctAnswer: 1,
-            explanation: 'y-intercept = 1/[A]$ {}_{0}$ = 4.0 $M^{-1}$. So [A]$ {}_{0}$ = 1/4.0 = 0.25 M.'
+            explanation: 'y-intercept = 1/[A]$ {}_{0}$ = 4.0 $\\text{M}^{-1}$. So [A]$ {}_{0}$ = 1/4.0 = 0.25 M.'
           }
         ]
       }

@@ -211,7 +211,7 @@ The Daniell cell, $\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\rightarrow \\text{Zn}^{
       id: 'ne1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Beyond Standard Potentials** ✅
+**Part Check: Beyond Standard Potentials** ✅
       `,
       exercise: {
         questions: [

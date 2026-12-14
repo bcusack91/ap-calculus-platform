@@ -112,7 +112,7 @@ $$F_E = 1.60 \\text{ N}$$
 
 $q_1 = +2.0\\ \\mu\\text{C}$, $q_2 = +8.0\\ \\mu\\text{C}$, separated by $r = 0.40$ m.
 
-Use $k = 9.0 \\times 10^9$ $N\\cdot m^{2}/C^{2}$ (rounded for cleaner math).
+Use $k = 9.0 \\times 10^9$ $\\text{N·m}^{2}/\\text{C}^{2}$ (rounded for cleaner math).
 
 Enter in order:
 1) $|q_1 q_2|$ in $C^{2}$ (use scientific notation like 3.5e-12)
@@ -123,7 +123,7 @@ Enter in order:
         boxes: 3,
         correctAnswers: ['16e-12', '0.16', '0.9'],
         hint1: '$|q_1 q_2| = (2.0 \\times 10^{-6})(8.0 \\times 10^{-6})$.',
-        hint2: '$r^2 = (0.40)^2 = 0.16$ $m^{2}$.',
+        hint2: '$r^2 = (0.40)^2 = 0.16$ $\\text{m}^{2}$.',
         hint3: '$F = (9.0 \\times 10^9)(16 \\times 10^{-12}/0.16) = (9.0 \\times 10^9)(10^{-10}) = 0.9$ N.',
         explanation: 'F = k|$q_{1}q_{2}$|/$r^{2}$ = $(9.0 \\times 10^{9})(16 \\times 10^{-12})/(0.16)$ = 0.9 N. Repulsive — both positive.'
       }

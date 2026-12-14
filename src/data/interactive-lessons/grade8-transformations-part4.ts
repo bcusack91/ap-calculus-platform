@@ -28,7 +28,7 @@ Dilations produce **similar** figures (same shape, different size).
 
 **Dilate (4, 6) by scale factor 2.**
 
-$(2·4, 2·6) = (8, 12)$ ✅
+$(2\\cdot4, 2\\cdot6) = (8, 12)$ ✅
     
     `
     },

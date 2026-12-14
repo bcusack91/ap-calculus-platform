@@ -233,7 +233,7 @@ $$\\boxed{\\text{Steric Number} = \\text{bonded atoms} + \\text{lone pairs}}$$
     {
       id: 'hy-4-8',
       type: 'multiple-choice',
-      title: 'Exit Quiz — Hybridization from Structure',
+      title: 'Part Check: Hybridization from Structure',
       content: 'Apply the steric number method to determine hybridization.',
       exercise: {
         questions: [

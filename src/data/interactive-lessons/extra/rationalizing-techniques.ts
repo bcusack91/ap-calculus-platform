@@ -833,7 +833,7 @@ You can now (1) rationalize denominators and numerators, (2) resolve $\\frac{0}{
       {
         id: 'rat7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

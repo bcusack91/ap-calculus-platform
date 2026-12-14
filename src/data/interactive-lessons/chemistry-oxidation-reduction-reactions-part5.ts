@@ -222,7 +222,7 @@ A 20.00 mL sample of $\\text{Fe}^{2+}$ solution requires 12.00 mL of 0.0100 M $\
       id: 'or5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Redox Stoichiometry** ✅
+**Part Check: Redox Stoichiometry** ✅
       `,
       exercise: {
         questions: [

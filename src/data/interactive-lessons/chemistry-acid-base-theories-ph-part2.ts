@@ -241,7 +241,7 @@ Identify the conjugate partners:
       id: 'ab2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Brønsted-Lowry Theory** ✅
+**Part Check: Brønsted-Lowry Theory** ✅
       `,
       exercise: {
         questions: [

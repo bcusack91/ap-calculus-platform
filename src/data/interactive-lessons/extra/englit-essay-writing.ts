@@ -835,7 +835,7 @@ Match each demand to the essay it describes.`,
         type: 'text' as const,
         content: `# 🖋️ AP Lit Essay Writing
 
-**Part 7 of 7 — Sophistication, Timing & Exit Quiz**
+**Part 7 of 7 — Sophistication, Timing & Part Check**
 
 ---
 
@@ -942,7 +942,7 @@ A clean structure:
       {
         id: 'lit7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

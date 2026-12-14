@@ -56,6 +56,28 @@ The terms round and flat come from E. M. Forster's lectures *Aspects of the Nove
 `
     },
     {
+      id: 'englitlo2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which change would most clearly make a character dynamic rather than static?`,
+            options: [
+              `She inherits a fortune and moves to a fine house in town`,
+              `She travels abroad and spends several years in a new city`,
+              `She learns that her low opinion of a rival was mistaken`,
+              `She marries and takes on the duties of a household`
+            ],
+            correctAnswer: 2,
+            explanation: `A dynamic change is a lasting change in understanding or values, like revising a judgment. Wealth, travel and marriage alter circumstances, which may or may not change the inner life.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitlo2-pip',
       type: 'text' as const,
       content: `
@@ -93,7 +115,7 @@ The "sharpest and deepest pain of all," he says, is that for this convict he "ha
 `
     },
     {
-      id: 'englitlo2-quiz1',
+      id: 'englitlo2-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
@@ -121,17 +143,6 @@ The "sharpest and deepest pain of all," he says, is that for this convict he "ha
             ],
             correctAnswer: 1,
             explanation: `Joe's goodness does not change, so it marks the distance Pip travels from home and back toward it. The novel does not suggest working people cannot change, and Joe is never Pip's rival.`
-          },
-          {
-            question: `Which change would most clearly make a character dynamic rather than static?`,
-            options: [
-              `She inherits a fortune and moves to a fine house in town`,
-              `She travels abroad and spends several years in a new city`,
-              `She learns that her low opinion of a rival was mistaken`,
-              `She marries and takes on the duties of a household`
-            ],
-            correctAnswer: 2,
-            explanation: `A dynamic change is a lasting change in understanding or values, like revising a judgment. Wealth, travel and marriage alter circumstances, which may or may not change the inner life.`
           }
         ]
       }
@@ -160,6 +171,28 @@ Elizabeth begins *Pride and Prejudice* proud of reading people well. At the firs
 
 **Placement matters.** The recognition comes near the middle of the novel, not at the end. Austen gives the second half to testing whether the new self-knowledge holds up in action, which is part of what the arc means.
 `
+    },
+    {
+      id: 'englitlo2-elizabeth-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In context, Elizabeth's charge that she "disdained the generous candour of my sister" suggests that she now sees her former distrust as`,
+            options: [
+              `a sound instinct that her sister was too trusting to share`,
+              `a fault she picked up from Darcy's own cold manner`,
+              `a habit she means to keep despite the letter's evidence`,
+              `a vanity she once mistook for superior judgment`
+            ],
+            correctAnswer: 3,
+            explanation: `Elizabeth says her distrust "gratified my vanity" and was "useless or blameless," so she now sees it as pride passing for discernment. Calling her sister's openness "generous" rejects the idea that distrust was the sound instinct.`
+          }
+        ]
+      }
     },
     {
       id: 'englitlo2-foils',

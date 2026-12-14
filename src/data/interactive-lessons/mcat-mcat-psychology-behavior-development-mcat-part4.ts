@@ -17,9 +17,12 @@ export const mcatPsychDevPart4Data = {
 | **MZ twins reared apart** | Shared genes, different homes | Similarity despite different environments → genes |
 
 - **Concordance**: probability both members of a pair show the trait
-- Caveats the MCAT loves: MZ twins are also treated more alike (the equal-environments assumption); adoptive homes are range-restricted (screened, above-average); prenatal environment is shared in both twin types
-
-### Heritability — the Most Misread Statistic on the Exam
+- Caveats the MCAT loves: MZ twins are also treated more alike (the equal-environments assumption); adoptive homes are range-restricted (screened, above-average); prenatal environment is shared in both twin types`
+    },
+    {
+      id: 'dev4-intro-2',
+      type: 'text' as const,
+      content: `### Heritability — the Most Misread Statistic on the Exam
 
 - Heritability = proportion of trait **variance within a population** attributable to genetic variance — a POPULATION statistic, never a statement about one person ("80% heritable" does not mean 80% of your IQ is genetic)
 - It is environment-dependent: equalize environments and heritability RISES (remaining differences are mostly genetic); impoverish some environments and it falls
@@ -44,6 +47,36 @@ export const mcatPsychDevPart4Data = {
 <!-- /yield -->
 
 - Standard causal traps: parenting-outcome correlations (child effects, passive rGE), "critical period" claims needing deprivation evidence, and cohort-driven "decline" findings`
+    },
+    {
+      id: 'dev4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Twin Logic, Teratogens & Method Traps** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A cross-sectional study finds 70-year-olds score far below 25-year-olds on a computerized reasoning test and concludes reasoning collapses with age. Longitudinal data on the same test show much smaller declines. The cross-sectional gap was most likely inflated by:`,
+            options: [`Attrition of low scorers from the older age group over time`, `Practice effects from repeated testing in the older group`, `Cohort effects, such as generational differences in education`, `Failure of random assignment to the two age groups`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Cross-sectional designs confound age with birth cohort: today's 70-year-olds had different schooling and far less computer exposure, both depressing scores for non-aging reasons. Longitudinal tracking of the same people removes the cohort confound (while introducing attrition and practice effects, which if anything UNDERSTATE decline — attrition retains healthier participants). Random assignment to age is impossible in any design.`
+          },
+          {
+            question: `Children adopted at birth are studied at age 18. Their scores on a personality trait correlate 0.31 with their biological mothers, whom they have never met, and 0.05 with the adoptive mothers who raised them. This pattern most strongly indicates that family resemblance on this trait is driven by:`,
+            options: [`Shared genes rather than shared rearing environment`, `The adoptive family's parenting style and home climate`, `Prenatal teratogen exposure in the biological mother`, `Peer-group socialization during the children's adolescence`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Adoption severs the usual gene-environment bundle: biological parents supplied only genes (plus prenatal environment), adoptive parents only rearing. Resemblance tracking the never-met biological parent is the signature of genetic transmission. A rearing-driven trait would show the reverse pattern. Prenatal effects cannot be fully excluded but would not by themselves produce a specific trait correlation of this kind, and peers are unmeasured here.`
+          },
+          {
+            question: `A pregnant patient asks when alcohol exposure poses the greatest risk of major structural malformations. The embryological answer is:`,
+            options: [`Only after the seventh month, during rapid fetal growth`, `During the germinal period, before implantation`, `Uniformly across all of pregnancy for every organ system`, `Weeks 3 through 8, the embryonic period of organogenesis`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Teratogen impact follows developmental timing: organs are most disruptable while being BUILT, and organogenesis spans the embryonic period (weeks 3-8). The germinal period tends toward all-or-none loss rather than malformation. The essential clinical caveat: CNS development continues across all trimesters, so no stage is safe for alcohol — which is why no safe dose is recognized.`
+          }
+        ]
+      }
     },
     {
       id: 'dev4-worked',
@@ -72,9 +105,12 @@ export const mcatPsychDevPart4Data = {
 
 **(b) No.** Heritability is computed over existing environments; enrichment adds one that was not in the data. Height is highly heritable, yet mean height rose across a century of better nutrition.
 
-**(c) No.** Within-group heritability licenses no inference about between-group gaps: two neighborhoods can differ entirely for environmental reasons while heritability within each is high — identical seed, different soil. Both errors are canonical and heavily tested.
-
-**Problem 3.** Adoptive siblings (unrelated, raised in the same home) correlate 0.28 in childhood, falling to near 0.04 by adulthood. By adolescence, adopted children's IQ correlates more with their biological than their adoptive parents.
+**(c) No.** Within-group heritability licenses no inference about between-group gaps: two neighborhoods can differ entirely for environmental reasons while heritability within each is high — identical seed, different soil. Both errors are canonical and heavily tested.`
+    },
+    {
+      id: 'dev4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Adoptive siblings (unrelated, raised in the same home) correlate 0.28 in childhood, falling to near 0.04 by adulthood. By adolescence, adopted children's IQ correlates more with their biological than their adoptive parents.
 
 - **(a)** Which variance component does the adoptive-sibling correlation measure, and why?
 - **(b)** What does its fall to near 0.04 suggest about shared family environment?
@@ -99,9 +135,9 @@ export const mcatPsychDevPart4Data = {
 **(c) No.** Rising heritability is evidence of gene-environment correlation at work, not of genes "switching on" by themselves.`
     },
     {
-      id: 'dev4-quiz1',
+      id: 'dev4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Twin Logic, Teratogens & Method Traps** 🎯`,
+      content: `**Quick check: Problem 3** 🎯`,
       exercise: {
         questions: [
           {
@@ -110,27 +146,6 @@ export const mcatPsychDevPart4Data = {
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Read both numbers: nearly tripled concordance with doubled genetic sharing implicates genes, but a 48% MZ rate means the co-twin of an affected individual — genetically near-identical, same home — about half the time does NOT develop the disorder, so environment and chance carry real weight. Options claiming purity in either direction ignore half the data; this both-components reading is the modal correct answer for twin items.`
-          },
-          {
-            question: `A cross-sectional study finds 70-year-olds score far below 25-year-olds on a computerized reasoning test and concludes reasoning collapses with age. Longitudinal data on the same test show much smaller declines. The cross-sectional gap was most likely inflated by:`,
-            options: [`Attrition of low scorers from the older age group over time`, `Practice effects from repeated testing in the older group`, `Cohort effects, such as generational differences in education`, `Failure of random assignment to the two age groups`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Cross-sectional designs confound age with birth cohort: today's 70-year-olds had different schooling and far less computer exposure, both depressing scores for non-aging reasons. Longitudinal tracking of the same people removes the cohort confound (while introducing attrition and practice effects, which if anything UNDERSTATE decline — attrition retains healthier participants). Random assignment to age is impossible in any design.`
-          },
-          {
-            question: `Children adopted at birth are studied at age 18. Their scores on a personality trait correlate 0.31 with their biological mothers, whom they have never met, and 0.05 with the adoptive mothers who raised them. This pattern most strongly indicates that family resemblance on this trait is driven by:`,
-            options: [`Shared genes rather than shared rearing environment`, `The adoptive family's parenting style and home climate`, `Prenatal teratogen exposure in the biological mother`, `Peer-group socialization during the children's adolescence`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Adoption severs the usual gene-environment bundle: biological parents supplied only genes (plus prenatal environment), adoptive parents only rearing. Resemblance tracking the never-met biological parent is the signature of genetic transmission. A rearing-driven trait would show the reverse pattern. Prenatal effects cannot be fully excluded but would not by themselves produce a specific trait correlation of this kind, and peers are unmeasured here.`
-          },
-          {
-            question: `A pregnant patient asks when alcohol exposure poses the greatest risk of major structural malformations. The embryological answer is:`,
-            options: [`Only after the seventh month, during rapid fetal growth`, `During the germinal period, before implantation`, `Uniformly across all of pregnancy for every organ system`, `Weeks 3 through 8, the embryonic period of organogenesis`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Teratogen impact follows developmental timing: organs are most disruptable while being BUILT, and organogenesis spans the embryonic period (weeks 3-8). The germinal period tends toward all-or-none loss rather than malformation. The essential clinical caveat: CNS development continues across all trimesters, so no stage is safe for alcohol — which is why no safe dose is recognized.`
           },
           {
             question: `Nearly every person develops ten fingers under a shared genetic developmental program, yet the heritability of finger number is close to zero. Which explanation is correct?`,

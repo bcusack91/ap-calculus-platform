@@ -1,3 +1,5 @@
+import { massSpecFig } from './physicsc-em-figures'
+
 export const physCEMMagFieldsPart7Data = {
   topicSlug: 'magnetic-fields-physics-c-em',
   sections: [
@@ -41,6 +43,7 @@ export const physCEMMagFieldsPart7Data = {
     {
       id: 'physicsc-magnetic-fields-em-p7-worked',
       type: 'text' as const,
+      figure: massSpecFig,
       content: `### Worked Example — Velocity Selector and Mass Spectrometer
 
 A velocity selector has perpendicular fields $E = 3.0\\times10^{4}\\text{ V/m}$ and $B_1 = 0.10\\text{ T}$. Ions then enter a region of field $B_2 = 0.20\\text{ T}$. (a) Find the selected speed. (b) A singly-charged ion ($q = 1.6\\times10^{-19}\\text{ C}$) then bends in a circle of radius $r = 0.050\\text{ m}$; find its mass.

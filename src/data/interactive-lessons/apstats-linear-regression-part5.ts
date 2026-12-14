@@ -1,8 +1,11 @@
+import { extrapolationFig, usedCarsFig } from './stats-figures'
+
 export const apStatsLinRegPart5Data = {
   topicSlug: 'linear-regression-apstats',
   sections: [
     {
       id: 'apstats-linearregression-p5-intro',
+      figure: usedCarsFig,
       type: 'text' as const,
       content: `# 📊 Unusual Points, Extrapolation and Interpreting the Line
 
@@ -73,6 +76,7 @@ A full description of a scatterplot gives **form, direction, strength and unusua
     },
     {
       id: 'apstats-linearregression-p5-extrapolation',
+      figure: extrapolationFig,
       type: 'text' as const,
       content: `## 📏 Interpolation vs. Extrapolation
 
@@ -175,7 +179,7 @@ $\\hat{y} = 30.2 + 2.4x$, with $x$ = age (years, data from 3 to 12) and $y$ = he
       id: 'apstats-linearregression-p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Unusual Points, Extrapolation & Interpretation** ✅
+**Part Check: Unusual Points, Extrapolation & Interpretation** ✅
       `,
       exercise: {
         questions: [

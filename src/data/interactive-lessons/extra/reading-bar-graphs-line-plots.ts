@@ -703,7 +703,7 @@ Then use **add** for totals and **subtract** for "how many more/fewer." Take you
       {
         id: 'rbg5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson. Use this **"Goals Scored"** bar graph (scale counts by 1): Team A = 6, Team B = 8, Team C = 3, Team D = 8.`,
         exercise: {

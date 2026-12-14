@@ -85,7 +85,7 @@ A patient is deciding whether to have surgery. Analyze each element:
 |-------|---------|------|
 | The doctor says "This surgery has a 95% success rate" instead of "a 5% failure rate" | **Framing effect** | Same information, different presentation → different patient response |
 | The patient recalls a friend who had a bad surgical outcome and overestimates risk | **Availability heuristic** | One vivid example makes negative outcomes seem more common |
-| The patient has already spent $5,000 on consultations and feels they "have to" proceed | **Sunk cost fallacy** | Past investment (which can't be recovered) drives the decision |
+| The patient has already spent \\$5,000 on consultations and feels they "have to" proceed | **Sunk cost fallacy** | Past investment (which can't be recovered) drives the decision |
 | The patient reads ONLY positive reviews of the surgeon and ignores negative ones | **Confirmation bias** | Selectively seeking information that supports the decision to proceed |
 | The patient says they're "99% sure" they'll recover, when actual data suggest 85% | **Overconfidence** | Overestimating the accuracy of personal prediction |
 

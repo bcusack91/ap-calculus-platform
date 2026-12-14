@@ -598,7 +598,7 @@ Divide $x^3 + 2x^2 - 5x - 6$ by $(x + 1)$. The quotient is $x^2 + bx + c$.
 
 Applying it repeatedly (divide out a zero, repeat on the quotient) gives the headline consequence:
 
-$$\\textbf{A degree-}n\\textbf{ polynomial has exactly }n\\textbf{ complex zeros, counted with multiplicity.}$$
+A degree-$n$ polynomial has exactly $n$ complex zeros, counted with multiplicity.
 
 Equivalently, over the complex numbers it factors completely into linear pieces:
 
@@ -1071,7 +1071,7 @@ You're factoring $p(x) = x^3 - 4x^2 + x + 6$ completely.
       {
         id: 'fta7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all four to finish the lesson.`,
         exercise: {

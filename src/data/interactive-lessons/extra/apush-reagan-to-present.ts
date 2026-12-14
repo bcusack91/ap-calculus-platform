@@ -908,7 +908,7 @@ You've traced Period 9 from Reagan's 1980 realignment to the polarized, globaliz
       {
         id: 'r2p7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

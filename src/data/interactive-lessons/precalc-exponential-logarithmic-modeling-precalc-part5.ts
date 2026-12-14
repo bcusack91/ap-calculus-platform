@@ -163,7 +163,7 @@ If $y = 2 + 3\\log x$, then $\\log x = \\dfrac{y - 2}{3}$ and $x = 10^{(y-2)/3}$
       id: 'elm5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

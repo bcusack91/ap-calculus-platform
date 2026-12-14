@@ -174,7 +174,7 @@ Let $f(x) = \\begin{cases} x+2 & x < 0 \\\\ x^2 & x \\geq 0 \\end{cases}$ and $g
       id: 'p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

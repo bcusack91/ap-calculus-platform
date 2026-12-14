@@ -44,6 +44,28 @@ export const englitNarrativePerspectivePart5Data = {
 `
     },
     {
+      id: 'englitna5-sources-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A novel follows a wealthy hostess who thinks her party perfect; the next chapter is narrated through the perceptions of a kitchen maid who has worked since dawn without eating. This exposes the hostess's blind spot chiefly by`,
+            options: [
+              `switching focalizers, so her world is seen from a position she overlooks`,
+              `narratorial irony, so her own chapter quietly corrects the words she uses`,
+              `an outer frame narrator who returns at the end to pass judgment on her`,
+              `a child focalizer whose inexperience leads her to misread adult motives`
+            ],
+            correctAnswer: 0,
+            explanation: `Moving to the maid's perceptions is the first method the lesson lists, switching focalizers so we see the first character from outside. Narratorial irony works within the hostess's own chapter through word choice, but here the correction comes from a new chapter and a new mind.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna5-dalloway',
       type: 'text' as const,
       content: `

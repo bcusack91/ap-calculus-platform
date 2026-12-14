@@ -1,9 +1,12 @@
+import { fluxTiltFig } from './physicsc-em-figures'
+
 export const physCEMGaussPart1Data = {
   topicSlug: "gauss-law-physics-c-em",
   sections: [
     {
       id: 'physicsc-em-gauss-law-p1-intro',
       type: 'text' as const,
+      figure: fluxTiltFig,
       content: `
 # ⚡ Electric Flux
 
@@ -15,7 +18,7 @@ For a uniform field through a flat surface:
 $\\Phi_E = EA\\cos\\theta$
 
 - $\\theta$ is the angle between $\\vec{E}$ and the outward normal $\\hat{n}$
-- SI unit: $N\\cdot m^{2}/C$ (or V·m)
+- SI unit: $\\text{N·m}^{2}/\\text{C}$ (or V·m)
     
     `
     },
@@ -25,9 +28,9 @@ $\\Phi_E = EA\\cos\\theta$
       content: `
 ## Worked Example
 
-**$E = 500$ N/C passes through a $0.2$ $m^{2}$ surface perpendicular to it. Find $\\Phi$.**
+**$E = 500$ N/C passes through a $0.2$ $\\text{m}^{2}$ surface perpendicular to it. Find $\\Phi$.**
 
-$\\Phi = EA\\cos 0° = 500(0.2)(1) = 100$ $N\\cdot m^{2}/C$ ✅
+$\\Phi = EA\\cos 0° = 500(0.2)(1) = 100$ $\\text{N·m}^{2}/\\text{C}$ ✅
     
     `
     },
@@ -59,11 +62,11 @@ $\\Phi = EA\\cos 0° = 500(0.2)(1) = 100$ $N\\cdot m^{2}/C$ ✅
       content: `
 **Electric Flux** 🧮
 
-1) $E = 500$ N/C, $A = 0.2$ $m^{2}$, $\\theta = 0°$. Flux $(N\\cdot m^{2}/C)$?
+1) $E = 500$ N/C, $A = 0.2$ $\\text{m}^{2}$, $\\theta = 0°$. Flux $(N\\cdot m^{2}/C)$?
 
-2) $E = 500$ N/C, $A = 0.2$ $m^{2}$, $\\theta = 90°$. Flux $(N\\cdot m^{2}/C)$?
+2) $E = 500$ N/C, $A = 0.2$ $\\text{m}^{2}$, $\\theta = 90°$. Flux $(N\\cdot m^{2}/C)$?
 
-3) $E = 500$ N/C, $A = 0.2$ $m^{2}$, $\\theta = 60°$. Flux $(N\\cdot m^{2}/C)$?
+3) $E = 500$ N/C, $A = 0.2$ $\\text{m}^{2}$, $\\theta = 60°$. Flux $(N\\cdot m^{2}/C)$?
     
     `,
       exercise: {
@@ -82,11 +85,11 @@ $\\Phi = EA\\cos 0° = 500(0.2)(1) = 100$ $N\\cdot m^{2}/C$ ✅
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"The SI unit of electric flux is","options":["$N\\cdot m^{2}/C$","N/C","$C/m^{2}$","$V/m^{2}$"]},{"label":"Electric flux depends on the angle between $\\vec{E}$ and","options":["The outward normal $\\hat{n}$","An edge of the surface","The line to the source charge","The force on a test charge"]}],
-        correctAnswers: ["$N\\cdot m^{2}/C$","The outward normal $\\hat{n}$"],
+        dropdowns: [{"label":"The SI unit of electric flux is","options":["$\\text{N·m}^{2}/\\text{C}$","N/C","$\\text{C/m}^{2}$","$\\text{V/m}^{2}$"]},{"label":"Electric flux depends on the angle between $\\vec{E}$ and","options":["The outward normal $\\hat{n}$","An edge of the surface","The line to the source charge","The force on a test charge"]}],
+        correctAnswers: ["$\\text{N·m}^{2}/\\text{C}$","The outward normal $\\hat{n}$"],
         hint1: "$\\Phi = EA$ has units $(N/C)(m^{2})$.",
         hint2: "$\\Phi = \\vec{E} \\cdot d\\vec{A}$, where $d\\vec{A} = \\hat{n}\\,dA$.",
-        explanation: "Flux units: $N\\cdot m^{2}/C$. It depends on the angle between $\\vec{E}$ and the surface normal $\\hat{n}$."
+        explanation: "Flux units: $\\text{N·m}^{2}/\\text{C}$. It depends on the angle between $\\vec{E}$ and the surface normal $\\hat{n}$."
       }
     },
     {

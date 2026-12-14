@@ -180,7 +180,7 @@ Water's high specific heat means oceans absorb enormous amounts of energy with s
       id: 'ht6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Real-World Applications**
+**Part Check: Real-World Applications**
       `,
       exercise: {
         questions: [

@@ -1,8 +1,11 @@
+import { tempPhFig } from './bio-figures'
+
 export const bioEnzymesPart3Data = {
   topicSlug: 'enzyme-structure-function',
   sections: [
     {
       id: 'enzy3-temp',
+      figure: tempPhFig,
       type: 'text' as const,
       content: `
 ## Temperature & pH Effects

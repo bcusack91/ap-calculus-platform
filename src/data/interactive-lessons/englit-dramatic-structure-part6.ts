@@ -51,6 +51,28 @@ export const englitDramaticStructurePart6Data = {
 `
     },
     {
+      id: 'englitdr6-routine-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A drama passage marks one of Iago's lines as an aside. According to the routine, the stage direction matters mainly because it`,
+            options: [
+              `shows which characters on stage can and cannot hear the line`,
+              `marks the turn where a character's attitude begins to change`,
+              `signals a rhythm change that shows a shift in power or feeling`,
+              `replaces information from the earlier acts the passage omits`
+            ],
+            correctAnswer: 0,
+            explanation: `Step 2 says stage directions "tell you who can hear what," and an aside is heard by the audience but not by the other characters. Finding the turn is step 4, which concerns a change in attitude, not who hears a line.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitdr6-passage',
       type: 'text' as const,
       content: `
@@ -96,7 +118,12 @@ export const englitDramaticStructurePart6Data = {
 > OTHELLO. Not a jot, not a jot.
 >
 > — William Shakespeare, *Othello*, Act 3, scene 3 (c. 1603)
-
+`
+    },
+    {
+      id: 'englitdr6-passage-2',
+      type: 'text' as const,
+      content: `
 ### Annotation notes
 
 | Moment | What a strong reader notices |
@@ -178,7 +205,12 @@ Here is a practice prompt written in the AP format (it is not a released exam qu
 | What is the complexity? | Iago says Othello's "free and open nature" makes him easy to lead: his virtue is his vulnerability |
 
 **Thesis:** In *Othello*, Shakespeare makes the hero's trust in Iago an outgrowth of his own generous "free and open nature," so the tragedy suggests that the virtue which raised Othello is the very thing that destroys him.
-
+`
+    },
+    {
+      id: 'englitdr6-q3-2',
+      type: 'text' as const,
+      content: `
 **Body paragraph:**
 
 > (1) Othello's trust is not foolishness alone; it grows from the openness that made him great. (2) Iago tells the audience as much in his first soliloquy, sneering that the Moor "thinks men honest that but seem to be so." (3) Because we hear this plan before Othello ever doubts his wife, every later use of "honest Iago" becomes dramatic irony, and we watch a noble habit of mind turned into a weapon. (4) The turn comes in Act 3, when Othello vows, "I'll see before I doubt; when I doubt, prove," and a few lines later answers Iago's insinuation with a bare "And so she did." (5) The shrinking of his speech enacts the transfer of power: the man who demanded proof now accepts suggestion as fact. (6) Yet the play does not let Othello off entirely. (7) His final claim to be "one not easily jealous" sits uneasily beside the speed of his collapse, so his recognition is real but incomplete, and the tragedy asks us to pity a great man while seeing clearly what he still will not see in himself.

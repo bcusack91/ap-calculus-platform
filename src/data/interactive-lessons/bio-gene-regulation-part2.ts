@@ -1,3 +1,5 @@
+import { lacOperonFig } from './bio-figures'
+
 export const bioGeneRegPart2Data = {
   topicSlug: 'gene-regulation',
   sections: [
@@ -26,6 +28,7 @@ Because the structural genes share one promoter and one operator, they are trans
     },
     {
       id: 'grp2-lac-negative',
+      figure: lacOperonFig,
       type: 'text' as const,
       content: `
 ### The *lac* Operon I — Negative Control (the LacI Repressor)

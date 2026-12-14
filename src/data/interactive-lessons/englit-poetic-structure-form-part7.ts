@@ -47,6 +47,28 @@ export const englitPoeticStructureFormPart7Data = {
 `
     },
     {
+      id: 'englitpo7-toolkit-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student notes that most lines of a poem run on into the next line without punctuation, and that a period falls in the middle of line 6. Which step of the structural reading sequence does this observation complete?`,
+            options: [
+              `Finding where the sentences end and noting enjambment and caesura`,
+              `Counting lines and stanzas to decide between closed and open form`,
+              `Tracking how a repeated word or line changes its meaning`,
+              `Noticing which lines rhyme and which sounds pair them together`
+            ],
+            correctAnswer: 0,
+            explanation: `The sequence asks the reader to find where sentences end and to note enjambment and strong caesuras: lines that run on are enjambed, and a period inside a line is a caesura. Counting lines decides closed or open form, and rhyme concerns sound rather than where sentences stop.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo7-poem',
       type: 'text' as const,
       content: `
@@ -93,7 +115,12 @@ export const englitPoeticStructureFormPart7Data = {
 | 13-14 | "forget and smile / ... remember and be sad" | Forgetting preferred |
 
 The poem's structure is a slow release. The octave's imperatives soften into the sestet's conditional "if," and the final couplet places "forget" and "remember" in balanced, opposed lines.
-
+`
+    },
+    {
+      id: 'englitpo7-layers-2',
+      type: 'text' as const,
+      content: `
 **Layer 4: Rhythm and its breaks.** The beat is regular enough that departures stand out. Line 2 opens with two heavy stresses side by side, "**Gone far** away," which slow the line and stretch the distance of death. Line 4, "Nor I half turn to go yet turning stay," packs the hesitation of a parting into its rhythm: "turn ... turning" repeats the motion the lovers make at the door.
 
 **Layer 5: Line-level choices.** Lines 7-8 run over ("you understand / It will be late"), so the warning that it will be too late arrives at the start of a new line with a jolt. Lines 11-12 are enjambed as well ("leave / A vestige"), and "leave" hangs at the line end, the very word for what remains of the dead.

@@ -14,7 +14,7 @@ Use **inverse operations** to isolate the variable:
 - Multiplication ↔ Division
 
 $x + 5 = 12 \\Rightarrow x = 12 - 5 = 7$
-$3x = 18 \\Rightarrow x = 18 ÷ 3 = 6$
+$3x = 18 \\Rightarrow x = 18 \\div 3 = 6$
     
     `
     },
@@ -119,7 +119,7 @@ Multiply both sides by 4: $x = 36$ ✅ Check: $36/4 = 9$ ✓
                               "x = 343"
                     ],
                     "correctAnswer": 0,
-                    "explanation": "$x = 49 ÷ 7 = 7$."
+                    "explanation": "$x = 49 \\div 7 = 7$."
           }
 ]
       }

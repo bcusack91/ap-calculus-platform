@@ -19,7 +19,12 @@ export const englangSynthesisPart6Data = {
 | Section I Practice: Revising a Synthesis Draft |
 
 > 🔑 **Key Concept:** This part applies Parts 2–5 to exam conditions. You will see a synthesis prompt built on the six-source parks set, the rubric rows that judge source use, a body paragraph at the Row B 2 level beside one at the Row B 4 level, and Section I writing questions of the kind that ask you to revise a student's synthesis sentences. Planning and timing the full essay are covered in the separate Synthesis Essay topic.
-
+`
+    },
+    {
+      id: 'englangs6-intro-2',
+      type: 'text' as const,
+      content: `
 ## A Q1-Style Prompt
 
 *Practice prompt written for this lesson, modeled on the format of AP synthesis prompts. Sources A–D are real published texts; Sources E and F are practice sources written for this lesson.*
@@ -112,7 +117,34 @@ Both paragraphs come from essays with this thesis, which earns Row A:
 | Evidence | The Olmsted quotation is accurate but dropped in; the Riis and Source E details are vague |
 | Commentary | "This shows that parks help people relax" restates the quotation; the Riis and E details get no explanation |
 | Relationships | The sources sit side by side; none corroborates or complicates another |
-
+`
+    },
+    {
+      id: 'englangs6-models-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which revision of Paragraph 1's first sentence would best tie it to the thesis's claim?`,
+            options: [
+              `Parks have mattered to American cities ever since Olmsted designed them`,
+              `Many sources in this set agree that parks are good for the people in cities`,
+              `Parks help people relax after work, as Olmsted explains in his lecture`,
+              `Because a park helps only those who can reach it, crowded blocks come first`
+            ],
+            correctAnswer: 3,
+            explanation: `The diagnosis says "Parks are very important" misses the thesis's claim about priority and access; this revision states both. The version about relaxing after work repeats the commentary that merely restates Olmsted's quotation.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs6-models-2',
+      type: 'text' as const,
+      content: `
 ### Paragraph 2: Row B 4 Level
 
 > (1) A park's benefits reach only the people who can get to it, which is why the crowded neighborhoods with the least green space should come first. (2) Olmsted, who helped design Central Park, imagined a ground to which people "may easily go after their day's work is done" (Source A), and he praised the park for gathering "poor and rich" together. (3) Yet for the poorest New Yorkers that ease was more promise than fact: in one downtown school class, Riis reports, "three only" of forty-eight boys "had been in Central Park" (Source B). (4) Because the park charged no admission, the gap points to something other than price, most plausibly distance. (5) The same pattern appears in the fictional city of Source E, where only 52 percent of Mill District residents live within a ten-minute walk of a park, compared with 94 percent in wealthy Northgate. (6) Read together, these sources suggest that a single great park can widen the very divide Olmsted hoped to close, because the residents with the least room at home are the ones least able to reach open space. (7) Thoreau's warning that land enjoyed by "a few" yields only "a narrow and exclusive pleasure" (Source D) describes, in effect, a park the poor cannot reach even when no fence keeps them out. (8) Placing new green space where people are most crowded is therefore not a favor to one neighborhood; it is what makes a public park public.

@@ -49,7 +49,7 @@ $$\\theta = \\tan^{-1}\\left(\\frac{v_y}{v_x}\\right)$$
       content: `
 **Problem 1 — Horizontal Launch** 🏀
 
-A basketball is thrown horizontally at 8 m/s from a window 5 m above the ground. Use $g = 10$ $m/s^{2}$.
+A basketball is thrown horizontally at 8 m/s from a window 5 m above the ground. Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) Time to hit the ground (in seconds)
 
@@ -169,7 +169,7 @@ Two displacement vectors: $\\vec{A} = 6$ m east and $\\vec{B} = 8$ m north.
       id: 'td5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Vector Practice** ✅
+**Part Check: Vector Practice** ✅
       `,
       exercise: {
         questions: [

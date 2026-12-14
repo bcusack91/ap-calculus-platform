@@ -41,6 +41,28 @@ export const englitSymbolMotifFictionPart7Data = {
 `
     },
     {
+      id: 'englitsy7-toolkit-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student argues that a lantern in a story symbolizes hope but never mentions that it is the tool the father uses to find his way to the barn. The paragraph most needs which tool?`,
+            options: [
+              `Literal level, asking what the lantern is before it is a symbol`,
+              `Readers, asking who inside the story interprets the lantern`,
+              `Kind, asking whether its meaning is shared or built in the story`,
+              `Signals, asking what marks the lantern as a symbol at all`
+            ],
+            correctAnswer: 0,
+            explanation: `The student skips what the lantern actually is and does in the story, which the literal-level tool asks for first. The readers tool concerns characters who interpret a symbol, and nothing in the student's gap involves them.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsy7-passage',
       type: 'text' as const,
       content: `

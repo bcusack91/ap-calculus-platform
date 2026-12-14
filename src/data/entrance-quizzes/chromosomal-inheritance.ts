@@ -224,7 +224,7 @@ const questions: EntranceQuizQuestion[] = [
     question:
       'A woman who is a carrier for hemophilia ($X^HX^h$) has children with a man with normal clotting ($X^HY$). What is the probability that their first child is a daughter who is a carrier?',
     options: [
-      '0',
+      '$0$',
       '$\\frac{1}{8}$',
       '$\\frac{1}{4}$',
       '$\\frac{1}{2}$',

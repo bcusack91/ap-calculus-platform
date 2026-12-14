@@ -41,6 +41,28 @@ The third person has perspectives too. An omniscient narrator who comments on ch
 `
     },
     {
+      id: 'englitna3-position-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Two first-person narrators describe the same storm. One calls it "a sublime spectacle worthy of a painter"; the other says it "flattened the barley we'd counted on for winter." The difference is chiefly one of`,
+            options: [
+              `perspective, because one shared position is colored by two sets of values`,
+              `point of view, because the two narrators hold different grammatical positions`,
+              `reliability, because at least one of the two narrators must be misreporting`,
+              `access, because only one of them can know what the storm will cost the farm`
+            ],
+            correctAnswer: 0,
+            explanation: `Both narrators use the first person, so their position is the same; what differs is the lens of values and concerns, which the lesson calls perspective. Point of view would differ only if the person or access changed, as with Lockwood and Nelly sharing a point of view but not a lens.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna3-lockwood1',
       type: 'text' as const,
       content: `
@@ -61,12 +83,6 @@ The third person has perspectives too. An omniscient narrator who comments on ch
 | "suitable pair" | Self-comparison | He assumes Heathcliff's reserve is a copy of his own |
 
 The paragraph works because the **details** and the **interpretation** pull apart. Lockwood reports exactly what he sees (eyes withdrawn, hands hidden), then reads it through his own self-image. A reader notices the gap before Lockwood does.
-
-### He almost catches himself
-
-> Possibly, some people might suspect him of a degree of under-bred pride; I have a sympathetic chord within that tells me it is nothing of the sort: I know, by instinct, his reserve springs from an aversion to showy displays of feeling—to manifestations of mutual kindliness. He'll love and hate equally under cover, and esteem it a species of impertinence to be loved or hated again. No, I'm running on too fast: I bestow my own attributes over-liberally on him.
-
-Watch the syntax. "I know, by instinct" claims certainty; the dash pushes the claim further; then "No, I'm running on too fast" brakes. Lockwood half-recognizes that he is projecting. He then tells a story about a seaside "goddess" he froze out after she returned his look, and concludes: "By this curious turn of disposition I have gained the reputation of deliberate heartlessness; how undeserved, I alone can appreciate." The reader may side with the reputation.
 `
     },
     {
@@ -87,7 +103,29 @@ Watch the syntax. "I know, by instinct" claims certainty; the dash pushes the cl
             ],
             correctAnswer: 2,
             explanation: `Lockwood's cheerful verdict sits beside eyes that withdraw "suspiciously" and hands hidden "with a jealous resolution," so his own details undercut it. He means the praise sincerely, the passage shows no warmth in Heathcliff, and no hospitality has been offered.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitna3-lockwood1-2',
+      type: 'text' as const,
+      content: `
+### He almost catches himself
+
+> Possibly, some people might suspect him of a degree of under-bred pride; I have a sympathetic chord within that tells me it is nothing of the sort: I know, by instinct, his reserve springs from an aversion to showy displays of feeling—to manifestations of mutual kindliness. He'll love and hate equally under cover, and esteem it a species of impertinence to be loved or hated again. No, I'm running on too fast: I bestow my own attributes over-liberally on him.
+
+Watch the syntax. "I know, by instinct" claims certainty; the dash pushes the claim further; then "No, I'm running on too fast" brakes. Lockwood half-recognizes that he is projecting. He then tells a story about a seaside "goddess" he froze out after she returned his look, and concludes: "By this curious turn of disposition I have gained the reputation of deliberate heartlessness; how undeserved, I alone can appreciate." The reader may side with the reputation.
+`
+    },
+    {
+      id: 'englitna3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `The sentence "No, I'm running on too fast: I bestow my own attributes over-liberally on him" primarily reveals that Lockwood`,
             options: [
@@ -179,7 +217,12 @@ An intrusive omniscient narrator has a perspective of his own, and it can meet a
 She runs through the duties of a lady (counting apricots, ordering soup for the poor, keeping awake in the family pew) and ends, "I could pay everybody, if I had but the money." Then the narrator speaks:
 
 > And who knows but Rebecca was right in her speculations—and that it was only a question of money and fortune which made the difference between her and an honest woman? If you take temptations into account, who is to say that he is better than his neighbour? A comfortable career of prosperity, if it does not make people honest, at least keeps them so. An alderman coming from a turtle feast will not step out of his carriage to steal a leg of mutton; but put him to starve, and see if he will not purloin a loaf. Becky consoled herself by so balancing the chances and equalizing the distribution of good and evil in the world.
-
+`
+    },
+    {
+      id: 'englitna3-thackeray-2',
+      type: 'text' as const,
+      content: `
 ### Two perspectives in one paragraph
 
 | Sentence | Whose perspective? | Effect |
@@ -191,33 +234,6 @@ She runs through the duties of a lady (counting apricots, ordering soup for the 
 | "Becky consoled herself by so balancing the chances" | Back to Becky, from outside | The argument is re-labeled as her self-comfort, so the reader cannot rest in it |
 
 The last sentence is the key move. After lending Becky his eloquence, the narrator hands the argument back to her as a **consolation**, a story she tells to feel better. Is the satire aimed at a society that makes honesty a privilege of the rich, or at Becky's convenient reasoning? The passage keeps both in play. That double edge is the perspective of a narrator who is ironic about everyone, including his readers.
-`
-    },
-    {
-      id: 'englitna3-tools',
-      type: 'text' as const,
-      content: `
-## Tools for Reading Perspective
-
-| Look at... | Ask... | Example |
-|---|---|---|
-| **Diction** (connotation, register, labels) | What social world or values does this word come from? | Lockwood's "capital fellow"; Becky's "five thousand a year" |
-| **Syntax** (hedges, self-corrections, rhetorical questions, exclamations) | Is the narrator certain, doubtful, defensive, persuading? | "No, I'm running on too fast"; "who is to say...?" |
-| **Selection of detail** | What does the narrator notice first, linger on or skip? | Lockwood records the hidden hands, then ignores what they mean |
-| **Comparisons and analogies** | What does the narrator measure the world against? | The alderman and the loaf |
-| **Judgments and generalizations** | Whose values sit behind the verdicts? | "A comfortable career of prosperity... keeps them so" |
-| **Report vs. interpretation** | Which statements are observations, and which are readings of them? | The rabbits were real; the "favourites" were Lockwood's idea |
-
-### Misconceptions
-
-| Misconception | Correction |
-|---|---|
-| Point of view and perspective are the same thing | Point of view is position; perspective is the values and assumptions behind the telling |
-| A third-person narrator has no perspective | Omniscient narrators judge and generalize, and limited narration takes on a character's lens |
-| Perspective means the narrator's stated opinion | It is revealed as often by word choice, sentence shape and selection as by open statement |
-| A narrator with a biased perspective is lying | Lockwood reports accurately and interprets badly; bias and dishonesty are different problems |
-
-> 🔑 **AP Connection:** Questions built on Skill 4.C often read: "The narrator's description of... suggests that the narrator..." or "The diction in lines... reveals the narrator's attitude toward..." The right answer usually names a value or assumption, and the wrong answers either restate the plot or treat the narrator's view as plain fact.
 `
     },
     {
@@ -249,7 +265,45 @@ The last sentence is the key move. After lending Becky his eloquence, the narrat
             ],
             correctAnswer: 2,
             explanation: `Calling the reasoning a consolation turns it into something Becky tells herself, so the reader cannot simply accept it. The alderman is hypothetical, the sentence withholds rather than confirms full agreement, and it stays in the third person.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitna3-tools',
+      type: 'text' as const,
+      content: `
+## Tools for Reading Perspective
+
+| Look at... | Ask... | Example |
+|---|---|---|
+| **Diction** (connotation, register, labels) | What social world or values does this word come from? | Lockwood's "capital fellow"; Becky's "five thousand a year" |
+| **Syntax** (hedges, self-corrections, rhetorical questions, exclamations) | Is the narrator certain, doubtful, defensive, persuading? | "No, I'm running on too fast"; "who is to say...?" |
+| **Selection of detail** | What does the narrator notice first, linger on or skip? | Lockwood records the hidden hands, then ignores what they mean |
+| **Comparisons and analogies** | What does the narrator measure the world against? | The alderman and the loaf |
+| **Judgments and generalizations** | Whose values sit behind the verdicts? | "A comfortable career of prosperity... keeps them so" |
+| **Report vs. interpretation** | Which statements are observations, and which are readings of them? | The rabbits were real; the "favourites" were Lockwood's idea |
+
+### Misconceptions
+
+| Misconception | Correction |
+|---|---|
+| Point of view and perspective are the same thing | Point of view is position; perspective is the values and assumptions behind the telling |
+| A third-person narrator has no perspective | Omniscient narrators judge and generalize, and limited narration takes on a character's lens |
+| Perspective means the narrator's stated opinion | It is revealed as often by word choice, sentence shape and selection as by open statement |
+| A narrator with a biased perspective is lying | Lockwood reports accurately and interprets badly; bias and dishonesty are different problems |
+
+> 🔑 **AP Connection:** Questions built on Skill 4.C often read: "The narrator's description of... suggests that the narrator..." or "The diction in lines... reveals the narrator's attitude toward..." The right answer usually names a value or assumption, and the wrong answers either restate the plot or treat the narrator's view as plain fact.
+`
+    },
+    {
+      id: 'englitna3-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `Which statement best describes the relationship between Lockwood's reports and his interpretations in the opening chapters?`,
             options: [

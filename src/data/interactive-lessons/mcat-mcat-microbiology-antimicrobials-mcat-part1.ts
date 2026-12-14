@@ -18,9 +18,12 @@ An antibiotic must poison the microbe while sparing the host. Every drug class e
 | 70S ribosome (30S + 50S) | 80S ribosome (40S + 60S) | Aminoglycosides, tetracyclines, macrolides |
 | Folate SYNTHESIS | Humans absorb dietary folate | Sulfonamides, trimethoprim |
 | DNA gyrase / topoisomerase IV | Different human topoisomerases | Fluoroquinolones |
-| Bacterial RNA polymerase | Distinct eukaryotic RNA pols | Rifampin |
-
-### Vocabulary the MCAT Expects
+| Bacterial RNA polymerase | Distinct eukaryotic RNA pols | Rifampin |`
+    },
+    {
+      id: 'abx1-intro-2',
+      type: 'text' as const,
+      content: `### Vocabulary the MCAT Expects
 
 - **Bactericidal** drugs kill bacteria (beta-lactams, vancomycin, aminoglycosides, fluoroquinolones); **bacteriostatic** drugs halt growth and let the immune system finish the job (tetracyclines, macrolides, sulfonamides). Static drugs can suffice in healthy hosts but not in immunocompromised ones.
 - **MIC (minimum inhibitory concentration):** lowest drug concentration preventing visible growth in vitro; **MBC** is the lowest that kills. In a disk-diffusion test, a larger zone of inhibition around the drug disk means a more susceptible organism.
@@ -48,47 +51,6 @@ Penicillins, cephalosporins, carbapenems, and monobactams share the strained **b
 - **VRE:** enterococci swap the terminus to **D-Ala-D-lactate**, deleting a key hydrogen bond and collapsing binding affinity ~1000-fold.`
     },
     {
-      id: 'abx1-worked-examples',
-      type: 'text' as const,
-      content: `### Worked Examples — Mechanism Reasoning
-
-**Problem 1.** Two-fold dilutions of drug X (128 down to 1 micrograms/mL) receive equal bacterial inocula. Tubes at 8 and above stay clear. Subcultured onto drug-free agar, the 8, 16 and 32 tubes regrow heavily; the 64 and 128 tubes do not.
-
-- **(a)** What is the MIC of drug X?
-- **(b)** What is its MBC?
-- **(c)** At these concentrations, is drug X acting as a bactericidal or a bacteriostatic agent?
-
-**(a) MIC.** The MIC is the lowest concentration with no visible growth: **8 micrograms/mL**, since the 4 tube is cloudy.
-
-**(b) MBC.** The MBC is the lowest concentration from which organisms cannot be revived on drug-free agar: **64 micrograms/mL**, since the 8, 16 and 32 tubes regrew.
-
-**(c) Static or cidal.** The MBC (64) is eightfold the MIC (8), three tubes apart and above the usual cutoff ratio of about 4, so drug X is essentially **bacteriostatic**: it inhibited but did not kill at 8, 16 and 32. Clear tube = inhibition; no regrowth on fresh medium = killing.
-
-**Problem 2.** A clinician combines penicillin with tetracycline (a bacteriostatic protein-synthesis inhibitor) against a susceptible organism.
-
-- **(a)** What does penicillin's killing depend on?
-- **(b)** What does tetracycline do to that requirement?
-- **(c)** Is the combination synergistic, additive or antagonistic?
-
-**(a) Penicillin's requirement.** Penicillin's killing depends on cells actively building wall during growth.
-
-**(b) Tetracycline's effect.** Tetracycline halts protein synthesis and therefore growth, so growth-arrested cells stop making peptidoglycan.
-
-**(c) The interaction.** Penicillin loses its window, so the combination is **antagonistic**, not additive. Any time a static drug freezes growth, expect it to blunt a cidal drug whose mechanism requires active division.
-
-**Problem 3.** Vancomycin's target, D-Ala-D-Ala, is present in E. coli peptidoglycan, yet the drug fails completely against E. coli.
-
-- **(a)** Where does E. coli's peptidoglycan sit, and what must a drug cross to reach it?
-- **(b)** Can vancomycin get across that barrier?
-- **(c)** Which kind of failure is this: target absent, target altered, or target unreachable?
-
-**(a) The barrier.** The peptidoglycan sits in the periplasm, behind an **outer membrane** whose porins admit only small hydrophilic molecules (roughly < 600 Da).
-
-**(b) The drug's size.** Vancomycin is a rigid glycopeptide near 1450 Da, so it cannot traverse porins to reach its target.
-
-**(c) Failure mode.** Target **unreachable**: the ~1450 Da drug cannot pass ~600 Da porins, though the target itself is perfectly conserved, so resistance is a matter of ACCESS. Compare target absent (Mycoplasma vs beta-lactams) and target altered (VRE).`
-    },
-    {
       id: 'abx1-quiz1',
       type: 'multiple-choice' as const,
       content: `**Selective Toxicity & Wall Inhibitors** 🎯`,
@@ -114,7 +76,33 @@ Penicillins, cephalosporins, carbapenems, and monobactams share the strained **b
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `A static drug freezes bacterial growth but leaves killing to phagocytes. With neutrophils absent, halted organisms survive and resume growth. The distinction is about the host's contribution, not spectrum, penetration, or toxicity.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'abx1-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — Mechanism Reasoning
+
+**Problem 1.** Two-fold dilutions of drug X (128 down to 1 micrograms/mL) receive equal bacterial inocula. Tubes at 8 and above stay clear. Subcultured onto drug-free agar, the 8, 16 and 32 tubes regrow heavily; the 64 and 128 tubes do not.
+
+- **(a)** What is the MIC of drug X?
+- **(b)** What is its MBC?
+- **(c)** At these concentrations, is drug X acting as a bactericidal or a bacteriostatic agent?
+
+**(a) MIC.** The MIC is the lowest concentration with no visible growth: **8 micrograms/mL**, since the 4 tube is cloudy.
+
+**(b) MBC.** The MBC is the lowest concentration from which organisms cannot be revived on drug-free agar: **64 micrograms/mL**, since the 8, 16 and 32 tubes regrew.
+
+**(c) Static or cidal.** The MBC (64) is eightfold the MIC (8), three tubes apart and above the usual cutoff ratio of about 4, so drug X is essentially **bacteriostatic**: it inhibited but did not kill at 8, 16 and 32. Clear tube = inhibition; no regrowth on fresh medium = killing.`
+    },
+    {
+      id: 'abx1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Examples: Mechanism Reasoning** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Vancomycin-resistant enterococci evade the drug by:`,
             options: [`Hydrolyzing vancomycin with a modified beta-lactamase`, `Methylating 23S rRNA in the large ribosomal subunit`, `Thickening the outer membrane to exclude the drug`, `Swapping D-Ala-D-Ala termini for D-Ala-D-lactate`],
@@ -131,6 +119,33 @@ Penicillins, cephalosporins, carbapenems, and monobactams share the strained **b
           }
         ]
       }
+    },
+    {
+      id: 'abx1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A clinician combines penicillin with tetracycline (a bacteriostatic protein-synthesis inhibitor) against a susceptible organism.
+
+- **(a)** What does penicillin's killing depend on?
+- **(b)** What does tetracycline do to that requirement?
+- **(c)** Is the combination synergistic, additive or antagonistic?
+
+**(a) Penicillin's requirement.** Penicillin's killing depends on cells actively building wall during growth.
+
+**(b) Tetracycline's effect.** Tetracycline halts protein synthesis and therefore growth, so growth-arrested cells stop making peptidoglycan.
+
+**(c) The interaction.** Penicillin loses its window, so the combination is **antagonistic**, not additive. Any time a static drug freezes growth, expect it to blunt a cidal drug whose mechanism requires active division.
+
+**Problem 3.** Vancomycin's target, D-Ala-D-Ala, is present in E. coli peptidoglycan, yet the drug fails completely against E. coli.
+
+- **(a)** Where does E. coli's peptidoglycan sit, and what must a drug cross to reach it?
+- **(b)** Can vancomycin get across that barrier?
+- **(c)** Which kind of failure is this: target absent, target altered, or target unreachable?
+
+**(a) The barrier.** The peptidoglycan sits in the periplasm, behind an **outer membrane** whose porins admit only small hydrophilic molecules (roughly < 600 Da).
+
+**(b) The drug's size.** Vancomycin is a rigid glycopeptide near 1450 Da, so it cannot traverse porins to reach its target.
+
+**(c) Failure mode.** Target **unreachable**: the ~1450 Da drug cannot pass ~600 Da porins, though the target itself is perfectly conserved, so resistance is a matter of ACCESS. Compare target absent (Mycoplasma vs beta-lactams) and target altered (VRE).`
     },
     {
       id: 'abx1-summary',

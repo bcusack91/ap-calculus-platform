@@ -1,3 +1,5 @@
+import { signalStagesFig } from './bio-figures'
+
 export const bioCellCommPart1Data = {
   topicSlug: 'cell-communication-signaling',
   sections: [
@@ -28,6 +30,7 @@ Cell signaling is not just an animal feature. Bacteria sense how crowded they ar
     },
     {
       id: 'cell1-stages',
+      figure: signalStagesFig,
       type: 'text' as const,
       content: `
 ### The three stages: reception → transduction → response

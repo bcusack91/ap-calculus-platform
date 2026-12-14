@@ -159,7 +159,7 @@ Use $k_B = 1.38 \\times 10^{-23}$ J/K and $R = 8.314$ J/(mol·K).
       id: 'te6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

@@ -16,9 +16,12 @@ export const mcatCellCyclePart4Data = {
 | BrdU/EdU pulse | Cells replicating during the pulse | Labeled fraction ≈ S-phase fraction |
 | BrdU pulse-**chase** | Movement of a cohort through the cycle | Time for labeled cells to reach mitosis = length of G$_2$ |
 | Mitotic index (microscopy) | Fraction of cells in M | Rises if cells arrest in M; falls if blocked earlier |
-| ³H-thymidine autoradiography | Historical S-phase label | Same logic as BrdU |
-
-<!-- yield:low -->
+| ³H-thymidine autoradiography | Historical S-phase label | Same logic as BrdU |`
+    },
+    {
+      id: 'cc4-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - Mitotic cells can also be stained specifically with an antibody to phospho-histone H3.
 <!-- /yield -->
 
@@ -123,26 +126,6 @@ The cell-cycle machinery (CDKs, APC/C, cohesin/separase) is shared; meiosis I pr
 <!-- /yield -->`
     },
     {
-      id: 'cc4-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Full Phase Census
-
-**Problem.** An asynchronous culture in which every cell is cycling has a 25-hour cycle. Flow cytometry puts 52% of cells in the 2C peak, 32% between the peaks and 16% in the 4C peak; 4% of cells show condensed chromosomes.
-
-- **(a)** How long does S phase last?
-- **(b)** How long does G$_1$ last?
-- **(c)** How is the 4C time split between G$_2$ and M?
-- **(d)** In a BrdU pulse-chase, when should labeled mitotic figures first appear?
-
-**(a) S phase.** Cells between the peaks are replicating, and the fraction of cells in a phase equals the fraction of the cycle it takes: $0.32 \\times 25 = 8$ hours.
-
-**(b) G$_1$.** With every cell cycling there are no G$_0$ cells, so the 2C peak is all G$_1$: $0.52 \\times 25 = 13$ hours.
-
-**(c) G$_2$ and M.** The 4C peak holds G$_2$ plus M: $0.16 \\times 25 = 4$ hours. The 4% mitotic index gives M $= 0.04 \\times 25 = 1$ hour, leaving 3 hours for G$_2$. Check: $13 + 8 + 3 + 1 = 25$ hours.
-
-**(d) Pulse-chase.** The time for labeled cells to reach mitosis is the length of G$_2$, so labeled mitotic figures should first appear about 3 hours after the pulse.`
-    },
-    {
       id: 'cc4-quiz2',
       type: 'multiple-choice' as const,
       content: `**MCAT Integration** 🎯`,
@@ -164,6 +147,26 @@ The cell-cycle machinery (CDKs, APC/C, cohesin/separase) is shared; meiosis I pr
           }
         ]
       }
+    },
+    {
+      id: 'cc4-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Full Phase Census
+
+**Problem.** An asynchronous culture in which every cell is cycling has a 25-hour cycle. Flow cytometry puts 52% of cells in the 2C peak, 32% between the peaks and 16% in the 4C peak; 4% of cells show condensed chromosomes.
+
+- **(a)** How long does S phase last?
+- **(b)** How long does G$_1$ last?
+- **(c)** How is the 4C time split between G$_2$ and M?
+- **(d)** In a BrdU pulse-chase, when should labeled mitotic figures first appear?
+
+**(a) S phase.** Cells between the peaks are replicating, and the fraction of cells in a phase equals the fraction of the cycle it takes: $0.32 \\times 25 = 8$ hours.
+
+**(b) G$_1$.** With every cell cycling there are no G$_0$ cells, so the 2C peak is all G$_1$: $0.52 \\times 25 = 13$ hours.
+
+**(c) G$_2$ and M.** The 4C peak holds G$_2$ plus M: $0.16 \\times 25 = 4$ hours. The 4% mitotic index gives M $= 0.04 \\times 25 = 1$ hour, leaving 3 hours for G$_2$. Check: $13 + 8 + 3 + 1 = 25$ hours.
+
+**(d) Pulse-chase.** The time for labeled cells to reach mitosis is the length of G$_2$, so labeled mitotic figures should first appear about 3 hours after the pulse.`
     },
     {
       id: 'cc4-summary',

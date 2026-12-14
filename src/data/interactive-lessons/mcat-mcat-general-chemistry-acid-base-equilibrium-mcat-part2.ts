@@ -31,9 +31,45 @@ $$\\text{p}K_a = -\\log K_a \\quad \\Rightarrow \\quad \\text{lower } \\text{p}K
 
 $$\\% \\text{ dissociation} = \\frac{[\\text{H}^+]_{\\text{eq}}}{[\\text{HA}]_0} \\times 100\\%$$
 
-**Key pattern:** As concentration *decreases*, percent dissociation *increases*. Diluting a weak acid solution makes it dissociate to a greater percent (though $[\\text{H}^+]$ decreases).
-
-### Worked Example — Percent Dissociation on Dilution
+**Key pattern:** As concentration *decreases*, percent dissociation *increases*. Diluting a weak acid solution makes it dissociate to a greater percent (though $[\\text{H}^+]$ decreases).`
+    },
+    {
+      id: 'ab2-quiz',
+      type: 'multiple-choice' as const,
+      content: `**$K_a$, Henderson-Hasselbalch & Percent Dissociation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which acid is strongest?`,
+            options: [
+              `Acid A: $\\text{p}K_a = 3.2$`,
+              `Acid B: $\\text{p}K_a = 10.5$`,
+              `Acid C: $K_a = 2.0 \\times 10^{-8}$`,
+              `Acid D: $K_a = 4.5 \\times 10^{-6}$`
+            ],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Lower $\\text{p}K_a$ = stronger acid. Acid A ($\\text{p}K_a = 3.2$) is strongest. For comparison, Acid D's $\\text{p}K_a = -\\log(4.5 \\times 10^{-6}) \\approx 5.3$ and Acid C's is about 7.7, both weaker than Acid A; Acid B, at 10.5, is the weakest of all.`
+          },
+          {
+            question: `As a weak acid solution is diluted, which of the following is TRUE?`,
+            options: [
+              `Both $[\\text{H}^+]$ and percent dissociation increase`,
+              `$[\\text{H}^+]$ increases while percent dissociation decreases`,
+              `$[\\text{H}^+]$ decreases while percent dissociation increases`,
+              `Both $[\\text{H}^+]$ and percent dissociation decrease`
+            ],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Dilution causes $[\\text{H}^+]$ to decrease (fewer protons per volume), but the **percent dissociation increases** because equilibrium shifts right (dilution favours the side with more dissolved particles). At very high dilution, % dissociation approaches 100%.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ab2-intro-2',
+      type: 'text' as const,
+      content: `### Worked Example — Percent Dissociation on Dilution
 
 **Problem 1.** A $0.100$ M acetic acid solution ($K_a = 1.8 \\times 10^{-5}$) has $[\\text{H}^+] = 1.34 \\times 10^{-3}$ M. It is then diluted 100-fold, to $0.00100$ M.
 
@@ -89,27 +125,14 @@ $$\\text{HCO}_3^- \\rightleftharpoons \\text{H}^+ + \\text{CO}_3^{2-} \\quad K_{
 An **amphiprotic** species can act as either an acid or a base:
 - $\\text{H}_2\\text{O}$ (gives $\\text{H}^+$ to become $\\text{OH}^-$, takes $\\text{H}^+$ to become $\\text{H}_3\\text{O}^+$)
 - $\\text{HCO}_3^-$ (acid: loses $H^{+}$ → $\\text{CO}_3^{2-}$; base: gains $H^{+}$ → $\\text{H}_2\\text{CO}_3$)
-- $\\text{HPO}_4^{2-}$, $\\text{H}_2\\text{PO}_4^-$, amino acids
-`
+- $\\text{HPO}_4^{2-}$, $\\text{H}_2\\text{PO}_4^-$, amino acids`
     },
     {
-      id: 'ab2-quiz',
+      id: 'ab2-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**$K_a$, Henderson-Hasselbalch & Percent Dissociation** 🎯`,
+      content: `**Quick check: Percent Dissociation on Dilution** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Which acid is strongest?`,
-            options: [
-              `Acid A: $\\text{p}K_a = 3.2$`,
-              `Acid B: $\\text{p}K_a = 10.5$`,
-              `Acid C: $K_a = 2.0 \\times 10^{-8}$`,
-              `Acid D: $K_a = 4.5 \\times 10^{-6}$`
-            ],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Lower $\\text{p}K_a$ = stronger acid. Acid A ($\\text{p}K_a = 3.2$) is strongest. For comparison, Acid D's $\\text{p}K_a = -\\log(4.5 \\times 10^{-6}) \\approx 5.3$ and Acid C's is about 7.7, both weaker than Acid A; Acid B, at 10.5, is the weakest of all.`
-          },
           {
             question: `A buffer contains 0.050 M formic acid (HCOOH) and 0.200 M formate $(HCOO^{-})$. $\\text{p}K_a = 3.74$. What is the pH?`,
             options: [`3.14`, `3.74`, `4.34`, `4.74`],
@@ -123,18 +146,6 @@ An **amphiprotic** species can act as either an acid or a base:
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `$7.40 = 6.37 + \\log([\\text{HCO}_3^-]/[\\text{H}_2\\text{CO}_3])$. $\\log(\\text{ratio}) = 1.03$. Ratio $= 10^{1.03} \\approx \\mathbf{10.7}$. The value 0.093 is the inverted ratio, 1.07 slips the decimal, and 7.40 is just the pH. (Blood's own ratio is about 20:1, because physiology uses an effective $\\text{p}K_a$ of 6.1 that counts all dissolved $\\text{CO}_2$.)`
-          },
-          {
-            question: `As a weak acid solution is diluted, which of the following is TRUE?`,
-            options: [
-              `Both $[\\text{H}^+]$ and percent dissociation increase`,
-              `$[\\text{H}^+]$ increases while percent dissociation decreases`,
-              `$[\\text{H}^+]$ decreases while percent dissociation increases`,
-              `Both $[\\text{H}^+]$ and percent dissociation decrease`
-            ],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Dilution causes $[\\text{H}^+]$ to decrease (fewer protons per volume), but the **percent dissociation increases** because equilibrium shifts right (dilution favours the side with more dissolved particles). At very high dilution, % dissociation approaches 100%.`
           },
           {
             question: `$\\text{HCO}_3^-$ is amphiprotic. It acts as a base in which reaction?`,

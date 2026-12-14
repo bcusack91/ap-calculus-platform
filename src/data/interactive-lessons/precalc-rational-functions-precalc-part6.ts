@@ -169,7 +169,7 @@ $$\\boxed{(-\\infty, -3) \\cup [1, \\infty)}$$
       id: 'p6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Rational Zeros & Inequalities** ✅
+**Part Check: Rational Zeros & Inequalities** ✅
       `,
       exercise: {
         questions: [

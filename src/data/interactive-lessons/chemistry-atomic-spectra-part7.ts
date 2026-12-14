@@ -150,7 +150,7 @@ Hydrogen levels (J): $E_1 = -2.18 \\times 10^{-18}$, $E_2 = -5.45 \\times 10^{-1
     {
       id: 'as7-final-exit',
       type: 'multiple-choice' as const,
-      content: `**Final Exit Quiz — You've Mastered Atomic Spectra!** 🎓`,
+      content: `**Part Check: You've Mastered Atomic Spectra!** 🎓`,
       exercise: {
         questions: [
           {

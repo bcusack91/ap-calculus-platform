@@ -35,6 +35,28 @@ By Chapter 12, Jane is eighteen. She has survived the Reed household and eight y
 `
     },
     {
+      id: 'englitlo7-context-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The detail that Jane "has been told" the strange laugh belongs to Grace Poole most likely prepares readers to`,
+            options: [
+              `accept Grace Poole as the clear and certain source of the laugh`,
+              `regard Thornfield as a place of entirely untroubled contentment`,
+              `see Mrs. Fairfax as the novel's hidden and deliberate villain`,
+              `treat the explanation as secondhand and possibly incomplete`
+            ],
+            correctAnswer: 3,
+            explanation: `Jane does not know the source herself; she relies on what she has been told, which leaves room to doubt it. Taking the explanation as certain ignores that hedge, and the laugh itself disturbs an otherwise quiet life, so Thornfield is not entirely untroubled.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitlo7-passage',
       type: 'text' as const,
       content: `
@@ -69,7 +91,34 @@ The setting does not mirror Jane; it **confines** her. Comfort is not enough: sh
 ### 2. Character across the novel (Part 2)
 
 The opening "Anybody may blame me who likes" expects disapproval, which is the voice of the child who was shut out of the Reed family circle, now grown. Jane's restlessness is a constant in her arc: the girl who could not take a walk in Chapter 1 now climbs to the roof to look past the horizon. In a Bildungsroman, this passage marks the point where comfort tests the heroine as hardship once did.
-
+`
+    },
+    {
+      id: 'englitlo7-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In context, Jane's longing for "a power of vision which might overpass that limit" primarily emphasizes`,
+            options: [
+              `her pride in the view from the roof of Thornfield`,
+              `her fear of the busy towns she has heard about`,
+              `a desire for experience the setting cannot provide`,
+              `a wish to see Mr. Rochester return from his travels`
+            ],
+            correctAnswer: 2,
+            explanation: `The "limit" is the "dim sky-line" of the secluded estate, and she wants to see past it to "regions full of life." She feels no pride in the view, longs for the towns rather than fearing them, and Rochester has not yet entered her thoughts.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitlo7-lenses-2',
+      type: 'text' as const,
+      content: `
 ### 3. Structure and narration (Part 3)
 
 | Feature | Effect |
@@ -93,24 +142,13 @@ The opening "Anybody may blame me who likes" expects disapproval, which is the v
 `
     },
     {
-      id: 'englitlo7-quiz1',
+      id: 'englitlo7-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: `In context, Jane's longing for "a power of vision which might overpass that limit" primarily emphasizes`,
-            options: [
-              `her pride in the view from the roof of Thornfield`,
-              `her fear of the busy towns she has heard about`,
-              `a desire for experience the setting cannot provide`,
-              `a wish to see Mr. Rochester return from his travels`
-            ],
-            correctAnswer: 2,
-            explanation: `The "limit" is the "dim sky-line" of the secluded estate, and she wants to see past it to "regions full of life." She feels no pride in the view, longs for the towns rather than fearing them, and Rochester has not yet entered her thoughts.`
-          },
           {
             question: `The shift from Jane's own longing to the claim that "Millions are condemned to a stiller doom than mine" serves mainly to`,
             options: [

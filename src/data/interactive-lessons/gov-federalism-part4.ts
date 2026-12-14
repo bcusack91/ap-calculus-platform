@@ -18,7 +18,7 @@ export const govFederalismPart4Data = {
 | Federalism × Political Ideology |
 | Federalism × policymaking (access points) |
 
-> 🔑 Key idea: Federalism does not exist in isolation — it interacts with every other constitutional structure. The same federalism principles that protect state sovereignty under the 10th Amendment have been deployed BY conservatives to limit federal civil rights enforcement (1830s nullification, 1950s "massive resistance") AND BY liberals to limit federal authority on criminal-immigration enforcement (modern "sanctuary city" movement) — federalism\'s ideological valence is contingent on which level of government holds power.
+> 🔑 Key idea: Federalism interacts with every other constitutional structure. Claims of state authority under the 10th Amendment have been made by different sides at different times: by Southern officials resisting federal civil rights enforcement in the 1950s and 1960s, and more recently by states and cities that limit cooperation with federal immigration enforcement. Which side invokes states' rights usually depends on which level of government holds the policy it opposes.
       `
     },
     {
@@ -34,39 +34,7 @@ export const govFederalismPart4Data = {
 | **1925-1968** | Selective incorporation begins (*Gitlow v. New York* 1925); *Brown v. Board* 1954; Civil Rights Act 1964 (commerce clause); Voting Rights Act 1965 (15th Amendment § 2) | Federal power deployed to overcome state resistance to civil rights — federal authority = pro-civil-rights |
 | **1968-present** | Most Bill of Rights protections incorporated against states; civil rights statutes enforced; modern federalism revival (*Lopez* 1995) | Selective incorporation now near-complete; modern federalism revival has had MIXED effects on civil rights and liberties |
 
-> 🔑 The 14th Amendment (1868) was a constitutional revolution that fundamentally reshaped federalism: states are now constrained by the Bill of Rights (selective incorporation), the Equal Protection Clause, and the Due Process Clause — federalism since 1868 has been federalism BOUNDED by individual-rights protections enforced by federal courts.
-
-## Federalism × Branches
-
-| Branch | Federalism role |
-|---|---|
-| **Congress** | (1) Defines federal authority through statutes (Civil Rights Act 1964 commerce clause; ACA 2010 spending clause); (2) provides federal funding to states (grants-in-aid totaling hundreds of billions annually); (3) preempts state law via federal statutes (Cigarette Labeling Act 1965; Airline Deregulation Act 1978); (4) imposes federal mandates on states (No Child Left Behind 2001; Real ID Act 2005); (5) enforces 14th Amendment via § 5 enforcement power (CRA 1964; VRA 1965; ADA 1990) |
-| **President** | (1) Appoints federal judges who decide federalism cases; (2) executes federal grants programs; (3) issues executive orders directing federal agencies to act in cooperation with or in opposition to state policies (immigration enforcement, marijuana enforcement, sanctuary cities); (4) negotiates federal-state cooperation in disasters (FEMA, COVID response) |
-| **Court** | (1) Interprets the constitutional limits of federal authority (Commerce Clause, Spending Clause, Necessary and Proper Clause, 10th Amendment, Supremacy Clause); (2) interprets selective incorporation (which Bill of Rights provisions apply to states); (3) interprets Equal Protection and Due Process limits on state action |
-| **Federal bureaucracy** | (1) Administers federal grants and regulations affecting states (HHS administers Medicaid; DOT administers federal highway funds; EPA administers environmental regulations); (2) federal agencies vs. state agencies in dual sovereignty (FBI vs. state police; SEC vs. state securities regulators; FDA vs. state pharmacy boards) |
-
-## Federalism × Political Ideology
-
-| Position | Historical pattern |
-|---|---|
-| **Conservatives generally favor states\' rights** — but with major exceptions | (1) 1830s: Calhoun nullification (pro-slavery, pro-states\'-rights); (2) 1860s-1960s: Southern resistance to Reconstruction and civil rights = pro-states\'-rights; (3) 1980s-present: Reagan revolution and modern federalism revival = pro-states\'-rights; (4) BUT: conservatives favor federal authority on immigration enforcement, federal preemption of state liability law, federal preemption of state environmental regulation that conflicts with industry interests |
-| **Liberals generally favor federal authority** — but with major exceptions | (1) 1860s: Republican Reconstruction = pro-federal; (2) 1930s: New Deal = pro-federal; (3) 1960s: Great Society + civil rights = pro-federal; (4) BUT: liberals favor states\' rights when states pursue progressive policies (CA emissions standards stricter than federal; sanctuary cities; state minimum wages above federal floor; recreational marijuana; abortion access post-Dobbs) |
-
-> 🔑 The historical inversion: in the 1950s-60s, federalism principles (states\' rights) were associated with Southern resistance to civil rights; in the 21st century, federalism principles (sanctuary cities, state-level progressive policy) have been frequently invoked by liberals — federalism\'s ideological valence depends on which level of government holds power AND which direction policy is moving.
-
-## Federalism × Policymaking — Access Points and Constraints
-
-EK 1.9.A.1-2: dividing power between national and state governments creates MULTIPLE ACCESS POINTS for stakeholders, and it CONSTRAINS national policymaking because concurrent powers are shared. The CED's illustrative examples show both effects:
-
-| Example | What happened | Federalism lesson |
-|---|---|---|
-| **Hurricanes Katrina (2005) and Sandy (2012)** | Federal (FEMA), state, and local agencies shared responsibility for evacuation and relief; confusion over who was in charge slowed the Katrina response | Shared powers can complicate and slow national action (EK 1.9.A.2) |
-| **No Child Left Behind Act (2001)** | National testing and accountability requirements attached to federal education money; states pushed back on cost and control, and Congress loosened the rules in 2015 | Conditions of aid and mandates shift power toward Washington; states use their role in education to resist (EK 1.7.A.5) |
-| **Defense of Marriage Act (1996) and state marriage laws** | Congress defined marriage for federal purposes while states set their own marriage rules; the Court later struck down DOMA and, in 2015, required states to license same-sex marriages | Supreme Court interpretations shift the balance between levels (EK 1.8.A) |
-| **State marijuana legalization (Colorado, Washington 2012)** | States legalized recreational use while federal law still bans it | Groups that cannot change federal law win at the state level — multiple access points (EK 1.9.A.1) |
-| **Abortion after *Dobbs* (2022)** | Regulation returned to state legislatures; laws now range from near-total bans to broad protections | Returning an issue to the states produces policy variation (EK 3.9.A.2) |
-
-> 🔑 Federalism gives activists more than one arena: an interest group that loses in Congress can lobby a state legislature, sue in state or federal court, or push a state ballot measure — and the result is often different policy in different states.
+> 🔑 The 14th Amendment (1868) was a constitutional revolution that fundamentally reshaped federalism: states are now constrained by the Bill of Rights (selective incorporation), the Equal Protection Clause, and the Due Process Clause: federalism since 1868 has been federalism BOUNDED by individual-rights protections enforced by federal courts.
       `
     },
     {
@@ -85,7 +53,89 @@ EK 1.9.A.1-2: dividing power between national and state governments creates MULT
             ],
             correctAnswer: 0,
             explanation: 'Federalism × civil rights shifts: 1791-1868: Bill of Rights only federal (Barron 1833) → states free to violate (slavery, Black Codes). 1868: 14th Amendment constitutional revolution — but largely unenforced (Slaughter-House 1873 → Plessy 1896 → Brown 1954). 1925-1965: selective incorporation begins (Gitlow) + CRA + VRA → federal power overcomes state resistance. Modern revival = MIXED effects.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govfed4-content-2',
+      type: 'text' as const,
+      content: `
+## Federalism × Branches
+
+| Branch | Federalism role |
+|---|---|
+| **Congress** | (1) Defines federal authority through statutes (Civil Rights Act 1964 commerce clause; ACA 2010 spending clause); (2) provides federal funding to states (grants-in-aid totaling hundreds of billions annually); (3) preempts state law via federal statutes (Cigarette Labeling Act 1965; Airline Deregulation Act 1978); (4) imposes federal mandates on states (No Child Left Behind 2001; Real ID Act 2005); (5) enforces 14th Amendment via § 5 enforcement power (CRA 1964; VRA 1965; ADA 1990) |
+| **President** | (1) Appoints federal judges who decide federalism cases; (2) executes federal grants programs; (3) issues executive orders directing federal agencies to act in cooperation with or in opposition to state policies (immigration enforcement, marijuana enforcement, sanctuary cities); (4) negotiates federal-state cooperation in disasters (FEMA, COVID response) |
+| **Court** | (1) Interprets the constitutional limits of federal authority (Commerce Clause, Spending Clause, Necessary and Proper Clause, 10th Amendment, Supremacy Clause); (2) interprets selective incorporation (which Bill of Rights provisions apply to states); (3) interprets Equal Protection and Due Process limits on state action |
+| **Federal bureaucracy** | (1) Administers federal grants and regulations affecting states (HHS administers Medicaid; DOT administers federal highway funds; EPA administers environmental regulations); (2) federal agencies vs. state agencies in dual sovereignty (FBI vs. state police; SEC vs. state securities regulators; FDA vs. state pharmacy boards) |
+      `
+    },
+    {
+      id: 'govfed4-content-3',
+      type: 'text' as const,
+      content: `
+## Federalism × Political Ideology
+
+| Position | Historical pattern |
+|---|---|
+| **Conservatives generally favor states\' rights** — but with major exceptions | (1) 1830s: Calhoun nullification (pro-slavery, pro-states\'-rights); (2) 1860s-1960s: Southern resistance to Reconstruction and civil rights = pro-states\'-rights; (3) 1980s-present: Reagan revolution and modern federalism revival = pro-states\'-rights; (4) BUT: conservatives favor federal authority on immigration enforcement, federal preemption of state liability law, federal preemption of state environmental regulation that conflicts with industry interests |
+| **Liberals generally favor federal authority** — but with major exceptions | (1) 1860s: Republican Reconstruction = pro-federal; (2) 1930s: New Deal = pro-federal; (3) 1960s: Great Society + civil rights = pro-federal; (4) BUT: liberals favor states\' rights when states pursue progressive policies (CA emissions standards stricter than federal; sanctuary cities; state minimum wages above federal floor; recreational marijuana; abortion access post-Dobbs) |
+
+> 🔑 Shifting sides: in the 1950s and 1960s, states' rights arguments were associated with Southern resistance to civil rights; in the 21st century, state authority has been invoked on many sides, from "sanctuary" policies to state laws that differ from federal policy on guns, marijuana or health care. Arguments about federalism often depend on which level of government holds power and which direction policy is moving.
+      `
+    },
+    {
+      id: 'govfed4-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each constitutional provision to its federalism function.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Restricts federal action only (until selective incorporation begins 1925) and was added as a concession to Anti-Federalist demands: the ___.",
+            options: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)', 'Necessary and Proper Clause']
           },
+          {
+            label: "Subjects states to federal individual-rights guarantees through Due Process selective incorporation, Equal Protection, and § 5 congressional enforcement power: the ___.",
+            options: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)', 'Necessary and Proper Clause']
+          },
+          {
+            label: "Reserves to states all powers not delegated to federal government and not prohibited to states; invoked in the modern federalism revival (Printz v. US 1997): the ___.",
+            options: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)', 'Necessary and Proper Clause']
+          }
+        ],
+        correctAnswers: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)'],
+        hint1: 'First 10 amendments — Anti-Federalist concession; pre-incorporation only restricted federal action.',
+        hint2: 'Reconstruction Amendment that revolutionized federalism by subjecting states to federal individual-rights guarantees.',
+        hint3: 'Reserved powers — EK 1.7.A.3.',
+        explanation: 'Federalism × constitutional provisions: Bill of Rights 1791 = restricts only federal action until 1925 incorporation begins. 14th Amendment 1868 = subjects states to federal individual-rights guarantees (Due Process selective incorporation + Equal Protection + § 5 enforcement). 10th Amendment 1791 = reserved powers + centerpiece of modern revival (Lopez).'
+      }
+    },
+    {
+      id: 'govfed4-content-4',
+      type: 'text' as const,
+      content: `
+## Federalism × Policymaking — Access Points and Constraints
+
+EK 1.9.A.1-2: dividing power between national and state governments creates MULTIPLE ACCESS POINTS for stakeholders, and it CONSTRAINS national policymaking because concurrent powers are shared. The CED's illustrative examples show both effects:
+
+| Example | What happened | Federalism lesson |
+|---|---|---|
+| **Hurricanes Katrina (2005) and Sandy (2012)** | Federal (FEMA), state, and local agencies shared responsibility for evacuation and relief; confusion over who was in charge slowed the Katrina response | Shared powers can complicate and slow national action (EK 1.9.A.2) |
+| **No Child Left Behind Act (2001)** | National testing and accountability requirements attached to federal education money; states pushed back on cost and control, and Congress loosened the rules in 2015 | Conditions of aid and mandates shift power toward Washington; states use their role in education to resist (EK 1.7.A.5) |
+| **Defense of Marriage Act (1996) and state marriage laws** | Congress defined marriage for federal purposes while states set their own marriage rules; the Court later struck down DOMA and, in 2015, required states to license same-sex marriages | Supreme Court interpretations shift the balance between levels (EK 1.8.A) |
+| **State marijuana legalization (Colorado, Washington 2012)** | States legalized recreational use while federal law still bans it | Groups that cannot change federal law win at the state level — multiple access points (EK 1.9.A.1) |
+| **Abortion after *Dobbs* (2022)** | Regulation returned to state legislatures; laws now range from near-total bans to broad protections | Returning an issue to the states produces policy variation (EK 3.9.A.2) |
+
+> 🔑 Federalism gives activists more than one arena: an interest group that loses in Congress can lobby a state legislature, sue in state or federal court, or push a state ballot measure: and the result is often different policy in different states.
+      `
+    },
+    {
+      id: 'govfed4-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Federalism Connections** 🎯`,
+      exercise: {
+        questions: [
           {
             question: "Which best explains how federalism creates multiple access points for interest groups?",
             options: [
@@ -125,32 +175,6 @@ EK 1.9.A.1-2: dividing power between national and state governments creates MULT
             hint: 'DOMA — later struck down by the Supreme Court.'
           }
         ]
-      }
-    },
-    {
-      id: 'govfed4-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each constitutional provision to its federalism function.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "Restricts federal action only (until selective incorporation begins 1925) and was added as a concession to Anti-Federalist demands: the ___.",
-            options: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)', 'Necessary and Proper Clause']
-          },
-          {
-            label: "Subjects states to federal individual-rights guarantees through Due Process selective incorporation, Equal Protection, and § 5 congressional enforcement power: the ___.",
-            options: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)', 'Necessary and Proper Clause']
-          },
-          {
-            label: "Reserves to states all powers not delegated to federal government and not prohibited to states; invoked in the modern federalism revival (Printz v. US 1997): the ___.",
-            options: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)', 'Necessary and Proper Clause']
-          }
-        ],
-        correctAnswers: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)'],
-        hint1: 'First 10 amendments — Anti-Federalist concession; pre-incorporation only restricted federal action.',
-        hint2: 'Reconstruction Amendment that revolutionized federalism by subjecting states to federal individual-rights guarantees.',
-        hint3: 'Reserved powers — EK 1.7.A.3.',
-        explanation: 'Federalism × constitutional provisions: Bill of Rights 1791 = restricts only federal action until 1925 incorporation begins. 14th Amendment 1868 = subjects states to federal individual-rights guarantees (Due Process selective incorporation + Equal Protection + § 5 enforcement). 10th Amendment 1791 = reserved powers + centerpiece of modern revival (Lopez).'
       }
     },
     {

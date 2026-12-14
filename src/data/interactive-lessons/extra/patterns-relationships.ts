@@ -626,7 +626,7 @@ Pattern $x$ starts at $0$ and adds $3$. Pattern $y$ starts at $0$ and adds $9$.
       {
         id: 'pr5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

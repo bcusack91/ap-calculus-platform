@@ -181,7 +181,7 @@ Positive, negative, negative, positive — a **U-shape**. The line is too low at
       id: 'elm3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

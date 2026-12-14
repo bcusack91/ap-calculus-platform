@@ -1,3 +1,5 @@
+import { dihybridGridFig } from './bio-figures'
+
 export const bioMendelianPart3Data = {
   topicSlug: 'mendelian-genetics',
   sections: [
@@ -32,6 +34,7 @@ For an **RrYy** parent, the four gamete types are **RY, Ry, rY, ry**. A clean wa
     },
     {
       id: 'mgp3-grid',
+      figure: dihybridGridFig,
       type: 'text' as const,
       content: `
 ### The 4×4 Punnett Square: RrYy × RrYy

@@ -249,7 +249,7 @@ Each compound below is soluble. Enter the **total number of ions** that one form
       id: 'ni2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Complete Ionic Equations** ✅
+**Part Check: Complete Ionic Equations** ✅
       `,
       exercise: {
         questions: [

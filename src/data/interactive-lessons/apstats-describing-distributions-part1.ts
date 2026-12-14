@@ -1,8 +1,11 @@
+import { shapeGalleryFig } from './stats-figures'
+
 export const apStatsDistributionsPart1Data = {
   topicSlug: 'describing-distributions-apstats',
   sections: [
     {
       id: 'apstats-describing-distributions-p1-intro',
+      figure: shapeGalleryFig,
       type: 'text' as const,
       content: `# 📊 Shape, Center, Spread
 
@@ -174,7 +177,7 @@ Every distribution of quantitative data should be described using **three featur
       id: 'apstats-describing-distributions-p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Shape, Center, Spread** ✅
+**Part Check: Shape, Center, Spread** ✅
       `,
       exercise: {
         questions: [

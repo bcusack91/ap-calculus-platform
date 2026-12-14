@@ -1,3 +1,5 @@
+import { diproticTitrationFig, weakBaseTitrationFig } from './chem-figures'
+
 export const chemAcidBaseTitrationsPart4Data = {
   topicSlug: 'acid-base-titrations',
   sections: [
@@ -61,6 +63,7 @@ For titrating a weak acid $HA$ with strong base $NaOH$:
     },
     {
       id: 'at4-weak-base-strong-acid',
+      figure: weakBaseTitrationFig,
       type: 'text' as const,
       content: `
 ## 🧪 Weak Base–Strong Acid Titration
@@ -136,6 +139,7 @@ The curve goes from **high pH to low pH** — a mirror image of the weak acid cu
     },
     {
       id: 'at4-polyprotic',
+      figure: diproticTitrationFig,
       type: 'text' as const,
       content: `
 ## 🧪 Polyprotic Acid Titrations
@@ -231,7 +235,7 @@ Three equivalence points (three protons):
       id: 'at4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Special Points** ✅
+**Part Check: Special Points** ✅
       `,
       exercise: {
         questions: [

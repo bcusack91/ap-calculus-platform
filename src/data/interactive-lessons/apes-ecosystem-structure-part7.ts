@@ -22,7 +22,7 @@ export const apesEcosystemStructurePart7Data = {
 | Part | Big idea | The calculation or skill it adds |
 |---|---|---|
 | 1 | Levels of organization; trophic levels; GPP and NPP | 10% rule, NPP = GPP − R |
-| 2 | Productivity is a rate limited by light, water, temperature and nutrients | Light-and-dark bottles; $m^{2}$ ↔ ha ↔ $km^{2}$; $O_{2}$ to carbon (× 0.375) |
+| 2 | Productivity is a rate limited by light, water, temperature and nutrients | Light-and-dark bottles; $m^{2}$ ↔ ha ↔ $\\text{km}^{2}$; $O_{2}$ to carbon (× 0.375) |
 | 3 | Thermodynamics drives a one-way energy flow | Efficiency = higher ÷ lower × 100; forward and backward multi-step transfers |
 | 4 | Webs, pyramids and cascades | Reading arrows; predicting removals; biomagnification factors |
 | 5 | Species interactions and resource partitioning | +/− notation; transfers = higher level − lower level |
@@ -47,12 +47,12 @@ export const apesEcosystemStructurePart7Data = {
       exercise: {
         questions: [
           {
-            question: 'An ecosystem has an NPP of 8,000 $kcal/m^{2}/yr$. Producer respiration is 5,000 $kcal/m^{2}/yr$. What is the GPP?',
+            question: 'An ecosystem has an NPP of 8,000 $\\text{kcal/m}^{2}/\\text{yr}$. Producer respiration is 5,000 $\\text{kcal/m}^{2}/\\text{yr}$. What is the GPP?',
             options: [
-              '3,000 $kcal/m^{2}/yr$',
-              '13,000 $kcal/m^{2}/yr$',
-              '1,600 $kcal/m^{2}/yr$',
-              '40,000 $kcal/m^{2}/yr$'
+              '3,000 $\\text{kcal/m}^{2}/\\text{yr}$',
+              '13,000 $\\text{kcal/m}^{2}/\\text{yr}$',
+              '1,600 $\\text{kcal/m}^{2}/\\text{yr}$',
+              '40,000 $\\text{kcal/m}^{2}/\\text{yr}$'
             ],
             correctAnswer: 1,
             explanation: 'Rearranging NPP = GPP − R gives GPP = NPP + R = 8,000 + 5,000 = 13,000. Subtracting the two values instead gives 3,000, which confuses GPP with NPP.'
@@ -88,11 +88,11 @@ export const apesEcosystemStructurePart7Data = {
       content: `
 ## One Ecosystem, Every Idea
 
-**Scenario:** A 50-hectare grassland preserve supports this food chain: grasses → prairie voles → snakes → red-tailed hawks. Grass GPP is 10,000 $kcal/m^{2}/yr$ and grass respiration is 6,000 $kcal/m^{2}/yr$.
+**Scenario:** A 50-hectare grassland preserve supports this food chain: grasses → prairie voles → snakes → red-tailed hawks. Grass GPP is 10,000 $\\text{kcal/m}^{2}/\\text{yr}$ and grass respiration is 6,000 $\\text{kcal/m}^{2}/\\text{yr}$.
 
 ### Worked Example: Following the Energy
 
-**Step 1. NPP.** $10{,}000 - 6{,}000 = 4{,}000$ $kcal/m^{2}/yr$
+**Step 1. NPP.** $10{,}000 - 6{,}000 = 4{,}000$ $\\text{kcal/m}^{2}/\\text{yr}$
 
 **Step 2. Area.** $50\\ \\text{ha} \\times 10{,}000\\ m^{2}/\\text{ha} = 500{,}000\\ m^{2}$
 
@@ -121,7 +121,7 @@ This is an upper limit, since hawks also share prey with other predators.
 
 Use the grassland scenario. Enter numbers only.
 
-1) Drought lowers grass GPP to 7,000 $kcal/m^{2}/yr$ while respiration stays at 6,000. What is the new NPP, in $kcal/m^{2}/yr$?
+1) Drought lowers grass GPP to 7,000 $\\text{kcal/m}^{2}/\\text{yr}$ while respiration stays at 6,000. What is the new NPP, in $\\text{kcal/m}^{2}/\\text{yr}$?
 
 2) What is the percent change in NPP from the original 4,000? (include the sign)
 
@@ -133,7 +133,7 @@ Use the grassland scenario. Enter numbers only.
         hint1: 'NPP = GPP − respiration.',
         hint2: 'Percent change = (new − old) ÷ old × 100.',
         hint3: 'Total NPP = 1,000 × 500,000. Then multiply by 0.1 three times and divide by 100,000.',
-        explanation: '1) 7,000 − 6,000 = 1,000. 2) (1,000 − 4,000) ÷ 4,000 × 100 = −75 percent. 3) 1,000 × 500,000 = 5.0 × 10^8 kcal; × 0.1³ = 5.0 × 10^5 kcal; ÷ 100,000 = 5 hawks.'
+        explanation: '1) 7,000 − 6,000 = 1,000. 2) (1,000 − 4,000) ÷ 4,000 × 100 = −75 percent. 3) 1,000 × 500,000 = $5.0 \\times 10^{8}$ kcal; × 0.1³ = $5.0 \\times 10^{5}$ kcal; ÷ 100,000 = 5 hawks.'
       }
     },
     {
@@ -190,7 +190,7 @@ Before the exam, make sure you can do each of these without notes:
 
 - Compute NPP, GPP or respiration from the other two
 - Find GPP, NPP and respiration from light-and-dark-bottle data
-- Convert between $m^{2}$, hectares and $km^{2}$ and multiply a rate by an area
+- Convert between $m^{2}$, hectares and $\\text{km}^{2}$ and multiply a rate by an area
 - Calculate a transfer efficiency from data and apply any efficiency over several levels, forward or backward
 - Explain the energy loss with the second law and cellular respiration
 - Read a food web, assign trophic levels and predict a two-step cascade

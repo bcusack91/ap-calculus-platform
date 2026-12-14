@@ -58,7 +58,7 @@ Engineers use **specific impulse** $I_{sp}$ to measure engine efficiency:
 
 $$I_{sp} = \\frac{v_e}{g_0}$$
 
-where $g_0 = 9.81$ $m/s^{2}$. Units: seconds.
+where $g_0 = 9.81$ $\\text{m/s}^{2}$. Units: seconds.
 
 | Engine Type | $I_{sp}$ (s) | $v_e$ (m/s) |
 |:---|:---|:---|

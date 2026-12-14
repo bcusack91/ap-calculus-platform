@@ -20,8 +20,28 @@ export const govMediaTechnologyPart1Data = {
 | 1st Amendment press freedoms (NYT v. Sullivan 1964 actual malice + Pentagon Papers 1971 + Branzburg v. Hayes 1972) |
 | Section 230 of CDA 1996 + platform immunity + ongoing reform debates |
 
-> 🔑 Key idea: MEDIA + TECHNOLOGY are CRITICAL FORCES in modern American politics — Harold LASSWELL 1948 identified 4 FUNCTIONS of mass communication (SURVEILLANCE of environment + CORRELATION of response + TRANSMISSION of culture + ENTERTAINMENT) with WRIGHT 1959 adding MOBILIZATION; TYPES include traditional PRINT (newspapers + magazines), BROADCAST (network TV + radio), CABLE (Fox News 1996 + MSNBC 1996 + CNN 1980), DIGITAL (websites + apps), SOCIAL MEDIA (Facebook 2004 + Twitter/X 2006 + YouTube 2005 + Instagram 2010 + TikTok 2016), and PODCASTS (Joe Rogan 2009 + Theo Von + Lex Fridman); media serves as 4TH ESTATE (Edmund Burke 1787 + Thomas Carlyle 1841 — press as crucial check on government) + WATCHDOG function (investigative journalism exposing corruption Watergate 1972-74 + Pentagon Papers 1971 + Spotlight Boston Globe 2002); MEDIA BIAS frameworks (GATEKEEPING — David Manning White 1950 — editors decide what becomes news; FRAMING — Robert Entman 1993 — how stories presented; AGENDA-SETTING — Maxwell McCombs + Donald Shaw 1972 Chapel Hill study — media tells people what to THINK ABOUT; PRIMING — Iyengar + Kinder 1987 News That Matters — media activates certain considerations); 1ST AMENDMENT press protections (NYT v. Sullivan 1964 actual malice for public officials + Pentagon Papers 1971 NYT v. US prior restraint extremely difficult + Branzburg v. Hayes 1972 no reporter privilege constitutionally + Hazelwood v. Kuhlmeier 1988 student press limited); SECTION 230 of COMMUNICATIONS DECENCY ACT 1996 — platform immunity for user content, a brief example of debates over regulating online platforms.
+> 🔑 Key idea: The media are a LINKAGE INSTITUTION: they connect citizens to government by informing, interpreting and mobilizing. Lasswell (1948) named three functions of mass communication (surveillance, correlation and transmission of culture), and later scholars added entertainment and mobilization. Americans now get news from print, broadcast, cable, digital sites, social media and podcasts. As the FOURTH ESTATE, the press acts as a WATCHDOG: investigative journalism (as in Watergate) exposes wrongdoing. Four ideas explain media influence: GATEKEEPING (White, 1950: editors decide what becomes news), AGENDA-SETTING (coverage shapes which issues people think about), FRAMING (how a story is presented shapes how it is understood) and PRIMING (coverage activates the considerations people use to judge leaders). The First Amendment protects the press: public officials must prove actual malice to win libel suits, and prior restraint faces a heavy presumption against it. Section 230 shows how new technology raises new regulation questions.
       `
+    },
+    {
+      id: 'govmedia1-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: media bias frameworks**`,
+      exercise: {
+        questions: [
+          {
+            question: "A newspaper editor decides which of the day's many stories will run and which will be dropped. Which concept from the overview describes this power?",
+            options: [
+                "Framing",
+                "Priming",
+                "Gatekeeping",
+                "Prior restraint"
+            ],
+            correctAnswer: 2,
+            explanation: "In the overview, GATEKEEPING (David Manning White 1950) means editors decide what becomes news. Framing concerns how a story is presented, priming activates the considerations people use to judge leaders, and prior restraint is government blocking publication in advance, not an editor's choice."
+          }
+        ]
+      }
     },
     {
       id: 'govmedia1-content',
@@ -29,7 +49,7 @@ export const govMediaTechnologyPart1Data = {
       content: `
 ## Functions of Mass Media
 
-Harold **LASSWELL** (1948) identified **3 functions**, with **WRIGHT** (1959) adding a 4th and 5th:
+Harold **LASSWELL** (1948) identified **3 functions**; **WRIGHT** (1959) added entertainment, and later scholars added mobilization:
 
 | Function | Description |
 |---|---|
@@ -46,10 +66,10 @@ Harold **LASSWELL** (1948) identified **3 functions**, with **WRIGHT** (1959) ad
 | **PRINT** | Newspapers (NYT + WaPo + WSJ + USA Today) + magazines (Time + Newsweek + Atlantic + New Yorker + National Review) — DECLINING by roughly half since 2010 (~21M weekday circulation 2022, Pew) |
 | **BROADCAST TV** | ABC + CBS + NBC + PBS — DECLINING evening news ~20M (down from ~50M 1970s) |
 | **CABLE TV** | Fox News (1996) + MSNBC (1996) + CNN (1980) — Fox ~2.4M primetime + MSNBC ~1.2M + CNN ~700K (2024) |
-| **TALK RADIO** | ~1,500 stations; Rush Limbaugh (d. 2021) + Sean Hannity + Mark Levin + Glenn Beck — overwhelmingly conservative |
+| **TALK RADIO** | ~1,500 stations; hosts such as Rush Limbaugh (1988-2021) and Sean Hannity; mostly conservative |
 | **DIGITAL NEWS** | Politico (2007) + Axios (2017) + The Hill + Bloomberg + Reuters + AP + Substack newsletters |
-| **SOCIAL MEDIA** | Facebook (2004; ~3B users) + Twitter/X (2006; Musk acquired Oct 2022 \\$44B) + YouTube (2005; ~2.5B users) + Instagram (2010) + TikTok (2016; ~1.5B users; ByteDance) |
-| **PODCASTS** | Joe Rogan Experience (2009; #1 podcast; Trump 3-hour Oct 2024 ~40M+ views) + Theo Von + Lex Fridman + Pod Save America + The Daily |
+| **SOCIAL MEDIA** | Facebook (2004) + Twitter, now X (2006; bought by Elon Musk in 2022) + YouTube (2005) + Instagram (2010) + TikTok (2016; owned by ByteDance); Facebook and YouTube each had well over 2 billion users worldwide as of 2024 |
+| **PODCASTS** | The Joe Rogan Experience (2009) + Pod Save America + The Daily; in 2024 both major presidential candidates courted podcast audiences |
 
 ## Media as 4th Estate + Watchdog
 
@@ -63,8 +83,27 @@ Term **4TH ESTATE** attributed to **Edmund Burke** (1787) referring to PRESS as 
 - **SPOTLIGHT** (2002) — Boston Globe Catholic Church abuse exposé + 2015 Oscar-winning film
 - **NSA REVELATIONS** (2013) — Edward Snowden + Glenn Greenwald + Laura Poitras + Barton Gellman + Pulitzer 2014
 - **PANAMA PAPERS** (2016) — ICIJ international investigation tax havens
-- **JANUARY 6 INVESTIGATION** (2021-2022) — extensive press coverage Trump White House communications + January 6 Committee hearings
-
+      `
+    },
+    {
+      id: 'govmedia1-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Reporting that digs out hidden government wrongdoing, as the Washington Post did with Watergate (EK 5.12.A.1): ___ journalism.",
+            answer: 'investigative',
+            acceptableAnswers: ['investigative', 'Investigative', 'investigative journalism', 'investigative reporting'],
+            hint: 'It is one way the media act as a watchdog on government.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govmedia1-content-2',
+      type: 'text' as const,
+      content: `
 ## Media Bias Frameworks
 
 | Framework | Theorist + Key Insight |
@@ -86,12 +125,6 @@ Term **4TH ESTATE** attributed to **Edmund Burke** (1787) referring to PRESS as 
 | **BRANZBURG v. HAYES** | 1972 | NO constitutional reporter privilege to refuse grand jury testimony; states can create privilege by statute (most have) |
 | **HAZELWOOD v. KUHLMEIER** | 1988 | School-sponsored student press has limited 1st Amendment protection; school can censor school-sponsored speech for legitimate pedagogical purposes |
 | **CITIZENS UNITED v. FEC** | 2010 | Corporate (including media corporation) 1st Amendment speech rights for independent political expenditures |
-
-## Regulating Online Platforms: Section 230 (brief example)
-
-**Section 230** of the Communications Decency Act (1996) generally shields online platforms from liability for content their users post and lets them moderate content without losing that protection. Debates over changing it illustrate a CED theme: emerging technologies raise new questions about media regulation, credibility and free expression (EK 5.13.A.3). Know the idea, not the bill or case names.
-
-> 🔑 Key takeaway: MEDIA + TECHNOLOGY are CRITICAL FORCES in modern American politics — LASSWELL 1948 identified 4 FUNCTIONS (SURVEILLANCE + CORRELATION + TRANSMISSION + ENTERTAINMENT) with WRIGHT 1959 adding MOBILIZATION; TYPES include traditional PRINT (newspaper circulation down roughly half since 2010), BROADCAST (network news ~20M down from ~50M 1970s), CABLE (Fox 1996 + MSNBC 1996 + CNN 1980; Fox ~2.4M primetime 2024), TALK RADIO (~1,500 stations overwhelmingly conservative), DIGITAL NEWS (Politico + Axios + Substack), SOCIAL MEDIA (Facebook 2004 ~3B + X 2006 + YouTube 2005 ~2.5B + Instagram 2010 + TikTok 2016 ~1.5B; Musk acquired Twitter/X Oct 2022 \\$44B), PODCASTS (Joe Rogan #1; Trump 3-hour Oct 2024 ~40M+ views); media as 4TH ESTATE (Burke 1787 + Carlyle 1841) + WATCHDOG (Watergate 1972-74 + Pentagon Papers 1971 + Spotlight 2002 + NSA 2013 + Panama Papers 2016 + January 6 investigation 2021-22); MEDIA BIAS frameworks (GATEKEEPING White 1950 + AGENDA-SETTING McCombs + Shaw 1972 Chapel Hill + FRAMING Entman 1993 + PRIMING Iyengar + Kinder 1987 News That Matters + HORSE RACE Patterson 1993 + HOSTILE MEDIA Vallone + Ross + Lepper 1985); 1ST AMENDMENT press protections (Near 1931 prior restraint + NYT v. Sullivan 1964 actual malice + Pentagon Papers 1971 + Branzburg v. Hayes 1972 no reporter privilege + Hazelwood 1988 student press); SECTION 230 of CDA 1996 — a brief example of debates over regulating online platforms.
       `
     },
     {
@@ -115,17 +148,11 @@ Term **4TH ESTATE** attributed to **Edmund Burke** (1787) referring to PRESS as 
       }
     },
     {
-      id: 'govmedia1-input',
+      id: 'govmedia1-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
-          {
-            prompt: "Reporting that digs out hidden government wrongdoing, as the Washington Post did with Watergate (EK 5.12.A.1): ___ journalism.",
-            answer: 'investigative',
-            acceptableAnswers: ['investigative', 'Investigative', 'investigative journalism', 'investigative reporting'],
-            hint: 'It is one way the media act as a watchdog on government.'
-          },
           {
             prompt: "Written defamation, which the First Amendment does not protect (EK 3.3.A.2.iii).",
             answer: 'libel',
@@ -149,21 +176,21 @@ Term **4TH ESTATE** attributed to **Edmund Burke** (1787) referring to PRESS as 
         dropdowns: [
           {
             label: "GATEKEEPING (David Manning White 1950) — _______:",
-            options: ['Editors decide what becomes news; case study Mr. Gates wire editor accepting/rejecting stories; foundational study of editorial selection process', 'Media tells people WHAT to THINK ABOUT (issue salience), not necessarily WHAT to think; Chapel Hill 1968 study of undecided voters; foundational for modern media effects research', 'How stories presented; framing means selecting some parts of a story and giving them more prominence; affects how audiences interpret events', 'Media coverage activates certain considerations when evaluating leaders/issues; News That Matters 1987; connects agenda-setting to opinion formation', 'Campaign coverage focuses on polls + strategy not policy; Out of Order 1993; ~70% of campaign coverage focuses on horse race rather than substantive issues', 'Partisans on both sides perceive same coverage as biased against their side; 1985 Beirut massacre study; Israelis + Palestinians both saw NBC coverage as biased']
+            options: ['Editors decide which stories become news and which are dropped', 'Coverage shapes which issues people think about, not what they think', 'The way a story is presented shapes how audiences interpret it', 'Coverage activates the considerations people use to judge leaders', 'Coverage focuses on polls and strategy rather than on policy', 'Partisans on both sides see the same coverage as biased against them']
           },
           {
             label: "AGENDA-SETTING (McCombs + Shaw 1972) — _______:",
-            options: ['Editors decide what becomes news; case study Mr. Gates wire editor accepting/rejecting stories; foundational study of editorial selection process', 'Media tells people WHAT to THINK ABOUT (issue salience), not necessarily WHAT to think; Chapel Hill 1968 study of undecided voters; foundational for modern media effects research', 'How stories presented; framing means selecting some parts of a story and giving them more prominence; affects how audiences interpret events', 'Media coverage activates certain considerations when evaluating leaders/issues; News That Matters 1987; connects agenda-setting to opinion formation', 'Campaign coverage focuses on polls + strategy not policy; Out of Order 1993; ~70% of campaign coverage focuses on horse race rather than substantive issues', 'Partisans on both sides perceive same coverage as biased against their side; 1985 Beirut massacre study; Israelis + Palestinians both saw NBC coverage as biased']
+            options: ['Editors decide which stories become news and which are dropped', 'Coverage shapes which issues people think about, not what they think', 'The way a story is presented shapes how audiences interpret it', 'Coverage activates the considerations people use to judge leaders', 'Coverage focuses on polls and strategy rather than on policy', 'Partisans on both sides see the same coverage as biased against them']
           },
           {
             label: "FRAMING (Entman 1993) — _______:",
-            options: ['Editors decide what becomes news; case study Mr. Gates wire editor accepting/rejecting stories; foundational study of editorial selection process', 'Media tells people WHAT to THINK ABOUT (issue salience), not necessarily WHAT to think; Chapel Hill 1968 study of undecided voters; foundational for modern media effects research', 'How stories presented; framing means selecting some parts of a story and giving them more prominence; affects how audiences interpret events', 'Media coverage activates certain considerations when evaluating leaders/issues; News That Matters 1987; connects agenda-setting to opinion formation', 'Campaign coverage focuses on polls + strategy not policy; Out of Order 1993; ~70% of campaign coverage focuses on horse race rather than substantive issues', 'Partisans on both sides perceive same coverage as biased against their side; 1985 Beirut massacre study; Israelis + Palestinians both saw NBC coverage as biased']
+            options: ['Editors decide which stories become news and which are dropped', 'Coverage shapes which issues people think about, not what they think', 'The way a story is presented shapes how audiences interpret it', 'Coverage activates the considerations people use to judge leaders', 'Coverage focuses on polls and strategy rather than on policy', 'Partisans on both sides see the same coverage as biased against them']
           }
         ],
-        correctAnswers: ['Editors decide what becomes news; case study Mr. Gates wire editor accepting/rejecting stories; foundational study of editorial selection process', 'Media tells people WHAT to THINK ABOUT (issue salience), not necessarily WHAT to think; Chapel Hill 1968 study of undecided voters; foundational for modern media effects research', 'How stories presented; framing means selecting some parts of a story and giving them more prominence; affects how audiences interpret events'],
-        hint1: 'GATEKEEPING (David Manning White 1950) — landmark study of EDITORIAL SELECTION PROCESS; case study of "Mr. Gates" wire editor at small Midwestern newspaper accepting or rejecting wire service stories; found editors play CRUCIAL ROLE in determining what becomes news through selection process; FOUNDATIONAL study of media as gatekeepers controlling information flow to public; mechanism — limited time + space + resources force selection; editors apply professional norms + personal preferences + perceived audience interests; modern applications — Facebook News Feed algorithm + YouTube recommendation + Twitter/X For You feed + Google News + cable news lineup decisions; SOCIAL MEDIA TRANSFORMED gatekeeping (algorithms + crowdsourced + influencer amplification replaced traditional editors).',
-        hint2: 'AGENDA-SETTING (Maxwell McCombs + Donald Shaw 1972 Chapel Hill study) — landmark research; HELD media tells people WHAT to THINK ABOUT (issue salience), NOT necessarily WHAT to think; methodology — surveyed undecided voters in 1968 presidential campaign + content-analyzed news coverage + found strong correlation between issues media emphasized + issues voters considered important; 100+ subsequent studies confirmed; FOUNDATION for modern media effects research; distinguishes from older hypodermic needle/direct effects theories; modern applications — climate change + immigration + crime + economic news + scandals; social media amplifies via trending + algorithms + viral content; cable news creates parallel partisan agendas.',
-        hint3: 'FRAMING (Robert Entman 1993) — landmark theoretical contribution; defined framing as SELECTING some parts of a story and making them more SALIENT, so that the audience is led toward one view of what the problem is, what caused it, who is to blame and what should be done; affects how AUDIENCES INTERPRET events; differs from agenda-setting (which is about salience of issues) — framing is about HOW issues are PRESENTED; example — same protest framed as "rioters" vs "demonstrators"; same policy framed as "tax cut" vs "tax giveaway to rich"; same migration framed as "border crisis" vs "humanitarian crisis"; HUGE political implications.'
+        correctAnswers: ['Editors decide which stories become news and which are dropped', 'Coverage shapes which issues people think about, not what they think', 'The way a story is presented shapes how audiences interpret it'],
+        hint1: 'Gatekeeping: in White\'s 1950 \'Mr. Gates\' study, a wire editor chose which stories ran and which were dropped. Today editors share that gatekeeping role with platform algorithms.',
+        hint2: 'Agenda-setting: McCombs and Shaw compared the issues the media emphasized in the 1968 campaign with the issues voters called important and found a close match. The media tell people what to think about, not what to think.',
+        hint3: 'Framing: Entman (1993) described framing as selecting and highlighting some parts of a story so the audience sees the problem, its cause and its solution a certain way, as in \'protesters\' versus \'rioters\'.'
       }
     },
     {
@@ -185,6 +212,17 @@ Term **4TH ESTATE** attributed to **Edmund Burke** (1787) referring to PRESS as 
           }
         ]
       }
+    },
+    {
+      id: 'govmedia1-content-3',
+      type: 'text' as const,
+      content: `
+## Regulating Online Platforms: Section 230 (brief example)
+
+**Section 230** of the Communications Decency Act (1996) generally shields online platforms from liability for content their users post and lets them moderate content without losing that protection. Debates over changing it illustrate a CED theme: emerging technologies raise new questions about media regulation, credibility and free expression (EK 5.13.A.3). Know the idea, not the bill or case names.
+
+> 🔑 Key takeaway: The media shape politics less by telling people what to think than by deciding what they see and how it is presented. Gatekeeping, agenda-setting, framing and priming are the tools to name on the exam, and horse-race coverage shows how reporting on polls can crowd out policy. The audience has shifted from print and network news toward cable, social media and podcasts, which gives citizens more choice but fewer shared sources. The press's watchdog role depends on strong First Amendment protection: NYT v. Sullivan (1964) set the actual-malice standard for libel of public officials, and NYT v. United States (1971), a required case, made prior restraint very hard to justify. Section 230 is a brief example of the debate over regulating online platforms.
+      `
     }
   ]
 }

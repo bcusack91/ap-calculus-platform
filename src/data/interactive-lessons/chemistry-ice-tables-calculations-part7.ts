@@ -195,7 +195,7 @@ $$\\boxed{\\frac{x}{[\\text{initial}]} \\times 100\\% < 5\\% \\quad \\text{(vali
       id: 'ic7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

@@ -18,7 +18,7 @@ export const asvabMcSimpleMachinesPart3Data = {
 
 ### The one rule you need: count the supporting ropes
 
-$$\\text{MA} = \\text{number of rope segments that hold up the moving block}$$
+MA = number of rope segments that hold up the moving block
 
 Count every segment of rope **attached to or wrapped around the moving (lower) block**. Do **not** count the free end if it comes down from a **fixed** pulley; that segment just changes direction. **Do** count the free end if it leaves the **moving** block and you pull **up** on it.
 

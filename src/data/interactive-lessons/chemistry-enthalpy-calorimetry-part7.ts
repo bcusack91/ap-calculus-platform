@@ -193,7 +193,7 @@ This comprehensive review connects every concept from Parts 1–6 with AP-style 
       id: 'eh7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Thermochemistry Mastery** ✅
+**Part Check: Thermochemistry Mastery** ✅
       `,
       exercise: {
         questions: [

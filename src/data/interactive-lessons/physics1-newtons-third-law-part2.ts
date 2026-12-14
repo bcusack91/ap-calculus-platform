@@ -1,3 +1,5 @@
+import { stackedPairsFig } from './physics1-figures'
+
 export const physics1NewtonsThirdLawPart2Data = {
   topicSlug: 'newtons-third-law',
   sections: [
@@ -63,8 +65,8 @@ Earth barely accelerates because $a_{\\text{Earth}} = mg/M_{\\text{Earth}} \\app
 ### Why We Don\'t Notice Earth\'s Acceleration
 
 For a 1 kg ball:
-- Ball: $a = 9.8$ $m/s^{2}$ (very noticeable!)
-- Earth: $a = 9.8/(6 \\times 10^{24}) \\approx 1.6 \\times 10^{-24}$ $m/s^{2}$ (completely undetectable)
+- Ball: $a = 9.8$ $\\text{m/s}^{2}$ (very noticeable!)
+- Earth: $a = 9.8/(6 \\times 10^{24}) \\approx 1.6 \\times 10^{-24}$ $\\text{m/s}^{2}$ (completely undetectable)
 
 ### Important Distinction
 
@@ -79,6 +81,7 @@ These are **two separate pairs** — the normal force is NOT the pair of the wei
     {
       id: 'nt2-multiple-objects',
       type: 'text' as const,
+      figure: stackedPairsFig,
       content: `
 ## Force Pairs with Multiple Objects
 
@@ -155,7 +158,7 @@ $$N_{\\text{table}} = W_B + N_{AB} = 49 + 19.6 = 68.6 \\text{ N}$$
       content: `
 **Force Pair Calculations** 🧮
 
-Block A (3 kg) sits on top of Block B (7 kg), which sits on a table. Use $g = 9.8$ $m/s^{2}$.
+Block A (3 kg) sits on top of Block B (7 kg), which sits on a table. Use $g = 9.8$ $\\text{m/s}^{2}$.
 
 1) What is the magnitude of the force that Block A exerts on Block B (in N)?
 
@@ -207,7 +210,7 @@ Block A (3 kg) sits on top of Block B (7 kg), which sits on a table. Use $g = 9.
       id: 'nt2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Identifying Force Pairs** ✅
+**Part Check: Identifying Force Pairs** ✅
       `,
       exercise: {
         questions: [

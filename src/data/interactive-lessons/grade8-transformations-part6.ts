@@ -37,7 +37,7 @@ $(1,1)→(-1,1)$, $(3,1)→(-3,1)$, $(2,4)→(-2,4)$ ✅
       exercise: {
         questions: [
           {
-                    "question": "$(x,y)→(x+3,y−1)$ describes a:",
+                    "question": "$(x,y)→(x+3,y-1)$ describes a:",
                     "options": [
                               "Translation",
                               "Reflection",
@@ -111,7 +111,7 @@ Reflect over y-axis: triangle at (1,1), (3,1), (2,4).
       exercise: {
         questions: [
           {
-                    "question": "$(x,y)→(−x,y)$ describes a:",
+                    "question": "$(x,y)→(-x,y)$ describes a:",
                     "options": [
                               "Reflection over y-axis",
                               "Reflection over x-axis",

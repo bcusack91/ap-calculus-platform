@@ -177,7 +177,7 @@ Using the approximation $0.50 - x \\approx 0.50$:
       id: 'ic6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — ICE Table Workshop** ✅
+**Part Check: ICE Table Workshop** ✅
       `,
       exercise: {
         questions: [

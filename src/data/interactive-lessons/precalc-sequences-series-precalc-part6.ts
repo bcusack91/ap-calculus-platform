@@ -176,7 +176,7 @@ $(x - 2)^3 = x^3 - 6x^2 + 12x - 8$
       id: 'p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

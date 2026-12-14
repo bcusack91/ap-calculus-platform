@@ -201,7 +201,7 @@ export const chemBufferSolutionsHendersonHasselbalchPart7Data = {
       id: 'bf7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Buffers & Henderson-Hasselbalch** ✅
+**Part Check: Buffers & Henderson-Hasselbalch** ✅
       `,
       exercise: {
         questions: [

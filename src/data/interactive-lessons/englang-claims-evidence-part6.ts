@@ -48,6 +48,28 @@ The synthesis rubric adds a source requirement. At score 1, the response draws o
 `
     },
     {
+      id: 'englangc6-rubric-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A synthesis essay gives specific evidence and consistent commentary throughout but draws on only two of the provided sources. Based on the rubric summary, its Row B score can be no higher than`,
+            options: [
+              `3, since consistent commentary cannot fully make up for a missing source`,
+              `1, since scores above 1 require evidence from at least three sources`,
+              `4, since the quality of the commentary matters more than the source count`,
+              `2, since specific evidence from two sources meets the middle requirement`
+            ],
+            correctAnswer: 1,
+            explanation: `The synthesis rubric says that from score 2 upward a response must draw evidence from at least three sources, so two sources cap Row B at 1 however strong the commentary is. The idea that commentary outweighs source count ignores this added synthesis requirement.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangc6-argument',
       type: 'text' as const,
       content: `
@@ -67,7 +89,34 @@ The synthesis rubric adds a source requirement. At score 1, the response draws o
 | Commentary | "This shows that Twain's claim is valid" asserts the link without explaining it |
 | Line of reasoning | Three unconnected examples; none builds on the one before |
 | Fit with thesis | The thesis is about *belonging*, but the paragraph never explains why the examples show dependence on belonging |
-
+`
+    },
+    {
+      id: 'englangc6-argument-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which replacement for the last sentence of Student Model 1 would best address the commentary weakness the table identifies?`,
+            options: [
+              `This proves beyond any doubt that Twain is right and that people never think for themselves at all.`,
+              `Other examples, such as music tastes and slang, also show that Twain's claim about opinions is valid.`,
+              `No one was paid to buy those sneakers; students bought them to fit in, which is dependence on belonging.`,
+              `Twain wrote his essay in 1901, long before sneakers or social media were part of students' lives.`
+            ],
+            correctAnswer: 2,
+            explanation: `The table faults the paragraph for asserting the link ("This shows that Twain's claim is valid") and for never connecting its examples to belonging, the thesis's key term; this replacement explains how the sneaker example shows dependence on belonging. Adding more examples only repeats the problem of general evidence without commentary.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangc6-argument-2',
+      type: 'text' as const,
+      content: `
 ### Student Model 2: Row B, 4 level
 
 > **(1)** Twain is right that opinions follow dependence, but the dependence that matters most is social rather than financial. **(2)** Jerry's "corn pone" is a livelihood: a man echoes his employer because disagreement could cost him his bread. **(3)** Yet in Solomon Asch's experiments in the 1950s, college students asked which of three lines matched a fourth went along with a group's obviously wrong answer on about a third of the trials, though no one's income depended on the answer. **(4)** The students risked only a few minutes of awkwardness among strangers, and that was enough. **(5)** If so small a social cost can bend a judgment about the length of a line, the larger cost of losing friends must bend opinions on politics, where the right answer is not printed on a card. **(6)** Twain's claim holds, then, with more force than he gave it: the corn pone people protect today is approval itself.
@@ -144,7 +193,12 @@ The two paragraphs agree with Twain. What separates them is not the position but
 | **B** | Chart showing that total library visits fell over a decade while attendance at library programs rose |
 | **C** | Article by a sociologist arguing that libraries are among the few indoor public places where people can stay without buying anything |
 | **D** | Opinion piece by a city council member arguing that money for print books should move to e-books |
-
+`
+    },
+    {
+      id: 'englangc6-synthesis-2',
+      type: 'text' as const,
+      content: `
 ### Student Model: Row B, 4 level
 
 > **(1)** A public library's most valuable collection is now its space rather than its shelves. **(2)** Although overall visits have declined, attendance at programs such as job workshops and children's story hours has risen (Source B), which suggests that people come less to borrow and more to gather and learn. **(3)** That shift matters because, as a sociologist observes, the library is one of the few indoor places where anyone can stay without buying anything (Source C). **(4)** For a job seeker with no home internet, like the patrons in Source A, a free seat and a computer can decide whether an application gets sent at all. **(5)** A city council member argues that money spent on print would reach more residents if it went to e-books (Source D), and for reading alone that may be true; yet an e-book cannot provide a warm room, a workshop or a librarian's help, so moving money from space to downloads would cut the very service the attendance figures show is growing. **(6)** Libraries should therefore be funded as community centers first and book collections second.

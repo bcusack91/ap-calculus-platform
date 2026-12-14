@@ -216,7 +216,7 @@ Solve $\\cos 2\\theta = \\sin\\theta$ on $[0, 2\\pi)$ step by step.
       id: 'p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

@@ -44,7 +44,12 @@ The text keeps Adams's original spelling.
 > That your Sex are Naturally Tyrannical is a Truth so thoroughly established as to admit of no dispute, but such of you as wish to be happy willingly give up the harsh title of Master for the more tender and endearing one of Friend.
 >
 > — Abigail Adams to John Adams, March 31, 1776
-
+`
+    },
+    {
+      id: 'englangc5-adams-2',
+      type: 'text' as const,
+      content: `
 ### Sorting the Statements
 
 | Statement | What kind of claim it is | How seriously to take it |

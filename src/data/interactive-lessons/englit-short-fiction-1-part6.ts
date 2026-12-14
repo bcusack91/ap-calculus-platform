@@ -45,6 +45,28 @@ A sensible pace is about 40 minutes per essay. Each prompt ends with the same in
 `
     },
     {
+      id: 'englitsh6-exam-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student's Q2 essay summarizes the passage's events accurately in polished prose but never states an interpretation. Based on the instructions that end every prompt, the essay most clearly fails to`,
+            options: [
+              `use appropriate grammar and punctuation throughout the whole essay`,
+              `analyze a work of fiction that the student has chosen and studied`,
+              `discuss a poem printed on the exam rather than a passage of prose`,
+              `respond with a thesis that presents a defensible interpretation`
+            ],
+            correctAnswer: 3,
+            explanation: `Every prompt asks for a thesis presenting a defensible interpretation, and accurate summary does not provide one. The essay is described as polished, so grammar is not the problem, and analyzing a work the student chooses is the task of Q3, not Q2.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh6-rubric',
       type: 'text' as const,
       content: `
@@ -126,6 +148,28 @@ A useful ratio: for every line of quotation, write at least two lines of comment
 `
     },
     {
+      id: 'englitsh6-paragraph-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The sample thesis's phrase "not as heartless relief but as" strengthens it chiefly by`,
+            options: [
+              `setting aside a simpler reading to name the complexity the prompt asks for`,
+              `listing the techniques that each body paragraph will go on to define`,
+              `conceding that readers may find Mrs. Mallard's response hard to excuse`,
+              `summarizing the events that follow the news of her husband's death`
+            ],
+            correctAnswer: 0,
+            explanation: `The prompt asks about Mrs. Mallard's complex response, and the thesis rejects the flat reading (heartless relief) to claim a frightening, exhilarating recognition. The thesis names two techniques, but the "not as... but as" phrase does interpretive work, not listing.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh6-models',
       type: 'text' as const,
       content: `
@@ -142,7 +186,12 @@ A useful ratio: for every line of quotation, write at least two lines of comment
 > Chopin uses imagery to show that Mrs. Mallard feels free. For example, she sees "the tops of trees that were all aquiver with the new spring life." This imagery shows that she is happy. She also hears "countless sparrows were twittering in the eaves." This is also imagery that shows freedom.
 
 **Diagnosis:** specific evidence, but each quotation is followed by a label, not an explanation. Why does spring suggest freedom? What do "aquiver" and "new" contribute? There is no line of reasoning beyond repetition. This is Row B 2 territory.
-
+`
+    },
+    {
+      id: 'englitsh6-models-2',
+      type: 'text' as const,
+      content: `
 ### Paragraph 3: Claim, Evidence and Commentary
 
 > **[Claim]** Chopin first lets the setting announce a freedom that Mrs. Mallard is not yet ready to name. **[Evidence]** Seated "facing the open window," she sees trees "all aquiver with the new spring life" and smells "the delicious breath of rain." **[Commentary]** These images of renewal arrive moments after news of a death, and "delicious" is a startling word in a house of mourning: it gives the outside world a pleasure that the family's careful grief shuts out. **[Evidence]** The feeling then reaches her through the scene itself, "creeping out of the sky, reaching toward her through the sounds, the scents, the color that filled the air." **[Commentary]** Because the feeling comes from the world outside rather than from her own calculation, Chopin presents the joy as larger than Mrs. Mallard's will; she is "striving to beat it back" before she yields. **[Link]** The setting therefore makes a dangerous emotion sympathetic: by the time she whispers "free," the reader has already felt the spring air pressing through the window.

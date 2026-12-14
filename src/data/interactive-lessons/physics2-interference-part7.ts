@@ -203,7 +203,7 @@ A student performs a double-slit experiment with $\\lambda = 632.8$ nm (He-Ne la
       id: 'id7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

@@ -18,7 +18,7 @@ export const govCongressPart7Data = {
 | Sprint terms |
 | AP free-response strategy |
 
-> 🔑 Key idea: Congress is the foundational institution for the AP Gov foundational unit. Mastery of bicameral structure + Article I powers + lawmaking process + foundational documents (Federalist 10, 51) + required cases (McCulloch, Lopez, Baker v. Carr, Shaw v. Reno) is essential.
+> 🔑 Key idea: Congress is the first branch described in the Constitution. This review connects its bicameral structure, its Article I powers, the lawmaking process, and the required documents and cases that explain it: Federalist No. 10 and No. 51, Brutus No. 1, and *McCulloch*, *Lopez*, *Baker v. Carr* and *Shaw v. Reno*.
       `
     },
     {
@@ -65,7 +65,32 @@ export const govCongressPart7Data = {
 | 2021 | American Rescue Plan Act | Party-line; \\$1.9T COVID relief |
 | 2022 | Inflation Reduction Act | Party-line; climate + healthcare + minimum corporate tax |
 | 2023 | Speaker Kevin McCarthy ousted | First Speaker removed by motion to vacate; 22-day vacancy |
-
+      `
+    },
+    {
+      id: 'govcong7-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — Comprehensive Synthesis**`,
+      exercise: {
+        questions: [
+          {
+            question: "AP comprehensive prompt: 'Develop an argument that explains whether the framers' original design for Congress remains effective in the modern era.' What is the strongest argument that the design REMAINS EFFECTIVE?",
+            options: [
+              "Bicameralism, flexible Article I powers, and checks between the branches still force compromise while letting Congress adapt to new problems",
+              "The framers' design remains effective because Congress now passes most major laws by unanimous consent, as the founders intended",
+              "Political parties, which the framers built into Article I, still guarantee that each branch checks the others, along with frequent elections and state legislatures",
+              "The design remains effective because senators are still chosen by state legislatures, as the 1787 compromise intended"
+            ],
+            correctAnswer: 0,
+            explanation: 'Framers\' design REMAINS EFFECTIVE: (1) BICAMERALISM requires accommodation across population + state-based → broad geographic + demographic support; (2) ARTICLE I POWERS (esp. McCulloch interpretation of Necessary + Proper) flexible enough for modern federal action across regulatory/fiscal/social/civil-rights without amendment; (3) CHECKS — Congress retains oversight (impeachment, confirmations, appropriations, hearings) — Watergate, Iran-Contra, Trump impeachments, Jan 6; (4) FEDERALISM check (Lopez 1995, NFIB 2012); (5) ADAPTABILITY — each chamber sets its own rules (Art I § 5 cl 2). System continues producing major legislation (ACA 2010, Trump 2017, IRA 2022) + crisis response (CARES 2020). Anti-tyranny design (slow process + multiple veto points) functioning as intended.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcong7-content-2',
+      type: 'text' as const,
+      content: `
 ## Required AP Gov SCOTUS Cases on Congress
 
 | Case | Year | Holding | Significance |
@@ -86,61 +111,6 @@ If the exam uses one of these, it supplies the facts and holding.
 | *Wesberry v. Sanders* | 1964 | Congressional districts equal population |
 | *NFIB v. Sebelius* | 2012 | ACA mandate exceeded Commerce Clause but valid as tax |
 | *Rucho v. Common Cause* | 2019 | Partisan gerrymandering non-justiciable federal |
-
-## Sprint Terms
-
-| Term | Definition |
-|---|---|
-| **Bicameralism** | Two-chamber legislature (House + Senate) |
-| **Connecticut Compromise** | Great Compromise reconciling Virginia + New Jersey Plans |
-| **Necessary and Proper Clause** | Art I § 8 cl. 18 — basis of implied powers |
-| **Enumerated powers** | Specifically listed in Article I § 8 |
-| **Implied powers** | Derived from Necessary and Proper Clause |
-| **Power of the purse** | Congress's appropriations authority (Art I § 8 + § 9 cl. 7) |
-| **Origination Clause** | Revenue bills must originate in House (Art I § 7) |
-| **Standing committee** | Permanent committee with subject-area jurisdiction |
-| **Conference committee** | Temporary committee reconciling House + Senate versions |
-| **Filibuster** | Senator's right to unlimited debate; threats often used |
-| **Cloture** | Procedure ending debate; 60 votes since 1975 (Rule 22) |
-| **Discharge petition** | House petition signed by a majority (218) to force a bill out of committee (EK 2.2.A.3.i) |
-| **Hold** | Senator's objection that keeps a bill off the floor (EK 2.2.A.3.ii) |
-| **Pork-barrel legislation** | Funding for a local project in a larger appropriations bill (EK 2.2.A.5) |
-| **Logrolling** | Trading votes or favors among legislators (EK 2.2.A.5) |
-| **Mandatory vs discretionary spending** | Entitlements required by law vs spending approved each year (EK 2.2.A.4) |
-| **Divided government** | One party holds the presidency, the other at least one chamber (EK 2.3.A.3) |
-| **Gridlock** | No action possible for lack of consensus (EK 2.3.A.1) |
-| **Continuing resolution** | Stopgap funding measure when annual appropriations stall |
-| **Omnibus bill** | Single bill combining many appropriations / authorizations |
-| **Reapportionment** | Redistribution of 435 House seats among states post-Census |
-| **Redistricting** | Drawing of district lines after reapportionment |
-| **Gerrymandering** | Drawing district lines for political advantage |
-| **Cracking** | Splitting opposing voters across districts |
-| **Packing** | Concentrating opposing voters in few districts |
-| **Majority-minority district** | District drawn so racial minority is voting majority |
-| **Trustee, delegate, politico** | Models of representation |
-| **Incumbency advantage** | Sitting members' electoral advantages |
-| **Speaker of the House** | Presiding officer; elected by House majority |
-| **Senate Majority Leader** | Senate floor leader of majority party |
-| **17th Amendment** | Direct popular election of senators (1913) |
-| **War Powers Resolution** | 1973 statute requiring presidential notification + withdrawal absent congressional authorization |
-| **Impeachment** | House majority charges + Senate 2/3 conviction |
-| **Federalist 10** | Madison on faction; large republic check |
-| **Federalist 51** | Madison on separation of powers + checks and balances |
-| **Federalist 70** | Hamilton on energetic unitary executive |
-| **Brutus 1** | Anti-Federalist warning against expansive federal authority |
-
-## AP Free-Response Strategy
-
-> ⚡ Sample concept-application prompt:
-> *"In October 2013 the Republican-controlled House refused to pass any spending bill that funded the Affordable Care Act, while the Democratic-controlled Senate and President Obama refused to defund it. Without appropriations, the federal government shut down for 16 days. (A) Describe the congressional power at the center of the dispute. (B) Explain how divided government contributed to the shutdown. (C) Explain how a member of Congress acting as a delegate would decide how to vote on a bill ending the shutdown."*
-
-| Part | Approach |
-|---|---|
-| **(A) Describe the power** | The POWER OF THE PURSE — Congress must pass a federal budget and appropriate the money agencies spend (EK 2.1.A.4.i, 2.2.A.4); without appropriations, discretionary government operations stop |
-| **(B) Explain divided government** | With one party controlling the House and the other controlling the Senate and presidency, DIVIDED GOVERNMENT intensified partisanship (EK 2.3.A.3); polarization and partisan voting left no majority for a compromise, producing GRIDLOCK (EK 2.3.A.1) until public pressure forced a deal |
-| **(C) Explain the delegate model** | A DELEGATE votes according to the interests and preferences of the constituents who elected them (EK 2.3.A.4) — for example, a member from a district full of furloughed federal workers would vote to reopen the government, while one whose voters strongly opposed the ACA might hold out |
-
-> 🔑 Key takeaway: Mastery of the AP Gov Congress content (bicameralism + Article I powers + lawmaking process + filibuster/cloture/holds/discharge petitions + budget + redistricting + foundational documents Federalist 10/51/70 + Brutus 1 + required cases McCulloch, Lopez, Baker v. Carr, Shaw v. Reno) anchors strong unit-1 + unit-2 performance.
       `
     },
     {
@@ -202,6 +172,53 @@ If the exam uses one of these, it supplies the facts and holding.
       }
     },
     {
+      id: 'govcong7-content-3',
+      type: 'text' as const,
+      content: `
+## Sprint Terms
+
+| Term | Definition |
+|---|---|
+| **Bicameralism** | Two-chamber legislature (House + Senate) |
+| **Connecticut Compromise** | Great Compromise reconciling Virginia + New Jersey Plans |
+| **Necessary and Proper Clause** | Art I § 8 cl. 18 — basis of implied powers |
+| **Enumerated powers** | Specifically listed in Article I § 8 |
+| **Implied powers** | Derived from Necessary and Proper Clause |
+| **Power of the purse** | Congress's appropriations authority (Art I § 8 + § 9 cl. 7) |
+| **Origination Clause** | Revenue bills must originate in House (Art I § 7) |
+| **Standing committee** | Permanent committee with subject-area jurisdiction |
+| **Conference committee** | Temporary committee reconciling House + Senate versions |
+| **Filibuster** | Senator's right to unlimited debate; threats often used |
+| **Cloture** | Procedure ending debate; 60 votes since 1975 (Rule 22) |
+| **Discharge petition** | House petition signed by a majority (218) to force a bill out of committee (EK 2.2.A.3.i) |
+| **Hold** | Senator's objection that keeps a bill off the floor (EK 2.2.A.3.ii) |
+| **Pork-barrel legislation** | Funding for a local project in a larger appropriations bill (EK 2.2.A.5) |
+| **Logrolling** | Trading votes or favors among legislators (EK 2.2.A.5) |
+| **Mandatory vs discretionary spending** | Entitlements required by law vs spending approved each year (EK 2.2.A.4) |
+| **Divided government** | One party holds the presidency, the other at least one chamber (EK 2.3.A.3) |
+| **Gridlock** | No action possible for lack of consensus (EK 2.3.A.1) |
+| **Continuing resolution** | Stopgap funding measure when annual appropriations stall |
+| **Omnibus bill** | Single bill combining many appropriations / authorizations |
+| **Reapportionment** | Redistribution of 435 House seats among states post-Census |
+| **Redistricting** | Drawing of district lines after reapportionment |
+| **Gerrymandering** | Drawing district lines for political advantage |
+| **Cracking** | Splitting opposing voters across districts |
+| **Packing** | Concentrating opposing voters in few districts |
+| **Majority-minority district** | District drawn so racial minority is voting majority |
+| **Trustee, delegate, politico** | Models of representation |
+| **Incumbency advantage** | Sitting members' electoral advantages |
+| **Speaker of the House** | Presiding officer; elected by House majority |
+| **Senate Majority Leader** | Senate floor leader of majority party |
+| **17th Amendment** | Direct popular election of senators (1913) |
+| **War Powers Resolution** | 1973 statute requiring presidential notification + withdrawal absent congressional authorization |
+| **Impeachment** | House majority charges + Senate 2/3 conviction |
+| **Federalist 10** | Madison on faction; large republic check |
+| **Federalist 51** | Madison on separation of powers + checks and balances |
+| **Federalist 70** | Hamilton on energetic unitary executive |
+| **Brutus 1** | Anti-Federalist warning against expansive federal authority |
+      `
+    },
+    {
       id: 'govcong7-dropdown',
       type: 'dropdown-select' as const,
       content: `**Match each Article I clause to its substantive grant.**`,
@@ -227,22 +244,29 @@ If the exam uses one of these, it supplies the facts and holding.
       }
     },
     {
-      id: 'govcong7-applied',
+      id: 'govcong7-content-4',
+      type: 'text' as const,
+      content: `
+## AP Free-Response Strategy
+
+> ⚡ Sample concept-application prompt:
+> *"In October 2013 the Republican-controlled House refused to pass any spending bill that funded the Affordable Care Act, while the Democratic-controlled Senate and President Obama refused to defund it. Without appropriations, the federal government shut down for 16 days. (A) Describe the congressional power at the center of the dispute. (B) Explain how divided government contributed to the shutdown. (C) Explain how a member of Congress acting as a delegate would decide how to vote on a bill ending the shutdown."*
+
+| Part | Approach |
+|---|---|
+| **(A) Describe the power** | The POWER OF THE PURSE — Congress must pass a federal budget and appropriate the money agencies spend (EK 2.1.A.4.i, 2.2.A.4); without appropriations, discretionary government operations stop |
+| **(B) Explain divided government** | With one party controlling the House and the other controlling the Senate and presidency, DIVIDED GOVERNMENT intensified partisanship (EK 2.3.A.3); polarization and partisan voting left no majority for a compromise, producing GRIDLOCK (EK 2.3.A.1) until public pressure forced a deal |
+| **(C) Explain the delegate model** | A DELEGATE votes according to the interests and preferences of the constituents who elected them (EK 2.3.A.4) — for example, a member from a district full of furloughed federal workers would vote to reopen the government, while one whose voters strongly opposed the ACA might hold out |
+
+> 🔑 Key takeaway: The framers made Congress powerful but hard to move. Two chambers with different terms and constituencies, Senate rules such as the filibuster, and checks from the president and courts mean that most bills fail. Members balance the views of their constituents against party pressure, and the way districts are drawn (*Baker v. Carr*, *Shaw v. Reno*) shapes who gets elected. *McCulloch* and *Lopez* show that the reach of Article I powers is itself contested.
+      `
+    },
+    {
+      id: 'govcong7-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — Comprehensive Synthesis**`,
       exercise: {
         questions: [
-          {
-            question: "AP comprehensive prompt: 'Develop an argument that explains whether the framers' original design for Congress remains effective in the modern era.' What is the strongest argument that the design REMAINS EFFECTIVE?",
-            options: [
-              "Bicameralism, flexible Article I powers, and checks between the branches still force compromise while letting Congress adapt to new problems",
-              "The framers' design remains effective because Congress now passes most major laws by unanimous consent, as the founders intended",
-              "Political parties, which the framers built into Article I, still guarantee that each branch checks the others, along with frequent elections and state legislatures",
-              "The design remains effective because senators are still chosen by state legislatures, as the 1787 compromise intended"
-            ],
-            correctAnswer: 0,
-            explanation: 'Framers\' design REMAINS EFFECTIVE: (1) BICAMERALISM requires accommodation across population + state-based → broad geographic + demographic support; (2) ARTICLE I POWERS (esp. McCulloch interpretation of Necessary + Proper) flexible enough for modern federal action across regulatory/fiscal/social/civil-rights without amendment; (3) CHECKS — Congress retains oversight (impeachment, confirmations, appropriations, hearings) — Watergate, Iran-Contra, Trump impeachments, Jan 6; (4) FEDERALISM check (Lopez 1995, NFIB 2012); (5) ADAPTABILITY — each chamber sets its own rules (Art I § 5 cl 2). System continues producing major legislation (ACA 2010, Trump 2017, IRA 2022) + crisis response (CARES 2020). Anti-tyranny design (slow process + multiple veto points) functioning as intended.'
-          },
           {
             question: "What is the strongest counter-argument that the framers' design DOES NOT remain effective?",
             options: [

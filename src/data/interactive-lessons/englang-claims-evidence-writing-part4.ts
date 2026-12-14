@@ -126,7 +126,34 @@ export const englangClaimsEvidenceWritingPart4Data = {
 | Generic effect | "make Chesterfield feel bad" |
 | No link to the thesis's idea of **courteous form** | "my Lord" and "you have been pleased" are never discussed |
 | Devices are listed, not connected | "Johnson also uses..." starts a second, separate point |
-
+`
+    },
+    {
+      id: 'englangc4-revision-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which revision would best address the diagnosis that the draft's devices "are listed, not connected"?`,
+            options: [
+              `Add the Virgil reference as a third device so the paragraph covers more of the letter`,
+              `Move the parallel-structure point into its own paragraph so each device is analyzed`,
+              `Shorten both quotations so that each device can be named in a single brief sentence`,
+              `Show that the "till" clauses explain why the help in the drowning-man question is late`
+            ],
+            correctAnswer: 3,
+            explanation: `Linking the "till" clauses to the delayed help in Johnson's question turns two separate points into one line of reasoning. Splitting the devices into separate paragraphs would make them even less connected, and adding a third device only lengthens the list.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangc4-revision-2',
+      type: 'text' as const,
+      content: `
 ### The Revision (Row B, 4 level)
 
 > **(1)** Johnson wraps his sharpest accusation in the most deferential form available, a question addressed to "my Lord." **(2)** He asks whether a patron is not one who "looks with unconcern" on a drowning man and then, once the man "has reached ground, encumbers him with help." **(3)** The image recasts seven years of neglect as a near drowning and Chesterfield's praise as a burden, but the question form lets Johnson avoid asserting either; Chesterfield must supply the answer himself. **(4)** That is the strategy of the whole letter: a nobleman cannot protest a respectful question without admitting that it describes him. **(5)** The parallel clauses that follow turn the same courtesy into a closing door. **(6)** Each "till I am" clause names a change in Johnson's life, indifference, the solitude of a widower, and fame, and each is followed by a short clause, "cannot enjoy it," "cannot impart it," "do not want it," that cancels the value of Chesterfield's notice. **(7)** The rhythm repeats three times, so that by "do not want it" the refusal sounds less like anger than like simple fact. **(8)** Johnson never says "no" to his lord; he arranges the facts so that politeness itself forbids the patron from asking again.

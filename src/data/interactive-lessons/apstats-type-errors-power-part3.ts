@@ -1,8 +1,11 @@
+import { typeErrorsFig } from './stats-figures'
+
 export const apStatsErrorsPart3Data = {
   topicSlug: 'type-errors-power-apstats',
   sections: [
     {
       id: 'typeerrorspower-p3-intro',
+      figure: typeErrorsFig,
       type: 'text' as const,
       content: `# 💪 Power of a Test
 

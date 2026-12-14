@@ -24,9 +24,12 @@ The nervous system is **fast, wired, and brief** (milliseconds, point-to-point);
 
 **Why insulin is injected.** Peptide hormones are proteins: taken by mouth they are digested to amino acids by stomach and pancreatic proteases before they can be absorbed. Steroids and thyroid hormone are small, lipid-soluble and not digested, so they work as tablets.
 
-**The classic trap pair:** epinephrine and thyroid hormone are both tyrosine derivatives but behave oppositely — epinephrine acts like a peptide (surface GPCR, instant), thyroid hormone like a steroid (nuclear receptor, days).
-
-### Second-Messenger Cascades (Peptide Playbook)
+**The classic trap pair:** epinephrine and thyroid hormone are both tyrosine derivatives but behave oppositely — epinephrine acts like a peptide (surface GPCR, instant), thyroid hormone like a steroid (nuclear receptor, days).`
+    },
+    {
+      id: 'endn1-intro-2',
+      type: 'text' as const,
+      content: `### Second-Messenger Cascades (Peptide Playbook)
 
 - **Gs-protein GPCR** → adenylyl cyclase → **cAMP** → protein kinase A (glucagon, epinephrine at beta receptors, ADH at kidney V2 receptors, TSH, LH). Gi inhibits the same cascade.
 - **Gq GPCR** → phospholipase C → **IP3 + DAG** → Ca$^{2+}$ release + PKC (epinephrine at alpha-1, GnRH, oxytocin).
@@ -52,50 +55,6 @@ Examples: TRH → TSH → thyroid → T3/T4; CRH → ACTH → adrenal cortex →
 - The final hormone feeds back to inhibit BOTH upper tiers (**long-loop negative feedback**) — keeping levels in a set-point band.
 - **Read the levels like a circuit:** where feedback is intact, the final hormone and its tropic hormone move in OPPOSITE directions when the peripheral gland is the problem (primary disorder), and in the SAME direction when the pituitary/hypothalamus is the problem (secondary). Part 4 drills this.
 - Rare **positive feedback** exceptions are famous: LH surge at ovulation (estrogen switches sign) and oxytocin in labor.`
-    },
-    {
-      id: 'endn1-worked-examples',
-      type: 'text' as const,
-      content: `### Worked Examples — Signaling Logic
-
-**Problem 1.** Hormone A raises its target enzyme's ACTIVITY within one minute of injection; hormone B raises the AMOUNT of the same enzyme, peaking after twelve hours.
-
-- **(a)** Which hormone class fits hormone A, and how does it act so quickly?
-- **(b)** Which hormone class fits hormone B, and why is its effect slow but lasting?
-- **(c)** How would a protein-synthesis inhibitor affect each hormone's response?
-
-**(a) Hormone A.** Changing activity within a minute means modifying proteins already present (phosphorylation via kinase cascades), the signature of a **peptide/surface-receptor** hormone. Fast on, fast off.
-
-**(b) Hormone B.** Raising enzyme quantity requires transcription and translation: a **steroid or thyroid** hormone with a nuclear receptor. Slow on, long-lasting.
-
-**(c) The discriminator.** Blocking translation abolishes B's effect but spares A's, because A needs no new protein. It is a favorite experimental discriminator.
-
-**Problem 2.** A patient takes prednisone, an exogenous glucocorticoid, every day for several months.
-
-- **(a)** What happens to CRH and ACTH secretion?
-- **(b)** What happens to the adrenal cortex over the following weeks?
-- **(c)** Why must the drug be tapered rather than stopped abruptly?
-- **(d)** How does this patient differ from one with a cortisol-secreting tumor of the adrenal itself?
-
-**(a) Long-loop feedback.** The hypothalamus and pituitary read exogenous cortisol exactly like the real thing, so **long-loop negative feedback suppresses CRH and ACTH**.
-
-**(b) The gland.** With ACTH suppressed, the cortex loses its trophic (growth-supporting) signal and **atrophies** over weeks.
-
-**(c) Tapering.** Stopped abruptly, the shrunken gland cannot respond to stress until the axis reawakens, so steroids must be tapered.
-
-**(d) Exogenous vs. tumor.** Both show high glucocorticoid activity with suppressed CRH/ACTH. The giveaway is the gland: exogenous hormone atrophies it, while a hormone-secreting tumor of the gland is enlarged or nodular.
-
-**Problem 3.** One hormone molecule activates 10 adenylyl cyclases, and each makes 100 cAMP. Assume each cAMP activates one PKA, each PKA activates 10 downstream enzymes, and each enzyme converts 1000 substrate molecules.
-
-- **(a)** How many PKA activations follow one binding event?
-- **(b)** How many downstream enzymes are activated?
-- **(c)** Roughly how many product molecules does one hormone molecule yield, and what does that explain?
-
-**(a) cAMP and PKA.** $10 \\times 100 = 1000$ cAMP, so about 1000 PKA activations.
-
-**(b) Downstream enzymes.** With about 1000 PKA from (a): $1000 \\times 10 = 10^4$ downstream enzymes.
-
-**(c) Product.** $10^4 \\times 1000 = 10^7$ substrate conversions: seven orders of magnitude from one binding event. That is why hormone concentrations are measured in picomolar-to-nanomolar and why cascades, not single steps, are the rule.`
     },
     {
       id: 'endn1-quiz1',
@@ -126,6 +85,53 @@ Examples: TRH → TSH → thyroid → T3/T4; CRH → ACTH → adrenal cortex →
           }
         ]
       }
+    },
+    {
+      id: 'endn1-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — Signaling Logic
+
+**Problem 1.** Hormone A raises its target enzyme's ACTIVITY within one minute of injection; hormone B raises the AMOUNT of the same enzyme, peaking after twelve hours.
+
+- **(a)** Which hormone class fits hormone A, and how does it act so quickly?
+- **(b)** Which hormone class fits hormone B, and why is its effect slow but lasting?
+- **(c)** How would a protein-synthesis inhibitor affect each hormone's response?
+
+**(a) Hormone A.** Changing activity within a minute means modifying proteins already present (phosphorylation via kinase cascades), the signature of a **peptide/surface-receptor** hormone. Fast on, fast off.
+
+**(b) Hormone B.** Raising enzyme quantity requires transcription and translation: a **steroid or thyroid** hormone with a nuclear receptor. Slow on, long-lasting.
+
+**(c) The discriminator.** Blocking translation abolishes B's effect but spares A's, because A needs no new protein. It is a favorite experimental discriminator.`
+    },
+    {
+      id: 'endn1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A patient takes prednisone, an exogenous glucocorticoid, every day for several months.
+
+- **(a)** What happens to CRH and ACTH secretion?
+- **(b)** What happens to the adrenal cortex over the following weeks?
+- **(c)** Why must the drug be tapered rather than stopped abruptly?
+- **(d)** How does this patient differ from one with a cortisol-secreting tumor of the adrenal itself?
+
+**(a) Long-loop feedback.** The hypothalamus and pituitary read exogenous cortisol exactly like the real thing, so **long-loop negative feedback suppresses CRH and ACTH**.
+
+**(b) The gland.** With ACTH suppressed, the cortex loses its trophic (growth-supporting) signal and **atrophies** over weeks.
+
+**(c) Tapering.** Stopped abruptly, the shrunken gland cannot respond to stress until the axis reawakens, so steroids must be tapered.
+
+**(d) Exogenous vs. tumor.** Both show high glucocorticoid activity with suppressed CRH/ACTH. The giveaway is the gland: exogenous hormone atrophies it, while a hormone-secreting tumor of the gland is enlarged or nodular.
+
+**Problem 3.** One hormone molecule activates 10 adenylyl cyclases, and each makes 100 cAMP. Assume each cAMP activates one PKA, each PKA activates 10 downstream enzymes, and each enzyme converts 1000 substrate molecules.
+
+- **(a)** How many PKA activations follow one binding event?
+- **(b)** How many downstream enzymes are activated?
+- **(c)** Roughly how many product molecules does one hormone molecule yield, and what does that explain?
+
+**(a) cAMP and PKA.** $10 \\times 100 = 1000$ cAMP, so about 1000 PKA activations.
+
+**(b) Downstream enzymes.** With about 1000 PKA from (a): $1000 \\times 10 = 10^4$ downstream enzymes.
+
+**(c) Product.** $10^4 \\times 1000 = 10^7$ substrate conversions: seven orders of magnitude from one binding event. That is why hormone concentrations are measured in picomolar-to-nanomolar and why cascades, not single steps, are the rule.`
     },
     {
       id: 'endn1-summary',

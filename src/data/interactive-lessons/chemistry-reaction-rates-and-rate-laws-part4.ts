@@ -247,7 +247,7 @@ For $\\text{A} + \\text{B} + \\text{C} \\rightarrow \\text{Products}$:
       id: 'rr4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Method of Initial Rates** ✅
+**Part Check: Method of Initial Rates** ✅
       `,
       exercise: {
         questions: [

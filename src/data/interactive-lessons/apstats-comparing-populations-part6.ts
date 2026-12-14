@@ -215,7 +215,7 @@ Since $P < 0.001 < 0.05 = \\alpha$, we reject $H_0$.
       id: 'apstats-comparingpopulations-p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

@@ -22,9 +22,12 @@ $^{13}C$ is only ~1.1% abundant, so carbon-carbon splitting is not observed and 
 | Ester / amide / acid C=O | 160-185 |
 | Aldehyde / ketone C=O | 190-220 |
 
-Two workhorse facts: a peak beyond ~190 means **aldehyde or ketone** (acid-derivative carbonyls stop near 185), and a molecule with fewer $^{13}C$ signals than carbons has **symmetry**.
-
-### UV-Vis: Conjugation Detector
+Two workhorse facts: a peak beyond ~190 means **aldehyde or ketone** (acid-derivative carbonyls stop near 185), and a molecule with fewer $^{13}C$ signals than carbons has **symmetry**.`
+    },
+    {
+      id: 'spect3-intro-2',
+      type: 'text' as const,
+      content: `### UV-Vis: Conjugation Detector
 
 UV-Vis absorption promotes pi electrons to antibonding orbitals ($\\pi \\rightarrow \\pi^*$); a carbonyl also shows a weak, longer-wavelength $n \\rightarrow \\pi^*$ band, from an oxygen lone-pair electron.
 
@@ -74,25 +77,11 @@ Ionization (loss of one electron) gives the **molecular ion** $M^{+}$, a radical
             explanation: `Extending conjugation raises the HOMO and lowers the LUMO, shrinking the gap. Since $E = hc/\\lambda$, a smaller transition energy means a longer absorbed wavelength. This gap-narrowing trend is the single UV-Vis fact the MCAT tests most. Molecular weight does not set an absorption wavelength; sigma bonds absorb only far below 200 nm; and the orbitals do not all rise, since the HOMO goes up while the LUMO comes down.`
           },
           {
-            question: `A mass spectrum shows $M^{+}$ at m/z 122 and an M+2 peak at m/z 124 of nearly equal height. The molecule most likely contains:`,
-            options: [`One bromine atom`, `One chlorine atom`, `One nitrogen atom`, `Two oxygen atoms`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Bromine's two isotopes (79 and 81) are nearly 1:1 abundant, so one Br gives M and M+2 peaks of about equal intensity. Chlorine would give a 3:1 ratio; nitrogen and oxygen produce no significant M+2 signature.`
-          },
-          {
             question: `An enzyme assay follows the reduction of $NAD^+$ to NADH by monitoring absorbance at:`,
             options: [`260 nm, where the adenine of both forms absorbs`, `450 nm, where NADH absorbs visible blue light`, `340 nm, where NADH but not $NAD^+$ absorbs`, `280 nm, where only oxidized $NAD^+$ absorbs`],
             correctAnswer: 2,
             yield: 'MEDIUM',
             explanation: `NADH's reduced (dihydropyridine) nicotinamide ring is a chromophore with a distinct band at 340 nm; the aromatic ring of oxidized $NAD^+$ has no band there, so a rising $A_{340}$ means NADH is being produced. Both forms do absorb near 260 nm through their adenine, which is exactly why 260 nm cannot report the redox state. $NAD^+$ has no band of its own at 280 nm (that is the protein Trp/Tyr wavelength), and NADH is colorless, so it absorbs no visible light at 450 nm.`
-          },
-          {
-            question: `The mass spectrum of 2-butanone shows an intense fragment at m/z 43. This ion is best explained as:`,
-            options: [`The ion left when $M^{+}$ loses $H_2O$`, `The acylium ion $CH_3CO^{+}$ from alpha cleavage`, `The doubly charged molecular ion $M^{2+}$`, `The $^{13}C$ isotope peak of a m/z 42 fragment`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Ketones cleave alpha to the carbonyl because the resulting acylium ion is resonance-stabilized ($CH_3C{\\equiv}O^{+}$). For 2-butanone (MW 72), losing the ethyl radical (29) leaves m/z 43. Losing water would give m/z 54, a doubly charged molecular ion would appear at m/z 36, and an isotope peak is far weaker than an intense fragment. Fragmentation always favors the most stable cation — the same stability rules as carbocation chemistry.`
           }
         ]
       }
@@ -131,9 +120,35 @@ Ionization (loss of one electron) gives the **molecular ion** $M^{+}$, a radical
 
 **(c) Check the masses.** A = 92 fits $C_4H_9Cl$ (57 for $C_4H_9$ + 35 for $^{35}Cl$); B = 136 fits $C_4H_9Br$ (57 + 79).
 
-**MCAT Strategy:** Read the M+2 ratio BEFORE doing any arithmetic on the mass: it instantly fixes the halogen and simplifies the formula search.
-
-**Problem 3.** A compound C8H10 shows only three $^{13}C$ signals: 21, 129 and 135 ppm.
+**MCAT Strategy:** Read the M+2 ratio BEFORE doing any arithmetic on the mass: it instantly fixes the halogen and simplifies the formula search.`
+    },
+    {
+      id: 'spect3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: 13C, UV-Vis & MS** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A mass spectrum shows $M^{+}$ at m/z 122 and an M+2 peak at m/z 124 of nearly equal height. The molecule most likely contains:`,
+            options: [`One bromine atom`, `One chlorine atom`, `One nitrogen atom`, `Two oxygen atoms`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Bromine's two isotopes (79 and 81) are nearly 1:1 abundant, so one Br gives M and M+2 peaks of about equal intensity. Chlorine would give a 3:1 ratio; nitrogen and oxygen produce no significant M+2 signature.`
+          },
+          {
+            question: `The mass spectrum of 2-butanone shows an intense fragment at m/z 43. This ion is best explained as:`,
+            options: [`The ion left when $M^{+}$ loses $H_2O$`, `The acylium ion $CH_3CO^{+}$ from alpha cleavage`, `The doubly charged molecular ion $M^{2+}$`, `The $^{13}C$ isotope peak of a m/z 42 fragment`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Ketones cleave alpha to the carbonyl because the resulting acylium ion is resonance-stabilized ($CH_3C{\\equiv}O^{+}$). For 2-butanone (MW 72), losing the ethyl radical (29) leaves m/z 43. Losing water would give m/z 54, a doubly charged molecular ion would appear at m/z 36, and an isotope peak is far weaker than an intense fragment. Fragmentation always favors the most stable cation — the same stability rules as carbocation chemistry.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'spect3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** A compound C8H10 shows only three $^{13}C$ signals: 21, 129 and 135 ppm.
 
 - **(a)** How many degrees of unsaturation does C8H10 have, and what do they suggest?
 - **(b)** What do 3 signals for 8 carbons tell you?

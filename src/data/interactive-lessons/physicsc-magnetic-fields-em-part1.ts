@@ -1,3 +1,5 @@
+import { chargeCircleFig } from './physicsc-em-figures'
+
 export const physCEMMagFieldsPart1Data = {
   topicSlug: 'magnetic-fields-physics-c-em',
   sections: [
@@ -52,6 +54,7 @@ This selects a single speed regardless of charge or mass — the front end of a 
     {
       id: 'physicsc-magnetic-fields-em-p1-worked',
       type: 'text' as const,
+      figure: chargeCircleFig,
       content: `### Worked Example — Radius and Period of Circular Motion
 
 A proton ($m = 1.67\\times10^{-27}\\text{ kg}$, $q = 1.6\\times10^{-19}\\text{ C}$) enters a uniform field $B = 0.50\\text{ T}$ perpendicular to its velocity $v = 2.0\\times10^{6}\\text{ m/s}$. Find (a) the radius of its path and (b) the period of revolution.

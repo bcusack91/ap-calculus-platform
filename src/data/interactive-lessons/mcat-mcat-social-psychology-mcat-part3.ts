@@ -66,34 +66,7 @@ These three are distinguished by the SOURCE of social influence.
 
 **(b) The teen.** Matching the GROUP's behavior, an implicit norm → conformity.
 
-**(c) The shopper.** Yielding to escalating REQUESTS → compliance (foot-in-the-door). The source decides it: authority (obedience), peer norm (conformity) or a request (compliance).
-
-**Problem 2.** Participant 1 faces a clear line-judgment task, echoes a wrong unanimous group, but privately knows the right answer. Participant 2 judges how far a still dot of light in a dark room seems to move, shifts to the group's estimate, and keeps it when later tested alone.
-
-- **(a)** Is Participant 1 showing public compliance or private acceptance?
-- **(b)** Is Participant 1 showing normative or informational conformity?
-- **(c)** Which type is Participant 2 showing?
-- **(d)** Which features of a situation push toward each type?
-
-**(a) Participant 1's agreement.** Public compliance: the participant agrees aloud but privately disagrees.
-
-**(b) Participant 1's motive.** Normative: on a clear task the only reason to go along is the wish to fit in.
-
-**(c) Participant 2.** Informational: the light's apparent motion is ambiguous, so the group serves as information; keeping its estimate when alone shows genuine private acceptance (Sherif's autokinetic studies).
-
-**(d) What pushes each.** Ambiguity and the importance of accuracy push toward informational influence; the desire for acceptance pushes toward normative influence.
-
-**Problem 3.** In Milgram's baseline, most participants obeyed to the maximum shock. In one variation the experimenter phones in orders from another room; in another the participant must press the victim's hand onto the "shock plate."
-
-- **(a)** How does obedience change when the experimenter gives orders by phone?
-- **(b)** How does obedience change when the participant must touch the victim?
-- **(c)** What do the two results show about the cause of obedience?
-
-**(a) Remote authority.** Obedience drops markedly: an absent authority weakens the legitimacy and pressure of the command.
-
-**(b) Closer victim.** Obedience also drops: the victim's proximity and the participant's direct involvement make the harm harder to ignore.
-
-**(c) Situational cause.** Both manipulations change the SITUATION, not the person, so obedience is largely situationally driven.`
+**(c) The shopper.** Yielding to escalating REQUESTS → compliance (foot-in-the-door). The source decides it: authority (obedience), peer norm (conformity) or a request (compliance).`
     },
     {
       id: 'sp3-quiz1',
@@ -124,6 +97,36 @@ These three are distinguished by the SOURCE of social influence.
           }
         ]
       }
+    },
+    {
+      id: 'sp3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Participant 1 faces a clear line-judgment task, echoes a wrong unanimous group, but privately knows the right answer. Participant 2 judges how far a still dot of light in a dark room seems to move, shifts to the group's estimate, and keeps it when later tested alone.
+
+- **(a)** Is Participant 1 showing public compliance or private acceptance?
+- **(b)** Is Participant 1 showing normative or informational conformity?
+- **(c)** Which type is Participant 2 showing?
+- **(d)** Which features of a situation push toward each type?
+
+**(a) Participant 1's agreement.** Public compliance: the participant agrees aloud but privately disagrees.
+
+**(b) Participant 1's motive.** Normative: on a clear task the only reason to go along is the wish to fit in.
+
+**(c) Participant 2.** Informational: the light's apparent motion is ambiguous, so the group serves as information; keeping its estimate when alone shows genuine private acceptance (Sherif's autokinetic studies).
+
+**(d) What pushes each.** Ambiguity and the importance of accuracy push toward informational influence; the desire for acceptance pushes toward normative influence.
+
+**Problem 3.** In Milgram's baseline, most participants obeyed to the maximum shock. In one variation the experimenter phones in orders from another room; in another the participant must press the victim's hand onto the "shock plate."
+
+- **(a)** How does obedience change when the experimenter gives orders by phone?
+- **(b)** How does obedience change when the participant must touch the victim?
+- **(c)** What do the two results show about the cause of obedience?
+
+**(a) Remote authority.** Obedience drops markedly: an absent authority weakens the legitimacy and pressure of the command.
+
+**(b) Closer victim.** Obedience also drops: the victim's proximity and the participant's direct involvement make the harm harder to ignore.
+
+**(c) Situational cause.** Both manipulations change the SITUATION, not the person, so obedience is largely situationally driven.`
     },
     {
       id: 'sp3-summary',

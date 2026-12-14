@@ -285,7 +285,7 @@ $$\\boxed{E_a(\\text{catalyzed}) < E_a(\\text{uncatalyzed})}$$
       id: 'rr2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Factors Affecting Rate** ✅
+**Part Check: Factors Affecting Rate** ✅
       `,
       exercise: {
         questions: [

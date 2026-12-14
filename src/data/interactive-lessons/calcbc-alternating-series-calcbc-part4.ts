@@ -18,7 +18,7 @@ export const calcbcAlternatingPart4Data = {
 | $\\ln(1+x)$ | $\\sum_{n=1}^\\infty \\frac{(-1)^{n+1} x^n}{n}$ | Alternates for $0 < x \\le 1$ |
 | $\\arctan x$ | $\\sum_{n=0}^\\infty \\frac{(-1)^n x^{2n+1}}{2n+1}$ | Alternates for $0 < x \\le 1$ |
 
-$$\\boxed{\\text{When a Taylor series alternates, you can use the alternating series error bound for the remainder.}}$$
+**When a Taylor series alternates, you can use the alternating series error bound for the remainder.**
 
 > **AP Tip:** The alternating series error bound is often EASIER to apply than the Lagrange error bound. Use it whenever the series alternates.`
     },

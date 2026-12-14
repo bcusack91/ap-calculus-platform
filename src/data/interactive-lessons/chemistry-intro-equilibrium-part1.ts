@@ -1,3 +1,5 @@
+import { equilibriumRatesFig } from './chem-figures'
+
 export const chemIntroEquilibriumPart1Data = {
   topicSlug: 'intro-equilibrium',
   sections: [
@@ -61,6 +63,7 @@ This is why we call it **dynamic** equilibrium.
     },
     {
       id: 'ie1-rate-graph',
+      figure: equilibriumRatesFig,
       type: 'text' as const,
       content: `
 ## ⏱️ Rates Over Time
@@ -249,7 +252,7 @@ At a certain temperature, the following data are collected at equilibrium:
       id: 'ie1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Dynamic Equilibrium** ✅
+**Part Check: Dynamic Equilibrium** ✅
       `,
       exercise: {
         questions: [

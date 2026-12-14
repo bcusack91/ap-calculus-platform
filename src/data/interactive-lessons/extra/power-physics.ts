@@ -813,7 +813,7 @@ Classify each quantity. Remember: power is a *rate* (joules per second), energy 
         type: 'text' as const,
         content: `# ⚡ Power
 
-**Part 7 of 7 — Mixed Mastery & Exit Quiz**
+**Part 7 of 7 — Mixed Mastery & Part Check**
 
 ---
 
@@ -884,7 +884,7 @@ You can now (1) use $P = \\dfrac{W}{t}$, (2) use $P = \\dfrac{Fd}{t}$, (3) use $
       {
         id: 'pow7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

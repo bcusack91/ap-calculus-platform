@@ -49,6 +49,28 @@ export const englitSymbolMotifFictionPart6Data = {
 `
     },
     {
+      id: 'englitsy6-where-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A lamp burns brightly at a family's first dinner and stands unlit after the father leaves. Which answer to "The final appearance of the lamp differs from the earlier ones in that" is most defensible?`,
+            options: [
+              `it represents humanity's endless search for a light it cannot find`,
+              `it shows that the family simply forgot to light the lamp that night`,
+              `it marks the loss of warmth the household had before the departure`,
+              `it appears in the same place and form as it did in the first scene`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson says to eliminate the over-reader and the under-reader, then pick the meaning this context signals; the change follows the father's leaving, so loss of warmth fits. "Humanity's endless search" is the over-reader, a grand meaning nothing in the passage signals.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsy6-passage',
       type: 'text' as const,
       content: `
@@ -137,6 +159,28 @@ Answer these questions on the passage above.
 
 **Why the motif works as a backbone.** It gives the essay an order (who uses the word, in sequence), it is concrete (you can quote it every time), and its *change* is the complexity the prompt asks for: a joke becomes a fear.
 `
+    },
+    {
+      id: 'englitsy6-thesis-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In a story where the phrase "not yet" recurs, a student drafts: "The author repeats 'not yet' to show the character's response." To move up the thesis ladder, the student should`,
+            options: [
+              `add two more devices so the thesis names a fuller set of techniques`,
+              `restate the wording of the prompt more closely and more precisely`,
+              `quote every instance of the phrase inside the thesis sentence`,
+              `say how the phrase's meaning changes and what that change reveals`
+            ],
+            correctAnswer: 3,
+            explanation: `The top rung makes an interpretation and sets up a line of reasoning, and the lesson says a motif's change is the complexity the prompt asks for. Adding devices only moves the thesis to the "lists devices" rung, which names tools without interpreting.`
+          }
+        ]
+      }
     },
     {
       id: 'englitsy6-model',

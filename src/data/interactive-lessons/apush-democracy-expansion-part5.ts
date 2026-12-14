@@ -38,26 +38,6 @@ export const apushDemocracyExpansionPart5Data = {
 | 1845 | Congress annexed Texas by **joint resolution** (a simple majority, avoiding the two-thirds needed for a treaty); Texas became a state in December | Mexico broke off diplomatic relations |
 
 > 💡 **Causation point:** The Texas Revolution had several causes: Santa Anna's centralization, cultural and religious differences, and the defense of slavery. Essays that call it only a fight for "liberty" miss the slavery question that delayed annexation for nine years.
-
-## Oregon, Polk and the Idea of Manifest Destiny
-
-> **Source A. John L. O'Sullivan (attributed), "Annexation," *United States Magazine and Democratic Review*, July–August 1845**
->
-> "...the fulfilment of our manifest destiny to overspread the continent allotted by Providence for the free development of our yearly multiplying millions."
-
-**Close reading:**
-- **"Manifest"** means obvious; **"destiny"** means it is fated; **"allotted by Providence"** means God intended it. Together they turn expansion from a choice into a duty.
-- **"Free development"** and **"yearly multiplying millions"** link expansion to population growth and to republican liberty, and leave out the Mexicans and Native peoples who already lived on the land.
-- **Point of view:** O'Sullivan was a Democratic editor; the phrase served the expansionist program of the Democratic Party.
-
-### Polk's Expansion Program
-**James K. Polk** (Democrat, Tennessee) won the 1844 election on a platform to "re-annex" Texas and "re-occupy" Oregon.
-
-| Region | Outcome |
-|---|---|
-| **Oregon** | Britain and the U.S. had jointly occupied it since 1818. Thousands of American families traveled the Oregon Trail in the 1840s. Despite the slogan "Fifty-four forty or fight," Polk accepted a compromise at the **49th parallel** (Oregon Treaty, June 1846), avoiding war with Britain |
-| **Texas** | Annexed just before Polk took office |
-| **California and New Mexico** | Polk sent John Slidell to Mexico City in 1845 to buy them; the Mexican government refused to receive him |
       `
     },
     {
@@ -78,7 +58,44 @@ export const apushDemocracyExpansionPart5Data = {
             ],
             correctAnswer: 2,
             explanation: 'Northern opposition to adding a large slave state, along with fear of war with Mexico, led Jackson and Van Buren to hold back. Texans had voted to seek annexation in 1836, and no court ruling was involved.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushdem5-texas-2',
+      type: 'text' as const,
+      content: `
+## Oregon, Polk and the Idea of Manifest Destiny
+
+> **Source A. John L. O'Sullivan (attributed), "Annexation," *United States Magazine and Democratic Review*, July–August 1845**
+>
+> "...the fulfilment of our manifest destiny to overspread the continent allotted by Providence for the free development of our yearly multiplying millions."
+
+**Close reading:**
+- **"Manifest"** means obvious; **"destiny"** means it is fated; **"allotted by Providence"** means God intended it. Together they turn expansion from a choice into a duty.
+- **"Free development"** and **"yearly multiplying millions"** link expansion to population growth and to republican liberty, and leave out the Mexicans and Native peoples who already lived on the land.
+- **Point of view:** O'Sullivan was a Democratic editor; the phrase served the expansionist program of the Democratic Party.
+
+### Polk's Expansion Program
+
+**James K. Polk** (Democrat, Tennessee) won the 1844 election on a platform to "re-annex" Texas and "re-occupy" Oregon.
+
+| Region | Outcome |
+|---|---|
+| **Oregon** | Britain and the U.S. had jointly occupied it since 1818. Thousands of American families traveled the Oregon Trail in the 1840s. Despite the slogan "Fifty-four forty or fight," Polk accepted a compromise at the **49th parallel** (Oregon Treaty, June 1846), avoiding war with Britain |
+| **Texas** | Annexed just before Polk took office |
+| **California and New Mexico** | Polk sent John Slidell to Mexico City in 1845 to buy them; the Mexican government refused to receive him |
+      `
+    },
+    {
+      id: 'apushdem5-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'The phrase "allotted by Providence" in Source A most directly reflects the belief that',
             options: [
@@ -100,6 +117,7 @@ export const apushDemocracyExpansionPart5Data = {
 ## 📌 The Mexican-American War and Its Critics
 
 ### The Disputed Border
+
 Texas claimed the **Rio Grande** as its southern border; Mexico said the border was the **Nueces River**, about 150 miles farther north. In early 1846 Polk ordered General **Zachary Taylor** into the disputed strip. On April 25, 1846, Mexican cavalry attacked an American patrol there.
 
 > **Source B. President James K. Polk, war message to Congress, May 11, 1846**
@@ -109,18 +127,26 @@ Texas claimed the **Rio Grande** as its southern border; Mexico said the border 
 Congress declared war on May 13 by large margins (174–14 in the House, 40–2 in the Senate). Many Whigs voted yes because the bill also funded troops already in the field.
 
 ### The War in Brief
+
 | Campaign | Result |
 |---|---|
 | Northern Mexico | Taylor won at Monterrey (1846) and Buena Vista (1847) and became a national hero |
 | New Mexico and California | Stephen Kearny took Santa Fe (1846); American settlers' Bear Flag revolt and U.S. naval and army forces secured California |
 | Central Mexico | Winfield Scott landed at Veracruz (March 1847) and captured **Mexico City** (September 1847) |
-
+      `
+    },
+    {
+      id: 'apushdem5-war-2',
+      type: 'text' as const,
+      content: `
 ### Critics of the War
+
 - **Whigs** charged that Polk had provoked the war. In December 1847 freshman Congressman **Abraham Lincoln** introduced the "Spot Resolutions," demanding to know the exact spot where American blood had been shed and whether it was really American soil. In January 1848 the House voted narrowly that the war had been "unnecessarily and unconstitutionally begun by the President."
 - **Abolitionists** saw a plot by the "Slave Power" to add slave states. **Henry David Thoreau** spent a night in jail (1846) for refusing to pay a poll tax, later explaining his protest in the essay now called "Civil Disobedience" (1849).
 - The **Wilmot Proviso** (1846), proposed by a Pennsylvania Democrat, would have banned slavery in any land taken from Mexico. It passed the House repeatedly but failed in the Senate, and the vote split both parties along **sectional** lines.
 
 ### The Treaty of Guadalupe Hidalgo (February 2, 1848)
+
 | Term | Detail |
 |---|---|
 | Border | The Rio Grande became the Texas-Mexico border |
@@ -170,7 +196,12 @@ The 2027 exam's first SAQ is built on a secondary source, and the Jacksonian era
 | **Daniel Walker Howe**, *What Hath God Wrought* (2007) | The era's real transformation came from communications and transportation; Howe is more sympathetic to the Whigs and stresses Jacksonian support for slavery and Indian removal |
 
 **Exam move:** given any of these, support it with one piece of evidence (for Schlesinger, the Bank Veto's attack on "the rich and powerful") and challenge it with another (removal, or the restriction of free Black voting).
-
+      `
+    },
+    {
+      id: 'apushdem5-nuance-2',
+      type: 'text' as const,
+      content: `
 ## Common Misconceptions
 
 | Misconception | Correction |

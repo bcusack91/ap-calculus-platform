@@ -185,7 +185,7 @@ $$T_{1/2} = \\frac{\\ln 2}{|-0.1|} = \\frac{0.6931}{0.1} \\approx 6.93 \\text{ h
       id: 'p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

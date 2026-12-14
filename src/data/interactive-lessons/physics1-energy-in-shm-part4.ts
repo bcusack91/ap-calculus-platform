@@ -108,7 +108,7 @@ So $\\omega = a_{\\text{max}}/v_{\\text{max}}$ — a useful relationship for AP 
             explanation: '$v_{\\text{max}} = A\\omega = A(2\\pi f)$. Double $A$ and double $f$: $v_{\\text{max}} \\to (2A)(2 \\times 2\\pi f) = 4A\\omega$. It quadruples.'
           },
           {
-            question: 'An oscillator has $v_{\\text{max}} = 3.0$ m/s and $a_{\\text{max}} = 18$ $m/s^{2}$. The amplitude is:',
+            question: 'An oscillator has $v_{\\text{max}} = 3.0$ m/s and $a_{\\text{max}} = 18$ $\\text{m/s}^{2}$. The amplitude is:',
             options: [
               '$0.17$ m',
               '$0.50$ m',
@@ -159,7 +159,7 @@ So $\\omega = a_{\\text{max}}/v_{\\text{max}}$ — a useful relationship for AP 
             explanation: 'Maximum speed occurs at $x = 0$ (equilibrium), where all energy is kinetic.'
           },
           {
-            label: 'The maximum speed of an object in SHM is given by v_max =',
+            label: 'The maximum speed of an object in SHM is given by $v_{\\text{max}}$ =',
             options: ['$A\\omega$', '$A\\omega^{2}$', '$A/\\omega$', '$\\tfrac{1}{2} A\\omega^{2}$'],
             correctIndex: 0,
             explanation: '$v_{\\text{max}} = A\\omega$. This combines the amplitude and angular frequency.'
@@ -177,7 +177,7 @@ So $\\omega = a_{\\text{max}}/v_{\\text{max}}$ — a useful relationship for AP 
       id: 'se4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Maximum Velocity** ✅
+**Part Check: Maximum Velocity** ✅
       `,
       exercise: {
         questions: [

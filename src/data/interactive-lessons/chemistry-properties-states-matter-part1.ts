@@ -1,3 +1,5 @@
+import { mbSpeedFig, phasesParticlesFig } from './chem-figures'
+
 export const chemPropertiesStatesMatterPart1Data = {
   topicSlug: 'properties-states-matter',
   sections: [
@@ -92,6 +94,7 @@ so at the same average KE, a particle with smaller mass $m$ must have a larger s
     },
     {
       id: 'sm1-phases-particle-motion',
+      figure: phasesParticlesFig,
       type: 'text' as const,
       title: 'Particle Motion in Each Phase',
       content: `
@@ -207,6 +210,7 @@ Because $KE = \\frac{1}{2}mv^2$:
     },
     {
       id: 'sm1-maxwell-boltzmann',
+      figure: mbSpeedFig,
       type: 'text' as const,
       title: 'Maxwell-Boltzmann Distribution',
       content: `

@@ -55,7 +55,7 @@ For a very long wire $\\theta \\to 90^\\circ$, so $\\sin\\theta \\to 1$ and $B \
 
 Find the on-axis field of a circular loop of radius $R$ carrying current $I$, at distance $x$ from the center, by integrating the Biot-Savart law. Then evaluate the center.
 
-**Step 1 — Set up $dB$.** Each element $d\\vec{l}$ is perpendicular to $\\hat{r}$ (the vector to the axial point), so $|d\\vec{l}\\times\\hat{r}| = dl$ and $dB = \\frac{\\mu_0}{4\\pi}\\frac{I\\,dl}{r^2}$, where $r = \\sqrt{R^2 + x^2}$.
+**Step 1 — Set up $\\text{dB}$.** Each element $d\\vec{l}$ is perpendicular to $\\hat{r}$ (the vector to the axial point), so $|d\\vec{l}\\times\\hat{r}| = dl$ and $dB = \\frac{\\mu_0}{4\\pi}\\frac{I\\,dl}{r^2}$, where $r = \\sqrt{R^2 + x^2}$.
 
 **Step 2 — Symmetry kills the perpendicular components.** Components transverse to the axis cancel in pairs; only the axial part survives, scaled by $\\cos\\alpha = \\frac{R}{\\sqrt{R^2+x^2}}$:
 
@@ -100,7 +100,7 @@ $B_x = \\frac{\\mu_0 I R}{4\\pi (R^2+x^2)^{3/2}}(2\\pi R) = \\frac{\\mu_0 I R^2}
             explanation: '$B = \\frac{\\mu_0 I}{2\\pi r} = \\frac{(4\\pi\\times10^{-7})(10)}{2\\pi(0.05)} = \\frac{2\\times10^{-6}}{0.05} = 4.0\\times10^{-5}$ T.'
           },
           {
-            question: 'In the Biot-Savart law $d\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2}$, the contribution $dB$ is zero when $d\\vec{l}$ is:',
+            question: 'In the Biot-Savart law $d\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2}$, the contribution $\\text{dB}$ is zero when $d\\vec{l}$ is:',
             options: ['Perpendicular to $\\hat{r}$', 'Parallel to $\\hat{r}$', 'At $45°$ to $\\hat{r}$', 'At $60°$ to $\\hat{r}$'],
             correctAnswer: 1,
             explanation: 'The cross product $d\\vec{l}\\times\\hat{r}$ has magnitude $dl\\sin\\theta$, which vanishes when $d\\vec{l}$ is parallel or antiparallel to $\\hat{r}$ (looking along the wire toward the point) and is largest when they are perpendicular.'

@@ -87,13 +87,13 @@ $$a_c = 4\\pi^2 r f^2$$
           {
             question: 'An object moves in a circle of radius 2 m with period 4 s. Its centripetal acceleration is closest to:',
             options: [
-              '$2.5$ $m/s^{2}$',
-              '$5$ $m/s^{2}$',
-              '$10$ $m/s^{2}$',
-              '$20$ $m/s^{2}$'
+              '$2.5$ $\\text{m/s}^{2}$',
+              '$5$ $\\text{m/s}^{2}$',
+              '$10$ $\\text{m/s}^{2}$',
+              '$20$ $\\text{m/s}^{2}$'
             ],
             correctAnswer: 1,
-            explanation: '$a_c = 4\\pi^2 r/T^2 = 4(9.87)(2)/16 = 78.96/16 \\approx 4.9$ $m/s^{2}$ $\\approx 5$ $m/s^{2}$. Forgetting to square $T$ gives about 20, using $2T$ instead of $T^2$ gives about 10, and putting $2r$ in the denominator of $v^2/r$ gives about 2.5.'
+            explanation: '$a_c = 4\\pi^2 r/T^2 = 4(9.87)(2)/16 = 78.96/16 \\approx 4.9$ $\\text{m/s}^{2}$ $\\approx 5$ $\\text{m/s}^{2}$. Forgetting to square $T$ gives about 20, using $2T$ instead of $T^2$ gives about 10, and putting $2r$ in the denominator of $v^2/r$ gives about 2.5.'
           }
         ]
       }
@@ -106,9 +106,9 @@ $$a_c = 4\\pi^2 r f^2$$
 
 1) A car rounds a curve of radius 50 m at 20 m/s. What is the centripetal acceleration $(in m/s^{2})$?
 
-2) A record player rotates at 45 RPM. A coin is placed 10 cm from the center. What is the centripetal acceleration of the coin (in $m/s^{2}$, round to 3 significant figures)?
+2) A record player rotates at 45 RPM. A coin is placed 10 cm from the center. What is the centripetal acceleration of the coin (in $\\text{m/s}^{2}$, round to 3 significant figures)?
 
-3) A ball on a string moves in a circle at $v = 6$ m/s with $a_c = 18$ $m/s^{2}$. What is the radius of the circle (in m)?
+3) A ball on a string moves in a circle at $v = 6$ m/s with $a_c = 18$ $\\text{m/s}^{2}$. What is the radius of the circle (in m)?
       `,
       exercise: {
         boxes: 3,
@@ -116,7 +116,7 @@ $$a_c = 4\\pi^2 r f^2$$
         hint1: '$a_c = v^2/r = 400/50$.',
         hint2: 'Convert 45 RPM to Hz: $f = 45/60 = 0.75$ Hz. Then $a_c = 4\\pi^2 rf^2$.',
         hint3: '$r = v^2/a_c$.',
-        explanation: '1) $a_c = 20^2/50 = 400/50 = 8$ $m/s^{2}$. 2) $f = 45/60 = 0.75$ Hz and $r = 0.10$ m. $a_c = 4\\pi^2 rf^2 = 39.48(0.10)(0.5625) \\approx 2.22$ $m/s^{2}$. Check: $v = 2\\pi(0.10)(0.75) = 0.471$ m/s and $v^2/r = 0.222/0.10 = 2.22$ $m/s^{2}$. 3) $r = v^2/a_c = 36/18 = 2$ m.'
+        explanation: '1) $a_c = 20^2/50 = 400/50 = 8$ $\\text{m/s}^{2}$. 2) $f = 45/60 = 0.75$ Hz and $r = 0.10$ m. $a_c = 4\\pi^2 rf^2 = 39.48(0.10)(0.5625) \\approx 2.22$ $\\text{m/s}^{2}$. Check: $v = 2\\pi(0.10)(0.75) = 0.471$ m/s and $v^2/r = 0.222/0.10 = 2.22$ $\\text{m/s}^{2}$. 3) $r = v^2/a_c = 36/18 = 2$ m.'
       }
     },
     {
@@ -152,23 +152,23 @@ $$a_c = 4\\pi^2 r f^2$$
       id: 'uc2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Centripetal Acceleration** ✅
+**Part Check: Centripetal Acceleration** ✅
       `,
       exercise: {
         questions: [
           {
             question: 'The Moon orbits Earth at $v \\approx 1000$ m/s with orbital radius $r \\approx 3.8 \\times 10^8$ m. Its centripetal acceleration is approximately:',
             options: [
-              '$0.003$ $m/s^{2}$',
-              '$0.03$ $m/s^{2}$',
-              '$0.3$ $m/s^{2}$',
-              '$3$ $m/s^{2}$'
+              '$0.003$ $\\text{m/s}^{2}$',
+              '$0.03$ $\\text{m/s}^{2}$',
+              '$0.3$ $\\text{m/s}^{2}$',
+              '$3$ $\\text{m/s}^{2}$'
             ],
             correctAnswer: 0,
-            explanation: '$a_c = v^2/r = (1000)^2/(3.8 \\times 10^8) = 10^6/3.8 \\times 10^8 = 2.6 \\times 10^{-3} \\approx 0.003$ $m/s^{2}$.'
+            explanation: '$a_c = v^2/r = (1000)^2/(3.8 \\times 10^8) = 10^6/3.8 \\times 10^8 = 2.6 \\times 10^{-3} \\approx 0.003$ $\\text{m/s}^{2}$.'
           },
           {
-            question: 'A centrifuge spins a sample at 3000 RPM in a circle of radius 0.15 m. The centripetal acceleration (in terms of $g = 10$ $m/s^{2}$) is approximately:',
+            question: 'A centrifuge spins a sample at 3000 RPM in a circle of radius 0.15 m. The centripetal acceleration (in terms of $g = 10$ $\\text{m/s}^{2}$) is approximately:',
             options: [
               '30$g$',
               '240$g$',
@@ -176,7 +176,7 @@ $$a_c = 4\\pi^2 r f^2$$
               '14,800$g$'
             ],
             correctAnswer: 2,
-            explanation: '$f = 3000/60 = 50$ Hz. $a_c = 4\\pi^2(0.15)(50)^2 = 4(9.87)(0.15)(2500) = 14{,}805$ $m/s^{2}$ $\\approx 1480g \\approx 1500g$. Forgetting to square $f$ gives about $30g$, using $2\\pi$ instead of $4\\pi^2$ gives about $240g$, and 14,800 is the answer in $m/s^{2}$ before dividing by $g$.'
+            explanation: '$f = 3000/60 = 50$ Hz. $a_c = 4\\pi^2(0.15)(50)^2 = 4(9.87)(0.15)(2500) = 14{,}805$ $\\text{m/s}^{2}$ $\\approx 1480g \\approx 1500g$. Forgetting to square $f$ gives about $30g$, using $2\\pi$ instead of $4\\pi^2$ gives about $240g$, and 14,800 is the answer in $\\text{m/s}^{2}$ before dividing by $g$.'
           }
         ]
       }

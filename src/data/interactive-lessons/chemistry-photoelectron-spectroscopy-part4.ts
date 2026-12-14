@@ -1,3 +1,5 @@
+import { pesSiliconFig } from './chem-figures'
+
 export const chemPhotoelectronSpectroscopyPart4Data = {
   topicSlug: 'photoelectron-spectroscopy',
   sections: [
@@ -28,6 +30,7 @@ export const chemPhotoelectronSpectroscopyPart4Data = {
     },
     {
       id: 'ps4-example',
+      figure: pesSiliconFig,
       type: 'text' as const,
       content: `## 🧪 Example: Silicon (Si, Z = 14)
 

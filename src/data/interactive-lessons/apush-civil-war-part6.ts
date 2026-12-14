@@ -40,7 +40,32 @@ export const apushCivilWarPart6Data = {
 > "It is a great mistake to suppose that disunion can be effected by a single blow. The cords which bind these States together in one common Union are far too numerous and powerful for that. Disunion must be the work of time."
 
 - **HIPP:** Calhoun's last major Senate speech, delivered as he was dying, during the Compromise of 1850 debate; intended audience is the U.S. Senate, the Southern political class, and the Northern political class; purpose is to warn that the Union will dissolve unless the North accepts equal Southern rights in the territories, ends antislavery agitation, returns fugitive slaves, and accepts a constitutional amendment restoring sectional balance; POV is the leading constitutional theorist of state rights and slavery defense, who had been refining nullification and minority-protection doctrine for two decades.
-
+      `
+    },
+    {
+      id: 'apushciv6-content-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which best describes the purpose of Calhoun\'s March 1850 Senate speech?',
+            options: [
+              'To endorse Clay\'s omnibus bill as a final settlement of the crisis',
+              'To announce that South Carolina would secede before the session ended',
+              'To warn of disunion unless the North met the South\'s demands',
+              'To propose that Congress end the slave trade in Washington, D.C.'
+            ],
+            correctAnswer: 2,
+            explanation: 'Calhoun warned that the Union would come apart over time unless the North granted equal Southern rights in the territories, stopped antislavery agitation, returned fugitives and accepted a constitutional amendment restoring sectional balance. He opposed the compromise, announced no secession, and the D.C. slave-trade ban was a concession to the North.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushciv6-content-2',
+      type: 'text' as const,
+      content: `
 > **2. Abraham Lincoln, "House Divided" Speech (June 16, 1858, accepting Illinois Republican Senate nomination)**
 > "A house divided against itself cannot stand. I believe this government cannot endure, permanently half slave and half free."
 
@@ -50,7 +75,32 @@ export const apushCivilWarPart6Data = {
 > "We are not enemies, but friends. We must not be enemies."
 
 - **HIPP:** First Inaugural Address delivered after the secession of seven Lower South states (December 1860–February 1861) but before Fort Sumter (April 1861); intended audience is the seceded states, the still-Union Upper South, the Northern public, and European powers watching the crisis; purpose is to deny the legality of secession, pledge non-aggression unless attacked, defend federal authority over federal property (foreshadowing Sumter), reassure on noninterference with existing slavery, and appeal to "the better angels of our nature"; POV is newly inaugurated Republican president working to keep the Upper South in the Union.
-
+      `
+    },
+    {
+      id: 'apushciv6-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Document Sourcing** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which best identifies the point of view of Lincoln\'s First Inaugural Address (March 4, 1861)?',
+            options: [
+              'A departing president defending his handling of the secession winter',
+              'A Republican president hoping to keep the Upper South in the Union',
+              'A Confederate leader explaining why the Lower South had seceded',
+              'An abolitionist president promising to free all enslaved people'
+            ],
+            correctAnswer: 1,
+            explanation: 'Lincoln spoke after seven states had seceded but before Fort Sumter, and he denied that secession was legal while promising not to interfere with slavery where it existed, an appeal aimed at the Upper South. He was the incoming, not departing, president, and he made no promise of general emancipation.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushciv6-content-3',
+      type: 'text' as const,
+      content: `
 > **4. Abraham Lincoln, Emancipation Proclamation (issued September 22, 1862; effective January 1, 1863)**
 > "All persons held as slaves within any State... in rebellion against the United States, shall be then, thenceforward, and forever free."
 
@@ -60,30 +110,10 @@ export const apushCivilWarPart6Data = {
 > "Government of the people, by the people, for the people, shall not perish from the earth."
 
 - **HIPP:** Brief speech (272 words) delivered at the dedication of the Soldiers' National Cemetery at Gettysburg, four months after the July 1–3, 1863 battle; intended audience is the assembled mourners, the Northern public, soldiers and their families, and posterity; purpose is to reframe the war as a test of whether democratic government can survive, to consecrate the Union dead, and to call for a "new birth of freedom" — implicitly making emancipation and Black political inclusion part of the war's purpose; POV is wartime president recasting the founding (dating it to 1776 and the Declaration's "all men are created equal" rather than to the Constitution and its compromises with slavery).
-
-## AP SAQ Structure
-
-From May 2027 all three SAQs are required and all three are sourced: SAQ 1 uses a secondary text, SAQ 2 a primary text, and SAQ 3 a primary or secondary non-text source (a map, chart or image), each from a different period between 1491 and 2001. An 1850–1865 SAQ built on a source like these typically asks you to:
-
-- **A. Identify** or describe one specific event, document, or actor (often one the source refers to)
-- **B. Explain** how it sharpened the sectional crisis or transformed the Union war effort
-- **C. Compare** to a different event/document, OR explain the perspective of an excluded group (enslaved people, free Black northerners, women, Native nations during the war)
-
-## Common AP Traps
-
-| Trap | Why It Costs Points |
-|---|---|
-| Treating war causes as economic only | The proximate cause was a constitutional and moral crisis over slavery's expansion |
-| Treating Lincoln as an immediate emancipator | Lincoln moved deliberately; the Proclamation came nearly two years into the war and was justified on military grounds |
-| Treating emancipation as Lincoln's gift | Enslaved people self-emancipated by fleeing to Union lines; their actions forced the policy |
-| Ignoring Black soldiers | ~180,000 Black men served in the U.S. Colored Troops; Black military service shaped Reconstruction politics |
-| Quoting documents without HIPP | Required for the complexity point |
-
-> 🔑 Key takeaway: Each Civil War-era document is a strategic move. Calhoun warns the Union; Lincoln defines the political-constitutional terms; the Proclamation transforms war aims; Gettysburg re-founds the republic. None of these moves was inevitable.
       `
     },
     {
-      id: 'apushciv6-quiz',
+      id: 'apushciv6-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Document Sourcing** 🎯`,
       exercise: {
@@ -98,17 +128,6 @@ From May 2027 all three SAQs are required and all three are sourced: SAQ 1 uses 
             ],
             correctAnswer: 0,
             explanation: 'Lincoln announced the preliminary Proclamation five days after Antietam and justified it as a war measure, which explains why it covered only areas in rebellion. The 13th Amendment passed Congress in 1865, Britain never recognized the Confederacy, and the border states had not abolished slavery.'
-          },
-          {
-            question: 'Which best identifies the point of view of Lincoln\'s First Inaugural Address (March 4, 1861)?',
-            options: [
-              'A departing president defending his handling of the secession winter',
-              'A Republican president hoping to keep the Upper South in the Union',
-              'A Confederate leader explaining why the Lower South had seceded',
-              'An abolitionist president promising to free all enslaved people'
-            ],
-            correctAnswer: 1,
-            explanation: 'Lincoln spoke after seven states had seceded but before Fort Sumter, and he denied that secession was legal while promising not to interfere with slavery where it existed, an appeal aimed at the Upper South. He was the incoming, not departing, president, and he made no promise of general emancipation.'
           }
         ]
       }
@@ -165,6 +184,31 @@ From May 2027 all three SAQs are required and all three are sourced: SAQ 1 uses 
         hint3: 'Speaking to the U.S. Senate during the 1850 debate names the rhetorical target — that is audience.',
         explanation: 'Each HIPP element does different work: timing situates → context; rhetorical move → purpose; rhetorical target → audience.'
       }
+    },
+    {
+      id: 'apushciv6-content-4',
+      type: 'text' as const,
+      content: `
+## AP SAQ Structure
+
+From May 2027 all three SAQs are required and all three are sourced: SAQ 1 uses a secondary text, SAQ 2 a primary text, and SAQ 3 a primary or secondary non-text source (a map, chart or image), each from a different period between 1491 and 2001. An 1850–1865 SAQ built on a source like these typically asks you to:
+
+- **A. Identify** or describe one specific event, document, or actor (often one the source refers to)
+- **B. Explain** how it sharpened the sectional crisis or transformed the Union war effort
+- **C. Compare** to a different event/document, OR explain the perspective of an excluded group (enslaved people, free Black northerners, women, Native nations during the war)
+
+## Common AP Traps
+
+| Trap | Why It Costs Points |
+|---|---|
+| Treating war causes as economic only | The proximate cause was a constitutional and moral crisis over slavery's expansion |
+| Treating Lincoln as an immediate emancipator | Lincoln moved deliberately; the Proclamation came nearly two years into the war and was justified on military grounds |
+| Treating emancipation as Lincoln's gift | Enslaved people self-emancipated by fleeing to Union lines; their actions forced the policy |
+| Ignoring Black soldiers | ~180,000 Black men served in the U.S. Colored Troops; Black military service shaped Reconstruction politics |
+| Quoting documents without HIPP | Required for the complexity point |
+
+> 🔑 Key takeaway: Each Civil War-era document is a strategic move. Calhoun warns the Union; Lincoln defines the political-constitutional terms; the Proclamation transforms war aims; Gettysburg re-founds the republic. None of these moves was inevitable.
+      `
     },
     {
       id: 'apushciv6-applied',

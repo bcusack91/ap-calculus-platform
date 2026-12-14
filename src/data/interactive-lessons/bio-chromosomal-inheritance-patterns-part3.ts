@@ -1,3 +1,5 @@
+import { geneMapFig } from './bio-figures'
+
 export const bioChromosomalInheritancePatternsPart3Data = {
   topicSlug: 'chromosomal-inheritance-patterns',
   sections: [
@@ -127,6 +129,7 @@ $$RF = \\frac{97 + 103}{412 + 388 + 97 + 103} \\times 100\\% = \\frac{200}{1000}
     },
     {
       id: 'chr3-threept',
+      figure: geneMapFig,
       type: 'text' as const,
       content: `## Building a Map from Two-Point Distances
 

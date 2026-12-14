@@ -240,7 +240,7 @@ For the half-reaction in acidic solution: $\\text{Cr}_2\\text{O}_7^{2-} \\righta
       id: 'or3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Balancing Redox in Acidic Solution** ✅
+**Part Check: Balancing Redox in Acidic Solution** ✅
       `,
       exercise: {
         questions: [

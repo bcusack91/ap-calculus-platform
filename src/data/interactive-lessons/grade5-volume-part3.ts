@@ -27,7 +27,7 @@ $V = s^3$
 
 **Rectangular prism: $l = 8$ cm, $w = 5$ cm, $h = 3$ cm.**
 
-$V = 8 \\times 5 \\times 3 = 120$ $cm^{3}$ ✅
+$V = 8 \\times 5 \\times 3 = 120$ $\\text{cm}^{3}$ ✅
     
     `
     },
@@ -42,13 +42,13 @@ $V = 8 \\times 5 \\times 3 = 120$ $cm^{3}$ ✅
           {
                     "question": "Volume of a cube with side 3 cm:",
                     "options": [
-                              "27 $cm^{3}$",
-                              "9 $cm^{3}$",
-                              "12 $cm^{3}$",
-                              "6 $cm^{3}$"
+                              "27 $\\text{cm}^{3}$",
+                              "9 $\\text{cm}^{3}$",
+                              "12 $\\text{cm}^{3}$",
+                              "6 $\\text{cm}^{3}$"
                     ],
                     "correctAnswer": 0,
-                    "explanation": "$3^3 = 27$ $cm^{3}$."
+                    "explanation": "$3^3 = 27$ $\\text{cm}^{3}$."
           }
 ]
       }
@@ -82,7 +82,7 @@ $V = 8 \\times 5 \\times 3 = 120$ $cm^{3}$ ✅
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"Volume of a rectangular prism formula","options":["V = l × w × h","V = 2(lw + lh + wh)","V = l + w + h","V = l × w"]},{"label":"Volume of a cube with side s","options":["$s^{3}$","$s^{2}$","$6s^{2}$","4s"]}],
+        dropdowns: [{"label":"Volume of a rectangular prism formula","options":["V = l × w × h","V = 2(lw + lh + wh)","V = l + w + h","V = l × w"]},{"label":"Volume of a cube with side s","options":["$s^{3}$","$s^{2}$","$6s^{2}$","$4s$"]}],
         correctAnswers: ["V = l × w × h","$s^{3}$"],
         hint1: "Three dimensions multiplied.",
         hint2: "All sides equal.",
@@ -112,15 +112,15 @@ $V = 8 \\times 5 \\times 3 = 120$ $cm^{3}$ ✅
       exercise: {
         questions: [
           {
-                    "question": "$V = B \\times h$. If B = 20 $cm^{2}$ and h = 6 cm, V = ?",
+                    "question": "$V = B \\times h$. If B = 20 $\\text{cm}^{2}$ and h = 6 cm, V = ?",
                     "options": [
-                              "120 $cm^{3}$",
-                              "26 $cm^{3}$",
-                              "120 $cm^{2}$",
-                              "14 $cm^{3}$"
+                              "120 $\\text{cm}^{3}$",
+                              "26 $\\text{cm}^{3}$",
+                              "120 $\\text{cm}^{2}$",
+                              "14 $\\text{cm}^{3}$"
                     ],
                     "correctAnswer": 0,
-                    "explanation": "20 × 6 = 120 $cm^{3}$."
+                    "explanation": "20 × 6 = 120 $\\text{cm}^{3}$."
           }
 ]
       }

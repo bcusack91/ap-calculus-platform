@@ -242,7 +242,7 @@ This means 75% of the theoretical product was actually recovered. The remaining 
       id: 'sl4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Percent Yield** ✅
+**Part Check: Percent Yield** ✅
       `,
       exercise: {
         questions: [

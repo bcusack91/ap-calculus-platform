@@ -44,6 +44,28 @@ export const englitToneSpeakerPart6Data = {
 `
     },
     {
+      id: 'englitto6-stems-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A speaker describes her son with tenderness while railing against the war that took him. A choice reads: "The speaker's attitude toward her son is best described as bitter." This choice should be eliminated chiefly because it`,
+            options: [
+              `is too weak a word for a speaker who is enraged about the war itself`,
+              `names the direction of a shift instead of the speaker's attitude`,
+              `names a real attitude in the passage but aims it at the wrong target`,
+              `is too strong a word for a speaker who feels only mild regret here`
+            ],
+            correctAnswer: 2,
+            explanation: `Rule 2 warns that a speaker may be tender toward a person and bitter toward a situation, so a choice can name a real attitude and still be wrong because it is aimed at the wrong thing. The bitterness belongs to the war, not the son, so the problem is target rather than intensity.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitto6-passage',
       type: 'text' as const,
       content: `
@@ -83,7 +105,12 @@ In this excerpt the speaker, revisiting the river Wye after five years, contrast
 > — William Wordsworth, "Lines Written a Few Miles above Tintern Abbey," *Lyrical Ballads*, 1798
 
 **Glossary:** *cataract* = waterfall; *recompence* = compensation (older spelling of "recompense"); *chasten* = restrain, discipline; *interfused* = spread through and mixed into.
-
+`
+    },
+    {
+      id: 'englitto6-passage-2',
+      type: 'text' as const,
+      content: `
 ### A Quick Tone Map
 
 | Lines | Evidence | Attitude |
@@ -93,28 +120,6 @@ In this excerpt the speaker, revisiting the river Wye after five years, contrast
 | "Not for this ... Abundant recompence" | "Not for this / Faint I, nor mourn nor murmur"; "I would believe" | Determined consolation, hedged |
 | "For I have learned ... To chasten and subdue" | "The still, sad music of humanity" | Sober, compassionate maturity |
 | "And I have felt ... rolls through all things" | "a sense sublime"; "rolls through all things" | Exalted, reverent, almost ecstatic |
-`
-    },
-    {
-      id: 'englitto6-eliminate',
-      type: 'text' as const,
-      content: `
-## Paired-Adjective Elimination
-
-Many tone choices pair two adjectives. **Both must be true, of the right target, at the right intensity.** Test each word separately.
-
-**Sample item:** The speaker's attitude toward the loss of his youthful passion for nature is best described as
-
-| Choice | First word | Second word | Verdict |
-|---|---|---|---|
-| bitter and resentful | No: he blames no one | No: nothing is resented | Out |
-| indifferent and dismissive | No: "aching joys" and "dizzy raptures" show he valued that time | No | Out |
-| nostalgic and despairing | Plausible: he remembers it vividly | No: "Not for this / Faint I, nor mourn nor murmur" refuses despair | Out (half right) |
-| **regretful yet consoled** | Yes: "now no more" | Yes: "Abundant recompence" | **Keep** |
-
-The most tempting wrong answer is the half-right one. "Nostalgic" fits so well that students stop reading. Always test the second word.
-
-**One step further (for your essay, not the multiple-choice item):** "I would believe" quietly qualifies the consolation. *I would believe* can mean *I am inclined to believe* or *I wish to believe*. Either way, the speaker presents compensation as something he chooses to trust rather than something he simply knows. That nuance is too fine for a multiple-choice answer, but it is exactly the kind of tension that earns Row C in an essay.
 `
     },
     {
@@ -162,6 +167,28 @@ The most tempting wrong answer is the half-right one. "Nostalgic" fits so well t
       }
     },
     {
+      id: 'englitto6-eliminate',
+      type: 'text' as const,
+      content: `
+## Paired-Adjective Elimination
+
+Many tone choices pair two adjectives. **Both must be true, of the right target, at the right intensity.** Test each word separately.
+
+**Sample item:** The speaker's attitude toward the loss of his youthful passion for nature is best described as
+
+| Choice | First word | Second word | Verdict |
+|---|---|---|---|
+| bitter and resentful | No: he blames no one | No: nothing is resented | Out |
+| indifferent and dismissive | No: "aching joys" and "dizzy raptures" show he valued that time | No | Out |
+| nostalgic and despairing | Plausible: he remembers it vividly | No: "Not for this / Faint I, nor mourn nor murmur" refuses despair | Out (half right) |
+| **regretful yet consoled** | Yes: "now no more" | Yes: "Abundant recompence" | **Keep** |
+
+The most tempting wrong answer is the half-right one. "Nostalgic" fits so well that students stop reading. Always test the second word.
+
+**One step further (for your essay, not the multiple-choice item):** "I would believe" quietly qualifies the consolation. *I would believe* can mean *I am inclined to believe* or *I wish to believe*. Either way, the speaker presents compensation as something he chooses to trust rather than something he simply knows. That nuance is too fine for a multiple-choice answer, but it is exactly the kind of tension that earns Row C in an essay.
+`
+    },
+    {
       id: 'englitto6-prompt',
       type: 'text' as const,
       content: `
@@ -170,7 +197,34 @@ The most tempting wrong answer is the half-right one. "Nostalgic" fits so well t
 **Practice prompt (written in the style of Question 1):** The following excerpt is from William Wordsworth's "Lines Written a Few Miles above Tintern Abbey," published in 1798. In the poem, the speaker returns to a landscape he last visited five years earlier. Read the excerpt carefully. Then, in a well-written essay, analyze how Wordsworth uses literary elements and techniques to convey the speaker's complex attitude toward the loss of his youthful relationship with nature.
 
 In your response you should do the following: Respond to the prompt with a thesis that presents a defensible interpretation. Select and use evidence to support your line of reasoning. Explain how the evidence supports your line of reasoning. Use appropriate grammar and punctuation in communicating your argument.
-
+`
+    },
+    {
+      id: 'englitto6-prompt-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which additional choice for the sample item would survive paired-adjective elimination?`,
+            options: [
+              `grateful and indifferent`,
+              `mournful and despairing`,
+              `fond yet resentful`,
+              `wistful yet reconciled`
+            ],
+            correctAnswer: 3,
+            explanation: `"Wistful" fits "now no more" and "reconciled" fits "Abundant recompence," so both words are true of the right target. "Mournful and despairing" fails on both words, since the speaker says he will not "mourn nor murmur," and "indifferent" is ruled out by "aching joys" and "dizzy raptures."`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitto6-prompt-2',
+      type: 'text' as const,
+      content: `
 ### From Tone Word to Thesis
 
 | Level | Thesis | Rubric |

@@ -25,7 +25,7 @@ Apply volume to multi-step problems:
 
 **A garden bed is 6 m × 3 m × 0.5 m. Soil costs \\$5/m³. Total cost?**
 
-$V = 6 \\times 3 \\times 0.5 = 9$ $m^{3}$
+$V = 6 \\times 3 \\times 0.5 = 9$ $\\text{m}^{3}$
 
 Cost: $9 \\times 5 = 45$ → **\\$45** ✅
     
@@ -72,7 +72,7 @@ Cost: $9 \\times 5 = 45$ → **\\$45** ✅
         hint1: "V = 4 × 3 × 2.",
         hint2: "New height = 6. V = 5 × 4 × 6.",
         hint3: "V = 8. Cost = 8 × 3.",
-        explanation: "1) 24. 2) 120. 3) V=8, cost=8×3=$24."
+        explanation: "1) 24. 2) 120. 3) V=8, cost=8×3=\\$24."
       }
     },
     {
@@ -112,15 +112,15 @@ Cost: $9 \\times 5 = 45$ → **\\$45** ✅
       exercise: {
         questions: [
           {
-                    "question": "A pool holds 200 $m^{3}$. Half-filled = ?",
+                    "question": "A pool holds 200 $\\text{m}^{3}$. Half-filled = ?",
                     "options": [
-                              "100 $m^{3}$",
-                              "400 $m^{3}$",
-                              "200 $m^{3}$",
-                              "50 $m^{3}$"
+                              "100 $\\text{m}^{3}$",
+                              "400 $\\text{m}^{3}$",
+                              "200 $\\text{m}^{3}$",
+                              "50 $\\text{m}^{3}$"
                     ],
                     "correctAnswer": 0,
-                    "explanation": "200 ÷ 2 = 100 $m^{3}$."
+                    "explanation": "200 ÷ 2 = 100 $\\text{m}^{3}$."
           }
 ]
       }

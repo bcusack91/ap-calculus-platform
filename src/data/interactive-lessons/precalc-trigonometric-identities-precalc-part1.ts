@@ -190,7 +190,7 @@ That last form uses only $\\cos\\theta$, which is what was asked. (Going one ste
       id: 'p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

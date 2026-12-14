@@ -209,7 +209,7 @@ For each process, type **increase** or **decrease** for the entropy of the syste
       id: 'en1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — What Is Entropy?** ✅
+**Part Check: What Is Entropy?** ✅
       `,
       exercise: {
         questions: [

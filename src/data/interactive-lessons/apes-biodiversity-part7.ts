@@ -35,7 +35,7 @@ export const apesBiodiversityPart7Data = {
 | Percent composition | $n \\div N \\times 100$ |
 | Species–area rule of thumb | 10 times the area ≈ 2 times the species |
 | Percent change and percent lost | (new − old) ÷ old × 100 |
-| Area units | 1 $km^{2}$ = 100 ha = 1,000,000 $m^{2}$ |
+| Area units | 1 $\\text{km}^{2}$ = 100 ha = 1,000,000 $\\text{m}^{2}$ |
 | Rule of 70 | doubling (or halving) time ≈ 70 ÷ percent annual rate |
       `
     },
@@ -89,7 +89,7 @@ export const apesBiodiversityPart7Data = {
       content: `
 ## One Landscape, Every Idea
 
-**Scenario:** A river valley holds a 3 $km^{2}$ wetland surrounded by farms, a 50 km² national forest upstream, and a small lake with a native trout population. (All values are hypothetical.)
+**Scenario:** A river valley holds a 3 $\\text{km}^{2}$ wetland surrounded by farms, a 50 km² national forest upstream, and a small lake with a native trout population. (All values are hypothetical.)
 
 ### Worked Example: Following the Connections
 
@@ -97,7 +97,7 @@ export const apesBiodiversityPart7Data = {
 - Area: $3\\ km^{2} \\times 100\\ \\text{ha}/km^{2} = 300$ ha
 - Value: 300 ha × \\$2,000 per ha = \\$600,000 per year
 
-**2. Fragmentation (2.3).** Farms drain all but 0.3 $km^{2}$ of the wetland.
+**2. Fragmentation (2.3).** Farms drain all but 0.3 $\\text{km}^{2}$ of the wetland.
 - Percent lost: $\\dfrac{3 - 0.3}{3} \\times 100 = 90\\%$
 - Species–area rule: a 10-fold decrease in area, so wetland species richness is predicted to fall by about half.
 
@@ -119,7 +119,7 @@ export const apesBiodiversityPart7Data = {
 
 1) A meadow sample has 60 bees, 30 beetles and 10 butterflies. What percent of the sample are bees?
 
-2) A 4 $km^{2}$ marsh is valued at \\$1,500 per hectare per year for storm protection. What is its total value, in dollars per year? (no commas)
+2) A 4 $\\text{km}^{2}$ marsh is valued at \\$1,500 per hectare per year for storm protection. What is its total value, in dollars per year? (no commas)
 
 3) An invasive plant spreads at 10% per year. Using the rule of 70, about how many years until the area it covers doubles?
       `,
@@ -192,7 +192,7 @@ Before the exam, make sure you can do each of these without notes:
 - Identify the optimal range and the zones of stress and intolerance on a tolerance curve
 - Classify a natural disruption as periodic, episodic or random
 - Explain why adaptation happens to populations over generations, and why rapid change can outpace it
-- Calculate percent change, convert $km^{2}$ to hectares, and use the rule of 70
+- Calculate percent change, convert $\\text{km}^{2}$ to hectares, and use the rule of 70
 
 > 🔑 **AP Connection:** Unit 2 ideas return in Unit 3 (populations and succession) and Unit 9 (HIPPCO threats, protected areas and climate change). The calculations and vocabulary from this topic are the tools you will use there.
       `

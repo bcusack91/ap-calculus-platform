@@ -58,7 +58,34 @@ Two warnings about colonial sources:
 **Judge the use.** Strong evidence that early Jamestown suffered from a **labor shortage and settlers unprepared for farm work**, and that the company relied on harsh military-style discipline. Weak evidence for exactly what Smith said or how well his rule worked, because he is the only witness and the hero of his own story.
 
 ---
-
+      `
+    },
+    {
+      id: 'apushcol3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Source Check: Smith and Frethorne** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which aspect of Smith\'s situation most limits the reliability of his account of his 1608 order?',
+            options: [
+              'He wrote in Spanish for readers who had never seen Virginia',
+              'He had never visited Virginia and relied on others\' letters',
+              'He wrote as a Puritan minister opposed to the Virginia Company',
+              'He wrote years later in a book that praised himself'
+            ],
+            correctAnswer: 3,
+            explanation: 'Smith published in 1624, out of office and seeking new commissions, so he had reason to cast himself as the colony\'s savior. He did lead Jamestown in person, wrote in English, and was not a Puritan minister.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcol3-smith-frethorne-2',
+      type: 'text' as const,
+      content: `
 ## Source 2: Richard Frethorne Writes Home
 
 > "This is to let you understand that I your child am in a most heavy case by reason of the nature of the country, [which] is such that it causes much sickness as the scurvy and the bloody flux and diverse other diseases, which makes the body very poor and weak... And I have nothing to comfort me, nor there is nothing to be gotten here but sickness and death except that one had money to lay out in some things for profit."
@@ -70,22 +97,10 @@ Two warnings about colonial sources:
 **Explain the effect.** The audience is his **parents**, and later in the letter he begs them to send food or pay to **buy out his indenture**. A servant asking for rescue has every reason to stress suffering, but the details he gives (water gruel, a stolen cloak, the deaths of his lieutenant and the lieutenant's father and brother) match other records of Virginia in 1622–23.
 
 **Judge the use.** Strong evidence of the **conditions indentured servants faced** and of why so many died before finishing their terms. It cannot show what all servants experienced: Frethorne wrote in an especially bad year, and survivors who later gained land left different stories.
-
-### Comparing Sources 1 and 2
-
-| | Smith (1624) | Frethorne (1623) |
-|---|---|---|
-| Position | Former colony president, author | Young indentured servant |
-| Audience | English readers and investors | His parents |
-| Purpose | Defend his record; promote colonization | Ask for help |
-| Shared evidence | Sickness, hunger and a desperate need for labor | Sickness, hunger and a desperate need for labor |
-| Key difference | Blames idle settlers | Blames the land, disease and want of food |
-
-> 🔑 **AP Connection:** When two sources from different positions agree on a fact (here, disease and labor shortage), that agreement is strong evidence. When they disagree about **why**, the disagreement itself tells you about each author's point of view.
       `
     },
     {
-      id: 'apushcol3-quiz1',
+      id: 'apushcol3-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Source Check: Smith and Frethorne** 🎯
@@ -102,20 +117,26 @@ Two warnings about colonial sources:
             ],
             correctAnswer: 0,
             explanation: 'A servant writing about his own food, illness and fears is direct evidence of servants\' conditions. He gives no figures on profits, cannot speak for Powhatan motives, and wrote before the Crown took control in 1624.'
-          },
-          {
-            question: 'Which aspect of Smith\'s situation most limits the reliability of his account of his 1608 order?',
-            options: [
-              'He wrote in Spanish for readers who had never seen Virginia',
-              'He had never visited Virginia and relied on others\' letters',
-              'He wrote as a Puritan minister opposed to the Virginia Company',
-              'He wrote years later in a book that praised himself'
-            ],
-            correctAnswer: 3,
-            explanation: 'Smith published in 1624, out of office and seeking new commissions, so he had reason to cast himself as the colony\'s savior. He did lead Jamestown in person, wrote in English, and was not a Puritan minister.'
           }
         ]
       }
+    },
+    {
+      id: 'apushcol3-smith-frethorne-3',
+      type: 'text' as const,
+      content: `
+### Comparing Sources 1 and 2
+
+| | Smith (1624) | Frethorne (1623) |
+|---|---|---|
+| Position | Former colony president, author | Young indentured servant |
+| Audience | English readers and investors | His parents |
+| Purpose | Defend his record; promote colonization | Ask for help |
+| Shared evidence | Sickness, hunger and a desperate need for labor | Sickness, hunger and a desperate need for labor |
+| Key difference | Blames idle settlers | Blames the land, disease and want of food |
+
+> 🔑 **AP Connection:** When two sources from different positions agree on a fact (here, disease and labor shortage), that agreement is strong evidence. When they disagree about **why**, the disagreement itself tells you about each author's point of view.
+      `
     },
     {
       id: 'apushcol3-maryland',

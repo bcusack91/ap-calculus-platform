@@ -691,7 +691,7 @@ Now a different set has $Q_1 = 15$ and $Q_3 = 22$.
       {
         id: 'rao5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

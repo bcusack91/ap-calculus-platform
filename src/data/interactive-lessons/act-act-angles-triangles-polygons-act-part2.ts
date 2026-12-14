@@ -38,7 +38,7 @@ Triangles can also be chained: legs 6 and 8 give a hypotenuse of 10. If that 10 
       id: 'atp2-q1',
       type: 'quiz' as const,
       question: `A straight loading ramp is 17 feet long and rises 8 feet from level ground to a dock. What is the horizontal distance, in feet, covered by the ramp?`,
-      options: [`9`, `15`, `$\\sqrt{353}$`, `25`],
+      options: [`$9$`, `$15$`, `$\\sqrt{353}$`, `$25$`],
       correctAnswer: 1,
       explanation: `The ramp is the hypotenuse, so subtract: $17^2 - 8^2 = 289 - 64 = 225$, and $\\sqrt{225} = 15$ (the 8-15-17 triple). $\\sqrt{353}$ adds the squares, which treats the ramp as a leg. 9 and 25 subtract or add the lengths without squaring.`
     },

@@ -253,7 +253,7 @@ Always plug your answer back in:
       id: 'part1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Part 1 Exit Quiz — One-Step Equations** ✅
+**Part 1 Check — One-Step Equations** ✅
 
 Solve each equation and select the correct answer.
       `,

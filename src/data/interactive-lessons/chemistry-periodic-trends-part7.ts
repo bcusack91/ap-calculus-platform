@@ -223,7 +223,7 @@ On the AP exam, you often must **explain** a trend, not just state it. Here is a
     {
       id: 'pt7-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `### Final Exit Quiz — AP Exam Readiness`,
+      content: `### Part Check: AP Exam Readiness`,
       exercise: {
         questions: [
           {

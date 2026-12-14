@@ -56,6 +56,28 @@ Not every object is a symbol. Look for these signals:
 `
     },
     {
+      id: 'englitsh5-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In a story, a cracked teacup appears once, when a character sets it on a table, and is never mentioned again. A student calls it a symbol of the family's broken bonds. Based on the lesson, this reading is`,
+            options: [
+              `sound, since any concrete object in a story can be read as a symbol`,
+              `sound, since the crack connects the cup to the story's central conflict`,
+              `overreaching, since only colors and sounds can become literary symbols`,
+              `overreaching, since the cup gets no emphasis, repetition or change`
+            ],
+            correctAnswer: 3,
+            explanation: `The lesson warns that not every object is a symbol and names emphasis, repetition and change as signals; a cup mentioned once has none of them. A possible link to the conflict is only one signal, and the claim about colors and sounds is false, since the lesson's own symbol is the wallpaper.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh5-wallpaper',
       type: 'text' as const,
       content: `

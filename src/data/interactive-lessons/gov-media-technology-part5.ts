@@ -20,8 +20,28 @@ export const govMediaTechnologyPart5Data = {
 | Cable + 24-hour news (1980-2000s) — CNN 1980 + Fox 1996 + MSNBC 1996 |
 | Digital + social media era (2000s-present) — internet + Facebook + Twitter + smartphones + AI |
 
-> 🔑 Key idea: AMERICAN MEDIA EVOLVED through DISTINCT ERAS each transforming politics — PARTISAN PRESS ERA (1790s-1850s) — HIGHLY PARTISAN newspapers funded by parties + government printing contracts; HAMILTON's GAZETTE OF THE UNITED STATES (1789 John Fenno Federalist) vs JEFFERSON's NATIONAL GAZETTE (1791 Philip Freneau Republican); newspapers as PARTY ORGANS; TOM PAINE's Common Sense (1776) + Crisis (1776-83); SEDITION ACT 1798 prosecuted opposition press; PENNY PRESS + COMMERCIAL NEWSPAPERS (1830s-1890s) — BENJAMIN DAY's NY SUN (1833 first penny paper) + JAMES GORDON BENNETT's NY HERALD (1835); REVOLUTIONIZED journalism with cheap mass-produced newspapers + advertising-supported model + objective news ideology; HORACE GREELEY NY TRIBUNE (1841); JOSEPH PULITZER's NY WORLD (1883) + WILLIAM RANDOLPH HEARST's NY JOURNAL (1895); YELLOW JOURNALISM + MUCKRAKING (1890s-1910s) — SENSATIONAL coverage to drive sales; HEARST + PULITZER drove SPANISH-AMERICAN WAR 1898 (Maine + Cuba coverage); MUCKRAKING progressive journalism — UPTON SINCLAIR's THE JUNGLE (1906 meatpacking → Pure Food + Drug Act 1906) + IDA TARBELL's HISTORY OF STANDARD OIL (1904) + LINCOLN STEFFENS's SHAME OF THE CITIES (1904) + JACOB RIIS HOW THE OTHER HALF LIVES (1890); BROADCAST ERA (1920s-1980s) — RADIO RKO/NBC/CBS/ABC; FDR FIRESIDE CHATS 1933-44; TV emerged 1948 NBC + CBS + ABC; FAIRNESS DOCTRINE 1949-1987 (FCC required broadcasters to present BALANCED views on controversial issues); KENNEDY-NIXON DEBATE 1960 (first televised); WALTER CRONKITE 'most trusted man in America' CBS Evening News 1962-81 + 1968 Vietnam coverage 'we are mired in stalemate'; TET OFFENSIVE 1968 turning point; WATERGATE 1972-74; CABLE + 24-HOUR NEWS (1980-2000s) — CNN 1980 (Ted Turner) created 24-hour news + first GULF WAR 1991 coverage; FAIRNESS DOCTRINE REPEALED 1987 (Reagan FCC) ENABLED partisan radio (Rush Limbaugh 1988+) + cable; FOX NEWS 1996 (Murdoch + Roger Ailes) + MSNBC 1996 (NBC + Microsoft); DIGITAL + SOCIAL MEDIA ERA (2000s-present) — INTERNET 1990s + Drudge Report 1995 (Lewinsky scandal Jan 1998) + Politico 2007 + Axios 2017; SOCIAL MEDIA REVOLUTION — Facebook 2004 + Twitter 2006 + YouTube 2005 + Instagram 2010 + Snapchat 2011 + TikTok 2016; SMARTPHONE REVOLUTION (iPhone 2007 + Android 2008); MOBILE-FIRST CONSUMPTION; SECTION 230 of CDA 1996 enabled platforms; AI + DEEPFAKES + ALGORITHMS dominate 2020s; CONTINUOUS TRANSFORMATION + DEMOCRATIC IMPLICATIONS each era.
+> 🔑 Key idea: American media developed through six eras, and each changed how politics works. In the PARTISAN PRESS era (1790s-1850s), papers such as Hamilton's Gazette of the United States and Jefferson's National Gazette were party organs, and the Sedition Act of 1798 punished opposition editors. The PENNY PRESS (from the New York Sun, 1833) made cheap, advertising-funded papers for mass audiences. In the YELLOW JOURNALISM and MUCKRAKING era (1890s-1910s), sensational coverage fed the push for the Spanish-American War, while muckrakers such as Upton Sinclair (The Jungle, 1906) and Ida Tarbell spurred Progressive reforms. The BROADCAST era brought FDR's fireside chats, televised debates from 1960 and the Fairness Doctrine (1949-1987). CABLE brought 24-hour news (CNN, 1980) and partisan outlets after 1987. The DIGITAL era, shaped by Section 230 (1996), social media and smartphones, fragmented the audience.
       `
+    },
+    {
+      id: 'govmedia5-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: eras of American media**`,
+      exercise: {
+        questions: [
+          {
+            question: "Upton Sinclair's The Jungle exposed conditions in meatpacking and led to the Pure Food and Drug Act. Which era of American media does this example illustrate?",
+            options: [
+                "The partisan press era",
+                "The penny press era",
+                "The muckraking era",
+                "The broadcast era"
+            ],
+            correctAnswer: 2,
+            explanation: "The overview places Upton Sinclair's The Jungle (1906) in the YELLOW JOURNALISM + MUCKRAKING era (1890s-1910s) of progressive investigative journalism. The partisan press era featured party-funded papers, the penny press era introduced cheap advertising-supported papers, and the broadcast era centered on radio and television."
+          }
+        ]
+      }
     },
     {
       id: 'govmedia5-content',
@@ -50,7 +70,27 @@ export const govMediaTechnologyPart5Data = {
 | **WILLIAM RANDOLPH HEARST NY JOURNAL (1895)** | Acquired by Hearst; competition with Pulitzer drove yellow journalism |
 | **TELEGRAPH** | Samuel Morse 1844; AP (Associated Press) 1846 cooperative news service |
 | **CIVIL WAR COVERAGE** | First major war with extensive press coverage + photography (Mathew Brady) |
-
+      `
+    },
+    {
+      id: 'govmedia5-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each MEDIA EVOLUTION ERA to its KEY DEVELOPMENTS.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "PARTISAN PRESS ERA (1790s-1850s) — _______:",
+            options: ['Party-funded papers such as Hamilton\'s and Jefferson\'s gazettes; Sedition Act prosecutions of editors', 'Cheap, advertising-funded papers such as the New York Sun; the telegraph and the Associated Press', 'Sensational circulation wars and muckrakers such as Upton Sinclair, Ida Tarbell and Ida B. Wells', 'Radio and network TV, FDR\'s fireside chats, the Fairness Doctrine and the 1960 televised debate', 'CNN\'s 24-hour news, repeal of the Fairness Doctrine, national talk radio, Fox News and MSNBC', 'Section 230, social media platforms, smartphones and algorithm-driven news feeds']
+          }
+        ],
+        correctAnswers: ['Party-funded papers such as Hamilton\'s and Jefferson\'s gazettes; Sedition Act prosecutions of editors'],
+        hint1: "Before the 1830s newspapers were openly partisan: Hamilton's allies backed the Gazette of the United States, Jefferson's backed the National Gazette, and the Sedition Act of 1798 was used to prosecute Republican editors."
+      }
+    },
+    {
+      id: 'govmedia5-content-2',
+      type: 'text' as const,
+      content: `
 ## Era 3: Yellow Journalism + Muckraking (1890s-1910s)
 
 ### Yellow Journalism
@@ -75,7 +115,12 @@ export const govMediaTechnologyPart5Data = {
 - **MAGAZINE ERA** — McClure's + Cosmopolitan + Hampton's + American Magazine
 - **HUDDLED MASSES** + IMMIGRATION COVERAGE
 - **WORLD WAR I** (1917-18) — Committee on Public Information (George Creel) propaganda
-
+      `
+    },
+    {
+      id: 'govmedia5-content-3',
+      type: 'text' as const,
+      content: `
 ## Era 4: Broadcast Era (1920s-1980s)
 
 | Element | Details |
@@ -104,40 +149,6 @@ export const govMediaTechnologyPart5Data = {
 | **2000** | BUSH v. GORE — extensive cable coverage of Florida recount + decision |
 | **2001** | 9/11 — wall-to-wall cable news coverage cemented dominance |
 | **2003** | IRAQ WAR coverage; embedded journalists |
-
-## Era 6: Digital + Social Media Era (2000s-present)
-
-| Year | Event |
-|---|---|
-| **1996** | SECTION 230 of CDA — "26 words that created the internet" (Kosseff 2019); platform immunity |
-| **2004** | FACEBOOK founded (Zuckerberg + Harvard); BLOG explosion |
-| **2005** | YOUTUBE founded; ~2.5B users today + ~70% watch time from recommendations |
-| **2006** | TWITTER founded; ~22% adults today |
-| **2007** | iPHONE launched June 29 (Steve Jobs); MOBILE INTERNET REVOLUTION; Politico founded |
-| **2008** | OBAMA campaign first major SOCIAL MEDIA campaign; Android launches |
-| **2010** | INSTAGRAM founded (Kevin Systrom + Mike Krieger; acquired by Facebook 2012 \\$1B) |
-| **2011** | SNAPCHAT founded (Evan Spiegel) |
-| **2013** | EDWARD SNOWDEN NSA leaks (Glenn Greenwald + Laura Poitras + Barton Gellman; Pulitzer 2014) |
-| **2016** | TIKTOK launched globally (ByteDance Chinese); RUSSIAN INTERFERENCE in election (IRA + Mueller Report 2019); Trump Twitter dominance ~89M followers + earned \\$5B+ |
-| **2017** | NETFLIX surpassed cable subscribers; cord-cutting accelerated; Axios founded; Substack founded |
-| **2020** | COVID-19 pandemic + virtual campaigning + TikTok explosion + Hunter Biden laptop controversy + 2020 election |
-| **2021** | JANUARY 6 Trump banned from Twitter + Facebook + YouTube |
-| **2022** | DOBBS DRAFT LEAK May 2 (Politico); ELON MUSK acquired Twitter Oct 27 \\$44B + dismissed trust + safety + restored Trump; SUBSTACK growing |
-| **2023** | DOMINION v. FOX NEWS \\$787.5M settlement April 18; AI BOOM (ChatGPT + Bard + LLMs); ProPublica Clarence Thomas/Harlan Crow gifts |
-| **2024** | TRUMP 2024 PODCAST CIRCUIT (Joe Rogan 3-hour Oct 25 ~40M+ views); MUSK endorsement Trump July 13 + America PAC (about \\$240M from Musk); PAFACAA TikTok divest-or-ban April 2024 (upheld unanimously in TikTok v. Garland, Jan 17 2025); Moody v. NetChoice + NetChoice v. Paxton 2024 SCOTUS vacated + remanded FL/TX content moderation cases while recognizing platform editorial discretion; AI-generated content explosion |
-
-## Patterns Across Eras
-
-| Pattern | Manifestation |
-|---|---|
-| **TECHNOLOGY-DRIVEN TRANSFORMATION** | Each new technology (printing press → telegraph → radio → TV → cable → internet → smartphone → AI) reshaped media-politics |
-| **CONSOLIDATION + FRAGMENTATION** | Cycles between media consolidation (Big Three networks) + fragmentation (cable + internet); current era HIGHLY FRAGMENTED |
-| **PARTISAN ↔ OBJECTIVE** | Partisan press (1790s-1850s) → objective journalism (1890s-1990s) → partisan again (post-1987 Fairness Doctrine repeal + cable + internet) |
-| **REGULATION CHANGES** | Sedition Act 1798 + Espionage + Sedition 1917-18 + Fairness Doctrine 1949-87 + Section 230 1996 + ongoing reform debates |
-| **DECLINING TRUST** | 1976 ~72% Gallup → 2024 ~31% with massive partisan gap |
-| **WATCHDOG → ADVOCATE** | Earlier watchdog ideal → modern advocacy + alternative media + influencer politics |
-
-> 🔑 Key takeaway: AMERICAN MEDIA EVOLVED through DISTINCT ERAS each transforming politics — PARTISAN PRESS (1790s-1850s; Hamilton's Gazette of the United States 1789 Fenno Federalist + Jefferson's National Gazette 1791 Freneau Republican + Tom Paine Common Sense 1776 (tens of thousands of copies or more) + Crisis 1776-83 + Sedition Act 1798 ~25 indicted/10 convicted); PENNY PRESS + COMMERCIAL NEWSPAPERS (1830s-1890s; NY Sun 1833 Benjamin Day first 1¢ + NY Herald 1835 James Gordon Bennett + NY Tribune 1841 Horace Greeley "Go West" + NY Times 1851 + Pulitzer NY World 1883 + Hearst NY Journal 1895; Telegraph Morse 1844 + AP 1846; Civil War coverage Brady photography); YELLOW JOURNALISM + MUCKRAKING (1890s-1910s; Hearst + Pulitzer Spanish-American War 1898 "remember the Maine"; Muckrakers Sinclair Jungle 1906 → Pure Food + Drug Act 1906 + Tarbell Standard Oil 1904 → 1911 breakup + Steffens Shame of Cities 1904 + Riis Other Half 1890 + Wells Red Record 1895 + Phillips Treason of Senate 1906 → 17th Amendment 1913); BROADCAST ERA (1920s-1980s; KDKA Pittsburgh 1920 + RCA/NBC 1926 + CBS 1927 + ABC 1943; FDR Fireside Chats 1933-44 ~30 radio addresses; TV demonstrations 1939 + Truman-Dewey 1948 first TV election + 1948 ~9% → 1960 ~88% TV households; Big Three NBC/CBS/ABC oligopoly; Fairness Doctrine 1949-87; Kennedy-Nixon debate Sept 26 1960 first televised + TV vs radio winner; Walter Cronkite "most trusted" CBS 1962-81 + Vietnam Tet 1968 turning point; Watergate 1972-74); CABLE + 24-HOUR NEWS (1980-2000s; CNN 1980 Ted Turner; Fairness Doctrine repealed 1987 Reagan FCC enabled partisan; Rush Limbaugh national 1988; CNN Gulf War 1991 24/7 live; Drudge Report 1995 Lewinsky Jan 17 1998; Telecommunications Act 1996 + Fox News 1996 Murdoch/Ailes + MSNBC 1996 NBC/Microsoft; Bush v. Gore 2000 + 9/11 2001 + Iraq War 2003); DIGITAL + SOCIAL MEDIA (2000s-present; Section 230 of CDA 1996 + Facebook 2004 + YouTube 2005 + Twitter 2006 + iPhone June 29 2007 + Politico 2007 + Obama 2008 first social campaign + Instagram 2010 + Snapchat 2011 + Snowden 2013 + TikTok 2016 + Russian interference 2016 IRA Mueller 2019 + Trump Twitter ~89M \\$5B earned + Netflix surpassed cable 2017 + Axios + Substack + COVID 2020 + January 6 Trump banned 2021 + Dobbs leak May 2 2022 + Musk Twitter Oct 27 2022 \\$44B + Dominion Fox \\$787.5M April 18 2023 + AI boom + Trump podcast circuit 2024 Rogan 3-hour Oct 25 ~40M+ + Musk endorsement July 13 + America PAC (about \\$240M from Musk) + PAFACAA TikTok April 2024 + Moody/Paxton 2024 SCOTUS); PATTERNS — technology-driven transformation + consolidation/fragmentation cycles + partisan↔objective oscillation + regulation changes (Sedition 1798/Espionage 1917-18/Fairness 1949-87/Section 230 1996) + declining trust (1976 ~72% → 2024 ~31% with massive partisan gap) + watchdog → advocate evolution.
       `
     },
     {
@@ -155,7 +166,7 @@ export const govMediaTechnologyPart5Data = {
               "The FCC's adoption of the Section 315 debate exemption",
             ],
             correctAnswer: 0,
-            explanation: 'REPEAL of FAIRNESS DOCTRINE (August 4, 1987) — landmark deregulation by Reagan-era FCC under Chairman Mark Fowler; eliminated requirement that broadcasters present BALANCED views on controversial issues; Fairness Doctrine had been in effect since 1949 (FCC adopted in Editorializing by Broadcast Licensees report) requiring (1) coverage of controversial issues + (2) presentation of contrasting viewpoints; based on SCARCITY DOCTRINE (limited broadcast spectrum justifies content regulation; Red Lion Broadcasting v. FCC 1969 unanimous SCOTUS upheld); Reagan deregulation + cable emergence + conservative push against perceived liberal bias drove repeal; ENABLED EXPLOSION of conservative talk radio (Limbaugh 1988 ~15M peak + Hannity + Levin + Beck + ~1,500 stations) + cable news (Fox 1996 Murdoch/Ailes + MSNBC 1996) + Newsmax 2014 + OAN 2013 + Daily Wire 2015 + Breitbart 2007; Congress attempted restoration multiple times (1987 Reagan veto + 1991 + 1993 + 2007) — FAILED; formally removed 2011 (Obama FCC); CRITICAL TURNING POINT in modern American media-politics; connected to affective polarization (Iyengar 2012/Stroud 2011/Levendusky 2013) + declining trust (1976 ~72% → 2024 ~31% with R ~12%) + alternative media explosion + echo chambers (Pariser 2011/Sunstein 2001/2017) + mega-identity (Mason 2018) + election acceptance erosion (Stop the Steal + Dominion Fox \\$787.5M April 2023); IMPORTANT — Fairness Doctrine only applied to broadcast (radio/TV), never cable or internet.'
+            explanation: 'The FCC repealed the Fairness Doctrine in August 1987. Since 1949 it had required broadcast licensees to cover controversial issues and present contrasting views, justified by the scarcity of broadcast frequencies (upheld in Red Lion Broadcasting v. FCC, 1969). Once it ended, stations could air one-sided programming, and nationally syndicated conservative talk radio, led by Rush Limbaugh from 1988, grew rapidly. The equal-time rule is a separate rule giving candidates equal airtime, and it was not repealed. The Telecommunications Act came in 1996 and dealt with ownership and competition, and the Section 315 debate exemption concerns candidate debates, not balanced coverage of issues. The doctrine never applied to cable or the internet.'
           }
         ]
       }
@@ -173,44 +184,102 @@ export const govMediaTechnologyPart5Data = {
             hint: 'Abbreviation of the Federal Communications Commission.'
           },
           {
-            prompt: "Factor in the CED describing people's expanding ability to choose among cable, online and social outlets (EK 5.13.A.3.i): increased media ___.",
-            answer: 'choices',
-            acceptableAnswers: ['choices', 'choice', 'Choices'],
-            hint: 'More options let audiences pick ideologically congenial sources.'
-          },
-          {
             prompt: "YEAR FOX NEWS + MSNBC were both FOUNDED (cable news partisan revolution):",
             answer: '1996',
             acceptableAnswers: ['1996', "Oct 1996", "October 1996", "Jul 1996", "July 1996"],
-            hint: '1996 — FOX NEWS CHANNEL founded October 7, 1996 by Rupert Murdoch + Roger Ailes (former Bush 41 + Reagan media advisor + GOP operative); IMMEDIATELY positioned as conservative alternative to perceived liberal media; "Fair and Balanced" slogan (later "Most Watched, Most Trusted"); achieved #1 cable primetime ~2.4M viewers (2024); key personalities Hannity + O\'Reilly (until 2017 sexual harassment) + Carlson (until April 2023) + Watters + Ingraham + Bartiromo + Pirro; KEY ROLE in modern Republican Party media ecosystem; MSNBC founded July 15, 1996 by NBC News + Microsoft (Microsoft sold stake by 2012); originally tech-focused; evolved liberal-leaning post-2008; Maddow + Reid + O\'Donnell + Wallace + Velshi; ~1.2M primetime (2024); SAME YEAR — Telecommunications Act 1996 deregulated broadcasting + telecom + enabled cross-ownership; Section 230 of CDA 1996 (26 words that created the internet); CRITICAL YEAR for modern media landscape.'
+            hint: '1996. Fox News launched in October 1996 (Rupert Murdoch and Roger Ailes) and MSNBC in July 1996 (a venture of NBC and Microsoft). The same year Congress passed the Telecommunications Act, including Section 230, so 1996 marks the start of the modern cable and internet news landscape.'
           }
         ]
       }
     },
     {
-      id: 'govmedia5-dropdown',
+      id: 'govmedia5-dropdown-2',
       type: 'dropdown-select' as const,
       content: `**Match each MEDIA EVOLUTION ERA to its KEY DEVELOPMENTS.**`,
       exercise: {
         dropdowns: [
           {
-            label: "PARTISAN PRESS ERA (1790s-1850s) — _______:",
-            options: ["Hamilton's Gazette of the United States 1789 (Fenno Federalist) vs Jefferson's National Gazette 1791 (Freneau Republican); newspapers as party organs; Sedition Act 1798 prosecuted opposition press (~25 indicted/10 convicted; expired 1801); Tom Paine Common Sense 1776 + Crisis 1776-83", "Benjamin Day NY Sun 1833 first 1¢ paper + James Gordon Bennett NY Herald 1835; cheap mass-produced + advertising-supported model; Pulitzer NY World 1883 + Hearst NY Journal 1895; Telegraph Morse 1844 + AP 1846 + Civil War coverage Brady photography", "Hearst + Pulitzer Spanish-American War 1898 'remember the Maine'; Sinclair Jungle 1906 → Pure Food + Drug Act 1906 + Meat Inspection Act 1906; Tarbell Standard Oil 1904 → 1911 breakup; Steffens Shame of Cities 1904; Riis Other Half 1890; Wells Red Record 1895; Phillips Treason of Senate 1906 → 17th Amendment 1913", 'KDKA Pittsburgh first commercial radio 1920 + RCA/NBC 1926 + CBS 1927 + ABC 1943; FDR Fireside Chats 1933-44; TV emergence 1948-60 (~9% → ~88% households); Big Three NBC/CBS/ABC oligopoly; Fairness Doctrine 1949-87; Kennedy-Nixon debate Sept 26 1960; Cronkite Vietnam Tet 1968; Watergate 1972-74', 'CNN 1980 Ted Turner first 24-hour news; Fairness Doctrine repealed 1987; Limbaugh national 1988; CNN Gulf War 1991; Drudge Report 1995 Lewinsky Jan 17 1998; Telecommunications Act 1996; Fox News + MSNBC 1996; Bush v. Gore 2000; 9/11 2001; Iraq War 2003', 'Section 230 of CDA 1996; Facebook 2004 + YouTube 2005 + Twitter 2006 + iPhone June 29 2007 + Politico 2007; Obama 2008 first social campaign; Instagram 2010; Snowden 2013; TikTok 2016 + Russian interference; Trump Twitter ~89M; COVID 2020; January 6 Trump banned 2021; Dobbs leak May 2 2022; Musk Twitter Oct 27 2022 \\$44B; Dominion Fox \\$787.5M April 2023; Trump podcast circuit 2024 Rogan 3-hour Oct 25']
-          },
-          {
             label: "BROADCAST ERA (1920s-1980s) — _______:",
-            options: ["Hamilton's Gazette of the United States 1789 (Fenno Federalist) vs Jefferson's National Gazette 1791 (Freneau Republican); newspapers as party organs; Sedition Act 1798 prosecuted opposition press (~25 indicted/10 convicted; expired 1801); Tom Paine Common Sense 1776 + Crisis 1776-83", "Benjamin Day NY Sun 1833 first 1¢ paper + James Gordon Bennett NY Herald 1835; cheap mass-produced + advertising-supported model; Pulitzer NY World 1883 + Hearst NY Journal 1895; Telegraph Morse 1844 + AP 1846 + Civil War coverage Brady photography", "Hearst + Pulitzer Spanish-American War 1898 'remember the Maine'; Sinclair Jungle 1906 → Pure Food + Drug Act 1906 + Meat Inspection Act 1906; Tarbell Standard Oil 1904 → 1911 breakup; Steffens Shame of Cities 1904; Riis Other Half 1890; Wells Red Record 1895; Phillips Treason of Senate 1906 → 17th Amendment 1913", 'KDKA Pittsburgh first commercial radio 1920 + RCA/NBC 1926 + CBS 1927 + ABC 1943; FDR Fireside Chats 1933-44; TV emergence 1948-60 (~9% → ~88% households); Big Three NBC/CBS/ABC oligopoly; Fairness Doctrine 1949-87; Kennedy-Nixon debate Sept 26 1960; Cronkite Vietnam Tet 1968; Watergate 1972-74', 'CNN 1980 Ted Turner first 24-hour news; Fairness Doctrine repealed 1987; Limbaugh national 1988; CNN Gulf War 1991; Drudge Report 1995 Lewinsky Jan 17 1998; Telecommunications Act 1996; Fox News + MSNBC 1996; Bush v. Gore 2000; 9/11 2001; Iraq War 2003', 'Section 230 of CDA 1996; Facebook 2004 + YouTube 2005 + Twitter 2006 + iPhone June 29 2007 + Politico 2007; Obama 2008 first social campaign; Instagram 2010; Snowden 2013; TikTok 2016 + Russian interference; Trump Twitter ~89M; COVID 2020; January 6 Trump banned 2021; Dobbs leak May 2 2022; Musk Twitter Oct 27 2022 \\$44B; Dominion Fox \\$787.5M April 2023; Trump podcast circuit 2024 Rogan 3-hour Oct 25']
-          },
-          {
-            label: "DIGITAL + SOCIAL MEDIA ERA (2000s-present) — _______:",
-            options: ["Hamilton's Gazette of the United States 1789 (Fenno Federalist) vs Jefferson's National Gazette 1791 (Freneau Republican); newspapers as party organs; Sedition Act 1798 prosecuted opposition press (~25 indicted/10 convicted; expired 1801); Tom Paine Common Sense 1776 + Crisis 1776-83", "Benjamin Day NY Sun 1833 first 1¢ paper + James Gordon Bennett NY Herald 1835; cheap mass-produced + advertising-supported model; Pulitzer NY World 1883 + Hearst NY Journal 1895; Telegraph Morse 1844 + AP 1846 + Civil War coverage Brady photography", "Hearst + Pulitzer Spanish-American War 1898 'remember the Maine'; Sinclair Jungle 1906 → Pure Food + Drug Act 1906 + Meat Inspection Act 1906; Tarbell Standard Oil 1904 → 1911 breakup; Steffens Shame of Cities 1904; Riis Other Half 1890; Wells Red Record 1895; Phillips Treason of Senate 1906 → 17th Amendment 1913", 'KDKA Pittsburgh first commercial radio 1920 + RCA/NBC 1926 + CBS 1927 + ABC 1943; FDR Fireside Chats 1933-44; TV emergence 1948-60 (~9% → ~88% households); Big Three NBC/CBS/ABC oligopoly; Fairness Doctrine 1949-87; Kennedy-Nixon debate Sept 26 1960; Cronkite Vietnam Tet 1968; Watergate 1972-74', 'CNN 1980 Ted Turner first 24-hour news; Fairness Doctrine repealed 1987; Limbaugh national 1988; CNN Gulf War 1991; Drudge Report 1995 Lewinsky Jan 17 1998; Telecommunications Act 1996; Fox News + MSNBC 1996; Bush v. Gore 2000; 9/11 2001; Iraq War 2003', 'Section 230 of CDA 1996; Facebook 2004 + YouTube 2005 + Twitter 2006 + iPhone June 29 2007 + Politico 2007; Obama 2008 first social campaign; Instagram 2010; Snowden 2013; TikTok 2016 + Russian interference; Trump Twitter ~89M; COVID 2020; January 6 Trump banned 2021; Dobbs leak May 2 2022; Musk Twitter Oct 27 2022 \\$44B; Dominion Fox \\$787.5M April 2023; Trump podcast circuit 2024 Rogan 3-hour Oct 25']
+            options: ['Party-funded papers such as Hamilton\'s and Jefferson\'s gazettes; Sedition Act prosecutions of editors', 'Cheap, advertising-funded papers such as the New York Sun; the telegraph and the Associated Press', 'Sensational circulation wars and muckrakers such as Upton Sinclair, Ida Tarbell and Ida B. Wells', 'Radio and network TV, FDR\'s fireside chats, the Fairness Doctrine and the 1960 televised debate', 'CNN\'s 24-hour news, repeal of the Fairness Doctrine, national talk radio, Fox News and MSNBC', 'Section 230, social media platforms, smartphones and algorithm-driven news feeds']
           }
         ],
-        correctAnswers: ["Hamilton's Gazette of the United States 1789 (Fenno Federalist) vs Jefferson's National Gazette 1791 (Freneau Republican); newspapers as party organs; Sedition Act 1798 prosecuted opposition press (~25 indicted/10 convicted; expired 1801); Tom Paine Common Sense 1776 + Crisis 1776-83", 'KDKA Pittsburgh first commercial radio 1920 + RCA/NBC 1926 + CBS 1927 + ABC 1943; FDR Fireside Chats 1933-44; TV emergence 1948-60 (~9% → ~88% households); Big Three NBC/CBS/ABC oligopoly; Fairness Doctrine 1949-87; Kennedy-Nixon debate Sept 26 1960; Cronkite Vietnam Tet 1968; Watergate 1972-74', 'Section 230 of CDA 1996; Facebook 2004 + YouTube 2005 + Twitter 2006 + iPhone June 29 2007 + Politico 2007; Obama 2008 first social campaign; Instagram 2010; Snowden 2013; TikTok 2016 + Russian interference; Trump Twitter ~89M; COVID 2020; January 6 Trump banned 2021; Dobbs leak May 2 2022; Musk Twitter Oct 27 2022 \\$44B; Dominion Fox \\$787.5M April 2023; Trump podcast circuit 2024 Rogan 3-hour Oct 25'],
-        hint1: "PARTISAN PRESS ERA (1790s-1850s) — Hamilton's GAZETTE OF THE UNITED STATES (1789-1804; John Fenno editor; Federalist organ) vs Jefferson's NATIONAL GAZETTE (1791-93; Philip Freneau editor; Republican response); newspapers as PARTY ORGANS funded by parties + government printing contracts; TOM PAINE Common Sense (1776; tens of thousands of copies or more) + Crisis (1776-83 boost morale at Valley Forge); SEDITION ACT 1798 (Adams + Federalists) prosecuted opposition Republican press (~25 indicted + 10 convicted; expired 1801 under Jefferson); set foundation for AMERICAN PARTISAN MEDIA TRADITION + PRESS FREEDOM disputes; PENNY PRESS (NY Sun 1833) revolutionized into next era.",
-        hint2: 'BROADCAST ERA (1920s-1980s) — RADIO began with KDKA Pittsburgh (1920 first commercial broadcast) + RCA + NBC (1926) + CBS (1927) + ABC (1943); FDR FIRESIDE CHATS (1933-44; ~30 radio addresses) reassured Americans during Depression + WWII; TV EMERGED post-WWII — 1948 Truman-Dewey first TV election + 1948 ~9% → 1955 ~65% → 1960 ~88% TV households; BIG THREE NBC/CBS/ABC OLIGOPOLY; FAIRNESS DOCTRINE 1949-87 required balanced views; KENNEDY-NIXON DEBATE (Sept 26 1960; first televised; TV viewers said Kennedy won/look + tan + radio listeners said Nixon); WALTER CRONKITE "most trusted man in America" CBS Evening News 1962-81 + Vietnam Tet 1968 turning point; WATERGATE 1972-74 Woodward + Bernstein WaPo + Deep Throat; network evening news ~50M viewers 1970s.',
-        hint3: 'DIGITAL + SOCIAL MEDIA ERA (2000s-present) — SECTION 230 of CDA (1996) "26 words that created the internet"; FACEBOOK (2004) + YOUTUBE (2005) + TWITTER (2006) + iPHONE (June 29, 2007) + POLITICO (2007); OBAMA 2008 first major SOCIAL MEDIA campaign; INSTAGRAM (2010); SNOWDEN NSA leaks (2013); TIKTOK (2016) + RUSSIAN INTERFERENCE in election (IRA + Mueller Report 2019); TRUMP TWITTER dominance (~89M followers + earned \\$5B+); COVID 2020 + virtual campaigning; JANUARY 6 2021 Trump banned from Twitter + Facebook + YouTube; DOBBS DRAFT LEAK May 2 2022 (Politico); MUSK acquired Twitter Oct 27 2022 \\$44B + dismissed trust + safety + restored Trump; DOMINION v. FOX \\$787.5M settlement April 18 2023; AI BOOM (ChatGPT + LLMs); TRUMP 2024 PODCAST CIRCUIT (Rogan 3-hour Oct 25 ~40M+ views) + Musk endorsement July 13 + America PAC (about \\$240M from Musk); PAFACAA TikTok divest-or-ban April 2024 + Moody/Paxton 2024 SCOTUS vacated and remanded the FL/TX content moderation cases.'
+        correctAnswers: ['Radio and network TV, FDR\'s fireside chats, the Fairness Doctrine and the 1960 televised debate'],
+        hint1: 'The broadcast era runs from the first commercial radio station (KDKA, 1920) through the peak of network TV. FDR\'s fireside chats, the Fairness Doctrine (1949-1987) and the first televised presidential debate (1960) all belong here.'
       }
+    },
+    {
+      id: 'govmedia5-content-4',
+      type: 'text' as const,
+      content: `
+## Era 6: Digital + Social Media Era (2000s-present)
+
+| Year | Event |
+|---|---|
+| **1996** | SECTION 230 of CDA — "26 words that created the internet" (Kosseff 2019); platform immunity |
+| **2004** | FACEBOOK founded (Zuckerberg + Harvard); BLOG explosion |
+| **2005** | YOUTUBE founded; most watch time now comes from algorithmic recommendations |
+| **2006** | TWITTER founded (renamed X in 2023); used by about 22% of U.S. adults in 2024 |
+| **2007** | iPHONE launched June 29 (Steve Jobs); MOBILE INTERNET REVOLUTION; Politico founded |
+| **2008** | OBAMA campaign first major SOCIAL MEDIA campaign; Android launches |
+| **2010** | INSTAGRAM founded (Kevin Systrom + Mike Krieger; acquired by Facebook 2012 \\$1B) |
+| **2011** | SNAPCHAT founded (Evan Spiegel) |
+| **2013** | EDWARD SNOWDEN NSA leaks (Glenn Greenwald + Laura Poitras + Barton Gellman; Pulitzer 2014) |
+| **2016** | TIKTOK launched (owned by China-based ByteDance); RUSSIAN influence operation in the election (Internet Research Agency; Mueller Report 2019); Trump's Twitter use drives news coverage |
+| **2017** | NETFLIX surpassed cable subscribers; cord-cutting accelerated; Axios founded; Substack founded |
+| **2020** | COVID-19 pandemic + virtual campaigning + platforms label health and election misinformation, and their choices are disputed |
+| **2021** | After JANUARY 6, major platforms suspend Trump's accounts (restored 2022-23) |
+| **2022** | DOBBS DRAFT LEAK May 2 (Politico); ELON MUSK buys Twitter Oct 27 (\\$44B) and loosens moderation; SUBSTACK growing |
+| **2023** | DOMINION v. FOX NEWS defamation suit settled for \\$787.5M (April 18); generative AI boom (ChatGPT) |
+| **2024** | Podcasts and influencers central to both presidential campaigns; TikTok divest-or-ban law (April 2024; upheld in TikTok v. Garland, January 2025); Moody v. NetChoice + NetChoice v. Paxton recognize platforms' editorial discretion while sending Florida and Texas laws back to lower courts; AI-generated content spreads |
+
+## Patterns Across Eras
+
+| Pattern | Manifestation |
+|---|---|
+| **TECHNOLOGY-DRIVEN TRANSFORMATION** | Each new technology (printing press → telegraph → radio → TV → cable → internet → smartphone → AI) reshaped media-politics |
+| **CONSOLIDATION + FRAGMENTATION** | Cycles between media consolidation (Big Three networks) + fragmentation (cable + internet); current era HIGHLY FRAGMENTED |
+| **PARTISAN ↔ OBJECTIVE** | Partisan press (1790s-1850s) → objective journalism (1890s-1990s) → partisan again (post-1987 Fairness Doctrine repeal + cable + internet) |
+| **REGULATION CHANGES** | Sedition Act 1798 + Espionage + Sedition 1917-18 + Fairness Doctrine 1949-87 + Section 230 1996 + ongoing reform debates |
+| **DECLINING TRUST** | 1976 ~72% Gallup → 2024 ~31%, with a wide partisan gap |
+| **WATCHDOG → ADVOCATE** | Earlier watchdog ideal → modern advocacy + alternative media + influencer politics |
+      `
+    },
+    {
+      id: 'govmedia5-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Factor in the CED describing people's expanding ability to choose among cable, online and social outlets (EK 5.13.A.3.i): increased media ___.",
+            answer: 'choices',
+            acceptableAnswers: ['choices', 'choice', 'Choices'],
+            hint: 'More options let audiences pick ideologically congenial sources.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govmedia5-dropdown-3',
+      type: 'dropdown-select' as const,
+      content: `**Match each MEDIA EVOLUTION ERA to its KEY DEVELOPMENTS.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "DIGITAL + SOCIAL MEDIA ERA (2000s-present) — _______:",
+            options: ['Party-funded papers such as Hamilton\'s and Jefferson\'s gazettes; Sedition Act prosecutions of editors', 'Cheap, advertising-funded papers such as the New York Sun; the telegraph and the Associated Press', 'Sensational circulation wars and muckrakers such as Upton Sinclair, Ida Tarbell and Ida B. Wells', 'Radio and network TV, FDR\'s fireside chats, the Fairness Doctrine and the 1960 televised debate', 'CNN\'s 24-hour news, repeal of the Fairness Doctrine, national talk radio, Fox News and MSNBC', 'Section 230, social media platforms, smartphones and algorithm-driven news feeds']
+          }
+        ],
+        correctAnswers: ['Section 230, social media platforms, smartphones and algorithm-driven news feeds'],
+        hint1: 'The digital era begins with the internet and Section 230 (1996) and includes Facebook (2004), YouTube (2005), Twitter (2006), the iPhone (2007) and TikTok (2016), along with algorithmic feeds and AI-generated content.'
+      }
+    },
+    {
+      id: 'govmedia5-content-5',
+      type: 'text' as const,
+      content: `
+> 🔑 Key takeaway: Each new technology reshaped political communication: the printing press served parties, cheap mass papers and the telegraph created a national news business, radio and television let leaders speak directly to the public, cable created 24-hour news, and the internet put publishing in everyone's hands. Three patterns repeat. Audiences swing between consolidation (the Big Three networks) and fragmentation (cable and online). Journalism swings between partisan and objective norms, with partisanship returning after the Fairness Doctrine ended in 1987. And regulation shifts with the medium, from the Sedition Act to the Fairness Doctrine to Section 230. Trust in the mass media has fallen from about 72% (1976) to about 31% (2024), which helps explain the growth of alternative and partisan sources.
+      `
     },
     {
       id: 'govmedia5-applied',
@@ -227,7 +296,7 @@ export const govMediaTechnologyPart5Data = {
               "It lists famous muckrakers, publishers and social media founders from each era but never identifies patterns in technology, regulation or trust.",
             ],
             correctAnswer: 0,
-            explanation: '6 ERAS — (1) PARTISAN PRESS (1790s-1850s) — Hamilton\'s Gazette 1789 (Fenno) vs Jefferson\'s National Gazette 1791 (Freneau); Tom Paine Common Sense 1776 (tens of thousands of copies or more) + Crisis; Sedition Act 1798; (2) PENNY PRESS (1830s-1890s) — NY Sun 1833 Day first 1¢ + NY Herald 1835 Bennett + NY Tribune 1841 Greeley + NY Times 1851 + Pulitzer NY World 1883 + Hearst NY Journal 1895; Telegraph Morse 1844 + AP 1846 + Civil War Brady; (3) YELLOW JOURNALISM + MUCKRAKING (1890s-1910s) — Spanish-American 1898 + Sinclair Jungle 1906 → Pure Food + Drug 1906 + Tarbell Standard Oil 1904 → 1911 + Steffens 1904 + Riis 1890 + Wells 1895 + Phillips 1906 → 17th Amendment 1913; WWI Creel CPI; (4) BROADCAST (1920s-1980s) — KDKA 1920 + NBC 1926 + CBS 1927 + ABC 1943; FDR Fireside 1933-44; TV 1948-60 9%→88%; Fairness Doctrine 1949-87 + Red Lion 1969; Kennedy-Nixon Sept 26 1960; Cronkite 1962-81 + Tet 1968; Watergate 1972-74; (5) CABLE (1980-2000s) — CNN 1980 + Fairness repealed Aug 4 1987 Reagan/Fowler + Limbaugh 1988 + Gulf War 1991 + Drudge 1995 Lewinsky Jan 17 1998 + Telecom Act + Fox News + MSNBC 1996 + Bush v. Gore 2000 + 9/11 2001 + Iraq 2003; (6) DIGITAL/SOCIAL (2000s-present) — Section 230 1996 + Facebook 2004 + YouTube 2005 + Twitter 2006 + iPhone June 29 2007 + Obama 2008 + Snowden 2013 + TikTok 2016 + Russian IRA Mueller 2019 + COVID 2020 + Jan 6 ban 2021 + Dobbs leak May 2 2022 + Musk Oct 27 2022 \\$44B + Dominion Fox \\$787.5M April 18 2023 + AI + Trump podcast 2024 Rogan 3-hour Oct 25 + Musk July 13 2024 + America PAC (about \\$240M from Musk) + PAFACAA April 2024 + Moody/Paxton 2024. PATTERNS — technology-driven + consolidation/fragmentation + partisan/objective oscillation + regulation changes + declining trust 1976 ~72% → 2024 ~31% (R ~12%/D ~54%) + watchdog/advocate evolution. FUTURE — Section 230 reform + EU DSA + algorithmic transparency + nonprofit ~440+ + media literacy + AI governance.'
+            explanation: 'The strongest response traces the eras in order and names the patterns behind them: party-funded papers, the advertising-funded penny press, muckraking, broadcast-era consensus under the Fairness Doctrine, partisan cable after its 1987 repeal, and fragmented social media, with new technology driving each shift and journalism swinging between partisan and objective norms. The other responses fail. Starting with broadcast television reverses the chronology, and media did not grow steadily more partisan, since the broadcast era was less partisan than the party press. The First Amendment never barred partisan papers; the early press was openly partisan. A list of names without patterns in technology, regulation or trust does not analyze.'
           }
         ]
       }

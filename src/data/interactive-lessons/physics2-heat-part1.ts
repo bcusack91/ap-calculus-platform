@@ -157,7 +157,7 @@ A hot metal block is placed in a cup of cool water inside a perfectly insulated 
       id: 'ht1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Heat Fundamentals**
+**Part Check: Heat Fundamentals**
       `,
       exercise: {
         questions: [

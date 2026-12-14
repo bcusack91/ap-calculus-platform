@@ -53,6 +53,28 @@ Union prices rose but stayed manageable because taxes and bond sales soaked up m
       `
     },
     {
+      id: 'apushciv4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which of the following best explains why Confederate inflation was far worse than Union inflation?',
+            options: [
+              'The Confederacy relied mainly on printing paper money to pay its costs',
+              'Confederate officials tied their currency to the price of gold in London',
+              'The Union blockade forced the Confederacy to stop printing paper money',
+              'European banks refused to lend to the Union until the war had ended'
+            ],
+            correctAnswer: 0,
+            explanation: 'The Confederacy raised little through taxes or bonds and covered most of its costs with new paper money, so prices rose about 9,000 percent. Its currency was not gold-backed, the blockade did not stop printing, and the Union financed itself mostly at home.'
+          }
+        ]
+      }
+    },
+    {
       id: 'apushciv4-program',
       type: 'text' as const,
       content: `
@@ -72,24 +94,13 @@ These laws put the **free-labor vision** from Part 2 into practice: land for sma
       `
     },
     {
-      id: 'apushciv4-quiz1',
+      id: 'apushciv4-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Concept Check** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'Which of the following best explains why Confederate inflation was far worse than Union inflation?',
-            options: [
-              'The Confederacy relied mainly on printing paper money to pay its costs',
-              'Confederate officials tied their currency to the price of gold in London',
-              'The Union blockade forced the Confederacy to stop printing paper money',
-              'European banks refused to lend to the Union until the war had ended'
-            ],
-            correctAnswer: 0,
-            explanation: 'The Confederacy raised little through taxes or bonds and covered most of its costs with new paper money, so prices rose about 9,000 percent. Its currency was not gold-backed, the blockade did not stop printing, and the Union financed itself mostly at home.'
-          },
           {
             question: 'The Homestead Act and the Pacific Railway Act (1862) were most directly made possible by',
             options: [
@@ -121,7 +132,12 @@ Volunteers filled both armies in 1861. When enlistments ran out, both government
 | **Worst reaction** | Desertion and resistance in upcountry regions such as western North Carolina | **New York City draft riots (July 1863)**, in which mobs attacked Black New Yorkers |
 
 In the Union army, draftees and paid substitutes together made up less than a tenth of the men who served. The larger effect of conscription in both sections was to **push men to volunteer** before they were drafted, often for a bonus.
-
+      `
+    },
+    {
+      id: 'apushciv4-draft-2',
+      type: 'text' as const,
+      content: `
 ## Dissent and Civil Liberties
 
 | Issue | Union | Confederacy |
@@ -178,7 +194,12 @@ A strong answer names several causes, explains **how** each worked, and judges w
 | **Emancipation and Black soldiers** | About 180,000 Black men in the Union army; enslaved people fled to Union lines | Added soldiers to the Union and drained labor from the Confederacy |
 | **Diplomacy** | Britain and France never recognized the Confederacy; "King Cotton" diplomacy failed | Kept the Confederacy without foreign allies or loans |
 | **Confederate weaknesses** | Inflation, desertion, conflict between states and Richmond, opposition from yeomen | Weakened the will and capacity to keep fighting |
-
+      `
+    },
+    {
+      id: 'apushciv4-why-2',
+      type: 'text' as const,
+      content: `
 ### Worked Example: Weighing the Causes
 
 **Claim:** "The Union's greater resources made victory possible, but the strategy Grant and Sherman adopted in 1864 made it happen."

@@ -154,7 +154,7 @@ You now know the *purpose* of u-substitution: it unwinds the chain rule so compo
 2. **Execute** the substitution cleanly (Part 3)
 3. Apply it to **polynomials, roots, trig, exponentials, and logs** (Parts 4–5)
 4. Handle **definite integrals** with the limits-change trick (Part 6)
-5. **Mixed mastery + Exit Quiz** (Part 7)
+5. **Mixed mastery + Part Check** (Part 7)
 
 > ⚠️ **Heads-up:** The single hardest part is *choosing $u$*. We tackle that next.`,
       },
@@ -813,7 +813,7 @@ Use the change-of-limits method. Enter exact values (fractions ok).
         type: 'text' as const,
         content: `# ∫ U-Substitution
 
-**Part 7 of 7 — Mixed Mastery & Exit Quiz**
+**Part 7 of 7 — Mixed Mastery & Part Check**
 
 ---
 
@@ -895,7 +895,7 @@ You can now (1) recognize when substitution applies, (2) choose $u$, (3) run the
       {
         id: 'usub7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

@@ -25,7 +25,7 @@ export const g4GeoMeasurePart7Data = {
 
 **Rectangle 9 × 6 m.**
 
-$P = 2(9)+2(6) = 30$ m, $A = 9 \\times 6 = 54$ $m^{2}$ ✅
+$P = 2(9)+2(6) = 30$ m, $A = 9 \\times 6 = 54$ $\\text{m}^{2}$ ✅
     
     `
     },
@@ -110,7 +110,7 @@ $P = 2(9)+2(6) = 30$ m, $A = 9 \\times 6 = 54$ $m^{2}$ ✅
       exercise: {
         questions: [
           {
-                    "question": "Rectangle area 48 $cm^{2}$, length 8 cm. Perimeter?",
+                    "question": "Rectangle area 48 $\\text{cm}^{2}$, length 8 cm. Perimeter?",
                     "options": [
                               "28 cm",
                               "14 cm",

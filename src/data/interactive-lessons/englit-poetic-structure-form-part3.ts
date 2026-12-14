@@ -45,36 +45,6 @@ An exact rhyme satisfies the ear; a slant rhyme almost does, and the near miss c
 > — Emily Dickinson, "There's a certain slant of light," *Poems*, 1890
 
 "Light" and "weight" almost rhyme. The near miss suits a poem about a "Heavenly hurt" that leaves "no scar": something is slightly, unsettlingly off.
-
-## How Rhyme Groups Lines
-
-Rhyme is a link. Two lines that end on the same sound are heard as belonging together, and a returning sound tells the ear that a unit is complete. Look again at Dickinson's stanza. Lines 1 and 3 are joined by the near miss "light / weight"; lines 2 and 4 by the exact rhyme "afternoons / tunes." The uneasy pair sits inside the stanza, and the firm rhyme closes it. The stanza ends in a satisfying chime even as its imagery stays troubled.
-
-| How the rhymes are arranged | What it tends to do (context decides) |
-|---|---|
-| Lines rhymed in pairs, one pair after another | Each pair completes a small thought; quick closure, balance, wit |
-| Alternating rhymes within a stanza | Weaves the lines together; the stanza closes when the last sound returns |
-| A rhyme from one stanza carried into the next | Links stanzas and pushes the poem forward |
-| A sound that never finds its partner | Leaves something unresolved |
-
-The exam will not ask you to label a poem's rhyme scheme; it asks what the grouping does or what a particular rhyme pair suggests.
-`
-    },
-    {
-      id: 'englitpo3-stanzas',
-      type: 'text' as const,
-      content: `
-## Stanzas as Units of Thought
-
-A **stanza** is a group of lines set off by white space, often repeating a pattern of rhythm and rhyme. Plain counting words are enough to locate one: a **couplet** is two lines, a **tercet** three, a **quatrain** four. What matters is what each stanza groups together and how stanzas relate (CED STR-1.D: "Line and stanza breaks contribute to the development and relationship of ideas in a poem").
-
-| Question to ask | What to look for |
-|---|---|
-| What does this stanza hold together? | One image, one step of an argument, one moment of a story |
-| How does it relate to the next stanza? | Parallel, contrast, cause and effect, question and answer, a shift in time |
-| What does the white space do? | A pause, a silence, a jump in time or place |
-| Does a sentence run across the stanza break? | Tension between the unit the stanza marks and the thought that will not stop |
-| Does the last stanza break the pattern? | A shorter stanza, a missing rhyme or an extra line often signals an ending or a turn |
 `
     },
     {
@@ -95,7 +65,36 @@ A **stanza** is a group of lines set off by white space, often repeating a patte
             ],
             correctAnswer: 1,
             explanation: `The words share the final "t" but not the vowel, so the ear expects a rhyme and is denied it, which suits a "Heavenly hurt" that leaves "no scar." A near miss unsettles rather than settles, the oppressive "weight" and "cathedral tunes" are not cheerful, and there is only one speaker.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitpo3-rhyme-2',
+      type: 'text' as const,
+      content: `
+## How Rhyme Groups Lines
+
+Rhyme is a link. Two lines that end on the same sound are heard as belonging together, and a returning sound tells the ear that a unit is complete. Look again at Dickinson's stanza. Lines 1 and 3 are joined by the near miss "light / weight"; lines 2 and 4 by the exact rhyme "afternoons / tunes." The uneasy pair sits inside the stanza, and the firm rhyme closes it. The stanza ends in a satisfying chime even as its imagery stays troubled.
+
+| How the rhymes are arranged | What it tends to do (context decides) |
+|---|---|
+| Lines rhymed in pairs, one pair after another | Each pair completes a small thought; quick closure, balance, wit |
+| Alternating rhymes within a stanza | Weaves the lines together; the stanza closes when the last sound returns |
+| A rhyme from one stanza carried into the next | Links stanzas and pushes the poem forward |
+| A sound that never finds its partner | Leaves something unresolved |
+
+The exam will not ask you to label a poem's rhyme scheme; it asks what the grouping does or what a particular rhyme pair suggests.
+`
+    },
+    {
+      id: 'englitpo3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `In Dickinson's stanza, the exact rhyme "afternoons / tunes" falls on the second and fourth lines. Placing the firm rhyme last chiefly`,
             options: [
@@ -106,7 +105,35 @@ A **stanza** is a group of lines set off by white space, often repeating a patte
             ],
             correctAnswer: 0,
             explanation: `The returning sound on the last line tells the ear the stanza is complete, while the slant pair inside it keeps the feeling troubled. Dickinson's near rhymes are deliberate, the alternating rhymes weave the four lines together rather than splitting them, and a closing chime slows rather than hurries the reader.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitpo3-stanzas',
+      type: 'text' as const,
+      content: `
+## Stanzas as Units of Thought
+
+A **stanza** is a group of lines set off by white space, often repeating a pattern of rhythm and rhyme. Plain counting words are enough to locate one: a **couplet** is two lines, a **tercet** three, a **quatrain** four. What matters is what each stanza groups together and how stanzas relate (CED STR-1.D: "Line and stanza breaks contribute to the development and relationship of ideas in a poem").
+
+| Question to ask | What to look for |
+|---|---|
+| What does this stanza hold together? | One image, one step of an argument, one moment of a story |
+| How does it relate to the next stanza? | Parallel, contrast, cause and effect, question and answer, a shift in time |
+| What does the white space do? | A pause, a silence, a jump in time or place |
+| Does a sentence run across the stanza break? | Tension between the unit the stanza marks and the thought that will not stop |
+| Does the last stanza break the pattern? | A shorter stanza, a missing rhyme or an extra line often signals an ending or a turn |
+`
+    },
+    {
+      id: 'englitpo3-quiz1-3',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `When a sentence runs across a stanza break, the most useful thing to ask is how the break`,
             options: [
@@ -135,7 +162,12 @@ A **stanza** is a group of lines set off by white space, often repeating a patte
 > — Alexander Pope, *An Essay on Criticism*, 1711
 
 A **closed couplet** completes its thought in two rhymed lines. The second line is split by a pause (a **caesura**) into two balanced halves: "To err is human, / to forgive, divine." The structure of the couplet matches its claim. Two qualities "join" in one pair of lines, and human error is balanced against divine forgiveness. Balanced, self-contained couplets make Pope's verse sound like settled wisdom, which is why so many of his lines became proverbs.
-
+`
+    },
+    {
+      id: 'englitpo3-examples-2',
+      type: 'text' as const,
+      content: `
 ### Interlocking Tercets: Shelley
 
 > O wild West Wind, thou breath of Autumn's being,

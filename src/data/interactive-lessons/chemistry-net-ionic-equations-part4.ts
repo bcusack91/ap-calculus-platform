@@ -1,3 +1,5 @@
+import { precipitationParticlesFig } from './chem-figures'
+
 export const chemNetIonicEquationsPart4Data = {
   topicSlug: 'net-ionic-equations',
   sections: [
@@ -63,6 +65,7 @@ $$\\boxed{\\text{Ag}^+(aq) + \\text{Cl}^-(aq) \\rightarrow \\text{AgCl}(s)}$$
     },
     {
       id: 'ni4-particle-view',
+      figure: precipitationParticlesFig,
       type: 'text' as const,
       content: `
 ## 🔬 Precipitation at the Particle Level
@@ -245,7 +248,7 @@ For each pair of solutions mixed, write the formula of the precipitate that form
       id: 'ni4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Precipitation Reactions** ✅
+**Part Check: Precipitation Reactions** ✅
       `,
       exercise: {
         questions: [

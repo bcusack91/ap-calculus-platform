@@ -16,7 +16,7 @@ export const calcabDerivExpLogPart1Data = {
       { label: '$e^x = 0$ has:', options: ['No solution', '$x = 0$', '$x = -\\infty$', '$x = \\ln 0$'] },
       { label: 'The graph of $y = e^x$ is always:', options: ['Increasing and concave up', 'Increasing and concave down', 'Decreasing', 'Concave up then down'] }
     ], correctAnswers: ['$-\\sin x \\cdot e^{\\cos x}$', 'No solution', 'Increasing and concave up'], hint1: 'Chain rule: $e^{\\cos x} \\cdot (-\\sin x)$.', hint2: '$e^x > 0$ for all real $x$.', hint3: '$y\' = e^x > 0$ (increasing). $y\'\' = e^x > 0$ (concave up).', explanation: 'Chain rule applies. $e^x$ is always positive, always increasing, always concave up.' } },
-    { id: 'del1-exit', type: 'multiple-choice' as const, content: `**Exit Quiz** ✅`, exercise: { questions: [
+    { id: 'del1-exit', type: 'multiple-choice' as const, content: `**Part Check** ✅`, exercise: { questions: [
       { question: 'Which function equals its own derivative?', options: ['$e^x$', '$e^{2x}$', '$\\ln x$', '$\\sin x$'], correctAnswer: 0, explanation: '$\\frac{d}{dx}[e^x] = e^x$. By the chain rule $\\frac{d}{dx}[e^{2x}] = 2e^{2x}$, so changing the exponent breaks the property; $\\ln x$ and $\\sin x$ have derivatives $\\frac{1}{x}$ and $\\cos x$.' },
       { question: '$f(x) = e^{-x}$ is:', options: ['Decreasing and concave up', 'Decreasing and concave down', 'Increasing and concave up', 'Increasing and concave down'], correctAnswer: 0, explanation: '$f\' = -e^{-x} < 0$ (decreasing). $f\'\' = e^{-x} > 0$ (concave up). Losing one of the two negative signs flips one of the answers.' }
     ] } }

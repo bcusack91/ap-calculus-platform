@@ -37,27 +37,6 @@ $f' = f\\frac{v \\pm v_{observer}}{v \\mp v_{source}}$
 For a fixed source frequency, wavelength changes with the medium because $\\lambda = v/f$ and the wave speed depends on the medium.`
     },
     {
-      id: 'pm7-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Decibel Change from Intensity
-
-A sound's intensity increases from $I_1 = 10^{-6}\\;\\text{W/m}^2$ to $I_2 = 10^{-3}\\;\\text{W/m}^2$. By how many decibels does the sound level rise?
-
-**Step 1 — Use the decibel difference formula.**
-
-$\\Delta\\beta = 10\\log\\!\\left(\\frac{I_2}{I_1}\\right)$
-
-**Step 2 — Take the ratio.**
-
-$\\frac{I_2}{I_1} = \\frac{10^{-3}}{10^{-6}} = 10^{3}$
-
-**Step 3 — Evaluate the logarithm.**
-
-$\\Delta\\beta = 10\\log(10^{3}) = 10 \\times 3 = 30\\;\\text{dB}$
-
-Each factor of 10 in intensity adds $10\\;\\text{dB}$, so a $1000\\times$ jump is $+30\\;\\text{dB}$. The decibel scale is logarithmic — a useful reminder that small dB changes hide large intensity changes.`
-    },
-    {
       id: 'pm7-quiz1',
       type: 'multiple-choice' as const,
       content: `**Waves & Sound** 🎯`,
@@ -68,12 +47,6 @@ Each factor of 10 in intensity adds $10\\;\\text{dB}$, so a $1000\\times$ jump i
             options: [`~556 Hz (higher pitch)`, `~450 Hz`, `500 Hz`, `~600 Hz`],
             correctAnswer: 0,
             explanation: `Source approaching: $f' = f \\cdot v/(v - v_s) = 500(340)/(340 - 34) = 500(340/306) \\approx 556$ Hz. Higher frequency means higher pitch.`
-          },
-          {
-            question: `Increasing sound intensity by a factor of 100 increases the decibel level by:`,
-            options: [`20 dB`, `10 dB`, `100 dB`, `2 dB`],
-            correctAnswer: 0,
-            explanation: `$\\Delta\\beta = 10\\log(100) = 10(2) = 20$ dB. Each factor of 10 in intensity adds 10 dB.`
           },
           {
             question: `A 340 Hz tone travels from air into water. Which statement is correct?`,
@@ -98,6 +71,42 @@ Each factor of 10 in intensity adds $10\\;\\text{dB}$, so a $1000\\times$ jump i
             options: [`$v/(2L)$`, `$v/(4L)$`, `$2v/L$`, `$v/L$`],
             correctAnswer: 0,
             explanation: `For a string fixed at both ends, $f_n = n\\,v/(2L)$. The fundamental ($n = 1$) is $f_1 = v/(2L)$.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'pm7-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Decibel Change from Intensity
+
+A sound's intensity increases from $I_1 = 10^{-6}\\;\\text{W/m}^2$ to $I_2 = 10^{-3}\\;\\text{W/m}^2$. By how many decibels does the sound level rise?
+
+**Step 1 — Use the decibel difference formula.**
+
+$\\Delta\\beta = 10\\log\\!\\left(\\frac{I_2}{I_1}\\right)$
+
+**Step 2 — Take the ratio.**
+
+$\\frac{I_2}{I_1} = \\frac{10^{-3}}{10^{-6}} = 10^{3}$
+
+**Step 3 — Evaluate the logarithm.**
+
+$\\Delta\\beta = 10\\log(10^{3}) = 10 \\times 3 = 30\\;\\text{dB}$
+
+Each factor of 10 in intensity adds $10\\;\\text{dB}$, so a $1000\\times$ jump is $+30\\;\\text{dB}$. The decibel scale is logarithmic — a useful reminder that small dB changes hide large intensity changes.`
+    },
+    {
+      id: 'pm7-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Decibel Change from Intensity** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Increasing sound intensity by a factor of 100 increases the decibel level by:`,
+            options: [`20 dB`, `10 dB`, `100 dB`, `2 dB`],
+            correctAnswer: 0,
+            explanation: `$\\Delta\\beta = 10\\log(100) = 10(2) = 20$ dB. Each factor of 10 in intensity adds 10 dB.`
           }
         ]
       }

@@ -623,12 +623,12 @@ Each endpoint is independent: an interval can be open, closed, or half-open. The
 **Open interval:** $(-1, 1)$. Now test the two endpoints.
 
 **Right endpoint $x = 1$:**
-$$\\sum_{n=1}^{\\infty} \\frac{1^n}{n} = \\sum_{n=1}^{\\infty} \\frac{1}{n} \\quad\\text{— the harmonic series, which DIVERGES.}$$
-So $x = 1$ is **out**.
+$$\\sum_{n=1}^{\\infty} \\frac{1^n}{n} = \\sum_{n=1}^{\\infty} \\frac{1}{n}$$
+This is the harmonic series, which DIVERGES. So $x = 1$ is **out**.
 
 **Left endpoint $x = -1$:**
-$$\\sum_{n=1}^{\\infty} \\frac{(-1)^n}{n} = -1 + \\tfrac{1}{2} - \\tfrac{1}{3} + \\cdots \\quad\\text{— alternating harmonic, which CONVERGES.}$$
-So $x = -1$ is **in**.
+$$\\sum_{n=1}^{\\infty} \\frac{(-1)^n}{n} = -1 + \\tfrac{1}{2} - \\tfrac{1}{3} + \\cdots$$
+This is the alternating harmonic series, which CONVERGES. So $x = -1$ is **in**.
 
 **Interval of convergence:** $\\boxed{[-1,\\ 1)}$ — closed on the left, open on the right.
 
@@ -955,7 +955,7 @@ One final set of questions to lock it in. 🎓`,
       {
         id: 'psi7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

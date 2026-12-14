@@ -17,9 +17,12 @@ Beyond support and locomotion (levers for muscles), bone protects organs, houses
 - **Compact (cortical) bone**: the dense outer shell, organized into **osteons** (Haversian systems). Each osteon is a set of concentric **lamellae** of mineralized matrix around a central **Haversian canal** carrying blood vessels and nerves. **Osteocytes** — mature bone cells — sit trapped in small cavities called **lacunae**, connected to each other and to the canal by tiny channels (**canaliculi**) through which nutrients and signals pass.
 - **Spongy (cancellous) bone**: a lattice of **trabeculae** aligned along stress lines, found at bone ends and interiors; its spaces hold red marrow. No osteons — nutrients diffuse from marrow.
 
-The matrix itself is roughly organic **collagen** (tensile strength, flexibility) plus inorganic **hydroxyapatite** (calcium phosphate crystals — compressive strength). Collagen without mineral is rubbery; mineral without collagen is brittle.
-
-### The Cell Trio and Remodeling
+The matrix itself is roughly organic **collagen** (tensile strength, flexibility) plus inorganic **hydroxyapatite** (calcium phosphate crystals — compressive strength). Collagen without mineral is rubbery; mineral without collagen is brittle.`
+    },
+    {
+      id: 'msk1-intro-2',
+      type: 'text' as const,
+      content: `### The Cell Trio and Remodeling
 
 | Cell | Job | Memory hook |
 |------|-----|-------------|
@@ -56,6 +59,36 @@ Serum calcium is tightly defended (nerve and muscle excitability depend on it):
 **Osteoporosis link**: chronically elevated resorption (age, postmenopausal estrogen decline, prolonged PTH excess) thins trabeculae and cortical bone → fragility fractures. Note the paradox for Part 4: continuous high PTH resorbs bone, even though calcium is being "defended" in serum.`
     },
     {
+      id: 'msk1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Bone, Cartilage & Calcium** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Within an osteon, mature osteocytes reside in spaces called ______ and exchange nutrients through channels called ______.`,
+            options: [`Canaliculi; lacunae`, `Lacunae; canaliculi`, `Trabeculae; lamellae`, `Haversian canals; trabeculae`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Osteocytes sit in lacunae (small cavities between lamellae) and communicate with the central Haversian canal and each other through canaliculi. Swapping the two terms is a classic trap. Trabeculae are the struts of SPONGY bone (no osteons), and lamellae are the concentric matrix rings themselves, not cell housing.`
+          },
+          {
+            question: `The femur increases in length during childhood primarily through:`,
+            options: [`Intramembranous ossification at the periosteum`, `Osteoclast resorption and remodeling of the diaphysis`, `Endochondral ossification at the epiphyseal plate`, `Direct mitosis of osteocytes within lacunae`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Long bones grow in length at the epiphyseal plate: chondrocytes divide on the epiphyseal side while cartilage is ossified on the diaphyseal side — endochondral ossification continuing after birth. Intramembranous ossification builds FLAT bones (and widens bones appositionally), resorption removes rather than adds bone, and osteocytes are post-mitotic cells locked in matrix.`
+          },
+          {
+            question: `Why do injuries to the meniscus of the knee heal much more slowly than fractures of bone?`,
+            options: [`Cartilage is avascular, so repair relies on slow diffusion`, `Chondrocytes are more metabolically active than osteoblasts`, `Bone lacks a blood supply, forcing cartilage to donate nutrients`, `Fibrocartilage contains no cells capable of synthesizing matrix`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Cartilage (including the fibrocartilage menisci) has no blood vessels; everything reaches chondrocytes by diffusion through the matrix, so repair is slow. Bone, by contrast, is richly vascularized (Haversian canals) and heals comparatively fast. Saying bone lacks a blood supply inverts reality, chondrocytes more active than osteoblasts would speed rather than slow healing, and fibrocartilage does contain chondrocytes.`
+          }
+        ]
+      }
+    },
+    {
       id: 'msk1-worked',
       type: 'text' as const,
       content: `### Worked Example — A Growth-Plate and Calcium Two-Parter
@@ -85,32 +118,11 @@ Serum calcium is tightly defended (nerve and muscle excitability depend on it):
 **(c) Calcitonin's direction.** Calcitonin inhibits osteoclasts: serum calcium would fall (or resist rising), and markers of bone resorption would decrease. Direction is the testable point: PTH raises serum Ca; calcitonin tones it down.`
     },
     {
-      id: 'msk1-quiz1',
+      id: 'msk1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Bone, Cartilage & Calcium** 🎯`,
+      content: `**Quick check: Worked Example: A Growth-Plate and Calcium Two-Parter** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Within an osteon, mature osteocytes reside in spaces called ______ and exchange nutrients through channels called ______.`,
-            options: [`Canaliculi; lacunae`, `Lacunae; canaliculi`, `Trabeculae; lamellae`, `Haversian canals; trabeculae`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Osteocytes sit in lacunae (small cavities between lamellae) and communicate with the central Haversian canal and each other through canaliculi. Swapping the two terms is a classic trap. Trabeculae are the struts of SPONGY bone (no osteons), and lamellae are the concentric matrix rings themselves, not cell housing.`
-          },
-          {
-            question: `The femur increases in length during childhood primarily through:`,
-            options: [`Intramembranous ossification at the periosteum`, `Osteoclast resorption and remodeling of the diaphysis`, `Endochondral ossification at the epiphyseal plate`, `Direct mitosis of osteocytes within lacunae`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Long bones grow in length at the epiphyseal plate: chondrocytes divide on the epiphyseal side while cartilage is ossified on the diaphyseal side — endochondral ossification continuing after birth. Intramembranous ossification builds FLAT bones (and widens bones appositionally), resorption removes rather than adds bone, and osteocytes are post-mitotic cells locked in matrix.`
-          },
-          {
-            question: `Why do injuries to the meniscus of the knee heal much more slowly than fractures of bone?`,
-            options: [`Cartilage is avascular, so repair relies on slow diffusion`, `Chondrocytes are more metabolically active than osteoblasts`, `Bone lacks a blood supply, forcing cartilage to donate nutrients`, `Fibrocartilage contains no cells capable of synthesizing matrix`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Cartilage (including the fibrocartilage menisci) has no blood vessels; everything reaches chondrocytes by diffusion through the matrix, so repair is slow. Bone, by contrast, is richly vascularized (Haversian canals) and heals comparatively fast. Saying bone lacks a blood supply inverts reality, chondrocytes more active than osteoblasts would speed rather than slow healing, and fibrocartilage does contain chondrocytes.`
-          },
           {
             question: `Parathyroid hormone raises serum calcium through all of the following actions EXCEPT:`,
             options: [`Increasing osteoclast-mediated resorption of bone matrix`, `Increasing calcium reabsorption in the distal renal tubule`, `Promoting activation of vitamin D, enhancing intestinal calcium absorption`, `Directly stimulating osteoblasts to deposit calcium into bone matrix`],

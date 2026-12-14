@@ -155,7 +155,7 @@ This workshop features multi-step problems that mirror the AP Chemistry exam for
       id: 'gf6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

@@ -185,22 +185,22 @@ A weak acid $HA$ ($pK_a = 6.50$) is titrated with $NaOH$.
         dropdowns: [
           {
             label: 'At the start of a weak acid titration, calculate pH using',
-            options: ['Henderson-Hasselbalch', 'ICE table with $K_{a}$', 'excess $OH^{-}$ method', 'ICE table with K_b']
+            options: ['Henderson-Hasselbalch', 'ICE table with $K_{a}$', 'excess $OH^{-}$ method', 'ICE table with $K_b$']
           },
           {
             label: 'In the buffer region, calculate pH using',
-            options: ['Henderson-Hasselbalch', 'ICE table with $K_{a}$', 'excess $OH^{-}$ method', 'ICE table with K_b']
+            options: ['Henderson-Hasselbalch', 'ICE table with $K_{a}$', 'excess $OH^{-}$ method', 'ICE table with $K_b$']
           },
           {
             label: 'At the equivalence point, calculate pH using',
-            options: ['Henderson-Hasselbalch', 'ICE table with K_b', 'excess $OH^{-}$ method', 'pH = $pK_{a}$']
+            options: ['Henderson-Hasselbalch', 'ICE table with $K_b$', 'excess $OH^{-}$ method', 'pH = $pK_{a}$']
           },
           {
             label: 'After the equivalence point, calculate pH using',
-            options: ['Henderson-Hasselbalch', 'ICE table with $K_{a}$', 'excess $OH^{-}$ method', 'ICE table with K_b']
+            options: ['Henderson-Hasselbalch', 'ICE table with $K_{a}$', 'excess $OH^{-}$ method', 'ICE table with $K_b$']
           }
         ],
-        correctAnswers: ['ICE table with $K_{a}$', 'Henderson-Hasselbalch', 'ICE table with K_b', 'excess $OH^{-}$ method'],
+        correctAnswers: ['ICE table with $K_{a}$', 'Henderson-Hasselbalch', 'ICE table with $K_b$', 'excess $OH^{-}$ method'],
         hint1: 'Only weak acid present initially — no conjugate base yet.',
         hint2: 'Both $HA$ and $A^-$ present — a buffer!',
         hint3: 'Only $A^-$ present — it hydrolyzes as a weak base.',
@@ -211,7 +211,7 @@ A weak acid $HA$ ($pK_a = 6.50$) is titrated with $NaOH$.
       id: 'at6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

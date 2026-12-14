@@ -173,7 +173,7 @@ export const microLaborMarketsPart7Data = {
       exercise: {
         questions: [
           {
-            question: 'In a competitive labor market, L_d = 600 − 20W and L_s = 30W − 150. A minimum wage of \\$18 is set. How many workers are employed?',
+            question: 'In a competitive labor market, $L_d$ = 600 − 20W and $L_s$ = 30W − 150. A minimum wage of \\$18 is set. How many workers are employed?',
             options: [
               '240',
               '390',

@@ -153,9 +153,9 @@ $$P_1 + \\tfrac{1}{2}\\rho v_1^2 + \\rho g y_1 = P_2 + \\tfrac{1}{2}\\rho v_2^2 
           },
           {
             label: 'Each Bernoulli term has units of:',
-            options: ['$J$', '$N/m$', '$J/m^{3}$', '$kg/m^{3}$'],
+            options: ['$J$', '$\\text{N/m}$', '$\\text{J/m}^{3}$', '$\\text{kg/m}^{3}$'],
             correctIndex: 2,
-            explanation: 'Energy per unit volume, $J/m^{3}$, which is the same as N/$m^{2}$ = Pa. Confirmed by dimensional analysis.'
+            explanation: 'Energy per unit volume, $\\text{J/m}^{3}$, which is the same as N/$m^{2}$ = Pa. Confirmed by dimensional analysis.'
           }
         ]
       }
@@ -164,7 +164,7 @@ $$P_1 + \\tfrac{1}{2}\\rho v_1^2 + \\rho g y_1 = P_2 + \\tfrac{1}{2}\\rho v_2^2 
       id: 'fbe2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Energy in Fluids** ✅
+**Part Check: Energy in Fluids** ✅
       `,
       exercise: {
         questions: [

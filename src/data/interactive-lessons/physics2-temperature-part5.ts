@@ -148,7 +148,7 @@ A different sealed bulb of volume $2.00 \\times 10^{-3} \\text{ m}^3$ reads $60.
       id: 'te5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

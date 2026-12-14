@@ -1,3 +1,5 @@
+import { riverCrossingFig } from './physicsc-mech-figures'
+
 export const physC2dKinPart3Data = {
   topicSlug: '2d-kinematics-physics-c',
   sections: [
@@ -39,6 +41,7 @@ If you see a train moving east at $30$ m/s, the train sees you moving west at $3
     {
       id: '2dkin3-river',
       type: 'text' as const,
+      figure: riverCrossingFig,
       content: `## River Crossing Problems
 
 A classic application: a boat crossing a river with a current.
@@ -126,7 +129,7 @@ $$t = \\frac{\\vec{r}_0}{\\vec{v}_A - \\vec{v}_B}$$
 
 ### Example
 
-A police car at the origin accelerates east with $a = 4$ $m/s^{2}$ from rest. A speeder is $100$ m east traveling at constant $20$ m/s east.
+A police car at the origin accelerates east with $a = 4$ $\\text{m/s}^{2}$ from rest. A speeder is $100$ m east traveling at constant $20$ m/s east.
 
 Police: $x_P = 2t^2$. Speeder: $x_S = 100 + 20t$.
 

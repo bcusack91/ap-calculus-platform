@@ -181,7 +181,7 @@ The point $(4, 7)$ is on $y = f(x)$.
       id: 'p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

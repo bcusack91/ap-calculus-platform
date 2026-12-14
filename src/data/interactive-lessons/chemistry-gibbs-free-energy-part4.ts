@@ -208,7 +208,7 @@ Use $R = 8.314$ J/(mol·K), $T = 298$ K
       id: 'gf4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — ΔG° and K** ✅
+**Part Check: ΔG° and K** ✅
       `,
       exercise: {
         questions: [

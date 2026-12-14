@@ -181,7 +181,7 @@ $$ab^t = c \\implies b^t = \\frac{c}{a} \\implies t = \\frac{\\ln(c/a)}{\\ln b}$
       id: 'p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Logarithmic Functions** ✅
+**Part Check: Logarithmic Functions** ✅
       `,
       exercise: {
         questions: [

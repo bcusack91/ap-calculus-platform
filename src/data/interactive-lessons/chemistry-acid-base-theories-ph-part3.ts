@@ -215,7 +215,7 @@ Type the formula of the **stronger** acid in each pair.
       id: 'ab3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Structure and Acid Strength** ✅
+**Part Check: Structure and Acid Strength** ✅
       `,
       exercise: {
         questions: [

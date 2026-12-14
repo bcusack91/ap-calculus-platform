@@ -1,3 +1,5 @@
+import { conicalPendulumFig, flatCurveFig } from './physics1-figures'
+
 export const physics1CentripetalForcePart3Data = {
   topicSlug: 'centripetal-force',
   sections: [
@@ -21,6 +23,7 @@ Horizontal circles are the most common circular motion scenarios on the AP exam.
     {
       id: 'cf3-car-on-curve',
       type: 'text' as const,
+      figure: flatCurveFig,
       content: `
 ## Car on a Flat Curve
 
@@ -100,6 +103,7 @@ $$v_{max} = \\sqrt{\\mu_s g r}$$
     {
       id: 'cf3-conical-pendulum',
       type: 'text' as const,
+      figure: conicalPendulumFig,
       content: `
 ## The Conical Pendulum
 
@@ -139,7 +143,7 @@ The period depends on $\\cos\\theta$ and $L$, but NOT on the mass. Faster spinni
       content: `
 **Horizontal Circle Problems** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A car rounds a flat curve of radius 40 m. If $\\mu_s = 0.5$, what is the maximum speed (in m/s, round to 3 significant figures)?
 
@@ -189,7 +193,7 @@ Use $g = 10$ $m/s^{2}$.
       id: 'cf3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Horizontal Circles** ✅
+**Part Check: Horizontal Circles** ✅
       `,
       exercise: {
         questions: [

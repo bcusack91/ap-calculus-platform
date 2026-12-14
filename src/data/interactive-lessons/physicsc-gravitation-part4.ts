@@ -1,9 +1,12 @@
+import { shellGravityFig } from './physicsc-mech-figures'
+
 export const physCGravitationPart4Data = {
   topicSlug: 'gravitation-physics-c',
   sections: [
     {
       id: 'physicsc-gravitation-p4-intro',
       type: 'text' as const,
+      figure: shellGravityFig,
       content: `# ⚡ The Shell Theorem and Gravity Inside a Sphere
 
 **Part 4 of 7 — The Shell Theorem and Gravity Inside a Sphere**

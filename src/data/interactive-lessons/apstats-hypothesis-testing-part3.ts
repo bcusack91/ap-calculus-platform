@@ -1,8 +1,11 @@
+import { pValueRightFig } from './stats-figures'
+
 export const apStatsHypothesisPart3Data = {
   topicSlug: 'hypothesis-testing-apstats',
   sections: [
     {
       id: 'apstats-hypothesis-testing-p3-intro',
+      figure: pValueRightFig,
       type: 'text' as const,
       content: `# 🔢 P-Values
 
@@ -178,7 +181,7 @@ Always include four elements:
       id: 'apstats-hypothesis-testing-p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — P-Values** ✅
+**Part Check: P-Values** ✅
       `,
       exercise: {
         questions: [

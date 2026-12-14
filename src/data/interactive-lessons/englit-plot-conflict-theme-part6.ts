@@ -46,6 +46,28 @@ export const englitPlotConflictThemePart6Data = {
 `
     },
     {
+      id: 'englitpl6-stems-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `On a question about the function of an event, a student picks a choice that summarizes the event accurately. According to the lesson, this choice is likely wrong because it`,
+            options: [
+              `describes the event without explaining what it does in the passage`,
+              `names the shift in the passage but misreads the direction of the turn`,
+              `draws an inference about the character that goes beyond the passage`,
+              `fits only one paragraph instead of the movement of the whole excerpt`
+            ],
+            correctAnswer: 0,
+            explanation: `The lesson's usual trap for function stems is an answer that "describes the event accurately but gives it no function," since the question asks how the event links to character, conflict or later events. Misreading a shift's direction is the trap for shift questions, not function questions.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpl6-passage',
       type: 'text' as const,
       content: `
@@ -151,7 +173,12 @@ A few paragraphs later:
 > When it came night, the white waves paced to and fro in the moonlight, and the wind brought the sound of the great sea's voice to the men on shore, and they felt that they could then be interpreters.
 >
 > — Stephen Crane, "The Open Boat," 1897
-
+`
+    },
+    {
+      id: 'englitpl6-q2-2',
+      type: 'text' as const,
+      content: `
 ### From Weak to Strong Theses (Row A)
 
 | Thesis | Row A | Why |
@@ -163,13 +190,62 @@ A few paragraphs later:
 `
     },
     {
+      id: 'englitpl6-q2-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The phrase "the different and sinister hospitality of the grave" chiefly serves to`,
+            options: [
+              `suggest that the survivors are not truly welcome on the crowded shore`,
+              `turn the land's warm welcome into an ironic image of the oiler's death`,
+              `show that nature has finally become cruel toward the shipwrecked men`,
+              `foreshadow a coming storm that will threaten the men who rescue them`
+            ],
+            correctAnswer: 1,
+            explanation: `The sentence sets the land's "warm and generous" welcome for the survivors against the only welcome it can offer the drowned oiler, the grave, so "hospitality" becomes ironic. Reading it as nature turning cruel conflicts with the windmill passage, where nature is "flatly indifferent."`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpl6-model',
       type: 'text' as const,
       content: `
 ## An Annotated Body Paragraph on "The Open Boat"
 
 (1) Crane's windmill passage strips nature of every motive the men have given it, so the enemy they have cursed all night vanishes at the moment they must fight hardest. (2) The correspondent sees the tower as "a giant, standing with its back to the plight of the ants," an image that shrinks the men to insects not because the giant hates them but because it has turned away. (3) Crane then denies nature each human motive in turn ("She did not seem cruel to him then, nor beneficent, nor treacherous, nor wise") before settling on "indifferent, flatly indifferent," where the blunt "flatly" sounds like a man giving up an argument. (4) Through the night the men had raged at "the seven mad gods who rule the sea," as if drowning were a quarrel with someone; here the quarrel ends, because no one is on the other side. (5) The ending tests this discovery without softening it: the oiler, who had been "swimming strongly and rapidly" ahead of the others, lies "face downward" in the shallows, and the land can offer him only "the different and sinister hospitality of the grave." (6) Yet the survivors feel "that they could then be interpreters" of the sea's voice, as if the meaning nature refuses to give must be made by the men themselves, just as they made the brotherhood in the boat. (7) Crane's story thus rejects both the comfort of a caring universe and the drama of a hostile one, and asks instead what people owe one another in a world that owes them nothing.
-
+`
+    },
+    {
+      id: 'englitpl6-model-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In sentence 4 of the model paragraph, the reference to "the seven mad gods who rule the sea" chiefly helps the argument by`,
+            options: [
+              `showing that Crane himself believed the sea was ruled by angry divine powers`,
+              `introducing a second conflict between the men and the captain of their boat`,
+              `recalling the hostile enemy the men imagined, which the windmill passage removes`,
+              `illustrating the brotherhood the men built while they rowed through the night`
+            ],
+            correctAnswer: 2,
+            explanation: `The paragraph says the men had raged at the gods "as if drowning were a quarrel with someone," and the windmill ends the quarrel "because no one is on the other side." The gods are the men's projection, not Crane's belief, which is the point of stripping nature of motive.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitpl6-model-2',
+      type: 'text' as const,
+      content: `
 ### How the Paragraph Earns Its Points
 
 | Sentence | Move | Rubric |

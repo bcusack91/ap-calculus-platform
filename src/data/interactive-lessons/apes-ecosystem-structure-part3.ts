@@ -51,7 +51,7 @@ The 10% rule is an average. Real efficiencies range from roughly 5% to 20%. To f
 
 $$\\text{Transfer efficiency} = \\frac{\\text{energy at level } n+1}{\\text{energy at level } n} \\times 100$$
 
-A meadow's producers store 20,000 $kcal/m^{2}/yr$. Its herbivores store 1,600 $kcal/m^{2}/yr$.
+A meadow's producers store 20,000 $\\text{kcal/m}^{2}/\\text{yr}$. Its herbivores store 1,600 $\\text{kcal/m}^{2}/\\text{yr}$.
 
 $$\\frac{1{,}600}{20{,}000} \\times 100 = 8\\%$$
 
@@ -78,7 +78,7 @@ So 92% of the producer energy did not become herbivore tissue.
             explanation: 'The second law says every energy transformation turns some energy into unusable heat, so less is available at each higher level. The first law forbids energy from being destroyed, and energy flows one way rather than recycling.'
           },
           {
-            question: 'Producers in a prairie store 25,000 $kcal/m^{2}/yr$, and the herbivores that feed on them store 2,000 $kcal/m^{2}/yr$. What is the transfer efficiency?',
+            question: 'Producers in a prairie store 25,000 $\\text{kcal/m}^{2}/\\text{yr}$, and the herbivores that feed on them store 2,000 $\\text{kcal/m}^{2}/\\text{yr}$. What is the transfer efficiency?',
             options: [
               '8 percent',
               '12.5 percent',

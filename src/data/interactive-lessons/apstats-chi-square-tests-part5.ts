@@ -180,7 +180,7 @@ Use the partial table above.
       id: 'apstats-chisquaretests-p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Interpreting Results** ✅
+**Part Check: Interpreting Results** ✅
       `,
       exercise: {
         questions: [

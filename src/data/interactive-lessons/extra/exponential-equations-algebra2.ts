@@ -637,12 +637,12 @@ You started by asking "to what power?" and now you have a full toolkit:
 - **$\\log_b N$ on a calculator** → change of base, $\\dfrac{\\ln N}{\\ln b}$.
 - **$b^{2x}$ pattern** → substitute $u = b^x$ and factor.
 
-> 🔑 **One last reminder:** $b^x$ is **always positive**. If an answer would require $b^x \\le 0$, that branch has no real solution. The Exit Quiz below confirms you've got it.`,
+> 🔑 **One last reminder:** $b^x$ is **always positive**. If an answer would require $b^x \\le 0$, that branch has no real solution. The Part Check below confirms you've got it.`,
       },
       {
         id: 'expeq5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

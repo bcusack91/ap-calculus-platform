@@ -40,6 +40,28 @@ Correct answers in this category almost always describe a **movement** or **rela
 `
     },
     {
+      id: 'englitpo6-stems-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A question asks, "The final couplet primarily serves to." Which answer has the shape the lesson says correct answers in this category usually take?`,
+            options: [
+              `rhyme two closing lines in iambic pentameter, as sonnets often do`,
+              `repeat a key word first introduced at the start of the second quatrain`,
+              `move the speaker from grief over the loss to a quiet acceptance of it`,
+              `hold the poem's single most vivid image of the season's slow decline`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson says correct structure answers "almost always describe a movement or relationship," and this one traces a movement from grief to acceptance. The answer about rhyme and meter may describe a feature accurately but says nothing about its effect, which is how wrong answers are often built.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo6-keats',
       type: 'text' as const,
       content: `
@@ -188,7 +210,12 @@ Climb every rung, quickly. Skipping straight to interpretation without describin
 | (4)-(5) | Expectation and departure: the delayed volta | Row B, and complexity |
 | (6) | Form mirrors content: the couplet sinks | Row B commentary |
 | (7) | Names the complexity: fear and calm together | Row C opportunity, if sustained across the essay |
-
+`
+    },
+    {
+      id: 'englitpo6-model-2',
+      type: 'text' as const,
+      content: `
 ## Form in the Thesis
 
 A strong Q1 thesis names a structural choice alongside other techniques, in service of one interpretation:

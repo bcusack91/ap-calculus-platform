@@ -118,6 +118,28 @@ If you cannot recall the exact words, describe the moment precisely and paraphra
 `
     },
     {
+      id: 'englitsh6-choosing-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student knows a novel well but can name only one moment in it that involves the prompt's situation. The student's choice of work fails mainly the test of`,
+            options: [
+              `recall, since the student cannot remember its names and phrases`,
+              `fit, since the prompt's situation never appears in the work at all`,
+              `complexity, since a single moment holds no change to argue about`,
+              `depth, since too few moments develop the prompt's situation`
+            ],
+            correctAnswer: 3,
+            explanation: `The depth test asks whether the writer can name at least three specific moments that develop the situation; one is not enough. Fit is met, since the situation does appear in the work, and the student knows the novel well, so recall is not the issue.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh6-model',
       type: 'text' as const,
       content: `
@@ -126,7 +148,12 @@ If you cannot recall the exact words, describe the moment precisely and paraphra
 Susan Glaspell's one-act play *Trifles* (first performed 1916) takes place in the kitchen of a farmhouse where John Wright has been found strangled in his bed. His wife is in jail. While the sheriff and county attorney search for a motive, two women, Mrs. Hale and Mrs. Peters, find the evidence among "kitchen things," and hide it.
 
 **Thesis:** In *Trifles*, Mrs. Hale and Mrs. Peters's decision to hide the strangled canary exposes a law that cannot see the suffering it is meant to judge, so the women's secret becomes a rival form of justice, one the play endorses even as it leaves the women uneasy.
-
+`
+    },
+    {
+      id: 'englitsh6-model-2',
+      type: 'text' as const,
+      content: `
 **Body paragraph:**
 
 > (1) The secret the women keep is built from exactly the evidence the men dismiss, and that irony suggests the law misses Mrs. Wright's motive not by accident but by design. (2) When the county attorney finds the frozen preserves, Mr. Hale scoffs that "women are used to worrying over trifles," and the sheriff has already declared there is "nothing here but kitchen things." (3) Yet the kitchen holds the motive: a table wiped only halfway, a quilt block whose stitching goes "all over the place," a birdcage whose door hangs from a broken hinge, and the canary with its neck wrung, laid in a pretty box. (4) Glaspell lets the men walk past every one of these clues, so the county attorney's complaint that the case is clear "except a reason for doing it" becomes the play's sharpest irony: the motive was never hidden, only beneath their notice. (5) The women's silence therefore does more than protect a neighbor. (6) Mrs. Peters, who insists early that "the law is the law," ends by trying to slip the box into her own bag, and her change matters because she is, as the attorney jokes, "married to the law." (7) When even the sheriff's wife decides the law cannot judge what happened in that house, Glaspell suggests that a justice built without women's experience cannot recognize the slower crime Mrs. Hale names when she cries, "That was a crime! That was a crime! Who's going to punish that?"

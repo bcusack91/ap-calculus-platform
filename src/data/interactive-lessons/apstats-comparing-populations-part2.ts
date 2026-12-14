@@ -190,7 +190,7 @@ Group 2: $\\bar{x}_2 = 44$, $s_2 = 12$, $n_2 = 30$
       id: 'apstats-comparingpopulations-p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Two-Sample $t$-Test** ✅
+**Part Check: Two-Sample $t$-Test** ✅
       `,
       exercise: {
         questions: [

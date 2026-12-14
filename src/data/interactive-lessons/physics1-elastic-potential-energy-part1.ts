@@ -1,3 +1,5 @@
+import { springForceGraphFig } from './physics1-figures'
+
 export const physics1ElasticPotentialEnergyPart1Data = {
   topicSlug: 'elastic-potential-energy',
   sections: [
@@ -73,6 +75,7 @@ $$mg = kx \\Rightarrow k = \\frac{mg}{x}$$
     {
       id: 'ep1-force-vs-displacement',
       type: 'text' as const,
+      figure: springForceGraphFig,
       content: `
 ## Force vs. Displacement Graph
 
@@ -146,7 +149,7 @@ Hooke\'s Law is valid only for **small displacements**. Beyond the **elastic lim
       content: `
 **Hooke\'s Law Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A spring stretches 0.05 m when a 2 kg mass hangs from it. What is the spring constant $k$ (in N/m)?
 
@@ -204,12 +207,12 @@ Use $g = 10$ $m/s^{2}$.
       id: 'ep1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Hooke\'s Law** ✅
+**Part Check: Hooke's Law** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A 0.3 kg mass is hung from a spring and stretches it by 6 cm. The spring constant is ($g = 10$ $m/s^{2}$):',
+            question: 'A 0.3 kg mass is hung from a spring and stretches it by 6 cm. The spring constant is ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '5 N/m',
               '18 N/m',

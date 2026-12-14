@@ -16,9 +16,12 @@ A C-H alpha to a carbonyl has $pK_a \\approx 20$ (vs ~50 for a plain alkane) bec
 
 - The enolate is an **ambident nucleophile**: oxygen carries more charge, but **carbon is the usual site of attack** (C-alkylation, C-C bond formation)
 - **Keto-enol tautomerism**: even without base, carbonyls equilibrate with a trace of enol (C=C-OH) via acid or base catalysis. Tautomers are **constitutional isomers** (atoms move — a proton relocates and the double bond shifts), NOT resonance forms
-- Consequences: alpha carbons **racemize** (a stereocenter alpha to C=O epimerizes via the planar enol), and alpha halogenation occurs through the enol/enolate
-
-### Kinetic vs Thermodynamic Enolates
+- Consequences: alpha carbons **racemize** (a stereocenter alpha to C=O epimerizes via the planar enol), and alpha halogenation occurs through the enol/enolate`
+    },
+    {
+      id: 'cnyl3-intro-2',
+      type: 'text' as const,
+      content: `### Kinetic vs Thermodynamic Enolates
 
 Unsymmetrical ketones can enolize toward either side:
 - **Kinetic enolate**: less substituted alpha carbon, formed fastest with a bulky strong base (LDA, lithium diisopropylamide) at low temperature — deprotonation is irreversible
@@ -69,20 +72,6 @@ Alpha,beta-unsaturated carbonyls are electrophilic at TWO sites: the carbonyl ca
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Deprotonation at the alpha stereocenter gives a planar, achiral enolate; reprotonation from either face is equally likely, so the sample racemizes over time. Any stereocenter bearing an acidic alpha H is configurationally unstable in acid or base — the same chemistry that epimerizes sugars.`
-          },
-          {
-            question: `In the aldol addition between two molecules of acetaldehyde, the new carbon-carbon bond forms between:`,
-            options: [`The carbonyl carbons of the two molecules`, `The alpha carbons of the two molecules`, `The oxygen of one molecule and the alpha carbon of the other`, `The enolate alpha carbon and the other carbonyl carbon`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `The enolate is nucleophilic at its alpha carbon; the electrophile is the second molecule's carbonyl carbon. The product, 3-hydroxybutanal, is a beta-hydroxy aldehyde: OH on the beta carbon, carbonyl intact. Mapping which carbon attacks which is the whole game in aldol questions.`
-          },
-          {
-            question: `A Claisen condensation differs from an aldol addition in that the Claisen's tetrahedral intermediate:`,
-            options: [`Is protonated to give a stable beta-hydroxy ester`, `Expels alkoxide to give a beta-ketoester`, `Loses carbon dioxide to form a methyl ketone`, `Rearranges to an enamine before hydrolysis`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Esters carry a leaving group, so after the enolate adds, the intermediate collapses by ejecting alkoxide — acyl SUBSTITUTION, giving a beta-ketoester (2 ethyl acetate → ethyl acetoacetate). Aldehyde/ketone electrophiles have no leaving group, so the aldol stops at the addition (alkoxide → beta-hydroxy carbonyl). A beta-hydroxy ester would be the aldol-style outcome, which the leaving group prevents; losing $CO_2$ to a methyl ketone happens only later, after the beta-ketoester is hydrolyzed and heated; and no amine is present to form an enamine.`
           }
         ]
       }
@@ -117,9 +106,35 @@ Alpha,beta-unsaturated carbonyls are electrophilic at TWO sites: the carbonyl ca
 
 **(c) NaOEt, 25 °C.** Ethoxide permits reversible proton transfer, so equilibrium favors the more substituted C2 enolate (more stable alkene character) → the **thermodynamic enolate**.
 
-**(d) Alkylation.** On whichever alpha carbon was deprotonated: C6 after LDA, C2 after ethoxide. LDA + cold = kinetic; small base + warm + protic = thermodynamic. The question is really asking which alpha carbon gets functionalized.
-
-**Problem 3.** Aldolase cleaves fructose-1,6-bisphosphate (FBP), a ketose with its carbonyl at C2 and an OH on C4, into DHAP (dihydroxyacetone phosphate) and glyceraldehyde-3-phosphate (G3P).
+**(d) Alkylation.** On whichever alpha carbon was deprotonated: C6 after LDA, C2 after ethoxide. LDA + cold = kinetic; small base + warm + protic = thermodynamic. The question is really asking which alpha carbon gets functionalized.`
+    },
+    {
+      id: 'cnyl3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Alpha-Carbon Chemistry** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In the aldol addition between two molecules of acetaldehyde, the new carbon-carbon bond forms between:`,
+            options: [`The carbonyl carbons of the two molecules`, `The alpha carbons of the two molecules`, `The oxygen of one molecule and the alpha carbon of the other`, `The enolate alpha carbon and the other carbonyl carbon`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `The enolate is nucleophilic at its alpha carbon; the electrophile is the second molecule's carbonyl carbon. The product, 3-hydroxybutanal, is a beta-hydroxy aldehyde: OH on the beta carbon, carbonyl intact. Mapping which carbon attacks which is the whole game in aldol questions.`
+          },
+          {
+            question: `A Claisen condensation differs from an aldol addition in that the Claisen's tetrahedral intermediate:`,
+            options: [`Is protonated to give a stable beta-hydroxy ester`, `Expels alkoxide to give a beta-ketoester`, `Loses carbon dioxide to form a methyl ketone`, `Rearranges to an enamine before hydrolysis`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Esters carry a leaving group, so after the enolate adds, the intermediate collapses by ejecting alkoxide — acyl SUBSTITUTION, giving a beta-ketoester (2 ethyl acetate → ethyl acetoacetate). Aldehyde/ketone electrophiles have no leaving group, so the aldol stops at the addition (alkoxide → beta-hydroxy carbonyl). A beta-hydroxy ester would be the aldol-style outcome, which the leaving group prevents; losing $CO_2$ to a methyl ketone happens only later, after the beta-ketoester is hydrolyzed and heated; and no amine is present to form an enamine.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'cnyl3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Aldolase cleaves fructose-1,6-bisphosphate (FBP), a ketose with its carbonyl at C2 and an OH on C4, into DHAP (dihydroxyacetone phosphate) and glyceraldehyde-3-phosphate (G3P).
 
 - **(a)** Why is FBP a retro-aldol substrate?
 - **(b)** Which bond breaks?

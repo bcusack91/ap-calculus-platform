@@ -43,6 +43,28 @@ You do not need to scan meter or name it to hear pace, and the AP exam will not 
 `
     },
     {
+      id: 'englitso4-intro-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A poet wants a line to sound as heavy as the labor it describes. Based on the lesson's table, which line best does this?`,
+            options: [
+              `He dragged the stunned ox through thick black mud`,
+              `He hurried the animal lightly over the meadow`,
+              `And the river ran glittering on to the open sea`,
+              `She slipped like a minnow between the swaying reeds`
+            ],
+            correctAnswer: 0,
+            explanation: `The line about the ox piles up one-syllable words and consonant clusters where words meet ("stunned ox," "thick black"), which the table says slow a line. The meadow line uses light syllables and longer words, which speed a line up.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitso4-pope',
       type: 'text' as const,
       content: `
@@ -62,7 +84,12 @@ In *An Essay on Criticism*, Alexander Pope gives advice about writing poetry, an
 > Flies o'er the unbending corn, and skims along the main.
 >
 > — Alexander Pope, *An Essay on Criticism*, 1711
-
+`
+    },
+    {
+      id: 'englitso4-pope-2',
+      type: 'text' as const,
+      content: `
 ### Line-by-line annotation
 
 | Lines | The sense | The sound that echoes it |

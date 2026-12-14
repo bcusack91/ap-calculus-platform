@@ -19,9 +19,12 @@ export const mcatCellOrganellesPart3Data = {
 
 - The inner membrane's impermeability IS the point: the ETC pumps H$^+$ out of the matrix, and the only easy way back is **ATP synthase** — chemiosmosis
 - Key inner-membrane transporters: ADP/ATP translocase, pyruvate carrier, carnitine shuttle (fatty acids), and the shuttles (malate-aspartate, glycerol-3-phosphate) that move cytosolic NADH equivalents in
-- Tissues scale mitochondria to demand: cardiac muscle, brown fat (uncoupling protein UCP1 makes heat by short-circuiting the gradient), proximal tubule
-
-### The Endosymbiotic Theory — Evidence List
+- Tissues scale mitochondria to demand: cardiac muscle, brown fat (uncoupling protein UCP1 makes heat by short-circuiting the gradient), proximal tubule`
+    },
+    {
+      id: 'org3-intro-2',
+      type: 'text' as const,
+      content: `### The Endosymbiotic Theory — Evidence List
 
 1. **Own circular DNA**, no histones — like a bacterial chromosome
 2. **Own ribosomes**, bacterial-type (70S-like) and sensitive to some antibacterial antibiotics — a source of drug side effects

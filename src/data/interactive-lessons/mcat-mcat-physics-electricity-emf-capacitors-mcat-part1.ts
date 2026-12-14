@@ -10,9 +10,12 @@ export const emfCapacitorsMcatPart1: LessonData = {
 
 **Part 1 of 2 — EMF, Internal Resistance & Meters**
 
-**Where this fits.** *Circuits Parts 1 and 2* gave you the rules for steady current ($V = IR$, series and parallel resistors, Kirchhoff's rules, power) with every battery a perfect, fixed voltage. This lesson makes the battery real (EMF, internal resistance, meters), then adds the element that stores charge instead of passing it: the capacitor, with its dielectrics and stored energy. *Circuits Part 4* wires capacitors into networks and RC circuits and finds them in neurons and defibrillators.
-
-### What EMF Means
+**Where this fits.** *Circuits Parts 1 and 2* gave you the rules for steady current ($V = IR$, series and parallel resistors, Kirchhoff's rules, power) with every battery a perfect, fixed voltage. This lesson makes the battery real (EMF, internal resistance, meters), then adds the element that stores charge instead of passing it: the capacitor, with its dielectrics and stored energy. *Circuits Part 4* wires capacitors into networks and RC circuits and finds them in neurons and defibrillators.`
+    },
+    {
+      id: 'ec1-intro-2',
+      type: 'text' as const,
+      content: `### What EMF Means
 
 Inside a battery, chemical reactions push positive charge "uphill" from the negative terminal to the positive terminal. The **EMF** ($\\varepsilon$, "electromotive force") is the work the battery does per coulomb moved through it:
 
@@ -65,6 +68,13 @@ An aging battery often still shows its full EMF on a voltmeter, because the test
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `During charging, current is forced backward through the battery, so the charger must overcome both the EMF and the internal drop: $V_{\\text{term}} = \\varepsilon + Ir = 3.7 + (2.0)(0.10) = 3.9\\;\\text{V}$. The value $3.5\\;\\text{V}$ uses the discharging sign; $4.1\\;\\text{V}$ doubles the internal drop.`
+          },
+          {
+            question: `A hearing aid ($4.0\\;\\Omega$) runs on a $1.5\\;\\text{V}$ cell. When fresh, the cell's internal resistance is $1.0\\;\\Omega$; after months of use, its EMF is still $1.5\\;\\text{V}$, but its internal resistance has risen to $6.0\\;\\Omega$. What terminal voltage does the old cell deliver to the device?`,
+            options: [`$0.9\\;\\text{V}$`, `$1.2\\;\\text{V}$`, `$0.6\\;\\text{V}$`, `$1.5\\;\\text{V}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Old cell: $I = 1.5/(4.0 + 6.0) = 0.15\\;\\text{A}$, so $V_{\\text{term}} = IR = (0.15)(4.0) = 0.6\\;\\text{V}$ (equivalently $1.5 - (0.15)(6.0) = 0.6\\;\\text{V}$). $0.9\\;\\text{V}$ is the drop INSIDE the cell ($Ir = (0.15)(6.0)$), not the voltage delivered. $1.2\\;\\text{V}$ is the fresh cell's value. $1.5\\;\\text{V}$ is what an open-circuit voltmeter test would show, which is exactly why such a test can pass a cell that fails under load.`
           }
         ]
       }
@@ -87,9 +97,12 @@ An aging battery often still shows its full EMF on a voltmeter, because the test
 
 Rule of thumb: series for more voltage, parallel for more current capacity at the same voltage.
 
-**Capacity:** a battery's rating in milliamp-hours (mAh) is a quantity of CHARGE, because $Q = It$. A $1000\\;\\text{mAh}$ cell can deliver $1.0\\;\\text{A}$ for one hour: $Q = (1.0\\;\\text{A})(3600\\;\\text{s}) = 3600\\;\\text{C}$. The energy it holds is roughly $QV$: at $3.7\\;\\text{V}$, about $1.3 \\times 10^4\\;\\text{J}$.
-
-### Meters
+**Capacity:** a battery's rating in milliamp-hours (mAh) is a quantity of CHARGE, because $Q = It$. A $1000\\;\\text{mAh}$ cell can deliver $1.0\\;\\text{A}$ for one hour: $Q = (1.0\\;\\text{A})(3600\\;\\text{s}) = 3600\\;\\text{C}$. The energy it holds is roughly $QV$: at $3.7\\;\\text{V}$, about $1.3 \\times 10^4\\;\\text{J}$.`
+    },
+    {
+      id: 'ec1-meters-2',
+      type: 'text' as const,
+      content: `### Meters
 
 - **Ammeter** measures current. It must carry the current it measures, so it goes **in series** with the element. An ideal ammeter has **~0 Ω** resistance, so inserting it does not change the current.
 - **Voltmeter** measures potential difference between two points, so it connects **in parallel** across the element. An ideal voltmeter has **~∞ Ω** resistance, so it draws essentially no current and does not disturb the circuit.
@@ -113,6 +126,36 @@ Real meters are not ideal: a voltmeter's finite resistance in parallel slightly 
 A battery is one or more **galvanic cells**. The cell's EMF is the cell potential from electrochemistry ($E^\\circ_{\\text{cell}}$ under standard conditions), set by the redox reaction through $\\Delta G = -nFE$, where $n$ is the moles of electrons transferred and $F$ is Faraday's constant (the charge on one mole of electrons).
 
 The battery's positive terminal is the **cathode**. The Electrochemistry topic covers that chemistry; here we treat the result as a circuit element.`
+    },
+    {
+      id: 'ec1-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Batteries, Meters & Real Cells** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A flashlight holds four $1.5\\;\\text{V}$ cells in series, but one cell has been inserted backward. Neglecting internal resistance, what is the total EMF of the stack?`,
+            options: [`$4.5\\;\\text{V}$`, `$6.0\\;\\text{V}$`, `$1.5\\;\\text{V}$`, `$3.0\\;\\text{V}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `A reversed cell pushes against the others, so its EMF subtracts: $1.5 + 1.5 + 1.5 - 1.5 = 3.0\\;\\text{V}$. Simply dropping the reversed cell gives $4.5\\;\\text{V}$, which misses that it actively opposes the other three rather than just contributing nothing.`
+          },
+          {
+            question: `A student trying to measure the current through a lamp connects an ammeter in parallel across the lamp instead of in series with it. What is the most likely result?`,
+            options: [`The lamp brightens because the meter adds a second current path`, `The current nearly stops because the meter blocks the circuit`, `The meter reads the lamp's current, but slightly low`, `The lamp goes dark as a large current bypasses it through the meter`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `An ammeter has nearly zero resistance, so in parallel it shorts out the lamp: almost all the current takes the meter path, the lamp's voltage falls to nearly zero (the drop moves to the battery's internal resistance and any other series resistance), and the large current may blow the meter's fuse. Choking the current to nearly zero is what a high-resistance VOLTMETER does when it is wrongly placed in series.`
+          },
+          {
+            question: `A voltmeter is accidentally connected in series with a $100\\;\\Omega$ resistor across a $9.0\\;\\text{V}$ battery of negligible internal resistance. What does the voltmeter read?`,
+            options: [`About $9.0\\;\\text{V}$`, `About $0\\;\\text{V}$`, `About $4.5\\;\\text{V}$`, `About $18\\;\\text{V}$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The voltmeter's resistance is enormous compared with $100\\;\\Omega$, so it takes almost the entire loop voltage: the current is nearly zero, the resistor drops almost nothing ($IR \\approx 0$), and the meter reads about $9.0\\;\\text{V}$. Reading zero assumes no current means no voltage, but the meter measures the potential difference across itself, and that equals nearly the full EMF.`
+          }
+        ]
+      }
     },
     {
       id: 'ec1-worked',
@@ -152,43 +195,6 @@ Check with the loop: $I = \\varepsilon / (R + r) = 9.0 / 4.5 = 2.0\\;\\text{A}$.
 **(a) Short circuit.** Shorting the terminals would draw $I_{\\max} = \\varepsilon / r = 9.0 / 0.50 = 18\\;\\text{A}$, all of it heating the battery.
 
 **(b) Charger voltage.** Charging current is forced backward through the battery, so the internal drop adds to the EMF: $\\varepsilon + Ir = 9.0 + 1.0 = 10\\;\\text{V}$.`
-    },
-    {
-      id: 'ec1-quiz2',
-      type: 'multiple-choice' as const,
-      content: `**Batteries, Meters & Real Cells** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A flashlight holds four $1.5\\;\\text{V}$ cells in series, but one cell has been inserted backward. Neglecting internal resistance, what is the total EMF of the stack?`,
-            options: [`$4.5\\;\\text{V}$`, `$6.0\\;\\text{V}$`, `$1.5\\;\\text{V}$`, `$3.0\\;\\text{V}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `A reversed cell pushes against the others, so its EMF subtracts: $1.5 + 1.5 + 1.5 - 1.5 = 3.0\\;\\text{V}$. Simply dropping the reversed cell gives $4.5\\;\\text{V}$, which misses that it actively opposes the other three rather than just contributing nothing.`
-          },
-          {
-            question: `A student trying to measure the current through a lamp connects an ammeter in parallel across the lamp instead of in series with it. What is the most likely result?`,
-            options: [`The lamp brightens because the meter adds a second current path`, `The current nearly stops because the meter blocks the circuit`, `The meter reads the lamp's current, but slightly low`, `The lamp goes dark as a large current bypasses it through the meter`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `An ammeter has nearly zero resistance, so in parallel it shorts out the lamp: almost all the current takes the meter path, the lamp's voltage falls to nearly zero (the drop moves to the battery's internal resistance and any other series resistance), and the large current may blow the meter's fuse. Choking the current to nearly zero is what a high-resistance VOLTMETER does when it is wrongly placed in series.`
-          },
-          {
-            question: `A voltmeter is accidentally connected in series with a $100\\;\\Omega$ resistor across a $9.0\\;\\text{V}$ battery of negligible internal resistance. What does the voltmeter read?`,
-            options: [`About $9.0\\;\\text{V}$`, `About $0\\;\\text{V}$`, `About $4.5\\;\\text{V}$`, `About $18\\;\\text{V}$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The voltmeter's resistance is enormous compared with $100\\;\\Omega$, so it takes almost the entire loop voltage: the current is nearly zero, the resistor drops almost nothing ($IR \\approx 0$), and the meter reads about $9.0\\;\\text{V}$. Reading zero assumes no current means no voltage, but the meter measures the potential difference across itself, and that equals nearly the full EMF.`
-          },
-          {
-            question: `A hearing aid ($4.0\\;\\Omega$) runs on a $1.5\\;\\text{V}$ cell. When fresh, the cell's internal resistance is $1.0\\;\\Omega$; after months of use, its EMF is still $1.5\\;\\text{V}$, but its internal resistance has risen to $6.0\\;\\Omega$. What terminal voltage does the old cell deliver to the device?`,
-            options: [`$0.9\\;\\text{V}$`, `$1.2\\;\\text{V}$`, `$0.6\\;\\text{V}$`, `$1.5\\;\\text{V}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Old cell: $I = 1.5/(4.0 + 6.0) = 0.15\\;\\text{A}$, so $V_{\\text{term}} = IR = (0.15)(4.0) = 0.6\\;\\text{V}$ (equivalently $1.5 - (0.15)(6.0) = 0.6\\;\\text{V}$). $0.9\\;\\text{V}$ is the drop INSIDE the cell ($Ir = (0.15)(6.0)$), not the voltage delivered. $1.2\\;\\text{V}$ is the fresh cell's value. $1.5\\;\\text{V}$ is what an open-circuit voltmeter test would show, which is exactly why such a test can pass a cell that fails under load.`
-          }
-        ]
-      }
     },
     {
       id: 'ec1-summary',

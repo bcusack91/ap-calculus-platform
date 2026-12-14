@@ -1,8 +1,11 @@
+import { correlationGalleryFig } from './stats-figures'
+
 export const apStatsLinRegPart1Data = {
   topicSlug: 'linear-regression-apstats',
   sections: [
     {
       id: 'apstats-linearregression-p1-intro',
+      figure: correlationGalleryFig,
       type: 'text' as const,
       content: `# 📈 Scatterplots and Correlation
 

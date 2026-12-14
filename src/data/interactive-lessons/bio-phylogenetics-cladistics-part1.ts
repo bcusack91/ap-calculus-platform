@@ -1,3 +1,5 @@
+import { cladogramFig } from './bio-figures'
+
 export const bioPhylogeneticsCladisticsPart1Data = {
   topicSlug: 'phylogenetics-cladistics',
   sections: [
@@ -64,6 +66,7 @@ A **phylogenetic tree** (also called an **evolutionary tree**) is a branching di
     },
     {
       id: 'phyl1-clades',
+      figure: cladogramFig,
       type: 'text' as const,
       content: `## Clades, Out-groups & Tree Styles
 

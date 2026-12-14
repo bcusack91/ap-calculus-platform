@@ -158,6 +158,28 @@ The American negotiators made a separate preliminary peace with Britain in 1782 
       `
     },
     {
+      id: 'apushrev4-applied',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Causation Practice** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which factor most directly made the British surrender at Yorktown possible?',
+            options: [
+              'A French fleet that blocked the British in Chesapeake Bay',
+              'A Loyalist uprising that turned against Cornwallis in Virginia',
+              'A Spanish army that marched north from Florida to join Washington',
+              'A Native alliance that cut British supply lines through the Ohio Valley'
+            ],
+            correctAnswer: 0,
+            explanation: 'De Grasse\'s fleet defeated the British navy off the Chesapeake and trapped Cornwallis, while French and American troops besieged him by land. Loyalists did not turn on Cornwallis, and no Spanish or Native force took part in the siege.'
+          }
+        ]
+      }
+    },
+    {
       id: 'apushrev4-causation',
       type: 'text' as const,
       content: `
@@ -182,7 +204,7 @@ The causes depended on one another. Washington's survival as a commander made Sa
       `
     },
     {
-      id: 'apushrev4-applied',
+      id: 'apushrev4-applied-2',
       type: 'multiple-choice' as const,
       content: `
 **AP-Style Causation Practice** 🎯
@@ -199,17 +221,6 @@ The causes depended on one another. Washington's survival as a commander made Sa
             ],
             correctAnswer: 1,
             explanation: 'Saratoga convinced France that the Americans could win, leading to the Treaty of Alliance in February 1778. British forces stayed in New York until 1783, Philadelphia was held by the British that winter, and Parliament did not end the war in 1777.'
-          },
-          {
-            question: 'Which factor most directly made the British surrender at Yorktown possible?',
-            options: [
-              'A French fleet that blocked the British in Chesapeake Bay',
-              'A Loyalist uprising that turned against Cornwallis in Virginia',
-              'A Spanish army that marched north from Florida to join Washington',
-              'A Native alliance that cut British supply lines through the Ohio Valley'
-            ],
-            correctAnswer: 0,
-            explanation: 'De Grasse\'s fleet defeated the British navy off the Chesapeake and trapped Cornwallis, while French and American troops besieged him by land. Loyalists did not turn on Cornwallis, and no Spanish or Native force took part in the siege.'
           },
           {
             question: 'Which evidence would best support the CED claim that the colonists\' "ideological commitment and resilience" contributed to victory?',

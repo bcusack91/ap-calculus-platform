@@ -34,6 +34,28 @@ Question 2 is scored 0–6: **Row A** thesis (0–1), **Row B** evidence and com
 `
     },
     {
+      id: 'englangt6-intro-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A Section I question asks for the writer's attitude toward the prison's officials, and a student chooses the answer that best fits the tone of the whole passage. The student's likely error is that`,
+            options: [
+              `attitude toward one target can differ from the passage's overall tone`,
+              `attitude stems ask only where a shift occurs and what it moves between`,
+              `the stem is really asking about the persona the writer presents to us`,
+              `a tone answer must use a single adjective rather than a pair of them`
+            ],
+            correctAnswer: 0,
+            explanation: `The lesson notes that an attitude stem asks for "tone toward one target only, often different from the overall tone." Persona is a different stem, judged from the self the writer presents across the whole passage.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangt6-passage',
       type: 'text' as const,
       content: `
@@ -138,19 +160,6 @@ This thesis is defensible, responds to the prompt, and names the choices (conces
 | Quotations are listed, not explained | Evidence without commentary |
 | "really did not like the prison" | Summary of opinion, not analysis of a choice |
 | "to get his point across" | Generic; no specific purpose or audience |
-
-### Version 2: Typical of a Row B score of 4
-
-> Dickens disarms readers who admired the Pennsylvania system by conceding its virtues before he condemns it. **[claim tied to thesis]** He grants that the system is "kind, humane, and meant for reformation" and calls its officials "benevolent gentlemen," **[specific evidence]** so when he turns on "but" to declare that they "do not know what it is that they are doing," the charge reads as a judgment about understanding rather than an attack on character. **[commentary: how the concession works]** Having established his fairness, Dickens lets the tone grow graver as his sentences lengthen. The two clauses beginning "because" observe that the prison's wounds "are not upon the surface" and extort "few cries that human ears can hear," and the sentence arrives at "therefore I the more denounce it." **[evidence + syntax]** The logic is striking: the very invisibility that let observers praise the prison becomes Dickens's reason for outrage. **[commentary: function of the choice]** By the time he "solemnly" declares that he could not sleep knowing "one human creature" suffered there, his tone has become an oath, and readers who began by trusting his fairness are asked to share his conscience. **[commentary linking tone to audience and purpose]**
-
-| Feature | Rubric connection |
-|---|---|
-| Opens with a claim about a **choice and its effect** | Builds a line of reasoning (Row B) |
-| Each quotation is followed by an explanation of **how** it works | "Consistently explains how the evidence supports a line of reasoning" |
-| Traces a **progression** (concession, then graver tone, then oath) | Explains how **multiple** choices contribute to the purpose |
-| Names the **audience** (readers who admired the prison) | Grounds analysis in the rhetorical situation |
-
-> 🔑 **AP Connection:** Rubric scores belong to whole essays, not single paragraphs. The labels above show which paragraph-level habits the Row B descriptors reward. Row C (sophistication) could come from explaining the **tension** at the heart of the passage: Dickens praises the people and condemns the system they run, and his argument depends on keeping both judgments in view.
 `
     },
     {
@@ -171,7 +180,36 @@ This thesis is defensible, responds to the prompt, and names the choices (conces
             ],
             correctAnswer: 1,
             explanation: 'The revision names precise tones, shows their order, and points to choices that can be analyzed. Intensifiers do not add precision, "many different tones" says nothing specific, and a tone is not explained by the topic alone.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangt6-q2-2',
+      type: 'text' as const,
+      content: `
+### Version 2: Typical of a Row B score of 4
+
+> Dickens disarms readers who admired the Pennsylvania system by conceding its virtues before he condemns it. **[claim tied to thesis]** He grants that the system is "kind, humane, and meant for reformation" and calls its officials "benevolent gentlemen," **[specific evidence]** so when he turns on "but" to declare that they "do not know what it is that they are doing," the charge reads as a judgment about understanding rather than an attack on character. **[commentary: how the concession works]** Having established his fairness, Dickens lets the tone grow graver as his sentences lengthen. The two clauses beginning "because" observe that the prison's wounds "are not upon the surface" and extort "few cries that human ears can hear," and the sentence arrives at "therefore I the more denounce it." **[evidence + syntax]** The logic is striking: the very invisibility that let observers praise the prison becomes Dickens's reason for outrage. **[commentary: function of the choice]** By the time he "solemnly" declares that he could not sleep knowing "one human creature" suffered there, his tone has become an oath, and readers who began by trusting his fairness are asked to share his conscience. **[commentary linking tone to audience and purpose]**
+
+| Feature | Rubric connection |
+|---|---|
+| Opens with a claim about a **choice and its effect** | Builds a line of reasoning (Row B) |
+| Each quotation is followed by an explanation of **how** it works | "Consistently explains how the evidence supports a line of reasoning" |
+| Traces a **progression** (concession, then graver tone, then oath) | Explains how **multiple** choices contribute to the purpose |
+| Names the **audience** (readers who admired the prison) | Grounds analysis in the rhetorical situation |
+
+> 🔑 **AP Connection:** Rubric scores belong to whole essays, not single paragraphs. The labels above show which paragraph-level habits the Row B descriptors reward. Row C (sophistication) could come from explaining the **tension** at the heart of the passage: Dickens praises the people and condemns the system they run, and his argument depends on keeping both judgments in view.
+`
+    },
+    {
+      id: 'englangt6-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Writing Practice** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'A student wants to earn the sophistication point on this prompt. Which addition would best help?',
             options: [

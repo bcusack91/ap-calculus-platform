@@ -1,3 +1,5 @@
+import { equipotentialFig, fieldLinePairsFig } from './physicsc-em-figures'
+
 export const physCEMElecFieldPart4Data = {
   topicSlug: "electric-fields-physics-c-em",
   sections: [
@@ -40,6 +42,7 @@ $$\\frac{dx}{E_x} = \\frac{dy}{E_y} = \\frac{dz}{E_z}$$`
     {
       id: 'ef4-point',
       type: 'text' as const,
+      figure: fieldLinePairsFig,
       content: `## Field Lines for Common Configurations
 
 ### Single Point Charge
@@ -76,6 +79,7 @@ matching the $1/r^2$ dependence.`
     {
       id: 'ef4-equipotential',
       type: 'text' as const,
+      figure: equipotentialFig,
       content: `## Equipotential Surfaces & Field Lines
 
 An **equipotential surface** is a surface where $V$ is constant. Key relationships:

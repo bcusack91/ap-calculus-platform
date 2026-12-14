@@ -198,7 +198,7 @@ Or using percent composition: $\\%\\text{Ca} = 40.08/100.09 \\times 100 = 40.04\
       id: 'mm6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

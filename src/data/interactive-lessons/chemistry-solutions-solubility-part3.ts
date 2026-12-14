@@ -267,7 +267,7 @@ Pipette 25.0 mL of stock into a 100 mL volumetric flask and add water to the mar
       id: 'ss3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Dilution** ✅
+**Part Check: Dilution** ✅
       `,
       exercise: {
         questions: [

@@ -1,3 +1,5 @@
+import { elevatorFig, sledAngledPullFig } from './physics1-figures'
+
 export const physics1NewtonsFirstSecondLawsPart4Data = {
   topicSlug: 'newtons-first-second-laws',
   sections: [
@@ -54,6 +56,7 @@ $$N = W = 196 \\text{ N}$$
     {
       id: 'nf4-vertical-problems',
       type: 'text' as const,
+      figure: elevatorFig,
       content: `
 ## Vertical Acceleration Problems
 
@@ -78,7 +81,7 @@ $$N = m(g + a)$$
 
 ### Example
 
-A 70 kg person stands on a scale in an elevator accelerating upward at 2 $m/s^{2}$.
+A 70 kg person stands on a scale in an elevator accelerating upward at 2 $\\text{m/s}^{2}$.
 
 $$N = m(g + a) = 70(9.8 + 2) = 70 \\times 11.8 = 826 \\text{ N}$$
 
@@ -88,6 +91,7 @@ True weight: $W = 70 \\times 9.8 = 686$ N. The scale reads 826 N — the person 
     {
       id: 'nf4-angled-force',
       type: 'text' as const,
+      figure: sledAngledPullFig,
       content: `
 ## Applied Force at an Angle
 
@@ -143,7 +147,7 @@ $$N = mg - F\\sin\\theta = 15(9.8) - 40\\sin 30° = 147 - 20 = 127 \\text{ N}$$
             explanation: 'The vertical component of tension ($T\\sin 45°$) partially supports the box\'s weight, so $N = mg - T\\sin 45° < mg$. The normal force is reduced.'
           },
           {
-            question: 'A 5 kg object hangs from a rope attached to the ceiling. What is the tension in the rope? ($g = 9.8$ $m/s^{2}$)',
+            question: 'A 5 kg object hangs from a rope attached to the ceiling. What is the tension in the rope? ($g = 9.8$ $\\text{m/s}^{2}$)',
             options: [
               '5 N',
               '9.8 N',
@@ -162,21 +166,21 @@ $$N = mg - F\\sin\\theta = 15(9.8) - 40\\sin 30° = 147 - 20 = 127 \\text{ N}$$
       content: `
 **F = ma Problem Solving** 🧮
 
-1) A 60 kg person stands on a scale in an elevator accelerating downward at 3 $m/s^{2}$. What does the scale read (in N)? Use $g = 9.8$ $m/s^{2}$.
+1) A 60 kg person stands on a scale in an elevator accelerating downward at 3 $\\text{m/s}^{2}$. What does the scale read (in N)? Use $g = 9.8$ $\\text{m/s}^{2}$.
 
-2) A horizontal force of 50 N pushes a 10 kg box across a frictionless floor. What is the acceleration (in $m/s^{2}$)?
+2) A horizontal force of 50 N pushes a 10 kg box across a frictionless floor. What is the acceleration (in $\\text{m/s}^{2}$)?
 
-3) A person pulls a box with 100 N at 37° above horizontal (frictionless surface). The box has mass 25 kg. What is the horizontal acceleration (in $m/s^{2}$)? Use $\\cos 37° = 0.80$.
+3) A person pulls a box with 100 N at 37° above horizontal (frictionless surface). The box has mass 25 kg. What is the horizontal acceleration (in $\\text{m/s}^{2}$)? Use $\\cos 37° = 0.80$.
 
 *Round all answers to 3 significant figures.*
       `,
       exercise: {
         boxes: 3,
         correctAnswers: ['408', '5', '3.2'],
-        hint1: '$N = m(g + a)$ where $a = -3$ $m/s^{2}$ (downward). $N = 60(9.8 - 3)$.',
+        hint1: '$N = m(g + a)$ where $a = -3$ $\\text{m/s}^{2}$ (downward). $N = 60(9.8 - 3)$.',
         hint2: '$a = F/m = 50/10$.',
         hint3: '$F_x = 100\\cos 37° = 80$ N. $a = F_x/m = 80/25$.',
-        explanation: '1) $N = m(g - 3) = 60(9.8 - 3) = 60 \\times 6.8 = 408$ N. 2) $a = 50/10 = 5$ $m/s^{2}$. 3) $F_x = 100 \\times 0.80 = 80$ N. $a = 80/25 = 3.2$ $m/s^{2}$.'
+        explanation: '1) $N = m(g - 3) = 60(9.8 - 3) = 60 \\times 6.8 = 408$ N. 2) $a = 50/10 = 5$ $\\text{m/s}^{2}$. 3) $F_x = 100 \\times 0.80 = 80$ N. $a = 80/25 = 3.2$ $\\text{m/s}^{2}$.'
       }
     },
     {
@@ -201,9 +205,9 @@ $$N = mg - F\\sin\\theta = 15(9.8) - 40\\sin 30° = 147 - 20 = 127 \\text{ N}$$
           },
           {
             label: 'If the only horizontal force on an object is 30 N and the object has mass 6 kg, it accelerates at:',
-            options: ['0.2 $m/s^{2}$', '5 $m/s^{2}$', '36 $m/s^{2}$', '180 $m/s^{2}$'],
+            options: ['0.2 $\\text{m/s}^{2}$', '5 $\\text{m/s}^{2}$', '36 $\\text{m/s}^{2}$', '180 $\\text{m/s}^{2}$'],
             correctIndex: 1,
-            explanation: '$a = F/m = 30/6 = 5$ $m/s^{2}$.'
+            explanation: '$a = F/m = 30/6 = 5$ $\\text{m/s}^{2}$.'
           }
         ]
       }
@@ -212,12 +216,12 @@ $$N = mg - F\\sin\\theta = 15(9.8) - 40\\sin 30° = 147 - 20 = 127 \\text{ N}$$
       id: 'nf4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Applying F = ma** ✅
+**Part Check: Applying F = ma** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A 50 kg box is pushed with a horizontal force $F$ across a frictionless floor, accelerating at 4 $m/s^{2}$. What is $F$?',
+            question: 'A 50 kg box is pushed with a horizontal force $F$ across a frictionless floor, accelerating at 4 $\\text{m/s}^{2}$. What is $F$?',
             options: [
               '12.5 N',
               '50 N',
@@ -230,13 +234,13 @@ $$N = mg - F\\sin\\theta = 15(9.8) - 40\\sin 30° = 147 - 20 = 127 \\text{ N}$$
           {
             question: 'A person pulls a 10 kg sled with 50 N at 60° above horizontal on a frictionless surface. The horizontal acceleration is closest to: (Use $\\cos 60° = 0.50$)',
             options: [
-              '2.5 $m/s^{2}$',
-              '4.3 $m/s^{2}$',
-              '5.0 $m/s^{2}$',
-              '25 $m/s^{2}$'
+              '2.5 $\\text{m/s}^{2}$',
+              '4.3 $\\text{m/s}^{2}$',
+              '5.0 $\\text{m/s}^{2}$',
+              '25 $\\text{m/s}^{2}$'
             ],
             correctAnswer: 0,
-            explanation: '$F_x = 50\\cos 60° = 50 \\times 0.50 = 25$ N. $a = F_x/m = 25/10 = 2.5$ $m/s^{2}$. Using $\\sin 60°$ gives 4.3, ignoring the angle gives 5.0, and 25 is the horizontal force itself, not yet divided by the mass.'
+            explanation: '$F_x = 50\\cos 60° = 50 \\times 0.50 = 25$ N. $a = F_x/m = 25/10 = 2.5$ $\\text{m/s}^{2}$. Using $\\sin 60°$ gives 4.3, ignoring the angle gives 5.0, and 25 is the horizontal force itself, not yet divided by the mass.'
           }
         ]
       }

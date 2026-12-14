@@ -45,6 +45,28 @@ export const englitSocialCommentaryDramaPart5Data = {
 `
     },
     {
+      id: 'englitso5-subtext-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The detail that Lopakhin's father was a serf on the same estate matters to the play's social commentary chiefly because`,
+            options: [
+              `it explains why Lopakhin refuses to help the family keep the estate`,
+              `it puts the estate's rescue in the hands of the class it once owned`,
+              `it shows that the Emancipation changed nothing for the former serfs`,
+              `it marks Lopakhin as a comic figure the audience is meant to scorn`
+            ],
+            correctAnswer: 1,
+            explanation: `Lopakhin, a merchant whose father was a serf on this estate, now offers the landowners a way out, so the shift of power between the old landowning class and the newly rich former peasants is staged in one relationship. The lesson calls such former peasants "newly rich," so the Emancipation clearly changed things.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitso5-act1',
       type: 'text' as const,
       content: `
@@ -81,18 +103,6 @@ Then the old footman, Fiers, joins in:
 | Fiers | A lost craft that once made money | The old serf economy, whose know-how has vanished |
 
 Nobody answers anybody. Lopakhin's numbers are met with feeling, and feeling is met with numbers. The **contrast** (3.D) is the commentary: a class that cannot hear practical advice is already losing its place. Yet Chekhov does not make Lopakhin simply right. The orchard's beauty is real, and his plan would destroy it.
-
-### A sound and a word
-
-In Act 2, as the family sits outside at evening, "a distant sound is heard as if from the sky, the sound of a breaking string, which dies away sadly." Each character explains it differently: a bucket in a well, a heron, an owl. Then Fiers adds:
-
-> **FIERS.** Before the misfortune the same thing happened. An owl screamed and the samovar hummed without stopping.
-> 
-> **GAEV.** Before what misfortune?
-> 
-> **FIERS.** Before the Emancipation. *[A pause.]*
-
-For Fiers, the freeing of the serfs was "the misfortune." The line is comic, but its subtext is not: a man so shaped by servitude that freedom felt like a loss shows how deep the old order went. The pause that follows is where the audience does the thinking.
 `
     },
     {
@@ -115,17 +125,6 @@ For Fiers, the freeing of the serfs was "the misfortune." The line is comic, but
             explanation: `Lopakhin has just offered a way to save the estate, and Gaev replies with the orchard's fame in a reference book, which is beside the point. He offers no sale price, he calls the plan absurd, and Lopakhin has just said the orchard rarely bears fruit anyone buys.`
           },
           {
-            question: `Fiers's description of the Emancipation of the serfs as "the misfortune" suggests that`,
-            options: [
-              `he has become wealthy since the serfs were freed`,
-              `servitude shaped him so deeply that freedom felt like loss`,
-              `he blames Lopakhin personally for the change in the law`,
-              `the family freed him long before the law required it`
-            ],
-            correctAnswer: 1,
-            explanation: `Fiers, who has served the family all his life, remembers the old order as the good time, which shows how completely it formed him. Nothing suggests he grew rich, he does not blame Lopakhin, and no early freeing is mentioned.`
-          },
-          {
             question: `Which of the following best describes the function of the four speakers' different views of the orchard in Act 1?`,
             options: [
               `They show that only one character truly understands the estate`,
@@ -135,6 +134,45 @@ For Fiers, the freeing of the serfs was "the misfortune." The line is comic, but
             ],
             correctAnswer: 2,
             explanation: `Market value, beauty, prestige and lost craft belong to different social positions, and the characters' failure to hear one another is the commentary. No single view is endorsed, the exchange predicts nothing precise, and the conflict is already under way.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitso5-act1-2',
+      type: 'text' as const,
+      content: `
+### A sound and a word
+
+In Act 2, as the family sits outside at evening, "a distant sound is heard as if from the sky, the sound of a breaking string, which dies away sadly." Each character explains it differently: a bucket in a well, a heron, an owl. Then Fiers adds:
+
+> **FIERS.** Before the misfortune the same thing happened. An owl screamed and the samovar hummed without stopping.
+> 
+> **GAEV.** Before what misfortune?
+> 
+> **FIERS.** Before the Emancipation. *[A pause.]*
+
+For Fiers, the freeing of the serfs was "the misfortune." The line is comic, but its subtext is not: a man so shaped by servitude that freedom felt like a loss shows how deep the old order went. The pause that follows is where the audience does the thinking.
+`
+    },
+    {
+      id: 'englitso5-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Fiers's description of the Emancipation of the serfs as "the misfortune" suggests that`,
+            options: [
+              `he has become wealthy since the serfs were freed`,
+              `servitude shaped him so deeply that freedom felt like loss`,
+              `he blames Lopakhin personally for the change in the law`,
+              `the family freed him long before the law required it`
+            ],
+            correctAnswer: 1,
+            explanation: `Fiers, who has served the family all his life, remembers the old order as the good time, which shows how completely it formed him. Nothing suggests he grew rich, he does not blame Lopakhin, and no early freeing is mentioned.`
           }
         ]
       }
@@ -158,7 +196,12 @@ The auction happens offstage in Act 3, while the family holds a party it cannot 
 | He laughs, then weeps | Triumph and grief share one speech; his victory does not cure "our uneven, unhappy life" |
 
 Chekhov does not tell us whether this is justice or loss. The speech is both, and the stage directions (laughter, keys, tears) make you hold both at once. That refusal to choose is the play's commentary on a historical change that no one in it fully controls.
-
+`
+    },
+    {
+      id: 'englitso5-auction-2',
+      type: 'text' as const,
+      content: `
 ## The Last Sound
 
 In Act 4 the family leaves for a "new life." The doors are locked, the carriages go, and "the sound of an axe against the trees is heard." Then the oldest servant enters. He is ill, and everyone thought he had been sent to hospital:

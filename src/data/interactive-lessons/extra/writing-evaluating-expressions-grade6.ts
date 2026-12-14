@@ -557,7 +557,7 @@ Substitute and follow the order of operations. Enter each numeric answer.
       {
         id: 'wee5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

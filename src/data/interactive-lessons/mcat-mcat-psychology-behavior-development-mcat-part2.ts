@@ -12,9 +12,12 @@ export const mcatPsychDevPart2Data = {
 
 - **Harlow's monkeys**: infant rhesus monkeys separated from mothers overwhelmingly clung to a soft **cloth surrogate** over a wire surrogate that provided milk — attachment is built on **contact comfort**, not feeding (a direct refutation of the behaviorist "cupboard love" account). The cloth mother also served as a **secure base** for exploring frightening novelty.
 - **Lorenz's imprinting**: precocial birds attach to the first moving object in a critical period — evidence for biologically prepared, time-windowed bonding (do not overextend to humans, where attachment forms gradually).
-- **Bowlby**: attachment is an evolved system keeping the infant near a protector; **stranger anxiety** (~8 mo) and **separation anxiety** (peaking ~12-18 mo) are its normal signatures.
-
-### Ainsworth's Strange Situation (classify by the REUNION, not the separation)
+- **Bowlby**: attachment is an evolved system keeping the infant near a protector; **stranger anxiety** (~8 mo) and **separation anxiety** (peaking ~12-18 mo) are its normal signatures.`
+    },
+    {
+      id: 'dev2-intro-2',
+      type: 'text' as const,
+      content: `### Ainsworth's Strange Situation (classify by the REUNION, not the separation)
 
 | Style | Exploration with caregiver | At reunion |
 |-------|---------------------------|------------|
@@ -51,6 +54,36 @@ Thomas & Chess: **easy**, **difficult**, and **slow-to-warm-up** profiles, visib
 - Discriminator: if the vignette's gains come through guided interaction, cultural tools, or instruction inside the ZPD → Vygotsky. If through independent exploration and stage-limited readiness → Piaget.`
     },
     {
+      id: 'dev2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Attachment, Temperament & Guided Learning** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Harlow's infant monkeys spent nearly all their time clinging to a terrycloth surrogate and visited a wire surrogate only to feed, and ran to the cloth figure when frightened. These findings were decisive against which prior claim?`,
+            options: [`That attachment derives mainly from being fed`, `That monkeys cannot form attachments to any caregiver`, `That imprinting occurs only in birds, not mammals`, `That infant temperament is biologically based rather than learned`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The behaviorist/psychoanalytic consensus held that infants attach to whoever satisfies hunger. Feeding was assigned to the wire mother, yet attachment behaviors — clinging, fear-time refuge, secure-base exploration — all organized around the cloth mother, isolating contact comfort as the operative variable. The design's power is exactly that it unconfounded food from touch.`
+          },
+          {
+            question: `In the Strange Situation, an infant plays happily while her father is present and shows no distress when he leaves. When he returns, she smiles, crawls over to show him a toy, and then goes back to playing. Her classification is:`,
+            options: [`Insecure-avoidant, given her lack of distress at separation`, `Disorganized, given her shifts between play and approach`, `Insecure-resistant, given her need for contact at reunion`, `Secure, given her warm greeting and her quick return to play`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Reunion behavior is the diagnostic window: greeting the returning caregiver and settling back into exploration defines secure attachment, whatever happened at the separation — secure infants may or may not cry when the caregiver leaves. Low separation distress is the trap that pulls toward avoidant, but an avoidant infant ignores or turns away at reunion, which she does not. A resistant infant clings angrily and cannot be soothed, and disorganized infants freeze or show contradictory approach-avoidance; moving between play and a brief greeting is neither.`
+          },
+          {
+            question: `A tutoring program succeeds by giving each child problems slightly beyond independent ability while a tutor supplies hints that are progressively withdrawn as skill grows. The program is a direct application of:`,
+            options: [`Piaget's stage-readiness principle, since children work alone`, `Baumrind's authoritative parenting applied to tutoring`, `Vygotsky's zone of proximal development with scaffolding`, `Harlow's contact comfort as a basis for secure learning`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Targeting the band between solo and assisted competence IS the ZPD, and calibrated, fading assistance IS scaffolding — Vygotsky's model of development as social-to-individual internalization. A strict Piagetian would wait for stage readiness and favor independent discovery, making the guided-interaction design the discriminating detail.`
+          }
+        ]
+      }
+    },
+    {
       id: 'dev2-worked',
       type: 'text' as const,
       content: `### Worked Example — An Attachment-Methods Passage, Fully Read
@@ -77,9 +110,35 @@ Thomas & Chess: **easy**, **difficult**, and **slow-to-warm-up** profiles, visib
 
 **(b) Bidirectional.** The child contributes directly: early temperament shapes attachment outcomes alongside caregiving (and temperament can also evoke particular parenting) — the bidirectional model.
 
-**(c) Parenting as the sole cause.** The strongest wrong answer attributes attachment classification entirely to parenting. The data given explicitly block that inference.
-
-**Problem 3.** At age 5, teachers blind to the children's attachment classifications rate former secure infants higher in peer competence (d = 0.4).
+**(c) Parenting as the sole cause.** The strongest wrong answer attributes attachment classification entirely to parenting. The data given explicitly block that inference.`
+    },
+    {
+      id: 'dev2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: An Attachment-Methods Passage, Fully Read** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Two families enforce a strict homework policy. Family A explains the reasons, invites discussion, and remains warm; Family B demands unquestioning compliance and punishes dissent coldly. Baumrind's framework classifies A and B respectively as:`,
+            options: [`Permissive and neglectful`, `Authoritative and authoritarian`, `Authoritarian and permissive`, `Authoritarian and authoritative`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Both families are high in demandingness; the axis separating them is responsiveness. Warmth plus explanation with firm limits = authoritative (best average outcomes); coercive, low-warmth obedience-focus = authoritarian. Permissive parents impose few demands, and neglectful parents are low on both axes — neither matches these vignettes.`
+          },
+          {
+            question: `Infants classified at 4 months as highly reactive to novel stimuli disproportionately become behaviorally inhibited toddlers and, at 7, shyer children — across differing family environments. This continuity primarily supports the claim that:`,
+            options: [`Temperament is an early, biologically grounded disposition`, `Parenting style fully determines a child's eventual personality`, `Attachment classification is meaningless for predicting outcomes`, `Shyness is learned mainly through observational modeling of anxious parents`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Kagan's high-reactive infants illustrate temperament: individual differences present before extensive socialization, persisting across settings and years — evidence for a constitutional contribution the child brings to every interaction (and one reason parenting-outcome correlations are bidirectional). Stability is moderate, not absolute, so environment still moderates outcomes; and continuity across differing family environments argues against shyness being simply learned from anxious parents.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'dev2-worked-2',
+      type: 'text' as const,
+      content: `**Problem 3.** At age 5, teachers blind to the children's attachment classifications rate former secure infants higher in peer competence (d = 0.4).
 
 - **(a)** What does keeping the teachers blind protect against?
 - **(b)** How large is an effect of d = 0.4?
@@ -102,50 +161,6 @@ Thomas & Chess: **easy**, **difficult**, and **slow-to-warm-up** profiles, visib
 **(b) Separation is rare there.** For an infant almost never apart from the mother, even a brief separation is exceptionally alarming, so the distress and clinging at reunion look resistant.
 
 **(c) The measure, not the children.** The same behaviors carry different meanings under different caregiving norms, so the procedure's VALIDITY is partly culture-bound. The data do not show that most infants in those cultures are disordered.`
-    },
-    {
-      id: 'dev2-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Attachment, Temperament & Guided Learning** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `Harlow's infant monkeys spent nearly all their time clinging to a terrycloth surrogate and visited a wire surrogate only to feed, and ran to the cloth figure when frightened. These findings were decisive against which prior claim?`,
-            options: [`That attachment derives mainly from being fed`, `That monkeys cannot form attachments to any caregiver`, `That imprinting occurs only in birds, not mammals`, `That infant temperament is biologically based rather than learned`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The behaviorist/psychoanalytic consensus held that infants attach to whoever satisfies hunger. Feeding was assigned to the wire mother, yet attachment behaviors — clinging, fear-time refuge, secure-base exploration — all organized around the cloth mother, isolating contact comfort as the operative variable. The design's power is exactly that it unconfounded food from touch.`
-          },
-          {
-            question: `In the Strange Situation, an infant plays happily while her father is present and shows no distress when he leaves. When he returns, she smiles, crawls over to show him a toy, and then goes back to playing. Her classification is:`,
-            options: [`Insecure-avoidant, given her lack of distress at separation`, `Disorganized, given her shifts between play and approach`, `Insecure-resistant, given her need for contact at reunion`, `Secure, given her warm greeting and her quick return to play`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Reunion behavior is the diagnostic window: greeting the returning caregiver and settling back into exploration defines secure attachment, whatever happened at the separation — secure infants may or may not cry when the caregiver leaves. Low separation distress is the trap that pulls toward avoidant, but an avoidant infant ignores or turns away at reunion, which she does not. A resistant infant clings angrily and cannot be soothed, and disorganized infants freeze or show contradictory approach-avoidance; moving between play and a brief greeting is neither.`
-          },
-          {
-            question: `A tutoring program succeeds by giving each child problems slightly beyond independent ability while a tutor supplies hints that are progressively withdrawn as skill grows. The program is a direct application of:`,
-            options: [`Piaget's stage-readiness principle, since children work alone`, `Baumrind's authoritative parenting applied to tutoring`, `Vygotsky's zone of proximal development with scaffolding`, `Harlow's contact comfort as a basis for secure learning`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Targeting the band between solo and assisted competence IS the ZPD, and calibrated, fading assistance IS scaffolding — Vygotsky's model of development as social-to-individual internalization. A strict Piagetian would wait for stage readiness and favor independent discovery, making the guided-interaction design the discriminating detail.`
-          },
-          {
-            question: `Two families enforce a strict homework policy. Family A explains the reasons, invites discussion, and remains warm; Family B demands unquestioning compliance and punishes dissent coldly. Baumrind's framework classifies A and B respectively as:`,
-            options: [`Permissive and neglectful`, `Authoritative and authoritarian`, `Authoritarian and permissive`, `Authoritarian and authoritative`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Both families are high in demandingness; the axis separating them is responsiveness. Warmth plus explanation with firm limits = authoritative (best average outcomes); coercive, low-warmth obedience-focus = authoritarian. Permissive parents impose few demands, and neglectful parents are low on both axes — neither matches these vignettes.`
-          },
-          {
-            question: `Infants classified at 4 months as highly reactive to novel stimuli disproportionately become behaviorally inhibited toddlers and, at 7, shyer children — across differing family environments. This continuity primarily supports the claim that:`,
-            options: [`Temperament is an early, biologically grounded disposition`, `Parenting style fully determines a child's eventual personality`, `Attachment classification is meaningless for predicting outcomes`, `Shyness is learned mainly through observational modeling of anxious parents`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Kagan's high-reactive infants illustrate temperament: individual differences present before extensive socialization, persisting across settings and years — evidence for a constitutional contribution the child brings to every interaction (and one reason parenting-outcome correlations are bidirectional). Stability is moderate, not absolute, so environment still moderates outcomes; and continuity across differing family environments argues against shyness being simply learned from anxious parents.`
-          }
-        ]
-      }
     },
     {
       id: 'dev2-summary',

@@ -49,6 +49,28 @@ export const englitPoetry1Part5Data = {
 `
     },
     {
+      id: 'englitpo5-anatomy-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which interpretation of the metaphor "My grief is a house I keep cleaning" best answers the lesson's question about which qualities transfer?`,
+            options: [
+              `Grief becomes a place the speaker lives in and tends with endless daily work.`,
+              `The house is the tenor and grief is the vehicle, so the poem is about a home.`,
+              `Grief is like a house because both are large, costly and hard to sell later.`,
+              `It is a literal comparison, since grief and housework are both kinds of labor.`
+            ],
+            correctAnswer: 0,
+            explanation: `The useful qualities are dwelling in something and maintaining it without end, which the line activates through "keep cleaning." Grief is the tenor, the thing described, and the house the vehicle, so the reading that reverses them misnames the parts.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo5-similes',
       type: 'text' as const,
       content: `

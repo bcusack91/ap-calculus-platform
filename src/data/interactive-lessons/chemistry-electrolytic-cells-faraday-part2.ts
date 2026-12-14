@@ -185,7 +185,7 @@ Answer with "galvanic" or "electrolytic":
       id: 'ef2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Galvanic vs. Electrolytic** ✅
+**Part Check: Galvanic vs. Electrolytic** ✅
       `,
       exercise: {
         questions: [

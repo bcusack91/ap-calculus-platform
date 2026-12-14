@@ -96,7 +96,7 @@ Cross: $12x = 72$ → $x = 6$ ✅
 | # | Type | Problem |
 |---|------|---------|
 | 1 | Simplify | 14:21 |
-| 2 | Unit rate | $24 for 6 |
+| 2 | Unit rate | \\$24 for 6 |
 | 3 | Proportion | x/5 = 8/10 |
     
     `
@@ -110,15 +110,15 @@ Cross: $12x = 72$ → $x = 6$ ✅
       exercise: {
         questions: [
           {
-                    "question": "$24 for 6 items. Unit rate?",
+                    "question": "\\$24 for 6 items. Unit rate?",
                     "options": [
-                              "$4 per item",
-                              "$6 per item",
-                              "$24 per item",
-                              "$18 per item"
+                              "\\$4 per item",
+                              "\\$6 per item",
+                              "\\$24 per item",
+                              "\\$18 per item"
                     ],
                     "correctAnswer": 0,
-                    "explanation": "24 ÷ 6 = $4."
+                    "explanation": "24 ÷ 6 = \\$4."
           }
 ]
       }

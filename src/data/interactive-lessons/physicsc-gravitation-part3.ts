@@ -1,3 +1,5 @@
+import { ellipseOrbitFig } from './physicsc-mech-figures'
+
 export const physCGravitationPart3Data = {
   topicSlug: 'gravitation-physics-c',
   sections: [
@@ -50,6 +52,7 @@ $r = \\left(\\frac{GM\\,T^2}{4\\pi^2}\\right)^{1/3} = \\left(\\frac{(3.99 \\time
     {
       id: 'physicsc-gravitation-p3-ellipse',
       type: 'text' as const,
+      figure: ellipseOrbitFig,
       content: `### Elliptical Orbits: Two Conservation Laws
 
 When a satellite's distance from the central body changes, two quantities stay constant:

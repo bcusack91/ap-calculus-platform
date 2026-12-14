@@ -97,7 +97,7 @@ Voltage goes up by 5×, current goes down by 5×. Power is conserved: $120 \\tim
             explanation: '$V_{\\text{rms}} = V_{\\text{peak}}/\\sqrt{2} = 170/1.414 \\approx 120$ V. This is why US household outlets are rated 120 V (rms) while peak is about 170 V.'
           },
           {
-            question: 'A 50-turn coil ($A = 0.02$ $m^{2}$) rotates at 120 rev/s in a 0.3 T field. Peak EMF:',
+            question: 'A 50-turn coil ($A = 0.02$ $\\text{m}^{2}$) rotates at 120 rev/s in a 0.3 T field. Peak EMF:',
             options: ['36 V', '226 V', '1131 V', '113 V'],
             correctAnswer: 1,
             explanation: '$\\omega = 2\\pi f = 2\\pi(120) \\approx 754$ rad/s. $\\mathcal{E}_{\\text{peak}} = NBA\\omega = (50)(0.3)(0.02)(754) = 0.3 \\times 754 \\approx 226$ V. Using $f$ in place of $\\omega$ (dropping the $2\\pi$) gives the 36 V trap.'

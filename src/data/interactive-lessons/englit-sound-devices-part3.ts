@@ -33,6 +33,28 @@ Step 4 is where strong essays separate from average ones. A sound pattern that *
 `
     },
     {
+      id: 'englitso3-intro-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes: "Line 3 has many s sounds, which is an example of sibilance." According to the four-step routine, what does the student's analysis most need next?`,
+            options: [
+              `to list every other sound device that appears in the same line`,
+              `to explain what that cluster of sounds does in these particular lines`,
+              `to read the line aloud again to confirm that the s sounds are there`,
+              `to find other lines in the poem that contain even more s sounds`
+            ],
+            correctAnswer: 1,
+            explanation: `The student has heard and named the sound (Step 2) but has not connected it to what the lines are doing (Step 3), and the lesson insists sound is never the point by itself. Re-reading aloud or listing more devices only repeats the hearing step.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitso3-eagle',
       type: 'text' as const,
       content: `

@@ -1,3 +1,5 @@
+import { diskHoleFig } from './physicsc-mech-figures'
+
 export const physCCOMPart1Data = {
   topicSlug: "center-of-mass-physics-c",
   sections: [
@@ -64,6 +66,7 @@ So $\\vec{r}_{\\text{cm}} = (2.2, 1.5)$ m.`
     {
       id: 'com1-symmetry',
       type: 'text' as const,
+      figure: diskHoleFig,
       content: `## Using Symmetry
 
 If a mass distribution has a **line of symmetry**, the COM lies on that line. If it has two perpendicular lines of symmetry, the COM is at their intersection.

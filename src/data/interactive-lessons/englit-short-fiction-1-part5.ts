@@ -47,6 +47,28 @@ Two more ideas help you describe a narrator precisely:
 `
     },
     {
+      id: 'englitsh5-pov-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A story's narrator says, "I was twelve that summer, and I believed my uncle was the bravest man alive." The word "believed" most likely signals`,
+            options: [
+              `a retrospective narrator whose older self no longer shares the child's view`,
+              `a third-person limited narrator who stays close to the uncle's feelings`,
+              `an objective narrator who reports only what could be seen and heard`,
+              `an omniscient narrator who passes judgment on the uncle from outside`
+            ],
+            correctAnswer: 0,
+            explanation: `The past-tense "believed," spoken by an "I" looking back on being twelve, marks retrospective narration, where the telling self may know more than the experiencing self. The narrator says "I," so the third-person options cannot fit.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh5-araby',
       type: 'text' as const,
       content: `

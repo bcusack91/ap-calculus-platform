@@ -18,9 +18,12 @@ Gluconeogenesis builds glucose from noncarbohydrate precursors during fasting �
 | PFK-1 | **Fructose-1,6-bisphosphatase** | Cytosolic; the RATE-LIMITING step; inhibited by AMP and F2,6-BP |
 | Hexokinase/glucokinase | **Glucose-6-phosphatase** | In the ER lumen of liver/kidney; muscle LACKS it (muscle glycogen cannot export glucose) |
 
-Because OAA cannot cross the inner mitochondrial membrane, it leaves as **malate** (or aspartate) and is reconverted in the cytosol.
-
-### The Substrates
+Because OAA cannot cross the inner mitochondrial membrane, it leaves as **malate** (or aspartate) and is reconverted in the cytosol.`
+    },
+    {
+      id: 'cm2-intro-2',
+      type: 'text' as const,
+      content: `### The Substrates
 
 - **Lactate** (Cori cycle: RBC/muscle lactate → liver glucose → back out)
 - **Alanine** (glucose-alanine cycle from muscle protein)
@@ -53,6 +56,36 @@ The acetyl-CoA logic is elegant: when the fasting liver burns fat, abundant acet
 Ethanol oxidation floods the liver with NADH, pushing pyruvate → lactate and OAA → malate — starving gluconeogenesis of substrates. This is why heavy drinking while fasting causes **hypoglycemia**.`
     },
     {
+      id: 'cm2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Gluconeogenesis** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which enzyme is found in liver but NOT in skeletal muscle, explaining why muscle glycogen cannot raise blood glucose directly?`,
+            options: [`Glycogen phosphorylase`, `Glucose-6-phosphatase`, `Phosphoglucomutase`, `Hexokinase`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Muscle degrades glycogen to G6P but, lacking glucose-6-phosphatase, cannot dephosphorylate it for export; the G6P is consumed by muscle glycolysis. Liver (and kidney) G6Pase releases free glucose into blood.`
+          },
+          {
+            question: `A high level of acetyl-CoA in a fasting hepatocyte simultaneously:`,
+            options: [`Activates PDH and inhibits pyruvate carboxylase`, `Inhibits PDH and activates pyruvate carboxylase`, `Activates both PDH and pyruvate carboxylase`, `Inhibits both PDH and pyruvate carboxylase`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Acetyl-CoA (from fatty acid oxidation) signals that the liver has fuel: it inhibits PDH (sparing pyruvate from oxidation) and allosterically activates pyruvate carboxylase (committing pyruvate to gluconeogenesis) — a coordinated fork-in-the-road switch.`
+          },
+          {
+            question: `A fasting patient presents with hypoglycemia after an alcohol binge. The most direct mechanism is that ethanol metabolism:`,
+            options: [`Raises the NADH/NAD$^+$ ratio, depleting pyruvate and OAA`, `Raises the NADH/NAD$^+$ ratio, sparing pyruvate and OAA`, `Lowers the NADH/NAD$^+$ ratio, sparing pyruvate and OAA`, `Lowers the NADH/NAD$^+$ ratio, depleting pyruvate and OAA`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Alcohol dehydrogenase and aldehyde dehydrogenase both reduce NAD$^+$ to NADH, raising (not lowering) the cytosolic NADH/NAD$^+$ ratio, and that high NADH depletes rather than spares the gluconeogenic substrates. High NADH pushes the LDH and malate dehydrogenase equilibria away from pyruvate and OAA (toward lactate and malate) — the two key gluconeogenic entry points — so a fasting liver (glycogen already depleted) cannot make glucose.`
+          }
+        ]
+      }
+    },
+    {
       id: 'cm2-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Gluconeogenic Reasoning
@@ -67,9 +100,35 @@ Ethanol oxidation floods the liver with NADH, pushing pyruvate → lactate and O
 
 **(b) Net balance.** Muscle gains 2 ATP and the liver spends the 6 from (a): net −4 ATP per loop for the body. Liver fat oxidation pays for the "missing" 4 ATP.
 
-**(c) An energy transfer.** The cycle moves the energy cost from an O$_2$-starved, working muscle (or an RBC that can never oxidize) to the well-oxygenated liver, and it recycles carbon instead of losing it as lactate in urine. It is an energy TRANSFER, not an energy source.
-
-**Problem 2.** A fasting patient's liver receives glycerol from adipose lipolysis, palmitate (C16), alanine from muscle, and propionate from gut bacteria.
+**(c) An energy transfer.** The cycle moves the energy cost from an O$_2$-starved, working muscle (or an RBC that can never oxidize) to the well-oxygenated liver, and it recycles carbon instead of losing it as lactate in urine. It is an energy TRANSFER, not an energy source.`
+    },
+    {
+      id: 'cm2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Gluconeogenic Reasoning** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Even-numbered fatty acids cannot support NET glucose synthesis because:`,
+            options: [`Fatty acids cannot enter mitochondria during fasting`, `Each turn loses two CO$_2$, so OAA shows no net gain`, `Fatty acid oxidation consumes more ATP than it yields`, `Acetyl-CoA allosterically inhibits pyruvate carboxylase`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Acetyl-CoA enters the TCA cycle by condensing with OAA, but one full turn releases 2 CO$_2$ — no NET gain of intermediates, so no net carbon flows to glucose. (The CO$_2$ carbons lost in a given turn are not literally the acetyl carbons just added; the point is net accounting: two carbons in, two out, OAA only regenerated.) (Odd-chain fats are the exception via propionyl-CoA → succinyl-CoA.) Acetyl-CoA actually ACTIVATES pyruvate carboxylase.`
+          },
+          {
+            question: `The Cori cycle describes:`,
+            options: [`Glucose oxidation to CO$_2$ in exercising muscle`, `Lactate recycled into glucose by the liver for the periphery`, `Muscle alanine converted to glucose by the liver`, `Adipose glycerol converted to glucose via hepatic DHAP`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Anaerobic tissues (muscle, RBCs) export lactate; the liver spends 6 ATP-equivalents to remake glucose and ships it back. The energy cost is transferred to the liver — the cycle shifts the metabolic burden, it does not create energy. The alanine route is the separate glucose-alanine cycle, and glycerol from adipose is a one-way gluconeogenic substrate, not a cycle.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'cm2-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A fasting patient's liver receives glycerol from adipose lipolysis, palmitate (C16), alanine from muscle, and propionate from gut bacteria.
 
 - **(a)** Does glycerol contribute NET carbon to new glucose?
 - **(b)** Does palmitate?
@@ -95,50 +154,6 @@ Ethanol oxidation floods the liver with NADH, pushing pyruvate → lactate and O
 **(b) A futile cycle.** Each round hydrolyzes ATP (PFK-1) and releases P$_i$ (F1,6-BPase) with **no net flux**: a futile (substrate) cycle.
 
 **(c) Heat, not glucose.** ATP consumption and heat output rise; net glucose production falls. Whenever paired opposing enzymes are BOTH active, count the ATP burned per cycle and expect heat as the energy's fate (some organisms use this deliberately for thermogenesis).`
-    },
-    {
-      id: 'cm2-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Gluconeogenesis** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `Which enzyme is found in liver but NOT in skeletal muscle, explaining why muscle glycogen cannot raise blood glucose directly?`,
-            options: [`Glycogen phosphorylase`, `Glucose-6-phosphatase`, `Phosphoglucomutase`, `Hexokinase`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Muscle degrades glycogen to G6P but, lacking glucose-6-phosphatase, cannot dephosphorylate it for export; the G6P is consumed by muscle glycolysis. Liver (and kidney) G6Pase releases free glucose into blood.`
-          },
-          {
-            question: `Even-numbered fatty acids cannot support NET glucose synthesis because:`,
-            options: [`Fatty acids cannot enter mitochondria during fasting`, `Each turn loses two CO$_2$, so OAA shows no net gain`, `Fatty acid oxidation consumes more ATP than it yields`, `Acetyl-CoA allosterically inhibits pyruvate carboxylase`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Acetyl-CoA enters the TCA cycle by condensing with OAA, but one full turn releases 2 CO$_2$ — no NET gain of intermediates, so no net carbon flows to glucose. (The CO$_2$ carbons lost in a given turn are not literally the acetyl carbons just added; the point is net accounting: two carbons in, two out, OAA only regenerated.) (Odd-chain fats are the exception via propionyl-CoA → succinyl-CoA.) Acetyl-CoA actually ACTIVATES pyruvate carboxylase.`
-          },
-          {
-            question: `The Cori cycle describes:`,
-            options: [`Glucose oxidation to CO$_2$ in exercising muscle`, `Lactate recycled into glucose by the liver for the periphery`, `Muscle alanine converted to glucose by the liver`, `Adipose glycerol converted to glucose via hepatic DHAP`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Anaerobic tissues (muscle, RBCs) export lactate; the liver spends 6 ATP-equivalents to remake glucose and ships it back. The energy cost is transferred to the liver — the cycle shifts the metabolic burden, it does not create energy. The alanine route is the separate glucose-alanine cycle, and glycerol from adipose is a one-way gluconeogenic substrate, not a cycle.`
-          },
-          {
-            question: `A high level of acetyl-CoA in a fasting hepatocyte simultaneously:`,
-            options: [`Activates PDH and inhibits pyruvate carboxylase`, `Inhibits PDH and activates pyruvate carboxylase`, `Activates both PDH and pyruvate carboxylase`, `Inhibits both PDH and pyruvate carboxylase`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Acetyl-CoA (from fatty acid oxidation) signals that the liver has fuel: it inhibits PDH (sparing pyruvate from oxidation) and allosterically activates pyruvate carboxylase (committing pyruvate to gluconeogenesis) — a coordinated fork-in-the-road switch.`
-          },
-          {
-            question: `A fasting patient presents with hypoglycemia after an alcohol binge. The most direct mechanism is that ethanol metabolism:`,
-            options: [`Raises the NADH/NAD$^+$ ratio, depleting pyruvate and OAA`, `Raises the NADH/NAD$^+$ ratio, sparing pyruvate and OAA`, `Lowers the NADH/NAD$^+$ ratio, sparing pyruvate and OAA`, `Lowers the NADH/NAD$^+$ ratio, depleting pyruvate and OAA`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Alcohol dehydrogenase and aldehyde dehydrogenase both reduce NAD$^+$ to NADH, raising (not lowering) the cytosolic NADH/NAD$^+$ ratio, and that high NADH depletes rather than spares the gluconeogenic substrates. High NADH pushes the LDH and malate dehydrogenase equilibria away from pyruvate and OAA (toward lactate and malate) — the two key gluconeogenic entry points — so a fasting liver (glycogen already depleted) cannot make glucose.`
-          }
-        ]
-      }
     },
     {
       id: 'cm2-summary',

@@ -140,10 +140,10 @@ So $pK_a = -\\log K_a$, $pK_b = -\\log K_b$, $pK_w = -\\log K_w = 14$
           {
             question: 'A solution has $[H^+] = 1.0 \\times 10^{-3}$ M. What is its pH?',
             options: [
-              '3',
-              '11',
+              '$3$',
+              '$11$',
               '$3.0 \\times 10^{-3}$',
-              '-3'
+              '$-3$'
             ],
             correctAnswer: 0,
             explanation: '$pH = -\\log(1.0 \\times 10^{-3}) = -(-3) = 3$. When $[H^+]$ is a perfect power of 10, the pH equals the magnitude of the exponent.'
@@ -254,16 +254,16 @@ An important AP Chemistry rule:
       id: 'ab4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — pH Scale** ✅
+**Part Check: pH Scale** ✅
       `,
       exercise: {
         questions: [
           {
             question: 'A solution has $pOH = 3.52$. Its pH is:',
             options: [
-              '3.52',
-              '10.48',
-              '17.52',
+              '$3.52$',
+              '$10.48$',
+              '$17.52$',
               '$3.0 \\times 10^{-4}$'
             ],
             correctAnswer: 1,

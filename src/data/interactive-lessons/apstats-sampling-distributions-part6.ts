@@ -1,3 +1,5 @@
+import { applesFig } from './stats-figures'
+
 export const apStatsSamplingDistPart6Data = {
   topicSlug: 'sampling-distributions-apstats',
   sections: [
@@ -35,6 +37,7 @@ For any sampling distribution problem, follow these steps:
     },
     {
       id: 'apstats-samplingdistributions-p6-worked1',
+      figure: applesFig,
       type: 'text' as const,
       content: `## 📝 Worked Example 1: Sample Means
 
@@ -196,7 +199,7 @@ The mean household income in a city is $\\mu =$ \\$65,000 with $\\sigma =$ \\$15
       id: 'apstats-samplingdistributions-p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

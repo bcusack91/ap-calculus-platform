@@ -20,9 +20,12 @@ When two waves pass through the same point at the same time, the medium's displa
 - **Destructive interference**: the waves arrive **$180^\\circ$ out of phase** (crest on trough). The amplitudes subtract: $|A_1 - A_2|$. Equal amplitudes cancel completely at that point.
 - Any other phase difference gives an amplitude somewhere in between.
 
-Energy is not destroyed where waves cancel. It is redistributed: the quiet spots are matched by loud spots elsewhere, where the same waves reinforce.
-
-### Path Difference Decides the Phase
+Energy is not destroyed where waves cancel. It is redistributed: the quiet spots are matched by loud spots elsewhere, where the same waves reinforce.`
+    },
+    {
+      id: 'ws2-intro-2',
+      type: 'text' as const,
+      content: `### Path Difference Decides the Phase
 
 Two speakers driven by the same signal start out in phase. A listener hears them in or out of phase depending on how much farther one sound has travelled. Call the **path difference** $\\Delta d = |d_1 - d_2|$, where $d_1$ and $d_2$ are the listener's distances from the two speakers.
 
@@ -83,13 +86,6 @@ The pitch you hear is the average of the two frequencies, and it pulses in loudn
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `Cancellation needs crest meeting trough at every instant: equal frequency and amplitude, $180^\\circ$ out of phase. An in-step sound of any amplitude interferes constructively and makes the drone louder. A slightly different frequency produces beats, a throbbing sound rather than silence, and a louder masking sound adds noise instead of removing it.`
-          },
-          {
-            question: `A piano tuner sounds a $440\\;\\text{Hz}$ tuning fork together with a piano string and hears $4$ beats per second. She tightens the string slightly, and the beats slow down. What was the string's frequency before she tightened it?`,
-            options: [`$444\\;\\text{Hz}$`, `$436\\;\\text{Hz}$`, `$440\\;\\text{Hz}$`, `$448\\;\\text{Hz}$`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Four beats per second puts the string at $436$ or $444\\;\\text{Hz}$. Tightening raises its frequency, and the beats slowed, so the string moved closer to $440$: it started at $436\\;\\text{Hz}$. Choosing $444\\;\\text{Hz}$ assumes tightening lowers the pitch. Beats mean the two frequencies differ, which rules out $440\\;\\text{Hz}$, and $448\\;\\text{Hz}$ wrongly doubles the beat frequency.`
           }
         ]
       }
@@ -124,9 +120,35 @@ Four things to remember:
 - **A closed pipe's fundamental is half that of an open pipe of the same length**: its fundamental wavelength is $4L$ rather than $2L$.
 - **$v$ is the speed in the vibrating medium.** For a string, it is the wave speed on the string, $\\sqrt{F_T/\\mu}$. The sound the string sends into the air has the SAME frequency but a different wavelength, because air carries it at $343\\;\\text{m/s}$ (Part 1 of this lesson: the source sets $f$, the medium sets $v$).
 
-A passage may describe pipes by pressure instead of displacement. The two are swapped: an open end is a pressure node (it stays at room pressure), and a closed end is a pressure antinode. The harmonic formulas are the same.
-
-### Resonance, Natural Frequency & Damping
+A passage may describe pipes by pressure instead of displacement. The two are swapped: an open end is a pressure node (it stays at room pressure), and a closed end is a pressure antinode. The harmonic formulas are the same.`
+    },
+    {
+      id: 'ws2-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Standing Waves & Resonance** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A piano tuner sounds a $440\\;\\text{Hz}$ tuning fork together with a piano string and hears $4$ beats per second. She tightens the string slightly, and the beats slow down. What was the string's frequency before she tightened it?`,
+            options: [`$444\\;\\text{Hz}$`, `$436\\;\\text{Hz}$`, `$440\\;\\text{Hz}$`, `$448\\;\\text{Hz}$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Four beats per second puts the string at $436$ or $444\\;\\text{Hz}$. Tightening raises its frequency, and the beats slowed, so the string moved closer to $440$: it started at $436\\;\\text{Hz}$. Choosing $444\\;\\text{Hz}$ assumes tightening lowers the pitch. Beats mean the two frequencies differ, which rules out $440\\;\\text{Hz}$, and $448\\;\\text{Hz}$ wrongly doubles the beat frequency.`
+          },
+          {
+            question: `A passage reports that a tube's two consecutive resonant frequencies are $300\\;\\text{Hz}$ and $500\\;\\text{Hz}$, with no resonance between them. Which description of the tube fits?`,
+            options: [`Open at both ends; fundamental $200\\;\\text{Hz}$`, `Open at both ends; fundamental $100\\;\\text{Hz}$`, `Closed at one end; fundamental $200\\;\\text{Hz}$`, `Closed at one end; fundamental $100\\;\\text{Hz}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Closed at one end with $f_1 = 100\\;\\text{Hz}$ gives odd harmonics $100, 300, 500\\;\\text{Hz}$, matching both values with nothing between. An open tube with $f_1 = 200\\;\\text{Hz}$ resonates at multiples of $200$, which excludes $300$; with $f_1 = 100\\;\\text{Hz}$ it would also resonate at $400\\;\\text{Hz}$, between the two. A closed tube with $f_1 = 200\\;\\text{Hz}$ resonates at $200$ and $600\\;\\text{Hz}$, not $300$.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ws2-standing-2',
+      type: 'text' as const,
+      content: `### Resonance, Natural Frequency & Damping
 
 The harmonics of an object are its **natural frequencies**. Push an object periodically at one of them and each push arrives in phase with the motion, so the amplitude builds up dramatically. That build-up is **resonance**.
 
@@ -178,9 +200,9 @@ The harmonics of an object are its **natural frequencies**. Push an object perio
 **(c) Test a closed tube.** If closed, the gap is $2f_1$, so $f_1 = 50\\;\\text{Hz}$, and $150 = 3f_1$, $250 = 5f_1$. Both odd: the tube is closed at one end.`
     },
     {
-      id: 'ws2-quiz2',
+      id: 'ws2-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Standing Waves & Resonance** 🎯`,
+      content: `**Quick check: Pipes, Strings and Tuning** 🎯`,
       exercise: {
         questions: [
           {
@@ -189,13 +211,6 @@ The harmonics of an object are its **natural frequencies**. Push an object perio
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `The third harmonic fits three half-wavelengths: $L = 3\\lambda/2$, so $\\lambda = 2L/3$. Three loops need four nodes, the two ends plus two between. Counting three nodes confuses nodes with loops (antinodes), and $3L/2$ inverts the relationship between $L$ and $\\lambda$.`
-          },
-          {
-            question: `A passage reports that a tube's two consecutive resonant frequencies are $300\\;\\text{Hz}$ and $500\\;\\text{Hz}$, with no resonance between them. Which description of the tube fits?`,
-            options: [`Open at both ends; fundamental $200\\;\\text{Hz}$`, `Open at both ends; fundamental $100\\;\\text{Hz}$`, `Closed at one end; fundamental $200\\;\\text{Hz}$`, `Closed at one end; fundamental $100\\;\\text{Hz}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Closed at one end with $f_1 = 100\\;\\text{Hz}$ gives odd harmonics $100, 300, 500\\;\\text{Hz}$, matching both values with nothing between. An open tube with $f_1 = 200\\;\\text{Hz}$ resonates at multiples of $200$, which excludes $300$; with $f_1 = 100\\;\\text{Hz}$ it would also resonate at $400\\;\\text{Hz}$, between the two. A closed tube with $f_1 = 200\\;\\text{Hz}$ resonates at $200$ and $600\\;\\text{Hz}$, not $300$.`
           },
           {
             question: `An organ pipe open at both ends has a fundamental of $260\\;\\text{Hz}$. One end is then capped, with the length unchanged. What are the capped pipe's fundamental and the next resonance above it?`,

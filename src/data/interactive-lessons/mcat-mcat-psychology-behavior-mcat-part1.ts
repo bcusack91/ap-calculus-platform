@@ -20,9 +20,12 @@ export const mcatPsychBehavPart1Data = {
 | **Absolute threshold** | Minimum stimulus detectable 50% of the time |
 | **Difference threshold (JND)** | Minimum change in stimulus detectable 50% of the time |
 | **Weber's Law** | $\\Delta I / I = k$ (JND is proportional to stimulus intensity) |
-| **Signal detection theory** | Detection depends on signal strength AND decision criteria (hits, misses, false alarms, correct rejections) |
-
-### Sensory Adaptation
+| **Signal detection theory** | Detection depends on signal strength AND decision criteria (hits, misses, false alarms, correct rejections) |`
+    },
+    {
+      id: 'pb1-intro-2',
+      type: 'text' as const,
+      content: `### Sensory Adaptation
 
 - Decreased sensitivity to constant stimuli over time
 - Example: You stop noticing the smell of your own house

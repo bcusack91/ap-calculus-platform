@@ -194,7 +194,7 @@ This is a **triangle** — the PE formula comes from the area of a triangle!
       id: 'ep2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Elastic PE** ✅
+**Part Check: Elastic PE** ✅
       `,
       exercise: {
         questions: [

@@ -16,9 +16,12 @@ export const mcatTranslationPart1Data = {
 - **Nonoverlapping & comma-free**: read 3 at a time from a fixed start; no punctuation between codons. Consequence: insertions/deletions not in multiples of 3 shift the frame for everything downstream.
 - **Nearly universal**: mitochondria and a few organisms deviate slightly — the standard exception clause.
 - **Start**: **AUG** (methionine) sets the reading frame. **Stops**: **UAA, UAG, UGA** — no tRNA reads them (release factors do).
-- Reading frame: any mRNA has 3 possible frames; the AUG chosen fixes which one is real. Passages that shift a start site are testing whether you re-read the frame.
-
-### tRNA — The Adapter
+- Reading frame: any mRNA has 3 possible frames; the AUG chosen fixes which one is real. Passages that shift a start site are testing whether you re-read the frame.`
+    },
+    {
+      id: 'tln1-intro-2',
+      type: 'text' as const,
+      content: `### tRNA — The Adapter
 
 - Cloverleaf secondary structure, L-shaped 3D structure; two business ends:
   - **Anticodon** (bottom loop): base-pairs with the mRNA codon, **antiparallel** — codon 5'-AUG-3' pairs anticodon 3'-UAC-5'.
@@ -35,57 +38,6 @@ export const mcatTranslationPart1Data = {
 - Charging is a two-step, **2-ATP-equivalent** reaction: amino acid + ATP forms aminoacyl-AMP (PP$_i$ released and hydrolyzed), then transfer to the tRNA's 3' end.
 - Many synthetases have **editing sites** that hydrolyze near-miss amino acids (isoleucine vs valine) — proofreading before the ribosome ever sees the cargo.
 - **The critical experiment**: the ribosome checks codon-anticodon pairing, NOT the amino acid. A cysteine chemically converted to alanine while attached to tRNA$^{Cys}$ gets inserted wherever CYSTEINE codons appear. Mischarged tRNA = wrong protein; the synthetases are the true guardians of the code.`
-    },
-    {
-      id: 'tln1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Decoding and Breaking a Message
-
-**Problem 1.** A short mRNA reads 5'-GCAUGGCUUGGUGA...-3'. (Codon reference: AUG = Met, GCU = Ala, UGG = Trp, UGA = stop, GCA = Ala, UGC = Cys.)
-
-- **(a)** At which nucleotide does the reading frame begin?
-- **(b)** What peptide does the message encode?
-- **(c)** A single C is inserted immediately after the start codon. Which codons now follow it?
-- **(d)** Does the original stop codon still end the protein?
-- **(e)** How would inserting three bases at the same spot differ?
-
-**(a) Start codon.** Scan for the first AUG: it starts at nucleotide 3. The two 5' bases (GC) are untranslated leader — bases before the start codon never appear in protein. Counting from base 1 instead of the AUG is the designed error.
-
-**(b) Peptide.** Reading triplets from the AUG at nucleotide 3: AUG (Met) - GCU (Ala) - UGG (Trp) - UGA (stop). Peptide: **Met-Ala-Trp**, then release.
-
-**(c) Shifted frame.** New message after the start: AUG - CGC - UUG - GUG - A... Every downstream codon changes (Arg-Leu-Val...).
-
-**(d) Lost stop.** No. The original UGA is no longer in frame, so translation continues until a new in-frame stop appears. Frameshift = new sequence AND usually new length.
-
-**(e) Three bases.** One amino acid is added and the frame is preserved, so the codons after the insertion read exactly as before, unless the new triplet is a stop.
-
-**Problem 2.** In the same message, the codon after GCU is UGG (Trp), and the codon after that is UGA.
-
-- **(a)** What is the anticodon of the tRNA that reads UGG?
-- **(b)** At which codon position do UGG and UGA differ?
-- **(c)** Can a normal tryptophan tRNA also read UGA?
-
-**(a) Anticodon.** Complement, then reverse: written antiparallel, the anticodon is 3'-ACC-5', conventionally written 5'-CCA-3'. Always state the orientation.
-
-**(b) Position.** They differ at the third codon position (G to A), the wobble position.
-
-**(c) Wobble's limit.** No. Wobble tolerates some third-position mismatches, but a normal tryptophan tRNA does not read UGA — UGA is a stop codon, recognized by release factors (in the standard code; mitochondria read UGA as Trp).
-
-<!-- yield:low -->
-However, a MUTANT tRNA with an altered anticodon can suppress stop codons (nonsense suppressors), inserting an amino acid at UGA and producing read-through protein — a classic passage twist.
-<!-- /yield -->
-
-**Problem 3.** The codon reference lists both GCU and GCA as Ala; codon 2 of the message is GCU.
-
-- **(a)** Would a GCU-to-GCA change at codon 2 alter the protein?
-- **(b)** Would a GCU-to-GAU change at codon 2 alter it?
-- **(c)** What must you track before predicting a point mutation's effect?
-
-**(a) Third position.** No. The change hits the third base, and GCA also codes Ala, so the mutation is silent (third-position wobble). Listing both Ala codons makes degeneracy concrete.
-
-**(b) Second position.** Yes. The change hits the second base, and GAU (Asp) is not an alanine codon, so the amino acid changes.
-
-**(c) The position.** Track WHICH position mutated before predicting the effect: third-position changes are often silent, first- and second-position changes usually are not.`
     },
     {
       id: 'tln1-quiz1',
@@ -113,7 +65,39 @@ However, a MUTANT tRNA with an altered anticodon can suppress stop codons (nonse
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `Relaxed pairing rules at the codon's third position (the anticodon's 5' base) — such as G-U pairs — let a single tRNA cover a family of synonymous codons, so far fewer than 61 tRNA species are needed. Note wobble NEVER creates ambiguity in the protein: synonymous codons already encode the same amino acid, so loose reading among them is safe. Stop codons remain tRNA-free, read by protein release factors.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'tln1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Decoding and Breaking a Message
+
+**Problem 1.** A short mRNA reads 5'-GCAUGGCUUGGUGA...-3'. (Codon reference: AUG = Met, GCU = Ala, UGG = Trp, UGA = stop, GCA = Ala, UGC = Cys.)
+
+- **(a)** At which nucleotide does the reading frame begin?
+- **(b)** What peptide does the message encode?
+- **(c)** A single C is inserted immediately after the start codon. Which codons now follow it?
+- **(d)** Does the original stop codon still end the protein?
+- **(e)** How would inserting three bases at the same spot differ?
+
+**(a) Start codon.** Scan for the first AUG: it starts at nucleotide 3. The two 5' bases (GC) are untranslated leader — bases before the start codon never appear in protein. Counting from base 1 instead of the AUG is the designed error.
+
+**(b) Peptide.** Reading triplets from the AUG at nucleotide 3: AUG (Met) - GCU (Ala) - UGG (Trp) - UGA (stop). Peptide: **Met-Ala-Trp**, then release.
+
+**(c) Shifted frame.** New message after the start: AUG - CGC - UUG - GUG - A... Every downstream codon changes (Arg-Leu-Val...).
+
+**(d) Lost stop.** No. The original UGA is no longer in frame, so translation continues until a new in-frame stop appears. Frameshift = new sequence AND usually new length.
+
+**(e) Three bases.** One amino acid is added and the frame is preserved, so the codons after the insertion read exactly as before, unless the new triplet is a stop.`
+    },
+    {
+      id: 'tln1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Decoding and Breaking a Message** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Charging a tRNA with its amino acid consumes ATP with release and hydrolysis of pyrophosphate. The chemical purpose of this investment is to:`,
             options: [`Store energy in the aminoacyl-tRNA ester bond`, `Power the tRNA's transport into the nucleus`, `Unwind mRNA secondary structure before initiation`, `Methylate the amino acid for recognition`],
@@ -130,6 +114,37 @@ However, a MUTANT tRNA with an altered anticodon can suppress stop codons (nonse
           }
         ]
       }
+    },
+    {
+      id: 'tln1-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In the same message, the codon after GCU is UGG (Trp), and the codon after that is UGA.
+
+- **(a)** What is the anticodon of the tRNA that reads UGG?
+- **(b)** At which codon position do UGG and UGA differ?
+- **(c)** Can a normal tryptophan tRNA also read UGA?
+
+**(a) Anticodon.** Complement, then reverse: written antiparallel, the anticodon is 3'-ACC-5', conventionally written 5'-CCA-3'. Always state the orientation.
+
+**(b) Position.** They differ at the third codon position (G to A), the wobble position.
+
+**(c) Wobble's limit.** No. Wobble tolerates some third-position mismatches, but a normal tryptophan tRNA does not read UGA — UGA is a stop codon, recognized by release factors (in the standard code; mitochondria read UGA as Trp).
+
+<!-- yield:low -->
+However, a MUTANT tRNA with an altered anticodon can suppress stop codons (nonsense suppressors), inserting an amino acid at UGA and producing read-through protein — a classic passage twist.
+<!-- /yield -->
+
+**Problem 3.** The codon reference lists both GCU and GCA as Ala; codon 2 of the message is GCU.
+
+- **(a)** Would a GCU-to-GCA change at codon 2 alter the protein?
+- **(b)** Would a GCU-to-GAU change at codon 2 alter it?
+- **(c)** What must you track before predicting a point mutation's effect?
+
+**(a) Third position.** No. The change hits the third base, and GCA also codes Ala, so the mutation is silent (third-position wobble). Listing both Ala codons makes degeneracy concrete.
+
+**(b) Second position.** Yes. The change hits the second base, and GAU (Asp) is not an alanine codon, so the amino acid changes.
+
+**(c) The position.** Track WHICH position mutated before predicting the effect: third-position changes are often silent, first- and second-position changes usually are not.`
     },
     {
       id: 'tln1-summary',

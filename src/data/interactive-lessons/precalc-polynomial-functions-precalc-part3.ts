@@ -192,7 +192,7 @@ Between consecutive zeros, the polynomial is either entirely positive or entirel
       id: 'p3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Multiplicity** ✅
+**Part Check: Multiplicity** ✅
       `,
       exercise: {
         questions: [

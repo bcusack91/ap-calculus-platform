@@ -52,6 +52,28 @@ The correct verdict on a flawed argument is "**not shown**," not "**shown false*
 `
     },
     {
+      id: 'englangl5-misconceptions-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `An essay on heart health cites a cardiologist's findings about heart disease risk, and a student labels this an appeal to authority. The student's label`,
+            options: [
+              `is justified, because citing any expert puts trust in place of real reasoning`,
+              `is mistaken, because the cardiologist is an authority on this very question`,
+              `is justified, because one expert is too few cases to support a general claim`,
+              `is mistaken, because readers should never question the claims of trained experts`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson's better question is whether the person is an authority on this question, and a cardiologist on heart disease clearly is. Calling every expert citation a fallacy is exactly the too-quick verdict the table warns against, since citing real experts is how most evidence reaches us.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangl5-schopenhauer',
       type: 'text' as const,
       content: `

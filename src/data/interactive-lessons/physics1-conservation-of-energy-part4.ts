@@ -1,3 +1,5 @@
+import { pendulumHeightFig } from './physics1-figures'
+
 export const physics1ConservationOfEnergyPart4Data = {
   topicSlug: 'conservation-of-energy',
   sections: [
@@ -60,7 +62,7 @@ $$h_{\\text{min}} = \\frac{5}{2}R = 2.5R$$
       exercise: {
         questions: [
           {
-            question: 'A roller coaster starts from rest at 40 m. Its speed at 15 m is ($g = 10$ $m/s^{2}$):',
+            question: 'A roller coaster starts from rest at 40 m. Its speed at 15 m is ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '$\\sqrt{250}$ m/s',
               '$\\sqrt{800}$ m/s',
@@ -82,7 +84,7 @@ $$h_{\\text{min}} = \\frac{5}{2}R = 2.5R$$
             explanation: '$h_{\\text{min}} = 2.5R = 2.5(10) = 25$ m. Assuming the car can be at rest at the top gives $2R = 20$ m, and forgetting the $\\frac{1}{2}$ in $\\frac{1}{2}mv_{top}^2$ with $v_{top}^2 = gR$ gives $3R = 30$ m.'
           },
           {
-            question: 'A roller coaster car passes point A at 20 m/s (height 30 m). At point B (height 10 m), its speed is ($g = 10$ $m/s^{2}$):',
+            question: 'A roller coaster car passes point A at 20 m/s (height 30 m). At point B (height 10 m), its speed is ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '$\\sqrt{400}$ m/s',
               '$\\sqrt{600}$ m/s',
@@ -98,6 +100,7 @@ $$h_{\\text{min}} = \\frac{5}{2}R = 2.5R$$
     {
       id: 'ce4-pendulum-theory',
       type: 'text' as const,
+      figure: pendulumHeightFig,
       content: `
 ## Pendulums
 
@@ -129,7 +132,7 @@ $$v = \\sqrt{2gL(\\cos\\phi - \\cos\\theta)}$$
       content: `
 **Roller Coaster & Pendulum Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A roller coaster starts from rest at 50 m. What is its speed at the bottom (in m/s)? (Round to nearest integer.)
 
@@ -184,12 +187,12 @@ Use $g = 10$ $m/s^{2}$.
       id: 'ce4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A roller coaster starts from rest at 45 m and encounters a loop of radius 10 m. Its speed at the top of the loop is ($g = 10$ $m/s^{2}$):',
+            question: 'A roller coaster starts from rest at 45 m and encounters a loop of radius 10 m. Its speed at the top of the loop is ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '$\\sqrt{900}$ m/s',
               '$\\sqrt{500}$ m/s',
@@ -200,7 +203,7 @@ Use $g = 10$ $m/s^{2}$.
             explanation: 'Top of loop is at $h = 2R = 20$ m. $v^2 = 2g(h_0 - 2R) = 2(10)(45 - 20) = 500$. $v = \\sqrt{500} \\approx 22.4$ m/s. Using the full 45 m drop gives $\\sqrt{900}$, using $R$ instead of $2R$ for the height of the top gives $\\sqrt{700}$, and dropping the 2 gives $\\sqrt{250}$.'
           },
           {
-            question: 'A 1 m pendulum released from $90°$ ($\\cos 90° = 0$) has what speed at the bottom ($g = 10$ $m/s^{2}$)?',
+            question: 'A 1 m pendulum released from $90°$ ($\\cos 90° = 0$) has what speed at the bottom ($g = 10$ $\\text{m/s}^{2}$)?',
             options: [
               '$\\sqrt{10}$ m/s',
               '$\\sqrt{20}$ m/s',

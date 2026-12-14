@@ -176,7 +176,7 @@ This final lesson brings together all collision concepts: elastic, inelastic, pe
       id: 'co7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Collisions** ✅
+**Part Check: Collisions** ✅
       `,
       exercise: {
         questions: [

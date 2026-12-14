@@ -91,7 +91,12 @@ export const englangRhetoricalSituationPart6Data = {
 > **[Situation, briefly]** Facing trial in 1873 for voting in the previous year's presidential election, Susan B. Anthony spoke directly to the men of Monroe County who might soon decide her case. **[Defensible thesis: choices + purpose]** Rather than plead for leniency, Anthony recasts herself from defendant to lawful citizen, first by treating the charge as merely "alleged" and then by rereading the Constitution's own words, "we, the people," so that her listeners must either include her among the people or narrow a phrase they revere.
 
 Notice what the thesis does **not** do: it does not list "ethos, pathos and logos," and it does not stop at "Anthony uses many rhetorical strategies." It names two choices in the order the essay will discuss them and connects them to a purpose.
-
+`
+    },
+    {
+      id: 'englangr6-model-2',
+      type: 'text' as const,
+      content: `
 ### Model Body Paragraph
 
 > **[Topic sentence: a choice and its purpose]** Anthony's most powerful move is to turn the Preamble's familiar words into a test that her audience must answer. **[Evidence]** She declares that "It was we, the people; not we, the white male citizens; nor yet we, the male citizens; but we, the whole people, who formed the Union." **[Commentary: how it works]** The sentence repeats "we" four times, and each time strips away a qualifier her listeners might have silently added, moving from "white male" to "male" to "the whole people." **[Commentary: why for this audience]** For men who could sit on her jury and who revered the Constitution, the structure makes exclusion look like an edit to a sacred text; to convict her, they would have to read words into the Preamble that the founders never wrote. **[Link to situation]** By grounding her case in the document her listeners already honor, Anthony makes the alleged criminal sound like the faithful reader and the law that charged her sound like the departure.

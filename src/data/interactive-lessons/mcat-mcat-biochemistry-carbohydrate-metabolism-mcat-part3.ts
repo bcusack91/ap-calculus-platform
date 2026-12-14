@@ -21,9 +21,12 @@ Glycogen is a branched glucose polymer: **$\\alpha$-1,4 linkages** in chains, **
 
 <!-- yield:low -->
 - New granules start on **glycogenin**, a protein that attaches the first few glucose residues to itself and so serves as the primer.
-<!-- /yield -->
-
-### Degradation (Glycogenolysis)
+<!-- /yield -->`
+    },
+    {
+      id: 'cm3-intro-2',
+      type: 'text' as const,
+      content: `### Degradation (Glycogenolysis)
 
 1. **Glycogen phosphorylase** (rate-limiting; uses pyridoxal phosphate/B6) cleaves $\\alpha$-1,4 bonds by **phosphorolysis** → G1P (no ATP needed!)
 2. Phosphorylase stalls 4 residues from a branch; the **debranching enzyme** has two activities: a transferase moves three of the four remaining residues onto another chain, then $\\alpha$-1,6-glucosidase releases the last branch residue as FREE glucose
@@ -59,6 +62,36 @@ Cytosolic, parallel to glycolysis, **no ATP made or used**. Two products, two ph
 **G6PD deficiency:** the most common human enzyme deficiency. Oxidant stress (fava beans, sulfa drugs, antimalarials, infection) overwhelms glutathione regeneration → hemoglobin precipitates (**Heinz bodies**) → **hemolytic anemia** with bite cells. Mild advantage against malaria explains its prevalence.`
     },
     {
+      id: 'cm3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Glycogen & the PPP** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Glycogen phosphorylase releases glucose-1-phosphate using inorganic phosphate rather than water. An advantage of phosphorolysis over hydrolysis is that:`,
+            options: [`The product is already phosphorylated, saving an ATP`, `It cleaves both $\\alpha$-1,4 and $\\alpha$-1,6 bonds`, `It needs no pyridoxal phosphate cofactor`, `It releases free glucose directly into the blood`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `G1P converts to G6P without consuming ATP, and the charged sugar phosphate is already trapped in the cell — saving one ATP per glucose compared with free glucose + hexokinase. (Phosphorylase needs pyridoxal phosphate and only cleaves $\\alpha$-1,4 bonds — the debrancher handles $\\alpha$-1,6. Its product is G1P, not free glucose.)`
+          },
+          {
+            question: `Epinephrine binding its hepatic receptor raises cAMP. The resulting phosphorylation events cause:`,
+            options: [`Activation of both glycogen synthase and phosphorylase`, `Phosphorylase activation and synthase inactivation`, `Inactivation of both glycogen synthase and phosphorylase`, `Synthase activation and phosphorylase inactivation`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `PKA's phosphorylations are reciprocal: phosphorylase kinase → phosphorylase a (active), while glycogen synthase is directly phosphorylated to its inactive form. One second messenger flips the tissue into net glycogen breakdown with no futile cycle.`
+          },
+          {
+            question: `A dividing cell needs ribose-5-phosphate for nucleotides but has ample NADPH. Which route best serves it?`,
+            options: [`Running the oxidative PPP phase at maximum`, `Running the nonoxidative phase in reverse from F6P and G3P`, `Synthesizing ribose from acetyl-CoA`, `Isomerizing glucose-6-phosphate directly to ribose-5-phosphate`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `The nonoxidative phase (transketolase/transaldolase) is fully reversible, letting cells make ribose-5-P from the glycolytic intermediates F6P and G3P WITHOUT generating unwanted NADPH (which would feedback-inhibit G6PD anyway). The pathway's two products are independently dialable — a classic MCAT design question.`
+          }
+        ]
+      }
+    },
+    {
       id: 'cm3-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Storage & Shunt Problems
@@ -77,9 +110,35 @@ Cytosolic, parallel to glycolysis, **no ATP made or used**. Two products, two ph
 
 <!-- yield:low -->
 - McArdle extras: in the forearm test, ammonia rises even though lactate stays flat (AMP is deaminated as ATP runs short), and severe cramping can release myoglobin into the urine. Patients also report a "second wind": with continued gentle exercise, blood glucose and free fatty acids arrive and oxidative metabolism substitutes for the missing glycogenolysis, easing symptoms.
-<!-- /yield -->
-
-**Problem 2.** A patient of Mediterranean descent develops dark urine, jaundice, and bite cells on smear two days after starting an antimalarial.
+<!-- /yield -->`
+    },
+    {
+      id: 'cm3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Storage & Shunt Problems** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A child presents with severe fasting hypoglycemia, lactic acidosis, and massive hepatomegaly. Glycogen structure is normal. Administering glucagon fails to raise blood glucose. The deficient enzyme is most likely:`,
+            options: [`Muscle glycogen phosphorylase`, `Glucose-6-phosphatase`, `Glycogen branching enzyme`, `Liver glycogen synthase`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Von Gierke disease: the liver degrades glycogen normally (structure normal, glucagon-responsive cascade intact) but cannot dephosphorylate G6P for export — so glucose stays trapped, glycogen and G6P accumulate (hepatomegaly), and excess G6P overflows into glycolysis (lactate) and other pathways.`
+          },
+          {
+            question: `The pentose phosphate pathway's oxidative phase is essential to red blood cells primarily because it:`,
+            options: [`Produces ribose-5-phosphate for RBC DNA synthesis`, `Generates NADH to reduce methemoglobin`, `Supplies NADPH to keep glutathione reduced`, `Produces 2,3-BPG to lower hemoglobin's O$_2$ affinity`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Mature RBCs make no DNA, and their NADH (used by methemoglobin reductase) and 2,3-BPG both come from glycolysis, not the PPP. Their constant O$_2$ exposure generates peroxides; glutathione peroxidase detoxifies them, and glutathione reductase needs NADPH — supplied only by the PPP in RBCs. Hence G6PD deficiency causes oxidant-triggered hemolysis.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'cm3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A patient of Mediterranean descent develops dark urine, jaundice, and bite cells on smear two days after starting an antimalarial.
 
 - **(a)** What does the drug do inside red blood cells?
 - **(b)** What do RBCs need to detoxify peroxides, and how is it regenerated?
@@ -109,50 +168,6 @@ Cytosolic, parallel to glycolysis, **no ATP made or used**. Two products, two ph
 <!-- yield:low -->
 - Branching-enzyme deficiency is called Andersen disease.
 <!-- /yield -->`
-    },
-    {
-      id: 'cm3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Glycogen & the PPP** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `Glycogen phosphorylase releases glucose-1-phosphate using inorganic phosphate rather than water. An advantage of phosphorolysis over hydrolysis is that:`,
-            options: [`The product is already phosphorylated, saving an ATP`, `It cleaves both $\\alpha$-1,4 and $\\alpha$-1,6 bonds`, `It needs no pyridoxal phosphate cofactor`, `It releases free glucose directly into the blood`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `G1P converts to G6P without consuming ATP, and the charged sugar phosphate is already trapped in the cell — saving one ATP per glucose compared with free glucose + hexokinase. (Phosphorylase needs pyridoxal phosphate and only cleaves $\\alpha$-1,4 bonds — the debrancher handles $\\alpha$-1,6. Its product is G1P, not free glucose.)`
-          },
-          {
-            question: `Epinephrine binding its hepatic receptor raises cAMP. The resulting phosphorylation events cause:`,
-            options: [`Activation of both glycogen synthase and phosphorylase`, `Phosphorylase activation and synthase inactivation`, `Inactivation of both glycogen synthase and phosphorylase`, `Synthase activation and phosphorylase inactivation`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `PKA's phosphorylations are reciprocal: phosphorylase kinase → phosphorylase a (active), while glycogen synthase is directly phosphorylated to its inactive form. One second messenger flips the tissue into net glycogen breakdown with no futile cycle.`
-          },
-          {
-            question: `A child presents with severe fasting hypoglycemia, lactic acidosis, and massive hepatomegaly. Glycogen structure is normal. Administering glucagon fails to raise blood glucose. The deficient enzyme is most likely:`,
-            options: [`Muscle glycogen phosphorylase`, `Glucose-6-phosphatase`, `Glycogen branching enzyme`, `Liver glycogen synthase`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Von Gierke disease: the liver degrades glycogen normally (structure normal, glucagon-responsive cascade intact) but cannot dephosphorylate G6P for export — so glucose stays trapped, glycogen and G6P accumulate (hepatomegaly), and excess G6P overflows into glycolysis (lactate) and other pathways.`
-          },
-          {
-            question: `The pentose phosphate pathway's oxidative phase is essential to red blood cells primarily because it:`,
-            options: [`Produces ribose-5-phosphate for RBC DNA synthesis`, `Generates NADH to reduce methemoglobin`, `Supplies NADPH to keep glutathione reduced`, `Produces 2,3-BPG to lower hemoglobin's O$_2$ affinity`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Mature RBCs make no DNA, and their NADH (used by methemoglobin reductase) and 2,3-BPG both come from glycolysis, not the PPP. Their constant O$_2$ exposure generates peroxides; glutathione peroxidase detoxifies them, and glutathione reductase needs NADPH — supplied only by the PPP in RBCs. Hence G6PD deficiency causes oxidant-triggered hemolysis.`
-          },
-          {
-            question: `A dividing cell needs ribose-5-phosphate for nucleotides but has ample NADPH. Which route best serves it?`,
-            options: [`Running the oxidative PPP phase at maximum`, `Running the nonoxidative phase in reverse from F6P and G3P`, `Synthesizing ribose from acetyl-CoA`, `Isomerizing glucose-6-phosphate directly to ribose-5-phosphate`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `The nonoxidative phase (transketolase/transaldolase) is fully reversible, letting cells make ribose-5-P from the glycolytic intermediates F6P and G3P WITHOUT generating unwanted NADPH (which would feedback-inhibit G6PD anyway). The pathway's two products are independently dialable — a classic MCAT design question.`
-          }
-        ]
-      }
     },
     {
       id: 'cm3-summary',

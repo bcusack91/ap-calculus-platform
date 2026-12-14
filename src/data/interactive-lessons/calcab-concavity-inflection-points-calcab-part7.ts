@@ -126,7 +126,7 @@ export const calcabConcavityPart7Data = {
     {
       "id": "c7-exit",
       "type": "multiple-choice" as const,
-      "content": "**Final Exit Quiz** ✅",
+      "content": "**Part Check** ✅",
       "exercise": {
         "questions": [
           {

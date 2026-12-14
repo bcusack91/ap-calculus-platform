@@ -875,7 +875,7 @@ Consider $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{(-1)^{n+1}}{2^n} = \\frac12 
       {
         id: 'ast7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

@@ -48,6 +48,28 @@ Some lists add **person vs. the supernatural** or **person vs. technology**. Use
 `
     },
     {
+      id: 'englitpl3-taxonomy-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In a story, a lighthouse keeper fights a storm to keep his lamp lit, but by the end the story's real struggle is his guilt over a ship he failed to warn years before. Which idea from the lesson best describes this change?`,
+            options: [
+              `counterforce, as loyalty pushes against his struggle with the storm`,
+              `person vs. society, as he resists his town's judgment of his failure`,
+              `migration, as the conflict moves from an outer level to an inner one`,
+              `layering, as the ending settles the storm and the guilt at once`
+            ],
+            correctAnswer: 2,
+            explanation: `Migration is a conflict moving from one level to another, often from outer to inner, which is the shift from storm to guilt. Layering means several conflicts run at once, but this case describes the struggle changing its object, and nothing says the ending settles both.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpl3-sea',
       type: 'text' as const,
       content: `
@@ -193,7 +215,12 @@ The conflict ends up in a strange place: **a struggle with an opponent that does
 > — Stephen Crane, "The Open Boat," 1897
 
 The narrator adds that the correspondent, "who had been taught to be cynical of men," knew "even at the time" that this comradeship "was the best experience of his life." The men take turns at the oars, keep each other's feet warm, and say "Sure, Billie" whenever asked to row.
-
+`
+    },
+    {
+      id: 'englitpl3-brotherhood-2',
+      type: 'text' as const,
+      content: `
 ### A Character Changed by Conflict (1.B)
 
 During the night a verse from his school days comes into the correspondent's head: "A soldier of the Legion lay dying in Algiers." As a boy he had "never regarded the fact as important." Now:
@@ -213,6 +240,28 @@ The danger has taught him sympathy. "He was sorry for the soldier of the Legion 
 
 Parts 4 and 6 return to how the ending settles these layers, and at what cost.
 `
+    },
+    {
+      id: 'englitpl3-quiz2',
+      type: 'multiple-choice' as const,
+      content: `
+**Apply It** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The correspondent's new response to the verse about the soldier of the Legion chiefly reveals`,
+            options: [
+              `that he has always secretly longed to serve as a soldier in a foreign land`,
+              `that he expects to die in exactly the way the soldier did`,
+              `that his own danger has turned an old school recitation into real sympathy`,
+              `that the poem's sentimental style still strikes him as false and overwrought`
+            ],
+            correctAnswer: 2,
+            explanation: `He had once found the soldier's death "less to him than the breaking of a pencil's point," but now he is "sorry for the soldier," so the outer conflict has changed him. Nothing suggests he wanted to be a soldier, he does not predict his own death, and the passage shows the opposite of scorn.`
+          }
+        ]
+      }
     },
     {
       id: 'englitpl3-writing',
@@ -236,7 +285,7 @@ Parts 4 and 6 return to how the ending settles these layers, and at what cost.
 `
     },
     {
-      id: 'englitpl3-quiz2',
+      id: 'englitpl3-quiz2-2',
       type: 'multiple-choice' as const,
       content: `
 **Apply It** 🎯
@@ -253,17 +302,6 @@ Parts 4 and 6 return to how the ending settles these layers, and at what cost.
             ],
             correctAnswer: 1,
             explanation: `The star is "the word he feels that she says to him": cold, distant and wordless, it answers his plea with indifference. It promises nothing, it is not the lighthouse, and the passage stresses that nature does not regard him as important, which is different from hostility.`
-          },
-          {
-            question: `The correspondent's new response to the verse about the soldier of the Legion chiefly reveals`,
-            options: [
-              `that he has always secretly longed to serve as a soldier in a foreign land`,
-              `that he expects to die in exactly the way the soldier did`,
-              `that his own danger has turned an old school recitation into real sympathy`,
-              `that the poem's sentimental style still strikes him as false and overwrought`
-            ],
-            correctAnswer: 2,
-            explanation: `He had once found the soldier's death "less to him than the breaking of a pencil's point," but now he is "sorry for the soldier," so the outer conflict has changed him. Nothing suggests he wanted to be a soldier, he does not predict his own death, and the passage shows the opposite of scorn.`
           },
           {
             question: `Which statement best describes how the conflicts in "The Open Boat" are layered?`,

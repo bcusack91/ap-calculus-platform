@@ -10,9 +10,12 @@ export const viscosityMcatPart1: LessonData = {
 
 **Part 1 of 1 — Viscosity, Poiseuille & Blood Flow**
 
-**Where this fits.** This is the last of four fluids lessons. *Fluids Part 3: Continuity & Bernoulli* assumed a fluid with no internal friction. Real fluids, blood included, have friction, and that friction is why the heart has to keep pumping. This lesson adds viscosity, Poiseuille's law and blood flow as a circuit.
-
-### Viscosity: When Fluids Are Real
+**Where this fits.** This is the last of four fluids lessons. *Fluids Part 3: Continuity & Bernoulli* assumed a fluid with no internal friction. Real fluids, blood included, have friction, and that friction is why the heart has to keep pumping. This lesson adds viscosity, Poiseuille's law and blood flow as a circuit.`
+    },
+    {
+      id: 'fl4-intro-2',
+      type: 'text' as const,
+      content: `### Viscosity: When Fluids Are Real
 
 **Viscosity** $\\eta$ (Greek "eta") is a fluid's internal friction: its resistance to layers of fluid sliding past one another. Its SI unit is the pascal-second (Pa·s). Honey is far more viscous than water.
 
@@ -30,9 +33,35 @@ export const viscosityMcatPart1: LessonData = {
 - Turbulence becomes more likely with **higher speed**, **larger diameter**, **higher density** and **lower viscosity**. These four factors combine into one dimensionless number, the **Reynolds number** $Re = \\rho v D/\\eta$, where $D$ is the tube diameter: the larger $Re$, the more likely turbulence, and flow turns turbulent above a critical value. Once it does, neither Bernoulli's equation nor Poiseuille's law holds.
 - **Using $Re$.** It has no units; use the DIAMETER, in meters, and the average speed. Blood (density about $1000\\;\\text{kg/m}^3$, viscosity about $4 \\times 10^{-3}$ Pa·s) moving at $0.3\\;\\text{m/s}$ through an aorta $0.02\\;\\text{m}$ across has $Re = (1000)(0.3)(0.02)/(4 \\times 10^{-3}) = 1500$.
 - Blood flow is mostly laminar. Turbulence appears where blood moves fast: past a narrowed valve or vessel, in the aorta during heavy exercise, and in severe anemia (thin blood plus a high cardiac output). It is heard with a stethoscope as a **murmur** over the heart or a **bruit** (a whooshing sound) over an artery.
-- A blood-pressure cuff uses this. When the cuff pressure lies between systolic and diastolic pressure, the squeezed artery snaps open briefly with each beat and the jet is turbulent, making tapping sounds. As the cuff deflates, the sounds begin when cuff pressure falls to systolic and disappear when it falls below diastolic, when flow becomes smooth again.
-
-<!-- yield:low -->
+- A blood-pressure cuff uses this. When the cuff pressure lies between systolic and diastolic pressure, the squeezed artery snaps open briefly with each beat and the jet is turbulent, making tapping sounds. As the cuff deflates, the sounds begin when cuff pressure falls to systolic and disappear when it falls below diastolic, when flow becomes smooth again.`
+    },
+    {
+      id: 'fl4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Viscosity & Poiseuille's Law** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Patients with severe anemia often have a soft heart murmur even though their valves are normal. Which pair of changes in the blood best explains the turbulence?`,
+            options: [`Higher viscosity and sluggish flow`, `Higher viscosity and faster flow`, `Lower viscosity and sluggish flow`, `Lower viscosity and faster flow`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Anemia means a low hematocrit, so the blood is less viscous, and the heart raises cardiac output to make up for the reduced oxygen-carrying capacity, so blood moves faster. Low viscosity and high speed both push flow toward turbulence. Higher viscosity damps turbulence, and slower flow is less likely to become turbulent, so the other three pairings each contain a change that works against a murmur.`
+          },
+          {
+            question: `Saline flows steadily through a long, horizontal IV tube of uniform diameter, and gauges show the pressure falling steadily along its length. What accounts for the drop?`,
+            options: [`Viscous friction, described by Poiseuille's law`, `Rising flow speed, described by Bernoulli's equation`, `Falling flow rate, described by the continuity equation`, `Gravity, described by the hydrostatic term $\\rho g h$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `In a uniform tube the speed is the same everywhere, so Bernoulli predicts no pressure change at all; the steady loss is energy turned to heat by viscous friction, which Poiseuille's law describes. The flow rate cannot fall along a leak-free tube (continuity keeps it constant), and a horizontal tube has no height change for $\\rho g h$ to act on.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fl4-intro-3',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - In a straight tube, flow usually turns turbulent above $Re \\approx 2000$. The cuff sounds are called Korotkoff sounds.
 <!-- /yield -->
 
@@ -61,9 +90,9 @@ $$R = \\frac{8\\eta L}{\\pi r^4}$$
 - Assumptions: laminar, steady flow of a fluid with constant viscosity through a rigid tube. Vessels flex and blood is a suspension, but the $r^4$ conclusion holds well enough to be the MCAT's favorite.`
     },
     {
-      id: 'fl4-quiz1',
+      id: 'fl4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Viscosity & Poiseuille's Law** 🎯`,
+      content: `**Quick check: Poiseuille's Law** 🎯`,
       exercise: {
         questions: [
           {
@@ -79,20 +108,6 @@ $$R = \\frac{8\\eta L}{\\pi r^4}$$
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Resistance $R = 8\\eta L/(\\pi r^4)$ is proportional to viscosity, so doubling $\\eta$ doubles $R$, and $\\Delta P = QR$ must double to keep $Q$ constant. The 16-fold factor belongs to the radius, not the viscosity. "Stay the same" would let the flow halve, and "fall by half" has the effect of thicker blood backwards.`
-          },
-          {
-            question: `Patients with severe anemia often have a soft heart murmur even though their valves are normal. Which pair of changes in the blood best explains the turbulence?`,
-            options: [`Higher viscosity and sluggish flow`, `Higher viscosity and faster flow`, `Lower viscosity and sluggish flow`, `Lower viscosity and faster flow`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Anemia means a low hematocrit, so the blood is less viscous, and the heart raises cardiac output to make up for the reduced oxygen-carrying capacity, so blood moves faster. Low viscosity and high speed both push flow toward turbulence. Higher viscosity damps turbulence, and slower flow is less likely to become turbulent, so the other three pairings each contain a change that works against a murmur.`
-          },
-          {
-            question: `Saline flows steadily through a long, horizontal IV tube of uniform diameter, and gauges show the pressure falling steadily along its length. What accounts for the drop?`,
-            options: [`Viscous friction, described by Poiseuille's law`, `Rising flow speed, described by Bernoulli's equation`, `Falling flow rate, described by the continuity equation`, `Gravity, described by the hydrostatic term $\\rho g h$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `In a uniform tube the speed is the same everywhere, so Bernoulli predicts no pressure change at all; the steady loss is energy turned to heat by viscous friction, which Poiseuille's law describes. The flow rate cannot fall along a leak-free tube (continuity keeps it constant), and a horizontal tube has no height change for $\\rho g h$ to act on.`
           }
         ]
       }
@@ -113,9 +128,35 @@ The MCAT rarely asks about pipes; it asks about blood vessels. The physiology is
 - **Why radius control is so powerful.** Arteriole walls contain smooth muscle, and because $R \\propto 1/r^4$, a small change in radius makes a large change in resistance. Constricting one organ's arterioles cuts that organ's flow and diverts blood to the other parallel beds.
 - **Viscosity counts too.** A higher hematocrit raises $\\eta$, raising resistance and the heart's workload.
 - **Gravity still applies.** Standing adds $\\rho g h$ to pressures below the heart, as in *Fluids Part 1: Density & Pressure*.
-- **Air in the lungs.** Airflow obeys the same $Q = \\Delta P/R$ logic: the pressure difference between the alveoli and the atmosphere drives air through the airways, and airway radius dominates resistance through $r^4$. Narrowing of the airways in asthma therefore sharply cuts airflow. Passages supply the details; reason with $r^4$.
-
-<!-- yield:low -->
+- **Air in the lungs.** Airflow obeys the same $Q = \\Delta P/R$ logic: the pressure difference between the alveoli and the atmosphere drives air through the airways, and airway radius dominates resistance through $r^4$. Narrowing of the airways in asthma therefore sharply cuts airflow. Passages supply the details; reason with $r^4$.`
+    },
+    {
+      id: 'fl4-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: The Circulation & Passage Reasoning** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Each capillary is narrower than an arteriole, yet the largest drop in blood pressure in the systemic circulation occurs across the arterioles. Which statement best explains this?`,
+            options: [`Capillaries are so numerous in parallel that their combined resistance is lower`, `Each capillary is wider than an arteriole, so it offers less resistance`, `More blood passes through the arterioles each second than the capillaries`, `Blood crosses the capillaries fastest, so friction has little time to act`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Billions of capillaries in parallel give a combined resistance lower than that of the arterioles, which therefore take the largest share of the pressure drop. Capillaries are narrower than arterioles, not wider. The same flow passes through every series level each second, so the arterioles cannot carry more. And capillary blood is the SLOWEST in the circulation, not the fastest.`
+          },
+          {
+            question: `A passage models blood moving slowly through a long, narrow tube with viscous losses. It asks what happens to the flow rate if the tube's length is doubled while the driving pressure stays the same. Which approach and result are correct?`,
+            options: [`Bernoulli's equation; the flow rate is unchanged`, `Poiseuille's law; the flow rate is halved`, `Bernoulli's equation; the flow rate is halved`, `Poiseuille's law; the flow rate is unchanged`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Slow flow in a long tube with viscous losses is the viscous regime, so Poiseuille applies: $Q = \\pi \\Delta P r^4/(8\\eta L)$ is proportional to $1/L$, and doubling the length halves the flow. Bernoulli ignores viscosity and contains no length term, so it cannot predict any change, let alone a halving. Saying Poiseuille predicts no change misses the $L$ in its denominator.`,
+          }
+        ]
+      }
+    },
+    {
+      id: 'fl4-circulation-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - In the lungs, the medium-sized bronchi (not the tiniest airways) have the highest total resistance, for the same parallel-numbers reason. Blood's apparent viscosity also falls in very narrow vessels (the Fåhræus–Lindqvist effect).
 <!-- /yield -->
 
@@ -135,9 +176,35 @@ A **stenosis** is an abnormal narrowing of a vessel or valve. Three laws answer 
 - **The reverse case: an aneurysm** (an abnormal widening of an artery). Continuity says blood slows in the wider segment; Bernoulli says slower blood means higher pressure on the wall there; that pressure stretches the wall further, a vicious cycle that lets an aneurysm keep growing.
 - They do not contradict each other. Continuity assumes $Q$ stays fixed; Poiseuille tells you what it costs (a larger $\\Delta P$) to keep $Q$ fixed, or how far $Q$ falls if $\\Delta P$ cannot rise.
 
-Clinicians measure the jet speed with Doppler ultrasound; the wave physics behind that is in the *Sound, Doppler & Ultrasound* lesson.
-
-### Passage Strategy: Pick the Regime First
+Clinicians measure the jet speed with Doppler ultrasound; the wave physics behind that is in the *Sound, Doppler & Ultrasound* lesson.`
+    },
+    {
+      id: 'fl4-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Grading a Stenosis: Which Law Applies?** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `After a leg amputation, one parallel vascular bed no longer exists. If cardiac output is unchanged, how do total peripheral resistance (TPR) and mean arterial pressure (MAP) change?`,
+            options: [`Both go down`, `TPR goes down, MAP goes up`, `TPR goes up, MAP goes down`, `Both go up`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Parallel resistances combine to a total LOWER than any one branch, so removing a branch raises the total: TPR rises. With $MAP \\approx CO \\times TPR$ and CO unchanged, MAP rises too. Saying TPR goes down treats the beds as if they were in series, where removing one would lower the total, and any pairing with opposite changes in TPR and MAP contradicts $MAP \\approx CO \\times TPR$ at fixed CO.`
+          },
+          {
+            question: `Two vascular beds branch in parallel from the same artery and drain into the same vein, with a pressure difference of $80\\;\\text{mmHg}$ across them. Their resistances are 20 and 80 mmHg·min/L. What total flow passes through the pair?`,
+            options: [`$0.8\\;\\text{L/min}$`, `$5\\;\\text{L/min}$`, `$4\\;\\text{L/min}$`, `$1\\;\\text{L/min}$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Parallel beds share the same pressure difference, so each carries $Q = \\Delta P/R$: $80/20 = 4\\;\\text{L/min}$ and $80/80 = 1\\;\\text{L/min}$, and the flows add to $5\\;\\text{L/min}$. 0.8 L/min adds the resistances as if the beds were in series, and 4 L/min or 1 L/min counts only one bed.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fl4-circulation-3',
+      type: 'text' as const,
+      content: `### Passage Strategy: Pick the Regime First
 
 | Regime | Clues in the passage | Tools |
 |---|---|---|
@@ -165,9 +232,35 @@ Then ask three follow-up questions: a single tube or a branching network (use to
 
 **(c) Parallel beds.** The same $\\Delta P$ acts on each: $90/30 = 3\\;\\text{L/min}$ and $90/60 = 1.5\\;\\text{L/min}$, together $4.5\\;\\text{L/min}$. Combined, $R = 90/4.5 = 20$, below either one ($1/30 + 1/60 = 1/20$).
 
-**(d) Radius acts through the fourth power.** $1.19^4 \\approx 2$, so the resistance halves from 30 to 15 and the flow doubles to $90/15 = 6\\;\\text{L/min}$.
-
-### Worked Example — Grading a Stenosis
+**(d) Radius acts through the fourth power.** $1.19^4 \\approx 2$, so the resistance halves from 30 to 15 and the flow doubles to $90/15 = 6\\;\\text{L/min}$.`
+    },
+    {
+      id: 'fl4-quiz2-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: The Circulation as a Circuit** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A model of the systemic circuit has three levels in series: arteries (resistance 2 mmHg·min/L), arterioles (12 mmHg·min/L) and all the remaining vessels (6 mmHg·min/L). With a cardiac output of $5\\;\\text{L/min}$, how much pressure is lost across the arterioles?`,
+            options: [`$100\\;\\text{mmHg}$`, `$17\\;\\text{mmHg}$`, `$60\\;\\text{mmHg}$`, `$2.4\\;\\text{mmHg}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `In series the same flow passes through every level, so each level's pressure drop is $\\Delta P = QR$: $(5)(12) = 60\\;\\text{mmHg}$ across the arterioles. 100 mmHg is the drop across the whole circuit, $5 \\times 20$; 2.4 mmHg divides the resistance by the flow; 17 mmHg adds the two numbers.`
+          },
+          {
+            question: `An aneurysm widens a segment of the abdominal aorta while the flow through it stays the same. Compared with the normal aorta just upstream, how do the blood's speed and its pressure on the wall change in the widened segment?`,
+            options: [`Speed is higher and wall pressure is lower`, `Speed is lower and wall pressure is lower`, `Speed is higher and wall pressure is higher`, `Speed is lower and wall pressure is higher`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Continuity ($Q = Av$) with the flow fixed means the larger cross-section carries slower blood. Bernoulli then says the slower blood exerts higher pressure on the wall, which stretches the wall further, the vicious cycle that lets an aneurysm grow. Faster flow with lower pressure describes a stenosis, the opposite change in area.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fl4-worked-2',
+      type: 'text' as const,
+      content: `### Worked Example — Grading a Stenosis
 
 **Problem.** A carotid ultrasound shows peak blood speed rising from $60\\;\\text{cm/s}$ upstream to $240\\;\\text{cm/s}$ inside a short stenosis. Take blood's density as $1000\\;\\text{kg/m}^3$ and $1\\;\\text{mmHg} \\approx 133\\;\\text{Pa}$.
 
@@ -187,50 +280,6 @@ That is $2700/133 \\approx 20\\;\\text{mmHg}$ lower in the jet.
 **(c) Poiseuille's warning.** With the radius halved, from (a), and $R \\propto 1/r^4$, each centimeter would have $2^4 = 16$ times the resistance of a normal centimeter of the vessel. "Half the diameter" sounds mild; to a viscous fluid it is severe.
 
 **(d) Downstream.** The fast jet becomes turbulent beyond the stenosis, and the turbulence is heard as a bruit.`
-    },
-    {
-      id: 'fl4-quiz2',
-      type: 'multiple-choice' as const,
-      content: `**Practice: The Circulation & Passage Reasoning** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `Each capillary is narrower than an arteriole, yet the largest drop in blood pressure in the systemic circulation occurs across the arterioles. Which statement best explains this?`,
-            options: [`Capillaries are so numerous in parallel that their combined resistance is lower`, `Each capillary is wider than an arteriole, so it offers less resistance`, `More blood passes through the arterioles each second than the capillaries`, `Blood crosses the capillaries fastest, so friction has little time to act`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Billions of capillaries in parallel give a combined resistance lower than that of the arterioles, which therefore take the largest share of the pressure drop. Capillaries are narrower than arterioles, not wider. The same flow passes through every series level each second, so the arterioles cannot carry more. And capillary blood is the SLOWEST in the circulation, not the fastest.`
-          },
-          {
-            question: `A passage models blood moving slowly through a long, narrow tube with viscous losses. It asks what happens to the flow rate if the tube's length is doubled while the driving pressure stays the same. Which approach and result are correct?`,
-            options: [`Bernoulli's equation; the flow rate is unchanged`, `Poiseuille's law; the flow rate is halved`, `Bernoulli's equation; the flow rate is halved`, `Poiseuille's law; the flow rate is unchanged`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Slow flow in a long tube with viscous losses is the viscous regime, so Poiseuille applies: $Q = \\pi \\Delta P r^4/(8\\eta L)$ is proportional to $1/L$, and doubling the length halves the flow. Bernoulli ignores viscosity and contains no length term, so it cannot predict any change, let alone a halving. Saying Poiseuille predicts no change misses the $L$ in its denominator.`,
-          },
-          {
-            question: `After a leg amputation, one parallel vascular bed no longer exists. If cardiac output is unchanged, how do total peripheral resistance (TPR) and mean arterial pressure (MAP) change?`,
-            options: [`Both go down`, `TPR goes down, MAP goes up`, `TPR goes up, MAP goes down`, `Both go up`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Parallel resistances combine to a total LOWER than any one branch, so removing a branch raises the total: TPR rises. With $MAP \\approx CO \\times TPR$ and CO unchanged, MAP rises too. Saying TPR goes down treats the beds as if they were in series, where removing one would lower the total, and any pairing with opposite changes in TPR and MAP contradicts $MAP \\approx CO \\times TPR$ at fixed CO.`
-          },
-          {
-            question: `A model of the systemic circuit has three levels in series: arteries (resistance 2 mmHg·min/L), arterioles (12 mmHg·min/L) and all the remaining vessels (6 mmHg·min/L). With a cardiac output of $5\\;\\text{L/min}$, how much pressure is lost across the arterioles?`,
-            options: [`$100\\;\\text{mmHg}$`, `$17\\;\\text{mmHg}$`, `$60\\;\\text{mmHg}$`, `$2.4\\;\\text{mmHg}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `In series the same flow passes through every level, so each level's pressure drop is $\\Delta P = QR$: $(5)(12) = 60\\;\\text{mmHg}$ across the arterioles. 100 mmHg is the drop across the whole circuit, $5 \\times 20$; 2.4 mmHg divides the resistance by the flow; 17 mmHg adds the two numbers.`
-          },
-          {
-            question: `Two vascular beds branch in parallel from the same artery and drain into the same vein, with a pressure difference of $80\\;\\text{mmHg}$ across them. Their resistances are 20 and 80 mmHg·min/L. What total flow passes through the pair?`,
-            options: [`$0.8\\;\\text{L/min}$`, `$5\\;\\text{L/min}$`, `$4\\;\\text{L/min}$`, `$1\\;\\text{L/min}$`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Parallel beds share the same pressure difference, so each carries $Q = \\Delta P/R$: $80/20 = 4\\;\\text{L/min}$ and $80/80 = 1\\;\\text{L/min}$, and the flows add to $5\\;\\text{L/min}$. 0.8 L/min adds the resistances as if the beds were in series, and 4 L/min or 1 L/min counts only one bed.`
-          }
-        ]
-      }
     },
     {
       id: 'fl4-summary',

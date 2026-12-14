@@ -240,7 +240,7 @@ $$\\boxed{180° \\to 120° \\to 109.5° \\to 90°}$$
     {
       id: 'vg-3-8',
       type: 'multiple-choice',
-      title: 'Part 3 Exit Quiz',
+      title: 'Part 3 Check',
       content: 'Check your understanding of expanded geometries.',
       exercise: {
         questions: [

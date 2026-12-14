@@ -1,3 +1,5 @@
+import { hydrogenLevelsFig } from './chem-figures'
+
 export const chemAtomicSpectraPart3Data = {
   topicSlug: 'atomic-spectra',
   sections: [
@@ -40,6 +42,7 @@ $$\\boxed{\\Delta E = E_{\\text{higher}} - E_{\\text{lower}} = h\\nu}$$
     },
     {
       id: 'as3-energy-levels',
+      figure: hydrogenLevelsFig,
       type: 'text' as const,
       content: `
 ## ⚡ Hydrogen's Energy Levels
@@ -176,7 +179,7 @@ Use the hydrogen energy levels given in the table above.
     {
       id: 'as3-exit',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz — Bohr Model** ✅`,
+      content: `**Part Check: Bohr Model** ✅`,
       exercise: {
         questions: [
           {

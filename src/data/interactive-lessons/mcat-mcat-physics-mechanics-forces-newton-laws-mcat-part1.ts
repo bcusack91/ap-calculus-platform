@@ -41,6 +41,36 @@ Equilibrium ($a = 0$) means forces balance in **each** direction separately: $\\
 **MCAT habit:** always ask "what object am I analyzing, and what forces act ON it?" Most wrong answers come from mixing forces on different objects or from inventing a leftover "force of motion" that does not exist.`
     },
     {
+      id: 'frc1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Newton's Laws & Free-Body Diagrams** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A $70\\;\\text{kg}$ astronaut travels to the Moon, where $g = 1.6\\;\\text{m/s}^2$ ($g_{Earth} = 10\\;\\text{m/s}^2$). On the Moon, his mass and weight are:`,
+            options: [`Mass $70\\;\\text{kg}$, weight $700\\;\\text{N}$`, `Mass $11\\;\\text{kg}$, weight $112\\;\\text{N}$`, `Mass $70\\;\\text{kg}$, weight $112\\;\\text{N}$`, `Mass $112\\;\\text{kg}$, weight $70\\;\\text{N}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Mass never changes with location: still $70$ kg. Weight is $W = mg = (70)(1.6) = 112$ N. The $700$ N option is his Earth weight, the $11$ kg option wrongly shrinks the mass along with $g$, and the last option swaps mass and weight.`
+          },
+          {
+            question: `A puck slides on frictionless ice with zero net force acting on it. The puck:`,
+            options: [`Continues at constant velocity`, `Gradually slows and stops`, `Gradually speeds up`, `Immediately stops`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Newton's first law: zero net force means zero acceleration, so velocity stays constant. The intuition that things "naturally slow down" is friction talking, not physics.`
+          },
+          {
+            question: `A book rests on a table. The Newton's-third-law reaction to the Earth's gravitational pull on the book is:`,
+            options: [`The normal force from the table on the book`, `The gravitational pull of the book on the Earth`, `The book's weight`, `The book pressing down on the table`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Third-law pairs swap the two objects and keep the same interaction: Earth pulls book (gravity), so book pulls Earth (gravity). The normal force is a different interaction (book-table contact), even though it happens to equal $mg$ here. The book's weight IS the Earth's pull on the book, the force itself rather than its partner, and the book pressing down on the table is the partner of the normal force.`
+          }
+        ]
+      }
+    },
+    {
       id: 'frc1-worked',
       type: 'text' as const,
       content: `### Worked Example — From Free-Body Diagram to Acceleration
@@ -76,38 +106,17 @@ $F_{net} = 60 - 20 = 40\\;\\text{N} \\Rightarrow a = \\frac{40}{10} = 4\\;\\text
 **(c) Mass cancels.** No. A heavier object feels more gravitational force but also has proportionally more inertia, so $a = mg/m = g$ regardless of mass. That is why all objects free-fall at the same $g$.`
     },
     {
-      id: 'frc1-quiz1',
+      id: 'frc1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Newton's Laws & Free-Body Diagrams** 🎯`,
+      content: `**Quick check: From Free-Body Diagram to Acceleration** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A $70\\;\\text{kg}$ astronaut travels to the Moon, where $g = 1.6\\;\\text{m/s}^2$ ($g_{Earth} = 10\\;\\text{m/s}^2$). On the Moon, his mass and weight are:`,
-            options: [`Mass $70\\;\\text{kg}$, weight $700\\;\\text{N}$`, `Mass $11\\;\\text{kg}$, weight $112\\;\\text{N}$`, `Mass $70\\;\\text{kg}$, weight $112\\;\\text{N}$`, `Mass $112\\;\\text{kg}$, weight $70\\;\\text{N}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Mass never changes with location: still $70$ kg. Weight is $W = mg = (70)(1.6) = 112$ N. The $700$ N option is his Earth weight, the $11$ kg option wrongly shrinks the mass along with $g$, and the last option swaps mass and weight.`
-          },
-          {
-            question: `A puck slides on frictionless ice with zero net force acting on it. The puck:`,
-            options: [`Continues at constant velocity`, `Gradually slows and stops`, `Gradually speeds up`, `Immediately stops`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Newton's first law: zero net force means zero acceleration, so velocity stays constant. The intuition that things "naturally slow down" is friction talking, not physics.`
-          },
           {
             question: `A net force of $15\\;\\text{N}$ acts on a $3\\;\\text{kg}$ object. Its acceleration is:`,
             options: [`$45\\;\\text{m/s}^2$`, `$0.2\\;\\text{m/s}^2$`, `$18\\;\\text{m/s}^2$`, `$5\\;\\text{m/s}^2$`],
             correctAnswer: 3,
             yield: 'ULTRA_HIGH',
             explanation: `$a = F_{net}/m = 15/3 = 5\\;\\text{m/s}^2$. Multiplying ($45$) or adding ($18$) are the standard slips, and $0.2$ divides the mass by the force.`
-          },
-          {
-            question: `A book rests on a table. The Newton's-third-law reaction to the Earth's gravitational pull on the book is:`,
-            options: [`The normal force from the table on the book`, `The gravitational pull of the book on the Earth`, `The book's weight`, `The book pressing down on the table`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Third-law pairs swap the two objects and keep the same interaction: Earth pulls book (gravity), so book pulls Earth (gravity). The normal force is a different interaction (book-table contact), even though it happens to equal $mg$ here. The book's weight IS the Earth's pull on the book, the force itself rather than its partner, and the book pressing down on the table is the partner of the normal force.`
           },
           {
             question: `A $3\\;\\text{kg}$ lamp hangs at rest from a single cord ($g = 10\\;\\text{m/s}^2$). The tension in the cord is:`,

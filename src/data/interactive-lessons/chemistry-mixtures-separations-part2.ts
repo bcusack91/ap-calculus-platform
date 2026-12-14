@@ -262,7 +262,7 @@ Used when boiling points are **close together** (< 25°C difference):
       id: 'mx2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Physical Separation** ✅
+**Part Check: Physical Separation** ✅
       `,
       exercise: {
         questions: [

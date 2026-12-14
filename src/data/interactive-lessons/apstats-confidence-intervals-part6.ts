@@ -206,7 +206,7 @@ Select the correct procedure for each scenario.
       id: 'apstats-confidenceintervals-p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

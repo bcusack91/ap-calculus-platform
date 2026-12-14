@@ -29,9 +29,42 @@ After implantation, the inner cell mass organizes into a **bilaminar disc** (epi
 - **Adrenal MEDULLA = ectoderm** (neural crest), but **adrenal CORTEX = mesoderm**. One organ, two layers.
 - **Lens of the eye = surface ectoderm** (students guess "part of the brain"; the retina IS neuroectoderm, but the lens is induced from overlying surface ectoderm).
 - **Pancreas and liver = endoderm** (they bud from the gut tube), even though they feel like "internal organs" and tempt a mesoderm answer.
-- Endoderm supplies the **lining epithelium** of gut and lungs; the smooth muscle and connective tissue AROUND those tubes is mesoderm.
-
-### Neurulation: Notochord → Neural Tube
+- Endoderm supplies the **lining epithelium** of gut and lungs; the smooth muscle and connective tissue AROUND those tubes is mesoderm.`
+    },
+    {
+      id: 'emb2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Germ Layers & Neurulation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A full-thickness skin biopsy contains the epidermis, the dermis beneath it, and the small blood vessels running through the dermis. Which origins, in that order, are correct?`,
+            options: [`Surface ectoderm, mesoderm, mesoderm`, `Ectoderm, ectoderm, endoderm`, `Mesoderm, mesoderm, neural crest`, `Endoderm, mesoderm, ectoderm`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Skin is a two-layer organ: the epidermis (with hair and nails) is surface ectoderm, and the dermis is mesoderm, as are all blood vessels. "Ectoderm, ectoderm, endoderm" lumps the dermis with the epidermis above it and gives the vessels an endodermal origin, though endoderm only lines the gut and airway tubes. "Mesoderm, mesoderm, neural crest" makes the epidermis mesodermal and the vessels neural crest. "Endoderm, mesoderm, ectoderm" gives skin an endodermal layer and the vessels an ectodermal one.`
+          },
+          {
+            question: `The lens of the eye develops from:`,
+            options: [`Neuroectoderm of the optic vesicle`, `Mesoderm, like other transparent connective tissues`, `Surface ectoderm over the optic vesicle`, `Endoderm of the pharyngeal pouches`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The optic vesicle (an outgrowth of the brain, neuroectoderm) INDUCES the overlying surface ectoderm to thicken and pinch off as the lens. Students who remember "eye = brain outgrowth" wrongly pick neuroectoderm — that is true of the RETINA, not the lens. The lens is neither mesodermal nor endodermal.`
+          },
+          {
+            question: `Which set contains ONLY endoderm derivatives?`,
+            options: [`Pancreatic islets, dermis, thyroid`, `Lung epithelium, liver, pancreas`, `Liver, adrenal cortex, bladder lining`, `Thyroid, epidermis, gastric epithelium`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Lung lining, liver, and pancreas all bud from the endodermal gut tube. In the wrong choices: dermis and adrenal cortex are mesoderm, and epidermis is ectoderm. Note the precision the MCAT expects — endoderm gives the epithelial LININGS of gut and airway; the surrounding smooth muscle is mesodermal.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'emb2-intro-2',
+      type: 'text' as const,
+      content: `### Neurulation: Notochord → Neural Tube
 
 The **notochord** — a mesodermal rod along the midline — releases inductive signals that instruct the overlying ectoderm to become the **neural plate** (this is a textbook case of **induction**: one tissue directing the fate of its neighbor). The plate's edges rise as neural folds and fuse into the **neural tube**, which becomes the **CNS**: brain and spinal cord.
 
@@ -75,50 +108,14 @@ If an MCAT answer choice pairs a migratory, far-flung derivative (pigment cell i
 
 **(d) Function as a check.** The medulla acts like the sympathetic nervous system (preganglionic fibers synapse directly on chromaffin cells, using acetylcholine), fitting an ectodermal origin. The cortex makes steroids, like the mesodermal gonads.
 
-**(e) The general rule.** Ask what the tissue acts like: nerve, skin or sense organ (ectoderm); muscle, blood, skeleton or urogenital organ (mesoderm); gut-tube lining or gut-derived gland (endoderm). Function usually betrays origin.
-
-**Problem 2.** A newborn has an open defect over the lower back that exposes part of the spinal cord. Her mother learned she was pregnant at week 6 and began prenatal vitamins then.
-
-- **(a)** Which embryonic structure failed to close normally?
-- **(b)** From which germ layer does that structure come, and what induced it?
-- **(c)** What is this defect called, and what is its cranial counterpart?
-- **(d)** What maternal step would have cut the risk?
-
-**(a) The structure.** The neural tube, which becomes the brain and spinal cord (the CNS). Its caudal end did not close, leaving the cord open.
-
-**(b) Origin and induction.** Ectoderm. Signals from the notochord, a midline mesodermal rod, induce the overlying ectoderm to form the neural plate, whose folds rise and fuse into the tube.
-
-**(c) Naming the defect.** Spina bifida, a failure of closure at the caudal end. Failure at the cranial end is anencephaly.
-
-**(d) Prevention.** Maternal folate (folic acid) sharply reduces the risk of neural tube defects, but the tube closes by about day 28, before most women know they are pregnant. Folate begun at week 6 is too late; it must start before conception.`
+**(e) The general rule.** Ask what the tissue acts like: nerve, skin or sense organ (ectoderm); muscle, blood, skeleton or urogenital organ (mesoderm); gut-tube lining or gut-derived gland (endoderm). Function usually betrays origin.`
     },
     {
-      id: 'emb2-quiz1',
+      id: 'emb2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Germ Layers & Neurulation** 🎯`,
+      content: `**Quick check: Worked Example: Tracing a Lineage Through the Layers** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A full-thickness skin biopsy contains the epidermis, the dermis beneath it, and the small blood vessels running through the dermis. Which origins, in that order, are correct?`,
-            options: [`Surface ectoderm, mesoderm, mesoderm`, `Ectoderm, ectoderm, endoderm`, `Mesoderm, mesoderm, neural crest`, `Endoderm, mesoderm, ectoderm`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Skin is a two-layer organ: the epidermis (with hair and nails) is surface ectoderm, and the dermis is mesoderm, as are all blood vessels. "Ectoderm, ectoderm, endoderm" lumps the dermis with the epidermis above it and gives the vessels an endodermal origin, though endoderm only lines the gut and airway tubes. "Mesoderm, mesoderm, neural crest" makes the epidermis mesodermal and the vessels neural crest. "Endoderm, mesoderm, ectoderm" gives skin an endodermal layer and the vessels an ectodermal one.`
-          },
-          {
-            question: `The lens of the eye develops from:`,
-            options: [`Neuroectoderm of the optic vesicle`, `Mesoderm, like other transparent connective tissues`, `Surface ectoderm over the optic vesicle`, `Endoderm of the pharyngeal pouches`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The optic vesicle (an outgrowth of the brain, neuroectoderm) INDUCES the overlying surface ectoderm to thicken and pinch off as the lens. Students who remember "eye = brain outgrowth" wrongly pick neuroectoderm — that is true of the RETINA, not the lens. The lens is neither mesodermal nor endodermal.`
-          },
-          {
-            question: `Which set contains ONLY endoderm derivatives?`,
-            options: [`Pancreatic islets, dermis, thyroid`, `Lung epithelium, liver, pancreas`, `Liver, adrenal cortex, bladder lining`, `Thyroid, epidermis, gastric epithelium`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Lung lining, liver, and pancreas all bud from the endodermal gut tube. In the wrong choices: dermis and adrenal cortex are mesoderm, and epidermis is ectoderm. Note the precision the MCAT expects — endoderm gives the epithelial LININGS of gut and airway; the surrounding smooth muscle is mesodermal.`
-          },
           {
             question: `In a chick embryo, the notochord is removed at the early neural plate stage, after neural induction but before the neural tube closes. Which cell population of the developing neural tube is most likely to be missing?`,
             options: [`Dorsal sensory interneurons, because roof-plate BMP signaling is lost`, `Neural crest cells, because the neural folds can no longer fuse`, `Roof plate cells, because the notochord is the source of dorsal BMP`, `Ventral motor neurons, because Shh no longer induces the floor plate`],
@@ -135,6 +132,24 @@ If an MCAT answer choice pairs a migratory, far-flung derivative (pigment cell i
           }
         ]
       }
+    },
+    {
+      id: 'emb2-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A newborn has an open defect over the lower back that exposes part of the spinal cord. Her mother learned she was pregnant at week 6 and began prenatal vitamins then.
+
+- **(a)** Which embryonic structure failed to close normally?
+- **(b)** From which germ layer does that structure come, and what induced it?
+- **(c)** What is this defect called, and what is its cranial counterpart?
+- **(d)** What maternal step would have cut the risk?
+
+**(a) The structure.** The neural tube, which becomes the brain and spinal cord (the CNS). Its caudal end did not close, leaving the cord open.
+
+**(b) Origin and induction.** Ectoderm. Signals from the notochord, a midline mesodermal rod, induce the overlying ectoderm to form the neural plate, whose folds rise and fuse into the tube.
+
+**(c) Naming the defect.** Spina bifida, a failure of closure at the caudal end. Failure at the cranial end is anencephaly.
+
+**(d) Prevention.** Maternal folate (folic acid) sharply reduces the risk of neural tube defects, but the tube closes by about day 28, before most women know they are pregnant. Folate begun at week 6 is too late; it must start before conception.`
     },
     {
       id: 'emb2-summary',

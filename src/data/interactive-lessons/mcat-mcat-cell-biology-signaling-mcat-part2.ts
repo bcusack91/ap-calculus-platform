@@ -17,9 +17,12 @@ A GPCR has **7 transmembrane helices** and couples to a **heterotrimeric G prote
 3. **G-alpha-GTP dissociates** from beta-gamma; both halves can regulate effectors
 4. **Built-in off switch**: G-alpha slowly hydrolyzes its own GTP → GDP (intrinsic GTPase), then reassociates with beta-gamma
 
-> The signal's duration is set by the GTPase timer — a theme that returns with Ras in Part 3 and with toxins in Part 4.
-
-### The Three G-alpha Families to Know Cold
+> The signal's duration is set by the GTPase timer — a theme that returns with Ras in Part 3 and with toxins in Part 4.`
+    },
+    {
+      id: 'sig2-intro-2',
+      type: 'text' as const,
+      content: `### The Three G-alpha Families to Know Cold
 
 | G-alpha | Effector | Second messenger | Classic receptors |
 |---------|----------|------------------|-------------------|
@@ -114,26 +117,6 @@ Cytosolic free Ca$^{2+}$ is kept near $10^{-7}$ M against ~$2.5 \\times 10^{-3}$
 - Light = channel closing: the rare pathway where the stimulus lowers a second messenger; amplification is enormous (1 photon → hundreds of thousands of cGMP hydrolyzed)`
     },
     {
-      id: 'sig2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Tracing a Glucagon Signal
-
-**Problem 1.** Glucagon makes hepatocytes break down glycogen. It is given to three batches of cells: one with caffeine, one with an adenylyl cyclase inhibitor, and one expressing a PKA whose regulatory subunits cannot bind cAMP.
-
-- **(a)** Which two glycogen enzymes does the kinase regulate, in which directions, and why does that avoid a futile cycle?
-- **(b)** How does caffeine change the response to glucagon?
-- **(c)** In the cyclase-inhibited batch, does the G protein still bind GTP, and is glycogen broken down?
-- **(d)** In the PKA-mutant batch, what happens to cAMP and to glycogen breakdown?
-
-**(a) One kinase, two switches.** PKA activates glycogen phosphorylase kinase, switching glycogen breakdown on, and inactivates glycogen synthase, switching synthesis off. Because one kinase flips both switches in the same metabolic direction, the cell never builds and breaks glycogen at once.
-
-**(b) Caffeine.** The response is larger and longer. Caffeine is a nonselective PDE inhibitor, so the cAMP that adenylyl cyclase makes is hydrolyzed to AMP more slowly and PKA stays active longer.
-
-**(c) Cyclase blocked.** The glucagon receptor is coupled to Gs, and G-alpha-s still exchanges GDP for GTP and leaves beta-gamma, because those steps lie upstream of the block. But no cAMP is made, PKA stays inactive and glycogen is not broken down.
-
-**(d) PKA mutant.** cAMP rises normally, since every step through adenylyl cyclase works. But cAMP cannot free PKA's catalytic subunits, so PKA stays off and glycogen is not broken down: a high messenger with no response places the lesion downstream of cAMP — here, at PKA.`
-    },
-    {
       id: 'sig2-quiz2',
       type: 'multiple-choice' as const,
       content: `**Second Messengers** 🎯`,
@@ -155,6 +138,26 @@ Cytosolic free Ca$^{2+}$ is kept near $10^{-7}$ M against ~$2.5 \\times 10^{-3}$
           }
         ]
       }
+    },
+    {
+      id: 'sig2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Tracing a Glucagon Signal
+
+**Problem 1.** Glucagon makes hepatocytes break down glycogen. It is given to three batches of cells: one with caffeine, one with an adenylyl cyclase inhibitor, and one expressing a PKA whose regulatory subunits cannot bind cAMP.
+
+- **(a)** Which two glycogen enzymes does the kinase regulate, in which directions, and why does that avoid a futile cycle?
+- **(b)** How does caffeine change the response to glucagon?
+- **(c)** In the cyclase-inhibited batch, does the G protein still bind GTP, and is glycogen broken down?
+- **(d)** In the PKA-mutant batch, what happens to cAMP and to glycogen breakdown?
+
+**(a) One kinase, two switches.** PKA activates glycogen phosphorylase kinase, switching glycogen breakdown on, and inactivates glycogen synthase, switching synthesis off. Because one kinase flips both switches in the same metabolic direction, the cell never builds and breaks glycogen at once.
+
+**(b) Caffeine.** The response is larger and longer. Caffeine is a nonselective PDE inhibitor, so the cAMP that adenylyl cyclase makes is hydrolyzed to AMP more slowly and PKA stays active longer.
+
+**(c) Cyclase blocked.** The glucagon receptor is coupled to Gs, and G-alpha-s still exchanges GDP for GTP and leaves beta-gamma, because those steps lie upstream of the block. But no cAMP is made, PKA stays inactive and glycogen is not broken down.
+
+**(d) PKA mutant.** cAMP rises normally, since every step through adenylyl cyclase works. But cAMP cannot free PKA's catalytic subunits, so PKA stays off and glycogen is not broken down: a high messenger with no response places the lesion downstream of cAMP — here, at PKA.`
     },
     {
       id: 'sig2-summary',

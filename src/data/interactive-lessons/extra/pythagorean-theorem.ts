@@ -677,7 +677,7 @@ Keep the triples handy and remember: **hypotenuse alone, legs added.** Ready whe
       {
         id: 'pt5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

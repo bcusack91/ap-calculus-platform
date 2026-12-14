@@ -16,9 +16,12 @@ No nucleus (a single circular chromosome sits in the **nucleoid**), no membrane-
 - Mycoplasma, lacking a wall, stabilizes its membrane with sterols taken from the host — the classic exception to "no cholesterol in prokaryotic membranes."
 <!-- /yield -->
 
-Transcription and translation are coupled — ribosomes load onto mRNA while RNA polymerase is still working, possible only because there is no nuclear envelope. Bacterial mRNA is often **polycistronic** (operons).
-
-### The Gram Stain Divides the Bacterial World
+Transcription and translation are coupled — ribosomes load onto mRNA while RNA polymerase is still working, possible only because there is no nuclear envelope. Bacterial mRNA is often **polycistronic** (operons).`
+    },
+    {
+      id: 'bac1-intro-2',
+      type: 'text' as const,
+      content: `### The Gram Stain Divides the Bacterial World
 
 | Feature | Gram-positive (purple) | Gram-negative (pink) |
 |---------|------------------------|----------------------|
@@ -54,50 +57,6 @@ Spirochetes corkscrew using internal axial filaments (endoflagella).
 <!-- /yield -->`
     },
     {
-      id: 'bac1-worked-examples',
-      type: 'text' as const,
-      content: `### Worked Examples — Structure Logic
-
-**Problem 1.** Lysozyme in tears meets three organisms: a gram-positive coccus, a gram-negative rod, and a Mycoplasma.
-
-- **(a)** How exposed is the gram-positive coccus's peptidoglycan to lysozyme?
-- **(b)** Can lysozyme reach the gram-negative rod's peptidoglycan?
-- **(c)** What can lysozyme cut in a Mycoplasma?
-- **(d)** How do the three rank in lysozyme sensitivity, and what rule does the ranking show?
-
-**(a) Gram-positive.** Its peptidoglycan is thick but EXPOSED at the surface; lysozyme digestion leaves an osmotically fragile protoplast that lyses in hypotonic tears.
-
-**(b) Gram-negative.** It has peptidoglycan, but the outer membrane shields it; lysozyme is largely blocked unless the outer membrane is first disrupted.
-
-**(c) Mycoplasma.** Nothing: it has no peptidoglycan at all, so it is intrinsically insensitive.
-
-**(d) Ranking and rule.** Gram-positive (most sensitive) > gram-negative > Mycoplasma (insensitive). The same access logic governs lysozyme and vancomycin: possessing a target is necessary but not sufficient — the agent must reach it.
-
-**Problem 2.** A drug collapses a bacterium's proton gradient without lowering cytoplasmic ATP (substrate-level phosphorylation keeps ATP normal).
-
-- **(a)** What happens to flagellar motility?
-- **(b)** What happens to flagellin synthesis?
-- **(c)** How does this motor differ from a eukaryotic flagellum?
-
-**(a) Motility stops.** The flagellar motor is driven directly by the **proton-motive force**, not ATP hydrolysis, so motility stops immediately despite normal ATP.
-
-**(b) Synthesis continues.** Flagellin SYNTHESIS is ordinary translation, powered by GTP/ATP, so it continues (until the PMF collapse has secondary effects).
-
-**(c) Energy source.** Eukaryotic flagella bend using dynein ATPases on 9+2 microtubules. Prokaryotic flagellum = PMF-driven rotary motor; eukaryotic flagellum = ATP-driven bending — the energy source is the discriminating prediction.
-
-**Problem 3.** Mutant pneumococci lacking one surface structure are readily engulfed by neutrophils in vitro and avirulent in mice, while the wild type resists phagocytosis and kills the mice. The purified structure alone raises protective antibodies in mice.
-
-- **(a)** Which structure do the mutants lack?
-- **(b)** Why do antibodies against the purified structure protect?
-- **(c)** Which classic experiment used the same two kinds of strain?
-
-**(a) The capsule.** Antiphagocytic and virulence-determining points to the **capsule**.
-
-**(b) Opsonization.** Purified capsular polysaccharide raising protective antibody is the principle behind pneumococcal vaccines: opsonizing anti-capsule IgG restores phagocytosis.
-
-**(c) Griffith's strains.** Griffith's smooth (encapsulated, lethal) vs rough (unencapsulated, harmless) strains: the same capsule trait was the marker in the transformation story. Capsule questions bundle phagocytosis evasion, opsonization, and polysaccharide vaccine design.`
-    },
-    {
       id: 'bac1-quiz1',
       type: 'multiple-choice' as const,
       content: `**Bacterial Structure & Gram Stain** 🎯`,
@@ -123,7 +82,63 @@ Spirochetes corkscrew using internal axial filaments (endoflagella).
             correctAnswer: 1,
             yield: 'ULTRA_HIGH',
             explanation: `In eukaryotes, transcription (nucleus) and translation (cytosol) are physically separated and mRNA is processed in between. Prokaryotes have no such compartment: ribosomes engage the 5' end of nascent mRNA immediately — coupled transcription-translation, one basis for their rapid growth.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'bac1-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — Structure Logic
+
+**Problem 1.** Lysozyme in tears meets three organisms: a gram-positive coccus, a gram-negative rod, and a Mycoplasma.
+
+- **(a)** How exposed is the gram-positive coccus's peptidoglycan to lysozyme?
+- **(b)** Can lysozyme reach the gram-negative rod's peptidoglycan?
+- **(c)** What can lysozyme cut in a Mycoplasma?
+- **(d)** How do the three rank in lysozyme sensitivity, and what rule does the ranking show?
+
+**(a) Gram-positive.** Its peptidoglycan is thick but EXPOSED at the surface; lysozyme digestion leaves an osmotically fragile protoplast that lyses in hypotonic tears.
+
+**(b) Gram-negative.** It has peptidoglycan, but the outer membrane shields it; lysozyme is largely blocked unless the outer membrane is first disrupted.
+
+**(c) Mycoplasma.** Nothing: it has no peptidoglycan at all, so it is intrinsically insensitive.
+
+**(d) Ranking and rule.** Gram-positive (most sensitive) > gram-negative > Mycoplasma (insensitive). The same access logic governs lysozyme and vancomycin: possessing a target is necessary but not sufficient — the agent must reach it.`
+    },
+    {
+      id: 'bac1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A drug collapses a bacterium's proton gradient without lowering cytoplasmic ATP (substrate-level phosphorylation keeps ATP normal).
+
+- **(a)** What happens to flagellar motility?
+- **(b)** What happens to flagellin synthesis?
+- **(c)** How does this motor differ from a eukaryotic flagellum?
+
+**(a) Motility stops.** The flagellar motor is driven directly by the **proton-motive force**, not ATP hydrolysis, so motility stops immediately despite normal ATP.
+
+**(b) Synthesis continues.** Flagellin SYNTHESIS is ordinary translation, powered by GTP/ATP, so it continues (until the PMF collapse has secondary effects).
+
+**(c) Energy source.** Eukaryotic flagella bend using dynein ATPases on 9+2 microtubules. Prokaryotic flagellum = PMF-driven rotary motor; eukaryotic flagellum = ATP-driven bending — the energy source is the discriminating prediction.
+
+**Problem 3.** Mutant pneumococci lacking one surface structure are readily engulfed by neutrophils in vitro and avirulent in mice, while the wild type resists phagocytosis and kills the mice. The purified structure alone raises protective antibodies in mice.
+
+- **(a)** Which structure do the mutants lack?
+- **(b)** Why do antibodies against the purified structure protect?
+- **(c)** Which classic experiment used the same two kinds of strain?
+
+**(a) The capsule.** Antiphagocytic and virulence-determining points to the **capsule**.
+
+**(b) Opsonization.** Purified capsular polysaccharide raising protective antibody is the principle behind pneumococcal vaccines: opsonizing anti-capsule IgG restores phagocytosis.
+
+**(c) Griffith's strains.** Griffith's smooth (encapsulated, lethal) vs rough (unencapsulated, harmless) strains: the same capsule trait was the marker in the transformation story. Capsule questions bundle phagocytosis evasion, opsonization, and polysaccharide vaccine design.`
+    },
+    {
+      id: 'bac1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Problem 2** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `An autoclave (121 degrees C, pressurized steam) is required to sterilize surgical instruments contaminated with Clostridium because boiling alone fails to destroy:`,
             options: [`LPS in the organism's outer membrane`, `Resistance plasmids carried by the organism`, `The capsular polysaccharide layer`, `The organism's dormant endospores`],
@@ -140,7 +155,8 @@ Spirochetes corkscrew using internal axial filaments (endoflagella).
           }
         ]
       }
-    },    {
+    },
+    {
       id: 'bac1-summary',
       type: 'text' as const,
       content: `### Key Takeaways — Part 1

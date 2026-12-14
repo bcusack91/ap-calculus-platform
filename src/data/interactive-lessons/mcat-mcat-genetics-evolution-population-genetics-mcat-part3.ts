@@ -22,9 +22,12 @@ Selection changes allele frequencies by weighting each genotype's contribution t
 | Stabilizing | Intermediate | Unchanged | Decreases |
 | Disruptive | Both extremes | Unchanged | Increases (can become bimodal) |
 
-The population-genetic signature to memorize: **directional moves the mean; stabilizing and disruptive move the variance** (down and up, respectively).
-
-### Balancing Selection: Keeping Both Alleles
+The population-genetic signature to memorize: **directional moves the mean; stabilizing and disruptive move the variance** (down and up, respectively).`
+    },
+    {
+      id: 'pg3-intro-2',
+      type: 'text' as const,
+      content: `### Balancing Selection: Keeping Both Alleles
 
 **Heterozygote advantage (overdominance)** maintains a stable polymorphism because the fittest genotype, Aa, cannot breed true — every generation of $Aa \\times Aa$ matings regenerates both homozygotes.
 
@@ -45,6 +48,36 @@ The inbreeding coefficient $F$ is the probability that an individual's two allel
 ### Why Rare Recessives Resist Selection
 
 Selection can only "see" a recessive allele in aa homozygotes. When $q$ is small, only $q^2$ of the population is exposed while the fraction $2pq \\approx 2q$ hides in unaffected carriers. At $q = 0.01$, carriers outnumber affected individuals by about 200 to 1 — so even a lethal recessive declines very slowly, and eugenic "removal of the affected" is mathematically futile. Selection against a **dominant** deleterious allele, by contrast, is fast: every copy is exposed.`
+    },
+    {
+      id: 'pg3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Selection & Balancing Polymorphism** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Genotype AA leaves an average of 100 offspring, Aa leaves 100, and aa leaves 60. The selection coefficient s against aa is:`,
+            options: [`0.6`, `1.0`, `0.4`, `0.16`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Relative fitness is scaled to the best genotype: $w_{aa} = 60/100 = 0.6$, and $s = 1 - w = 0.4$. Choosing 0.6 confuses the fitness itself with the selection coefficient; 1.0 would mean aa is lethal or sterile, which contradicts its 60 offspring.`
+          },
+          {
+            question: `The HbS (sickle) allele remains at frequencies above 10% in regions where malaria is endemic, despite HbS/HbS causing severe disease. The best explanation is:`,
+            options: [`Heterozygotes resist malaria and outreproduce homozygotes`, `A high recurrent mutation rate from HbA to HbS`, `Genetic drift in large tropical populations`, `The HbS allele is dominant, shielding it from selection`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `This is the textbook balanced polymorphism: where malaria kills HbA/HbA individuals, the heterozygote resists malaria and has the highest fitness, outreproducing both homozygotes, and this heterozygote advantage (overdominance) holds both alleles in the population. Mutation rates (about $10^{-5}$ per generation or less) are far too small, drift is weak in large populations and would not track malaria geography, and HbS is not dominant for the disease phenotype.`
+          },
+          {
+            question: `A population of songbirds experiences strong selection in which intermediate-sized individuals survive best. After many generations, the expected population-genetic outcome is:`,
+            options: [`A shift in mean body size toward the larger extreme`, `An increase in variance and a bimodal size distribution`, `A change in mean size with no change in variance`, `Little change in mean body size but reduced variance in size`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Selection favoring the intermediate is stabilizing selection: it trims both tails, leaving the mean where it is while shrinking the variance. A mean shift is the signature of directional selection, and a bimodal, high-variance outcome is the signature of disruptive selection.`
+          }
+        ]
+      }
     },
     {
       id: 'pg3-worked',
@@ -97,32 +130,11 @@ The equilibrium is $\\hat{q}_S = s_{AA}/(s_{AA} + s_{SS}) = 0.15/(0.15 + 0.80) \
 <!-- /yield -->`
     },
     {
-      id: 'pg3-quiz1',
+      id: 'pg3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Selection & Balancing Polymorphism** 🎯`,
+      content: `**Quick check: Worked Example: One Generation of Selection Against aa** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Genotype AA leaves an average of 100 offspring, Aa leaves 100, and aa leaves 60. The selection coefficient s against aa is:`,
-            options: [`0.6`, `1.0`, `0.4`, `0.16`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Relative fitness is scaled to the best genotype: $w_{aa} = 60/100 = 0.6$, and $s = 1 - w = 0.4$. Choosing 0.6 confuses the fitness itself with the selection coefficient; 1.0 would mean aa is lethal or sterile, which contradicts its 60 offspring.`
-          },
-          {
-            question: `The HbS (sickle) allele remains at frequencies above 10% in regions where malaria is endemic, despite HbS/HbS causing severe disease. The best explanation is:`,
-            options: [`Heterozygotes resist malaria and outreproduce homozygotes`, `A high recurrent mutation rate from HbA to HbS`, `Genetic drift in large tropical populations`, `The HbS allele is dominant, shielding it from selection`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `This is the textbook balanced polymorphism: where malaria kills HbA/HbA individuals, the heterozygote resists malaria and has the highest fitness, outreproducing both homozygotes, and this heterozygote advantage (overdominance) holds both alleles in the population. Mutation rates (about $10^{-5}$ per generation or less) are far too small, drift is weak in large populations and would not track malaria geography, and HbS is not dominant for the disease phenotype.`
-          },
-          {
-            question: `A population of songbirds experiences strong selection in which intermediate-sized individuals survive best. After many generations, the expected population-genetic outcome is:`,
-            options: [`A shift in mean body size toward the larger extreme`, `An increase in variance and a bimodal size distribution`, `A change in mean size with no change in variance`, `Little change in mean body size but reduced variance in size`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Selection favoring the intermediate is stabilizing selection: it trims both tails, leaving the mean where it is while shrinking the variance. A mean shift is the signature of directional selection, and a bimodal, high-variance outcome is the signature of disruptive selection.`
-          },
           {
             question: `In a population with no selection, mutation, migration, or drift, several generations of intense inbreeding will:`,
             options: [`Raise heterozygosity but leave allele frequencies unchanged`, `Raise homozygosity but leave allele frequencies unchanged`, `Raise homozygosity and lower the recessive allele frequency`, `Raise heterozygosity and lower the recessive allele frequency`],

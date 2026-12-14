@@ -1,3 +1,5 @@
+import { hydrideBoilingFig, hydrogenBondFig } from './chem-figures'
+
 export const chemTypesIntermolecularForcesPart3Data = {
   topicSlug: 'types-intermolecular-forces',
   sections: [
@@ -43,6 +45,7 @@ export const chemTypesIntermolecularForcesPart3Data = {
     },
     {
       id: 'if-hb-requirements',
+      figure: hydrogenBondFig,
       type: 'text',
       title: 'Requirements for Hydrogen Bonding',
       content: `For a molecule to participate in hydrogen bonding, it needs BOTH of the following:\n\n**1. A hydrogen donor:** An H atom covalently bonded to N, O, or F\n- This H carries a large $\\delta^+$ charge\n- Examples: O–H in water, N–H in ammonia, F–H in HF\n\n**2. A hydrogen acceptor:** A lone pair on an N, O, or F atom on a nearby molecule\n- This lone pair attracts the $\\delta^+$ hydrogen\n- The acceptor atom must have available lone pairs\n\n---\n\n**Common hydrogen bonding molecules:**\n- $\\text{H}_2\\text{O}$ — both a donor (O–H) and acceptor (lone pairs on O)\n- $\\text{NH}_3$ — both a donor (N–H) and acceptor (lone pair on N)\n- $\\text{HF}$ — both a donor (F–H) and acceptor (lone pairs on F)\n- $\\text{CH}_3\\text{OH}$ (methanol) — donor (O–H) and acceptor (lone pairs on O)\n- $\\text{CH}_3\\text{COOH}$ (acetic acid) — donor (O–H) and acceptor (lone pairs on O)`
@@ -119,6 +122,7 @@ export const chemTypesIntermolecularForcesPart3Data = {
     },
     {
       id: 'if-hb-water-anomalies',
+      figure: hydrideBoilingFig,
       type: 'text',
       title: 'Hydrogen Bonding in Water',
       content: `Water is the most famous example of hydrogen bonding, and it explains many of water\'s unusual properties:\n\n**1. Unusually high boiling point**\nWater ($\\text{H}_2\\text{O}$, MW = 18) boils at 100°C. Compare this to $\\text{H}_2\\text{S}$ (MW = 34), which boils at -60°C. Despite being lighter, water has a MUCH higher boiling point because of hydrogen bonding.\n\n**2. Ice is less dense than liquid water**\nHydrogen bonds in ice form a rigid, open crystal structure with hexagonal symmetry. This creates more empty space than in liquid water, making ice less dense — which is why ice floats.\n\n**3. High surface tension**\nStrong hydrogen bonds at the surface create a "skin" that resists breaking, allowing insects to walk on water.\n\n**4. High specific heat capacity**\nEnergy is needed to break hydrogen bonds before the temperature can rise, so water resists temperature changes.\n\nEach water molecule can form up to **4 hydrogen bonds** (2 as donor through its 2 O–H bonds, 2 as acceptor through its 2 lone pairs).`

@@ -38,9 +38,9 @@ This comprehensive review connects every concept from Parts 1–6 with AP-style 
 | **Linear plot** | $[A]$ vs $t$ | $\\ln[A]$ vs $t$ | $\\frac{1}{[A]}$ vs $t$ |
 | **Slope** | $-k$ | $-k$ | $+k$ |
 | **Half-life** | Not constant | Constant: $\\frac{0.693}{k}$ | Not constant |
-| **Units of $k$** | M/s | $s^{-1}$ | $M^{-1}s^{-1}$ |
+| **Units of $k$** | M/s | $\\text{s}^{-1}$ | $M^{-1}s^{-1}$ |
 
-> ⚠️ **Warning:** On the AP exam, always write the correct units of $k$ with your answer. M/s (zero), $s^{-1}$ (first), $M^{-1}s^{-1}$ (second) — getting units wrong can cost points!
+> ⚠️ **Warning:** On the AP exam, always write the correct units of $k$ with your answer. M/s (zero), $\\text{s}^{-1}$ (first), $M^{-1}s^{-1}$ (second) — getting units wrong can cost points!
       `
     },
     {
@@ -53,7 +53,7 @@ The decomposition of $SO_{2}Cl_{2}$ is first-order:
 
 $\\text{SO}_2\\text{Cl}_2(g) \\rightarrow \\text{SO}_2(g) + \\text{Cl}_2(g)$
 
-At 320°C, $k = 2.20 \\times 10^{-5}$ $s^{-1}$.
+At 320°C, $k = 2.20 \\times 10^{-5}$ $\\text{s}^{-1}$.
       `,
       exercise: {
         questions: [
@@ -149,13 +149,13 @@ A wooden artifact is found to have 12.5% of the $^{14}$C content of living wood.
           {
             question: 'What is the decay constant for $ {}^{14}C$?',
             options: [
-              '$1.21 \\times 10^{-4}$ $yr^{-1}$',
-              '$8.27 \\times 10^{3}$ $yr^{-1}$',
-              '$5.73 \\times 10^{3}$ $yr^{-1}$',
-              '$1.75 \\times 10^{-4}$ $yr^{-1}$'
+              '$1.21 \\times 10^{-4}$ $\\text{yr}^{-1}$',
+              '$8.27 \\times 10^{3}$ $\\text{yr}^{-1}$',
+              '$5.73 \\times 10^{3}$ $\\text{yr}^{-1}$',
+              '$1.75 \\times 10^{-4}$ $\\text{yr}^{-1}$'
             ],
             correctAnswer: 0,
-            explanation: 'λ = $0.693/t_{1}/_{2}$ = 0.693/5730 = $1.21 \\times 10^{-4}$ $yr^{-1}$.'
+            explanation: 'λ = $0.693/t_{1}/_{2}$ = 0.693/5730 = $1.21 \\times 10^{-4}$ $\\text{yr}^{-1}$.'
           }
         ]
       }
@@ -198,7 +198,7 @@ A wooden artifact is found to have 12.5% of the $^{14}$C content of living wood.
       content: `
 **AP Problem 4: Comprehensive** 🧮
 
-A first-order reaction has $k = 3.46 \\times 10^{-2}$ $s^{-1}$.
+A first-order reaction has $k = 3.46 \\times 10^{-2}$ $\\text{s}^{-1}$.
 
 **1)** What is the half-life? (in seconds, to 3 significant figures)
 
@@ -219,12 +219,12 @@ A first-order reaction has $k = 3.46 \\times 10^{-2}$ $s^{-1}$.
       id: 'ir7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Integrated Rate Laws** ✅
+**Part Check: Integrated Rate Laws** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A reaction\'s concentration data gives: ln[A] vs t is linear with slope −0.020 $s^{-1}$. The half-life is:',
+            question: 'A reaction\'s concentration data gives: ln[A] vs t is linear with slope −0.020 $\\text{s}^{-1}$. The half-life is:',
             options: [
               '34.7 s',
               '50.0 s',
@@ -232,7 +232,7 @@ A first-order reaction has $k = 3.46 \\times 10^{-2}$ $s^{-1}$.
               '100 s'
             ],
             correctAnswer: 0,
-            explanation: 'Linear ln[A] vs t → first-order. k = 0.020 $s^{-1}$. $t_{1}/_{2}$ = 0.693/0.020 = 34.65 ≈ 34.7 s.'
+            explanation: 'Linear ln[A] vs t → first-order. k = 0.020 $\\text{s}^{-1}$. $t_{1}/_{2}$ = 0.693/0.020 = 34.65 ≈ 34.7 s.'
           },
           {
             question: 'Which observation about concentration–time data shows that a reaction is first order?',

@@ -38,9 +38,35 @@ It is a ratio of two densities, so it has no units. $SG = 0.8$ means 80% as dens
 
 Memorize water and mercury; the others are useful for estimates and are usually given in a passage.
 
-Two more facts you will use constantly. Mass and weight follow from density: $m = \\rho V$ and $W = mg = \\rho V g$, with matching units ($\\text{kg/m}^3$ with $\\text{m}^3$, or $\\text{g/cm}^3$ with $\\text{cm}^3$; $1\\;\\text{L} = 1000\\;\\text{cm}^3 = 10^{-3}\\;\\text{m}^3$). A specific gravity is a density in disguise: 2.0 L of a liquid with $SG = 0.8$ has a mass of $(0.8\\;\\text{g/cm}^3)(2000\\;\\text{cm}^3) = 1600\\;\\text{g}$. And liquids barely compress, so the MCAT treats them as **incompressible** (constant density); gases are compressible, and their density rises with pressure.
-
-### Pressure
+Two more facts you will use constantly. Mass and weight follow from density: $m = \\rho V$ and $W = mg = \\rho V g$, with matching units ($\\text{kg/m}^3$ with $\\text{m}^3$, or $\\text{g/cm}^3$ with $\\text{cm}^3$; $1\\;\\text{L} = 1000\\;\\text{cm}^3 = 10^{-3}\\;\\text{m}^3$). A specific gravity is a density in disguise: 2.0 L of a liquid with $SG = 0.8$ has a mass of $(0.8\\;\\text{g/cm}^3)(2000\\;\\text{cm}^3) = 1600\\;\\text{g}$. And liquids barely compress, so the MCAT treats them as **incompressible** (constant density); gases are compressible, and their density rises with pressure.`
+    },
+    {
+      id: 'fl1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Density & Pressure** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A $50.0\\;\\text{cm}^3$ sample of olive oil has a mass of $46.0\\;\\text{g}$. What are its density in SI units and its specific gravity?`,
+            options: [`$920\\;\\text{kg/m}^3$ and SG $= 0.92$`, `$0.92\\;\\text{kg/m}^3$ and SG $= 0.92$`, `$920\\;\\text{kg/m}^3$ and SG $= 920$`, `$0.92\\;\\text{kg/m}^3$ and SG $= 920$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `$\\rho = 46.0/50.0 = 0.92\\;\\text{g/cm}^3$, and multiplying by 1000 gives $920\\;\\text{kg/m}^3$. SG compares this with water's $1000\\;\\text{kg/m}^3$, so SG $= 0.92$ with no units. Writing $0.92\\;\\text{kg/m}^3$ skips the ×1000 conversion, and SG $= 920$ forgets to divide by water's density; the option with both values wrong makes both mistakes at once.`,
+          },
+          {
+            question: `A $3.0\\;\\text{L}$ bag of intravenous solution has a specific gravity of $1.05$. What is the mass of the solution?`,
+            options: [`$2.86\\;\\text{kg}$`, `$3.15\\;\\text{kg}$`, `$3.15\\;\\text{g}$`, `$31.5\\;\\text{kg}$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `An SG of 1.05 means a density of $1.05\\;\\text{g/cm}^3$. With $3.0\\;\\text{L} = 3000\\;\\text{cm}^3$, $m = \\rho V = (1.05)(3000) = 3150\\;\\text{g} = 3.15\\;\\text{kg}$. Dividing by the SG gives 2.86 kg, 3.15 g drops the factor of 1000 between litres and cubic centimetres, and 31.5 kg misplaces the decimal.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fl1-intro-2',
+      type: 'text' as const,
+      content: `### Pressure
 
 **Pressure** is force per unit area, with the force taken perpendicular to the surface:
 
@@ -59,9 +85,35 @@ Here $h$ is the depth below the surface and $g \\approx 10\\;\\text{m/s}^2$.
 - **Linear in depth.** A graph of $P$ against $h$ is a straight line of slope $\\rho g$ that starts at $P_0$, not at zero. Doubling the depth doubles $\\rho g h$, but not the total $P$, because $P_0$ does not double.
 - **Between two depths.** In the same liquid, two points a vertical distance $\\Delta h$ apart differ in pressure by $\\rho g \\Delta h$; $P_0$ cancels.
 - **From pressure to force.** A pressure pushes on a surface with force $F = PA$, with the area in $\\text{m}^2$: the extra $10^5\\;\\text{Pa}$ at a depth of 10 m pushes on a $0.5\\;\\text{m}^2$ hatch with $5 \\times 10^4\\;\\text{N}$.
-- **Rule of thumb.** In water, $\\rho g h = (1000)(10)(10) = 10^5\\;\\text{Pa}$ for every $10\\;\\text{m}$: about one extra atmosphere per 10 m of depth.
-
-### Gauge vs. Absolute Pressure
+- **Rule of thumb.** In water, $\\rho g h = (1000)(10)(10) = 10^5\\;\\text{Pa}$ for every $10\\;\\text{m}$: about one extra atmosphere per 10 m of depth.`
+    },
+    {
+      id: 'fl1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Pressure** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `At a depth of $10\\;\\text{m}$ in a freshwater lake, the absolute pressure is about $2\\;\\text{atm}$. What is the absolute pressure at a depth of $30\\;\\text{m}$ in the same lake?`,
+            options: [`About $6\\;\\text{atm}$`, `About $3\\;\\text{atm}$`, `About $4\\;\\text{atm}$`, `About $2\\;\\text{atm}$`],
+            correctAnswer: 2,
+            yield: 'ULTRA_HIGH',
+            explanation: `Each 10 m of water adds about 1 atm of gauge pressure, so 30 m adds 3 atm on top of the 1 atm already pressing on the surface: 4 atm absolute. Tripling the 2 atm to 6 atm treats the total pressure as proportional to depth, when only the $\\rho g h$ part is. 3 atm is the gauge pressure alone, and 2 atm would mean pressure stops rising with depth, though every extra meter adds the weight of another meter of water.`
+          },
+          {
+            question: `Three open containers are filled with water to the same depth of $30\\;\\text{cm}$: a tall narrow cylinder, a wide shallow basin, and a vase whose walls flare outward toward the top. How do the pressures at the center of each container's floor compare?`,
+            options: [`Greatest in the wide basin, which holds the most water`, `Equal in all three, because depth and density decide it`, `Greatest in the narrow cylinder, focusing the weight`, `Least in the flared vase, whose walls carry some water`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `$P = P_0 + \\rho g h$ contains only depth, density and $g$, so all three floors feel the same pressure. In the cylinder and the basin, the floor carries exactly the water above it, spread over its own area, so the pressure is $\\rho g h$ either way: the basin's extra water sits on a proportionally larger floor, and the narrow cylinder has less water on a smaller floor, so nothing is "focused". In the flared vase the sloping walls hold up the water above them (the walls push UP, not down), but the floor still sits under a column of depth $h$, so its pressure is not reduced.`,
+          }
+        ]
+      }
+    },
+    {
+      id: 'fl1-intro-3',
+      type: 'text' as const,
+      content: `### Gauge vs. Absolute Pressure
 
 **Absolute pressure** is the total $P$, and it is never below zero. **Gauge pressure** is the amount above atmospheric: $P_{\\text{gauge}} = P - P_{\\text{atm}}$, which for an open liquid is just $\\rho g h$. Tire gauges and blood-pressure cuffs report GAUGE pressure, and it can be negative, meaning below atmospheric. Sucking on a drinking straw lowers the pressure in the mouth below atmospheric, and the atmosphere pushes the drink up. In the body, the thin fluid layer between the lungs and the chest wall sits at about $-4\\;\\text{mmHg}$, 4 mmHg below atmospheric.
 
@@ -77,43 +129,6 @@ A millimeter of mercury (mmHg) is literally the pressure under a 1 mm column of 
 **Converting.** Work through the anchors: pascals divided by 133 gives mmHg, mmHg divided by 760 gives atm, and atm times $10^5$ gives pascals. A systolic blood pressure of 120 mmHg is $120 \\times 133 \\approx 1.6 \\times 10^4\\;\\text{Pa}$, or $120/760 \\approx 0.16\\;\\text{atm}$, above atmospheric. Clinical pressures are gauge readings in mmHg; add 760 mmHg for the absolute pressure.`
     },
     {
-      id: 'fl1-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Practice: Density & Pressure** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A $50.0\\;\\text{cm}^3$ sample of olive oil has a mass of $46.0\\;\\text{g}$. What are its density in SI units and its specific gravity?`,
-            options: [`$920\\;\\text{kg/m}^3$ and SG $= 0.92$`, `$0.92\\;\\text{kg/m}^3$ and SG $= 0.92$`, `$920\\;\\text{kg/m}^3$ and SG $= 920$`, `$0.92\\;\\text{kg/m}^3$ and SG $= 920$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `$\\rho = 46.0/50.0 = 0.92\\;\\text{g/cm}^3$, and multiplying by 1000 gives $920\\;\\text{kg/m}^3$. SG compares this with water's $1000\\;\\text{kg/m}^3$, so SG $= 0.92$ with no units. Writing $0.92\\;\\text{kg/m}^3$ skips the ×1000 conversion, and SG $= 920$ forgets to divide by water's density; the option with both values wrong makes both mistakes at once.`,
-          },
-          {
-            question: `At a depth of $10\\;\\text{m}$ in a freshwater lake, the absolute pressure is about $2\\;\\text{atm}$. What is the absolute pressure at a depth of $30\\;\\text{m}$ in the same lake?`,
-            options: [`About $6\\;\\text{atm}$`, `About $3\\;\\text{atm}$`, `About $4\\;\\text{atm}$`, `About $2\\;\\text{atm}$`],
-            correctAnswer: 2,
-            yield: 'ULTRA_HIGH',
-            explanation: `Each 10 m of water adds about 1 atm of gauge pressure, so 30 m adds 3 atm on top of the 1 atm already pressing on the surface: 4 atm absolute. Tripling the 2 atm to 6 atm treats the total pressure as proportional to depth, when only the $\\rho g h$ part is. 3 atm is the gauge pressure alone, and 2 atm would mean pressure stops rising with depth, though every extra meter adds the weight of another meter of water.`
-          },
-          {
-            question: `Three open containers are filled with water to the same depth of $30\\;\\text{cm}$: a tall narrow cylinder, a wide shallow basin, and a vase whose walls flare outward toward the top. How do the pressures at the center of each container's floor compare?`,
-            options: [`Greatest in the wide basin, which holds the most water`, `Equal in all three, because depth and density decide it`, `Greatest in the narrow cylinder, focusing the weight`, `Least in the flared vase, whose walls carry some water`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `$P = P_0 + \\rho g h$ contains only depth, density and $g$, so all three floors feel the same pressure. In the cylinder and the basin, the floor carries exactly the water above it, spread over its own area, so the pressure is $\\rho g h$ either way: the basin's extra water sits on a proportionally larger floor, and the narrow cylinder has less water on a smaller floor, so nothing is "focused". In the flared vase the sloping walls hold up the water above them (the walls push UP, not down), but the floor still sits under a column of depth $h$, so its pressure is not reduced.`,
-          },
-          {
-            question: `A patient's blood pressure is $120/80\\;\\text{mmHg}$ at sea level, where atmospheric pressure is $760\\;\\text{mmHg}$. What is the absolute pressure in the brachial artery at the peak of systole (the 120 reading)?`,
-            options: [`$120\\;\\text{mmHg}$`, `$640\\;\\text{mmHg}$`, `$760\\;\\text{mmHg}$`, `$880\\;\\text{mmHg}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Blood pressure is a gauge reading, the amount above atmospheric, so the absolute pressure is $760 + 120 = 880\\;\\text{mmHg}$. 120 mmHg treats the gauge reading as absolute, 640 mmHg subtracts the gauge reading instead of adding it, and 760 mmHg is atmospheric pressure alone.`
-          }
-        ]
-      }
-    },
-    {
       id: 'fl1-instruments',
       type: 'text' as const,
       content: `### Barometers, Manometers and Blood Pressure
@@ -126,9 +141,42 @@ A millimeter of mercury (mmHg) is literally the pressure under a 1 mm column of 
 
 **Open-tube manometer (measures gauge pressure).** A U-shaped tube of liquid has one arm connected to the gas or vessel and the other arm open to the air. The liquid is pushed DOWN on the higher-pressure side, so it stands higher in the arm with the LOWER pressure, and the height difference $\\Delta h$ between the two surfaces gives $P - P_{\\text{atm}} = \\rho g \\Delta h$. Because the open arm already carries atmospheric pressure, the reading is a gauge pressure; add $P_{\\text{atm}}$ for the absolute pressure. If the liquid stands higher on the vessel's side, the vessel is BELOW atmospheric pressure and the gauge pressure is negative.
 
-The same pressure difference holds up a taller column of a less dense liquid: $\\rho_1 \\Delta h_1 = \\rho_2 \\Delta h_2$. A water manometer shows 13.6 times the height difference of a mercury one, which makes it the better choice for small pressures.
-
-**Blood pressure.** A reading of "120/80" means a peak (systolic) pressure of 120 mmHg and a minimum (diastolic) pressure of 80 mmHg, both measured ABOVE atmospheric. The cuff is kept at heart level because blood is a fluid and obeys $\\rho g h$ too:
+The same pressure difference holds up a taller column of a less dense liquid: $\\rho_1 \\Delta h_1 = \\rho_2 \\Delta h_2$. A water manometer shows 13.6 times the height difference of a mercury one, which makes it the better choice for small pressures.`
+    },
+    {
+      id: 'fl1-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Instruments, Hydraulics & the Body** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A patient's blood pressure is $120/80\\;\\text{mmHg}$ at sea level, where atmospheric pressure is $760\\;\\text{mmHg}$. What is the absolute pressure in the brachial artery at the peak of systole (the 120 reading)?`,
+            options: [`$120\\;\\text{mmHg}$`, `$640\\;\\text{mmHg}$`, `$760\\;\\text{mmHg}$`, `$880\\;\\text{mmHg}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Blood pressure is a gauge reading, the amount above atmospheric, so the absolute pressure is $760 + 120 = 880\\;\\text{mmHg}$. 120 mmHg treats the gauge reading as absolute, 640 mmHg subtracts the gauge reading instead of adding it, and 760 mmHg is atmospheric pressure alone.`
+          },
+          {
+            question: `A mercury barometer reads $0.76\\;\\text{m}$ at sea level. If the same barometer were filled with water instead of mercury (SG $= 13.6$), about how tall would the column be?`,
+            options: [`$10.3\\;\\text{m}$`, `$0.76\\;\\text{m}$`, `$0.056\\;\\text{m}$`, `$13.6\\;\\text{m}$`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Both columns must balance the same atmospheric pressure, so $\\rho_{\\text{Hg}} h_{\\text{Hg}} = \\rho_{w} h_{w}$ and $h_w = (13.6)(0.76) \\approx 10.3\\;\\text{m}$. Keeping $0.76\\;\\text{m}$ ignores the density difference, $0.056\\;\\text{m}$ divides by 13.6 when the less dense liquid needs a TALLER column, and $13.6\\;\\text{m}$ treats the specific gravity itself as the height.`
+          },
+          {
+            question: `An open-tube mercury manometer is connected to a tank of gas. The mercury stands $15\\;\\text{cm}$ higher in the open arm than in the arm joined to the tank. If atmospheric pressure is $760\\;\\text{mmHg}$, what is the absolute pressure of the gas?`,
+            options: [`$775\\;\\text{mmHg}$`, `$910\\;\\text{mmHg}$`, `$150\\;\\text{mmHg}$`, `$610\\;\\text{mmHg}$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The mercury is pushed down on the gas side, so the gas is above atmospheric by a column of $15\\;\\text{cm} = 150\\;\\text{mm}$ of mercury: a gauge pressure of 150 mmHg. Absolute pressure adds the atmosphere, $760 + 150 = 910\\;\\text{mmHg}$. Stopping at 150 mmHg reports the gauge pressure, 610 mmHg subtracts as if the mercury stood higher on the gas side, and 775 mmHg adds the 15 without converting centimeters to millimeters.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fl1-instruments-2',
+      type: 'text' as const,
+      content: `**Blood pressure.** A reading of "120/80" means a peak (systolic) pressure of 120 mmHg and a minimum (diastolic) pressure of 80 mmHg, both measured ABOVE atmospheric. The cuff is kept at heart level because blood is a fluid and obeys $\\rho g h$ too:
 
 - In a standing adult, arteries in the feet sit about $1.2\\;\\text{m}$ below the heart, so (taking blood's density as about $1000\\;\\text{kg/m}^3$) their pressure is higher by roughly $\\rho g h = (1000)(10)(1.2) = 1.2 \\times 10^4\\;\\text{Pa} \\approx 90\\;\\text{mmHg}$.
 - Arteries in the head, above the heart, have LOWER pressure than at heart level, for the same reason.
@@ -149,6 +197,36 @@ $$\\frac{F_1}{A_1} = \\frac{F_2}{A_2} \\quad\\Rightarrow\\quad F_2 = F_1\\frac{A
 - If the area ratio is given as a ratio of DIAMETERS (or radii), square it: double the diameter means four times the area.
 
 Pascal's principle and $\\rho g h$ work together. Pushing on a piston raises the pressure everywhere by the same amount; points deeper in the fluid still have an extra $\\rho g h$ on top. Hydraulic brakes, dentists' chairs and syringes all rely on the same idea.`
+    },
+    {
+      id: 'fl1-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Blood pressure** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In a hydraulic jack, the output piston's DIAMETER is 5 times the input piston's diameter. What is the largest load the output piston can hold up when a $200\\;\\text{N}$ force is applied to the input piston?`,
+            options: [`$1000\\;\\text{N}$`, `$200\\;\\text{N}$`, `$5000\\;\\text{N}$`, `$40\\;\\text{N}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Area scales with diameter squared, so the area ratio is $5^2 = 25$ and $F_2 = (200)(25) = 5000\\;\\text{N}$. 1000 N uses the diameter ratio without squaring it. 200 N misreads Pascal's principle: the PRESSURE is transmitted undiminished, not the force. 40 N divides by the ratio instead of multiplying.`
+          },
+          {
+            question: `In a standing adult, mean arterial pressure at heart level is $95\\;\\text{mmHg}$ (gauge). Estimate the mean arterial pressure in an ankle artery $1.2\\;\\text{m}$ below the heart. Treat blood's density as $1000\\;\\text{kg/m}^3$, use $g = 10\\;\\text{m/s}^2$ and $1\\;\\text{mmHg} \\approx 133\\;\\text{Pa}$, and ignore pressure lost to flow.`,
+            options: [`$95\\;\\text{mmHg}$`, `$5\\;\\text{mmHg}$`, `$90\\;\\text{mmHg}$`, `$185\\;\\text{mmHg}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `The column of blood adds $\\rho g h = (1000)(10)(1.2) = 1.2 \\times 10^4\\;\\text{Pa} \\approx 90\\;\\text{mmHg}$, so the ankle pressure is about $95 + 90 = 185\\;\\text{mmHg}$. 95 mmHg ignores hydrostatics; 5 mmHg subtracts the column, which would apply to a point ABOVE the heart; 90 mmHg is the hydrostatic increase alone, forgetting to add the 95 mmHg already present at heart level.`
+          },
+          {
+            question: `A nurse presses with the same thumb force on the plungers of two syringes. The narrow syringe's plunger has half the DIAMETER of the wide syringe's plunger. How does the fluid pressure in the narrow syringe compare with that in the wide one?`,
+            options: [`Twice as high in the narrow syringe`, `Four times as high in the narrow syringe`, `Sixteen times as high in the narrow syringe`, `The same in both, as forces are equal`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `$P = F/A$, and half the diameter means one-quarter of the area, so the same force produces four times the pressure in the narrow syringe. "Twice as high" forgets to square the diameter ratio, "sixteen times" uses the fourth power that belongs to Poiseuille's law for flow (*Fluids Part 4: Viscosity & Blood Flow*), not to pressure on a piston, and equal forces give equal pressures only on equal areas.`,
+          }
+        ]
+      }
     },
     {
       id: 'fl1-worked',
@@ -186,50 +264,6 @@ Pascal's principle and $\\rho g h$ work together. Pushing on a piston raises the
 **(c) Compare.** The needle pressure, about 75 mmHg from (b), is far above the vein's 10 mmHg, so when the clamp opens, saline flows into the vein.
 
 **(d) Only the height counts.** No: only the HEIGHT of the fluid surface above the needle enters $\\rho g h$, so a wider or fuller bag changes nothing. At $0.5\\;\\text{m}$ the pressure halves to about 38 mmHg, still above venous pressure, so saline flows in more slowly. Below the arm, the needle pressure drops under venous pressure and blood backs up into the line.`
-    },
-    {
-      id: 'fl1-quiz2',
-      type: 'multiple-choice' as const,
-      content: `**Practice: Instruments, Hydraulics & the Body** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `In a hydraulic jack, the output piston's DIAMETER is 5 times the input piston's diameter. What is the largest load the output piston can hold up when a $200\\;\\text{N}$ force is applied to the input piston?`,
-            options: [`$1000\\;\\text{N}$`, `$200\\;\\text{N}$`, `$5000\\;\\text{N}$`, `$40\\;\\text{N}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Area scales with diameter squared, so the area ratio is $5^2 = 25$ and $F_2 = (200)(25) = 5000\\;\\text{N}$. 1000 N uses the diameter ratio without squaring it. 200 N misreads Pascal's principle: the PRESSURE is transmitted undiminished, not the force. 40 N divides by the ratio instead of multiplying.`
-          },
-          {
-            question: `A mercury barometer reads $0.76\\;\\text{m}$ at sea level. If the same barometer were filled with water instead of mercury (SG $= 13.6$), about how tall would the column be?`,
-            options: [`$10.3\\;\\text{m}$`, `$0.76\\;\\text{m}$`, `$0.056\\;\\text{m}$`, `$13.6\\;\\text{m}$`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Both columns must balance the same atmospheric pressure, so $\\rho_{\\text{Hg}} h_{\\text{Hg}} = \\rho_{w} h_{w}$ and $h_w = (13.6)(0.76) \\approx 10.3\\;\\text{m}$. Keeping $0.76\\;\\text{m}$ ignores the density difference, $0.056\\;\\text{m}$ divides by 13.6 when the less dense liquid needs a TALLER column, and $13.6\\;\\text{m}$ treats the specific gravity itself as the height.`
-          },
-          {
-            question: `In a standing adult, mean arterial pressure at heart level is $95\\;\\text{mmHg}$ (gauge). Estimate the mean arterial pressure in an ankle artery $1.2\\;\\text{m}$ below the heart. Treat blood's density as $1000\\;\\text{kg/m}^3$, use $g = 10\\;\\text{m/s}^2$ and $1\\;\\text{mmHg} \\approx 133\\;\\text{Pa}$, and ignore pressure lost to flow.`,
-            options: [`$95\\;\\text{mmHg}$`, `$5\\;\\text{mmHg}$`, `$90\\;\\text{mmHg}$`, `$185\\;\\text{mmHg}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `The column of blood adds $\\rho g h = (1000)(10)(1.2) = 1.2 \\times 10^4\\;\\text{Pa} \\approx 90\\;\\text{mmHg}$, so the ankle pressure is about $95 + 90 = 185\\;\\text{mmHg}$. 95 mmHg ignores hydrostatics; 5 mmHg subtracts the column, which would apply to a point ABOVE the heart; 90 mmHg is the hydrostatic increase alone, forgetting to add the 95 mmHg already present at heart level.`
-          },
-          {
-            question: `A nurse presses with the same thumb force on the plungers of two syringes. The narrow syringe's plunger has half the DIAMETER of the wide syringe's plunger. How does the fluid pressure in the narrow syringe compare with that in the wide one?`,
-            options: [`Twice as high in the narrow syringe`, `Four times as high in the narrow syringe`, `Sixteen times as high in the narrow syringe`, `The same in both, as forces are equal`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `$P = F/A$, and half the diameter means one-quarter of the area, so the same force produces four times the pressure in the narrow syringe. "Twice as high" forgets to square the diameter ratio, "sixteen times" uses the fourth power that belongs to Poiseuille's law for flow (*Fluids Part 4: Viscosity & Blood Flow*), not to pressure on a piston, and equal forces give equal pressures only on equal areas.`,
-          },
-          {
-            question: `An open-tube mercury manometer is connected to a tank of gas. The mercury stands $15\\;\\text{cm}$ higher in the open arm than in the arm joined to the tank. If atmospheric pressure is $760\\;\\text{mmHg}$, what is the absolute pressure of the gas?`,
-            options: [`$775\\;\\text{mmHg}$`, `$910\\;\\text{mmHg}$`, `$150\\;\\text{mmHg}$`, `$610\\;\\text{mmHg}$`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `The mercury is pushed down on the gas side, so the gas is above atmospheric by a column of $15\\;\\text{cm} = 150\\;\\text{mm}$ of mercury: a gauge pressure of 150 mmHg. Absolute pressure adds the atmosphere, $760 + 150 = 910\\;\\text{mmHg}$. Stopping at 150 mmHg reports the gauge pressure, 610 mmHg subtracts as if the mercury stood higher on the gas side, and 775 mmHg adds the 15 without converting centimeters to millimeters.`
-          }
-        ]
-      }
     },
     {
       id: 'fl1-summary',

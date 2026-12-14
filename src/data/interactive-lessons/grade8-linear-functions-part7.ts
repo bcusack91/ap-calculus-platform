@@ -111,7 +111,7 @@ $y = 3x + 1$ ✅
       exercise: {
         questions: [
           {
-                    "question": "$f(x)=4x−1$. $f(3)=?$",
+                    "question": "$f(x)=4x-1$. $f(3)=?$",
                     "options": [
                               "11",
                               "12",

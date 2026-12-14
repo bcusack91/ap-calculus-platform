@@ -154,7 +154,7 @@ For $s(t) = -16t^2 + 48t$ feet, $t$ in seconds:
       id: 'p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

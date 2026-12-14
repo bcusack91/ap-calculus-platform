@@ -1,3 +1,5 @@
+import { horizontalLaunchFig } from './physics1-figures'
+
 export const physics1ProjectileMotionPart1Data = {
   topicSlug: 'projectile-motion',
   sections: [
@@ -15,6 +17,7 @@ A **projectile** is any object that moves through the air under the influence of
     {
       id: 'pm1-setup',
       type: 'text' as const,
+      figure: horizontalLaunchFig,
       content: `
 ## Horizontal Launch Setup
 
@@ -65,7 +68,7 @@ The **time to fall** depends only on the **height**, not on how fast the object 
       exercise: {
         questions: [
           {
-            question: 'A marble rolls off a 1.25 m high table. Using $g = 10$ $m/s^{2}$, how long does it take to hit the floor?',
+            question: 'A marble rolls off a 1.25 m high table. Using $g = 10$ $\\text{m/s}^{2}$, how long does it take to hit the floor?',
             options: [
               '0.25 s',
               '0.5 s',
@@ -106,7 +109,7 @@ The **time to fall** depends only on the **height**, not on how fast the object 
       content: `
 **Horizontal Launch Calculations** 🧮
 
-A ball is launched horizontally at 10 m/s from the top of a 20 m cliff. Use $g = 10$ $m/s^{2}$.
+A ball is launched horizontally at 10 m/s from the top of a 20 m cliff. Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) Time to reach the ground (in seconds)
 
@@ -134,13 +137,13 @@ A ball is launched horizontally at 10 m/s from the top of a 20 m cliff. Use $g =
         dropdowns: [
           {
             label: 'For a horizontal launch, $v_{0y}$ is:',
-            options: ['$v_0$', '$v_0\\cos\\theta$', '$v_0\\sin\\theta$', '0'],
+            options: ['$v_0$', '$v_0\\cos\\theta$', '$v_0\\sin\\theta$', '$0$'],
             correctIndex: 3,
             explanation: 'In a horizontal launch, all initial velocity is horizontal, so $v_{0y} = 0$.'
           },
           {
             label: 'Doubling the height from which a ball is launched horizontally will change the fall time by a factor of:',
-            options: ['2', '$\\sqrt{2}$', '4', '$\\frac{1}{2}$'],
+            options: ['$2$', '$\\sqrt{2}$', '$4$', '$\\frac{1}{2}$'],
             correctIndex: 1,
             explanation: 'Since $h = \\frac{1}{2}gt^2$, we get $t = \\sqrt{\\frac{2h}{g}}$. Doubling $h$ multiplies $t$ by $\\sqrt{2}$.'
           },
@@ -157,12 +160,12 @@ A ball is launched horizontally at 10 m/s from the top of a 20 m cliff. Use $g =
       id: 'pm1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A plane flying at 500 m altitude at 100 m/s drops a package. Using $g = 10$ $m/s^{2}$, how far horizontally does the package travel before hitting the ground?',
+            question: 'A plane flying at 500 m altitude at 100 m/s drops a package. Using $g = 10$ $\\text{m/s}^{2}$, how far horizontally does the package travel before hitting the ground?',
             options: [
               '500 m',
               '1000 m',

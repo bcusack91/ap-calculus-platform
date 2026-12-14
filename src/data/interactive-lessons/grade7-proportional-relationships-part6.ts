@@ -39,8 +39,8 @@ A: \\$12/5 = \\$2.40. B: \\$20/8 = \\$2.50. **Store A** is cheaper. ✅
           {
                     "question": "3 lb for \\$6 vs 5 lb for \\$9. Better deal?",
                     "options": [
-                              "5 lb for $9",
-                              "3 lb for $6",
+                              "5 lb for \\$9",
+                              "3 lb for \\$6",
                               "Same price",
                               "Cannot tell"
                     ],

@@ -39,8 +39,8 @@ export const apStatsChiSquarePart3Data = {
 
 ### Hypotheses for Homogeneity
 
-$$H_0: \\text{The distribution of [variable] is the same for all [groups].}$$
-$$H_a: \\text{The distribution of [variable] is NOT the same for all [groups].}$$
+- $H_0$: The distribution of [variable] is the same for all [groups].
+- $H_a$: The distribution of [variable] is NOT the same for all [groups].
 
 ---
 
@@ -183,7 +183,7 @@ Three brands of cereal are compared on sugar level (Low, Medium, High). Samples:
       id: 'apstats-chisquaretests-p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Test for Homogeneity** ✅
+**Part Check: Test for Homogeneity** ✅
       `,
       exercise: {
         questions: [

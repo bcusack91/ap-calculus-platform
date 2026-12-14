@@ -1,3 +1,5 @@
+import { torricelliFig } from './physics1-figures'
+
 export const physics1FluidsBernoulliPart4Data = {
   topicSlug: 'fluids-bernoulli',
   sections: [
@@ -21,6 +23,7 @@ Torricelli's Theorem is the **classic** Bernoulli application: water draining ou
     {
       id: 'fbe4-derivation',
       type: 'text' as const,
+      figure: torricelliFig,
       content: `
 ## Torricelli's Theorem
 
@@ -155,12 +158,12 @@ If the hole is at height $H$ above the ground, the jet exits horizontally at spe
       id: 'fbe4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Torricelli's Theorem** ✅
+**Part Check: Torricelli's Theorem** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A large open tank has a small hole 3.2 m below the water surface. Exit speed of the water (g = 10 $m/s^{2}$)?',
+            question: 'A large open tank has a small hole 3.2 m below the water surface. Exit speed of the water (g = 10 $\\text{m/s}^{2}$)?',
             options: [
               '$5.7$ m/s',
               '$32$ m/s',

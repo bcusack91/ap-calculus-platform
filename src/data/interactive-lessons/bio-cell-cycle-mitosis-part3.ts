@@ -1,8 +1,11 @@
+import { mitosisStagesFig } from './bio-figures'
+
 export const bioCellCyclePart3Data = {
   topicSlug: 'cell-cycle-mitosis',
   sections: [
     {
       id: 'cc3-intro',
+      figure: mitosisStagesFig,
       type: 'text' as const,
       content: `
 ## Mitosis — Dividing the Nucleus

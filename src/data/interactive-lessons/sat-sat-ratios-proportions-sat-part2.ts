@@ -177,7 +177,7 @@ Not $30\\%$ off: the second discount is taken from a smaller price. The same met
             question: 'An item is discounted 20%, then an additional 15% off the sale price. What single discount is equivalent?',
             options: ['$32\\%$', '$35\\%$', '$30\\%$', '$25\\%$'],
             correctAnswer: 0,
-            explanation: '$0.80 × 0.85 = 0.68$. That means you pay 68%, so the discount is $100\\% - 68\\% = 32\\%$.'
+            explanation: '$0.80 \\times 0.85 = 0.68$. That means you pay 68%, so the discount is $100\\% - 68\\% = 32\\%$.'
           }
         ]
       }
@@ -207,10 +207,10 @@ Not $30\\%$ off: the second discount is taken from a smaller price. The same met
 
 | Scenario | Multiplier | Example |
 |----------|-----------|---------|
-| $p\\%$ increase | $1 + p/100$ | 20% increase → $×1.20$ |
-| $p\\%$ decrease | $1 - p/100$ | 15% off → $×0.85$ |
-| Find original | Divide by multiplier | $\\text{sale} ÷ 0.75$ |
-| Successive changes | Multiply multipliers | $1.25 × 0.80 = 1.00$ |
+| $p\\%$ increase | $1 + p/100$ | 20% increase → $\\times1.20$ |
+| $p\\%$ decrease | $1 - p/100$ | 15% off → $\\times0.85$ |
+| Find original | Divide by multiplier | $\\text{sale} \\div 0.75$ |
+| Successive changes | Multiply multipliers | $1.25 \\times 0.80 = 1.00$ |
 
 - Percent change: **always** divide by the original
 - Successive discounts: multiply multipliers, don't add percentages

@@ -603,7 +603,7 @@ You can now (1) **decide** when the calculator helps, (2) **solve by graphing**,
       {
         id: 'calc5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

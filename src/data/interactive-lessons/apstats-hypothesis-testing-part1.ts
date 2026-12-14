@@ -1,8 +1,11 @@
+import { tailTypesFig } from './stats-figures'
+
 export const apStatsHypothesisPart1Data = {
   topicSlug: 'hypothesis-testing-apstats',
   sections: [
     {
       id: 'apstats-hypothesis-testing-p1-intro',
+      figure: tailTypesFig,
       type: 'text' as const,
       content: `# 📐 Null & Alternative Hypotheses
 
@@ -170,7 +173,7 @@ Before testing, we choose a significance level $\\alpha$ (usually 0.05):
       id: 'apstats-hypothesis-testing-p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Null & Alternative Hypotheses** ✅
+**Part Check: Null & Alternative Hypotheses** ✅
       `,
       exercise: {
         questions: [

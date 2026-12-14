@@ -34,6 +34,28 @@ Two habits save time. First, eliminate any choice with a grammar or punctuation 
 `
     },
     {
+      id: 'englangs6-intro-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A question says, "The writer wants to stress the project's cost." One choice is the most vivid and elaborate but stresses the project's beauty. The student should`,
+            options: [
+              `select it, since the most developed version tends to earn the point`,
+              `eliminate it, since it serves a goal other than the stated one`,
+              `keep it if a check of its punctuation turns up no errors of any kind`,
+              `compare its pronouns with the sentences before and after it first`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson says the right answer meets that goal, and a choice that is well written but does something else is wrong. Choosing the most elaborate option is the habit the lesson warns against directly.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs6-draft',
       type: 'text' as const,
       content: `
@@ -176,7 +198,12 @@ This paragraph has a clear claim, specific evidence, and commentary that explain
 ### Version 2 (student model): the same reasoning, written to persuade
 
 > **(1)** Difficulty is the price of understanding, and it is usually worth paying. **(2)** Last summer my bike chain began to slip on every hill. **(3)** A shop would have fixed it in twenty minutes. **(4)** Instead I spent three afternoons with a borrowed wrench and a stack of tutorial videos, adjusting the derailleur, replacing the chain, failing, and failing again, until I found the real culprit: a single worn cog. **(5)** Those failures were not wasted time. **(6)** Each wrong guess taught me one more thing the problem was not, and by the end I understood the drivetrain as a system rather than a mystery. **(7)** The shop would have returned a working bike. **(8)** The struggle returned a mechanic.
-
+`
+    },
+    {
+      id: 'englangs6-q3-2',
+      type: 'text' as const,
+      content: `
 ### The Moves, Mapped to the Rubric
 
 | Sentence | Style move | Why it persuades |

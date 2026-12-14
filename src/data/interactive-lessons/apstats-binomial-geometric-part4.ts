@@ -1,8 +1,11 @@
+import { binomCumulativeFig } from './stats-figures'
+
 export const apStatsBinomGeomPart4Data = {
   topicSlug: 'binomial-geometric-apstats',
   sections: [
     {
       id: 'binomialgeometric-p4-intro',
+      figure: binomCumulativeFig,
       type: 'text' as const,
       content: `# 📈 Simulation and Cumulative Binomial Probabilities
 

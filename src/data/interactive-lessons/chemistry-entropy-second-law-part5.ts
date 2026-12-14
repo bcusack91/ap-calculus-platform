@@ -202,7 +202,7 @@ $\\Delta S < 0$ ✓ — consistent with our prediction!
       id: 'en5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Calculating ΔS°** ✅
+**Part Check: Calculating ΔS°** ✅
       `,
       exercise: {
         questions: [

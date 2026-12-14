@@ -159,7 +159,7 @@ A tire gauge reads zero when tire pressure equals atmospheric pressure (a flat t
       id: 'fdp4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Gauge vs Absolute** ✅
+**Part Check: Gauge vs Absolute** ✅
       `,
       exercise: {
         questions: [

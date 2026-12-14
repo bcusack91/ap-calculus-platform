@@ -18,7 +18,7 @@ export const govPresidencyPart2Data = {
 | Appointment + advice and consent |
 | Executive orders + executive agreements + signing statements |
 
-> 🔑 Key idea: Modern presidents wield a mix of constitutional + statutory + customary processes — the **veto** is a defensive legislative tool; **executive orders** + **executive agreements** are unilateral powers that bypass Congress; **appointments** require Senate cooperation and shape both the executive branch and the federal judiciary for decades.
+> 🔑 Key idea: Modern presidents wield a mix of constitutional + statutory + customary processes: the **veto** is a defensive legislative tool; **executive orders** + **executive agreements** are unilateral powers that bypass Congress; **appointments** require Senate cooperation and shape both the executive branch and the federal judiciary for decades.
       `
     },
     {
@@ -60,7 +60,53 @@ export const govPresidencyPart2Data = {
 | Trigger | Congress adjourns sine die within 10 days of presenting bill |
 | Effect | Bill dies; President cannot be overridden because Congress is not in session to receive vetoed bill |
 | Modern usage | Reduced because Congresses now usually stay technically in session via pro forma sessions |
-
+      `
+    },
+    {
+      id: 'govpres2-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Veto & Executive Orders** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the constitutional process for presidential veto and override?",
+            options: [
+              "The President may sign or veto within ten days, and a veto stands unless two-thirds of each chamber votes to override it",
+              "The President may sign or veto within thirty days, and a veto stands unless a majority of each chamber overrides it",
+              "The President may veto single provisions within ten days, and a veto holds unless three-fourths of the Senate overrides",
+              "The President may veto within ten days, but only the Supreme Court can overturn a veto it finds unconstitutional"
+            ],
+            correctAnswer: 0,
+            explanation: 'Article I § 7 Presentment: bill to President → 10-day clock (excl. Sundays). Options: (1) SIGN → law; (2) VETO → return to originating chamber w/ objections; 2/3 each chamber present + voting can OVERRIDE; (3) NO ACTION + Congress in session 10 days → law without signature; (4) NO ACTION + Congress adjourns within 10 days → POCKET VETO (no override possible). ~5% regular vetoes overridden but veto THREAT forces compromise.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres2-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — veto, treaty, and executive process**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Number of days the President has to sign or veto a bill before it becomes law without signature (excluding Sundays).",
+            answer: '10',
+            acceptableAnswers: ['10', 'ten'],
+            hint: 'Excludes Sundays — typically a bit less than two calendar weeks.'
+          },
+          {
+            prompt: "Constitutional fraction of EACH chamber required to override a presidential veto (e.g., '3/4').",
+            answer: '2/3',
+            acceptableAnswers: ['2/3', 'two-thirds', 'two thirds'],
+            hint: 'Same fraction as Senate treaty ratification.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres2-content-2',
+      type: 'text' as const,
+      content: `
 ## Treaty Power vs. Executive Agreement
 
 | Type | Process | Examples |
@@ -89,7 +135,57 @@ export const govPresidencyPart2Data = {
 | Federal judges (district, circuit) | Increasingly contested; "blue slip" tradition for home-state senators |
 | Supreme Court justices | Highly contested — modern confirmation hearings often partisan; Kavanaugh 2018 (50-48), Barrett 2020 (52-48), Jackson 2022 (53-47) |
 | Recess appointments | Limited by *NLRB v. Noel Canning* 2014 — Senate must be in recess for at least 10 days |
-
+      `
+    },
+    {
+      id: 'govpres2-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each agreement type to the correct ratification process.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Treaty per Article II § 2 cl. 2: ___",
+            options: ['Senate 2/3 ratification', 'President alone (no Senate)', 'Simple majority of both chambers', 'Supreme Court approval']
+          },
+          {
+            label: "Executive agreement (e.g., Iran nuclear deal 2015, Paris Climate Accord 2015): ___",
+            options: ['Senate 2/3 ratification', 'President alone (no Senate)', 'Simple majority of both chambers', 'Supreme Court approval']
+          },
+          {
+            label: "Congressional-executive agreement (e.g., NAFTA 1993, USMCA 2020): ___",
+            options: ['Senate 2/3 ratification', 'President alone (no Senate)', 'Simple majority of both chambers', 'Supreme Court approval']
+          }
+        ],
+        correctAnswers: ['Senate 2/3 ratification', 'President alone (no Senate)', 'Simple majority of both chambers'],
+        hint1: 'Treaty (Art II § 2 cl. 2) requires 2/3 Senate — supreme law of the land per Supremacy Clause.',
+        hint2: 'Executive agreements bypass Senate entirely — modern presidents use ~10:1 ratio of executive agreements to treaties.',
+        hint3: 'Congressional-executive agreements (e.g., NAFTA) substitute majority of both chambers for Senate 2/3 — more democratic but politically harder.'
+      }
+    },
+    {
+      id: 'govpres2-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — Modern Executive Power**`,
+      exercise: {
+        questions: [
+          {
+            question: "AP scenario: 'In a Supreme Court vacancy with a president of one party and a Senate of the other party, the president nominates a moderate jurist. The Senate refuses to hold a confirmation hearing for 11 months until after the next presidential election.' What does this illustrate about the modern appointment process?",
+            options: [
+              "Appointments are a shared power, and a Senate controlled by the other party can block a nominee simply by refusing to act",
+              "The Senate must hold a hearing within 90 days, so the delay shows the Senate breaking a constitutional deadline",
+              "Presidents may fill a vacancy alone after the Senate refuses to act for 11 months, as the Appointments Clause expressly allows",
+              "Divided party control has no effect on appointments, since the Senate confirms nearly all nominees within weeks"
+            ],
+            correctAnswer: 0,
+            explanation: 'Merrick Garland precedent (Obama nominated March 2016 for Scalia seat; Senate R/McConnell refused hearings 293 days; Trump won Nov 2016 → Gorsuch confirmed April 2017). Illustrates: (1) SHARED-POWER appointments — Art II § 2 cl 2 gives President nomination + Senate "advice and consent"; doesn\'t specify procedures → Senate can delay/refuse; (2) MODERN POLARIZATION — partisan battles, procedural tools (filibuster pre-2017, blue slips, holds, refusal to hear); (3) DIVIDED GOVERNMENT intensifies partisanship over appointments, especially those of a lame-duck president (EK 2.3.A.3) — and because justices serve for life, appointments are the president\'s longest-lasting influence (EK 2.5.A.2).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres2-content-3',
+      type: 'text' as const,
+      content: `
 ## Executive Orders
 
 ### Definition + Constitutional Basis
@@ -134,22 +230,11 @@ export const govPresidencyPart2Data = {
       `
     },
     {
-      id: 'govpres2-quiz',
+      id: 'govpres2-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Veto & Executive Orders** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes the constitutional process for presidential veto and override?",
-            options: [
-              "The President may sign or veto within ten days, and a veto stands unless two-thirds of each chamber votes to override it",
-              "The President may sign or veto within thirty days, and a veto stands unless a majority of each chamber overrides it",
-              "The President may veto single provisions within ten days, and a veto holds unless three-fourths of the Senate overrides",
-              "The President may veto within ten days, but only the Supreme Court can overturn a veto it finds unconstitutional"
-            ],
-            correctAnswer: 0,
-            explanation: 'Article I § 7 Presentment: bill to President → 10-day clock (excl. Sundays). Options: (1) SIGN → law; (2) VETO → return to originating chamber w/ objections; 2/3 each chamber present + voting can OVERRIDE; (3) NO ACTION + Congress in session 10 days → law without signature; (4) NO ACTION + Congress adjourns within 10 days → POCKET VETO (no override possible). ~5% regular vetoes overridden but veto THREAT forces compromise.'
-          },
           {
             question: "What is the constitutional + statutory basis for executive orders, and what limits constrain them?",
             options: [
@@ -165,23 +250,11 @@ export const govPresidencyPart2Data = {
       }
     },
     {
-      id: 'govpres2-input',
+      id: 'govpres2-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz — veto, treaty, and executive process**`,
       exercise: {
         questions: [
-          {
-            prompt: "Number of days the President has to sign or veto a bill before it becomes law without signature (excluding Sundays).",
-            answer: '10',
-            acceptableAnswers: ['10', 'ten'],
-            hint: 'Excludes Sundays — typically a bit less than two calendar weeks.'
-          },
-          {
-            prompt: "Constitutional fraction of EACH chamber required to override a presidential veto (e.g., '3/4').",
-            answer: '2/3',
-            acceptableAnswers: ['2/3', 'two-thirds', 'two thirds'],
-            hint: 'Same fraction as Senate treaty ratification.'
-          },
           {
             prompt: "The informal power a President uses to tell Congress and the public how he interprets a law at the moment he signs it: a signing ___.",
             answer: 'statement',
@@ -192,32 +265,7 @@ export const govPresidencyPart2Data = {
       }
     },
     {
-      id: 'govpres2-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each agreement type to the correct ratification process.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "Treaty per Article II § 2 cl. 2: ___",
-            options: ['Senate 2/3 ratification', 'President alone (no Senate)', 'Simple majority of both chambers', 'Supreme Court approval']
-          },
-          {
-            label: "Executive agreement (e.g., Iran nuclear deal 2015, Paris Climate Accord 2015): ___",
-            options: ['Senate 2/3 ratification', 'President alone (no Senate)', 'Simple majority of both chambers', 'Supreme Court approval']
-          },
-          {
-            label: "Congressional-executive agreement (e.g., NAFTA 1993, USMCA 2020): ___",
-            options: ['Senate 2/3 ratification', 'President alone (no Senate)', 'Simple majority of both chambers', 'Supreme Court approval']
-          }
-        ],
-        correctAnswers: ['Senate 2/3 ratification', 'President alone (no Senate)', 'Simple majority of both chambers'],
-        hint1: 'Treaty (Art II § 2 cl. 2) requires 2/3 Senate — supreme law of the land per Supremacy Clause.',
-        hint2: 'Executive agreements bypass Senate entirely — modern presidents use ~10:1 ratio of executive agreements to treaties.',
-        hint3: 'Congressional-executive agreements (e.g., NAFTA) substitute majority of both chambers for Senate 2/3 — more democratic but politically harder.'
-      }
-    },
-    {
-      id: 'govpres2-applied',
+      id: 'govpres2-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — Modern Executive Power**`,
       exercise: {
@@ -232,17 +280,6 @@ export const govPresidencyPart2Data = {
               ],
               correctAnswer: 0,
               explanation: 'Two features modern executive power: (1) UNILATERAL ACTION via EO — when Congress can\'t/won\'t legislate, EO citing Vesting Clause + Take Care Clause + statutory delegation (NEPA 1969) → "govern alone" on climate, immigration, federal contracting. (2) POLICY INSTABILITY across administrations — EOs rescindable → policy oscillates with elections (Obama-Trump-Biden-Trump pattern: Paris Climate, immigration enforcement, contractor labor, environmental review). CRITICS: presidential overreach + policy whiplash. SUPPORTERS: legitimate executive discretion + democratic accountability.'
-          },
-          {
-            question: "AP scenario: 'In a Supreme Court vacancy with a president of one party and a Senate of the other party, the president nominates a moderate jurist. The Senate refuses to hold a confirmation hearing for 11 months until after the next presidential election.' What does this illustrate about the modern appointment process?",
-            options: [
-              "Appointments are a shared power, and a Senate controlled by the other party can block a nominee simply by refusing to act",
-              "The Senate must hold a hearing within 90 days, so the delay shows the Senate breaking a constitutional deadline",
-              "Presidents may fill a vacancy alone after the Senate refuses to act for 11 months, as the Appointments Clause expressly allows",
-              "Divided party control has no effect on appointments, since the Senate confirms nearly all nominees within weeks"
-            ],
-            correctAnswer: 0,
-            explanation: 'Merrick Garland precedent (Obama nominated March 2016 for Scalia seat; Senate R/McConnell refused hearings 293 days; Trump won Nov 2016 → Gorsuch confirmed April 2017). Illustrates: (1) SHARED-POWER appointments — Art II § 2 cl 2 gives President nomination + Senate "advice and consent"; doesn\'t specify procedures → Senate can delay/refuse; (2) MODERN POLARIZATION — partisan battles, procedural tools (filibuster pre-2017, blue slips, holds, refusal to hear); (3) DIVIDED GOVERNMENT intensifies partisanship over appointments, especially those of a lame-duck president (EK 2.3.A.3) — and because justices serve for life, appointments are the president\'s longest-lasting influence (EK 2.5.A.2).'
           }
         ]
       }

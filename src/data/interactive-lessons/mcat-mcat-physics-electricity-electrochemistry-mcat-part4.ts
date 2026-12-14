@@ -50,6 +50,36 @@ Doubling a half-reaction's coefficients does NOT double its $E^\\circ$ — volts
 - Membrane potentials, electrophoresis, and galvanic corrosion are the same ideas wearing biology, lab-methods, and materials costumes.`
     },
     {
+      id: 'echem4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**MCAT Integration: Electrochemistry** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Using the same table, the maximum standard cell potential obtainable from any pair of these couples is:`,
+            options: [`$3.78\\;\\text{V}$`, `$6.49\\;\\text{V}$`, `$3.05\\;\\text{V}$`, `$1.51\\;\\text{V}$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Pair the most positive couple as cathode with the most negative as anode: $1.07 - (-2.71) = 3.78\\;\\text{V}$. $6.49\\;\\text{V}$ doubles sodium's potential because two Na are oxidized per $\\text{Br}_2$, but potentials never scale with coefficients. The other values are real pairings with smaller gaps: copper with sodium gives $3.05\\;\\text{V}$, bromine with iron $1.51\\;\\text{V}$.`
+          },
+          {
+            question: `In the cell diagram $\\text{Zn}\\;|\\;\\text{Zn}^{2+}\\;||\\;\\text{Cu}^{2+}\\;|\\;\\text{Cu}$, the double vertical line represents:`,
+            options: [`The external wire`, `A phase boundary between solid and solution`, `The direction of electron flow`, `The salt bridge`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Double bar = salt bridge separating the half-cells; single bars are phase boundaries. Convention also puts the anode on the left — so electrons flow left to right in the wire.`
+          },
+          {
+            question: `A battery with EMF $1.5\\;\\text{V}$ reads only $1.3\\;\\text{V}$ across its terminals while powering a device. The missing $0.2\\;\\text{V}$ is best explained by:`,
+            options: [`The voltage drop across the battery's internal resistance`, `A violation of Kirchhoff's loop rule`, `The Nernst equation raising $E$ above standard`, `Electrons losing charge as they traverse the circuit`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Under load, $V_{terminal} = \\varepsilon - Ir$: the chemistry still generates $1.5\\;\\text{V}$, but $0.2\\;\\text{V}$ is spent pushing current through the cell's own internals. Charge is conserved and Kirchhoff holds — the loop rule is exactly what this equation expresses.`
+          }
+        ]
+      }
+    },
+    {
       id: 'echem4-worked',
       type: 'text' as const,
       content: `### Worked Example — Interrogating a Potential Table
@@ -82,9 +112,9 @@ That is why lithium chemistry (tamed) powers batteries.
 **(b) The other side.** The silver bar (anode, $+$) oxidizes: $\\text{Ag} \\rightarrow \\text{Ag}^+ + e^-$, replenishing the solution. The bar shrinks at the same rate the spoon gains — the solution concentration holds steady.`
     },
     {
-      id: 'echem4-quiz1',
+      id: 'echem4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**MCAT Integration: Electrochemistry** 🎯`,
+      content: `**Quick check: Interrogating a Potential Table** 🎯`,
       exercise: {
         questions: [
           {
@@ -95,32 +125,11 @@ That is why lithium chemistry (tamed) powers batteries.
             explanation: `The strongest oxidizing agent is the species most easily REDUCED — the most positive reduction potential, $\\text{Br}_2$ at $+1.07\\;\\text{V}$. $\\text{Cu}^{2+}$ and $\\text{Fe}^{2+}$ sit lower on the ladder, so they are weaker oxidizers. ($\\text{Na}^+$ is the WEAKEST oxidizer; Na METAL is the strongest reducer.)`
           },
           {
-            question: `Using the same table, the maximum standard cell potential obtainable from any pair of these couples is:`,
-            options: [`$3.78\\;\\text{V}$`, `$6.49\\;\\text{V}$`, `$3.05\\;\\text{V}$`, `$1.51\\;\\text{V}$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Pair the most positive couple as cathode with the most negative as anode: $1.07 - (-2.71) = 3.78\\;\\text{V}$. $6.49\\;\\text{V}$ doubles sodium's potential because two Na are oxidized per $\\text{Br}_2$, but potentials never scale with coefficients. The other values are real pairings with smaller gaps: copper with sodium gives $3.05\\;\\text{V}$, bromine with iron $1.51\\;\\text{V}$.`
-          },
-          {
-            question: `In the cell diagram $\\text{Zn}\\;|\\;\\text{Zn}^{2+}\\;||\\;\\text{Cu}^{2+}\\;|\\;\\text{Cu}$, the double vertical line represents:`,
-            options: [`The external wire`, `A phase boundary between solid and solution`, `The direction of electron flow`, `The salt bridge`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Double bar = salt bridge separating the half-cells; single bars are phase boundaries. Convention also puts the anode on the left — so electrons flow left to right in the wire.`
-          },
-          {
             question: `In an electrolytic cell, the cathode is:`,
             options: [`Positive, and the site of reduction`, `Negative, and the site of oxidation`, `Negative, and the site of reduction`, `Positive, and the site of oxidation`],
             correctAnswer: 2,
             yield: 'HIGH',
             explanation: `RED CAT holds in every cell, so the cathode is always where reduction happens; oxidation belongs to the anode. The sign is what flips: the supply's $-$ terminal pushes electrons into the electrolytic cathode, making it negative. "Positive, and the site of reduction" describes a GALVANIC cathode.`
-          },
-          {
-            question: `A battery with EMF $1.5\\;\\text{V}$ reads only $1.3\\;\\text{V}$ across its terminals while powering a device. The missing $0.2\\;\\text{V}$ is best explained by:`,
-            options: [`The voltage drop across the battery's internal resistance`, `A violation of Kirchhoff's loop rule`, `The Nernst equation raising $E$ above standard`, `Electrons losing charge as they traverse the circuit`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Under load, $V_{terminal} = \\varepsilon - Ir$: the chemistry still generates $1.5\\;\\text{V}$, but $0.2\\;\\text{V}$ is spent pushing current through the cell's own internals. Charge is conserved and Kirchhoff holds — the loop rule is exactly what this equation expresses.`
           }
         ]
       }

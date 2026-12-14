@@ -1,3 +1,5 @@
+import { pullVsPushFig } from './physics1-figures'
+
 export const physics1FrictionPart4Data = {
   topicSlug: 'friction',
   sections: [
@@ -15,6 +17,7 @@ When you pull or push an object at an angle, the vertical component of your forc
     {
       id: 'fr4-pulling-at-angle',
       type: 'text' as const,
+      figure: pullVsPushFig,
       content: `
 ## Pulling at an Angle Above Horizontal
 
@@ -40,7 +43,7 @@ $$F\\cos\\theta - \\mu_k(mg - F\\sin\\theta) = ma$$
 
 ### Example
 
-Pull a 20 kg box with 80 N at 30° ($\\mu_k = 0.25$, $g = 10$ $m/s^{2}$):
+Pull a 20 kg box with 80 N at 30° ($\\mu_k = 0.25$, $g = 10$ $\\text{m/s}^{2}$):
 
 $N = 200 - 80\\sin 30° = 200 - 40 = 160$ N
 
@@ -48,7 +51,7 @@ $f_k = 0.25 \\times 160 = 40$ N
 
 $F_x = 80\\cos 30° = 69.3$ N
 
-$a = (69.3 - 40)/20 = 29.3/20 = 1.47$ $m/s^{2}$
+$a = (69.3 - 40)/20 = 29.3/20 = 1.47$ $\\text{m/s}^{2}$
       `
     },
     {
@@ -100,7 +103,7 @@ $$F(\\cos\\theta + \\mu_k \\sin\\theta) = \\mu_k mg \\quad \\Rightarrow \\quad F
 
 ### Example
 
-A 20 kg box slides at constant velocity ($\\mu_k = 0.50$, $g = 10$ $m/s^{2}$).
+A 20 kg box slides at constant velocity ($\\mu_k = 0.50$, $g = 10$ $\\text{m/s}^{2}$).
 
 - Pulled horizontally: $F = \\mu_k mg = 0.50 \\times 200 = 100$ N
 - Pulled at 37° ($\\sin 37° = 0.60$, $\\cos 37° = 0.80$): $F = \\frac{0.50 \\times 200}{0.80 + 0.50(0.60)} = \\frac{100}{1.10} \\approx 91$ N
@@ -164,7 +167,7 @@ At small angles the friction saving wins, which is why the 37° pull above needs
       content: `
 **Angled Force Calculations** 🧮
 
-A 10 kg block on a rough surface ($\\mu_k = 0.40$) is pulled with 50 N. Use $g = 10$ $m/s^{2}$.
+A 10 kg block on a rough surface ($\\mu_k = 0.40$) is pulled with 50 N. Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) If pulled horizontally, what is the friction force (in N)?
 
@@ -180,7 +183,7 @@ A 10 kg block on a rough surface ($\\mu_k = 0.40$) is pulled with 50 N. Use $g =
         hint1: '$f_k = \\mu_k mg = 0.40 \\times 100$.',
         hint2: '$N = mg - F\\sin 37° = 100 - 50(0.60)$.',
         hint3: '$f_k = \\mu_k N = 0.40 \\times 70 = 28$ N. $F_x = 50(0.80) = 40$ N. $a = (40 - 28)/10$.',
-        explanation: '1) $f_k = 0.40 \\times 100 = 40$ N. 2) $N = 100 - 30 = 70$ N. 3) $f_k = 0.40 \\times 70 = 28$ N. $F_x = 40$ N. $a = (40 - 28)/10 = 12/10 = 1.2$ $m/s^{2}$.'
+        explanation: '1) $f_k = 0.40 \\times 100 = 40$ N. 2) $N = 100 - 30 = 70$ N. 3) $f_k = 0.40 \\times 70 = 28$ N. $F_x = 40$ N. $a = (40 - 28)/10 = 12/10 = 1.2$ $\\text{m/s}^{2}$.'
       }
     },
     {
@@ -216,12 +219,12 @@ A 10 kg block on a rough surface ($\\mu_k = 0.40$) is pulled with 50 N. Use $g =
       id: 'fr4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Friction with Angled Forces** ✅
+**Part Check: Friction with Angled Forces** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A 20 kg box is pushed at 53° below horizontal with 100 N across a rough floor ($\\mu_k = 0.30$, $g = 10$ $m/s^{2}$). The normal force is ($\\sin 53° = 0.80$):',
+            question: 'A 20 kg box is pushed at 53° below horizontal with 100 N across a rough floor ($\\mu_k = 0.30$, $g = 10$ $\\text{m/s}^{2}$). The normal force is ($\\sin 53° = 0.80$):',
             options: [
               '120 N',
               '200 N',
@@ -232,15 +235,15 @@ A 10 kg block on a rough surface ($\\mu_k = 0.40$) is pulled with 50 N. Use $g =
             explanation: '$N = mg + F\\sin 53° = 200 + 100(0.80) = 280$ N. Subtracting the component gives 120 N, ignoring the push gives 200 N, and using $\\cos 53° = 0.60$ instead of $\\sin 53°$ gives 260 N.'
           },
           {
-            question: 'A 15 kg box is pulled at 37° above horizontal with 60 N across a rough floor ($\\mu_k = 0.25$, $g = 10$ $m/s^{2}$, $\\sin 37° = 0.60$, $\\cos 37° = 0.80$). The acceleration is:',
+            question: 'A 15 kg box is pulled at 37° above horizontal with 60 N across a rough floor ($\\mu_k = 0.25$, $g = 10$ $\\text{m/s}^{2}$, $\\sin 37° = 0.60$, $\\cos 37° = 0.80$). The acceleration is:',
             options: [
-              '0.7 $m/s^{2}$',
-              '1.3 $m/s^{2}$',
-              '2.1 $m/s^{2}$',
-              '3.2 $m/s^{2}$'
+              '0.7 $\\text{m/s}^{2}$',
+              '1.3 $\\text{m/s}^{2}$',
+              '2.1 $\\text{m/s}^{2}$',
+              '3.2 $\\text{m/s}^{2}$'
             ],
             correctAnswer: 1,
-            explanation: '$N = mg - F\\sin 37° = 150 - 36 = 114$ N. $f_k = 0.25 \\times 114 = 28.5$ N. $F_x = 60\\cos 37° = 48$ N. $a = (48 - 28.5)/15 = 19.5/15 = 1.3$ $m/s^{2}$. Keeping $N = mg$ gives 0.7, using the whole 60 N as the horizontal pull gives 2.1, and ignoring friction gives 3.2.'
+            explanation: '$N = mg - F\\sin 37° = 150 - 36 = 114$ N. $f_k = 0.25 \\times 114 = 28.5$ N. $F_x = 60\\cos 37° = 48$ N. $a = (48 - 28.5)/15 = 19.5/15 = 1.3$ $\\text{m/s}^{2}$. Keeping $N = mg$ gives 0.7, using the whole 60 N as the horizontal pull gives 2.1, and ignoring friction gives 3.2.'
           }
         ]
       }

@@ -49,38 +49,6 @@ $$qvB = \\frac{mv^2}{r} \\quad\\Rightarrow\\quad r = \\frac{mv}{qB}$$
 - Velocity partly along $\\vec{B}$? That component is untouched, and the path becomes a helix around the field lines.`
     },
     {
-      id: 'mag2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Proton in a Clinical-Scale Field
-
-**Problem.** A proton ($m = 1.67 \\times 10^{-27}\\;\\text{kg}$, $q = 1.6 \\times 10^{-19}\\;\\text{C}$) moves at $2 \\times 10^6\\;\\text{m/s}$ perpendicular to a $0.5\\;\\text{T}$ field.
-
-- **(a)** What magnetic force acts on the proton?
-- **(b)** What is the radius of its circular path?
-- **(c)** How fast is the proton moving after many trips around the circle?
-
-**(a) Force.** $F = qvB = (1.6 \\times 10^{-19})(2 \\times 10^6)(0.5) = 1.6 \\times 10^{-13}\\;\\text{N}$. Tiny in absolute terms, but acting on a proton's tiny mass it bends the path hard.
-
-**(b) Radius of the circle.**
-
-$$r = \\frac{mv}{qB} = \\frac{(1.67 \\times 10^{-27})(2 \\times 10^6)}{(1.6 \\times 10^{-19})(0.5)} = \\frac{3.34 \\times 10^{-21}}{8 \\times 10^{-20}} \\approx 0.04\\;\\text{m}$$
-
-About $4\\;\\text{cm}$. Divide the powers of ten first ($10^{-21}/10^{-20} = 10^{-1}$), then $3.34/8 \\approx 0.4$.
-
-**(c) Energy check.** Still $2 \\times 10^6\\;\\text{m/s}$. The force from (a) is always perpendicular to the velocity, so it does zero work and the speed never changes.
-
-### Worked Example — Electron vs. Proton, Same Field
-
-**Problem.** An electron and a proton enter the same uniform field with the same velocity, perpendicular to the field.
-
-- **(a)** Do the two particles curve the same way?
-- **(b)** Which particle moves in the smaller circle, and by what factor?
-
-**(a) Charge sign.** No. Their charges are opposite, so the forces are opposite and they curve in OPPOSITE rotational senses.
-
-**(b) Radius.** In $r = mv/qB$, $v$ and $|q|$ are equal, so the radius scales with mass. The electron's circle is smaller by $m_e/m_p \\approx 1/1836$: the proton makes a wide arc while the electron whips around a tight loop.`
-    },
-    {
       id: 'mag2-quiz1',
       type: 'multiple-choice' as const,
       content: `**Forces on Moving Charges** 🎯`,
@@ -123,6 +91,38 @@ About $4\\;\\text{cm}$. Divide the powers of ten first ($10^{-21}/10^{-20} = 10^
           }
         ]
       }
+    },
+    {
+      id: 'mag2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Proton in a Clinical-Scale Field
+
+**Problem.** A proton ($m = 1.67 \\times 10^{-27}\\;\\text{kg}$, $q = 1.6 \\times 10^{-19}\\;\\text{C}$) moves at $2 \\times 10^6\\;\\text{m/s}$ perpendicular to a $0.5\\;\\text{T}$ field.
+
+- **(a)** What magnetic force acts on the proton?
+- **(b)** What is the radius of its circular path?
+- **(c)** How fast is the proton moving after many trips around the circle?
+
+**(a) Force.** $F = qvB = (1.6 \\times 10^{-19})(2 \\times 10^6)(0.5) = 1.6 \\times 10^{-13}\\;\\text{N}$. Tiny in absolute terms, but acting on a proton's tiny mass it bends the path hard.
+
+**(b) Radius of the circle.**
+
+$$r = \\frac{mv}{qB} = \\frac{(1.67 \\times 10^{-27})(2 \\times 10^6)}{(1.6 \\times 10^{-19})(0.5)} = \\frac{3.34 \\times 10^{-21}}{8 \\times 10^{-20}} \\approx 0.04\\;\\text{m}$$
+
+About $4\\;\\text{cm}$. Divide the powers of ten first ($10^{-21}/10^{-20} = 10^{-1}$), then $3.34/8 \\approx 0.4$.
+
+**(c) Energy check.** Still $2 \\times 10^6\\;\\text{m/s}$. The force from (a) is always perpendicular to the velocity, so it does zero work and the speed never changes.
+
+### Worked Example — Electron vs. Proton, Same Field
+
+**Problem.** An electron and a proton enter the same uniform field with the same velocity, perpendicular to the field.
+
+- **(a)** Do the two particles curve the same way?
+- **(b)** Which particle moves in the smaller circle, and by what factor?
+
+**(a) Charge sign.** No. Their charges are opposite, so the forces are opposite and they curve in OPPOSITE rotational senses.
+
+**(b) Radius.** In $r = mv/qB$, $v$ and $|q|$ are equal, so the radius scales with mass. The electron's circle is smaller by $m_e/m_p \\approx 1/1836$: the proton makes a wide arc while the electron whips around a tight loop.`
     },
     {
       id: 'mag2-summary',

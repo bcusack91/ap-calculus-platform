@@ -34,7 +34,12 @@ export const englangDictionSyntaxPart6Data = {
 | **Exigence** | On February 1, 1917, Germany began unrestricted submarine warfare, sinking merchant and passenger ships without warning, including American ships |
 | **Audience** | Congress, which had to vote on war, and a public that had long supported neutrality |
 | **Purpose** | To ask Congress to declare that a state of war existed with Germany (Congress did so on April 6, 1917) |
-
+`
+    },
+    {
+      id: 'englangd6-passage-2',
+      type: 'text' as const,
+      content: `
 The excerpts appear in this order in the address, with other material between them. They are numbered for reference.
 
 > **[1]** I am not now thinking of the loss of property involved, immense and serious as that is, but only of the wanton and wholesale destruction of the lives of non-combatants, men, women, and children, engaged in pursuits which have always, even in the darkest periods of modern history, been deemed innocent and legitimate. Property can be paid for; the lives of peaceful and innocent people cannot be. The present German submarine warfare against commerce is a warfare against mankind.
@@ -169,7 +174,34 @@ This thesis is defensible, names specific choices (restrained diction, concessio
 | "Very persuasive" | Asserts effectiveness instead of explaining it |
 
 The evidence is relevant, but the commentary does not explain how the choices work, so the line of reasoning is never established.
-
+`
+    },
+    {
+      id: 'englangd6-essay-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which revision of the sentence "This uses a semicolon" best addresses the problem the table identifies?`,
+            options: [
+              `The semicolon sets what "can be paid for" against what "cannot be," so lost lives become a cost beyond repair.`,
+              `The semicolon is a sophisticated mark that shows Wilson was a skilled and highly educated public speaker.`,
+              `The semicolon correctly joins two independent clauses that are closely related in their meaning and length.`,
+              `The semicolon makes this part of the speech very persuasive to everyone in Congress who heard it in 1917.`
+            ],
+            correctAnswer: 0,
+            explanation: `The table faults the original for identifying a feature without explaining its effect; the strongest revision says what the balanced clauses do, making human lives the loss that payment cannot answer. Calling the speech "very persuasive" repeats another flaw the table names, asserting effectiveness instead of explaining it.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangd6-essay-2',
+      type: 'text' as const,
+      content: `
 ### Body Paragraph Scoring Row B 4
 
 > **(1)** Wilson's first move is to shift the grounds of the quarrel from money to morality, a shift his syntax performs. **(2)** Granting that the loss of property is "immense and serious," he immediately sets it beside a loss of another kind: "Property can be paid for; the lives of peaceful and innocent people cannot be." **(3)** The semicolon holds the two clauses in balance, so that the reader weighs them as a pair, and the second clause, shorter and ending in a flat "cannot be," leaves no room for compromise. **(4)** For an audience that might suspect the war was about protecting American trade, this contrast is essential: it concedes the commercial grievance only to show that Wilson's real concern lies elsewhere. **(5)** The paragraph's last sentence completes the shift by repeating its own phrase with a single substitution, "warfare against commerce is a warfare against mankind," so that the very grammar of the sentence turns an economic complaint into a moral cause. **(6)** By the time Wilson insists "We must put excited feeling away," he has already given his listeners a reason to fight that requires no excitement at all.

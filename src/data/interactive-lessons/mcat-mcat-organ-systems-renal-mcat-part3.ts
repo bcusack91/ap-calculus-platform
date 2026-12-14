@@ -17,9 +17,12 @@ The medullary interstitium runs from ~300 mOsm/L at the cortex to **~1200 mOsm/L
 3. That pre-concentrated fluid now enters the ascending limb, letting the same pump raise the interstitium further — each cycle **multiplies** a small single-step gradient into a large top-to-bottom one.
 4. **Urea recycling** deepens it: ADH makes the inner-medullary collecting duct permeable to urea, which diffuses out and contributes up to ~half of the deep-medullary osmolarity.
 
-The **vasa recta** are countercurrent **exchangers** (passive, hairpin capillaries): descending blood picks up salt and loses water; ascending blood does the reverse — supplying the medulla without washing out the gradient.
-
-### ADH — Deciding How Much Water Comes Home
+The **vasa recta** are countercurrent **exchangers** (passive, hairpin capillaries): descending blood picks up salt and loses water; ascending blood does the reverse — supplying the medulla without washing out the gradient.`
+    },
+    {
+      id: 'ren3-intro-2',
+      type: 'text' as const,
+      content: `### ADH — Deciding How Much Water Comes Home
 
 - Hypothalamic osmoreceptors trigger posterior-pituitary **ADH (vasopressin)** release when osmolarity rises (or volume falls severely).
 - ADH → **V2 receptors** on collecting-duct principal cells → cAMP → **aquaporin-2** inserted into the apical membrane.
@@ -47,53 +50,6 @@ The lungs adjust CO2 in minutes; the kidneys adjust HCO3$^-$ over days but can f
 - **Generate new** HCO3$^-$ while exporting acid: secreted H$^+$ is trapped in urine as titratable acid (phosphate) and **ammonium (NH4$^+$)** — the adaptable, high-capacity route in chronic acidosis.
 - In alkalosis: intercalated cells flip roles, secreting HCO3$^-$ instead.
 - Compensation pairings: metabolic disorders → respiratory compensation (fast); respiratory disorders → renal compensation (slow but powerful).`
-    },
-    {
-      id: 'ren3-worked-examples',
-      type: 'text' as const,
-      content: `### Worked Examples — Volume, Osmolarity & pH
-
-**Problem 1.** A patient loses 15% of blood volume.
-
-- **(a)** Which signals make the juxtaglomerular (JG) cells release renin?
-- **(b)** What does angiotensin II then do?
-- **(c)** Which two downstream hormones reclaim salt and water, and what does each reclaim?
-- **(d)** What urine does the kidney produce?
-
-**(a) Renin triggers.** Renal perfusion falls, sympathetic nerves fire and distal NaCl delivery drops, so **JG cells release renin**: all three triggers act at once.
-
-**(b) Angiotensin II.** Renin → Ang I → (ACE, lungs) → **Ang II**, which drives systemic vasoconstriction, efferent-arteriolar constriction (GFR defended), thirst, and aldosterone and ADH release.
-
-**(c) Two hormones.** Aldosterone reclaims Na$^+$, and water follows; ADH (also driven by baroreceptor input) reclaims pure water and concentrates the urine.
-
-**(d) The urine.** **Scant, concentrated and low in sodium**: the kidney's signature of volume defense.
-
-**Problem 2.** A patient with severe COPD chronically retains CO2 ($P_{CO_2}$ = 60 mmHg) yet has a near-normal pH.
-
-- **(a)** What disturbance does the CO2 retention cause, and why can't the lungs fix it?
-- **(b)** What do the kidneys do over the following days?
-- **(c)** How does that restore pH, and what pattern do the lab values show?
-
-**(a) The disturbance.** Chronic high CO2 means high H$^+$: a respiratory acidosis that the lungs, being the problem, cannot fix.
-
-**(b) Renal response.** Over days the kidneys ramp up H$^+$ secretion, trapping it as NH4$^+$ and titratable acid, and **generate new HCO3$^-$**, raising plasma bicarbonate well above normal.
-
-**(c) Compensation.** The elevated HCO3$^-$ offsets the elevated CO2, returning the ratio (and pH) toward normal: compensated respiratory acidosis. Both "abnormal" values moving in the SAME direction is the signature of chronic compensation, not two diseases.
-
-**Problem 3.** Seawater is ~1100 mOsm/L, mostly NaCl. Maximal human urine osmolarity is ~1200 mOsm/L.
-
-- **(a)** What sets the ceiling on urine concentration?
-- **(b)** How much of that ceiling is available for salt?
-- **(c)** How much urine does excreting the salt in 1 L of seawater take?
-- **(d)** Why does drinking seawater dehydrate a person?
-
-**(a) The ceiling.** Urine can be concentrated only as high as the deepest medullary interstitium, ~1200 mOsm/L: a hard limit set by the countercurrent gradient, not by how much ADH is present.
-
-**(b) Room for salt.** Urea and other wastes must still be excreted and fill a large share of that 1200 (urea supplies up to about half of the deep-medullary osmolarity), so only ~600–700 mOsm/L of urine can be NaCl.
-
-**(c) Urine needed.** Clearing the ~1100 mOsm of salt in 1 L of seawater takes $1100/700 \\approx 1.6$ to $1100/600 \\approx 1.8$ L of urine.
-
-**(d) Net balance.** With 1.6–1.8 L of urine from (c) needed per litre drunk, each drink costs more water than it delivers, so the deficit is drawn from body water.`
     },
     {
       id: 'ren3-quiz1',
@@ -124,6 +80,56 @@ The lungs adjust CO2 in minutes; the kidneys adjust HCO3$^-$ over days but can f
           }
         ]
       }
+    },
+    {
+      id: 'ren3-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — Volume, Osmolarity & pH
+
+**Problem 1.** A patient loses 15% of blood volume.
+
+- **(a)** Which signals make the juxtaglomerular (JG) cells release renin?
+- **(b)** What does angiotensin II then do?
+- **(c)** Which two downstream hormones reclaim salt and water, and what does each reclaim?
+- **(d)** What urine does the kidney produce?
+
+**(a) Renin triggers.** Renal perfusion falls, sympathetic nerves fire and distal NaCl delivery drops, so **JG cells release renin**: all three triggers act at once.
+
+**(b) Angiotensin II.** Renin → Ang I → (ACE, lungs) → **Ang II**, which drives systemic vasoconstriction, efferent-arteriolar constriction (GFR defended), thirst, and aldosterone and ADH release.
+
+**(c) Two hormones.** Aldosterone reclaims Na$^+$, and water follows; ADH (also driven by baroreceptor input) reclaims pure water and concentrates the urine.
+
+**(d) The urine.** **Scant, concentrated and low in sodium**: the kidney's signature of volume defense.`
+    },
+    {
+      id: 'ren3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A patient with severe COPD chronically retains CO2 ($P_{CO_2}$ = 60 mmHg) yet has a near-normal pH.
+
+- **(a)** What disturbance does the CO2 retention cause, and why can't the lungs fix it?
+- **(b)** What do the kidneys do over the following days?
+- **(c)** How does that restore pH, and what pattern do the lab values show?
+
+**(a) The disturbance.** Chronic high CO2 means high H$^+$: a respiratory acidosis that the lungs, being the problem, cannot fix.
+
+**(b) Renal response.** Over days the kidneys ramp up H$^+$ secretion, trapping it as NH4$^+$ and titratable acid, and **generate new HCO3$^-$**, raising plasma bicarbonate well above normal.
+
+**(c) Compensation.** The elevated HCO3$^-$ offsets the elevated CO2, returning the ratio (and pH) toward normal: compensated respiratory acidosis. Both "abnormal" values moving in the SAME direction is the signature of chronic compensation, not two diseases.
+
+**Problem 3.** Seawater is ~1100 mOsm/L, mostly NaCl. Maximal human urine osmolarity is ~1200 mOsm/L.
+
+- **(a)** What sets the ceiling on urine concentration?
+- **(b)** How much of that ceiling is available for salt?
+- **(c)** How much urine does excreting the salt in 1 L of seawater take?
+- **(d)** Why does drinking seawater dehydrate a person?
+
+**(a) The ceiling.** Urine can be concentrated only as high as the deepest medullary interstitium, ~1200 mOsm/L: a hard limit set by the countercurrent gradient, not by how much ADH is present.
+
+**(b) Room for salt.** Urea and other wastes must still be excreted and fill a large share of that 1200 (urea supplies up to about half of the deep-medullary osmolarity), so only ~600–700 mOsm/L of urine can be NaCl.
+
+**(c) Urine needed.** Clearing the ~1100 mOsm of salt in 1 L of seawater takes $1100/700 \\approx 1.6$ to $1100/600 \\approx 1.8$ L of urine.
+
+**(d) Net balance.** With 1.6–1.8 L of urine from (c) needed per litre drunk, each drink costs more water than it delivers, so the deficit is drawn from body water.`
     },
     {
       id: 'ren3-summary',

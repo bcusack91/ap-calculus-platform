@@ -178,11 +178,11 @@ Both salts are 1:1 type: $K_{sp} = [\\text{M}^{2+}][\\text{SO}_4^{2-}]$
       exercise: {
         dropdowns: [
           {
-            label: 'The ion with the smaller K_sp value generally precipitates',
+            label: 'The ion with the smaller $K_{\\text{sp}}$ value generally precipitates',
             options: ['last', 'first', 'never', 'simultaneously']
           },
           {
-            label: 'Selective precipitation works best when K_sp values are',
+            label: 'Selective precipitation works best when $K_{\\text{sp}}$ values are',
             options: ['within a factor of two of each other', 'orders of magnitude apart', 'both very large', 'larger than the ion concentrations']
           },
           {
@@ -205,7 +205,7 @@ Both salts are 1:1 type: $K_{sp} = [\\text{M}^{2+}][\\text{SO}_4^{2-}]$
       id: 'sk5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Selective Precipitation** ✅
+**Part Check: Selective Precipitation** ✅
       `,
       exercise: {
         questions: [

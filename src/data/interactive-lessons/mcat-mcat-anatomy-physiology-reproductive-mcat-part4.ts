@@ -22,9 +22,42 @@ Reproductive passages rarely ask you to recite the axis — they perturb it and 
 
 **Menopause.** Follicles (and their granulosa cells) are depleted → estrogen and inhibin fall → **negative feedback is LOST** → **FSH and LH rise** (FSH classically highest). The lab-values trap: students expect low hormones across the board; gonadotropins go UP because the brake, not the pedal, disappeared. Same logic as primary testicular failure.
 
-**IVF logic.** Give FSH analogs to super-ovulate multiple follicles; give a GnRH antagonist (or agonist protocol) to PREVENT a premature endogenous LH surge; then trigger final oocyte maturation on schedule with an hCG injection (the LH analog). Every step is axis arithmetic.
-
-### Reading Hormone Graphs
+**IVF logic.** Give FSH analogs to super-ovulate multiple follicles; give a GnRH antagonist (or agonist protocol) to PREVENT a premature endogenous LH surge; then trigger final oocyte maturation on schedule with an hCG injection (the LH analog). Every step is axis arithmetic.`
+    },
+    {
+      id: 'rep4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Hormonal Logic & Perturbations** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Combined oral contraceptives (estrogen + progestin) prevent pregnancy primarily by:`,
+            options: [`Blocking sperm capacitation within the female reproductive tract`, `Maintaining negative feedback that blocks the LH surge and ovulation`, `Inducing continuous menstruation that sheds any implanted embryo`, `Raising estrogen high enough to trigger daily LH surges that exhaust the ovary`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Steady moderate steroid levels keep the axis in negative-feedback mode; estrogen never makes the sustained-high excursion that flips to positive feedback, so there is no LH surge and no ovulation. Triggering daily LH surges inverts the mechanism — the pill prevents the surge, it does not multiply it. Mucus thickening is a secondary progestin effect; the pill does not work by blocking capacitation or by continuous shedding.`
+          },
+          {
+            question: `A man abusing high-dose anabolic steroids for two years is heavily muscled but presents with small testes and a very low sperm count. The best explanation is:`,
+            options: [`Exogenous androgens directly poison the Sertoli cells in the tubules`, `High systemic androgens become estrogen, which enlarges the testes`, `Negative feedback suppresses LH and FSH, so testicular testosterone falls`, `Steroids raise scrotal temperature above the permissive range for sperm`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Exogenous androgens shut down GnRH/LH/FSH. Without LH, Leydig cells stop making the very high LOCAL testosterone spermatogenesis needs (systemic levels are high, intratesticular levels crash), and without FSH, Sertoli function declines — hence atrophy and oligospermia. No direct toxicity or temperature mechanism is needed; the axis arithmetic suffices.`
+          },
+          {
+            question: `A 52-year-old woman has hot flashes and no menses for a year. Which hormone pattern is expected?`,
+            options: [`High FSH and LH with low estrogen`, `Low FSH and LH with low estrogen and inhibin`, `High estrogen with suppressed FSH and LH`, `Normal FSH and LH with high progesterone`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Menopause is follicle depletion: no granulosa cells → low estrogen AND low inhibin → the pituitary loses its brakes → FSH (especially) and LH rise. Low gonadotropins with low estrogen describes a hypothalamic/pituitary failure, not ovarian failure, and depleted follicles cannot produce high estrogen. Progesterone is low too — no ovulation means no corpus luteum. High-gonadotropin-with-low-steroid always means the END ORGAN failed.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'rep4-intro-2',
+      type: 'text' as const,
+      content: `### Reading Hormone Graphs
 
 - The **LH spike** is the landmark: ovulation is ~day of the spike; the estrogen **peak precedes** it
 - **Progesterone elevated** → you are in the luteal phase (only the corpus luteum makes much progesterone)
@@ -60,32 +93,11 @@ Reproductive passages rarely ask you to recite the axis — they perturb it and 
 **(e) No.** A continuous agonist would suppress the WHOLE axis: after a brief flare, estrogen would stay low because LH/FSH support of the follicle disappears. The normal estrogen rise excludes it; always use the earliest abnormal (or normal) trace to localize the lesion.`
     },
     {
-      id: 'rep4-quiz1',
+      id: 'rep4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Hormonal Logic & Perturbations** 🎯`,
+      content: `**Quick check: Worked Example: A Drug Perturbation Passage** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Combined oral contraceptives (estrogen + progestin) prevent pregnancy primarily by:`,
-            options: [`Blocking sperm capacitation within the female reproductive tract`, `Maintaining negative feedback that blocks the LH surge and ovulation`, `Inducing continuous menstruation that sheds any implanted embryo`, `Raising estrogen high enough to trigger daily LH surges that exhaust the ovary`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Steady moderate steroid levels keep the axis in negative-feedback mode; estrogen never makes the sustained-high excursion that flips to positive feedback, so there is no LH surge and no ovulation. Triggering daily LH surges inverts the mechanism — the pill prevents the surge, it does not multiply it. Mucus thickening is a secondary progestin effect; the pill does not work by blocking capacitation or by continuous shedding.`
-          },
-          {
-            question: `A man abusing high-dose anabolic steroids for two years is heavily muscled but presents with small testes and a very low sperm count. The best explanation is:`,
-            options: [`Exogenous androgens directly poison the Sertoli cells in the tubules`, `High systemic androgens become estrogen, which enlarges the testes`, `Negative feedback suppresses LH and FSH, so testicular testosterone falls`, `Steroids raise scrotal temperature above the permissive range for sperm`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Exogenous androgens shut down GnRH/LH/FSH. Without LH, Leydig cells stop making the very high LOCAL testosterone spermatogenesis needs (systemic levels are high, intratesticular levels crash), and without FSH, Sertoli function declines — hence atrophy and oligospermia. No direct toxicity or temperature mechanism is needed; the axis arithmetic suffices.`
-          },
-          {
-            question: `A 52-year-old woman has hot flashes and no menses for a year. Which hormone pattern is expected?`,
-            options: [`High FSH and LH with low estrogen`, `Low FSH and LH with low estrogen and inhibin`, `High estrogen with suppressed FSH and LH`, `Normal FSH and LH with high progesterone`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Menopause is follicle depletion: no granulosa cells → low estrogen AND low inhibin → the pituitary loses its brakes → FSH (especially) and LH rise. Low gonadotropins with low estrogen describes a hypothalamic/pituitary failure, not ovarian failure, and depleted follicles cannot produce high estrogen. Progesterone is low too — no ovulation means no corpus luteum. High-gonadotropin-with-low-steroid always means the END ORGAN failed.`
-          },
           {
             question: `Leuprolide, a GnRH agonist, is given as a continuous (non-pulsatile) depot to men with prostate cancer. After an initial flare, testosterone falls to near-castrate levels because:`,
             options: [`The agonist is converted to a GnRH antagonist in plasma`, `Pituitary GnRH receptors downregulate, suppressing LH release`, `Leuprolide directly inhibits Leydig cell steroidogenesis`, `Continuous GnRH selectively stimulates FSH, which inhibits testosterone`],

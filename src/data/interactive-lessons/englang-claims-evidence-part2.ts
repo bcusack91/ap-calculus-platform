@@ -45,22 +45,6 @@ Sample argument prompt: *Write an essay that argues your position on the extent 
 | "Thoreau went to jail rather than pay a tax to a government that upheld slavery." | A fact (evidence), not a claim that needs proof | No |
 | "People should follow their conscience over the law." | Takes a position, but leaves "the extent" unanswered | Weak |
 | "Individuals should defy a law their conscience rejects only when legal remedies have failed and they are willing to accept the penalty openly." | Takes a position, answers "to what extent," and invites disagreement | Yes |
-
-### Reading for the Thesis (Skill 3.B)
-
-When you read, look for the sentence the rest of the passage depends on. Writers sometimes announce it directly. Mary Wollstonecraft does so in the dedication of *A Vindication of the Rights of Woman* (1792):
-
-> "Contending for the rights of woman, my main argument is built on this simple principle, that if she be not prepared by education to become the companion of man, she will stop the progress of knowledge and virtue; for truth must be common to all, or it will be inefficacious with respect to its influence on general practice."
-
-| Phrase | What it does |
-|---|---|
-| "my main argument is built on this simple principle" | Signals the thesis explicitly, so readers know which claim the work will defend |
-| "if she be not prepared by education ... she will stop the progress of knowledge and virtue" | The claim itself: a cause-and-effect prediction that readers could dispute |
-| "for truth must be common to all" | The reason behind the claim: knowledge that only half of society shares cannot shape how society lives |
-
-Notice that the claim is framed as a consequence for *everyone*, not only for women. That choice of framing is itself part of the argument: it makes women's education a concern for her male readers too.
-
-> 🔑 **AP Connection:** A thesis may also **preview the structure** of the argument, for example by naming the reasons the body paragraphs will develop. Skill 3.B asks you to identify both the thesis and any such preview. A preview is helpful but not required; a thesis without one can still be defensible.
 `
     },
     {
@@ -83,17 +67,6 @@ Notice that the claim is framed as a consequence for *everyone*, not only for wo
             explanation: 'The sentence about civil disobedience takes a limited position that a reasonable reader could dispute, so it needs defense. The sentence about history is an uncontroversial generalization, the announcement names a topic without a position, and the sentence about Thoreau is a fact that could serve as evidence.'
           },
           {
-            question: 'In the dedication of her Vindication, Wollstonecraft writes that "my main argument is built on this simple principle." This phrase primarily serves to',
-            options: [
-              'concede that her opponents rely on a principle that is too simple',
-              'identify for readers the central claim the work will go on to defend',
-              'introduce the historical evidence she will present in later chapters',
-              'limit her argument so that it applies only to the education of girls'
-            ],
-            correctAnswer: 1,
-            explanation: 'Calling the principle her "main argument" points readers to the thesis the rest of the work supports. She is not conceding anything to opponents, the phrase introduces a principle rather than historical evidence, and the claim reaches beyond girls to "the progress of knowledge and virtue" for everyone.'
-          },
-          {
             question: 'Which statement would most likely function as a claim, rather than as evidence, in an essay about political dissent?',
             options: [
               'In February 1960, four students sat at a whites-only lunch counter in Greensboro.',
@@ -103,6 +76,49 @@ Notice that the claim is framed as a consequence for *everyone*, not only for wo
             ],
             correctAnswer: 2,
             explanation: 'The statement about bystanders and opponents is a generalization a reader could challenge, so it requires defense. The other three report events or documents that a writer would offer as evidence for a claim.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangc2-thesis-2',
+      type: 'text' as const,
+      content: `
+### Reading for the Thesis (Skill 3.B)
+
+When you read, look for the sentence the rest of the passage depends on. Writers sometimes announce it directly. Mary Wollstonecraft does so in the dedication of *A Vindication of the Rights of Woman* (1792):
+
+> "Contending for the rights of woman, my main argument is built on this simple principle, that if she be not prepared by education to become the companion of man, she will stop the progress of knowledge and virtue; for truth must be common to all, or it will be inefficacious with respect to its influence on general practice."
+
+| Phrase | What it does |
+|---|---|
+| "my main argument is built on this simple principle" | Signals the thesis explicitly, so readers know which claim the work will defend |
+| "if she be not prepared by education ... she will stop the progress of knowledge and virtue" | The claim itself: a cause-and-effect prediction that readers could dispute |
+| "for truth must be common to all" | The reason behind the claim: knowledge that only half of society shares cannot shape how society lives |
+
+Notice that the claim is framed as a consequence for *everyone*, not only for women. That choice of framing is itself part of the argument: it makes women's education a concern for her male readers too.
+
+> 🔑 **AP Connection:** A thesis may also **preview the structure** of the argument, for example by naming the reasons the body paragraphs will develop. Skill 3.B asks you to identify both the thesis and any such preview. A preview is helpful but not required; a thesis without one can still be defensible.
+`
+    },
+    {
+      id: 'englangc2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'In the dedication of her Vindication, Wollstonecraft writes that "my main argument is built on this simple principle." This phrase primarily serves to',
+            options: [
+              'concede that her opponents rely on a principle that is too simple',
+              'identify for readers the central claim the work will go on to defend',
+              'introduce the historical evidence she will present in later chapters',
+              'limit her argument so that it applies only to the education of girls'
+            ],
+            correctAnswer: 1,
+            explanation: 'Calling the principle her "main argument" points readers to the thesis the rest of the work supports. She is not conceding anything to opponents, the phrase introduces a principle rather than historical evidence, and the claim reaches beyond girls to "the progress of knowledge and virtue" for everyone.'
           }
         ]
       }
@@ -128,7 +144,12 @@ This paragraph supports the civil-disobedience thesis from the previous section.
 | 3 | Evidence | More specifics that extend the first example into a pattern |
 | 4 | Commentary | Explains what the evidence shows ("made the law's injustice ... the thing onlookers noticed") |
 | 5 | Commentary | Connects the evidence back to the claim's key idea, that accepting the penalty openly persuades |
-
+`
+    },
+    {
+      id: 'englangc2-paragraph-2',
+      type: 'text' as const,
+      content: `
 ### Telling Evidence from Commentary
 
 | Evidence answers... | Commentary answers... |

@@ -169,7 +169,7 @@ An electron is accelerated from rest through a potential difference of 100 V.
       id: 'mp2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Wave-Particle Duality**
+**Part Check: Wave-Particle Duality**
       `,
       exercise: {
         questions: [

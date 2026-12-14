@@ -19,7 +19,7 @@ export const govCongressPart5Data = {
 | New Deal: committee government; Conservative Coalition |
 | Modern Congress: Watergate reforms; Gingrich revolution; polarization |
 
-> 🔑 Key idea: Congress's institutional structure has evolved dramatically — from informal committee government in the 19th century, through committee-chairman dominance in mid-20th, to today's polarized, leadership-driven, partisan body.
+> 🔑 Key idea: Congress's internal structure has changed a great deal: from early Speaker-led and caucus politics, through the mid-20th-century era of powerful seniority-based committee chairs, to a more leadership-driven and polarized Congress since the 1990s.
       `
     },
     {
@@ -65,6 +65,81 @@ export const govCongressPart5Data = {
 | 1946 | Legislative Reorganization Act — modernizes committee system; reduces number of standing committees |
 | 1955-61 | Sam Rayburn Speaker / LBJ Senate Majority Leader — committee government era; powerful committee chairs (selected by seniority) dominate |
 
+### A Constant Across Every Era: Logrolling
+
+Whatever the era, members have built majorities partly by trading support. **Logrolling** is the exchange of political favors among legislators, especially trading votes: "you vote for my bill, and I'll vote for yours." It often pairs with pork-barrel spending, since members agree to back each other's district projects (EK 2.2.A.5).
+      `
+    },
+    {
+      id: 'govcong5-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Congressional Evolution** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the significance of the 1910 Cannon Revolt?",
+            options: [
+              "Progressive Republicans and Democrats removed Speaker Cannon from the Rules Committee, shifting House power from the Speaker toward committees and seniority",
+              "Speaker Cannon led a revolt against President Taft that gave the House power to appoint federal judges",
+              "Senate Democrats forced the House to adopt the filibuster, weakening the Speaker's control over floor debate",
+              "The House voted to abolish seniority, giving the Speaker sole power to name every committee chair"
+            ],
+            correctAnswer: 0,
+            explanation: 'Cannon Revolt 1910: Speaker Joseph "Czar" Cannon (R-IL, 1903-11) had extraordinary power (Rules chair + committee appointments + floor recognition + agenda dominance) → most powerful office short of Presidency. March 1910 Progressive Republicans (George Norris) + Democrats STRIPPED Speaker of Rules chairmanship + committee-appointment authority. SIGNIFICANCE: ended one-person dominance; transferred power to committee chairs (seniority-based until 1975); Progressive Era anti-machine reform; Speaker never since as institutionally powerful (modern Gingrich/Pelosi rebuilt informal influence).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcong5-input',
+      type: 'input-boxes' as const,
+      content: `**Identification — historical changes**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "The 1913 amendment establishing direct popular election of senators (replacing state legislatures). Two words.",
+            answer: '17th Amendment',
+            acceptableAnswers: ['17th Amendment', 'Seventeenth Amendment', 'seventeenth amendment', '17th amendment'],
+            hint: 'Progressive Era democratic reform; replaced original Article I § 3.'
+          },
+          {
+            prompt: "Term for the exchange of political favors among legislators, such as trading votes to gain support for each other's bills. One word.",
+            answer: 'logrolling',
+            acceptableAnswers: ['logrolling', 'Logrolling', 'log-rolling', 'log rolling'],
+            hint: 'EK 2.2.A.5 — "you vote for my bill, I\'ll vote for yours."'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcong5-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each event to its decade.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Cannon Revolt strips Speaker of Rules Committee chairmanship: ___",
+            options: ['1900s', '1910s', '1920s', '1930s']
+          },
+          {
+            label: "Conservative Coalition emerges to block further New Deal expansion: ___",
+            options: ['1920s', '1930s', '1940s', '1950s']
+          },
+          {
+            label: "17th Amendment establishes direct popular election of senators: ___",
+            options: ['1870s', '1910s', '1920s', '1970s']
+          }
+        ],
+        correctAnswers: ['1910s', '1930s', '1910s'],
+        hint1: 'March 1910; led by Progressive Republican George Norris.',
+        hint2: 'Same year FDR\'s court-packing plan failed; coalition lasted until 1960s.',
+        hint3: 'Progressive Era — same year as the 16th Amendment (EK 5.1.A.1.iii).'
+      }
+    },
+    {
+      id: 'govcong5-content-2',
+      type: 'text' as const,
+      content: `
 ## Civil Rights + Great Society Era (1957-1968)
 
 | Year | Development |
@@ -103,22 +178,11 @@ export const govCongressPart5Data = {
       `
     },
     {
-      id: 'govcong5-quiz',
+      id: 'govcong5-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Congressional Evolution** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes the significance of the 1910 Cannon Revolt?",
-            options: [
-              "Progressive Republicans and Democrats removed Speaker Cannon from the Rules Committee, shifting House power from the Speaker toward committees and seniority",
-              "Speaker Cannon led a revolt against President Taft that gave the House power to appoint federal judges",
-              "Senate Democrats forced the House to adopt the filibuster, weakening the Speaker's control over floor debate",
-              "The House voted to abolish seniority, giving the Speaker sole power to name every committee chair"
-            ],
-            correctAnswer: 0,
-            explanation: 'Cannon Revolt 1910: Speaker Joseph "Czar" Cannon (R-IL, 1903-11) had extraordinary power (Rules chair + committee appointments + floor recognition + agenda dominance) → most powerful office short of Presidency. March 1910 Progressive Republicans (George Norris) + Democrats STRIPPED Speaker of Rules chairmanship + committee-appointment authority. SIGNIFICANCE: ended one-person dominance; transferred power to committee chairs (seniority-based until 1975); Progressive Era anti-machine reform; Speaker never since as institutionally powerful (modern Gingrich/Pelosi rebuilt informal influence).'
-          },
           {
             question: "Which best describes the institutional changes wrought by the 1974 Budget Act?",
             options: [
@@ -134,55 +198,18 @@ export const govCongressPart5Data = {
       }
     },
     {
-      id: 'govcong5-input',
+      id: 'govcong5-input-2',
       type: 'input-boxes' as const,
       content: `**Identification — historical changes**`,
       exercise: {
         questions: [
           {
-            prompt: "The 1913 amendment establishing direct popular election of senators (replacing state legislatures). Two words.",
-            answer: '17th Amendment',
-            acceptableAnswers: ['17th Amendment', 'Seventeenth Amendment', 'seventeenth amendment', '17th amendment'],
-            hint: 'Progressive Era democratic reform; replaced original Article I § 3.'
-          },
-          {
             prompt: "The 1974 statute (a CED illustrative example) that created the Congressional Budget Office and limited presidential impoundment of funds. Its common short name: the Congressional ___ Act (one word).",
             answer: 'Budget',
             acceptableAnswers: ['Budget', 'Budget Act', 'Congressional Budget', 'Congressional Budget Act', 'Budget and Impoundment Control', 'Budget and Impoundment Control Act', 'Congressional Budget and Impoundment Control Act'],
             hint: 'Watergate-era reform; addressed Nixon impoundment + congressional budget capacity.'
-          },
-          {
-            prompt: "Term for the exchange of political favors among legislators, such as trading votes to gain support for each other's bills. One word.",
-            answer: 'logrolling',
-            acceptableAnswers: ['logrolling', 'Logrolling', 'log-rolling', 'log rolling'],
-            hint: 'EK 2.2.A.5 — "you vote for my bill, I\'ll vote for yours."'
           }
         ]
-      }
-    },
-    {
-      id: 'govcong5-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each event to its decade.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "Cannon Revolt strips Speaker of Rules Committee chairmanship: ___",
-            options: ['1900s', '1910s', '1920s', '1930s']
-          },
-          {
-            label: "Conservative Coalition emerges to block further New Deal expansion: ___",
-            options: ['1920s', '1930s', '1940s', '1950s']
-          },
-          {
-            label: "17th Amendment establishes direct popular election of senators: ___",
-            options: ['1870s', '1910s', '1920s', '1970s']
-          }
-        ],
-        correctAnswers: ['1910s', '1930s', '1910s'],
-        hint1: 'March 1910; led by Progressive Republican George Norris.',
-        hint2: 'Same year FDR\'s court-packing plan failed; coalition lasted until 1960s.',
-        hint3: 'Progressive Era — same year as the 16th Amendment (EK 5.1.A.1.iii).'
       }
     },
     {
@@ -200,7 +227,7 @@ export const govCongressPart5Data = {
               "Committee chairs have grown stronger in every decade since 1955, while party leaders have lost all formal power"
             ],
             correctAnswer: 0,
-            explanation: 'Three phases: (1) COMMITTEE GOVERNMENT 1955-75 — powerful seniority-selected chairs (Mills, Long, Eastland) had near-veto in jurisdiction; deference to seniority + cross-party accommodation. (2) REFORM PERIOD 1975-94 — Watergate-era reforms (Budget Act 1974 + 1975 cloture + Democratic Caucus stripping seniority-only) decentralized; subcommittee government; weakened chairs. (3) PARTISAN LEADERSHIP 1995-present — Gingrich centralized in Speaker; modern Speakers control agenda; party-line voting; chairs serve at leadership pleasure. Congress functions as PARTISAN INSTITUTION not deliberative.'
+            explanation: 'Three phases: (1) COMMITTEE GOVERNMENT 1955-75 — powerful seniority-selected chairs (Mills, Long, Eastland) had near-veto in jurisdiction; deference to seniority + cross-party accommodation. (2) REFORM PERIOD 1975-94 — Watergate-era reforms (Budget Act 1974 + 1975 cloture + Democratic Caucus stripping seniority-only) decentralized; subcommittee government; weakened chairs. (3) PARTISAN LEADERSHIP 1995-present — Gingrich centralized in Speaker; modern Speakers control agenda; party-line voting; chairs serve at leadership pleasure. Party leaders, not committee chairs, now set most of the agenda.'
           },
           {
             question: "Which best describes the significance of recent Speakership crises (Boehner 2015, McCarthy 2023)?",
@@ -211,7 +238,7 @@ export const govCongressPart5Data = {
               "The crises show that Speakers now serve fixed terms set by the Constitution and must step down when the term ends"
             ],
             correctAnswer: 0,
-            explanation: 'Speakership crises = modern dysfunction: (1) BOEHNER (R-OH, 2011-15) RESIGNED Oct 2015 under House Freedom Caucus pressure over cooperation with Dems on must-pass (debt-ceiling, funding); (2) RYAN (R-WI, 2015-19) similar pressure; (3) MCCARTHY (R-CA, Jan-Oct 2023) — 15 ballots to elect (most since 1859); OUSTED Oct 3 2023 by motion to vacate (Matt Gaetz R-FL) — FIRST ever; 22-day vacancy; failed candidates (Scalise, Jordan, Emmer); MIKE JOHNSON (R-LA) elected. Even majority parties cannot govern when small factions hold chamber hostage. Comparable to 1850s pre-Civil War battles.'
+            explanation: 'Speakership crises = modern dysfunction: (1) BOEHNER (R-OH, 2011-15) RESIGNED Oct 2015 under House Freedom Caucus pressure over cooperation with Dems on must-pass (debt-ceiling, funding); (2) RYAN (R-WI, 2015-19) similar pressure; (3) MCCARTHY (R-CA, Jan-Oct 2023) — 15 ballots to elect (most since 1859); OUSTED Oct 3 2023 by motion to vacate (Matt Gaetz R-FL) — FIRST ever; 22-day vacancy; failed candidates (Scalise, Jordan, Emmer); MIKE JOHNSON (R-LA) elected. In a narrowly divided House, a small faction of the majority party can block its own leaders.'
           }
         ]
       }

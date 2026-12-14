@@ -41,7 +41,9 @@ export const calcabDerivativeDefPart4Data = {
 
 $\\frac{dy}{dx}$ is NOT a fraction, but it **behaves** like one in key situations:
 
-$$\\boxed{\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dx} \\quad \\text{(Chain Rule — "cancels" like fractions!)}}$$
+$$\\boxed{\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dx}}$$
+
+This is the Chain Rule: the $du$ terms "cancel" like fractions!
 
 **Evaluated at a point:** $\\left.\\frac{dy}{dx}\\right|_{x=3}$ means $f'(3)$
 
@@ -154,7 +156,7 @@ $$\\boxed{\\text{Units of } \\frac{dy}{dx} = \\frac{\\text{units of } y}{\\text{
         dropdowns: [
           { label: '$\\frac{d}{dx}[x^3]$ equals', options: ['$x^3$', '$3x^2$', '$3x^3$', '$x^2/3$'] },
           { label: '$f\'\'(x)$ in Leibniz notation is', options: ['$\\frac{dy}{dx}$', '$\\frac{d^2y}{dx^2}$', '$\\frac{d^2y}{d^2x}$', '$\\left(\\frac{dy}{dx}\\right)^2$'] },
-          { label: 'If distance is in meters and time in seconds, $\\frac{dx}{dt}$ has units', options: ['meters', 'm/s', '$m/s^{2}$', 's/m'] }
+          { label: 'If distance is in meters and time in seconds, $\\frac{dx}{dt}$ has units', options: ['meters', 'm/s', '$\\text{m/s}^{2}$', 's/m'] }
         ],
         correctAnswers: ['$3x^2$', '$\\frac{d^2y}{dx^2}$', 'm/s'],
         hint1: 'Power rule: $\\frac{d}{dx}[x^n] = nx^{n-1}$.',

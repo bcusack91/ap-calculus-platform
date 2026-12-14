@@ -52,6 +52,26 @@ That squeeze explains why the **Grange**, the **Farmers' Alliances** and the **P
       `
     },
     {
+      id: 'apushgil4-west-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'The fence-cutting campaign of Las Gorras Blancas in New Mexico (1889–1891) is best understood as a response to',
+            options: [
+              'Anglo ranchers enclosing land that villages had grazed in common',
+              'the Chinese Exclusion Act\'s ban on new laborers in the Southwest',
+              'railroad rates that charged more for short hauls than for long ones',
+              'the army\'s pursuit of the Nez Perce toward the Canadian border'
+            ],
+            correctAnswer: 0,
+            explanation: 'Many Mexican Americans lost land despite the guarantees of the Treaty of Guadalupe Hidalgo, and Las Gorras Blancas cut the fences of Anglo ranchers who enclosed common grazing land. Exclusion, railroad rates and the Nez Perce war were real Western issues but not the target of this campaign.'
+          }
+        ]
+      }
+    },
+    {
       id: 'apushgil4-native',
       type: 'text' as const,
       content: `
@@ -146,7 +166,12 @@ Two years later, historian **Frederick Jackson Turner** gave a paper in Chicago,
 | The frontier "closed" in 1890 | More land was homesteaded after 1890 than before |
 
 > 🔑 **AP Connection:** Turner is a **secondary source with a point of view**, and the 2027 SAQ Question 1 is built on a secondary text. Practice describing a historian's claim and then giving one piece of evidence that supports it and one that challenges it. Turner's fear of a closed frontier also helps explain the push for **overseas expansion** in the 1890s (Period 7).
-
+      `
+    },
+    {
+      id: 'apushgil4-frontier-2',
+      type: 'text' as const,
+      content: `
 ## The New South: Promise and Reality
 
 Atlanta editor **Henry Grady** became the voice of a "New South" built on industry. Speaking to the New England Society in New York in December 1886, he told Northern businessmen:

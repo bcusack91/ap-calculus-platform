@@ -19,9 +19,12 @@ $$\\text{Retention (time spent on the column)} \\;\\propto\\; \\frac{\\text{affi
 | **TLC** | Polar silica plate / less polar solvent (polarity tunable) | Polarity | Polar compounds stick (low $R_f$) |
 | **Column** | Silica packing / eluent | Polarity | Preparative scale |
 | **Gas (GC)** | Liquid-coated column / inert gas | Volatility + polarity | Volatile, thermally stable analytes |
-| **HPLC** | Solid particles / pressurized liquid | Polarity | High resolution |
-
-### Chromatography for Proteins
+| **HPLC** | Solid particles / pressurized liquid | Polarity | High resolution |`
+    },
+    {
+      id: 'lm1-intro-2',
+      type: 'text' as const,
+      content: `### Chromatography for Proteins
 
 | Type | Stationary / Mobile | Separates by | Note |
 |------|---------------------|--------------|------|
@@ -53,9 +56,35 @@ $$R_f = \\frac{\\text{distance traveled by spot}}{\\text{distance traveled by so
 - **Liquid–liquid extraction** shakes a mixture with two immiscible solvents, usually water and an organic solvent; each solute moves into the layer it dissolves in better ("like dissolves like").
 - **Which layer is on top?** The less dense one: diethyl ether floats on water; dichloromethane (DCM) sinks below it.
 - **Several small extractions beat one large one** of the same total volume: each fresh portion removes the same fraction of what is left.
-- **Drying the organic layer:** a **brine** (saturated NaCl) wash pulls out dissolved water; anhydrous $\\text{MgSO}_4$ removes the last traces.
-
-### Acid–Base Extraction
+- **Drying the organic layer:** a **brine** (saturated NaCl) wash pulls out dissolved water; anhydrous $\\text{MgSO}_4$ removes the last traces.`
+    },
+    {
+      id: 'lm1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Chromatography** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `On a normal-phase TLC plate (polar silica), which compound travels the FARTHEST (highest $R_f$)?`,
+            options: [`A nonpolar hydrocarbon`, `A polar carboxylic acid`, `A hydrogen-bonding alcohol`, `A ketone`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Normal-phase silica is polar, so polar analytes (acids, alcohols, and even the less polar ketone with its C=O dipole) bind the plate and lag. A nonpolar hydrocarbon interacts little with the plate and is carried up with the mobile phase → highest $R_f$.`
+          },
+          {
+            question: `In size-exclusion chromatography, the FIRST proteins to elute from the column are:`,
+            options: [`The largest proteins, which cannot enter the pores`, `The smallest proteins, which move fastest, as on a gel`, `The densest proteins, which sink through the column`, `The most hydrophobic proteins, which avoid the beads`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Size-exclusion (gel filtration) beads have pores that trap small molecules, lengthening their path. Large molecules are excluded from the pores and take the short route around the beads → they elute FIRST. This is the counterintuitive point the MCAT tests: small proteins run fastest through an electrophoresis gel, but they come off a size-exclusion column LAST. Separation depends on size, not on density or hydrophobicity.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'lm1-separations-2',
+      type: 'text' as const,
+      content: `### Acid–Base Extraction
 
 A neutral organic molecule stays in the organic layer; turn it into a SALT (an ion) and it moves into the water layer.
 
@@ -79,18 +108,47 @@ A liquid boils when its vapor pressure equals the external pressure, and the vap
 | **Fractional** | boiling points are closer than ~25 °C | a packed column gives many vaporize–condense cycles, each enriching the vapor further |
 | **Vacuum** | the compound boils very high (above ~150 °C) or decomposes when heated | lower pressure lowers the boiling point |
 
-- **Why fractional works.** Each time vapor condenses on the column packing and re-boils, it grows richer in the more volatile component, so a long, well-packed column behaves like many simple distillations in series. The thermometer at the top holds steady at one boiling point while a pure component comes over and climbs when the next one arrives.
-
-### Recrystallization & Melting Point
+- **Why fractional works.** Each time vapor condenses on the column packing and re-boils, it grows richer in the more volatile component, so a long, well-packed column behaves like many simple distillations in series. The thermometer at the top holds steady at one boiling point while a pure component comes over and climbs when the next one arrives.`
+    },
+    {
+      id: 'lm1-separations-3',
+      type: 'text' as const,
+      content: `### Recrystallization & Melting Point
 
 - **Recrystallization** purifies a solid: dissolve it in a MINIMUM of hot solvent, cool slowly, and filter off the crystals. Impurities stay behind in the cold solvent (the **mother liquor**).
 - **Choosing the solvent.** The compound must be SOLUBLE HOT and INSOLUBLE COLD, a steep solubility curve, while each impurity is either soluble at every temperature (it stays in solution) or insoluble even when hot (it is removed by **hot filtration** before cooling). The solvent must not react with the compound and should be volatile enough to dry off the crystals.
 - **Why minimum hot solvent.** Every extra milliliter keeps some product dissolved at the cold temperature and lowers the recovery; too little, and the compound never dissolves.
 - **Why slow cooling.** Crystals that grow slowly exclude impurities; a crash-cooled solution traps them. Chill in ice only at the end to force out the last product, and rinse the crystals with a little ICE-COLD solvent so the wash dissolves as little as possible.
 - **Melting point checks purity.** A pure solid melts sharply at its known value; impurities make the melting point LOWER and the range BROADER.
-- **Mixed melting point.** Mix the unknown with an authentic sample: an unchanged, sharp melting point means the same compound; a lower, broader one means they differ.
-
-### Dialysis & Salting Out
+- **Mixed melting point.** Mix the unknown with an authentic sample: an unchanged, sharp melting point means the same compound; a lower, broader one means they differ.`
+    },
+    {
+      id: 'lm1-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Extraction & Purification** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A diethyl ether solution contains benzoic acid, phenol and naphthalene (a neutral hydrocarbon). It is shaken with aqueous $\\text{NaHCO}_3$. Which compound ends up in the aqueous layer?`,
+            options: [`Benzoic acid, as sodium benzoate`, `Phenol, as its sodium phenoxide salt`, `Both acids, as their sodium salts`, `None; bicarbonate is too weak a base`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Bicarbonate is a weak base: it deprotonates a carboxylic acid (pKa ≈ 4–5), turning benzoic acid into water-soluble sodium benzoate, but it is too weak to deprotonate phenol (pKa ≈ 10), which stays in the ether with the neutral naphthalene. Moving both acids into water would take a strong base such as NaOH. Claiming bicarbonate moves nothing forgets that it is base enough for a carboxylic acid.`
+          },
+          {
+            question: `A crude solid melts over 119–125 °C. After recrystallization it melts at 128–130 °C. What does this change indicate?`,
+            options: [`It is purer: the melting point rose and the range narrowed`, `Impurities were added, as they raise the melting point`, `Trapped solvent has raised the melting point`, `A new compound formed during the process`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Impurities LOWER a melting point and BROADEN its range, so a higher, sharper melting point after recrystallization signals a purer product. Impurities never raise the melting point, and trapped solvent acts as an impurity, which would lower it. Recrystallization dissolves and re-forms the same compound's crystals rather than making a new one; a mixed melting point with an authentic sample would confirm the identity.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'lm1-separations-4',
+      type: 'text' as const,
+      content: `### Dialysis & Salting Out
 
 - **Dialysis** separates by size through a semipermeable membrane: salts and small molecules diffuse out into the buffer, while proteins stay inside.
 - **Salting out** precipitates proteins with a high salt concentration (classically ammonium sulfate), which competes for their water of hydration.
@@ -130,9 +188,12 @@ A typical workup chains these steps: wash the reaction mixture to remove acids, 
 
 **(c) Raising a stuck spot.** Use a MORE polar mobile phase: it competes the polar analyte off the silica, so the spot travels farther and its $R_f$ rises.
 
-**(d) Reverse phase flips it.** A C18 column is NONPOLAR and the mobile phase polar, so the order reverses: compound 1, the more polar one from (b), prefers the mobile phase and elutes FIRST, while the less polar compound 2 is held by the C18 chains and comes off later.
-
-**Problem 2.** A diethyl ether solution holds benzoic acid, aniline (an amine) and naphthalene (neutral). You have dilute aqueous HCl, aqueous NaOH and a separatory funnel.
+**(d) Reverse phase flips it.** A C18 column is NONPOLAR and the mobile phase polar, so the order reverses: compound 1, the more polar one from (b), prefers the mobile phase and elutes FIRST, while the less polar compound 2 is held by the C18 chains and comes off later.`
+    },
+    {
+      id: 'lm1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A diethyl ether solution holds benzoic acid, aniline (an amine) and naphthalene (neutral). You have dilute aqueous HCl, aqueous NaOH and a separatory funnel.
 
 - **(a)** Which wash removes the aniline, and in what form?
 - **(b)** Which wash then removes the benzoic acid, and in what form?
@@ -145,9 +206,35 @@ A typical workup chains these steps: wash the reaction mixture to remove acids, 
 
 **(c) The neutral stays.** Naphthalene never becomes a salt, so it stays in the ether, which is less dense than water and sits on TOP. Dry the ether (brine, then $\\text{MgSO}_4$) and evaporate it to recover the naphthalene.
 
-**(d) Recovery.** Basify the HCl extract with NaOH to regenerate neutral aniline; acidify the benzoate extract with HCl so benzoic acid precipitates or re-extracts into fresh ether.
-
-**Problem 3.** A cell lysate contains proteins that differ mainly in their net charge at pH 7.
+**(d) Recovery.** Basify the HCl extract with NaOH to regenerate neutral aniline; acidify the benzoate extract with HCl so benzoic acid precipitates or re-extracts into fresh ether.`
+    },
+    {
+      id: 'lm1-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Problem 2** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Two miscible liquids boil at 65 °C and 118 °C; a second pair boil at 78 °C and 82 °C. Which distillation plan is correct?`,
+            options: [`Simple for the first pair, fractional for the second`, `Fractional for both pairs`, `Simple for both pairs`, `Fractional for the first pair, simple for the second`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `The first pair's boiling points differ by 53 °C, well over ~25 °C, so one vaporize–condense cycle separates them and simple distillation suffices. The second pair differ by only 4 °C, so the vapor from one cycle is still a mixture and a fractionating column's repeated cycles are needed. Using fractional for both wastes effort on the first pair, simple for both fails on the second, and swapping the two plans gets each pair wrong.`
+          },
+          {
+            question: `A solid dissolves in solvent P at 2 g/100 mL cold and 40 g/100 mL hot, in solvent Q at 30 g/100 mL cold and 45 g/100 mL hot, and in solvent R at 0.1 g/100 mL cold and 0.4 g/100 mL hot. Which solvent should be used for recrystallization?`,
+            options: [`P: its solubility rises steeply on heating`, `Q: it dissolves the most solid when hot`, `R: almost nothing stays dissolved when cold`, `An equal-volume mixture of Q and R`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `A recrystallization solvent must dissolve the compound well hot and poorly cold, and P's twentyfold rise on heating is exactly that curve. Q dissolves most of the solid even cold, so little would crystallize out; R barely dissolves it even hot, so a huge volume would be needed. A two-solvent mixture is a fallback for when no single solvent works, not the choice when P already does.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'lm1-worked-examples-3',
+      type: 'text' as const,
+      content: `**Problem 3.** A cell lysate contains proteins that differ mainly in their net charge at pH 7.
 
 - **(a)** Which chromatography method best separates them?
 - **(b)** Which kind of resin binds a protein that is positively charged at pH 7?
@@ -189,9 +276,35 @@ A typical workup chains these steps: wash the reaction mixture to remove acids, 
 
 **(c) Stripping the solvent.** Ether boils at 35 °C and the ester at 212 °C, a gap far beyond 25 °C, so simple distillation (or a rotary evaporator) removes the ether and leaves the crude ester behind.
 
-**(d) Vacuum distillation.** A 212 °C boiling point is high and the compound degrades when held there, so distill under reduced pressure: lower pressure lowers the boiling point, and the ester comes over intact.
-
-**Problem 2.** Mixture A holds cyclohexane (bp 81 °C) and toluene (bp 111 °C). Mixture B holds heptane (bp 98 °C) and toluene.
+**(d) Vacuum distillation.** A 212 °C boiling point is high and the compound degrades when held there, so distill under reduced pressure: lower pressure lowers the boiling point, and the ester comes over intact.`
+    },
+    {
+      id: 'lm1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Examples: Distillation, Recrystallization & Workup Design** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which sample is best analyzed by gas chromatography?`,
+            options: [`A fuel blend of low-boiling hydrocarbons`, `A peptide drug that decomposes on heating`, `A mixture of nonvolatile plant sugars`, `A set of intact 50 kDa enzymes`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `GC vaporizes the sample in a heated injector and a carrier gas sweeps it through the column, so it needs volatile, thermally stable analytes: low-boiling hydrocarbons elute in boiling-point order on a nonpolar column. A heat-sensitive peptide decomposes in the injector, sugars do not vaporize, and intact enzymes are far too large and nonvolatile; those samples go to HPLC or to protein chromatography.`
+          },
+          {
+            question: `An amine is coupled with benzoic acid to give a neutral amide. The crude ether solution holds the amide, unreacted amine and unreacted benzoic acid. Which pair of washes leaves only the amide in the ether?`,
+            options: [`Dilute HCl, then aqueous $\\text{NaHCO}_3$`, `Aqueous $\\text{NaHCO}_3$, then brine`, `Dilute HCl, then brine`, `Water, then brine, which take both impurities`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Each impurity leaves once it becomes a salt: dilute HCl protonates the amine to an ammonium ion that moves into the water, and bicarbonate deprotonates benzoic acid to benzoate, which follows; the amide, neither basic nor acidic enough to react, stays in the ether. Bicarbonate then brine removes only the acid, HCl then brine removes only the amine, and water then brine takes neither, since a neutral amine and benzoic acid both prefer the ether.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'lm1-worked-purification-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Mixture A holds cyclohexane (bp 81 °C) and toluene (bp 111 °C). Mixture B holds heptane (bp 98 °C) and toluene.
 
 - **(a)** In each mixture, which component distills first?
 - **(b)** Is simple distillation adequate for mixture A?
@@ -204,9 +317,12 @@ A typical workup chains these steps: wash the reaction mixture to remove acids, 
 
 **(c) Mixture B.** The gap is only 111 − 98 = 13 °C, so the vapor from one cycle is still a mixture. Fractional distillation's packed column repeats the vaporize–condense cycle many times, each enriching the vapor in heptane until pure heptane reaches the top.
 
-**(d) Reading the thermometer.** It holds steady at the boiling point of the component coming over (about 81 °C for A, 98 °C for B). When the reading climbs toward 111 °C, toluene is arriving: switch the receiving flask.
-
-**Problem 3.** Compound X dissolves in water at 1.0 g per 100 mL at 20 °C and 25 g per 100 mL at 100 °C; in ethanol it dissolves at 20 g per 100 mL even at 20 °C. A 5.0 g crude sample of X holds a trace of an impurity that stays dissolved in cold water.
+**(d) Reading the thermometer.** It holds steady at the boiling point of the component coming over (about 81 °C for A, 98 °C for B). When the reading climbs toward 111 °C, toluene is arriving: switch the receiving flask.`
+    },
+    {
+      id: 'lm1-worked-purification-3',
+      type: 'text' as const,
+      content: `**Problem 3.** Compound X dissolves in water at 1.0 g per 100 mL at 20 °C and 25 g per 100 mL at 100 °C; in ethanol it dissolves at 20 g per 100 mL even at 20 °C. A 5.0 g crude sample of X holds a trace of an impurity that stays dissolved in cold water.
 
 - **(a)** Which solvent suits recrystallizing X?
 - **(b)** What is the minimum volume of boiling water needed to dissolve the 5.0 g?
@@ -219,25 +335,11 @@ A typical workup chains these steps: wash the reaction mixture to remove acids, 
 **(c) Recovery.** With the 20 mL from (b), cold water keeps $1.0 \\times \\dfrac{20}{100} = 0.20$ g dissolved, so at most $5.0 - 0.20 = 4.8$ g (96 %) crystallizes. With 60 mL it keeps 0.60 g and the recovery falls to 4.4 g (88 %): every extra milliliter costs product, so dissolve in the MINIMUM of hot solvent.`
     },
     {
-      id: 'lm1-quiz1',
+      id: 'lm1-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Chromatography** 🎯`,
+      content: `**Quick check: Problem 3** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `On a normal-phase TLC plate (polar silica), which compound travels the FARTHEST (highest $R_f$)?`,
-            options: [`A nonpolar hydrocarbon`, `A polar carboxylic acid`, `A hydrogen-bonding alcohol`, `A ketone`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Normal-phase silica is polar, so polar analytes (acids, alcohols, and even the less polar ketone with its C=O dipole) bind the plate and lag. A nonpolar hydrocarbon interacts little with the plate and is carried up with the mobile phase → highest $R_f$.`
-          },
-          {
-            question: `In size-exclusion chromatography, the FIRST proteins to elute from the column are:`,
-            options: [`The largest proteins, which cannot enter the pores`, `The smallest proteins, which move fastest, as on a gel`, `The densest proteins, which sink through the column`, `The most hydrophobic proteins, which avoid the beads`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Size-exclusion (gel filtration) beads have pores that trap small molecules, lengthening their path. Large molecules are excluded from the pores and take the short route around the beads → they elute FIRST. This is the counterintuitive point the MCAT tests: small proteins run fastest through an electrophoresis gel, but they come off a size-exclusion column LAST. Separation depends on size, not on density or hydrophobicity.`
-          },
           {
             question: `You want to purify a His-tagged recombinant protein in a single step from a cell lysate. The best technique is:`,
             options: [`Affinity chromatography using a nickel-bound resin`, `Size-exclusion chromatography on porous beads`, `Ion-exchange chromatography on a charged resin`, `Reverse-phase HPLC on a hydrophobic column`],
@@ -246,62 +348,11 @@ A typical workup chains these steps: wash the reaction mixture to remove acids, 
             explanation: `Affinity chromatography exploits a specific interaction — a His-tag binds immobilized $\\text{Ni}^{2+}$ ions, while everything else washes through. Eluting with imidazole releases the pure protein. This single-step specificity is why affinity is the go-to for tagged recombinant proteins. Size, charge, and hydrophobicity methods separate by properties many lysate proteins share, so none of them isolates the tagged protein in one step.`
           },
           {
-            question: `Which sample is best analyzed by gas chromatography?`,
-            options: [`A fuel blend of low-boiling hydrocarbons`, `A peptide drug that decomposes on heating`, `A mixture of nonvolatile plant sugars`, `A set of intact 50 kDa enzymes`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `GC vaporizes the sample in a heated injector and a carrier gas sweeps it through the column, so it needs volatile, thermally stable analytes: low-boiling hydrocarbons elute in boiling-point order on a nonpolar column. A heat-sensitive peptide decomposes in the injector, sugars do not vaporize, and intact enzymes are far too large and nonvolatile; those samples go to HPLC or to protein chromatography.`
-          },
-          {
             question: `An alkane, a ketone and a carboxylic acid are loaded onto a silica column and eluted with a hexane-to-ethyl acetate gradient. In what order do they elute?`,
             options: [`Alkane, then ketone, then carboxylic acid`, `Carboxylic acid, then ketone, then alkane`, `Ketone first, then the alkane and acid together`, `All three together, since the gradient moves each equally`],
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `Polar silica holds the most polar compound longest. The alkane barely interacts and comes off with the early, mostly hexane eluent; the ketone's C=O dipole holds it back until the eluent grows more polar; the hydrogen-bonding carboxylic acid clings hardest and elutes last, near the ethyl acetate end of the gradient. The reverse order would need a nonpolar reverse-phase column, a ketone cannot beat an alkane off polar silica, and the gradient is what spreads the three apart rather than moving them together.`
-          }
-        ]
-      }
-    },
-    {
-      id: 'lm1-quiz2',
-      type: 'multiple-choice' as const,
-      content: `**Extraction & Purification** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A diethyl ether solution contains benzoic acid, phenol and naphthalene (a neutral hydrocarbon). It is shaken with aqueous $\\text{NaHCO}_3$. Which compound ends up in the aqueous layer?`,
-            options: [`Benzoic acid, as sodium benzoate`, `Phenol, as its sodium phenoxide salt`, `Both acids, as their sodium salts`, `None; bicarbonate is too weak a base`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Bicarbonate is a weak base: it deprotonates a carboxylic acid (pKa ≈ 4–5), turning benzoic acid into water-soluble sodium benzoate, but it is too weak to deprotonate phenol (pKa ≈ 10), which stays in the ether with the neutral naphthalene. Moving both acids into water would take a strong base such as NaOH. Claiming bicarbonate moves nothing forgets that it is base enough for a carboxylic acid.`
-          },
-          {
-            question: `A crude solid melts over 119–125 °C. After recrystallization it melts at 128–130 °C. What does this change indicate?`,
-            options: [`It is purer: the melting point rose and the range narrowed`, `Impurities were added, as they raise the melting point`, `Trapped solvent has raised the melting point`, `A new compound formed during the process`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Impurities LOWER a melting point and BROADEN its range, so a higher, sharper melting point after recrystallization signals a purer product. Impurities never raise the melting point, and trapped solvent acts as an impurity, which would lower it. Recrystallization dissolves and re-forms the same compound's crystals rather than making a new one; a mixed melting point with an authentic sample would confirm the identity.`
-          },
-          {
-            question: `Two miscible liquids boil at 65 °C and 118 °C; a second pair boil at 78 °C and 82 °C. Which distillation plan is correct?`,
-            options: [`Simple for the first pair, fractional for the second`, `Fractional for both pairs`, `Simple for both pairs`, `Fractional for the first pair, simple for the second`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `The first pair's boiling points differ by 53 °C, well over ~25 °C, so one vaporize–condense cycle separates them and simple distillation suffices. The second pair differ by only 4 °C, so the vapor from one cycle is still a mixture and a fractionating column's repeated cycles are needed. Using fractional for both wastes effort on the first pair, simple for both fails on the second, and swapping the two plans gets each pair wrong.`
-          },
-          {
-            question: `A solid dissolves in solvent P at 2 g/100 mL cold and 40 g/100 mL hot, in solvent Q at 30 g/100 mL cold and 45 g/100 mL hot, and in solvent R at 0.1 g/100 mL cold and 0.4 g/100 mL hot. Which solvent should be used for recrystallization?`,
-            options: [`P: its solubility rises steeply on heating`, `Q: it dissolves the most solid when hot`, `R: almost nothing stays dissolved when cold`, `An equal-volume mixture of Q and R`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `A recrystallization solvent must dissolve the compound well hot and poorly cold, and P's twentyfold rise on heating is exactly that curve. Q dissolves most of the solid even cold, so little would crystallize out; R barely dissolves it even hot, so a huge volume would be needed. A two-solvent mixture is a fallback for when no single solvent works, not the choice when P already does.`
-          },
-          {
-            question: `An amine is coupled with benzoic acid to give a neutral amide. The crude ether solution holds the amide, unreacted amine and unreacted benzoic acid. Which pair of washes leaves only the amide in the ether?`,
-            options: [`Dilute HCl, then aqueous $\\text{NaHCO}_3$`, `Aqueous $\\text{NaHCO}_3$, then brine`, `Dilute HCl, then brine`, `Water, then brine, which take both impurities`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Each impurity leaves once it becomes a salt: dilute HCl protonates the amine to an ammonium ion that moves into the water, and bicarbonate deprotonates benzoic acid to benzoate, which follows; the amide, neither basic nor acidic enough to react, stays in the ether. Bicarbonate then brine removes only the acid, HCl then brine removes only the amine, and water then brine takes neither, since a neutral amine and benzoic acid both prefer the ether.`
           }
         ]
       }

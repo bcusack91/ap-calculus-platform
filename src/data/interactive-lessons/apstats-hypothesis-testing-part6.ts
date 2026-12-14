@@ -176,7 +176,7 @@ Since $P = 0.016 < \\alpha = 0.05$, we reject $H_0$. There is convincing evidenc
       id: 'apstats-hypothesis-testing-p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

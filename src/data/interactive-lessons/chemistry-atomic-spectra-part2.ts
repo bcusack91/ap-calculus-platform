@@ -1,3 +1,5 @@
+import { lineSpectraFig } from './chem-figures'
+
 export const chemAtomicSpectraPart2Data = {
   topicSlug: 'atomic-spectra',
   sections: [
@@ -24,6 +26,7 @@ export const chemAtomicSpectraPart2Data = {
     },
     {
       id: 'as2-continuous-vs-line',
+      figure: lineSpectraFig,
       type: 'text' as const,
       content: `
 ## 🌈 Continuous vs Line Spectra
@@ -157,7 +160,7 @@ For a given element, the **emission lines** and the **absorption lines** appear 
     {
       id: 'as2-exit',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz** ✅`,
+      content: `**Part Check** ✅`,
       exercise: {
         questions: [
           {

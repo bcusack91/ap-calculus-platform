@@ -128,9 +128,12 @@ Where: 1=Cl, 2=$CH_{3}$, 3=OH, 4=H
    - This traces **counterclockwise** = **S-configuration**
 
 **MCAT Strategy:** Draw/mentally rotate to get H in back. Then trace 1→2→3 path. Clockwise=R, counterclockwise=S. Practice this 10× before test day.
-</details>
-
-<details>
+</details>`
+    },
+    {
+      id: 'oc1-worked-examples-2',
+      type: 'text' as const,
+      content: `<details>
 <summary><b>Example 2: Count stereoisomers using the 2<sup>n</sup> rule</b></summary>
 
 **Question:** How many stereoisomers exist for 2,3,4-trihydroxybutanal?

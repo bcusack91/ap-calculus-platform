@@ -241,7 +241,7 @@ For each net ionic equation scenario, type **strong-strong**, **weak-strong**, o
       id: 'ni5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Acid-Base Net Ionic** ✅
+**Part Check: Acid-Base Net Ionic** ✅
       `,
       exercise: {
         questions: [

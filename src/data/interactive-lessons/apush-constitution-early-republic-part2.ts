@@ -37,7 +37,32 @@ George Washington took the oath of office in New York City on **April 30, 1789**
 | **Bill of Rights (proposed 1789, ratified 1791)** | James Madison guided amendments through the House; Congress sent 12 to the states and 10 were ratified by December 1791 | Kept the Federalists' promise from the ratification fight and weakened Anti-Federalist opposition to the new government |
 
 > 💡 **Note the irony:** Madison, a leading Federalist in 1787–88, drafted the Bill of Rights in 1789 and by 1791 was organizing the opposition to Hamilton. The coalition that wrote and ratified the Constitution did not survive its first term in office.
-
+      `
+    },
+    {
+      id: 'apushcon2-content-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which development of 1789 created an institution that the Constitution never names?',
+            options: [
+              'A tariff of about 5 percent on most imported goods',
+              'The Judiciary Act fixing the Court at six justices',
+              'Washington meeting with his department heads as a group',
+              'Madison guiding twelve amendments through the House'
+            ],
+            correctAnswer: 2,
+            explanation: 'By consulting Jefferson, Hamilton, Knox and Randolph together, Washington created the cabinet, a body the Constitution does not mention. The Constitution does give Congress the power to tax imports, names the Supreme Court, and provides the amendment process Madison used.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcon2-content-2',
+      type: 'text' as const,
+      content: `
 ## Hamilton's Financial Program, Step by Step
 
 As Secretary of the Treasury, Hamilton sent Congress a series of reports. Read them as one plan: each step solved a problem and created a political constituency for the national government.
@@ -50,16 +75,6 @@ As Secretary of the Treasury, Hamilton sent Congress a series of reports. Read t
 | **Bank of the United States (chartered February 1791)** | No national place to hold federal funds, make loans or issue a stable paper currency | A 20-year charter for a bank with \\$10 million in capital, one-fifth owned by the government | Jefferson and Madison said the Constitution gave Congress no power to charter a corporation |
 | **Excise tax on whiskey (March 1791)** | Funding the assumed debt required more revenue than the tariff produced | A federal tax on distilled spirits | Western farmers, who turned grain into whiskey to ship it cheaply, saw it as an unfair tax on their livelihood |
 | **Report on Manufactures (December 1791)** | A farming nation dependent on British manufactured goods | Protective tariffs and government bounties to build American industry | Mostly **not adopted** by Congress; agrarian opponents saw it as favoring merchants and investors |
-
-### Worked Example: Why Funding at Par Made Enemies
-
-1. A Continental soldier in 1783 is paid with a government certificate worth \\$100 at face value.
-2. Needing cash in the hard 1780s, he sells it to a speculator for about \\$15–\\$25.
-3. In 1790 Hamilton's plan redeems it at **\\$100** in new federal bonds. The speculator, often a merchant in a northern seaport, collects the gain.
-4. **Hamilton's reasoning:** honoring every certificate at face value proves the government keeps its promises and ties wealthy creditors to the government's survival.
-5. **The critics' reasoning:** the plan rewarded speculators, many of them friends of the administration, at the expense of the veterans who had earned the certificates.
-
-> 🔑 **AP Connection:** For causation questions, link Hamilton's goals (public credit, a strong union, commercial growth) to the opposition they produced (agrarian, southern, and strict-constructionist). The opposition was about values as well as money: Jeffersonians feared a government run for creditors would become a corrupt imitation of Britain.
       `
     },
     {
@@ -94,6 +109,21 @@ As Secretary of the Treasury, Hamilton sent Congress a series of reports. Read t
           }
         ]
       }
+    },
+    {
+      id: 'apushcon2-content-3',
+      type: 'text' as const,
+      content: `
+### Worked Example: Why Funding at Par Made Enemies
+
+1. A Continental soldier in 1783 is paid with a government certificate worth \\$100 at face value.
+2. Needing cash in the hard 1780s, he sells it to a speculator for about \\$15–\\$25.
+3. In 1790 Hamilton's plan redeems it at **\\$100** in new federal bonds. The speculator, often a merchant in a northern seaport, collects the gain.
+4. **Hamilton's reasoning:** honoring every certificate at face value proves the government keeps its promises and ties wealthy creditors to the government's survival.
+5. **The critics' reasoning:** the plan rewarded speculators, many of them friends of the administration, at the expense of the veterans who had earned the certificates.
+
+> 🔑 **AP Connection:** For causation questions, link Hamilton's goals (public credit, a strong union, commercial growth) to the opposition they produced (agrarian, southern, and strict-constructionist). The opposition was about values as well as money: Jeffersonians feared a government run for creditors would become a corrupt imitation of Britain.
+      `
     },
     {
       id: 'apushcon2-bank',

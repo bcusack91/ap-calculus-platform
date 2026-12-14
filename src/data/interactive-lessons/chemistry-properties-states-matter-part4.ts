@@ -1,3 +1,5 @@
+import { heatingCurveFig } from './chem-figures'
+
 export const chemPropertiesStatesMatterPart4Data = {
   topicSlug: 'properties-states-matter',
   sections: [
@@ -104,6 +106,7 @@ For water: $\\Delta H_{\\text{fus}} = 6.01$ kJ/mol vs. $\\Delta H_{\\text{vap}} 
     },
     {
       id: 'sm4-heating-curve',
+      figure: heatingCurveFig,
       type: 'text' as const,
       title: 'Heating Curves',
       content: `

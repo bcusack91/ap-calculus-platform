@@ -26,7 +26,7 @@ export const physCEMIndRLPart7Data = {
       question: 'A solenoid with 2000 turns, length 0.5 m, and diameter 4 cm is wound on an iron core ($\\kappa_m = 500$). Its inductance is approximately:',
       options: ['$\\approx 6.32$ H', '$\\approx 0.632$ H', '$\\approx 63.2$ H', '$\\approx 0.0632$ H'],
       correctAnswer: 0,
-      explanation: '$A = \\pi(0.02)^2 = 1.26 \\times 10^{-3}$ $m^{2}$. $L = \\kappa_m \\mu_0 N^2 A/\\ell = (500)(4\\pi \\times 10^{-7})(4 \\times 10^6)(1.26 \\times 10^{-3})/0.5 \\approx 6.32$ H.'
+      explanation: '$A = \\pi(0.02)^2 = 1.26 \\times 10^{-3}$ $\\text{m}^{2}$. $L = \\kappa_m \\mu_0 N^2 A/\\ell = (500)(4\\pi \\times 10^{-7})(4 \\times 10^6)(1.26 \\times 10^{-3})/0.5 \\approx 6.32$ H.'
     },
     {
       id: 'indrl7-applications',

@@ -64,7 +64,32 @@ export const govPresidencyPart6Data = {
 | Does it fit Hamilton's "energetic executive"? | Federalist No. 70 — unity, energy, protection against foreign attacks |
 | Is it a limited or an expansive view of the office? | Taft's limited view vs Theodore Roosevelt's stewardship view (CED illustrative examples) |
 | Does it raise the concern behind term limits? | 22nd Amendment — worry about expanding presidential power (EK 2.6.A.2) |
-
+      `
+    },
+    {
+      id: 'govpres6-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Congress's position**`,
+      exercise: {
+        questions: [
+          {
+            question: "According to Step 2 of the framework, when is a president's footing WEAKEST?",
+            options: [
+                "When Congress has passed a statute authorizing the action",
+                "When Congress is silent and the president relies on past practice",
+                "When the action rests on express Article II text, such as the veto",
+                "When Congress has forbidden the action or refused to fund it"
+            ],
+            correctAnswer: 3,
+            explanation: "Step 2 says the President's footing is strongest when Congress has authorized the action and weakest when Congress has forbidden it or refused to fund it. When Congress is silent, presidents rely on their own Article II authority and past practice, and express Article II powers such as the veto are a strong source of authority, not a weak one."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres6-content-2',
+      type: 'text' as const,
+      content: `
 ## Worked Example — The 2011 Libya Intervention
 
 The CED lists U.S. military conflicts including Libya as illustrative examples of tension between the President and Congress (Topic 2.5).
@@ -105,7 +130,52 @@ In March 2011, President Obama ordered U.S. airstrikes in Libya as part of a NAT
 | Expansive view | Federalist No. 70's "energy" — quick action to protect civilians and allies |
 | Limited view | Article I gives the decision to go to war to Congress; unilateral action concentrates that power in one person |
 | Significance | Shows why presidents' war actions keep generating "tension and frequent confrontations with Congress" (LO 2.5.A) |
-
+      `
+    },
+    {
+      id: 'govpres6-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Five-Step Framework Application** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "During the 2011 U.S. air campaign in Libya, launched without congressional authorization, which action was an example of Congress checking the President?",
+            options: [
+              "The House voted to rebuke the President for not asking Congress to approve the mission beforehand",
+              "The President ordered airstrikes as commander in chief under a UN Security Council resolution",
+              "NATO allies agreed to take command of the air campaign without any vote by Congress",
+              "The Supreme Court ruled the campaign unconstitutional and ordered the planes home"
+            ],
+            correctAnswer: 0,
+            explanation: 'LO 2.5.A: the President\'s agenda can create tension and confrontations with Congress. The House rebuke was a legislative check (EK 1.6.A.1); the airstrikes were the presidential action being checked; NATO command is an alliance decision, not a check by Congress; and no court ruled on the campaign (lawsuits by members of Congress were dismissed).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres6-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each presidential action to the type of power it uses.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Ordering airstrikes in Libya as head of the armed forces (2011): ___",
+            options: ['Formal — commander in chief', 'Formal — treaty power', 'Informal — executive agreement', 'Informal — bargaining and persuasion']
+          },
+          {
+            label: "Phoning wavering members of Congress to win their votes for a bill: ___",
+            options: ['Formal — commander in chief', 'Formal — treaty power', 'Informal — executive agreement', 'Informal — bargaining and persuasion']
+          }
+        ],
+        correctAnswers: ['Formal — commander in chief', 'Informal — bargaining and persuasion'],
+        hint1: 'Article II § 2 — the formal foreign-policy power over the military (EK 2.4.A.2.ii).',
+        hint2: 'EK 2.4.A.2.iii — informal powers that secure congressional action.'
+      }
+    },
+    {
+      id: 'govpres6-content-3',
+      type: 'text' as const,
+      content: `
 ## Required Documents Linkage
 
 ### *Federalist 70* (Hamilton — REQUIRED foundational document)
@@ -158,22 +228,11 @@ In March 2011, President Obama ordered U.S. airstrikes in Libya as part of a NAT
       `
     },
     {
-      id: 'govpres6-quiz',
+      id: 'govpres6-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Five-Step Framework Application** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "During the 2011 U.S. air campaign in Libya, launched without congressional authorization, which action was an example of Congress checking the President?",
-            options: [
-              "The House voted to rebuke the President for not asking Congress to approve the mission beforehand",
-              "The President ordered airstrikes as commander in chief under a UN Security Council resolution",
-              "NATO allies agreed to take command of the air campaign without any vote by Congress",
-              "The Supreme Court ruled the campaign unconstitutional and ordered the planes home"
-            ],
-            correctAnswer: 0,
-            explanation: 'LO 2.5.A: the President\'s agenda can create tension and confrontations with Congress. The House rebuke was a legislative check (EK 1.6.A.1); the airstrikes were the presidential action being checked; NATO command is an alliance decision, not a check by Congress; and no court ruled on the campaign (lawsuits by members of Congress were dismissed).'
-          },
           {
             question: "Which argument from Federalist No. 70 best supports a president's decision to act quickly in a foreign crisis?",
             options: [
@@ -216,28 +275,18 @@ In March 2011, President Obama ordered U.S. airstrikes in Libya as part of a NAT
       }
     },
     {
-      id: 'govpres6-dropdown',
+      id: 'govpres6-dropdown-2',
       type: 'dropdown-select' as const,
       content: `**Match each presidential action to the type of power it uses.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Ordering airstrikes in Libya as head of the armed forces (2011): ___",
-            options: ['Formal — commander in chief', 'Formal — treaty power', 'Informal — executive agreement', 'Informal — bargaining and persuasion']
-          },
-          {
             label: "Joining the 2015 Paris climate accord without a Senate vote: ___",
-            options: ['Formal — commander in chief', 'Formal — treaty power', 'Informal — executive agreement', 'Informal — bargaining and persuasion']
-          },
-          {
-            label: "Phoning wavering members of Congress to win their votes for a bill: ___",
             options: ['Formal — commander in chief', 'Formal — treaty power', 'Informal — executive agreement', 'Informal — bargaining and persuasion']
           }
         ],
-        correctAnswers: ['Formal — commander in chief', 'Informal — executive agreement', 'Informal — bargaining and persuasion'],
-        hint1: 'Article II § 2 — the formal foreign-policy power over the military (EK 2.4.A.2.ii).',
-        hint2: 'No Senate ratification means it is not a treaty (EK 2.4.A.2.ii).',
-        hint3: 'EK 2.4.A.2.iii — informal powers that secure congressional action.'
+        correctAnswers: ['Informal — executive agreement'],
+        hint1: 'No Senate ratification means it is not a treaty (EK 2.4.A.2.ii).'
       }
     },
     {

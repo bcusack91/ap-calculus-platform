@@ -129,6 +129,28 @@ Two traps recur. The **livelier** choice ("honestly an eyesore") is often wrong 
 `
     },
     {
+      id: 'englangw6-howto-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A revision question asks for a sentence that "names the cost concern and answers it" for a budget committee. One choice reads, "We value the committee's careful stewardship of public funds." By the lesson's steps, this choice should be eliminated because it`,
+            options: [
+              `would irritate a committee that dislikes hearing its own work praised`,
+              `is livelier than the formal register this committee would expect`,
+              `addresses the wrong reader by ignoring what the committee values`,
+              `is courteous to the reader but names no concern and answers nothing`
+            ],
+            correctAnswer: 3,
+            explanation: `Step 4 eliminates choices that are "polite but do not do the stated job," and this sentence, like "we respect their right," offers courtesy without an answer. It does not belittle or ignore the committee, so elimination by audience does not apply.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangw6-essay',
       type: 'text' as const,
       content: `
@@ -153,7 +175,12 @@ The writer of the model below expected a skeptical reader: someone who thinks th
 ### Student model: introduction (written for this lesson)
 
 > Anyone who has tried to change a friend's mind knows that a lecture rarely works; the friend digs in, exactly as Lincoln predicted. Lincoln was right that persuasion begins with sincere friendship, but his maxim describes how to treat the **people** we hope to win, not the **ideas** we hope to defeat. The most persuasive advocates are friends to their audience and opponents of the argument that misled it, and they keep those two roles carefully apart.
-
+`
+    },
+    {
+      id: 'englangw6-essay-2',
+      type: 'text' as const,
+      content: `
 ### Student model: body paragraph (written for this lesson)
 
 > George Washington's address to his officers at Newburgh in 1783 shows both roles at work. The officers were angry and unpaid, and an anonymous pamphlet had told them to distrust anyone who preached patience. Had Washington simply lectured them about obedience, he would have proved the pamphlet right. Instead he reminded them that he had "never left your side" except on public duty, building the friendship Lincoln describes before asking for anything. Yet the same speech asks whether the pamphlet's author is not "an insidious foe." Washington was gentle with the officers and severe with the idea that had misled them, and that distinction let the officers change their minds without losing face: they could reject the pamphlet without rejecting themselves. Lincoln's maxim explains why the officers listened; Washington's severity toward the pamphlet shows that friendship toward an audience does not require softness toward every argument it has heard.
@@ -172,12 +199,6 @@ The argument essay is scored out of **6 points**: Row A (thesis) 0–1, Row B (e
 | **A: Thesis** | A defensible position that responds to the prompt | "Lincoln was right that persuasion begins with sincere friendship, but his maxim describes how to treat the people we hope to win, not the ideas we hope to defeat." A reasonable reader could dispute this, and it answers "to what extent." |
 | **B: Evidence and commentary** | Specific evidence for every claim, and commentary that consistently explains how the evidence supports the line of reasoning | Specific details ("never left your side," "an insidious foe," the anonymous pamphlet) and a sentence that explains them: "they could reject the pamphlet without rejecting themselves." |
 | **C: Sophistication** | Sophistication of thought or a complex understanding of the rhetorical situation; for Q3 this can include exploring complexities or tensions, or making rhetorical choices that consistently strengthen the argument | The thesis anticipates the skeptical reader's best objection (some ideas must be confronted) and turns it into a distinction rather than ignoring it. The essay also practices its own claim: it treats Lincoln generously while limiting his maxim. |
-
-### What a weaker version of the same paragraph would look like
-
-A Row B 2-level paragraph would say that "Washington was nice to his soldiers, so they listened to him, which proves Lincoln right," and stop. It has evidence, but it is general, it explains only part of how the evidence works, and it never meets the reader who doubts the maxim. The model's advantage is not length. It is that every sentence is chosen with that doubting reader in mind.
-
-> 🔑 **AP Connection:** Row C for "a complex understanding of the rhetorical situation" is rarely earned by one clever sentence. It is earned when the whole essay shows that the writer knows who is reading, what that reader will object to, and how to answer it without overstating. Planning your reader in the first minutes of the essay is the most reliable way to get there.
 `
     },
     {
@@ -209,7 +230,29 @@ A Row B 2-level paragraph would say that "Washington was nice to his soldiers, s
             ],
             correctAnswer: 2,
             explanation: 'The sentence is commentary: it explains why separating the men from the idea worked, which ties the Washington evidence to the essay\'s line of reasoning. It adds no new example, does not repeat the thesis, and makes no concession.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangw6-rubric-2',
+      type: 'text' as const,
+      content: `
+### What a weaker version of the same paragraph would look like
+
+A Row B 2-level paragraph would say that "Washington was nice to his soldiers, so they listened to him, which proves Lincoln right," and stop. It has evidence, but it is general, it explains only part of how the evidence works, and it never meets the reader who doubts the maxim. The model's advantage is not length. It is that every sentence is chosen with that doubting reader in mind.
+
+> 🔑 **AP Connection:** Row C for "a complex understanding of the rhetorical situation" is rarely earned by one clever sentence. It is earned when the whole essay shows that the writer knows who is reading, what that reader will object to, and how to answer it without overstating. Planning your reader in the first minutes of the essay is the most reliable way to get there.
+`
+    },
+    {
+      id: 'englangw6-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check the Model Response** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Which choice in the model most clearly reflects a complex understanding of the rhetorical situation?',
             options: [

@@ -510,7 +510,7 @@ You're converting $0.\\overline{6}$ to a fraction. Choose each step.`,
 
 Once you trust the algebra, you can skip straight to the answer for a decimal where the **whole part after the point repeats**:
 
-$$\\text{repeating block over a string of 9's, one 9 per repeating digit, then simplify}$$
+repeating block over a string of 9's, one 9 per repeating digit, then simplify
 
 | Decimal | Block / 9's | Simplified |
 |---------|-------------|------------|
@@ -650,7 +650,7 @@ Before the exit quiz, run through the three skills one last time:
       {
         id: 'fdc5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

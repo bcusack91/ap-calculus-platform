@@ -18,9 +18,12 @@ export const mcatPsychSensPercPart3Data = {
 | **Ruffini endings** | Skin stretch (slow-adapting) |
 | **Free nerve endings** | Pain (nociceptors) and temperature (thermoreceptors) |
 
-- Signals ascend to the **somatosensory cortex (parietal lobe)**, mapped as a distorted homunculus — cortical area tracks receptor *density* (fingers, lips), not body-part size. The **two-point threshold** (minimum separation felt as two touches) is smallest where receptor density is highest.
-
-### Gate Control Theory of Pain (Melzack & Wall)
+- Signals ascend to the **somatosensory cortex (parietal lobe)**, mapped as a distorted homunculus — cortical area tracks receptor *density* (fingers, lips), not body-part size. The **two-point threshold** (minimum separation felt as two touches) is smallest where receptor density is highest.`
+    },
+    {
+      id: 'sp3-intro-2',
+      type: 'text' as const,
+      content: `### Gate Control Theory of Pain (Melzack & Wall)
 
 - A spinal-cord "gate" modulates whether nociceptive signals reach the brain.
 - Activity in **large-diameter touch fibers** closes the gate on **small-diameter pain fibers** — why rubbing a stubbed toe helps.
@@ -71,6 +74,36 @@ The umbrella law is **Prägnanz** — we perceive the simplest organization.
 - Bottom-up = feature-driven; top-down = knowledge-driven; normal perception blends both.`
     },
     {
+      id: 'sp3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Body Senses & Perceptual Organization** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A nurse rubs the skin around an injection site before inserting the needle, and the patient reports less pain. According to gate control theory, this works because:`,
+            options: [`Large touch fibers inhibit pain-fiber transmission at a spinal gate`, `Rubbing causes sensory adaptation of the nociceptors themselves`, `Touch input raises the absolute threshold of pain receptors in the skin`, `The somatosensory cortex reassigns the pain signal to the touch homunculus`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Melzack and Wall's gate control theory: activity in large-diameter touch fibers closes a spinal-cord gate on small-diameter pain-fiber transmission, so less nociceptive signal ascends. The modulation is central (spinal), not a change in the nociceptors — which distinguishes it from receptor adaptation.`
+          },
+          {
+            question: `Odors are famously effective at triggering sudden, emotion-laden memories. The anatomical feature that best explains this is:`,
+            options: [`Olfactory signals reach limbic structures without a thalamic relay`, `Olfactory receptors are the most numerous receptors in the body`, `The olfactory bulb lies within the hippocampal formation`, `Smell is processed bilaterally while other senses are lateralized`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Olfaction is the only sense that bypasses the thalamic relay, projecting directly toward the piriform cortex, amygdala, and entorhinal/hippocampal region — an intimate limbic connection linking odors with emotion and memory. The olfactory bulb lies beneath the frontal lobe, well outside the hippocampal formation.`
+          },
+          {
+            question: `Looking out a moving train's window, fence posts near the track streak past while distant mountains barely move. Because the passenger is using only one eye, this depth cue is best identified as:`,
+            options: [`Motion parallax, a monocular cue`, `Retinal disparity, a binocular cue`, `Convergence, an oculomotor binocular cue`, `Closure, a Gestalt grouping principle`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Differential apparent speed of near vs. far objects during observer motion is motion parallax — available to a single eye, hence monocular. Retinal disparity and convergence both require two eyes; the stem's "only one eye" clause removes that ambiguity.`
+          }
+        ]
+      }
+    },
+    {
       id: 'sp3-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Organization & Depth
@@ -110,36 +143,6 @@ The umbrella law is **Prägnanz** — we perceive the simplest organization.
 **(b) Perception is constructive.** The percept contains structure that is not in the stimulus: top-down completion, consistent with Prägnanz.
 
 **(c) Inventing vs. grouping.** Proximity and similarity group elements that are actually drawn; closure goes further and supplies contours that are missing.`
-    },
-    {
-      id: 'sp3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Body Senses & Perceptual Organization** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A nurse rubs the skin around an injection site before inserting the needle, and the patient reports less pain. According to gate control theory, this works because:`,
-            options: [`Large touch fibers inhibit pain-fiber transmission at a spinal gate`, `Rubbing causes sensory adaptation of the nociceptors themselves`, `Touch input raises the absolute threshold of pain receptors in the skin`, `The somatosensory cortex reassigns the pain signal to the touch homunculus`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Melzack and Wall's gate control theory: activity in large-diameter touch fibers closes a spinal-cord gate on small-diameter pain-fiber transmission, so less nociceptive signal ascends. The modulation is central (spinal), not a change in the nociceptors — which distinguishes it from receptor adaptation.`
-          },
-          {
-            question: `Odors are famously effective at triggering sudden, emotion-laden memories. The anatomical feature that best explains this is:`,
-            options: [`Olfactory signals reach limbic structures without a thalamic relay`, `Olfactory receptors are the most numerous receptors in the body`, `The olfactory bulb lies within the hippocampal formation`, `Smell is processed bilaterally while other senses are lateralized`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Olfaction is the only sense that bypasses the thalamic relay, projecting directly toward the piriform cortex, amygdala, and entorhinal/hippocampal region — an intimate limbic connection linking odors with emotion and memory. The olfactory bulb lies beneath the frontal lobe, well outside the hippocampal formation.`
-          },
-          {
-            question: `Looking out a moving train's window, fence posts near the track streak past while distant mountains barely move. Because the passenger is using only one eye, this depth cue is best identified as:`,
-            options: [`Motion parallax, a monocular cue`, `Retinal disparity, a binocular cue`, `Convergence, an oculomotor binocular cue`, `Closure, a Gestalt grouping principle`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Differential apparent speed of near vs. far objects during observer motion is motion parallax — available to a single eye, hence monocular. Retinal disparity and convergence both require two eyes; the stem's "only one eye" clause removes that ambiguity.`
-          }
-        ]
-      }
     },
     {
       id: 'sp3-summary',

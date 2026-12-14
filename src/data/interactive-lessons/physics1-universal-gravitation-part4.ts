@@ -151,7 +151,7 @@ $T^2/r^3 = 4\\pi^2/(GM)$ depends on $M$ — the mass of the body being orbited. 
       id: 'ug4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Kepler's Third Law** ✅
+**Part Check: Kepler's Third Law** ✅
       `,
       exercise: {
         questions: [

@@ -21,7 +21,7 @@ const questions: EntranceQuizQuestion[] = [
 
   // Part 4: Trigonometry Foundations
   { id: 'pc-ent-4a', question: 'In a right triangle, if sin(θ) = opposite/hypotenuse, what is cos(θ)?', options: ['opposite/adjacent', 'adjacent/hypotenuse', 'hypotenuse/adjacent', 'opposite/hypotenuse'], correctIndex: 1, explanation: 'cosine is defined as adjacent/hypotenuse (SOH-CAH-TOA: CAH = Cosine, Adjacent, Hypotenuse).', partNumber: 4, partTitle: 'Trigonometry Foundations' },
-  { id: 'pc-ent-4b', question: 'What is the value of sin(90°)?', options: ['0', '½', '$\\sqrt{2}/2$', '1'], correctIndex: 3, explanation: 'On the unit circle, the point at 90° is (0, 1). The sine equals the y-coordinate, so sin(90°) = 1.', partNumber: 4, partTitle: 'Trigonometry Foundations' },
+  { id: 'pc-ent-4b', question: 'What is the value of sin(90°)?', options: ['$0$', '½', '$\\sqrt{2}/2$', '$1$'], correctIndex: 3, explanation: 'On the unit circle, the point at 90° is (0, 1). The sine equals the y-coordinate, so sin(90°) = 1.', partNumber: 4, partTitle: 'Trigonometry Foundations' },
 
   // Part 5: Trigonometric Identities & Equations
   { id: 'pc-ent-5a', question: 'Which Pythagorean identity is always true?', options: ['$\\sin^{2}(x)$ − $\\cos^{2}(x)$ = 1', '$\\sin^{2}(x)$ + $\\cos^{2}(x)$ = 1', '$\\tan^{2}(x)$ + 1 = $\\sin^{2}(x)$', '$\\cos^{2}(x)$ − $\\sin^{2}(x)$ = 1'], correctIndex: 1, explanation: 'The fundamental Pythagorean identity is $\\sin^{2}(x)$ + $\\cos^{2}(x)$ = 1, derived from the unit circle definition.', partNumber: 5, partTitle: 'Trig Identities & Equations' },

@@ -1,3 +1,5 @@
+import { hardyWeinbergFig } from './bio-figures'
+
 export const bioHardyWeinbergEquilibriumPart1Data = {
   topicSlug: 'hardy-weinberg-equilibrium',
   sections: [
@@ -57,6 +59,7 @@ This simply means allele frequencies must add up to 100% of the alleles in the g
     },
     {
       id: 'hw1-genotype-eq',
+      figure: hardyWeinbergFig,
       type: 'text' as const,
       content: `
 ### The Genotype Frequency Equation

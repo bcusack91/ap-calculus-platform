@@ -193,15 +193,15 @@ Enter numbers only (no % sign).
 
 Return Corvia to **A (5%, 2%)** with expected inflation of 2%. A sudden jump in world oil prices raises production costs across the economy.
 
-**Step 1: The shock.** SRAS shifts left on the AD-AS graph: the price level rises and real GDP falls. On the Phillips curve graph, the SRPC shifts right to SRPC_S, and Corvia lands at **G (7%, 6%)**. Unemployment and inflation have **both** risen: stagflation.
+**Step 1: The shock.** SRAS shifts left on the AD-AS graph: the price level rises and real GDP falls. On the Phillips curve graph, the SRPC shifts right to $\\text{SRPC}_S$, and Corvia lands at **G (7%, 6%)**. Unemployment and inflation have **both** risen: stagflation.
 
-**Step 2: The policy choice.** The central bank can change AD, which moves Corvia along SRPC_S, but it cannot undo the shift.
+**Step 2: The policy choice.** The central bank can change AD, which moves Corvia along $\\text{SRPC}_S$, but it cannot undo the shift.
 
 | Choice | AD-AS | Phillips curve result | Trade-off |
 |---|---|---|---|
 | Do nothing | AD unchanged | Stay at G while the shock lasts | High unemployment and high inflation for a time |
-| Expansionary policy | AD shifts right | Up along SRPC_S, toward 5% unemployment with inflation above 6% | Jobs recover sooner, but inflation goes higher and expectations may rise |
-| Contractionary policy | AD shifts left | Down along SRPC_S, toward lower inflation with unemployment above 7% | Inflation falls sooner, but the recession deepens |
+| Expansionary policy | AD shifts right | Up along $\\text{SRPC}_S$, toward 5% unemployment with inflation above 6% | Jobs recover sooner, but inflation goes higher and expectations may rise |
+| Contractionary policy | AD shifts left | Down along $\\text{SRPC}_S$, toward lower inflation with unemployment above 7% | Inflation falls sooner, but the recession deepens |
 
 **Step 3: If policy does nothing and expectations stay at 2%.** As the oil price spike fades and unemployment above the natural rate holds down wage growth, costs fall back, SRAS shifts right, and the SRPC shifts back toward SRPC1. Corvia drifts back toward A (5%, 2%).
 

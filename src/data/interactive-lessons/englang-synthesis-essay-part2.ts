@@ -114,7 +114,12 @@ The most common planning mistake is to read the sources and ask "what does each 
 > Knowledge is capable of being its own end. Such is the constitution of the human mind, that any kind of knowledge, if it be really such, is its own reward.
 >
 > ...If then a practical end must be assigned to a University course, I say it is that of training good members of society. Its art is the art of social life, and its end is fitness for the world. ...It prepares him to fill any post with credit, and to master any subject with facility.
-
+`
+    },
+    {
+      id: 'englangs2-set-2',
+      type: 'text' as const,
+      content: `
 **Source B.** From "What Knowledge Is of Most Worth?", an essay by the English philosopher Herbert Spencer, first published in the *Westminster Review* in 1859 and collected in his book *Education* (1861).
 
 > How to live?—that is the essential question for us. Not how to live in the mere material sense only, but in the widest sense. ...To prepare us for complete living is the function which education has to discharge; and the only rational mode of judging of an educational course is, to judge in what degree it discharges such function.
@@ -128,7 +133,12 @@ The most common planning mistake is to read the sources and ask "what does each 
 > ...Suppose it were perfectly certain that the life and fortune of every one of us would, one day or other, depend upon his winning or losing a game at chess. Don't you think that we should all consider it to be a primary duty to learn at least the names and the moves of the pieces...?
 >
 > ...The chess-board is the world, the pieces are the phenomena of the universe, the rules of the game are what we call the laws of Nature. ...education is the instruction of the intellect in the laws of Nature, under which name I include not merely things and their forces, but men and their ways...
-
+`
+    },
+    {
+      id: 'englangs2-set-3',
+      type: 'text' as const,
+      content: `
 **Source D.** From *The School and Society* (1899), lectures given to parents by the American philosopher John Dewey, who ran an experimental elementary school at the University of Chicago.
 
 > What the best and wisest parent wants for his own child, that must the community want for all of its children. Any other ideal for our schools is narrow and unlovely; acted upon, it destroys our democracy.
@@ -136,7 +146,12 @@ The most common planning mistake is to read the sources and ask "what does each 
 > ...From the standpoint of the child, the great waste in the school comes from his inability to utilize the experiences he gets outside the school in any complete and free way within the school itself; while, on the other hand, he is unable to apply in daily life what he is learning at school. That is the isolation of the school—its isolation from life.
 >
 > ...To do this means to make each one of our schools an embryonic community life, active with types of occupations that reflect the life of the larger society, and permeated throughout with the spirit of art, history, and science.
-
+`
+    },
+    {
+      id: 'englangs2-set-4',
+      type: 'text' as const,
+      content: `
 **Source E (practice source written for this lesson).** A table from an invented survey of graduates of the fictional Riverside school district, five years after graduation. 1,200 of the 4,000 graduates contacted responded (30 percent). Each respondent chose up to three answers to the question "Which parts of high school have proved most useful in your life and work?"
 
 | Part of high school | Share of respondents choosing it |
@@ -169,14 +184,6 @@ Positions on an "extent" question sit on a spectrum, not on two sides. Place eac
 | **D** Dewey | School fails when it is cut off from life; it should be "an embryonic community life" with real "occupations," but the goal is what the "wisest parent" wants, not a job | How much time occupations should take from other study |
 | **E** Survey (practice) | Graduates value writing and speaking most; those who had work placements rated them highly | Why respondents chose as they did; the 70 percent who did not respond |
 | **F** Employer (practice) | Wants more trade training, yet says applicants fail on writing, explaining, and reasoning | Whether the school or the employer should teach the trade itself |
-
-### Three Things the Table Reveals
-
-**1. No source is simply "for" or "against" career preparation.** Newman, often cast as the champion of knowledge for its own sake, claims general education is the best preparation for "any post." Dewey wants occupations in school but rejects a "narrow" ideal. Read past the label you expect.
-
-**2. The most useful sources complicate themselves.** Source F begins by asking for trade training and ends by describing a shortage of general skills. A source that pulls in two directions is a gift: it lets you show a tension, which is the raw material of a nuanced thesis.
-
-**3. Some sources need a step before they apply.** Newman writes about universities and Dewey about an elementary school. Both can still inform an argument about high schools, but your commentary has to make the step explicit rather than pretend the source is about your issue.
 `
     },
     {
@@ -187,17 +194,6 @@ Positions on an "extent" question sit on a spectrum, not on two sides. Place eac
       `,
       exercise: {
         questions: [
-          {
-            question: 'A student writes, "Newman (Source A) believes schools should ignore practical needs." Why is this a misreading of the excerpt?',
-            options: [
-              'Newman writes about universities, so he has no views on what schools should teach.',
-              'Newman says broad training of the mind prepares a person to fill any post well.',
-              'Newman argues that practical needs matter more than any knowledge pursued for itself.',
-              'Newman admits in the excerpt that his own university offered courses in trades.'
-            ],
-            correctAnswer: 1,
-            explanation: 'Newman values knowledge for its own sake but also claims that such training produces "fitness for the world" and prepares a person "to fill any post with credit." He does not rank practical needs above knowledge, the excerpt mentions no trade courses, and writing about universities does not erase his view.'
-          },
           {
             question: 'Which statement about Source E stays within what the table can support?',
             options: [
@@ -224,6 +220,41 @@ Positions on an "extent" question sit on a spectrum, not on two sides. Place eac
       }
     },
     {
+      id: 'englangs2-positions-2',
+      type: 'text' as const,
+      content: `
+### Three Things the Table Reveals
+
+**1. No source is simply "for" or "against" career preparation.** Newman, often cast as the champion of knowledge for its own sake, claims general education is the best preparation for "any post." Dewey wants occupations in school but rejects a "narrow" ideal. Read past the label you expect.
+
+**2. The most useful sources complicate themselves.** Source F begins by asking for trade training and ends by describing a shortage of general skills. A source that pulls in two directions is a gift: it lets you show a tension, which is the raw material of a nuanced thesis.
+
+**3. Some sources need a step before they apply.** Newman writes about universities and Dewey about an elementary school. Both can still inform an argument about high schools, but your commentary has to make the step explicit rather than pretend the source is about your issue.
+`
+    },
+    {
+      id: 'englangs2-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'A student writes, "Newman (Source A) believes schools should ignore practical needs." Why is this a misreading of the excerpt?',
+            options: [
+              'Newman writes about universities, so he has no views on what schools should teach.',
+              'Newman says broad training of the mind prepares a person to fill any post well.',
+              'Newman argues that practical needs matter more than any knowledge pursued for itself.',
+              'Newman admits in the excerpt that his own university offered courses in trades.'
+            ],
+            correctAnswer: 1,
+            explanation: 'Newman values knowledge for its own sake but also claims that such training produces "fitness for the world" and prepares a person "to fill any post with credit." He does not rank practical needs above knowledge, the excerpt mentions no trade courses, and writing about universities does not erase his view.'
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs2-thesis',
       type: 'text' as const,
       content: `
@@ -237,7 +268,12 @@ A thesis earns **Row A** when it responds to the prompt with a **defensible posi
 | Describes the sources | "The sources show different views about career preparation." | No: about the sources, not the issue |
 | Bare position | "High schools should not prioritize career preparation." | Yes, but it gives the essay nothing to develop |
 | Position with reasons | "High schools should treat career training as one part of a broad education rather than its center, because the skills employers say they cannot find, such as clear writing and careful reasoning, are the ones broad study builds." | Yes, and it previews a line of reasoning |
-
+`
+    },
+    {
+      id: 'englangs2-thesis-2',
+      type: 'text' as const,
+      content: `
 ### Worked Example: Building the Thesis From the Table
 
 1. **Find the tension.** Sources D and F want school connected to work, yet Sources A, E, and F all point to **general** abilities as what actually serves people in work.

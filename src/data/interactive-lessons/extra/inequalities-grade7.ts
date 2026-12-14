@@ -668,7 +668,7 @@ Solve each and enter the boundary **number**.
       {
         id: 'ineq5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

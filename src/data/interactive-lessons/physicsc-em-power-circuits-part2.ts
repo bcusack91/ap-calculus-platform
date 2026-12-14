@@ -1,9 +1,12 @@
+import { internalResistanceFig } from './physicsc-em-figures'
+
 export const physCEMPwrCircPart2Data = {
   topicSlug: "power-circuits-physics-c-em",
   sections: [
     {
       id: 'pwr2-intro',
       type: 'text' as const,
+      figure: internalResistanceFig,
       content: `# EMF and Internal Resistance
 
 **Part 2 of 7 — Real Batteries and Terminal Voltage**

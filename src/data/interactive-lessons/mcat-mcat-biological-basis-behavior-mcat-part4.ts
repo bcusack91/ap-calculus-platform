@@ -67,9 +67,12 @@ Prolonged stress depletes resources, increasing disease vulnerability.`
 
 **(c) Adrenal insufficiency.** Abrupt withdrawal removes the drug before the suppressed axis recovers, leaving too little cortisol: an adrenal crisis.
 
-**(d) Taper it.** Steroids are TAPERED so the axis can recover. Negative feedback means giving the end product downregulates the whole upstream axis.
-
-**Problem 2.** A patient's adrenal medullae were surgically removed; the adrenal cortex is intact. The patient has a near car accident, and blood is drawn 1 minute and 20 minutes later.
+**(d) Taper it.** Steroids are TAPERED so the axis can recover. Negative feedback means giving the end product downregulates the whole upstream axis.`
+    },
+    {
+      id: 'bbb4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A patient's adrenal medullae were surgically removed; the adrenal cortex is intact. The patient has a near car accident, and blood is drawn 1 minute and 20 minutes later.
 
 - **(a)** How will the 1-minute sample differ from a healthy person's?
 - **(b)** Will the patient's heart still race at once?

@@ -120,7 +120,7 @@ Only 25% of original remains.
             explanation: `A concentration-independent, constant half-life is the defining characteristic of first-order kinetics. $t_{1/2} = 0.693/k$ for first-order processes.`
           },
           {
-            question: `A drug in the body follows first-order kinetics with $k = 0.139$ $hr^{-1}$. Its half-life is approximately:`,
+            question: `A drug in the body follows first-order kinetics with $k = 0.139$ $\\text{hr}^{-1}$. Its half-life is approximately:`,
             options: [
               `5 hours`,
               `7 hours`,

@@ -19,7 +19,7 @@ export const govCivilLibertiesPart5Data = {
 | Era 4: Rehnquist Reconfiguration (1972-2005) — campaign finance + religion + privacy |
 | Era 5: Roberts Court (2005-present) — 2nd Am, religious liberty expansion, campaign finance, Dobbs |
 
-> 🔑 Key idea: Civil liberties evolved across 5 ERAS: (1) FOUNDING-RECONSTRUCTION 1791-1868 — Bill of Rights ratified 1791; Barron v. Baltimore 1833 limited to federal; (2) LIMITED INCORPORATION 1868-1925 — 14th Am 1868; Hurtado 1884 + Maxwell v. Dow 1900 declined to incorporate; (3) WARREN-BURGER REVOLUTION 1925-1972 — Gitlow 1925 first incorporation; Brandenburg 1969; Mapp 1961 + Gideon 1963 + Miranda 1966 + Tinker 1969 + Engel 1962; criminal procedure revolution; (4) REHNQUIST RECONFIGURATION 1972-2005 — Smith 1990 + RFRA 1993; Buckley 1976 + Citizens United precursors; Lawrence 2003; (5) ROBERTS COURT 2005-PRESENT — Heller 2008 + McDonald 2010; Citizens United 2010; Hobby Lobby 2014 + Trinity Lutheran 2017 + Espinoza 2020 + Carson 2022 + 303 Creative 2023; Obergefell 2015; Dobbs 2022 OVERRULED Roe.
+> 🔑 Key idea: Civil liberties have changed in five broad eras. At first the Bill of Rights limited only the national government (Barron v. Baltimore, 1833). After the 14th Amendment (1868) the Court was slow to apply the Bill of Rights to the states. From Gitlow (1925) through the Warren Court, selective incorporation and cases such as Mapp, Gideon and Miranda greatly expanded protections, especially for people accused of crimes. The Rehnquist Court adjusted several doctrines, and the Roberts Court has expanded gun rights and religious liberty claims and overruled Roe in Dobbs (2022). Watch how each era reflects the Court's membership and philosophy.
       `
     },
     {
@@ -47,7 +47,48 @@ export const govCivilLibertiesPart5Data = {
 | 1900 | Maxwell v. Dow | Held 6th Am 12-juror requirement NOT incorporated to states (later modified) |
 | 1908 | Twining v. New Jersey | Held 5th Am self-incrimination NOT incorporated (later overruled by Malloy v. Hogan 1964) |
 | 1919 | Schenck v. US | Holmes — clear-and-present-danger standard; upheld Espionage Act conviction |
-
+      `
+    },
+    {
+      id: 'govcivil5-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year the 14th Amendment, whose Due Process Clause later became the vehicle for selective incorporation, was ratified.",
+            answer: '1868',
+            acceptableAnswers: ['1868'],
+            hint: 'Reconstruction; three years after the 13th Amendment abolished slavery.'
+          },
+          {
+            prompt: "Year *SCHENCK v. UNITED STATES* upheld a conviction for anti-draft leaflets under the clear-and-present-danger test.",
+            answer: '1919',
+            acceptableAnswers: ['1919'],
+            hint: 'Decided just after World War I ended; Holmes wrote the opinion.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivil5-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each civil liberties era to its defining characteristic.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Bill of Rights ratified 1791; Barron v. Baltimore 1833 limited to federal; pre-14th Am: ___",
+            options: ['Founding-Reconstruction (1791-1868)', 'Warren-Burger Revolution (1925-1972)', 'Roberts Court (2005-present)', 'Limited Incorporation (1868-1925)']
+          }
+        ],
+        correctAnswers: ['Founding-Reconstruction (1791-1868)'],
+        hint1: 'Founding era — Bill of Rights ratified Dec 15, 1791; Barron v. Baltimore 1833 (Marshall) limited to federal; Alien and Sedition Acts 1798; Dred Scott 1857; era ended with 13th + 14th Am 1865-68.'
+      }
+    },
+    {
+      id: 'govcivil5-content-2',
+      type: 'text' as const,
+      content: `
 ## Era 3 — Warren-Burger Revolution (1925-1972)
 
 | Year | Event | Significance |
@@ -87,12 +128,52 @@ export const govCivilLibertiesPart5Data = {
 | 1997 | City of Boerne v. Flores | Limited RFRA to federal government |
 | 2002 | Zelman v. Simmons-Harris | Allowed school vouchers used at religious schools |
 | 2003 | Lawrence v. Texas | Struck Texas anti-sodomy law; OVERRULED Bowers 1986 |
-
+      `
+    },
+    {
+      id: 'govcivil5-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year *TINKER v. DES MOINES* protected students' black armbands protesting the Vietnam War as symbolic speech.",
+            answer: '1969',
+            acceptableAnswers: ['1969'],
+            hint: 'Late Warren Court; the Vietnam War was at its height.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivil5-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
+          {
+            question: "How do *Engel v. Vitale* (1962) and *Wisconsin v. Yoder* (1972) reflect the two religion clauses of the First Amendment?",
+            options: [
+              "Engel limited government under the establishment clause, while Yoder protected a religious practice under free exercise",
+              "Engel protected a religious practice under free exercise, while Yoder limited government under the establishment clause",
+              "Both cases relied on the establishment clause to remove religion from public schools",
+              "Both cases upheld state laws, showing deference to states on religious matters"
+            ],
+            correctAnswer: 0,
+            explanation: 'Both are required cases, and together they show the tension in EK 3.2.A.1. ENGEL (1962) applied the ESTABLISHMENT CLAUSE: a state may not compose or sponsor an official school prayer, even a voluntary, nondenominational one — a limit on government. YODER (1972) applied the FREE EXERCISE CLAUSE: Wisconsin could not force Amish children to attend school past eighth grade — protection for a religious practice. Each case struck down (not upheld) the state policy.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivil5-content-3',
+      type: 'text' as const,
+      content: `
 ## Era 5 — Roberts Court (2005-present)
 
 | Year | Event | Significance |
 |---|---|---|
-| 2005 | Roper v. Simmons | Ban execution of those under 18 at time of crime |
+| 2005 | Roper v. Simmons (decided in March, months before Roberts became Chief Justice) | Ban execution of those under 18 at time of crime |
 | 2008 | DC v. Heller | 2ND AM as INDIVIDUAL RIGHT (rejected collective militia-only interpretation) |
 | 2010 | MCDONALD v. CHICAGO | INCORPORATED 2nd Am to states |
 | 2010 | Citizens United v. FEC | Corporate independent expenditures protected as speech |
@@ -110,7 +191,7 @@ export const govCivilLibertiesPart5Data = {
 | 2022 | DOBBS v. JACKSON | OVERRULED Roe + Casey; abortion returned to states |
 | 2023 | 303 Creative v. Elenis | Web designer's 1st Am right not to design same-sex wedding sites |
 
-> 🔑 Key takeaway: 5 ERAS — (1) FOUNDING-RECONSTRUCTION 1791-1868 — Bill of Rights + Barron 1833 limited to federal; (2) LIMITED INCORPORATION 1868-1925 — 14th Am 1868 + Hurtado 1884 declined to incorporate grand juries; (3) WARREN-BURGER REVOLUTION 1925-1972 — Gitlow 1925 first incorporation + Brandenburg 1969 + Mapp 1961 + Gideon 1963 + Miranda 1966 + Tinker 1969 + Engel 1962 + criminal procedure revolution; (4) REHNQUIST 1972-2005 — Smith 1990 + RFRA 1993; Buckley 1976 + Citizens United precursors; Lawrence 2003; (5) ROBERTS 2005-present — Heller 2008 + McDonald 2010; Citizens United 2010; Hobby Lobby 2014 + Trinity 2017 + Espinoza 2020 + Carson 2022 + 303 Creative 2023; Obergefell 2015; DOBBS 2022.
+> 🔑 Key takeaway: The meaning of the Bill of Rights is not fixed. It began as a limit on the national government only, reached the states one right at a time through selective incorporation after 1925, and expanded rapidly for criminal defendants and speakers in the 1960s. Later Courts narrowed some of those rulings and expanded others: the Roberts Court incorporated the right to bear arms (McDonald, 2010), widened protection for campaign spending (Citizens United) and religious claims, and overruled Roe (Dobbs, 2022). Shifts like these usually follow changes in the Court's membership, which is why appointments matter so much.
       `
     },
     {
@@ -128,7 +209,7 @@ export const govCivilLibertiesPart5Data = {
               "The Warren Court expanded gun and religious rights, while the Roberts Court has expanded rights of the accused"
             ],
             correctAnswer: 0,
-            explanation: 'WARREN COURT (1953-69) — major EXPANSION especially criminal defendants, minorities, voters, free speech: (1) CRIMINAL PROCEDURE REVOLUTION — Mapp 1961, Gideon 1963, Miranda 1966, Terry 1968; (2) FREE EXPRESSION — Brandenburg 1969, Tinker 1969, NYT v. Sullivan 1964; (3) RELIGION — Engel 1962, Abington 1963; (4) PRIVACY — Griswold 1965; (5) CIVIL RIGHTS — Brown 1954, Loving 1967, Reynolds v. Sims 1964. ROBERTS COURT (2005-present) — MORE MIXED: EXPANDED 2nd Am + religious liberty + corporate speech but RESTRICTED reproductive rights + voting rights: (1) 2ND AM — Heller 2008, McDonald 2010; (2) RELIGION — Hobby Lobby 2014, Trinity 2017, Espinoza 2020, Carson 2022, 303 Creative 2023; (3) CORPORATE — Citizens United 2010; (4) Obergefell 2015; (5) RESTRICTIONS — Dobbs 2022, Shelby County 2013, Brnovich 2021, SFFA 2023.'
+            explanation: 'The Warren Court (1953-1969) expanded rights for people accused of crimes (Mapp, Gideon, Miranda), for speech (Tinker, Brandenburg, New York Times v. Sullivan) and against school prayer (Engel). The Roberts Court (2005-present) has expanded other claims: an individual right to bear arms that applies to the states (Heller, McDonald), religious liberty claims (Hobby Lobby, Carson) and campaign spending as speech (Citizens United), while overruling or narrowing earlier precedents on abortion (Dobbs) and the Voting Rights Act (Shelby County). Neither Court focused on economic liberty, the Warren Court did not narrow defendants\' rights, and the Roberts Court did not expand abortion rights.'
           },
           {
             question: "How does the SELECTIVE INCORPORATION timeline reflect changing constitutional priorities from Gitlow v. New York (1925) to Timbs v. Indiana (2019)?",
@@ -145,42 +226,11 @@ export const govCivilLibertiesPart5Data = {
       }
     },
     {
-      id: 'govcivil5-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
-      exercise: {
-        questions: [
-          {
-            prompt: "Year the 14th Amendment, whose Due Process Clause later became the vehicle for selective incorporation, was ratified.",
-            answer: '1868',
-            acceptableAnswers: ['1868'],
-            hint: 'Reconstruction; three years after the 13th Amendment abolished slavery.'
-          },
-          {
-            prompt: "Year *SCHENCK v. UNITED STATES* upheld a conviction for anti-draft leaflets under the clear-and-present-danger test.",
-            answer: '1919',
-            acceptableAnswers: ['1919'],
-            hint: 'Decided just after World War I ended; Holmes wrote the opinion.'
-          },
-          {
-            prompt: "Year *TINKER v. DES MOINES* protected students' black armbands protesting the Vietnam War as symbolic speech.",
-            answer: '1969',
-            acceptableAnswers: ['1969'],
-            hint: 'Late Warren Court; the Vietnam War was at its height.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govcivil5-dropdown',
+      id: 'govcivil5-dropdown-2',
       type: 'dropdown-select' as const,
       content: `**Match each civil liberties era to its defining characteristic.**`,
       exercise: {
         dropdowns: [
-          {
-            label: "Bill of Rights ratified 1791; Barron v. Baltimore 1833 limited to federal; pre-14th Am: ___",
-            options: ['Founding-Reconstruction (1791-1868)', 'Warren-Burger Revolution (1925-1972)', 'Roberts Court (2005-present)', 'Limited Incorporation (1868-1925)']
-          },
           {
             label: "Gitlow 1925 first incorporation; Mapp 1961 + Gideon 1963 + Miranda 1966 + Tinker 1969 + Engel 1962 + Brandenburg 1969 + Griswold 1965 criminal procedure + speech revolution: ___",
             options: ['Founding-Reconstruction (1791-1868)', 'Warren-Burger Revolution (1925-1972)', 'Roberts Court (2005-present)', 'Limited Incorporation (1868-1925)']
@@ -190,14 +240,13 @@ export const govCivilLibertiesPart5Data = {
             options: ['Founding-Reconstruction (1791-1868)', 'Warren-Burger Revolution (1925-1972)', 'Roberts Court (2005-present)', 'Limited Incorporation (1868-1925)']
           }
         ],
-        correctAnswers: ['Founding-Reconstruction (1791-1868)', 'Warren-Burger Revolution (1925-1972)', 'Roberts Court (2005-present)'],
-        hint1: 'Founding era — Bill of Rights ratified Dec 15, 1791; Barron v. Baltimore 1833 (Marshall) limited to federal; Alien and Sedition Acts 1798; Dred Scott 1857; era ended with 13th + 14th Am 1865-68.',
-        hint2: 'Warren-Burger Revolution — Gitlow v. New York 1925 first incorporation; explosion of incorporation 1961-1969 (Mapp + Gideon + Malloy + Duncan + Benton); Engel + Tinker + Brandenburg + Griswold + Yoder defining cases.',
-        hint3: 'Roberts Court — EXPANSION of 2nd Am (Heller/McDonald) + religious liberty (Hobby Lobby/Trinity/Espinoza/Carson/303 Creative) + corporate speech (Citizens United); Obergefell 2015; Dobbs 2022 ended the constitutional abortion right.'
+        correctAnswers: ['Warren-Burger Revolution (1925-1972)', 'Roberts Court (2005-present)'],
+        hint1: 'Warren-Burger Revolution — Gitlow v. New York 1925 first incorporation; explosion of incorporation 1961-1969 (Mapp + Gideon + Malloy + Duncan + Benton); Engel + Tinker + Brandenburg + Griswold + Yoder defining cases.',
+        hint2: 'Roberts Court — EXPANSION of 2nd Am (Heller/McDonald) + religious liberty (Hobby Lobby/Trinity/Espinoza/Carson/303 Creative) + corporate speech (Citizens United); Obergefell 2015; Dobbs 2022 ended the constitutional abortion right.'
       }
     },
     {
-      id: 'govcivil5-applied',
+      id: 'govcivil5-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice**`,
       exercise: {
@@ -212,17 +261,6 @@ export const govCivilLibertiesPart5Data = {
             ],
             correctAnswer: 0,
             explanation: 'EK 2.9.A.2: ideological changes in the Court\'s composition due to presidential appointments have led it to establish new precedents or reject existing ones. After several new appointments, the Court in DOBBS (2022) overruled its 1973 abortion precedent and left abortion regulation to legislatures (EK 3.9.A.2) — a sharp departure from stare decisis. Gideon required, rather than rejected, counsel for poor felony defendants; Engel was an establishment-clause case that did not touch Schenck; McDonald incorporated the Second Amendment and left Tinker in place.'
-          },
-          {
-            question: "How do *Engel v. Vitale* (1962) and *Wisconsin v. Yoder* (1972) reflect the two religion clauses of the First Amendment?",
-            options: [
-              "Engel limited government under the establishment clause, while Yoder protected a religious practice under free exercise",
-              "Engel protected a religious practice under free exercise, while Yoder limited government under the establishment clause",
-              "Both cases relied on the establishment clause to remove religion from public schools",
-              "Both cases upheld state laws, showing deference to states on religious matters"
-            ],
-            correctAnswer: 0,
-            explanation: 'Both are required cases, and together they show the tension in EK 3.2.A.1. ENGEL (1962) applied the ESTABLISHMENT CLAUSE: a state may not compose or sponsor an official school prayer, even a voluntary, nondenominational one — a limit on government. YODER (1972) applied the FREE EXERCISE CLAUSE: Wisconsin could not force Amish children to attend school past eighth grade — protection for a religious practice. Each case struck down (not upheld) the state policy.'
           }
         ]
       }

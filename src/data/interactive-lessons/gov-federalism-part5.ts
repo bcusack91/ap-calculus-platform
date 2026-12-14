@@ -18,7 +18,7 @@ export const govFederalismPart5Data = {
 | 1865-1937: Reconstruction to New Deal |
 | 1937-present: Modern federalism |
 
-> 🔑 Key idea: U.S. federalism has not been static — it has been the central contested constitutional question of every major era of American history. Each major federalism crisis (Articles failure 1781-87; nullification 1828-33; Civil War 1861-65; Reconstruction 1865-77; Lochner-era resistance 1890-1937; civil-rights era 1954-65; modern revival 1995-present) has reshaped the federal-state balance.
+> 🔑 Key idea: U.S. federalism has not been static: it has been the central contested constitutional question of every major era of American history. Each major federalism crisis (Articles failure 1781-87; nullification 1828-33; Civil War 1861-65; Reconstruction 1865-77; Lochner-era resistance 1890-1937; civil-rights era 1954-65; modern revival 1995-present) has reshaped the federal-state balance.
       `
     },
     {
@@ -48,7 +48,47 @@ export const govFederalismPart5Data = {
 | 1832 | *Worcester v. Georgia* | Federal authority over Indian affairs supreme over Georgia (ignored by Jackson — "Marshall has made his decision, now let him enforce it") |
 | 1857 | *Dred Scott v. Sandford* | Federal cannot bar slavery in territories; Black persons not citizens |
 | 1861-65 | American Civil War | Federalism crisis resolved by force; permanent end of nullification/secession theories; federal supremacy established militarily |
-
+      `
+    },
+    {
+      id: 'govfed5-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Federalism Across Time** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the federalism crisis of 1781-1789 under the Articles of Confederation?",
+            options: [
+              "The confederation Congress could not tax, regulate commerce, or enforce its laws, so it could not pay war debts or respond to Shays' Rebellion",
+              "Congress under the Confederation taxed citizens so heavily, through tariffs, excises, and levies, that farmers rose up in Shays' Rebellion",
+              "The national courts struck down so many state laws that the states demanded a convention to restore their sovereignty",
+              "The President vetoed most acts of Congress, which left the national government unable to act on trade or debt"
+            ],
+            correctAnswer: 0,
+            explanation: 'Articles of Confederation (1781-89) crisis: NO power to tax (state requisitions unpaid), NO power to regulate commerce (state interstate tariffs), NO executive, NO judiciary, unanimous consent to amend. Multiple crises: trade wars + Revolutionary War debt + Shays\' Rebellion 1786-87 + foreign-policy ineffectiveness. Annapolis Convention 1786 → Philadelphia Convention May-Sept 1787 → federal Constitution.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govfed5-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — federalism milestones**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year Shays\' Rebellion began in western Massachusetts, exposing the Articles of Confederation\'s lack of centralized military power: ___.",
+            answer: '1786',
+            acceptableAnswers: ['1786'],
+            hint: 'EK 1.4.A.1.i — the year before the Philadelphia Convention.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govfed5-content-2',
+      type: 'text' as const,
+      content: `
 ## 1865-1937: Reconstruction to New Deal — Federalism Bounded by Civil Rights
 
 | Year | Event | Federalism direction |
@@ -77,27 +117,16 @@ export const govFederalismPart5Data = {
 | 2001-15 | NCLB / ESSA | Federal mandate-and-condition era in education |
 | 2010 | Affordable Care Act | Major federal expansion via spending power AND Medicaid expansion |
 | 2012 | NFIB v. Sebelius | ACA mandate as tax (federal authority) + Medicaid expansion coercive (state authority) |
-| 2020-22 | COVID-19 pandemic | State variation in pandemic response; federal CARES + ARPA $; federalism stress-tested |
+| 2020-22 | COVID-19 pandemic | State variation in pandemic response; federal CARES + ARPA funds; federalism stress-tested |
 | 2022 | Dobbs v. Jackson Women\'s Health | Abortion regulation returned to states; major devolution of contested constitutional question |
       `
     },
     {
-      id: 'govfed5-quiz',
+      id: 'govfed5-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Federalism Across Time** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes the federalism crisis of 1781-1789 under the Articles of Confederation?",
-            options: [
-              "The confederation Congress could not tax, regulate commerce, or enforce its laws, so it could not pay war debts or respond to Shays' Rebellion",
-              "Congress under the Confederation taxed citizens so heavily, through tariffs, excises, and levies, that farmers rose up in Shays' Rebellion",
-              "The national courts struck down so many state laws that the states demanded a convention to restore their sovereignty",
-              "The President vetoed most acts of Congress, which left the national government unable to act on trade or debt"
-            ],
-            correctAnswer: 0,
-            explanation: 'Articles of Confederation (1781-89) crisis: NO power to tax (state requisitions unpaid), NO power to regulate commerce (state interstate tariffs), NO executive, NO judiciary, unanimous consent to amend. Multiple crises: trade wars + Revolutionary War debt + Shays\' Rebellion 1786-87 + foreign-policy ineffectiveness. Annapolis Convention 1786 → Philadelphia Convention May-Sept 1787 → federal Constitution.'
-          },
           {
             question: "Which best describes the long-term federalism trajectory from 1789 to 2022?",
             options: [
@@ -113,17 +142,11 @@ export const govFederalismPart5Data = {
       }
     },
     {
-      id: 'govfed5-input',
+      id: 'govfed5-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz — federalism milestones**`,
       exercise: {
         questions: [
-          {
-            prompt: "Year Shays\' Rebellion began in western Massachusetts, exposing the Articles of Confederation\'s lack of centralized military power: ___.",
-            answer: '1786',
-            acceptableAnswers: ['1786'],
-            hint: 'EK 1.4.A.1.i — the year before the Philadelphia Convention.'
-          },
           {
             prompt: "Year of the Supreme Court\'s 'switch in time that saved nine' — END of dual federalism era; West Coast Hotel v. Parrish (state minimum wage upheld) + NLRB v. Jones & Laughlin Steel (federal labor regulation upheld under expanded commerce clause): ___.",
             answer: '1937',

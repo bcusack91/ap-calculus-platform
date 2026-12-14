@@ -22,9 +22,12 @@ $$\\vec{E} = \\frac{\\vec{F}}{q_0}$$
 
 - **Units.** Newtons per coulomb, N/C (the same unit as volts per metre, V/m, which the next lesson explains).
 - **A vector.** Its direction is the way a POSITIVE charge would be pushed.
-- **The gravity parallel.** Near Earth, $g = F/m$ is the gravitational force per kilogram (N/kg). $E$ is the electric force per coulomb.
-
-**Force from field.** Turn the definition around:
+- **The gravity parallel.** Near Earth, $g = F/m$ is the gravitational force per kilogram (N/kg). $E$ is the electric force per coulomb.`
+    },
+    {
+      id: 'esf1-intro-2',
+      type: 'text' as const,
+      content: `**Force from field.** Turn the definition around:
 
 $$\\vec{F} = q\\vec{E}$$
 
@@ -114,9 +117,12 @@ Each field has the size $k|q|/r^2$ and a direction set by its own charge's sign.
 - Two equal charges placed symmetrically about a point cancel one component and double the other.
 - Three equal charges at the corners of an equilateral triangle give ZERO field at its centre: three equal arrows $120^\\circ$ apart.
 
-**Net field to force.** Once you have $\\vec{E}_{net}$, any charge placed there feels $\\vec{F} = q\\vec{E}_{net}$: along the net field if positive, against it if negative.
-
-### Null Points
+**Net field to force.** Once you have $\\vec{E}_{net}$, any charge placed there feels $\\vec{F} = q\\vec{E}_{net}$: along the net field if positive, against it if negative.`
+    },
+    {
+      id: 'esf1-superposition-2',
+      type: 'text' as const,
+      content: `### Null Points
 
 A **null point** is a place where the fields are equal in size and opposite in direction, so $E_{net} = 0$. It is the same spot as the zero-force point from the Coulomb's law lesson: since $F = qE$, any charge placed at a null point feels no electric force, whatever its sign or size.
 
@@ -139,6 +145,29 @@ $k$ cancels, and the distance ratio is the SQUARE ROOT of the charge ratio.
 
 - **$+4Q$ and $+Q$, a distance $d$ apart.** $r_1/r_2 = \\sqrt{4} = 2$, and between the charges $r_1 + r_2 = d$, so $r_2 = d/3$: the null point is $d/3$ from the $+Q$.
 - **$-4Q$ and $+Q$, a distance $d$ apart.** Again $r_1/r_2 = 2$, but now the point is outside, beyond the $+Q$, so $r_1 = d + r_2$. Then $d + r_2 = 2r_2$ and $r_2 = d$: the null point is a distance $d$ beyond the $+Q$.`
+    },
+    {
+      id: 'esf1-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Superposition & Null Points** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A charge $+Q$ is fixed at $x = 0$ and a charge $-4Q$ at $x = d$. At which point on the x-axis is the electric field zero?`,
+            options: [`$x = -d$`, `$x = d/3$`, `$x = 3d/2$`, `$x = -d/3$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `For opposite charges the null point is outside the pair, beyond the smaller charge: here at negative $x$. Equal sizes need $r_{4Q}/r_Q = \\sqrt{4} = 2$, and at $x = -d$ the distances are $2d$ and $d$. At $x = d/3$ the two sizes are also equal, but both fields point toward the $-4Q$, so they add instead of cancelling. At $x = 3d/2$ the larger charge is also the nearer one and wins, and at $x = -d/3$ the distances are $4d/3$ and $d/3$, a ratio of 4 instead of 2.`
+          },
+          {
+            question: `Three identical positive ions sit at the corners of an equilateral triangle, and each alone produces a field of size $E_0$ at the triangle's centre, where the net field is zero. One ion is then removed. The net field at the centre is now:`,
+            options: [`Still zero, since the two remaining fields cancel each other`, `Of size $E_0$, pointing toward the empty corner`, `Of size $E_0$, pointing away from the empty corner`, `Of size $2E_0$, pointing toward the empty corner`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `With all three ions, the two that remain must together cancel the third ion's field, so their sum is equal and opposite to it. The removed ion's field pointed away from its corner with size $E_0$; the remaining two therefore give $E_0$ pointing TOWARD the empty corner. $2E_0$ adds the two magnitudes as if the arrows were parallel, when they are $120^\\circ$ apart. The two remaining fields cannot cancel, because they are not opposite.`
+          }
+        ]
+      }
     },
     {
       id: 'esf1-worked',
@@ -175,9 +204,9 @@ $k$ cancels, and the distance ratio is the SQUARE ROOT of the charge ratio.
 **(c) One sign flipped.** The negative charge's field now points TOWARD it, so its x-part reverses and cancels the other x-part, while both y-parts point down ($-y$) and add: $E_{net} = 2(43.2) = 86.4 \\approx 86\\;\\text{N/C}$ along $-y$, from the positive charge's side toward the negative charge's side. This pair is an electric dipole, the subject of the next part.`
     },
     {
-      id: 'esf1-quiz2',
+      id: 'esf1-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Superposition & Null Points** 🎯`,
+      content: `**Quick check: Net Field and Null Point on a Line** 🎯`,
       exercise: {
         questions: [
           {
@@ -188,25 +217,11 @@ $k$ cancels, and the distance ratio is the SQUARE ROOT of the charge ratio.
             explanation: `Each charge gives $36/(0.20)^2 = 36/0.04 = 900\\;\\text{N/C}$ at the midpoint. The positive charge's field points away from it and the negative charge's field points toward itself, so both point toward the negative charge and add to $1800\\;\\text{N/C}$. Zero is the result for two EQUAL LIKE charges, whose fields oppose at the midpoint; $900\\;\\text{N/C}$ counts only one charge's field; and "toward the positive charge" also reverses the arrows, as if fields pointed toward positive charges.`
           },
           {
-            question: `A charge $+Q$ is fixed at $x = 0$ and a charge $-4Q$ at $x = d$. At which point on the x-axis is the electric field zero?`,
-            options: [`$x = -d$`, `$x = d/3$`, `$x = 3d/2$`, `$x = -d/3$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `For opposite charges the null point is outside the pair, beyond the smaller charge: here at negative $x$. Equal sizes need $r_{4Q}/r_Q = \\sqrt{4} = 2$, and at $x = -d$ the distances are $2d$ and $d$. At $x = d/3$ the two sizes are also equal, but both fields point toward the $-4Q$, so they add instead of cancelling. At $x = 3d/2$ the larger charge is also the nearer one and wins, and at $x = -d/3$ the distances are $4d/3$ and $d/3$, a ratio of 4 instead of 2.`
-          },
-          {
             question: `A $+1.0\\;\\mu\\text{C}$ charge is fixed at $x = 0$ and a $+9.0\\;\\mu\\text{C}$ charge at $x = 0.80\\;\\text{m}$. A small negatively charged bead feels no net electric force when it is placed on the x-axis at:`,
             options: [`$x = 0.08\\;\\text{m}$`, `$x = 0.40\\;\\text{m}$`, `$x = 0.60\\;\\text{m}$`, `$x = 0.20\\;\\text{m}$`],
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `No force means zero field, whatever the bead's sign. For like charges the null point is between them, nearer the smaller one, with $r_9/r_1 = \\sqrt{9.0/1.0} = 3$ and $r_1 + r_9 = 0.80\\;\\text{m}$: $r_1 = 0.20\\;\\text{m}$, so $x = 0.20\\;\\text{m}$. $x = 0.60\\;\\text{m}$ puts the point nearer the larger charge, $x = 0.40\\;\\text{m}$ is the midpoint (right only for equal charges), and $x = 0.08\\;\\text{m}$ uses the charge ratio 9 without its square root.`
-          },
-          {
-            question: `Three identical positive ions sit at the corners of an equilateral triangle, and each alone produces a field of size $E_0$ at the triangle's centre, where the net field is zero. One ion is then removed. The net field at the centre is now:`,
-            options: [`Still zero, since the two remaining fields cancel each other`, `Of size $E_0$, pointing toward the empty corner`, `Of size $E_0$, pointing away from the empty corner`, `Of size $2E_0$, pointing toward the empty corner`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `With all three ions, the two that remain must together cancel the third ion's field, so their sum is equal and opposite to it. The removed ion's field pointed away from its corner with size $E_0$; the remaining two therefore give $E_0$ pointing TOWARD the empty corner. $2E_0$ adds the two magnitudes as if the arrows were parallel, when they are $120^\\circ$ apart. The two remaining fields cannot cancel, because they are not opposite.`
           }
         ]
       }

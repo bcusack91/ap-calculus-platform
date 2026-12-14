@@ -183,7 +183,7 @@ Light of wavelength 600 nm passes through a single slit of width $a = 0.15$ mm. 
       id: 'id3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Single-Slit Diffraction** ✅
+**Part Check: Single-Slit Diffraction** ✅
       `,
       exercise: {
         questions: [

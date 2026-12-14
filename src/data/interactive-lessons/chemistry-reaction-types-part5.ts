@@ -252,7 +252,7 @@ Write the chemical formula of the requested product. Use standard notation (no s
       id: 'rt5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Predicting Products** ✅
+**Part Check: Predicting Products** ✅
       `,
       exercise: {
         questions: [

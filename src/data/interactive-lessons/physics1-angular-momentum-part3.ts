@@ -118,7 +118,7 @@ This is analogous to $P = Fv$ in linear motion.
       content: `
 **Rotational KE Calculations** 🧮
 
-1) A wheel ($I = 4$ $kg\\cdot m^{2}$) spins at 10 rad/s. What is its rotational KE? (in J)
+1) A wheel ($I = 4$ $\\text{kg·m}^{2}$) spins at 10 rad/s. What is its rotational KE? (in J)
 
 2) A solid sphere (mass 3 kg, radius 0.1 m) spins at 20 rad/s (not translating). What is its rotational KE? (in J, round to 3 significant figures)
 
@@ -128,9 +128,9 @@ This is analogous to $P = Fv$ in linear motion.
         boxes: 3,
         correctAnswers: ['200', '2.40', '200'],
         hint1: '$KE = \\frac{1}{2}I\\omega^2 = \\frac{1}{2}(4)(100)$',
-        hint2: '$I = \\frac{2}{5}MR^2 = \\frac{2}{5}(3)(0.01) = 0.012$ $kg\\cdot m^{2}$. $KE = \\frac{1}{2}(0.012)(400)$',
+        hint2: '$I = \\frac{2}{5}MR^2 = \\frac{2}{5}(3)(0.01) = 0.012$ $\\text{kg·m}^{2}$. $KE = \\frac{1}{2}(0.012)(400)$',
         hint3: '$W = \\tau\\theta = (8)(25)$',
-        explanation: '1) $KE = \\frac{1}{2}(4)(100) = 200$ J. 2) $I = \\frac{2}{5}MR^2 = \\frac{2}{5}(3)(0.1)^2 = 0.012$ $kg\\cdot m^{2}$. $KE = \\frac{1}{2}(0.012)(20)^2 = \\frac{1}{2}(0.012)(400) = 2.40$ J. 3) $W = 200$ J.'
+        explanation: '1) $KE = \\frac{1}{2}(4)(100) = 200$ J. 2) $I = \\frac{2}{5}MR^2 = \\frac{2}{5}(3)(0.1)^2 = 0.012$ $\\text{kg·m}^{2}$. $KE = \\frac{1}{2}(0.012)(20)^2 = \\frac{1}{2}(0.012)(400) = 2.40$ J. 3) $W = 200$ J.'
       }
     },
     {
@@ -166,12 +166,12 @@ This is analogous to $P = Fv$ in linear motion.
       id: 'am3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Rotational KE** ✅
+**Part Check: Rotational KE** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A solid sphere ($M = 2$ kg, $R = 0.1$ m) rolls without slipping down a ramp of height $h = 5$ m. Its speed at the bottom is closest to: (use $g = 10$ $m/s^{2}$)',
+            question: 'A solid sphere ($M = 2$ kg, $R = 0.1$ m) rolls without slipping down a ramp of height $h = 5$ m. Its speed at the bottom is closest to: (use $g = 10$ $\\text{m/s}^{2}$)',
             options: [
               '7.1 m/s',
               '8.5 m/s',

@@ -236,7 +236,7 @@ $$[\\text{Cl}^-] = \\frac{1.500 \\times 10^{-3}}{0.02500} = 0.06000 \\text{ M}$$
       id: 'ss7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — AP Synthesis** ✅
+**Part Check: AP Synthesis** ✅
       `,
       exercise: {
         questions: [

@@ -1,3 +1,5 @@
+import { springEnergyPositionFig } from './physics1-figures'
+
 export const physics1ElasticPotentialEnergyPart5Data = {
   topicSlug: 'elastic-potential-energy',
   sections: [
@@ -48,6 +50,7 @@ $$v = \\sqrt{\\frac{k}{m}(A^2 - x^2)}$$
     {
       id: 'ep5-energy-graphs',
       type: 'text' as const,
+      figure: springEnergyPositionFig,
       content: `
 ## Energy Graphs
 
@@ -211,7 +214,7 @@ A spring-mass system oscillates with amplitude $A$.
       id: 'ep5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Energy in Oscillations** ✅
+**Part Check: Energy in Oscillations** ✅
       `,
       exercise: {
         questions: [

@@ -17,9 +17,12 @@ export const mcatPsychBehavPart3Data = {
 | **Arousal (optimal-arousal)** | Organisms seek an optimal level of arousal (**Yerkes–Dodson**) | Inverted-U; not just need reduction |
 | **Incentive** | External rewards **pull** behavior (vs. drives that push) | Explains eating dessert when already full |
 | **Maslow's hierarchy** | Physiological → Safety → Love/belonging → Esteem → Self-actualization | Lower needs generally precede higher |
-| **Self-determination theory** | Intrinsic motivation from **autonomy, competence, relatedness** | Distinguishes intrinsic vs. extrinsic |
-
-### Yerkes–Dodson Law (Arousal vs. Performance)
+| **Self-determination theory** | Intrinsic motivation from **autonomy, competence, relatedness** | Distinguishes intrinsic vs. extrinsic |`
+    },
+    {
+      id: 'pb3-intro-2',
+      type: 'text' as const,
+      content: `### Yerkes–Dodson Law (Arousal vs. Performance)
 
 - Performance is best at **moderate** arousal → inverted-U.
 - **Simple/well-learned** tasks: optimal arousal is HIGHER.

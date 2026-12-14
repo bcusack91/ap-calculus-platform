@@ -40,6 +40,28 @@ export const englitLongerFictionPart4Data = {
 `
     },
     {
+      id: 'englitlo4-jobs-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A novel opens with a girl standing in a dark garden, her face pressed to the window of a lit ballroom she has not been invited to enter. This opening works chiefly through`,
+            options: [
+              `her position outside a lit room, which hints at exclusion and longing`,
+              `weather that mirrors her sorrow, since the scene is cold and stormy`,
+              `an ironic narrator's voice, judging her from a much later point in time`,
+              `a stated social rule that explains exactly why she may not join the dance`
+            ],
+            correctAnswer: 0,
+            explanation: `The lesson tells readers to watch a character's position (inside or outside) in the setting, and standing outside a lit room signals exclusion and desire. No weather or narrator's judgment is described, so the mirror and ironic-voice readings add details the scene does not contain.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitlo4-ge',
       type: 'text' as const,
       content: `
@@ -139,6 +161,28 @@ This is **verbal irony** carried by the narrator's voice: the sentence says one 
 
 A few paragraphs later the narrator sums up Mrs. Bennet: "The business of her life was to get her daughters married." The word "business" confirms what the irony suggested.
 `
+    },
+    {
+      id: 'englitlo4-pp-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Read against the second sentence, the phrase "must be in want of a wife" takes on which ironic meaning?`,
+            options: [
+              `The man is lonely and privately longs to have a family of his own`,
+              `The neighbors want the man far more than he is known to want a wife`,
+              `The man lacks a fortune and must marry to gain one for himself`,
+              `Every family agrees that the man has a duty to marry very quickly`
+            ],
+            correctAnswer: 1,
+            explanation: `The second sentence admits his "feelings or views" are "little known" while the families treat him as "rightful property," so the wanting belongs to them, not to him. The idea that he privately longs for a family takes the first sentence at face value, which is what the irony undoes.`
+          }
+        ]
+      }
     },
     {
       id: 'englitlo4-je',

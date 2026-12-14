@@ -695,7 +695,7 @@ You've connected percents to decimals and fractions, found parts, percents, and 
       {
         id: 'pct5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

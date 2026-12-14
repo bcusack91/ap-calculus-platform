@@ -40,10 +40,10 @@ $d = \\sqrt{3^2+4^2+12^2} = \\sqrt{9+16+144} = \\sqrt{169} = 13$ ✅
           {
                     "question": "3D diagonal of 1×2×2 box?",
                     "options": [
-                              "3",
-                              "5",
+                              "$3$",
+                              "$5$",
                               "$\\sqrt{5}$",
-                              "1"
+                              "$1$"
                     ],
                     "correctAnswer": 0,
                     "explanation": "$\\sqrt{1+4+4}$ = $\\sqrt{9}$ = 3."

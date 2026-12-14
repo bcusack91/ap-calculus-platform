@@ -37,7 +37,34 @@ Every argument makes the same basic promise: **this support gives you a reason t
 | **Presumption and structure** | Does the argument quietly assume its conclusion, or depend on a shaky form? | Remove the loaded word or the forced choice. Does the argument still stand? |
 
 Each family also has a **legitimate look-alike**: a sound move that resembles the flaw on the surface. Telling them apart is the real skill, and it is the one Section I questions reward.
-
+`
+    },
+    {
+      id: 'englangl2-relevance-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `"This reckless spending plan must be rejected, because it is reckless." Using the three families, this argument fails chiefly as a problem of`,
+            options: [
+              `relevance, since the support concerns a topic unrelated to the plan`,
+              `sufficiency, since a single reason is too little support for the claim`,
+              `a sound look-alike, since stating a claim firmly is a legitimate move`,
+              `presumption, since the loaded word assumes what it must prove`
+            ],
+            correctAnswer: 3,
+            explanation: `The quick test for presumption is to remove the loaded word: without "reckless," no reason remains, because the support simply restates the conclusion. The support is about the plan, so relevance misdiagnoses the flaw; the trouble is that it assumes the very judgment it should prove.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangl2-relevance-2',
+      type: 'text' as const,
+      content: `
 ## Family 1: The Support Is Not Relevant
 
 All examples below are hypothetical.
@@ -104,7 +131,34 @@ Here the support is relevant, but it cannot carry the weight the claim puts on i
 | **Correlation taken as cause**: two things occur together, so one is said to cause the other | "Students who eat breakfast earn higher grades, so breakfast raises grades." | A check for a **third factor** (here, perhaps family routines or income) |
 
 The legitimate look-alike for this whole family is **inductive reasoning done well**. All generalizations go from some cases to more cases; that is how evidence works. The question is never "Did the writer generalize?" but "Are the cases **enough** and **representative**, and is the claim **qualified** to match them?" A writer who says "many students in our survey" instead of "all students" may have fixed the problem with one word (skill 3.C).
-
+`
+    },
+    {
+      id: 'englangl2-evidence-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes, "In our survey of 40 students, picked at random from every grade, most preferred a later start time." Compared with the gaming-club poll in the table, this support is stronger mainly because`,
+            options: [
+              `its sample is chosen to match the whole student body the claim is about`,
+              `it uses more cases than a poll of one club could possibly include`,
+              `it rules out a third factor that might explain the students' preference`,
+              `it replaces one vivid story with data drawn from many different people`
+            ],
+            correctAnswer: 0,
+            explanation: `The gaming-club poll fails because its cases are chosen in a way that skews the result; a random sample across grades matches the group the claim is about. Nothing shows that 40 students is more than the club poll reached, so the gain is representativeness, not size.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangl2-evidence-2',
+      type: 'text' as const,
+      content: `
 ## Family 3: The Argument Assumes What It Needs
 
 These arguments may look complete, but something in their structure does the persuading that evidence should do.

@@ -36,7 +36,27 @@ export const govConstitutionalFoundationsPart3Data = {
 | Why pure democracy fails | "A pure democracy... can admit of no cure for the mischiefs of faction... such democracies have ever been spectacles of turbulence and contention" |
 | Why a republic succeeds | Representation refines and enlarges public views by passing them through a chosen body of citizens |
 | Why a *large* republic succeeds | "Extend the sphere, and you take in a greater variety of parties and interests; you make it less probable that a majority of the whole will have a common motive to invade the rights of other citizens" |
-
+      `
+    },
+    {
+      id: 'govconst3-input',
+      type: 'input-boxes' as const,
+      content: `**Term Sprint — name the foundational compromise**`,
+      exercise: {
+        questions: [
+          {
+            prompt: 'The Federalist Papers number that argues a large republic is the best protection against the mischiefs of faction.',
+            answer: 'Federalist No. 10',
+            acceptableAnswers: ['Federalist No. 10', 'Federalist 10', 'Federalist No 10', 'Federalist Number 10', 'No. 10', '10'],
+            hint: 'Madison, Nov 22, 1787 — the most-cited Federalist Paper.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govconst3-content-2',
+      type: 'text' as const,
+      content: `
 ## Federalist No. 51 — Madison, Feb 6, 1788
 
 > "If men were angels, no government would be necessary. If angels were to govern men, neither external nor internal controls on government would be necessary. In framing a government which is to be administered by men over men, the great difficulty lies in this: you must first enable the government to control the governed; and in the next place oblige it to control itself."
@@ -59,17 +79,6 @@ export const govConstitutionalFoundationsPart3Data = {
 | Standing army is dangerous | History shows that standing armies in peacetime have been the instrument of tyranny |
 | Federal taxing power is unlimited | The federal government's power to tax leaves no resource to the states |
 | The Constitution will be perpetual | Once power is transferred to a consolidated federal government, it cannot be reclaimed by the states or the people |
-
-## Three Great Compromises
-
-| Compromise | Issue | Resolution |
-|---|---|---|
-| **Connecticut (Great) Compromise** | Virginia Plan (Madison: bicameral with proportional representation in both chambers) vs. New Jersey Plan (Paterson: unicameral with equal representation per state) | Bicameral Congress — House proportional to population (favoring large states) + Senate with 2 senators per state regardless of population (favoring small states); originally Senate elected by state legislatures, changed to direct election by 17th Amendment (1913) |
-| **Three-Fifths Compromise** (Article I, § 2, clause 3) | Should enslaved persons count for House representation and direct taxation? Northern states said no (artificial inflation of Southern political power); Southern states said yes (population basis includes all residents) | Enslaved persons counted as 3/5 of a person for both representation and direct taxation; embedded slavery in the constitutional text; nullified by 13th Amendment (1865) abolishing slavery and 14th Amendment (1868) requiring counting "the whole number of persons" |
-| **Slave-Trade Compromise** (Article I, § 9, clause 1) | Should the international slave trade be prohibited immediately? | Congress prohibited from banning the international slave trade until 1808; Congress acted on the first available date (Act of March 2, 1807, effective Jan 1, 1808) |
-| **Electoral College Compromise** (Article II, § 1) | Should the President be elected by Congress (Virginia Plan), state legislatures, or the people? | Indirect election through electors chosen by each state in such manner as the state legislature directs (electors equal to total congressional delegation: senators + representatives); modified by 12th Amendment (1804) after the 1800 election crisis to require separate ballots for President and Vice President |
-
-> 🔑 Key takeaway: The required documents present three sustained arguments — Federalist 10 (large republic cures factionalism), Federalist 51 (separation of powers + federalism = double security), Brutus 1 (consolidated federal government threatens liberty) — and the Constitution is the political compromise that gave Federalists most of what they wanted while conceding the Bill of Rights to Anti-Federalists.
       `
     },
     {
@@ -88,44 +97,6 @@ export const govConstitutionalFoundationsPart3Data = {
             ],
             correctAnswer: 0,
             explanation: 'Brutus No. 1 (Oct 18 1787) argues large republic fails: (1) representation requires shared manners/sentiments/interests; (2) Necessary and Proper + Supremacy → federal absorbs state authority; (3) standing army = tyranny; (4) federal taxing power unlimited; (5) consolidated power once transferred cannot be reclaimed.'
-          },
-          {
-            question: 'Which best illustrates the Three-Fifths Compromise and its constitutional fate?',
-            options: [
-              "Counted three of every five enslaved people for House seats and direct taxes, a provision later made obsolete by the 13th and 14th Amendments",
-              "Counted enslaved people fully for House seats but not at all for direct taxes, a provision that Congress later repealed in the Missouri Compromise of 1820",
-              "Gave each state three-fifths of a Senate vote for every five enslaved residents, a provision the Court struck down in Dred Scott v. Sandford in 1857",
-              "Required states to count three-fifths of free women for House representation, a provision later replaced when the 19th Amendment was ratified in 1920"
-            ],
-            correctAnswer: 0,
-            explanation: 'Three-Fifths Compromise (Article I § 2 cl 3): enslaved persons = 3/5 for House representation + direct taxation; gave slave states disproportionate political power (~70 years; 9 of first 15 presidents slaveholders); nullified by 13th (1865 abolition) + 14th § 2 (1868 "whole number of persons").'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govconst3-input',
-      type: 'input-boxes' as const,
-      content: `**Term Sprint — name the foundational compromise**`,
-      exercise: {
-        questions: [
-          {
-            prompt: 'The compromise that created a bicameral legislature with proportional House and equal Senate representation.',
-            answer: 'Connecticut Compromise',
-            acceptableAnswers: ['Connecticut Compromise', 'Great Compromise', 'Connecticut/Great Compromise'],
-            hint: 'Sometimes called the Great Compromise; broke the impasse between the Virginia and New Jersey plans.'
-          },
-          {
-            prompt: 'The Federalist Papers number that argues a large republic is the best protection against the mischiefs of faction.',
-            answer: 'Federalist No. 10',
-            acceptableAnswers: ['Federalist No. 10', 'Federalist 10', 'Federalist No 10', 'Federalist Number 10', 'No. 10', '10'],
-            hint: 'Madison, Nov 22, 1787 — the most-cited Federalist Paper.'
-          },
-          {
-            prompt: 'The Federalist Papers number that argues separation of powers and federalism create a "double security" for the rights of the people.',
-            answer: 'Federalist No. 51',
-            acceptableAnswers: ['Federalist No. 51', 'Federalist 51', 'Federalist No 51', 'Federalist Number 51', 'No. 51', '51'],
-            hint: '"If men were angels, no government would be necessary."'
           }
         ]
       }
@@ -154,6 +125,63 @@ export const govConstitutionalFoundationsPart3Data = {
         hint2: '"Ambition must be made to counteract ambition" is the famous line from Federalist No. 51.',
         hint3: 'The vast-territory critique is the central Anti-Federalist argument in Brutus No. 1.',
         explanation: 'Required AP documents map to distinct arguments: Fed 10 (large republic cures faction), Fed 51 (separation + federalism = double security), Brutus 1 (large republic + consolidation threaten liberty), Declaration (natural rights + consent + revolution).'
+      }
+    },
+    {
+      id: 'govconst3-content-3',
+      type: 'text' as const,
+      content: `
+## Three Great Compromises
+
+| Compromise | Issue | Resolution |
+|---|---|---|
+| **Connecticut (Great) Compromise** | Virginia Plan (Madison: bicameral with proportional representation in both chambers) vs. New Jersey Plan (Paterson: unicameral with equal representation per state) | Bicameral Congress — House proportional to population (favoring large states) + Senate with 2 senators per state regardless of population (favoring small states); originally Senate elected by state legislatures, changed to direct election by 17th Amendment (1913) |
+| **Three-Fifths Compromise** (Article I, § 2, clause 3) | Should enslaved persons count for House representation and direct taxation? Northern states said no (artificial inflation of Southern political power); Southern states said yes (population basis includes all residents) | Enslaved persons counted as 3/5 of a person for both representation and direct taxation; embedded slavery in the constitutional text; nullified by 13th Amendment (1865) abolishing slavery and 14th Amendment (1868) requiring counting "the whole number of persons" |
+| **Slave-Trade Compromise** (Article I, § 9, clause 1) | Should the international slave trade be prohibited immediately? | Congress prohibited from banning the international slave trade until 1808; Congress acted on the first available date (Act of March 2, 1807, effective Jan 1, 1808) |
+| **Electoral College Compromise** (Article II, § 1) | Should the President be elected by Congress (Virginia Plan), state legislatures, or the people? | Indirect election through electors chosen by each state in such manner as the state legislature directs (electors equal to total congressional delegation: senators + representatives); modified by 12th Amendment (1804) after the 1800 election crisis to require separate ballots for President and Vice President |
+
+> 🔑 Key takeaway: The required documents present three sustained arguments (Federalist 10: a large republic cures factionalism; Federalist 51: separation of powers plus federalism gives double security; Brutus 1: consolidated federal government threatens liberty), and the Constitution is the political compromise that gave Federalists most of what they wanted while conceding the Bill of Rights to Anti-Federalists.
+      `
+    },
+    {
+      id: 'govconst3-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Foundational Documents** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which best illustrates the Three-Fifths Compromise and its constitutional fate?',
+            options: [
+              "Counted three of every five enslaved people for House seats and direct taxes, a provision later made obsolete by the 13th and 14th Amendments",
+              "Counted enslaved people fully for House seats but not at all for direct taxes, a provision that Congress later repealed in the Missouri Compromise of 1820",
+              "Gave each state three-fifths of a Senate vote for every five enslaved residents, a provision the Court struck down in Dred Scott v. Sandford in 1857",
+              "Required states to count three-fifths of free women for House representation, a provision later replaced when the 19th Amendment was ratified in 1920"
+            ],
+            correctAnswer: 0,
+            explanation: 'Three-Fifths Compromise (Article I § 2 cl 3): enslaved persons = 3/5 for House representation + direct taxation; gave slave states disproportionate political power (~70 years; 9 of first 15 presidents slaveholders); nullified by 13th (1865 abolition) + 14th § 2 (1868 "whole number of persons").'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govconst3-input-2',
+      type: 'input-boxes' as const,
+      content: `**Term Sprint — name the foundational compromise**`,
+      exercise: {
+        questions: [
+          {
+            prompt: 'The compromise that created a bicameral legislature with proportional House and equal Senate representation.',
+            answer: 'Connecticut Compromise',
+            acceptableAnswers: ['Connecticut Compromise', 'Great Compromise', 'Connecticut/Great Compromise'],
+            hint: 'Sometimes called the Great Compromise; broke the impasse between the Virginia and New Jersey plans.'
+          },
+          {
+            prompt: 'The Federalist Papers number that argues separation of powers and federalism create a "double security" for the rights of the people.',
+            answer: 'Federalist No. 51',
+            acceptableAnswers: ['Federalist No. 51', 'Federalist 51', 'Federalist No 51', 'Federalist Number 51', 'No. 51', '51'],
+            hint: '"If men were angels, no government would be necessary."'
+          }
+        ]
       }
     },
     {

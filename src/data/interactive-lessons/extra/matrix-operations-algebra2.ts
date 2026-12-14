@@ -601,7 +601,7 @@ Let $A = \\begin{bmatrix} 2 & -3 \\\\ 5 & 1 \\end{bmatrix}$ and $B = \\begin{bma
       {
         id: 'mat5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

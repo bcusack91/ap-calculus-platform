@@ -21,9 +21,12 @@ export const mcatCardioSubPart3Data = {
 **The heart pumps what it receives.** Greater end-diastolic volume stretches cardiac sarcomeres toward optimal actin–myosin overlap → stronger contraction → larger stroke volume.
 
 - This automatically **matches the outputs of the two ventricles**: if the right heart briefly pumps more, the extra volume reaches the left heart, stretches it, and the left output rises to match.
-- Sympathetic stimulation shifts the whole Starling curve **up and left** (more SV at the same preload) — that is a contractility change, not a preload change. Distinguishing the two is a favorite MCAT discrimination.
-
-### Capillary Exchange — Starling Forces
+- Sympathetic stimulation shifts the whole Starling curve **up and left** (more SV at the same preload) — that is a contractility change, not a preload change. Distinguishing the two is a favorite MCAT discrimination.`
+    },
+    {
+      id: 'cvs3-intro-2',
+      type: 'text' as const,
+      content: `### Capillary Exchange — Starling Forces
 
 Net fluid flux across the capillary wall:
 
@@ -60,6 +63,36 @@ This is a classic **negative feedback** loop acting within seconds. Long-term pr
 - **Epinephrine** (adrenal medulla): beta-1 → ↑HR/contractility; alpha-1 → vasoconstriction in skin/gut; beta-2 → vasodilation in skeletal muscle.
 - **Angiotensin II** and **ADH (vasopressin)**: vasoconstrictors that also expand volume via the kidney.
 - **ANP** (stretched atria): promotes Na$^+$ and water excretion — the heart's own volume-lowering hormone.`
+    },
+    {
+      id: 'cvs3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Starling Forces & Regulation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A patient with nephrotic syndrome loses large amounts of albumin in the urine and develops widespread edema. The primary Starling-force change is:`,
+            options: [`Increased capillary hydrostatic pressure`, `Decreased plasma oncotic pressure`, `Increased interstitial hydrostatic pressure`, `Decreased interstitial oncotic pressure`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Albumin is the chief generator of plasma oncotic pressure ($\\pi_c$), the main force pulling fluid back into capillaries. Losing albumin lowers $\\pi_c$, so filtration outweighs reabsorption along the whole capillary → interstitial fluid accumulates (edema). The same mechanism operates in liver failure (less albumin synthesis).`
+          },
+          {
+            question: `A healthy subject stands up quickly; blood pools in the leg veins and arterial pressure transiently dips. The immediate compensatory response is:`,
+            options: [`Increased baroreceptor firing causing reflex bradycardia`, `Renin release expanding blood volume within seconds`, `Decreased baroreceptor firing, raising sympathetic outflow`, `Vagal activation slowing the heart to boost filling`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Venous pooling cuts venous return → preload → SV → MAP. Carotid/aortic baroreceptors stretch LESS and fire LESS, disinhibiting sympathetic output and withdrawing (not raising) vagal tone: HR and contractility rise and arterioles/veins constrict, restoring pressure within a couple of beats. Renin/volume mechanisms act over hours, not seconds — the classic short-term vs long-term control distinction.`
+          },
+          {
+            question: `An experiment increases venous return to an isolated heart with no nerve supply, and stroke volume rises within a few beats. Which mechanism best explains the rise?`,
+            options: [`Filling stretches sarcomeres toward optimal overlap, adding cross-bridges`, `A larger ventricle has lower wall stress, so the afterload it faces falls`, `Atrial stretch speeds SA-node firing, so each beat ejects more blood`, `Stretch opens more fast sodium channels, enlarging each action potential`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The Frank–Starling mechanism is intrinsic to the myocardium: more filling stretches sarcomeres toward optimal actin–myosin overlap (and raises troponin calcium sensitivity), so more cross-bridges form and the contraction is stronger — no autonomic input required. By the law of Laplace a larger ventricle has HIGHER wall stress, so afterload rises rather than falls. A faster rate shortens filling time and does not raise stroke volume. The action potential is all-or-none, so stretch does not strengthen contraction by enlarging it; the extra force comes from the sarcomeres themselves.`
+          }
+        ]
+      }
     },
     {
       id: 'cvs3-worked-examples',
@@ -104,36 +137,6 @@ This is a classic **negative feedback** loop acting within seconds. Long-term pr
 **(c) Filtration wins.** Filtration now exceeds reabsorption in the pulmonary capillaries, so fluid enters the interstitium and alveoli: impaired gas exchange and dyspnea.
 
 **(d) Symmetry.** RIGHT-heart failure backs pressure into the systemic veins instead, causing peripheral (ankle) edema and jugular venous distension.`
-    },
-    {
-      id: 'cvs3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Starling Forces & Regulation** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A patient with nephrotic syndrome loses large amounts of albumin in the urine and develops widespread edema. The primary Starling-force change is:`,
-            options: [`Increased capillary hydrostatic pressure`, `Decreased plasma oncotic pressure`, `Increased interstitial hydrostatic pressure`, `Decreased interstitial oncotic pressure`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Albumin is the chief generator of plasma oncotic pressure ($\\pi_c$), the main force pulling fluid back into capillaries. Losing albumin lowers $\\pi_c$, so filtration outweighs reabsorption along the whole capillary → interstitial fluid accumulates (edema). The same mechanism operates in liver failure (less albumin synthesis).`
-          },
-          {
-            question: `A healthy subject stands up quickly; blood pools in the leg veins and arterial pressure transiently dips. The immediate compensatory response is:`,
-            options: [`Increased baroreceptor firing causing reflex bradycardia`, `Renin release expanding blood volume within seconds`, `Decreased baroreceptor firing, raising sympathetic outflow`, `Vagal activation slowing the heart to boost filling`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Venous pooling cuts venous return → preload → SV → MAP. Carotid/aortic baroreceptors stretch LESS and fire LESS, disinhibiting sympathetic output and withdrawing (not raising) vagal tone: HR and contractility rise and arterioles/veins constrict, restoring pressure within a couple of beats. Renin/volume mechanisms act over hours, not seconds — the classic short-term vs long-term control distinction.`
-          },
-          {
-            question: `An experiment increases venous return to an isolated heart with no nerve supply, and stroke volume rises within a few beats. Which mechanism best explains the rise?`,
-            options: [`Filling stretches sarcomeres toward optimal overlap, adding cross-bridges`, `A larger ventricle has lower wall stress, so the afterload it faces falls`, `Atrial stretch speeds SA-node firing, so each beat ejects more blood`, `Stretch opens more fast sodium channels, enlarging each action potential`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The Frank–Starling mechanism is intrinsic to the myocardium: more filling stretches sarcomeres toward optimal actin–myosin overlap (and raises troponin calcium sensitivity), so more cross-bridges form and the contraction is stronger — no autonomic input required. By the law of Laplace a larger ventricle has HIGHER wall stress, so afterload rises rather than falls. A faster rate shortens filling time and does not raise stroke volume. The action potential is all-or-none, so stretch does not strengthen contraction by enlarging it; the extra force comes from the sarcomeres themselves.`
-          }
-        ]
-      }
     },
     {
       id: 'cvs3-summary',

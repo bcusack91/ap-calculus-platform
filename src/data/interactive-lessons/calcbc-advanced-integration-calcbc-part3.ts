@@ -138,7 +138,7 @@ $$\\int \\frac{x}{x+1}\\,dx = \\int \\frac{(x+1) - 1}{x+1}\\,dx = \\int \\left(1
 | Split numerator | Numerator has $ax + b$ over quadratic |
 | Add/subtract trick | Make numerator match denominator |
 
-$$\\boxed{\\text{Simplify the integrand BEFORE choosing an integration method}}$$
+**Simplify the integrand BEFORE choosing an integration method**
 
 **Next: Part 4 — Definite Integrals and Accumulation Problems**`
     }

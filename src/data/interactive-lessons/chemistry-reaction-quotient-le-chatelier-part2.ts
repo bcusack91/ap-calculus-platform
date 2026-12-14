@@ -217,7 +217,7 @@ Current state: $[\\text{N}_2\\text{O}_4] = 0.50$ M, $[\\text{NO}_2] = 0.20$ M
       id: 'ql2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Comparing Q and K** ✅
+**Part Check: Comparing Q and K** ✅
       `,
       exercise: {
         questions: [

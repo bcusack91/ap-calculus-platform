@@ -1,8 +1,11 @@
+import { sampleMeanProbFig } from './stats-figures'
+
 export const apStatsSamplingDistPart2Data = {
   topicSlug: 'sampling-distributions-apstats',
   sections: [
     {
       id: 'apstats-samplingdistributions-p2-intro',
+      figure: sampleMeanProbFig,
       type: 'text' as const,
       content: `# 📊 Distribution of Sample Means
 

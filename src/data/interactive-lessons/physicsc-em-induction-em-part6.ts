@@ -1,3 +1,5 @@
+import { loopExitFig } from './physicsc-em-figures'
+
 export const physCEMInductionPart6Data = {
   topicSlug: 'em-induction-physics-c-em',
   sections: [
@@ -41,6 +43,7 @@ Most Physics C induction problems hand you a *time-dependent* quantity — $B(t)
     {
       id: 'physicsc-em-induction-em-p6-worked',
       type: 'text' as const,
+      figure: loopExitFig,
       content: `### Worked Example — Pulling a Loop Out of a Field
 A square loop of side $L = 0.20\\text{ m}$ and resistance $R = 0.50\\,\\Omega$ is pulled at constant speed $v = 2.0\\text{ m/s}$ out of a region of uniform field $B = 0.60\\text{ T}$ perpendicular to its plane. Find (a) the EMF and current while it is leaving, (b) the external force needed, and (c) the energy dissipated during the exit.
 

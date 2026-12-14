@@ -17,9 +17,12 @@ A temperate phage can integrate its genome into the host chromosome as a **proph
 
 <!-- yield:low -->
 - The damage sensor is the host SOS response: activated RecA promotes self-cleavage of the phage repressor.
-<!-- /yield -->
-
-### Hershey-Chase: DNA Is the Genetic Material of Phage
+<!-- /yield -->`
+    },
+    {
+      id: 'mg4-intro-2',
+      type: 'text' as const,
+      content: `### Hershey-Chase: DNA Is the Genetic Material of Phage
 
 T2 phage were grown with **$^{35}$S**, which labels protein (methionine and cysteine; DNA contains no sulfur), or with **$^{32}$P**, which labels DNA (its phosphate backbone; protein contains almost no phosphorus). After infection, a blender sheared the attached phage coats off the cells, and centrifugation pelleted the cells while the empty coats stayed in the supernatant.
 
@@ -37,105 +40,7 @@ T2 phage were grown with **$^{35}$S**, which labels protein (methionine and cyst
 | How common | In nearly every co-infected cell | Rare (frequency reflects distance) |
 | Changes a genome? | No: two mutant genomes share products | Yes: a wild-type genome is built |
 | Heritable wild type? | No: progeny carry the parental mutations | Yes |
-| Between two mutations in one gene? | No | Yes |
-
-<!-- yield:low -->
-- Benzer's rII system: rII mutants of T4 plaque on E. coli B but not on E. coli K(λ). Crossing two rII mutants on B and plating on K selects only wild-type recombinants. Recombinants come in two reciprocal classes and only wild type is scored, so total recombination is twice the wild-type frequency: 0.001 wild-type plaques means 0.2 map units. The complementation unit was named the cistron.
-- A rare exception: intragenic complementation, in which two mutant subunits of one multimeric protein can together form a partly working protein.
-<!-- /yield -->
-
-### Why Viruses Mutate So Fast
-
-RNA viruses copy their genomes with an **RNA-dependent RNA polymerase**, and retroviruses with **reverse transcriptase**. Most of these enzymes **lack 3′→5′ proofreading** (coronaviruses are a rare exception), so their error rates run thousands of times or more above cellular DNA replication, which is proofread and then mismatch-repaired. DNA viruses use proofreading DNA polymerases and are far more stable.
-
-- An infected patient carries a swarm of related variants (a quasispecies), so drug-resistant variants exist **before** treatment. This is the fluctuation-test logic: resistance mutations arise at random during growth, before the selecting agent arrives, rather than in response to it.
-- **Combination therapy**, as for HIV, is the answer: a variant resistant to all drugs at once is far rarer, because independent resistance mutations multiply (1 in $10^4$ for one drug × 1 in $10^5$ for another ≈ 1 in $10^9$ for both).
-- In surface proteins, the same error rate drives **antigenic drift**.
-
-<!-- yield:low -->
-- Order-of-magnitude rates: RNA polymerases and reverse transcriptase make about one error per $10^{4}$ to $10^{5}$ nucleotides copied; proofread and repaired cellular DNA replication, about one per $10^{9}$ to $10^{10}$.
-<!-- /yield -->
-
-### Recombination and Reassortment
-
-- **Recombination:** two strains in one cell let the polymerase switch templates and produce a hybrid genome; retroviruses package two RNA copies, so reverse transcriptase can switch between them.
-- **Reassortment:** influenza's genome is **8 separate RNA segments**; a cell infected by two strains can package segments from both parents into one virion.
-- **Antigenic drift** = point mutations accumulating in hemagglutinin (HA) and neuraminidase (NA), so last year's antibodies bind less well: seasonal epidemics, annual vaccine updates.
-- **Antigenic shift** = reassortment brings in a whole new HA or NA segment, often from an avian strain. The population has no immunity: pandemic risk. Only segmented viruses can shift.
-
-### Integration: Which Mechanism Moved the Gene?
-
-| Clue in the passage | Mechanism |
-|---------------------|-----------|
-| New trait appears only in descendants; counts fluctuate between parallel cultures | Spontaneous mutation, then selection |
-| Transfer stopped by DNase | Transformation (uptake of naked DNA) |
-| Transfer needs cell contact, resists DNase; gene on a plasmid with transfer genes | Conjugation (plasmid transfer through a pilus bridge) |
-| Transfer crosses a filter, resists DNase, needs a phage receptor | Transduction (host DNA carried in a phage coat) |
-| Gene moves between chromosome and plasmid inside one cell, flanked by IS elements | Transposition |
-| New spacer in the CRISPR array; immunity to one phage only | CRISPR acquisition |
-| Virus gains whole segments from another strain | Reassortment (shift) |
-| Scattered point changes accumulate in HA or NA | Drift |`
-    },
-    {
-      id: 'mg4-worked-examples',
-      type: 'text' as const,
-      content: `### Worked Examples — Experiment Reading
-
-**Problem 1.** In one patient, a carbapenem-resistance gene first sits on a Klebsiella chromosome between two copies of an insertion sequence. Later the same block is on a large plasmid with pilus genes and two other resistance genes, in Klebsiella and then in E. coli.
-
-- **(a)** Which mechanism moved the block from the chromosome to the plasmid?
-- **(b)** Which mechanism carried it from Klebsiella into E. coli?
-- **(c)** What lab results would confirm the between-cell step?
-- **(d)** Why could treating with one of the other two drugs still enrich carbapenem resistance?
-
-**(a) Transposition.** A resistance gene between two copies of an insertion sequence is a composite transposon. It changed location inside one cell, chromosome → plasmid, which is transposition, a within-cell move.
-
-**(b) Conjugation.** The plasmid is an R plasmid: resistance genes plus transfer (pilus) genes, so it can cross species through a mating bridge. Independent mutation cannot explain an identical block in two species on one plasmid.
-
-**(c) The two controls.** Transfer would be unaffected by DNase, which rules out naked DNA, and blocked by a filter that keeps the cells apart, because conjugation needs contact.
-
-**(d) Co-selection.** Any one of the three drugs selects for the whole plasmid. Separate within-cell moves (transposition) from between-cell moves (conjugation, transduction, transformation): most resistance passages chain one of each.
-
-**Problem 2.** Five recessive mutants with the same phenotype are tested in all pairs. Wild type (complementation) appears for every pair EXCEPT 1 + 3 and 2 + 4.
-
-- **(a)** Which mutants must share a gene?
-- **(b)** Where does mutant 5 belong?
-- **(c)** How many genes are there?
-- **(d)** Can two mutants in one group ever give wild-type progeny, and what would that measure?
-
-**(a) Group the failures.** Failure to complement puts mutations in the same gene: 1 and 3 form one group, 2 and 4 another.
-
-**(b) On its own.** Mutant 5 complements every other mutant, so it is a third group by itself.
-
-**(c) Three genes.** Three complementation groups = three genes: {1, 3}, {2, 4} and {5}. Draw the grid, circle the failures, and group by them; mutants that complement everything stand alone.
-
-**(d) Rarely, by recombination.** Two mutants within one group can still give rare wild-type progeny by recombination; that tests the distance between sites, not gene identity.
-
-**Problem 3.** Isolate A (year 1) and isolate B (year 2) differ only by 7 amino acid changes scattered through HA. Isolate C (year 3) has an HA segment that matches a bird strain far better than any human strain; its other seven segments match isolate B.
-
-- **(a)** What kind of change separates A from B, and what season should follow?
-- **(b)** What kind of change separates B from C?
-- **(c)** What public-health risk does isolate C carry?
-- **(d)** Which kind of genome does each change require?
-
-**(a) Antigenic drift.** Scattered point changes in one surface protein = antigenic drift. Existing immunity still partly works, so expect a typical season and an updated vaccine.
-
-**(b) Antigenic shift.** A whole foreign HA segment on a human-strain background = reassortment = antigenic shift.
-
-**(c) Pandemic potential.** The population has little immunity to the new HA, so C carries pandemic potential.
-
-**(d) Segments for shift.** Any RNA virus can drift, but only a segmented genome allows the B → C step; an unsegmented RNA virus could only drift and recombine. Whole segments swapped = shift; small changes accumulating = drift.
-
-<!-- yield:low -->
-**Problem 4 (low-yield).** Two rII mutants are crossed on E. coli B, and the progeny are plated on E. coli K(λ), where only wild type grows. Wild-type plaques are 0.001 of the total progeny.
-
-- **(a)** Why does each crossover give only one visible recombinant?
-- **(b)** What is the map distance between the two mutations?
-
-**(a) One class seen.** Each crossover makes one wild-type and one double-mutant recombinant, and only wild type grows on K(λ).
-
-**(b) Double it.** Total recombinants are 2 × 0.001 = 0.002, or 0.2 map units.
-<!-- /yield -->`
+| Between two mutations in one gene? | No | Yes |`
     },
     {
       id: 'mg4-quiz1',
@@ -163,7 +68,59 @@ RNA viruses copy their genomes with an **RNA-dependent RNA polymerase**, and ret
             correctAnswer: 2,
             yield: 'HIGH',
             explanation: `Mutants 1 and 3 fail to complement, so they are in the same gene. Mutant 2 complements both, so it is in a second gene. Shared phenotype does not mean a shared gene, and complementation alone is enough to count genes; recombination data would map sites, not count genes.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'mg4-intro-3',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
+- Benzer's rII system: rII mutants of T4 plaque on E. coli B but not on E. coli K(λ). Crossing two rII mutants on B and plating on K selects only wild-type recombinants. Recombinants come in two reciprocal classes and only wild type is scored, so total recombination is twice the wild-type frequency: 0.001 wild-type plaques means 0.2 map units. The complementation unit was named the cistron.
+- A rare exception: intragenic complementation, in which two mutant subunits of one multimeric protein can together form a partly working protein.
+<!-- /yield -->
+
+### Why Viruses Mutate So Fast
+
+RNA viruses copy their genomes with an **RNA-dependent RNA polymerase**, and retroviruses with **reverse transcriptase**. Most of these enzymes **lack 3′→5′ proofreading** (coronaviruses are a rare exception), so their error rates run thousands of times or more above cellular DNA replication, which is proofread and then mismatch-repaired. DNA viruses use proofreading DNA polymerases and are far more stable.
+
+- An infected patient carries a swarm of related variants (a quasispecies), so drug-resistant variants exist **before** treatment. This is the fluctuation-test logic: resistance mutations arise at random during growth, before the selecting agent arrives, rather than in response to it.
+- **Combination therapy**, as for HIV, is the answer: a variant resistant to all drugs at once is far rarer, because independent resistance mutations multiply (1 in $10^4$ for one drug × 1 in $10^5$ for another ≈ 1 in $10^9$ for both).
+- In surface proteins, the same error rate drives **antigenic drift**.`
+    },
+    {
+      id: 'mg4-intro-4',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
+- Order-of-magnitude rates: RNA polymerases and reverse transcriptase make about one error per $10^{4}$ to $10^{5}$ nucleotides copied; proofread and repaired cellular DNA replication, about one per $10^{9}$ to $10^{10}$.
+<!-- /yield -->
+
+### Recombination and Reassortment
+
+- **Recombination:** two strains in one cell let the polymerase switch templates and produce a hybrid genome; retroviruses package two RNA copies, so reverse transcriptase can switch between them.
+- **Reassortment:** influenza's genome is **8 separate RNA segments**; a cell infected by two strains can package segments from both parents into one virion.
+- **Antigenic drift** = point mutations accumulating in hemagglutinin (HA) and neuraminidase (NA), so last year's antibodies bind less well: seasonal epidemics, annual vaccine updates.
+- **Antigenic shift** = reassortment brings in a whole new HA or NA segment, often from an avian strain. The population has no immunity: pandemic risk. Only segmented viruses can shift.
+
+### Integration: Which Mechanism Moved the Gene?
+
+| Clue in the passage | Mechanism |
+|---------------------|-----------|
+| New trait appears only in descendants; counts fluctuate between parallel cultures | Spontaneous mutation, then selection |
+| Transfer stopped by DNase | Transformation (uptake of naked DNA) |
+| Transfer needs cell contact, resists DNase; gene on a plasmid with transfer genes | Conjugation (plasmid transfer through a pilus bridge) |
+| Transfer crosses a filter, resists DNase, needs a phage receptor | Transduction (host DNA carried in a phage coat) |
+| Gene moves between chromosome and plasmid inside one cell, flanked by IS elements | Transposition |
+| New spacer in the CRISPR array; immunity to one phage only | CRISPR acquisition |
+| Virus gains whole segments from another strain | Reassortment (shift) |
+| Scattered point changes accumulate in HA or NA | Drift |`
+    },
+    {
+      id: 'mg4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Recombination and Reassortment** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `RNA viruses such as influenza, and retroviruses such as HIV, accumulate mutations far faster than DNA viruses mainly because their genome-copying enzymes:`,
             options: [`Lack 3′→5′ proofreading activity`, `Synthesize new strands in the 3′-to-5′ direction`, `Insert random host DNA into each new genome`, `Are blocked by host mismatch-repair proteins`],
@@ -177,7 +134,54 @@ RNA viruses copy their genomes with an **RNA-dependent RNA polymerase**, and ret
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `A whole segment from another strain was swapped in, which is reassortment, the basis of antigenic shift. Drift is gradual point mutation, influenza does not integrate into the host genome, and its genome is segmented, so no single-molecule recombination was needed to combine the two parents.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'mg4-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — Experiment Reading
+
+**Problem 1.** In one patient, a carbapenem-resistance gene first sits on a Klebsiella chromosome between two copies of an insertion sequence. Later the same block is on a large plasmid with pilus genes and two other resistance genes, in Klebsiella and then in E. coli.
+
+- **(a)** Which mechanism moved the block from the chromosome to the plasmid?
+- **(b)** Which mechanism carried it from Klebsiella into E. coli?
+- **(c)** What lab results would confirm the between-cell step?
+- **(d)** Why could treating with one of the other two drugs still enrich carbapenem resistance?
+
+**(a) Transposition.** A resistance gene between two copies of an insertion sequence is a composite transposon. It changed location inside one cell, chromosome → plasmid, which is transposition, a within-cell move.
+
+**(b) Conjugation.** The plasmid is an R plasmid: resistance genes plus transfer (pilus) genes, so it can cross species through a mating bridge. Independent mutation cannot explain an identical block in two species on one plasmid.
+
+**(c) The two controls.** Transfer would be unaffected by DNase, which rules out naked DNA, and blocked by a filter that keeps the cells apart, because conjugation needs contact.
+
+**(d) Co-selection.** Any one of the three drugs selects for the whole plasmid. Separate within-cell moves (transposition) from between-cell moves (conjugation, transduction, transformation): most resistance passages chain one of each.`
+    },
+    {
+      id: 'mg4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Five recessive mutants with the same phenotype are tested in all pairs. Wild type (complementation) appears for every pair EXCEPT 1 + 3 and 2 + 4.
+
+- **(a)** Which mutants must share a gene?
+- **(b)** Where does mutant 5 belong?
+- **(c)** How many genes are there?
+- **(d)** Can two mutants in one group ever give wild-type progeny, and what would that measure?
+
+**(a) Group the failures.** Failure to complement puts mutations in the same gene: 1 and 3 form one group, 2 and 4 another.
+
+**(b) On its own.** Mutant 5 complements every other mutant, so it is a third group by itself.
+
+**(c) Three genes.** Three complementation groups = three genes: {1, 3}, {2, 4} and {5}. Draw the grid, circle the failures, and group by them; mutants that complement everything stand alone.
+
+**(d) Rarely, by recombination.** Two mutants within one group can still give rare wild-type progeny by recombination; that tests the distance between sites, not gene identity.`
+    },
+    {
+      id: 'mg4-quiz1-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Problem 2** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `In mixed culture, a tetracycline-resistance gene passes from Salmonella to Shigella. Transfer requires direct cell contact and is unaffected by DNase, and the new Shigella recipients can then pass the resistance on to a third strain. The gene moved between the cells by:`,
             options: [`Transformation by DNA released from lysed donor cells`, `Generalized transduction by a phage of the donor`, `Transposition out of the donor's chromosome`, `Conjugative transfer of a resistance plasmid`],
@@ -194,6 +198,35 @@ RNA viruses copy their genomes with an **RNA-dependent RNA polymerase**, and ret
           }
         ]
       }
+    },
+    {
+      id: 'mg4-worked-examples-3',
+      type: 'text' as const,
+      content: `**Problem 3.** Isolate A (year 1) and isolate B (year 2) differ only by 7 amino acid changes scattered through HA. Isolate C (year 3) has an HA segment that matches a bird strain far better than any human strain; its other seven segments match isolate B.
+
+- **(a)** What kind of change separates A from B, and what season should follow?
+- **(b)** What kind of change separates B from C?
+- **(c)** What public-health risk does isolate C carry?
+- **(d)** Which kind of genome does each change require?
+
+**(a) Antigenic drift.** Scattered point changes in one surface protein = antigenic drift. Existing immunity still partly works, so expect a typical season and an updated vaccine.
+
+**(b) Antigenic shift.** A whole foreign HA segment on a human-strain background = reassortment = antigenic shift.
+
+**(c) Pandemic potential.** The population has little immunity to the new HA, so C carries pandemic potential.
+
+**(d) Segments for shift.** Any RNA virus can drift, but only a segmented genome allows the B → C step; an unsegmented RNA virus could only drift and recombine. Whole segments swapped = shift; small changes accumulating = drift.
+
+<!-- yield:low -->
+**Problem 4 (low-yield).** Two rII mutants are crossed on E. coli B, and the progeny are plated on E. coli K(λ), where only wild type grows. Wild-type plaques are 0.001 of the total progeny.
+
+- **(a)** Why does each crossover give only one visible recombinant?
+- **(b)** What is the map distance between the two mutations?
+
+**(a) One class seen.** Each crossover makes one wild-type and one double-mutant recombinant, and only wild type grows on K(λ).
+
+**(b) Double it.** Total recombinants are 2 × 0.001 = 0.002, or 0.2 map units.
+<!-- /yield -->`
     },
     {
       id: 'mg4-summary',

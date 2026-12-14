@@ -1,3 +1,5 @@
+import { caterpillarBudgetFig, energyPyramidFig } from './bio-figures'
+
 export const bioEnergyFlowPart3Data = {
   topicSlug: 'energy-flow-nutrient-cycling',
   sections: [
@@ -34,6 +36,7 @@ Arrows in food webs point **from the food to the eater**, in the direction energ
     },
     {
       id: 'bio-energy-flow-nutrient-cycling-p3-s2-efficiency',
+      figure: caterpillarBudgetFig,
       type: 'text' as const,
       content: `
 ### Trophic Efficiency: Why So Little Is Passed On
@@ -170,6 +173,7 @@ How much NPP is needed to support **5 kcal/m²/yr** of production in a top preda
     },
     {
       id: 'bio-energy-flow-nutrient-cycling-p3-s6-pyramids',
+      figure: energyPyramidFig,
       type: 'text' as const,
       content: `
 ### Ecological Pyramids

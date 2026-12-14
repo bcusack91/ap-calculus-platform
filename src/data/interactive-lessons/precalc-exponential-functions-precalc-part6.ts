@@ -203,7 +203,7 @@ Intercept $= 0.693 = \\ln a \\implies a = e^{0.693} = 2$
       id: 'p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

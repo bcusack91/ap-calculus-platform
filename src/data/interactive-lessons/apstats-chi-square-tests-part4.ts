@@ -1,8 +1,11 @@
+import { chiSquareDfFig } from './stats-figures'
+
 export const apStatsChiSquarePart4Data = {
   topicSlug: 'chi-square-tests-apstats',
   sections: [
     {
       id: 'apstats-chisquaretests-p4-intro',
+      figure: chiSquareDfFig,
       type: 'text' as const,
       content: `# 📊 Conditions and Degrees of Freedom
 
@@ -179,7 +182,7 @@ As $df$ increases, the skew becomes less pronounced and the curve spreads to the
       id: 'apstats-chisquaretests-p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Conditions & Degrees of Freedom** ✅
+**Part Check: Conditions & Degrees of Freedom** ✅
       `,
       exercise: {
         questions: [

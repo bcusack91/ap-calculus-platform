@@ -199,7 +199,7 @@ For: $\\text{A}(g) + 2\\,\\text{B}(g) \\rightleftharpoons 3\\,\\text{C}(g)$, $\\
       id: 'ql6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

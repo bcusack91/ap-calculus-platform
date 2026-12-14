@@ -52,6 +52,33 @@ Maximum possible current (a short circuit, $R_{ext} = 0$): $I_{max} = \\varepsil
 Swapping them is catastrophic: an ammeter in parallel is a short circuit.`
     },
     {
+      id: 'ci2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Power, EMF & Real Batteries** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A battery has EMF $9.0\\;\\text{V}$ and internal resistance $1.0\\;\\Omega$. When it drives current through an $8.0\\;\\Omega$ resistor, its terminal voltage is:`,
+            options: [`$8.0\\;\\text{V}$`, `$9.0\\;\\text{V}$`, `$1.0\\;\\text{V}$`, `$7.2\\;\\text{V}$`],
+            correctAnswer: 0,
+            explanation: `$I = 9.0/(8.0 + 1.0) = 1.0\\;\\text{A}$, so $V_{terminal} = \\varepsilon - Ir = 9.0 - (1.0)(1.0) = 8.0\\;\\text{V}$ — equal to the drop across the external resistor, as it must be.`
+          },
+          {
+            question: `Two identical $1.5\\;\\text{V}$ cells are connected in series (plus to minus). The EMF of the combination is:`,
+            options: [`$1.5\\;\\text{V}$`, `$0.75\\;\\text{V}$`, `$2.25\\;\\text{V}$`, `$3.0\\;\\text{V}$`],
+            correctAnswer: 3,
+            explanation: `Series EMFs add: $1.5 + 1.5 = 3.0\\;\\text{V}$. (In parallel the EMF would stay $1.5\\;\\text{V}$ but the pack could deliver more total current.)`
+          },
+          {
+            question: `An ideal voltmeter has:`,
+            options: [`Very low resistance and is wired in series`, `Very high resistance and is wired in parallel`, `Very low resistance and is wired in parallel`, `Very high resistance and is wired in series`],
+            correctAnswer: 1,
+            explanation: `A voltmeter compares potential at two points, so it sits in parallel across the element; its huge resistance ensures it draws almost no current. (Low resistance + series describes an ammeter.)`
+          }
+        ]
+      }
+    },
+    {
       id: 'ci2-worked',
       type: 'text' as const,
       content: `### Worked Example — A Real Battery Under Load
@@ -83,9 +110,9 @@ A $60\\;\\text{W}$ bulb and a $100\\;\\text{W}$ bulb (ratings at $120\\;\\text{V
 **Conclusion:** the $60\\;\\text{W}$ bulb is brighter in series — the reverse of the parallel (normal household) case. Ratings assume parallel wiring; the circuit decides what is held constant.`
     },
     {
-      id: 'ci2-quiz1',
+      id: 'ci2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Power, EMF & Real Batteries** 🎯`,
+      content: `**Quick check: A Real Battery Under Load** 🎯`,
       exercise: {
         questions: [
           {
@@ -93,24 +120,6 @@ A $60\\;\\text{W}$ bulb and a $100\\;\\text{W}$ bulb (ratings at $120\\;\\text{V
             options: [`$24\\;\\text{W}$`, `$6\\;\\text{W}$`, `$48\\;\\text{W}$`, `$96\\;\\text{W}$`],
             correctAnswer: 2,
             explanation: `$P = I^2R = (2.0)^2(12) = 48\\;\\text{W}$. Choosing $24\\;\\text{W}$ comes from $P = IV$ with $V = 12$ — but $12\\;\\Omega$ is a resistance, not a voltage; the drop is $V = IR = 24\\;\\text{V}$.`
-          },
-          {
-            question: `A battery has EMF $9.0\\;\\text{V}$ and internal resistance $1.0\\;\\Omega$. When it drives current through an $8.0\\;\\Omega$ resistor, its terminal voltage is:`,
-            options: [`$8.0\\;\\text{V}$`, `$9.0\\;\\text{V}$`, `$1.0\\;\\text{V}$`, `$7.2\\;\\text{V}$`],
-            correctAnswer: 0,
-            explanation: `$I = 9.0/(8.0 + 1.0) = 1.0\\;\\text{A}$, so $V_{terminal} = \\varepsilon - Ir = 9.0 - (1.0)(1.0) = 8.0\\;\\text{V}$ — equal to the drop across the external resistor, as it must be.`
-          },
-          {
-            question: `Two identical $1.5\\;\\text{V}$ cells are connected in series (plus to minus). The EMF of the combination is:`,
-            options: [`$1.5\\;\\text{V}$`, `$0.75\\;\\text{V}$`, `$2.25\\;\\text{V}$`, `$3.0\\;\\text{V}$`],
-            correctAnswer: 3,
-            explanation: `Series EMFs add: $1.5 + 1.5 = 3.0\\;\\text{V}$. (In parallel the EMF would stay $1.5\\;\\text{V}$ but the pack could deliver more total current.)`
-          },
-          {
-            question: `An ideal voltmeter has:`,
-            options: [`Very low resistance and is wired in series`, `Very high resistance and is wired in parallel`, `Very low resistance and is wired in parallel`, `Very high resistance and is wired in series`],
-            correctAnswer: 1,
-            explanation: `A voltmeter compares potential at two points, so it sits in parallel across the element; its huge resistance ensures it draws almost no current. (Low resistance + series describes an ammeter.)`
           },
           {
             question: `A heater is plugged into a fixed-voltage outlet. If its resistance were halved, the power it draws would:`,

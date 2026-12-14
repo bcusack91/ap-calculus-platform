@@ -17,9 +17,12 @@ A fiber's ATP store lasts only a few seconds of hard work. The backup systems co
 3. **Anaerobic glycolysis**: glucose/glycogen → pyruvate → lactate; fast but low yield (2 ATP per glucose), dominates ~15 s to ~1-2 min
 4. **Oxidative phosphorylation**: slow to ramp up but nearly unlimited with fuel and oxygen (~30-32 ATP per glucose, plus fatty acids); dominates endurance work
 
-**Oxygen debt / EPOC** (excess post-exercise oxygen consumption): after exercise you keep breathing hard to reload myoglobin and hemoglobin, replenish ATP and creatine phosphate, process lactate (oxidized as fuel, or converted back to glucose in the liver — the Cori cycle), and pay for elevated temperature and heart rate.
-
-### Fiber Types
+**Oxygen debt / EPOC** (excess post-exercise oxygen consumption): after exercise you keep breathing hard to reload myoglobin and hemoglobin, replenish ATP and creatine phosphate, process lactate (oxidized as fuel, or converted back to glucose in the liver — the Cori cycle), and pay for elevated temperature and heart rate.`
+    },
+    {
+      id: 'msk3-intro-2',
+      type: 'text' as const,
+      content: `### Fiber Types
 
 | Feature | Type I (slow-oxidative) | Type II (fast-glycolytic) |
 |---------|-------------------------|---------------------------|
@@ -63,50 +66,6 @@ Cardiac muscle's long action-potential plateau (Ca influx) also enforces a long 
 Muscles only PULL. Movement therefore requires **antagonistic pairs** across joints: a flexor (biceps) bends while its extensor partner (triceps) relaxes, and vice versa. Each muscle runs from an **origin** (stationary bone) to an **insertion** (bone that moves); bones act as levers pivoting at joints, trading force for speed and range of motion.`
     },
     {
-      id: 'msk3-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Sprinter vs. Marathoner Biopsies
-
-**Problem 1.** Gastrocnemius biopsies: sprinter S has pale, large, mitochondria-poor, glycogen- and creatine-kinase-rich fibers that fatigue within a minute; marathoner M has deep-red, small, mitochondria- and capillary-dense fibers that hold tension for minutes.
-
-- **(a)** Which fiber type dominates S's muscle, and why are the fibers pale with high creatine kinase activity?
-- **(b)** Which fiber type dominates M's muscle, and why are the fibers red?
-- **(c)** Both athletes perform a 10-second maximal sprint. Which energy systems supply most of the ATP, regardless of fiber type?
-
-**(a) Athlete S.** Type II fast-glycolytic fibers: fast to peak tension and quick to fatigue. They are white because they hold little myoglobin, and glycolytic machinery and creatine phosphate support brief maximal power, so creatine kinase activity is high.
-
-**(b) Athlete M.** Type I slow-oxidative fibers ("slow red ox"): red because they are myoglobin-rich, and mitochondria-dense and fatigue-resistant, though slower to reach peak tension.
-
-**(c) Sprint energy.** Stored ATP plus creatine phosphate, with anaerobic glycolysis ramping in. Ten seconds is too short for oxidative phosphorylation to dominate, whichever fiber type the athlete has.
-
-**Problem 2.** In the lab, one of Athlete M's fibers is stimulated at rising frequencies: 1 Hz gives discrete twitches, 10 Hz gives larger, partially fused responses, and 50 Hz gives one smooth plateau of maximal force.
-
-- **(a)** Why does 1 Hz give separate twitches?
-- **(b)** Why do the responses stack at 10 Hz?
-- **(c)** What happens at 50 Hz?
-- **(d)** Would the same experiment work on cardiac muscle?
-
-**(a) Low frequency.** Calcium is fully resequestered between stimuli, so each twitch is isolated.
-
-**(b) Intermediate frequency.** Each stimulus arrives before relaxation completes, so cytosolic calcium and tension stack: summation.
-
-**(c) High frequency.** Calcium stays saturating and tension fuses into tetanus.
-
-**(d) Cardiac muscle.** No. Its long refractory period prevents summation, protecting the pumping cycle.
-
-**Problem 3.** After Athlete M finishes a race, oxygen consumption stays elevated for hours.
-
-- **(a)** What is this elevated oxygen consumption called?
-- **(b)** Which oxygen and energy stores are being reloaded?
-- **(c)** What happens to the accumulated lactate, and what else keeps oxygen use high?
-
-**(a) The name.** Excess post-exercise oxygen consumption (EPOC), the oxygen debt being repaid.
-
-**(b) Stores reloaded.** Myoglobin and hemoglobin oxygen stores are refilled, and ATP and creatine phosphate are resynthesized.
-
-**(c) Lactate and the rest.** Most lactate is oxidized as fuel; some is converted back to glucose in the liver (Cori cycle). Still-elevated temperature, ventilation, and heart rate also cost oxygen.`
-    },
-    {
       id: 'msk3-quiz1',
       type: 'multiple-choice' as const,
       content: `**Energetics, Fiber Types & Muscle Tissues** 🎯`,
@@ -132,7 +91,33 @@ Muscles only PULL. Movement therefore requires **antagonistic pairs** across joi
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `The cardiac action potential's calcium-driven plateau keeps the cell refractory until the twitch is nearly over, so stimuli cannot summate — the heart must relax and refill between beats. Cardiac muscle IS striated with sarcomeres and is rich in gap junctions at intercalated discs; the plateau exists BECAUSE of calcium influx, so the no-calcium-influx claim is backwards.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'msk3-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Sprinter vs. Marathoner Biopsies
+
+**Problem 1.** Gastrocnemius biopsies: sprinter S has pale, large, mitochondria-poor, glycogen- and creatine-kinase-rich fibers that fatigue within a minute; marathoner M has deep-red, small, mitochondria- and capillary-dense fibers that hold tension for minutes.
+
+- **(a)** Which fiber type dominates S's muscle, and why are the fibers pale with high creatine kinase activity?
+- **(b)** Which fiber type dominates M's muscle, and why are the fibers red?
+- **(c)** Both athletes perform a 10-second maximal sprint. Which energy systems supply most of the ATP, regardless of fiber type?
+
+**(a) Athlete S.** Type II fast-glycolytic fibers: fast to peak tension and quick to fatigue. They are white because they hold little myoglobin, and glycolytic machinery and creatine phosphate support brief maximal power, so creatine kinase activity is high.
+
+**(b) Athlete M.** Type I slow-oxidative fibers ("slow red ox"): red because they are myoglobin-rich, and mitochondria-dense and fatigue-resistant, though slower to reach peak tension.
+
+**(c) Sprint energy.** Stored ATP plus creatine phosphate, with anaerobic glycolysis ramping in. Ten seconds is too short for oxidative phosphorylation to dominate, whichever fiber type the athlete has.`
+    },
+    {
+      id: 'msk3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Sprinter vs. Marathoner Biopsies** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A muscle is passively stretched far beyond its optimal length and then stimulated. Active tension is low because:`,
             options: [`Reduced actin-myosin overlap limits cross-bridges`, `The sarcoplasmic reticulum ruptures at long lengths`, `Excess overlap causes thin filaments to collide at the M line`, `Tropomyosin binds calcium at long sarcomere lengths`],
@@ -149,6 +134,36 @@ Muscles only PULL. Movement therefore requires **antagonistic pairs** across joi
           }
         ]
       }
+    },
+    {
+      id: 'msk3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In the lab, one of Athlete M's fibers is stimulated at rising frequencies: 1 Hz gives discrete twitches, 10 Hz gives larger, partially fused responses, and 50 Hz gives one smooth plateau of maximal force.
+
+- **(a)** Why does 1 Hz give separate twitches?
+- **(b)** Why do the responses stack at 10 Hz?
+- **(c)** What happens at 50 Hz?
+- **(d)** Would the same experiment work on cardiac muscle?
+
+**(a) Low frequency.** Calcium is fully resequestered between stimuli, so each twitch is isolated.
+
+**(b) Intermediate frequency.** Each stimulus arrives before relaxation completes, so cytosolic calcium and tension stack: summation.
+
+**(c) High frequency.** Calcium stays saturating and tension fuses into tetanus.
+
+**(d) Cardiac muscle.** No. Its long refractory period prevents summation, protecting the pumping cycle.
+
+**Problem 3.** After Athlete M finishes a race, oxygen consumption stays elevated for hours.
+
+- **(a)** What is this elevated oxygen consumption called?
+- **(b)** Which oxygen and energy stores are being reloaded?
+- **(c)** What happens to the accumulated lactate, and what else keeps oxygen use high?
+
+**(a) The name.** Excess post-exercise oxygen consumption (EPOC), the oxygen debt being repaid.
+
+**(b) Stores reloaded.** Myoglobin and hemoglobin oxygen stores are refilled, and ATP and creatine phosphate are resynthesized.
+
+**(c) Lactate and the rest.** Most lactate is oxidized as fuel; some is converted back to glucose in the liver (Cori cycle). Still-elevated temperature, ventilation, and heart rate also cost oxygen.`
     },
     {
       id: 'msk3-summary',

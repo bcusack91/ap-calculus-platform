@@ -1,3 +1,5 @@
+import { rlFig } from './physicsc-em-figures'
+
 export const physCEMIndRLPart2Data = {
   topicSlug: "inductance-rl-physics-c-em",
   sections: [
@@ -78,6 +80,7 @@ This yields the same result after applying $I(0) = 0$.`
     {
       id: 'indrl2-voltage',
       type: 'text' as const,
+      figure: rlFig,
       content: `### Voltage Across Each Element
 
 Using $I(t) = \\frac{\\mathcal{E}}{R}(1 - e^{-Rt/L})$:

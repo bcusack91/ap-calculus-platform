@@ -19,7 +19,7 @@ export const govBureaucracyPart2Data = {
 | Rulemaking authority in action — the CED's agencies |
 | Bureaucratic budgeting + appropriations |
 
-> 🔑 Key idea: BUREAUCRATIC PROCESSES include RULEMAKING (APA 1946 notice-and-comment; ~3,000-4,000 final rules/year published in Federal Register), ENFORCEMENT (investigation + prosecution discretion), ADJUDICATION (ALJs handle ~750,000 cases/year), and IMPLEMENTATION of statutes through delegated discretion. Congress, the president, and the courts each check how agencies use that discretion.
+> 🔑 Key idea: Agencies turn laws into action through four processes: rulemaking (writing regulations through the notice-and-comment procedure of the Administrative Procedure Act of 1946), enforcement (investigating and penalizing violations), adjudication (deciding individual disputes before administrative law judges) and implementation (running programs). Each depends on discretion that Congress delegates, and Congress, the president and the courts each check how agencies use it.
       `
     },
     {
@@ -40,7 +40,47 @@ The ADMINISTRATIVE PROCEDURE ACT 1946 (APA) governs how federal agencies make ru
 | **6. Judicial Review** | Affected parties may sue; courts can strike a rule that goes beyond what the statute authorizes |
 
 Every step is an ACCESS POINT (EK 2.15.B.1): interest groups, businesses, and citizens can comment, lobby the agency, ask Congress to intervene, or sue.
-
+      `
+    },
+    {
+      id: 'govburea2-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Bureaucratic Processes** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the standard notice-and-comment RULEMAKING process under the Administrative Procedure Act 1946?",
+            options: [
+              "An agency publishes a proposed rule in the Federal Register, takes public comments, then issues a final rule open to court review",
+              "An agency drafts a rule in private, sends it to Congress for comment and a vote, then publishes it if both chambers approve",
+              "An agency holds a public referendum, counts the votes by state, then adopts the rule favored by most voters nationwide",
+              "An agency submits a rule to the Supreme Court, waits for an advisory opinion, then prints it in the Congressional Record"
+            ],
+            correctAnswer: 0,
+            explanation: 'Standard NOTICE-AND-COMMENT under APA § 553: (1) NPRM — proposed rule in Federal Register with authority + rationale + text; (2) PUBLIC COMMENT — 30-60-90 days; (3) REVIEW + REVISION — agency considers the comments; (4) FINAL RULE — Federal Register with REASONED EXPLANATION + responses; effective 30+ days; (5) CFR codification; (6) JUDICIAL REVIEW — affected parties may challenge the rule in court. Congress does not vote on individual rules; that is the point of delegated rulemaking authority (EK 2.13.A.1).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govburea2-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each bureaucratic process to its description.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Process by which agencies issue binding regulations under APA § 553 with NPRM + comment + final rule: ___",
+            options: ['Rulemaking', 'Enforcement', 'Adjudication', 'Budgeting']
+          }
+        ],
+        correctAnswers: ['Rulemaking'],
+        hint1: 'Rulemaking = APA 1946 § 553 notice-and-comment; ~3,000-4,000 final rules/yr in Federal Register.'
+      }
+    },
+    {
+      id: 'govburea2-content-2',
+      type: 'text' as const,
+      content: `
 ## Enforcement + Adjudication
 
 | Function | Description |
@@ -64,7 +104,27 @@ Congress passes BROAD statutes; agencies fill in details:
 | **Securities Exchange Act 1934** | SEC may make rules 'necessary or appropriate in the public interest' for protection of investors |
 
 This DELEGATION of DISCRETIONARY AUTHORITY (EK 2.13.A.1) lets agencies apply expertise and adjust to new problems without Congress passing a new law each time. The trade-off: unelected officials make consequential policy choices, which is why Congress (oversight, power of the purse), the president (appointments, executive orders), and the courts (lawsuits over whether a rule exceeds the statute) all work to keep agencies ACCOUNTABLE (EK 2.15.A.1).
-
+      `
+    },
+    {
+      id: 'govburea2-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each bureaucratic process to its description.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "ALJs hold court-like hearings inside agencies on Social Security disability claims, labor disputes, environmental violations: ___",
+            options: ['Rulemaking', 'Enforcement', 'Adjudication', 'Budgeting']
+          }
+        ],
+        correctAnswers: ['Adjudication'],
+        hint1: 'Adjudication = ~1,800 ALJs; ~750K cases/yr; court-like hearings inside agencies.'
+      }
+    },
+    {
+      id: 'govburea2-content-3',
+      type: 'text' as const,
+      content: `
 ## Rulemaking Authority in Action — the CED's Agencies
 
 The CED (EK 2.13.A.1) names seven agencies as examples of bureaucratic discretion and rulemaking. Know what kind of rules each one writes and enforces:
@@ -93,26 +153,15 @@ The CED (EK 2.13.A.1) names seven agencies as examples of bureaucratic discretio
 | **OBLIGATION + EXPENDITURE** | Agencies obligate + spend funds per appropriations |
 | **AUDITS** | GAO (Government Accountability Office) audits federal spending |
 
-> 🔑 Key takeaway: Bureaucratic processes — RULEMAKING (APA 1946 notice-and-comment, ~3,000-4,000 final rules/yr), ENFORCEMENT + ADJUDICATION (~1,800 ALJs, ~750K cases/yr), IMPLEMENTATION via DELEGATED DISCRETION, BUDGETING (OMB → Congress → appropriations) — all rest on DISCRETIONARY AUTHORITY delegated by Congress and are checked by Congress, the president, and the courts.
+> 🔑 Key takeaway: Rulemaking, enforcement, adjudication, implementation and budgeting all rest on discretionary authority that Congress delegates. That is why the same tools keep appearing as checks: Congress writes and rewrites statutes and controls funding, the president directs agencies through appointees and the Office of Management and Budget, and courts decide whether an agency followed the law and its required procedures.
       `
     },
     {
-      id: 'govburea2-quiz',
+      id: 'govburea2-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Bureaucratic Processes** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes the standard notice-and-comment RULEMAKING process under the Administrative Procedure Act 1946?",
-            options: [
-              "An agency publishes a proposed rule in the Federal Register, takes public comments, then issues a final rule open to court review",
-              "An agency drafts a rule in private, sends it to Congress for comment and a vote, then publishes it if both chambers approve",
-              "An agency holds a public referendum, counts the votes by state, then adopts the rule favored by most voters nationwide",
-              "An agency submits a rule to the Supreme Court, waits for an advisory opinion, then prints it in the Congressional Record"
-            ],
-            correctAnswer: 0,
-            explanation: 'Standard NOTICE-AND-COMMENT under APA § 553: (1) NPRM — proposed rule in Federal Register with authority + rationale + text; (2) PUBLIC COMMENT — 30-60-90 days; (3) REVIEW + REVISION — agency considers the comments; (4) FINAL RULE — Federal Register with REASONED EXPLANATION + responses; effective 30+ days; (5) CFR codification; (6) JUDICIAL REVIEW — affected parties may challenge the rule in court. Congress does not vote on individual rules; that is the point of delegated rulemaking authority (EK 2.13.A.1).'
-          },
           {
             question: "Congress directs the EPA to set air-quality limits 'requisite to protect the public health' but writes no specific numbers into the law. Which best describes the EPA's role in setting the actual limits?",
             options: [
@@ -155,28 +204,18 @@ The CED (EK 2.13.A.1) names seven agencies as examples of bureaucratic discretio
       }
     },
     {
-      id: 'govburea2-dropdown',
+      id: 'govburea2-dropdown-3',
       type: 'dropdown-select' as const,
       content: `**Match each bureaucratic process to its description.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Process by which agencies issue binding regulations under APA § 553 with NPRM + comment + final rule: ___",
-            options: ['Rulemaking', 'Enforcement', 'Adjudication', 'Budgeting']
-          },
-          {
-            label: "ALJs hold court-like hearings inside agencies on Social Security disability claims, labor disputes, environmental violations: ___",
-            options: ['Rulemaking', 'Enforcement', 'Adjudication', 'Budgeting']
-          },
-          {
             label: "OMB reviews agency budget requests + integrates into President's Budget submitted to Congress: ___",
             options: ['Rulemaking', 'Enforcement', 'Adjudication', 'Budgeting']
           }
         ],
-        correctAnswers: ['Rulemaking', 'Adjudication', 'Budgeting'],
-        hint1: 'Rulemaking = APA 1946 § 553 notice-and-comment; ~3,000-4,000 final rules/yr in Federal Register.',
-        hint2: 'Adjudication = ~1,800 ALJs; ~750K cases/yr; court-like hearings inside agencies.',
-        hint3: 'Budgeting = Budget and Accounting Act 1921 + Budget Act 1974; OMB integrates; Congress appropriates.'
+        correctAnswers: ['Budgeting'],
+        hint1: 'Budgeting = Budget and Accounting Act 1921 + Budget Act 1974; OMB integrates; Congress appropriates.'
       }
     },
     {

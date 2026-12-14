@@ -28,9 +28,12 @@ export const mcatNatSelPart4Data = {
 
 **2. The Grants' finches.** On Daphne Major, the 1977 drought left mostly large, hard seeds. Finches with deeper beaks survived at higher rates, and because beak depth is heritable (offspring resemble parents) the NEXT generation's mean beak depth was measurably larger: variation, heritability and differential survival, all documented in the wild. Later wet years with abundant small seeds pushed the mean partway back; selection tracks the current environment, with no fixed direction.
 
-**3. Peppered moths.** Dark morph frequency rose with industrial soot (birds ate conspicuous light moths on darkened trunks) and fell again after clean-air legislation — a reversible, environment-linked directional shift, replicated across regions.
-
-### Experimental Design Questions
+**3. Peppered moths.** Dark morph frequency rose with industrial soot (birds ate conspicuous light moths on darkened trunks) and fell again after clean-air legislation — a reversible, environment-linked directional shift, replicated across regions.`
+    },
+    {
+      id: 'ns4-intro-2',
+      type: 'text' as const,
+      content: `### Experimental Design Questions
 
 To claim a trait is **heritable and selected**, an experiment needs:
 
@@ -45,6 +48,36 @@ Neutral mutations accumulate at a roughly constant average rate, so the number o
 <!-- yield:low -->
 - Gene-rate extremes: histones (tightly constrained) tick very slowly; fibrinopeptides (little functional constraint) tick fast.
 <!-- /yield -->`
+    },
+    {
+      id: 'ns4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Evidence & Experimental Reasoning** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In the Lederbergs' replica-plating experiment, resistant colonies appeared at the same positions on every antibiotic replica plate stamped from one antibiotic-free master plate. This result demonstrates that:`,
+            options: [`Antibiotic exposure induces cells to mutate toward resistance`, `Resistance spreads between colonies by conjugation during stamping`, `Resistance mutations arose before exposure and were then selected`, `All cells carry latent resistance that the antibiotic activates`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Position-matching is the key: replicas share only the geography of the master plate, which never saw antibiotic, so the resistant cells at those spots must have existed there already: resistance mutations arose randomly before any antibiotic exposure, and the antibiotic merely selected them. Mutation is random with respect to need, and selection acts afterward. Induced mutation would scatter resistant colonies at different positions on different replicas, and neither conjugation during stamping nor universal latent resistance explains reproducible positions with mostly sensitive colonies elsewhere.`
+          },
+          {
+            question: `After the 1977 drought on Daphne Major left mainly large, hard seeds, surviving medium ground finches had deeper beaks than the pre-drought population, and their OFFSPRING also had deeper beaks than the pre-drought generation. The offspring measurement was essential because it established:`,
+            options: [`That the drought increased the mutation rate for beak genes`, `That finches can deepen their beaks by cracking hard seeds`, `That beak depth is controlled by a single gene`, `That the survivors' deeper beaks were heritable`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Differential survival alone shows selection acting WITHIN a generation; only offspring resemblance shows the shift transmits across generations — the heritability ingredient that turns selection into evolution, so the population had actually evolved. No mutation-rate change is needed (selection sorted standing variation), beak depth is polygenic, and use-induced beak change would be an acquired trait that could not explain offspring born with deeper beaks.`
+          },
+          {
+            question: `Modern whales retain small, functionless pelvic and hind-limb bones embedded in their body wall. In evolutionary reasoning, such vestigial structures are best interpreted as:`,
+            options: [`Analogous structures produced by convergent evolution`, `Remnants of functional ancestral structures, showing common descent`, `Structures kept by strong positive selection in whales`, `Evidence that whales are actively re-evolving hind limbs`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Vestigial structures make sense only as inherited leftovers from ancestors in which they functioned (terrestrial, limbed ancestors of whales — confirmed by fossil whale ancestors with hind limbs). They are homologous, not analogous, to other vertebrate hindlimbs; their reduced state reflects relaxed or reversed selection, not strong positive maintenance, and evolution has no goal of "re-evolving" them.`
+          }
+        ]
+      }
     },
     {
       id: 'ns4-worked',
@@ -78,32 +111,11 @@ Neutral mutations accumulate at a roughly constant average rate, so the number o
 **(b) A slow decline.** Without the drug, the small fitness cost from (a) makes resistant cells slightly less fit than sensitive ones, so selection now gradually favors sensitive cells and the resistant fraction falls slowly. Because the cost is small, the decline is far slower than the rise under treatment.`
     },
     {
-      id: 'ns4-quiz1',
+      id: 'ns4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Evidence & Experimental Reasoning** 🎯`,
+      content: `**Quick check: Worked Example: Interpreting a Resistance-Evolution Experiment** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `In the Lederbergs' replica-plating experiment, resistant colonies appeared at the same positions on every antibiotic replica plate stamped from one antibiotic-free master plate. This result demonstrates that:`,
-            options: [`Antibiotic exposure induces cells to mutate toward resistance`, `Resistance spreads between colonies by conjugation during stamping`, `Resistance mutations arose before exposure and were then selected`, `All cells carry latent resistance that the antibiotic activates`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Position-matching is the key: replicas share only the geography of the master plate, which never saw antibiotic, so the resistant cells at those spots must have existed there already: resistance mutations arose randomly before any antibiotic exposure, and the antibiotic merely selected them. Mutation is random with respect to need, and selection acts afterward. Induced mutation would scatter resistant colonies at different positions on different replicas, and neither conjugation during stamping nor universal latent resistance explains reproducible positions with mostly sensitive colonies elsewhere.`
-          },
-          {
-            question: `After the 1977 drought on Daphne Major left mainly large, hard seeds, surviving medium ground finches had deeper beaks than the pre-drought population, and their OFFSPRING also had deeper beaks than the pre-drought generation. The offspring measurement was essential because it established:`,
-            options: [`That the drought increased the mutation rate for beak genes`, `That finches can deepen their beaks by cracking hard seeds`, `That beak depth is controlled by a single gene`, `That the survivors' deeper beaks were heritable`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Differential survival alone shows selection acting WITHIN a generation; only offspring resemblance shows the shift transmits across generations — the heritability ingredient that turns selection into evolution, so the population had actually evolved. No mutation-rate change is needed (selection sorted standing variation), beak depth is polygenic, and use-induced beak change would be an acquired trait that could not explain offspring born with deeper beaks.`
-          },
-          {
-            question: `Modern whales retain small, functionless pelvic and hind-limb bones embedded in their body wall. In evolutionary reasoning, such vestigial structures are best interpreted as:`,
-            options: [`Analogous structures produced by convergent evolution`, `Remnants of functional ancestral structures, showing common descent`, `Structures kept by strong positive selection in whales`, `Evidence that whales are actively re-evolving hind limbs`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Vestigial structures make sense only as inherited leftovers from ancestors in which they functioned (terrestrial, limbed ancestors of whales — confirmed by fossil whale ancestors with hind limbs). They are homologous, not analogous, to other vertebrate hindlimbs; their reduced state reflects relaxed or reversed selection, not strong positive maintenance, and evolution has no goal of "re-evolving" them.`
-          },
           {
             question: `Two species' cytochrome c genes differ at 12 neutral sites, while each differs from a third, more distantly related species at about 30 neutral sites. Under the molecular clock concept, these counts primarily allow researchers to estimate:`,
             options: [`The relative TIME since each pair of lineages diverged`, `Which species is most anatomically advanced`, `The strength of natural selection acting on cytochrome c function`, `The current population sizes of the three species`],

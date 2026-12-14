@@ -39,20 +39,6 @@ While Washington fought in the Ohio country, delegates from seven colonies met a
 Every colonial assembly that considered the plan **rejected** it, and the Crown never approved it. Assemblies guarded their own taxing power too closely to share it.
 
 > 🔑 **AP Connection:** The Albany Plan is a favorite **continuity** example. Colonial jealousy of local power defeated union in 1754, and the same instinct later made the Articles of Confederation weak. What changed by 1774 was a shared enemy.
-
-### How Britain Won
-
-| Phase | Events | Explanation |
-|---|---|---|
-| **French advantage (1754–1757)** | Braddock's defeat near Fort Duquesne (1755); French victories with Native allies | France had stronger alliances with Native nations, built through trade and intermarriage |
-| **Turning point (1757–1760)** | William Pitt pours British money and troops into America and reimburses colonial expenses; Louisbourg (1758), Quebec (1759), Montreal (1760) fall | British naval power and spending overwhelmed a thinly populated New France |
-| **Peace (1763)** | **Treaty of Paris**: France gives Canada and its lands east of the Mississippi to Britain; Spain gives Florida to Britain; France had already passed Louisiana west of the Mississippi to Spain (1762) | France is removed from mainland North America |
-
-### Effects on Colonial Attitudes
-
-- Many colonists took pride in British victory, but some resented British officers' contempt for colonial troops.
-- Colonial soldiers learned how differently British regulars were treated and disciplined.
-- With France gone, colonists no longer needed British protection against a French threat on their border.
       `
     },
     {
@@ -73,7 +59,37 @@ Every colonial assembly that considered the plan **rejected** it, and the Crown 
             ],
             correctAnswer: 0,
             explanation: 'Assemblies refused to hand taxing and military power to a common council, showing strong local loyalties. Colonists did fight France, Parliament had created no union, and the Haudenosaunee did not demand colonial disunity.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushrev2-war-2',
+      type: 'text' as const,
+      content: `
+### How Britain Won
+
+| Phase | Events | Explanation |
+|---|---|---|
+| **French advantage (1754–1757)** | Braddock's defeat near Fort Duquesne (1755); French victories with Native allies | France had stronger alliances with Native nations, built through trade and intermarriage |
+| **Turning point (1757–1760)** | William Pitt pours British money and troops into America and reimburses colonial expenses; Louisbourg (1758), Quebec (1759), Montreal (1760) fall | British naval power and spending overwhelmed a thinly populated New France |
+| **Peace (1763)** | **Treaty of Paris**: France gives Canada and its lands east of the Mississippi to Britain; Spain gives Florida to Britain; France had already passed Louisiana west of the Mississippi to Spain (1762) | France is removed from mainland North America |
+
+### Effects on Colonial Attitudes
+
+- Many colonists took pride in British victory, but some resented British officers' contempt for colonial troops.
+- Colonial soldiers learned how differently British regulars were treated and disciplined.
+- With France gone, colonists no longer needed British protection against a French threat on their border.
+      `
+    },
+    {
+      id: 'apushrev2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Which of the following most directly helped Britain win the war in North America after 1757?',
             options: [
@@ -105,7 +121,12 @@ With France gone, British commander Jeffery Amherst cut back the diplomatic gift
 ### Problem 3: Governing a Larger Empire
 
 Britain now ruled French Catholics in Quebec, Spanish Florida, and a vast interior. The era of **salutary neglect**, in which Britain loosely enforced trade laws, ended because the empire was now too large and too expensive to leave loosely managed.
-
+      `
+    },
+    {
+      id: 'apushrev2-peace-2',
+      type: 'text' as const,
+      content: `
 ## Source Study: The Proclamation of 1763
 
 > "And whereas it is just and reasonable, and essential to our Interest, and the Security of our Colonies, that the several Nations or Tribes of Indians with whom We are connected, and who live under our Protection, should not be molested or disturbed in the Possession of such Parts of Our Dominions and Territories as, not having been ceded to or purchased by Us, are reserved to them, or any of them, as their Hunting Grounds..."
@@ -162,7 +183,12 @@ Prime Minister George Grenville's ministry (1763–1765) set out to raise revenu
 | **Currency Act** | 1764 | Barred colonies from issuing paper money as legal tender | Deepened a postwar recession |
 | **Quartering Act** | 1765 | Required colonial assemblies to supply British troops with barracks and provisions | Seemed to tax colonists through their own legislatures |
 | **Stamp Act** | 1765 | Required stamps on newspapers, legal documents, licenses, pamphlets and playing cards | Taxed almost every literate colonist directly |
-
+      `
+    },
+    {
+      id: 'apushrev2-grenville-2',
+      type: 'text' as const,
+      content: `
 ### Two Theories of Representation
 
 | | British View: Virtual Representation | Colonial View: Actual Representation |

@@ -154,7 +154,7 @@ In uniform circular motion, **speed is constant** but **velocity is not** (becau
       id: 'uc1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Circular Motion Basics** ✅
+**Part Check: Circular Motion Basics** ✅
       `,
       exercise: {
         questions: [

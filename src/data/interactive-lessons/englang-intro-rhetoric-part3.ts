@@ -34,7 +34,12 @@ export const englangIntroRhetoricPart3Data = {
 | **Audience** | The crowd at the ceremony, many of them mourners, and the wider Northern public who would read the speech in newspapers |
 | **Context** | The war is in its third year with no end in sight; the main oration of the day, by Edward Everett, ran about two hours |
 | **Purpose** | To honor the dead and to turn their sacrifice into a reason for the living to keep fighting for the Union and its founding ideals |
-
+`
+    },
+    {
+      id: 'englangi3-text-2',
+      type: 'text' as const,
+      content: `
 Lincoln spoke for only a few minutes, fewer than 300 words. Read the text slowly, twice.
 
 > Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.
@@ -137,7 +142,12 @@ The three paragraphs move through time, and each one does a different job.
 | 3 | Future ("the great task remaining") | Turns the audience's grief into a resolution that "these dead shall not have died in vain" |
 
 The structure is itself an argument: if the nation was born on a principle and is now being tested, the only fitting response is to finish the work. The listener is carried from memory to obligation.
-
+`
+    },
+    {
+      id: 'englangi3-reasoning-2',
+      type: 'text' as const,
+      content: `
 ## A Model Analytical Paragraph
 
 Here is a model body paragraph for a rhetorical analysis of the address, annotated with what each sentence does.

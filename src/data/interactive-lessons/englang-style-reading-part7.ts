@@ -48,6 +48,28 @@ export const englangStyleReadingPart7Data = {
 `
     },
     {
+      id: 'englangs7-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Quick Review** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which pairing of passage and dominant technique is accurate?',
+            options: [
+              'London\'s orange-peel paragraph: juxtaposition of hunger and imperial wealth',
+              'Muir\'s June 6 entry: verbal irony that mocks the joys of mountain travel',
+              'Edwards\'s spider image: understatement that softens the threat of judgment',
+              'Zitkala-Ša\'s visitors passage: sincere praise for the schools\' generosity'
+            ],
+            correctAnswer: 0,
+            explanation: 'London sets scraps of food beside "the greatest, wealthiest, and most powerful empire." Muir\'s June 6 entry is sincere rapture, the spider image intensifies the threat, and Zitkala-Ša\'s praise of the visitors is ironic.'
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs7-vocab',
       type: 'text' as const,
       content: `
@@ -72,7 +94,7 @@ export const englangStyleReadingPart7Data = {
 `
     },
     {
-      id: 'englangs7-quiz1',
+      id: 'englangs7-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Quick Review** 🎯
@@ -89,17 +111,6 @@ export const englangStyleReadingPart7Data = {
             ],
             correctAnswer: 2,
             explanation: 'Commentary must say what the comparison carries to its subject and why that matters to the writer\'s purpose. Period labels, counts, and summaries do not explain how a choice works.'
-          },
-          {
-            question: 'Which pairing of passage and dominant technique is accurate?',
-            options: [
-              'London\'s orange-peel paragraph: juxtaposition of hunger and imperial wealth',
-              'Muir\'s June 6 entry: verbal irony that mocks the joys of mountain travel',
-              'Edwards\'s spider image: understatement that softens the threat of judgment',
-              'Zitkala-Ša\'s visitors passage: sincere praise for the schools\' generosity'
-            ],
-            correctAnswer: 0,
-            explanation: 'London sets scraps of food beside "the greatest, wealthiest, and most powerful empire." Muir\'s June 6 entry is sincere rapture, the spider image intensifies the threat, and Zitkala-Ša\'s praise of the visitors is ironic.'
           },
           {
             question: 'Why is "the tone is negative" a weak answer to a tone question?',
@@ -130,7 +141,12 @@ A month after the entries you read in Part 2, Muir and the flock have climbed to
 > And to think that the sheep should be allowed in these lily meadows! after how many centuries of Nature's care planting and watering them, tucking the bulbs in snugly below winter frost, shading the tender shoots with clouds drawn above them like curtains, pouring refreshing rain, making them perfect in beauty, and keeping them safe by a thousand miracles; yet, strange to say, allowing the trampling of devastating sheep. One might reasonably look for a wall of fire to fence such gardens. So extravagant is Nature with her choicest treasures, spending plant beauty as she spends sunshine, pouring it forth into land and sea, garden and desert. And so the beauty of lilies falls on angels and men, bears and squirrels, wolves and sheep, birds and bees, but as far as I have seen, man alone, and the animals he tames, destroy these gardens.
 >
 > — John Muir, *My First Summer in the Sierra* (1911), entry for July 9
-
+`
+    },
+    {
+      id: 'englangs7-passage-2',
+      type: 'text' as const,
+      content: `
 ### Everything at Once
 
 | Part of the lesson | What appears here |

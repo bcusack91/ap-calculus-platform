@@ -213,7 +213,7 @@ Estimate $\\Delta H$ for $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{
       id: 'eh4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Bond Enthalpies** ✅
+**Part Check: Bond Enthalpies** ✅
       `,
       exercise: {
         questions: [

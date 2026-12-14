@@ -51,13 +51,6 @@ Symmetry-equivalent protons give ONE signal. Examples: acetone gives one singlet
       exercise: {
         questions: [
           {
-            question: `A compound shows a 3H triplet at 1.2 ppm and a 2H quartet at 4.1 ppm. This pattern is most consistent with:`,
-            options: [`An isopropyl group attached to a nitrogen atom`, `A methyl group attached to an oxygen atom`, `An ethyl group attached to an oxygen atom`, `A tert-butyl group attached to a carbon atom`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Triplet (3H) + quartet (2H) is the ethyl fingerprint: the CH3 sees 2 neighbors (n+1 = 3) and the CH2 sees 3 neighbors (n+1 = 4). The quartet at 4.1 ppm is strongly deshielded, placing that CH2 on oxygen — as in an ethyl ester. An isopropyl group would give a doublet + septet; a methyl on oxygen would be a 3H singlet near 3.3-3.9; a tert-butyl group would be a single 9H singlet near 1 ppm.`
-          },
-          {
             question: `The aldehyde proton of benzaldehyde appears near 10 ppm primarily because:`,
             options: [`Deshielding by the carbonyl and C=O anisotropy`, `Hydrogen bonding of the aldehyde H to solvent`, `Rapid exchange of the aldehyde H with water`, `Spin-spin coupling to the aromatic protons`],
             correctAnswer: 0,
@@ -70,13 +63,6 @@ Symmetry-equivalent protons give ONE signal. Examples: acetone gives one singlet
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `Exchangeable protons (O-H, N-H, S-H) swap with deuterium from D2O; since deuterium is invisible in 1H NMR, the peak disappears. C-H protons of any kind do not exchange under these conditions. Note that O-H shifts are variable — 2.1 ppm is entirely plausible for an alcohol.`
-          },
-          {
-            question: `How many $^1H$ NMR signals does para-xylene (1,4-dimethylbenzene) show?`,
-            options: [`Four`, `Two`, `Three`, `Six`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `The para symmetry makes both methyls equivalent (one 6H singlet) and all four aromatic H's equivalent (one 4H singlet): two signals total. Counting environments before counting protons is the fastest way to match candidate structures to a spectrum.`
           },
           {
             question: `In 1,1,2-trichloroethane ($Cl_2CH$-$CH_2Cl$), the $CH_2$ protons appear as a doublet. Why a doublet rather than a triplet?`,
@@ -122,9 +108,35 @@ Symmetry-equivalent protons give ONE signal. Examples: acetone gives one singlet
 
 **(c) Structure.** **Diethyl ether**, $CH_3CH_2$-$O$-$CH_2CH_3$: symmetry halves the apparent proton count.
 
-**MCAT Strategy:** Always scale integrations to the molecular formula before assigning. A "3H" triplet in a 10-proton molecule may really be 6H of two identical groups.
-
-**Problem 3.** Distinguish 1-propanol ($CH_3CH_2CH_2OH$) from 2-propanol ($(CH_3)_2CHOH$) by $^1H$ NMR without using chemical shifts.
+**MCAT Strategy:** Always scale integrations to the molecular formula before assigning. A "3H" triplet in a 10-proton molecule may really be 6H of two identical groups.`
+    },
+    {
+      id: 'spect2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Proton NMR** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A compound shows a 3H triplet at 1.2 ppm and a 2H quartet at 4.1 ppm. This pattern is most consistent with:`,
+            options: [`An isopropyl group attached to a nitrogen atom`, `A methyl group attached to an oxygen atom`, `An ethyl group attached to an oxygen atom`, `A tert-butyl group attached to a carbon atom`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Triplet (3H) + quartet (2H) is the ethyl fingerprint: the CH3 sees 2 neighbors (n+1 = 3) and the CH2 sees 3 neighbors (n+1 = 4). The quartet at 4.1 ppm is strongly deshielded, placing that CH2 on oxygen — as in an ethyl ester. An isopropyl group would give a doublet + septet; a methyl on oxygen would be a 3H singlet near 3.3-3.9; a tert-butyl group would be a single 9H singlet near 1 ppm.`
+          },
+          {
+            question: `How many $^1H$ NMR signals does para-xylene (1,4-dimethylbenzene) show?`,
+            options: [`Four`, `Two`, `Three`, `Six`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The para symmetry makes both methyls equivalent (one 6H singlet) and all four aromatic H's equivalent (one 4H singlet): two signals total. Counting environments before counting protons is the fastest way to match candidate structures to a spectrum.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'spect2-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Distinguish 1-propanol ($CH_3CH_2CH_2OH$) from 2-propanol ($(CH_3)_2CHOH$) by $^1H$ NMR without using chemical shifts.
 
 - **(a)** How many signals does 1-propanol give, and what are they?
 - **(b)** How many signals does 2-propanol give, and what are they?

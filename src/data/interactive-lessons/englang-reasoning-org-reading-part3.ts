@@ -44,6 +44,28 @@ A single passage usually combines methods. The skill is to name the method that 
 `
     },
     {
+      id: 'englangr3-methods-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A writer argues that a city should treat its aging water pipes the way a homeowner treats a leaking roof: cheap to fix early, ruinous to ignore. Which method does the main work here?`,
+            options: [
+              `Analogy, arguing that what holds for a roof holds for pipes`,
+              `Narration, recounting events in the order they happened`,
+              `Definition, fixing what "infrastructure" will mean here`,
+              `Division, splitting the subject into kinds treated in turn`
+            ],
+            correctAnswer: 0,
+            explanation: `The writer sets two things of different kinds side by side to argue that the familiar judgment about a roof applies to the pipes, which is analogy. No story unfolds in sequence, so narration does not fit.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangr3-washington',
       type: 'text' as const,
       content: `
@@ -71,7 +93,34 @@ The speech was widely praised at the time and later criticized, most famously by
 | A complete story before any claim | Narration | The audience grasps the lesson (help is already near) before the speaker applies it to anyone |
 | The refrain "Cast down your bucket where you are," four times | Narration with repetition | The answer that seemed useless becomes the one that is right; the phrase becomes the speech's slogan |
 | "fresh, sparkling water from the mouth of the Amazon River" | Description | The detail explains the surprise: a great river makes the sea fresh far from shore, so the sailors were surrounded by what they needed |
-
+`
+    },
+    {
+      id: 'englangr3-washington-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The detail that the bucket "came up full of fresh, sparkling water from the mouth of the Amazon River" contributes to the story chiefly by`,
+            options: [
+              `revealing that what the sailors needed had surrounded them all along`,
+              `emphasizing how far the lost ship had drifted from any safe harbor`,
+              `suggesting that the friendly vessel had at first misled the sailors`,
+              `showing that the captain was rewarded for doubting the advice given`
+            ],
+            correctAnswer: 0,
+            explanation: `Because a great river freshens the sea far from shore, the sailors were floating in fresh water without knowing it, which is the lesson Washington will apply: help is already near. The captain is rewarded for finally heeding the advice, not for doubting it.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangr3-washington-2',
+      type: 'text' as const,
+      content: `
 ### The Application
 
 Only after the story does Washington state the claim, and he applies the same story to both halves of his audience:
@@ -205,7 +254,12 @@ Francis Bacon's "Of Studies" first appeared in 1597; the expanded version below 
 | "full... ready... exact" | Three activities by what each produces | Reading, conversation ("conference") and writing train different powers |
 
 Each three-part list is ordered so that the **last** item carries the weight: "wise men use them," "chewed and digested," "an exact man." The division is the argument: a reader who accepts the categories has already accepted Bacon's judgment of them.
-
+`
+    },
+    {
+      id: 'englangr3-bacon-2',
+      type: 'text' as const,
+      content: `
 ### Definition as a Method
 
 Definition does similar work by fixing terms. Recall Madison's definition of faction in Part 2. By including **majorities** in the definition, he made the majority faction the problem his essay had to solve. When a passage defines a term, ask what the definition includes, what it leaves out, and which later step depends on it.

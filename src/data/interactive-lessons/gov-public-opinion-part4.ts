@@ -14,12 +14,12 @@ export const govPublicOpinionPart4Data = {
 | Section |
 |---|
 | Public opinion × political parties (party identification + partisan filtering + motivated reasoning) |
-| Public opinion × interest groups (intense minorities mobilizing — NRA + AIPAC + AARP + organized labor) |
-| Public opinion × media (FOX + MSNBC + CNN + NPR + NYT + WSJ + talk radio + Newsmax/OAN + social media + Joe Rogan + manosphere podcasts) |
-| Public opinion × policymaking (responsive vs delegate model; presidential approval + congressional voting + judicial confirmation) |
+| Public opinion × interest groups (intense minorities mobilizing, from gun-rights groups to AARP and organized labor) |
+| Public opinion × media (cable news, newspapers, talk radio, podcasts and social media) |
+| Public opinion × policymaking (presidents, Congress, courts and the bureaucracy) |
 | Public opinion × elections (campaign effects + targeting + persuasion vs mobilization debates) |
 
-> 🔑 Key idea: Public opinion does NOT exist in isolation — it INTERACTS with PARTIES (party ID acts as PERCEPTUAL SCREEN filtering information through motivated reasoning), INTEREST GROUPS (intense minorities like NRA + AIPAC + AARP often beat lukewarm majorities through mobilization + lobbying + electoral threats), MEDIA (fragmented + partisan ecosystem with FOX/Newsmax/OAN/Daily Wire on right + MSNBC/NYT/Washington Post on left + Joe Rogan/manosphere as new GOP-friendly podcast ecosystem 2024), POLICYMAKING (presidents + Congress + judiciary all respond — sometimes — to public opinion under varying institutional constraints), and ELECTIONS (campaigns shape opinion via persuasion + mobilization but effects are typically MODEST relative to fundamentals like economy + party ID + incumbency). Modern campaigns increasingly emphasize MOBILIZATION (turn out base) over PERSUASION (convert undecideds) given declining swing voters + intense partisanship.
+> 🔑 Key idea: Public opinion does not work alone; it interacts with every other part of the political system. Party identification acts as a perceptual screen, so partisans interpret the same facts differently. Interest groups show that an intense, organized minority can beat a lukewarm majority. The media shape which issues people think about and how they judge leaders. Policymakers respond to opinion, though unevenly and through institutional filters. And in elections, campaigns change fewer minds than people assume, so modern campaigns put more effort into turning out their own supporters.
       `
     },
     {
@@ -37,15 +37,15 @@ PARTY IDENTIFICATION (PID) is the single STRONGEST predictor of vote choice + po
 - TRUE INDEPENDENTS (no leaning) only ~10% of electorate; most "independents" lean toward one party + vote like partisans
 - PID more stable than ideology + issue positions for most voters
 - Predicts not just VOTE but also views on policy + factual perceptions of reality (economy, crime, election results)
+- **NEGATIVE PARTISANSHIP** (political scientist Alan Abramowitz's term): many voters are now motivated more by dislike of the opposing party than by enthusiasm for their own, which strengthens party loyalty and turnout
 
 ### Motivated Reasoning
 
 MOTIVATED REASONING = tendency to PROCESS INFORMATION in ways that confirm prior beliefs/identities; differential standards for accepting vs rejecting info.
 
-- Reps + Dems literally see different "facts" — economic conditions perceived through partisan lens (Reps rated Trump economy higher than Biden economy with similar metrics)
-- Many Republicans told pollsters they doubted the 2020 election results despite no evidence of fraud + 60+ failed lawsuits + Trump's own DOJ + DHS + courts confirming results
-- Climate change denial concentrated among Reps despite scientific consensus
-- COVID vaccine refusal correlated with Rep ID
+- Reps + Dems literally see different "facts": each side rates the same economy better when its own party holds the White House
+- Confidence in election results flips with who wins: the losing side's partisans are far more likely to doubt the count (seen after 2016 and, much more widely, after 2020, when courts and election officials of both parties confirmed the results)
+- Views on scientific questions such as climate change and COVID vaccines split sharply by party
 - Hostile media perception — both partisans see same media as biased against their side
 
 ### Partisan Sorting
@@ -54,9 +54,38 @@ PARTISAN SORTING = ideological + demographic + cultural alignment with party (e.
 
 - Mid-20th century: parties were COALITIONS of ideologies (Southern conservative Dems + Northeastern liberal Reps); "cross-pressured" voters common
 - Today: parties are SORTED — virtually no liberal Reps + virtually no conservative Dems in Congress; voters increasingly consistent
-- Levendusky THE PARTISAN SORT (2009) — sorting drove perceived polarization
 - Mason UNCIVIL AGREEMENT (2018) — partisan sorting + identity = "mega-identity" intersecting race + religion + region + culture + party
 
+### Horse-Race Coverage
+
+Partisans read campaign news through this screen, and much of it is **HORSE-RACE COVERAGE**: reporting that uses the latest polls to treat the election as a contest over who is ahead or gaining, rather than explaining the candidates' qualifications and platforms.
+      `
+    },
+    {
+      id: 'govpubli4-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Abramowitz's term for voters being motivated more by dislike of the opposing party than by support for their own party.",
+            answer: 'negative partisanship',
+            acceptableAnswers: ['negative partisanship', 'Negative partisanship', 'Negative Partisanship'],
+            hint: 'Alan Abramowitz described it in The Great Alignment (2018): dislike of the other party, not love of one\'s own, increasingly drives party loyalty and turnout.'
+          },
+          {
+            prompt: "Term for election coverage that uses polling results to treat a race as a contest over who is ahead rather than candidates' qualifications and platforms (EK 5.12.A.2).",
+            answer: 'horse race',
+            acceptableAnswers: ['horse race', 'horse-race', 'horse race journalism', 'horse-race journalism', 'horse race coverage', 'horse-race coverage'],
+            hint: 'Named after a sport in which the only question is who is leading.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli4-content-2',
+      type: 'text' as const,
+      content: `
 ## Public Opinion × Interest Groups
 
 INTENSE MINORITIES often beat LUKEWARM MAJORITIES via:
@@ -71,9 +100,9 @@ INTENSE MINORITIES often beat LUKEWARM MAJORITIES via:
 | Group | Cause | Result Despite Public Opinion |
 |---|---|---|
 | **NRA** | Gun rights | Universal background checks 80%+ support but consistently failed; states expanding gun rights (constitutional carry, stand-your-ground) despite public concern after mass shootings |
-| **AIPAC** | Pro-Israel | Sustained US aid + diplomatic backing despite divided public opinion (especially after Gaza 2023-24); successful primary defeats of Israel critics (Bowman + Bush 2024 primaried) |
+| **AIPAC** | Pro-Israel | Sustained bipartisan US aid + diplomatic backing even when public opinion is divided |
 | **AARP** | Senior issues | Successfully blocks Social Security + Medicare cuts despite long-term fiscal pressure |
-| **EVANGELICAL CHRISTIAN GROUPS** | Religious liberty + abortion | Restrictions multiply in red states post-Dobbs despite ~60% public support for abortion rights |
+| **EVANGELICAL CHRISTIAN GROUPS** | Religious liberty + abortion | Many states enacted abortion restrictions after Dobbs even though national polls show majority support for legal abortion in most cases |
 | **PHARMACEUTICAL INDUSTRY (PhRMA)** | Drug pricing | Resisted Medicare price negotiation for decades; finally lost partially in IRA 2022 (negotiation for 10 drugs); but remains influential |
 | **TEACHERS UNIONS (NEA + AFT)** | Public schools | Successfully resist school choice expansion in most states; Dem partisan ally |
 | **TRIAL LAWYERS (American Association for Justice)** | Tort law | Successfully resist tort reform; Dem partisan ally |
@@ -82,115 +111,6 @@ INTENSE MINORITIES often beat LUKEWARM MAJORITIES via:
 ### Federalist 10 + The Problem of Intense Minorities
 
 Madison FEDERALIST 10 worried about MAJORITY FACTIONS oppressing minorities; modern problem is often opposite — INTENSE MINORITIES exercising disproportionate influence. Lowi END OF LIBERALISM (1969) called this INTEREST GROUP LIBERALISM — captured policymaking by organized interests at expense of public interest.
-
-## Public Opinion × Media
-
-### Media Ecosystem in 2024+
-
-| Outlet | Audience | Lean |
-|---|---|---|
-| **FOX NEWS** | ~2.4M prime time (2024) | Conservative |
-| **MSNBC** | ~1.2M prime time (2024) | Liberal |
-| **CNN** | ~700K prime time (2024) | Center-left (declining) |
-| **NEWSMAX + OAN** | Smaller but growing | Hard right |
-| **NEW YORK TIMES** | Largest US newspaper subscribership | Center-left |
-| **WASHINGTON POST** | Major | Center-left |
-| **WALL STREET JOURNAL** | Major | Center-right (news), Right (editorial) |
-| **NPR + PBS** | Public broadcasting | Center-left |
-| **ASSOCIATED PRESS + REUTERS** | Wire services | Centrist |
-| **TALK RADIO** (Limbaugh tradition; Mark Levin, Sean Hannity) | Mass | Conservative |
-| **DAILY WIRE + Ben Shapiro + Jordan Peterson + Tucker Carlson Network** | Conservative media empire | Right |
-| **JOE ROGAN EXPERIENCE + manosphere podcasts (Theo Von, Andrew Schulz, Lex Fridman, Shawn Ryan, Andrew Tate)** | Massive especially young men | GOP-friendly + 2024 platform |
-| **THE BULWARK + CONTRARIAN + Ezra Klein + Pod Save America** | Smaller | Center-left/anti-Trump |
-| **TWITTER/X (Musk-owned post-2022)** | Broad | Right-leaning post-Musk |
-| **TIKTOK** | Massive Gen Z reach | Mixed; concerns about Chinese ownership + propaganda |
-| **YOUTUBE + INSTAGRAM + FACEBOOK** | Mass | Mixed/algorithmic |
-
-### Media Effects
-
-- **AGENDA-SETTING** (McCombs + Shaw 1972) — media tells us WHAT TO THINK ABOUT (issue salience)
-- **FRAMING** — media shapes HOW we think about issues
-- **PRIMING** — media shapes the criteria we use to evaluate (Iyengar + Kinder NEWS THAT MATTERS 1987)
-- **CULTIVATION THEORY** (Gerbner) — heavy TV viewers absorb worldview cues over time
-- **MINIMAL EFFECTS** (Berelson + Lazarsfeld 1940s research) — campaigns + media REINFORCE rather than CONVERT
-- **NEW SUBTLE EFFECTS RESEARCH** — partisan media reinforces partisanship + can shift on specific issues
-
-### 2024 Media Story
-
-Trump 2024 victory partly attributed to:
-- ROGAN ENDORSEMENT (3-hr interview late October; Rogan endorsed Trump; tens of millions of views)
-- MANOSPHERE PODCAST CIRCUIT — Trump did Theo Von, Andrew Schulz, Lex Fridman, Shawn Ryan, Adin Ross, etc.
-- MUSK X TAKEOVER → GOP-friendly algorithm + Trump unbanned
-- HARRIS DECLINED ROGAN INVITATION (or it fell through over scheduling)
-- TRADITIONAL MEDIA reach declining; podcast/YouTube/social ascending
-
-## Public Opinion × Policymaking
-
-### Presidential Responsiveness
-
-- Presidents poll constantly + adjust messaging + sometimes policy
-- "PERMANENT CAMPAIGN" (Sidney Blumenthal) — Carter onward, presidents constantly campaigning
-- Presidential APPROVAL drives congressional success (high approval = more legislative wins)
-- LBJ + Nixon + Carter + Reagan + Clinton + Bush II + Obama + Trump + Biden all heavy polling
-- HONEYMOON PERIODS (~100 days) early high approval used for major legislation
-- MIDTERM LOSSES typical for president's party
-
-### Congressional Responsiveness
-
-- Members closer to constituents than presidents
-- DELEGATE model in safe partisan districts; TRUSTEE on technical/non-salient
-- HOMESTYLE (Fenno) — members cultivate personal relationships in district
-- CASEWORK — solving constituent problems
-- Voting roll calls scrutinized by interest groups + opponents
-- Some non-responsive votes (e.g., Bork rejection 1987 + impeachment votes + war votes) reflect broader judgment
-
-### Judicial Responsiveness
-
-- Lifetime tenure designed to INSULATE judges from public opinion
-- BUT judges read newspapers + worry about institutional legitimacy
-- Marshall Court self-aware of public opinion (Marbury 1803 strategically avoided confrontation)
-- Roberts Court protected ACA (NFIB v. Sebelius 2012) partly to preserve legitimacy
-- Dobbs 2022 reversed Roe DESPITE ~60% public support for Roe (Roberts dissented partly on legitimacy)
-- Court approval at historic lows post-Dobbs (~40%)
-- THE COUNTER-MAJORITARIAN DIFFICULTY (Bickel) — judges overruling democratic majorities
-
-### Bureaucratic Responsiveness
-
-- Career civil servants insulated from politics by design (Pendleton 1883)
-- Political appointees + presidential directives + OMB + Congressional oversight
-- BUT bureaucracy often follows public opinion via cues from elected officials
-- Some agencies (FCC, FTC) engage public via comment periods (interest groups + occasional citizen mobilization)
-
-## Public Opinion × Elections
-
-### Campaign Effects
-
-- TRADITIONAL VIEW (Berelson + Lazarsfeld 1940s) — MINIMAL EFFECTS; campaigns reinforce existing predispositions
-- MODERN VIEW — campaigns matter MARGINALLY (often determinatively in close races) via:
-  - PERSUASION (converting undecided/swing voters) — declining as fewer true swing voters exist
-  - MOBILIZATION (turn out base) — increasingly central in modern era
-  - PRIMING (which issues voters use to evaluate)
-  - CANDIDATE PRESENTATION (debates, gaffes, image)
-  - EARNED MEDIA + PAID ADS
-
-### Modern Campaign Targeting
-
-- MICROTARGETING via voter file + social media + commercial data
-- A/B TESTING of messages
-- TURNOUT MODELING (likely voters identified + targeted with mobilization)
-- VOTER FILE companies (NGP VAN for Dems; i360 + Data Trust for GOP)
-- SOCIAL MEDIA ADS (Facebook Custom Audiences pre-2018 reforms; less used 2020+)
-- DOOR-TO-DOOR + PHONE BANKING (still more effective than digital for persuasion)
-- Cambridge Analytica scandal 2016/2018 exposed risks of data exploitation
-
-### Persuasion vs Mobilization Debate
-
-- DEMS recently emphasized MOBILIZATION (Obama 2008 + 2012 ground game + organizing model)
-- TRUMP/GOP shifted to MOBILIZATION-FIRST (low-propensity White non-college voters; manosphere podcasts; populist messaging)
-- HARRIS 2024 used moderate messaging (border + crime + economy) attempted to PERSUADE moderate Reps + suburban swing voters — less successful than hoped
-- Cohen + Karol + Noel + Zaller THE PARTY DECIDES (2008) — party elites + activists shape primaries via endorsements
-
-> 🔑 Key takeaway: Public opinion INTERACTS with PARTIES (party ID = strongest predictor + perceptual screen via motivated reasoning + partisan sorting per Levendusky + Mason "mega-identity"), INTEREST GROUPS (intense minorities like NRA + AIPAC + AARP + evangelicals + PhRMA + teachers unions + trial lawyers + oil/gas beat lukewarm majorities — Lowi INTEREST GROUP LIBERALISM 1969), MEDIA (fragmented partisan ecosystem — FOX/Newsmax/OAN right; MSNBC/NYT/WaPo left; Rogan + manosphere podcasts central to Trump 2024 victory; agenda-setting + framing + priming + cultivation effects per McCombs + Shaw 1972 + Iyengar + Kinder 1987), POLICYMAKING (presidents poll constantly + adjust; permanent campaign per Blumenthal; congressional members responsive but selective; judicial counter-majoritarian per Bickel; bureaucracy insulated but indirectly responsive), and ELECTIONS (campaigns matter marginally — persuasion declining as swing voters disappear, mobilization ascending; microtargeting + voter file + A/B testing + door-to-door; The Party Decides 2008 on elite influence).
       `
     },
     {
@@ -208,37 +128,49 @@ Trump 2024 victory partly attributed to:
               "Motivated reasoning affects only independents, so strong partisans judge economic news accurately and hold their own leaders fully accountable at the polls.",
             ],
             correctAnswer: 0,
-            explanation: 'PARTY IDENTIFICATION (PID) = stable psychological attachment to party from socialization (esp family); foundational per AMERICAN VOTER (Campbell + Converse + Miller + Stokes 1960). PID = PERCEPTUAL SCREEN filtering info + evaluating events. (1) STRENGTH — strongest predictor of vote/policy/evaluations; 90%+ partisans vote party (up from ~75% in 1960s); TRUE INDEPENDENTS ~10% (most "independents" lean); more stable than ideology/issues. (2) MOTIVATED REASONING — process info to confirm prior beliefs (Kunda 1990; Lodge + Taber 2000). (3) EXAMPLES — economic perceptions (Reps rated Trump econ higher than Biden with similar metrics); many Republicans doubted the 2020 result despite no evidence + failed lawsuits + Trump\'s DOJ + DHS + courts; climate denial concentrated Reps despite consensus; COVID vaccine refusal correlated Rep ID; hostile media perception both sides (Vallone + Ross + Lepper 1985); negativity asymmetry. (4) PARTISAN SORTING — Levendusky THE PARTISAN SORT (2009) + Mason UNCIVIL AGREEMENT (2018) "mega-identity" race+religion+region+culture+party; mid-20th C parties COALITIONS (Southern conservative Dems + NE liberal Reps); today no liberal Reps/conservative Dems. (5) WHY IT MATTERS — undermines accountability (insulates incumbents from blame/opponents from credit); RETROSPECTIVE VOTING (Fiorina) less reliable (partisans retroject); SPIRALING POLARIZATION; NEGATIVE PARTISANSHIP (Abramowitz) — fear/hatred of opposing party = strongest predictor; weakens deliberative democracy; institutions struggle to convey shared facts; DEMOCRATIC BACKSLIDING (Levitsky + Ziblatt HOW DEMOCRACIES DIE 2018; Mounk).'
+            explanation: 'Party identification is a stable attachment, usually learned in the family, that works as a perceptual screen. Through motivated reasoning, partisans accept information that supports their side and discount information that hurts it; for example, partisans rate the same economy more favorably when their own party holds the White House. Because more than 90 percent of partisans vote for their party\'s presidential candidate, this screen weakens accountability: voters may not punish their own leaders for poor performance. Party identification is not a neutral weighing of evidence, it forms long before the final weeks of a campaign, and it shapes strong partisans most, not independents.'
           }
         ]
       }
     },
     {
-      id: 'govpubli4-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
-      exercise: {
-        questions: [
-          {
-            prompt: "1972 theory by McCombs + Shaw that media tells us 'WHAT TO THINK ABOUT' — shapes ISSUE SALIENCE without necessarily changing opinions.",
-            answer: 'agenda-setting',
-            acceptableAnswers: ['agenda-setting', 'agenda setting', 'Agenda-setting', 'Agenda Setting', 'agenda-setting theory'],
-            hint: 'McCombs + Shaw 1972 Chapel Hill Study; demonstrated correlation between media coverage volume and public ranking of issue importance; doesn\'t necessarily change opinions but determines what voters consider important; foundational media effects research.'
-          },
-          {
-            prompt: "Tendency by Abramowitz that voters are motivated more by FEAR/HATRED of OPPOSING PARTY than by support of OWN PARTY — strongest predictor of vote choice in modern era.",
-            answer: 'negative partisanship',
-            acceptableAnswers: ['negative partisanship', 'Negative partisanship', 'Negative Partisanship'],
-            hint: 'Alan Abramowitz documented in THE GREAT ALIGNMENT (2018) + THE DISAPPEARING CENTER (2010); voters increasingly motivated by anti-other-party feeling; combined with asymmetric polarization creates spiraling dynamic; produces high turnout in modern era + strong party loyalty.'
-          },
-          {
-            prompt: "Term for election coverage that uses polling results to treat a race as a contest over who is ahead rather than candidates' qualifications and platforms (EK 5.12.A.2).",
-            answer: 'horse race',
-            acceptableAnswers: ['horse race', 'horse-race', 'horse race journalism', 'horse-race journalism', 'horse race coverage', 'horse-race coverage'],
-            hint: 'Named after a sport in which the only question is who is leading.'
-          }
-        ]
-      }
+      id: 'govpubli4-content-3',
+      type: 'text' as const,
+      content: `
+## Public Opinion × Media
+
+### Media Ecosystem (audiences as of 2024)
+
+| Outlet | Audience | Lean |
+|---|---|---|
+| **FOX NEWS** | ~2.4M prime time | Conservative |
+| **MSNBC** | ~1.2M prime time | Liberal |
+| **CNN** | ~700K prime time | Center-left |
+| **NEW YORK TIMES + WASHINGTON POST** | Largest national newspapers | Center-left |
+| **WALL STREET JOURNAL** | Major national newspaper | Center-right (news), Right (editorial) |
+| **NPR + PBS** | Public broadcasting | Center-left |
+| **ASSOCIATED PRESS + REUTERS** | Wire services | Centrist |
+| **TALK RADIO** (Limbaugh tradition) | Mass | Conservative |
+| **PODCASTS + YOUTUBE** | Fast-growing, especially among young adults | Every lean; long-form interview shows (for example, Joe Rogan's) draw large young-male audiences |
+| **X, TIKTOK, INSTAGRAM, FACEBOOK** | Mass | Mixed; feeds chosen by algorithms |
+
+### Media Effects
+
+- **AGENDA-SETTING** (McCombs + Shaw 1972) — media tells us WHAT TO THINK ABOUT (issue salience)
+- **FRAMING** — media shapes HOW we think about issues
+- **PRIMING** — media shapes the criteria we use to evaluate (Iyengar + Kinder NEWS THAT MATTERS 1987)
+- **CULTIVATION THEORY** (Gerbner) — heavy TV viewers absorb worldview cues over time
+- **MINIMAL EFFECTS** (Berelson + Lazarsfeld 1940s research) — campaigns + media REINFORCE rather than CONVERT
+- **NEW SUBTLE EFFECTS RESEARCH** — partisan media reinforces partisanship + can shift on specific issues
+
+### 2024 Example: Going Around Traditional Media
+
+- Both campaigns used podcasts and online shows to reach voters who rarely watch TV news
+- Trump appeared on long-form podcasts popular with young men, including a three-hour interview on Joe Rogan's show in late October (tens of millions of views); Rogan endorsed him on election eve
+- Harris appeared on podcasts and shows such as *Call Her Daddy* and *The Howard Stern Show*
+- Exit polls showed young men moving toward Trump compared with 2020
+- TRADITIONAL MEDIA reach declining; podcast/YouTube/social ascending
+      `
     },
     {
       id: 'govpubli4-dropdown',
@@ -272,7 +204,7 @@ Trump 2024 victory partly attributed to:
       exercise: {
         questions: [
           {
-            question: "How did the JOE ROGAN + MANOSPHERE PODCAST ECOSYSTEM contribute to TRUMP's 2024 VICTORY, and what does this reveal about the evolving MEDIA LANDSCAPE for political communication?",
+            question: "How did TRUMP's 2024 appearances on long-form podcasts such as Joe Rogan's aim to reach voters, and what does this reveal about the evolving MEDIA LANDSCAPE for political communication?",
             options: [
               "Long-form podcasts let Trump reach young men who avoid traditional news, showing that political media is fragmenting toward personality-driven online outlets.",
               "Rogan's podcast endorsed Harris and drove young women away from Trump, showing that traditional television debates still decide presidential elections in America today.",
@@ -280,10 +212,103 @@ Trump 2024 victory partly attributed to:
               "Federal equal-time rules required Rogan to host both candidates, showing that the FCC still regulates political content on online podcasts and streams.",
             ],
             correctAnswer: 0,
-            explanation: 'JOE ROGAN + MANOSPHERE + TRUMP 2024: (1) ROGAN — JRE among the most popular podcasts, with large Spotify deals (the first, in 2020, exclusive); 3-hour Trump interview late October 2024; endorsed Trump night before election (previously libertarian, Bernie 2020); reached massive young male audience. (2) TRUMP CIRCUIT — Theo Von, Andrew Schulz (Flagrant), Lex Fridman, Shawn Ryan (ex-Navy SEAL), Adin Ross (streamer), Logan Paul (Impaulsive), Patrick Bet-David, Tucker Carlson Network, Nelk Boys, Dr. Phil — long-form authentic vs traditional adversarial. (3) HARRIS DECLINED Rogan (Austin 3-hr requirement; scheduling) — generally avoided long-form unscripted. (4) MUSK + X — \\$44B Oct 2022; reinstated Trump (banned Jan 2021); algorithm + personal endorsement + campaigning. (5) MANOSPHERE — Andrew Tate, Jordan Peterson, Tucker Carlson, Patrick Bet-David, Daily Wire (Shapiro + Peterson + Walsh), Rogan, Von, Schulz, Fridman, Ryan, Ross, Nelk, Logan Paul, Sneako, Sam Hyde — anti-feminism + anti-woke + masculine-traditional + anti-establishment. (6) IMPACT — young men 18-29 split ~evenly in exit polls (Trump 49-48) after favoring Biden in 2020; AP VoteCast had Trump winning them; young men + Hispanic men + Black men all swung; young women heavily Dem = ~24 pt Gen Z gender gap (margins). (7) TRADITIONAL MEDIA DECLINE — cable + newspapers + broadcast declining; Americans (esp young) get news from social media + podcasts + YouTube + TikTok; fragmented partisan ecosystems. (8) IMPLICATIONS — info location shift; gatekeeping transformed (algorithm + creators not editors); PARASOCIAL trusted voices vs institutions; fragmented factual universes; authenticity + length vs scripted soundbites; Dems lack comparable ecosystem (Pod Save + Bulwark + Klein smaller); platform-fragmented future; misinformation + algorithm + foreign influence + platform concentration concerns (Musk X; TikTok ByteDance).'
+            explanation: 'In 2024 Trump appeared on long-form podcasts with large young-male audiences, including a three-hour interview with Joe Rogan that drew tens of millions of views, and young men moved toward him compared with 2020. The broader lesson is that political communication is fragmenting: many Americans, especially younger ones, now get news from podcasts, YouTube and social media rather than network TV or newspapers, and they often trust individual hosts more than institutions. Rogan endorsed Trump, not Harris; the audience was young rather than retired; and the FCC\'s equal-time rule applies to broadcast stations, not to online podcasts.'
           }
         ]
       }
+    },
+    {
+      id: 'govpubli4-content-4',
+      type: 'text' as const,
+      content: `
+## Public Opinion × Policymaking
+
+### Presidential Responsiveness
+
+- Presidents poll constantly + adjust messaging + sometimes policy
+- "PERMANENT CAMPAIGN" (Sidney Blumenthal) — Carter onward, presidents constantly campaigning
+- Presidential APPROVAL drives congressional success (high approval = more legislative wins)
+- LBJ + Nixon + Carter + Reagan + Clinton + Bush II + Obama + Trump + Biden all heavy polling
+- HONEYMOON PERIODS (~100 days) early high approval used for major legislation
+- MIDTERM LOSSES typical for president's party
+
+### Congressional Responsiveness
+
+- Members closer to constituents than presidents
+- DELEGATE model in safe partisan districts; TRUSTEE on technical/non-salient
+- HOMESTYLE (Fenno) — members cultivate personal relationships in district
+- CASEWORK — solving constituent problems
+- Voting roll calls scrutinized by interest groups + opponents
+- Some non-responsive votes (e.g., Bork rejection 1987 + impeachment votes + war votes) reflect broader judgment
+
+### Judicial Responsiveness
+
+- Lifetime tenure designed to INSULATE judges from public opinion
+- BUT judges read newspapers + worry about institutional legitimacy
+- Marshall Court self-aware of public opinion (Marbury 1803 strategically avoided confrontation)
+- Roberts Court protected ACA (NFIB v. Sebelius 2012) partly to preserve legitimacy
+- Dobbs 2022 overruled Roe even though about 60% of the public supported Roe (Roberts concurred only in the judgment, preferring a narrower ruling)
+- Court approval fell to about 40% after Dobbs, a record low in Gallup polling (2022-23)
+- THE COUNTER-MAJORITARIAN DIFFICULTY (Bickel) — judges overruling democratic majorities
+
+### Bureaucratic Responsiveness
+
+- Career civil servants insulated from politics by design (Pendleton 1883)
+- Political appointees + presidential directives + OMB + Congressional oversight
+- BUT bureaucracy often follows public opinion via cues from elected officials
+- Some agencies (FCC, FTC) engage public via comment periods (interest groups + occasional citizen mobilization)
+      `
+    },
+    {
+      id: 'govpubli4-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "1972 theory by McCombs + Shaw that media tells us 'WHAT TO THINK ABOUT' — shapes ISSUE SALIENCE without necessarily changing opinions.",
+            answer: 'agenda-setting',
+            acceptableAnswers: ['agenda-setting', 'agenda setting', 'Agenda-setting', 'Agenda Setting', 'agenda-setting theory'],
+            hint: 'McCombs + Shaw 1972 Chapel Hill Study; demonstrated correlation between media coverage volume and public ranking of issue importance; doesn\'t necessarily change opinions but determines what voters consider important; foundational media effects research.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli4-content-5',
+      type: 'text' as const,
+      content: `
+## Public Opinion × Elections
+
+### Campaign Effects
+
+- TRADITIONAL VIEW (Berelson + Lazarsfeld 1940s) — MINIMAL EFFECTS; campaigns reinforce existing predispositions
+- MODERN VIEW — campaigns matter MARGINALLY (often determinatively in close races) via:
+  - PERSUASION (converting undecided/swing voters) — declining as fewer true swing voters exist
+  - MOBILIZATION (turn out base) — increasingly central in modern era
+  - PRIMING (which issues voters use to evaluate)
+  - CANDIDATE PRESENTATION (debates, gaffes, image)
+  - EARNED MEDIA + PAID ADS
+
+### Modern Campaign Targeting
+
+- MICROTARGETING via voter file + social media + commercial data
+- A/B TESTING of messages
+- TURNOUT MODELING (likely voters identified + targeted with mobilization)
+- VOTER FILE companies (NGP VAN for Dems; i360 + Data Trust for GOP)
+- SOCIAL MEDIA ADS (Facebook Custom Audiences pre-2018 reforms; less used 2020+)
+- DOOR-TO-DOOR + PHONE BANKING (still more effective than digital for persuasion)
+- Cambridge Analytica scandal 2016/2018 exposed risks of data exploitation
+
+### Persuasion vs Mobilization Debate
+
+- DEMS recently emphasized MOBILIZATION (Obama 2008 + 2012 ground game + organizing model)
+- TRUMP 2024 emphasized MOBILIZATION of low-propensity voters, including through podcasts and other online outreach
+- HARRIS 2024 emphasized PERSUASION, with moderate messages on the border, crime and the economy aimed at suburban swing voters and moderate Republicans
+- Cohen + Karol + Noel + Zaller THE PARTY DECIDES (2008) — party elites + activists shape primaries via endorsements
+
+> 🔑 Key takeaway: Party identification is the strongest predictor of how people vote and even of how they see facts, and motivated reasoning makes it hard for voters to punish their own side. Organized, intense minorities often defeat larger but less engaged majorities, the problem of faction Madison addressed in Federalist 10. The media influence opinion mainly through agenda-setting, framing and priming, and today's audience is split among partisan cable, podcasts and social media. Presidents, Congress and even the courts respond to opinion, but selectively. Because few voters are truly persuadable, campaigns now spend more on mobilization than on persuasion.
+      `
     }
   ]
 }

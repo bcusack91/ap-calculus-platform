@@ -962,7 +962,7 @@ One last set of three questions covers a power, a logarithm, and a table problem
       {
         id: 'chain7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

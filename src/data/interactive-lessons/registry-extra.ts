@@ -249,7 +249,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Median & Mode', loader: () => import('./extra/mean-median-mode-algebra1').then((m) => m.parts[1]) },
       { title: 'Outliers & Which Measure to Use', loader: () => import('./extra/mean-median-mode-algebra1').then((m) => m.parts[2]) },
       { title: 'Working Backward & Weighted Means', loader: () => import('./extra/mean-median-mode-algebra1').then((m) => m.parts[3]) },
-      { title: 'Mixed Practice & Mastery Check (Exit Quiz)', loader: () => import('./extra/mean-median-mode-algebra1').then((m) => m.parts[4]) },
+      { title: 'Mixed Practice & Mastery Check (Part Check)', loader: () => import('./extra/mean-median-mode-algebra1').then((m) => m.parts[4]) },
     ],
   },
   'multiplying-polynomials-algebra1': {
@@ -389,7 +389,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Number, Consecutive-Integer & Age Problems', loader: () => import('./extra/word-problems-linear-algebra1').then((m) => m.parts[1]) },
       { title: 'Money, Coins & Percent Problems', loader: () => import('./extra/word-problems-linear-algebra1').then((m) => m.parts[2]) },
       { title: 'Distance, Rate & Time + Geometry & Perimeter', loader: () => import('./extra/word-problems-linear-algebra1').then((m) => m.parts[3]) },
-      { title: 'Mixed Mastery & Exit Quiz', loader: () => import('./extra/word-problems-linear-algebra1').then((m) => m.parts[4]) },
+      { title: 'Mixed Mastery & Part Check', loader: () => import('./extra/word-problems-linear-algebra1').then((m) => m.parts[4]) },
     ],
   },
   'complex-number-system-alg2': {
@@ -429,7 +429,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Trinomials with Leading Coefficient 1', loader: () => import('./extra/factoring-polynomials-algebra2').then((m) => m.parts[1]) },
       { title: 'Trinomials when a ≠ 1 (the AC Method)', loader: () => import('./extra/factoring-polynomials-algebra2').then((m) => m.parts[2]) },
       { title: 'Special Patterns (difference of squares, perfect square trinomials, sum/difference of cubes)', loader: () => import('./extra/factoring-polynomials-algebra2').then((m) => m.parts[3]) },
-      { title: 'A Strategy, Solving, & Mastery Check (with Exit Quiz)', loader: () => import('./extra/factoring-polynomials-algebra2').then((m) => m.parts[4]) },
+      { title: 'A Strategy, Solving, & Mastery Check (with Part Check)', loader: () => import('./extra/factoring-polynomials-algebra2').then((m) => m.parts[4]) },
     ],
   },
   'geometric-sequences-algebra2': {
@@ -459,7 +459,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Geometric Series & the Common Ratio (finding r, nth-term formula)', loader: () => import('./extra/infinite-series').then((m) => m.parts[1]) },
       { title: 'Convergence: When Does an Infinite Sum Have a Value? (the |r| < 1 rule)', loader: () => import('./extra/infinite-series').then((m) => m.parts[2]) },
       { title: 'The Sum Formula & Repeating Decimals (S = a1/(1-r), decimals to fractions)', loader: () => import('./extra/infinite-series').then((m) => m.parts[3]) },
-      { title: 'Mixed Practice & Mastery Check (Exit Quiz)', loader: () => import('./extra/infinite-series').then((m) => m.parts[4]) },
+      { title: 'Mixed Practice & Mastery Check (Part Check)', loader: () => import('./extra/infinite-series').then((m) => m.parts[4]) },
     ],
   },
   'intro-trigonometry-alg2': {
@@ -629,7 +629,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Vertical Asymptotes & Holes (factor, cancel, classify)', loader: () => import('./extra/rational-functions-graphs-alg2').then((m) => m.parts[1]) },
       { title: 'Horizontal & Slant Asymptotes (degree rules, polynomial division)', loader: () => import('./extra/rational-functions-graphs-alg2').then((m) => m.parts[2]) },
       { title: 'Intercepts & Sketching the Whole Graph (full recipe)', loader: () => import('./extra/rational-functions-graphs-alg2').then((m) => m.parts[3]) },
-      { title: 'Mixed Practice & Mastery Check (Exit Quiz)', loader: () => import('./extra/rational-functions-graphs-alg2').then((m) => m.parts[4]) },
+      { title: 'Mixed Practice & Mastery Check (Part Check)', loader: () => import('./extra/rational-functions-graphs-alg2').then((m) => m.parts[4]) },
     ],
   },
   'rational-operations-algebra2': {
@@ -715,7 +715,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Combining Both Rules on Polynomials', loader: () => import('./extra/constant-multiple-sum-rules').then((m) => m.parts[3]) },
       { title: 'Negative & Fractional Powers, Roots, and Rewrites', loader: () => import('./extra/constant-multiple-sum-rules').then((m) => m.parts[4]) },
       { title: 'Evaluating Derivatives & Common Traps', loader: () => import('./extra/constant-multiple-sum-rules').then((m) => m.parts[5]) },
-      { title: 'Mixed Mastery & Exit Quiz', loader: () => import('./extra/constant-multiple-sum-rules').then((m) => m.parts[6]) },
+      { title: 'Mixed Mastery & Part Check', loader: () => import('./extra/constant-multiple-sum-rules').then((m) => m.parts[6]) },
     ],
   },
   'critical-points-and-extrema': {
@@ -739,7 +739,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Concavity & the Second Derivative', loader: () => import('./extra/curve-sketching').then((m) => m.parts[3]) },
       { title: 'Inflection Points & the Second Derivative Test', loader: () => import('./extra/curve-sketching').then((m) => m.parts[4]) },
       { title: 'Asymptotes & End Behavior', loader: () => import('./extra/curve-sketching').then((m) => m.parts[5]) },
-      { title: 'Putting It All Together + Exit Quiz', loader: () => import('./extra/curve-sketching').then((m) => m.parts[6]) },
+      { title: 'Putting It All Together + Part Check', loader: () => import('./extra/curve-sketching').then((m) => m.parts[6]) },
     ],
   },
   'definite-integrals': {
@@ -795,7 +795,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
     parts: [
       { title: 'Why Exponentials Are Special', loader: () => import('./extra/derivatives-of-exponential-functions').then((m) => m.parts[0]) },
       { title: 'The Natural Base e', loader: () => import('./extra/derivatives-of-exponential-functions').then((m) => m.parts[1]) },
-      { title: 'General Base: d/dx a^x = a^x ln a', loader: () => import('./extra/derivatives-of-exponential-functions').then((m) => m.parts[2]) },
+      { title: 'General Base: d/dx aˣ = aˣ ln a', loader: () => import('./extra/derivatives-of-exponential-functions').then((m) => m.parts[2]) },
       { title: 'The Chain Rule with Exponentials', loader: () => import('./extra/derivatives-of-exponential-functions').then((m) => m.parts[3]) },
       { title: 'Product & Quotient Combinations', loader: () => import('./extra/derivatives-of-exponential-functions').then((m) => m.parts[4]) },
       { title: 'Tangent Lines, Growth & Decay', loader: () => import('./extra/derivatives-of-exponential-functions').then((m) => m.parts[5]) },
@@ -883,7 +883,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Cubes, Higher Degrees & Synthetic Division', loader: () => import('./extra/indeterminate-forms-factoring').then((m) => m.parts[3]) },
       { title: 'Rationalizing: Factoring\'s Cousin for Square Roots', loader: () => import('./extra/indeterminate-forms-factoring').then((m) => m.parts[4]) },
       { title: '🧩 Indeterminate Forms & Factoring', loader: () => import('./extra/indeterminate-forms-factoring').then((m) => m.parts[5]) },
-      { title: 'Mixed Mastery & Exit Quiz', loader: () => import('./extra/indeterminate-forms-factoring').then((m) => m.parts[6]) },
+      { title: 'Mixed Mastery & Part Check', loader: () => import('./extra/indeterminate-forms-factoring').then((m) => m.parts[6]) },
     ],
   },
   'introduction-to-limits': {
@@ -931,7 +931,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Variable Base AND Variable Exponent ($x^x$ and friends)', loader: () => import('./extra/logarithmic-differentiation-technique').then((m) => m.parts[3]) },
       { title: 'General Bases, General Exponents & Why the Old Rules Are Special Cases', loader: () => import('./extra/logarithmic-differentiation-technique').then((m) => m.parts[4]) },
       { title: 'Applications & Common Traps', loader: () => import('./extra/logarithmic-differentiation-technique').then((m) => m.parts[5]) },
-      { title: 'Mixed Mastery & Exit Quiz', loader: () => import('./extra/logarithmic-differentiation-technique').then((m) => m.parts[6]) },
+      { title: 'Mixed Mastery & Part Check', loader: () => import('./extra/logarithmic-differentiation-technique').then((m) => m.parts[6]) },
     ],
   },
   'one-sided-limits-in-detail': {
@@ -991,7 +991,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Quotient Rule Meets the Chain Rule', loader: () => import('./extra/quotient-rule').then((m) => m.parts[3]) },
       { title: 'Applications: Tangent Lines & Behavior', loader: () => import('./extra/quotient-rule').then((m) => m.parts[4]) },
       { title: 'Traps & When NOT to Use It', loader: () => import('./extra/quotient-rule').then((m) => m.parts[5]) },
-      { title: 'Mixed Mastery & Exit Quiz', loader: () => import('./extra/quotient-rule').then((m) => m.parts[6]) },
+      { title: 'Mixed Mastery & Part Check', loader: () => import('./extra/quotient-rule').then((m) => m.parts[6]) },
     ],
   },
   'rationalizing-techniques': {
@@ -1039,7 +1039,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Powers & Roots', loader: () => import('./extra/u-substitution').then((m) => m.parts[3]) },
       { title: 'Trig, Exponential & Logarithmic Integrals', loader: () => import('./extra/u-substitution').then((m) => m.parts[4]) },
       { title: 'Definite Integrals', loader: () => import('./extra/u-substitution').then((m) => m.parts[5]) },
-      { title: 'Mixed Mastery & Exit Quiz', loader: () => import('./extra/u-substitution').then((m) => m.parts[6]) },
+      { title: 'Mixed Mastery & Part Check', loader: () => import('./extra/u-substitution').then((m) => m.parts[6]) },
     ],
   },
   'volumes-disk-method': {
@@ -1099,7 +1099,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Substitution & Algebra Tricks', loader: () => import('./extra/common-taylor-series').then((m) => m.parts[3]) },
       { title: 'Differentiating & Integrating Series', loader: () => import('./extra/common-taylor-series').then((m) => m.parts[4]) },
       { title: 'Approximation, Error & Limits', loader: () => import('./extra/common-taylor-series').then((m) => m.parts[5]) },
-      { title: 'Mixed Mastery & Exit Quiz', loader: () => import('./extra/common-taylor-series').then((m) => m.parts[6]) },
+      { title: 'Mixed Mastery & Part Check', loader: () => import('./extra/common-taylor-series').then((m) => m.parts[6]) },
     ],
   },
   'comparison-tests': {
@@ -1123,7 +1123,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Applying the Test: Worked Examples', loader: () => import('./extra/integral-test').then((m) => m.parts[3]) },
       { title: 'The Big Payoff: the $p$-Series', loader: () => import('./extra/integral-test').then((m) => m.parts[4]) },
       { title: 'Estimating the Sum: the Remainder', loader: () => import('./extra/integral-test').then((m) => m.parts[5]) },
-      { title: 'Mixed Mastery & Exit Quiz', loader: () => import('./extra/integral-test').then((m) => m.parts[6]) },
+      { title: 'Mixed Mastery & Part Check', loader: () => import('./extra/integral-test').then((m) => m.parts[6]) },
     ],
   },
   'parametric-calculus': {
@@ -1219,7 +1219,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Monotonic & Bounded Sequences', loader: () => import('./extra/sequences-intro').then((m) => m.parts[3]) },
       { title: 'The Limit of a Sequence', loader: () => import('./extra/sequences-intro').then((m) => m.parts[4]) },
       { title: 'Convergence Tools: Functions, Geometric Terms & the Squeeze Theorem', loader: () => import('./extra/sequences-intro').then((m) => m.parts[5]) },
-      { title: 'Mixed Practice & Exit Quiz', loader: () => import('./extra/sequences-intro').then((m) => m.parts[6]) },
+      { title: 'Mixed Practice & Part Check', loader: () => import('./extra/sequences-intro').then((m) => m.parts[6]) },
     ],
   },
   'series-intro': {
@@ -1243,7 +1243,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Taylor Series at a Nonzero Center', loader: () => import('./extra/taylor-maclaurin-series').then((m) => m.parts[3]) },
       { title: 'Taylor Polynomials & Sigma Notation', loader: () => import('./extra/taylor-maclaurin-series').then((m) => m.parts[4]) },
       { title: 'Convergence & the Radius of Convergence', loader: () => import('./extra/taylor-maclaurin-series').then((m) => m.parts[5]) },
-      { title: 'Mixed Mastery & Exit Quiz', loader: () => import('./extra/taylor-maclaurin-series').then((m) => m.parts[6]) },
+      { title: 'Mixed Mastery & Part Check', loader: () => import('./extra/taylor-maclaurin-series').then((m) => m.parts[6]) },
     ],
   },
   'csa-recursive-methods': {
@@ -1267,7 +1267,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Procedural Abstraction with a Parameter', loader: () => import('./extra/csp-create-performance-task').then((m) => m.parts[3]) },
       { title: 'Algorithm with Sequencing, Selection & Iteration', loader: () => import('./extra/csp-create-performance-task').then((m) => m.parts[4]) },
       { title: 'The Exam-Day Written Responses', loader: () => import('./extra/csp-create-performance-task').then((m) => m.parts[5]) },
-      { title: 'Mastery Check & Exit Quiz', loader: () => import('./extra/csp-create-performance-task').then((m) => m.parts[6]) },
+      { title: 'Mastery Check & Part Check', loader: () => import('./extra/csp-create-performance-task').then((m) => m.parts[6]) },
     ],
   },
   'englang-rhetorical-analysis-essay': {
@@ -1279,7 +1279,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Thesis & the AP Rubric', loader: () => import('./extra/englang-rhetorical-analysis-essay').then((m) => m.parts[3]) },
       { title: 'Body Paragraphs: Evidence & Commentary', loader: () => import('./extra/englang-rhetorical-analysis-essay').then((m) => m.parts[4]) },
       { title: 'Writing the Argument Essay (FRQ 3)', loader: () => import('./extra/englang-rhetorical-analysis-essay').then((m) => m.parts[5]) },
-      { title: 'Synthesis, Mastery & Exit Quiz', loader: () => import('./extra/englang-rhetorical-analysis-essay').then((m) => m.parts[6]) },
+      { title: 'Synthesis, Mastery & Part Check', loader: () => import('./extra/englang-rhetorical-analysis-essay').then((m) => m.parts[6]) },
     ],
   },
   'englang-rhetorical-devices': {
@@ -1303,7 +1303,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Figurative Language & Imagery', loader: () => import('./extra/englit-complex-poetic-analysis').then((m) => m.parts[3]) },
       { title: 'Form, Structure & Syntax', loader: () => import('./extra/englit-complex-poetic-analysis').then((m) => m.parts[4]) },
       { title: 'Speaker, Tone & the Ambiguous Poem', loader: () => import('./extra/englit-complex-poetic-analysis').then((m) => m.parts[5]) },
-      { title: 'Synthesis: The Full Close Reading & Exit Quiz', loader: () => import('./extra/englit-complex-poetic-analysis').then((m) => m.parts[6]) },
+      { title: 'Synthesis: The Full Close Reading & Part Check', loader: () => import('./extra/englit-complex-poetic-analysis').then((m) => m.parts[6]) },
     ],
   },
   'englit-essay-writing': {
@@ -1315,7 +1315,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Commentary: Where Points Are Won', loader: () => import('./extra/englit-essay-writing').then((m) => m.parts[3]) },
       { title: 'The Poetry Essay (Q1)', loader: () => import('./extra/englit-essay-writing').then((m) => m.parts[4]) },
       { title: 'Prose (Q2) & Literary Argument (Q3)', loader: () => import('./extra/englit-essay-writing').then((m) => m.parts[5]) },
-      { title: 'Sophistication, Timing & Exit Quiz', loader: () => import('./extra/englit-essay-writing').then((m) => m.parts[6]) },
+      { title: 'Sophistication, Timing & Part Check', loader: () => import('./extra/englit-essay-writing').then((m) => m.parts[6]) },
     ],
   },
   'englit-prose-style-analysis': {
@@ -1423,7 +1423,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Power and Kinematics', loader: () => import('./extra/power-physics').then((m) => m.parts[3]) },
       { title: 'Energy Graphs and Negative Power', loader: () => import('./extra/power-physics').then((m) => m.parts[4]) },
       { title: 'Power on Inclines and Against Friction', loader: () => import('./extra/power-physics').then((m) => m.parts[5]) },
-      { title: 'Mixed Mastery & Exit Quiz', loader: () => import('./extra/power-physics').then((m) => m.parts[6]) },
+      { title: 'Mixed Mastery & Part Check', loader: () => import('./extra/power-physics').then((m) => m.parts[6]) },
     ],
   },
   'fundamental-theorem-algebra': {
@@ -1505,7 +1505,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Nixon, Vietnamization, and the End of the War', loader: () => import('./extra/apush-vietnam-social-change').then((m) => m.parts[3]) },
       { title: 'The Antiwar Movement & the Counterculture', loader: () => import('./extra/apush-vietnam-social-change').then((m) => m.parts[4]) },
       { title: 'Rights Movements of the Era (Beyond the War)', loader: () => import('./extra/apush-vietnam-social-change').then((m) => m.parts[5]) },
-      { title: 'Synthesis, Mastery & Exit Quiz', loader: () => import('./extra/apush-vietnam-social-change').then((m) => m.parts[6]) },
+      { title: 'Synthesis, Mastery & Part Check', loader: () => import('./extra/apush-vietnam-social-change').then((m) => m.parts[6]) },
     ],
   },
   'area-triangles-quadrilaterals': {
@@ -1735,7 +1735,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Pictographs', loader: () => import('./extra/creating-analyzing-data').then((m) => m.parts[1]) },
       { title: 'Bar Graphs', loader: () => import('./extra/creating-analyzing-data').then((m) => m.parts[2]) },
       { title: 'Line Plots (Dot Plots)', loader: () => import('./extra/creating-analyzing-data').then((m) => m.parts[3]) },
-      { title: 'Putting It All Together (Exit Quiz)', loader: () => import('./extra/creating-analyzing-data').then((m) => m.parts[4]) },
+      { title: 'Putting It All Together (Part Check)', loader: () => import('./extra/creating-analyzing-data').then((m) => m.parts[4]) },
     ],
   },
   'factors-factor-pairs-grade4': {
@@ -2055,7 +2055,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Adding Integers (same-sign and different-sign rules)', loader: () => import('./extra/integer-operations-grade6').then((m) => m.parts[1]) },
       { title: 'Subtracting Integers (Keep-Change-Change / add the opposite)', loader: () => import('./extra/integer-operations-grade6').then((m) => m.parts[2]) },
       { title: 'Multiplying & Dividing Integers (sign rule, counting negatives)', loader: () => import('./extra/integer-operations-grade6').then((m) => m.parts[3]) },
-      { title: 'Order of Operations, Word Problems & Mastery (with Exit Quiz)', loader: () => import('./extra/integer-operations-grade6').then((m) => m.parts[4]) },
+      { title: 'Order of Operations, Word Problems & Mastery (with Part Check)', loader: () => import('./extra/integer-operations-grade6').then((m) => m.parts[4]) },
     ],
   },
   'integers-number-line-grade6': {
@@ -2515,7 +2515,7 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'The PEMDAS Rule', loader: () => import('./extra/order-of-operations-pemdas').then((m) => m.parts[1]) },
       { title: 'Grouping Symbols & Nesting', loader: () => import('./extra/order-of-operations-pemdas').then((m) => m.parts[2]) },
       { title: 'Exponents & Full Expressions', loader: () => import('./extra/order-of-operations-pemdas').then((m) => m.parts[3]) },
-      { title: 'Mixed Mastery & Exit Quiz', loader: () => import('./extra/order-of-operations-pemdas').then((m) => m.parts[4]) },
+      { title: 'Mixed Mastery & Part Check', loader: () => import('./extra/order-of-operations-pemdas').then((m) => m.parts[4]) },
     ],
   },
   'percent-applications': {
@@ -3834,6 +3834,78 @@ export const registryExtra: Record<string, InteractiveTopicConfig> = {
       { title: 'Centrifugation', loader: () => import('./mcat-mcat-lab-methods-spectroscopy-assays-mcat').then((m) => m.parts[0]) },
       { title: 'Spectroscopy & Beer\'s Law', loader: () => import('./mcat-mcat-lab-methods-spectroscopy-assays-mcat').then((m) => m.parts[1]) },
       { title: 'Molecular Assays & Review', loader: () => import('./mcat-mcat-lab-methods-spectroscopy-assays-mcat').then((m) => m.parts[2]) },
+    ],
+  },
+  'capacitance': {
+    completionDestination: 'competitive',
+    parts: [
+      { title: 'What is a Capacitor?', loader: () => import('./physics2-capacitance').then((m) => m.parts[0]) },
+      { title: 'Parallel Plate Capacitor', loader: () => import('./physics2-capacitance').then((m) => m.parts[1]) },
+      { title: 'Energy Stored in a Capacitor', loader: () => import('./physics2-capacitance').then((m) => m.parts[2]) },
+      { title: 'Capacitors in Series', loader: () => import('./physics2-capacitance').then((m) => m.parts[3]) },
+      { title: 'Capacitors in Parallel', loader: () => import('./physics2-capacitance').then((m) => m.parts[4]) },
+      { title: 'Dielectrics', loader: () => import('./physics2-capacitance').then((m) => m.parts[5]) },
+      { title: 'Synthesis & AP Review', loader: () => import('./physics2-capacitance').then((m) => m.parts[6]) },
+    ],
+  },
+  'rc-circuits': {
+    completionDestination: 'competitive',
+    parts: [
+      { title: 'RC Circuit Basics', loader: () => import('./physics2-rc-circuits').then((m) => m.parts[0]) },
+      { title: 'Charging a Capacitor', loader: () => import('./physics2-rc-circuits').then((m) => m.parts[1]) },
+      { title: 'Discharging a Capacitor', loader: () => import('./physics2-rc-circuits').then((m) => m.parts[2]) },
+      { title: 'Current in RC Circuits', loader: () => import('./physics2-rc-circuits').then((m) => m.parts[3]) },
+      { title: 'Energy in RC Circuits', loader: () => import('./physics2-rc-circuits').then((m) => m.parts[4]) },
+      { title: 'Effect of R and C', loader: () => import('./physics2-rc-circuits').then((m) => m.parts[5]) },
+      { title: 'Synthesis & AP Review', loader: () => import('./physics2-rc-circuits').then((m) => m.parts[6]) },
+    ],
+  },
+  'kinetic-theory': {
+    completionDestination: 'competitive',
+    parts: [
+      { title: 'Ideal Gas Model', loader: () => import('./physics2-kinetic-theory').then((m) => m.parts[0]) },
+      { title: 'Temperature & Kinetic Energy', loader: () => import('./physics2-kinetic-theory').then((m) => m.parts[1]) },
+      { title: 'RMS Speed', loader: () => import('./physics2-kinetic-theory').then((m) => m.parts[2]) },
+      { title: 'Pressure from Molecular Collisions', loader: () => import('./physics2-kinetic-theory').then((m) => m.parts[3]) },
+      { title: 'Maxwell-Boltzmann Distribution', loader: () => import('./physics2-kinetic-theory').then((m) => m.parts[4]) },
+      { title: 'Internal Energy of an Ideal Gas', loader: () => import('./physics2-kinetic-theory').then((m) => m.parts[5]) },
+      { title: 'Synthesis & AP Review', loader: () => import('./physics2-kinetic-theory').then((m) => m.parts[6]) },
+    ],
+  },
+  'wave-properties': {
+    completionDestination: 'competitive',
+    parts: [
+      { title: 'Transverse and Longitudinal Waves', loader: () => import('./physics2-wave-properties').then((m) => m.parts[0]) },
+      { title: 'Describing a Periodic Wave', loader: () => import('./physics2-wave-properties').then((m) => m.parts[1]) },
+      { title: 'Reading Wave Graphs', loader: () => import('./physics2-wave-properties').then((m) => m.parts[2]) },
+      { title: 'What Sets Wave Speed', loader: () => import('./physics2-wave-properties').then((m) => m.parts[3]) },
+      { title: 'Energy, Amplitude, and Intensity', loader: () => import('./physics2-wave-properties').then((m) => m.parts[4]) },
+      { title: 'Boundaries and Superposition', loader: () => import('./physics2-wave-properties').then((m) => m.parts[5]) },
+      { title: 'Synthesis & AP Review', loader: () => import('./physics2-wave-properties').then((m) => m.parts[6]) },
+    ],
+  },
+  'sound-waves': {
+    completionDestination: 'competitive',
+    parts: [
+      { title: 'Sound as a Pressure Wave', loader: () => import('./physics2-sound-waves').then((m) => m.parts[0]) },
+      { title: 'The Speed of Sound', loader: () => import('./physics2-sound-waves').then((m) => m.parts[1]) },
+      { title: 'Intensity and Loudness', loader: () => import('./physics2-sound-waves').then((m) => m.parts[2]) },
+      { title: 'The Doppler Effect: Moving Sources', loader: () => import('./physics2-sound-waves').then((m) => m.parts[3]) },
+      { title: 'The Doppler Effect: Moving Listeners and Light', loader: () => import('./physics2-sound-waves').then((m) => m.parts[4]) },
+      { title: 'Beats and Sound Quality', loader: () => import('./physics2-sound-waves').then((m) => m.parts[5]) },
+      { title: 'Synthesis & AP Review', loader: () => import('./physics2-sound-waves').then((m) => m.parts[6]) },
+    ],
+  },
+  'standing-waves': {
+    completionDestination: 'competitive',
+    parts: [
+      { title: 'How Standing Waves Form', loader: () => import('./physics2-standing-waves').then((m) => m.parts[0]) },
+      { title: 'Strings Fixed at Both Ends', loader: () => import('./physics2-standing-waves').then((m) => m.parts[1]) },
+      { title: 'What Sets a String\'s Pitch', loader: () => import('./physics2-standing-waves').then((m) => m.parts[2]) },
+      { title: 'Pipes Open at Both Ends', loader: () => import('./physics2-standing-waves').then((m) => m.parts[3]) },
+      { title: 'Pipes Closed at One End', loader: () => import('./physics2-standing-waves').then((m) => m.parts[4]) },
+      { title: 'Resonance', loader: () => import('./physics2-standing-waves').then((m) => m.parts[5]) },
+      { title: 'Synthesis & AP Review', loader: () => import('./physics2-standing-waves').then((m) => m.parts[6]) },
     ],
   },
 }

@@ -27,9 +27,12 @@ Light path: cornea (most refraction) → pupil (iris controls size) → lens (**
 2. Activated pigment stimulates **transducin** (a G protein) → phosphodiesterase → **cGMP falls**.
 3. **cGMP-gated Na⁺ channels close** → the photoreceptor **hyperpolarizes** → **less glutamate** released.
 
-**Trap:** photoreceptors are depolarized in the *dark* ("dark current") and hyperpolarize in the *light* — the reverse of a typical receptor.
-
-### Visual Pathway & Parallel Processing
+**Trap:** photoreceptors are depolarized in the *dark* ("dark current") and hyperpolarize in the *light* — the reverse of a typical receptor.`
+    },
+    {
+      id: 'sp2-intro-2',
+      type: 'text' as const,
+      content: `### Visual Pathway & Parallel Processing
 
 Photoreceptors → **bipolar cells** → **ganglion cells** (axons form the optic nerve) → **optic chiasm** (nasal fibers cross, so each *visual field* maps to the opposite hemisphere) → **lateral geniculate nucleus (LGN)** of the thalamus → **primary visual cortex (V1)**, occipital lobe.
 
@@ -69,47 +72,6 @@ Transduction and relay: bending opens channels → **K⁺ influx** depolarizes t
 - **Utricle & saccule** (otolithic organs): *linear* acceleration and head tilt, via calcium-carbonate **otoliths** bending hair cells`
     },
     {
-      id: 'sp2-worked-examples',
-      type: 'text' as const,
-      content: `### Worked Examples — Vision & Hearing
-
-**Problem 1.** After a stroke, a patient loses vision in the entire left visual field of both eyes.
-
-- **(a)** Which hemisphere receives the left visual field, and why?
-- **(b)** Where along the visual pathway is the lesion?
-- **(c)** How would a lesion at the middle of the optic chiasm change the deficit?
-
-**(a) Field to hemisphere.** At the optic chiasm the left eye's nasal fibers cross to the right, while the right eye's temporal fibers, which also see the left field, stay on the right. So the left visual FIELD, from both eyes, reaches the right hemisphere.
-
-**(b) Localize the lesion.** Losing one whole field in both eyes (homonymous hemianopia) places the lesion behind the chiasm on the right: the right optic tract, right LGN or right V1.
-
-**(c) A chiasm lesion.** A midline chiasm lesion cuts the crossing nasal fibers, which carry the peripheral (temporal) field of each eye, so the outer field of both eyes is lost: bitemporal hemianopia. Eyes are not visual fields.
-
-**Problem 2.** Patient X has fused ossicles. Patient Y has lost the cochlear hair cells.
-
-- **(a)** Which step of hearing does X lose, and what type of hearing loss results?
-- **(b)** Which step does Y lose, and what type of loss is that?
-- **(c)** Would sound delivered by bone conduction help either patient?
-
-**(a) Patient X.** Fused ossicles cannot amplify sound onto the oval window, so CONDUCTION fails: a conductive hearing loss. The transduction machinery is intact.
-
-**(b) Patient Y.** Without hair cells, TRANSDUCTION itself fails: no receptor potential forms however loud the sound, a sensorineural loss. Hair cells do not regenerate.
-
-**(c) Bone conduction.** It helps X only. Vibrating the skull moves the cochlear fluid directly, bypassing the ossicles, so X's intact hair cells still respond; Y has none. Ask which step (conduction, transduction or neural relay) a manipulation removes.
-
-**Problem 3.** A retinal disease destroys the cones but spares the rods.
-
-- **(a)** What happens to the patient's color vision and acuity?
-- **(b)** Which kinds of vision are preserved?
-- **(c)** What pattern would the reverse disease, rod loss, produce?
-
-**(a) Cone loss.** No cones means no color vision and poor acuity, worst at the fovea where cones cluster: central blindness in daylight.
-
-**(b) What survives.** The intact rods preserve dim-light and peripheral vision, though everything is grayscale and blurry.
-
-**(c) The reverse pattern.** Rod loss gives night blindness and tunnel vision, with central color vision preserved.`
-    },
-    {
       id: 'sp2-quiz1',
       type: 'multiple-choice' as const,
       content: `**Vision & Hearing** 🎯`,
@@ -138,6 +100,50 @@ Transduction and relay: bending opens channels → **K⁺ influx** depolarizes t
           }
         ]
       }
+    },
+    {
+      id: 'sp2-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — Vision & Hearing
+
+**Problem 1.** After a stroke, a patient loses vision in the entire left visual field of both eyes.
+
+- **(a)** Which hemisphere receives the left visual field, and why?
+- **(b)** Where along the visual pathway is the lesion?
+- **(c)** How would a lesion at the middle of the optic chiasm change the deficit?
+
+**(a) Field to hemisphere.** At the optic chiasm the left eye's nasal fibers cross to the right, while the right eye's temporal fibers, which also see the left field, stay on the right. So the left visual FIELD, from both eyes, reaches the right hemisphere.
+
+**(b) Localize the lesion.** Losing one whole field in both eyes (homonymous hemianopia) places the lesion behind the chiasm on the right: the right optic tract, right LGN or right V1.
+
+**(c) A chiasm lesion.** A midline chiasm lesion cuts the crossing nasal fibers, which carry the peripheral (temporal) field of each eye, so the outer field of both eyes is lost: bitemporal hemianopia. Eyes are not visual fields.`
+    },
+    {
+      id: 'sp2-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Patient X has fused ossicles. Patient Y has lost the cochlear hair cells.
+
+- **(a)** Which step of hearing does X lose, and what type of hearing loss results?
+- **(b)** Which step does Y lose, and what type of loss is that?
+- **(c)** Would sound delivered by bone conduction help either patient?
+
+**(a) Patient X.** Fused ossicles cannot amplify sound onto the oval window, so CONDUCTION fails: a conductive hearing loss. The transduction machinery is intact.
+
+**(b) Patient Y.** Without hair cells, TRANSDUCTION itself fails: no receptor potential forms however loud the sound, a sensorineural loss. Hair cells do not regenerate.
+
+**(c) Bone conduction.** It helps X only. Vibrating the skull moves the cochlear fluid directly, bypassing the ossicles, so X's intact hair cells still respond; Y has none. Ask which step (conduction, transduction or neural relay) a manipulation removes.
+
+**Problem 3.** A retinal disease destroys the cones but spares the rods.
+
+- **(a)** What happens to the patient's color vision and acuity?
+- **(b)** Which kinds of vision are preserved?
+- **(c)** What pattern would the reverse disease, rod loss, produce?
+
+**(a) Cone loss.** No cones means no color vision and poor acuity, worst at the fovea where cones cluster: central blindness in daylight.
+
+**(b) What survives.** The intact rods preserve dim-light and peripheral vision, though everything is grayscale and blurry.
+
+**(c) The reverse pattern.** Rod loss gives night blindness and tunnel vision, with central color vision preserved.`
     },
     {
       id: 'sp2-summary',

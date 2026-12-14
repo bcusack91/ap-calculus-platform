@@ -1,3 +1,5 @@
+import { ucmArrowsFig } from './physics1-figures'
+
 export const physics1UniformCircularMotionPart3Data = {
   topicSlug: 'uniform-circular-motion',
   sections: [
@@ -21,6 +23,7 @@ The centripetal acceleration always points **toward the center** of the circular
     {
       id: 'uc3-direction',
       type: 'text' as const,
+      figure: ucmArrowsFig,
       content: `
 ## Direction Analysis
 
@@ -161,7 +164,7 @@ When a car turns left:
       id: 'uc3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Direction of Acceleration** ✅
+**Part Check: Direction of Acceleration** ✅
       `,
       exercise: {
         questions: [

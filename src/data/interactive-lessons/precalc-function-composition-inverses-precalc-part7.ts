@@ -163,7 +163,7 @@ $f^{-1}(x) = e^{x-2}+3$
       id: 'p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

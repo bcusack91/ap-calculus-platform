@@ -254,7 +254,7 @@ A student reacts 13.49 g of Al with 109.4 g of HCl. Percent yield = 90%.
       id: 'sl7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Stoichiometry Mastery** ✅
+**Part Check: Stoichiometry Mastery** ✅
       `,
       exercise: {
         questions: [

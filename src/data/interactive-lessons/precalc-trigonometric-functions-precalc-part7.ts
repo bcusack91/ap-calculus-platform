@@ -192,7 +192,7 @@ Give exact values; write $\\pi$ as \`pi\` and square roots with \`sqrt\` (e.g. \
       id: 'p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

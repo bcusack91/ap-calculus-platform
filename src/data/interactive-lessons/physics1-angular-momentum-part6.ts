@@ -53,13 +53,13 @@ Time to work through challenging problems involving angular momentum, rotational
           {
             question: 'An Atwood machine uses a solid disk pulley ($M = 4$ kg, $R = 0.2$ m). Masses of 3 kg and 5 kg hang on either side. The acceleration of the system is closest to:',
             options: [
-              '$1.6$ $m/s^{2}$',
-              '$7.8$ $m/s^{2}$',
-              '$2.0$ $m/s^{2}$',
-              '$2.5$ $m/s^{2}$'
+              '$1.6$ $\\text{m/s}^{2}$',
+              '$7.8$ $\\text{m/s}^{2}$',
+              '$2.0$ $\\text{m/s}^{2}$',
+              '$2.5$ $\\text{m/s}^{2}$'
             ],
             correctAnswer: 2,
-            explanation: 'The disk pulley adds $\\frac{1}{2}M = 2$ kg of effective inertia: $a = \\frac{(m_2 - m_1)g}{m_1 + m_2 + \\frac{1}{2}M} = \\frac{(5 - 3)(9.8)}{3 + 5 + 2} = \\frac{19.6}{10} = 1.96 \\approx 2.0$ $m/s^{2}$. Ignoring the pulley gives $19.6/8 = 2.45 \\approx 2.5$ $m/s^{2}$, treating it as a hoop (adding all 4 kg) gives $19.6/12 \\approx 1.6$ $m/s^{2}$; adding the hanging masses in the numerator gives $(8)(9.8)/10 \\approx 7.8$ $m/s^{2}$.'
+            explanation: 'The disk pulley adds $\\frac{1}{2}M = 2$ kg of effective inertia: $a = \\frac{(m_2 - m_1)g}{m_1 + m_2 + \\frac{1}{2}M} = \\frac{(5 - 3)(9.8)}{3 + 5 + 2} = \\frac{19.6}{10} = 1.96 \\approx 2.0$ $\\text{m/s}^{2}$. Ignoring the pulley gives $19.6/8 = 2.45 \\approx 2.5$ $\\text{m/s}^{2}$, treating it as a hoop (adding all 4 kg) gives $19.6/12 \\approx 1.6$ $\\text{m/s}^{2}$; adding the hanging masses in the numerator gives $(8)(9.8)/10 \\approx 7.8$ $\\text{m/s}^{2}$.'
           }
         ]
       }
@@ -70,7 +70,7 @@ Time to work through challenging problems involving angular momentum, rotational
       content: `
 **Workshop Calculations** 🧮
 
-1) A turntable ($I = 1.2$ $kg\\cdot m^{2}$, $\\omega = 6$ rad/s) has a ring ($I = 0.8$ $kg\\cdot m^{2}$) dropped on it from rest. Find the final $\\omega$. (in rad/s, round to 3 significant figures)
+1) A turntable ($I = 1.2$ $\\text{kg·m}^{2}$, $\\omega = 6$ rad/s) has a ring ($I = 0.8$ $\\text{kg·m}^{2}$) dropped on it from rest. Find the final $\\omega$. (in rad/s, round to 3 significant figures)
 
 2) How much kinetic energy is lost in the collision above? (in J, round to 3 significant figures)
 
@@ -82,7 +82,7 @@ Time to work through challenging problems involving angular momentum, rotational
         hint1: 'Use conservation of angular momentum: $I_1 \\omega_1 = (I_1 + I_2)\\omega_f$.',
         hint2: 'Find $KE_i$ and $KE_f$ using $\\frac{1}{2}I\\omega^2$, then subtract to find the loss.',
         hint3: '$L_{\\text{total}} = 0$ initially. The person and turntable must have equal and opposite angular momenta. Find $I_{\\text{turntable}}$ for a uniform disk.',
-        explanation: '1) $(1.2)(6) = 2.0 \\omega_f$. $\\omega_f = 7.2/2.0 = 3.6$ rad/s. 2) $KE_i = \\frac{1}{2}(1.2)(36) = 21.6$ J. $KE_f = \\frac{1}{2}(2.0)(12.96) = 12.96$ J. Loss $= 21.6 - 12.96 = 8.64$ J. 3) Turntable: $I = \\frac{1}{2}MR^2 = \\frac{1}{2}(200)(3)^2 = 900$ $kg\\cdot m^{2}$. Person: $L = mvr = 60(1.5)(3) = 270$ $kg\\cdot m^{2}/s$. $L_{\\text{total}} = 0$, so $900\\omega_t = 270$ and $\\omega_t = 0.300$ rad/s (opposite to the direction the person walks).'
+        explanation: '1) $(1.2)(6) = 2.0 \\omega_f$. $\\omega_f = 7.2/2.0 = 3.6$ rad/s. 2) $KE_i = \\frac{1}{2}(1.2)(36) = 21.6$ J. $KE_f = \\frac{1}{2}(2.0)(12.96) = 12.96$ J. Loss $= 21.6 - 12.96 = 8.64$ J. 3) Turntable: $I = \\frac{1}{2}MR^2 = \\frac{1}{2}(200)(3)^2 = 900$ $\\text{kg·m}^{2}$. Person: $L = mvr = 60(1.5)(3) = 270$ $\\text{kg·m}^{2}/\\text{s}$. $L_{\\text{total}} = 0$, so $900\\omega_t = 270$ and $\\omega_t = 0.300$ rad/s (opposite to the direction the person walks).'
       }
     },
     {
@@ -118,7 +118,7 @@ Time to work through challenging problems involving angular momentum, rotational
       id: 'am6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Workshop** ✅
+**Part Check: Workshop** ✅
       `,
       exercise: {
         questions: [
@@ -134,7 +134,7 @@ Time to work through challenging problems involving angular momentum, rotational
             explanation: 'The solid ball has the smaller $I$ ($\\frac{2}{5}MR^2$ vs $\\frac{2}{3}MR^2$), so less of its energy goes into rotation and more into translation, giving it the greater speed at the bottom. Mass and ramp angle cancel out of the final speed.'
           },
           {
-            question: 'A record player turntable ($I_1 = 0.1$ $kg\\cdot m^{2}$) spins at $33\\frac{1}{3}$ RPM. A second identical turntable (not spinning) is dropped on top. The final RPM is:',
+            question: 'A record player turntable ($I_1 = 0.1$ $\\text{kg·m}^{2}$) spins at $33\\frac{1}{3}$ RPM. A second identical turntable (not spinning) is dropped on top. The final RPM is:',
             options: [
               '$11\\frac{1}{9}$ RPM',
               '$16\\frac{2}{3}$ RPM',

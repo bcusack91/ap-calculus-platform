@@ -23,9 +23,9 @@ Decay factor: $b = 1 - r$ (where $r$ is the decay rate)
       content: `
 ## Worked Example
 
-**Car: $20,000, depreciates 15%/year. Value after 2 years?**
+**Car: \\$20,000, depreciates 15%/year. Value after 2 years?**
 
-$y = 20000(0.85)^2 = 20000(0.7225) = 14450$ → **$14,450** ✅
+$y = 20000(0.85)^2 = 20000(0.7225) = 14450$ → **\\$14,450** ✅
     
     `
     },

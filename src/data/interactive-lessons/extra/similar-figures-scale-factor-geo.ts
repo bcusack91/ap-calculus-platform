@@ -594,7 +594,7 @@ You can now (1) recognize and name similar figures, (2) find a scale factor, (3)
       {
         id: 'sf5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

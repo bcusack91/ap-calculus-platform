@@ -30,7 +30,7 @@ export const microFactorMarketsPart6Data = {
 | Task in the prompt | What earns the point | Example |
 |---|---|---|
 | **Draw** a competitive labor market and a firm | Wage and quantity-of-labor axes on both; market S and D; firm's horizontal line labeled S = MFC = W at the market wage; downward MRP; firm's quantity where MRP = MFC | W₁ carried across with a dashed line |
-| **Draw** a monopsony | MRP down; S up; MFC above S and steeper; L_m where MRP = MFC; W_m read from **S** at L_m | W_m below the MRP = MFC point |
+| **Draw** a monopsony | MRP down; S up; MFC above S and steeper; $L_m$ where MRP = MFC; $W_m$ read from **S** at $L_m$ | $W_m$ below the MRP = MFC point |
 | **Calculate** MRP or MFC | The change in total revenue or total labor cost | "TLC rises from \\$14 to \\$24, so MFC = \\$10" |
 | **Determine** hiring | The comparison of MRP with MFC | "MRP of \\$14 ≥ MFC of \\$12, so hire the 4th worker" |
 | **Explain** a change | The curve that shifts or the movement along it | "Higher wage: movement up the MRP curve" |
@@ -66,7 +66,7 @@ export const microFactorMarketsPart6Data = {
 
 ### Model Answers
 
-**(a)** Left graph: Wage and Quantity of labor axes; downward D_L and upward S_L crossing at \\$15. Right graph: horizontal line at \\$15 labeled **S = MFC = W**, a downward-sloping **MRP = D** curve, and q₁ where MRP crosses MFC.
+**(a)** Left graph: Wage and Quantity of labor axes; downward $D_L$ and upward $S_L$ crossing at \\$15. Right graph: horizontal line at \\$15 labeled **S = MFC = W**, a downward-sloping **MRP = D** curve, and q₁ where MRP crosses MFC.
 
 **(b)** MRP = MP × P = 30 × \\$0.50 = **\\$15**.
 
@@ -211,7 +211,7 @@ export const microFactorMarketsPart6Data = {
 
 **Prompt.** Copperline Brewing hires workers at **\\$10 an hour** and rents kettles at **\\$25 an hour** in competitive factor markets. It sells its output in a competitive market for **\\$1 per unit**.
 
-| Units | MP_L | MP_K |
+| Units | $\\text{MP}_L$ | $\\text{MP}_K$ |
 |---|---|---|
 | 1 | 30 | 100 |
 | 2 | 25 | 75 |
@@ -220,8 +220,8 @@ export const microFactorMarketsPart6Data = {
 | 5 | 10 | — |
 
 Use the table to answer the questions below. Remember the two conditions:
-- **Least cost:** MP_L/P_L = MP_K/P_K.
-- **Profit maximizing:** MRP_L/P_L = MRP_K/P_K = 1.
+- **Least cost:** $\\text{MP}_L$/$P_L$ = $\\text{MP}_K$/$P_K$.
+- **Profit maximizing:** $\\text{MRP}_L$/$P_L$ = $\\text{MRP}_K$/$P_K$ = 1.
 `
     },
     {
@@ -241,8 +241,8 @@ Use the table to answer the questions below. Remember the two conditions:
         correctAnswers: ['3', '105', '5'],
         hint1: 'The 3rd worker gives 20 ÷ \\$10 = 2 units per dollar. Which kettle gives 2 per dollar?',
         hint2: '3 × \\$10 + 3 × \\$25.',
-        hint3: 'With a \\$1 price, MRP_L = MP_L. Find the worker whose MRP equals the \\$10 wage.',
-        explanation: '1) The 3rd kettle gives 50 ÷ \\$25 = 2, matching the 3rd worker\'s 20 ÷ \\$10 = 2, so 3 kettles. 2) \\$30 + \\$75 = \\$105. 3) The 5th worker\'s MRP is 10 × \\$1 = \\$10 = P_L, so MRP_L/P_L = 1. The matching capital level is 4 kettles (MRP_K = \\$25 = P_K), so the profit-maximizing mix is 5 workers and 4 kettles, costing \\$150 an hour.'
+        hint3: 'With a \\$1 price, $\\text{MRP}_L$ = $\\text{MP}_L$. Find the worker whose MRP equals the \\$10 wage.',
+        explanation: '1) The 3rd kettle gives 50 ÷ \\$25 = 2, matching the 3rd worker\'s 20 ÷ \\$10 = 2, so 3 kettles. 2) \\$30 + \\$75 = \\$105. 3) The 5th worker\'s MRP is 10 × \\$1 = \\$10 = $P_L$, so $\\text{MRP}_L$/$P_L$ = 1. The matching capital level is 4 kettles ($\\text{MRP}_K$ = \\$25 = $P_K$), so the profit-maximizing mix is 5 workers and 4 kettles, costing \\$150 an hour.'
       }
     }
   ]

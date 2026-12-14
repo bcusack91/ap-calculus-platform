@@ -220,7 +220,7 @@ Both methods give the same answer. Method 1 is usually preferred for consistency
       id: 'bf3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Henderson-Hasselbalch** ✅
+**Part Check: Henderson-Hasselbalch** ✅
       `,
       exercise: {
         questions: [

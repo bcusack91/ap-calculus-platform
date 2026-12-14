@@ -179,7 +179,7 @@ $$df = n - 1 = 36 - 1 = 35$$
       id: 'apstats-hypothesis-testing-p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Test Statistics** ✅
+**Part Check: Test Statistics** ✅
       `,
       exercise: {
         questions: [

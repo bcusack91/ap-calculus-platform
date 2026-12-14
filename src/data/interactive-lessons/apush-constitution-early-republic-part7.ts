@@ -60,7 +60,43 @@ export const apushConstitutionEarlyRepublicPart7Data = {
 | Standing army | Yes | Suspicious; favor militia |
 | Voter base | New England merchants + professionals | Southern planters + western farmers + urban artisans |
 | Press | John Fenno's *Gazette of the United States* (1789) | Philip Freneau's *National Gazette* (1791) and Benjamin Franklin Bache's *Aurora* |
-
+      `
+    },
+    {
+      id: 'apushcon7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — High-Yield Recall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "The cabinet dispute over Hamilton's national bank proposal in 1791 centered on",
+            options: [
+              "whether a state could tax a branch of the bank located within its borders",
+              "whether the federal government should take over the war debts of the states",
+              "whether the bank should make loans to the government of revolutionary France",
+              "whether the Necessary and Proper Clause let Congress charter a bank"
+            ],
+            correctAnswer: 3,
+            explanation: 'Jefferson read "necessary" strictly and found no power to create a corporation, while Hamilton read it broadly as "useful, or conducive to." State taxation of a bank branch was the issue in McCulloch v. Maryland (1819), and assumption was a separate fight in 1790.'
+          },
+          {
+            question: 'The Virginia and Kentucky Resolutions (1798) argued that',
+            options: [
+              'the Supreme Court alone could decide whether a federal law was constitutional',
+              'states that were parties to the constitutional compact may judge federal laws',
+              'Congress could limit freedom of the press during an undeclared naval war',
+              'the states should call a second convention to replace the Constitution'
+            ],
+            correctAnswer: 1,
+            explanation: 'Jefferson and Madison described the Constitution as a compact among the states, which could judge when the federal government exceeded its powers, as they said the Alien and Sedition Acts did. The northern states that answered them insisted that the federal courts decide such questions.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcon7-content-2',
+      type: 'text' as const,
+      content: `
 ## CCOT Framework (1787–1800)
 
 | Continuity | Change |
@@ -94,37 +130,6 @@ export const apushConstitutionEarlyRepublicPart7Data = {
 
 > 🔑 Key takeaway: If you only memorize ten dates from the early republic, make them: 1786 (Shays'), 1787 (Convention + NW Ordinance), 1788 (ratification), 1789 (Washington inaugurated), 1791 (Bill of Rights + Bank), 1794 (Whiskey + Jay), 1795 (Pinckney + Greenville), 1796 (Farewell Address), 1798 (Alien/Sedition + Va/Ky Resolutions), 1800 (Revolution of 1800).
       `
-    },
-    {
-      id: 'apushcon7-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check — High-Yield Recall** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "The cabinet dispute over Hamilton's national bank proposal in 1791 centered on",
-            options: [
-              "whether a state could tax a branch of the bank located within its borders",
-              "whether the federal government should take over the war debts of the states",
-              "whether the bank should make loans to the government of revolutionary France",
-              "whether the Necessary and Proper Clause let Congress charter a bank"
-            ],
-            correctAnswer: 3,
-            explanation: 'Jefferson read "necessary" strictly and found no power to create a corporation, while Hamilton read it broadly as "useful, or conducive to." State taxation of a bank branch was the issue in McCulloch v. Maryland (1819), and assumption was a separate fight in 1790.'
-          },
-          {
-            question: 'The Virginia and Kentucky Resolutions (1798) argued that',
-            options: [
-              'the Supreme Court alone could decide whether a federal law was constitutional',
-              'states that were parties to the constitutional compact may judge federal laws',
-              'Congress could limit freedom of the press during an undeclared naval war',
-              'the states should call a second convention to replace the Constitution'
-            ],
-            correctAnswer: 1,
-            explanation: 'Jefferson and Madison described the Constitution as a compact among the states, which could judge when the federal government exceeded its powers, as they said the Alien and Sedition Acts did. The northern states that answered them insisted that the federal courts decide such questions.'
-          }
-        ]
-      }
     },
     {
       id: 'apushcon7-input',

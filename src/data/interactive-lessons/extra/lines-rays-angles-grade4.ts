@@ -613,12 +613,12 @@ Before the final quiz, run through this checklist in your head:
 - ✅ Acute $< 90°$, right $= 90°$, obtuse is $90°$–$180°$, straight $= 180°$.
 - ✅ Side-by-side angles **add**; to find a missing part, **subtract**.
 
-> 💡 If any of these feel shaky, that's okay — scroll back and peek at the table for that part. Then come finish the Exit Quiz below.`,
+> 💡 If any of these feel shaky, that's okay — scroll back and peek at the table for that part. Then come finish the Part Check below.`,
       },
       {
         id: 'lra5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

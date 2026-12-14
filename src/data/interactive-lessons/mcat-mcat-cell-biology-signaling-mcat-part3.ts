@@ -17,9 +17,12 @@ RTKs (insulin receptor, EGF receptor, PDGF receptor) follow one canonical activa
 3. Phosphotyrosines become **docking sites** for proteins with **SH2 domains** (Grb2, PI3K's regulatory subunit, PLC-gamma)
 4. Docked adaptors launch parallel downstream cascades
 
-> An RTK is receptor + enzyme in one protein — contrast with GPCRs, which have no catalytic activity and borrow a G protein.
-
-### The Ras-MAPK Cascade (Proliferation Axis)
+> An RTK is receptor + enzyme in one protein — contrast with GPCRs, which have no catalytic activity and borrow a G protein.`
+    },
+    {
+      id: 'sig3-intro-2',
+      type: 'text' as const,
+      content: `### The Ras-MAPK Cascade (Proliferation Axis)
 
 $$\\text{RTK} \\to \\text{Grb2} \\to \\text{SOS} \\to \\text{Ras} \\to \\text{Raf} \\to \\text{MEK} \\to \\text{ERK}$$
 
@@ -131,26 +134,6 @@ Why stack three kinases (Raf → MEK → ERK) instead of one?
 > Epistasis logic: a constitutively active MEK rescues signaling in Ras-inhibited cells (MEK is downstream), but a constitutively active receptor does not rescue MEK inhibition.`
     },
     {
-      id: 'sig3-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Mapping Two Growth-Factor Mutants
-
-**Problem 1.** Fibroblasts respond to PDGF through an RTK. Line 1 expresses a Grb2 whose SH2 domain cannot bind phosphotyrosine. Line 2 expresses a GTPase-dead Ras.
-
-- **(a)** In line 1, does PDGF still cause receptor trans-autophosphorylation?
-- **(b)** In line 1, what happens to Ras and to phospho-ERK after PDGF is added?
-- **(c)** In line 1, does the PI3K-Akt branch still respond to PDGF?
-- **(d)** In line 2, is phospho-ERK high without PDGF, and does a MEK inhibitor lower it?
-
-**(a) Receptor step.** Yes. Dimerization and trans-autophosphorylation happen before any adaptor docks, so the receptor's phosphotyrosines form normally; the defect lies downstream of them.
-
-**(b) Ras branch.** Ras stays GDP-bound and phospho-ERK does not rise. Grb2 cannot read the phosphotyrosines, so it never brings SOS, the GEF, to Ras; Raf, MEK and ERK stay off and cyclin D is not induced.
-
-**(c) Akt branch.** Yes. PI3K's regulatory subunit docks on the phosphotyrosines through its own SH2 domain, so PIP$_3$ is made and Akt is activated. Only the Ras-MAPK branch is lost.
-
-**(d) Line 2.** Phospho-ERK is high without PDGF: Ras locked in its GTP form drives Raf → MEK → ERK with no upstream input (sufficiency). A MEK inhibitor does lower it, because MEK lies downstream of Ras; an active mutant bypasses only the blocks upstream of it.`
-    },
-    {
       id: 'sig3-quiz2',
       type: 'multiple-choice' as const,
       content: `**Pathway Dissection** 🎯`,
@@ -172,6 +155,26 @@ Why stack three kinases (Raf → MEK → ERK) instead of one?
           }
         ]
       }
+    },
+    {
+      id: 'sig3-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Mapping Two Growth-Factor Mutants
+
+**Problem 1.** Fibroblasts respond to PDGF through an RTK. Line 1 expresses a Grb2 whose SH2 domain cannot bind phosphotyrosine. Line 2 expresses a GTPase-dead Ras.
+
+- **(a)** In line 1, does PDGF still cause receptor trans-autophosphorylation?
+- **(b)** In line 1, what happens to Ras and to phospho-ERK after PDGF is added?
+- **(c)** In line 1, does the PI3K-Akt branch still respond to PDGF?
+- **(d)** In line 2, is phospho-ERK high without PDGF, and does a MEK inhibitor lower it?
+
+**(a) Receptor step.** Yes. Dimerization and trans-autophosphorylation happen before any adaptor docks, so the receptor's phosphotyrosines form normally; the defect lies downstream of them.
+
+**(b) Ras branch.** Ras stays GDP-bound and phospho-ERK does not rise. Grb2 cannot read the phosphotyrosines, so it never brings SOS, the GEF, to Ras; Raf, MEK and ERK stay off and cyclin D is not induced.
+
+**(c) Akt branch.** Yes. PI3K's regulatory subunit docks on the phosphotyrosines through its own SH2 domain, so PIP$_3$ is made and Akt is activated. Only the Ras-MAPK branch is lost.
+
+**(d) Line 2.** Phospho-ERK is high without PDGF: Ras locked in its GTP form drives Raf → MEK → ERK with no upstream input (sufficiency). A MEK inhibitor does lower it, because MEK lies downstream of Ras; an active mutant bypasses only the blocks upstream of it.`
     },
     {
       id: 'sig3-summary',

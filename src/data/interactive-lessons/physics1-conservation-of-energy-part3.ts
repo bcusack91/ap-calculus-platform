@@ -1,3 +1,5 @@
+import { springDropFig } from './physics1-figures'
+
 export const physics1ConservationOfEnergyPart3Data = {
   topicSlug: 'conservation-of-energy',
   sections: [
@@ -45,6 +47,7 @@ $$\\frac{1}{2}mv_i^2 + mgh_i + \\frac{1}{2}kx_i^2 = \\frac{1}{2}mv_f^2 + mgh_f +
     {
       id: 'ce3-worked-drop',
       type: 'text' as const,
+      figure: springDropFig,
       content: `
 ## Worked Example: Dropping onto a Spring
 
@@ -82,7 +85,7 @@ $$x = \\frac{1 \\pm \\sqrt{1 + 400}}{100} = \\frac{1 + 20.02}{100} \\approx 0.21
       exercise: {
         questions: [
           {
-            question: 'A spring ($k = 400$ N/m) compressed 0.1 m launches a 0.2 kg ball straight up. The ball rises ($g = 10$ $m/s^{2}$):',
+            question: 'A spring ($k = 400$ N/m) compressed 0.1 m launches a 0.2 kg ball straight up. The ball rises ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '0.5 m',
               '1.0 m',
@@ -123,7 +126,7 @@ $$x = \\frac{1 \\pm \\sqrt{1 + 400}}{100} = \\frac{1 + 20.02}{100} \\approx 0.21
       content: `
 **Practice Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A spring ($k = 200$ N/m) compressed 0.3 m launches a 0.5 kg ball straight up. What height does it reach (in m)?
 
@@ -149,13 +152,13 @@ Use $g = 10$ $m/s^{2}$.
         dropdowns: [
           {
             label: 'A block at rest at the top of a ramp slides down and compresses a spring. At maximum compression, which energy must be zero no matter where the reference level is placed?',
-            options: ['KE and PE_g', 'KE and PE_s', 'PE_g and PE_s', 'Only KE'],
+            options: ['KE and $\\text{PE}_g$', 'KE and $\\text{PE}_s$', '$\\text{PE}_g$ and $\\text{PE}_s$', 'Only KE'],
             correctIndex: 3,
             explanation: 'At maximum compression the block is momentarily at rest, so $KE = 0$ is guaranteed. The spring is compressed, so $PE_s$ is not zero. $PE_g$ is zero only if you happen to put the reference level at the spring\'s height, so it is not guaranteed. The only energy that must be zero is KE.'
           },
           {
             label: 'A spring launches a ball vertically. At the highest point, the nonzero energy is:',
-            options: ['KE only', 'PE_g only', 'PE_s only', 'KE + PE_g'],
+            options: ['KE only', '$\\text{PE}_g$ only', '$\\text{PE}_s$ only', 'KE + $\\text{PE}_g$'],
             correctIndex: 1,
             explanation: 'At the peak: $v = 0$ (KE = 0) and the spring is no longer in contact ($PE_s = 0$). Only $PE_g$ remains.'
           },
@@ -172,12 +175,12 @@ Use $g = 10$ $m/s^{2}$.
       id: 'ce3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A spring ($k = 1000$ N/m) compressed 0.2 m launches a 1 kg ball vertically. The ball\'s speed at height 1 m is ($g = 10$ $m/s^{2}$):',
+            question: 'A spring ($k = 1000$ N/m) compressed 0.2 m launches a 1 kg ball vertically. The ball\'s speed at height 1 m is ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '$\\sqrt{10}$ m/s',
               '$\\sqrt{20}$ m/s',

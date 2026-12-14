@@ -193,7 +193,7 @@ $N(12) \\approx 70.140$. **Answer:** "The model assumes the pattern of increasin
     {
       id: 'fm7-exit',
       type: 'multiple-choice' as const,
-      content: '**Exit Quiz** ✅',
+      content: '**Part Check** ✅',
       exercise: {
         questions: [
           {

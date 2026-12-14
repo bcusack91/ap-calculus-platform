@@ -169,7 +169,7 @@ $$P(\\text{not red}) = 1 - P(\\text{red}) = 1 - \\frac{3}{10} = \\frac{7}{10} = 
       id: 'apstats-probability-rules-p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Basic Probability** ✅
+**Part Check: Basic Probability** ✅
       `,
       exercise: {
         questions: [

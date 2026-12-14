@@ -165,7 +165,7 @@ $$h_{\\text{max}} = L(1 - \\cos\\theta_{\\text{max}}) \\approx \\frac{L\\theta_{
       id: 'se2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Total Energy** ✅
+**Part Check: Total Energy** ✅
       `,
       exercise: {
         questions: [

@@ -625,7 +625,7 @@ Enter **1** if the two-sided limit $\\lim_{x \\to a} f(x)$ exists, or **0** if i
 
 When the outputs increase (or decrease) without bound as $x \\to a$, we write $\\infty$ (or $-\\infty$) for the limit:
 
-$$\\lim_{x \\to a} f(x) = \\infty \\qquad\\text{means the outputs grow larger than any number.}$$
+$\\lim_{x \\to a} f(x) = \\infty$ means the outputs grow larger than any number.
 
 The classic example is $f(x) = \\dfrac{1}{x^2}$ at $x = 0$: as $x$ nears $0$, $\\dfrac{1}{x^2}$ blows up.
 
@@ -1008,7 +1008,7 @@ That's the entire vocabulary of limits: notation, one-sided approaches, existenc
       {
         id: 'lnt7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

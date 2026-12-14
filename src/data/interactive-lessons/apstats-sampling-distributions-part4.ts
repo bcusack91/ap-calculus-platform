@@ -1,3 +1,5 @@
+import { seQuarterFig } from './stats-figures'
+
 export const apStatsSamplingDistPart4Data = {
   topicSlug: 'sampling-distributions-apstats',
   sections: [
@@ -31,6 +33,7 @@ export const apStatsSamplingDistPart4Data = {
     },
     {
       id: 'apstats-samplingdistributions-p4-theory',
+      figure: seQuarterFig,
       type: 'text' as const,
       content: `## 📐 Standard Deviation vs. Standard Error
 
@@ -208,7 +211,7 @@ $$1 \\geq \\frac{20}{\\sqrt{n}} \\implies \\sqrt{n} \\geq 20 \\implies n \\geq 4
       id: 'apstats-samplingdistributions-p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Standard Error** ✅
+**Part Check: Standard Error** ✅
       `,
       exercise: {
         questions: [

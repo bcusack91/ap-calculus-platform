@@ -1,3 +1,5 @@
+import { bufferRangeFig } from './chem-figures'
+
 export const chemBufferSolutionsHendersonHasselbalchPart4Data = {
   topicSlug: 'buffer-solutions-henderson-hasselbalch',
   sections: [
@@ -63,6 +65,7 @@ A buffer can neutralize added acid equal to the moles of $A^-$ present, and adde
     },
     {
       id: 'bf4-effective-range',
+      figure: bufferRangeFig,
       type: 'text' as const,
       content: `
 ## 📊 Effective Buffer Range
@@ -234,7 +237,7 @@ But now there\'s half the buffering capacity.
       id: 'bf4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Buffer Capacity & Range** ✅
+**Part Check: Buffer Capacity & Range** ✅
       `,
       exercise: {
         questions: [

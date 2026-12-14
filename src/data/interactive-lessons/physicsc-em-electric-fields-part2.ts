@@ -1,3 +1,5 @@
+import { twoChargesAxisFig } from './physicsc-em-figures'
+
 export const physCEMElecFieldPart2Data = {
   topicSlug: "electric-fields-physics-c-em",
   sections: [
@@ -30,6 +32,7 @@ $$\\vec{E}_{\\text{net}} = \\sum_{i=1}^{N} \\vec{E}_i = \\sum_{i=1}^{N} \\frac{k
     {
       id: 'ef2-worked1',
       type: 'text' as const,
+      figure: twoChargesAxisFig,
       content: `## Worked Example: Two Charges on the x-Axis
 
 Charge $q_1 = +4.0\\;\\mu\\text{C}$ at $x = 0$ and $q_2 = -2.0\\;\\mu\\text{C}$ at $x = 0.30\\;\\text{m}$. Find $\\vec{E}$ at $P = (0.15, 0)\\;\\text{m}$.

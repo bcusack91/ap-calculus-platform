@@ -180,7 +180,7 @@ const questions: EntranceQuizQuestion[] = [
     partNumber: 6,
     partTitle: 'Power on Inclines and Against Friction',
   },
-  // Part 7 — Mixed Mastery & Exit Quiz
+  // Part 7 — Mixed Mastery & Part Check
   {
     id: 'pow-ent-7a',
     question: 'A 500 kg elevator rises 24 m at constant speed in 16 s while a 1000 N friction force acts against its motion. What is the motor\'s power output? Use $g = 10\\text{ m/s}^2$.',
@@ -193,7 +193,7 @@ const questions: EntranceQuizQuestion[] = [
     correctIndex: 2,
     explanation: 'The motor must balance the 5000 N weight and the 1000 N friction, 6000 N in all, at $v = 24/16 = 1.5$ m/s, so $P = 6000(1.5) = 9000$ W. Ignoring friction gives 7500 W.',
     partNumber: 7,
-    partTitle: 'Mixed Mastery & Exit Quiz',
+    partTitle: 'Mixed Mastery & Part Check',
   },
   {
     id: 'pow-ent-7b',
@@ -207,7 +207,7 @@ const questions: EntranceQuizQuestion[] = [
     correctIndex: 3,
     explanation: 'Energy is power times time: the lamp uses $60(1200\\text{ s}) = 72$ kJ and the kettle uses $1200(60\\text{ s}) = 72$ kJ. A higher power only means the energy is transferred faster.',
     partNumber: 7,
-    partTitle: 'Mixed Mastery & Exit Quiz',
+    partTitle: 'Mixed Mastery & Part Check',
   },
 ]
 
@@ -223,6 +223,6 @@ export function getEntranceQuizParts(): { partNumber: number; partTitle: string 
     { partNumber: 4, partTitle: 'Power and Kinematics' },
     { partNumber: 5, partTitle: 'Energy Graphs and Negative Power' },
     { partNumber: 6, partTitle: 'Power on Inclines and Against Friction' },
-    { partNumber: 7, partTitle: 'Mixed Mastery & Exit Quiz' },
+    { partNumber: 7, partTitle: 'Mixed Mastery & Part Check' },
   ]
 }

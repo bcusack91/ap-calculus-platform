@@ -1,8 +1,11 @@
+import { pValueLeftFig } from './stats-figures'
+
 export const apStatsHypothesisPart5Data = {
   topicSlug: 'hypothesis-testing-apstats',
   sections: [
     {
       id: 'apstats-hypothesis-testing-p5-intro',
+      figure: pValueLeftFig,
       type: 'text' as const,
       content: `# 🧮 One-Sample t-Test
 
@@ -184,7 +187,7 @@ Since $P = 0.0098 < \\alpha = 0.05$, we reject $H_0$. There is convincing eviden
       id: 'apstats-hypothesis-testing-p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — One-Sample t-Test** ✅
+**Part Check: One-Sample t-Test** ✅
       `,
       exercise: {
         questions: [

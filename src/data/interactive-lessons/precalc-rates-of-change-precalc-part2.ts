@@ -184,7 +184,7 @@ $$\\frac{a_6 - a_2}{6 - 2} = \\frac{20}{4} = 5 \\text{ per term}$$
       id: 'p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

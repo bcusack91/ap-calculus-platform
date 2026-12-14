@@ -10,7 +10,7 @@ export const calcabAppsDerivativesPart3Data = {
 
 ### Extreme Value Theorem (EVT)
 
-$$\\boxed{\\text{If } f \\text{ is continuous on } [a,b], \\text{ then } f \\text{ attains an absolute max and absolute min on } [a,b].}$$
+**If $f$ is continuous on $[a,b]$, then $f$ attains an absolute max and absolute min on $[a,b]$.**
 
 > **Key Fact:** The EVT has TWO hypotheses: (1) $f$ is continuous, (2) the interval is CLOSED $[a,b]$. If either fails, the conclusion is NOT guaranteed.
 

@@ -58,6 +58,28 @@ Strunk does not ban the loose, *and*-joined sentence. He adds that "an occasiona
 `
     },
     {
+      id: 'englangs3-strunk-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes: "The team lost its best player in March, and it still won the title." Following Strunk's advice, which revision best names the relationship between the clauses?`,
+            options: [
+              `Because the team lost its best player in March, it still won the title.`,
+              `The team lost its best player in March, and then it won the title.`,
+              `The team lost its best player in March, so it won the title.`,
+              `Although the team lost its best player in March, it still won the title.`
+            ],
+            correctAnswer: 3,
+            explanation: `The word "still" shows the real relation is concession, and Strunk's own fix for such a pair subordinates with "Although," as in "Although the situation is perilous." "Because" also subordinates, but it names cause and result, which makes the loss the reason for the win.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs3-toolkit',
       type: 'text' as const,
       content: `
@@ -208,7 +230,12 @@ Strunk shows how a string of short sentences can become one sentence that states
 > — William Strunk Jr., *The Elements of Style* (1918), "Omit needless words"
 
 Fifty-one words become twenty-six. Nothing is lost, because the combined sentence keeps every fact and adds what the short sentences left out: that the murder was the **means** ("by murdering") by which ambition and prophecy were fulfilled.
-
+`
+    },
+    {
+      id: 'englangs3-worked-2',
+      type: 'text' as const,
+      content: `
 ### A Student Draft (student model)
 
 > The city plans to replace the Elm Street library branch with a self-service kiosk. The kiosk would cost about a third as much to run. It would not offer story hours. It would not help people fill out job applications. Those services are what most patrons come for.
@@ -228,7 +255,34 @@ Every idea gets equal weight, so the sentence has no point. This is the "success
 > Although a kiosk would cost about a third as much to run, it would offer neither story hours nor help with job applications, the services that bring most patrons through the door.
 
 B and C contain the same facts and argue opposite conclusions. C is the version for a writer defending the branch: the savings are conceded in the subordinate clause, the loss sits in the main clause, and an appositive at the end ("the services that bring...") explains why the loss matters. Notice also the parallel pair "neither story hours nor help," which keeps the two lost services in matching form.
-
+`
+    },
+    {
+      id: 'englangs3-worked-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Using the lesson's method, which sentence best combines these facts for a writer who supports a later school start? "A later start would complicate bus schedules. Students would sleep about an hour more. Extra sleep improves attention in class."`,
+            options: [
+              `Although a later start would complicate bus schedules, students would sleep about an hour more, which improves attention in class.`,
+              `Although students would sleep about an hour more, which improves attention in class, a later start would complicate bus schedules.`,
+              `A later start would complicate bus schedules, and students would sleep about an hour more, and extra sleep improves attention.`,
+              `Students would sleep about an hour more and pay better attention in class, but a later start would complicate bus schedules.`
+            ],
+            correctAnswer: 0,
+            explanation: `As in Combination C, the cost is conceded in the subordinate clause and the benefit sits in the main clause, with a closing clause that explains why it matters. Putting the sleep benefit in the "Although" clause does the reverse, leaving the bus problem as the point, as Combination B does for the kiosk.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs3-worked-3',
+      type: 'text' as const,
+      content: `
 ### Long Sentences Are Not the Problem
 
 Mark Twain, describing how a writer's ear develops, allowed for the long sentence on one condition:

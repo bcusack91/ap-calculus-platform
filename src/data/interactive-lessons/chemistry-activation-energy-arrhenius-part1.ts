@@ -1,3 +1,5 @@
+import { mbTemperatureFig } from './chem-figures'
+
 export const chemActivationEnergyArrheniusPart1Data = {
   topicSlug: 'activation-energy-arrhenius',
   sections: [
@@ -116,6 +118,7 @@ Two single atoms can react no matter how they meet. For larger molecules, only c
     },
     {
       id: 'ae1-maxwell-boltzmann',
+      figure: mbTemperatureFig,
       type: 'text' as const,
       content: `
 ## 📌 Maxwell-Boltzmann Distribution
@@ -230,7 +233,7 @@ A reaction mixture is heated from 300 K to 320 K. For each quantity, type **incr
       id: 'ae1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Collision Theory** ✅
+**Part Check: Collision Theory** ✅
       `,
       exercise: {
         questions: [

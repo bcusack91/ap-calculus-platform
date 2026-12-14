@@ -960,7 +960,7 @@ You can now take any power series and: run the **Ratio Test**, solve $L < 1$ for
       {
         id: 'ric7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

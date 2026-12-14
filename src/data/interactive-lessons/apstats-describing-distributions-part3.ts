@@ -1,8 +1,11 @@
+import { meanMedianOutlierFig } from './stats-figures'
+
 export const apStatsDistributionsPart3Data = {
   topicSlug: 'describing-distributions-apstats',
   sections: [
     {
       id: 'apstats-describing-distributions-p3-intro',
+      figure: meanMedianOutlierFig,
       type: 'text' as const,
       content: `# 🔢 Mean vs Median
 
@@ -171,7 +174,7 @@ The outlier 100 pulls the mean up to 24, but the median (6) better represents th
       id: 'apstats-describing-distributions-p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Mean vs Median** ✅
+**Part Check: Mean vs Median** ✅
       `,
       exercise: {
         questions: [

@@ -186,7 +186,7 @@ The modern model replaces fixed orbits with **orbitals** (regions where an elect
     {
       id: 'as5-exit',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz — Beyond Bohr** ✅`,
+      content: `**Part Check: Beyond Bohr** ✅`,
       exercise: {
         questions: [
           {

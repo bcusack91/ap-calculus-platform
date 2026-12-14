@@ -1,8 +1,11 @@
+import { empiricalRuleIqFig } from './stats-figures'
+
 export const apStatsDistributionsPart5Data = {
   topicSlug: 'describing-distributions-apstats',
   sections: [
     {
       id: 'apstats-describing-distributions-p5-intro',
+      figure: empiricalRuleIqFig,
       type: 'text' as const,
       content: `# 🧮 Normal Distribution & Empirical Rule
 
@@ -187,7 +190,7 @@ To find the percentage of values below a value $x$:
       id: 'apstats-describing-distributions-p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Normal Distribution** ✅
+**Part Check: Normal Distribution** ✅
       `,
       exercise: {
         questions: [

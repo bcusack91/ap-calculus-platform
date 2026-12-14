@@ -152,7 +152,7 @@ $$P_A = I^2R \\qquad P_B = P_C = \\left(\\frac{I}{2}\\right)^2R = \\frac{I^2R}{4
       id: 'cr5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

@@ -198,7 +198,7 @@ $$y = \\frac{\\ln x}{\\ln b}$$
       id: 'p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

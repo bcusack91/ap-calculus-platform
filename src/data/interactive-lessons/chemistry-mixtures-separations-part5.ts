@@ -263,7 +263,7 @@ Sometimes the analyte reacts slowly or doesn\'t have a clear endpoint. In a **ba
       id: 'mx5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Gravimetric & Volumetric** ✅
+**Part Check: Gravimetric & Volumetric** ✅
       `,
       exercise: {
         questions: [

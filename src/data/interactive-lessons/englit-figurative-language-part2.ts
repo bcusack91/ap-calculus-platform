@@ -48,6 +48,28 @@ Some textbooks list temperature separately as **thermal** imagery, and some call
 `
     },
     {
+      id: 'englitfi2-kinds-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `One student labels Keats's "bitter chill it was!" thermal imagery, and a classmate calls it tactile. The best response is that`,
+            options: [
+              `only tactile is correct, since the exam penalizes the label thermal`,
+              `both labels can work; what matters is why the line uses that sense`,
+              `neither is correct, since a chill is an organic sensation in the body`,
+              `only thermal is correct, since temperature is not a matter of touch`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson says some textbooks list temperature separately as thermal imagery and that "the labels matter less than the habit of asking" which sense an image works on and why. Insisting that only one label is correct misses that point.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitfi2-nightingale',
       type: 'text' as const,
       content: `
@@ -220,7 +242,12 @@ An **image cluster** is a group of related images close together (several cold i
 > — John Keats, "The Eve of St. Agnes," written 1819, published 1820
 
 Every creature is defeated by cold: the owl despite "his feathers," the hare, the sheep, and finally an old man (a Beadsman, paid to pray for others) whose fingers are "Numb" on his rosary. The cluster narrows from animals to a human being, and the cold becomes linked with age, prayer and the "sculptur'd dead" of the chapel he walks past in the next stanza.
-
+`
+    },
+    {
+      id: 'englitfi2-patterns-2',
+      type: 'text' as const,
+      content: `
 ### How the Pattern Moves
 
 The poem then enters a castle full of light and music, where Porphyro secretly visits Madeline on the night when, by legend, a girl may dream of her future lover. The imagery turns warm, colored and rich. A stained-glass window "blush'd with blood of queens and kings," and Porphyro lays out a feast:

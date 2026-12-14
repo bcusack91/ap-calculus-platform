@@ -153,7 +153,7 @@ A point charge $Q = +3\\ \\mu\\text{C}$ is at the origin. Use $k = 9 \\times 10^
       id: 'ef1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** — Lock it in before Part 2.
+**Part Check** — Lock it in before Part 2.
       `,
       exercise: {
         questions: [

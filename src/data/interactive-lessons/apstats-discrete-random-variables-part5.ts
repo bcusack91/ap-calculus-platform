@@ -1,3 +1,5 @@
+import { routesFig } from './stats-figures'
+
 export const apStatsDiscreteRVPart5Data = {
   topicSlug: 'discrete-random-variables-apstats',
   sections: [
@@ -58,6 +60,7 @@ $$E(X) = 298(0.002) + 48(0.008) + (-2)(0.990) = 0.596 + 0.384 - 1.98 = -1.00$$
       }
     },    {
       id: 'discreterandomvariables-p5-decide',
+      figure: routesFig,
       type: 'text' as const,
       content: `### Using $\\sigma_X$ to Compare Options
 

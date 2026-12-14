@@ -232,7 +232,7 @@ Evaluate each limit. Enter your answer as a number or fraction (e.g., 3/5). If t
     {
       id: 'lai1-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz — Limits at Infinity** ✅`,
+      content: `**Part Check: Limits at Infinity** ✅`,
       exercise: {
         questions: [
           {

@@ -206,7 +206,7 @@ A random sample of 120 adults is classified by age group (row totals: under 40 =
       id: 'apstats-chisquaretests-p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

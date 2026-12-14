@@ -165,7 +165,7 @@ This comprehensive review connects every concept from Parts 1–6 with AP-style 
       id: 'gf7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Gibbs Free Energy Mastery** ✅
+**Part Check: Gibbs Free Energy Mastery** ✅
       `,
       exercise: {
         questions: [

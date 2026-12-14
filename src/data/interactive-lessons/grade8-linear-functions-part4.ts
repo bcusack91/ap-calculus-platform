@@ -114,7 +114,7 @@ A grows faster (slope 3 > 2). B starts higher (intercept 2 > 1). ✅
       exercise: {
         questions: [
           {
-                    "question": "$y=5x−1$ and $y=5x+3$ have:",
+                    "question": "$y=5x-1$ and $y=5x+3$ have:",
                     "options": [
                               "Same slope, different intercepts",
                               "Same intercept, different slopes",

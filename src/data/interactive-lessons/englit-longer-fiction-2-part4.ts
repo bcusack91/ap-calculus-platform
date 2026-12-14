@@ -40,6 +40,28 @@ Tension is strongest when several tools work at once. A wedding morning (deadlin
 `
     },
     {
+      id: 'englitlo4-tools-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In a passage, a man rehearses a confession to his fiancée three times, stopping each time with "Not tonight," while he asks himself whether honesty is worth the risk of losing her. Which tool of tension does the passage NOT clearly use?`,
+            options: [
+              `delay`,
+              `a divided mind`,
+              `a deadline`,
+              `stakes`
+            ],
+            correctAnswer: 2,
+            explanation: `No fixed moment, such as a wedding date or a departing train, is named, so there is no deadline. "Not tonight" is delay, his question about honesty is a divided mind, and the risk of losing her supplies the stakes.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitlo4-tess',
       type: 'text' as const,
       content: `

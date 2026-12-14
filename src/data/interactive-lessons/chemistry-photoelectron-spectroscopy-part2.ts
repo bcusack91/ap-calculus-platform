@@ -1,3 +1,5 @@
+import { pesNitrogenFig } from './chem-figures'
+
 export const chemPhotoelectronSpectroscopyPart2Data = {
   topicSlug: 'photoelectron-spectroscopy',
   sections: [
@@ -86,6 +88,7 @@ On a PES spectrum, the x-axis displays binding energy. How is it oriented?`,
     },
     {
       id: 'ps2-nitrogen',
+      figure: pesNitrogenFig,
       type: 'text' as const,
       content: `## 📌 Reading a Spectrum: Nitrogen (Z = 7)
 

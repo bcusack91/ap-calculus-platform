@@ -1,3 +1,5 @@
+import { halfFilledFig } from './physicsc-em-figures'
+
 export const physCEMDielecPart6Data = {
   topicSlug: "dielectrics-physics-c-em",
   sections: [
@@ -57,6 +59,7 @@ $\\quad W_{\\text{batt}} = \\Delta Q \\cdot V = (1 \\times 10^{-6})(50) = 50$ μ
     {
       id: 'dielec6-problem3',
       type: 'text' as const,
+      figure: halfFilledFig,
       content: `## Problem 3: Half-filled capacitor (two configurations)
 
 A parallel-plate capacitor has area $A$, separation $d$, and a dielectric slab ($\\kappa$) that fills half the gap.

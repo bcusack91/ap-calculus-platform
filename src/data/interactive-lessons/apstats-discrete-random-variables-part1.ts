@@ -1,8 +1,11 @@
+import { discretePmfFig } from './stats-figures'
+
 export const apStatsDiscreteRVPart1Data = {
   topicSlug: 'discrete-random-variables-apstats',
   sections: [
     {
       id: 'discreterandomvariables-p1-intro',
+      figure: discretePmfFig,
       type: 'text' as const,
       content: `# 🎲 Discrete Random Variables
 

@@ -267,7 +267,7 @@ When comparing experiments to find the order in A, you must choose experiments w
       id: 'rr3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Rate Laws** ✅
+**Part Check: Rate Laws** ✅
       `,
       exercise: {
         questions: [

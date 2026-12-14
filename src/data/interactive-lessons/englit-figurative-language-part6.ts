@@ -49,6 +49,28 @@ Distractors on figurative questions usually fail in one of four predictable ways
 `
     },
     {
+      id: 'englitfi6-stems-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `For the stem "The comparison of the town's gossip to a wildfire emphasizes," one choice reads "Wildfires are hard to control in dry weather." This choice fails because it is an example of which trap?`,
+            options: [
+              `Literal reading, since it treats the gossip as a real fire in the town`,
+              `Too broad, since it states a theme the passage could not support alone`,
+              `Wrong quality, since it gives the gossip a trait the context rejects`,
+              `Vehicle only, since it is true of fire but says nothing about gossip`
+            ],
+            correctAnswer: 3,
+            explanation: `The statement is accurate about wildfires (the vehicle) but makes no claim about the gossip (the tenor), which is the vehicle-only trap. It is not a literal reading, because it never claims the town is actually burning.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitfi6-passage',
       type: 'text' as const,
       content: `
@@ -193,11 +215,21 @@ The prompt also gives the standard instructions: "Respond to the prompt with a t
 > **Weak:** Eliot uses a simile when he compares the evening to a patient etherized upon a table. He also uses personification and metaphor with the fog, which acts like a cat. These devices create vivid imagery and show how the speaker feels about the evening.
 
 It names devices correctly and quotes accurately, but it never says *how* the speaker feels or *why* these figures show it. It would earn little in Row B.
-
+`
+    },
+    {
+      id: 'englitfi6-model-2',
+      type: 'text' as const,
+      content: `
 ### A Strong Paragraph
 
 > **(1)** Eliot's images of the evening do not describe a setting so much as diagnose the man moving through it: each one gathers itself toward action and then sinks into stillness. **(2)** The first simile lays the evening out "Like a patient etherized upon a table," replacing the sunset a love song might promise with an operating room. **(3)** The sky borrows the patient's condition, drugged, motionless and waiting to be cut, and that is Prufrock's condition too, for he will spend the poem dreading "The eyes that fix you in a formulated phrase." **(4)** The fog stanza stretches the same pattern across eight lines. **(5)** Eliot never names a cat, yet the fog "rubs its back," "Licked its tongue into the corners of the evening," and "made a sudden leap," verbs that promise sensuous, even predatory, energy. **(6)** But the leap goes nowhere: the fog "Curled once about the house, and fell asleep." **(7)** The stanza thus acts out in miniature the shape of Prufrock's evening, a burst of approach that circles the house where the "overwhelming question" waits and then subsides into sleep. **(8)** Read together, the two figures suggest that Prufrock's paralysis is not a single failure of nerve but the condition of the world as he perceives it, a world in which even the weather cannot finish what it starts.
-
+`
+    },
+    {
+      id: 'englitfi6-model-3',
+      type: 'text' as const,
+      content: `
 ### How the Paragraph Earns Its Points
 
 | Sentence | What it does | Rubric |

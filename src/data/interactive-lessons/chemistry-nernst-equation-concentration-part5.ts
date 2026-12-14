@@ -1,3 +1,5 @@
+import { cellPotentialTimeFig } from './chem-figures'
+
 export const chemNernstEquationConcentrationPart5Data = {
   topicSlug: 'nernst-equation-concentration',
   sections: [
@@ -102,6 +104,7 @@ $$\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\rightarrow \\text{Zn}^{2+}(aq) + \\text{
     },
     {
       id: 'ne5-graph',
+      figure: cellPotentialTimeFig,
       type: 'text' as const,
       content: `
 ## 📈 Reading a Potential-vs-Time Graph
@@ -166,7 +169,7 @@ At 7 h, $Q = K$: the reaction is at equilibrium and $E = 0$.
       id: 'ne5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — A Cell Over Its Lifetime** ✅
+**Part Check: A Cell Over Its Lifetime** ✅
       `,
       exercise: {
         questions: [

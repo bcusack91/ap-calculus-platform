@@ -40,10 +40,10 @@ $c = \\sqrt{64+225} = \\sqrt{289} = 17$ ✅
           {
                     "question": "Legs 8 and 15. Hypotenuse?",
                     "options": [
-                              "17",
-                              "23",
+                              "$17$",
+                              "$23$",
                               "$\\sqrt{23}$",
-                              "289"
+                              "$289$"
                     ],
                     "correctAnswer": 0,
                     "explanation": "64+225=289. $\\sqrt{289}$=17."

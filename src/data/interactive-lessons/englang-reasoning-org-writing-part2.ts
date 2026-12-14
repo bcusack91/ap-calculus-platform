@@ -38,7 +38,34 @@ Thesis: Emerson is right that consistency is overrated.
 \`\`\`
 
 Each claim agrees with the thesis, but none depends on another. Paragraph 3 could come first and nothing would break. The essay will sound like three separate points, and the commentary in each paragraph will keep restating "so consistency is overrated."
-
+`
+    },
+    {
+      id: 'englangr2-ladder-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which check would most quickly reveal the problem the lesson identifies in Plan 1?`,
+            options: [
+              `Asking whether each claim agrees with Emerson's view of foolish consistency`,
+              `Moving claim 3 to the front and seeing whether anything in the essay breaks`,
+              `Counting whether there are enough claims to fill three body paragraphs`,
+              `Checking whether each claim could be supported with a specific example`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson says Paragraph 3 could come first and nothing would break, and the key concept says that if paragraphs can be shuffled without loss, the plan is a list. Every claim already agrees with the thesis, so testing agreement would not expose the problem.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangr2-ladder-2',
+      type: 'text' as const,
+      content: `
 ### Plan 2: a line
 
 \`\`\`

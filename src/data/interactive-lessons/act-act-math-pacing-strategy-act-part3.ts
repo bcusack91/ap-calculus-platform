@@ -93,7 +93,7 @@ Sketch a line up labelled 9 and a line to the right labelled 12. They meet at a 
       id: 'mps3-q4',
       type: 'quiz' as const,
       question: 'A square is inscribed in a circle of radius 5 centimeters, so that all four corners of the square lie on the circle. What is the area of the square, in square centimeters?',
-      options: ['25', '$25\\sqrt{2}$', '50', '100'],
+      options: ['$25$', '$25\\sqrt{2}$', '$50$', '$100$'],
       correctAnswer: 2,
       explanation: 'Draw the diagonal of the square: it is a diameter of the circle, so it is 10. A square with diagonal 10 has side $\\frac{10}{\\sqrt{2}}$ and area $\\frac{100}{2} = 50$. 100 uses the diameter as the side, and 25 uses the radius as the side. $25\\sqrt{2}$ multiplies the side $5\\sqrt{2}$ by 5 instead of by itself.',
     },

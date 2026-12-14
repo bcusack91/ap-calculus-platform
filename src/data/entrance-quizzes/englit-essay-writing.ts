@@ -186,7 +186,7 @@ const questions: EntranceQuizQuestion[] = [
     partTitle: "Prose (Q2) & Literary Argument (Q3)",
   },
 
-  // Part 7 — Sophistication, Timing & Exit Quiz
+  // Part 7 — Sophistication, Timing & Part Check
   {
     id: 'englit-essay-writing-ent-7a',
     question: "A student's Question 2 essay argues that a father in the passage is cruel to his son.\n\nWhich addition, developed across the essay, would most likely earn the sophistication point?",
@@ -199,7 +199,7 @@ const questions: EntranceQuizQuestion[] = [
     correctIndex: 2,
     explanation: "Accounting for an alternative reading, and letting it complicate the argument throughout, is one route to Row C. Definitions, more of the same evidence, or a sweeping closing line do not show complexity.",
     partNumber: 7,
-    partTitle: "Sophistication, Timing & Exit Quiz",
+    partTitle: "Sophistication, Timing & Part Check",
   },
   {
     id: 'englit-essay-writing-ent-7b',
@@ -213,7 +213,7 @@ const questions: EntranceQuizQuestion[] = [
     correctIndex: 3,
     explanation: "A thesis that matches the line of reasoning protects Row A and makes the body paragraphs read as one argument, and a quick revision fits the time left. Starting over wastes time, and arguing for the weaker thesis breaks the line of reasoning.",
     partNumber: 7,
-    partTitle: "Sophistication, Timing & Exit Quiz",
+    partTitle: "Sophistication, Timing & Part Check",
   },
 ]
 
@@ -229,6 +229,6 @@ export function getEntranceQuizParts(): { partNumber: number; partTitle: string 
     { partNumber: 4, partTitle: "Commentary: Where Points Are Won" },
     { partNumber: 5, partTitle: "The Poetry Essay (Q1)" },
     { partNumber: 6, partTitle: "Prose (Q2) & Literary Argument (Q3)" },
-    { partNumber: 7, partTitle: "Sophistication, Timing & Exit Quiz" },
+    { partNumber: 7, partTitle: "Sophistication, Timing & Part Check" },
   ]
 }

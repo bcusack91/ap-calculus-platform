@@ -225,7 +225,7 @@ Evaluate each limit. Enter a number or fraction. Enter "0" or "infinity" as appr
     {
       id: 'lai2-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz — Radicals & Growth Rates** ✅`,
+      content: `**Part Check: Radicals & Growth Rates** ✅`,
       exercise: {
         questions: [
           {

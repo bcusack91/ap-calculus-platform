@@ -85,7 +85,9 @@ The rate must first be **calibrated** using a divergence whose date is known fro
 - **Fossil evidence** — the first appearance of a lineage in the fossil record
 - **Geological events** — such as the separation of continents or the formation of islands
 
-$$\\text{Time since divergence} = \\frac{\\text{Differences between the two species}}{\\text{Differences per million years (from calibration)}}$$
+$$\\text{Time since divergence} = \\frac{\\text{differences between species}}{\\text{differences per million years}}$$
+
+The rate in the denominator comes from calibration: a pair of species whose split is dated by fossils or geology.
 
 > 🕐 **Example:** Fossils show that species A and B diverged 20 million years ago, and a gene differs at 40 positions between them. The calibrated rate is 40 ÷ 20 = **2 differences per million years**. If species A and C differ at 10 positions in the same gene, they diverged about 10 ÷ 2 = **5 million years ago**.
 

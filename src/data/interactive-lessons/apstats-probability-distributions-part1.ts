@@ -1,8 +1,11 @@
+import { empiricalRuleWomenFig } from './stats-figures'
+
 export const apStatsProbDistPart1Data = {
   topicSlug: 'probability-distributions-apstats',
   sections: [
     {
       id: 'probdistributions-p1-intro',
+      figure: empiricalRuleWomenFig,
       type: 'text' as const,
       content: `# 📊 Introduction to Probability Distributions
 

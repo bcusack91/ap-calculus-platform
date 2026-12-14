@@ -254,7 +254,7 @@ A mixture of 5.0 g of sand and 20.0 g of table salt is stirred into 100 g of wat
       id: 'mx1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Types of Mixtures** ✅
+**Part Check: Types of Mixtures** ✅
       `,
       exercise: {
         questions: [

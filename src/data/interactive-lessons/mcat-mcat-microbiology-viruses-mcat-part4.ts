@@ -12,9 +12,12 @@ export const mcatVirusesPart4Data = {
 
 - **Antigenic drift:** the steady accumulation of point mutations in surface antigens (sloppy RdRp, Part 3). Antibodies from last year bind a little worse each season → annual influenza vaccine reformulation; epidemics.
 - **Antigenic shift:** abrupt appearance of a novel surface protein via **reassortment** of segmented genomes in a co-infected host (classically pig cells co-infected with human and avian influenza — the 'mixing vessel'). No pre-existing population immunity → pandemics. Shift requires segments; non-segmented viruses can only drift and recombine.
-- Vaccine platforms map onto virology: **live attenuated** (replicates weakly; strong, broad immunity including mucosal; risky in immunocompromised patients), **inactivated/killed** (safe, weaker, boosters needed), **subunit** (one purified antigen — choose the protein whose neutralization blocks attachment), and **mRNA** (host cells translate the delivered (+)-sense message into antigen — the same trick a (+)RNA virus plays on the ribosome).
-
-### Smaller Than Viruses
+- Vaccine platforms map onto virology: **live attenuated** (replicates weakly; strong, broad immunity including mucosal; risky in immunocompromised patients), **inactivated/killed** (safe, weaker, boosters needed), **subunit** (one purified antigen — choose the protein whose neutralization blocks attachment), and **mRNA** (host cells translate the delivered (+)-sense message into antigen — the same trick a (+)RNA virus plays on the ribosome).`
+    },
+    {
+      id: 'vir4-intro-2',
+      type: 'text' as const,
+      content: `### Smaller Than Viruses
 
 | Agent | Composition | Replication logic | Disease examples |
 |-------|-------------|-------------------|------------------|
@@ -35,50 +38,6 @@ Infected cells secrete **interferons**, warning neighbors to degrade RNA and slo
 ### The Capstone Habit
 
 Any virus question yields to four sorted facts: **(1)** genome class → route to mRNA → what the virion must carry; **(2)** enveloped or naked → transmission and stability; **(3)** persistence mode → prophage/provirus/episome → curability; **(4)** mutation engine → proofreading-free polymerase, segments or not → drift/shift/therapy strategy. Practice stating all four for HIV, influenza, herpes, and polio — those four organisms span the entire logical space.`
-    },
-    {
-      id: 'vir4-worked-examples',
-      type: 'text' as const,
-      content: `### Worked Examples — Integration Passages
-
-**Problem 1.** An infectious agent from brain tissue causes a slow spongiform disease. Two hypotheses compete: a prion, or a slow conventional virus.
-
-- **(a)** How should UV light and nucleases affect infectivity under each hypothesis?
-- **(b)** How should mice lacking PrP-C (PrP knockouts) respond under each hypothesis?
-- **(c)** What do the two results together imply?
-
-**(a) Radiation and nuclease attack.** UV and nucleases destroy nucleic acid function. Virus: infectivity falls sharply. Prion: infectivity is unchanged, the result actually observed for scrapie (an early anomaly).
-
-**(b) The knockout test.** Prion: knockout mice are COMPLETELY resistant and cannot propagate the agent (no substrate, no conversion). Virus: it would still replicate in them, since its properties track its own genome rather than the host's PrP gene.
-
-**(c) The conclusion.** The information is conformational, templated onto a host-encoded protein. The knockout-resistance result is the single most decisive fact; expect passages to present it and ask what it implies.
-
-**Problem 2.** Polio vs HIV. Apply the four-fact capstone sort (genome, envelope, persistence, evolution engine) to both viruses, deriving a clinical consequence of each fact for each virus.
-
-- **(a)** What genome class does each carry, and what follows?
-- **(b)** Is each enveloped, and what does that mean for transmission?
-- **(c)** How does each persist, and what does that mean for cure?
-- **(d)** What drives each one's evolution, and what follows for vaccines and therapy?
-
-**(a) Genome.** Both are (+)ssRNA. Polio's genome alone is infectious (lab safety). HIV is a retrovirus carrying RT and integrase, unique enzymes that are drug targets.
-
-**(b) Envelope.** Polio is naked: fecal-oral spread and surface stability mean sanitation matters. HIV is enveloped and fragile, so there is no casual-contact transmission.
-
-**(c) Persistence.** Polio has no persistence mechanism, so complete clearance is possible and eradication is feasible. HIV's integrated provirus reservoir is suppressible but not yet curable.
-
-**(d) Evolution engine.** Polio drifts only (no segments) and is antigenically stable enough for a fixed vaccine. HIV's hypermutable RT creates quasispecies, so combination therapy is required and no vaccine exists so far. Same nucleic acid class, almost opposite clinical realities.
-
-**Problem 3.** A (+)RNA respiratory virus enters cells when its spike protein binds a host receptor. Its nucleocapsid protein is highly abundant and strongly antigenic but sits inside the particle.
-
-- **(a)** What must an antibody do to protect against infection?
-- **(b)** Would antibodies against the nucleocapsid protein protect, and why?
-- **(c)** Which protein, and which region of it, belongs in a subunit vaccine?
-
-**(a) Neutralization.** Antibody protection against infection requires NEUTRALIZATION: physically blocking attachment or fusion.
-
-**(b) The nucleocapsid.** No. It is hidden inside the particle, so antibodies against it cannot prevent entry (they may still mark infection, and internal antigens matter for T-cell responses).
-
-**(c) The spike.** Only the SPIKE is exposed on the surface and mediates entry; ideally use its receptor-binding domain, where bound antibody most directly blocks attachment (Part 1's cycle logic). Abundance and antigenicity without accessibility protect nothing.`
     },
     {
       id: 'vir4-quiz1',
@@ -106,7 +65,63 @@ Any virus question yields to four sorted facts: **(1)** genome class → route t
             correctAnswer: 0,
             yield: 'MEDIUM',
             explanation: `HDV's tiny RNA genome encodes no envelope protein of its own; it parasitizes HBV's surface antigen (HBsAg) to build infectious particles — a satellite/defective agent needing a helper virus. Consequently, HBV vaccination also prevents hepatitis D.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'vir4-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — Integration Passages
+
+**Problem 1.** An infectious agent from brain tissue causes a slow spongiform disease. Two hypotheses compete: a prion, or a slow conventional virus.
+
+- **(a)** How should UV light and nucleases affect infectivity under each hypothesis?
+- **(b)** How should mice lacking PrP-C (PrP knockouts) respond under each hypothesis?
+- **(c)** What do the two results together imply?
+
+**(a) Radiation and nuclease attack.** UV and nucleases destroy nucleic acid function. Virus: infectivity falls sharply. Prion: infectivity is unchanged, the result actually observed for scrapie (an early anomaly).
+
+**(b) The knockout test.** Prion: knockout mice are COMPLETELY resistant and cannot propagate the agent (no substrate, no conversion). Virus: it would still replicate in them, since its properties track its own genome rather than the host's PrP gene.
+
+**(c) The conclusion.** The information is conformational, templated onto a host-encoded protein. The knockout-resistance result is the single most decisive fact; expect passages to present it and ask what it implies.`
+    },
+    {
+      id: 'vir4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Polio vs HIV. Apply the four-fact capstone sort (genome, envelope, persistence, evolution engine) to both viruses, deriving a clinical consequence of each fact for each virus.
+
+- **(a)** What genome class does each carry, and what follows?
+- **(b)** Is each enveloped, and what does that mean for transmission?
+- **(c)** How does each persist, and what does that mean for cure?
+- **(d)** What drives each one's evolution, and what follows for vaccines and therapy?
+
+**(a) Genome.** Both are (+)ssRNA. Polio's genome alone is infectious (lab safety). HIV is a retrovirus carrying RT and integrase, unique enzymes that are drug targets.
+
+**(b) Envelope.** Polio is naked: fecal-oral spread and surface stability mean sanitation matters. HIV is enveloped and fragile, so there is no casual-contact transmission.
+
+**(c) Persistence.** Polio has no persistence mechanism, so complete clearance is possible and eradication is feasible. HIV's integrated provirus reservoir is suppressible but not yet curable.
+
+**(d) Evolution engine.** Polio drifts only (no segments) and is antigenically stable enough for a fixed vaccine. HIV's hypermutable RT creates quasispecies, so combination therapy is required and no vaccine exists so far. Same nucleic acid class, almost opposite clinical realities.
+
+**Problem 3.** A (+)RNA respiratory virus enters cells when its spike protein binds a host receptor. Its nucleocapsid protein is highly abundant and strongly antigenic but sits inside the particle.
+
+- **(a)** What must an antibody do to protect against infection?
+- **(b)** Would antibodies against the nucleocapsid protein protect, and why?
+- **(c)** Which protein, and which region of it, belongs in a subunit vaccine?
+
+**(a) Neutralization.** Antibody protection against infection requires NEUTRALIZATION: physically blocking attachment or fusion.
+
+**(b) The nucleocapsid.** No. It is hidden inside the particle, so antibodies against it cannot prevent entry (they may still mark infection, and internal antigens matter for T-cell responses).
+
+**(c) The spike.** Only the SPIKE is exposed on the surface and mediates entry; ideally use its receptor-binding domain, where bound antibody most directly blocks attachment (Part 1's cycle logic). Abundance and antigenicity without accessibility protect nothing.`
+    },
+    {
+      id: 'vir4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Problem 2** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A live attenuated viral vaccine is contraindicated in a severely immunocompromised patient primarily because:`,
             options: [`Attenuated strains contain endotoxin that triggers shock`, `The vaccine cannot stimulate any immune response in such patients`, `Inactivated vaccines are always more immunogenic`, `The attenuated virus still replicates and can disseminate`],

@@ -154,7 +154,7 @@ Evaluate each limit.
     {
       id: 'lai4-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz — Comparing Growth Rates** ✅`,
+      content: `**Part Check: Comparing Growth Rates** ✅`,
       exercise: {
         questions: [
           {

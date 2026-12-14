@@ -682,7 +682,7 @@ You can now find **factors**, list **multiples**, sort numbers into **prime** an
       {
         id: 'fm5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

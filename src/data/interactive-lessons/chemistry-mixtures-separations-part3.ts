@@ -1,3 +1,5 @@
+import { chromatographyFig } from './chem-figures'
+
 export const chemMixturesSeparationsPart3Data = {
   topicSlug: 'mixtures-separations',
   sections: [
@@ -55,6 +57,7 @@ Components of a mixture interact differently with the two phases:
     },
     {
       id: 'mx3-paper-chromatography',
+      figure: chromatographyFig,
       type: 'text' as const,
       content: `
 ## 📌 Paper Chromatography
@@ -252,7 +255,7 @@ Paper (cellulose, with many –OH groups) and silica gel are **polar** stationar
       id: 'mx3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Chromatography** ✅
+**Part Check: Chromatography** ✅
       `,
       exercise: {
         questions: [

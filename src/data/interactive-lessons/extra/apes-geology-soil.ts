@@ -1047,7 +1047,7 @@ Every method works by **keeping soil covered, slowing water, and keeping roots a
       {
         id: 'apgs7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

@@ -559,12 +559,12 @@ The wording tells you which number is the **rate** and which is the **constant**
 *"A delivery service charges a \\$6 fee plus \\$3 per item. The bill was \\$27 for $n$ items."*`,
         exercise: {
           dropdowns: [
-            { label: 'The constant $q$ (fixed fee) is:', options: ['6', '3', '27', '$n$'] },
-            { label: 'The rate $p$ (per item) is:', options: ['3', '6', '27', '$n$'] },
+            { label: 'The constant $q$ (fixed fee) is:', options: ['$6$', '$3$', '$27$', '$n$'] },
+            { label: 'The rate $p$ (per item) is:', options: ['$3$', '$6$', '$27$', '$n$'] },
             { label: 'The equation is:', options: ['$3n + 6 = 27$', '$6n + 3 = 27$', '$3n - 6 = 27$', '$9n = 27$'] },
             { label: 'The number of items $n$ is:', options: ['7', '9', '3', '11'] },
           ],
-          correctAnswers: ['6', '3', '$3n + 6 = 27$', '7'],
+          correctAnswers: ['$6$', '$3$', '$3n + 6 = 27$', '7'],
           hint1: 'The fee is charged once (constant); the \\$3 is charged per item (rate on $n$).',
           hint2: 'Fixed fee $= 6$, rate $= 3$, total $= 27$, so $3n + 6 = 27$.',
           hint3: '$3n + 6 = 27 \\Rightarrow 3n = 21 \\Rightarrow n = 7$. Check: $3(7)+6 = 21+6 = 27$ ✓.',
@@ -665,14 +665,14 @@ The next set mixes pure equations with one word problem — exactly what a test 
         type: 'text' as const,
         content: `## You're Ready 🎓
 
-Three skills, all in one place: undo in the right **order**, mind the **signs**, and **translate** a story into $px + q = r$. The Exit Quiz below has one of each — a plain equation, a negative, and a word problem.
+Three skills, all in one place: undo in the right **order**, mind the **signs**, and **translate** a story into $px + q = r$. The Part Check below has one of each — a plain equation, a negative, and a word problem.
 
 > 💡 Take your time, do both steps, and *check* each answer before you move on.`,
       },
       {
         id: 'tse5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

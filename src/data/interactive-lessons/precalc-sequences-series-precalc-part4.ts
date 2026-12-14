@@ -164,7 +164,7 @@ Use $a_n = 100 + 50n$ and $g_n = 100(1.5)^n$.
       id: 'p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

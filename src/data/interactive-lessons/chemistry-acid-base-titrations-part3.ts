@@ -1,3 +1,5 @@
+import { halfEquivalenceFig, weakAcidTitrationFig } from './chem-figures'
+
 export const chemAcidBaseTitrationsPart3Data = {
   topicSlug: 'acid-base-titrations',
   sections: [
@@ -31,6 +33,7 @@ export const chemAcidBaseTitrationsPart3Data = {
     },
     {
       id: 'at3-regions',
+      figure: weakAcidTitrationFig,
       type: 'text' as const,
       content: `
 ## 🧪 Four Regions of the Weak Acid–Strong Base Curve
@@ -84,6 +87,7 @@ Excess $NaOH$ dominates. Calculate $[OH^-]$ from excess.
     },
     {
       id: 'at3-half-equivalence',
+      figure: halfEquivalenceFig,
       type: 'text' as const,
       content: `
 ## 📌 The Half-Equivalence Point
@@ -247,7 +251,7 @@ Titrating 40.0 mL of 0.150 M $HCOOH$ ($pK_a = 3.75$) with 0.150 M $NaOH$:
       id: 'at3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Weak Acid Curves** ✅
+**Part Check: Weak Acid Curves** ✅
       `,
       exercise: {
         questions: [

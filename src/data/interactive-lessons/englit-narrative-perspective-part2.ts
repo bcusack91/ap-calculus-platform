@@ -49,6 +49,28 @@ The two can belong to the same person (a first-person narrator describing what s
 `
     },
     {
+      id: 'englitna2-twoq-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A third-person narrator writes of a four-year-old girl: "Her father loomed above the table, huge as the wardrobe, and his words were all too long." The best description is that`,
+            options: [
+              `the girl both speaks and sees, so the passage is really in the first person`,
+              `the narrator both speaks and sees, so the sentence is not focalized at all`,
+              `the father is the focalizer, since the sentence is mainly a description of him`,
+              `the narrator speaks, but the girl's perceptions shape what the sentence tells`
+            ],
+            correctAnswer: 3,
+            explanation: `The voice is a third-person narrator, yet the size comparison and "all too long" reflect a small child's impressions, so she is the focalizer. The sentence uses "her," not "I," so the girl is not the one who speaks.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna2-joyce',
       type: 'text' as const,
       content: `

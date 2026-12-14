@@ -30,9 +30,12 @@ export const mcatOrganSysPart7Data = {
 **Cell-mediated (T cells)**:
 - **CD4+ (Helper T)**: Activate B cells and CD8+ cells
 - **CD8+ (Cytotoxic T)**: Kill infected/cancer cells directly
-- **T regulatory**: Suppress immune responses (prevent autoimmunity)
-
-### MHC Molecules
+- **T regulatory**: Suppress immune responses (prevent autoimmunity)`
+    },
+    {
+      id: 'os7-intro-2',
+      type: 'text' as const,
+      content: `### MHC Molecules
 
 - **MHC I**: On ALL nucleated cells. Presents intracellular (endogenous) antigens → recognized by CD8+
 - **MHC II**: On APCs only (macrophages, dendritic cells, B cells). Presents extracellular (exogenous) antigens → recognized by CD4+

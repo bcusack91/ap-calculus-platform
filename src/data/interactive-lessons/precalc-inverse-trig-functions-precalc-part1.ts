@@ -23,7 +23,7 @@ The domain of each inverse is the **range** of the original function (sine and c
 
 ### Key Idea
 
-$$\\boxed{\\text{Inverse trig functions output ANGLES, not ratios}}$$
+**Inverse trig functions output ANGLES, not ratios**
 
 $\\arcsin\\!\\left(\\frac{1}{2}\\right) = \\frac{\\pi}{6}$ means "the angle (in the principal range) whose sine is $\\frac{1}{2}$".
 
@@ -198,7 +198,7 @@ Write each answer as a multiple of $\\pi$ and enter the **coefficient** (type \`
       id: 'p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

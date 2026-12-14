@@ -37,6 +37,33 @@ The punchline is the **fourth power of the radius**: doubling $r$ multiplies flo
 At high speeds flow turns **turbulent** — chaotic, energy-hungry, and audible (heart murmurs, bruits). High velocity, large diameter, high density, and low viscosity all push toward turbulence.`
     },
     {
+      id: 'flw2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Fluid Dynamics** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Blood flows through an artery that narrows to half its original radius. By continuity, the blood's speed in the narrowed segment is:`,
+            options: [`Half as large`, `Unchanged`, `Twice as large`, `Four times as large`],
+            correctAnswer: 3,
+            explanation: `Area goes as $r^2$, so half the radius means one-quarter the area, and $A_1v_1 = A_2v_2$ forces the speed to quadruple. Doubling is the trap for students who forget the square.`
+          },
+          {
+            question: `A question gives the cross-sectional areas at two points in a pipe and the speed at one point, then asks for the speed at the other. The single principle required is:`,
+            options: [`Bernoulli's equation`, `Poiseuille's law`, `The continuity equation`, `Archimedes' principle`],
+            correctAnswer: 2,
+            explanation: `Areas-to-speeds is continuity's whole job: $A_1v_1 = A_2v_2$. Bernoulli would be needed only if pressure entered the question; Poiseuille handles viscous flow driven by a pressure difference.`
+          },
+          {
+            question: `By Poiseuille's law, doubling a vessel's radius (all else fixed) changes the volumetric flow rate by a factor of:`,
+            options: [`$2$`, `$16$`, `$4$`, `$8$`],
+            correctAnswer: 1,
+            explanation: `$Q \\propto r^4$, and $2^4 = 16$. This fourth-power sensitivity is why small changes in arteriolar radius dominate blood-flow regulation — and why the exam loves this number.`
+          }
+        ]
+      }
+    },
+    {
       id: 'flw2-worked',
       type: 'text' as const,
       content: `### Worked Example — Chaining Continuity into Bernoulli
@@ -64,34 +91,16 @@ Same speed a dropped stone would have after falling $5\\;\\text{m}$ — the esca
 **Viscous contrast:** none of the above predicts a pressure drop along a UNIFORM pipe, yet real IV lines and blood vessels lose pressure steadily along their length. That loss is viscosity's signature, governed by Poiseuille — ideal-fluid tools cannot see it.`
     },
     {
-      id: 'flw2-quiz1',
+      id: 'flw2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Fluid Dynamics** 🎯`,
+      content: `**Quick check: Chaining Continuity into Bernoulli** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Blood flows through an artery that narrows to half its original radius. By continuity, the blood's speed in the narrowed segment is:`,
-            options: [`Half as large`, `Unchanged`, `Twice as large`, `Four times as large`],
-            correctAnswer: 3,
-            explanation: `Area goes as $r^2$, so half the radius means one-quarter the area, and $A_1v_1 = A_2v_2$ forces the speed to quadruple. Doubling is the trap for students who forget the square.`
-          },
           {
             question: `In the fast-moving narrowed section of a horizontal pipe carrying ideal fluid, the pressure is:`,
             options: [`Lower than in the wide section`, `Higher than in the wide section`, `Equal to the wide-section pressure`, `Zero`],
             correctAnswer: 0,
             explanation: `Bernoulli at constant height: $P + \\tfrac{1}{2}\\rho v^2$ is constant, so higher $v$ means lower $P$. The intuition that fast fluid "pushes harder" is precisely the misconception being tested.`
-          },
-          {
-            question: `A question gives the cross-sectional areas at two points in a pipe and the speed at one point, then asks for the speed at the other. The single principle required is:`,
-            options: [`Bernoulli's equation`, `Poiseuille's law`, `The continuity equation`, `Archimedes' principle`],
-            correctAnswer: 2,
-            explanation: `Areas-to-speeds is continuity's whole job: $A_1v_1 = A_2v_2$. Bernoulli would be needed only if pressure entered the question; Poiseuille handles viscous flow driven by a pressure difference.`
-          },
-          {
-            question: `By Poiseuille's law, doubling a vessel's radius (all else fixed) changes the volumetric flow rate by a factor of:`,
-            options: [`$2$`, `$16$`, `$4$`, `$8$`],
-            correctAnswer: 1,
-            explanation: `$Q \\propto r^4$, and $2^4 = 16$. This fourth-power sensitivity is why small changes in arteriolar radius dominate blood-flow regulation — and why the exam loves this number.`
           },
           {
             question: `Water escapes through a small hole $5\\;\\text{m}$ below the surface of an open tank ($g = 10\\;\\text{m/s}^2$). Its exit speed is:`,

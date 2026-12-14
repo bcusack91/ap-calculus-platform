@@ -1,3 +1,5 @@
+import { conicalPendulumFig, flatCurveFig } from './physics1-figures'
+
 export const physCCircMotionPart1Data = {
   topicSlug: "circular-motion-physics-c",
   sections: [
@@ -94,6 +96,7 @@ $$\\sum F_r = ma_c = m\\frac{v^2}{r} = m\\omega^2 r$$
     {
       id: 'cm1-applications',
       type: 'text' as const,
+      figure: [flatCurveFig, conicalPendulumFig],
       content: `## Flat Curve: Car on a Turn
 
 For a car of mass $m$ on a flat circular turn of radius $r$:
@@ -108,7 +111,7 @@ $$v_{\\max} = \\sqrt{\\mu_s g r}$$
 
 ### Worked Example
 
-A car takes a flat turn of radius 50 m. If $\\mu_s = 0.8$ and $g = 10$ $m/s^{2}$:
+A car takes a flat turn of radius 50 m. If $\\mu_s = 0.8$ and $g = 10$ $\\text{m/s}^{2}$:
 
 $$v_{\\max} = \\sqrt{0.8 \\times 10 \\times 50} = \\sqrt{400} = 20 \\text{ m/s} = 72 \\text{ km/h}$$
 
@@ -133,7 +136,7 @@ Notice: the period depends on the angle $\\theta$ and string length $L$, but **n
     {
       id: 'cm1-mcq3',
       type: 'mcq' as const,
-      question: 'A conical pendulum with $L = 1$ m makes angle $\\theta = 30°$ with the vertical. What is the speed of the mass? ($g = 10$ $m/s^{2}$)',
+      question: 'A conical pendulum with $L = 1$ m makes angle $\\theta = 30°$ with the vertical. What is the speed of the mass? ($g = 10$ $\\text{m/s}^{2}$)',
       options: [
         '$\\sqrt{gL\\sin\\theta\\tan\\theta} \\approx 1.70$ m/s',
         '$\\sqrt{gL\\sin\\theta} \\approx 2.24$ m/s',

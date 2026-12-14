@@ -104,7 +104,12 @@ Republicans split into **Stalwarts** (led by Senator Roscoe Conkling, defenders 
 ### The Tariff
 
 Republicans argued that high tariffs protected American wages and industry; Democrats argued that they raised prices for consumers and farmers. The **McKinley Tariff (1890)** pushed average rates to about 50 percent, and voters punished Republicans in that year's congressional elections. The **Wilson-Gorman Tariff (1894)** lowered rates slightly and added a 2 percent income tax, which the Supreme Court struck down in *Pollock v. Farmers' Loan and Trust* (1895).
-
+      `
+    },
+    {
+      id: 'apushgil5-issues-2',
+      type: 'text' as const,
+      content: `
 ### Regulating Railroads
 
 | Step | Year | What Happened |
@@ -184,7 +189,12 @@ Many Gilded Age reformers worked outside elections, especially middle-class wome
 | **Audience** | Educated, middle-class readers, especially young college women looking for useful work |
 | **Purpose** | To explain why educated people should live among the poor, and to win support for settlements |
 | **Point of view** | A college-educated woman from a wealthy family, critical of both charity and class division |
-
+      `
+    },
+    {
+      id: 'apushgil5-reform-2',
+      type: 'text' as const,
+      content: `
 ## 📌 Historians Disagree: Robber Barons and Populists
 
 | Debate | One Interpretation | A Competing Interpretation |

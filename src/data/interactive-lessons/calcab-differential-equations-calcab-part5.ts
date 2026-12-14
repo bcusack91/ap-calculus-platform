@@ -78,7 +78,7 @@ Solving for $y$ (check: $y(0) = 8^{2/3} = 4$): $y = \\left(\\frac{3x^2}{4} + 8\\
       type: 'text' as const,
       content: `### Domain of Solutions
 
-$$\\boxed{\\text{The domain of a particular solution may be restricted!}}$$
+**The domain of a particular solution may be restricted!**
 
 When finding a particular solution, always check:
 

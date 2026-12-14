@@ -120,7 +120,12 @@ On the first day he wears the veil, Mr. Hooper leads a funeral in the afternoon.
 > When Mr. Hooper came, the first thing that their eyes rested on was the same horrible black veil, which had added deeper gloom to the funeral, and could portend nothing but evil to the wedding. Such was its immediate effect on the guests that a cloud seemed to have rolled duskily from beneath the black crape, and dimmed the light of the candles. The bridal pair stood up before the minister. But the bride's cold fingers quivered in the tremulous hand of the bridegroom, and her deathlike paleness caused a whisper that the maiden who had been buried a few hours before was come from her grave to be married. ... After performing the ceremony, Mr. Hooper raised a glass of wine to his lips, wishing happiness to the newmarried couple in a strain of mild pleasantry that ought to have brightened the features of the guests, like a cheerful gleam from the hearth. At that instant, catching a glimpse of his figure in the looking-glass, the black veil involved his own spirit in the horror with which it overwhelmed all others. His frame shuddered, his lips grew white, he spilt the untasted wine upon the carpet, and rushed forth into the darkness. For the Earth, too, had on her Black Veil.
 >
 > — Nathaniel Hawthorne, "The Minister's Black Veil: A Parable," 1836
-
+`
+    },
+    {
+      id: 'englitsh7-passage-2',
+      type: 'text' as const,
+      content: `
 ### A model annotation
 
 | Big idea | Detail | Note |

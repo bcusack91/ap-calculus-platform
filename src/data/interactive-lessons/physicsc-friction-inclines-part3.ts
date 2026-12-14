@@ -1,9 +1,12 @@
+import { roughInclineFig } from './physicsc-mech-figures'
+
 export const physCFrictionPart3Data = {
   topicSlug: "friction-inclines-physics-c",
   sections: [
     {
       id: 'fri3-intro',
       type: 'text' as const,
+      figure: roughInclineFig,
       content: `# Inclined Planes with Friction
 
 **Part 3 of 7 — Friction & Inclines**
@@ -92,15 +95,15 @@ Notice: $v_{\\text{return}} < v_0$ because friction dissipated energy.`
     {
       id: 'fri3-mcq2',
       type: 'mcq' as const,
-      question: 'A block slides down a rough $45°$ incline with $\\mu_k = 0.3$. What is its acceleration? ($g = 10$ $m/s^{2}$)',
+      question: 'A block slides down a rough $45°$ incline with $\\mu_k = 0.3$. What is its acceleration? ($g = 10$ $\\text{m/s}^{2}$)',
       options: [
-        '$g(\\sin 45° - 0.3\\cos 45°) \\approx 4.95$ $m/s^{2}$',
-        '$g\\sin 45° \\approx 7.07$ $m/s^{2}$',
-        '$g(\\sin 45° + 0.3) \\approx 10.1$ $m/s^{2}$',
-        '$g\\cos 45° \\approx 7.07$ $m/s^{2}$'
+        '$g(\\sin 45° - 0.3\\cos 45°) \\approx 4.95$ $\\text{m/s}^{2}$',
+        '$g\\sin 45° \\approx 7.07$ $\\text{m/s}^{2}$',
+        '$g(\\sin 45° + 0.3) \\approx 10.1$ $\\text{m/s}^{2}$',
+        '$g\\cos 45° \\approx 7.07$ $\\text{m/s}^{2}$'
       ],
       correctAnswer: 0,
-      explanation: 'Sliding down: gravity pulls down ramp, friction opposes motion (up ramp). $a = g(\\sin\\theta - \\mu_k\\cos\\theta) = 10(0.707 - 0.212) = 4.95$ $m/s^{2}$.'
+      explanation: 'Sliding down: gravity pulls down ramp, friction opposes motion (up ramp). $a = g(\\sin\\theta - \\mu_k\\cos\\theta) = 10(0.707 - 0.212) = 4.95$ $\\text{m/s}^{2}$.'
     },
     {
       id: 'fri3-energy',
@@ -134,7 +137,7 @@ where $d = \\frac{v_0^2}{2g(\\sin\\theta + \\mu_k\\cos\\theta)}$ is the distance
     {
       id: 'fri3-mcq3',
       type: 'mcq' as const,
-      question: 'A 2 kg block slides 5 m down a rough $30°$ ramp ($\\mu_k = 0.2$) from rest. What is its final speed? ($g = 10$ $m/s^{2}$)',
+      question: 'A 2 kg block slides 5 m down a rough $30°$ ramp ($\\mu_k = 0.2$) from rest. What is its final speed? ($g = 10$ $\\text{m/s}^{2}$)',
       options: [
         '$\\sqrt{2(10)(5)(\\sin 30° - 0.2\\cos 30°)} \\approx 5.72$ m/s',
         '$\\sqrt{2(10)(5)\\sin 30°} \\approx 7.07$ m/s',

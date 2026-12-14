@@ -168,12 +168,12 @@ This combines all steps into one equation.
       id: 'ef6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'Cells A ($Ag^{+}$, n=1) and B ($Cu^{2+}$, n=2) are in series. 5.39 g of Ag deposits in Cell A. How many grams of Cu deposit in Cell B? (M_Ag = 107.87, M_Cu = 63.55)',
+            question: 'Cells A ($Ag^{+}$, n=1) and B ($Cu^{2+}$, n=2) are in series. 5.39 g of Ag deposits in Cell A. How many grams of Cu deposit in Cell B? ($M_{\\text{Ag}}$ = 107.87, $M_{\\text{Cu}}$ = 63.55)',
             options: [
               '3.18 g',
               '1.59 g',

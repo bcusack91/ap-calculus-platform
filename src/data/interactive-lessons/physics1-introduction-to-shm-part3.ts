@@ -1,3 +1,5 @@
+import { pendulumForcesFig } from './physics1-figures'
+
 export const physics1IntroductionToShmPart3Data = {
   topicSlug: 'introduction-to-shm',
   sections: [
@@ -15,6 +17,7 @@ A simple pendulum — a mass on a string swinging back and forth — is another 
     {
       id: 'sh3-period',
       type: 'text' as const,
+      figure: pendulumForcesFig,
       content: `
 ## Period of a Simple Pendulum
 
@@ -24,7 +27,7 @@ $$T = 2\\pi\\sqrt{\\frac{L}{g}}$$
 
 Where:
 - $L$ = length of the pendulum (from pivot to center of mass)
-- $g$ = gravitational acceleration ($9.8$ $m/s^{2}$ on Earth)
+- $g$ = gravitational acceleration ($9.8$ $\\text{m/s}^{2}$ on Earth)
 
 ### Key Dependencies
 
@@ -116,11 +119,11 @@ The restoring torque on a pendulum is proportional to $\\sin\\theta$, which is c
       content: `
 **Pendulum Calculations** 🧮
 
-1) A pendulum is 1.0 m long. What is its period on Earth? (in seconds, round to 3 significant figures, use $g = 9.8$ $m/s^{2}$)
+1) A pendulum is 1.0 m long. What is its period on Earth? (in seconds, round to 3 significant figures, use $g = 9.8$ $\\text{m/s}^{2}$)
 
 2) A pendulum has a period of 3.0 s on Earth. What is its length? (in m, round to 3 significant figures)
 
-3) A pendulum has period 2.0 s on Earth. What would its period be on a planet where $g = 2.45$ $m/s^{2}$? (in s)
+3) A pendulum has period 2.0 s on Earth. What would its period be on a planet where $g = 2.45$ $\\text{m/s}^{2}$? (in s)
       `,
       exercise: {
         boxes: 3,
@@ -164,7 +167,7 @@ The restoring torque on a pendulum is proportional to $\\sin\\theta$, which is c
       id: 'sh3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Simple Pendulum** ✅
+**Part Check: Simple Pendulum** ✅
       `,
       exercise: {
         questions: [

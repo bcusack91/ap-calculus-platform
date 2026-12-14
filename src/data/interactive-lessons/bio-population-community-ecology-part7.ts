@@ -74,7 +74,7 @@ This single scenario touches every concept in the unit, which is exactly how AP 
       exercise: {
         questions: [
           {
-            question: 'A protected elephant population follows logistic growth with r_max = 0.2 per year and K = 1,200. Wildlife managers want to know the population size at which the herd adds individuals fastest. What is that N, and what is dN/dt there?',
+            question: 'A protected elephant population follows logistic growth with $r_{\\text{max}}$ = 0.2 per year and K = 1,200. Wildlife managers want to know the population size at which the herd adds individuals fastest. What is that N, and what is dN/dt there?',
             options: [
               'N = 1,200, dN/dt = 240 per year',
               'N = 600, dN/dt = 60 per year',
@@ -82,7 +82,7 @@ This single scenario touches every concept in the unit, which is exactly how AP 
               'N = 1,200, dN/dt = 0 per year'
             ],
             correctAnswer: 1,
-            explanation: 'Maximum growth is at N = K/2 = 600. There dN/dt = (0.2)(600)(1200-600)/1200 = (0.2)(600)(0.5) = 60/yr. The trap "N = 600, dN/dt = 120" drops the (K-N)/K = 0.5 factor, computing only r_max × N = 0.2 × 600 = 120 (the exponential value, double the truth). The "N = 1,200" options fall for the peak-at-K trap; at K the growth rate is 0, the slowest, not the fastest.'
+            explanation: 'Maximum growth is at N = K/2 = 600. There dN/dt = (0.2)(600)(1200-600)/1200 = (0.2)(600)(0.5) = 60/yr. The trap "N = 600, dN/dt = 120" drops the (K-N)/K = 0.5 factor, computing only $r_{\\text{max}}$ × N = 0.2 × 600 = 120 (the exponential value, double the truth). The "N = 1,200" options fall for the peak-at-K trap; at K the growth rate is 0, the slowest, not the fastest.'
           },
           {
             question: 'Researchers tag 80 frogs in a marsh, release them, and later capture 100 frogs, of which 20 are tagged. Using N = MC/R, what is the estimated population? If the marsh is then drained by drought killing a fixed 50% regardless of frog density, how is that mortality classified?',

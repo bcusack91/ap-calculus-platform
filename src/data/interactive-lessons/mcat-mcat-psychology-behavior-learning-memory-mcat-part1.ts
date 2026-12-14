@@ -17,9 +17,12 @@ export const mcatPsychLearnMemPart1Data = {
 | **Conditioned stimulus (CS)** | Formerly neutral; triggers the response *after* pairing | Bell |
 | **Conditioned response (CR)** | Learned response to the CS alone | Salivation to bell |
 
-**Labeling algorithm.** Classical (Pavlovian, respondent) conditioning pairs a neutral stimulus with one that already triggers a reflexive response. To label a vignette, find the stimulus that would work on day one with no training — that is the US, and its response is the UR. Whatever *predicts* the US and comes to evoke the response on its own is the CS. The CR and UR are usually similar, but the CR is often weaker.
-
-### Timing & Contingency
+**Labeling algorithm.** Classical (Pavlovian, respondent) conditioning pairs a neutral stimulus with one that already triggers a reflexive response. To label a vignette, find the stimulus that would work on day one with no training — that is the US, and its response is the UR. Whatever *predicts* the US and comes to evoke the response on its own is the CS. The CR and UR are usually similar, but the CR is often weaker.`
+    },
+    {
+      id: 'lmem1-intro-2',
+      type: 'text' as const,
+      content: `### Timing & Contingency
 
 - **Forward (delayed) conditioning** — CS starts, US arrives while CS is still on: **strongest** learning
 - **Trace conditioning** — CS ends, gap, then US: works, weaker
@@ -39,38 +42,6 @@ export const mcatPsychLearnMemPart1Data = {
 
 - **Taste aversion (Garcia effect)**: nausea conditions to a *taste* in **one trial** across a delay of **hours** — violating the usual need for repeated, close pairings — yet nausea will not readily condition to lights or sounds
 - **Preparedness**: organisms are biologically primed to associate certain stimulus classes (taste→illness, in rats; color/visual cues→illness, in birds such as quail that pick food by sight) — learning is constrained by evolution, not infinitely flexible`
-    },
-    {
-      id: 'lmem1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Labeling and Predicting in a Clinical Vignette
-
-**Problem 1.** A patient receiving chemotherapy eats a distinctive mint candy in the waiting room before each infusion. The drug reliably causes nausea an hour later. After four sessions, tasting a mint anywhere makes her queasy.
-
-- **(a)** Which stimulus is the US, and what is the UR?
-- **(b)** Which stimulus is the CS, and what is the CR?
-- **(c)** Could anything else in the clinic become a conditioned stimulus?
-- **(d)** Why did conditioning succeed in so few trials across an hour's delay, and attach to the mint rather than the waiting-room television?
-
-**(a) The unlearned pair.** Ask what causes nausea with no learning: the chemotherapy drug is the **US**, and the drug-induced nausea is the **UR**.
-
-**(b) The learned pair.** The mint predicts the drug, so it is the **CS**; queasiness to the mint alone is the **CR**.
-
-**(c) Context conditioning.** Yes. The waiting room itself may become a weaker second CS, because it also reliably precedes the drug.
-
-**(d) The Garcia pattern.** Taste–illness is a biologically prepared association. It conditions in few trials across a long delay and favors a *taste* over an equally present sight or sound, defeating the ordinary contiguity and equal-associability assumptions.
-
-**Problem 2.** Months after her treatment ends, the same patient has eaten mints many times with no drug, and they no longer bother her. A year later, one unexpected mint at a party produces a wave of mild nausea.
-
-- **(a)** What process made the mints stop bothering her?
-- **(b)** What is the party episode called, and what does it reveal about the original association?
-- **(c)** How could a clinic keep anticipatory nausea from attaching to a patient's regular diet?
-
-**(a) Extinction.** The CS (mint) was experienced repeatedly without the US (drug), so the CR faded.
-
-**(b) Spontaneous recovery.** The extinguished CR partially returned after a rest interval. That shows extinction suppressed the mint–drug association rather than deleting it.
-
-**(c) A scapegoat flavor.** Give a novel, expendable flavor before each infusion so the aversion attaches to it instead of to familiar foods. Anticipatory nausea to clinic smells and pre-session foods is a direct Garcia-effect application. The intervention only makes sense once you see conditioning as prediction-learning.`
     },
     {
       id: 'lmem1-quiz1',
@@ -98,7 +69,36 @@ export const mcatPsychLearnMemPart1Data = {
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `The Garcia taste-aversion result breaks the classical rules twice — one trial, hours-long delay — but only for the evolutionarily sensible taste-illness pairing. Rats readily learn audiovisual signals for shock, so they can use those modalities; and illness clearly worked as a US for taste. The lesson is preparedness, not modality failure.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'lmem1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Labeling and Predicting in a Clinical Vignette
+
+**Problem 1.** A patient receiving chemotherapy eats a distinctive mint candy in the waiting room before each infusion. The drug reliably causes nausea an hour later. After four sessions, tasting a mint anywhere makes her queasy.
+
+- **(a)** Which stimulus is the US, and what is the UR?
+- **(b)** Which stimulus is the CS, and what is the CR?
+- **(c)** Could anything else in the clinic become a conditioned stimulus?
+- **(d)** Why did conditioning succeed in so few trials across an hour's delay, and attach to the mint rather than the waiting-room television?
+
+**(a) The unlearned pair.** Ask what causes nausea with no learning: the chemotherapy drug is the **US**, and the drug-induced nausea is the **UR**.
+
+**(b) The learned pair.** The mint predicts the drug, so it is the **CS**; queasiness to the mint alone is the **CR**.
+
+**(c) Context conditioning.** Yes. The waiting room itself may become a weaker second CS, because it also reliably precedes the drug.
+
+**(d) The Garcia pattern.** Taste–illness is a biologically prepared association. It conditions in few trials across a long delay and favors a *taste* over an equally present sight or sound, defeating the ordinary contiguity and equal-associability assumptions.`
+    },
+    {
+      id: 'lmem1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Labeling and Predicting in a Clinical Vignette** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A child bitten by one dog initially fears all dogs, but after many safe encounters with other dogs fears only large dark-coated dogs resembling the one that bit him. The narrowing of the fear response reflects:`,
             options: [`Extinction of the original conditioned fear response`, `Spontaneous recovery`, `Stimulus discrimination after generalization`, `Stimulus generalization across all dogs`],
@@ -115,6 +115,21 @@ export const mcatPsychLearnMemPart1Data = {
           }
         ]
       }
+    },
+    {
+      id: 'lmem1-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Months after her treatment ends, the same patient has eaten mints many times with no drug, and they no longer bother her. A year later, one unexpected mint at a party produces a wave of mild nausea.
+
+- **(a)** What process made the mints stop bothering her?
+- **(b)** What is the party episode called, and what does it reveal about the original association?
+- **(c)** How could a clinic keep anticipatory nausea from attaching to a patient's regular diet?
+
+**(a) Extinction.** The CS (mint) was experienced repeatedly without the US (drug), so the CR faded.
+
+**(b) Spontaneous recovery.** The extinguished CR partially returned after a rest interval. That shows extinction suppressed the mint–drug association rather than deleting it.
+
+**(c) A scapegoat flavor.** Give a novel, expendable flavor before each infusion so the aversion attaches to it instead of to familiar foods. Anticipatory nausea to clinic smells and pre-session foods is a direct Garcia-effect application. The intervention only makes sense once you see conditioning as prediction-learning.`
     },
     {
       id: 'lmem1-summary',

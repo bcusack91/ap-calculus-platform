@@ -144,7 +144,9 @@ $$144{,}000\\ \\text{km}^2 \\times 100\\ \\text{ha/km}^2 = 14{,}400{,}000\\ \\te
 
 Buying and managing habitat costs \\$300 per hectare. A captive-breeding program for one bird costs \\$2,000,000 per year.
 
-$$\\text{Habitat the program's yearly cost could protect} = \\frac{\\$2{,}000{,}000}{\\$300/\\text{ha}} \\approx 6{,}667\\ \\text{ha}$$
+The habitat the program's yearly cost could protect:
+
+$$\\frac{\\$2{,}000{,}000}{\\$300/\\text{ha}} \\approx 6{,}667\\ \\text{ha}$$
 
 That habitat would shelter every species living in it, not just one bird, which is the main argument for in-situ protection. The counterargument is that some species are too few to survive while habitat is being secured.
       `

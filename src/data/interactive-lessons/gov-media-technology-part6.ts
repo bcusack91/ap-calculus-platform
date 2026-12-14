@@ -19,8 +19,28 @@ export const govMediaTechnologyPart6Data = {
 | Worked example 3: TikTok PAFACAA + foreign ownership + national security |
 | Foundational documents (Federalist 10 + 51 + 78 + Brutus 1) |
 
-> 🔑 Key idea: AP GOVERNMENT MEDIA + TECHNOLOGY FRQs require SYSTEMATIC ANALYSIS using 5-STEP FRAMEWORK — (1) IDENTIFY the CONSTITUTIONAL/POLICY ISSUE (1st Amendment + speech regulation + foreign interference + national security + privacy + algorithmic accountability + market regulation); (2) ANALYZE PRECEDENTS + FOUNDATIONAL DOCUMENTS (Federalist 10/51/78/Brutus 1; key cases NYT v. Sullivan 1964 actual malice + Pentagon Papers 1971 prior restraint + Branzburg v. Hayes 1972 reporter's privilege + Reno v. ACLU 1997 internet 1st Amendment + Citizens United 2010 corporate independent expenditures + Moody v. NetChoice 2024 + NetChoice v. Paxton 2024 platform content moderation); (3) APPLY PRINCIPLES (First Amendment protection is strong; rules aimed at the content or viewpoint of speech are the hardest to defend, while content-neutral rules get more leeway; national security and protection against foreign interference are weighed against speech rights); (4) CONSIDER COUNTERARGUMENTS (1st Amendment absolutism vs reasonable regulation + government power vs private platform power + foreign vs domestic distinction + adult vs minor protection + national security vs civil liberties + market vs regulation); (5) CONCLUDE with IMPLICATIONS (institutional design + democratic values + balancing competing interests + future challenges + comparative perspectives EU DSA 2022); 3 WORKED EXAMPLES walk through Section 230 reform + AI deepfakes + TikTok PAFACAA; FOUNDATIONAL DOCUMENTS — Federalist 10 (Madison faction control extended republic) + Federalist 51 (Madison separated powers + checks balances) + Federalist 78 (Hamilton judicial review least dangerous branch) + Brutus 1 (Anti-Federalist concerns about federal power + judicial overreach + standing army). Each example demonstrates SCAR template (Situation + Constitutional/Statutory framework + Application/Analysis + Resolution/Implications).
+> 🔑 Key idea: Media and technology FRQs reward a clear method. (1) IDENTIFY the constitutional or policy issue, such as free speech, national security, privacy or foreign interference. (2) ANALYZE the precedents and foundational documents that apply, such as NYT v. Sullivan, NYT v. United States, Citizens United, Federalist 10, 51 and 78, and Brutus 1. (3) APPLY principles: First Amendment protection is strong, rules aimed at the content or viewpoint of speech are the hardest to defend, and content-neutral rules get more leeway. (4) CONSIDER counterarguments, such as government power versus private platform power. (5) CONCLUDE with implications for democratic values. Three worked examples apply the method: regulating online platforms (Section 230), AI deepfakes in elections, and the TikTok divestment law. When you write, use SCAR: State a claim, Cite evidence, Apply it, and Respond to an opposing view.
       `
+    },
+    {
+      id: 'govmedia6-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: applying First Amendment principles**`,
+      exercise: {
+        questions: [
+          {
+            question: "According to the framework's 'apply principles' step, which kind of speech regulation is hardest for the government to defend?",
+            options: [
+                "A rule aimed at the content or viewpoint of speech",
+                "A content-neutral rule on when speech may occur",
+                "A rule that treats every speaker and topic alike",
+                "A rule limiting the volume of amplified sound"
+            ],
+            correctAnswer: 0,
+            explanation: "Step 3 of the framework says rules aimed at the content or viewpoint of speech are the hardest to defend, while content-neutral rules get more leeway. Limits on when speech may occur, rules that treat all speakers and topics alike, and limits on sound volume are all content-neutral."
+          }
+        ]
+      }
     },
     {
       id: 'govmedia6-content',
@@ -51,7 +71,47 @@ A 1996 federal law, **Section 230** of the Communications Decency Act, generally
 
 ### Resolution/Implications
 - The debate shows how emerging technologies raise new questions about media regulation, credibility and free expression. The exam asks you to explain such trade-offs, not to recall bill or case names.
-
+      `
+    },
+    {
+      id: 'govmedia6-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each media scenario to the CED concept it illustrates (EK 5.12, 5.13).**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Reporters uncover a hidden scandal at a federal agency: ___",
+            options: ['Horse-race coverage', 'Agenda setting', 'Investigative journalism', 'Prior restraint', 'Media consolidation']
+          }
+        ],
+        correctAnswers: ['Investigative journalism'],
+        hint1: 'EK 5.12.A.1 — the press as watchdog on government.'
+      }
+    },
+    {
+      id: 'govmedia6-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
+          {
+            question: "An AP FRQ asks how increased media choices and consumer-driven technologies affect political knowledge and democratic debate. Which response is strongest?",
+            options: [
+              "More choices let people pick ideologically congenial outlets, so algorithms and partisan programming reinforce existing beliefs and raise doubts about which sources are credible.",
+              "More choices give every citizen the same shared set of facts, so political knowledge rises evenly and debates over media bias and partisan news sites have now largely disappeared.",
+              "More choices matter only for entertainment, since political news audiences have stayed loyal to the three broadcast networks.",
+              "More choices have no effect because the FCC requires every outlet to present balanced coverage of all issues.",
+            ],
+            correctAnswer: 0,
+            explanation: 'EK 5.13.A.2–3: increased media choices, ideologically oriented programming, consumer-driven outlets and technologies that reinforce existing beliefs, and uncertainty over credibility all affect democratic debate and political knowledge, and have intensified debates over media bias and partisan news sites. Choice fragments rather than unifies audiences, political audiences have left the broadcast networks, and the FCC\'s Fairness Doctrine ended in 1987 (and never covered cable or the internet).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govmedia6-content-2',
+      type: 'text' as const,
+      content: `
 ## Worked Example 2: AI Deepfakes Regulation + 1st Amendment + Foreign Interference
 
 ### Situation
@@ -76,63 +136,7 @@ A 1996 federal law, **Section 230** of the Communications Decency Act, generally
 - **CONSTITUTIONAL CONCERNS** — bans aimed at content are the hardest to defend in court; satire + parody must be protected
 - **INSTITUTIONAL** — federal preemption questions; FCC + FEC + state coordination; civil + criminal enforcement
 - **FOUNDATIONAL DOCUMENTS** — FEDERALIST 78 (Hamilton) judicial review will protect 1st Amendment from regulatory overreach + BRUTUS 1 (Anti-Federalist) skepticism of federal power; democratic accountability requires informed electorate (which AI deepfakes undermine)
-
-## Worked Example 3: TikTok PAFACAA + Foreign Ownership + National Security
-
-### Situation
-**PROTECTING AMERICANS FROM FOREIGN ADVERSARY CONTROLLED APPLICATIONS ACT (PAFACAA)** — signed by President Biden April 24, 2024; requires ByteDance (Chinese parent) to DIVEST TikTok within ~270 days (Jan 19, 2025) or face US BAN. Is this constitutional + appropriate?
-
-### Constitutional/Statutory Framework
-- **1st AMENDMENT** — TikTok's American users (about 170 million, by the company's count) have free speech + association interests
-- **NATIONAL SECURITY** — Chinese government data access concerns + algorithm manipulation potential
-- **CFIUS** (Committee on Foreign Investment in the United States) — historical foreign investment review
-- **MONTANA TIKTOK BAN 2023** — Federal court enjoined as 1st Amendment violation (preliminary injunction Nov 2023)
-- **COURT CHALLENGE** — TikTok sued; a federal appeals court upheld the law in December 2024, and the Supreme Court unanimously upheld it in January 2025
-
-### Application/Analysis
-- **GOVERNMENT POSITION** — strong national security interest in preventing foreign adversary control of major communication platform + data access + algorithmic manipulation; narrow targeting of foreign ownership not content
-- **TIKTOK + USERS POSITION** — content-based effect (170M users' speech); foreign ownership inadequate basis under 1st Amendment; less restrictive alternatives available (data localization + algorithm transparency)
-- **FOREIGN VS DOMESTIC** — U.S. law has long treated foreign participation in American politics differently from domestic speech; the law targets ownership, not content
-- **NATIONAL SECURITY DEFERENCE** — courts traditionally defer to political branches on national security (Korematsu 1944 historical lesson) but balance with civil liberties
-- **TECHNOLOGY ALTERNATIVES** — data localization + algorithm audit + content moderation requirements as less restrictive
-
-### Resolution/Implications
-- **BALANCING** — national security weighed against users' speech; because the law targets ownership rather than what users say, the Court treated it differently from a content ban
-- **ENFORCEMENT** — after the January 2025 ruling, the executive branch repeatedly delayed enforcement, a reminder that presidents have discretion in how laws are carried out (EK 2.7)
-- **PRECEDENT IMPLICATIONS** — opens door to similar foreign adversary regulations; could affect other Chinese apps + Russian + Iranian
-- **FOUNDATIONAL DOCUMENTS** — FEDERALIST 51 (Madison) checks + balances apply between branches in national security; FEDERALIST 78 (Hamilton) judicial review must balance individual rights with national security; BRUTUS 1 (Anti-Federalist) warned against unchecked federal power including national security overreach
-
-## Foundational Documents Application
-
-| Document | Application to Media/Technology |
-|---|---|
-| **FEDERALIST 10 (Madison)** | Faction control through extended republic + structural mechanisms; modern application — fragmented media ecosystem + filter bubbles undermine extended republic logic by allowing factions to never encounter opposing views |
-| **FEDERALIST 51 (Madison)** | Separation of powers + checks + balances; modern application — congressional + executive + judicial roles in media regulation; balance between branches |
-| **FEDERALIST 78 (Hamilton)** | Judicial review as "least dangerous branch"; modern application — SCOTUS protection of 1st Amendment from regulatory overreach (Moody/Paxton 2024) but also upholding laws that serve strong national interests (the 2025 TikTok ruling) |
-| **BRUTUS 1 (Anti-Federalist)** | Skepticism of federal power + judicial overreach + standing army; modern application — concerns about federal regulation of media + platforms + national security overreach + state vs federal preemption |
-
-> 🔑 Key takeaway: AP MEDIA + TECHNOLOGY FRQs require a SYSTEMATIC 5-STEP FRAMEWORK — (1) IDENTIFY the constitutional/policy issue + (2) ANALYZE precedents + foundational documents + (3) APPLY principles + (4) CONSIDER counterarguments + (5) CONCLUDE with implications. 3 WORKED EXAMPLES — (1) REGULATING ONLINE PLATFORMS under the 1st Amendment (Section 230 as the example; free speech vs accountability for harmful content); (2) AI DEEPFAKES (the 2024 New Hampshire robocalls; state laws and disclosure rules vs protection for satire and parody; foreign interference); (3) the TIKTOK DIVESTMENT LAW (national security vs users' speech; upheld by the Supreme Court in January 2025). FOUNDATIONAL DOCUMENTS — Federalist 10 (faction; a fragmented media ecosystem lets factions avoid opposing views) + Federalist 51 (separation of powers and checks in regulation) + Federalist 78 (judicial review as the least dangerous branch) + Brutus 1 (skepticism of federal power). SCAR template — Situation + Constitutional/Statutory framework + Application/Analysis + Resolution/Implications.
       `
-    },
-    {
-      id: 'govmedia6-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "Which development best illustrates the CED's concern about uncertainty over the credibility of news sources and information?",
-            options: [
-              "AI-generated fake audio of a candidate spreading online",
-              "A newspaper publishing a correction on its front page",
-              "Networks calling an election from exit polls on election night",
-              "A senator holding a televised committee hearing",
-            ],
-            correctAnswer: 0,
-            explanation: 'EK 5.13.A.3.iv: UNCERTAINTY OVER THE CREDIBILITY of news sources and information affects democratic debate and political knowledge — deepfake audio or video makes voters unsure what is real (e.g., the fake Biden robocall before the 2024 New Hampshire primary). A published correction, exit-poll projections and a televised hearing are ordinary, attributable sources of information.'
-          }
-        ]
-      }
     },
     {
       id: 'govmedia6-input',
@@ -162,7 +166,7 @@ A 1996 federal law, **Section 230** of the Communications Decency Act, generally
       }
     },
     {
-      id: 'govmedia6-dropdown',
+      id: 'govmedia6-dropdown-2',
       type: 'dropdown-select' as const,
       content: `**Match each media scenario to the CED concept it illustrates (EK 5.12, 5.13).**`,
       exercise: {
@@ -170,40 +174,91 @@ A 1996 federal law, **Section 230** of the Communications Decency Act, generally
           {
             label: "Networks lead every night with the latest poll showing who is ahead: ___",
             options: ['Horse-race coverage', 'Agenda setting', 'Investigative journalism', 'Prior restraint', 'Media consolidation']
-          },
-          {
-            label: "Weeks of coverage make voters rank an issue as the most important problem: ___",
-            options: ['Horse-race coverage', 'Agenda setting', 'Investigative journalism', 'Prior restraint', 'Media consolidation']
-          },
-          {
-            label: "Reporters uncover a hidden scandal at a federal agency: ___",
-            options: ['Horse-race coverage', 'Agenda setting', 'Investigative journalism', 'Prior restraint', 'Media consolidation']
           }
         ],
-        correctAnswers: ['Horse-race coverage', 'Agenda setting', 'Investigative journalism'],
-        hint1: 'EK 5.12.A.2 — polls turn elections into popularity contests.',
-        hint2: 'EK 5.12.A.1 — media influence which issues seem important.',
-        hint3: 'EK 5.12.A.1 — the press as watchdog on government.'
+        correctAnswers: ['Horse-race coverage'],
+        hint1: 'EK 5.12.A.2 — polls turn elections into popularity contests.'
       }
     },
     {
-      id: 'govmedia6-applied',
+      id: 'govmedia6-content-3',
+      type: 'text' as const,
+      content: `
+## Worked Example 3: TikTok PAFACAA + Foreign Ownership + National Security
+
+### Situation
+**PROTECTING AMERICANS FROM FOREIGN ADVERSARY CONTROLLED APPLICATIONS ACT (PAFACAA)** — signed by President Biden April 24, 2024; requires ByteDance (Chinese parent) to DIVEST TikTok within ~270 days (Jan 19, 2025) or face US BAN. Is this constitutional + appropriate?
+
+### Constitutional/Statutory Framework
+- **1st AMENDMENT** — TikTok's American users (about 170 million, by the company's count) have free speech + association interests
+- **NATIONAL SECURITY** — Chinese government data access concerns + algorithm manipulation potential
+- **CFIUS** (Committee on Foreign Investment in the United States) — historical foreign investment review
+- **MONTANA TIKTOK BAN 2023** — Federal court enjoined as 1st Amendment violation (preliminary injunction Nov 2023)
+- **COURT CHALLENGE** — TikTok sued; a federal appeals court upheld the law in December 2024, and the Supreme Court unanimously upheld it in January 2025
+
+### Application/Analysis
+- **GOVERNMENT POSITION** — strong national security interest in preventing foreign adversary control of major communication platform + data access + algorithmic manipulation; narrow targeting of foreign ownership not content
+- **TIKTOK + USERS POSITION** — content-based effect (170M users' speech); foreign ownership inadequate basis under 1st Amendment; less restrictive alternatives available (data localization + algorithm transparency)
+- **FOREIGN VS DOMESTIC** — U.S. law has long treated foreign participation in American politics differently from domestic speech; the law targets ownership, not content
+- **NATIONAL SECURITY DEFERENCE** — courts traditionally defer to political branches on national security (Korematsu 1944 historical lesson) but balance with civil liberties
+- **TECHNOLOGY ALTERNATIVES** — data localization + algorithm audit + content moderation requirements as less restrictive
+
+### Resolution/Implications
+- **BALANCING** — national security weighed against users' speech; because the law targets ownership rather than what users say, the Court treated it differently from a content ban
+- **ENFORCEMENT**: after the January 2025 ruling, the executive branch repeatedly delayed enforcement (as of 2025), a reminder that presidents have discretion in how laws are carried out (EK 2.7)
+- **PRECEDENT IMPLICATIONS** — opens door to similar foreign adversary regulations; could affect other Chinese apps + Russian + Iranian
+- **FOUNDATIONAL DOCUMENTS** — FEDERALIST 51 (Madison) checks + balances apply between branches in national security; FEDERALIST 78 (Hamilton) judicial review must balance individual rights with national security; BRUTUS 1 (Anti-Federalist) warned against unchecked federal power including national security overreach
+      `
+    },
+    {
+      id: 'govmedia6-quiz',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**Concept Check** 🎯`,
       exercise: {
         questions: [
           {
-            question: "An AP FRQ asks how increased media choices and consumer-driven technologies affect political knowledge and democratic debate. Which response is strongest?",
+            question: "Which development best illustrates the CED's concern about uncertainty over the credibility of news sources and information?",
             options: [
-              "More choices let people pick ideologically congenial outlets, so algorithms and partisan programming reinforce existing beliefs and raise doubts about which sources are credible.",
-              "More choices give every citizen the same shared set of facts, so political knowledge rises evenly and debates over media bias and partisan news sites have now largely disappeared.",
-              "More choices matter only for entertainment, since political news audiences have stayed loyal to the three broadcast networks.",
-              "More choices have no effect because the FCC requires every outlet to present balanced coverage of all issues.",
+              "AI-generated fake audio of a candidate spreading online",
+              "A newspaper publishing a correction on its front page",
+              "Networks calling an election from exit polls on election night",
+              "A senator holding a televised committee hearing",
             ],
             correctAnswer: 0,
-            explanation: 'EK 5.13.A.2–3: increased media choices, ideologically oriented programming, consumer-driven outlets and technologies that reinforce existing beliefs, and uncertainty over credibility all affect democratic debate and political knowledge, and have intensified debates over media bias and partisan news sites. Choice fragments rather than unifies audiences, political audiences have left the broadcast networks, and the FCC\'s Fairness Doctrine ended in 1987 (and never covered cable or the internet).'
+            explanation: 'EK 5.13.A.3.iv: UNCERTAINTY OVER THE CREDIBILITY of news sources and information affects democratic debate and political knowledge — deepfake audio or video makes voters unsure what is real (e.g., the fake Biden robocall before the 2024 New Hampshire primary). A published correction, exit-poll projections and a televised hearing are ordinary, attributable sources of information.'
           }
         ]
+      }
+    },
+    {
+      id: 'govmedia6-content-4',
+      type: 'text' as const,
+      content: `
+## Foundational Documents Application
+
+| Document | Application to Media/Technology |
+|---|---|
+| **FEDERALIST 10 (Madison)** | Faction control through extended republic + structural mechanisms; modern application — fragmented media ecosystem + filter bubbles undermine extended republic logic by allowing factions to never encounter opposing views |
+| **FEDERALIST 51 (Madison)** | Separation of powers + checks + balances; modern application — congressional + executive + judicial roles in media regulation; balance between branches |
+| **FEDERALIST 78 (Hamilton)** | Judicial review as "least dangerous branch"; modern application — SCOTUS protection of 1st Amendment from regulatory overreach (Moody/Paxton 2024) but also upholding laws that serve strong national interests (the 2025 TikTok ruling) |
+| **BRUTUS 1 (Anti-Federalist)** | Skepticism of federal power + judicial overreach + standing army; modern application — concerns about federal regulation of media + platforms + national security overreach + state vs federal preemption |
+
+> 🔑 Key takeaway: Technology questions are old constitutional questions in new settings. For platforms, the trade-off is free expression against accountability for harmful content. For AI deepfakes, it is election integrity against protection for satire and parody; narrow disclosure rules and existing harm-based laws (fraud, defamation) are easier to defend than content bans. For the TikTok law, the Supreme Court upheld it in January 2025, stressing that it targeted foreign ownership rather than what users say. The foundational documents frame each debate: Federalist 10 on faction (fragmented media let factions avoid opposing views), Federalist 51 on checks among the branches, Federalist 78 on courts protecting rights, and Brutus 1 on fear of federal power. Structure answers with SCAR: State a claim, Cite evidence, Apply it, Respond to an opposing view.
+      `
+    },
+    {
+      id: 'govmedia6-dropdown-3',
+      type: 'dropdown-select' as const,
+      content: `**Match each media scenario to the CED concept it illustrates (EK 5.12, 5.13).**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Weeks of coverage make voters rank an issue as the most important problem: ___",
+            options: ['Horse-race coverage', 'Agenda setting', 'Investigative journalism', 'Prior restraint', 'Media consolidation']
+          }
+        ],
+        correctAnswers: ['Agenda setting'],
+        hint1: 'EK 5.12.A.1 — media influence which issues seem important.'
       }
     }
   ]

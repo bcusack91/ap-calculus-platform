@@ -1,3 +1,5 @@
+import { saVolCubesFig } from './bio-figures'
+
 export const bioCellStructurePart1Data = {
   topicSlug: 'cell-structure-organelles',
   sections: [
@@ -105,6 +107,7 @@ Cell theory is one of the unifying ideas of biology:
     },
     {
       id: 'cs1-sa-vol',
+      figure: saVolCubesFig,
       type: 'text' as const,
       content: `
 ## 📐 Surface Area-to-Volume Ratio
@@ -264,7 +267,7 @@ Enter the correct term for each description.
       id: 'cs1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Cell Theory** ✅
+**Part Check: Cell Theory** ✅
       `,
       exercise: {
         questions: [
@@ -288,7 +291,7 @@ Enter the correct term for each description.
               '6:1'
             ],
             correctAnswer: 1,
-            explanation: 'For a cube: SA = $6s^{2}$ = 6(9) = 54 $\\mu m^{2}$. Volume = $s^{3}$ = 27 $\\mu m^{3}$. SA:V = 54/27 = 2:1. As the cell grows from 1→2→3 μm, the SA:V drops from 6:1 → 3:1 → 2:1, illustrating why larger cells face diffusion limitations.'
+            explanation: 'For a cube: SA = $6s^{2}$ = 6(9) = 54 $\\mu\\text{m}^{2}$. Volume = $s^{3}$ = 27 $\\mu\\text{m}^{3}$. SA:V = 54/27 = 2:1. As the cell grows from 1→2→3 μm, the SA:V drops from 6:1 → 3:1 → 2:1, illustrating why larger cells face diffusion limitations.'
           }
         ]
       }

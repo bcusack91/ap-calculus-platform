@@ -51,6 +51,36 @@ At exactly $d_o = 2f$: real, inverted, same size at $2f$. At $d_o = f$: no image
 Wherever the object stands, a convex mirror ALWAYS forms a **virtual, upright, reduced** image behind the mirror, never a magnified one — hence the passenger-side mirror's warning that "objects are closer than they appear".`
     },
     {
+      id: 'opt2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Mirrors & Image Formation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Regardless of object position, a convex mirror always produces an image that is:`,
+            options: [`Real, inverted, and enlarged`, `Real, upright, and reduced`, `Virtual, inverted, and enlarged`, `Virtual, upright, and reduced`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `A diverging mirror cannot bring rays to a real focus from a real object: image is always virtual (behind), upright, and smaller — which is what makes wide-view security mirrors work.`
+          },
+          {
+            question: `A magnification of $m = -2$ means the image is:`,
+            options: [`Upright and half the object's size`, `Inverted and twice the object's size`, `Upright and twice the object's size`, `Inverted and half the object's size`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The sign carries orientation (negative = inverted), the magnitude carries size ($|m| = 2$ = doubled). Reading the minus sign as "upright" or the 2 as "half" flips one of those. For a single mirror, inverted also implies real and in front.`
+          },
+          {
+            question: `A spherical mirror has a radius of curvature of $40\\;\\text{cm}$. Its focal length has magnitude:`,
+            options: [`$40\\;\\text{cm}$`, `$80\\;\\text{cm}$`, `$20\\;\\text{cm}$`, `$10\\;\\text{cm}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$f = R/2 = 20\\;\\text{cm}$ — positive if the mirror is concave, negative if convex. The center of curvature sits at $R = 2f$. $40\\;\\text{cm}$ confuses $f$ with $R$, $80\\;\\text{cm}$ doubles $R$ instead of halving it, and $10\\;\\text{cm}$ halves it twice.`
+          }
+        ]
+      }
+    },
+    {
       id: 'opt2-worked',
       type: 'text' as const,
       content: `### Worked Example — Concave Mirror, Object Outside the Center
@@ -82,9 +112,9 @@ Wherever the object stands, a convex mirror ALWAYS forms a **virtual, upright, r
 **(c) The shortcut.** A convex (diverging) mirror always forms a virtual, upright, reduced image, never a real or magnified one. On the MCAT, if a convex-mirror answer choice says "real" or "inverted," eliminate it without computing.`
     },
     {
-      id: 'opt2-quiz1',
+      id: 'opt2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Mirrors & Image Formation** 🎯`,
+      content: `**Quick check: Concave Mirror, Object Outside the Center** 🎯`,
       exercise: {
         questions: [
           {
@@ -93,27 +123,6 @@ Wherever the object stands, a convex mirror ALWAYS forms a **virtual, upright, r
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `$1/d_i = 1/20 - 1/60 = 3/60 - 1/60 = 2/60$, so $d_i = +30\\;\\text{cm}$. Positive means real and in front — and inverted, with $m = -30/60 = -0.5$. The $15\\;\\text{cm}$ choice adds the reciprocals ($1/20 + 1/60 = 4/60$) instead of subtracting; the virtual choices get the sign of $d_i$ wrong.`
-          },
-          {
-            question: `Regardless of object position, a convex mirror always produces an image that is:`,
-            options: [`Real, inverted, and enlarged`, `Real, upright, and reduced`, `Virtual, inverted, and enlarged`, `Virtual, upright, and reduced`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `A diverging mirror cannot bring rays to a real focus from a real object: image is always virtual (behind), upright, and smaller — which is what makes wide-view security mirrors work.`
-          },
-          {
-            question: `A magnification of $m = -2$ means the image is:`,
-            options: [`Upright and half the object's size`, `Inverted and twice the object's size`, `Upright and twice the object's size`, `Inverted and half the object's size`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `The sign carries orientation (negative = inverted), the magnitude carries size ($|m| = 2$ = doubled). Reading the minus sign as "upright" or the 2 as "half" flips one of those. For a single mirror, inverted also implies real and in front.`
-          },
-          {
-            question: `A spherical mirror has a radius of curvature of $40\\;\\text{cm}$. Its focal length has magnitude:`,
-            options: [`$40\\;\\text{cm}$`, `$80\\;\\text{cm}$`, `$20\\;\\text{cm}$`, `$10\\;\\text{cm}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `$f = R/2 = 20\\;\\text{cm}$ — positive if the mirror is concave, negative if convex. The center of curvature sits at $R = 2f$. $40\\;\\text{cm}$ confuses $f$ with $R$, $80\\;\\text{cm}$ doubles $R$ instead of halving it, and $10\\;\\text{cm}$ halves it twice.`
           },
           {
             question: `To see an ENLARGED, UPRIGHT view of your face, you should hold a concave mirror:`,

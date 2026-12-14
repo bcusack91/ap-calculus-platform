@@ -1,3 +1,5 @@
+import { isoelectronicFig } from './chem-figures'
+
 export const chemPeriodicTrendsPart6Data = {
   topicSlug: 'periodic-trends',
   sections: [
@@ -137,6 +139,7 @@ Chlorine gains one electron, nearly **doubling** its radius due to increased ele
     },
     {
       id: 'pt6-isoelectronic',
+      figure: isoelectronicFig,
       type: 'text' as const,
       content: `## 📌 Isoelectronic Series
 

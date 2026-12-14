@@ -111,7 +111,34 @@ Section II lasts 2 hours and 15 minutes, including a 15-minute reading period, a
 | "born in this century, tempered by war, disciplined by a hard and bitter peace" | A series of parallel participial phrases | Builds a collective portrait of a generation shaped by sacrifice, which qualifies it to lead |
 | "ask not what your country can do for you—ask what you can do for your country" | Reversal of the same words in mirrored order (antimetabole, a form of chiasmus) | Makes the shift from receiving to giving memorable and seemingly inevitable |
 | "My fellow Americans" / "My fellow citizens of the world" | Two parallel addresses | Extends the call to sacrifice beyond the nation |
-
+`
+    },
+    {
+      id: 'englangi6-kennedy-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The metaphor "the torch has been passed to a new generation" helps Kennedy chiefly by`,
+            options: [
+              `presenting his youth as a continuation of the past, not a break`,
+              `warning foreign rivals that American military power is growing`,
+              `suggesting that the older generation failed and must step aside`,
+              `casting the election as a contest he has already finished winning`
+            ],
+            correctAnswer: 0,
+            explanation: `A torch in a relay is handed on, not seized, so the image stresses that a young leader carries forward an existing commitment, which fits "proud of our ancient heritage." Nothing in the image blames the older generation; passing the torch implies they ran their stage well.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangi6-kennedy-2',
+      type: 'text' as const,
+      content: `
 ### Annotated Model Paragraph
 
 > **[Topic sentence: claim about a choice + purpose]** Kennedy defines his audience as a generation already proven by hardship so that the sacrifice he asks for later will feel like a continuation of who they are. **[Evidence]** He describes Americans "born in this century, tempered by war, disciplined by a hard and bitter peace." **[Commentary: how]** The three parallel phrases move from birth to war to the strained peace that followed, so the sentence reads like a short biography of his listeners; the verbs "tempered" and "disciplined," borrowed from metalwork and military training, present hardship as something that made them stronger. **[Commentary: why]** Having been told they are a tested generation, listeners are prepared for the reversal that closes the speech, "ask what you can do for your country," which no longer sounds like a demand but like the natural next step for people who have already endured. **[Sophistication move: situation]** In a Cold War moment when Kennedy's youth could seem a weakness, this portrait turns his age into a credential shared with everyone the war had "tempered."

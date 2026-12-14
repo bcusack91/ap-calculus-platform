@@ -157,7 +157,7 @@ If $\\lim_{x \\to \\infty} g(x) = L$ and $f$ is continuous at $L$, then $\\lim_{
     {
       id: 'lai5-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz — Special Limits** ✅`,
+      content: `**Part Check: Special Limits** ✅`,
       exercise: {
         questions: [
           {

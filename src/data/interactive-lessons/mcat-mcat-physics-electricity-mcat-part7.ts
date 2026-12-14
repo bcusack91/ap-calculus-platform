@@ -33,6 +33,39 @@ $N = N_0\\left(\\frac{1}{2}\\right)^{t/t_{1/2}}$
 After $n$ half-lives: $N = N_0/2^n$. Activity (decays per second) is $A = \\lambda N$ with $\\lambda = \\ln 2/t_{1/2}$: it is proportional to the number of undecayed nuclei, so it falls off with the same half-life behavior, and for equal numbers of nuclei the isotope with the shorter half-life is the more active one.`
     },
     {
+      id: 'pe7-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Nuclear Physics** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `$^{238}_{92}\\text{U}$ undergoes alpha decay. The daughter nucleus is:`,
+            options: [`$^{234}_{90}\\text{Th}$ ($A - 4$, $Z - 2$)`, `$^{238}_{93}\\text{Np}$`, `$^{234}_{92}\\text{U}$`, `$^{238}_{90}\\text{Th}$`],
+            correctAnswer: 0,
+            explanation: `Alpha decay emits $^4_2\\text{He}$: $A$ drops by 4 ($238 \\to 234$) and $Z$ drops by 2 ($92 \\to 90$). Element 90 is thorium.`
+          },
+          {
+            question: `In beta-minus ($\\beta^-$) decay, a neutron converts to a proton and the atomic number $Z$:`,
+            options: [`Increases by 1`, `Decreases by 1`, `Stays the same`, `Increases by 2`],
+            correctAnswer: 0,
+            explanation: `Beta-minus decay turns a neutron into a proton (emitting an electron), so $Z$ increases by 1 while the mass number $A$ is unchanged.`
+          },
+          {
+            question: `An electron in hydrogen falls from $n = 2$ ($E = -3.4\\;\\text{eV}$) to $n = 1$ ($E = -13.6\\;\\text{eV}$). The emitted photon's energy is:`,
+            options: [`$10.2\\;\\text{eV}$`, `$3.4\\;\\text{eV}$`, `$13.6\\;\\text{eV}$`, `$17.0\\;\\text{eV}$`],
+            correctAnswer: 0,
+            explanation: `$E_{photon} = E_{high} - E_{low} = (-3.4) - (-13.6) = 10.2\\;\\text{eV}$. The photon carries the energy difference between the two levels.`
+          },
+          {
+            question: `A sample's activity drops from $800\\;\\text{counts/s}$ to $100\\;\\text{counts/s}$. How many half-lives elapsed?`,
+            options: [`3`, `2`, `4`, `8`],
+            correctAnswer: 0,
+            explanation: `Activity is proportional to undecayed nuclei: $800 \\to 400 \\to 200 \\to 100$ is three halvings, so 3 half-lives ($800/2^3 = 100$).`
+          }
+        ]
+      }
+    },
+    {
       id: 'pe7-worked',
       type: 'text' as const,
       content: `### Worked Example — Half-Life Decay
@@ -54,9 +87,9 @@ $N = N_0 (1/2)^n = 8.0 \\times (1/2)^3 = 8.0 \\times \\frac{1}{8} = 1.0\\;\\text
 So $1.0\\;\\text{mg}$ remains. The MCAT almost always uses a whole number of half-lives, so repeated halving is the fastest route.`
     },
     {
-      id: 'pe7-quiz1',
+      id: 'pe7-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Nuclear Physics** 🎯`,
+      content: `**Quick check: Half-Life Decay** 🎯`,
       exercise: {
         questions: [
           {
@@ -66,34 +99,10 @@ So $1.0\\;\\text{mg}$ remains. The MCAT almost always uses a whole number of hal
             explanation: `Number of half-lives $= 24/8 = 3$. Remaining $= (1/2)^3 = 1/8$.`
           },
           {
-            question: `$^{238}_{92}\\text{U}$ undergoes alpha decay. The daughter nucleus is:`,
-            options: [`$^{234}_{90}\\text{Th}$ ($A - 4$, $Z - 2$)`, `$^{238}_{93}\\text{Np}$`, `$^{234}_{92}\\text{U}$`, `$^{238}_{90}\\text{Th}$`],
-            correctAnswer: 0,
-            explanation: `Alpha decay emits $^4_2\\text{He}$: $A$ drops by 4 ($238 \\to 234$) and $Z$ drops by 2 ($92 \\to 90$). Element 90 is thorium.`
-          },
-          {
             question: `After 4 half-lives, the fraction of original nuclei remaining is:`,
             options: [`1/4`, `1/8`, `1/16`, `1/32`],
             correctAnswer: 2,
             explanation: `The remaining fraction is $(1/2)^n$. For $n = 4$, $(1/2)^4 = 1/16$.`
-          },
-          {
-            question: `In beta-minus ($\\beta^-$) decay, a neutron converts to a proton and the atomic number $Z$:`,
-            options: [`Increases by 1`, `Decreases by 1`, `Stays the same`, `Increases by 2`],
-            correctAnswer: 0,
-            explanation: `Beta-minus decay turns a neutron into a proton (emitting an electron), so $Z$ increases by 1 while the mass number $A$ is unchanged.`
-          },
-          {
-            question: `An electron in hydrogen falls from $n = 2$ ($E = -3.4\\;\\text{eV}$) to $n = 1$ ($E = -13.6\\;\\text{eV}$). The emitted photon's energy is:`,
-            options: [`$10.2\\;\\text{eV}$`, `$3.4\\;\\text{eV}$`, `$13.6\\;\\text{eV}$`, `$17.0\\;\\text{eV}$`],
-            correctAnswer: 0,
-            explanation: `$E_{photon} = E_{high} - E_{low} = (-3.4) - (-13.6) = 10.2\\;\\text{eV}$. The photon carries the energy difference between the two levels.`
-          },
-          {
-            question: `A sample's activity drops from $800\\;\\text{counts/s}$ to $100\\;\\text{counts/s}$. How many half-lives elapsed?`,
-            options: [`3`, `2`, `4`, `8`],
-            correctAnswer: 0,
-            explanation: `Activity is proportional to undecayed nuclei: $800 \\to 400 \\to 200 \\to 100$ is three halvings, so 3 half-lives ($800/2^3 = 100$).`
           }
         ]
       }

@@ -172,7 +172,7 @@ A uniform horizontal beam (length 4 m, weight 300 N) is attached to a wall by a 
       id: 'te6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

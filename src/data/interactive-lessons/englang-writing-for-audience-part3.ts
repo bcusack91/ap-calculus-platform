@@ -38,7 +38,12 @@ export const englangWritingForAudiencePart3Data = {
 | **Purpose** | To keep the officers from defying Congress, without losing their loyalty or denying their grievances |
 
 The anonymous address was later acknowledged by Major John Armstrong Jr., an aide to Gates. The texts below follow Jared Sparks's edition, *The Writings of George Washington*, vol. 8 (Boston, 1835), Appendix, "Newburg Addresses."
-
+`
+    },
+    {
+      id: 'englangw3-situation-2',
+      type: 'text' as const,
+      content: `
 ## The Text Washington Had to Answer
 
 The anonymous writer was skilled, and his address was aimed at the officers' pride. Three of its sentences shaped Washington's task.
@@ -102,7 +107,12 @@ Washington's first sentence attacks the **summons**, not the officers who read i
 ### Move 2: Grant the opponent's skill, then separate him from the audience
 
 He says the anonymous address was "addressed more to the feelings and passions, than to the reason and judgment of the army," and allows that its author "is entitled to much credit for the goodness of his pen." Conceding the writing's power tells the officers that being moved by it was natural, while inviting them to judge it with their "reason and judgment."
-
+`
+    },
+    {
+      id: 'englangw3-moves-2',
+      type: 'text' as const,
+      content: `
 ### Move 3: Earn the right to ask for patience
 
 > But, as I was among the first, who embarked in the cause of our common country; as I have never left your side one moment, but when called from you on public duty; as I have been the constant companion and witness of your distresses, and not among the last to feel and acknowledge your merits...it can scarcely be supposed, at this late stage of the war, that I am indifferent to its interests.
@@ -114,7 +124,34 @@ The repeated "as I" clauses build a record of shared hardship **before** the req
 > But whom are they to defend? Our wives, our children, our farms and other property, which we leave behind us? Or, in the state of hostile separation, are we to take the two first (the latter cannot be removed) to perish in a wilderness with hunger, cold, and nakedness?
 
 Washington does not call the plan treason first. He asks the officers to picture it: whom would they leave, and where would their families go? The pronouns are "our" and "we." He stands inside the audience's situation as he exposes the plan's cost.
-
+`
+    },
+    {
+      id: 'englangw3-moves-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In Move 4, the parenthetical "(the latter cannot be removed)" contributes to Washington's argument chiefly by`,
+            options: [
+              `conceding that the officers' claims to their property are legally weak`,
+              `shifting the officers' attention from their families to the British enemy`,
+              `softening his criticism of the plan by admitting doubt about its details`,
+              `naming a concrete loss the plan would force, since farms must stay behind`
+            ],
+            correctAnswer: 3,
+            explanation: `Farms and property cannot be carried into the wilderness, so the aside makes the plan's cost tangible for men who own them, in keeping with his method of testing the plan against the officers' own lives. It says nothing about legal claims; it points out a physical fact.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangw3-moves-3',
+      type: 'text' as const,
+      content: `
 ### Move 5: Turn the trap into an attack on a shared value
 
 > With respect to the advice given by the author to suspect the man, who shall recommend moderate measures and longer forbearance, I spurn it, as every man who regards that liberty, and reveres that justice, for which we contend, undoubtedly must.
@@ -171,7 +208,34 @@ Washington ends by telling the officers what their restraint will mean.
 > By thus determining and thus acting, you will pursue the plain and direct road to the attainment of your wishes; you will defeat the insidious designs of our enemies, who are compelled to resort from open force to secret artifice; you will give one more distinguished proof of unexampled patriotism and patient virtue, rising superior to the pressure of the most complicated sufferings; and you will, by the dignity of your conduct, afford occasion for posterity to say, when speaking of the glorious example you have exhibited to mankind, 'Had this day been wanting, the world had never seen the last stage of perfection, to which human nature is capable of attaining.'
 
 The anonymous writer had told the officers that patience would make them a laughingstock: "the jest of Tories, and the scorn of Whigs." Washington's conclusion answers that fear on its own terms. He keeps the officers' value, honor, and reverses its direction: patience, not defiance, is now the glorious choice. The repeated "you will" makes the officers the subject of every clause. That is skill 2.A: a conclusion that fits the situation by telling this audience what its choice will mean.
-
+`
+    },
+    {
+      id: 'englangw3-close-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Washington's reference to enemies "who are compelled to resort from open force to secret artifice" most likely invites the officers to`,
+            options: [
+              `tie the anonymous address's secret methods to the enemy's, so defiance helps the enemy`,
+              `fear an imminent British attack on their camp that requires them to stay united at once`,
+              `see their own patience as a form of secret artifice that will eventually outwit Congress`,
+              `credit Congress with having already defeated the enemy in open battle on the field`
+            ],
+            correctAnswer: 0,
+            explanation: `Washington opened by condemning an "anonymous summons," so "secret artifice" casts the hidden appeal to defiance as the kind of scheme enemies use, and restraint as defeating it. Nothing in the closing warns of an attack; the threat it names is secret, not open force.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangw3-close-2',
+      type: 'text' as const,
+      content: `
 ## What Happened Next
 
 According to accounts by officers who were present, Washington also paused to read a letter from a member of Congress and, putting on spectacles, remarked that he had grown gray in the service of his country. That remark is reported by witnesses; it is not part of the written address.

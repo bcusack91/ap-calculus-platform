@@ -175,7 +175,7 @@ For $y = a\\,f(bx)$: every $y$-coordinate is multiplied by $a$, every $x$-coordi
       id: 'p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

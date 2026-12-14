@@ -168,7 +168,7 @@ Geometric sequences grow by **multiplication** → exponential growth (or decay 
       id: 'p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

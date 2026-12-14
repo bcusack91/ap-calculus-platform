@@ -64,12 +64,6 @@ After hearing the news, Mrs. Mallard goes to her room and sinks into an armchair
 | "delicious breath of rain" | The smell of rain | A sensual word ("delicious") enters a scene of mourning |
 | peddler, "distant song," sparrows | Sounds of the street | Ordinary life goes on, and it reaches her "faintly," as if from a future just within hearing |
 | "patches of blue sky ... through the clouds" | Breaks in heavy cloud | Openings in something "piled one above the other," a hint of what is about to break through |
-
-### Inside versus Outside
-
-Chopin builds the hour around a simple spatial contrast. Inside: the house, the sister "kneeling before the closed door," the family's careful grief. Outside: spring, sound, sky. The feeling Mrs. Mallard cannot yet name comes "creeping out of the sky, reaching toward her through the sounds, the scents, the color that filled the air." The setting delivers the idea of freedom before she can put it into words.
-
-> 💡 Notice that Chopin places this burst of spring life immediately after news of a death. The setting does not match the expected mood, and that mismatch is the first sign that the story will not follow the expected script.
 `
     },
     {
@@ -90,7 +84,29 @@ Chopin builds the hour around a simple spatial contrast. Inside: the house, the 
             ],
             correctAnswer: 1,
             explanation: `Spring life appears right after news of a death, preparing for the renewal she is about to feel. The story never fixes a date, she is not avoiding thought but approaching a recognition, and no childhood countryside appears.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitsh3-window-2',
+      type: 'text' as const,
+      content: `
+### Inside versus Outside
+
+Chopin builds the hour around a simple spatial contrast. Inside: the house, the sister "kneeling before the closed door," the family's careful grief. Outside: spring, sound, sky. The feeling Mrs. Mallard cannot yet name comes "creeping out of the sky, reaching toward her through the sounds, the scents, the color that filled the air." The setting delivers the idea of freedom before she can put it into words.
+
+> 💡 Notice that Chopin places this burst of spring life immediately after news of a death. The setting does not match the expected mood, and that mismatch is the first sign that the story will not follow the expected script.
+`
+    },
+    {
+      id: 'englitsh3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `The contrast between the "open window" and the "closed door" where Josephine kneels most directly reinforces the contrast between`,
             options: [

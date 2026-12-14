@@ -248,7 +248,7 @@ Think of heat as a "reactant" (endothermic) or "product" (exothermic).
       id: 'ie5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Magnitude of K** ✅
+**Part Check: Magnitude of K** ✅
       `,
       exercise: {
         questions: [

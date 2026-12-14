@@ -19,7 +19,7 @@ export const govSeparationOfPowersPart5Data = {
 | New Deal + WWII + Cold War (1933-1973) |
 | Watergate restoration → present (1973-present) |
 
-> 🔑 Key idea: Separation of powers has not been static — the practical balance among the branches has shifted dramatically over 230+ years in response to crisis, party realignment, and constitutional amendment.
+> 🔑 Key idea: Separation of powers has not been static: the practical balance among the branches has shifted dramatically over 230+ years in response to crisis, party realignment, and constitutional amendment.
       `
     },
     {
@@ -55,7 +55,27 @@ export const govSeparationOfPowersPart5Data = {
 | 1920s | Mixed (Republican normalcy) | Limited federal action; conservative Court |
 
 **Key amendments:** 16th (income tax → modern federal revenue base); 17th (direct Senate election → Senate more democratically accountable); 19th (women's suffrage).
-
+      `
+    },
+    {
+      id: 'govsep5-input',
+      type: 'input-boxes' as const,
+      content: `**Quick recall — presidential power over time**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "The Federalist paper in which Hamilton argues that a single, energetic executive is essential to good government: Federalist No. ___.",
+            answer: '70',
+            acceptableAnswers: ['70', 'No. 70', 'Federalist 70', 'Federalist No. 70'],
+            hint: 'EK 2.6.A.1 — "energy in the executive."'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep5-content-2',
+      type: 'text' as const,
+      content: `
 ## New Deal + WWII + Cold War (1933-1973)
 
 | Period | Dominant branch | Key developments |
@@ -114,7 +134,7 @@ export const govSeparationOfPowersPart5Data = {
       }
     },
     {
-      id: 'govsep5-input',
+      id: 'govsep5-input-2',
       type: 'input-boxes' as const,
       content: `**Quick recall — presidential power over time**`,
       exercise: {
@@ -123,19 +143,13 @@ export const govSeparationOfPowersPart5Data = {
             prompt: "The 1973 statute requiring presidents to notify Congress within 48 hours of committing forces to hostilities and to withdraw within 60-90 days absent congressional authorization.",
             answer: 'War Powers Resolution',
             acceptableAnswers: ['War Powers Resolution', 'War Powers Act', 'War Powers Resolution of 1973', 'WPR', 'war powers resolution'],
-            hint: 'Passed over Nixon\'s veto in November 1973; widely flouted but never repealed.'
+            hint: 'Passed over Nixon\'s veto in November 1973; presidents have often disputed its limits, but it has never been repealed.'
           },
           {
             prompt: "The amendment, ratified in 1951 after FDR's four elections, that limits presidents to two terms: the ___ Amendment.",
             answer: '22nd',
             acceptableAnswers: ['22nd', '22', 'Twenty-Second', 'Twenty-second', 'twenty-second', '22nd Amendment'],
             hint: 'EK 2.6.A.2 — concern about the expansion of presidential power.'
-          },
-          {
-            prompt: "The Federalist paper in which Hamilton argues that a single, energetic executive is essential to good government: Federalist No. ___.",
-            answer: '70',
-            acceptableAnswers: ['70', 'No. 70', 'Federalist 70', 'Federalist No. 70'],
-            hint: 'EK 2.6.A.1 — "energy in the executive."'
           }
         ]
       }
@@ -192,7 +206,7 @@ export const govSeparationOfPowersPart5Data = {
               "Polarization has little effect on the branches, since separation of powers prevents party conflict from shaping how officials govern"
             ],
             correctAnswer: 0,
-            explanation: 'Polarization since ~1990 alterations: (1) UNIFIED government → concentrated party power weakens checking (R 2017 tax, D 2009-10 ACA, D 2021-22 ARPA + IIJA + CHIPS + IRA); (2) DIVIDED → extreme gridlock (debt-ceiling 2011, 2013, 2023; shutdowns Clinton-Gingrich 1995-96, Obama 2013, Trump 2018-19; CR standard); (3) JUDICIAL CONFIRMATION partisan (Garland 2016 McConnell refusal; ACB rushed Oct 2020; party-line lower courts); (4) FILIBUSTER → 60-vote for legislation; cloture-lowered 51 for nominations (2013 + 2017 nuclear options); (5) executive orders + agency rules substitute for legislation under both parties → dramatic transitions. Shifted toward winner-take-all model.'
+            explanation: 'Polarization since ~1990 alterations: (1) UNIFIED government → concentrated party power weakens checking (R 2017 tax, D 2009-10 ACA, D 2021-22 ARPA + IIJA + CHIPS + IRA); (2) DIVIDED → frequent gridlock (debt-ceiling 2011, 2013, 2023; shutdowns Clinton-Gingrich 1995-96, Obama 2013, Trump 2018-19; CR standard); (3) JUDICIAL CONFIRMATION partisan (Garland 2016 McConnell refusal; Barrett confirmed Oct 2020, eight days before the election; party-line lower courts); (4) FILIBUSTER → 60-vote for legislation; cloture-lowered 51 for nominations (2013 + 2017 nuclear options); (5) executive orders + agency rules substitute for legislation under both parties → dramatic transitions. Shifted toward winner-take-all model.'
           }
         ]
       }

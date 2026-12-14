@@ -22,7 +22,12 @@ Spotting flawed reasoning matters in both halves of the exam:
 > The exam never asks you to name a fallacy. It asks what is wrong with a line of reasoning and which revision would fix it, so learn to describe each flaw in plain words.
 
 ---
-
+`
+    },
+    {
+      id: 'ellf1-intro-2',
+      type: 'text' as const,
+      content: `
 ## Common Ways Reasoning Breaks
 
 | What goes wrong | Example | The question that exposes it |

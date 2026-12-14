@@ -18,9 +18,12 @@ Two synchronized explanations:
 - **Leaving group**: $Cl^-$ (weak base, superb LG) > carboxylate > alkoxide/hydroxide > amide anion ($NH_2^-$, terrible LG)
 - **Resonance donation into C=O**: nitrogen donates strongly (amides are stabilized, unreactive); chlorine donates poorly (acyl chlorides stay hot)
 
-**Downhill rule:** any derivative can be converted into one BELOW it on the ladder directly; going uphill requires activation (e.g., acid → acyl chloride with $SOCl_2$).
-
-### The Core Conversions
+**Downhill rule:** any derivative can be converted into one BELOW it on the ladder directly; going uphill requires activation (e.g., acid → acyl chloride with $SOCl_2$).`
+    },
+    {
+      id: 'cnyl2-intro-2',
+      type: 'text' as const,
+      content: `### The Core Conversions
 
 | Reaction | Reagents | Product |
 |----------|----------|---------|
@@ -57,13 +60,6 @@ Within a class, bulky groups near the carbonyl slow substitution (the tetrahedra
             explanation: `The ladder follows leaving-group ability (Cl- best, NH2- worst) and inverse resonance stabilization (N donates most, Cl least): acyl chloride > anhydride > ester > amide. Putting the ester above the anhydride forgets that a carboxylate leaves far better than an alkoxide; the other orders place the amide or the ester too high. Every acyl-substitution prediction on the MCAT starts from this order.`
           },
           {
-            question: `Saponification of an ester with NaOH is irreversible because:`,
-            options: [`Hydroxide is a catalyst and is regenerated`, `The alcohol product evaporates from solution`, `Deprotonation gives a carboxylate that resists attack`, `The tetrahedral intermediate is aromatic and stable`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `After hydroxide substitutes at the ester, the carboxylic acid formed is instantly deprotonated by the basic medium. The carboxylate's delocalized negative charge makes its carbon a very poor electrophile — the reaction cannot run backward. Note that hydroxide is CONSUMED (stoichiometric), not catalytic. The alcohol stays in solution (irreversibility does not depend on removing it), and the tetrahedral intermediate is a short-lived sp3 species, nowhere near aromatic.`
-          },
-          {
             question: `Which conversion requires "going uphill" on the reactivity ladder and therefore needs an activating reagent?`,
             options: [`Acyl chloride → secondary amide`, `Acid anhydride → methyl ester`, `Ester → acid and alcohol`, `RCOOH → acyl chloride`],
             correctAnswer: 3,
@@ -76,13 +72,6 @@ Within a class, bulky groups near the carbonyl slow substitution (the tetrahedra
             correctAnswer: 0,
             yield: 'MEDIUM',
             explanation: `An oxygen ester is resonance-stabilized (O lone pair into C=O) and gives that stabilization up during attack. Sulfur, one row down, overlaps poorly, so the thioester starts higher in energy — hydrolysis and acyl transfer are more exergonic. This is the design principle behind CoA chemistry in metabolism.`
-          },
-          {
-            question: `Mixing acetic acid directly with methylamine at room temperature mostly yields:`,
-            options: [`N-methylacetamide immediately`, `An imine (Schiff base) and water`, `An ammonium carboxylate salt`, `No reaction at all at room temperature`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Proton transfer is far faster than acyl substitution: the amine deprotonates the acid, giving methylammonium acetate. The carboxylate is unreactive and the protonated amine is non-nucleophilic, so amide formation stalls (it needs strong heating, a coupling reagent, or an activated derivative like an acyl chloride). The amide does not form "immediately", an imine needs an aldehyde or ketone partner rather than an acid, and "no reaction" overlooks the fast acid-base step.`
           }
         ]
       }
@@ -114,9 +103,35 @@ Within a class, bulky groups near the carbonyl slow substitution (the tetrahedra
 
 **(b) Base.** Hydroxide attacks directly, ethoxide is expelled, and the product acid is deprotonated → benzoate + EtOH. **Irreversible.**
 
-**(c) Products.** The acid flask holds neutral benzoic acid; the base flask holds sodium benzoate until acidic workup. "Which conditions give complete conversion?" Always the basic ones, because the carboxylate is a thermodynamic sink.
-
-**Problem 3.** A peptide bond hydrolyzes with a half-life of centuries in neutral water, yet chymotrypsin cleaves it in milliseconds.
+**(c) Products.** The acid flask holds neutral benzoic acid; the base flask holds sodium benzoate until acidic workup. "Which conditions give complete conversion?" Always the basic ones, because the carboxylate is a thermodynamic sink.`
+    },
+    {
+      id: 'cnyl2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Acyl Substitution** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Saponification of an ester with NaOH is irreversible because:`,
+            options: [`Hydroxide is a catalyst and is regenerated`, `The alcohol product evaporates from solution`, `Deprotonation gives a carboxylate that resists attack`, `The tetrahedral intermediate is aromatic and stable`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `After hydroxide substitutes at the ester, the carboxylic acid formed is instantly deprotonated by the basic medium. The carboxylate's delocalized negative charge makes its carbon a very poor electrophile — the reaction cannot run backward. Note that hydroxide is CONSUMED (stoichiometric), not catalytic. The alcohol stays in solution (irreversibility does not depend on removing it), and the tetrahedral intermediate is a short-lived sp3 species, nowhere near aromatic.`
+          },
+          {
+            question: `Mixing acetic acid directly with methylamine at room temperature mostly yields:`,
+            options: [`N-methylacetamide immediately`, `An imine (Schiff base) and water`, `An ammonium carboxylate salt`, `No reaction at all at room temperature`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Proton transfer is far faster than acyl substitution: the amine deprotonates the acid, giving methylammonium acetate. The carboxylate is unreactive and the protonated amine is non-nucleophilic, so amide formation stalls (it needs strong heating, a coupling reagent, or an activated derivative like an acyl chloride). The amide does not form "immediately", an imine needs an aldehyde or ketone partner rather than an acid, and "no reaction" overlooks the fast acid-base step.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'cnyl2-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** A peptide bond hydrolyzes with a half-life of centuries in neutral water, yet chymotrypsin cleaves it in milliseconds.
 
 - **(a)** What structural feature makes the uncatalyzed reaction so slow?
 - **(b)** How does the enzyme get a better nucleophile than water?

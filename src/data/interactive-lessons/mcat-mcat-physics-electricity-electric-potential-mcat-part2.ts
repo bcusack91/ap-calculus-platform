@@ -18,9 +18,12 @@ An **equipotential** is a surface (a line on a flat diagram) on which every poin
 
 - **No work along one.** Moving a charge between two points on the same equipotential has $\\Delta V = 0$, so $W = q\\,\\Delta V = 0$, whatever route it takes.
 - **Perpendicular to field lines.** Equipotentials always cross field lines at right angles. If the field had any part along the surface, moving along it would take work, and then it would not be an equipotential.
-- **$E$ points downhill.** The field points from HIGH potential toward LOW potential, the steepest way down the map.
-
-**The link between field and potential**
+- **$E$ points downhill.** The field points from HIGH potential toward LOW potential, the steepest way down the map.`
+    },
+    {
+      id: 'esp2-intro-2',
+      type: 'text' as const,
+      content: `**The link between field and potential**
 
 $$|E| = \\left|\\frac{\\Delta V}{\\Delta r}\\right|$$
 
@@ -68,20 +71,6 @@ Charged plates also store charge and energy. That is capacitance, taught in *Cir
             correctAnswer: 0,
             yield: 'ULTRA_HIGH',
             explanation: `The field points from high potential to low, so here it points down, at right angles to the lines. A negative charge feels a force opposite to the field and moves toward HIGHER potential: up, toward $30\\;\\text{V}$, where its energy $U = qV$ is lowest. Down, along the field, is where a positive charge would go; the field does not point up toward the higher potential; and there is no force along an equipotential.`
-          },
-          {
-            question: `A gel for electrophoresis is $15\\;\\text{cm}$ long and has $120\\;\\text{V}$ applied across its length. Treating the field in the gel as uniform, its magnitude is:`,
-            options: [`$8.0\\;\\text{V/m}$`, `$18\\;\\text{V/m}$`, `$80\\;\\text{V/m}$`, `$8.0 \\times 10^{2}\\;\\text{V/m}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `$E = \\Delta V/d = 120/0.15 = 8.0 \\times 10^{2}\\;\\text{V/m}$. $8.0\\;\\text{V/m}$ leaves the length in centimeters, $18$ multiplies the voltage by the length instead of dividing, and $80\\;\\text{V/m}$ slips a power of ten in the conversion.`
-          },
-          {
-            question: `An equipotential map is drawn with a line every $5\\;\\text{V}$. Measured along the field, neighboring lines are $1.0\\;\\text{cm}$ apart in region X and $4.0\\;\\text{cm}$ apart in region Y. How do the field strengths compare?`,
-            options: [`$E_X = E_Y/4$`, `$E_X = 4E_Y$`, `$E_X = 16E_Y$`, `$E_X = E_Y$`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `$|E| = |\\Delta V|/\\Delta r$ with the same $5\\;\\text{V}$ step in both regions: $5/0.010 = 500\\;\\text{V/m}$ in X and $5/0.040 = 125\\;\\text{V/m}$ in Y, so the field is 4 times stronger where the lines are 4 times closer. $E_Y/4$ reads close lines as a weak field, $16E_Y$ squares the ratio as if this were an inverse-square law, and equal fields would need equal spacing.`
           }
         ]
       }
@@ -117,9 +106,35 @@ $$v = \\sqrt{\\frac{2|q|\\,|\\Delta V|}{m}}$$
 
 **Pairs of charges** trade $U$ and $KE$ too, with $U = kq_1q_2/r$. A charge fired at a FIXED like charge slows down; at its **closest approach** it stops for an instant, and all of its starting kinetic energy has become potential energy: $KE_{\\text{start}} = kq_1q_2/r_{\\text{min}}$.
 
-**Energy beats kinematics.** If a question gives voltages or positions and asks for a speed or an energy, use energy conservation and skip forces, fields and accelerations.
-
-### The Electron-Volt
+**Energy beats kinematics.** If a question gives voltages or positions and asks for a speed or an energy, use energy conservation and skip forces, fields and accelerations.`
+    },
+    {
+      id: 'esp2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Energy Conservation for Charges** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A gel for electrophoresis is $15\\;\\text{cm}$ long and has $120\\;\\text{V}$ applied across its length. Treating the field in the gel as uniform, its magnitude is:`,
+            options: [`$8.0\\;\\text{V/m}$`, `$18\\;\\text{V/m}$`, `$80\\;\\text{V/m}$`, `$8.0 \\times 10^{2}\\;\\text{V/m}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `$E = \\Delta V/d = 120/0.15 = 8.0 \\times 10^{2}\\;\\text{V/m}$. $8.0\\;\\text{V/m}$ leaves the length in centimeters, $18$ multiplies the voltage by the length instead of dividing, and $80\\;\\text{V/m}$ slips a power of ten in the conversion.`
+          },
+          {
+            question: `An equipotential map is drawn with a line every $5\\;\\text{V}$. Measured along the field, neighboring lines are $1.0\\;\\text{cm}$ apart in region X and $4.0\\;\\text{cm}$ apart in region Y. How do the field strengths compare?`,
+            options: [`$E_X = E_Y/4$`, `$E_X = 4E_Y$`, `$E_X = 16E_Y$`, `$E_X = E_Y$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `$|E| = |\\Delta V|/\\Delta r$ with the same $5\\;\\text{V}$ step in both regions: $5/0.010 = 500\\;\\text{V/m}$ in X and $5/0.040 = 125\\;\\text{V/m}$ in Y, so the field is 4 times stronger where the lines are 4 times closer. $E_Y/4$ reads close lines as a weak field, $16E_Y$ squares the ratio as if this were an inverse-square law, and equal fields would need equal spacing.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'esp2-energy-2',
+      type: 'text' as const,
+      content: `### The Electron-Volt
 
 Joules are far too big for single particles, so use the **electron-volt**: the energy a charge $e$ gains or loses crossing $1\\;\\text{V}$.
 
@@ -154,6 +169,29 @@ pointing inward, from the positive outer face to the negative inner face. A smal
 <!-- yield:low -->
 - For comparison, hydrolyzing one ATP releases roughly $5 \\times 10^{-20}\\;\\text{J}$ under standard conditions (more in a cell), the same order of magnitude, which is why one ATP can move only a few ions.
 <!-- /yield -->`
+    },
+    {
+      id: 'esp2-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Energy, Electron-Volts & Membranes** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A proton is accelerated from rest through $1000\\;\\text{V}$. An alpha particle (charge $+2e$, about four times the proton's mass) is accelerated from rest through $500\\;\\text{V}$. How do their final kinetic energies compare?`,
+            options: [`The proton has twice the kinetic energy`, `The alpha has twice the kinetic energy`, `They are equal`, `The alpha has four times the kinetic energy`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$KE = |q||\\Delta V|$: the proton gains $(e)(1000\\;\\text{V}) = 1000\\;\\text{eV}$ and the alpha gains $(2e)(500\\;\\text{V}) = 1000\\;\\text{eV}$. The energies are equal, though the speeds are not, since the alpha is heavier. Either "twice" answer counts only the voltage or only the charge, and "four times" brings in the mass, which affects speed, not energy.`
+          },
+          {
+            question: `A mass spectrometer accelerates an ion from rest through a potential difference. If the potential difference is raised from $1000\\;\\text{V}$ to $4000\\;\\text{V}$, the ion's final speed is multiplied by:`,
+            options: [`$2$`, `$4$`, `$16$`, `$\\sqrt{2}$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Four times the voltage gives four times the kinetic energy, and $KE = \\frac{1}{2}mv^2$ means $v \\propto \\sqrt{\\Delta V}$, so the speed doubles. A factor of 4 treats speed as proportional to voltage, 16 squares instead of taking the root, and $\\sqrt{2}$ would go with a doubled voltage.`
+          }
+        ]
+      }
     },
     {
       id: 'esp2-worked',
@@ -193,25 +231,11 @@ pointing inward, from the positive outer face to the negative inner face. A smal
 **(d) Back out.** Far away $U = 0$ again, so the proton has its full $360\\;\\text{eV}$ back, now moving away. The total energy never changed.`
     },
     {
-      id: 'esp2-quiz2',
+      id: 'esp2-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Energy, Electron-Volts & Membranes** 🎯`,
+      content: `**Quick check: A Proton and an Electron Through 500 V** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A proton is accelerated from rest through $1000\\;\\text{V}$. An alpha particle (charge $+2e$, about four times the proton's mass) is accelerated from rest through $500\\;\\text{V}$. How do their final kinetic energies compare?`,
-            options: [`The proton has twice the kinetic energy`, `The alpha has twice the kinetic energy`, `They are equal`, `The alpha has four times the kinetic energy`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `$KE = |q||\\Delta V|$: the proton gains $(e)(1000\\;\\text{V}) = 1000\\;\\text{eV}$ and the alpha gains $(2e)(500\\;\\text{V}) = 1000\\;\\text{eV}$. The energies are equal, though the speeds are not, since the alpha is heavier. Either "twice" answer counts only the voltage or only the charge, and "four times" brings in the mass, which affects speed, not energy.`
-          },
-          {
-            question: `A mass spectrometer accelerates an ion from rest through a potential difference. If the potential difference is raised from $1000\\;\\text{V}$ to $4000\\;\\text{V}$, the ion's final speed is multiplied by:`,
-            options: [`$2$`, `$4$`, `$16$`, `$\\sqrt{2}$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Four times the voltage gives four times the kinetic energy, and $KE = \\frac{1}{2}mv^2$ means $v \\propto \\sqrt{\\Delta V}$, so the speed doubles. A factor of 4 treats speed as proportional to voltage, 16 squares instead of taking the root, and $\\sqrt{2}$ would go with a doubled voltage.`
-          },
           {
             question: `A neuron's membrane is $8.0\\;\\text{nm}$ thick. At rest the inside is at $-80\\;\\text{mV}$ relative to the outside; at the peak of an action potential the inside reaches $+40\\;\\text{mV}$. Treating the membrane as a pair of parallel plates, the electric field inside it at the peak is:`,
             options: [`$5.0 \\times 10^{6}\\;\\text{V/m}$, pointing inward`, `$1.5 \\times 10^{7}\\;\\text{V/m}$, pointing outward`, `$1.0 \\times 10^{7}\\;\\text{V/m}$, pointing inward`, `$5.0 \\times 10^{6}\\;\\text{V/m}$, pointing outward`],

@@ -926,7 +926,7 @@ REPEAT UNTIL (i > LENGTH(colors))
         type: 'text' as const,
         content: `# 💻 Create Performance Task
 
-**Part 7 of 7 — Mastery Check & Exit Quiz**
+**Part 7 of 7 — Mastery Check & Part Check**
 
 ---
 
@@ -1025,12 +1025,12 @@ If you remember nothing else: **choose your list and your procedure first, then 
 
 > 🔑 A simple program whose list and procedure you can explain in detail scores far better than an ambitious program you cannot explain on exam day.
 
-Finish with the Exit Quiz below.`,
+Finish with the Part Check below.`,
       },
       {
         id: 'cpt7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

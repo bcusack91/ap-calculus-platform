@@ -1,8 +1,11 @@
+import { normalityCheckFig } from './stats-figures'
+
 export const apStatsNormalDistPart4Data = {
   topicSlug: 'normal-distribution-apstats',
   sections: [
     {
       id: 'apstats-normaldistribution-p4-intro',
+      figure: normalityCheckFig,
       type: 'text' as const,
       content: `# 📈 Assessing Normality
 

@@ -667,12 +667,12 @@ Here's the whole lesson in one breath:
 
 > 🔑 A geometric sequence **multiplies** by $r$ each step. Reach any term with $a_n = a_1 r^{\\,n-1}$. Add a finite count of terms with $S_n = a_1\\frac{1-r^n}{1-r}$. Add infinitely many — but **only** when $|r|<1$ — with $S_\\infty = \\frac{a_1}{1-r}$.
 
-The Exit Quiz below pulls one question from each major skill. Take your time and check your arithmetic.`,
+The Part Check below pulls one question from each major skill. Take your time and check your arithmetic.`,
       },
       {
         id: 'gss5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

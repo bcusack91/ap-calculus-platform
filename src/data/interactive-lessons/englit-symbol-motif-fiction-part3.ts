@@ -198,6 +198,28 @@ Here the novel states its theory of symbols: the same light in the sky means dif
 `
     },
     {
+      id: 'englitsy3-sky-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The narrator's hedging, "Not but the meteor may have shown itself at that point... or, at least, with so little definiteness," chiefly serves to`,
+            options: [
+              `confirm that a red letter A truly appeared in the sky that night`,
+              `allow that some light appeared while denying the shape he saw`,
+              `dismiss the meteor as a rumor that the townspeople invented`,
+              `suggest that the narrator shares the minister's hidden guilt`
+            ],
+            correctAnswer: 1,
+            explanation: `The narrator grants that a meteor may have burned "through a veil of cloud" but says it had "no such shape as his guilty imagination gave it." Reading it as confirmation of a real letter ignores that the narrator attributes the A to "the disease in his own eye and heart."`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsy3-change',
       type: 'text' as const,
       content: `

@@ -238,7 +238,7 @@ This corrected pressure is then used in $PV = nRT$ to find the moles of dry gas 
       id: 'gl5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Dalton's Law** ✅
+**Part Check: Dalton's Law** ✅
       `,
       exercise: {
         questions: [

@@ -1,3 +1,5 @@
+import { verticalSpringFig } from './physics1-figures'
+
 export const physics1ElasticPotentialEnergyPart4Data = {
   topicSlug: 'elastic-potential-energy',
   sections: [
@@ -43,6 +45,7 @@ When released from displacement $A$ (amplitude):
     {
       id: 'ep4-vertical',
       type: 'text' as const,
+      figure: verticalSpringFig,
       content: `
 ## Vertical Spring-Mass System
 
@@ -140,7 +143,7 @@ Force/acceleration and speed are **out of phase** — when one is max, the other
       content: `
 **Spring-Mass Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A 2 kg mass hangs from a spring ($k = 100$ N/m). How far does the spring stretch at equilibrium (in m)?
 
@@ -156,7 +159,7 @@ Use $g = 10$ $m/s^{2}$.
         hint1: '$x_0 = mg/k = 2(10)/100$.',
         hint2: '$a_{\\max} = kA/m = 200(0.1)/0.5$.',
         hint3: 'At max speed, all PE converts to KE: $\\frac{1}{2}kA^2 = \\frac{1}{2}mv_{\\max}^2 \\Rightarrow v_{\\max} = A\\sqrt{k/m}$.',
-        explanation: '1) $x_0 = 20/100 = 0.2$ m. 2) $a_{\\max} = 200(0.1)/0.5 = 40$ $m/s^{2}$. 3) $v_{\\max} = 0.1\\sqrt{200/0.5} = 0.1\\sqrt{400} = 0.1(20) = 2$ m/s.'
+        explanation: '1) $x_0 = 20/100 = 0.2$ m. 2) $a_{\\max} = 200(0.1)/0.5 = 40$ $\\text{m/s}^{2}$. 3) $v_{\\max} = 0.1\\sqrt{200/0.5} = 0.1\\sqrt{400} = 0.1(20) = 2$ m/s.'
       }
     },
     {
@@ -198,7 +201,7 @@ Use $g = 10$ $m/s^{2}$.
       id: 'ep4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Spring-Mass Systems** ✅
+**Part Check: Spring-Mass Systems** ✅
       `,
       exercise: {
         questions: [

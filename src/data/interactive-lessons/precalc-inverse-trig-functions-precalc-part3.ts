@@ -46,7 +46,7 @@ Evaluating inverse trig functions means finding **exact angle values** from the 
 
 ### Step-by-Step Process
 
-$$\\boxed{\\text{1. Identify the function → 2. Recall its range → 3. Find the angle in that range}}$$
+**1. Identify the function → 2. Recall its range → 3. Find the angle in that range**
 
 ### Example 1: $\\arcsin\\!\\left(-\\frac{\\sqrt{2}}{2}\\right)$
 
@@ -202,7 +202,7 @@ Write each answer as a multiple of $\\pi$ and enter the **coefficient** (type \`
       id: 'p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

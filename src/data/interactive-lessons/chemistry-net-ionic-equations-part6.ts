@@ -237,7 +237,7 @@ Identify the precipitate or gas formed. Type the chemical formula (no phase labe
       id: 'ni6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

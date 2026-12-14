@@ -19,7 +19,7 @@ export const govPublicOpinionPart7Data = {
 | AP FRQ strategy for opinion + polling questions (SCAR template) |
 | Sprint terms (50+ key vocabulary) |
 
-> 🔑 Key idea: AP Public Opinion exam tests POLLING METHODOLOGY (random sampling + MOE + sources of error + poll types), POLITICAL SOCIALIZATION (8 agents + lifecycle), PARTY IDENTIFICATION (perceptual screen + motivated reasoning + sorting + negative partisanship), MEDIA EFFECTS (agenda-setting + framing + priming + cultivation + minimal effects + new subtle effects), REPRESENTATION MODELS (delegate + trustee per Burke + politico), and OPINION-POLICY LINKAGE (responsiveness + intensity vs numbers + institutional filters: filibuster + EC + gerrymandering + judicial + federalism). FOUNDATIONAL DOCUMENTS connect to constitutional design — Federalist 10 (factions + extended republic), 51 (separation + checks), 78 (judicial counter-majoritarian), and Brutus No. 1 (small republic close to the people). Use SCAR template (Specifics + Concepts + Application + Reasoning) for FRQ. Master 50+ sprint terms for MCQ + FRQ.
+> 🔑 Key idea: This review part gathers the unit's highest-yield ideas: how polls work and fail, how socialization and party identification shape opinion, how the media influence it, how representatives respond to it, and why majorities do not always get the policies they want. It ties those ideas to the required foundational documents and Supreme Court cases, gives one template (SCAR) for writing free-response answers, and ends with sprint terms for quick review.
       `
     },
     {
@@ -62,7 +62,32 @@ export const govPublicOpinionPart7Data = {
 | **MOTIVATED REASONING** | Tendency to PROCESS INFORMATION in ways confirming prior beliefs (Kunda 1990; Lodge + Taber 2000) |
 | **PARTISAN SORTING** | Ideological + demographic + cultural alignment with party (Levendusky 2009; Mason 2018 "mega-identity") |
 | **NEGATIVE PARTISANSHIP** | Voters motivated by FEAR/HATRED of opposing party more than support of own (Abramowitz) |
-
+      `
+    },
+    {
+      id: 'govpubli7-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: party identification**`,
+      exercise: {
+        questions: [
+          {
+            question: "Most voters who call themselves independents actually lean toward one party and vote like partisans. Which conclusion from the high-yield tables does this support?",
+            options: [
+                "Random sampling cannot work when many voters call themselves independents",
+                "Political socialization ends once a voter turns eighteen and registers",
+                "Party identification remains the strongest predictor of how people vote",
+                "Salience, not party, is the best predictor of a voter's final choice"
+            ],
+            correctAnswer: 2,
+            explanation: "The tables say PARTY IDENTIFICATION is the STRONGEST predictor of vote choice and that only about 10% of the electorate are true independents, since most 'independents' lean and vote like partisans. Random sampling still works when a population includes independents, socialization is lifelong, and salience is one dimension of opinion (importance), not the strongest predictor of the vote."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli7-content-2',
+      type: 'text' as const,
+      content: `
 ### Media Effects
 
 | Concept | Definition |
@@ -73,7 +98,7 @@ export const govPublicOpinionPart7Data = {
 | **CULTIVATION THEORY** | Heavy TV viewers absorb worldview cues over time (Gerbner) |
 | **MINIMAL EFFECTS** | Berelson + Lazarsfeld 1940s — campaigns + media REINFORCE rather than CONVERT |
 | **HOSTILE MEDIA PERCEPTION** | Both partisans see same media as biased against their side (Vallone + Ross + Lepper 1985) |
-| **PARTISAN MEDIA ECOSYSTEM** | FOX/Newsmax/OAN/Daily Wire right; MSNBC/NYT/WaPo left; Joe Rogan + manosphere podcasts central to Trump 2024 |
+| **PARTISAN MEDIA ECOSYSTEM** | Outlets with conservative audiences (Fox, talk radio) and liberal audiences (MSNBC); podcasts and social media increasingly central for younger voters |
 
 ### Representation Models
 
@@ -92,7 +117,32 @@ export const govPublicOpinionPart7Data = {
 | **JUDICIAL RESPONSIVENESS** | LIFETIME TENURE insulates; but judges read newspapers + worry about LEGITIMACY; COUNTER-MAJORITARIAN DIFFICULTY (Bickel) |
 | **INTENSITY vs NUMBERS** | Small intense minorities (NRA + AIPAC + AARP + evangelicals + PhRMA + teachers unions + trial lawyers + oil/gas) often beat large lukewarm majorities |
 | **INSTITUTIONAL FILTERS** | Filibuster (60-vote Senate) + Electoral College + gerrymandering + judicial independence + federalism — all filter public preferences |
-
+      `
+    },
+    {
+      id: 'govpubli7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which COMBINATION of CONCEPTS would be MOST USEFUL for an AP FRQ asking 'Explain how PUBLIC OPINION affects PRESIDENTIAL DECISION-MAKING and identify TWO INSTITUTIONAL CONSTRAINTS that limit responsiveness'?",
+            options: [
+              "Approval ratings and the permanent campaign shape presidential choices, while congressional opposition and judicial review limit responsiveness.",
+              "Presidents ignore approval ratings once elected, while the Electoral College and the 22nd Amendment limit how they respond to public opinion each year.",
+              "Exit polls legally bind presidential choices, while the Federal Reserve and state governors are the only institutions that can limit responsiveness.",
+              "The bully pulpit lets presidents set opinion rather than follow it, while lobbyists and pollsters are the institutional constraints on responsiveness.",
+            ],
+            correctAnswer: 0,
+            explanation: 'Public opinion reaches presidents mainly through approval ratings: high approval helps a president pass legislation, and in the permanent campaign presidents poll constantly and adjust their messages, and sometimes their policies, to match. Institutional constraints limit how far they can respond: Congress can refuse to pass or fund their agenda, and courts can strike down their actions through judicial review. Presidents do not ignore approval once elected, exit polls bind no one, and the Federal Reserve and governors are not the only limits. The bully pulpit lets presidents shape opinion, but lobbyists and pollsters are not institutional constraints.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli7-content-3',
+      type: 'text' as const,
+      content: `
 ## AP Foundational Documents (the 13 required)
 
 | Document | Year | Author | Key Idea |
@@ -110,7 +160,32 @@ export const govPublicOpinionPart7Data = {
 | **Emancipation Proclamation** | 1863 | Lincoln | Freed enslaved people in the states in rebellion; step toward the 13th Amendment (EK 3.12.A.1) |
 | **Gettysburg Address** | 1863 | Lincoln | Reaffirmed equality and popular sovereignty — "government of the people, by the people, for the people" (EK 1.1.A.3) |
 | **Letter from Birmingham Jail** | 1963 | MLK Jr | Justice + just vs unjust laws; civil rights nonviolent direct action |
-
+      `
+    },
+    {
+      id: 'govpubli7-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each FOUNDATIONAL DOCUMENT to its CONNECTION TO PUBLIC OPINION.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "FEDERALIST 10 — REJECTED eliminating factions; argued LARGE REPUBLIC + REPRESENTATION + DIVERSITY + multiple checking factions: ___",
+            options: ['Madison defended extended republic + representation refining + enlarging public views', 'Madison argued separation of powers + checks and balances control abuses by majorities', 'Hamilton argued judiciary requires lifetime tenure + counter-majoritarian role + least dangerous branch', 'Brutus warned a large republic would be far from the people and swallow the states', 'Putnam documented declining civic engagement + social capital from TV + suburbanization']
+          },
+          {
+            label: "FEDERALIST 51 — separation of powers + checks and balances; 'ambition must be made to counteract ambition': ___",
+            options: ['Madison defended extended republic + representation refining + enlarging public views', 'Madison argued separation of powers + checks and balances control abuses by majorities', 'Hamilton argued judiciary requires lifetime tenure + counter-majoritarian role + least dangerous branch', 'Brutus warned a large republic would be far from the people and swallow the states', 'Putnam documented declining civic engagement + social capital from TV + suburbanization']
+          }
+        ],
+        correctAnswers: ['Madison defended extended republic + representation refining + enlarging public views', 'Madison argued separation of powers + checks and balances control abuses by majorities'],
+        hint1: 'FEDERALIST 10 — Madison\'s most famous essay (1787); defines FACTION = "number of citizens... united and actuated by common impulse of passion or interest, adversed to rights of other citizens or aggregate interests"; rejects eliminating factions (would destroy liberty); argues REMOVING CAUSES impossible + CONTROLLING EFFECTS via large republic + representation + diversity; multiple checking factions in extended republic; representatives "REFINE AND ENLARGE the public views"; THE central document on Madisonian institutional filtering of public opinion.',
+        hint2: 'FEDERALIST 51 — Madison (1788); "if men were angels, no government would be necessary"; separation of powers and checks and balances control potential abuses by majorities (EK 1.6.A.2).'
+      }
+    },
+    {
+      id: 'govpubli7-content-4',
+      type: 'text' as const,
+      content: `
 ## Supreme Court Cases and Public Opinion (required cases unless marked)
 
 | Case | Year | Public Opinion Connection |
@@ -128,32 +203,62 @@ export const govPublicOpinionPart7Data = {
 | **Citizens United v. FEC** | 2010 | Corporate political spending; affects media + advertising shaping opinion |
 | **DC v. Heller** (not required) | 2008 | Individual right to bear arms; shifted gun policy debate despite 80%+ background check support |
 | **Obergefell v. Hodges** (illustrative; not required) | 2015 | Same-sex marriage; opinion transformed dramatically (12% 1988 → 69% 2024; record 71% 2022-23) |
-| **Dobbs v. Jackson Women's Health** (named in EK 3.9.A.2; not a required case) | 2022 | Reversed Roe DESPITE ~60% public support; mobilized pro-choice vote; Court approval at historic lows post-Dobbs |
-
+| **Dobbs v. Jackson Women's Health** (named in EK 3.9.A.2; not a required case) | 2022 | Overruled Roe even though about 60% supported Roe; mobilized abortion-rights voters; Court approval fell to about 40% in Gallup polling (2022) |
+      `
+    },
+    {
+      id: 'govpubli7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Concept by Bickel that JUDGES OVERRULING DEMOCRATIC MAJORITIES creates problem for democratic legitimacy.",
+            answer: 'counter-majoritarian difficulty',
+            acceptableAnswers: ['counter-majoritarian difficulty', 'Counter-majoritarian difficulty', 'counter majoritarian difficulty', 'Counter Majoritarian Difficulty'],
+            hint: 'Alexander Bickel THE LEAST DANGEROUS BRANCH (1962); foundational concept in constitutional theory; addresses tension between LIFETIME-TENURED unelected judges striking down democratically-enacted laws + the claim that judiciary is "least dangerous branch" per Federalist 78; Roberts Court partly motivated by legitimacy concerns (NFIB v. Sebelius 2012 protected ACA partly to preserve legitimacy; Dobbs 2022 reversed Roe DESPITE ~60% public support for Roe).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli7-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each FOUNDATIONAL DOCUMENT to its CONNECTION TO PUBLIC OPINION.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "FEDERALIST 78 — defended JUDICIAL INDEPENDENCE via LIFETIME TENURE + COUNTER-MAJORITARIAN role: ___",
+            options: ['Madison defended extended republic + representation refining + enlarging public views', 'Madison argued separation of powers + checks and balances control abuses by majorities', 'Hamilton argued judiciary requires lifetime tenure + counter-majoritarian role + least dangerous branch', 'Brutus warned a large republic would be far from the people and swallow the states', 'Putnam documented declining civic engagement + social capital from TV + suburbanization']
+          }
+        ],
+        correctAnswers: ['Hamilton argued judiciary requires lifetime tenure + counter-majoritarian role + least dangerous branch'],
+        hint1: 'FEDERALIST 78 — Hamilton (1788); defended judicial INDEPENDENCE via LIFETIME TENURE for federal judges; COUNTER-MAJORITARIAN role to PROTECT RIGHTS against majorities; "LEAST DANGEROUS BRANCH" (no purse + no sword — depends on respect + legitimacy); foundational for judicial independence + judicial review; Marshall famously cited in Marbury 1803; explains Roberts Court\'s legitimacy concerns (NFIB protected ACA 2012; Dobbs 2022 reversed Roe despite ~60% support).'
+      }
+    },
+    {
+      id: 'govpubli7-content-5',
+      type: 'text' as const,
+      content: `
 ## AP FRQ Strategy: SCAR Template
 
-For Public Opinion + Polling FRQs, use SCAR:
+For public opinion and polling FRQs, and for the argument essay, use SCAR:
 
-### S — SPECIFICS
-- Use SPECIFIC dates, names, percentages, examples
-- Cite SPECIFIC poll results, methodologies, candidates, elections
-- Reference SPECIFIC concepts (random sampling, MOE, motivated reasoning, agenda-setting, etc.)
+### S: State a defensible claim
+- Answer the prompt directly in one clear sentence
+- Make the claim specific enough to be argued
 
-### C — CONCEPTS
-- Apply 3-5 RELEVANT concepts EXPLICITLY by name
-- Don't assume reader knows what you mean — DEFINE briefly
-- Connect concepts to TASK in the question
+### C: Cite specific evidence
+- Name a required document or case, or specific course concepts (random sampling, margin of error, motivated reasoning, agenda-setting)
+- Use specific poll results, dates, elections and examples from the stimulus or your own knowledge
 
-### A — APPLICATION
-- APPLY concepts to SPECIFIC SITUATION in question
-- Don't just list concepts — SHOW how they OPERATE
-- Use EVIDENCE provided in question + outside knowledge
+### A: Apply the evidence
+- Explain HOW and WHY each piece of evidence supports the claim (this is your reasoning)
+- Don't just list concepts; show how they operate in the situation in the prompt
 
-### R — REASONING
-- Explain CAUSAL CHAIN
-- Address COUNTERARGUMENTS where appropriate
-- Connect to BROADER CONTEXT (constitutional design, electoral accountability, federalism)
-- PREDICT consequences for policymaking + elections + democratic legitimacy
+### R: Respond to an opposing view
+- State an alternative perspective, then refute, concede or rebut it
+- Connect to broader context (constitutional design, electoral accountability) when it strengthens the answer
 
 ### Common AP FRQ Question Stems
 
@@ -163,7 +268,27 @@ For Public Opinion + Polling FRQs, use SCAR:
 - "Explain how a political ideology might affect a citizen's view of [policy area]"
 - "Compare the views of [two ideologies] on [policy issue]"
 - "Explain how public opinion affects [presidential/congressional/judicial] decision-making"
-
+      `
+    },
+    {
+      id: 'govpubli7-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Four-step FRQ template used throughout this course: State a claim, Cite evidence, Apply the evidence, Respond to an opposing view.",
+            answer: 'SCAR',
+            acceptableAnswers: ['SCAR', 'scar', 'S.C.A.R.', 'SCAR template'],
+            hint: 'Take the first letter of each step: S, C, A, R.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpubli7-content-6',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms (50+)
 
 ### Polling
@@ -216,7 +341,7 @@ For Public Opinion + Polling FRQs, use SCAR:
 - Cultivation theory (Gerbner)
 - Minimal effects (Berelson + Lazarsfeld 1940s)
 - Hostile media perception (Vallone + Ross + Lepper 1985)
-- Joe Rogan + manosphere podcasts
+- Podcasts and other long-form online media
 - Echo chamber
 - Filter bubble
 
@@ -256,48 +381,21 @@ For Public Opinion + Polling FRQs, use SCAR:
 - Brutus 1 (Anti-Federalist)
 - Letter from Birmingham Jail
 - Bill of Rights
-
-> 🔑 Key takeaway: AP Public Opinion exam tests POLLING METHODOLOGY (random sampling + MOE + sources of error + poll types — benchmark/tracking/exit/focus/push), POLITICAL SOCIALIZATION (8 agents in order: family ~70% → education → religion → peers → media → generational events → geography → race/gender + lifecycle childhood → adolescence → early adulthood → middle adulthood → later adulthood), PARTY IDENTIFICATION (perceptual screen + The American Voter 1960 + 90% party loyalty + ~10% true independents + motivated reasoning per Kunda 1990 + Lodge + Taber 2000 + partisan sorting per Levendusky 2009 + Mason 2018 + negative partisanship per Abramowitz), MEDIA EFFECTS (agenda-setting per McCombs + Shaw 1972 + framing per Tversky + Kahneman 1981 + priming per Iyengar + Kinder NEWS THAT MATTERS 1987 + cultivation per Gerbner + minimal effects per Berelson + Lazarsfeld 1940s + hostile media per Vallone + Ross + Lepper 1985 + partisan ecosystem + Joe Rogan + manosphere podcasts), REPRESENTATION MODELS (delegate + trustee per Burke 1774 + politico most common), OPINION-POLICY LINKAGE (presidential + congressional + judicial responsiveness + intensity vs numbers + institutional filters: filibuster + EC + gerrymandering + judicial + federalism). FOUNDATIONAL DOCUMENTS — Federalist 10 (factions + extended republic + representation refines + enlarges) + 51 (separation + checks) + 70 (executive) + 78 (judicial counter-majoritarian + lifetime tenure + least dangerous branch) + Brutus 1 (Anti-Federalist), among the 13 required documents. REQUIRED CASES connect — Brown (civil rights opinion shift); Engel (school prayer counter-majoritarian); McDonald (gun opinion; builds on non-required Heller); Citizens United (campaign finance + media); CED-named but not required — Roe and Dobbs (abortion opinion); useful non-required cases — Obergefell (gay marriage opinion revolution), Sullivan (press). SCAR template for FRQ — Specifics + Concepts + Application + Reasoning. Master 50+ sprint terms.
       `
     },
     {
-      id: 'govpubli7-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "Which COMBINATION of CONCEPTS would be MOST USEFUL for an AP FRQ asking 'Explain how PUBLIC OPINION affects PRESIDENTIAL DECISION-MAKING and identify TWO INSTITUTIONAL CONSTRAINTS that limit responsiveness'?",
-            options: [
-              "Approval ratings and the permanent campaign shape presidential choices, while congressional opposition and judicial review limit responsiveness.",
-              "Presidents ignore approval ratings once elected, while the Electoral College and the 22nd Amendment limit how they respond to public opinion each year.",
-              "Exit polls legally bind presidential choices, while the Federal Reserve and state governors are the only institutions that can limit responsiveness.",
-              "The bully pulpit lets presidents set opinion rather than follow it, while lobbyists and pollsters are the institutional constraints on responsiveness.",
-            ],
-            correctAnswer: 0,
-            explanation: 'PRESIDENTIAL RESPONSIVENESS + INSTITUTIONAL CONSTRAINTS: (1) RESPONSIVENESS — modern presidents poll CONSTANTLY (White House staff + party committees + commissioned); adjust messaging + policy; "PERMANENT CAMPAIGN" (Blumenthal) since Carter; presidential approval drives congressional success (LBJ 1964-65 79% approval → Civil Rights + VRA + Medicare/Medicaid); HONEYMOON PERIODS ~100 days; MIDTERM LOSSES typical; crisis responsiveness (post-9/11 Bush 90%+ → PATRIOT/Iraq/NCLB; Obama TARP + stimulus). (2) AGENDA-SETTING + PRIMING — speeches + SOTU + executive actions; presidents prime favorable issues + avoid disadvantageous. (3) MEDIA STRATEGY — friendly media (Trump-Fox; Reagan-talk radio; Biden-mainstream); bypass via podcasts + YouTube + X (Trump 2024 manosphere circuit). (4) BULLY PULPIT — TR coined; varies in effectiveness. (5) INSTITUTIONAL CONSTRAINTS — (a) CONGRESS — House majority + Senate 60-vote filibuster + committee + amendment; even popular fail (Obama-ACA struggle 2009-10; Trump-ACA repeal fail 2017; Biden-BBB fail 2021-22); (b) JUDICIAL — SCOTUS strikes down (Roberts Court limited Biden student debt — Biden v. Nebraska 2023); lifetime tenure + counter-majoritarian per Federalist 78; 6-3 conservative supermajority post-2020; (c) BUREAUCRATIC — career civil servants + OLC + OMB review; agency capture; Schedule F + Project 2025 attempt removal; (d) FEDERALISM — Medicaid expansion refusal; sanctuary cities; CA emissions; (e) INTEREST GROUPS — NRA + AIPAC + AARP + PhRMA + oil/gas + teachers unions. (6) PUBLIC OPINION — not monolithic; tradeoffs between base + moderates + independents; high-intensity minorities beat lukewarm majorities; volatile.'
-          }
-        ]
-      }
+      id: 'govpubli7-content-7',
+      type: 'text' as const,
+      content: `
+> 🔑 Key takeaway: For the exam, be ready to explain how a random sample and a margin of error work and which errors the margin of error does not cover; why the family and party identification shape opinion so strongly; how agenda-setting, framing and priming work; and how delegates, trustees and politicos respond to constituents. Know why policy can diverge from majority opinion: intense minorities and institutional filters such as the filibuster, the Electoral College and judicial review. Connect these ideas to the founders' debate over public opinion in Federalist 10, 51 and 78 and Brutus No. 1, and write each answer with SCAR: state a claim, cite evidence, apply it, and respond to an opposing view.
+      `
     },
     {
-      id: 'govpubli7-input',
+      id: 'govpubli7-input-3',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
-          {
-            prompt: "AP FRQ template for PUBLIC OPINION + POLLING questions: Specifics + Concepts + Application + Reasoning.",
-            answer: 'SCAR',
-            acceptableAnswers: ['SCAR', 'scar', 'S.C.A.R.', 'SCAR template'],
-            hint: 'S = SPECIFICS (dates, names, percentages, examples, polls); C = CONCEPTS (3-5 relevant concepts EXPLICITLY by name); A = APPLICATION (apply concepts to specific situation in question); R = REASONING (causal chain, counterarguments, broader context, predict consequences); use for AP Public Opinion FRQ to ensure complete answers covering both factual + analytical dimensions.'
-          },
-          {
-            prompt: "Concept by Bickel that JUDGES OVERRULING DEMOCRATIC MAJORITIES creates problem for democratic legitimacy.",
-            answer: 'counter-majoritarian difficulty',
-            acceptableAnswers: ['counter-majoritarian difficulty', 'Counter-majoritarian difficulty', 'counter majoritarian difficulty', 'Counter Majoritarian Difficulty'],
-            hint: 'Alexander Bickel THE LEAST DANGEROUS BRANCH (1962); foundational concept in constitutional theory; addresses tension between LIFETIME-TENURED unelected judges striking down democratically-enacted laws + the claim that judiciary is "least dangerous branch" per Federalist 78; Roberts Court partly motivated by legitimacy concerns (NFIB v. Sebelius 2012 protected ACA partly to preserve legitimacy; Dobbs 2022 reversed Roe DESPITE ~60% public support for Roe).'
-          },
           {
             prompt: "Theodore Roosevelt's term for PRESIDENTIAL PLATFORM used to shape PUBLIC OPINION via speeches + press conferences + SOTU + national addresses.",
             answer: 'bully pulpit',
@@ -305,31 +403,6 @@ For Public Opinion + Polling FRQs, use SCAR:
             hint: 'TR coined term ("bully" = "excellent" in early 20th century slang); described use of presidential office to advocate ideas + shape public agenda; varies in effectiveness — depends on president\'s communication skills (Reagan + Obama strong; Carter + Bush II weaker); modern era complicated by partisan media ecosystem + declining presidential reach to non-supporters.'
           }
         ]
-      }
-    },
-    {
-      id: 'govpubli7-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each FOUNDATIONAL DOCUMENT to its CONNECTION TO PUBLIC OPINION.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "FEDERALIST 10 — REJECTED eliminating factions; argued LARGE REPUBLIC + REPRESENTATION + DIVERSITY + multiple checking factions: ___",
-            options: ['Madison defended extended republic + representation refining + enlarging public views', 'Madison argued separation of powers + checks and balances control abuses by majorities', 'Hamilton argued judiciary requires lifetime tenure + counter-majoritarian role + least dangerous branch', 'Brutus warned a large republic would be far from the people and swallow the states', 'Putnam documented declining civic engagement + social capital from TV + suburbanization']
-          },
-          {
-            label: "FEDERALIST 51 — separation of powers + checks and balances; 'ambition must be made to counteract ambition': ___",
-            options: ['Madison defended extended republic + representation refining + enlarging public views', 'Madison argued separation of powers + checks and balances control abuses by majorities', 'Hamilton argued judiciary requires lifetime tenure + counter-majoritarian role + least dangerous branch', 'Brutus warned a large republic would be far from the people and swallow the states', 'Putnam documented declining civic engagement + social capital from TV + suburbanization']
-          },
-          {
-            label: "FEDERALIST 78 — defended JUDICIAL INDEPENDENCE via LIFETIME TENURE + COUNTER-MAJORITARIAN role: ___",
-            options: ['Madison defended extended republic + representation refining + enlarging public views', 'Madison argued separation of powers + checks and balances control abuses by majorities', 'Hamilton argued judiciary requires lifetime tenure + counter-majoritarian role + least dangerous branch', 'Brutus warned a large republic would be far from the people and swallow the states', 'Putnam documented declining civic engagement + social capital from TV + suburbanization']
-          }
-        ],
-        correctAnswers: ['Madison defended extended republic + representation refining + enlarging public views', 'Madison argued separation of powers + checks and balances control abuses by majorities', 'Hamilton argued judiciary requires lifetime tenure + counter-majoritarian role + least dangerous branch'],
-        hint1: 'FEDERALIST 10 — Madison\'s most famous essay (1787); defines FACTION = "number of citizens... united and actuated by common impulse of passion or interest, adversed to rights of other citizens or aggregate interests"; rejects eliminating factions (would destroy liberty); argues REMOVING CAUSES impossible + CONTROLLING EFFECTS via large republic + representation + diversity; multiple checking factions in extended republic; representatives "REFINE AND ENLARGE the public views"; THE central document on Madisonian institutional filtering of public opinion.',
-        hint2: 'FEDERALIST 51 — Madison (1788); "if men were angels, no government would be necessary"; separation of powers and checks and balances control potential abuses by majorities (EK 1.6.A.2).',
-        hint3: 'FEDERALIST 78 — Hamilton (1788); defended judicial INDEPENDENCE via LIFETIME TENURE for federal judges; COUNTER-MAJORITARIAN role to PROTECT RIGHTS against majorities; "LEAST DANGEROUS BRANCH" (no purse + no sword — depends on respect + legitimacy); foundational for judicial independence + judicial review; Marshall famously cited in Marbury 1803; explains Roberts Court\'s legitimacy concerns (NFIB protected ACA 2012; Dobbs 2022 reversed Roe despite ~60% support).'
       }
     },
     {
@@ -347,7 +420,7 @@ For Public Opinion + Polling FRQs, use SCAR:
               "Cite the Articles of Confederation, explain that Madison praised small republics, and connect state sovereignty to rule by local majorities.",
             ],
             correctAnswer: 0,
-            explanation: 'STRONG SCAR RESPONSE on Federalist 10 + public opinion: SPECIFICS — Federalist 10 by Madison (1787 ratification debate; in FEDERALIST PAPERS Oct 1787-May 1788 NY newspapers; collectively most influential American political theory); responds to Anti-Federalists (especially Brutus 1 by Robert Yates likely on extended republic dangers). CONCEPTS — Madison\'s KEY: (1) FACTION = citizens "united and actuated by some common impulse of passion or interest adversed to the rights of other citizens or aggregate interests of the community"; (2) CAUSES "sown in the nature of man" — religious + governmental + leadership + property differences; (3) MAJORITY FACTION especially dangerous; (4) REMOVING CAUSES rejected (destroying liberty/giving same opinions impossible); (5) CONTROLLING EFFECTS via REPRESENTATION + EXTENDED REPUBLIC + DIVERSITY; (6) representatives "REFINE AND ENLARGE the public views" via deliberation. APPLICATION — Madison\'s view: (a) public opinion can be DANGEROUS (majority factions oppressing minority rights — concerned about state legislatures + paper money + canceling debts after Revolution); (b) DIRECT DEMOCRACY → TYRANNY (Athens + Rome instability); (c) representation = ESSENTIAL FILTER (echoes Burke 1774 trustee); (d) EXTENDED REPUBLIC INVERSE INTUITION — Anti-Federalists argued large republic dangerous; Madison argued large SAFER (more diverse interests + harder for single faction to dominate); defies Montesquieu small-republic theory; (e) diversity prevents single majority. REASONING — consequences: (a) institutional filters work as designed (filibuster + EC + gerrymandering + judicial + federalism); (b) universal background checks 80%+ fail Senate filibuster — Madisonian outcome; (c) Dobbs 2022 reversed Roe despite ~60% support — counter-majoritarian Federalist 78; (d) modern problem of intense minorities (which Madison didn\'t fully anticipate — focused on majority factions); (e) Lowi END OF LIBERALISM (1969) — INTEREST GROUP LIBERALISM; (f) Madisonian filtering vs popular accountability debate continues; (g) progressive reforms partially undid filters (initiative + referendum + 17th 1913 direct senator election + 19th + 24th + 26th + primaries); (h) core design remains dominant; (i) modern theory (Dahl POLYARCHY 1971; Bessette MILD VOICE OF REASON 1994) defends institutional deliberation; (j) authoritarian populism critique (Mounk THE PEOPLE VS DEMOCRACY 2018; Levitsky + Ziblatt HOW DEMOCRACIES DIE 2018) argues Madisonian filters protect liberal democracy from majority/populist threats — confirming Madisonian wisdom.'
+            explanation: 'State: the founders distrusted unfiltered popular passion and designed institutions to refine it. Cite: Federalist 10, where Madison defines a faction as a group whose interests are adverse to the rights of others and treats a majority faction as the greatest danger. Apply: since the causes of faction cannot be removed without destroying liberty, Madison controls its effects through representation, which filters opinion through elected officials, and a large republic, where many competing interests make a single majority faction less likely. Respond: Brutus No. 1 answered that a large republic would leave government too distant from the people. Madison opposed direct democracy, Brutus 1 was not his essay, and the Articles do not state his design.'
           }
         ]
       }

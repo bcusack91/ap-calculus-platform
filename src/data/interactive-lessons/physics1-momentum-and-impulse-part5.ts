@@ -169,7 +169,7 @@ The elastic cord stretches over several seconds, converting the jumper\'s moment
       id: 'mi5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Safety Applications** ✅
+**Part Check: Safety Applications** ✅
       `,
       exercise: {
         questions: [

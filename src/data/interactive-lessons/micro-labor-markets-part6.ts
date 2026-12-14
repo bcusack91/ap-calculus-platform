@@ -28,11 +28,11 @@ export const microLaborMarketsPart6Data = {
 
 | Task in the prompt | What earns the point | Example |
 |---|---|---|
-| **Draw** a labor market | Axes labeled Wage and Quantity of labor; D_L sloping down, S_L sloping up; equilibrium W and L marked | W₁ and Q₁ on the axes |
-| **Show** a shift | Shift the correct curve in the correct direction; new W and L marked | Licensing: S_L shifts left |
+| **Draw** a labor market | Axes labeled Wage and Quantity of labor; $D_L$ sloping down, $S_L$ sloping up; equilibrium W and L marked | W₁ and Q₁ on the axes |
+| **Show** a shift | Shift the correct curve in the correct direction; new W and L marked | Licensing: $S_L$ shifts left |
 | **Explain** a shift | The determinant behind it | "Fewer people are qualified, so supply decreases" |
 | **Firm response** (wage taker) | Horizontal MFC = W line moves with the market wage; movement along MRP | Higher wage, fewer workers hired |
-| **Calculate** with a minimum wage | Employment from labor demanded at the floor; surplus = L_s − L_d | "L_d = 440, L_s = 600, surplus 160" |
+| **Calculate** with a minimum wage | Employment from labor demanded at the floor; surplus = $L_s$ − $L_d$ | "$L_d$ = 440, $L_s$ = 600, surplus 160" |
 
 ### Habits That Save Points
 1. **Say the determinant.** "Demand for nurses increases because the demand for health care increased" (derived demand) earns the explanation point; "because hospitals need more nurses" does not.
@@ -59,9 +59,9 @@ export const microLaborMarketsPart6Data = {
 
 ### Model Answers
 
-**(a)** Left: Wage and Quantity of labor axes, downward D_L and upward S_L crossing at W₁ and Q₁. Right: horizontal line at W₁ labeled **S = MFC = W**, a downward **MRP = D** curve, and q₁ where they cross.
+**(a)** Left: Wage and Quantity of labor axes, downward $D_L$ and upward $S_L$ crossing at W₁ and Q₁. Right: horizontal line at W₁ labeled **S = MFC = W**, a downward **MRP = D** curve, and q₁ where they cross.
 
-**(b)** S_L shifts **left** to S₂. The market wage rises to W₂ and market employment falls. On the hospital graph, the MFC = W line moves up to W₂, and hiring falls to q₂ < q₁ along the same MRP curve.
+**(b)** $S_L$ shifts **left** to S₂. The market wage rises to W₂ and market employment falls. On the hospital graph, the MFC = W line moves up to W₂, and hiring falls to q₂ < q₁ along the same MRP curve.
 
 **(c)** At the higher wage, the MRP of the last nurses Mercy General had hired is now **below** their MFC, so hiring them would reduce profit. The hospital cuts back until MRP = W₂.
 
@@ -122,7 +122,7 @@ export const microLaborMarketsPart6Data = {
       content: `
 ## FRQ Practice 2: A Minimum Wage with Equations
 
-**Prompt.** In a perfectly competitive labor market for food-processing workers, labor demand is **L_d = 1,000 − 40W** and labor supply is **L_s = 40 + 40W**, where W is the hourly wage in dollars.
+**Prompt.** In a perfectly competitive labor market for food-processing workers, labor demand is **$L_d$ = 1,000 − 40W** and labor supply is **$L_s$ = 40 + 40W**, where W is the hourly wage in dollars.
 
 **(a)** Calculate the equilibrium wage and the equilibrium quantity of labor.
 
@@ -155,7 +155,7 @@ Work parts (a) through (c) in the boxes below, then compare with the model answe
         hint1: 'Set 1,000 − 40W equal to 40 + 40W.',
         hint2: 'Employment is the short side: plug \\$14 into labor demand.',
         hint3: 'Plug \\$14 into labor supply, then subtract labor demanded.',
-        explanation: '1) 1,000 − 40W = 40 + 40W gives 80W = 960, so W = \\$12. 2) L_d = 1,000 − 40(14) = 440. 3) L_s = 40 + 40(14) = 600, so the surplus is 600 − 440 = 160.'
+        explanation: '1) 1,000 − 40W = 40 + 40W gives 80W = 960, so W = \\$12. 2) $L_d$ = 1,000 − 40(14) = 440. 3) $L_s$ = 40 + 40(14) = 600, so the surplus is 600 − 440 = 160.'
       }
     },
     {
@@ -166,9 +166,9 @@ Work parts (a) through (c) in the boxes below, then compare with the model answe
 
 **(a)** 1,000 − 40W = 40 + 40W, so 960 = 80W and **W = \\$12**. L = 1,000 − 40(12) = **520** workers.
 
-**(b)** The \\$14 floor is above \\$12, so it binds. Employment = L_d = 1,000 − 40(14) = **440**.
+**(b)** The \\$14 floor is above \\$12, so it binds. Employment = $L_d$ = 1,000 − 40(14) = **440**.
 
-**(c)** L_s = 40 + 40(14) = 600. Surplus = 600 − 440 = **160** workers.
+**(c)** $L_s$ = 40 + 40(14) = 600. Surplus = 600 − 440 = **160** workers.
 
 **(d)** Before: \\$12 × 520 = \\$6,240. After: \\$14 × 440 = \\$6,160. Wage income **falls by \\$80**. Using the midpoint method, employment falls 80 ÷ 480 ≈ 16.7% while the wage rises \\$2 ÷ \\$13 ≈ 15.4%, so labor demand is slightly elastic over this range.
 

@@ -60,6 +60,28 @@ He says *the fact that* "should be revised out of every sentence in which it occ
 `
     },
     {
+      id: 'englangs4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which revision of "Due to the fact that the vote was delayed, the question as to whether the bill would pass remained open" best follows Strunk\'s advice to omit needless words?',
+            options: [
+              'Because the vote was delayed, whether the bill would pass remained open.',
+              'Due to the vote\'s delay, the question as to whether the bill would pass stayed open.',
+              'Owing to the fact of the delay, whether or not the bill would pass remained open.',
+              'Since the vote was delayed, the question of the bill\'s passage remained an open one.'
+            ],
+            correctAnswer: 0,
+            explanation: 'Both stock phrases Strunk names are gone: "due to the fact that" becomes "because," and "the question as to whether" becomes "whether." Each other revision keeps one of the padded phrases or adds a new one, such as "remained an open one."'
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs4-voice',
       type: 'text' as const,
       content: `
@@ -84,7 +106,12 @@ Strunk's revisions of tame sentences show the same move:
 | There were a great number of dead leaves lying on the ground. | Dead leaves covered the ground. |
 | A survey of this region was made in 1900. | This region was surveyed in 1900. |
 | The reason that he left college was that his health became impaired. | Failing health compelled him to leave college. |
-
+`
+    },
+    {
+      id: 'englangs4-voice-2',
+      type: 'text' as const,
+      content: `
 ### When the Passive Is the Right Choice
 
 Strunk does not ban it: "This rule does not, of course, mean that the writer should entirely discard the passive voice, which is frequently convenient and sometimes necessary." His example: "The dramatists of the Restoration are little esteemed to-day" is right "in a paragraph on the dramatists of the Restoration," while "Modern readers have little esteem for the dramatists of the Restoration" is right in a paragraph on modern readers. The choice of voice follows the **topic**: make the thing the paragraph is about the subject of the sentence.
@@ -103,24 +130,13 @@ Strunk does not ban it: "This rule does not, of course, mean that the writer sho
 `
     },
     {
-      id: 'englangs4-quiz1',
+      id: 'englangs4-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'Which revision of "Due to the fact that the vote was delayed, the question as to whether the bill would pass remained open" best follows Strunk\'s advice to omit needless words?',
-            options: [
-              'Because the vote was delayed, whether the bill would pass remained open.',
-              'Due to the vote\'s delay, the question as to whether the bill would pass stayed open.',
-              'Owing to the fact of the delay, whether or not the bill would pass remained open.',
-              'Since the vote was delayed, the question of the bill\'s passage remained an open one.'
-            ],
-            correctAnswer: 0,
-            explanation: 'Both stock phrases Strunk names are gone: "due to the fact that" becomes "because," and "the question as to whether" becomes "whether." Each other revision keeps one of the padded phrases or adds a new one, such as "remained an open one."'
-          },
           {
             question: 'Strunk keeps "The dramatists of the Restoration are little esteemed to-day" in the passive when the paragraph concerns the dramatists. What principle does this illustrate?',
             options: [
@@ -152,7 +168,12 @@ Strunk does not ban it: "This rule does not, of course, mean that the writer sho
 | Humanity has hardly advanced in fortitude since that time, though it has advanced in many other ways. | Humanity, since that time, has advanced in many other ways, but it has hardly advanced in fortitude. |
 
 The revision saves the surprising idea, the lack of progress in fortitude, for last. Strunk adds that the principle "applies equally to the words of a sentence, to the sentences of a paragraph, and to the paragraphs of a composition." End your paragraph on the commentary that matters most, not on a summary of what you just said.
-
+`
+    },
+    {
+      id: 'englangs4-emphasis-2',
+      type: 'text' as const,
+      content: `
 ### Variety: Breaking a Monotonous Pattern
 
 Strunk warns against "a succession of loose sentences," each made of two co-ordinate clauses joined by *and*, *but*, or a word such as *which* or *while*. His example begins:
@@ -220,7 +241,12 @@ The first pair is Strunk's; the second is a student model. Parallel form tells t
 ### The Revision (student model, 101 words)
 
 > Navigation apps spare drivers the work of knowing where they are, and that work is how people learn a place. My brother has driven to his job across town every weekday for two years, guided turn by turn. Last month his phone died at a red light, and he could not say whether to turn left or right. Two years of driving had given him a commute but not a map. The app did not merely save him effort; it absorbed the attention that would have taught him the city. We pay for that convenience in knowledge we never notice losing.
-
+`
+    },
+    {
+      id: 'englangs4-revision-2',
+      type: 'text' as const,
+      content: `
 ### What Changed
 
 | Move | Draft | Revision |

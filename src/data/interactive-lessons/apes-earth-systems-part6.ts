@@ -21,7 +21,7 @@ export const apesEarthSystemsPart6Data = {
 
 ## 📖 Free-Response Practice: A Coastal Watershed
 
-The **Riverton watershed** covers **120 $km^{2}$** on the western, ocean-facing slopes of a coastal mountain range at about 35° N. Over the past 30 years, much of the valley floor has been developed.
+The **Riverton watershed** covers **120 $\\text{km}^{2}$** on the western, ocean-facing slopes of a coastal mountain range at about 35° N. Over the past 30 years, much of the valley floor has been developed.
 
 | Measure | 1995 | 2025 |
 |---|---|---|
@@ -34,7 +34,7 @@ The **Riverton watershed** covers **120 $km^{2}$** on the western, ocean-facing 
 
 (a) **Identify** the prevailing wind belt that brings moist air to this watershed, and **explain** why its western slopes receive more precipitation than the land east of the range.
 
-(b) **Calculate** the volume of runoff, in $m^{3}$, produced by a 4.0 cm storm in 2025.
+(b) **Calculate** the volume of runoff, in $\\text{m}^{3}$, produced by a 4.0 cm storm in 2025.
 
 (c) **Calculate** the percent change in the fraction of rainfall that becomes runoff from 1995 to 2025.
 
@@ -63,7 +63,7 @@ The **Riverton watershed** covers **120 $km^{2}$** on the western, ocean-facing 
         hint1: 'Rain volume = 0.040 m × 120,000,000 m². Then multiply by 0.35.',
         hint2: '(0.35 − 0.15) ÷ 0.15 × 100.',
         hint3: 'Rate × area: 8 tonnes per hectare × 50 hectares.',
-        explanation: '(b) 0.040 m × 1.2 × 10^8 m² = 4.8 × 10^6 m³ of rain; × 0.35 = 1.68 × 10^6 m³. (c) 0.20 ÷ 0.15 × 100 ≈ 133 percent. (d) 8 × 50 = 400 tonnes per year.'
+        explanation: '(b) 0.040 m × $1.2 \\times 10^{8}$ m² = $4.8 \\times 10^{6}$ m³ of rain; × 0.35 = $1.68 \\times 10^{6}$ m³. (c) 0.20 ÷ 0.15 × 100 ≈ 133 percent. (d) 8 × 50 = 400 tonnes per year.'
       }
     },
     {
@@ -77,8 +77,8 @@ The **Riverton watershed** covers **120 $km^{2}$** on the western, ocean-facing 
 **(b)**
 1. Depth: $4.0\\ \\text{cm} = 0.040\\ \\text{m}$
 2. Area: $120\\ km^{2} \\times 10^{6}\\ m^{2}/km^{2} = 1.2 \\times 10^{8}\\ m^{2}$
-3. Rain volume: $0.040 \\times 1.2 \\times 10^{8} = 4.8 \\times 10^{6}\\ m^{3}$
-4. Runoff: $4.8 \\times 10^{6} \\times 0.35 = 1.68 \\times 10^{6}\\ m^{3}$
+3. Rain volume: $0.040 \\times 1.2 \\times 10^{8} = 4.8 \\times 10^{6}\\ \\text{m}^{3}$
+4. Runoff: $4.8 \\times 10^{6} \\times 0.35 = 1.68 \\times 10^{6}\\ \\text{m}^{3}$
 
 **(c)** $\\dfrac{0.35 - 0.15}{0.15} \\times 100 \\approx +133\\%$
 
@@ -104,13 +104,13 @@ Use the Riverton data.
           {
             question: 'If the 4.0 cm storm had fallen in 1995 instead, how much runoff would it have produced?',
             options: [
-              '$7.2 \\times 10^{5}\\ m^{3}$',
-              '$1.68 \\times 10^{6}\\ m^{3}$',
-              '$4.8 \\times 10^{6}\\ m^{3}$',
-              '$7.2 \\times 10^{4}\\ m^{3}$'
+              '$7.2 \\times 10^{5}\\ \\text{m}^{3}$',
+              '$1.68 \\times 10^{6}\\ \\text{m}^{3}$',
+              '$4.8 \\times 10^{6}\\ \\text{m}^{3}$',
+              '$7.2 \\times 10^{4}\\ \\text{m}^{3}$'
             ],
             correctAnswer: 0,
-            explanation: 'The rain volume is the same, 4.8 × 10^6 cubic meters, and the 1995 runoff fraction was 0.15, giving 7.2 × 10^5 cubic meters. The value 1.68 × 10^6 is the 2025 runoff.'
+            explanation: 'The rain volume is the same, $4.8 \\times 10^{6}$ cubic meters, and the 1995 runoff fraction was 0.15, giving $7.2 \\times 10^{5}$ cubic meters. The value $1.68 \\times 10^{6}$ is the 2025 runoff.'
           },
           {
             question: 'Which statement is best supported by the data table?',

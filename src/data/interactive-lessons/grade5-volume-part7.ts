@@ -13,7 +13,7 @@ export const g5VolumePart7Data = {
 - **Rectangular prism**: $V = l \\times w \\times h$
 - **Cube**: $V = s^3$
 - **Composite**: Split and add volumes
-- **1 liter = 1,000 $cm^{3}$**
+- **1 liter = 1,000 $\\text{cm}^{3}$**
     
     `
     },
@@ -24,7 +24,7 @@ export const g5VolumePart7Data = {
 ## Worked Example
 
 **Cube side 6 cm. Volume?**
-$V = 6^3 = 216$ $cm^{3}$ ✅
+$V = 6^3 = 216$ $\\text{cm}^{3}$ ✅
     
     `
     },
@@ -39,13 +39,13 @@ $V = 6^3 = 216$ $cm^{3}$ ✅
           {
                     "question": "Volume of 8 × 5 × 4 cm prism?",
                     "options": [
-                              "160 $cm^{3}$",
-                              "80 $cm^{3}$",
-                              "17 $cm^{3}$",
-                              "320 $cm^{3}$"
+                              "160 $\\text{cm}^{3}$",
+                              "80 $\\text{cm}^{3}$",
+                              "17 $\\text{cm}^{3}$",
+                              "320 $\\text{cm}^{3}$"
                     ],
                     "correctAnswer": 0,
-                    "explanation": "8 × 5 × 4 = 160 $cm^{3}$."
+                    "explanation": "8 × 5 × 4 = 160 $\\text{cm}^{3}$."
           }
 ]
       }
@@ -60,7 +60,7 @@ $V = 6^3 = 216$ $cm^{3}$ ✅
 
 2) Cube, side 7 cm. Volume $(cm^{3})$?
 
-3) 5,000 $cm^{3}$ = ? liters
+3) 5,000 $\\text{cm}^{3}$ = ? liters
     
     `,
       exercise: {
@@ -79,11 +79,11 @@ $V = 6^3 = 216$ $cm^{3}$ ✅
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"Volume formula for a rectangular prism","options":["V = l × w × h","V = 2(l+w+h)","V = l × w","V = $6s^{2}$"]},{"label":"To convert $cm^{3}$ to liters, divide by","options":["1,000","100","10","10,000"]}],
+        dropdowns: [{"label":"Volume formula for a rectangular prism","options":["V = l × w × h","V = 2(l+w+h)","V = l × w","V = $6s^{2}$"]},{"label":"To convert $\\text{cm}^{3}$ to liters, divide by","options":["1,000","100","10","10,000"]}],
         correctAnswers: ["V = l × w × h","1,000"],
         hint1: "Three dimensions.",
-        hint2: "1 L = 1,000 $cm^{3}$.",
-        explanation: "V = lwh. Divide $cm^{3}$ by 1,000 for liters."
+        hint2: "1 L = 1,000 $\\text{cm}^{3}$.",
+        explanation: "V = lwh. Divide $\\text{cm}^{3}$ by 1,000 for liters."
       }
     },
     {
@@ -96,7 +96,7 @@ $V = 6^3 = 216$ $cm^{3}$ ✅
 |---|------|---------|
 | 1 | Prism | 8 × 5 × 4 |
 | 2 | Cube | s = 7 |
-| 3 | Convert | 5,000 $cm^{3}$ to liters |
+| 3 | Convert | 5,000 $\\text{cm}^{3}$ to liters |
     
     `
     },
@@ -109,7 +109,7 @@ $V = 6^3 = 216$ $cm^{3}$ ✅
       exercise: {
         questions: [
           {
-                    "question": "5,000 $cm^{3}$ = ? liters",
+                    "question": "5,000 $\\text{cm}^{3}$ = ? liters",
                     "options": [
                               "5",
                               "50",

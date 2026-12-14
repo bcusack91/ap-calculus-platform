@@ -814,7 +814,7 @@ For $f(x) = 10 - x^2$ on $[0, 3]$ with $n = 3$ ($\\Delta x = 1$):
       {
         id: 'rs7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

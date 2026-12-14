@@ -44,6 +44,36 @@ export const mcatAminoAcidsPart4Data = {
 Purification tables track **total protein** (mg), **total activity** (units), and **specific activity** (units/mg). A good purification step *raises specific activity* (purer enzyme) even as total activity drops slightly (some loss). Fold purification = specific activity after / specific activity before; yield = total activity after / initial total activity.`
     },
     {
+      id: 'aa4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Purification & Analysis** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In size-exclusion chromatography, which protein elutes first?`,
+            options: [`The smallest, because it enters the pores fastest`, `The largest, because it is excluded from the bead pores`, `The one with the highest pI, as it binds beads least`, `The most hydrophobic, since it avoids polar beads`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Small proteins enter the porous beads and take a longer, tortuous path; large proteins are excluded from the pores and flow around the beads, eluting first. This inversion (big first) is a favorite MCAT trap. Size-exclusion beads separate by size alone, so charge (pI) and hydrophobicity do not set the elution order.`
+          },
+          {
+            question: `A protein with pI 9.2 is loaded at pH 7 onto a column packed with negatively charged beads. This is an example of:`,
+            options: [`Anion-exchange chromatography, and the protein binds`, `Cation-exchange chromatography, and the protein binds`, `Cation-exchange chromatography, and the protein flows through`, `Affinity chromatography`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Negative beads capture CATIONS — this is cation-exchange. At pH 7, below the protein's pI of 9.2, the protein is net positive and binds. It is later eluted with a salt or pH gradient.`
+          },
+          {
+            question: `After an affinity chromatography step, total activity fell from 10,000 to 8,000 units while total protein fell from 500 mg to 20 mg. The fold purification for this step is:`,
+            options: [`1.25-fold`, `5-fold`, `20-fold`, `25-fold`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Specific activity before: $10000/500 = 20$ units/mg. After: $8000/20 = 400$ units/mg. Fold purification $= 400/20 = 20$. Losing some total activity while massively increasing specific activity is the signature of a good step.`
+          }
+        ]
+      }
+    },
+    {
       id: 'aa4-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Experimental Integration
@@ -58,9 +88,35 @@ Purification tables track **total protein** (mg), **total activity** (units), an
 
 **(b) Size exclusion.** Same pI, different size: on a size-exclusion column the 150 kDa contaminant elutes first.
 
-**(c) Both, in either order.** If two proteins share a property, a technique based on it cannot separate them, so neither technique alone removes both contaminants; the pair does. Match each contaminant to the property that differs.
-
-**Problem 2.** Cells are treated with a kinase inhibitor. Western blots of the lysates are probed with an antibody against total protein X and one specific for phospho-X. The total-X band is unchanged; the phospho-X band disappears.
+**(c) Both, in either order.** If two proteins share a property, a technique based on it cannot separate them, so neither technique alone removes both contaminants; the pair does. Match each contaminant to the property that differs.`
+    },
+    {
+      id: 'aa4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Experimental Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `On reducing SDS-PAGE, a purified protein shows two bands at 60 kDa and 40 kDa. On size-exclusion chromatography under native conditions it elutes as a single 200 kDa species. The most consistent structure is:`,
+            options: [`A monomeric 100 kDa protein`, `A heterotetramer of two 60 kDa and two 40 kDa subunits`, `Two unrelated proteins that copurified by chance`, `A 200 kDa single polypeptide cleaved by SDS`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `SDS-PAGE reveals individual subunit sizes (60 + 40); native sizing shows the assembled complex (200 kDa). Two of each subunit: $2(60) + 2(40) = 200$ kDa — an $\\alpha_2\\beta_2$ heterotetramer. SDS does not cleave peptide bonds, and two unrelated proteins would not travel together as one 200 kDa species under native conditions.`
+          },
+          {
+            question: `Edman degradation of a peptide yields no signal, but mass spectrometry confirms plenty of intact peptide is present. A likely explanation is:`,
+            options: [`The N-terminus is chemically blocked`, `The peptide contains no aromatic residues`, `The peptide is too small for Edman chemistry`, `The C-terminal carboxyl group is amidated`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Edman chemistry requires a free N-terminal amine to react with phenylisothiocyanate. N-terminal modifications (acetylation, cyclization) block the first coupling step. C-terminal changes and aromatic content are irrelevant to Edman.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'aa4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Cells are treated with a kinase inhibitor. Western blots of the lysates are probed with an antibody against total protein X and one specific for phospho-X. The total-X band is unchanged; the phospho-X band disappears.
 
 - **(a)** What does the unchanged total-X band show?
 - **(b)** What does the lost phospho-X band show?
@@ -83,50 +139,6 @@ Purification tables track **total protein** (mg), **total activity** (units), an
 **(b) Trypsin fragments.** Trypsin cuts after Lys, so Met-Ala-Lys (starting at the Met from (a)) is N-terminal and Gly-Phe follows. Order fragments so cleavage-site residues (Lys/Arg for trypsin; Phe/Trp/Tyr for chymotrypsin) sit at fragment C-termini.
 
 **(c) The sequence.** **Met-Ala-Lys-Gly-Phe.** Chymotrypsin is consistent: the only aromatic (Phe) is already the C-terminus, so there is no internal cut.`
-    },
-    {
-      id: 'aa4-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Purification & Analysis** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `In size-exclusion chromatography, which protein elutes first?`,
-            options: [`The smallest, because it enters the pores fastest`, `The largest, because it is excluded from the bead pores`, `The one with the highest pI, as it binds beads least`, `The most hydrophobic, since it avoids polar beads`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Small proteins enter the porous beads and take a longer, tortuous path; large proteins are excluded from the pores and flow around the beads, eluting first. This inversion (big first) is a favorite MCAT trap. Size-exclusion beads separate by size alone, so charge (pI) and hydrophobicity do not set the elution order.`
-          },
-          {
-            question: `A protein with pI 9.2 is loaded at pH 7 onto a column packed with negatively charged beads. This is an example of:`,
-            options: [`Anion-exchange chromatography, and the protein binds`, `Cation-exchange chromatography, and the protein binds`, `Cation-exchange chromatography, and the protein flows through`, `Affinity chromatography`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Negative beads capture CATIONS — this is cation-exchange. At pH 7, below the protein's pI of 9.2, the protein is net positive and binds. It is later eluted with a salt or pH gradient.`
-          },
-          {
-            question: `On reducing SDS-PAGE, a purified protein shows two bands at 60 kDa and 40 kDa. On size-exclusion chromatography under native conditions it elutes as a single 200 kDa species. The most consistent structure is:`,
-            options: [`A monomeric 100 kDa protein`, `A heterotetramer of two 60 kDa and two 40 kDa subunits`, `Two unrelated proteins that copurified by chance`, `A 200 kDa single polypeptide cleaved by SDS`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `SDS-PAGE reveals individual subunit sizes (60 + 40); native sizing shows the assembled complex (200 kDa). Two of each subunit: $2(60) + 2(40) = 200$ kDa — an $\\alpha_2\\beta_2$ heterotetramer. SDS does not cleave peptide bonds, and two unrelated proteins would not travel together as one 200 kDa species under native conditions.`
-          },
-          {
-            question: `Edman degradation of a peptide yields no signal, but mass spectrometry confirms plenty of intact peptide is present. A likely explanation is:`,
-            options: [`The N-terminus is chemically blocked`, `The peptide contains no aromatic residues`, `The peptide is too small for Edman chemistry`, `The C-terminal carboxyl group is amidated`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Edman chemistry requires a free N-terminal amine to react with phenylisothiocyanate. N-terminal modifications (acetylation, cyclization) block the first coupling step. C-terminal changes and aromatic content are irrelevant to Edman.`
-          },
-          {
-            question: `After an affinity chromatography step, total activity fell from 10,000 to 8,000 units while total protein fell from 500 mg to 20 mg. The fold purification for this step is:`,
-            options: [`1.25-fold`, `5-fold`, `20-fold`, `25-fold`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Specific activity before: $10000/500 = 20$ units/mg. After: $8000/20 = 400$ units/mg. Fold purification $= 400/20 = 20$. Losing some total activity while massively increasing specific activity is the signature of a good step.`
-          }
-        ]
-      }
     },
     {
       id: 'aa4-summary',

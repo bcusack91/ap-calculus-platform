@@ -747,7 +747,7 @@ You can now read a two-way table, complete it, and compute joint, marginal, and 
       {
         id: 'twt5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson. Use this table of **50 pet-store customers**:
 

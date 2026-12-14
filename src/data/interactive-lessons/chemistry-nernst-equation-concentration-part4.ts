@@ -175,7 +175,7 @@ These two statements look alike but describe different things:
       id: 'ne4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — E°, ΔG° and K** ✅
+**Part Check: E°, ΔG° and K** ✅
       `,
       exercise: {
         questions: [

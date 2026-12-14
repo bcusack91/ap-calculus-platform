@@ -167,7 +167,7 @@ $f(x)=2x+5, g(x)=\\frac{x-5}{2}$
       id: 'p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

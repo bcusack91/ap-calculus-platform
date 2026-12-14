@@ -53,18 +53,11 @@ export const apStatsLinRegPart7Data = {
 
 ### Decision Guide
 
-$$\\text{Is the relationship linear?}$$
-$$\\downarrow$$
-$$\\text{Check scatterplot → Fit LSRL → Check residual plot}$$
-$$\\downarrow$$
-$$\\text{Random scatter → Linear model OK}$$
-$$\\text{Curved pattern → Linear model not the most appropriate}$$
-$$\\downarrow$$
-$$\\text{Interpret: slope, } r, r^2 \\text{ in context}$$
-$$\\downarrow$$
-$$\\text{Note unusual features}$$
-$$\\downarrow$$
-$$\\text{Make predictions (within data range only)}$$
+1. **Is the relationship linear?** Check the scatterplot, fit the LSRL, then check the residual plot.
+2. **Read the residual plot.** Random scatter: the linear model is OK. A curved pattern: a linear model is not the most appropriate.
+3. **Interpret** the slope, $r$, and $r^2$ in context.
+4. **Note unusual features** (outliers, influential points).
+5. **Make predictions**, within the data range only.
 
 > 🔑 **AP Exam Strategy:** Regression appears on the exam every year. Master the interpretation templates — they earn you full credit on free-response questions.`
     },

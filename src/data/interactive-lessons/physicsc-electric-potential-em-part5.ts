@@ -1,3 +1,5 @@
+import { conductorEVFig } from './physicsc-em-figures'
+
 export const physCEMPotentialPart5Data = {
   topicSlug: 'electric-potential-physics-c-em',
   sections: [
@@ -61,6 +63,7 @@ $V_{\\text{sphere}} = \\frac{kQ}{R} \\qquad (r \\le R)$
     {
       id: 'physicsc-electric-potential-em-p5-deepen',
       type: 'text' as const,
+      figure: conductorEVFig,
       content: `### Graphing $E(r)$ and $V(r)$ for a Charged Conducting Sphere
 
 Knowing the *shapes* of these graphs is a frequent AP free-response expectation.

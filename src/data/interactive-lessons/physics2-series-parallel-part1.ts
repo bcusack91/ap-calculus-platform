@@ -174,7 +174,7 @@ Two resistors are connected in series to a 20 V battery. The voltage across the 
       id: 'sp1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Series Circuits**
+**Part Check: Series Circuits**
       `,
       exercise: {
         questions: [

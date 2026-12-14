@@ -66,7 +66,84 @@ export const govSeparationOfPowersPart2Data = {
 | Nominate federal judges | Art II § 2 |
 | Pardon power | Art II § 2 cl. 1 (can effectively nullify federal criminal convictions) |
 | Enforcement of court rulings | Implied (Andrew Jackson reportedly: "John Marshall has made his decision; now let him enforce it") |
-
+      `
+    },
+    {
+      id: 'govsep2-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — The Checks Matrix** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes Congress's power of the purse as a check on the executive?",
+            options: [
+              "No money may be drawn from the Treasury without appropriations made by law, so Congress can fund, defund, or attach conditions to executive programs",
+              "The President sets the federal budget by executive order, so Congress may only approve or reject the total, without changing particular programs",
+              "The Treasury Secretary controls spending, and Congress may review expenses only after the money has been spent",
+              "Congress may tax but not spend, since spending decisions belong to the executive branch under Article II"
+            ],
+            correctAnswer: 0,
+            explanation: 'Power of the purse: Art I § 8 cl 1 (tax + spend) + Art I § 9 cl 7 ("No money drawn from Treasury but in Consequence of Appropriations made by Law"). ALL federal spending requires appropriation. Uses: (1) condition funding (Hyde Amendment 1976+ Medicaid abortion); (2) defund programs; (3) policy riders on must-pass bills; (4) refuse military funding (Boland Amendments 1982-86 Contra). Executive options: veto (risks shutdown) OR court challenge (usually unsuccessful).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep2-input',
+      type: 'input-boxes' as const,
+      content: `**Quick recall — name the check**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "The vote required in EACH chamber of Congress to override a presidential veto.",
+            answer: 'two-thirds',
+            acceptableAnswers: ['two-thirds', '2/3', 'two thirds', 'Two-thirds', 'two-thirds majority', '67%', '66.7%'],
+            hint: 'A supermajority — same as required for treaty ratification in the Senate.'
+          },
+          {
+            prompt: "The vote required in the Senate to convict and remove an impeached federal officer.",
+            answer: 'two-thirds',
+            acceptableAnswers: ['two-thirds', '2/3', 'two thirds', 'Two-thirds', 'two-thirds majority', '67 senators'],
+            hint: 'Same supermajority as veto override; reason no U.S. president has ever been removed.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep2-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — Inter-Branch Conflict**`,
+      exercise: {
+        questions: [
+          {
+            question: "Why do constitutional amendments to address Supreme Court decisions almost never succeed despite Article V's amendment authority?",
+            options: [
+              "Article V demands two-thirds of both chambers and ratification by three-fourths of the states, so only a broad national consensus can override the Court",
+              "Article V forbids amendments that respond to specific court cases, so Congress must instead pass ordinary statutes to reverse the Court's constitutional rulings",
+              "Article V lets the Supreme Court veto any proposed amendment that would overturn one of its own decisions",
+              "Article V requires unanimous approval by the states, so a single state can block any amendment"
+            ],
+            correctAnswer: 0,
+            explanation: 'Article V: 2/3 each chamber (or convention by 2/3 states) + 3/4 state legislatures (or conventions) = extraordinarily high threshold. Only 27 amendments in 230+ years (Bill of Rights = first 10). Amendments overruling SCOTUS: 11th (1795, Chisholm 1793 sovereign immunity); 14th (1868, Dred Scott 1857 Black citizenship); 16th (1913, Pollock 1895 federal income tax); 26th (1971, Oregon v. Mitchell 1970, 18-year-old voting). Practical alternatives: (a) statutory change (for statutory rulings); (b) Court personnel change.'
+          },
+          {
+            question: "How does the Senate confirmation process function as a check on both executive and judicial branches?",
+            options: [
+              "Senate advice and consent lets senators shape both the President's team and the long-term makeup of the courts through lifetime judicial appointments",
+              "Senate advice and consent lets senators remove judges whose rulings they oppose and replace them with judges chosen by Senate leaders",
+              "Senate advice and consent applies only to Cabinet secretaries and ambassadors, so federal judicial nominees take office as soon as the President signs their commissions",
+              "Senate advice and consent lets the House veto any nominee that the Senate has already confirmed"
+            ],
+            correctAnswer: 0,
+            explanation: 'Senate confirmation (Art II § 2 cl 2): Advice and Consent for ~1,200 PAS positions including all federal judges (lifetime), Cabinet, ambassadors, senior agency officials. Influence: (1) executive policy team (confirmation delays leave many posts filled by acting officials); (2) federal judiciary ideology (Garland 2016 + McConnell 2017-20 judicial prioritization); (3) executive policy via departing-official replacement by less-authoritative actings. Nuclear option 2013/2017: cloture lowered 60→51 for executive then judicial nominations.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep2-content-2',
+      type: 'text' as const,
+      content: `
 ## Judicial Checks on Legislative & Executive
 
 | Tool | Source |
@@ -93,26 +170,15 @@ export const govSeparationOfPowersPart2Data = {
 | 6 | Court rules on whether the statute and the President's refusal are constitutional (judicial review, *Marbury* 1803) | Judicial checks both |
 | 7 | Court ruling enforced | Executive enforces (or constitutional crisis if defied) |
 
-> 🔑 Key takeaway: The Constitution's checks and balances don't ELIMINATE inter-branch conflict — they CHANNEL it. The Supreme Court is often the ultimate arbiter, but only because the other branches accept its rulings (the "norm of judicial supremacy" since *Cooper v. Aaron* 1958).
+> 🔑 Key takeaway: The Constitution's checks and balances don't ELIMINATE inter-branch conflict: they CHANNEL it. The Supreme Court is often the ultimate arbiter, but only because the other branches accept its rulings (the "norm of judicial supremacy" since *Cooper v. Aaron* 1958).
       `
     },
     {
-      id: 'govsep2-quiz',
+      id: 'govsep2-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — The Checks Matrix** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes Congress's power of the purse as a check on the executive?",
-            options: [
-              "No money may be drawn from the Treasury without appropriations made by law, so Congress can fund, defund, or attach conditions to executive programs",
-              "The President sets the federal budget by executive order, so Congress may only approve or reject the total, without changing particular programs",
-              "The Treasury Secretary controls spending, and Congress may review expenses only after the money has been spent",
-              "Congress may tax but not spend, since spending decisions belong to the executive branch under Article II"
-            ],
-            correctAnswer: 0,
-            explanation: 'Power of the purse: Art I § 8 cl 1 (tax + spend) + Art I § 9 cl 7 ("No money drawn from Treasury but in Consequence of Appropriations made by Law"). ALL federal spending requires appropriation. Uses: (1) condition funding (Hyde Amendment 1976+ Medicaid abortion); (2) defund programs; (3) policy riders on must-pass bills; (4) refuse military funding (Boland Amendments 1982-86 Contra). Executive options: veto (risks shutdown) OR court challenge (usually unsuccessful).'
-          },
           {
             question: "Which best describes judicial review as established in Marbury v. Madison (1803)?",
             options: [
@@ -128,23 +194,11 @@ export const govSeparationOfPowersPart2Data = {
       }
     },
     {
-      id: 'govsep2-input',
+      id: 'govsep2-input-2',
       type: 'input-boxes' as const,
       content: `**Quick recall — name the check**`,
       exercise: {
         questions: [
-          {
-            prompt: "The vote required in EACH chamber of Congress to override a presidential veto.",
-            answer: 'two-thirds',
-            acceptableAnswers: ['two-thirds', '2/3', 'two thirds', 'Two-thirds', 'two-thirds majority', '67%', '66.7%'],
-            hint: 'A supermajority — same as required for treaty ratification in the Senate.'
-          },
-          {
-            prompt: "The vote required in the Senate to convict and remove an impeached federal officer.",
-            answer: 'two-thirds',
-            acceptableAnswers: ['two-thirds', '2/3', 'two thirds', 'Two-thirds', 'two-thirds majority', '67 senators'],
-            hint: 'Same supermajority as veto override; reason no U.S. president has ever been removed.'
-          },
           {
             prompt: "The 1803 Supreme Court case that established judicial review.",
             answer: 'Marbury v. Madison',
@@ -178,37 +232,6 @@ export const govSeparationOfPowersPart2Data = {
         hint2: 'Established by Marbury v. Madison 1803.',
         hint3: 'Article I §§ 2, 3 (impeachment) + Art I § 8 + § 9 cl 7 (purse).',
         explanation: 'Tools matrix: VETO/pocket veto = Executive (Art I § 7). JUDICIAL REVIEW = Judicial (Marbury 1803, implicit from Art III). POWER OF PURSE + IMPEACHMENT = Legislative (Art I § 7-8 + Art I §§ 2-3). The federal bureaucracy executes — it does not have these constitutional checks.'
-      }
-    },
-    {
-      id: 'govsep2-applied',
-      type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Inter-Branch Conflict**`,
-      exercise: {
-        questions: [
-          {
-            question: "Why do constitutional amendments to address Supreme Court decisions almost never succeed despite Article V's amendment authority?",
-            options: [
-              "Article V demands two-thirds of both chambers and ratification by three-fourths of the states, so only a broad national consensus can override the Court",
-              "Article V forbids amendments that respond to specific court cases, so Congress must instead pass ordinary statutes to reverse the Court's constitutional rulings",
-              "Article V lets the Supreme Court veto any proposed amendment that would overturn one of its own decisions",
-              "Article V requires unanimous approval by the states, so a single state can block any amendment"
-            ],
-            correctAnswer: 0,
-            explanation: 'Article V: 2/3 each chamber (or convention by 2/3 states) + 3/4 state legislatures (or conventions) = extraordinarily high threshold. Only 27 amendments in 230+ years (Bill of Rights = first 10). Amendments overruling SCOTUS: 11th (1795, Chisholm 1793 sovereign immunity); 14th (1868, Dred Scott 1857 Black citizenship); 16th (1913, Pollock 1895 federal income tax); 26th (1971, Oregon v. Mitchell 1970, 18-year-old voting). Practical alternatives: (a) statutory change (for statutory rulings); (b) Court personnel change.'
-          },
-          {
-            question: "How does the Senate confirmation process function as a check on both executive and judicial branches?",
-            options: [
-              "Senate advice and consent lets senators shape both the President's team and the long-term makeup of the courts through lifetime judicial appointments",
-              "Senate advice and consent lets senators remove judges whose rulings they oppose and replace them with judges chosen by Senate leaders",
-              "Senate advice and consent applies only to Cabinet secretaries and ambassadors, so federal judicial nominees take office as soon as the President signs their commissions",
-              "Senate advice and consent lets the House veto any nominee that the Senate has already confirmed"
-            ],
-            correctAnswer: 0,
-            explanation: 'Senate confirmation (Art II § 2 cl 2): Advice and Consent for ~1,200 PAS positions including all federal judges (lifetime), Cabinet, ambassadors, senior agency officials. Influence: (1) executive policy team (240+ Trump first-term picks delayed); (2) federal judiciary ideology (Garland 2016 + McConnell 2017-20 judicial prioritization); (3) executive policy via departing-official replacement by less-authoritative actings. Nuclear option 2013/2017: cloture lowered 60→51 for executive then judicial nominations.'
-          }
-        ]
       }
     }
   ]

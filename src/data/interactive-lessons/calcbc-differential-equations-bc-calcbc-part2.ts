@@ -143,7 +143,7 @@ $$y = \\frac{1}{\\frac{1}{2} - \\ln x} = \\frac{2}{1 - 2\\ln x}$$
 
 $$\\boxed{\\text{Verify: compute } y' \\text{ and check } y' = F(x,y)}$$
 
-$$\\boxed{\\text{IVP: General solution + initial condition} \\to \\text{particular solution}}$$
+**IVP: General solution + initial condition → particular solution**
 
 - Verification ≠ solving. Just substitute and compare.
 - One initial condition determines $C$ in a first-order DE.

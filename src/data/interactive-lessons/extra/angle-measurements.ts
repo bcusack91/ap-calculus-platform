@@ -581,7 +581,7 @@ Each angle is $3(25) = 75^\\circ$. ✅ Check: $x + 50 = 75$. ✓
       {
         id: 'am5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

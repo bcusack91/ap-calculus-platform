@@ -177,7 +177,7 @@ A circuit node has five branches connected to it. The currents are:
       id: 'kl1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

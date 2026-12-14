@@ -1,8 +1,11 @@
+import { powerVsSampleSizeFig } from './stats-figures'
+
 export const apStatsErrorsPart5Data = {
   topicSlug: 'type-errors-power-apstats',
   sections: [
     {
       id: 'typeerrorspower-p5-intro',
+      figure: powerVsSampleSizeFig,
       type: 'text' as const,
       content: `# 💡 Applications
 

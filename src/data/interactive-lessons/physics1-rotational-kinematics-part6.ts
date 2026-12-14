@@ -42,13 +42,13 @@ Let's apply all the rotational kinematics tools to solve challenging problems sy
           {
             question: 'A wheel starts from rest and reaches $\\omega = 30$ rad/s after $\\theta = 150$ rad. The angular acceleration is:',
             options: [
-              '1 $rad/s^{2}$',
-              '2 $rad/s^{2}$',
-              '3 $rad/s^{2}$',
-              '5 $rad/s^{2}$'
+              '1 $\\text{rad/s}^{2}$',
+              '2 $\\text{rad/s}^{2}$',
+              '3 $\\text{rad/s}^{2}$',
+              '5 $\\text{rad/s}^{2}$'
             ],
             correctAnswer: 2,
-            explanation: '$\\omega^2 = \\omega_0^2 + 2\\alpha\\theta$: $900 = 0 + 2\\alpha(150)$. $\\alpha = 900/300 = 3$ $rad/s^{2}$.'
+            explanation: '$\\omega^2 = \\omega_0^2 + 2\\alpha\\theta$: $900 = 0 + 2\\alpha(150)$. $\\alpha = 900/300 = 3$ $\\text{rad/s}^{2}$.'
           },
           {
             question: 'A car tire (radius 0.3 m) rotates at 100 rad/s. The car speed is:',
@@ -62,15 +62,15 @@ Let's apply all the rotational kinematics tools to solve challenging problems sy
             explanation: '$v = R\\omega = (0.3)(100) = 30$ m/s (rolling without slipping).'
           },
           {
-            question: 'A grinding wheel ($I = 0.5$ $kg\\cdot m^{2}$) has a net torque of 10 N·m applied to it. What is its angular acceleration?',
+            question: 'A grinding wheel ($I = 0.5$ $\\text{kg·m}^{2}$) has a net torque of 10 N·m applied to it. What is its angular acceleration?',
             options: [
-              '10 $rad/s^{2}$',
-              '20 $rad/s^{2}$',
-              '5 $rad/s^{2}$',
-              '0.05 $rad/s^{2}$'
+              '10 $\\text{rad/s}^{2}$',
+              '20 $\\text{rad/s}^{2}$',
+              '5 $\\text{rad/s}^{2}$',
+              '0.05 $\\text{rad/s}^{2}$'
             ],
             correctAnswer: 1,
-            explanation: '$\\tau = I\\alpha \\Rightarrow \\alpha = \\tau/I = 10/0.5 = 20$ $rad/s^{2}$. Multiplying instead of dividing gives 5; dividing the wrong way ($I/\\tau$) gives 0.05; 10 just repeats the torque.'
+            explanation: '$\\tau = I\\alpha \\Rightarrow \\alpha = \\tau/I = 10/0.5 = 20$ $\\text{rad/s}^{2}$. Multiplying instead of dividing gives 5; dividing the wrong way ($I/\\tau$) gives 0.05; 10 just repeats the torque.'
           }
         ]
       }
@@ -85,7 +85,7 @@ Let's apply all the rotational kinematics tools to solve challenging problems sy
 
 2) A solid cylinder (mass 5 kg, radius 0.2 m) rolls without slipping at 4 m/s. What is its angular velocity? (in rad/s)
 
-3) A fan blade decelerates from $\\omega_0 = 80$ rad/s to $\\omega = 20$ rad/s while making 50 revolutions. What is the angular acceleration? (in $rad/s^{2}$, round to 3 significant figures. Include the negative sign)
+3) A fan blade decelerates from $\\omega_0 = 80$ rad/s to $\\omega = 20$ rad/s while making 50 revolutions. What is the angular acceleration? (in $\\text{rad/s}^{2}$, round to 3 significant figures. Include the negative sign)
       `,
       exercise: {
         boxes: 3,
@@ -93,7 +93,7 @@ Let's apply all the rotational kinematics tools to solve challenging problems sy
         hint1: '$\\theta = \\frac{1}{2}(\\omega_0 + \\omega)t = \\frac{1}{2}(0 + 50)(2) = 50$ rad. Rev $= 50/(2\\pi)$',
         hint2: '$\\omega = v/R = 4/0.2$',
         hint3: '$\\omega^2 = \\omega_0^2 + 2\\alpha\\theta$. $\\theta = 50 \\times 2\\pi = 100\\pi$ rad.',
-        explanation: '1) $\\theta = 50$ rad. Rev $= 50/(2\\pi) \\approx 7.96$. 2) $\\omega = 4/0.2 = 20$ rad/s. 3) $20^2 = 80^2 + 2\\alpha(100\\pi)$. $400 - 6400 = 200\\pi\\alpha$. $-6000 = 628.3\\alpha$. $\\alpha = -9.55$ $rad/s^{2}$.'
+        explanation: '1) $\\theta = 50$ rad. Rev $= 50/(2\\pi) \\approx 7.96$. 2) $\\omega = 4/0.2 = 20$ rad/s. 3) $20^2 = 80^2 + 2\\alpha(100\\pi)$. $400 - 6400 = 200\\pi\\alpha$. $-6000 = 628.3\\alpha$. $\\alpha = -9.55$ $\\text{rad/s}^{2}$.'
       }
     },
     {
@@ -162,7 +162,7 @@ Let's apply all the rotational kinematics tools to solve challenging problems sy
       id: 'rk6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Workshop** ✅
+**Part Check: Workshop** ✅
       `,
       exercise: {
         questions: [

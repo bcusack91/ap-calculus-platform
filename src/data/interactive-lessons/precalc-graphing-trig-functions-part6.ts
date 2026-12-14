@@ -161,7 +161,7 @@ Write $\\pi$ as \`pi\` (e.g. \`2pi\`, \`pi/3\`).
       id: 'sf6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

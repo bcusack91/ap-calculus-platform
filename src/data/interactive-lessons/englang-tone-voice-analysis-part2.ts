@@ -142,7 +142,34 @@ He admits that the idlers' cry "savours a little of bravado and gasconade" (boas
 ### Choice 4: Direct Address and Shared Memory
 
 "If you look back on your own education, I am sure..." pulls the reader into the argument as a witness. Stevenson does not prove that classes were dull; he asks readers to remember their own "lack-lustre periods between sleep and waking."
-
+`
+    },
+    {
+      id: 'englangt2-reading-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the final quoted paragraph, the contrast between "full, vivid, instructive hours of truantry" and "lack-lustre periods between sleep and waking in the class" primarily serves to`,
+            options: [
+              `admit that the truancy of his youth was a waste he has come to regret`,
+              `show that he values his lectures more than his playful tone suggests`,
+              `mock readers who skipped their classes instead of studying for them`,
+              `reverse the usual labels, making truancy instructive and class empty`
+            ],
+            correctAnswer: 3,
+            explanation: `Stevenson gives truancy the praise a school would claim for itself ("instructive") and gives the classroom the language of dullness, so the expected judgment flips. He says readers will not regret the truant hours, the opposite of an admission of waste.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangt2-reading-2',
+      type: 'text' as const,
+      content: `
 ### Choice 5: Mock-Pedantry
 
 | Line | What it is | Effect |

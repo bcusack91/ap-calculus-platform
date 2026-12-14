@@ -18,7 +18,7 @@ export const govCivilLibertiesPart1Data = {
 | Selective Incorporation via 14th Amendment Due Process Clause |
 | Why a Bill of Rights was added — the Anti-Federalist demand and the 9th Amendment |
 
-> 🔑 Key idea: CIVIL LIBERTIES = constitutional PROTECTIONS FROM GOVERNMENT (what government CANNOT do); CIVIL RIGHTS = protections AGAINST DISCRIMINATION (what government MUST DO to ensure equality). Bill of Rights (1791) — 10 amendments ratified after Anti-Federalist demand. SELECTIVE INCORPORATION applies most Bill of Rights protections to STATES via 14th Amendment Due Process Clause (1868) — case-by-case from Gitlow v. New York 1925 (1st Am speech) to McDonald v. Chicago 2010 (2nd Am) and Timbs v. Indiana 2019 (8th Am Excessive Fines).
+> 🔑 Key idea: CIVIL LIBERTIES = constitutional PROTECTIONS FROM GOVERNMENT (what government CANNOT do); CIVIL RIGHTS = protections AGAINST DISCRIMINATION (what government MUST DO to ensure equality). Bill of Rights (1791): 10 amendments ratified after Anti-Federalist demand. SELECTIVE INCORPORATION applies most Bill of Rights protections to STATES via 14th Amendment Due Process Clause (1868), case by case, from Gitlow v. New York 1925 (1st Am speech) to McDonald v. Chicago 2010 (2nd Am) and Timbs v. Indiana 2019 (8th Am Excessive Fines).
       `
     },
     {
@@ -34,7 +34,12 @@ export const govCivilLibertiesPart1Data = {
 | **Question asked** | What can government NOT do to me? | Am I being treated EQUALLY by government and others? |
 | **Examples** | Free speech (1st), gun ownership (2nd), search-and-seizure (4th), due process (5th + 14th), jury trial (6th + 7th), no cruel and unusual punishment (8th) | Equal protection regardless of race, sex, national origin; voting rights; integration; non-discrimination in employment, housing, public accommodations |
 | **Key cases** | Schenck v. US 1919, Gideon v. Wainwright 1963, Mapp v. Ohio 1961, Engel v. Vitale 1962, McDonald v. Chicago 2010 | Brown v. Board 1954, Loving v. Virginia 1967, Reed v. Reed 1971, US v. Virginia 1996, Obergefell v. Hodges 2015 |
-
+      `
+    },
+    {
+      id: 'govcivil1-content-2',
+      type: 'text' as const,
+      content: `
 ## The Bill of Rights (1791)
 
 The first 10 amendments were ratified December 15, 1791 to address Anti-Federalist concerns voiced by George Mason + Patrick Henry and other Anti-Federalists that the original Constitution lacked sufficient protection of individual liberty.
@@ -51,7 +56,52 @@ The first 10 amendments were ratified December 15, 1791 to address Anti-Federali
 | **8th** | No excessive bail, no excessive fines, no cruel and unusual punishment | Furman v. Georgia 1972, Gregg v. Georgia 1976, Roper v. Simmons 2005, Timbs v. Indiana 2019 |
 | **9th** | Enumeration not denial of unenumerated rights | Griswold v. Connecticut 1965 (penumbral right to privacy), Roe v. Wade 1973 (overruled by Dobbs 2022) |
 | **10th** | Powers not delegated to federal government reserved to states + people | US v. Lopez 1995 (federalism limit on the Commerce Clause; required case) |
-
+      `
+    },
+    {
+      id: 'govcivil1-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each Bill of Rights amendment to its core protection.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "No unreasonable searches + seizures; warrant requirement: ___",
+            options: ['1st Amendment', '4th Amendment', '6th Amendment', '8th Amendment']
+          },
+          {
+            label: "Speedy + public + jury trial; right to counsel; confrontation; subpoena: ___",
+            options: ['1st Amendment', '4th Amendment', '6th Amendment', '8th Amendment']
+          }
+        ],
+        correctAnswers: ['4th Amendment', '6th Amendment'],
+        hint1: '4th Amendment — search-and-seizure protections; warrant requirement based on probable cause; exclusionary rule (Mapp v. Ohio 1961).',
+        hint2: '6th Amendment — criminal trial rights including right to counsel (Gideon v. Wainwright 1963 incorporated to states).'
+      }
+    },
+    {
+      id: 'govcivil1-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
+          {
+            question: "How does the distinction between civil liberties and civil rights map onto specific constitutional provisions and Supreme Court cases?",
+            options: [
+              "Liberties limit government through the Bill of Rights, as in Tinker, while rights demand equal treatment, as in Brown",
+              "Liberties demand equal treatment, as in Brown, while rights limit government through the Bill of Rights, as in Tinker v. Des Moines",
+              "Liberties come only from state constitutions, as in Yoder, while rights come from federal statutes alone",
+              "Liberties and rights are the same thing, so cases like Tinker and Brown rest on identical clauses of the 14th Amendment"
+            ],
+            correctAnswer: 0,
+            explanation: 'CIVIL LIBERTIES (protections FROM government) ↔ Bill of Rights + 14th Am Due Process: 1st Am speech (Schenck 1919, Tinker 1969, Citizens United 2010), free exercise (Yoder 1972, Smith 1990), 4th Am (Mapp 1961, Carpenter 2018), 6th Am (Gideon 1963), 8th Am (Roper 2005), 2nd Am (Heller 2008, McDonald 2010, Bruen 2022). CIVIL RIGHTS (protections AGAINST DISCRIMINATION) ↔ 13th + 14th Equal Protection + 15th + 19th + 24th + 26th + CRA 1964 + VRA 1965 + ADA 1990: Brown 1954, Loving 1967, Reed 1971, US v. Virginia 1996, Obergefell 2015, Shaw v. Reno 1993, Shelby County 2013.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivil1-content-3',
+      type: 'text' as const,
+      content: `
 ## Selective Incorporation
 
 Original Bill of Rights applied ONLY to FEDERAL GOVERNMENT (Barron v. Baltimore 1833). After 14th Amendment ratified 1868, Supreme Court began INCORPORATING individual protections to STATES via DUE PROCESS CLAUSE on case-by-case basis.
@@ -143,7 +193,7 @@ NOT INCORPORATED: 3rd Am quartering of soldiers (no major case); 5th Am grand ju
       }
     },
     {
-      id: 'govcivil1-dropdown',
+      id: 'govcivil1-dropdown-2',
       type: 'dropdown-select' as const,
       content: `**Match each Bill of Rights amendment to its core protection.**`,
       exercise: {
@@ -151,39 +201,18 @@ NOT INCORPORATED: 3rd Am quartering of soldiers (no major case); 5th Am grand ju
           {
             label: "Freedom of religion + speech + press + assembly + petition: ___",
             options: ['1st Amendment', '4th Amendment', '6th Amendment', '8th Amendment']
-          },
-          {
-            label: "No unreasonable searches + seizures; warrant requirement: ___",
-            options: ['1st Amendment', '4th Amendment', '6th Amendment', '8th Amendment']
-          },
-          {
-            label: "Speedy + public + jury trial; right to counsel; confrontation; subpoena: ___",
-            options: ['1st Amendment', '4th Amendment', '6th Amendment', '8th Amendment']
           }
         ],
-        correctAnswers: ['1st Amendment', '4th Amendment', '6th Amendment'],
-        hint1: '1st Amendment — five freedoms: religion (Establishment + Free Exercise) + speech + press + assembly + petition.',
-        hint2: '4th Amendment — search-and-seizure protections; warrant requirement based on probable cause; exclusionary rule (Mapp v. Ohio 1961).',
-        hint3: '6th Amendment — criminal trial rights including right to counsel (Gideon v. Wainwright 1963 incorporated to states).'
+        correctAnswers: ['1st Amendment'],
+        hint1: '1st Amendment — five freedoms: religion (Establishment + Free Exercise) + speech + press + assembly + petition.'
       }
     },
     {
-      id: 'govcivil1-applied',
+      id: 'govcivil1-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice**`,
       exercise: {
         questions: [
-          {
-            question: "How does the distinction between civil liberties and civil rights map onto specific constitutional provisions and Supreme Court cases?",
-            options: [
-              "Liberties limit government through the Bill of Rights, as in Tinker, while rights demand equal treatment, as in Brown",
-              "Liberties demand equal treatment, as in Brown, while rights limit government through the Bill of Rights, as in Tinker v. Des Moines",
-              "Liberties come only from state constitutions, as in Yoder, while rights come from federal statutes alone",
-              "Liberties and rights are the same thing, so cases like Tinker and Brown rest on identical clauses of the 14th Amendment"
-            ],
-            correctAnswer: 0,
-            explanation: 'CIVIL LIBERTIES (protections FROM government) ↔ Bill of Rights + 14th Am Due Process: 1st Am speech (Schenck 1919, Tinker 1969, Citizens United 2010), free exercise (Yoder 1972, Smith 1990), 4th Am (Mapp 1961, Carpenter 2018), 6th Am (Gideon 1963), 8th Am (Roper 2005), 2nd Am (Heller 2008, McDonald 2010, Bruen 2022). CIVIL RIGHTS (protections AGAINST DISCRIMINATION) ↔ 13th + 14th Equal Protection + 15th + 19th + 24th + 26th + CRA 1964 + VRA 1965 + ADA 1990: Brown 1954, Loving 1967, Reed 1971, US v. Virginia 1996, Obergefell 2015, Shaw v. Reno 1993, Shelby County 2013.'
-          },
           {
             question: "Why are some Bill of Rights provisions NOT INCORPORATED to apply against state governments?",
             options: [

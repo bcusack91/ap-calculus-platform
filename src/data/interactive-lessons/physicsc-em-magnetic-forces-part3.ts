@@ -67,7 +67,7 @@ $$\\Delta d = \\frac{\\Delta m}{B}\\sqrt{\\frac{2V_0}{mq}} \\quad (\\text{accele
       id: 'magf3-mcq2',
       type: 'mcq' as const,
       question: 'Ions of $m_1$ and $m_2 = 4m_1$ (same charge) are accelerated through the same $V_0$ into a magnetic field. The ratio of their radii $r_2/r_1$ is:',
-      options: ['2', '4', '$\\sqrt{2}$', '1/2'],
+      options: ['$2$', '$4$', '$\\sqrt{2}$', '$1/2$'],
       correctAnswer: 0,
       explanation: '$r \\propto \\sqrt{m}$. $r_2/r_1 = \\sqrt{m_2/m_1} = \\sqrt{4} = 2$.'
     },

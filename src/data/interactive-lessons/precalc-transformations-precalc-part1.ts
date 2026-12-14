@@ -180,7 +180,7 @@ $y = f(x-h)+k$ has domain $[a+h, b+h]$ and range $[c+k, d+k]$.
       id: 'p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

@@ -196,7 +196,7 @@ For $f(x) = ab^x$ with $b > 0$:
       id: 'elm1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

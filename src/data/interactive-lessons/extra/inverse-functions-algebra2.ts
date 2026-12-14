@@ -631,13 +631,13 @@ A temperature converter uses $f(C) = \\dfrac{9}{5}C + 32$ to turn Celsius into F
       {
         id: 'inv5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {
           questions: [
             {
-              question: 'If $(−3, 8)$ is on the graph of $f$, which point must be on $f^{-1}$?',
+              question: 'If $(-3, 8)$ is on the graph of $f$, which point must be on $f^{-1}$?',
               options: ['$(8, -3)$', '$(-3, 8)$', '$(-8, 3)$', '$(3, -8)$'],
               correctAnswer: 0,
               explanation: 'The inverse swaps each input/output pair: $(-3, 8) \\to (8, -3)$.',

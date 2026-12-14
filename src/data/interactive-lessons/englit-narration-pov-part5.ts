@@ -38,6 +38,28 @@ The same novel can move among all three. The question for any passage is: **at t
 `
     },
     {
+      id: 'englitna5-relations-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In a third-person story, the narrator reveals that a letter of dismissal waits on a clerk's desk while the clerk, unaware, hums on his walk to work. At this moment the reader most likely feels`,
+            options: [
+              `mystery, since the reader knows less than the clerk about his job`,
+              `shared surprise, since the reader learns the news along with him`,
+              `dread, since the reader knows something the clerk cannot yet see`,
+              `suspicion, since the narrator's report is likely to be unreliable`
+            ],
+            correctAnswer: 2,
+            explanation: `The reader knows more than the clerk, the gap the table links to dramatic irony and its feelings of pity, dread or comedy. Shared surprise would require the reader to discover the letter with the clerk, but the narrator reveals it first.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna5-watson',
       type: 'text' as const,
       content: `
@@ -124,7 +146,12 @@ The narration gives us Emma's certainty, but it also lets other voices in. Mr. K
 The sentence is built on irony. Emma is amused by "the mistakes which people of high pretensions to judgment are for ever falling into," and the reader sees that she is describing herself. When Elton proposes to *her*, she has to look back:
 
 > She had taken up the idea, she supposed, and made every thing bend to it.
-
+`
+    },
+    {
+      id: 'englitna5-emma-2',
+      type: 'text' as const,
+      content: `
 ### How Austen manages the reader's knowledge
 
 | Technique | Effect |

@@ -40,6 +40,28 @@ export const englitPoetry1Part3Data = {
 `
     },
     {
+      id: 'englitpo3-kinds-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the lines "All summer the swallows wheeled above the barn; / Now the rafters hold only dust and wind," the word "Now" chiefly marks a shift in which`,
+            options: [
+              `the barn moves from remembered summer life to present emptiness`,
+              `the season turns and the ruined barn is slowly put back in repair`,
+              `the speaker moves from fear of the old barn to fondness for it`,
+              `the swallows move from the barn's rafters out to the open fields`
+            ],
+            correctAnswer: 0,
+            explanation: `Before "Now," the barn is full of wheeling swallows; after it, only "dust and wind," a shift in time that sets lost life against emptiness. Reading it as repair reverses the order of the two lines.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo3-130',
       type: 'text' as const,
       content: `
@@ -158,7 +180,12 @@ Thomas Hardy dated this poem December 1900, at the close of the nineteenth centu
 > — Thomas Hardy, "The Darkling Thrush," 1900
 
 *Glossary:* a coppice is a thicket of small trees; bine-stems are climbing plant stems; "outleant" means stretched out; "evensong" is an evening song or service.
-
+`
+    },
+    {
+      id: 'englitpo3-hardy-2',
+      type: 'text' as const,
+      content: `
 ### The Structure of the Contrast
 
 | Stanzas | Focus | Key language |

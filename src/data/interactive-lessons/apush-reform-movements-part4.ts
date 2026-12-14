@@ -39,7 +39,12 @@ Before the 1830s, schooling depended on where a child lived and what the family 
 | **Attendance** | Voluntary | Massachusetts required attendance by law in 1852 |
 
 In his final report (1848), Mann called education "the great equalizer" of social conditions: schooling would let a poor child rise and would protect the republic from the gap between rich and poor that he saw growing in industrial towns.
-
+      `
+    },
+    {
+      id: 'apushref4-schools-2',
+      type: 'text' as const,
+      content: `
 ### Why Supporters Backed Common Schools
 
 | Argument | Who Found It Persuasive |
@@ -114,7 +119,12 @@ Teaching became a job for young women. By the 1850s most common-school teachers 
 | Evidence | The memorial named specific towns and conditions, giving legislators facts they could check |
 
 **Results:** Massachusetts expanded its state hospital at Worcester. Dix went on to campaign in many other states and helped found or expand dozens of state hospitals. In 1854 Congress passed her bill to grant federal land for asylums, but **President Franklin Pierce vetoed it**, arguing that welfare belonged to the states, not the federal government.
-
+      `
+    },
+    {
+      id: 'apushref4-asylums-2',
+      type: 'text' as const,
+      content: `
 ## Prisons: The Auburn and Pennsylvania Systems
 
 Reformers renamed jails **penitentiaries**: places where criminals would become penitent and be rehabilitated, not just punished. Two models competed.
@@ -175,7 +185,12 @@ Some reformers decided society could not be fixed from inside. They withdrew to 
 | **Brook Farm** (Massachusetts) | 1841 | George Ripley | Transcendentalist | Shared farm labor so members had time for intellectual life | Lost money; ended in 1847 after a fire |
 | **Oneida** (New York) | 1848 | John Humphrey Noyes | Religious perfectionist | "Complex marriage" and communal child rearing | Prospered by manufacturing; became a business in 1881 |
 | **Latter-day Saints (Mormons)** | 1830 | Joseph Smith, then Brigham Young | Religious | Cooperative economics; plural marriage (announced publicly in 1852) | Driven out of Ohio, Missouri and Illinois; Smith killed in 1844; migrated to the Great Salt Lake valley in 1847 |
-
+      `
+    },
+    {
+      id: 'apushref4-utopias-2',
+      type: 'text' as const,
+      content: `
 ## Skill Focus: Writing a Comparison
 
 The AP rubric rewards comparison that explains **both a similarity and a difference** and accounts for **why**.

@@ -16,9 +16,12 @@ export const mcatPsychLearnMemPart4Data = {
 | **Storage decay** | Trace fades with time (Ebbinghaus's forgetting curve: steep early, then flattening) | Loss even with perfect cues; relearning still shows savings |
 | **Retrieval failure** | Trace exists but is inaccessible | **Cues or recognition restore it** — tip-of-the-tongue states are the everyday case |
 
-**The cueing test is the great divider:** if recognition or cued recall recovers the item, the memory was stored and the failure was retrieval. MCAT passages engineer exactly this contrast.
-
-### Interference — Forgetting Caused by Other Learning
+**The cueing test is the great divider:** if recognition or cued recall recovers the item, the memory was stored and the failure was retrieval. MCAT passages engineer exactly this contrast.`
+    },
+    {
+      id: 'lmem4-intro-2',
+      type: 'text' as const,
+      content: `### Interference — Forgetting Caused by Other Learning
 
 - **Proactive interference**: OLD learning disrupts NEW (last year's locker code intrudes on this year's)
 - **Retroactive interference**: NEW learning disrupts OLD (this year's code erases access to last year's)
@@ -45,6 +48,36 @@ export const mcatPsychLearnMemPart4Data = {
 2. Is a voluntary behavior changing with its *consequences*? → operant (identify add/remove × increase/decrease, then the schedule)
 3. Did behavior change after mere *observation* of a model? → social/observational learning
 4. Is performance improving or failing on a *memory test*? → name the stage (encoding/storage/retrieval), the store, and the interference direction. Most passages mix two of these; assign each dependent measure separately.`
+    },
+    {
+      id: 'lmem4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Forgetting, Memory Errors & Paradigm Sorting** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A bilingual student who learned Spanish for years starts intensive Italian. She soon finds Italian words intruding when she tries to speak Spanish. This forgetting pattern is:`,
+            options: [`Proactive interference, because Spanish was learned first`, `Encoding failure, since Spanish was never fully learned`, `Retroactive interference from Italian`, `Storage decay of disused Spanish vocabulary`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The TARGET being hurt is the old memory (Spanish) and the AGGRESSOR is the new learning (Italian): new-damages-old is retroactive interference. Proactive would be Spanish intruding on new Italian. Decay and encoding failure are ruled out because Spanish was well established and the problem appeared specifically with new competing learning.`
+          },
+          {
+            question: `A man cannot produce his childhood address on request, but instantly picks it out of a list of four addresses. His initial failure is best characterized as:`,
+            options: [`A retrieval failure, since recognition succeeded`, `A storage failure, since free recall failed`, `An encoding failure from never learning it`, `Anterograde amnesia for autobiographical facts`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Success on recognition proves the memory was encoded and stored; only cue-driven access was lacking — the operational definition of retrieval failure (the tip-of-the-tongue family). Storage or encoding failure would leave recognition near chance, and anterograde amnesia concerns forming NEW memories, not accessing old ones.`
+          },
+          {
+            question: `In a study, witnesses asked "How fast were the cars going when they SMASHED into each other?" later report broken glass that never existed, more often than witnesses asked the same question with "hit." The manipulated variable operates by:`,
+            options: [`Blocking consolidation of the original scene`, `Introducing post-event information that reshapes memory`, `Producing proactive interference from earlier accidents`, `Heightening arousal during encoding of the crash`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The wording arrives AFTER encoding, so it cannot affect consolidation of the original scene or arousal during its encoding, and nothing implicates memories of earlier accidents; instead the leading verb supplies schema-consistent post-event information that gets rebuilt into the memory — Loftus's misinformation effect, the flagship evidence that recollection is reconstructive rather than playback.`
+          }
+        ]
+      }
     },
     {
       id: 'lmem4-worked',
@@ -79,32 +112,11 @@ export const mcatPsychLearnMemPart4Data = {
 **(d) Prevention, not correction.** Blind lineup administration and neutral, non-leading question wording keep post-event information out of the witness's memory, since late corrections barely work.`
     },
     {
-      id: 'lmem4-quiz1',
+      id: 'lmem4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Forgetting, Memory Errors & Paradigm Sorting** 🎯`,
+      content: `**Quick check: Worked Example: An Eyewitness-Memory Passage, Fully Read** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A bilingual student who learned Spanish for years starts intensive Italian. She soon finds Italian words intruding when she tries to speak Spanish. This forgetting pattern is:`,
-            options: [`Proactive interference, because Spanish was learned first`, `Encoding failure, since Spanish was never fully learned`, `Retroactive interference from Italian`, `Storage decay of disused Spanish vocabulary`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The TARGET being hurt is the old memory (Spanish) and the AGGRESSOR is the new learning (Italian): new-damages-old is retroactive interference. Proactive would be Spanish intruding on new Italian. Decay and encoding failure are ruled out because Spanish was well established and the problem appeared specifically with new competing learning.`
-          },
-          {
-            question: `A man cannot produce his childhood address on request, but instantly picks it out of a list of four addresses. His initial failure is best characterized as:`,
-            options: [`A retrieval failure, since recognition succeeded`, `A storage failure, since free recall failed`, `An encoding failure from never learning it`, `Anterograde amnesia for autobiographical facts`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Success on recognition proves the memory was encoded and stored; only cue-driven access was lacking — the operational definition of retrieval failure (the tip-of-the-tongue family). Storage or encoding failure would leave recognition near chance, and anterograde amnesia concerns forming NEW memories, not accessing old ones.`
-          },
-          {
-            question: `In a study, witnesses asked "How fast were the cars going when they SMASHED into each other?" later report broken glass that never existed, more often than witnesses asked the same question with "hit." The manipulated variable operates by:`,
-            options: [`Blocking consolidation of the original scene`, `Introducing post-event information that reshapes memory`, `Producing proactive interference from earlier accidents`, `Heightening arousal during encoding of the crash`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `The wording arrives AFTER encoding, so it cannot affect consolidation of the original scene or arousal during its encoding, and nothing implicates memories of earlier accidents; instead the leading verb supplies schema-consistent post-event information that gets rebuilt into the memory — Loftus's misinformation effect, the flagship evidence that recollection is reconstructive rather than playback.`
-          },
           {
             question: `A dog salivates when it hears the can opener, and separately has learned to sit on command to earn treats. The correct paradigm assignment is:`,
             options: [`Both are operant, since both lead to food`, `Both are classical, since both are cued by stimuli`, `Salivation is operant; sitting is classical`, `Salivation is classical; sitting is operant`],

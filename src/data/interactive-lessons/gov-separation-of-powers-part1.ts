@@ -42,27 +42,6 @@ export const govSeparationOfPowersPart1Data = {
 | **Judicial** (Article III) | "The judicial Power of the United States, shall be vested in one supreme Court, and in such inferior Courts as the Congress may from time to time ordain and establish" | Cases arising under Constitution + federal law + treaties; controversies between states; cases affecting ambassadors |
 
 > 🔑 Key takeaway: The vesting clauses establish the formal structural separation. Each branch has DISTINCT institutional character (Congress = deliberative legislature; President = unitary executive; Court = independent judiciary).
-
-## Anti-Tyranny Logic — Federalist 51
-
-| Madison's argument | Mechanism |
-|---|---|
-| Human nature is self-interested ("If men were angels, no government would be necessary") | Government must be designed for fallible humans |
-| Concentrated power tends toward tyranny | Divide power across branches AND across federal/state (federalism) |
-| Each branch must have "the necessary constitutional means and personal motives to resist encroachments" | Vesting clauses + checks + institutional self-interest |
-| "Ambition must be made to counteract ambition" | Each branch's officeholders motivated to defend their institutional prerogatives |
-| Partial separation, not pure separation | Overlapping powers create incentives for inter-branch checking |
-
-## Partial Separation, Not Pure Separation
-
-| Branch | Action | Other-branch role |
-|---|---|---|
-| Legislative passes bill | Executive signs/vetoes; Judicial reviews constitutionality |
-| Executive negotiates treaty | Senate consents (2/3); Court reviews if treaty conflicts with Constitution |
-| Executive nominates judges | Senate consents (majority); judges then independent |
-| Judicial decides case | Congress can overturn statutory interpretation by passing new law; can override constitutional decision only by amendment |
-
-> 🔑 Key idea: U.S. system is NOT a "pure" separation (where each branch acts only within its sphere); it is a system of SHARED POWERS where each branch's exercise of authority is checked by the others.
       `
     },
     {
@@ -71,17 +50,6 @@ export const govSeparationOfPowersPart1Data = {
       content: `**Concept Check — Foundations** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes Madison's argument in Federalist 51?",
-            options: [
-              "Because people are not angels, government should be structured so that ambition counteracts ambition, giving each branch the means and motive to resist the others",
-              "Because the people are virtuous, government needs few internal checks, and frequent elections alone will keep officials from abusing power",
-              "A large republic will contain so many factions that no majority can form, which makes checks between the branches unnecessary",
-              "The judiciary should be the weakest branch since it has neither force nor will, only judgment"
-            ],
-            correctAnswer: 0,
-            explanation: 'Federalist 51 (Madison): human nature self-interested ("If men were angels..."), concentrated power → tyranny, structure must make "ambition counteract ambition" — each branch given constitutional means (vesting + enumerated) AND personal motives (institutional self-interest) to resist encroachment. PARTIAL separation with overlapping powers (veto, advice and consent, judicial review, impeachment) creates inter-branch checking; supplemented by federalism = "double security" for people\'s rights.'
-          },
           {
             question: "Which best describes the relationship between Montesquieu's theory and the U.S. Constitution?",
             options: [
@@ -107,12 +75,6 @@ export const govSeparationOfPowersPart1Data = {
             answer: 'Article I, Section 1',
             acceptableAnswers: ['Article I, Section 1', 'Article I Section 1', 'Article I, § 1', 'Article I § 1', 'I § 1', 'Art. I, Sec. 1', 'Art I Sec 1', 'Article 1, Section 1', 'Article 1 Section 1', 'Article I', 'Article 1', 'Art I', 'Art 1'],
             hint: 'The very first article of the Constitution.'
-          },
-          {
-            prompt: "The Federalist Paper in which Madison wrote 'Ambition must be made to counteract ambition' and 'If men were angels, no government would be necessary.'",
-            answer: 'Federalist 51',
-            acceptableAnswers: ['Federalist 51', 'Federalist No. 51', 'Federalist No 51', 'Federalist Paper 51', 'No. 51', 'no 51', 'federalist 51'],
-            hint: 'The most-cited Federalist Paper on separation of powers; published February 6, 1788.'
           },
           {
             prompt: "The author whose 1748 work *The Spirit of the Laws* developed the three-branch theory adopted by the framers.",
@@ -147,6 +109,67 @@ export const govSeparationOfPowersPart1Data = {
         hint2: 'The second article — President.',
         hint3: 'The third article — Supreme Court and lower federal courts.',
         explanation: 'Vesting clauses: Article I = Legislative (Congress); Article II = Executive (President); Article III = Judicial (Supreme Court + lower federal courts). The administrative state (federal agencies) is not a separate constitutional branch — agencies operate within the executive branch (and sometimes as "independent" agencies with greater insulation from presidential control).'
+      }
+    },
+    {
+      id: 'govsep1-content-2',
+      type: 'text' as const,
+      content: `
+## Anti-Tyranny Logic — Federalist 51
+
+| Madison's argument | Mechanism |
+|---|---|
+| Human nature is self-interested ("If men were angels, no government would be necessary") | Government must be designed for fallible humans |
+| Concentrated power tends toward tyranny | Divide power across branches AND across federal/state (federalism) |
+| Each branch must have "the necessary constitutional means and personal motives to resist encroachments" | Vesting clauses + checks + institutional self-interest |
+| "Ambition must be made to counteract ambition" | Each branch's officeholders motivated to defend their institutional prerogatives |
+| Partial separation, not pure separation | Overlapping powers create incentives for inter-branch checking |
+
+## Partial Separation, Not Pure Separation
+
+| Branch | Action | Other-branch role |
+|---|---|---|
+| Legislative passes bill | Executive signs/vetoes; Judicial reviews constitutionality |
+| Executive negotiates treaty | Senate consents (2/3); Court reviews if treaty conflicts with Constitution |
+| Executive nominates judges | Senate consents (majority); judges then independent |
+| Judicial decides case | Congress can overturn statutory interpretation by passing new law; can override constitutional decision only by amendment |
+
+> 🔑 Key idea: U.S. system is NOT a "pure" separation (where each branch acts only within its sphere); it is a system of SHARED POWERS where each branch's exercise of authority is checked by the others.
+      `
+    },
+    {
+      id: 'govsep1-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Foundations** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes Madison's argument in Federalist 51?",
+            options: [
+              "Because people are not angels, government should be structured so that ambition counteracts ambition, giving each branch the means and motive to resist the others",
+              "Because the people are virtuous, government needs few internal checks, and frequent elections alone will keep officials from abusing power",
+              "A large republic will contain so many factions that no majority can form, which makes checks between the branches unnecessary",
+              "The judiciary should be the weakest branch since it has neither force nor will, only judgment"
+            ],
+            correctAnswer: 0,
+            explanation: 'Federalist 51 (Madison): human nature self-interested ("If men were angels..."), concentrated power → tyranny, structure must make "ambition counteract ambition" — each branch given constitutional means (vesting + enumerated) AND personal motives (institutional self-interest) to resist encroachment. PARTIAL separation with overlapping powers (veto, advice and consent, judicial review, impeachment) creates inter-branch checking; supplemented by federalism = "double security" for people\'s rights.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep1-input-2',
+      type: 'input-boxes' as const,
+      content: `**Quick recall — name the constitutional provision**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "The Federalist Paper in which Madison wrote 'Ambition must be made to counteract ambition' and 'If men were angels, no government would be necessary.'",
+            answer: 'Federalist 51',
+            acceptableAnswers: ['Federalist 51', 'Federalist No. 51', 'Federalist No 51', 'Federalist Paper 51', 'No. 51', 'no 51', 'federalist 51'],
+            hint: 'The most-cited Federalist Paper on separation of powers; published February 6, 1788.'
+          }
+        ]
       }
     },
     {

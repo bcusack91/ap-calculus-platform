@@ -50,25 +50,11 @@ Uncompetitive and mixed inhibitors are pharmacologically attractive: a competiti
       exercise: {
         questions: [
           {
-            question: `An inhibitor raises the apparent $K_m$ of an enzyme without changing $V_{max}$. Increasing substrate concentration restores full activity. The inhibitor is:`,
-            options: [`Noncompetitive`, `Uncompetitive`, `Competitive`, `Irreversible`],
-            correctAnswer: 2,
-            yield: 'ULTRA_HIGH',
-            explanation: `Higher apparent $K_m$, unchanged $V_{max}$, and reversal by excess substrate are the three fingerprints of competitive inhibition — the substrate can always outcompete the inhibitor for the shared active site.`
-          },
-          {
             question: `On a Lineweaver-Burk plot, adding an inhibitor produces a line parallel to the uninhibited line. The inhibitor binds:`,
             options: [`The free enzyme's active site`, `Only the enzyme-substrate complex`, `The free enzyme and ES complex with equal affinity`, `The substrate itself`],
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Parallel lines mean the slope $K_m/V_{max}$ is constant, which happens only when $K_m$ and $V_{max}$ decrease by the same factor — the signature of uncompetitive inhibition, which requires the ES complex to already exist before the inhibitor can bind.`
-          },
-          {
-            question: `A noncompetitive inhibitor at a fixed concentration is added to an assay. Which statement is TRUE at saturating substrate?`,
-            options: [`The reaction reaches the original $V_{max}$ because substrate displaces the inhibitor`, `The reaction runs below the original $V_{max}$ no matter how much substrate is added`, `The apparent $K_m$ triples`, `The enzyme is covalently inactivated`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `A noncompetitive inhibitor binds an allosteric site, so substrate cannot displace it regardless of concentration. It functionally removes active enzyme, capping the rate below the original $V_{max}$ while leaving $K_m$ unchanged.`
           },
           {
             question: `After exposure to an organophosphate, a patient's acetylcholinesterase activity does not recover when the enzyme is extensively dialyzed. This is because the inhibitor:`,
@@ -102,9 +88,35 @@ Uncompetitive and mixed inhibitors are pharmacologically attractive: a competiti
 
 **(b) $K_m$ next.** The apparent $K_m$ also FELL, from 5 to 2.5 mM: the same factor of 2 as $V_{max}$.
 
-**(c) Classify.** Both parameters reduced by the same factor = **uncompetitive** inhibition: parallel Lineweaver-Burk lines, with $K_m/V_{max}$ unchanged at 0.025. Unchanged ratio = uncompetitive; $K_m$ unchanged alone = noncompetitive; $V_{max}$ unchanged alone = competitive.
-
-**Problem 2.** Drug X competitively inhibits enzyme 2 of a linear pathway (A to B to C). After dosing, the concentration of B rises 20-fold.
+**(c) Classify.** Both parameters reduced by the same factor = **uncompetitive** inhibition: parallel Lineweaver-Burk lines, with $K_m/V_{max}$ unchanged at 0.025. Unchanged ratio = uncompetitive; $K_m$ unchanged alone = noncompetitive; $V_{max}$ unchanged alone = competitive.`
+    },
+    {
+      id: 'ek3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Diagnosing Inhibitors** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An inhibitor raises the apparent $K_m$ of an enzyme without changing $V_{max}$. Increasing substrate concentration restores full activity. The inhibitor is:`,
+            options: [`Noncompetitive`, `Uncompetitive`, `Competitive`, `Irreversible`],
+            correctAnswer: 2,
+            yield: 'ULTRA_HIGH',
+            explanation: `Higher apparent $K_m$, unchanged $V_{max}$, and reversal by excess substrate are the three fingerprints of competitive inhibition — the substrate can always outcompete the inhibitor for the shared active site.`
+          },
+          {
+            question: `A noncompetitive inhibitor at a fixed concentration is added to an assay. Which statement is TRUE at saturating substrate?`,
+            options: [`The reaction reaches the original $V_{max}$ because substrate displaces the inhibitor`, `The reaction runs below the original $V_{max}$ no matter how much substrate is added`, `The apparent $K_m$ triples`, `The enzyme is covalently inactivated`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `A noncompetitive inhibitor binds an allosteric site, so substrate cannot displace it regardless of concentration. It functionally removes active enzyme, capping the rate below the original $V_{max}$ while leaving $K_m$ unchanged.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ek3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Drug X competitively inhibits enzyme 2 of a linear pathway (A to B to C). After dosing, the concentration of B rises 20-fold.
 
 - **(a)** What happens to the drug's inhibition of enzyme 2 over time?
 - **(b)** How would an uncompetitive inhibitor of enzyme 2 behave instead?

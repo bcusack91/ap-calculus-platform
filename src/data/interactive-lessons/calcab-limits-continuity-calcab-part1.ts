@@ -122,7 +122,7 @@ Substitute $x = 2$: $8 - 8 + 7 = 7$ ✓
 
 When direct substitution gives $\\frac{0}{0}$, you have an **indeterminate form**. The limit may still exist — you must apply algebraic techniques to simplify.
 
-$$\\boxed{\\frac{0}{0} \\text{ means "do more algebra" — NOT "does not exist"}}$$
+**$\\frac{0}{0}$ means "do more algebra," NOT "does not exist."**
 
 ---
 

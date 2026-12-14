@@ -33,8 +33,28 @@ export const govJudiciaryPart6Data = {
 | **2. Precedent** | What relevant precedents exist? Does the Court follow them (stare decisis, EK 2.9.A.1) or reject them? | Dobbs — Roe 1973 + Casey 1992; Brown — Plessy 1896; McDonald — Heller 2008 |
 | **3. Judicial approach** | Does the ruling reflect judicial ACTIVISM (overturning precedent or striking down acts of other branches) or RESTRAINT (adhering to precedent, deferring to elected branches)? (EK 2.11.A.1) | Brown — activism in overturning Plessy; Dobbs — critics say activism, majority says returning the issue to legislatures; Lopez — striking down an act of Congress |
 | **4. Holding + reasoning** | What did the Court hold and why? | Dobbs — no constitutional right to abortion; Lopez — carrying guns near schools is not interstate commerce; Citizens United — independent political spending is protected speech |
-| **5. Practical impact** | What real-world consequences flow from the ruling? | Dobbs — abortion to states (currently ~13-14 states with near-total bans); Citizens United — rise of super PACs; Brown — slow, contested desegregation |
-
+| **5. Practical impact** | What real-world consequences flow from the ruling? | Dobbs — abortion to states (about a dozen states enforced near-total bans as of 2025); Citizens United — rise of super PACs; Brown — slow, contested desegregation |
+      `
+    },
+    {
+      id: 'govjudic6-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each piece of the Dobbs analysis to its framework step.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "More than a dozen states enforce near-total bans, and abortion ballot measures follow: ___",
+            options: ['Provision', 'Precedent', 'Holding + reasoning', 'Practical impact']
+          }
+        ],
+        correctAnswers: ['Practical impact'],
+        hint1: 'Step 5 — real-world consequences after the ruling.'
+      }
+    },
+    {
+      id: 'govjudic6-content-2',
+      type: 'text' as const,
+      content: `
 ## Worked Example — Dobbs v. Jackson Women's Health (2022)
 
 | Step | Application |
@@ -43,8 +63,54 @@ export const govJudiciaryPart6Data = {
 | **2. Precedent** | *Roe v. Wade* (1973) recognized constitutional abortion right under privacy/due process; *Planned Parenthood v. Casey* (1992) affirmed Roe but adopted 'undue burden' standard; both decisions had been heavily debated for ~50 years |
 | **3. Judicial approach** | ALITO majority asked whether an abortion right was 'deeply rooted in this Nation's history and tradition' and concluded NOT — abortion was criminalized in most states from founding through 1973. Critics called overturning a 49-year precedent judicial ACTIVISM; the majority described it as RESTRAINT — handing the question back to elected legislatures (EK 2.11.A.1) |
 | **4. Holding + reasoning** | Constitution does NOT protect right to abortion; Roe + Casey OVERRULED; rationale: (1) text doesn't mention abortion; (2) historically not protected; (3) substantive due process is suspect doctrine; (4) abortion involves moral question on which the people may decide; (5) stare decisis does not require keeping a precedent the majority viewed as 'egregiously wrong' from the start |
-| **5. Practical impact** | Abortion regulation returned to states; ~13-14 states with near-total bans; ~25 states maintaining broad access; political mobilization (2022 midterms saw ballot initiatives protecting abortion winning even in red states); ongoing legal battles over interstate travel + medication abortion + emergency care (EMTALA) |
-
+| **5. Practical impact** | Abortion regulation returned to states; about a dozen states enforced near-total bans and others kept broad access (as of 2025); political mobilization on both sides, with state ballot measures since 2022 producing results in both directions; ongoing legal battles over interstate travel + medication abortion + emergency care (EMTALA) |
+      `
+    },
+    {
+      id: 'govjudic6-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — apply your knowledge**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Number of the amendment whose Due Process Clause was at issue in *Dobbs* (and in *Griswold*, the 1965 privacy case).",
+            answer: '14',
+            acceptableAnswers: ['14', '14th', 'fourteenth', 'Fourteenth', 'Fourteenth Amendment', '14th Amendment'],
+            hint: 'The due process clause that applies to the states (EK 3.8.A.1).'
+          },
+          {
+            prompt: "Term for the view that courts should adhere to precedent and defer to the elected branches (two words).",
+            answer: 'judicial restraint',
+            acceptableAnswers: ['judicial restraint', 'restraint', 'Judicial Restraint'],
+            hint: 'EK 2.11.A.1 — the opposite of judicial activism.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic6-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each piece of the Dobbs analysis to its framework step.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "The Fourteenth Amendment's Due Process Clause: ___",
+            options: ['Provision', 'Precedent', 'Holding + reasoning', 'Practical impact']
+          },
+          {
+            label: "The Court's 1973 and 1992 decisions recognizing a constitutional right to abortion: ___",
+            options: ['Provision', 'Precedent', 'Holding + reasoning', 'Practical impact']
+          }
+        ],
+        correctAnswers: ['Provision', 'Precedent'],
+        hint1: 'Step 1 — which part of the Constitution is at issue?',
+        hint2: 'Step 2 — the earlier decisions the Court had to follow or overrule.'
+      }
+    },
+    {
+      id: 'govjudic6-content-3',
+      type: 'text' as const,
+      content: `
 ## Required Documents + Required Cases Linkage
 
 | Document or case | Connection to Judicial Review |
@@ -60,15 +126,6 @@ export const govJudiciaryPart6Data = {
 
 > ⚡ Sample argument essay prompt:
 > *"Develop an argument that explains whether the Supreme Court's overruling of long-standing precedent in Dobbs (2022) is a legitimate exercise of judicial review or an inappropriate departure from stare decisis. Use at least one piece of evidence from one of the following: Federalist No. 78, Brutus No. 1, or the required case Marbury v. Madison."*
-
-| Component | Sample for 'legitimate exercise' position |
-|---|---|
-| **THESIS** | The Supreme Court's overruling of long-standing precedent in *Dobbs* (2022) is a LEGITIMATE EXERCISE OF JUDICIAL REVIEW because it applies Hamilton's foundational principle from *Federalist 78* — that the judiciary must apply the Constitution as the supreme law even when this requires correcting prior errors |
-| **EVIDENCE 1 (Federalist 78)** | Hamilton's *Federalist 78* (REQUIRED FOUNDATIONAL DOCUMENT) argues that 'no legislative act, therefore, contrary to the Constitution, can be valid' and that courts must apply the Constitution as 'fundamental law' over conflicting statutes; the same logic applies to PRIOR JUDICIAL DECISIONS that incorrectly interpreted the Constitution; if Roe (1973) lacked constitutional foundation (as Alito argued in Dobbs — abortion was criminalized in most states from founding through 1973 and has no roots in 'this Nation's history and tradition'), then maintaining it would itself violate Hamilton's principle |
-| **EVIDENCE 2 (Marbury)** | *Marbury v. Madison* (1803) established that 'It is emphatically the province and duty of the Judicial Department to say what the law is' — this duty is ONGOING, not satisfied by deference to prior incorrect decisions; the Marshall Court did not consider itself bound by erroneous British or colonial precedents but applied the Constitution as it understood it |
-| **EVIDENCE 3 (Brown v. Board)** | Stare decisis plays an important role (EK 2.9.A.1) but has never been absolute — the required case *Brown v. Board* (1954) rejected the 'separate but equal' doctrine of *Plessy* (1896) after 58 years, and a Court whose composition changes through appointments has repeatedly established new or rejected existing precedents (EK 2.9.A.2) |
-| **REBUTTAL** | Critics argue overruling 50-year precedents undermines the Court's legitimacy and predictability; HOWEVER, prior Courts have overruled equally long-standing precedents (Brown 1954 overruled Plessy 1896 after 58 years; West Coast Hotel 1937 overruled Adkins 1923 after 14 years) and we now consider those overrulings legitimate corrections; the test is whether the prior precedent was correctly decided, not how long it stood |
-| **CONCLUSION** | Dobbs reflects Hamilton's principle that the Constitution as supreme law must prevail over erroneous prior decisions; provided the Court takes stare decisis seriously, overruling incorrect precedents is the Court's CONSTITUTIONAL DUTY, not a departure from judicial role |
       `
     },
     {
@@ -87,7 +144,30 @@ export const govJudiciaryPart6Data = {
             ],
             correctAnswer: 0,
             explanation: '5-step Dobbs analysis: (1) PROVISION — 14th Am DPC; abortion right "deeply rooted in history and tradition"? (2) PRECEDENT — the Court\'s 1973 and 1992 abortion decisions had recognized a constitutional abortion right, debated for nearly 50 years; (3) JUDICIAL APPROACH — history-and-tradition reasoning (Alito), criticized as activism, defended as returning the issue to voters; abortion criminalized most states founding through 1973 → NOT deeply rooted; (4) HOLDING — no constitutional right; those precedents OVERRULED; rationale: text silent, historically not protected, substantive due process suspect, abortion = moral question for the people; (5) IMPACT — abortion returned to the states; more than a dozen states enforced near-total bans, while others added protections, and in 2022 voters in some Republican-leaning states, such as Kansas, rejected anti-abortion ballot measures.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic6-content-4',
+      type: 'text' as const,
+      content: `
+| Component | Sample for 'legitimate exercise' position |
+|---|---|
+| **THESIS** | The Supreme Court's overruling of long-standing precedent in *Dobbs* (2022) is a LEGITIMATE EXERCISE OF JUDICIAL REVIEW because it applies Hamilton's foundational principle from *Federalist 78* — that the judiciary must apply the Constitution as the supreme law even when this requires correcting prior errors |
+| **EVIDENCE 1 (Federalist 78)** | Hamilton's *Federalist 78* (REQUIRED FOUNDATIONAL DOCUMENT) argues that 'no legislative act, therefore, contrary to the Constitution, can be valid' and that courts must apply the Constitution as 'fundamental law' over conflicting statutes; the same logic applies to PRIOR JUDICIAL DECISIONS that incorrectly interpreted the Constitution; if Roe (1973) lacked constitutional foundation (as Alito argued in Dobbs — abortion was criminalized in most states from founding through 1973 and has no roots in 'this Nation's history and tradition'), then maintaining it would itself violate Hamilton's principle |
+| **EVIDENCE 2 (Marbury)** | *Marbury v. Madison* (1803) established that 'It is emphatically the province and duty of the Judicial Department to say what the law is' — this duty is ONGOING, not satisfied by deference to prior incorrect decisions; the Marshall Court did not consider itself bound by erroneous British or colonial precedents but applied the Constitution as it understood it |
+| **EVIDENCE 3 (Brown v. Board)** | Stare decisis plays an important role (EK 2.9.A.1) but has never been absolute — the required case *Brown v. Board* (1954) rejected the 'separate but equal' doctrine of *Plessy* (1896) after 58 years, and a Court whose composition changes through appointments has repeatedly established new or rejected existing precedents (EK 2.9.A.2) |
+| **REBUTTAL** | Critics argue overruling 50-year precedents undermines the Court's legitimacy and predictability; HOWEVER, prior Courts have overruled equally long-standing precedents (Brown 1954 overruled Plessy 1896 after 58 years; West Coast Hotel 1937 overruled Adkins 1923 after 14 years) and we now consider those overrulings legitimate corrections; the test is whether the prior precedent was correctly decided, not how long it stood |
+| **CONCLUSION** | Dobbs reflects Hamilton's principle that the Constitution as supreme law must prevail over erroneous prior decisions; provided the Court takes stare decisis seriously, overruling incorrect precedents is the Court's CONSTITUTIONAL DUTY, not a departure from judicial role |
+      `
+    },
+    {
+      id: 'govjudic6-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Dobbs Analysis** 🎯`,
+      exercise: {
+        questions: [
           {
             question: "Which best demonstrates how Federalist 78 supports the legitimacy of judicial review even when overturning long-standing precedents?",
             options: [
@@ -103,7 +183,7 @@ export const govJudiciaryPart6Data = {
       }
     },
     {
-      id: 'govjudic6-input',
+      id: 'govjudic6-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz — apply your knowledge**`,
       exercise: {
@@ -113,45 +193,8 @@ export const govJudiciaryPart6Data = {
             answer: '2022',
             acceptableAnswers: ['2022'],
             hint: 'Same year as Russia invading Ukraine; Biden 2nd year.'
-          },
-          {
-            prompt: "Number of the amendment whose Due Process Clause was at issue in *Dobbs* (and in *Griswold*, the 1965 privacy case).",
-            answer: '14',
-            acceptableAnswers: ['14', '14th', 'fourteenth', 'Fourteenth', 'Fourteenth Amendment', '14th Amendment'],
-            hint: 'The due process clause that applies to the states (EK 3.8.A.1).'
-          },
-          {
-            prompt: "Term for the view that courts should adhere to precedent and defer to the elected branches (two words).",
-            answer: 'judicial restraint',
-            acceptableAnswers: ['judicial restraint', 'restraint', 'Judicial Restraint'],
-            hint: 'EK 2.11.A.1 — the opposite of judicial activism.'
           }
         ]
-      }
-    },
-    {
-      id: 'govjudic6-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each piece of the Dobbs analysis to its framework step.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "The Fourteenth Amendment's Due Process Clause: ___",
-            options: ['Provision', 'Precedent', 'Holding + reasoning', 'Practical impact']
-          },
-          {
-            label: "The Court's 1973 and 1992 decisions recognizing a constitutional right to abortion: ___",
-            options: ['Provision', 'Precedent', 'Holding + reasoning', 'Practical impact']
-          },
-          {
-            label: "More than a dozen states enforce near-total bans, and abortion ballot measures follow: ___",
-            options: ['Provision', 'Precedent', 'Holding + reasoning', 'Practical impact']
-          }
-        ],
-        correctAnswers: ['Provision', 'Precedent', 'Practical impact'],
-        hint1: 'Step 1 — which part of the Constitution is at issue?',
-        hint2: 'Step 2 — the earlier decisions the Court had to follow or overrule.',
-        hint3: 'Step 5 — real-world consequences after the ruling.'
       }
     },
     {

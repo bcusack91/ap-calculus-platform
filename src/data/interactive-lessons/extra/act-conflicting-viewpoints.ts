@@ -619,7 +619,7 @@ For each question stem, choose where the answer lives.`,
       {
         id: 'acv5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson. (All refer to "The Disappearing Lake.")`,
         exercise: {

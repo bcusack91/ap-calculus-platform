@@ -195,7 +195,7 @@ LSRL: $\\hat{y} = 5.2 + 1.3x$, $r = 0.85$
       id: 'apstats-linearregression-p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Regression Workshop** ✅
+**Part Check: Regression Workshop** ✅
       `,
       exercise: {
         questions: [

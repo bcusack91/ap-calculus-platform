@@ -112,7 +112,12 @@ Henry tells his audience how to read the rest of his argument: the record of Bri
 > — James Madison, *The Federalist* No. 10, November 1787
 
 The thesis comes first, so the essay is arranged deductively. The definition follows at once, because every later step depends on what "faction" means. Notice that a faction can be **a majority**. That detail matters later: the hardest problem Madison must solve is a majority faction.
-
+`
+    },
+    {
+      id: 'englangr2-fed10a-2',
+      type: 'text' as const,
+      content: `
 ### Step 2: Dividing the Problem
 
 > There are two methods of curing the mischiefs of faction: the one, by removing its causes; the other, by controlling its effects.
@@ -195,7 +200,12 @@ So the real danger is a **majority** faction, the case his definition prepared f
 The essay ends by returning to the thesis:
 
 > In the extent and proper structure of the Union, therefore, we behold a republican remedy for the diseases most incident to republican government.
-
+`
+    },
+    {
+      id: 'englangr2-fed10b-2',
+      type: 'text' as const,
+      content: `
 ### The Whole Line of Reasoning
 
 | Stage | Claim | Link to the next stage |

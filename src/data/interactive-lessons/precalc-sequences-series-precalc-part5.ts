@@ -153,7 +153,7 @@ The inputs are equally spaced. The differences $4, 6, 9$ are not constant, but e
       id: 'p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

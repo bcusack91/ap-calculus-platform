@@ -41,9 +41,12 @@ $$\\Delta G° = \\sum n\\Delta G°_f(\\text{products}) - \\sum m\\Delta G°_f(\\
 
 **(b) At room temperature.** Convert $\\Delta S°$ to kJ first: $0.161$ kJ/K. $\\Delta G° = 178 - (298)(0.161) = 178 - 48.0 = +130$ kJ, so the reaction is not spontaneous at $298$ K.
 
-**(c) The crossover.** Set $\\Delta G° = 0$: $T = \\dfrac{\\Delta H°}{\\Delta S°} = \\dfrac{178{,}000\\;\\text{J}}{161\\;\\text{J/K}} \\approx 1110$ K (about $830$°C). Above this temperature $\\Delta G° < 0$, which is why lime is made by roasting limestone in a very hot kiln.
-
-## Relationship Between $\\Delta G°$ and $K_{eq}$
+**(c) The crossover.** Set $\\Delta G° = 0$: $T = \\dfrac{\\Delta H°}{\\Delta S°} = \\dfrac{178{,}000\\;\\text{J}}{161\\;\\text{J/K}} \\approx 1110$ K (about $830$°C). Above this temperature $\\Delta G° < 0$, which is why lime is made by roasting limestone in a very hot kiln.`
+    },
+    {
+      id: 'thermo3-intro-2',
+      type: 'text' as const,
+      content: `## Relationship Between $\\Delta G°$ and $K_{eq}$
 
 $$\\Delta G° = -RT\\ln K$$
 
@@ -105,8 +108,7 @@ In biochemistry, non-spontaneous reactions are driven by coupling with spontaneo
 
 $$\\Delta G°_{\\text{total}} = 13.8 + (-30.5) = -16.7\\text{ kJ} \\quad \\text{(spontaneous)}$$
 
-This is how cells use ATP to drive energetically unfavorable biochemical reactions.
-`
+This is how cells use ATP to drive energetically unfavorable biochemical reactions.`
     },
     {
       id: 'thermo3-quiz',

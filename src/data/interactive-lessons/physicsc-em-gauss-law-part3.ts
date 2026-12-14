@@ -1,9 +1,12 @@
+import { gaussSphereFig } from './physicsc-em-figures'
+
 export const physCEMGaussPart3Data = {
   topicSlug: "gauss-law-physics-c-em",
   sections: [
     {
       id: 'physicsc-em-gauss-law-p3-intro',
       type: 'text' as const,
+      figure: gaussSphereFig,
       content: `
 # ⚡ Spherical Symmetry
 

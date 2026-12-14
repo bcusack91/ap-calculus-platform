@@ -236,7 +236,7 @@ $$V = \\frac{nRT}{P} = \\frac{(0.600)(0.0821)(298.15)}{1.00} = 14.7 \\text{ L}$$
       id: 'gl6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem Solving** ✅
+**Part Check: Problem Solving** ✅
       `,
       exercise: {
         questions: [

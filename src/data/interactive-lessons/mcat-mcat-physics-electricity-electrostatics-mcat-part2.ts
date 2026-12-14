@@ -42,9 +42,35 @@ The charges are unlike, so the force is attractive: each charge is pulled toward
 | halve the distance | $\\times 4$ |
 
 - **Combining changes.** Two ions attract with force $F$. One is replaced by an ion of three times the charge (same sign), and the distance is doubled: $F_{\\text{new}} = F \\times 3 \\times \\frac{1}{4} = \\frac{3}{4}F$, still attractive.
-- **Working backward needs a square root.** To make the force 4 times larger, the distance must be HALVED, not quartered. To cut the force to $\\frac{1}{9}$, triple the distance.
-
-**Electric force versus gravity.** Newton's law of gravity, $F = G\\dfrac{m_1 m_2}{r^2}$, has the same form: both are inverse-square laws. Two differences matter.
+- **Working backward needs a square root.** To make the force 4 times larger, the distance must be HALVED, not quartered. To cut the force to $\\frac{1}{9}$, triple the distance.`
+    },
+    {
+      id: 'esc2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Coulomb's Law** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A sodium ion ($\\text{Na}^+$) and a chloride ion ($\\text{Cl}^-$) a distance $r$ apart attract each other with force $F$. With what force do a calcium ion ($\\text{Ca}^{2+}$) and a chloride ion attract each other when they are a distance $r/2$ apart?`,
+            options: [`$2F$`, `$4F$`, `$8F$`, `$16F$`],
+            correctAnswer: 2,
+            yield: 'ULTRA_HIGH',
+            explanation: `Replacing $+e$ with $+2e$ doubles one charge, a factor of 2, and halving the distance multiplies the force by $2^2 = 4$, so the force is $2 \\times 4 = 8F$. $2F$ leaves out the change in distance, $4F$ leaves out the change in charge (or treats the force as proportional to $1/r$), and $16F$ doubles both charges when only the cation changed.`
+          },
+          {
+            question: `In a salt crystal, a sodium ion ($+e$) and a neighboring chloride ion ($-e$) have their centers $0.30\\;\\text{nm}$ apart. What is the electric force between them? ($e = 1.6 \\times 10^{-19}\\;\\text{C}$, $k = 9.0 \\times 10^{9}\\;\\text{N}\\cdot\\text{m}^2/\\text{C}^2$)`,
+            options: [`$2.6 \\times 10^{-9}\\;\\text{N}$, attractive`, `$2.6 \\times 10^{-9}\\;\\text{N}$, repulsive`, `$7.7 \\times 10^{-19}\\;\\text{N}$, attractive`, `$2.6 \\times 10^{-27}\\;\\text{N}$, attractive`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `With $r = 3.0 \\times 10^{-10}\\;\\text{m}$, $r^2 = 9.0 \\times 10^{-20}\\;\\text{m}^2$, so $|F| = (9.0 \\times 10^{9})(1.6 \\times 10^{-19})^2/(9.0 \\times 10^{-20}) = 2.6 \\times 10^{-9}\\;\\text{N}$, and unlike charges attract. "Repulsive" has the right size but the wrong direction, $7.7 \\times 10^{-19}\\;\\text{N}$ divides by $r$ instead of $r^2$, and $2.6 \\times 10^{-27}\\;\\text{N}$ leaves the distance as 0.30 without converting nanometers to meters.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'esc2-intro-2',
+      type: 'text' as const,
+      content: `**Electric force versus gravity.** Newton's law of gravity, $F = G\\dfrac{m_1 m_2}{r^2}$, has the same form: both are inverse-square laws. Two differences matter.
 
 - Gravity only attracts. The electric force can attract or repel.
 - The electric force is enormously stronger: for two protons, about $10^{36}$ times their gravitational attraction. This is why gravity is ignored for ions, electrons and molecules.
@@ -65,31 +91,17 @@ $$F = \\frac{k\\,|q_1 q_2|}{\\kappa\\, r^2}$$
 <!-- /yield -->`
     },
     {
-      id: 'esc2-quiz1',
+      id: 'esc2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Coulomb's Law** 🎯`,
+      content: `**Quick check: Electric force versus gravity** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A sodium ion ($\\text{Na}^+$) and a chloride ion ($\\text{Cl}^-$) a distance $r$ apart attract each other with force $F$. With what force do a calcium ion ($\\text{Ca}^{2+}$) and a chloride ion attract each other when they are a distance $r/2$ apart?`,
-            options: [`$2F$`, `$4F$`, `$8F$`, `$16F$`],
-            correctAnswer: 2,
-            yield: 'ULTRA_HIGH',
-            explanation: `Replacing $+e$ with $+2e$ doubles one charge, a factor of 2, and halving the distance multiplies the force by $2^2 = 4$, so the force is $2 \\times 4 = 8F$. $2F$ leaves out the change in distance, $4F$ leaves out the change in charge (or treats the force as proportional to $1/r$), and $16F$ doubles both charges when only the cation changed.`
-          },
           {
             question: `An alpha particle (charge $+2e$) passes close to a gold nucleus (charge $+79e$). How does the electric force on the alpha particle compare with the electric force on the gold nucleus at that instant?`,
             options: [`About 40 times larger, in the opposite direction`, `Exactly the same in size, in the opposite direction`, `About 40 times smaller, in the opposite direction`, `Exactly the same in size, in the same direction`],
             correctAnswer: 1,
             yield: 'ULTRA_HIGH',
             explanation: `The two forces are a Newton's third law pair: equal in size and opposite in direction, however unequal the charges. Coulomb's law contains the product $q_1 q_2$, which belongs to both particles, so neither one "owns" a larger force. The alpha particle is deflected far more only because its mass is much smaller, so the same force gives it a much larger acceleration.`
-          },
-          {
-            question: `In a salt crystal, a sodium ion ($+e$) and a neighboring chloride ion ($-e$) have their centers $0.30\\;\\text{nm}$ apart. What is the electric force between them? ($e = 1.6 \\times 10^{-19}\\;\\text{C}$, $k = 9.0 \\times 10^{9}\\;\\text{N}\\cdot\\text{m}^2/\\text{C}^2$)`,
-            options: [`$2.6 \\times 10^{-9}\\;\\text{N}$, attractive`, `$2.6 \\times 10^{-9}\\;\\text{N}$, repulsive`, `$7.7 \\times 10^{-19}\\;\\text{N}$, attractive`, `$2.6 \\times 10^{-27}\\;\\text{N}$, attractive`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `With $r = 3.0 \\times 10^{-10}\\;\\text{m}$, $r^2 = 9.0 \\times 10^{-20}\\;\\text{m}^2$, so $|F| = (9.0 \\times 10^{9})(1.6 \\times 10^{-19})^2/(9.0 \\times 10^{-20}) = 2.6 \\times 10^{-9}\\;\\text{N}$, and unlike charges attract. "Repulsive" has the right size but the wrong direction, $7.7 \\times 10^{-19}\\;\\text{N}$ divides by $r$ instead of $r^2$, and $2.6 \\times 10^{-27}\\;\\text{N}$ leaves the distance as 0.30 without converting nanometers to meters.`
           },
           {
             question: `In a hydrogen atom, the electric attraction between the proton and the electron is about $10^{39}$ times their gravitational attraction. If the two particles were moved to twice their original separation, this ratio would be:`,
@@ -124,9 +136,12 @@ Real situations involve more than two charges: an ion in a binding site feels ev
 
 $$F = \\sqrt{F_x^2 + F_y^2} \\qquad \\tan\\theta = \\frac{F_y}{F_x}$$
 
-Two perpendicular forces form the legs of a right triangle, with the net force as the hypotenuse. Magnitudes add directly ONLY when the forces point the same way. Two forces of 3 N and 4 N can give anything from 1 N (opposite) to 7 N (aligned), and 5 N when perpendicular.
-
-**Use symmetry first.** Matching charges at matching distances give forces of matching size, and their sideways components cancel.
+Two perpendicular forces form the legs of a right triangle, with the net force as the hypotenuse. Magnitudes add directly ONLY when the forces point the same way. Two forces of 3 N and 4 N can give anything from 1 N (opposite) to 7 N (aligned), and 5 N when perpendicular.`
+    },
+    {
+      id: 'esc2-superposition-2',
+      type: 'text' as const,
+      content: `**Use symmetry first.** Matching charges at matching distances give forces of matching size, and their sideways components cancel.
 
 - A charge at the exact center of a square with equal charges on all four corners feels zero net force: opposite corners cancel in pairs.
 - Three equal positive charges at the corners of an equilateral triangle each feel a net push straight away from the center.
@@ -148,6 +163,29 @@ The balance condition is
 $$\\frac{|q_1|}{r_1^2} = \\frac{|q_2|}{r_2^2}$$
 
 where $r_1$ and $r_2$ are the distances from the third charge to each fixed charge. The third charge's own size and sign cancel out, so the same point works for any charge placed there. *Electrostatics Part 2: Electric Fields* explains why: that point is where the electric field is zero.`
+    },
+    {
+      id: 'esc2-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Superposition of Forces** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A $+9.0\\;\\mu\\text{C}$ charge is fixed at $x = 0$ and a $-1.0\\;\\mu\\text{C}$ charge at $x = 0.20\\;\\text{m}$. At which point on the x-axis would a third charge feel zero net electric force?`,
+            options: [`$x = 0.15\\;\\text{m}$`, `$x = 0.10\\;\\text{m}$`, `$x = -0.10\\;\\text{m}$`, `$x = 0.30\\;\\text{m}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `For unlike charges the balance point is outside the pair, beyond the smaller charge. At $x = 0.30\\;\\text{m}$ the distances are 0.30 m and 0.10 m, and $9.0/0.30^2 = 100 = 1.0/0.10^2$, with the two forces pointing opposite ways. At $x = 0.15\\;\\text{m}$ the two forces are also equal in size, but between unlike charges they point the same way and add. $x = 0.10\\;\\text{m}$ is the midpoint, and $x = -0.10\\;\\text{m}$ is beyond the LARGER charge, which is both bigger and nearer there.`
+          },
+          {
+            question: `In an enzyme's binding site, a bound ion feels a force of $6.0\\;\\text{pN}$ from one charged side chain and a force of $8.0\\;\\text{pN}$ from another. The two forces act at right angles to each other. What is the size of the net force on the ion?`,
+            options: [`$10\\;\\text{pN}$`, `$14\\;\\text{pN}$`, `$2.0\\;\\text{pN}$`, `$7.0\\;\\text{pN}$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Perpendicular forces combine by the Pythagorean theorem: $\\sqrt{6.0^2 + 8.0^2} = \\sqrt{100} = 10\\;\\text{pN}$, a 3-4-5 triangle doubled. $14\\;\\text{pN}$ adds the magnitudes, which is right only when the forces point the same way, $2.0\\;\\text{pN}$ subtracts them as if they were opposite, and $7.0\\;\\text{pN}$ averages them.`
+          }
+        ]
+      }
     },
     {
       id: 'esc2-worked',
@@ -191,9 +229,9 @@ So C would be in balance at $x = -0.40\\;\\text{m}$. Check the directions there:
 **(d) Direction.** $\\tan\\theta = \\dfrac{0.15}{0.20} = 0.75$, so $\\theta \\approx 37^\\circ$ below the $+x$ axis: to the right and down.`
     },
     {
-      id: 'esc2-quiz2',
+      id: 'esc2-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Superposition of Forces** 🎯`,
+      content: `**Quick check: Three Charges on a Line** 🎯`,
       exercise: {
         questions: [
           {
@@ -202,20 +240,6 @@ So C would be in balance at $x = -0.40\\;\\text{m}$. Check the directions there:
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Each fixed charge is $0.30\\;\\text{m}$ away and exerts $(9.0 \\times 10^{9})(2.0 \\times 10^{-6})(1.0 \\times 10^{-6})/(0.30)^2 = 0.20\\;\\text{N}$. The negative charge pulls the middle charge toward itself and the positive charge pushes it the same way, so the forces add to $0.40\\;\\text{N}$ toward the negative charge. "Zero" assumes that equal sizes mean cancellation, which would be true only for two charges of the SAME sign, and $0.20\\;\\text{N}$ counts one force only.`
-          },
-          {
-            question: `A $+9.0\\;\\mu\\text{C}$ charge is fixed at $x = 0$ and a $-1.0\\;\\mu\\text{C}$ charge at $x = 0.20\\;\\text{m}$. At which point on the x-axis would a third charge feel zero net electric force?`,
-            options: [`$x = 0.15\\;\\text{m}$`, `$x = 0.10\\;\\text{m}$`, `$x = -0.10\\;\\text{m}$`, `$x = 0.30\\;\\text{m}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `For unlike charges the balance point is outside the pair, beyond the smaller charge. At $x = 0.30\\;\\text{m}$ the distances are 0.30 m and 0.10 m, and $9.0/0.30^2 = 100 = 1.0/0.10^2$, with the two forces pointing opposite ways. At $x = 0.15\\;\\text{m}$ the two forces are also equal in size, but between unlike charges they point the same way and add. $x = 0.10\\;\\text{m}$ is the midpoint, and $x = -0.10\\;\\text{m}$ is beyond the LARGER charge, which is both bigger and nearer there.`
-          },
-          {
-            question: `In an enzyme's binding site, a bound ion feels a force of $6.0\\;\\text{pN}$ from one charged side chain and a force of $8.0\\;\\text{pN}$ from another. The two forces act at right angles to each other. What is the size of the net force on the ion?`,
-            options: [`$10\\;\\text{pN}$`, `$14\\;\\text{pN}$`, `$2.0\\;\\text{pN}$`, `$7.0\\;\\text{pN}$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Perpendicular forces combine by the Pythagorean theorem: $\\sqrt{6.0^2 + 8.0^2} = \\sqrt{100} = 10\\;\\text{pN}$, a 3-4-5 triangle doubled. $14\\;\\text{pN}$ adds the magnitudes, which is right only when the forces point the same way, $2.0\\;\\text{pN}$ subtracts them as if they were opposite, and $7.0\\;\\text{pN}$ averages them.`
           },
           {
             question: `Four equal positive charges are fixed at the corners of a square, and a small negative charge at the center feels zero net force. One of the corner charges is then removed. In which direction is the net force on the center charge now?`,

@@ -36,6 +36,43 @@ With no other forces perpendicular to the incline, $N = mg\\cos\\theta$ — **le
 **Angle-of-slip trick:** a block on the verge of sliding at angle $\\theta$ gives $\\mu_s = \\tan\\theta$; a block sliding down at *constant velocity* gives $\\mu_k = \\tan\\theta$. Both follow from setting the downhill pull equal to friction.`
     },
     {
+      id: 'frc2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Friction & Inclined Planes** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A $5\\;\\text{kg}$ block rests on a horizontal table while someone presses straight down on it with $30\\;\\text{N}$ ($g = 10\\;\\text{m/s}^2$). The normal force on the block from the table is:`,
+            options: [`$50\\;\\text{N}$`, `$30\\;\\text{N}$`, `$20\\;\\text{N}$`, `$80\\;\\text{N}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Vertical equilibrium: $N = mg + 30 = 50 + 30 = 80$ N. The normal force is whatever the surface must supply — not automatically $mg$, so $50$ N ignores the press. $30$ N counts only the press, and $20$ N subtracts it as if it pulled upward. The larger $N$ also raises the available friction.`
+          },
+          {
+            question: `A block rests on a frictionless incline at angle $\\theta$. The normal force on the block is:`,
+            options: [`$mg\\cos\\theta$`, `$mg$`, `$mg\\sin\\theta$`, `$mg\\tan\\theta$`],
+            correctAnswer: 0,
+            yield: 'ULTRA_HIGH',
+            explanation: `Perpendicular to the incline: $N = mg\\cos\\theta$, which is less than $mg$ for any tilted surface. $mg\\sin\\theta$ is the component pulling the block downhill.`
+          },
+          {
+            question: `A crate slides down a $37^\\circ$ incline at constant velocity. The coefficient of kinetic friction is approximately:`,
+            options: [`$0.6$`, `$0.8$`, `$0.75$`, `$1.33$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Constant velocity means $mg\\sin\\theta = \\mu_k mg\\cos\\theta$, so $\\mu_k = \\tan 37^\\circ = 0.6/0.8 = 0.75$. Choosing $0.6$ or $0.8$ grabs the sine or cosine alone; $1.33$ inverts the ratio.`
+          },
+          {
+            question: `A $10\\;\\text{kg}$ sled on level snow is pulled with $50\\;\\text{N}$ by a rope at $37^\\circ$ above the horizontal ($g = 10\\;\\text{m/s}^2$, $\\sin 37^\\circ \\approx 0.6$, $\\cos 37^\\circ \\approx 0.8$). The normal force on the sled is:`,
+            options: [`$100\\;\\text{N}$`, `$130\\;\\text{N}$`, `$70\\;\\text{N}$`, `$60\\;\\text{N}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The rope's upward component, $F\\sin\\theta = (50)(0.6) = 30$ N, carries part of the weight, so $N = mg - F\\sin\\theta = 100 - 30 = 70$ N. $100$ N ignores the rope's lift, $130$ N adds the lift as if the rope pushed down, and $60$ N subtracts the horizontal component $F\\cos\\theta = 40$ N instead.`
+          }
+        ]
+      }
+    },
+    {
       id: 'frc2-worked',
       type: 'text' as const,
       content: `### Worked Example — Sliding Down a 37-Degree Ramp
@@ -78,18 +115,11 @@ $F_{net} = 60 - 20 = 40\\;\\text{N} \\Rightarrow a = \\frac{40}{10} = 4\\;\\text
 **(c) Friction matches the push.** The friction force is $30\\;\\text{N}$, exactly matching your push. Writing $40\\;\\text{N}$ here is the single most common friction error on the exam: the maximum is only reached at the verge of slipping.`
     },
     {
-      id: 'frc2-quiz1',
+      id: 'frc2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Friction & Inclined Planes** 🎯`,
+      content: `**Quick check: Sliding Down a 37-Degree Ramp** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A $5\\;\\text{kg}$ block rests on a horizontal table while someone presses straight down on it with $30\\;\\text{N}$ ($g = 10\\;\\text{m/s}^2$). The normal force on the block from the table is:`,
-            options: [`$50\\;\\text{N}$`, `$30\\;\\text{N}$`, `$20\\;\\text{N}$`, `$80\\;\\text{N}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Vertical equilibrium: $N = mg + 30 = 50 + 30 = 80$ N. The normal force is whatever the surface must supply — not automatically $mg$, so $50$ N ignores the press. $30$ N counts only the press, and $20$ N subtracts it as if it pulled upward. The larger $N$ also raises the available friction.`
-          },
           {
             question: `An $8\\;\\text{kg}$ crate sits on a floor with $\\mu_s = 0.5$ ($g = 10\\;\\text{m/s}^2$). A $25\\;\\text{N}$ horizontal force is applied and the crate stays put. The friction force on the crate is:`,
             options: [`$40\\;\\text{N}$`, `$25\\;\\text{N}$`, `$0\\;\\text{N}$`, `$65\\;\\text{N}$`],
@@ -98,32 +128,11 @@ $F_{net} = 60 - 20 = 40\\;\\text{N} \\Rightarrow a = \\frac{40}{10} = 4\\;\\text
             explanation: `Static friction matches the applied force — here $25$ N — up to its ceiling of $\\mu_s N = (0.5)(80) = 40$ N. It only equals that $40$ N maximum at the verge of slipping. With $0$ N of friction the unbalanced push would accelerate the crate, and $65$ N adds the push to the ceiling.`
           },
           {
-            question: `A block rests on a frictionless incline at angle $\\theta$. The normal force on the block is:`,
-            options: [`$mg\\cos\\theta$`, `$mg$`, `$mg\\sin\\theta$`, `$mg\\tan\\theta$`],
-            correctAnswer: 0,
-            yield: 'ULTRA_HIGH',
-            explanation: `Perpendicular to the incline: $N = mg\\cos\\theta$, which is less than $mg$ for any tilted surface. $mg\\sin\\theta$ is the component pulling the block downhill.`
-          },
-          {
-            question: `A crate slides down a $37^\\circ$ incline at constant velocity. The coefficient of kinetic friction is approximately:`,
-            options: [`$0.6$`, `$0.8$`, `$0.75$`, `$1.33$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Constant velocity means $mg\\sin\\theta = \\mu_k mg\\cos\\theta$, so $\\mu_k = \\tan 37^\\circ = 0.6/0.8 = 0.75$. Choosing $0.6$ or $0.8$ grabs the sine or cosine alone; $1.33$ inverts the ratio.`
-          },
-          {
             question: `A block slides across a floor at $2\\;\\text{m/s}$. If it instead slides across the same floor at $4\\;\\text{m/s}$, the kinetic friction force is:`,
             options: [`Twice as large`, `Unchanged`, `Half as large`, `Four times as large`],
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `Kinetic friction is $\\mu_k N$ — independent of sliding speed (and of contact area). Only the normal force or the surfaces themselves change it.`
-          },
-          {
-            question: `A $10\\;\\text{kg}$ sled on level snow is pulled with $50\\;\\text{N}$ by a rope at $37^\\circ$ above the horizontal ($g = 10\\;\\text{m/s}^2$, $\\sin 37^\\circ \\approx 0.6$, $\\cos 37^\\circ \\approx 0.8$). The normal force on the sled is:`,
-            options: [`$100\\;\\text{N}$`, `$130\\;\\text{N}$`, `$70\\;\\text{N}$`, `$60\\;\\text{N}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The rope's upward component, $F\\sin\\theta = (50)(0.6) = 30$ N, carries part of the weight, so $N = mg - F\\sin\\theta = 100 - 30 = 70$ N. $100$ N ignores the rope's lift, $130$ N adds the lift as if the rope pushed down, and $60$ N subtracts the horizontal component $F\\cos\\theta = 40$ N instead.`
           }
         ]
       }

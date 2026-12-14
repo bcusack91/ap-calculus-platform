@@ -17,7 +17,7 @@ Perception is NOT a passive recording of the world — it's an active, construct
 |------|-----------|---------|
 | **Sensation** | Detection of physical energy by sensory receptors | Light hitting your retina |
 | **Perception** | Organization and interpretation of sensory information | Recognizing a face in the light pattern |
-| **Top-down processing** | Perception guided by higher-level knowledge, expectations, and experience | Reading "TH_ C_T" as "THE CAT" |
+| **Top-down processing** | Perception guided by higher-level knowledge, expectations, and experience | Reading "TH_ $C_T$" as "THE CAT" |
 | **Bottom-up processing** | Analysis starting with raw sensory data, building up to recognition | Assembling individual pixels into an image |
 
 ### Gestalt Principles of Perceptual Organization

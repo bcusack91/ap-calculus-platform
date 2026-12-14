@@ -19,7 +19,7 @@ export const govBureaucracyPart1Data = {
 | Civil service vs. political appointees |
 | Iron triangles + issue networks |
 
-> 🔑 Key idea: The FEDERAL BUREAUCRACY is the network of departments, agencies, commissions, and government corporations that implement federal law. Although the Constitution doesn't expressly create most agencies, Congress establishes them via STATUTE. The bureaucracy combines POLITICAL APPOINTEES (loyal to the president) with CIVIL SERVANTS (Pendleton Act 1883 → merit-based; ~2.1M federal civilian employees). Discretion in implementation gives the bureaucracy significant POLICY-MAKING POWER.
+> 🔑 Key idea: The federal bureaucracy is the network of departments, agencies, commissions and government corporations that carry out federal law. The Constitution does not create most agencies; Congress does, by statute. The workforce combines a small number of political appointees chosen by the president with roughly two million merit-hired civil servants (a system that began with the Pendleton Act of 1883). Because laws leave room for interpretation, agencies' discretion gives them real policymaking power.
       `
     },
     {
@@ -57,32 +57,6 @@ CONGRESS CREATES AGENCIES via statute, specifying:
 | **INDEPENDENT EXECUTIVE AGENCIES** | Single-administrator agencies OUTSIDE Cabinet but still under presidential control; head serves at president's pleasure | EPA (1970), NASA (1958), CIA (1947), GSA, OPM, SSA |
 | **INDEPENDENT REGULATORY COMMISSIONS** | MULTI-MEMBER (usually 5-7) bipartisan boards with FIXED TERMS; presidents can only remove for CAUSE — relative independence from president | Federal Reserve (1913), SEC (1934), FCC (1934), NLRB (1935), FTC (1914), NRC (1974), CPSC (1972) |
 | **GOVERNMENT CORPORATIONS** | Operate like businesses; charge for services; financial autonomy | USPS (1971), Amtrak (1971), TVA (1933), FDIC (1933) |
-
-## Civil Service vs. Political Appointees
-
-| Category | Description | Approximate # | Hiring/firing |
-|---|---|---|---|
-| **POLITICAL APPOINTEES** | Cabinet secretaries, deputy secretaries, agency heads, ambassadors, U.S. attorneys | ~4,000 (~1,200 require Senate confirmation) | President nominates + Senate confirms (PAS); president can fire at will |
-| **SCHEDULE C** | Confidential or policy-determining positions | ~1,400 | Excepted from competitive service; serve at pleasure |
-| **SENIOR EXECUTIVE SERVICE (SES)** | Top career managers + some political | ~7,000 | Civil Service Reform Act 1978; merit-based |
-| **CIVIL SERVICE (COMPETITIVE)** | Career federal workers | ~2.1 million | Merit-based via OPM; protected from political dismissal |
-
-**HISTORICAL EVOLUTION**:
-- **SPOILS SYSTEM (Andrew Jackson 1829-1883)** — winning party gives jobs to supporters
-- **GARFIELD ASSASSINATION 1881** — disgruntled office-seeker Charles Guiteau shot Garfield
-- **PENDLETON ACT 1883** — created MERIT-BASED civil service; ~10% initially, expanded to ~90% today
-- **HATCH ACT 1939** — limits political activities of federal workers
-- **CIVIL SERVICE REFORM ACT 1978** — created OPM (Office of Personnel Management) + MSPB (Merit Systems Protection Board) + SES; replaced 1883-era Civil Service Commission
-
-## Iron Triangles + Issue Networks
-
-| Concept | Description |
-|---|---|
-| **IRON TRIANGLE** | Stable 3-way alliance of (1) congressional committee/subcommittee, (2) executive agency, (3) interest group — coordinated to mutual benefit; classic example: defense contractors + Armed Services Committee + DoD |
-| **ISSUE NETWORK** | Looser, more fluid web of multiple actors (think tanks, experts, media, agencies, committees, interest groups) competing on a policy area; modern characterization (Hugh Heclo 1978) supplanting iron triangle as more accurate model |
-| **REVOLVING DOOR** | Movement of personnel between agencies, congressional staffs, lobbying firms, and regulated industries — concern about regulatory capture |
-
-> 🔑 Key takeaway: Bureaucracy = ~2.1M civil servants + ~4,000 political appointees implementing federal law; created by Congress via statute (Constitution silent on most); 4 types — Cabinet (15), independent executive, independent regulatory commissions (multi-member, for-cause removal), and government corporations; PENDLETON ACT 1883 + HATCH ACT 1939 + CSRA 1978 govern civil service; iron triangles + issue networks shape policy.
       `
     },
     {
@@ -112,33 +86,6 @@ CONGRESS CREATES AGENCIES via statute, specifying:
             ],
             correctAnswer: 0,
             explanation: 'INDEPENDENT REGULATORY COMMISSIONS (Fed 1913, SEC 1934, FCC 1934, NLRB 1935, FTC 1914, NRC 1974, CPSC 1972): (1) MULTI-MEMBER 5-7 commissioners; (2) BIPARTISAN — bare majority limit; (3) FIXED STAGGERED TERMS (Fed 14yr, most 5-7yr); (4) FOR-CAUSE REMOVAL — the president generally cannot fire commissioners over policy disagreements; (5) INSULATION from political pressure for technical regulation.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govburea1-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz — civil service + bureaucracy terms**`,
-      exercise: {
-        questions: [
-          {
-            prompt: "Year the PENDLETON ACT created the merit-based civil service.",
-            answer: '1883',
-            acceptableAnswers: ['1883'],
-            hint: 'Two years after Garfield assassination by disgruntled office-seeker.'
-          },
-          {
-            prompt: "Term for the civil-service hiring system based on professionalism, specialization, and neutrality rather than political patronage.",
-            answer: 'merit system',
-            acceptableAnswers: ['merit system', 'the merit system', 'merit', 'merit-based system', 'merit based system'],
-            hint: 'The Pendleton Act replaced the spoils system with this.'
-          },
-          {
-            prompt: "Term for the stable alliance of a congressional committee, a bureaucratic agency, and an interest group in one policy area.",
-            answer: 'iron triangle',
-            acceptableAnswers: ['iron triangle', 'an iron triangle', 'iron triangles'],
-            hint: 'Three sides: committee, agency, interest group.'
           }
         ]
       }
@@ -175,17 +122,6 @@ CONGRESS CREATES AGENCIES via statute, specifying:
       exercise: {
         questions: [
           {
-            question: "AP concept-application: A newly elected president wants to reward campaign volunteers with mid-level jobs at a federal agency, but finds that almost none of those jobs can be filled that way. Which best explains why?",
-            options: [
-              "Since the Pendleton Act, most civil service positions are awarded through competitive merit hiring rather than patronage",
-              "Article II requires the Senate to confirm every federal employee, including clerks and inspectors",
-              "Federal judges appoint career civil servants so that agency staff stay independent of the president and of Congress",
-              "Each chamber of Congress elects agency staff by majority vote at the start of every new term"
-            ],
-            correctAnswer: 0,
-            explanation: 'EK 2.12.A.2: the civil service primarily uses a MERIT SYSTEM that hires and promotes on professionalism, specialization, and neutrality, as opposed to POLITICAL PATRONAGE. The Pendleton Act (1883) began replacing the spoils system; today the large majority of federal civilian jobs are merit-based, and only a few thousand top positions are political appointments. The Senate confirms only senior officials (Cabinet secretaries, ambassadors, judges), not ordinary employees; judges and Congress do not hire agency staff.'
-          },
-          {
             question: "Why does the federal bureaucracy exercise SIGNIFICANT POLICY-MAKING POWER even though Article I vests legislative power in Congress?",
             options: [
               "Congress passes broad statutes and delegates the details to agencies that write binding rules and use enforcement discretion",
@@ -195,6 +131,84 @@ CONGRESS CREATES AGENCIES via statute, specifying:
             ],
             correctAnswer: 0,
             explanation: 'Bureaucracy = significant POLICY-MAKING POWER despite Art I vesting legislative power in Congress. (1) RULEMAKING — Congress passes broad statutes (Clean Air Act → EPA "requisite to protect public health"); DELEGATES detail via APA 1946; ~3,000-4,000 final rules/year; (2) ENFORCEMENT DISCRETION — finite resources; what to investigate; (3) ADJUDICATION — ~1,800 ALJs; ~750,000 cases/yr (SSA, immigration, labor); (4) GUIDANCE — informal interpretive memos. This delegated DISCRETIONARY AUTHORITY is the core of EK 2.13.A.1.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govburea1-content-2',
+      type: 'text' as const,
+      content: `
+## Civil Service vs. Political Appointees
+
+| Category | Description | Approximate # | Hiring/firing |
+|---|---|---|---|
+| **POLITICAL APPOINTEES** | Cabinet secretaries, deputy secretaries, agency heads, ambassadors, U.S. attorneys | ~4,000 (~1,200 require Senate confirmation) | President nominates + Senate confirms (PAS); president can fire at will |
+| **SCHEDULE C** | Confidential or policy-determining positions | ~1,400 | Excepted from competitive service; serve at pleasure |
+| **SENIOR EXECUTIVE SERVICE (SES)** | Top career managers + some political | ~7,000 | Civil Service Reform Act 1978; merit-based |
+| **CIVIL SERVICE (COMPETITIVE)** | Career federal workers | ~2.1 million | Merit-based via OPM; protected from political dismissal |
+
+**HISTORICAL EVOLUTION**:
+- **SPOILS SYSTEM (Andrew Jackson 1829-1883)** — winning party gives jobs to supporters
+- **GARFIELD ASSASSINATION 1881** — disgruntled office-seeker Charles Guiteau shot Garfield
+- **PENDLETON ACT 1883** — created MERIT-BASED civil service; ~10% initially, expanded to ~90% today
+- **HATCH ACT 1939** — limits political activities of federal workers
+- **CIVIL SERVICE REFORM ACT 1978** — created OPM (Office of Personnel Management) + MSPB (Merit Systems Protection Board) + SES; replaced 1883-era Civil Service Commission
+
+## Iron Triangles + Issue Networks
+
+| Concept | Description |
+|---|---|
+| **IRON TRIANGLE** | Stable 3-way alliance of (1) congressional committee/subcommittee, (2) executive agency, (3) interest group — coordinated to mutual benefit; classic example: defense contractors + Armed Services Committee + DoD |
+| **ISSUE NETWORK** | Looser, more fluid web of multiple actors (think tanks, experts, media, agencies, committees, interest groups) competing on a policy area; modern characterization (Hugh Heclo 1978) supplanting iron triangle as more accurate model |
+| **REVOLVING DOOR** | Movement of personnel between agencies, congressional staffs, lobbying firms, and regulated industries — concern about regulatory capture |
+
+> 🔑 Key takeaway: Congress creates agencies by statute and gives them discretion to carry out the law. Agencies come in four types: cabinet departments, independent executive agencies, independent regulatory commissions (run by multi-member boards with fixed terms) and government corporations. Civil service laws such as the Pendleton Act (1883) and the Hatch Act (1939) protect merit hiring and limit partisan activity, while iron triangles and issue networks show how agencies, committees and interest groups shape policy together.
+      `
+    },
+    {
+      id: 'govburea1-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — civil service + bureaucracy terms**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year the PENDLETON ACT created the merit-based civil service.",
+            answer: '1883',
+            acceptableAnswers: ['1883'],
+            hint: 'Two years after Garfield assassination by disgruntled office-seeker.'
+          },
+          {
+            prompt: "Term for the civil-service hiring system based on professionalism, specialization, and neutrality rather than political patronage.",
+            answer: 'merit system',
+            acceptableAnswers: ['merit system', 'the merit system', 'merit', 'merit-based system', 'merit based system'],
+            hint: 'The Pendleton Act replaced the spoils system with this.'
+          },
+          {
+            prompt: "Term for the stable alliance of a congressional committee, a bureaucratic agency, and an interest group in one policy area.",
+            answer: 'iron triangle',
+            acceptableAnswers: ['iron triangle', 'an iron triangle', 'iron triangles'],
+            hint: 'Three sides: committee, agency, interest group.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govburea1-applied-2',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
+          {
+            question: "AP concept-application: A newly elected president wants to reward campaign volunteers with mid-level jobs at a federal agency, but finds that almost none of those jobs can be filled that way. Which best explains why?",
+            options: [
+              "Since the Pendleton Act, most civil service positions are awarded through competitive merit hiring rather than patronage",
+              "Article II requires the Senate to confirm every federal employee, including clerks and inspectors",
+              "Federal judges appoint career civil servants so that agency staff stay independent of the president and of Congress",
+              "Each chamber of Congress elects agency staff by majority vote at the start of every new term"
+            ],
+            correctAnswer: 0,
+            explanation: 'EK 2.12.A.2: the civil service primarily uses a MERIT SYSTEM that hires and promotes on professionalism, specialization, and neutrality, as opposed to POLITICAL PATRONAGE. The Pendleton Act (1883) began replacing the spoils system; today the large majority of federal civilian jobs are merit-based, and only a few thousand top positions are political appointments. The Senate confirms only senior officials (Cabinet secretaries, ambassadors, judges), not ordinary employees; judges and Congress do not hire agency staff.'
           }
         ]
       }

@@ -52,9 +52,35 @@ export const mcatSociologyPart2Data = {
 
 - **Davis–Moore thesis** = the functionalist defense of inequality. The classic critique (Tumin): it ignores inherited privilege and undervalued-but-essential jobs.
 - **Marx:** class defined by relationship to the **means of production** (owners vs. workers).
-- **Weber:** stratification is multidimensional — **class** (economic), **status** (prestige), and **party** (power).
-
-### Poverty & Its Framing
+- **Weber:** stratification is multidimensional — **class** (economic), **status** (prestige), and **party** (power).`
+    },
+    {
+      id: 'so2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Stratification & Health Disparities** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A sociologist argues that paying surgeons far more than orderlies is necessary because it motivates talented people to endure years of difficult training for a role society critically needs. This argument reflects:`,
+            options: [`Davis–Moore thesis — unequal rewards draw talent to vital roles`, `Conflict theory — inequality reflects exploitation by the powerful`, `Symbolic interactionism — class shapes everyday meaning`, `Intersectionality — overlapping identities create unique disadvantage`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The Davis–Moore thesis is the functionalist justification of inequality: unequal rewards are a functional mechanism to ensure the most qualified people fill the most demanding, socially important positions. The conflict-theory trap makes the opposite claim — that inequality is exploitation that benefits the powerful, NOT a beneficial motivator. Tumin's critique of Davis–Moore is itself essentially a conflict-theory rebuttal.`
+          },
+          {
+            question: `Two households each earn \\$60,000 a year. One owns a paid-off house and has savings; the other rents and carries large debts. Which SES indicator most clearly separates them?`,
+            options: [`Income, the flow of earnings per year`, `Wealth, the stock of assets minus debts`, `The occupational prestige of their jobs`, `The educational attainment of the adults`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Wealth is a stock (what you own minus what you owe), and the households differ sharply in assets and debts. Their income, a flow of earnings, is identical. Nothing in the stem distinguishes their occupations or education.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'so2-intro-2',
+      type: 'text' as const,
+      content: `### Poverty & Its Framing
 
 - **Absolute poverty:** lacking resources for survival (food, shelter).
 - **Relative poverty:** falling below the typical standard of one's society.
@@ -86,18 +112,11 @@ Income rows: expected age at death for 40-year-olds; race rows: life expectancy 
 Multiple social identities (race, class, gender, sexuality) **intersect** to create unique experiences of privilege or disadvantage. A low-income Black woman faces a configuration of disadvantage that is **not** simply the sum of "being low-income" + "being Black" + "being a woman" — it is qualitatively distinct.`
     },
     {
-      id: 'so2-quiz1',
+      id: 'so2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Stratification & Health Disparities** 🎯`,
+      content: `**Quick check: Poverty & Its Framing** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A sociologist argues that paying surgeons far more than orderlies is necessary because it motivates talented people to endure years of difficult training for a role society critically needs. This argument reflects:`,
-            options: [`Davis–Moore thesis — unequal rewards draw talent to vital roles`, `Conflict theory — inequality reflects exploitation by the powerful`, `Symbolic interactionism — class shapes everyday meaning`, `Intersectionality — overlapping identities create unique disadvantage`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The Davis–Moore thesis is the functionalist justification of inequality: unequal rewards are a functional mechanism to ensure the most qualified people fill the most demanding, socially important positions. The conflict-theory trap makes the opposite claim — that inequality is exploitation that benefits the powerful, NOT a beneficial motivator. Tumin's critique of Davis–Moore is itself essentially a conflict-theory rebuttal.`
-          },
           {
             question: `Using the life-expectancy table, the LARGEST gap shown is between the highest- and lowest-income quintiles (~9 years), exceeding the Black–White gap (~4 years). The best interpretation is:`,
             options: [`SES is a powerful health determinant, capturing variation beyond race alone`, `Race has no effect on health outcomes, since the racial gap is smaller`, `Genetic differences between income groups explain the life-expectancy gap`, `The data prove that poor health causes low income, not the reverse`],

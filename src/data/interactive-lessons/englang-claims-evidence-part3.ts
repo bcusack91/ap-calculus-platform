@@ -35,7 +35,34 @@ Henry David Thoreau's essay, first published in 1849 as "Resistance to Civil Gov
 | "I heartily accept the motto,—'That government is best which governs least;' and I should like to see it acted up to more rapidly and systematically." | A claim about the proper size of government, adopted from a popular saying |
 | "I think that we should be men first, and subjects afterward." | A value claim ranking conscience above obedience |
 | "Under a government which imprisons any unjustly, the true place for a just man is also a prison." | A claim about where moral people belong when the state acts unjustly |
-
+`
+    },
+    {
+      id: 'englangc3-thoreau-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Thoreau's claim "I think that we should be men first, and subjects afterward" differs from his opening claim about the motto chiefly in that it`,
+            options: [
+              `is offered as proof of the motto rather than as something Thoreau must prove`,
+              `ranks a moral duty above political obedience instead of judging government's size`,
+              `reports Thoreau's own experience of refusing to pay the poll tax for six years`,
+              `borrows its wording from a popular saying rather than stating his own view`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson classifies the "men first" sentence as a value claim ranking conscience above obedience, while the motto claim concerns the proper size of government. Borrowing from a popular saying describes the motto claim, not this one.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangc3-thoreau-2',
+      type: 'text' as const,
+      content: `
 ### What Supports Them
 
 **1. Reasoning from principle.** The prison sentence works almost like a proof. *If* a government imprisons people unjustly, *then* a just person who keeps cooperating shares the guilt; the only place left for a just person is beside the people wrongly jailed. The evidence is the logic itself, and a reader who accepts the premise is pressed toward the conclusion.
@@ -119,7 +146,12 @@ Near the end she compresses the reasoning into a chain:
 | "Women, then, have not had a dog's chance" | Conclusion: follows if all three premises hold |
 
 Spotting the chain shows you where an argument can be tested. A reader who disagrees must attack one of the links.
-
+`
+    },
+    {
+      id: 'englangc3-woolf-2',
+      type: 'text' as const,
+      content: `
 ### The Hypothetical as Evidence
 
 Woolf faces a gap: the historical record says little about women who might have written in Shakespeare's time. So she invents a case, and she says so:
@@ -189,7 +221,12 @@ In *A Vindication of the Rights of Woman* (1792), Mary Wollstonecraft argues tha
 The metaphor does argumentative work. A "gilt cage" is attractive and still a cage, which answers readers who think a life of admired beauty is a privilege. The cage is not natural; someone built it. That supports her causal claim that women's limits are made, not born.
 
 Elsewhere she turns the causal claim into a proposal: "Strengthen the female mind by enlarging it, and there will be an end to blind obedience." Here the claim is a **policy** (strengthen the mind) joined to a predicted **effect** (the end of blind obedience).
-
+`
+    },
+    {
+      id: 'englangc3-wollstonecraft-2',
+      type: 'text' as const,
+      content: `
 ### How the Exam Asks About This
 
 | Stem | What it wants |

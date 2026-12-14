@@ -655,12 +655,12 @@ Look how much you can do now. You can:
 3. **Reflect** points and figures across a mirror line.
 4. **Spot** rotational symmetry when a shape spins onto itself.
 
-> 💡 Take your time on the Exit Quiz below — read each choice carefully and picture the fold, the flip, or the spin in your head before you answer.`,
+> 💡 Take your time on the Part Check below — read each choice carefully and picture the fold, the flip, or the spin in your head before you answer.`,
       },
       {
         id: 'sym5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

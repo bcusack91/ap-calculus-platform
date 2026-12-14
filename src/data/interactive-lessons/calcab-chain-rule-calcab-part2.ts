@@ -118,7 +118,7 @@ $$\\boxed{\\frac{d}{dx}[f(g(h(x)))] = f'(g(h(x))) \\cdot g'(h(x)) \\cdot h'(x)}$
 
 ### Strategy: Peel from the Outside In
 
-$$\\boxed{\\text{Step 1: Identify outermost operation. Step 2: Differentiate it. Step 3: Repeat for each inner layer. Step 4: Multiply all factors.}}$$
+**Step 1: Identify outermost operation. Step 2: Differentiate it. Step 3: Repeat for each inner layer. Step 4: Multiply all factors.**
 
 ### Common Nested Patterns on the AP Exam
 

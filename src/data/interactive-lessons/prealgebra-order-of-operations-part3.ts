@@ -76,7 +76,7 @@ $12 \\div 3 \\times 4 = 4 \\times 4 = 16$ ✅
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"When you see × and ÷ together, go","options":["Left to right","Right to left","× first","÷ first"]},{"label":"$8 ÷ 2 × 4 =$","options":["16","1","8","32"]}],
+        dropdowns: [{"label":"When you see × and ÷ together, go","options":["Left to right","Right to left","× first","÷ first"]},{"label":"$8 \\div 2 \\times 4 =$","options":["16","1","8","32"]}],
         correctAnswers: ["Left to right","16"],
         hint1: "Same priority.",
         hint2: "4 × 4.",

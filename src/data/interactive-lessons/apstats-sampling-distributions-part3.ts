@@ -1,3 +1,5 @@
+import { largeCountsFig, phatProbFig } from './stats-figures'
+
 export const apStatsSamplingDistPart3Data = {
   topicSlug: 'sampling-distributions-apstats',
   sections: [
@@ -31,6 +33,7 @@ export const apStatsSamplingDistPart3Data = {
     },
     {
       id: 'apstats-samplingdistributions-p3-theory',
+      figure: largeCountsFig,
       type: 'text' as const,
       content: `## 📐 The Sample Proportion
 
@@ -190,6 +193,7 @@ A political poll samples $n = 900$ voters from a state where 40% support a ballo
     },
     {
       id: 'apstats-samplingdistributions-p3-worked',
+      figure: phatProbFig,
       type: 'text' as const,
       content: `## 📝 AP-Style Worked Example
 
@@ -214,7 +218,7 @@ $$P(\\hat{p} < 0.65) = P(z < -1.34) = 0.0901$$
       id: 'apstats-samplingdistributions-p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Distribution of Sample Proportions** ✅
+**Part Check: Distribution of Sample Proportions** ✅
       `,
       exercise: {
         questions: [

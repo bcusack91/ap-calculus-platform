@@ -170,7 +170,7 @@ Indeed: $2.025 > 2.02485...$ ✓
         dropdowns: [
           { label: 'Slope of tangent to $y=\\sin x$ at $x=0$', options: ['0', '1', '-1', 'undefined'] },
           { label: 'Tangent line to $f(x)=e^x$ at $x=0$', options: ['$y=x$', '$y=x+1$', '$y=ex$', '$y=e$'] },
-          { label: 'Normal line slope if tangent slope is $4$', options: ['4', '-4', '$1/4$', '$-1/4$'] }
+          { label: 'Normal line slope if tangent slope is $4$', options: ['$4$', '$-4$', '$1/4$', '$-1/4$'] }
         ],
         correctAnswers: ['1', '$y=x+1$', '$-1/4$'],
         hint1: '$\\cos(0) = 1$.',

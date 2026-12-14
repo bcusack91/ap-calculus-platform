@@ -23,9 +23,35 @@ A heartbeat, a swinging pendulum, a vibrating vocal fold and a tuning fork all r
 
 Example: a resting heart at 72 beats per minute has $f = 72/60 = 1.2\\;\\text{Hz}$ and $T = 1/1.2 \\approx 0.83\\;\\text{s}$. Always convert "per minute" to "per second" before using $f = 1/T$.
 
-Phase is the idea that makes Part 2 of this lesson work: two waves that meet in phase reinforce each other, and two that meet $180^\\circ$ out of phase cancel.
-
-### Simple Harmonic Motion
+Phase is the idea that makes Part 2 of this lesson work: two waves that meet in phase reinforce each other, and two that meet $180^\\circ$ out of phase cancel.`
+    },
+    {
+      id: 'ws1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Periodic Motion** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A patient's resting heart rate is 75 beats per minute. What is the period of one cardiac cycle?`,
+            options: [`$1.25\\;\\text{s}$`, `$0.8\\;\\text{s}$`, `$0.013\\;\\text{s}$`, `$4.5 \\times 10^{3}\\;\\text{s}$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `First the frequency in hertz: $f = 75/60\\;\\text{s} = 1.25\\;\\text{Hz}$. The period is its reciprocal, $T = 1/1.25 = 0.8\\;\\text{s}$. The value $1.25\\;\\text{s}$ is the frequency mislabelled as a period, $0.013\\;\\text{s}$ is $1/75$ with the minute never converted to seconds, and $4.5 \\times 10^{3}\\;\\text{s}$ multiplies 75 by 60 instead of dividing.`
+          },
+          {
+            question: `Two identical pendulums swing side by side. Whenever one reaches its far-left turning point, the other is at its far-right turning point. What is their phase difference?`,
+            options: [`$90^\\circ$ ($\\pi/2$ rad)`, `$360^\\circ$ ($2\\pi$ rad)`, `$0^\\circ$ ($0$ rad)`, `$180^\\circ$ ($\\pi$ rad)`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Opposite extremes at the same moment means the two are half a cycle apart: $180^\\circ$. A $360^\\circ$ offset is a whole cycle, which is identical to $0^\\circ$; both would put the pendulums at the same extreme together. A $90^\\circ$ offset would have one at a turning point while the other passes through the middle.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ws1-intro-2',
+      type: 'text' as const,
+      content: `### Simple Harmonic Motion
 
 **Simple harmonic motion (SHM)** happens whenever the restoring force is proportional to the displacement and points back toward equilibrium. For a spring this is **Hooke's law**, $F = -kx$, where $x$ is the displacement and $k$ is the spring constant (stiffness, in N/m). The position then traces a smooth sine curve in time.
 
@@ -46,43 +72,6 @@ Here $m$ is the oscillating mass, $L$ the pendulum's length (pivot to the centre
 Two traps hide in that table. **Amplitude never changes the period** of SHM: a wider swing covers more distance but moves faster. And the **pendulum's mass cancels out**, because a heavier bob feels a proportionally larger pull of gravity.
 
 **Energy sloshes back and forth.** At the turning points (maximum displacement) the object is momentarily at rest: all the energy is potential, and the restoring force and acceleration are at their largest. Passing through equilibrium, the force is zero, so acceleration is zero, and all the energy is kinetic, so speed is greatest. (The spring's stored-energy formula belongs to the *Work, Energy, and Power* lesson.)`
-    },
-    {
-      id: 'ws1-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Practice: Periodic Motion** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A patient's resting heart rate is 75 beats per minute. What is the period of one cardiac cycle?`,
-            options: [`$1.25\\;\\text{s}$`, `$0.8\\;\\text{s}$`, `$0.013\\;\\text{s}$`, `$4.5 \\times 10^{3}\\;\\text{s}$`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `First the frequency in hertz: $f = 75/60\\;\\text{s} = 1.25\\;\\text{Hz}$. The period is its reciprocal, $T = 1/1.25 = 0.8\\;\\text{s}$. The value $1.25\\;\\text{s}$ is the frequency mislabelled as a period, $0.013\\;\\text{s}$ is $1/75$ with the minute never converted to seconds, and $4.5 \\times 10^{3}\\;\\text{s}$ multiplies 75 by 60 instead of dividing.`
-          },
-          {
-            question: `A simple pendulum swinging through small angles has a period of $2.0\\;\\text{s}$. Its bob is replaced with one four times as massive, and its string is made nine times as long. What is the new period?`,
-            options: [`$6.0\\;\\text{s}$`, `$18.0\\;\\text{s}$`, `$12.0\\;\\text{s}$`, `$3.0\\;\\text{s}$`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `$T = 2\\pi\\sqrt{L/g}$ contains no mass, so only the length matters: $\\sqrt{9} = 3$, and the period triples to $6.0\\;\\text{s}$. $18.0\\;\\text{s}$ forgets the square root and scales the period with the length directly. $12.0\\;\\text{s}$ wrongly adds a spring-style $\\sqrt{m}$ factor of 2 for the heavier bob, and $3.0\\;\\text{s}$ divides by that factor instead, as if a heavier bob swung faster.`
-          },
-          {
-            question: `A block oscillates on a frictionless horizontal spring. At the instant it passes through the equilibrium position, its speed and acceleration are:`,
-            options: [`Speed zero; acceleration maximum`, `Speed maximum; acceleration maximum`, `Speed maximum; acceleration zero`, `Speed zero; acceleration zero`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `At equilibrium $x = 0$, so the restoring force $-kx$ and hence the acceleration are zero, while all the energy is kinetic, so speed is greatest. Zero speed with maximum acceleration describes the turning points instead. "Both maximum" and "both zero" miss that speed and acceleration peak at different places, a quarter-cycle apart.`
-          },
-          {
-            question: `Two identical pendulums swing side by side. Whenever one reaches its far-left turning point, the other is at its far-right turning point. What is their phase difference?`,
-            options: [`$90^\\circ$ ($\\pi/2$ rad)`, `$360^\\circ$ ($2\\pi$ rad)`, `$0^\\circ$ ($0$ rad)`, `$180^\\circ$ ($\\pi$ rad)`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Opposite extremes at the same moment means the two are half a cycle apart: $180^\\circ$. A $360^\\circ$ offset is a whole cycle, which is identical to $0^\\circ$; both would put the pendulums at the same extreme together. A $90^\\circ$ offset would have one at a turning point while the other passes through the middle.`
-          }
-        ]
-      }
     },
     {
       id: 'ws1-waves',
@@ -107,9 +96,35 @@ Vocabulary for a wave:
 
 Sound in a gas or liquid is purely longitudinal, because a fluid has no restoring force against sideways (shear) displacement: nudge a bit of air sideways and nothing pulls it back. A fluid pushes back only when it is squeezed or stretched along the travel direction.
 
-Solids resist shear, so they can carry both transverse and longitudinal waves.
-
-<!-- yield:low -->
+Solids resist shear, so they can carry both transverse and longitudinal waves.`
+    },
+    {
+      id: 'ws1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: From Oscillation to Wave** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A simple pendulum swinging through small angles has a period of $2.0\\;\\text{s}$. Its bob is replaced with one four times as massive, and its string is made nine times as long. What is the new period?`,
+            options: [`$6.0\\;\\text{s}$`, `$18.0\\;\\text{s}$`, `$12.0\\;\\text{s}$`, `$3.0\\;\\text{s}$`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `$T = 2\\pi\\sqrt{L/g}$ contains no mass, so only the length matters: $\\sqrt{9} = 3$, and the period triples to $6.0\\;\\text{s}$. $18.0\\;\\text{s}$ forgets the square root and scales the period with the length directly. $12.0\\;\\text{s}$ wrongly adds a spring-style $\\sqrt{m}$ factor of 2 for the heavier bob, and $3.0\\;\\text{s}$ divides by that factor instead, as if a heavier bob swung faster.`
+          },
+          {
+            question: `A block oscillates on a frictionless horizontal spring. At the instant it passes through the equilibrium position, its speed and acceleration are:`,
+            options: [`Speed zero; acceleration maximum`, `Speed maximum; acceleration maximum`, `Speed maximum; acceleration zero`, `Speed zero; acceleration zero`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `At equilibrium $x = 0$, so the restoring force $-kx$ and hence the acceleration are zero, while all the energy is kinetic, so speed is greatest. Zero speed with maximum acceleration describes the turning points instead. "Both maximum" and "both zero" miss that speed and acceleration peak at different places, a quarter-cycle apart.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ws1-waves-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - Earthquakes show this: the fast longitudinal P-waves pass through Earth's liquid outer core, while the slower transverse S-waves cannot.
 <!-- /yield -->
 
@@ -135,6 +150,29 @@ Three quantities, but each is controlled by something different. This is the sin
 <!-- yield:low -->
 - Exact figure: the speed of sound in air rises by about $0.6\\;\\text{m/s}$ for each degree Celsius of warming.
 <!-- /yield -->`
+    },
+    {
+      id: 'ws1-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Waves, Media & the Wave Equation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Sound travels roughly fifteen times faster in steel than in air, even though steel is thousands of times denser. Which statement best explains this?`,
+            options: [`Steel resists compression far more, which outweighs its density`, `Steel is denser, and greater density by itself makes sound travel faster`, `Steel raises the frequency of the sound, so the product $f\\lambda$ grows`, `Steel's atoms are heavier, so each passes the push along more quickly`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Sound speed depends on stiffness divided by density ($v = \\sqrt{B/\\rho}$). Steel's stiffness is vastly greater than air's, so the ratio is far larger. Greater density alone would SLOW sound, and heavier particles respond more sluggishly, not more quickly. Frequency is set by the source and is unchanged by the medium.`
+          },
+          {
+            question: `An earthquake sends both transverse and longitudinal waves toward Earth's liquid outer core, but only the longitudinal waves travel through the liquid. Which statement explains this?`,
+            options: [`A liquid is too dense to let its particles move sideways`, `A liquid has no restoring force against sideways shear`, `Transverse waves can travel only through a vacuum, like light`, `A liquid carries waves only by flowing along with them`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `A transverse wave needs the medium to pull a sideways-displaced bit back into place. A fluid pushes back only when squeezed or stretched along the travel direction, so it carries longitudinal waves but not transverse ones; solids resist shear and carry both. Density does not block sideways motion, transverse waves on a string need a medium, and a wave carries energy without carrying the medium along.`
+          }
+        ]
+      }
     },
     {
       id: 'ws1-worked',
@@ -184,18 +222,11 @@ Three quantities, but each is controlled by something different. This is the sin
 **(c) Four times the length.** $T \\propto \\sqrt{L}$ and $\\sqrt{4} = 2$, so the $2.0\\;\\text{s}$ from (a) doubles to $4.0\\;\\text{s}$.`
     },
     {
-      id: 'ws1-quiz2',
+      id: 'ws1-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Waves, Media & the Wave Equation** 🎯`,
+      content: `**Quick check: Who Controls What, Step by Step** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Sound travels roughly fifteen times faster in steel than in air, even though steel is thousands of times denser. Which statement best explains this?`,
-            options: [`Steel resists compression far more, which outweighs its density`, `Steel is denser, and greater density by itself makes sound travel faster`, `Steel raises the frequency of the sound, so the product $f\\lambda$ grows`, `Steel's atoms are heavier, so each passes the push along more quickly`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Sound speed depends on stiffness divided by density ($v = \\sqrt{B/\\rho}$). Steel's stiffness is vastly greater than air's, so the ratio is far larger. Greater density alone would SLOW sound, and heavier particles respond more sluggishly, not more quickly. Frequency is set by the source and is unchanged by the medium.`
-          },
           {
             question: `A $2.0\\;\\text{MHz}$ ultrasound pulse travels from soft tissue, where sound moves at $1540\\;\\text{m/s}$, into bone, where it moves at about $3080\\;\\text{m/s}$. In the bone, what are the pulse's frequency and wavelength?`,
             options: [`$4.0\\;\\text{MHz}$ and $0.77\\;\\text{mm}$`, `$2.0\\;\\text{MHz}$ and $0.39\\;\\text{mm}$`, `$1.0\\;\\text{MHz}$ and $3.1\\;\\text{mm}$`, `$2.0\\;\\text{MHz}$ and $1.5\\;\\text{mm}$`],

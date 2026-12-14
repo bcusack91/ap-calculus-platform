@@ -178,7 +178,7 @@ Sequence: $2, 5, 8, 11, 14$.
       id: 'p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

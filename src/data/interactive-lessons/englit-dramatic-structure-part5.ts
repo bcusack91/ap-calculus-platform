@@ -86,7 +86,12 @@ Oscar Wilde's *The Importance of Being Earnest* (first performed 1895) runs on a
 | Complication | His search for the killer leads toward himself | Two men claim to be "Ernest"; two engagements collapse |
 | Recognition | The herdsman's story: "all brought to pass, all true!" | Miss Prism's story about the hand-bag reveals Jack's real family, and his real name |
 | Resolution | Death, blinding, exile | Three couples embrace, each with "At last!" |
-
+`
+    },
+    {
+      id: 'englitdr5-comedy-2',
+      type: 'text' as const,
+      content: `
 ### A scene built on dramatic irony
 
 In Act 2, Algernon has arrived at Jack's country house pretending to be the wicked brother Ernest. Then:
@@ -160,7 +165,12 @@ On the exam you read a play rather than watch it, so the stage directions are pa
 | **Props** | Which objects carry the plot or a meaning? | Desdemona's handkerchief, which becomes Iago's "proof"; the hand-bag that holds Jack's origins |
 | **Gesture and position** | What does the body do that words do not? | Claudius "Retires and kneels" to pray, and Hamlet, seeing him, holds back |
 | **Silence and pause** | Who does not speak, and when? | A character who says nothing while others decide her fate |
-
+`
+    },
+    {
+      id: 'englitdr5-staging-2',
+      type: 'text' as const,
+      content: `
 ### A prop that becomes a plot
 
 Desdemona's handkerchief starts as a love token, Othello's first gift to her. When she drops it, Emilia picks it up and gives it to Iago, who plants it in Cassio's room. By Act 3 Othello treats it as the "ocular proof" he demanded. A small object carries the whole movement from trust to murder, which is why so many essays on *Othello* follow it.

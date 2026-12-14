@@ -168,7 +168,7 @@ $$v = \\omega\\sqrt{A^2 - x^2} \\qquad v_{\\text{max}} = A\\omega$$
       id: 'se7-final-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Energy in SHM** ✅
+**Part Check: Energy in SHM** ✅
       `,
       exercise: {
         questions: [

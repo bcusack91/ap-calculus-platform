@@ -164,7 +164,7 @@ $h(t)$ is a plant's height in cm after $t$ weeks:
       id: 'p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

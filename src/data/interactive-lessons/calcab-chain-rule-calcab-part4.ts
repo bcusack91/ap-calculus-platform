@@ -205,7 +205,7 @@ Similar triangles: $\\frac{r}{h} = \\frac{3}{6} = \\frac{1}{2}$, so $r = \\frac{
       type: 'text' as const,
       content: `### Key Takeaways — Part 4
 
-$$\\boxed{\\text{Related Rates = Implicit Differentiation with respect to } t}$$
+**Related Rates = Implicit Differentiation with respect to $t$**
 
 | Problem Type | Key Formula |
 |:---:|:---:|

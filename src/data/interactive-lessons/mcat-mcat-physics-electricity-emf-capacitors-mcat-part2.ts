@@ -101,9 +101,12 @@ $$C = \\kappa C_0 \\qquad (\\kappa \\ge 1)$$
 
 Every real insulator has $\\kappa > 1$. Water's is unusually large, for the same reason water dissolves salts: its polar molecules screen charges from each other.
 
-**Dielectric breakdown:** every insulator has a maximum field it can withstand (its dielectric strength). Above it, the material ionizes and suddenly conducts, and a spark jumps the gap. Breakdown sets a capacitor's maximum voltage. A good dielectric therefore does two jobs: it raises $C$, and it lets the plates sit closer together (or reach a higher voltage) without breaking down.
-
-<!-- yield:low -->
+**Dielectric breakdown:** every insulator has a maximum field it can withstand (its dielectric strength). Above it, the material ionizes and suddenly conducts, and a spark jumps the gap. Breakdown sets a capacitor's maximum voltage. A good dielectric therefore does two jobs: it raises $C$, and it lets the plates sit closer together (or reach a higher voltage) without breaking down.`
+    },
+    {
+      id: 'ec2-dielectrics-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - Typical dielectric constants: air about 1.0006, paper about 3, glass about 5 to 10, water about 80. Air breaks down near $3 \\times 10^6\\;\\text{V/m}$.
 <!-- /yield -->
 
@@ -132,6 +135,29 @@ The same logic works for moving the plates. Pull the plates of an ISOLATED capac
 <!-- yield:low -->
 - Energy density of the field: $u = \\frac{1}{2}\\varepsilon_0 E^2$ (energy per volume), multiplied by $\\kappa$ inside a dielectric.
 <!-- /yield -->`
+    },
+    {
+      id: 'ec2-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Dielectrics & Stored Energy** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A charged parallel-plate capacitor is isolated (no battery attached), and its plates are pulled apart until the separation doubles. What happens to the voltage between the plates and the stored energy?`,
+            options: [`The voltage doubles, and the energy halves`, `The voltage halves, and the energy halves`, `The voltage doubles, and the energy doubles`, `The voltage is unchanged, and the energy halves`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Isolated means $Q$ is fixed. Doubling $d$ halves $C$, so $V = Q/C$ doubles and $U = Q^2/2C$ doubles; the extra energy is the work done pulling the attracting plates apart. An unchanged voltage with halved energy is what happens when the battery stays connected.`
+          },
+          {
+            question: `Why can a capacitor filled with a good dielectric be charged to a higher voltage than the same capacitor filled with air?`,
+            options: [`The dielectric tolerates a stronger field before it breaks down`, `The dielectric raises the capacitance, which lowers the field`, `The dielectric carries away charge that would make a spark`, `The dielectric increases the separation of the two plates`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `The maximum voltage is set by breakdown: once $E = V/d$ exceeds the insulator's dielectric strength, it ionizes and sparks. Good dielectrics withstand far stronger fields than air. Raising $C$ alone does not lower the field at a given voltage, because $E = V/d$ depends only on the voltage and the gap (at fixed CHARGE a dielectric does lower $E$, but at a given $V$, $E = V/d$ regardless of $\\kappa$).`
+          }
+        ]
+      }
     },
     {
       id: 'ec2-worked',
@@ -178,9 +204,9 @@ Energy fell by the factor $\\kappa = 4$. The ratio shortcut gets there in one li
 **(b) Energy.** $U = \\frac{1}{2}(8.0 \\times 10^{-6})(100)^2 = 4.0 \\times 10^{-2}\\;\\text{J}$, four times the original. Same slab, opposite energy change: everything hinges on whether $Q$ or $V$ is held constant.`
     },
     {
-      id: 'ec2-quiz2',
+      id: 'ec2-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Dielectrics & Stored Energy** 🎯`,
+      content: `**Quick check: Dielectric with the Battery Disconnected** 🎯`,
       exercise: {
         questions: [
           {
@@ -191,25 +217,11 @@ Energy fell by the factor $\\kappa = 4$. The ratio shortcut gets there in one li
             explanation: `The connected battery holds $V$ fixed, so use $U = \\frac{1}{2}CV^2$: $C$ triples, so $U$ triples (the battery supplies the extra charge and energy). Dropping to one-third is the DISCONNECTED result, where $Q$ is fixed and $U = Q^2/2C$.`
           },
           {
-            question: `A charged parallel-plate capacitor is isolated (no battery attached), and its plates are pulled apart until the separation doubles. What happens to the voltage between the plates and the stored energy?`,
-            options: [`The voltage doubles, and the energy halves`, `The voltage halves, and the energy halves`, `The voltage doubles, and the energy doubles`, `The voltage is unchanged, and the energy halves`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Isolated means $Q$ is fixed. Doubling $d$ halves $C$, so $V = Q/C$ doubles and $U = Q^2/2C$ doubles; the extra energy is the work done pulling the attracting plates apart. An unchanged voltage with halved energy is what happens when the battery stays connected.`
-          },
-          {
             question: `Three capacitors are charged: $1\\;\\mu\\text{F}$ to $20\\;\\text{V}$, $4\\;\\mu\\text{F}$ to $10\\;\\text{V}$, and $16\\;\\mu\\text{F}$ to $5\\;\\text{V}$. How do their stored energies compare?`,
             options: [`The $16\\;\\mu\\text{F}$ capacitor stores the most`, `The $1\\;\\mu\\text{F}$ capacitor stores the most`, `The $4\\;\\mu\\text{F}$ capacitor stores the most`, `All three store the same energy`],
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `$U = \\frac{1}{2}CV^2$: each step multiplies $C$ by 4 and divides $V$ by 2, and $V^2$ falls by exactly 4, so all three store $200\\;\\mu\\text{J}$. Choosing the $16\\;\\mu\\text{F}$ capacitor tracks charge instead: its charge ($80\\;\\mu\\text{C}$) is the largest, but energy depends on the square of the voltage.`
-          },
-          {
-            question: `Why can a capacitor filled with a good dielectric be charged to a higher voltage than the same capacitor filled with air?`,
-            options: [`The dielectric tolerates a stronger field before it breaks down`, `The dielectric raises the capacitance, which lowers the field`, `The dielectric carries away charge that would make a spark`, `The dielectric increases the separation of the two plates`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `The maximum voltage is set by breakdown: once $E = V/d$ exceeds the insulator's dielectric strength, it ionizes and sparks. Good dielectrics withstand far stronger fields than air. Raising $C$ alone does not lower the field at a given voltage, because $E = V/d$ depends only on the voltage and the gap (at fixed CHARGE a dielectric does lower $E$, but at a given $V$, $E = V/d$ regardless of $\\kappa$).`
           }
         ]
       }

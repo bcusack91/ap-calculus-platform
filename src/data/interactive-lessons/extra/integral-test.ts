@@ -908,7 +908,7 @@ You approximate a convergent series $S$ by $S_n$. Place each quantity correctly.
         type: 'text' as const,
         content: `# ∫ The Integral Test
 
-**Part 7 of 7 — Mixed Mastery & Exit Quiz**
+**Part 7 of 7 — Mixed Mastery & Part Check**
 
 ---
 
@@ -1009,7 +1009,7 @@ Finish strong with the three-question exit quiz below.`,
       {
         id: 'it7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

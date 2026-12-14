@@ -945,7 +945,7 @@ One last set of three questions covers a basic product, a product-plus-chain, an
       {
         id: 'prod7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

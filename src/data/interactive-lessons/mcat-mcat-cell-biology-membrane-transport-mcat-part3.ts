@@ -17,9 +17,12 @@ Primary active transport moves solutes **against** their electrochemical gradien
 $$3\\ \\text{Na}^+_{in} + 2\\ \\text{K}^+_{out} + \\text{ATP} \\to 3\\ \\text{Na}^+_{out} + 2\\ \\text{K}^+_{in} + \\text{ADP} + \\text{P}_i$$
 
 - **3 Na$^+$ out, 2 K$^+$ in** per ATP — net export of one positive charge → the pump is **electrogenic** (contributes a few mV to the negative resting potential; the K$^+$ leak channels do most of the work)
-- Mechanism: phosphorylation of the pump drives conformational changes that alternate ion-binding access between the two sides
-
-<!-- yield:low -->
+- Mechanism: phosphorylation of the pump drives conformational changes that alternate ion-binding access between the two sides`
+    },
+    {
+      id: 'mt3-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - That phosphorylated intermediate makes it a **P-type ATPase**, the pump family that also includes the Ca$^{2+}$ and gastric H$^+$/K$^+$ pumps
 <!-- /yield -->
 
@@ -117,26 +120,6 @@ $$\\Delta G = RT \\ln \\frac{[S]_{in}}{[S]_{out}} + zF\\Delta V$$
 Cholera toxin locks Gs "on" → cAMP soars → CFTR is **hyperactivated** → massive Cl$^-$ and water secretion into the gut → secretory diarrhea. Treated with oral rehydration solution because SGLT1 (a separate, unaffected pathway) can still pull Na$^+$, glucose, and water back in.`
     },
     {
-      id: 'mt3-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Uphill or Downhill at the Enterocyte
-
-**Problem.** In an intestinal enterocyte, glucose is more concentrated in the cytosol than in the gut lumen, Na$^+$ is far more concentrated in the lumen than in the cytosol, and the cell interior is electrically negative.
-
-- **(a)** What is the sign of $\\Delta G$ for moving glucose into the cell?
-- **(b)** Is Na$^+$ entry uphill or downhill?
-- **(c)** Which transporter couples the two, and what kind of transport is it?
-- **(d)** The Na$^+$ that entered is pumped back out across the basolateral membrane. What is the sign of $\\Delta G$ for that step, and what pays for it?
-
-**(a) Glucose goes uphill.** With $[S]_{in} > [S]_{out}$, the ratio in $\\Delta G = RT \\ln ([S]_{in}/[S]_{out})$ exceeds 1, so $\\Delta G > 0$. Glucose entry needs an energy source.
-
-**(b) Doubly downhill.** The chemical term is negative because $[\\text{Na}^+]_{in} < [\\text{Na}^+]_{out}$, and $zF\\Delta V$ is negative because $z = +1$ and the interior is negative. Both terms favor entry.
-
-**(c) SGLT1, a symporter.** SGLT1 carries 2 Na$^+$ downhill with each glucose it moves uphill from the lumen. It hydrolyzes no ATP itself, so this is secondary active transport.
-
-**(d) Doubly uphill, paid by ATP.** Exporting Na$^+$ reverses (b): it runs against the concentration gradient and against the negative interior, so $\\Delta G > 0$. The Na$^+$/K$^+$ ATPase pays with ATP hydrolysis, which is why glucose uptake is still ultimately ATP-dependent.`
-    },
-    {
       id: 'mt3-quiz2',
       type: 'multiple-choice' as const,
       content: `**Transport Energetics & Disease** 🎯`,
@@ -158,6 +141,26 @@ Cholera toxin locks Gs "on" → cAMP soars → CFTR is **hyperactivated** → ma
           }
         ]
       }
+    },
+    {
+      id: 'mt3-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Uphill or Downhill at the Enterocyte
+
+**Problem.** In an intestinal enterocyte, glucose is more concentrated in the cytosol than in the gut lumen, Na$^+$ is far more concentrated in the lumen than in the cytosol, and the cell interior is electrically negative.
+
+- **(a)** What is the sign of $\\Delta G$ for moving glucose into the cell?
+- **(b)** Is Na$^+$ entry uphill or downhill?
+- **(c)** Which transporter couples the two, and what kind of transport is it?
+- **(d)** The Na$^+$ that entered is pumped back out across the basolateral membrane. What is the sign of $\\Delta G$ for that step, and what pays for it?
+
+**(a) Glucose goes uphill.** With $[S]_{in} > [S]_{out}$, the ratio in $\\Delta G = RT \\ln ([S]_{in}/[S]_{out})$ exceeds 1, so $\\Delta G > 0$. Glucose entry needs an energy source.
+
+**(b) Doubly downhill.** The chemical term is negative because $[\\text{Na}^+]_{in} < [\\text{Na}^+]_{out}$, and $zF\\Delta V$ is negative because $z = +1$ and the interior is negative. Both terms favor entry.
+
+**(c) SGLT1, a symporter.** SGLT1 carries 2 Na$^+$ downhill with each glucose it moves uphill from the lumen. It hydrolyzes no ATP itself, so this is secondary active transport.
+
+**(d) Doubly uphill, paid by ATP.** Exporting Na$^+$ reverses (b): it runs against the concentration gradient and against the negative interior, so $\\Delta G > 0$. The Na$^+$/K$^+$ ATPase pays with ATP hydrolysis, which is why glucose uptake is still ultimately ATP-dependent.`
     },
     {
       id: 'mt3-summary',

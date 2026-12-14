@@ -204,7 +204,7 @@ For each process, type **all**, **high**, **low**, or **none** to show at which 
       id: 'en3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Favorability** ✅
+**Part Check: Favorability** ✅
       `,
       exercise: {
         questions: [

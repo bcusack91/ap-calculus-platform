@@ -49,6 +49,36 @@ Two phases: an **investment phase** (2 ATP spent) and a **payoff phase** (4 ATP 
 - **Galactose:** galactokinase → gal-1-P; GALT (uridyltransferase) exchanges it with UDP-glucose, releasing G1P → G6P. Deficiencies: classic galactosemia (GALT) is severe; aldolase B deficiency = hereditary fructose intolerance.`
     },
     {
+      id: 'cm1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Glycolysis** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `The rate-limiting enzyme of glycolysis is:`,
+            options: [`Hexokinase`, `Phosphofructokinase-1`, `Pyruvate kinase`, `Glyceraldehyde-3-phosphate dehydrogenase`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `PFK-1 catalyzes the first COMMITTED step (F6P → F1,6-BP; G6P can still go to glycogen or the PPP, but F1,6-BP has one destination) and is the pathway's main throttle — inhibited by ATP and citrate, activated by AMP and F2,6-BP.`
+          },
+          {
+            question: `In vigorously exercising muscle, lactate dehydrogenase converts pyruvate to lactate primarily to:`,
+            options: [`Produce additional ATP by substrate-level phosphorylation`, `Regenerate NAD$^+$ so glycolysis can continue`, `Prevent pyruvate from inhibiting PFK-1 at the rate-limiting step`, `Supply extra NADH to the electron transport chain`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `Glycolysis stalls without NAD$^+$ for the GAPDH step. LDH oxidizes NADH back to NAD$^+$ while reducing pyruvate to lactate. The LDH reaction itself makes no ATP — it PERMITS the 2 ATP of glycolysis to keep flowing anaerobically. Pyruvate is not an inhibitor of PFK-1 (ATP and citrate are), so clearing pyruvate does not relieve any PFK-1 brake, and lactate formation consumes NADH rather than supplying it to the ETC.`
+          },
+          {
+            question: `Compared with glucose, a large fructose load is converted to pyruvate (and fat) especially rapidly in the liver because fructose metabolism:`,
+            options: [`Activates PFK-1 more strongly than glucose does`, `Enters glycolysis below the PFK-1 control point`, `Generates twice as much NADH per carbon`, `Is coupled directly to the electron transport chain`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Fructokinase and aldolase B feed fructose carbons in as G3P/DHAP — below PFK-1. Without the ATP/citrate brake, flux runs unchecked into pyruvate and acetyl-CoA, one reason high fructose intake promotes hepatic lipogenesis.`
+          }
+        ]
+      }
+    },
+    {
       id: 'cm1-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Glycolysis Logic
@@ -63,9 +93,35 @@ Two phases: an **investment phase** (2 ATP spent) and a **payoff phase** (4 ATP 
 
 **(b) Three G3P.** With 2 ATP + 1 NADH per G3P from (a): $3 \\times 2 = 6$ ATP and $3$ NADH.
 
-**(c) No investment cost.** The hexokinase and PFK-1 ATP were spent upstream of G3P, so nothing is subtracted. "Per G3P: 2 ATP, 1 NADH" is worth memorizing; whole-glucose numbers are this doubled, minus the 2 invested ATP.
-
-**Problem 2.** A patient has pyruvate kinase deficiency confined to red blood cells, causing hemolytic anemia.
+**(c) No investment cost.** The hexokinase and PFK-1 ATP were spent upstream of G3P, so nothing is subtracted. "Per G3P: 2 ATP, 1 NADH" is worth memorizing; whole-glucose numbers are this doubled, minus the 2 invested ATP.`
+    },
+    {
+      id: 'cm1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Glycolysis Logic** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A liver cell exposed to glucagon shows decreased fructose-2,6-bisphosphate levels. The direct consequence for glycolysis is:`,
+            options: [`PFK-1 loses its main activator; glycolysis slows`, `Pyruvate kinase is directly phosphorylated by F2,6-BP`, `Hexokinase is allosterically activated by F2,6-BP`, `Glycolysis accelerates because inhibition is removed`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `F2,6-BP is PFK-1's strongest allosteric activator. Glucagon → PKA phosphorylates the bifunctional enzyme, activating its phosphatase (FBPase-2) domain, dropping F2,6-BP, and releasing the brake on gluconeogenesis while slowing hepatic glycolysis. (PKA also phosphorylates pyruvate kinase, but that is a separate, parallel effect.)`
+          },
+          {
+            question: `Mature red blood cells depend exclusively on glycolysis because they:`,
+            options: [`Lack the enzyme hexokinase`, `Lack mitochondria for aerobic respiration`, `Cannot import glucose without insulin`, `Lack pentose phosphate pathway enzymes`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `RBCs extrude their mitochondria (and nucleus) during maturation. With no TCA cycle or ETC available, anaerobic glycolysis to lactate provides all their ATP, and the 2,3-BPG shunt doubles as a hemoglobin-regulation pathway.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'cm1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A patient has pyruvate kinase deficiency confined to red blood cells, causing hemolytic anemia.
 
 - **(a)** Why are RBCs selectively vulnerable?
 - **(b)** Does the level of 2,3-BPG in these cells rise or fall?
@@ -88,50 +144,6 @@ Two phases: an **investment phase** (2 ATP spent) and a **payoff phase** (4 ATP 
 **(b) TPI symmetry.** TPI converts DHAP to G3P too, so both halves proceed; glucose C-1 maps to the same G3P position (C-3) as C-6.
 
 **(c) Lactate's methyl carbon.** G3P's C-3 becomes pyruvate's C-3 (the methyl carbon), and LDH reduction does not move carbons: the label lands on **lactate's methyl carbon (C-3)**. By the same symmetry, glucose C-3 and C-4 become pyruvate's carboxyl carbon.`
-    },
-    {
-      id: 'cm1-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Glycolysis** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `The rate-limiting enzyme of glycolysis is:`,
-            options: [`Hexokinase`, `Phosphofructokinase-1`, `Pyruvate kinase`, `Glyceraldehyde-3-phosphate dehydrogenase`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `PFK-1 catalyzes the first COMMITTED step (F6P → F1,6-BP; G6P can still go to glycogen or the PPP, but F1,6-BP has one destination) and is the pathway's main throttle — inhibited by ATP and citrate, activated by AMP and F2,6-BP.`
-          },
-          {
-            question: `In vigorously exercising muscle, lactate dehydrogenase converts pyruvate to lactate primarily to:`,
-            options: [`Produce additional ATP by substrate-level phosphorylation`, `Regenerate NAD$^+$ so glycolysis can continue`, `Prevent pyruvate from inhibiting PFK-1 at the rate-limiting step`, `Supply extra NADH to the electron transport chain`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `Glycolysis stalls without NAD$^+$ for the GAPDH step. LDH oxidizes NADH back to NAD$^+$ while reducing pyruvate to lactate. The LDH reaction itself makes no ATP — it PERMITS the 2 ATP of glycolysis to keep flowing anaerobically. Pyruvate is not an inhibitor of PFK-1 (ATP and citrate are), so clearing pyruvate does not relieve any PFK-1 brake, and lactate formation consumes NADH rather than supplying it to the ETC.`
-          },
-          {
-            question: `A liver cell exposed to glucagon shows decreased fructose-2,6-bisphosphate levels. The direct consequence for glycolysis is:`,
-            options: [`PFK-1 loses its main activator; glycolysis slows`, `Pyruvate kinase is directly phosphorylated by F2,6-BP`, `Hexokinase is allosterically activated by F2,6-BP`, `Glycolysis accelerates because inhibition is removed`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `F2,6-BP is PFK-1's strongest allosteric activator. Glucagon → PKA phosphorylates the bifunctional enzyme, activating its phosphatase (FBPase-2) domain, dropping F2,6-BP, and releasing the brake on gluconeogenesis while slowing hepatic glycolysis. (PKA also phosphorylates pyruvate kinase, but that is a separate, parallel effect.)`
-          },
-          {
-            question: `Mature red blood cells depend exclusively on glycolysis because they:`,
-            options: [`Lack the enzyme hexokinase`, `Lack mitochondria for aerobic respiration`, `Cannot import glucose without insulin`, `Lack pentose phosphate pathway enzymes`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `RBCs extrude their mitochondria (and nucleus) during maturation. With no TCA cycle or ETC available, anaerobic glycolysis to lactate provides all their ATP, and the 2,3-BPG shunt doubles as a hemoglobin-regulation pathway.`
-          },
-          {
-            question: `Compared with glucose, a large fructose load is converted to pyruvate (and fat) especially rapidly in the liver because fructose metabolism:`,
-            options: [`Activates PFK-1 more strongly than glucose does`, `Enters glycolysis below the PFK-1 control point`, `Generates twice as much NADH per carbon`, `Is coupled directly to the electron transport chain`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Fructokinase and aldolase B feed fructose carbons in as G3P/DHAP — below PFK-1. Without the ATP/citrate brake, flux runs unchecked into pyruvate and acetyl-CoA, one reason high fructose intake promotes hepatic lipogenesis.`
-          }
-        ]
-      }
     },
     {
       id: 'cm1-summary',

@@ -156,8 +156,8 @@ All processes are isobaric (constant pressure). $W$ is the work done on the gas 
         correctAnswers: ['-500', '1500', '3'],
         hint1: '$W = -P\\Delta V = -(100{,}000)(0.005) = -500$ J. Negative because the gas expands.',
         hint2: '$W = -P\\Delta V = -(250{,}000)(0.004 - 0.010) = -(250{,}000)(-0.006) = 1500$ J. Positive because the gas is compressed.',
-        hint3: 'The gas does 450 J, so $P\\Delta V = 450$ J and $\\Delta V = 450/150{,}000 = 0.003$ $m^{3}$ $= 3$ L.',
-        explanation: 'Use $W = -P\\Delta V$ with volumes in $m^{3}$ (1 L = 0.001 $m^{3}$). $W$ (on the gas) is negative when the gas expands and positive when it is compressed; the work done by the gas is the opposite sign.'
+        hint3: 'The gas does 450 J, so $P\\Delta V = 450$ J and $\\Delta V = 450/150{,}000 = 0.003$ $\\text{m}^{3}$ $= 3$ L.',
+        explanation: 'Use $W = -P\\Delta V$ with volumes in $m^{3}$ (1 L = 0.001 $\\text{m}^{3}$). $W$ (on the gas) is negative when the gas expands and positive when it is compressed; the work done by the gas is the opposite sign.'
       }
     }
   ]

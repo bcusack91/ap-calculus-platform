@@ -204,7 +204,7 @@ This swap is exactly why $\\sin\\theta = \\cos(\\frac{\\pi}{2} - \\theta)$.
       id: 'p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

@@ -47,7 +47,7 @@ This workshop takes you through **complete projectile motion problems** from sta
       content: `
 **Problem 1 — Horizontal Launch from a Building** 🏢
 
-A stone is thrown horizontally at 15 m/s from the roof of a 45 m tall building. Use $g = 10$ $m/s^{2}$.
+A stone is thrown horizontally at 15 m/s from the roof of a 45 m tall building. Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) Time to hit the ground (in seconds)
 
@@ -69,7 +69,7 @@ A stone is thrown horizontally at 15 m/s from the roof of a 45 m tall building. 
       content: `
 **Problem 2 — Ground-to-Ground Angled Launch** ⚽
 
-A soccer ball is kicked from ground level at 40 m/s at 53° above horizontal. Use $g = 10$ $m/s^{2}$, $\\cos 53° = 0.6$, $\\sin 53° = 0.8$.
+A soccer ball is kicked from ground level at 40 m/s at 53° above horizontal. Use $g = 10$ $\\text{m/s}^{2}$, $\\cos 53° = 0.6$, $\\sin 53° = 0.8$.
 
 1) Maximum height (in meters)
 
@@ -132,10 +132,10 @@ A soccer ball is kicked from ground level at 40 m/s at 53° above horizontal. Us
       exercise: {
         dropdowns: [
           {
-            label: 'A ball is thrown at 20 m/s at 53° ($v_{0y} = 16$ m/s). At $t = 1$ s, $v_y$ is (use $g = 10$ $m/s^{2}$):',
+            label: 'A ball is thrown at 20 m/s at 53° ($v_{0y} = 16$ m/s). At $t = 1$ s, $v_y$ is (use $g = 10$ $\\text{m/s}^{2}$):',
             options: ['16 m/s', '6 m/s', '26 m/s', '6.2 m/s'],
             correctIndex: 1,
-            explanation: '$v_y = v_{0y} - gt = 16 - 10(1) = 6$ m/s. Still moving upward. Adding $gt$ instead of subtracting gives 26 m/s, and 6.2 m/s uses $g = 9.8$ instead of the given $g = 10$ $m/s^{2}$.'
+            explanation: '$v_y = v_{0y} - gt = 16 - 10(1) = 6$ m/s. Still moving upward. Adding $gt$ instead of subtracting gives 26 m/s, and 6.2 m/s uses $g = 9.8$ instead of the given $g = 10$ $\\text{m/s}^{2}$.'
           },
           {
             label: 'At $t = 1.6$ s, $v_y$ is:',
@@ -158,7 +158,7 @@ A soccer ball is kicked from ground level at 40 m/s at 53° above horizontal. Us
       content: `
 **Problem 5 — Cliff Drop** 🪂
 
-A ball is thrown at 30 m/s horizontally from the top of a 125 m cliff. Use $g = 10$ $m/s^{2}$.
+A ball is thrown at 30 m/s horizontally from the top of a 125 m cliff. Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) Time to hit the ground (in seconds)
 
@@ -177,7 +177,7 @@ A ball is thrown at 30 m/s horizontally from the top of a 125 m cliff. Use $g = 
       id: 'pm6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

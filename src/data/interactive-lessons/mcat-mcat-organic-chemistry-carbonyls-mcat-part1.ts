@@ -52,20 +52,6 @@ Acid catalysis **activates the carbonyl** (protonating O makes C more electrophi
             explanation: `Both effects favor the aldehyde: one alkyl group instead of two means less steric blockage of the attack trajectory AND less electron donation into the electrophilic carbon. Neither compound has a leaving group, the basicity of the oxygen is not the discriminating factor, and addition does not break the C=O sigma bond, so its strength does not decide the rate.`
           },
           {
-            question: `A carbon bearing one -OH and one -OR group on the same carbon (with an H or R filling the remaining bonds) is called:`,
-            options: [`An acetal`, `A hemiacetal`, `A gem-diol (hydrate)`, `An enol`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `OH + OR on one carbon = hemiacetal, the product of a single alcohol adding to an aldehyde or ketone. Two OR groups = acetal; two OH groups = gem-diol (hydrate); an enol is C=C-OH. Ring-form sugars are cyclic hemiacetals — the anomeric carbon carries the OH and ring OR.`
-          },
-          {
-            question: `Which reagent converts a ketone into a tertiary alcohol?`,
-            options: [`$CH_3MgBr$, then aqueous workup`, `$NaBH_4$ in methanol, then aqueous workup`, `$H_2O$ with catalytic acid`, `HCN with catalytic cyanide`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `A Grignard reagent delivers a carbanion-like R group; adding a new C-C bond to a ketone's carbon (already bearing two R groups) gives a tertiary alkoxide, protonated on workup to the 3° alcohol. NaBH4 gives only a 2° alcohol from a ketone (delivers H, not R); water gives a hydrate; HCN gives a cyanohydrin.`
-          },
-          {
             question: `Imine formation from a ketone and a primary amine is fastest near pH 4.5-5 because:`,
             options: [`The carbonyl is only stable in mildly acidic solution`, `Hydroxide must be present to remove the alpha proton`, `Acid assists water loss, yet enough amine stays unprotonated`, `The imine product becomes aromatic only at that pH`],
             correctAnswer: 2,
@@ -112,9 +98,35 @@ Acid catalysis **activates the carbonyl** (protonating O makes C more electrophi
 
 **(b) 2-Butanone.** Hydride adds the same way → **2-butanol**, a secondary alcohol.
 
-**(c) Chiral but racemic.** 2-Butanol's carbinol carbon carries H, OH, CH3 and C2H5, four different groups → **chiral**. But NaBH4 attacks either face of the planar carbonyl equally → a racemic mixture, optically INACTIVE despite being chiral. Passages test whether you notice.
-
-**Problem 3.** In water, glucose exists mostly as a six-membered ring rather than as its open-chain aldehyde.
+**(c) Chiral but racemic.** 2-Butanol's carbinol carbon carries H, OH, CH3 and C2H5, four different groups → **chiral**. But NaBH4 attacks either face of the planar carbonyl equally → a racemic mixture, optically INACTIVE despite being chiral. Passages test whether you notice.`
+    },
+    {
+      id: 'cnyl1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Nucleophilic Addition** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A carbon bearing one -OH and one -OR group on the same carbon (with an H or R filling the remaining bonds) is called:`,
+            options: [`An acetal`, `A hemiacetal`, `A gem-diol (hydrate)`, `An enol`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `OH + OR on one carbon = hemiacetal, the product of a single alcohol adding to an aldehyde or ketone. Two OR groups = acetal; two OH groups = gem-diol (hydrate); an enol is C=C-OH. Ring-form sugars are cyclic hemiacetals — the anomeric carbon carries the OH and ring OR.`
+          },
+          {
+            question: `Which reagent converts a ketone into a tertiary alcohol?`,
+            options: [`$CH_3MgBr$, then aqueous workup`, `$NaBH_4$ in methanol, then aqueous workup`, `$H_2O$ with catalytic acid`, `HCN with catalytic cyanide`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `A Grignard reagent delivers a carbanion-like R group; adding a new C-C bond to a ketone's carbon (already bearing two R groups) gives a tertiary alkoxide, protonated on workup to the 3° alcohol. NaBH4 gives only a 2° alcohol from a ketone (delivers H, not R); water gives a hydrate; HCN gives a cyanohydrin.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'cnyl1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** In water, glucose exists mostly as a six-membered ring rather than as its open-chain aldehyde.
 
 - **(a)** Which group attacks which to close the ring, and what kind of reaction is it?
 - **(b)** What functional group does C1 become?

@@ -599,7 +599,7 @@ You can now (1) name the parts of a division problem, (2) estimate the answer, (
       {
         id: 'mdd5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

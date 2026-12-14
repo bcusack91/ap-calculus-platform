@@ -55,6 +55,43 @@ where $r$ is the center-to-center distance and $G$ is the universal gravitationa
 - **Linear in each mass.** Double either mass and the force doubles; double both and it quadruples.`
     },
     {
+      id: 'frc3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Tension, Apparent Weight & Circular Motion** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A $60\\;\\text{kg}$ person stands on a scale in an elevator accelerating downward at $3\\;\\text{m/s}^2$ ($g = 10\\;\\text{m/s}^2$). The scale reads:`,
+            options: [`$420\\;\\text{N}$`, `$600\\;\\text{N}$`, `$780\\;\\text{N}$`, `$180\\;\\text{N}$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `$N = m(g - a) = 60(10 - 3) = 420$ N. Downward acceleration lightens the scale reading. $600$ N is the true weight, which ignores the acceleration; $780$ N would be upward acceleration; and $180$ N is only $ma$.`
+          },
+          {
+            question: `An elevator's cable snaps and the car free-falls. A scale under a passenger now reads:`,
+            options: [`$mg$`, `$2mg$`, `$0$`, `$mg/2$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `With $a = -g$, $N = m(g - g) = 0$: passenger and scale fall together, so the scale pushes with nothing. This is the same "weightlessness" as orbiting astronauts — gravity still acts; support forces vanish. $mg$ ignores the acceleration, $2mg$ adds $g$ as if the car accelerated upward, and $mg/2$ would need a downward acceleration of only $g/2$.`
+          },
+          {
+            question: `For an object in uniform circular motion, the net force points:`,
+            options: [`Along the direction of motion`, `Toward the center of the circle`, `Radially outward`, `Opposite to the motion`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `The velocity direction is changing toward the center, so acceleration — and net force — points centripetally (inward). An outward "centrifugal force" on the object is not a real force.`
+          },
+          {
+            question: `A $5\\;\\text{kg}$ bucket is hauled up a well by a rope, accelerating upward at $2\\;\\text{m/s}^2$ ($g = 10\\;\\text{m/s}^2$). The tension in the rope is:`,
+            options: [`$50\\;\\text{N}$`, `$40\\;\\text{N}$`, `$60\\;\\text{N}$`, `$10\\;\\text{N}$`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Newton's second law on the bucket: $T - mg = ma$, so $T = m(g + a) = 5(10 + 2) = 60$ N. $50$ N is the weight alone, true only at constant velocity; $40$ N subtracts the acceleration as if the bucket sped up downward; $10$ N is only the net force $ma$.`
+          }
+        ]
+      }
+    },
+    {
       id: 'frc3-worked',
       type: 'text' as const,
       content: `### Worked Example — The Elevator Scale
@@ -96,32 +133,11 @@ $F_c = \\frac{mv^2}{r} = \\frac{(1000)(10)^2}{50} = \\frac{100000}{50} = 2000\\;
 **(c) Speed sensitivity.** $F_c \\propto v^2$: doubling the speed to $20\\;\\text{m/s}$ quadruples the $2000\\;\\text{N}$ to $8000\\;\\text{N}$ — why speeding into curves fails so abruptly.`
     },
     {
-      id: 'frc3-quiz1',
+      id: 'frc3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Tension, Apparent Weight & Circular Motion** 🎯`,
+      content: `**Quick check: The Elevator Scale** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A $60\\;\\text{kg}$ person stands on a scale in an elevator accelerating downward at $3\\;\\text{m/s}^2$ ($g = 10\\;\\text{m/s}^2$). The scale reads:`,
-            options: [`$420\\;\\text{N}$`, `$600\\;\\text{N}$`, `$780\\;\\text{N}$`, `$180\\;\\text{N}$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `$N = m(g - a) = 60(10 - 3) = 420$ N. Downward acceleration lightens the scale reading. $600$ N is the true weight, which ignores the acceleration; $780$ N would be upward acceleration; and $180$ N is only $ma$.`
-          },
-          {
-            question: `An elevator's cable snaps and the car free-falls. A scale under a passenger now reads:`,
-            options: [`$mg$`, `$2mg$`, `$0$`, `$mg/2$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `With $a = -g$, $N = m(g - g) = 0$: passenger and scale fall together, so the scale pushes with nothing. This is the same "weightlessness" as orbiting astronauts — gravity still acts; support forces vanish. $mg$ ignores the acceleration, $2mg$ adds $g$ as if the car accelerated upward, and $mg/2$ would need a downward acceleration of only $g/2$.`
-          },
-          {
-            question: `For an object in uniform circular motion, the net force points:`,
-            options: [`Along the direction of motion`, `Toward the center of the circle`, `Radially outward`, `Opposite to the motion`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `The velocity direction is changing toward the center, so acceleration — and net force — points centripetally (inward). An outward "centrifugal force" on the object is not a real force.`
-          },
           {
             question: `A car travels at $20\\;\\text{m/s}$ around a curve of radius $100\\;\\text{m}$. Its centripetal acceleration is:`,
             options: [`$0.2\\;\\text{m/s}^2$`, `$400\\;\\text{m/s}^2$`, `$40\\;\\text{m/s}^2$`, `$4\\;\\text{m/s}^2$`],
@@ -135,13 +151,6 @@ $F_c = \\frac{mv^2}{r} = \\frac{(1000)(10)^2}{50} = \\frac{100000}{50} = 2000\\;
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `The tire tread grips without sliding, so it is STATIC friction that points toward the curve's center. Moving tires do not make the friction kinetic: kinetic friction would mean skidding. On a flat road, the normal force and gravity are vertical and cannot point inward.`
-          },
-          {
-            question: `A $5\\;\\text{kg}$ bucket is hauled up a well by a rope, accelerating upward at $2\\;\\text{m/s}^2$ ($g = 10\\;\\text{m/s}^2$). The tension in the rope is:`,
-            options: [`$50\\;\\text{N}$`, `$40\\;\\text{N}$`, `$60\\;\\text{N}$`, `$10\\;\\text{N}$`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Newton's second law on the bucket: $T - mg = ma$, so $T = m(g + a) = 5(10 + 2) = 60$ N. $50$ N is the weight alone, true only at constant velocity; $40$ N subtracts the acceleration as if the bucket sped up downward; $10$ N is only the net force $ma$.`
           }
         ]
       }

@@ -179,7 +179,7 @@ Check the division: $(x - 3)(x^2 + x - 2) = x^3 + x^2 - 2x - 3x^2 - 3x + 6 = x^3
       id: 'p4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Polynomial Division** ✅
+**Part Check: Polynomial Division** ✅
       `,
       exercise: {
         questions: [

@@ -39,6 +39,28 @@ The scene so far: Hamlet has just staged "The Mousetrap," a play that reenacts h
 `
     },
     {
+      id: 'englitdr7-toolkit-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Claudius, alone, tries to pray just after fleeing "The Mousetrap." Which lens from the toolkit most directly tells the audience how far to trust what he says?`,
+            options: [
+              `the structure lens, which asks where the scene falls in the play's rise and fall`,
+              `the tragic pattern lens, which asks whether there is an error or a reversal`,
+              `the staging lens, which asks what entrances, gestures and props are showing`,
+              `the stage speech lens, which asks what kind of speech it is and who hears it`
+            ],
+            correctAnswer: 3,
+            explanation: `Because Claudius is alone, his words are a soliloquy, which by convention gives the audience his real thought; the stage speech lens identifies that. Structure explains the scene's place as a turning point, but not how much to trust the words.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitdr7-passage',
       type: 'text' as const,
       content: `
@@ -108,24 +130,6 @@ Each speaks as if alone. Hamlet does not hear Claudius's confession; Claudius do
 ### 3. Dramatic irony: the reason that is not true
 
 Hamlet spares Claudius because he believes the King is praying successfully. Then Claudius rises and speaks a rhyming couplet: "My words fly up, my thoughts remain below. / Words without thoughts never to heaven go." His prayer failed. Hamlet's whole reason for waiting rested on something false, and only the audience knows it.
-
-### 4. Tragic pattern: the error before the reversal
-
-| Term | In this scene |
-|---|---|
-| **Hamartia** | Readers debate it. Is it delay, an overthinking mind ("That would be scann'd")? Or is it a terrible wish to damn as well as kill? The scene supports both readings, which makes it rich ground for an argument |
-| **Peripeteia** | It follows at once: his next stroke, aimed at a figure he guesses is the King, kills Polonius instead, and that killing sets in motion Laertes's revenge and the final catastrophe |
-| **Pity and fear** | Both men understand themselves sharply and still cannot act rightly: Claudius cannot repent, and Hamlet cannot strike |
-
-### 5. Staging: a picture of the whole play
-
-The stage direction "Retires and kneels" gives the scene its image: a murderer on his knees, and his victim's son standing over him with a drawn sword ("Up, sword"). The audience sees the revenge that should happen and watches it not happen. The rhymed couplet after Hamlet's exit acts like a door closing on the chance.
-
-### A thesis that uses all five lenses
-
-> In the prayer scene, Shakespeare sets two sincere soliloquies side by side and lets neither speaker hear the other, so Hamlet's decision to wait rests on a false belief that only the audience can see; the play's turning point is not an action but a refusal to act, and its irony makes the delay both understandable and tragic.
-
-> 🔑 **AP Connection:** For a drama passage in Section I, work through the same lenses in order: where, who hears, what is known, what turns, what is shown. For Q3, a single scene like this one can anchor an argument about the whole play.
 `
     },
     {
@@ -157,7 +161,41 @@ The stage direction "Retires and kneels" gives the scene its image: a murderer o
             ],
             correctAnswer: 1,
             explanation: `He sees that he cannot be forgiven while keeping the crown, ambition and queen the murder won him. He fears divine judgment, not Hamlet's silence; he makes no move to give up the crown; and he calls his deed "A brother's murder."`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitdr7-lenses-2',
+      type: 'text' as const,
+      content: `
+### 4. Tragic pattern: the error before the reversal
+
+| Term | In this scene |
+|---|---|
+| **Hamartia** | Readers debate it. Is it delay, an overthinking mind ("That would be scann'd")? Or is it a terrible wish to damn as well as kill? The scene supports both readings, which makes it rich ground for an argument |
+| **Peripeteia** | It follows at once: his next stroke, aimed at a figure he guesses is the King, kills Polonius instead, and that killing sets in motion Laertes's revenge and the final catastrophe |
+| **Pity and fear** | Both men understand themselves sharply and still cannot act rightly: Claudius cannot repent, and Hamlet cannot strike |
+
+### 5. Staging: a picture of the whole play
+
+The stage direction "Retires and kneels" gives the scene its image: a murderer on his knees, and his victim's son standing over him with a drawn sword ("Up, sword"). The audience sees the revenge that should happen and watches it not happen. The rhymed couplet after Hamlet's exit acts like a door closing on the chance.
+
+### A thesis that uses all five lenses
+
+> In the prayer scene, Shakespeare sets two sincere soliloquies side by side and lets neither speaker hear the other, so Hamlet's decision to wait rests on a false belief that only the audience can see; the play's turning point is not an action but a refusal to act, and its irony makes the delay both understandable and tragic.
+
+> 🔑 **AP Connection:** For a drama passage in Section I, work through the same lenses in order: where, who hears, what is known, what turns, what is shown. For Q3, a single scene like this one can anchor an argument about the whole play.
+`
+    },
+    {
+      id: 'englitdr7-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Mixed Review: The Prayer Scene** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `The stage direction "Retires and kneels," followed by "Enter Hamlet," creates which of the following effects?`,
             options: [

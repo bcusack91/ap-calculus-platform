@@ -25,9 +25,12 @@ Plus: appetite/weight change, insomnia or hypersomnia, psychomotor agitation/ret
 
 - **HPA axis** hyperactivity (elevated cortisol) and reduced **hippocampal** volume in chronic illness — again correlates, not causes
 
-**Suicide risk assessment** is part of any depression vignette: prior attempts, plan and means, hopelessness, substance use, social isolation — asking about suicide does NOT increase risk.
-
-### Bipolar Disorders (defined by the ELEVATED pole)
+**Suicide risk assessment** is part of any depression vignette: prior attempts, plan and means, hopelessness, substance use, social isolation — asking about suicide does NOT increase risk.`
+    },
+    {
+      id: 'dis2-intro-2',
+      type: 'text' as const,
+      content: `### Bipolar Disorders (defined by the ELEVATED pole)
 
 | Diagnosis | Requirement | Depression required? |
 |-----------|-------------|----------------------|
@@ -56,6 +59,36 @@ Timeline: **prodrome** (withdrawal, odd beliefs) → active phase → residual. 
 **Dopamine hypothesis**: excess mesolimbic dopamine → positive symptoms (supported by D2-blocking antipsychotics and amphetamine-induced psychosis); mesocortical HYPOactivity linked to negative/cognitive symptoms — one transmitter, two pathways, opposite directions. Glutamate (NMDA hypofunction) is the major newer thread. Etiology: strong heritability + prenatal insults + stress — the diathesis-stress showcase.`
     },
     {
+      id: 'dis2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Mood Disorders & Psychosis** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A patient has had two episodes of four days of expansive mood, racing thoughts, and feeling rested on three hours of sleep — during which she remained employed and was never psychotic — plus one prior two-month episode of major depression. Her diagnosis, and the feature that rules OUT the alternative, are:`,
+            options: [`Bipolar II; her elevated episodes are hypomanic, never manic`, `Bipolar I, because a major depressive episode has occurred alongside elevated mood`, `Cyclothymia, because four-day elevated episodes fall short of the hypomanic threshold`, `Major depressive disorder with insomnia, since her three-hour nights mark depressive sleep loss`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Four-day elevated episodes without severe impairment, psychosis, or hospitalization are hypomania; hypomania plus at least one major depressive episode defines Bipolar II. Bipolar I requires full mania (a week, or any duration if hospitalized) and does NOT require depression. Four days is exactly the hypomanic threshold, so her episodes exceed cyclothymia's subthreshold fluctuations, and her major depressive episode rules out cyclothymia outright. Feeling RESTED on little sleep is decreased need for sleep — the opposite of insomnia.`
+          },
+          {
+            question: `Six months into treatment, a patient with schizophrenia no longer hears voices, but rarely speaks spontaneously, initiates no activities, and shows little facial expression. Compared with the voices he once heard, these residual features are the ones that:`,
+            options: [`Will clear once his D2-blocker dose is raised further`, `Show that the diagnosis was brief psychotic disorder`, `Signal that the voices will return within a few weeks`, `Best predict his long-term social and job functioning`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Poverty of speech, loss of motivation, and blunted affect are negative (subtracted) symptoms, and negative symptoms predict functional outcome better than positive ones while responding worst to classic antipsychotics. A higher D2-blocker dose quiets mesolimbic excess but cannot restore an underactive mesocortical pathway, so these features will not simply clear. Six months of illness rules out brief psychotic disorder (under one month), and persisting negative symptoms carry no forecast that the voices will return.`
+          },
+          {
+            question: `A patient reports two weeks of profound loss of interest in previously enjoyed activities, weight loss, insomnia, fatigue, worthlessness, and poor concentration, but insists his mood is "fine, just numb." Can he meet criteria for major depressive disorder?`,
+            options: [`No; depressed mood is a mandatory criterion that anhedonia cannot replace`, `No; he needs these symptoms most days for at least six months before diagnosis`, `Yes; anhedonia can stand in for depressed mood as the cardinal symptom`, `Only if psychotic features, such as mood-congruent delusions, are present`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `MDD requires five of nine symptoms for two weeks, with at least ONE being depressed mood OR anhedonia — the two cardinal symptoms are alternatives, not co-requirements. His pervasive loss of interest satisfies the cardinal criterion, and he lists six symptoms total. The six-month duration belongs to GAD and schizophrenia, not MDD, and psychosis is a specifier, never a requirement.`
+          }
+        ]
+      }
+    },
+    {
       id: 'dis2-worked',
       type: 'text' as const,
       content: `### Worked Example — A Two-Pathway Pharmacology Passage, Fully Read
@@ -70,9 +103,12 @@ Timeline: **prodrome** (withdrawal, odd beliefs) → active phase → residual. 
 
 **(b) The prodrome.** The preceding year of withdrawal and decline is the prodrome. Its abandoned activities and withdrawal (avolition, asociality) are negative symptoms.
 
-**(c) Yes.** A 1-month active phase plus a year of prodrome exceeds the 6 months of continuous disturbance. Both criteria columns are satisfied: the vignette is built to make you assemble the timeline.
-
-**Problem 2.** On a D2-antagonist antipsychotic, his voices and delusion fade within weeks, but he remains flat, unmotivated, and socially disengaged; he also develops tremor and rigidity.
+**(c) Yes.** A 1-month active phase plus a year of prodrome exceeds the 6 months of continuous disturbance. Both criteria columns are satisfied: the vignette is built to make you assemble the timeline.`
+    },
+    {
+      id: 'dis2-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** On a D2-antagonist antipsychotic, his voices and delusion fade within weeks, but he remains flat, unmotivated, and socially disengaged; he also develops tremor and rigidity.
 
 - **(a)** What does the relief of his voices and delusion suggest about mesolimbic dopamine?
 - **(b)** Why do the flat affect and low motivation persist?
@@ -106,38 +142,17 @@ Timeline: **prodrome** (withdrawal, odd beliefs) → active phase → residual. 
 **(c) Mood episodes plus psychosis outside them.** If a full mood episode dominated the course while psychosis also persisted outside it, schizoaffective disorder would enter the differential. Course bookkeeping decides.`
     },
     {
-      id: 'dis2-quiz1',
+      id: 'dis2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Mood Disorders & Psychosis** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A patient has had two episodes of four days of expansive mood, racing thoughts, and feeling rested on three hours of sleep — during which she remained employed and was never psychotic — plus one prior two-month episode of major depression. Her diagnosis, and the feature that rules OUT the alternative, are:`,
-            options: [`Bipolar II; her elevated episodes are hypomanic, never manic`, `Bipolar I, because a major depressive episode has occurred alongside elevated mood`, `Cyclothymia, because four-day elevated episodes fall short of the hypomanic threshold`, `Major depressive disorder with insomnia, since her three-hour nights mark depressive sleep loss`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Four-day elevated episodes without severe impairment, psychosis, or hospitalization are hypomania; hypomania plus at least one major depressive episode defines Bipolar II. Bipolar I requires full mania (a week, or any duration if hospitalized) and does NOT require depression. Four days is exactly the hypomanic threshold, so her episodes exceed cyclothymia's subthreshold fluctuations, and her major depressive episode rules out cyclothymia outright. Feeling RESTED on little sleep is decreased need for sleep — the opposite of insomnia.`
-          },
-          {
-            question: `Six months into treatment, a patient with schizophrenia no longer hears voices, but rarely speaks spontaneously, initiates no activities, and shows little facial expression. Compared with the voices he once heard, these residual features are the ones that:`,
-            options: [`Will clear once his D2-blocker dose is raised further`, `Show that the diagnosis was brief psychotic disorder`, `Signal that the voices will return within a few weeks`, `Best predict his long-term social and job functioning`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Poverty of speech, loss of motivation, and blunted affect are negative (subtracted) symptoms, and negative symptoms predict functional outcome better than positive ones while responding worst to classic antipsychotics. A higher D2-blocker dose quiets mesolimbic excess but cannot restore an underactive mesocortical pathway, so these features will not simply clear. Six months of illness rules out brief psychotic disorder (under one month), and persisting negative symptoms carry no forecast that the voices will return.`
-          },
           {
             question: `Two observations historically anchored the dopamine hypothesis of psychosis: clinical potency of early antipsychotics correlated with D2-receptor affinity, and:`,
             options: [`Light therapy improved seasonal depression by shifting circadian timing`, `L-DOPA can trigger hallucinations and paranoia in Parkinson's patients`, `Lithium stabilized mood swings in patients with bipolar disorder`, `Benzodiazepines reduced anxiety by enhancing GABA-A receptor activity`],
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `The hypothesis rests on converging pharmacology: blocking D2 receptors relieves positive symptoms, and boosting dopamine (L-DOPA given for Parkinson's disease, or high-dose amphetamine) can CREATE them. Together they bracket dopamine from both directions. The lithium, light-therapy, and GABA facts are true but belong to other disorders and carry no evidence about psychosis mechanisms.`
-          },
-          {
-            question: `A patient reports two weeks of profound loss of interest in previously enjoyed activities, weight loss, insomnia, fatigue, worthlessness, and poor concentration, but insists his mood is "fine, just numb." Can he meet criteria for major depressive disorder?`,
-            options: [`No; depressed mood is a mandatory criterion that anhedonia cannot replace`, `No; he needs these symptoms most days for at least six months before diagnosis`, `Yes; anhedonia can stand in for depressed mood as the cardinal symptom`, `Only if psychotic features, such as mood-congruent delusions, are present`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `MDD requires five of nine symptoms for two weeks, with at least ONE being depressed mood OR anhedonia — the two cardinal symptoms are alternatives, not co-requirements. His pervasive loss of interest satisfies the cardinal criterion, and he lists six symptoms total. The six-month duration belongs to GAD and schizophrenia, not MDD, and psychosis is a specifier, never a requirement.`
           },
           {
             question: `Adoption studies show that children of biological parents with schizophrenia raised in healthy adoptive homes develop the disorder at elevated rates — but far below 100% — and that rates climb further when the adoptive environment is highly dysfunctional. This pattern best supports:`,

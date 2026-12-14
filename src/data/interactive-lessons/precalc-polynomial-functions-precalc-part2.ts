@@ -218,7 +218,7 @@ This means: if you can verify that $p(c) = 0$ by substitution, then you know $(x
       id: 'p2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Zeros & Factored Form** ✅
+**Part Check: Zeros & Factored Form** ✅
       `,
       exercise: {
         questions: [

@@ -37,6 +37,36 @@ None of these change the momentum you must lose — only how violently you lose 
 An object that bounces changes momentum MORE than one that stops. Coming in at $+mv$ and leaving at $-mv$ gives $|\\Delta p| = 2mv$, versus $mv$ for sticking. Walls hit by bouncy balls feel larger impulses than walls hit by clay.`
     },
     {
+      id: 'mom1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Momentum & Impulse** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A $1000\\;\\text{kg}$ car travels at $20\\;\\text{m/s}$. Its momentum is:`,
+            options: [`$5 \\times 10^4\\;\\text{kg}\\cdot\\text{m/s}$`, `$2 \\times 10^3\\;\\text{kg}\\cdot\\text{m/s}$`, `$2 \\times 10^4\\;\\text{kg}\\cdot\\text{m/s}$`, `$2 \\times 10^5\\;\\text{kg}\\cdot\\text{m/s}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$p = mv = (1000)(20) = 20000 = 2 \\times 10^4\\;\\text{kg}\\cdot\\text{m/s}$. Watch the power of ten — three of the choices differ only there.`
+          },
+          {
+            question: `During a crash, an airbag protects the occupant primarily because it:`,
+            options: [`Increases the impulse on the occupant`, `Decreases the occupant's momentum change`, `Increases the occupant's momentum change`, `Increases the stopping time`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `The momentum change is fixed — the occupant must stop either way, so the impulse is unchanged. $F = \\Delta p/\\Delta t$: a longer stopping time means a smaller average force on the occupant.`
+          },
+          {
+            question: `A clay ball and a rubber ball of equal mass hit a wall at equal speeds. The clay sticks; the rubber ball bounces straight back at its incoming speed. Which receives the larger impulse from the wall?`,
+            options: [`The clay ball`, `Both receive equal impulses`, `The rubber ball`, `Impulse cannot be compared without the contact times`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Sticking: $|\\Delta p| = mv$. Bouncing: $|\\Delta p| = 2mv$ — the reversal doubles the momentum change. Impulse equals $\\Delta p$ regardless of contact time, so no timing data is needed.`
+          }
+        ]
+      }
+    },
+    {
       id: 'mom1-worked',
       type: 'text' as const,
       content: `### Worked Example — Bat Meets Ball
@@ -57,18 +87,11 @@ An object that bounces changes momentum MORE than one that stops. Coming in at $
 **(d) Airbag contrast.** The same $10.5\\;\\text{kg}\\cdot\\text{m/s}$ over $0.5\\;\\text{s}$ (a hundred times longer) gives $F = 10.5/0.5 = 21\\;\\text{N}$, a hundredfold drop. Same impulse, same area on the $F$-$t$ graph: low and wide instead of tall and narrow.`
     },
     {
-      id: 'mom1-quiz1',
+      id: 'mom1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Momentum & Impulse** 🎯`,
+      content: `**Quick check: Bat Meets Ball** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A $1000\\;\\text{kg}$ car travels at $20\\;\\text{m/s}$. Its momentum is:`,
-            options: [`$5 \\times 10^4\\;\\text{kg}\\cdot\\text{m/s}$`, `$2 \\times 10^3\\;\\text{kg}\\cdot\\text{m/s}$`, `$2 \\times 10^4\\;\\text{kg}\\cdot\\text{m/s}$`, `$2 \\times 10^5\\;\\text{kg}\\cdot\\text{m/s}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `$p = mv = (1000)(20) = 20000 = 2 \\times 10^4\\;\\text{kg}\\cdot\\text{m/s}$. Watch the power of ten — three of the choices differ only there.`
-          },
           {
             question: `On a force-versus-time graph of a collision, the impulse delivered equals:`,
             options: [`The slope of the curve at its steepest point`, `The area under the curve`, `The peak force reached during contact`, `The peak force divided by the contact time`],
@@ -77,25 +100,11 @@ An object that bounces changes momentum MORE than one that stops. Coming in at $
             explanation: `$J = F\\Delta t$ generalizes to the area under the $F$-$t$ curve. The slope of an $F$-$t$ graph is how fast the force changes, not an impulse, the peak force alone ignores how long the force acts, and peak force divided by contact time has units of $\\text{N/s}$, not $\\text{N}\\cdot\\text{s}$: the same area can be tall-and-narrow or low-and-wide.`
           },
           {
-            question: `During a crash, an airbag protects the occupant primarily because it:`,
-            options: [`Increases the impulse on the occupant`, `Decreases the occupant's momentum change`, `Increases the occupant's momentum change`, `Increases the stopping time`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `The momentum change is fixed — the occupant must stop either way, so the impulse is unchanged. $F = \\Delta p/\\Delta t$: a longer stopping time means a smaller average force on the occupant.`
-          },
-          {
             question: `A $50\\;\\text{N}$ average force acts on an object for $0.2\\;\\text{s}$. The impulse delivered is:`,
             options: [`$10\\;\\text{N}\\cdot\\text{s}$`, `$250\\;\\text{N}\\cdot\\text{s}$`, `$0.004\\;\\text{N}\\cdot\\text{s}$`, `$50.2\\;\\text{N}\\cdot\\text{s}$`],
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `$J = F\\Delta t = (50)(0.2) = 10\\;\\text{N}\\cdot\\text{s}$ — which is also the object's momentum change in $\\text{kg}\\cdot\\text{m/s}$. $250$ divides force by time, $0.004$ divides time by force, and $50.2$ adds the two instead of multiplying.`
-          },
-          {
-            question: `A clay ball and a rubber ball of equal mass hit a wall at equal speeds. The clay sticks; the rubber ball bounces straight back at its incoming speed. Which receives the larger impulse from the wall?`,
-            options: [`The clay ball`, `Both receive equal impulses`, `The rubber ball`, `Impulse cannot be compared without the contact times`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Sticking: $|\\Delta p| = mv$. Bouncing: $|\\Delta p| = 2mv$ — the reversal doubles the momentum change. Impulse equals $\\Delta p$ regardless of contact time, so no timing data is needed.`
           }
         ]
       }

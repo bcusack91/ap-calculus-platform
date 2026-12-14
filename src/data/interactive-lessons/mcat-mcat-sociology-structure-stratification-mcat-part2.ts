@@ -23,9 +23,12 @@ A **social institution** is a durable complex of statuses, roles, norms, and val
 - **Hidden curriculum**: the unofficial lessons schools teach — punctuality, obedience to authority, competition, acceptance of ranking. Nobody writes it in a syllabus; everyone learns it.
 - **Tracking**: sorting students into ability groups; defended as efficient instruction (functionalist), criticized because track assignment correlates with class and race and becomes self-fulfilling (conflict + labeling).
 - **Teacher expectancy / Pygmalion effect**: teachers' beliefs about a student alter their behavior toward that student, changing the student's actual performance — a micro mechanism carrying macro inequality.
-- **Credentialism**: requiring ever-higher degrees as job filters, independent of the skills the job needs.
-
-### Religion
+- **Credentialism**: requiring ever-higher degrees as job filters, independent of the skills the job needs.`
+    },
+    {
+      id: 'strat2-intro-2',
+      type: 'text' as const,
+      content: `### Religion
 
 - Organizational spectrum: **church/ecclesia** (large, integrated with society, born into it) → **denomination** → **sect** (smaller, higher tension with society, often formed by schism) → **cult/new religious movement** (novel beliefs, highest tension).
 - **Secularization**: declining public influence of religion with modernization; complicated by persistent and revived **fundamentalism** (strict return to foundational texts and practices).
@@ -41,38 +44,6 @@ A **social institution** is a durable complex of statuses, roles, norms, and val
 - **Medicalization**: redefining conditions as medical problems requiring treatment (ADHD, childbirth, addiction); demedicalization runs the reverse direction (homosexuality removed from the DSM).
 - The **sick role** (Parsons, functionalist): the sick are exempted from normal roles and not blamed — BUT must want to recover and must seek competent help; failure to comply forfeits the exemptions. Critics: chronic illness fits poorly, and access to the role is unequal.
 - Conflict read of medicine: profit motives shape what gets defined as disease, and gatekeeping (insurance, licensure) rations care by class.`
-    },
-    {
-      id: 'strat2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Tracing One Mechanism Through Two Institutions
-
-**Problem 1.** A longitudinal study follows 2,000 students to age 30. At age 8, a test with a known socioeconomic score gradient assigns them to "gifted" or "standard" tracks. Teachers give gifted-track students more time and call them "college material," even when compared with standard-track students within one point of the cutoff.
-
-- **(a)** Why do the researchers compare students just above and just below the cutoff?
-- **(b)** What mechanism does the differential treatment show?
-- **(c)** Does the near-cutoff comparison make the study an experiment?
-
-**(a) The near-cutoff comparison.** It is the analytic heart of the study: students on either side of the line are essentially identical in measured ability, so any later divergence cannot be attributed to the ability the test measured.
-
-**(b) Teacher expectancy.** The differential treatment (time, expectations, labels) is the **teacher expectancy** mechanism operating on institutionally created categories: beliefs about a student change how the student is taught.
-
-**(c) Design caution.** No. Because track assignment was not random, the comparison approximates, but does not equal, an experiment. Confounding by unmeasured family factors is reduced, not eliminated. Expect a question testing whether you notice this.
-
-**Problem 2.** In the same tracking study, by age 16 just-above-cutoff (gifted-track) students outperform just-below-cutoff students by far more than their one-point age-8 gap. At age 30, track assignment at age 8 predicts occupational prestige better than the age-8 test score itself.
-
-- **(a)** When does the age-16 gap open relative to the label, and what process does that show?
-- **(b)** Which paradigm's claim does the age-30 result support?
-- **(c)** How does education carry small childhood differences into adult inequality?
-- **(d)** How could a functionalist respond, and what makes the strongest MCAT answer here?
-
-**(a) Self-fulfilling prophecy.** Initially similar students diverge AFTER the label is applied. The definition ("gifted") changed treatment, treatment changed performance, and performance now appears to justify the label: the Thomas theorem embedded inside an institution.
-
-**(b) Social reproduction.** Track, an institutional variable, outpredicts measured ability. This is the conflict/social-reproduction claim in quantitative form.
-
-**(c) Converting small gaps.** Education converts small (and class-correlated) initial differences into large, legitimated adult inequalities. The credential system then transmits position to the labor market.
-
-**(d) Paradigm cross-check.** A functionalist could still argue tracking's manifest function is instructional efficiency; the study documents a latent dysfunction with a micro mechanism. The strongest answers name the MECHANISM (expectancy → treatment → performance), not just the paradigm.`
     },
     {
       id: 'strat2-quiz1',
@@ -100,7 +71,33 @@ A **social institution** is a durable complex of statuses, roles, norms, and val
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `The tell is that obedience survives the officeholder's replacement: legitimacy resides in codified rules and the office itself. Charismatic authority attaches to an individual's extraordinary qualities and famously struggles with succession; traditional authority rests on custom and inheritance. Coercive power without legitimacy is not authority at all — and the citizens here comply out of accepted legitimacy, not mere force.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'strat2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Tracing One Mechanism Through Two Institutions
+
+**Problem 1.** A longitudinal study follows 2,000 students to age 30. At age 8, a test with a known socioeconomic score gradient assigns them to "gifted" or "standard" tracks. Teachers give gifted-track students more time and call them "college material," even when compared with standard-track students within one point of the cutoff.
+
+- **(a)** Why do the researchers compare students just above and just below the cutoff?
+- **(b)** What mechanism does the differential treatment show?
+- **(c)** Does the near-cutoff comparison make the study an experiment?
+
+**(a) The near-cutoff comparison.** It is the analytic heart of the study: students on either side of the line are essentially identical in measured ability, so any later divergence cannot be attributed to the ability the test measured.
+
+**(b) Teacher expectancy.** The differential treatment (time, expectations, labels) is the **teacher expectancy** mechanism operating on institutionally created categories: beliefs about a student change how the student is taught.
+
+**(c) Design caution.** No. Because track assignment was not random, the comparison approximates, but does not equal, an experiment. Confounding by unmeasured family factors is reduced, not eliminated. Expect a question testing whether you notice this.`
+    },
+    {
+      id: 'strat2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Tracing One Mechanism Through Two Institutions** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Over two decades, ordinary shyness is increasingly diagnosed as "social anxiety disorder," treated pharmacologically, and covered by insurance. A sociologist labels this process medicalization. Which additional finding would BEST support a conflict-theory reading of it?`,
             options: [`Patients report that diagnosis relieved their self-blame`, `The diagnosis spread across many countries' clinical manuals`, `Diagnoses tracked drug-maker profits, not symptom rates`, `Shyness has measurable physiological and genetic correlates`],
@@ -117,6 +114,24 @@ A **social institution** is a durable complex of statuses, roles, norms, and val
           }
         ]
       }
+    },
+    {
+      id: 'strat2-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In the same tracking study, by age 16 just-above-cutoff (gifted-track) students outperform just-below-cutoff students by far more than their one-point age-8 gap. At age 30, track assignment at age 8 predicts occupational prestige better than the age-8 test score itself.
+
+- **(a)** When does the age-16 gap open relative to the label, and what process does that show?
+- **(b)** Which paradigm's claim does the age-30 result support?
+- **(c)** How does education carry small childhood differences into adult inequality?
+- **(d)** How could a functionalist respond, and what makes the strongest MCAT answer here?
+
+**(a) Self-fulfilling prophecy.** Initially similar students diverge AFTER the label is applied. The definition ("gifted") changed treatment, treatment changed performance, and performance now appears to justify the label: the Thomas theorem embedded inside an institution.
+
+**(b) Social reproduction.** Track, an institutional variable, outpredicts measured ability. This is the conflict/social-reproduction claim in quantitative form.
+
+**(c) Converting small gaps.** Education converts small (and class-correlated) initial differences into large, legitimated adult inequalities. The credential system then transmits position to the labor market.
+
+**(d) Paradigm cross-check.** A functionalist could still argue tracking's manifest function is instructional efficiency; the study documents a latent dysfunction with a micro mechanism. The strongest answers name the MECHANISM (expectancy → treatment → performance), not just the paradigm.`
     },
     {
       id: 'strat2-summary',

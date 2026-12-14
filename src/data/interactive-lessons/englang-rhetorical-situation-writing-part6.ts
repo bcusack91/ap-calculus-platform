@@ -38,7 +38,34 @@ export const englangRhetoricalSituationWritingPart6Data = {
 | (2) | States the opposing practice fairly |
 | (3) | The pivot: names the tension the essay will explore |
 | (4) | **Row A**: a defensible thesis, qualified ("though it works only when...") and previewing a line of reasoning |
-
+`
+    },
+    {
+      id: 'englangr6-argmodel-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which revision of sentence (4) drops the qualification that the annotation credits for Row A?`,
+            options: [
+              `Candor from leaders in a crisis is always valuable because it builds the trust that action depends on.`,
+              `Candor in a crisis builds trust, though it helps only when leaders pair hard truths with a plan.`,
+              `Candor matters most in a crisis, but only when leaders join their hard truths to a clear plan.`,
+              `Leaders in a crisis should be candid, provided they offer a plan along with the hard truths.`
+            ],
+            correctAnswer: 0,
+            explanation: `The annotation praises sentence (4) for its qualification, "though it works only when hard truths come paired with a plan." The version with "always" removes that condition, while each other version keeps it through "though," "but only when" or "provided."`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangr6-argmodel-2',
+      type: 'text' as const,
+      content: `
 ### Student model: body paragraph
 
 > *(5) Candor works first because a frightened public will not follow a leader it does not believe. (6) When Franklin D. Roosevelt took office in March 1933, bank failures had spread across the country, and Americans had heard years of assurances that recovery was near. (7) Roosevelt did not open his inaugural address with another promise of recovery; he declared that "This is preeminently the time to speak the truth, frankly and boldly." (8) That promise of honesty was itself the reassurance his listeners needed, because it signaled that this leader would not hide the scale of the crisis. (9) Only after earning that belief did he ask the nation to accept that "the only thing we have to fear is fear itself," a claim that would have sounded hollow from a leader who had just minimized the danger. (10) Candor without a plan, however, can deepen panic: Roosevelt paired his honesty with a program for action and closed by naming the public's demand for "direct, vigorous action," which turned a frightening truth into a reason to act.*
@@ -49,7 +76,12 @@ export const englangRhetoricalSituationWritingPart6Data = {
 | (6)–(7) | **Specific evidence**: a dated situation and an exact quotation |
 | (8)–(9) | **Commentary** that explains *how* the evidence supports the claim, tied to the audience's need for trust |
 | (10) | A **complexity**: candor alone is not enough, which returns to the thesis's qualification |
-
+`
+    },
+    {
+      id: 'englangr6-argmodel-3',
+      type: 'text' as const,
+      content: `
 ### How the rows would read this response
 
 - **Row A (1 point):** sentence (4) is defensible, responds to the prompt, and takes a clear position.

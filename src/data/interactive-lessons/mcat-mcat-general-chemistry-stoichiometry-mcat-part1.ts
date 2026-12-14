@@ -24,9 +24,12 @@ $$\\text{molecules} = \\text{moles} \\times 6.022 \\times 10^{23}$$
 
 $$\\text{moles (gas at STP)} = \\frac{\\text{volume (L)}}{22.4\\text{ L/mol}}$$
 
-"STP" on the MCAT means 0°C and 1 atm, where one mole of ideal gas fills 22.4 L.
-
-<!-- yield:low -->
+"STP" on the MCAT means 0°C and 1 atm, where one mole of ideal gas fills 22.4 L.`
+    },
+    {
+      id: 'st1-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 (Note: some modern definitions use 0°C / 100 kPa; the MCAT typically uses the traditional 22.4 L/mol value.)
 <!-- /yield -->
 
@@ -72,8 +75,7 @@ $$\\frac{16.0}{18.0} \\times 100 = 88.9\\%$$
 
 **(b) Simplest ratio.** Divide the moles from (a) by the smallest, 2.275: C $= 2.0$, H $= 4.0$, O $= 1.0$. The empirical formula is $\\text{C}_2\\text{H}_4\\text{O}$, with mass $24 + 4 + 16 = 44$ g/mol.
 
-**(c) Scale up.** With 44 g/mol from (b): $n = 88/44 = 2$, so the molecular formula is $(\\text{C}_2\\text{H}_4\\text{O})_2 = \\mathbf{\\text{C}_4\\text{H}_8\\text{O}_2}$.
-`
+**(c) Scale up.** With 44 g/mol from (b): $n = 88/44 = 2$, so the molecular formula is $(\\text{C}_2\\text{H}_4\\text{O})_2 = \\mathbf{\\text{C}_4\\text{H}_8\\text{O}_2}$.`
     },
     {
       id: 'st1-quiz1',
@@ -125,6 +127,29 @@ $$\\frac{16.0}{18.0} \\times 100 = 88.9\\%$$
       }
     },
     {
+      id: 'st1-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Applied Mole Calculations** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `How many grams of $\\text{NaCl}$ (molar mass = 58.5 g/mol) contain $1.20 \\times 10^{24}$ formula units?`,
+            options: [`58.5 g`, `117 g`, `175.5 g`, `29.3 g`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Moles $= 1.20 \\times 10^{24} / 6.02 \\times 10^{23} = 2.0\\text{ mol}$. Mass $= 2.0 \\times 58.5 = \\mathbf{117\\text{ g}}$. The value 29.3 g inverts the particle ratio (0.50 mol); 58.5 g is one mole and 175.5 g is three.`
+          },
+          {
+            question: `What volume (in L) does 0.500 mol of an ideal gas occupy at STP?`,
+            options: [`11.2 L`, `22.4 L`, `44.8 L`, `5.6 L`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `At STP, 1 mol of ideal gas occupies 22.4 L. So 0.500 mol occupies $0.500 \\times 22.4 = \\mathbf{11.2\\text{ L}}$. 22.4 L is a full mole, 44.8 L divides 22.4 by 0.500 instead of multiplying, and 5.6 L halves the answer again.`
+          }
+        ]
+      }
+    },
+    {
       id: 'st1-balancing',
       type: 'text' as const,
       content: `## Balancing Equations by Inspection
@@ -149,6 +174,34 @@ $$2\\text{Al} + 3\\text{Cu}^{2+} \\to 2\\text{Al}^{3+} + 3\\text{Cu}$$
 
 Read as electrons, each Al loses 3 and each $\\text{Cu}^{2+}$ gains 2, so 2 Al supply the 6 electrons that 3 $\\text{Cu}^{2+}$ take; a charge mismatch always means electrons are unaccounted for.
 `
+    },
+    {
+      id: 'st1-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Balancing Equations by Inspection** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Iron rusts by $\\text{Fe} + \\text{O}_2 \\to \\text{Fe}_2\\text{O}_3$. Which coefficients, in order (Fe, $\\text{O}_2$, $\\text{Fe}_2\\text{O}_3$), balance the equation with whole numbers?`,
+            options: [`2, 3, 1`, `4, 3, 2`, `2, 3, 2`, `4, 6, 2`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Start from one $\\text{Fe}_2\\text{O}_3$: 2 Fe and 3 O, which is $\\tfrac{3}{2}\\text{O}_2$; doubling clears the fraction to $4\\text{Fe} + 3\\text{O}_2 \\to 2\\text{Fe}_2\\text{O}_3$ (Fe $4 = 4$, O $6 = 6$). The set 2, 3, 1 has six O atoms on the left against three on the right; 2, 3, 2 has two Fe against four; and 4, 6, 2 counts the six O atoms needed as six $\\text{O}_2$ molecules.`
+          },
+          {
+            question: `A student "balances" $\\text{H}_2 + \\text{O}_2 \\to \\text{H}_2\\text{O}$ by rewriting the product as $\\text{H}_2\\text{O}_2$. What is wrong with this?`,
+            options: [
+              `Changing a subscript changes the substance; only coefficients may be changed`,
+              `Nothing; each side now has the same number of atoms of every element`,
+              `The $\\text{O}_2$ also needs a coefficient of 2 for the atoms to match`,
+              `Coefficients should be left as fractions rather than cleared`
+            ],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `$\\text{H}_2\\text{O}_2$ is hydrogen peroxide, not water, so the rewritten equation describes a different reaction; the real fix is a coefficient, $2\\text{H}_2 + \\text{O}_2 \\to 2\\text{H}_2\\text{O}$. The atoms do match in the student's version, which is exactly why the error is tempting; giving $\\text{O}_2$ a 2 would unbalance oxygen again; and fractions are cleared, not kept, in a finished equation.`
+          }
+        ]
+      }
     },
     {
       id: 'st1-worked',
@@ -194,38 +247,17 @@ Always write the balanced equation first. Every stoichiometry problem requires i
 `
     },
     {
-      id: 'st1-quiz2',
+      id: 'st1-quiz2-3',
       type: 'multiple-choice' as const,
-      content: `**Applied Mole Calculations** 🎯`,
+      content: `**Quick check: Multi-Step Mole Calculation** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `How many grams of $\\text{NaCl}$ (molar mass = 58.5 g/mol) contain $1.20 \\times 10^{24}$ formula units?`,
-            options: [`58.5 g`, `117 g`, `175.5 g`, `29.3 g`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Moles $= 1.20 \\times 10^{24} / 6.02 \\times 10^{23} = 2.0\\text{ mol}$. Mass $= 2.0 \\times 58.5 = \\mathbf{117\\text{ g}}$. The value 29.3 g inverts the particle ratio (0.50 mol); 58.5 g is one mole and 175.5 g is three.`
-          },
-          {
-            question: `What volume (in L) does 0.500 mol of an ideal gas occupy at STP?`,
-            options: [`11.2 L`, `22.4 L`, `44.8 L`, `5.6 L`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `At STP, 1 mol of ideal gas occupies 22.4 L. So 0.500 mol occupies $0.500 \\times 22.4 = \\mathbf{11.2\\text{ L}}$. 22.4 L is a full mole, 44.8 L divides 22.4 by 0.500 instead of multiplying, and 5.6 L halves the answer again.`
-          },
           {
             question: `Combustion analysis of 0.300 g of a hydrocarbon produces 0.880 g $\\text{CO}_2$ and 0.540 g $\\text{H}_2\\text{O}$. What is the empirical formula?`,
             options: [`$\\text{C}_2\\text{H}_3$`, `$\\text{C}_4\\text{H}$`, `$\\text{CH}_3$`, `$\\text{C}_2\\text{H}_6$`],
             correctAnswer: 2,
             yield: 'MEDIUM',
             explanation: `Moles $\\text{CO}_2 = 0.880/44 = 0.0200$, so mol C $= 0.0200$. Moles $\\text{H}_2\\text{O} = 0.540/18 = 0.0300$, so mol H $= 0.0600$. C:H $= 0.020:0.060 = 1:3$. Empirical formula $= \\mathbf{\\text{CH}_3}$. $\\text{C}_2\\text{H}_3$ forgets that each water carries two H; $\\text{C}_4\\text{H}$ treats the roughly 4 : 1 mass ratio of C to H (0.240 g : 0.060 g) as a mole ratio; $\\text{C}_2\\text{H}_6$ is a molecular formula, not the simplest ratio.`
-          },
-          {
-            question: `Iron rusts by $\\text{Fe} + \\text{O}_2 \\to \\text{Fe}_2\\text{O}_3$. Which coefficients, in order (Fe, $\\text{O}_2$, $\\text{Fe}_2\\text{O}_3$), balance the equation with whole numbers?`,
-            options: [`2, 3, 1`, `4, 3, 2`, `2, 3, 2`, `4, 6, 2`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Start from one $\\text{Fe}_2\\text{O}_3$: 2 Fe and 3 O, which is $\\tfrac{3}{2}\\text{O}_2$; doubling clears the fraction to $4\\text{Fe} + 3\\text{O}_2 \\to 2\\text{Fe}_2\\text{O}_3$ (Fe $4 = 4$, O $6 = 6$). The set 2, 3, 1 has six O atoms on the left against three on the right; 2, 3, 2 has two Fe against four; and 4, 6, 2 counts the six O atoms needed as six $\\text{O}_2$ molecules.`
           },
           {
             question: `Which equation is balanced for both atoms and charge?`,
@@ -238,18 +270,6 @@ Always write the balanced equation first. Every stoichiometry problem requires i
             correctAnswer: 2,
             yield: 'HIGH',
             explanation: `With two silver ions per copper, both sides hold 1 Cu and 2 Ag, and the charge is $2+$ on each side: the two electrons one Cu loses are the two that two $\\text{Ag}^+$ gain. The one-to-one version balances atoms but has $1+$ against $2+$; the version forming $\\text{Cu}^+$ has $2+$ against $1+$; and the version with two Cu atoms on the left but one on the right fails the atom count.`
-          },
-          {
-            question: `A student "balances" $\\text{H}_2 + \\text{O}_2 \\to \\text{H}_2\\text{O}$ by rewriting the product as $\\text{H}_2\\text{O}_2$. What is wrong with this?`,
-            options: [
-              `Changing a subscript changes the substance; only coefficients may be changed`,
-              `Nothing; each side now has the same number of atoms of every element`,
-              `The $\\text{O}_2$ also needs a coefficient of 2 for the atoms to match`,
-              `Coefficients should be left as fractions rather than cleared`
-            ],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `$\\text{H}_2\\text{O}_2$ is hydrogen peroxide, not water, so the rewritten equation describes a different reaction; the real fix is a coefficient, $2\\text{H}_2 + \\text{O}_2 \\to 2\\text{H}_2\\text{O}$. The atoms do match in the student's version, which is exactly why the error is tempting; giving $\\text{O}_2$ a 2 would unbalance oxygen again; and fractions are cleared, not kept, in a finished equation.`
           }
         ]
       }
@@ -265,9 +285,12 @@ A weighed sample of an unknown organic compound burns completely in excess $\\te
 - **Hydrogen:** every H atom leaves in water, two per molecule, so mol H $= 2 \\times$ mol $\\text{H}_2\\text{O} = 2 \\times m_{\\text{H}_2\\text{O}}/18.0$.
 - **Oxygen:** the oxygen in the products came largely from the $\\text{O}_2$ supply, so it says nothing about the sample. Instead, mass O $=$ sample mass $-$ mass C $-$ mass H, with mass C $=$ mol C $\\times 12.0$ and mass H $=$ mol H $\\times 1.0$; then mol O $=$ mass O$/16.0$. A difference near zero means a pure hydrocarbon.
 
-From there the route is the familiar one: divide the moles by the smallest for the empirical formula, then scale by $M_{\\text{molecular}}/M_{\\text{empirical}}$ once a molar mass is known. Note that the mass of $\\text{CO}_2$ is not the mass of carbon: only $12.0/44.0 = 27.3\\%$ of it is.
-
-### Worked Example — Combustion Analysis of an Oxygen-Containing Compound
+From there the route is the familiar one: divide the moles by the smallest for the empirical formula, then scale by $M_{\\text{molecular}}/M_{\\text{empirical}}$ once a molar mass is known. Note that the mass of $\\text{CO}_2$ is not the mass of carbon: only $12.0/44.0 = 27.3\\%$ of it is.`
+    },
+    {
+      id: 'st1-combustion-2',
+      type: 'text' as const,
+      content: `### Worked Example — Combustion Analysis of an Oxygen-Containing Compound
 
 **Problem.** A 0.920 g sample of a compound of C, H and O burns completely, giving 1.76 g of $\\text{CO}_2$ (44.0 g/mol) and 1.08 g of $\\text{H}_2\\text{O}$ (18.0 g/mol). Its molar mass is 46.0 g/mol.
 
@@ -282,8 +305,7 @@ From there the route is the familiar one: divide the moles by the smallest for t
 
 **(c) Simplest ratio.** Dividing 0.0400, 0.120 and 0.0200 by the smallest, 0.0200: C 2, H 6, O 1. The empirical formula is $\\text{C}_2\\text{H}_6\\text{O}$, mass $24.0 + 6.0 + 16.0 = 46.0$ g/mol.
 
-**(d) Scale check.** $46.0/46.0 = 1$, so the molecular formula is also $\\mathbf{\\text{C}_2\\text{H}_6\\text{O}}$. Combustion analysis cannot tell isomers apart: ethanol and dimethyl ether both fit.
-`
+**(d) Scale check.** $46.0/46.0 = 1$, so the molecular formula is also $\\mathbf{\\text{C}_2\\text{H}_6\\text{O}}$. Combustion analysis cannot tell isomers apart: ethanol and dimethyl ether both fit.`
     },
     {
       id: 'st1-quiz3',

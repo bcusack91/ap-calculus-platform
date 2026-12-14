@@ -168,7 +168,7 @@ Row $5$ is $1, 5, 10, 10, 5, 1$, and the $y^3$ term uses $\\binom{5}{3} = 10$.
       id: 'p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

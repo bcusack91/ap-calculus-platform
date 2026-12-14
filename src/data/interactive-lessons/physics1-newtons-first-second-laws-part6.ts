@@ -1,3 +1,5 @@
+import { hangingBlocksFig } from './physics1-figures'
+
 export const physics1NewtonsFirstSecondLawsPart6Data = {
   topicSlug: 'newtons-first-second-laws',
   sections: [
@@ -40,6 +42,7 @@ This workshop pulls together everything from Parts 1–5. We\'ll work through in
     {
       id: 'nf6-problem1',
       type: 'text' as const,
+      figure: hangingBlocksFig,
       content: `
 ## Worked Example 1: Two Horizontal Forces
 
@@ -88,7 +91,7 @@ $$T_1 = T_2 + m_Ag = 19.6 + 3(9.8) = 19.6 + 29.4 = 49 \\text{ N}$$
               '31.5 m'
             ],
             correctAnswer: 3,
-            explanation: 'First: $a = F/m = 28/4 = 7$ $m/s^{2}$. Then: $d = \\frac{1}{2}at^2 = \\frac{1}{2}(7)(3)^2 = \\frac{1}{2}(7)(9) = 31.5$ m. Forgetting the $\\frac{1}{2}$ gives 63 m, forgetting to square $t$ gives 10.5 m, and 21 m is the final speed $at$ in m/s, not a distance.'
+            explanation: 'First: $a = F/m = 28/4 = 7$ $\\text{m/s}^{2}$. Then: $d = \\frac{1}{2}at^2 = \\frac{1}{2}(7)(3)^2 = \\frac{1}{2}(7)(9) = 31.5$ m. Forgetting the $\\frac{1}{2}$ gives 63 m, forgetting to square $t$ gives 10.5 m, and 21 m is the final speed $at$ in m/s, not a distance.'
           },
           {
             question: 'Three blocks (1 kg, 2 kg, 3 kg) hang vertically in a chain from the ceiling. The tension in the top string is:',
@@ -121,11 +124,11 @@ $$T_1 = T_2 + m_Ag = 19.6 + 3(9.8) = 19.6 + 29.4 = 49 \\text{ N}$$
       content: `
 **Workshop Calculations** 🧮
 
-1) A 8 kg block on a frictionless floor is pushed with 56 N horizontally. What is the acceleration (in $m/s^{2}$)?
+1) A 8 kg block on a frictionless floor is pushed with 56 N horizontally. What is the acceleration (in $\\text{m/s}^{2}$)?
 
 2) The same block from #1 starts from rest. What is its speed (in m/s) after 4 seconds?
 
-3) A 5 kg mass hangs from a string. The string is pulled upward so the mass accelerates upward at 2 $m/s^{2}$. What is the tension in the string (in N)? Use $g = 9.8$ $m/s^{2}$.
+3) A 5 kg mass hangs from a string. The string is pulled upward so the mass accelerates upward at 2 $\\text{m/s}^{2}$. What is the tension in the string (in N)? Use $g = 9.8$ $\\text{m/s}^{2}$.
       `,
       exercise: {
         boxes: 3,
@@ -133,7 +136,7 @@ $$T_1 = T_2 + m_Ag = 19.6 + 3(9.8) = 19.6 + 29.4 = 49 \\text{ N}$$
         hint1: '$a = F/m = 56/8$.',
         hint2: '$v = v_0 + at = 0 + 7(4)$.',
         hint3: '$T - mg = ma$, so $T = m(g + a) = 5(9.8 + 2)$.',
-        explanation: '1) $a = 56/8 = 7$ $m/s^{2}$. 2) $v = 0 + 7 \\times 4 = 28$ m/s. 3) $T = 5(9.8 + 2) = 5 \\times 11.8 = 59$ N.'
+        explanation: '1) $a = 56/8 = 7$ $\\text{m/s}^{2}$. 2) $v = 0 + 7 \\times 4 = 28$ m/s. 3) $T = 5(9.8 + 2) = 5 \\times 11.8 = 59$ N.'
       }
     },
     {
@@ -152,9 +155,9 @@ $$T_1 = T_2 + m_Ag = 19.6 + 3(9.8) = 19.6 + 29.4 = 49 \\text{ N}$$
           },
           {
             label: 'A string supports a 10 kg mass hanging at rest. If you cut the string, the acceleration is:',
-            options: ['0 $m/s^{2}$', '4.9 $m/s^{2}$', '9.8 $m/s^{2}$', '19.6 $m/s^{2}$'],
+            options: ['0 $\\text{m/s}^{2}$', '4.9 $\\text{m/s}^{2}$', '9.8 $\\text{m/s}^{2}$', '19.6 $\\text{m/s}^{2}$'],
             correctIndex: 2,
-            explanation: 'After cutting, only gravity acts: $a = g = 9.8$ $m/s^{2}$ downward (free fall).'
+            explanation: 'After cutting, only gravity acts: $a = g = 9.8$ $\\text{m/s}^{2}$ downward (free fall).'
           },
           {
             label: 'Two forces of 5 N and 12 N act on an object. The net force could not be:',
@@ -175,31 +178,31 @@ $$T_1 = T_2 + m_Ag = 19.6 + 3(9.8) = 19.6 + 29.4 = 49 \\text{ N}$$
       id: 'nf6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A 2 kg block on a frictionless table is connected by a string over a frictionless pulley to a hanging 1 kg block. What is the acceleration of the system? ($g = 9.8$ $m/s^{2}$)',
+            question: 'A 2 kg block on a frictionless table is connected by a string over a frictionless pulley to a hanging 1 kg block. What is the acceleration of the system? ($g = 9.8$ $\\text{m/s}^{2}$)',
             options: [
-              '3.27 $m/s^{2}$',
-              '4.9 $m/s^{2}$',
-              '6.53 $m/s^{2}$',
-              '9.8 $m/s^{2}$'
+              '3.27 $\\text{m/s}^{2}$',
+              '4.9 $\\text{m/s}^{2}$',
+              '6.53 $\\text{m/s}^{2}$',
+              '9.8 $\\text{m/s}^{2}$'
             ],
             correctAnswer: 0,
-            explanation: 'The net force on the system is the weight of the hanging block: $F_{\\text{net}} = m_2 g = 1(9.8) = 9.8$ N. Total mass = $m_1 + m_2 = 3$ kg. $a = 9.8/3 = 3.27$ $m/s^{2}$.'
+            explanation: 'The net force on the system is the weight of the hanging block: $F_{\\text{net}} = m_2 g = 1(9.8) = 9.8$ N. Total mass = $m_1 + m_2 = 3$ kg. $a = 9.8/3 = 3.27$ $\\text{m/s}^{2}$.'
           },
           {
             question: 'A 500 N force is applied at 30° below the horizontal to push a 40 kg box across a frictionless floor. What is the horizontal acceleration? ($\\cos 30° \\approx 0.866$)',
             options: [
-              '6.25 $m/s^{2}$',
-              '10.8 $m/s^{2}$',
-              '12.5 $m/s^{2}$',
-              '1.10 $m/s^{2}$'
+              '6.25 $\\text{m/s}^{2}$',
+              '10.8 $\\text{m/s}^{2}$',
+              '12.5 $\\text{m/s}^{2}$',
+              '1.10 $\\text{m/s}^{2}$'
             ],
             correctAnswer: 1,
-            explanation: '$F_x = 500\\cos 30° = 500 \\times 0.866 = 433$ N. $a = F_x/m = 433/40 = 10.8$ $m/s^{2}$. Using $\\sin 30°$ gives 6.25, ignoring the angle gives 12.5, and dividing by the weight (392 N) instead of the mass gives 1.10.'
+            explanation: '$F_x = 500\\cos 30° = 500 \\times 0.866 = 433$ N. $a = F_x/m = 433/40 = 10.8$ $\\text{m/s}^{2}$. Using $\\sin 30°$ gives 6.25, ignoring the angle gives 12.5, and dividing by the weight (392 N) instead of the mass gives 1.10.'
           }
         ]
       }

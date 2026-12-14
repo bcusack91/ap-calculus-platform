@@ -149,7 +149,7 @@ A 10 $\\text{m}^2$ wall has 2.0 cm of wood ($k = 0.12$ W/(m·K)) on the inside a
       id: 'ht5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Conduction Problem Solving**
+**Part Check: Conduction Problem Solving**
       `,
       exercise: {
         questions: [

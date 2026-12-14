@@ -38,7 +38,34 @@ export const englangWritingForAudiencePart2Data = {
 | **Purpose** | To explain why the new approach was succeeding and to persuade the respectable non-drinkers to join it |
 
 Lincoln opens by asking his hearers to "inquire what those causes are." The rest of the address is, in effect, an audience analysis of the whole temperance movement.
-
+`
+    },
+    {
+      id: 'englangw2-situation-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Lincoln's opening request that his hearers "inquire what those causes are" frames the address chiefly as`,
+            options: [
+              `an analysis of why persuasion was suddenly succeeding, not a plea for sobriety`,
+              `a sermon condemning the drinkers who had still not signed the society's pledge`,
+              `a tribute to George Washington's own views on drinking and on public virtue`,
+              `a defense of Lincoln's record as a member of the Illinois House of Representatives`
+            ],
+            correctAnswer: 0,
+            explanation: `The cause was "suddenly gaining members," and Lincoln asks his audience to look for the reasons, so the address becomes "an audience analysis of the whole temperance movement." Washington's birthday is only the occasion; nothing in the lesson suggests the address is about Washington's views.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangw2-situation-2',
+      type: 'text' as const,
+      content: `
 ## Who Gets Heard: Motive and Approachability
 
 Lincoln's first diagnosis is about the **speaker**, not the message.
@@ -122,7 +149,12 @@ The sentence climbs in three steps ("not much," "still less," "least of all"). E
 Then comes the most quoted passage in the address.
 
 > When the conduct of men is designed to be influenced, persuasion, kind, unassuming persuasion, should ever be adopted. It is an old and a true maxim that "a drop of honey catches more flies than a gallon of gall." So with men. If you would win a man to your cause, first convince him that you are his sincere friend. Therein is a drop of honey that catches his heart, which, say what he will, is the great highroad to his reason; and which, when once gained, you will find but little trouble in convincing his judgment of the justice of your cause, if indeed that cause really be a just one. On the contrary, assume to dictate to his judgment, or to command his action, or to mark him as one to be shunned and despised, and he will retreat within himself, close all the avenues to his head and his heart; and though your cause be naked truth itself, transformed to the heaviest lance, harder than steel, and sharper than steel can be made, and though you throw it with more than herculean force and precision, you shall be no more able to pierce him than to penetrate the hard shell of a tortoise with a rye straw.
-
+`
+    },
+    {
+      id: 'englangw2-denounce-2',
+      type: 'text' as const,
+      content: `
 ### Reading the passage closely
 
 | Choice | What it does for the audience |
@@ -179,7 +211,34 @@ He then answers it in two steps.
 > Nor is the condescension very great. In my judgment such of us as have never fallen victims have been spared more by the absence of appetite than from any mental or moral superiority over those who have.
 
 This is where Lincoln solves his own ethos problem. He is a lawyer, one of the speakers he said audiences distrust, and a non-drinker addressing reformed drinkers. By saying "such of us," he places himself among the people who were merely lucky, not better. He claims no superiority, so there is no vanity for the audience to suspect.
-
+`
+    },
+    {
+      id: 'englangw2-objection-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Lincoln's comparison between Omnipotence taking on "the form of sinful man" and the "infinitely lesser condescension" of signing persuades the objectors chiefly because it`,
+            options: [
+              `presents Lincoln as a religious teacher whose faith exceeds that of his hearers`,
+              `holds them to a belief they already profess, so refusing would contradict it`,
+              `admits that signing the pledge is a humiliation that no one should accept`,
+              `moves the debate away from the pledge and onto a dispute over doctrine`
+            ],
+            correctAnswer: 1,
+            explanation: `Lincoln argues from the objectors' values, not his own: if they believe in a far greater condescension, they cannot consistently refuse a small one. Claiming superior faith would undercut his ethos, which the lesson shows he protects by claiming no superiority at all.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangw2-objection-2',
+      type: 'text' as const,
+      content: `
 ### The bonnet analogy
 
 Some in the audience doubted that one person's signature could influence anyone else. Lincoln answers with a case from their own lives.

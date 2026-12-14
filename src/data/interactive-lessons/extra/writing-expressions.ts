@@ -676,14 +676,14 @@ Write each expression using $n$. Use \`+\`, \`-\`, \`/\`, parentheses, and write
         type: 'text' as const,
         content: `## One Last Check
 
-You've practiced keywords, the order trap, grouping, and real-world rules. The Exit Quiz below pulls from all four — read each phrase slowly and watch the order.
+You've practiced keywords, the order trap, grouping, and real-world rules. The Part Check below pulls from all four — read each phrase slowly and watch the order.
 
 > 🔑 **Final reminders:** *"less than"* flips, *"the sum of"* groups, and a number always sits in front of its variable.`,
       },
       {
         id: 'we5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

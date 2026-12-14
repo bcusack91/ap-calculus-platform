@@ -38,7 +38,9 @@ export const parts: LessonData[] = [
 
 Every fraction has two parts:
 
-$$\\frac{\\text{numerator}}{\\text{denominator}} = \\frac{\\text{how many pieces you have}}{\\text{how many equal pieces the whole is cut into}}$$
+$$\\frac{\\text{numerator}}{\\text{denominator}} = \\frac{\\text{pieces you have}}{\\text{equal pieces in the whole}}$$
+
+The numerator counts how many pieces you have. The denominator counts how many equal pieces the whole is cut into.
 
 The **denominator** (bottom) tells you the *size* of each piece. A bigger denominator means **smaller** pieces.
 
@@ -675,7 +677,7 @@ Add and simplify. Enter a fraction or mixed number in lowest terms, like \`5/6\`
       {
         id: 'auf5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

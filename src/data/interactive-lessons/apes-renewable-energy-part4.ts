@@ -195,7 +195,10 @@ So 4,000 L of ethanol replaces only about 2,600 L of gasoline.
 **D. Hydrogen efficiency.** Electrolysis uses 55 kWh of electricity to make 1 kg of hydrogen. The kilogram holds 33 kWh of chemical energy, and a fuel cell turns it into 16.5 kWh of electricity.
 
 $$\\text{Fuel cell efficiency} = \\frac{16.5}{33} \\times 100 = 50\\%$$
-$$\\text{Overall, electricity in to electricity out} = \\frac{16.5}{55} \\times 100 = 30\\%$$
+
+Overall, from electricity in to electricity out:
+
+$$\\frac{16.5}{55} \\times 100 = 30\\%$$
 
 Seventy percent of the original electricity is lost as heat along the way, which is the cost of using hydrogen as a carrier.
       `

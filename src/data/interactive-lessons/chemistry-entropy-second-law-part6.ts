@@ -187,7 +187,7 @@ This workshop features multi-step problems that mirror the AP Chemistry exam for
       id: 'en6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Entropy Workshop** ✅
+**Part Check: Entropy Workshop** ✅
       `,
       exercise: {
         questions: [

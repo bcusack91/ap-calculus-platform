@@ -40,6 +40,36 @@ Acceleration is any change in *velocity* — speeding up, slowing down, **or tur
 **Sign convention:** "deceleration" simply means acceleration pointing opposite to the velocity. An object moving in the $+x$ direction and slowing down has a negative acceleration.`
     },
     {
+      id: 'kin1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Motion Concepts & Graphs** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `The slope of a position-time graph at a given instant equals the object's:`,
+            options: [`Instantaneous acceleration`, `Displacement from the origin`, `Total distance traveled so far`, `Instantaneous velocity`],
+            correctAnswer: 3,
+            yield: 'ULTRA_HIGH',
+            explanation: `Slope of $x$-$t$ is $\\Delta x/\\Delta t$, which is velocity; at a single instant it is the slope of the tangent line, the instantaneous velocity. Slope of a $v$-$t$ graph (not $x$-$t$) gives acceleration. The displacement from the origin is the graph's height at that instant, not its slope, and distance traveled is never read from a slope.`
+          },
+          {
+            question: `A car moving in the $+x$ direction applies its brakes. While slowing, its acceleration is:`,
+            options: [`Along $+x$, the way the car moves`, `In the $-x$ direction`, `Zero, since the car still moves forward`, `Perpendicular to the motion`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Slowing down means the acceleration points opposite to the velocity. With velocity in $+x$, the braking acceleration is in $-x$. Acceleration along the motion would speed the car up; zero acceleration would mean constant velocity, even though the car is still moving forward; and a perpendicular acceleration would turn the car without slowing it.`
+          },
+          {
+            question: `Can an object have zero velocity but nonzero acceleration at the same instant?`,
+            options: [`No — zero velocity forces zero acceleration`, `Only if its mass is changing`, `Yes — e.g., a ball at the top of a vertical throw`, `Only in circular motion`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `At the peak of a vertical throw, $v = 0$ for an instant but $a = g = 10\\;\\text{m/s}^2$ downward the whole time — which is exactly why the ball doesn't stay up there. Acceleration depends on how velocity changes, not on mass, and it is not limited to circular motion.`
+          }
+        ]
+      }
+    },
+    {
       id: 'kin1-graphs',
       type: 'text' as const,
       content: `### Reading Motion Graphs (High Yield)
@@ -78,9 +108,9 @@ Key readings:
 **(d) Why they differ.** The path doubled back on itself, so the $100\\;\\text{m}$ walked west adds to the distance but cancels part of the displacement: $8\\;\\text{m/s}$ of speed against $4\\;\\text{m/s}$ of velocity.`
     },
     {
-      id: 'kin1-quiz1',
+      id: 'kin1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Motion Concepts & Graphs** 🎯`,
+      content: `**Quick check: Reading Motion Graphs (High Yield)** 🎯`,
       exercise: {
         questions: [
           {
@@ -96,27 +126,6 @@ Key readings:
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `Displacement is the area under a $v$-$t$ graph: $(6)(5) = 30$ m. Dividing ($6/5 = 1.2$) or adding ($6+5=11$) are the classic errors, and 0 m reads the zero slope (no acceleration) as no motion.`
-          },
-          {
-            question: `The slope of a position-time graph at a given instant equals the object's:`,
-            options: [`Instantaneous acceleration`, `Displacement from the origin`, `Total distance traveled so far`, `Instantaneous velocity`],
-            correctAnswer: 3,
-            yield: 'ULTRA_HIGH',
-            explanation: `Slope of $x$-$t$ is $\\Delta x/\\Delta t$, which is velocity; at a single instant it is the slope of the tangent line, the instantaneous velocity. Slope of a $v$-$t$ graph (not $x$-$t$) gives acceleration. The displacement from the origin is the graph's height at that instant, not its slope, and distance traveled is never read from a slope.`
-          },
-          {
-            question: `A car moving in the $+x$ direction applies its brakes. While slowing, its acceleration is:`,
-            options: [`Along $+x$, the way the car moves`, `In the $-x$ direction`, `Zero, since the car still moves forward`, `Perpendicular to the motion`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Slowing down means the acceleration points opposite to the velocity. With velocity in $+x$, the braking acceleration is in $-x$. Acceleration along the motion would speed the car up; zero acceleration would mean constant velocity, even though the car is still moving forward; and a perpendicular acceleration would turn the car without slowing it.`
-          },
-          {
-            question: `Can an object have zero velocity but nonzero acceleration at the same instant?`,
-            options: [`No — zero velocity forces zero acceleration`, `Only if its mass is changing`, `Yes — e.g., a ball at the top of a vertical throw`, `Only in circular motion`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `At the peak of a vertical throw, $v = 0$ for an instant but $a = g = 10\\;\\text{m/s}^2$ downward the whole time — which is exactly why the ball doesn't stay up there. Acceleration depends on how velocity changes, not on mass, and it is not limited to circular motion.`
           }
         ]
       }

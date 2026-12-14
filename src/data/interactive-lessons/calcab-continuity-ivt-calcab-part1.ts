@@ -200,7 +200,7 @@ These function types are continuous on their **entire domains**:
     {
       id: 'ci1-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz — Continuity Basics** ✅`,
+      content: `**Part Check: Continuity Basics** ✅`,
       exercise: {
         questions: [
           {

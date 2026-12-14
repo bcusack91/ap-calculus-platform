@@ -30,6 +30,36 @@ The trap — equating the bullet's initial KE to the final potential energy $(M+
 Momentum is a vector, so in 2-D collisions, $p_x$ and $p_y$ are conserved **independently**. A car heading east and a car heading north that lock together leave the crash moving somewhere between east and north (exactly northeast only when the two momenta are equal) — each component of the wreck's momentum equals the corresponding incoming component.`
     },
     {
+      id: 'mom3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Recoil & the Ballistic Pendulum** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A $60\\;\\text{kg}$ astronaut at rest in space throws a $2\\;\\text{kg}$ wrench forward at $15\\;\\text{m/s}$. The astronaut recoils at:`,
+            options: [`$2\\;\\text{m/s}$ along the throw`, `$0.5\\;\\text{m/s}$ opposite to the throw`, `$0.5\\;\\text{m/s}$ along the throw`, `$2\\;\\text{m/s}$ opposite to the throw`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Total momentum stays zero: $(2)(15) = (60)v \\Rightarrow v = 30/60 = 0.5\\;\\text{m/s}$, directed opposite the wrench. $2\\;\\text{m/s}$ inverts the ratio ($60/30$). Recoil is always opposite the thrown mass; a rocket works the same way, throwing exhaust backward to move forward.`
+          },
+          {
+            question: `A firecracker at rest explodes into two pieces: a $1\\;\\text{kg}$ piece flying east at $6\\;\\text{m/s}$ and a $2\\;\\text{kg}$ piece. The second piece moves:`,
+            options: [`West at $3\\;\\text{m/s}$`, `West at $6\\;\\text{m/s}$`, `East at $3\\;\\text{m/s}$`, `East at $6\\;\\text{m/s}$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Momentum must remain zero: $(1)(6) = (2)v \\Rightarrow v = 3\\;\\text{m/s}$, directed west to cancel the eastward momentum. The heavier fragment moves slower by the mass ratio, so an equal $6\\;\\text{m/s}$ is wrong, and an eastward piece could never cancel the first one.`
+          },
+          {
+            question: `A $3\\;\\text{kg}$ cart moving at $+4\\;\\text{m/s}$ collides head-on with a $1\\;\\text{kg}$ cart moving at $-4\\;\\text{m/s}$, and they stick. The pair's final velocity is:`,
+            options: [`$0\\;\\text{m/s}$`, `$4\\;\\text{m/s}$ in the heavier cart's direction`, `$2\\;\\text{m/s}$ in the heavier cart's direction`, `$8\\;\\text{m/s}$ in the heavier cart's direction`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Signed sum: $p = (3)(+4) + (1)(-4) = +8\\;\\text{kg}\\cdot\\text{m/s}$; divide by $4\\;\\text{kg}$ to get $+2\\;\\text{m/s}$. Head-on momenta partially cancel — forgetting the minus sign gives $16/4 = 4\\;\\text{m/s}$. Zero assumes equal speeds mean equal momenta (the masses differ), and $8\\;\\text{m/s}$ forgets to divide the net momentum by the total mass.`
+          }
+        ]
+      }
+    },
+    {
       id: 'mom3-worked',
       type: 'text' as const,
       content: `### Worked Example — Ballistic Pendulum, Start to Finish
@@ -61,38 +91,17 @@ Momentum is a vector, so in 2-D collisions, $p_x$ and $p_y$ are conserved **inde
 **(b) Who gets the energy.** The momenta are equal in magnitude, but the bullet carries $\\tfrac{1}{2}(0.01)(400)^2 = 800\\;\\text{J}$ against the rifle's $\\tfrac{1}{2}(4)(1)^2 = 2\\;\\text{J}$. At fixed $p$, $KE = p^2/2m$, so the lighter partner always takes most of the kinetic energy.`
     },
     {
-      id: 'mom3-quiz1',
+      id: 'mom3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Recoil & the Ballistic Pendulum** 🎯`,
+      content: `**Quick check: Ballistic Pendulum, Start to Finish** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A $60\\;\\text{kg}$ astronaut at rest in space throws a $2\\;\\text{kg}$ wrench forward at $15\\;\\text{m/s}$. The astronaut recoils at:`,
-            options: [`$2\\;\\text{m/s}$ along the throw`, `$0.5\\;\\text{m/s}$ opposite to the throw`, `$0.5\\;\\text{m/s}$ along the throw`, `$2\\;\\text{m/s}$ opposite to the throw`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Total momentum stays zero: $(2)(15) = (60)v \\Rightarrow v = 30/60 = 0.5\\;\\text{m/s}$, directed opposite the wrench. $2\\;\\text{m/s}$ inverts the ratio ($60/30$). Recoil is always opposite the thrown mass; a rocket works the same way, throwing exhaust backward to move forward.`
-          },
           {
             question: `In a ballistic pendulum, why is it invalid to set the bullet's initial kinetic energy equal to the final potential energy $(M+m)gh$?`,
             options: [`Momentum is not conserved during the collision`, `Gravity does too much work during the brief collision`, `The bullet transfers most of its momentum to the Earth`, `Kinetic energy is lost to heat and deformation when the bullet embeds`],
             correctAnswer: 3,
             yield: 'MEDIUM',
             explanation: `Embedding is perfectly inelastic — typically over 90% of the bullet's KE becomes heat and deformation. Energy conservation applies only to the swing AFTER the collision; momentum conservation handles the collision itself, so momentum IS conserved there. Gravity does negligible work over the brief contact, and the strings and Earth supply negligible horizontal impulse, so the bullet's momentum goes to the block.`
-          },
-          {
-            question: `A firecracker at rest explodes into two pieces: a $1\\;\\text{kg}$ piece flying east at $6\\;\\text{m/s}$ and a $2\\;\\text{kg}$ piece. The second piece moves:`,
-            options: [`West at $3\\;\\text{m/s}$`, `West at $6\\;\\text{m/s}$`, `East at $3\\;\\text{m/s}$`, `East at $6\\;\\text{m/s}$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Momentum must remain zero: $(1)(6) = (2)v \\Rightarrow v = 3\\;\\text{m/s}$, directed west to cancel the eastward momentum. The heavier fragment moves slower by the mass ratio, so an equal $6\\;\\text{m/s}$ is wrong, and an eastward piece could never cancel the first one.`
-          },
-          {
-            question: `A $3\\;\\text{kg}$ cart moving at $+4\\;\\text{m/s}$ collides head-on with a $1\\;\\text{kg}$ cart moving at $-4\\;\\text{m/s}$, and they stick. The pair's final velocity is:`,
-            options: [`$0\\;\\text{m/s}$`, `$4\\;\\text{m/s}$ in the heavier cart's direction`, `$2\\;\\text{m/s}$ in the heavier cart's direction`, `$8\\;\\text{m/s}$ in the heavier cart's direction`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Signed sum: $p = (3)(+4) + (1)(-4) = +8\\;\\text{kg}\\cdot\\text{m/s}$; divide by $4\\;\\text{kg}$ to get $+2\\;\\text{m/s}$. Head-on momenta partially cancel — forgetting the minus sign gives $16/4 = 4\\;\\text{m/s}$. Zero assumes equal speeds mean equal momenta (the masses differ), and $8\\;\\text{m/s}$ forgets to divide the net momentum by the total mass.`
           },
           {
             question: `After a bullet embeds in a pendulum block, the $2\\;\\text{kg}$ combination moves at $3\\;\\text{m/s}$ ($g = 10\\;\\text{m/s}^2$). It swings up to a height of:`,

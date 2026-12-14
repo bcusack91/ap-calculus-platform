@@ -1,3 +1,5 @@
+import { atwoodFig } from './physics1-figures'
+
 export const physCCOMPart5Data = {
   topicSlug: "center-of-mass-physics-c",
   sections: [
@@ -65,6 +67,7 @@ The second piece lands at $3R/2$ from the launch point — 50% farther than the 
     {
       id: 'com5-atwood',
       type: 'text' as const,
+      figure: atwoodFig,
       content: `## COM of an Atwood Machine
 
 Consider an Atwood machine with masses $m_1 > m_2$, connected by a massless string over a frictionless pulley.

@@ -279,9 +279,9 @@ Maria is 5 years older than twice her brother's age. If Maria is 31, how old is 
           {
             question: 'Two friends have \\$95 combined. Friend A has \\$15 more than Friend B. How much does Friend B have?',
             options: [
-              '$40',
+              '\\$40',
               '$45$',
-              '$50',
+              '\\$50',
               '$55$'
             ],
             correctAnswer: 0,

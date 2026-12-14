@@ -223,7 +223,7 @@ $$\\boxed{\\text{Choose an indicator whose } pK_{In} \\text{ is close to the equ
       id: 'at7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Titrations** ✅
+**Part Check: Titrations** ✅
       `,
       exercise: {
         questions: [

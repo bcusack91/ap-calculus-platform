@@ -38,12 +38,12 @@ $A = 1000(1.06)^2 = 1000(1.1236) = 1123.6$ → **\\$1,123.60** ✅
       exercise: {
         questions: [
           {
-                    "question": "$500 at 10% compounded annually for 1 year:",
+                    "question": "\\$500 at 10% compounded annually for 1 year:",
                     "options": [
-                              "$550",
-                              "$510",
-                              "$600",
-                              "$5000"
+                              "\\$550",
+                              "\\$510",
+                              "\\$600",
+                              "\\$5000"
                     ],
                     "correctAnswer": 0,
                     "explanation": "500(1.10) = 550."
@@ -57,11 +57,11 @@ $A = 1000(1.06)^2 = 1000(1.1236) = 1123.6$ → **\\$1,123.60** ✅
       content: `
 **Compound Interest** 🧮
 
-1) $500 at 10%, 1 year, annual. A = ?
+1) \\$500 at 10%, 1 year, annual. A = ?
 
-2) $1000 at 5%, 2 years, annual. A = ?
+2) \\$1000 at 5%, 2 years, annual. A = ?
 
-3) $1000 at 6%, 1 year, annual. A = ?
+3) \\$1000 at 6%, 1 year, annual. A = ?
     
     `,
       exercise: {

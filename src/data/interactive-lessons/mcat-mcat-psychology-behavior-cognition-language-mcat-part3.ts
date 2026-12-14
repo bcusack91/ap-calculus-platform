@@ -16,9 +16,12 @@ export const mcatPsychCogLangPart3Data = {
 | **Morphemes** | Smallest MEANING-bearing units | "un-break-able" = 3 morphemes; the plural -s is one |
 | **Syntax** | Rules ordering words into sentences | Grammatical but meaningless sentences prove syntax ≠ semantics |
 | **Semantics** | Meaning of words and sentences | Why "colorless green ideas" feels empty |
-| **Pragmatics** | Use in context — tone, implication, register | "Can you pass the salt?" is a request, not a question |
-
-<!-- yield:low -->
+| **Pragmatics** | Use in context — tone, implication, register | "Can you pass the salt?" is a request, not a question |`
+    },
+    {
+      id: 'cog3-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - English uses roughly 40 phonemes.
 <!-- /yield -->
 
@@ -55,56 +58,6 @@ Global aphasia = both regions. Left-dominant in nearly all right-handers, most l
 <!-- /yield -->`
     },
     {
-      id: 'cog3-worked',
-      type: 'text' as const,
-      content: `### Worked Example — An Aphasia-Localization Passage, Fully Read
-
-**Problem 1.** After strokes, Patient 1 speaks in slow, strained fragments ("...son... visit... Tuesday"), follows three-step commands, is frustrated, and has a weak right arm. Patient 2 speaks rapid, melodic sentences full of invented words ("the flibbers were on the granting"), fails simple commands, and seems untroubled.
-
-- **(a)** Scored on fluency and comprehension, which aphasia does Patient 1 have?
-- **(b)** And Patient 2?
-- **(c)** Why does Patient 1 have a weak right arm when Patient 2 does not?
-- **(d)** Why is one patient frustrated and the other untroubled?
-- **(e)** Could Patient 2's speech instead be a psychotic thought disorder?
-
-**(a) Broca's aphasia.** Score fluency and comprehension before naming anything. Nonfluent speech with intact comprehension is Broca's (expressive) aphasia.
-
-**(b) Wernicke's aphasia.** Fluent speech, poor comprehension, neologisms and unawareness make Wernicke's (receptive) aphasia.
-
-**(c) The neighbor sign.** Broca's area sits in the left frontal lobe beside the motor strip's face area, so a stroke there often spreads into the adjacent arm and face motor cortex; the left hemisphere controls the right body. Wernicke's area (left temporal) is far from motor cortex, so Patient 2 lacks weakness.
-
-**(d) Comprehension decides insight.** The contrast follows from comprehension: Patient 1 can hear his own errors; Patient 2 cannot fully monitor hers.
-
-**(e) No.** Psychotic speech is disorganized at the IDEA level, with intact grammar and word machinery. Wernicke's speech is linguistically broken, with neologisms and comprehension failure.
-
-**Problem 2.** A third stroke patient converses almost normally and understands well, but cannot repeat the phrase "no ifs, ands, or buts" despite trying.
-
-- **(a)** Scored on fluency and comprehension, which syndrome does this leave?
-- **(b)** Which structure is damaged, and why does that break only repetition?
-- **(c)** Could the failure be a memory problem instead?
-
-**(a) Conduction aphasia.** Fluent speech and good comprehension rule out both Broca's and Wernicke's aphasia; an isolated repetition failure is conduction aphasia.
-
-**(b) The arcuate fasciculus.** It connects Wernicke's area to Broca's area. With both centers working but the link cut, conversation still flows, while the direct route from a just-heard phrase to spoken output is broken.
-
-**(c) No.** Repeating a just-heard phrase fails while conversation succeeds, which isolates the perception-to-production relay, not storage.
-
-**Problem 3.** Adult immigrants who learned English after moving to the U.S. take a grammar-judgment test. Those who arrived as young children score like native speakers; scores fall steadily the later they arrived, yet every group has a large English vocabulary.
-
-- **(a)** Which part of language shows the age effect, and which does not?
-- **(b)** What does a decline with age of arrival suggest about how grammar is learned?
-- **(c)** A critic says late arrivals simply had fewer years of English. How would you test that?
-- **(d)** Why does a reinforcement account struggle with this pattern?
-
-**(a) Syntax, not vocabulary.** Grammar judgments depend on age of arrival; vocabulary does not. It is the same split the critical period predicts for first languages.
-
-**(b) A sensitive period for grammar.** Native-like syntax comes most easily from early exposure, and the window narrows with age: a maturational limit, as Chomsky's nativist account predicts.
-
-**(c) Match on exposure.** Compare speakers with the same years in the country but different ages of arrival. If age of arrival still predicts scores, maturation, not amount of exposure, explains the gap.
-
-**(d) Reinforcement is available at any age.** Late arrivals are corrected and rewarded for English too, so imitation and reinforcement cannot explain why their grammar stays nonnative.`
-    },
-    {
       id: 'cog3-quiz1',
       type: 'multiple-choice' as const,
       content: `**Language Structure, Development & Aphasias** 🎯`,
@@ -130,7 +83,39 @@ Global aphasia = both regions. Left-dominant in nearly all right-handers, most l
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `Vocabulary (learnable at any age) dissociating from syntax (native only with early exposure) is the fingerprint of a maturationally limited window for grammar — Chomsky's nativist prediction, echoed in cases like Genie. Reinforcement is available to adult learners too, so behaviorism cannot explain the age effect; linguistic determinism concerns language shaping thought, not when grammar can be acquired; and sign languages are fully syntactic natural languages.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'cog3-worked',
+      type: 'text' as const,
+      content: `### Worked Example — An Aphasia-Localization Passage, Fully Read
+
+**Problem 1.** After strokes, Patient 1 speaks in slow, strained fragments ("...son... visit... Tuesday"), follows three-step commands, is frustrated, and has a weak right arm. Patient 2 speaks rapid, melodic sentences full of invented words ("the flibbers were on the granting"), fails simple commands, and seems untroubled.
+
+- **(a)** Scored on fluency and comprehension, which aphasia does Patient 1 have?
+- **(b)** And Patient 2?
+- **(c)** Why does Patient 1 have a weak right arm when Patient 2 does not?
+- **(d)** Why is one patient frustrated and the other untroubled?
+- **(e)** Could Patient 2's speech instead be a psychotic thought disorder?
+
+**(a) Broca's aphasia.** Score fluency and comprehension before naming anything. Nonfluent speech with intact comprehension is Broca's (expressive) aphasia.
+
+**(b) Wernicke's aphasia.** Fluent speech, poor comprehension, neologisms and unawareness make Wernicke's (receptive) aphasia.
+
+**(c) The neighbor sign.** Broca's area sits in the left frontal lobe beside the motor strip's face area, so a stroke there often spreads into the adjacent arm and face motor cortex; the left hemisphere controls the right body. Wernicke's area (left temporal) is far from motor cortex, so Patient 2 lacks weakness.
+
+**(d) Comprehension decides insight.** The contrast follows from comprehension: Patient 1 can hear his own errors; Patient 2 cannot fully monitor hers.
+
+**(e) No.** Psychotic speech is disorganized at the IDEA level, with intact grammar and word machinery. Wernicke's speech is linguistically broken, with neologisms and comprehension failure.`
+    },
+    {
+      id: 'cog3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: An Aphasia-Localization Passage, Fully Read** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A 20-month-old says "more milk," "daddy go," and "want cookie," omitting articles and verb endings but preserving word order. This stage is called:`,
             options: [`The canonical babbling stage`, `The holophrastic (one-word) stage`, `The telegraphic stage`, `The overregularization stage`],
@@ -147,6 +132,36 @@ Global aphasia = both regions. Left-dominant in nearly all right-handers, most l
           }
         ]
       }
+    },
+    {
+      id: 'cog3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A third stroke patient converses almost normally and understands well, but cannot repeat the phrase "no ifs, ands, or buts" despite trying.
+
+- **(a)** Scored on fluency and comprehension, which syndrome does this leave?
+- **(b)** Which structure is damaged, and why does that break only repetition?
+- **(c)** Could the failure be a memory problem instead?
+
+**(a) Conduction aphasia.** Fluent speech and good comprehension rule out both Broca's and Wernicke's aphasia; an isolated repetition failure is conduction aphasia.
+
+**(b) The arcuate fasciculus.** It connects Wernicke's area to Broca's area. With both centers working but the link cut, conversation still flows, while the direct route from a just-heard phrase to spoken output is broken.
+
+**(c) No.** Repeating a just-heard phrase fails while conversation succeeds, which isolates the perception-to-production relay, not storage.
+
+**Problem 3.** Adult immigrants who learned English after moving to the U.S. take a grammar-judgment test. Those who arrived as young children score like native speakers; scores fall steadily the later they arrived, yet every group has a large English vocabulary.
+
+- **(a)** Which part of language shows the age effect, and which does not?
+- **(b)** What does a decline with age of arrival suggest about how grammar is learned?
+- **(c)** A critic says late arrivals simply had fewer years of English. How would you test that?
+- **(d)** Why does a reinforcement account struggle with this pattern?
+
+**(a) Syntax, not vocabulary.** Grammar judgments depend on age of arrival; vocabulary does not. It is the same split the critical period predicts for first languages.
+
+**(b) A sensitive period for grammar.** Native-like syntax comes most easily from early exposure, and the window narrows with age: a maturational limit, as Chomsky's nativist account predicts.
+
+**(c) Match on exposure.** Compare speakers with the same years in the country but different ages of arrival. If age of arrival still predicts scores, maturation, not amount of exposure, explains the gap.
+
+**(d) Reinforcement is available at any age.** Late arrivals are corrected and rewarded for English too, so imitation and reinforcement cannot explain why their grammar stays nonnative.`
     },
     {
       id: 'cog3-summary',

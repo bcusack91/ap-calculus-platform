@@ -29,9 +29,12 @@ Functional groups are the vocabulary of every organic and biochemistry passage. 
 | Amine | $-NR_2$ | -amine | amino- |
 | Ether | R-O-R | (none) | alkoxy- |
 | Alkyl halide | R-X | (none) | halo- (chloro-, bromo-) |
-| Alkene / alkyne | C=C / $C{\\equiv}C$ | -ene / -yne | — |
-
-### Priority Order (who gets the suffix)
+| Alkene / alkyne | C=C / $C{\\equiv}C$ | -ene / -yne | — |`
+    },
+    {
+      id: 'fgrp1-intro-2',
+      type: 'text' as const,
+      content: `### Priority Order (who gets the suffix)
 
 $$\\text{acid} > \\text{anhydride} > \\text{ester} > \\text{acyl halide} > \\text{amide} > \\text{nitrile} > \\text{aldehyde} > \\text{ketone} > \\text{alcohol} > \\text{amine}$$
 
@@ -60,6 +63,36 @@ $$DoU = \\frac{2C + 2 + N - H - X}{2}$$
 Oxygen and sulfur are ignored. Each ring or pi bond counts once; a benzene ring = 4; a C=O = 1; a nitrile = 2. Compute DoU FIRST when matching a formula to candidate structures.
 
 **IR anchors** (used in the worked examples): alcohol O-H, broad ~3300; carboxylic acid O-H, very broad 2500-3300; C=O, sharp ~1700-1740 (esters ~1740); C-O, 1000-1300.`
+    },
+    {
+      id: 'fgrp1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Group Recognition & Naming** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Tert-butylamine, $(CH_3)_3C{-}NH_2$, is classified as:`,
+            options: [`A primary amine, since nitrogen bears just one carbon`, `A tertiary amine, since the attached carbon is tertiary`, `A secondary amine, since nitrogen carries two hydrogens`, `A quaternary amine, since nitrogen has four electron groups`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Amine classification counts R groups ON NITROGEN: one here, so primary — even though that R group is a tertiary carbon. Alcohols and halides classify by the carbon instead. The MCAT plants this asymmetry deliberately. Hydrogens on nitrogen are not what is counted, and a lone pair is not a substituent — a quaternary ammonium ion needs four carbon groups on N.`
+          },
+          {
+            question: `Which pair correctly distinguishes an ester from an ether?`,
+            options: [`Ester: R-O-R; ether: R-CO-O-R`, `Ester: R-CO-NH-R; ether: R-O-R`, `Ester: R-CO-O-R; ether: R-O-R`, `Ester: R-CO-OH; ether: R-O-R`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The ester linkage is -C(=O)-O-C: one of the oxygen's neighbors is a carbonyl carbon and the other is a carbon. An ether's oxygen sits between two ordinary carbons. Assigning R-O-R to the ester swaps the two groups; R-CO-NH-R is an amide and R-CO-OH is a carboxylic acid. This single C=O changes reactivity (hydrolyzable vs inert), IR (1740 band), and NMR shifts.`
+          },
+          {
+            question: `A carbon bearing both an -OH and an -OR group, found at C1 of ring-form glucose, marks which functional group?`,
+            options: [`A hemiacetal`, `An acetal`, `A hydrate (gem-diol)`, `An epoxide`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `OH + OR on the same carbon = hemiacetal — the signature of a sugar's anomeric carbon in its free (reducing) form. Replacing that OH with a second OR (as in a glycosidic bond) upgrades it to a full acetal, which has no OH on that carbon and is no longer reducing. A hydrate (gem-diol) carries two OH groups on one carbon and no OR, and an epoxide is a three-membered cyclic ether with no OH at all.`
+          }
+        ]
+      }
     },
     {
       id: 'fgrp1-worked-examples',
@@ -94,9 +127,35 @@ Oxygen and sulfur are ignored. Each ring or pi bond counts once; a benzene ring 
 
 **(c) Candidates.** Unsaturated alcohols (e.g., 3-buten-1-ol), enol ethers, cyclic ethers (THF) and cyclobutanol.
 
-**(d) IR.** Alcohols show a broad O-H band near 3350; ethers have no O-H, only C-O at 1000-1300. DoU plus one spectroscopic fact eliminates most of the answer grid before any detailed analysis.
-
-**Problem 3.** Aspirin's IUPAC name is 2-acetoxybenzoic acid. Decode its functional groups from the name alone.
+**(d) IR.** Alcohols show a broad O-H band near 3350; ethers have no O-H, only C-O at 1000-1300. DoU plus one spectroscopic fact eliminates most of the answer grid before any detailed analysis.`
+    },
+    {
+      id: 'fgrp1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Recognition & Naming** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which functional group takes the suffix in a molecule containing a ketone, an alcohol, and a carboxylic acid?`,
+            options: [`The ketone (-one)`, `The carboxylic acid (-oic acid)`, `The alcohol (-ol)`, `Whichever group has the lowest locant`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The priority order puts the carboxylic acid on top: it takes the suffix and C1. The ketone appears as "oxo-" and the alcohol as "hydroxy-". Priority determines the suffix; locants are then chosen to favor that principal group — not the other way around.`
+          },
+          {
+            question: `The degrees of unsaturation for $C_7H_7NO_2$ is:`,
+            options: [`3`, `4`, `6`, `5`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `$DoU = (2 \\times 7 + 2 + 1 - 7)/2 = (14 + 2 + 1 - 7)/2 = 10/2 = 5$. Nitrogen ADDS one to the numerator; oxygen is ignored. Subtracting N instead of adding it gives 4, and dropping the +2 gives 4 as well. Five degrees fits, for example, nitrotoluene or an aminobenzoic acid: a benzene ring (4) plus one more pi bond.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fgrp1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Aspirin's IUPAC name is 2-acetoxybenzoic acid. Decode its functional groups from the name alone.
 
 - **(a)** What does the suffix "-benzoic acid" tell you?
 - **(b)** What group does the prefix "2-acetoxy-" add, and why is it only a prefix?
@@ -119,50 +178,6 @@ Oxygen and sulfur are ignored. Each ring or pi bond counts once; a benzene ring 
 **(b) IR.** The acid shows the 2500-3300 O-H smear; the ester shows 1740 plus a strong C-O and no O-H; the hydroxy carbonyls show BOTH a broad 3400 O-H and a C=O.
 
 **(c) Chemical tests.** Only the acid liberates $CO_2$ from bicarbonate. Tollens is positive for the aldehyde and for hydroxyacetone, an alpha-hydroxy ketone that tautomerizes to an aldehyde (as fructose does). The acid is negative, and methyl acetate stays negative (a formate such as ethyl formate would not).`
-    },
-    {
-      id: 'fgrp1-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Group Recognition & Naming** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `Which functional group takes the suffix in a molecule containing a ketone, an alcohol, and a carboxylic acid?`,
-            options: [`The ketone (-one)`, `The carboxylic acid (-oic acid)`, `The alcohol (-ol)`, `Whichever group has the lowest locant`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `The priority order puts the carboxylic acid on top: it takes the suffix and C1. The ketone appears as "oxo-" and the alcohol as "hydroxy-". Priority determines the suffix; locants are then chosen to favor that principal group — not the other way around.`
-          },
-          {
-            question: `Tert-butylamine, $(CH_3)_3C{-}NH_2$, is classified as:`,
-            options: [`A primary amine, since nitrogen bears just one carbon`, `A tertiary amine, since the attached carbon is tertiary`, `A secondary amine, since nitrogen carries two hydrogens`, `A quaternary amine, since nitrogen has four electron groups`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Amine classification counts R groups ON NITROGEN: one here, so primary — even though that R group is a tertiary carbon. Alcohols and halides classify by the carbon instead. The MCAT plants this asymmetry deliberately. Hydrogens on nitrogen are not what is counted, and a lone pair is not a substituent — a quaternary ammonium ion needs four carbon groups on N.`
-          },
-          {
-            question: `Which pair correctly distinguishes an ester from an ether?`,
-            options: [`Ester: R-O-R; ether: R-CO-O-R`, `Ester: R-CO-NH-R; ether: R-O-R`, `Ester: R-CO-O-R; ether: R-O-R`, `Ester: R-CO-OH; ether: R-O-R`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The ester linkage is -C(=O)-O-C: one of the oxygen's neighbors is a carbonyl carbon and the other is a carbon. An ether's oxygen sits between two ordinary carbons. Assigning R-O-R to the ester swaps the two groups; R-CO-NH-R is an amide and R-CO-OH is a carboxylic acid. This single C=O changes reactivity (hydrolyzable vs inert), IR (1740 band), and NMR shifts.`
-          },
-          {
-            question: `The degrees of unsaturation for $C_7H_7NO_2$ is:`,
-            options: [`3`, `4`, `6`, `5`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `$DoU = (2 \\times 7 + 2 + 1 - 7)/2 = (14 + 2 + 1 - 7)/2 = 10/2 = 5$. Nitrogen ADDS one to the numerator; oxygen is ignored. Subtracting N instead of adding it gives 4, and dropping the +2 gives 4 as well. Five degrees fits, for example, nitrotoluene or an aminobenzoic acid: a benzene ring (4) plus one more pi bond.`
-          },
-          {
-            question: `A carbon bearing both an -OH and an -OR group, found at C1 of ring-form glucose, marks which functional group?`,
-            options: [`A hemiacetal`, `An acetal`, `A hydrate (gem-diol)`, `An epoxide`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `OH + OR on the same carbon = hemiacetal — the signature of a sugar's anomeric carbon in its free (reducing) form. Replacing that OH with a second OR (as in a glycosidic bond) upgrades it to a full acetal, which has no OH on that carbon and is no longer reducing. A hydrate (gem-diol) carries two OH groups on one carbon and no OR, and an epoxide is a three-membered cyclic ether with no OH at all.`
-          }
-        ]
-      }
     },
     {
       id: 'fgrp1-summary',

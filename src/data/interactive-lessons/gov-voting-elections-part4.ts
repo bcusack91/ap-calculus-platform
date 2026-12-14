@@ -14,13 +14,33 @@ export const govVotingElectionsPart4Data = {
 | Section |
 |---|
 | Elections × Parties (party recruitment + nomination + platforms; party sorting + polarization make general elections more partisan) |
-| Elections × Interest groups (PACs + Super PACs + 501(c)(4)s + ratings + endorsements + GOTV; NRA + AIPAC + AARP + AFL-CIO + Chamber of Commerce + Sierra Club + NEA + AFT + ACLU + AFP + Heritage Action) |
-| Elections × Media (free media + paid ads + debates + partisan media; new podcast + social media + manosphere ecosystem 2024) |
+| Elections × Interest groups (PACs + Super PACs + 501(c)(4)s + ratings + endorsements + GOTV) |
+| Elections × Media (free media + paid ads + debates + partisan media; podcasts and social media) |
 | Elections × Public opinion (polling + retrospective voting + economy + presidential approval + congressional approval; "It's the economy stupid") |
 | Elections × Policy (mandate claims + electoral cycles affecting policy; lame duck periods + presidential transitions + first 100 days + midterm losses) |
 
-> 🔑 Key idea: ELECTIONS connect to nearly EVERY OTHER ASPECT of American political system. ELECTIONS × PARTIES — parties recruit candidates + run primaries + adopt platforms + organize caucuses; modern parties more sorted ideologically (Levendusky 2009) creating more partisan general elections (90%+ party loyalty in voting); decline of swing voters + ticket-splitting; nationalization of politics. ELECTIONS × INTEREST GROUPS — groups influence via PACs (regulated direct contributions) + Super PACs (unlimited independent expenditures since SpeechNow 2010) + 501(c)(4)s (dark money — Crossroads GPS + Heritage Action) + RATINGS (NRA grades + ACU/ACLU scores + AFL-CIO COPE + Chamber of Commerce) + ENDORSEMENTS + GOTV; key groups — NRA + AIPAC (Israel) + AARP (seniors) + AFL-CIO (labor) + Chamber of Commerce (business) + Sierra Club (environment) + NEA + AFT (teachers) + ACLU (civil liberties) + AFP/Koch (libertarian) + Heritage Action (conservative). ELECTIONS × MEDIA — FREE MEDIA (news coverage + debates + interviews) + PAID MEDIA (ads — TV + digital + radio); CABLE NEWS (Fox + MSNBC + CNN); PARTISAN MEDIA ECOSYSTEM (Fox + Newsmax + OAN + Daily Wire + Joe Rogan + manosphere podcasts vs MSNBC + NYT + WaPo + NPR); NEW MEDIA — TikTok + Instagram + YouTube + podcasts; 2024 saw MANOSPHERE PODCAST CIRCUIT (Rogan + Theo Von + Andrew Schulz + Lex Fridman + Shawn Ryan + Adin Ross + Nelk Boys + Patrick Bet-David + Tucker Carlson + Logan Paul) drive young men toward Trump. ELECTIONS × PUBLIC OPINION — polling drives campaign strategy + ad placement + candidate visits; RETROSPECTIVE VOTING (V.O. Key 1966 + Fiorina 1981) — voters reward/punish incumbents on PERFORMANCE (especially economy + "It's the economy stupid" Carville 1992); presidential approval predicts midterm losses + future elections; congressional approval historically low (~20%). ELECTIONS × POLICY — winners claim MANDATES; ELECTORAL CYCLES affect policy timing (controversial policies before election; first 100 days for popular initiatives; midterm losses limit ambitious agenda); LAME DUCK periods + presidential transitions + party trifectas matter; modern elections increasingly nationalized + congressional members vote with party.
+> 🔑 Key idea: Elections are linked to almost every other part of the political system. Parties recruit and nominate candidates, and because voters are now sorted by ideology, most partisans vote for their own party and few swing voters remain. Interest groups give through PACs, spend independently through super PACs and 501(c)(4) groups, rate candidates and mobilize members. The media decide which issues and candidates get attention (agenda-setting) and how they are presented (framing), while podcasts and social media let candidates reach voters directly. Public opinion feeds back through polling and retrospective voting: voters reward or punish the party in power for the economy, and presidential approval predicts midterm losses. Finally, elections shape policy: winners claim a mandate, unified party control (a trifecta) makes major laws easier to pass, and lame-duck periods and the first 100 days affect what gets done.
       `
+    },
+    {
+      id: 'govvotin4-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: elections and policy**`,
+      exercise: {
+        questions: [
+          {
+            question: "After winning the presidency, a candidate argues that voters endorsed the full campaign agenda. According to the overview, what is the candidate doing?",
+            options: [
+                "Engaging in retrospective voting",
+                "Using a lame-duck period",
+                "Claiming an electoral mandate",
+                "Practicing ticket-splitting"
+            ],
+            correctAnswer: 2,
+            explanation: "The overview says election winners claim MANDATES, arguing that voters endorsed their agenda. Retrospective voting is what voters do when they judge incumbents on past performance, a lame-duck period is the stretch before an outgoing official leaves office, and ticket-splitting is voting for candidates of different parties."
+          }
+        ]
+      }
     },
     {
       id: 'govvotin4-content',
@@ -39,7 +59,7 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
 | **PARTY PLATFORMS** | Adopted at NATIONAL CONVENTIONS; symbolic statements of party priorities; not binding on candidates but signal party direction |
 | **CAMPAIGN ORGANIZATION** | National + state + local committees provide infrastructure + technology + databases + voter files |
 | **VOTER MOBILIZATION** | Parties run massive GOTV operations; identify supporters; ensure they vote |
-| **FUNDRAISING** | Party committees (DNC + RNC + DCCC + DSCC + DNC + NRCC + NRSC) raise hundreds of millions |
+| **FUNDRAISING** | Party committees (DNC + RNC + DCCC + DSCC + NRCC + NRSC) raise hundreds of millions |
 | **CANDIDATE TRAINING** | Parties run candidate schools + training programs for first-time candidates |
 
 ### Modern Party Sorting + Polarization Effects on Elections
@@ -48,8 +68,28 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
 - **STRAIGHT-TICKET VOTING** — increased dramatically; ~90%+ of partisans vote for their party in presidential elections (vs ~75% in 1960s); ticket-splitting (vote D for president + R for Senate) RARE
 - **DECLINE OF SWING VOTERS** — fewer true independents/persuadables; campaigns focus on MOBILIZATION over PERSUASION
 - **NATIONALIZATION** — local + state elections increasingly determined by NATIONAL PARTY BRAND; candidates rise/fall with presidential ticket
-- **NEGATIVE PARTISANSHIP** (Abramowitz) — voters motivated by HATRED of opposing party more than support of own; FEAR drives turnout
-
+- **NEGATIVE PARTISANSHIP** (Abramowitz): voters motivated more by dislike of the opposing party than by support for their own
+      `
+    },
+    {
+      id: 'govvotin4-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Theory by Levendusky (2009) + Mason (2018) that voters increasingly aligned ideologically with their party, creating fewer cross-pressured voters.",
+            answer: 'party sorting',
+            acceptableAnswers: ['party sorting', 'partisan sorting', 'Party Sorting', 'Party sorting', 'sorting', 'Sorting'],
+            hint: 'PARTY/PARTISAN SORTING (Levendusky THE PARTISAN SORT 2009; Mason UNCIVIL AGREEMENT 2018) — voters increasingly aligned ideologically with their party (liberals = Dems; conservatives = Reps); LESS CROSS-PRESSURED VOTERS; explains modern partisan polarization without requiring people to change their actual views — they just SORTED into matching parties; effect — more straight-ticket voting (~90%+ party loyalty in pres elections vs ~75% in 1960s) + fewer swing voters + nationalized politics + negative partisanship (Abramowitz).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govvotin4-content-2',
+      type: 'text' as const,
+      content: `
 ## Elections × Interest Groups
 
 ### How Interest Groups Influence Elections
@@ -58,18 +98,18 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
 |---|---|
 | **PACs** (Political Action Committees) | Regulated direct contributions to candidates (\\$5,000 to candidate per election); ~7,000+ PACs registered with FEC |
 | **SUPER PACs** | Unlimited contributions to independent expenditure-only PACs (post-SpeechNow 2010); cannot coordinate with candidates; mega-donor vehicle |
-| **501(c)(4)s** | "Social welfare" organizations; can spend on politics with UNDISCLOSED donors ("dark money"); limited to <50% political spending; Crossroads GPS + Heritage Action + Center for American Progress + Patriot Action Network |
+| **501(c)(4)s** | "Social welfare" organizations; can spend on politics with UNDISCLOSED donors ("dark money"); limited to <50% political spending; for example Crossroads GPS (right) and Majority Forward (left) |
 | **RATINGS + SCORECARDS** | NRA grades (A+ to F); ACU + ADA + ACLU + AFL-CIO COPE + League of Conservation Voters scores; help voters identify ideologically aligned candidates |
 | **ENDORSEMENTS** | Public statements of support; cue voters who trust group; especially impactful for low-information voters |
 | **GOTV (Get Out The Vote)** | Mobilization operations — phone banks + door-knocking + mailers + transportation to polls |
 | **ISSUE ADS** | Run by groups during campaigns; not coordinated with campaigns |
 | **CANDIDATE TRAINING** | Recruit + train candidates aligned with group's positions |
 
-### Major Interest Groups in 2024 Elections
+### Major Interest Groups in Elections (examples)
 
 | Group | Sector | Activity |
 |---|---|---|
-| **NRA** | Gun rights | Heavy spending; declining influence post-internal scandals + LaPierre departure |
+| **NRA** | Gun rights | Long a major election spender; its spending fell in the 2020s amid internal disputes and a leadership change |
 | **AIPAC** | Israel | American Israel Public Affairs Committee; bipartisan; Super PAC United Democracy Project + AIPAC PAC |
 | **AARP** | Seniors | Lobbying focus; Medicare + Social Security |
 | **AFL-CIO + SEIU + UAW** | Labor | Dem-aligned; ground game + endorsements |
@@ -78,14 +118,39 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
 | **SIERRA CLUB + LCV + NRDC** | Environment | Dem-aligned; climate + EPA issues |
 | **NEA + AFT** | Teachers | Dem-aligned; education + public schools |
 | **ACLU** | Civil liberties | Bipartisan; civil rights + voting rights litigation |
-| **AFP + AMERICANS FOR PROSPERITY** | Libertarian | Koch network; spending shifts post-Trump (less aligned with Trump GOP) |
-| **HERITAGE ACTION + HERITAGE FOUNDATION** | Conservative | Project 2025 architect; Trump-aligned |
+| **AFP (AMERICANS FOR PROSPERITY)** | Libertarian-conservative | Koch network; its political arm endorsed Nikki Haley in the 2024 Republican primaries |
+| **HERITAGE ACTION + HERITAGE FOUNDATION** | Conservative | Think tank plus advocacy arm; produced the Project 2025 policy plan |
 | **PHARMACEUTICAL + INSURANCE** | Healthcare | PhRMA + AHIP; significant lobbying + campaign giving |
 | **OIL + GAS** | Energy | API + ExxonMobil + Chevron; Republican-aligned |
-| **TECH GIANTS** | Technology | Google + Meta + Amazon + Microsoft + X (Musk now openly Trump-aligned 2024) |
+| **TECH GIANTS** | Technology | Google + Meta + Amazon + Microsoft; X owner Elon Musk backed Trump in 2024 |
 | **EVANGELICAL** | Religious | Family Research Council + American Family Association + Concerned Women for America; Republican-aligned |
 | **PRO-CHOICE** | Reproductive | Planned Parenthood + NARAL + EMILY's List; Dem-aligned |
-
+      `
+    },
+    {
+      id: 'govvotin4-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each INTEREST GROUP to its SECTOR/IDEOLOGICAL ALIGNMENT.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "NEA + AFT — _______:",
+            options: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC', 'Republican-aligned; small business; tax + regulatory issues', 'Dem-aligned; teachers union; education + public schools focus', 'Republican-aligned; gun rights; grades candidates and endorses them', 'Conservative think tank and advocacy arm; produced the Project 2025 plan']
+          },
+          {
+            label: "HERITAGE FOUNDATION + HERITAGE ACTION — _______:",
+            options: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC', 'Republican-aligned; small business; tax + regulatory issues', 'Dem-aligned; teachers union; education + public schools focus', 'Republican-aligned; gun rights; grades candidates and endorses them', 'Conservative think tank and advocacy arm; produced the Project 2025 plan']
+          }
+        ],
+        correctAnswers: ['Dem-aligned; teachers union; education + public schools focus', 'Conservative think tank and advocacy arm; produced the Project 2025 plan'],
+        hint1: 'NEA (National Education Association) + AFT (American Federation of Teachers) = teachers unions; combined ~5M members; Dem-aligned; powerful in education policy + state-level politics; Randi Weingarten AFT President since 2008; strong endorsements + GOTV; opposed by school choice advocates.',
+        hint2: 'The Heritage Foundation is a conservative think tank founded in 1973; Heritage Action is its advocacy arm. It led Project 2025, a policy and personnel plan for a Republican administration.'
+      }
+    },
+    {
+      id: 'govvotin4-content-3',
+      type: 'text' as const,
+      content: `
 ## Elections × Media
 
 ### Media Functions in Elections
@@ -103,13 +168,33 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
 ### Media Ecosystem Evolution
 
 - **TRADITIONAL MEDIA DECLINE** — broadcast network news (ABC + NBC + CBS) audiences shrunk dramatically since 1980s; newspapers laid off ~half of journalists since 2008
-- **CABLE NEWS** — Fox News (founded 1996; Republican-aligned; ~2.4M primetime viewers 2024); MSNBC (Dem-aligned ~1.2M); CNN (centrist-left ~700K)
-- **DIGITAL NEWS** — NYT.com + WaPo.com + Politico + Axios + The Atlantic + The New Yorker (mostly center-left); Daily Wire + Daily Caller + Breitbart + The Federalist (right)
+- **CABLE NEWS**: Fox News (founded 1996; mostly Republican audience; about 2.4M primetime viewers in 2024), MSNBC (mostly Democratic audience; about 1.2M) and CNN (audience leans Democratic; about 700K), per Pew audience studies and Nielsen
+- **DIGITAL NEWS**: national outlets (NYT, Washington Post, Politico, Axios) plus openly ideological sites on the left and right
 - **PODCASTS** — Joe Rogan Experience #1 podcast; The Daily (NYT); Pod Save America (left); The Ben Shapiro Show + Megyn Kelly Show (right)
-- **MANOSPHERE PODCAST CIRCUIT** (2024) — Joe Rogan + Theo Von + Andrew Schulz + Lex Fridman + Shawn Ryan + Adin Ross + Nelk Boys + Patrick Bet-David + Tucker Carlson + Logan Paul; reached YOUNG MEN; Trump did extensive interviews; central to the young-men swing toward Trump 2020-2024
-- **SOCIAL MEDIA** — TikTok + Instagram + YouTube + X (Musk's X especially; Musk owns + operates pro-Trump 2024); FACEBOOK declined for politics; TIKTOK rising for young voters
-- **AI + DEEPFAKES** — emerging concern in 2024; Trump fake AI Taylor Swift endorsement; Biden robocall NH primary
-
+- **PODCAST INTERVIEWS** (2024): both campaigns used long-form podcasts to reach voters who avoid traditional news; Trump appeared on shows with large young male audiences (for example The Joe Rogan Experience), and Harris appeared on Call Her Daddy and The Howard Stern Show
+- **SOCIAL MEDIA**: TikTok, Instagram, YouTube and X; Facebook less central than a decade ago; TikTok especially important for young voters
+- **AI + DEEPFAKES**: an emerging concern; an AI robocall imitating President Biden's voice urged New Hampshire Democrats to skip the January 2024 primary, and the FCC fined the consultant behind it \\$6 million
+      `
+    },
+    {
+      id: 'govvotin4-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each INTEREST GROUP to its SECTOR/IDEOLOGICAL ALIGNMENT.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "AIPAC (American Israel Public Affairs Committee) — _______:",
+            options: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC', 'Republican-aligned; small business; tax + regulatory issues', 'Dem-aligned; teachers union; education + public schools focus', 'Republican-aligned; gun rights; grades candidates and endorses them', 'Conservative think tank and advocacy arm; produced the Project 2025 plan']
+          }
+        ],
+        correctAnswers: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC'],
+        hint1: 'AIPAC (American Israel Public Affairs Committee), founded in 1963, lobbies both parties for pro-Israel US policy; its PAC and affiliated super PAC (United Democracy Project) spend in races in both parties.'
+      }
+    },
+    {
+      id: 'govvotin4-content-4',
+      type: 'text' as const,
+      content: `
 ## Elections × Public Opinion
 
 ### Polling
@@ -124,27 +209,33 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
 - "It's the economy, stupid" — Carville 1992 Clinton campaign
 - INFLATION + UNEMPLOYMENT + GDP + STOCK MARKET + GAS PRICES all matter
 - PRESIDENTIAL APPROVAL strongly predicts midterm losses + reelection chances
-- 2024 — Biden inflation + immigration concerns drove Trump win despite economic data improving
+- 2024: many voters cited inflation and immigration, and the incumbent party lost even though unemployment was low
 
 ### Presidential Approval Effects
 
 - HIGH APPROVAL (60%+) → Bush 2002 GOP gained midterms; LBJ 1964 landslide
 - LOW APPROVAL (~40%) → midterm wave losses; reelection difficult
 - 2024 — Biden ~40% approval = his party lost (Carter ~37% lost 1980; Trump mid-40s lost 2020)
-- 2026 MIDTERMS — Trump approval will determine outcome
+- MIDTERMS: the president's approval rating is one of the best predictors of how the president's party does
 
 ### Congressional Approval
 
 - HISTORICALLY LOW — 15-25% typically
-- VOTERS HATE CONGRESS but LOVE THEIR REPRESENTATIVE — explains 90%+ House reelection
+- VOTERS DISAPPROVE OF CONGRESS but usually approve of THEIR OWN REPRESENTATIVE, which helps explain 90%+ House reelection
 - Fenno's PARADOX (1978) — voters distinguish between Congress (institution) + their member (individual)
 
+      `
+    },
+    {
+      id: 'govvotin4-content-policy',
+      type: 'text' as const,
+      content: `
 ## Elections × Policy
 
 ### Mandate Claims
 
 - WINNERS often claim MANDATE for policy agenda
-- NARROW WINS (1.5% Trump 2024) make mandate claims weaker
+- NARROW WINS (for example Kennedy 1960, Bush 2000, Trump 2024 by about 1.5 points) make mandate claims weaker
 - LANDSLIDE WINS (FDR 1932 17 pts; LBJ 1964 23 pts; Reagan 1984 18 pts) provide stronger mandates
 - ELECTORAL COLLEGE WIN with POPULAR LOSS (2000 Bush; 2016 Trump) creates legitimacy + mandate questions
 
@@ -160,16 +251,14 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
 
 - **TRIFECTA** = same party controls White House + House + Senate
 - **EFFECT** — much easier to pass major legislation
-- **RECENT TRIFECTAS** — Bush 43 (2003-07), Obama (2009-11), Trump (2017-19), Biden (2021-23), Trump (2025-?)
-- **2024 GOP TRIFECTA** — narrow but enables tax cuts + immigration + judicial confirmations + executive order ratifications
+- **RECENT TRIFECTAS**: Bush 43 (2003-07), Obama (2009-11), Trump (2017-19), Biden (2021-23), Trump (2025-27 Congress)
+- **2025-27 REPUBLICAN TRIFECTA**: a narrow House majority; used budget reconciliation, which cannot be filibustered, to pass a major tax-and-spending law in July 2025
 
 ### Congressional Member Voting
 
-- **NATIONALIZATION** — congressional members vote with party ~95%+ of time (vs ~70% in 1960s)
-- **SAFE DISTRICTS** — gerrymandering creates few competitive districts; primary challenges from extremes more dangerous than general elections
-- **REPRESENTATION MODELS** (delegate vs trustee vs politico) less relevant in modern era; party loyalty dominant
-
-> 🔑 Key takeaway: ELECTIONS connect to NEARLY EVERY OTHER ASPECT of American political system. ELECTIONS × PARTIES — parties recruit + nominate + adopt platforms + organize + mobilize voters + raise money + train candidates; modern PARTY SORTING (Levendusky 2009; Mason 2018) created more PARTISAN general elections (90%+ party loyalty); decline of swing voters/ticket-splitting; NATIONALIZATION; NEGATIVE PARTISANSHIP (Abramowitz). ELECTIONS × INTEREST GROUPS — PACs (regulated direct \\$5K/election) + Super PACs (unlimited independent post-SpeechNow 2010) + 501(c)(4) DARK MONEY (Crossroads GPS + Heritage Action) + RATINGS (NRA grades + ACU/ACLU + AFL-CIO COPE + LCV) + ENDORSEMENTS + GOTV; KEY 2024 GROUPS — NRA + AIPAC + AARP + AFL-CIO + Chamber + Sierra Club + NEA + AFT + ACLU + AFP/Koch + Heritage Action + PhRMA + AHIP + API/oil+gas + tech (Musk's X openly Trump 2024) + evangelical (Family Research Council + Concerned Women) + Planned Parenthood/NARAL/EMILY's List. ELECTIONS × MEDIA — FREE MEDIA (news + debates + interviews) + PAID MEDIA (ads); cable news (Fox + MSNBC + CNN); PARTISAN MEDIA ECOSYSTEM; PODCAST/SOCIAL MEDIA EVOLUTION — Joe Rogan #1; MANOSPHERE PODCAST CIRCUIT (Rogan + Von + Schulz + Fridman + Ryan + Ross + Nelk + Bet-David + Carlson + Paul) drove a sharp young-men swing to Trump 2024; X (Musk) + TikTok + AI/deepfakes emerging concerns. ELECTIONS × PUBLIC OPINION — campaigns POLL CONSTANTLY + focus precious resources; RETROSPECTIVE VOTING (V.O. Key 1966; Fiorina 1981) — voters reward/punish INCUMBENTS on PERFORMANCE especially ECONOMY ("It's the economy, stupid" Carville 1992); presidential approval predicts midterm losses + reelection (Biden ~40% and his party lost 2024, like Carter ~37% in 1980; Trump mid-40s lost 2020); CONGRESSIONAL APPROVAL historically low (Fenno's paradox 1978 — voters love THEIR member but hate Congress). ELECTIONS × POLICY — winners claim MANDATES (narrow margins weaken claims); electoral cycles affect policy (FIRST 100 DAYS honeymoon — FDR 1933 + LBJ 1965 + Obama 2009 + Trump 2017+2025 + Biden 2021; MIDTERM LOSSES typical 25-30 House seats; pre-election timing delays controversies; LAME DUCK + transitions); TRIFECTA (same party White House + House + Senate) enables major legislation (Bush 2003-07; Obama 2009-11; Trump 2017-19+2025-?; Biden 2021-23); CONGRESSIONAL VOTING ~95%+ party loyalty.
+- **NATIONALIZATION**: members of Congress vote with their party on about 90% or more of party-line votes (vs about 70% in the 1960s)
+- **SAFE DISTRICTS** — gerrymandering creates few competitive districts; primary challenges from a party's ideological wing are a bigger threat than general elections
+- **REPRESENTATION MODELS** (delegate vs trustee vs politico) still apply, but party loyalty now drives most roll-call votes
       `
     },
     {
@@ -187,13 +276,13 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
               "'It's morning again in America,' from Reagan's 1984 economic recovery ad",
             ],
             correctAnswer: 0,
-            explanation: '"IT\'S THE ECONOMY, STUPID" — James Carville (Bill Clinton 1992 campaign strategist) coined as internal HQ slogan; appeared on whiteboard with "change vs more of the same" + "don\'t forget healthcare"; captured RETROSPECTIVE VOTING theory (V.O. Key Jr. THE RESPONSIBLE ELECTORATE 1966; Fiorina RETROSPECTIVE VOTING IN AMERICAN NATIONAL ELECTIONS 1981) — voters reward/punish incumbents on performance (especially economy); CONFIRMED 2024 — Biden inflation + post-pandemic price spikes + interest rates + immigration drove Trump win despite employment + GDP improving; economic anxiety beat actual indicators; explains 1980 (Carter ~37%), 1992 (Bush 41 recession), 2008 (McCain financial crisis), 2020 (Trump COVID), 2024 (Biden inflation).'
+            explanation: "James Carville, strategist for Bill Clinton's 1992 campaign, made \"It's the economy, stupid\" the campaign's core message, capturing retrospective voting: voters judge the party in power by recent performance, especially the economy, as they did against Carter in 1980 and Bush in 1992. \"Yes, we can\" was an Obama slogan of hope, not a judgment on an incumbent's record. \"Read my lips: no new taxes\" was a Bush promise about the future. \"Morning again in America\" was a Reagan ad, not a Carville phrase."
           }
         ]
       }
     },
     {
-      id: 'govvotin4-input',
+      id: 'govvotin4-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
@@ -202,13 +291,7 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
             prompt: "Term for SAME PARTY CONTROLLING WHITE HOUSE + HOUSE + SENATE simultaneously, enabling much easier major legislation passage.",
             answer: 'trifecta',
             acceptableAnswers: ['trifecta', 'Trifecta', 'TRIFECTA', 'government trifecta', 'party trifecta', 'unified government', 'Unified government', 'unified'],
-            hint: 'TRIFECTA — same party controls White House + House + Senate; enables much easier major legislation; recent trifectas — Bush 43 2003-07 (2003 tax cuts + Medicare Part D); Obama 2009-11 (ARRA + ACA + Dodd-Frank); Trump 2017-19 (tax cuts + Gorsuch + Kavanaugh); Biden 2021-23 (ARP + IIJA + IRA + CHIPS); Trump 2025-? (extending tax cuts + immigration + judicial confirmations + executive order ratifications); only ~12 years of unified federal government past 30 years.'
-          },
-          {
-            prompt: "Theory by Levendusky (2009) + Mason (2018) that voters increasingly aligned ideologically with their party, creating fewer cross-pressured voters.",
-            answer: 'party sorting',
-            acceptableAnswers: ['party sorting', 'partisan sorting', 'Party Sorting', 'Party sorting', 'sorting', 'Sorting'],
-            hint: 'PARTY/PARTISAN SORTING (Levendusky THE PARTISAN SORT 2009; Mason UNCIVIL AGREEMENT 2018) — voters increasingly aligned ideologically with their party (liberals = Dems; conservatives = Reps); LESS CROSS-PRESSURED VOTERS; explains modern partisan polarization without requiring people to change their actual views — they just SORTED into matching parties; effect — more straight-ticket voting (~90%+ party loyalty in pres elections vs ~75% in 1960s) + fewer swing voters + nationalized politics + negative partisanship (Abramowitz).'
+            hint: 'One party holds the White House, House and Senate at once. Recent examples: Obama 2009-11 (Affordable Care Act), Trump 2017-19 (2017 tax law), Biden 2021-23 (Inflation Reduction Act), Trump in the 2025-27 Congress.',
           },
           {
             prompt: "Term for the benefits current officeholders possess over challengers — name recognition, casework, fundraising and media access (EK 5.9.A.1).",
@@ -220,29 +303,11 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
       }
     },
     {
-      id: 'govvotin4-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each INTEREST GROUP to its SECTOR/IDEOLOGICAL ALIGNMENT.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "AIPAC (American Israel Public Affairs Committee) — _______:",
-            options: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC', 'Republican-aligned; small business; tax + regulatory issues', 'Dem-aligned; teachers union; education + public schools focus', 'Republican-aligned; gun rights; declining post-LaPierre scandals + reduced spending', 'Conservative; Project 2025 architect; Trump-aligned think tank + advocacy']
-          },
-          {
-            label: "NEA + AFT — _______:",
-            options: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC', 'Republican-aligned; small business; tax + regulatory issues', 'Dem-aligned; teachers union; education + public schools focus', 'Republican-aligned; gun rights; declining post-LaPierre scandals + reduced spending', 'Conservative; Project 2025 architect; Trump-aligned think tank + advocacy']
-          },
-          {
-            label: "HERITAGE FOUNDATION + HERITAGE ACTION — _______:",
-            options: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC', 'Republican-aligned; small business; tax + regulatory issues', 'Dem-aligned; teachers union; education + public schools focus', 'Republican-aligned; gun rights; declining post-LaPierre scandals + reduced spending', 'Conservative; Project 2025 architect; Trump-aligned think tank + advocacy']
-          }
-        ],
-        correctAnswers: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC', 'Dem-aligned; teachers union; education + public schools focus', 'Conservative; Project 2025 architect; Trump-aligned think tank + advocacy'],
-        hint1: 'AIPAC = American Israel Public Affairs Committee; founded 1963; bipartisan but heavily lobbies for pro-Israel US policy; runs ANNUAL POLICY CONFERENCE; SUPER PAC United Democracy Project + AIPAC PAC spend on candidates + against critics of Israel; Bowman D-NY 2024 primary defeat partly attributed to AIPAC spending; controversial for influence + foreign policy lobbying.',
-        hint2: 'NEA (National Education Association) + AFT (American Federation of Teachers) = teachers unions; combined ~5M members; Dem-aligned; powerful in education policy + state-level politics; Randi Weingarten AFT President since 2008; strong endorsements + GOTV; opposed by school choice advocates.',
-        hint3: 'HERITAGE FOUNDATION = conservative think tank founded 1973; HERITAGE ACTION = lobbying arm; PROJECT 2025 — Mandate for Leadership 2025 ARCHITECT (922-page blueprint for next conservative administration); Kevin Roberts President since 2021; Trump-aligned; influential in personnel + policy planning for Trump 2.0.'
-      }
+      id: 'govvotin4-content-5',
+      type: 'text' as const,
+      content: `
+> 🔑 Key takeaway: Elections are the hub that connects parties, groups, media, opinion and policy. Party sorting has made general elections more predictable and nationalized: about 90% or more of partisans back their party's presidential nominee, and members of Congress usually vote with their party. Interest groups and the media shape what voters hear, though money and coverage tend to work at the margins rather than decide most races. Retrospective voting means the economy and presidential approval heavily influence results, especially in midterms, when the president's party usually loses House seats. Mandate claims are strongest after landslides and weakest after narrow wins. Unified government speeds up lawmaking and divided government slows it, so each election sets the limits of what the winners can actually do.
+      `
     },
     {
       id: 'govvotin4-applied',
@@ -259,7 +324,7 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
               "It explains that interest groups control all media outlets directly, so agenda-setting and framing come only from lobbyists, and voters follow their orders.",
             ],
             correctAnswer: 0,
-            explanation: 'COMPLEX MEDIA + INTEREST GROUPS + ELECTIONS: (1) MEDIA TRADITIONAL FUNCTIONS — agenda-setting (McCombs+Shaw 1972) + framing (Tversky+Kahneman 1981) + gatekeeping + coverage + debates (CPD since 1988) + ad platforms + polling. (2) MEDIA EVOLUTION — traditional decline (newspapers laid off ~half journalists since 2008); cable news (Fox 2.4M; MSNBC 1.2M; CNN 700K primetime 2024); partisan ecosystem; podcasts (Rogan #1); MANOSPHERE 2024 (Rogan+Von+Schulz+Fridman+Ryan+Ross+Nelk+Bet-David+Carlson+Paul) drove a sharp young-men shift to Trump; X (Musk) openly pro-Trump; AI/deepfakes. (3) INTEREST GROUPS via PACs (\\$5K/election) + Super PACs (unlimited post-SpeechNow 2010) + 501(c)(4) DARK MONEY (Crossroads GPS + Heritage Action) + ratings (NRA + ACU + ACLU + AFL-CIO COPE + LCV) + endorsements + GOTV + issue ads + recruitment. (4) MAJOR 2024 GROUPS — NRA (declining); AIPAC (Bowman defeat); AARP; AFL-CIO/SEIU/UAW; Chamber; Sierra/LCV/NRDC; NEA/AFT; ACLU; AFP/Koch; Heritage Action (Project 2025); PhRMA/AHIP; API/oil-gas; tech/Musk X; evangelical (FRC + CWA); Planned Parenthood/NARAL/EMILY\'s List. (5) COMBINED — groups produce ads + hire PR + poll + brief; partisan media serves as MEGAPHONE; echo chambers reinforce identity. (6) DEMOCRATIC ACCOUNTABILITY CONCERNS — dark money + epistemic worlds + algorithmic amplification (TikTok FYP + X under Musk + YouTube) + microtargeting + asymmetric polarization (Hacker+Pierson; Mann+Ornstein). (7) REFORMS — DISCLOSE Act + Fairness Doctrine revival (gone since 1987) + Section 230 reform + algorithmic transparency + small donor matching + Citizens United amendment (currently impossible).'
+            explanation: "The best response connects specific mechanisms to elections. Media coverage sets the agenda and frames candidates; partisan outlets, podcasts and social media let voters choose news that fits their views, which reinforces polarization. Interest groups give through PACs, spend unlimited sums through super PACs and undisclosed 501(c)(4) groups, endorse and rate candidates, and run get-out-the-vote drives. The other options deny that coverage affects voters, list names without explaining effects, or claim interest groups control the media, none of which the evidence supports."
           }
         ]
       }

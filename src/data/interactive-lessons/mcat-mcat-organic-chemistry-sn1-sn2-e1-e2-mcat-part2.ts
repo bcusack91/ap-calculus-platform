@@ -57,6 +57,29 @@ Step 2 (fast): a weak base removes a beta-H, forming the alkene
 - Hammond postulate: the transition state resembles the species **closest to it in energy** — for endothermic carbocation formation, the TS is "late" and carbocation-like, which is why cation stability controls SN1/E1 rates`
     },
     {
+      id: 'sn2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Mechanisms & Energy Diagrams** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `According to the Hammond postulate, the transition state for the endothermic ionization step of an SN1 reaction most closely resembles:`,
+            options: [`The neutral starting halide`, `The carbocation intermediate`, `The final substitution product`, `The nucleophile`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `For an endothermic step the TS is late and resembles the higher-energy species — the carbocation. That is exactly why carbocation stability (3° > 2° > 1°) maps directly onto SN1 reaction rates.`
+          },
+          {
+            question: `Which observation would rule OUT a concerted (SN2/E2) mechanism?`,
+            options: [`Second-order kinetics`, `Inversion of configuration`, `A rearranged carbon skeleton in the product`, `Faster rate with a better leaving group`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Skeletal rearrangement requires a discrete carbocation that can undergo hydride/alkyl shifts — impossible in a one-step concerted mechanism. The other observations are consistent with (or expected for) concerted pathways.`
+          }
+        ]
+      }
+    },
+    {
       id: 'sn2-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Mechanisms & Energy Diagrams
@@ -86,9 +109,35 @@ Step 2 (fast): a weak base removes a beta-H, forming the alkene
 
 **(b) Hydride shift.** Adjacent C3 bears an H and two methyls: a **1,2-hydride shift** from C3 to C2 gives the more stable **tertiary** cation at C3.
 
-**(c) Products.** Bromide captures the tertiary cation: major product **2-bromo-2-methylbutane** (rearranged), along with some unrearranged 2-bromo-3-methylbutane. Any "unexpected" connectivity from an alcohol + strong acid signals a hydride or methyl shift.
-
-**Problem 3.** 2-Bromopentane is treated separately with (i) sodium methoxide and (ii) potassium tert-butoxide.
+**(c) Products.** Bromide captures the tertiary cation: major product **2-bromo-2-methylbutane** (rearranged), along with some unrearranged 2-bromo-3-methylbutane. Any "unexpected" connectivity from an alcohol + strong acid signals a hydride or methyl shift.`
+    },
+    {
+      id: 'sn2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Mechanisms & Energy Diagrams** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An energy diagram for a substitution reaction shows two maxima separated by a shallow minimum. The species at the minimum is:`,
+            options: [`The transition state`, `A carbocation intermediate`, `The final product`, `A resonance structure of the reactant`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `A valley between two transition-state humps is an intermediate — for SN1, the carbocation. Transition states are the maxima and can never be isolated; intermediates sit in energy minima and have finite lifetimes.`
+          },
+          {
+            question: `E2 reaction of 2-bromo-2-methylbutane with sodium ethoxide gives mainly 2-methyl-2-butene, while potassium tert-butoxide gives mainly 2-methyl-1-butene. The difference arises because:`,
+            options: [`tert-Butoxide is a stronger nucleophile`, `Bulky tert-butoxide removes the less hindered beta-H`, `Ethoxide reacts by E1, giving the Zaitsev alkene`, `tert-Butoxide stabilizes the more substituted alkene`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Small strong bases give the Zaitsev (more substituted) alkene; bulky bases like tert-butoxide can only reach sterically accessible beta-hydrogens, giving the Hofmann (less substituted) alkene. Ethoxide is a strong base, so it reacts by E2, not E1. Nucleophilicity is beside the point in an elimination (and bulky tert-butoxide is the poorer nucleophile), and a base does not stabilize the alkene it forms: tert-butoxide gives the LESS substituted, less stable alkene.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'sn2-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** 2-Bromopentane is treated separately with (i) sodium methoxide and (ii) potassium tert-butoxide.
 
 - **(a)** Which beta-hydrogens are available, and which alkene does each give?
 - **(b)** What is the major alkene with methoxide, and with which geometry?
@@ -120,18 +169,11 @@ Step 2 (fast): a weak base removes a beta-H, forming the alkene
 <!-- /yield -->`
     },
     {
-      id: 'sn2-quiz1',
+      id: 'sn2-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Mechanisms & Energy Diagrams** 🎯`,
+      content: `**Quick check: Mechanisms & Energy Diagrams** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `An energy diagram for a substitution reaction shows two maxima separated by a shallow minimum. The species at the minimum is:`,
-            options: [`The transition state`, `A carbocation intermediate`, `The final product`, `A resonance structure of the reactant`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `A valley between two transition-state humps is an intermediate — for SN1, the carbocation. Transition states are the maxima and can never be isolated; intermediates sit in energy minima and have finite lifetimes.`
-          },
           {
             question: `The E2 elimination of a substituted cyclohexyl bromide occurs only from the conformation in which the bromine is:`,
             options: [`Equatorial, with an axial beta-H`, `Axial, with an axial beta-H`, `Axial, with an equatorial beta-H`, `Equatorial, with an equatorial beta-H`],
@@ -145,27 +187,6 @@ Step 2 (fast): a weak base removes a beta-H, forming the alkene
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `Ionization gives a secondary cation at C3. The neighboring C2 is quaternary (three methyls and C3, no H), so no hydride can shift; instead a methyl shifts with its bonding pair, generating a tertiary cation at C2. Backside attack is a one-step SN2 at the carbon bearing Br, which here is secondary, so it would give unrearranged product and cannot create a tertiary center. An E2 needs a strong base, which SN1 conditions lack. Rearranged products are a hallmark of carbocation (SN1/E1) mechanisms — SN2/E2 never rearrange.`
-          },
-          {
-            question: `E2 reaction of 2-bromo-2-methylbutane with sodium ethoxide gives mainly 2-methyl-2-butene, while potassium tert-butoxide gives mainly 2-methyl-1-butene. The difference arises because:`,
-            options: [`tert-Butoxide is a stronger nucleophile`, `Bulky tert-butoxide removes the less hindered beta-H`, `Ethoxide reacts by E1, giving the Zaitsev alkene`, `tert-Butoxide stabilizes the more substituted alkene`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Small strong bases give the Zaitsev (more substituted) alkene; bulky bases like tert-butoxide can only reach sterically accessible beta-hydrogens, giving the Hofmann (less substituted) alkene. Ethoxide is a strong base, so it reacts by E2, not E1. Nucleophilicity is beside the point in an elimination (and bulky tert-butoxide is the poorer nucleophile), and a base does not stabilize the alkene it forms: tert-butoxide gives the LESS substituted, less stable alkene.`
-          },
-          {
-            question: `According to the Hammond postulate, the transition state for the endothermic ionization step of an SN1 reaction most closely resembles:`,
-            options: [`The neutral starting halide`, `The carbocation intermediate`, `The final substitution product`, `The nucleophile`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `For an endothermic step the TS is late and resembles the higher-energy species — the carbocation. That is exactly why carbocation stability (3° > 2° > 1°) maps directly onto SN1 reaction rates.`
-          },
-          {
-            question: `Which observation would rule OUT a concerted (SN2/E2) mechanism?`,
-            options: [`Second-order kinetics`, `Inversion of configuration`, `A rearranged carbon skeleton in the product`, `Faster rate with a better leaving group`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Skeletal rearrangement requires a discrete carbocation that can undergo hydride/alkyl shifts — impossible in a one-step concerted mechanism. The other observations are consistent with (or expected for) concerted pathways.`
           }
         ]
       }

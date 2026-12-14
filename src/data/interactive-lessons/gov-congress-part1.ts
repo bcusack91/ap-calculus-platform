@@ -18,7 +18,7 @@ export const govCongressPart1Data = {
 | Representation: trustee, delegate, politico models |
 | Required foundational documents: Federalist 10, 51; Brutus 1 (plus Federalist 53, not required) |
 
-> 🔑 Key idea: Congress is the FIRST branch of government in the Constitution (Article I) — the framers intended it to be the most powerful branch, with broad enumerated powers + the Necessary and Proper Clause + the power of the purse.
+> 🔑 Key idea: Congress is the FIRST branch of government in the Constitution (Article I): the framers intended it to be the most powerful branch, with broad enumerated powers + the Necessary and Proper Clause + the power of the purse.
       `
     },
     {
@@ -51,27 +51,6 @@ The framers designed the bicameral Congress as a Great Compromise (Connecticut C
 | **Power of the purse** | All federal spending requires congressional appropriation | Art I § 8 cl. 1 + Art I § 9 cl. 7 |
 | **War powers** | Declare war (5x: 1812, 1846, 1898, 1917, 1941); fund military; regulate armed forces | Art I § 8 cls. 11-14 |
 | **Oversight** | Investigate executive branch; subpoena witnesses; impeachment | Implied from legislative function (McGrain v. Daugherty 1927) |
-
-## Models of Representation
-
-| Model | Description | Used when |
-|---|---|---|
-| **Trustee** | Member exercises independent judgment based on what is best for the constituency or nation | Complex technical issues (e.g., monetary policy, foreign affairs) |
-| **Delegate** | Member directly reflects the expressed preferences of constituents | Highly salient constituency issues (e.g., gun rights in rural districts) |
-| **Politico** | Hybrid — trustee on low-salience issues, delegate on high-salience issues | Most members in practice |
-| **Partisan** | Member follows party leadership and party platform | Polarized issues; modern era (~2010-present) |
-
-## Foundational Documents
-
-> ⚡ Federalist 10 (Madison): a large republic with many factions checks the tyranny of any single majority faction; representation 'refines and enlarges the public views'.
-
-> ⚡ Federalist 51 (Madison): bicameralism is one of the structural checks that 'ambition must be made to counteract ambition'; the Senate's longer term + smaller size + state-based equal representation creates a counterweight to the more democratic House.
-
-> ⚡ Federalist 53 (Madison — context only, NOT one of the 13 required documents): defends the 2-year House term as long enough for members to gain expertise but short enough to maintain accountability to constituents.
-
-> ⚡ Brutus 1 (Anti-Federalist): warns that the Necessary and Proper Clause + Supremacy Clause + broad federal powers will allow Congress to swallow state authority and produce a consolidated government incompatible with republican liberty.
-
-> 🔑 Key takeaway: The framers designed Congress as the most powerful branch (Article I) but with internal bicameral checks (House vs. Senate) and external checks (presidential veto, judicial review, federalism) to prevent legislative tyranny.
       `
     },
     {
@@ -164,17 +143,6 @@ The framers designed the bicameral Congress as a Great Compromise (Connecticut C
       exercise: {
         questions: [
           {
-            question: "AP applied prompt: 'Explain how bicameralism reflects both the framers' anti-tyranny goals and their compromise between large and small states.' Best answer:",
-            options: [
-              "Two differently chosen chambers make it harder for one faction to control lawmaking, and pairing a population-based House with an equal Senate settled the state-size dispute",
-              "A second chamber lets the President choose one house of Congress, and giving large states more senators settled the state-size dispute",
-              "Two chambers were needed because the Articles of Confederation already required them, and small states agreed only after large states received control of the Senate as well as the House",
-              "Bicameralism speeds lawmaking against tyranny, since either chamber may pass a bill alone when the other is in recess"
-            ],
-            correctAnswer: 0,
-            explanation: 'Bicameralism = anti-tyranny + large/small state compromise. ANTI-TYRANNY: two separately constituted chambers reduce single-faction control (Federalist 51 "ambition counteract ambition"); different terms (2 vs 6), constituencies (district vs state), selection modes (popular vs legislative) → broad deliberative support. COMPROMISE: 1787 Convention Virginia Plan (population) vs. NJ Plan (equal); Connecticut Compromise gave House to population + Senate to equal — without which Constitution would not have ratified.'
-          },
-          {
             question: "Which best explains the practical significance of the differences between House and Senate rules?",
             options: [
               "House rules let a disciplined majority move bills quickly, while Senate rules such as the filibuster give individual senators and the minority far more leverage",
@@ -184,6 +152,52 @@ The framers designed the bicameral Congress as a Great Compromise (Connecticut C
             ],
             correctAnswer: 0,
             explanation: 'House RESTRICTIVE: Rules Committee controls floor (time limits + amendment rules — closed prohibits, open permits); Speaker agenda control; majority party controls → MAJORITARIAN simple majority. Senate PERMISSIVE: filibuster (Thurmond 1957 24h 18m); unlimited debate absent cloture (60 votes since 1975); free amendments (riders); weaker Majority Leader → COUNTER-MAJORITARIAN effectively 60 votes giving minority power.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcong1-content-2',
+      type: 'text' as const,
+      content: `
+## Models of Representation
+
+| Model | Description | Used when |
+|---|---|---|
+| **Trustee** | Member exercises independent judgment based on what is best for the constituency or nation | Complex technical issues (e.g., monetary policy, foreign affairs) |
+| **Delegate** | Member directly reflects the expressed preferences of constituents | Highly salient constituency issues (e.g., gun rights in rural districts) |
+| **Politico** | Hybrid — trustee on low-salience issues, delegate on high-salience issues | Most members in practice |
+| **Partisan** | Member follows party leadership and party platform | Polarized issues; modern era (~2010-present) |
+
+## Foundational Documents
+
+> ⚡ Federalist 10 (Madison): a large republic with many factions checks the tyranny of any single majority faction; representation 'refines and enlarges the public views'.
+
+> ⚡ Federalist 51 (Madison): bicameralism is one of the structural checks that 'ambition must be made to counteract ambition'; the Senate's longer term + smaller size + state-based equal representation creates a counterweight to the more democratic House.
+
+> ⚡ Federalist 53 (Madison — context only, NOT one of the 13 required documents): defends the 2-year House term as long enough for members to gain expertise but short enough to maintain accountability to constituents.
+
+> ⚡ Brutus 1 (Anti-Federalist): warns that the Necessary and Proper Clause + Supremacy Clause + broad federal powers will allow Congress to swallow state authority and produce a consolidated government incompatible with republican liberty.
+
+> 🔑 Key takeaway: The framers designed Congress as the most powerful branch (Article I) but with internal bicameral checks (House vs. Senate) and external checks (presidential veto, judicial review, federalism) to prevent legislative tyranny.
+      `
+    },
+    {
+      id: 'govcong1-applied-2',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
+          {
+            question: "AP applied prompt: 'Explain how bicameralism reflects both the framers' anti-tyranny goals and their compromise between large and small states.' Best answer:",
+            options: [
+              "Two differently chosen chambers make it harder for one faction to control lawmaking, and pairing a population-based House with an equal Senate settled the state-size dispute",
+              "A second chamber lets the President choose one house of Congress, and giving large states more senators settled the state-size dispute",
+              "Two chambers were needed because the Articles of Confederation already required them, and small states agreed only after large states received control of the Senate as well as the House",
+              "Bicameralism speeds lawmaking against tyranny, since either chamber may pass a bill alone when the other is in recess"
+            ],
+            correctAnswer: 0,
+            explanation: 'Bicameralism = anti-tyranny + large/small state compromise. ANTI-TYRANNY: two separately constituted chambers reduce single-faction control (Federalist 51 "ambition counteract ambition"); different terms (2 vs 6), constituencies (district vs state), selection modes (popular vs legislative) → broad deliberative support. COMPROMISE: 1787 Convention Virginia Plan (population) vs. NJ Plan (equal); Connecticut Compromise gave House to population + Senate to equal — without which Constitution would not have ratified.'
           }
         ]
       }

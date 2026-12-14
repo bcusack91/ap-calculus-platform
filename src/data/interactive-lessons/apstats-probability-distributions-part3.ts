@@ -1,8 +1,11 @@
+import { threeCasesFig } from './stats-figures'
+
 export const apStatsProbDistPart3Data = {
   topicSlug: 'probability-distributions-apstats',
   sections: [
     {
       id: 'probdistributions-p3-intro',
+      figure: threeCasesFig,
       type: 'text' as const,
       content: `# 📖 Normal Probabilities
 

@@ -172,7 +172,7 @@ The refracted rays diverge, but their **backward extensions** meet on the same s
       id: 'ln1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

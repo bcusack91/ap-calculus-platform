@@ -46,6 +46,28 @@ export const englitPoetry1Part4Data = {
 `
     },
     {
+      id: 'englitpo4-tools-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes that "chartered" in Blake's "London" means "granted rights or mapped by a legal document" and stops there. Based on the lesson, the commentary would improve most if the student added`,
+            options: [
+              `a second dictionary sense so that the denotation is fully complete`,
+              `how the word's suggestion of ownership shapes the speaker's view`,
+              `a note on where the word falls in the rhythm of the line it appears in`,
+              `the poem's date and a short account of how Blake's city was governed`
+            ],
+            correctAnswer: 1,
+            explanation: `The student has given only the denotation; the lesson's table notes that "chartered" suggests ownership, control and commerce, and Skill 5.B asks for the function of that meaning. Another dictionary sense would still describe the word without explaining what it does.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo4-blake',
       type: 'text' as const,
       content: `

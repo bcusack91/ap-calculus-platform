@@ -39,6 +39,28 @@ export const englitToneSpeakerPart7Data = {
 `
     },
     {
+      id: 'englitto7-workflow-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Reading a poem, a student notices that the speaker praises a rival's perfect manners in lines that the rest of the poem mocks. This observation belongs chiefly to the workflow step that asks`,
+            options: [
+              `who speaks, to whom, and on what occasion`,
+              `whether anything said is undercut by the poem`,
+              `what exact words name each attitude in turn`,
+              `what single sentence captures the movement`
+            ],
+            correctAnswer: 1,
+            explanation: `Praise that the rest of the poem mocks is a statement the poem undercuts, which is step 4, the gap between what seems and what is. Naming attitudes in exact words comes after the student sees the gap and does not itself detect it.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitto7-poem',
       type: 'text' as const,
       content: `
@@ -220,7 +242,12 @@ The two depend on each other. Love is offered not because the world is good but 
 *Arnold's speaker moves from serene admiration of a moonlit sea to an elegy for lost religious faith, and the poem's final plea for love is shaped by that loss: tenderness toward the beloved becomes the only shelter in a world the speaker has come to see as dark, uncertain and violent.*
 
 This thesis names the occasion (the moonlit sea), traces the shift (serenity to elegy), and holds a tension (tenderness inside despair), so it supports a line of reasoning and a route to Row C.
-
+`
+    },
+    {
+      id: 'englitto7-step3-2',
+      type: 'text' as const,
+      content: `
 ### Topic Review
 
 | Part | Core idea | Example |

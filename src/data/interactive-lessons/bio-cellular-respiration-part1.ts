@@ -1,3 +1,5 @@
+import { respirationOverviewFig } from './bio-figures'
+
 export const bioCellRespirationPart1Data = {
   topicSlug: 'cellular-respiration',
   sections: [
@@ -20,6 +22,7 @@ This equation is essentially the reverse of photosynthesis, highlighting the com
     },
     {
       id: 'cr1-big-picture',
+      figure: respirationOverviewFig,
       type: 'text' as const,
       content: `
 ### The Four Stages at a Glance

@@ -1,3 +1,5 @@
+import { immuneResponseFig } from './bio-figures'
+
 export const bioImmuneSystemResponsePart5Data = {
   topicSlug: 'immune-system-response',
   sections: [
@@ -18,6 +20,7 @@ One of the most remarkable features of adaptive immunity is **immunological memo
     },
     {
       id: 'imm5-responses',
+      figure: immuneResponseFig,
       type: 'text' as const,
       content: `
 ## Primary vs Secondary Immune Response

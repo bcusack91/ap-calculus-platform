@@ -73,7 +73,7 @@ The block travels **2.5 m** along the ramp (reaching height $h = 2.5\\sin 30° =
       content: `
 **Spring Launcher Variations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) Same spring ($k = 800$ N/m), compressed $0.25$ m, launches a 2 kg block up a ramp with friction ($\\mu_k = 0.2$, angle $30°$). Find the distance along the ramp (in m, to 3 significant figures). Hint: $N = mg\\cos\\theta$.
 
@@ -164,7 +164,7 @@ Note: friction acts over 3 m **plus** the compression distance $x$! This gives a
       content: `
 **Complex Multi-Step Problems** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A 3 kg block starts at rest at height 8 m, slides down a frictionless ramp, across 2 m of rough floor ($\\mu_k = 0.4$), and then compresses a spring ($k = 600$ N/m) that sits on the same rough floor, so friction also acts while the spring compresses. What is the maximum spring compression (in m, to 3 significant figures)?
 
@@ -219,12 +219,12 @@ Use $g = 10$ $m/s^{2}$.
       id: 'ce6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A block ($m = 2$ kg) is released from rest at the top of a frictionless ramp of height 5 m, slides down, and compresses a spring ($k = 1000$ N/m) at the bottom. Use $g = 10$ $m/s^{2}$. The maximum compression is:',
+            question: 'A block ($m = 2$ kg) is released from rest at the top of a frictionless ramp of height 5 m, slides down, and compresses a spring ($k = 1000$ N/m) at the bottom. Use $g = 10$ $\\text{m/s}^{2}$. The maximum compression is:',
             options: [
               '0.14 m',
               '0.32 m',
@@ -235,7 +235,7 @@ Use $g = 10$ $m/s^{2}$.
             explanation: '$mgh = \\frac{1}{2}kx^2 \\Rightarrow x = \\sqrt{2mgh/k} = \\sqrt{2(2)(10)(5)/1000} = \\sqrt{0.2} \\approx 0.447$ m $\\approx 0.45$ m.'
           },
           {
-            question: 'A spring ($k = 400$ N/m) compressed $0.5$ m launches a 1 kg block up a $30°$ frictionless ramp. Use $g = 10$ $m/s^{2}$. The distance along the ramp is:',
+            question: 'A spring ($k = 400$ N/m) compressed $0.5$ m launches a 1 kg block up a $30°$ frictionless ramp. Use $g = 10$ $\\text{m/s}^{2}$. The distance along the ramp is:',
             options: [
               '5 m',
               '10 m',

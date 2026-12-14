@@ -70,6 +70,28 @@ Chopin's title announces the time frame. Here is how she arranges the hour.
 `
     },
     {
+      id: 'englitsh4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Chopin devotes most of the story to Mrs. Mallard sitting alone in an armchair. This pacing chiefly suggests that`,
+            options: [
+              `the real event of the story is internal`,
+              `the author cares less for her than for Brently`,
+              `the hour drags because she feels only grief`,
+              `the accident is the story's central conflict`
+            ],
+            correctAnswer: 0,
+            explanation: `Spending the most words on a woman sitting still signals that the real action is her recognition of freedom. Brently appears briefly, her feeling moves beyond grief, and the accident turns out not to have involved him at all.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh4-foreshadow',
       type: 'text' as const,
       content: `
@@ -97,24 +119,13 @@ The repeated phrase "life might be long" turns from dread to hope within one day
 `
     },
     {
-      id: 'englitsh4-quiz1',
+      id: 'englitsh4-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: `Chopin devotes most of the story to Mrs. Mallard sitting alone in an armchair. This pacing chiefly suggests that`,
-            options: [
-              `the real event of the story is internal`,
-              `the author cares less for her than for Brently`,
-              `the hour drags because she feels only grief`,
-              `the accident is the story's central conflict`
-            ],
-            correctAnswer: 0,
-            explanation: `Spending the most words on a woman sitting still signals that the real action is her recognition of freedom. Brently appears briefly, her feeling moves beyond grief, and the accident turns out not to have involved him at all.`
-          },
           {
             question: `The repetition of "life might be long," first as a prayer and then as a memory of yesterday's dread, primarily serves to`,
             options: [

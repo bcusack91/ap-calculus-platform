@@ -220,7 +220,7 @@ All conditions are met. We may proceed with the one-proportion $z$-interval.
       id: 'apstats-samplingdistributions-p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Conditions for Inference** ✅
+**Part Check: Conditions for Inference** ✅
       `,
       exercise: {
         questions: [

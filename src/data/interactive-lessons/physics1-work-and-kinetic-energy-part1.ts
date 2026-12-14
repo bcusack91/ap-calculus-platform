@@ -1,3 +1,5 @@
+import { workAngleFig } from './physics1-figures'
+
 export const physics1WorkAndKineticEnergyPart1Data = {
   topicSlug: 'work-and-kinetic-energy',
   sections: [
@@ -17,6 +19,7 @@ In this lesson, we\'ll define work mathematically and explore when work is posit
     {
       id: 'wk1-definition',
       type: 'text' as const,
+      figure: workAngleFig,
       content: `
 ## The Definition of Work
 
@@ -145,7 +148,7 @@ $$W = Fd\\cos\\theta$$
       content: `
 **Work Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$ where needed.
+Use $g = 10$ $\\text{m/s}^{2}$ where needed.
 
 1) A force of 80 N pulls a sled at $\\theta = 60°$ above the horizontal for a distance of 10 m. What is the work done (in J)?
 
@@ -201,7 +204,7 @@ Use $g = 10$ $m/s^{2}$ where needed.
       id: 'wk1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Work** ✅
+**Part Check: Work** ✅
       `,
       exercise: {
         questions: [

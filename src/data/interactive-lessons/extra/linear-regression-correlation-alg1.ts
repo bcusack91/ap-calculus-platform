@@ -695,7 +695,7 @@ You can describe a scatterplot, read $r$ and $r^2$, build $\\hat{y} = a + bx$, p
       {
         id: 'lrc5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

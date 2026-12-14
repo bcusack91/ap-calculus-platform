@@ -45,6 +45,43 @@ where $E_{lost}$ appears as heat and sound. Total energy is always conserved; **
 - A pendulum or frictionless ramp delivers the same final speed as a straight drop through the same height — the path is irrelevant`
     },
     {
+      id: 'wke2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Potential Energy & Conservation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A spring with $k = 300\\;\\text{N/m}$ is compressed $0.2\\;\\text{m}$. The stored elastic potential energy is:`,
+            options: [`$30\\;\\text{J}$`, `$12\\;\\text{J}$`, `$3\\;\\text{J}$`, `$6\\;\\text{J}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `$U_s = \\tfrac{1}{2}kx^2 = \\tfrac{1}{2}(300)(0.04) = 6$ J. Forgetting to square $x$ gives $\\tfrac{1}{2}(300)(0.2) = 30$ J; dropping the $\\tfrac{1}{2}$ gives $(300)(0.04) = 12$ J; applying the $\\tfrac{1}{2}$ twice gives $3$ J.`
+          },
+          {
+            question: `A force on a cart rises steadily from $0$ to $60\\;\\text{N}$ as the cart moves $0.3\\;\\text{m}$ along the force. How much work does the force do?`,
+            options: [`$18\\;\\text{J}$`, `$200\\;\\text{J}$`, `$9\\;\\text{J}$`, `$2.7\\;\\text{J}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Work is the area under the force-versus-displacement graph, here a triangle: $\\tfrac{1}{2}(0.3)(60) = 9$ J. $18$ J is the full rectangle, as if the force were $60$ N the whole way; $200$ is the slope $60/0.3$, a stiffness in N/m rather than a work; $2.7$ J plugs the peak force in as if it were $k$ in $\\tfrac{1}{2}kx^2$.`
+          },
+          {
+            question: `Which of the following forces is nonconservative?`,
+            options: [`Gravity near Earth's surface`, `Kinetic friction`, `A spring's restoring force`, `The electrostatic force`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Friction's work depends on path length (a longer slide loses more energy) and always drains mechanical energy — no potential energy can be defined for it. The other three are the classic conservative trio.`
+          },
+          {
+            question: `A ball dropped from height $h$ lands at speed $v$. Dropped from height $2h$, it lands at:`,
+            options: [`$2v$`, `$4v$`, `$v\\sqrt{2}$`, `$v$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$v = \\sqrt{2gh} \\propto \\sqrt{h}$: doubling the height multiplies the speed by $\\sqrt{2} \\approx 1.4$. Speed doubles only when the height quadruples.`
+          }
+        ]
+      }
+    },
+    {
       id: 'wke2-worked',
       type: 'text' as const,
       content: `### Worked Example — Playground Slide with Friction
@@ -76,9 +113,9 @@ where $E_{lost}$ appears as heat and sound. Total energy is always conserved; **
 **(b) Launch speed.** All $1\\;\\text{J}$ from (a) becomes kinetic energy: $1 = \\tfrac{1}{2}(0.1)v^2 \\Rightarrow v^2 = 20 \\Rightarrow v \\approx 4.5\\;\\text{m/s}$. Estimate the root: $\\sqrt{20}$ sits between $\\sqrt{16} = 4$ and $\\sqrt{25} = 5$, nearer $4.5$; MCAT answer choices are spaced for exactly this kind of bracketing.`
     },
     {
-      id: 'wke2-quiz1',
+      id: 'wke2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Potential Energy & Conservation** 🎯`,
+      content: `**Quick check: Playground Slide with Friction** 🎯`,
       exercise: {
         questions: [
           {
@@ -87,34 +124,6 @@ where $E_{lost}$ appears as heat and sound. Total energy is always conserved; **
             correctAnswer: 0,
             yield: 'ULTRA_HIGH',
             explanation: `$v = \\sqrt{2gh} = \\sqrt{2(10)(0.8)} = \\sqrt{16} = 4$ m/s. Answering $16$ forgets the square root, $8$ m/s is $gh$ with both the factor of 2 and the root missing, and $2$ m/s puts the $\\tfrac{1}{2}$ on the wrong side ($\\tfrac{1}{2}mgh = mv^2$, so $v^2 = gh/2 = 4$).`
-          },
-          {
-            question: `A spring with $k = 300\\;\\text{N/m}$ is compressed $0.2\\;\\text{m}$. The stored elastic potential energy is:`,
-            options: [`$30\\;\\text{J}$`, `$12\\;\\text{J}$`, `$3\\;\\text{J}$`, `$6\\;\\text{J}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `$U_s = \\tfrac{1}{2}kx^2 = \\tfrac{1}{2}(300)(0.04) = 6$ J. Forgetting to square $x$ gives $\\tfrac{1}{2}(300)(0.2) = 30$ J; dropping the $\\tfrac{1}{2}$ gives $(300)(0.04) = 12$ J; applying the $\\tfrac{1}{2}$ twice gives $3$ J.`
-          },
-          {
-            question: `A force on a cart rises steadily from $0$ to $60\\;\\text{N}$ as the cart moves $0.3\\;\\text{m}$ along the force. How much work does the force do?`,
-            options: [`$18\\;\\text{J}$`, `$200\\;\\text{J}$`, `$9\\;\\text{J}$`, `$2.7\\;\\text{J}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Work is the area under the force-versus-displacement graph, here a triangle: $\\tfrac{1}{2}(0.3)(60) = 9$ J. $18$ J is the full rectangle, as if the force were $60$ N the whole way; $200$ is the slope $60/0.3$, a stiffness in N/m rather than a work; $2.7$ J plugs the peak force in as if it were $k$ in $\\tfrac{1}{2}kx^2$.`
-          },
-          {
-            question: `Which of the following forces is nonconservative?`,
-            options: [`Gravity near Earth's surface`, `Kinetic friction`, `A spring's restoring force`, `The electrostatic force`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Friction's work depends on path length (a longer slide loses more energy) and always drains mechanical energy — no potential energy can be defined for it. The other three are the classic conservative trio.`
-          },
-          {
-            question: `A ball dropped from height $h$ lands at speed $v$. Dropped from height $2h$, it lands at:`,
-            options: [`$2v$`, `$4v$`, `$v\\sqrt{2}$`, `$v$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `$v = \\sqrt{2gh} \\propto \\sqrt{h}$: doubling the height multiplies the speed by $\\sqrt{2} \\approx 1.4$. Speed doubles only when the height quadruples.`
           },
           {
             question: `A ball thrown straight up returns to the thrower's hand moving slower than it was launched. The best explanation is:`,

@@ -51,6 +51,36 @@ MCAT bioenergetics passages often show O$_2$ consumption traces of isolated mito
 Also expect the **P/O ratio** (ATP made per oxygen atom reduced): higher for NADH-linked substrates (malate/glutamate) than for succinate — because of Complex I.`
     },
     {
+      id: 'be4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**ATP Accounting & Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A cell forced to rely on anaerobic glycolysis must consume roughly how many times more glucose to maintain its ATP supply compared with full aerobic oxidation (~30 ATP/glucose)?`,
+            options: [`About 2 times more`, `About 5 times more`, `About 15 times more`, `The same amount`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Anaerobic glycolysis nets 2 ATP per glucose versus ~30 aerobically: a ~15-fold gap. This is why hypoxic tissues and glycolytic tumor cells (Warburg effect) exhibit enormous glucose uptake.`
+          },
+          {
+            question: `Adenylate kinase interconverts 2 ADP $\\rightleftharpoons$ ATP + AMP. Why is AMP a more sensitive indicator of energy stress than ADP?`,
+            options: [`AMP is present at much higher concentrations than ATP`, `Small ATP drops cause far larger fractional AMP rises`, `Adenylate kinase converts AMP directly into cAMP`, `AMP changes by a smaller fraction than ADP does`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Because cellular AMP levels are tiny compared to ATP, the adenylate kinase equilibrium amplifies changes: a small percentage fall in ATP shifts a comparatively huge percentage rise in AMP. AMPK exploits this amplified signal as the cell's fuel gauge.`
+          },
+          {
+            question: `Mitochondria respiring on succinate show a lower P/O ratio than mitochondria respiring on malate because succinate-derived electrons:`,
+            options: [`Reduce oxygen only partially, to superoxide`, `Enter at Complex II, skipping Complex I`, `Bypass Complex III and cytochrome c`, `Generate more heat per electron`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Malate oxidation generates matrix NADH (enters at Complex I; ~2.5 ATP per pair of electrons), while succinate reduces FAD at Complex II (~1.5). Fewer protons pumped per electron pair = less ATP per oxygen atom consumed = lower P/O ratio.`
+          }
+        ]
+      }
+    },
+    {
       id: 'be4-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Quantitative Integration
@@ -68,9 +98,35 @@ Also expect the **P/O ratio** (ATP made per oxygen atom reduced): higher for NAD
 
 **(c) FADH$_2$ and cytosolic NADH.** 2 FADH$_2$ (TCA) → $2 \\times 1.5 = 3$. The 2 cytosolic NADH enter via the glycerol-3-P shuttle, so they count at the FADH$_2$ value: $2 \\times 1.5 = 3$.
 
-**(d) Total.** From (a)–(c): $4 + 20 + 3 + 3 = 30$ ATP. With the malate-aspartate shuttle the 2 cytosolic NADH count as $2 \\times 2.5 = 5$, giving 32. Memorize the inventory (10 NADH, 2 FADH$_2$, 4 direct) and adjust only the two cytosolic NADH.
-
-**Problem 2.** An oxygen-electrode trace: malate added (slow O$_2$ decline) → ADP added (fast decline) → the decline slows again → compound X added (decline stops) → compound Y added (fastest decline of all).
+**(d) Total.** From (a)–(c): $4 + 20 + 3 + 3 = 30$ ATP. With the malate-aspartate shuttle the 2 cytosolic NADH count as $2 \\times 2.5 = 5$, giving 32. Memorize the inventory (10 NADH, 2 FADH$_2$, 4 direct) and adjust only the two cytosolic NADH.`
+    },
+    {
+      id: 'be4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Quantitative Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Isolated mitochondria given malate consume little O$_2$ until ADP is added, after which respiration accelerates sharply. This observation demonstrates that:`,
+            options: [`ADP is an allosteric activator of Complex I`, `Electron transport is coupled to ATP synthesis`, `ADP is an electron donor for the chain`, `Oxygen is not the final electron acceptor`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Without ADP, ATP synthase has no substrate; protons cannot re-enter, the gradient backs up, and electron flow (hence O$_2$ use) is restrained. Supplying ADP lets protons flow through the synthase, unleashing respiration — respiratory control, the hallmark of coupling.`
+          },
+          {
+            question: `During fasting, liver PDH is largely switched off as PDH kinase is induced and PDH's own products, acetyl-CoA and NADH, build up. The metabolic purpose is to:`,
+            options: [`Accelerate glucose oxidation in the liver`, `Preserve pyruvate carbons for gluconeogenesis`, `Divert pyruvate into hepatic fatty acid synthesis`, `Block fatty acid oxidation in the liver`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The fasting hormonal state acts on PDH only indirectly: it induces PDH kinase, and fatty-acid oxidation supplies acetyl-CoA and NADH that further inhibit the complex. Acetyl-CoA carbons cannot return to glucose (PDH is irreversible). Switching PDH off routes pyruvate, lactate, and alanine toward oxaloacetate and gluconeogenesis, while the liver burns fatty acids for its own ATP — the essence of fasting fuel logic.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'be4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** An oxygen-electrode trace: malate added (slow O$_2$ decline) → ADP added (fast decline) → the decline slows again → compound X added (decline stops) → compound Y added (fastest decline of all).
 
 - **(a)** What do the ADP response and the later slowing show?
 - **(b)** What is compound X?
@@ -93,50 +149,6 @@ Also expect the **P/O ratio** (ATP made per oxygen atom reduced): higher for NAD
 **(b) Marathon.** Steady-state demand sits within oxidative phosphorylation's capacity; muscle burns glucose and increasingly fatty acids (~106 ATP per palmitate), and NADH is reoxidized by the ETC, not LDH.
 
 **(c) Rate vs. yield.** The sprinter trades efficiency for POWER (ATP per second); the marathoner trades power for efficiency (ATP per gram of fuel). Glycolysis is low-yield but fast and O$_2$-independent; oxidation is high-yield but O$_2$- and time-limited.`
-    },
-    {
-      id: 'be4-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**ATP Accounting & Integration** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A cell forced to rely on anaerobic glycolysis must consume roughly how many times more glucose to maintain its ATP supply compared with full aerobic oxidation (~30 ATP/glucose)?`,
-            options: [`About 2 times more`, `About 5 times more`, `About 15 times more`, `The same amount`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Anaerobic glycolysis nets 2 ATP per glucose versus ~30 aerobically: a ~15-fold gap. This is why hypoxic tissues and glycolytic tumor cells (Warburg effect) exhibit enormous glucose uptake.`
-          },
-          {
-            question: `Isolated mitochondria given malate consume little O$_2$ until ADP is added, after which respiration accelerates sharply. This observation demonstrates that:`,
-            options: [`ADP is an allosteric activator of Complex I`, `Electron transport is coupled to ATP synthesis`, `ADP is an electron donor for the chain`, `Oxygen is not the final electron acceptor`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Without ADP, ATP synthase has no substrate; protons cannot re-enter, the gradient backs up, and electron flow (hence O$_2$ use) is restrained. Supplying ADP lets protons flow through the synthase, unleashing respiration — respiratory control, the hallmark of coupling.`
-          },
-          {
-            question: `Adenylate kinase interconverts 2 ADP $\\rightleftharpoons$ ATP + AMP. Why is AMP a more sensitive indicator of energy stress than ADP?`,
-            options: [`AMP is present at much higher concentrations than ATP`, `Small ATP drops cause far larger fractional AMP rises`, `Adenylate kinase converts AMP directly into cAMP`, `AMP changes by a smaller fraction than ADP does`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Because cellular AMP levels are tiny compared to ATP, the adenylate kinase equilibrium amplifies changes: a small percentage fall in ATP shifts a comparatively huge percentage rise in AMP. AMPK exploits this amplified signal as the cell's fuel gauge.`
-          },
-          {
-            question: `Mitochondria respiring on succinate show a lower P/O ratio than mitochondria respiring on malate because succinate-derived electrons:`,
-            options: [`Reduce oxygen only partially, to superoxide`, `Enter at Complex II, skipping Complex I`, `Bypass Complex III and cytochrome c`, `Generate more heat per electron`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Malate oxidation generates matrix NADH (enters at Complex I; ~2.5 ATP per pair of electrons), while succinate reduces FAD at Complex II (~1.5). Fewer protons pumped per electron pair = less ATP per oxygen atom consumed = lower P/O ratio.`
-          },
-          {
-            question: `During fasting, liver PDH is largely switched off as PDH kinase is induced and PDH's own products, acetyl-CoA and NADH, build up. The metabolic purpose is to:`,
-            options: [`Accelerate glucose oxidation in the liver`, `Preserve pyruvate carbons for gluconeogenesis`, `Divert pyruvate into hepatic fatty acid synthesis`, `Block fatty acid oxidation in the liver`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `The fasting hormonal state acts on PDH only indirectly: it induces PDH kinase, and fatty-acid oxidation supplies acetyl-CoA and NADH that further inhibit the complex. Acetyl-CoA carbons cannot return to glucose (PDH is irreversible). Switching PDH off routes pyruvate, lactate, and alanine toward oxaloacetate and gluconeogenesis, while the liver burns fatty acids for its own ATP — the essence of fasting fuel logic.`
-          }
-        ]
-      }
     },
     {
       id: 'be4-summary',

@@ -43,6 +43,36 @@ Example: 100 cells of an organism with g = 20 min, grown 2 hours → n = 6 doubl
 - **Auxotrophs** are mutants that lost a biosynthetic pathway and grow only when the end product is supplied — the workhorse of replica-plating genetics.`
     },
     {
+      id: 'bac2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Growth & Metabolism** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A culture starts at 500 cells; the species doubles every 30 minutes. How many cells after 3 hours of exponential growth?`,
+            options: [`8000`, `16,000`, `3000`, `32,000`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `n = 180 min / 30 min = 6 doublings; 500 times $2^{6}$ = 500 times 64 = 32,000. The most common error is using 5 doublings (16,000) by miscounting the interval — always compute n = t/g first, then multiply.`
+          },
+          {
+            question: `In a thioglycollate tube (oxygen gradient: high at top, zero at bottom), an organism grows evenly from top to bottom. It is best classified as:`,
+            options: [`An obligate aerobe`, `An aerotolerant anaerobe`, `A facultative anaerobe`, `An obligate anaerobe`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Uniform growth means oxygen neither helps nor harms: the organism ferments regardless and possesses enough ROS defense to survive O2 — aerotolerant. A facultative organism would also grow throughout but DENSER at the top, where respiration yields more ATP.`
+          },
+          {
+            question: `Obligate anaerobes die in room air primarily because they lack:`,
+            options: [`Superoxide dismutase and catalase`, `An electron transport chain of any kind`, `A cell wall that is stable in oxygen`, `The ability to ferment glucose`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Contact with O2 spontaneously generates superoxide and H2O2 inside any cell. Aerobes disarm these with SOD and catalase/peroxidase; obligate anaerobes lack the enzymes, so ROS destroy their DNA, lipids, and Fe-S enzymes. Fermentation ability is irrelevant to the toxicity itself.`
+          }
+        ]
+      }
+    },
+    {
       id: 'bac2-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Growth Problems
@@ -81,32 +111,11 @@ Example: 100 cells of an organism with g = 20 min, grown 2 hours → n = 6 doubl
 **(c) Prototroph and cross-feeding.** A wild-type prototroph grows on both plates. Cross-feeding tests between different his-minus mutants can even order the pathway's steps.`
     },
     {
-      id: 'bac2-quiz1',
+      id: 'bac2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Growth & Metabolism** 🎯`,
+      content: `**Quick check: Worked Examples: Growth Problems** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A culture starts at 500 cells; the species doubles every 30 minutes. How many cells after 3 hours of exponential growth?`,
-            options: [`8000`, `16,000`, `3000`, `32,000`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `n = 180 min / 30 min = 6 doublings; 500 times 2^6 = 500 times 64 = 32,000. The most common error is using 5 doublings (16,000) by miscounting the interval — always compute n = t/g first, then multiply.`
-          },
-          {
-            question: `In a thioglycollate tube (oxygen gradient: high at top, zero at bottom), an organism grows evenly from top to bottom. It is best classified as:`,
-            options: [`An obligate aerobe`, `An aerotolerant anaerobe`, `A facultative anaerobe`, `An obligate anaerobe`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Uniform growth means oxygen neither helps nor harms: the organism ferments regardless and possesses enough ROS defense to survive O2 — aerotolerant. A facultative organism would also grow throughout but DENSER at the top, where respiration yields more ATP.`
-          },
-          {
-            question: `Obligate anaerobes die in room air primarily because they lack:`,
-            options: [`Superoxide dismutase and catalase`, `An electron transport chain of any kind`, `A cell wall that is stable in oxygen`, `The ability to ferment glucose`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Contact with O2 spontaneously generates superoxide and H2O2 inside any cell. Aerobes disarm these with SOD and catalase/peroxidase; obligate anaerobes lack the enzymes, so ROS destroy their DNA, lipids, and Fe-S enzymes. Fermentation ability is irrelevant to the toxicity itself.`
-          },
           {
             question: `Beta-lactam antibiotics kill a culture most efficiently during which growth phase?`,
             options: [`Lag phase, when enzymes are being synthesized`, `Stationary phase, when the population peaks`, `Log phase, when most cells are dividing`, `Death phase, when cells are already weakened`],
@@ -123,7 +132,8 @@ Example: 100 cells of an organism with g = 20 min, grown 2 hours → n = 6 doubl
           }
         ]
       }
-    },    {
+    },
+    {
       id: 'bac2-summary',
       type: 'text' as const,
       content: `### Key Takeaways — Part 2

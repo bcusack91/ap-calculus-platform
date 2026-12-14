@@ -43,6 +43,28 @@ The Claims and Evidence topic introduced the three ways to qualify: **modifiers*
 `
     },
     {
+      id: 'englangc4-situation-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student summarizes the speech as "Roosevelt attacks the muckrakers." Based on the rhetorical situation, the best correction is that Roosevelt`,
+            options: [
+              `praised the investigative writers without reservation, as the word's modern use implies`,
+              `defended the senators of his own party against all criticism printed by the magazines`,
+              `backed honest exposure of wrongdoing while rebuking only sweeping or untrue attacks`,
+              `spoke only to members of Congress, so the press and its readers were not his concern`
+            ],
+            correctAnswer: 2,
+            explanation: `The situation table gives his purpose as supporting honest exposure while rebuking writers who attacked indiscriminately or untruthfully, a qualified position. Unreserved praise is the modern sense of "muckraker," which the lesson says is not what Roosevelt meant.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangc4-passage1',
       type: 'text' as const,
       content: `
@@ -57,7 +79,12 @@ Then he defines whom the image fits, and whom it does not.
 > Now, it is very necessary that we should not flinch from seeing what is vile and debasing. There is filth on the floor, and it must be scraped up with the muck-rake; and there are times and places where this service is the most needed of all the services that can be performed. But the man who never does anything else, who never thinks or speaks or writes, save of his feats with the muck-rake, speedily becomes, not a help to society, not an incitement to good, but one of the most potent forces for evil.
 >
 > — Theodore Roosevelt, "The Man with the Muck-Rake," April 14, 1906
-
+`
+    },
+    {
+      id: 'englangc4-passage1-2',
+      type: 'text' as const,
+      content: `
 ### Taking the Qualification Apart
 
 | Words | Kind of qualification | Effect on the claim |
@@ -122,7 +149,12 @@ Near the end of the speech, Roosevelt returns to the image.
 | **Condition** | "provided always that... the attack is of use only if it is absolutely truthful" | The praise applies only to truthful attack |
 | **Degree** | "often indispensable" | The muckrakers are frequently, not always, essential |
 | **Condition** | "but only if they know when to stop" | Their value depends on restraint and on seeing the good as well as the bad |
-
+`
+    },
+    {
+      id: 'englangc4-passage2-2',
+      type: 'text' as const,
+      content: `
 ### Reading the Strength of the Position
 
 Notice how strong the praise is before the condition arrives: "urgent necessity," "sternest war," "relentless exposure," "merciless severity," "benefactor." Roosevelt goes out of his way to sound like an ally of reform. That is strategic. A president criticizing the press could easily be heard as defending the corrupt senators the articles attacked. By making his support for exposure emphatic, he makes the conditions, **truthfulness** and **proportion**, sound like the demands of a friend rather than the excuses of a target.

@@ -1,3 +1,5 @@
+import { lolScenariosFig } from './physics1-figures'
+
 export const physics1ConservationOfEnergyPart7Data = {
   topicSlug: 'conservation-of-energy',
   sections: [
@@ -21,6 +23,7 @@ This final lesson brings together every energy concept: kinetic energy, gravitat
     {
       id: 'ce7-bar-charts',
       type: 'text' as const,
+      figure: lolScenariosFig,
       content: `
 ## Energy Bar Charts (LOL Diagrams)
 
@@ -60,16 +63,16 @@ The sum of all initial bars must equal the sum of all final bars (including ther
           {
             question: 'A ball is thrown upward; the launch angle is not given. At the maximum height, the energy bar chart shows:',
             options: [
-              'All KE and no PE_g, for any launch angle',
-              'All PE_g and no KE, for any launch angle',
-              'Equal KE and PE_g, for any launch angle',
+              'All KE and no $\\text{PE}_g$, for any launch angle',
+              'All $\\text{PE}_g$ and no KE, for any launch angle',
+              'Equal KE and $\\text{PE}_g$, for any launch angle',
               'It depends on the launch angle'
             ],
             correctAnswer: 3,
-            explanation: 'If thrown straight up, all KE → PE_g (v = 0 at top). If thrown at an angle, there\'s still horizontal KE at the top. The answer depends on the direction of the throw!'
+            explanation: 'If thrown straight up, all KE → $\\text{PE}_g$ (v = 0 at top). If thrown at an angle, there\'s still horizontal KE at the top. The answer depends on the direction of the throw!'
           },
           {
-            question: 'An energy bar chart shows: Initial state has tall KE bar. Final state has medium PE_g bar and small $\\Delta E_{th}$ bar, but no KE bar. This describes:',
+            question: 'An energy bar chart shows: Initial state has tall KE bar. Final state has medium $\\text{PE}_g$ bar and small $\\Delta E_{th}$ bar, but no KE bar. This describes:',
             options: [
               'A ball rising to its peak against air drag',
               'A block sliding to a stop on a flat surface',
@@ -77,7 +80,7 @@ The sum of all initial bars must equal the sum of all final bars (including ther
               'A ball falling freely from rest to the ground'
             ],
             correctAnswer: 0,
-            explanation: 'Initial KE converts to PE_g (height gained) and $\\Delta E_{th}$ (air resistance). No final KE means the object stops — consistent with reaching maximum height with drag.'
+            explanation: 'Initial KE converts to $\\text{PE}_g$ (height gained) and $\\Delta E_{th}$ (air resistance). No final KE means the object stops — consistent with reaching maximum height with drag.'
           },
           {
             question: 'If initial energy bars sum to 100 J and there\'s 20 J of thermal energy produced, the final mechanical energy bars must sum to:',
@@ -211,7 +214,7 @@ The sum of all initial bars must equal the sum of all final bars (including ther
             explanation: '$mgh = \\frac{1}{2}mv^2 \\Rightarrow v = \\sqrt{2gh}$. Mass cancels! Both blocks reach the same speed.'
           },
           {
-            question: 'A 1 kg ball swings on a string from height $h = 0.8$ m. At the bottom of the swing, the speed is measured to be 3 m/s (use $g = 10$ $m/s^{2}$). This means:',
+            question: 'A 1 kg ball swings on a string from height $h = 0.8$ m. At the bottom of the swing, the speed is measured to be 3 m/s (use $g = 10$ $\\text{m/s}^{2}$). This means:',
             options: [
               'Mechanical energy was conserved exactly',
               'The ball gained energy from the string',
@@ -230,7 +233,7 @@ The sum of all initial bars must equal the sum of all final bars (including ther
       content: `
 **AP-Style Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A 0.5 kg ball is dropped from 20 m onto a spring ($k = 500$ N/m). Find the maximum compression of the spring (in m, to 3 significant figures). Hint: the ball falls an extra distance $x$ below the spring\'s natural length.
 
@@ -250,7 +253,7 @@ Use $g = 10$ $m/s^{2}$.
       id: 'ce7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Conservation of Energy** ✅
+**Part Check: Conservation of Energy** ✅
       `,
       exercise: {
         questions: [

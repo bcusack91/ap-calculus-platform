@@ -51,7 +51,32 @@ export const apushColonialAmericaPart7Data = {
 | Demography | Family migration; healthy population growth | Most ethnically diverse | Imbalanced sex ratio early; high mortality | Black majority in South Carolina by the early 1700s |
 | Religion | Puritan (Congregational), then Baptists, etc. | Quaker, Lutheran, Reformed | Anglican (established) | Anglican (established) |
 | Politics | Town meetings; congregational governance | Assemblies; proprietor disputes | Tidewater elite dominates House of Burgesses | Planter oligarchy |
-
+      `
+    },
+    {
+      id: 'apushcol7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — High-Yield Recall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which best identifies a major difference between the New England and Chesapeake colonies during the seventeenth century?',
+            options: [
+              'New England depended on tobacco exports, while the Chesapeake relied on fishing and shipbuilding',
+              'New England grew through family migration, while the Chesapeake drew mostly young single men',
+              'New England established the Church of England, while the Chesapeake welcomed many denominations',
+              'New England built large plantations, while the Chesapeake grew through small farming villages'
+            ],
+            correctAnswer: 1,
+            explanation: 'Puritans migrated as families into a healthy climate, while Chesapeake planters imported young, mostly male servants to grow tobacco. The other options reverse the regions\' economies, churches and settlement patterns.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcol7-content-2',
+      type: 'text' as const,
+      content: `
 ## CCOT Framework (1607–1754)
 
 | Continuity | Change |
@@ -81,7 +106,7 @@ export const apushColonialAmericaPart7Data = {
       `
     },
     {
-      id: 'apushcol7-quiz',
+      id: 'apushcol7-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — High-Yield Recall** 🎯`,
       exercise: {
@@ -92,17 +117,6 @@ export const apushColonialAmericaPart7Data = {
             ],
             correctAnswer: 1,
             explanation: '1619: both first Africans (at Point Comfort) and the House of Burgesses convened. (1607 Jamestown founded; 1620 Mayflower; 1676 Bacon\'s Rebellion.)'
-          },
-          {
-            question: 'Which best identifies a major difference between the New England and Chesapeake colonies during the seventeenth century?',
-            options: [
-              'New England depended on tobacco exports, while the Chesapeake relied on fishing and shipbuilding',
-              'New England grew through family migration, while the Chesapeake drew mostly young single men',
-              'New England established the Church of England, while the Chesapeake welcomed many denominations',
-              'New England built large plantations, while the Chesapeake grew through small farming villages'
-            ],
-            correctAnswer: 1,
-            explanation: 'Puritans migrated as families into a healthy climate, while Chesapeake planters imported young, mostly male servants to grow tobacco. The other options reverse the regions\' economies, churches and settlement patterns.'
           }
         ]
       }

@@ -1,3 +1,5 @@
+import { twoStepProfileFig } from './chem-figures'
+
 export const chemActivationEnergyArrheniusPart5Data = {
   topicSlug: 'activation-energy-arrhenius',
   sections: [
@@ -101,6 +103,7 @@ Each step has its own energy change. A two-step reaction can have an endothermic
     },
     {
       id: 'ae5-slowest-step',
+      figure: twoStepProfileFig,
       type: 'text' as const,
       content: `
 ## 📌 Finding the Slowest Step
@@ -216,7 +219,7 @@ A catalyst does not lower the original peak; it replaces the original pathway wi
       id: 'ae5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Multistep Energy Profiles** ✅
+**Part Check: Multistep Energy Profiles** ✅
       `,
       exercise: {
         questions: [

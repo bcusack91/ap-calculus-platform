@@ -606,7 +606,7 @@ Divide $2x^3 + 3x^2 - 11x - 6$ by $x - 2$ (root $c = 2$; coefficients $2,\\ 3,\\
       {
         id: 'sd5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

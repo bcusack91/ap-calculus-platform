@@ -1,3 +1,5 @@
+import { entropyVsTFig } from './chem-figures'
+
 export const chemEntropySecondLawPart4Data = {
   topicSlug: 'entropy-second-law',
   sections: [
@@ -74,6 +76,7 @@ Unlike enthalpy, entropy has **absolute** values: a table lists $S°$ itself, no
     },
     {
       id: 'en4-entropy-temperature',
+      figure: entropyVsTFig,
       type: 'text' as const,
       content: `
 ## 🔧 How Entropy Varies with Temperature
@@ -214,7 +217,7 @@ Which substance has the HIGHER standard molar entropy? Type it as written above,
       id: 'en4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Standard Molar Entropy** ✅
+**Part Check: Standard Molar Entropy** ✅
       `,
       exercise: {
         questions: [

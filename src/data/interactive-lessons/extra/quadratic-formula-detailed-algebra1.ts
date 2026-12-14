@@ -542,7 +542,7 @@ Solve $3x^2 - 2x - 1 = 0$ ($a=3$, $b=-2$, $c=-1$). Choose each piece.`,
       {
         id: 'qf5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

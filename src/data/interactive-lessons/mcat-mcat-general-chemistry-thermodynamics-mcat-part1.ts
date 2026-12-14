@@ -50,9 +50,57 @@ $\\Delta H°_f$ = enthalpy change when 1 mole of a compound is formed from its e
 By convention: $\\Delta H°_f = 0$ for pure elements in standard states.
 
 **From formation enthalpies** (Hess's Law applied to formation reactions):
-$$\\Delta H°_{\\text{rxn}} = \\sum n \\Delta H°_f(\\text{products}) - \\sum m \\Delta H°_f(\\text{reactants})$$
-
-## Hess's Law (Path Independence)
+$$\\Delta H°_{\\text{rxn}} = \\sum n \\Delta H°_f(\\text{products}) - \\sum m \\Delta H°_f(\\text{reactants})$$`
+    },
+    {
+      id: 'thermo1-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Enthalpy & Hess's Law** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `50.0 g of water in a calorimeter warms from 22.0°C to 28.0°C when a reaction occurs. Specific heat of water = 4.18 J/g·°C. What is $\\Delta H_{\\text{rxn}}$ (assuming the solution mass equals water mass)?`,
+            options: [
+              `+1254 J (endothermic)`,
+              `−1254 J (exothermic)`,
+              `−5852 J (exothermic)`,
+              `−1254 kJ (exothermic)`
+            ],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `$q_{\\text{soln}} = mc\\Delta T = 50.0 \\times 4.18 \\times (28.0 - 22.0) = 50.0 \\times 4.18 \\times 6.0 = +1254$ J. $\\Delta H_{\\text{rxn}} = -q_{\\text{soln}} = \\mathbf{-1254\\text{ J}}$ (exothermic — reaction heats the solution). A positive value forgets the sign flip; $-5852$ J uses the final temperature ($28.0$°C) in place of $\\Delta T$; and $-1254$ kJ is a thousand times too large: the product of grams, J/g·°C and °C is in joules.`
+          },
+          {
+            question: `Which of the following reactions defines the standard enthalpy of formation of $\\text{NH}_3(g)$?`,
+            options: [
+              `$\\frac{1}{2}\\text{N}_2(g) + \\frac{3}{2}\\text{H}_2(g) \\to \\text{NH}_3(g)$`,
+              `$\\text{N}_2(g) + 3\\text{H}_2(g) \\to 2\\text{NH}_3(g)$`,
+              `$2\\text{NH}_3(g) \\to \\text{N}_2(g) + 3\\text{H}_2(g)$`,
+              `$\\text{N}(g) + 3\\text{H}(g) \\to \\text{NH}_3(g)$`
+            ],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The standard enthalpy of formation is defined as the enthalpy change forming **1 mole** of a compound from its elements in their **standard states**. Only the equation forming 1 mol $\\text{NH}_3$ from $\\frac{1}{2}\\text{N}_2$ and $\\frac{3}{2}\\text{H}_2$ fits. The whole-number equation makes 2 mol, the decomposition runs the wrong way, and gaseous N and H atoms are not the elements' standard states.`
+          },
+          {
+            question: `A reaction at constant pressure absorbs 500 J of heat from the surroundings. Which statement is correct?`,
+            options: [
+              `$\\Delta H_{\\text{rxn}} = -500$ J; endothermic`,
+              `$\\Delta H_{\\text{rxn}} = +500$ J; endothermic`,
+              `$\\Delta H_{\\text{rxn}} = +500$ J; exothermic`,
+              `$\\Delta H_{\\text{rxn}} = -500$ J; exothermic`
+            ],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `"Absorbs heat from surroundings" means the reaction takes in energy → **endothermic**. At constant pressure the heat absorbed, $q_p$, equals $\\Delta H$: $\\Delta H_{\\text{rxn}} = q_p = \\mathbf{+500\\text{ J}}$ (positive = endothermic).`
+          }
+        ]
+      }
+    },
+    {
+      id: 'thermo1-intro-2',
+      type: 'text' as const,
+      content: `## Hess's Law (Path Independence)
 
 Enthalpy is a **state function** — $\\Delta H$ depends only on initial and final states, not the path.
 
@@ -100,27 +148,14 @@ Breaking bonds requires energy (+); forming bonds releases energy (−). This gi
 
 **(b) Bonds formed.** Two H–Cl bonds: $2 \\times 431 = 862$ kJ released.
 
-**(c) The estimate.** With $678$ kJ from (a) and $862$ kJ from (b): $\\Delta H \\approx 678 - 862 = \\mathbf{-184\\text{ kJ}}$. Exothermic, because the bonds formed are stronger than the bonds broken. Note the order: broken minus formed, the reverse of products minus reactants.
-`
+**(c) The estimate.** With $678$ kJ from (a) and $862$ kJ from (b): $\\Delta H \\approx 678 - 862 = \\mathbf{-184\\text{ kJ}}$. Exothermic, because the bonds formed are stronger than the bonds broken. Note the order: broken minus formed, the reverse of products minus reactants.`
     },
     {
-      id: 'thermo1-quiz',
+      id: 'thermo1-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Enthalpy & Hess's Law** 🎯`,
+      content: `**Quick check: Hess's Law (Path Independence)** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `50.0 g of water in a calorimeter warms from 22.0°C to 28.0°C when a reaction occurs. Specific heat of water = 4.18 J/g·°C. What is $\\Delta H_{\\text{rxn}}$ (assuming the solution mass equals water mass)?`,
-            options: [
-              `+1254 J (endothermic)`,
-              `−1254 J (exothermic)`,
-              `−5852 J (exothermic)`,
-              `−1254 kJ (exothermic)`
-            ],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `$q_{\\text{soln}} = mc\\Delta T = 50.0 \\times 4.18 \\times (28.0 - 22.0) = 50.0 \\times 4.18 \\times 6.0 = +1254$ J. $\\Delta H_{\\text{rxn}} = -q_{\\text{soln}} = \\mathbf{-1254\\text{ J}}$ (exothermic — reaction heats the solution). A positive value forgets the sign flip; $-5852$ J uses the final temperature ($28.0$°C) in place of $\\Delta T$; and $-1254$ kJ is a thousand times too large: the product of grams, J/g·°C and °C is in joules.`
-          },
           {
             question: `Using $\\Delta H°_f$: $\\Delta H°_f[\\text{CO}_2] = -393.5$ kJ/mol; $\\Delta H°_f[\\text{H}_2\\text{O}(l)] = -285.8$ kJ/mol; $\\Delta H°_f[\\text{C}_3\\text{H}_8] = -103.8$ kJ/mol. Calculate $\\Delta H°$ for propane combustion: $\\text{C}_3\\text{H}_8(g) + 5\\text{O}_2(g) \\to 3\\text{CO}_2(g) + 4\\text{H}_2\\text{O}(l)$.`,
             options: [`−2220 kJ`, `−2044 kJ`, `+2220 kJ`, `+2044 kJ`],
@@ -134,30 +169,6 @@ Breaking bonds requires energy (+); forming bonds releases energy (−). This gi
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Reversing a reaction **changes the sign** of $\\Delta H$: $\\Delta H_{\\text{reversed}} = \\mathbf{-100\\text{ kJ}}$. This reflects the fact that enthalpy is a state function — the path from products to reactants is exactly equal and opposite. Keeping $+100$ kJ forgets the sign change, $+200$ kJ treats reversing as doubling, and $0$ kJ wrongly assumes a reversed reaction cancels to nothing.`
-          },
-          {
-            question: `Which of the following reactions defines the standard enthalpy of formation of $\\text{NH}_3(g)$?`,
-            options: [
-              `$\\frac{1}{2}\\text{N}_2(g) + \\frac{3}{2}\\text{H}_2(g) \\to \\text{NH}_3(g)$`,
-              `$\\text{N}_2(g) + 3\\text{H}_2(g) \\to 2\\text{NH}_3(g)$`,
-              `$2\\text{NH}_3(g) \\to \\text{N}_2(g) + 3\\text{H}_2(g)$`,
-              `$\\text{N}(g) + 3\\text{H}(g) \\to \\text{NH}_3(g)$`
-            ],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The standard enthalpy of formation is defined as the enthalpy change forming **1 mole** of a compound from its elements in their **standard states**. Only the equation forming 1 mol $\\text{NH}_3$ from $\\frac{1}{2}\\text{N}_2$ and $\\frac{3}{2}\\text{H}_2$ fits. The whole-number equation makes 2 mol, the decomposition runs the wrong way, and gaseous N and H atoms are not the elements' standard states.`
-          },
-          {
-            question: `A reaction at constant pressure absorbs 500 J of heat from the surroundings. Which statement is correct?`,
-            options: [
-              `$\\Delta H_{\\text{rxn}} = -500$ J; endothermic`,
-              `$\\Delta H_{\\text{rxn}} = +500$ J; endothermic`,
-              `$\\Delta H_{\\text{rxn}} = +500$ J; exothermic`,
-              `$\\Delta H_{\\text{rxn}} = -500$ J; exothermic`
-            ],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `"Absorbs heat from surroundings" means the reaction takes in energy → **endothermic**. At constant pressure the heat absorbed, $q_p$, equals $\\Delta H$: $\\Delta H_{\\text{rxn}} = q_p = \\mathbf{+500\\text{ J}}$ (positive = endothermic).`
           }
         ]
       }

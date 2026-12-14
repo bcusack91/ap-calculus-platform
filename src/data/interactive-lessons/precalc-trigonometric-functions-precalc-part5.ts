@@ -290,7 +290,7 @@ Same period $\\frac{\\pi}{\\lvert b \\rvert}$, but asymptotes where $b(x - c) = 
       id: 'p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

@@ -39,6 +39,28 @@ Symbols tend to be **open**: they suggest several meanings at once. Allegory ten
 `
     },
     {
+      id: 'englitpo5-four-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A poem describes a cracked bell in a village tower that the speaker hears each evening; it seems to suggest both the village's age and its fading faith. Which figure best fits the bell?`,
+            options: [
+              `a symbol, since the bell exists in the poem's world and suggests several meanings`,
+              `an allegory, since the bell stands for one fixed idea in a consistent system`,
+              `an allusion, since the bell borrows its meaning from a well-known outside text`,
+              `verbal irony, since the speaker says the opposite of what he means by the bell`
+            ],
+            correctAnswer: 0,
+            explanation: `The key test for a symbol is whether the thing exists in the poem's world and also carries meaning beyond it, and the bell suggests more than one meaning, as open symbols do. Allegory requires a whole story mapped onto a second level, not one object.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo5-blake',
       type: 'text' as const,
       content: `
@@ -132,6 +154,28 @@ Notice the **names**. Allegory often labels its figures with the ideas they repr
 `
     },
     {
+      id: 'englitpo5-allegory-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes, "The rose in the poem represents lost innocence, and nothing else." The rose appears once and suggests several ideas. Based on the lesson's comparison, the best advice is to`,
+            options: [
+              `keep "represents," since every concrete image in a poem has one meaning`,
+              `write that the rose suggests or evokes innocence, as symbols stay open`,
+              `call the rose an allegory, since its name labels the idea it stands for`,
+              `set aside the literal rose, since its second level matters far more`
+            ],
+            correctAnswer: 1,
+            explanation: `The comparison table says a single object or image is a symbol with open meanings, best described with "suggests," "evokes" or "can be read as," while "represents" suits allegory's fixed correspondences. One rose is not a whole narrative system, so calling it an allegory misapplies the term.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo5-owen',
       type: 'text' as const,
       content: `
@@ -154,7 +198,12 @@ A gas attack follows, and one man fails to get his helmet on in time. The final 
 > Pro patria mori.
 >
 > — Wilfred Owen, "Dulce et Decorum est," *Poems*, 1920
-
+`
+    },
+    {
+      id: 'englitpo5-owen-2',
+      type: 'text' as const,
+      content: `
 ### The Allusion
 
 The Latin comes from the Roman poet **Horace** (Odes, Book III): *Dulce et decorum est pro patria mori*, "It is sweet and fitting to die for one's country." The line was familiar to British schoolboys of Owen's era as a patriotic motto.

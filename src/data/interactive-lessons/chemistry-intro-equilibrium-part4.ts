@@ -239,7 +239,7 @@ Given: $\\text{A}(g) \\rightleftharpoons 2\\,\\text{B}(g)$, $K_c = 25$
       id: 'ie4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Manipulating K** ✅
+**Part Check: Manipulating K** ✅
       `,
       exercise: {
         questions: [

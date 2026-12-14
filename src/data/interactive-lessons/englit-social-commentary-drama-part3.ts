@@ -38,7 +38,12 @@ Years before the play begins, Torvald was seriously ill, and the doctors told No
 Mrs. Linde states the rule of their society in one flat sentence. Nora answers with pride, not argument: cleverness has done what the rule forbids. She has also kept it from Torvald for a reason that tells us how the marriage works:
 
 > **NORA.** Good Heavens, no! How could you think so? A man who has such strong opinions about these things! And besides, how painful and humiliating it would be for Torvald, with his manly independence, to know that he owed me anything! It would upset our mutual relations altogether; our beautiful happy home would no longer be what it is now.
-
+`
+    },
+    {
+      id: 'englitso3-loan-2',
+      type: 'text' as const,
+      content: `
 The "beautiful happy home" depends on a fiction: that Torvald owes nothing to his wife. To keep the fiction alive, Nora has repaid the loan in secret, partly by saving from her dress money and partly by working:
 
 > **NORA.** Well, then I have found other ways of earning money. Last winter I was lucky enough to get a lot of copying to do; so I locked myself up and sat writing every evening until quite late at night. Many a time I was desperately tired; but all the same it was a tremendous pleasure to sit there working and earning money. It was like being a man.
@@ -52,6 +57,39 @@ The "beautiful happy home" depends on a fiction: that Torvald owes nothing to hi
 
 The phrase "like being a man" is the hinge. Nora does not say she wants to be a man. She says the **pleasure** of working and earning has been assigned to men, and she has borrowed it, the way she borrowed the money.
 `
+    },
+    {
+      id: 'englitso3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Nora's remark that earning money by copying "was like being a man" suggests that she`,
+            options: [
+              `wishes she had been born male so she could work at the Bank`,
+              `regrets the long nights of work and wants to give it up`,
+              `finds in paid work a freedom her role as a wife withholds`,
+              `believes that Torvald would admire her if he learned of it`
+            ],
+            correctAnswer: 2,
+            explanation: `She calls the work "a tremendous pleasure" and links it to men because earning is a freedom her marriage reserves for them. She does not wish to be male, she does not regret the work, and she keeps it secret precisely because she expects Torvald could not bear it.`
+          },
+          {
+            question: `Nora's fear that Torvald, "with his manly independence," would be humiliated to owe her anything reveals that`,
+            options: [
+              `the marriage rests on a fiction of his self-sufficiency`,
+              `Torvald already suspects that Nora borrowed the money from Krogstad`,
+              `Nora wants to punish Torvald by keeping him ignorant of the truth`,
+              `Mrs. Linde has advised her to keep the secret from him forever`
+            ],
+            correctAnswer: 0,
+            explanation: `The happy home depends on Torvald believing he owes his wife nothing, so the secret props up the marriage's illusion. Torvald suspects nothing, Nora's motive is protection rather than punishment, and Mrs. Linde later urges openness instead.`
+          }
+        ]
+      }
     },
     {
       id: 'englitso3-law',
@@ -84,7 +122,7 @@ The conflict (3.F) is between two people, but it is also between two systems of 
 `
     },
     {
-      id: 'englitso3-quiz1',
+      id: 'englitso3-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
@@ -101,28 +139,6 @@ The conflict (3.F) is between two people, but it is also between two systems of 
             ],
             correctAnswer: 1,
             explanation: `Krogstad sets an impersonal legal standard against the loving reasons Nora offers, which defines the play's conflict between law and love. He is threatening her, not sympathizing; he understands the bond better than she does; and the play questions rather than endorses that standard.`
-          },
-          {
-            question: `Nora's remark that earning money by copying "was like being a man" suggests that she`,
-            options: [
-              `wishes she had been born male so she could work at the Bank`,
-              `regrets the long nights of work and wants to give it up`,
-              `finds in paid work a freedom her role as a wife withholds`,
-              `believes that Torvald would admire her if he learned of it`
-            ],
-            correctAnswer: 2,
-            explanation: `She calls the work "a tremendous pleasure" and links it to men because earning is a freedom her marriage reserves for them. She does not wish to be male, she does not regret the work, and she keeps it secret precisely because she expects Torvald could not bear it.`
-          },
-          {
-            question: `Nora's fear that Torvald, "with his manly independence," would be humiliated to owe her anything reveals that`,
-            options: [
-              `the marriage rests on a fiction of his self-sufficiency`,
-              `Torvald already suspects that Nora borrowed the money from Krogstad`,
-              `Nora wants to punish Torvald by keeping him ignorant of the truth`,
-              `Mrs. Linde has advised her to keep the secret from him forever`
-            ],
-            correctAnswer: 0,
-            explanation: `The happy home depends on Torvald believing he owes his wife nothing, so the secret props up the marriage's illusion. Torvald suspects nothing, Nora's motive is protection rather than punishment, and Mrs. Linde later urges openness instead.`
           }
         ]
       }
@@ -146,7 +162,12 @@ He means it as a general moral truth; the audience hears it as a sentence passed
 > **HELMER.** Of course!—if only this obstinate little person can get her way! Do you suppose I am going to make myself ridiculous before my whole staff, to let people think that I am a man to be swayed by all sorts of outside influence?
 
 He goes on to admit that what really bothers him is that Krogstad, an old schoolfellow, calls him by a familiar name in front of others. The decision that drives the plot rests on **appearance**.
-
+`
+    },
+    {
+      id: 'englitso3-reputation-2',
+      type: 'text' as const,
+      content: `
 ### The test of Act 3
 
 When Torvald finally reads Krogstad's letter, the private husband vanishes behind the public man:
@@ -215,7 +236,12 @@ Nora changes out of her party costume into everyday dress and makes Torvald sit 
 > **NORA.** No, only merry. And you have always been so kind to me. But our home has been nothing but a playroom. I have been your doll-wife, just as at home I was papa's doll-child; and here the children have been my dolls.
 
 The title arrives here. A doll's house is a toy version of a home, and Nora calls her marriage exactly that: a place where she has been played with rather than taken seriously.
-
+`
+    },
+    {
+      id: 'englitso3-ending-2',
+      type: 'text' as const,
+      content: `
 ### Duty against duty
 
 > **HELMER.** It's shocking. This is how you would neglect your most sacred duties.

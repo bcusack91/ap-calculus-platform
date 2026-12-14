@@ -27,7 +27,7 @@ The total electric flux through any closed surface equals the enclosed charge di
 
 **A Gaussian surface encloses $Q = 5 \\times 10^{-9}$ C. Find the total flux.**
 
-$\\Phi = Q/\\epsilon_0 = 5 \\times 10^{-9} / 8.85 \\times 10^{-12} \\approx 565$ $N\\cdot m^{2}/C$ ✅
+$\\Phi = Q/\\epsilon_0 = 5 \\times 10^{-9} / 8.85 \\times 10^{-12} \\approx 565$ $\\text{N·m}^{2}/\\text{C}$ ✅
     
     `
     },
@@ -61,7 +61,7 @@ $\\Phi = Q/\\epsilon_0 = 5 \\times 10^{-9} / 8.85 \\times 10^{-12} \\approx 565$
 
 1) A Gaussian surface encloses no charge. Net flux $(N\\cdot m^{2}/C)$?
 
-2) A Gaussian surface encloses $Q = 5$ nC. $\\Phi \\approx ?$ $N\\cdot m^{2}/C$. (Use $\\epsilon_0 \\approx 8.85 \\times 10^{-12}$. Round to nearest integer.)
+2) A Gaussian surface encloses $Q = 5$ nC. $\\Phi \\approx ?$ $\\text{N·m}^{2}/\\text{C}$. (Use $\\epsilon_0 \\approx 8.85 \\times 10^{-12}$. Round to nearest integer.)
 
 3) Charges of $+3q$ and $-q$ are inside a Gaussian surface. The net enclosed charge is ___ $q$.
     
@@ -72,7 +72,7 @@ $\\Phi = Q/\\epsilon_0 = 5 \\times 10^{-9} / 8.85 \\times 10^{-12} \\approx 565$
         hint1: "No charge enclosed → zero flux.",
         hint2: "$5 \\times 10^{-9} / 8.85 \\times 10^{-12} \\approx 565$.",
         hint3: "$3q + (-q) = 2q$.",
-        explanation: "1) $\\Phi = 0$. 2) $\\approx 565$ $N\\cdot m^{2}/C$. 3) $3q - q = 2q$."
+        explanation: "1) $\\Phi = 0$. 2) $\\approx 565$ $\\text{N·m}^{2}/\\text{C}$. 3) $3q - q = 2q$."
       }
     },
     {

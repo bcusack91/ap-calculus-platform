@@ -49,6 +49,28 @@ A **function** question asks what a part of the text **does**, not what it **say
 `
     },
     {
+      id: 'englangi4-families-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which answer to "The function of the third paragraph is to..." is phrased as a function answer rather than a content answer?`,
+            options: [
+              `qualify the writer's earlier praise of the town's recovery plan`,
+              `describe the flooded streets of the town after the spring storm`,
+              `list the costs of rebuilding the two bridges over the river`,
+              `report what the mayor said at the public meeting in April`
+            ],
+            correctAnswer: 0,
+            explanation: `The lesson says a function answer names what a part does, often with verbs like "qualifies," and this answer relates the paragraph to an earlier claim. The others only say what the paragraph contains; even "list" here describes content rather than a role in the argument.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangi4-process',
       type: 'text' as const,
       content: `
@@ -59,7 +81,12 @@ A **function** question asks what a part of the text **does**, not what it **say
 3. **Mark the turns.** Words like *but, yet, however, rather* and shifts in pronoun or tone often signal the most tested moments.
 4. **Predict before reading options.** Answer the question in your own words, then find the option that matches.
 5. **Eliminate by grain.** Wrong options are often true of a different part of the passage, too broad, too narrow, or too extreme in tone.
-
+`
+    },
+    {
+      id: 'englangi4-process-2',
+      type: 'text' as const,
+      content: `
 ## Worked Passage: Twain's "Advice to Youth"
 
 *Headnote: Mark Twain wrote the following talk, "Advice to Youth," around 1882. It was published after his death.*

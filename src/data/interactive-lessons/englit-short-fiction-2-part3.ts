@@ -55,6 +55,28 @@ Setting does more than locate the action. It can **reflect** a character's state
 `
     },
     {
+      id: 'englitsh3-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A character resolves at the climax to leave an abusive employer, packs a bag, then unpacks it and returns to work the next morning as before. Under the lesson's definitions, the character is best described as`,
+            options: [
+              `dynamic, since the character makes a firm decision to leave`,
+              `static, since a decision that does not hold is not a change`,
+              `flat, since the character returns to the same old routine`,
+              `dynamic, since the character's situation shifts at the climax`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson says a decision is not a change unless it holds, which makes this character static, as in "Eveline." Flat measures complexity, not change, so a return to routine says nothing about how many traits the character has.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh3-passage1',
       type: 'text' as const,
       content: `

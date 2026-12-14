@@ -19,9 +19,12 @@ Translation always **starts** on free cytosolic ribosomes; the protein's own seq
 | **NLS** (nuclear localization signal, basic residues) | Nucleus | Through nuclear pores, FOLDED, via importins; Ran-GTP directs |
 | N-terminal amphipathic **presequence** | Mitochondrial matrix | **Post-translational**, UNFOLDED, via TOM/TIM channels; needs chaperones |
 | C-terminal targeting tripeptide | Peroxisome | Post-translational; folded proteins allowed |
-| **Mannose-6-phosphate** (a sugar tag, not a sequence) | Lysosome | Sorted at the trans-Golgi |
-
-<!-- yield:low -->
+| **Mannose-6-phosphate** (a sugar tag, not a sequence) | Lysosome | Sorted at the trans-Golgi |`
+    },
+    {
+      id: 'org2-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - The classic peroxisomal tripeptide is **SKL** (Ser-Lys-Leu).
 <!-- /yield -->
 
@@ -124,26 +127,6 @@ Loss of the phosphotransferase that creates M6P → hydrolases are **secreted in
 > Protease-protection logic: if a domain survives protease treatment of intact microsomes but is digested after detergent, it was inside the vesicle — the biochemical mirror of the topology rule.`
     },
     {
-      id: 'org2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Tracing a Receptor Through the Secretory Pathway
-
-**Problem 1.** A single-pass plasma-membrane receptor has an N-terminal hydrophobic signal sequence and one stop-transfer sequence. Its ligand-binding domain carries N-glycans and a disulfide bond; its other domain is a kinase.
-
-- **(a)** How does the receptor get into the ER membrane?
-- **(b)** Which domain faces the ER lumen, and which side of the plasma membrane will it end up on?
-- **(c)** Microsomes from the same cells also hold a newly made secreted protein. Is it digested by added protease without detergent, and with it?
-- **(d)** If ER → Golgi transport is blocked, where does the receptor pile up, and with what kind of N-glycans?
-
-**(a) Co-translational entry.** Translation starts on a free ribosome. SRP binds the emerging signal sequence, pauses translation and docks on the SRP receptor; the chain then enters through the translocon and signal peptidase clips the signal. The stop-transfer sequence exits sideways and becomes the transmembrane segment.
-
-**(b) Topology.** N-glycans and disulfides form only in the ER lumen, so the ligand-binding domain is luminal. The lumen is topologically outside, so that domain ends up extracellular; the kinase domain stays cytosolic through every step.
-
-**(c) Protease protection.** A secreted protein lies wholly in the lumen, so added protease cannot reach it in intact microsomes. Detergent dissolves the membrane, and then it is digested. Protected = luminal — the biochemical mirror of the topology rule.
-
-**(d) The stalled station.** The receptor piles up in the ER, with ER-type (high-mannose) N-glycans, because N-glycans leave the high-mannose (ER-type) form only in the medial Golgi. Its glycan form shows how far along the pathway it got.`
-    },
-    {
       id: 'org2-quiz2',
       type: 'multiple-choice' as const,
       content: `**Topology & Pathway Probes** 🎯`,
@@ -165,6 +148,26 @@ Loss of the phosphotransferase that creates M6P → hydrolases are **secreted in
           }
         ]
       }
+    },
+    {
+      id: 'org2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Tracing a Receptor Through the Secretory Pathway
+
+**Problem 1.** A single-pass plasma-membrane receptor has an N-terminal hydrophobic signal sequence and one stop-transfer sequence. Its ligand-binding domain carries N-glycans and a disulfide bond; its other domain is a kinase.
+
+- **(a)** How does the receptor get into the ER membrane?
+- **(b)** Which domain faces the ER lumen, and which side of the plasma membrane will it end up on?
+- **(c)** Microsomes from the same cells also hold a newly made secreted protein. Is it digested by added protease without detergent, and with it?
+- **(d)** If ER → Golgi transport is blocked, where does the receptor pile up, and with what kind of N-glycans?
+
+**(a) Co-translational entry.** Translation starts on a free ribosome. SRP binds the emerging signal sequence, pauses translation and docks on the SRP receptor; the chain then enters through the translocon and signal peptidase clips the signal. The stop-transfer sequence exits sideways and becomes the transmembrane segment.
+
+**(b) Topology.** N-glycans and disulfides form only in the ER lumen, so the ligand-binding domain is luminal. The lumen is topologically outside, so that domain ends up extracellular; the kinase domain stays cytosolic through every step.
+
+**(c) Protease protection.** A secreted protein lies wholly in the lumen, so added protease cannot reach it in intact microsomes. Detergent dissolves the membrane, and then it is digested. Protected = luminal — the biochemical mirror of the topology rule.
+
+**(d) The stalled station.** The receptor piles up in the ER, with ER-type (high-mannose) N-glycans, because N-glycans leave the high-mannose (ER-type) form only in the medial Golgi. Its glycan form shows how far along the pathway it got.`
     },
     {
       id: 'org2-summary',

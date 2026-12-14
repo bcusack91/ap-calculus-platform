@@ -204,7 +204,7 @@ Given Rate = k[M]$ {}^{2}$[N] and the following data point: when [M] = 0.25 M an
           },
           {
             label: 'Rate = k[A]$ {}^{3}$ has units of k equal to',
-            options: ['$s^{-1}$', '$M^{-1}s^{-1}$', '$M^{-2}s^{-1}$', '$M\\cdot s^{-1}$']
+            options: ['$\\text{s}^{-1}$', '$M^{-1}s^{-1}$', '$M^{-2}s^{-1}$', '$\\text{M·s}^{-1}$']
           }
         ],
         correctAnswers: ['1', '2', '0', '$M^{-2}s^{-1}$'],
@@ -218,7 +218,7 @@ Given Rate = k[M]$ {}^{2}$[N] and the following data point: when [M] = 0.25 M an
       id: 'rr6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Workshop Problems** ✅
+**Part Check: Workshop Problems** ✅
       `,
       exercise: {
         questions: [

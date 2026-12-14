@@ -249,7 +249,7 @@ In a pure metal, uniform layers slide easily. In an alloy, atoms of different si
     {
       id: 'cb3-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `### Part 3 Exit Quiz`,
+      content: `### Part 3 Check`,
       exercise: {
         questions: [
           {

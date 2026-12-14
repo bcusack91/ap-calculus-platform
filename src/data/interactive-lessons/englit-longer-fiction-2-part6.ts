@@ -41,7 +41,12 @@ export const englitLongerFiction2Part6Data = {
 > — George Eliot, *Middlemarch*, Chapter 27
 
 (A pier-glass is a tall mirror. Mr. Wrench is the family's former doctor, whose mistake in treating Fred led the Vincys to call in Lydgate.)
-
+`
+    },
+    {
+      id: 'englitlo6-passage-2',
+      type: 'text' as const,
+      content: `
 ### Annotation notes
 
 | Moment | What a strong reader notices |
@@ -124,6 +129,28 @@ These practice prompts are written in the AP format (they are not released exam 
 | 3. Explain the relationship | Mirror, contrast, catalyst, counterweight, preparation |
 | 4. Connect it to the whole work | What the structure suggests about love, fate, meaning, society |
 `
+    },
+    {
+      id: 'englitlo6-q3-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student's Q3 paragraph names "the Levin plot," pairs one Levin scene with one of Anna's scenes, and then summarizes each scene in turn. Which step of the method is missing?`,
+            options: [
+              `Naming the structure, such as the Levin plot or the circular frame`,
+              `Choosing linked moments, such as two plots at a meeting point`,
+              `Explaining the relationship, such as mirror or counterweight`,
+              `Picking a strong work, such as one listed in the prompt table`
+            ],
+            correctAnswer: 2,
+            explanation: `The student has named a structure and chosen two linked moments, but summary never says how the scenes relate, which is step 3. Naming the structure is already done, since the paragraph opens with "the Levin plot."`
+          }
+        ]
+      }
     },
     {
       id: 'englitlo6-model',

@@ -668,7 +668,7 @@ Run through this mental checklist on any "find the center" problem:
       {
         id: 'mmm5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

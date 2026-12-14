@@ -147,7 +147,7 @@ Checking special cases is the fastest way to catch a sign error in a derivation.
       id: 'ln5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

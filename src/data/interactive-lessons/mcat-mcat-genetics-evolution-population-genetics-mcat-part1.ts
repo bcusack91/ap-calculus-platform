@@ -58,38 +58,6 @@ Almost every H-W problem is solved in the same order:
 - One generation of random mating is enough to establish H-W **genotype** proportions at an autosomal locus, given the allele frequencies.`
     },
     {
-      id: 'pg1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — From Phenotype Counts to Carrier Frequency
-
-**Problem 1.** In a population of 10,000 people in Hardy-Weinberg equilibrium, 36 have an autosomal recessive condition.
-
-- **(a)** What is $q^2$?
-- **(b)** What are $q$ and $p$?
-- **(c)** How many people are expected to be carriers?
-- **(d)** How close does the fast estimate $2pq \\approx 2q$ come?
-
-**(a) Recessive phenotype gives $q^2$.** The affected class is the one pure genotype: $q^2 = \\frac{36}{10000} = 0.0036$.
-
-**(b) Square root, then subtract.** With $q^2 = 0.0036$ from (a): $q = \\sqrt{0.0036} = 0.06$, so $p = 1 - 0.06 = 0.94$.
-
-**(c) Carrier frequency and count.** With $p = 0.94$ and $q = 0.06$ from (b): $2pq = 2(0.94)(0.06) = 0.1128$, so carriers $= 0.1128 \\times 10000 = 1128$ people.
-
-**(d) Fast MCAT approximation.** With $q = 0.06$ from (b), $q$ is small and $p \\approx 1$, so $2pq \\approx 2q = 0.12$, about 1200 carriers. The exact 1128 is close; on a timed exam, $2q$ gets you to the right answer choice.
-
-**Problem 2.** A question instead says that 84% of a Hardy-Weinberg population shows the dominant phenotype.
-
-- **(a)** What fraction shows the recessive phenotype, and what is $q^2$?
-- **(b)** What are $q$ and $p$?
-- **(c)** Why is $\\sqrt{0.84}$ the wrong first step?
-
-**(a) Subtract from 1.** The recessive phenotype is $100\\% - 84\\% = 16\\%$, so $q^2 = 0.16$.
-
-**(b) Square root, then subtract.** With $q^2 = 0.16$ from (a): $q = 0.4$ and $p = 0.6$.
-
-**(c) The dominant class is mixed.** The 84% lumps $AA$ ($p^2$) with $Aa$ ($2pq$), so it is not the square of any allele frequency. Never take $\\sqrt{0.84}$; start from the recessive class.`
-    },
-    {
       id: 'pg1-quiz1',
       type: 'multiple-choice' as const,
       content: `**Hardy-Weinberg Basics** 🎯`,
@@ -132,6 +100,38 @@ Almost every H-W problem is solved in the same order:
           }
         ]
       }
+    },
+    {
+      id: 'pg1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — From Phenotype Counts to Carrier Frequency
+
+**Problem 1.** In a population of 10,000 people in Hardy-Weinberg equilibrium, 36 have an autosomal recessive condition.
+
+- **(a)** What is $q^2$?
+- **(b)** What are $q$ and $p$?
+- **(c)** How many people are expected to be carriers?
+- **(d)** How close does the fast estimate $2pq \\approx 2q$ come?
+
+**(a) Recessive phenotype gives $q^2$.** The affected class is the one pure genotype: $q^2 = \\frac{36}{10000} = 0.0036$.
+
+**(b) Square root, then subtract.** With $q^2 = 0.0036$ from (a): $q = \\sqrt{0.0036} = 0.06$, so $p = 1 - 0.06 = 0.94$.
+
+**(c) Carrier frequency and count.** With $p = 0.94$ and $q = 0.06$ from (b): $2pq = 2(0.94)(0.06) = 0.1128$, so carriers $= 0.1128 \\times 10000 = 1128$ people.
+
+**(d) Fast MCAT approximation.** With $q = 0.06$ from (b), $q$ is small and $p \\approx 1$, so $2pq \\approx 2q = 0.12$, about 1200 carriers. The exact 1128 is close; on a timed exam, $2q$ gets you to the right answer choice.
+
+**Problem 2.** A question instead says that 84% of a Hardy-Weinberg population shows the dominant phenotype.
+
+- **(a)** What fraction shows the recessive phenotype, and what is $q^2$?
+- **(b)** What are $q$ and $p$?
+- **(c)** Why is $\\sqrt{0.84}$ the wrong first step?
+
+**(a) Subtract from 1.** The recessive phenotype is $100\\% - 84\\% = 16\\%$, so $q^2 = 0.16$.
+
+**(b) Square root, then subtract.** With $q^2 = 0.16$ from (a): $q = 0.4$ and $p = 0.6$.
+
+**(c) The dominant class is mixed.** The 84% lumps $AA$ ($p^2$) with $Aa$ ($2pq$), so it is not the square of any allele frequency. Never take $\\sqrt{0.84}$; start from the recessive class.`
     },
     {
       id: 'pg1-summary',

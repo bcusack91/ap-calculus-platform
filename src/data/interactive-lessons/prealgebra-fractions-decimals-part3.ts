@@ -13,7 +13,7 @@ To compare fractions, decimals, and percents: **convert to the same form**.
 
 Easiest: convert everything to decimals.
 
-$\\frac{3}{8}$ vs $0.4$: $3÷8 = 0.375 < 0.4$ ✅
+$\\frac{3}{8}$ vs $0.4$: $3\\div8 = 0.375 < 0.4$ ✅
     
     `
     },

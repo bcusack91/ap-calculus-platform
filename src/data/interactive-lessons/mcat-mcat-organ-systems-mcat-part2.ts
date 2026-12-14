@@ -22,11 +22,14 @@ Gas flux across the alveolar membrane scales with surface area and partial-press
 
 $$V_{gas} \\propto \\frac{A \\cdot D \\cdot (P_1 - P_2)}{T}$$
 
-- $A$ = surface area (huge in alveoli, ~70 $m^{2}$); destroyed in **emphysema** → impaired exchange.
+- $A$ = surface area (huge in alveoli, ~70 $\\text{m}^{2}$); destroyed in **emphysema** → impaired exchange.
 - $T$ = membrane thickness; increased by **pulmonary edema** or **fibrosis** → impaired diffusion.
-- $(P_1 - P_2)$ = partial pressure gradient. Alveolar $P_{O_2}\\approx 100$ mmHg vs. venous blood ~40 mmHg drives $O_{2}$ in.
-
-### Oxygen Transport
+- $(P_1 - P_2)$ = partial pressure gradient. Alveolar $P_{O_2}\\approx 100$ mmHg vs. venous blood ~40 mmHg drives $O_{2}$ in.`
+    },
+    {
+      id: 'os2-intro-2',
+      type: 'text' as const,
+      content: `### Oxygen Transport
 
 - 98.5% bound to hemoglobin (Hb), 1.5% dissolved in plasma
 - Each Hb binds 4 O$_2$ molecules

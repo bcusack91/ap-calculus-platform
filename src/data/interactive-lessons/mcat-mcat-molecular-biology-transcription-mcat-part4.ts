@@ -20,9 +20,12 @@ export const mcatTranscriptionPart4Data = {
 
 **Hormone response elements.** Steroid hormone receptors are nuclear receptors that bind DNA as dimers, so their hormone response elements (HREs) are palindromes: two matching half-sites, one for each partner.
 
-**Steady state is a balance**: an mRNA's level (northern/qPCR) = synthesis MINUS decay. A rise in mRNA alone does not prove the gene is transcribed faster — the mRNA could simply be decaying more slowly.
-
-<!-- yield:low -->
+**Steady state is a balance**: an mRNA's level (northern/qPCR) = synthesis MINUS decay. A rise in mRNA alone does not prove the gene is transcribed faster — the mRNA could simply be decaying more slowly.`
+    },
+    {
+      id: 'txn4-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - **Nuclear run-on** asks whether regulation is at transcription itself or at mRNA stability: it labels only the RNAs being actively transcribed at that moment. If a treatment doubles mRNA but run-on shows unchanged transcription, the treatment stabilized the mRNA — a stability story wearing a transcription costume.
 <!-- /yield -->
 
@@ -46,6 +49,43 @@ Fuse candidate DNA fragments to luciferase; measure light:
 <!-- /yield -->`
     },
     {
+      id: 'txn4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Transcription Experiments** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A treatment triples the steady-state level of an mRNA, but nuclear run-on assays show no change in its transcription rate. The best interpretation is that the treatment:`,
+            options: [`Slowed degradation of the existing mRNA`, `Activated the gene's distal enhancer elements`, `Recruited more RNA polymerase to the promoter`, `Amplified the gene's copy number in the genome`],
+            correctAnswer: 0,
+            yield: 'LOW',
+            explanation: `Steady-state mRNA is a bathtub level set by faucet (synthesis) and drain (decay). Run-on measures the faucet directly and found it unchanged, so the drain must have narrowed: stabilization. Enhancer activation or polymerase recruitment would have raised the run-on signal. This synthesis-vs-stability dissection is the single most common analytical trap in transcription passages — never infer "transcriptional activation" from steady-state levels alone.`
+          },
+          {
+            question: `An EMSA shows that purified protein R shifts a labeled DNA probe containing sequence S. Which conclusion goes beyond what this experiment can support?`,
+            options: [`R can bind DNA containing S in vitro`, `R activates transcription of genes near S in living cells`, `The R-probe complex migrates more slowly than free probe`, `R and the S probe form a complex stable enough to run through a gel`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `A gel shift is a binding assay in a tube: it establishes physical interaction (and, with cold-competitor and mutant-probe lanes, its specificity) — nothing more. Whether R ever reaches that site through chromatin in a cell (ChIP's question) or changes transcription when it does (the reporter's question) are separate claims needing separate data. MCAT answer choices routinely smuggle in-vivo function into in-vitro binding results; police the boundary.`
+          },
+          {
+            question: `Gene A's induction by a growth factor is unaffected by cycloheximide, while gene B's induction is completely blocked by it. The relationship between the genes is most likely that:`,
+            options: [`Gene B's mRNA is less stable than gene A's`, `Gene A is induced by transcription, gene B by mRNA stabilization`, `Both are primary response genes with different kinetics`, `A is a primary response gene; B is a secondary response gene`],
+            correctAnswer: 3,
+            yield: 'LOW',
+            explanation: `Cycloheximide freezes the proteome: anything inducible under it uses only pre-existing proteins (primary response — e.g., phosphorylation of a waiting factor), while anything blocked needed new protein made first (secondary response). The classic architecture is a cascade: primary gene products (like Fos/Jun) are themselves transcription factors for secondary genes. Because gene B needs a newly made protein, suspect gene A's product as its activator — cascades are the point of the two-tier design.`
+          },
+          {
+            question: `A reporter construct containing a gene's upstream region produces strong luciferase signal. Deleting a 200 bp internal segment INCREASES the signal fourfold. The deleted segment most likely contained:`,
+            options: [`The TATA box of the core promoter`, `A silencer bound by a repressor`, `The luciferase reporter coding sequence`, `An enhancer bound by an activator`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Read deletions by their direction of effect: removing an ACTIVATING element (enhancer, core promoter) drops output — deleting the TATA box would nearly abolish it — while removing a REPRESSIVE element releases the brake and output rises. A fourfold gain means the segment was restraining transcription: a silencer. Deleting luciferase itself would kill all signal. This up-means-brake, down-means-gas rule solves reporter-dissection figures almost mechanically.`
+          }
+        ]
+      }
+    },
+    {
       id: 'txn4-worked',
       type: 'text' as const,
       content: `### Worked Example — A Hormone-Response Passage, Assembled
@@ -63,9 +103,12 @@ Fuse candidate DNA fragments to luciferase; measure light:
 
 **(c) Function.** That site is FUNCTIONAL: it converts hormone into transcription, and the 15 bp palindrome is the responsible element, a hormone response element (HRE). Amount (Fig 1), occupancy (Fig 2), function (Fig 3): three claims, three techniques.
 
-**(d) A dimer.** A palindrome is two matching half-sites, one for each partner: the receptor binds the HRE as a dimer.
-
-**Problem 2.** The receptor binds the 15 bp palindromic HRE as a dimer. Researchers then study a receptor mutant that binds hormone but cannot dimerize.
+**(d) A dimer.** A palindrome is two matching half-sites, one for each partner: the receptor binds the HRE as a dimer.`
+    },
+    {
+      id: 'txn4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** The receptor binds the 15 bp palindromic HRE as a dimer. Researchers then study a receptor mutant that binds hormone but cannot dimerize.
 
 - **(a)** What happens to ChIP recovery, the reporter response and G induction?
 - **(b)** Can wild-type receptor restore them?
@@ -100,18 +143,11 @@ Two more results, for students going deeper:
 <!-- /yield -->`
     },
     {
-      id: 'txn4-quiz1',
+      id: 'txn4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Transcription Experiments** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A treatment triples the steady-state level of an mRNA, but nuclear run-on assays show no change in its transcription rate. The best interpretation is that the treatment:`,
-            options: [`Slowed degradation of the existing mRNA`, `Activated the gene's distal enhancer elements`, `Recruited more RNA polymerase to the promoter`, `Amplified the gene's copy number in the genome`],
-            correctAnswer: 0,
-            yield: 'LOW',
-            explanation: `Steady-state mRNA is a bathtub level set by faucet (synthesis) and drain (decay). Run-on measures the faucet directly and found it unchanged, so the drain must have narrowed: stabilization. Enhancer activation or polymerase recruitment would have raised the run-on signal. This synthesis-vs-stability dissection is the single most common analytical trap in transcription passages — never infer "transcriptional activation" from steady-state levels alone.`
-          },
           {
             question: `In a ChIP experiment for transcription factor X at promoter P, the essential control demonstrating that DNA recovery depends on the antibody's specific target is:`,
             options: [`Doubling the amount of specific antibody`, `Sonicating the chromatin into smaller fragments`, `An identical sample with a nonspecific IgG antibody`, `PCR at promoter P with more amplification cycles`],
@@ -120,25 +156,11 @@ Two more results, for students going deeper:
             explanation: `ChIP's central artifact is nonspecific pulldown — sticky chromatin riding along with beads regardless of antibody. The no-antibody/isotype control quantifies exactly that background; specific enrichment is signal ABOVE it. (A second useful control is PCR at an unrelated locus, testing site specificity rather than antibody specificity — know which control answers which doubt.) More antibody or more PCR cycles amplify background and signal alike, proving nothing.`
           },
           {
-            question: `An EMSA shows that purified protein R shifts a labeled DNA probe containing sequence S. Which conclusion goes beyond what this experiment can support?`,
-            options: [`R can bind DNA containing S in vitro`, `R activates transcription of genes near S in living cells`, `The R-probe complex migrates more slowly than free probe`, `R and the S probe form a complex stable enough to run through a gel`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `A gel shift is a binding assay in a tube: it establishes physical interaction (and, with cold-competitor and mutant-probe lanes, its specificity) — nothing more. Whether R ever reaches that site through chromatin in a cell (ChIP's question) or changes transcription when it does (the reporter's question) are separate claims needing separate data. MCAT answer choices routinely smuggle in-vivo function into in-vitro binding results; police the boundary.`
-          },
-          {
-            question: `Gene A's induction by a growth factor is unaffected by cycloheximide, while gene B's induction is completely blocked by it. The relationship between the genes is most likely that:`,
-            options: [`Gene B's mRNA is less stable than gene A's`, `Gene A is induced by transcription, gene B by mRNA stabilization`, `Both are primary response genes with different kinetics`, `A is a primary response gene; B is a secondary response gene`],
-            correctAnswer: 3,
-            yield: 'LOW',
-            explanation: `Cycloheximide freezes the proteome: anything inducible under it uses only pre-existing proteins (primary response — e.g., phosphorylation of a waiting factor), while anything blocked needed new protein made first (secondary response). The classic architecture is a cascade: primary gene products (like Fos/Jun) are themselves transcription factors for secondary genes. Because gene B needs a newly made protein, suspect gene A's product as its activator — cascades are the point of the two-tier design.`
-          },
-          {
-            question: `A reporter construct containing a gene's upstream region produces strong luciferase signal. Deleting a 200 bp internal segment INCREASES the signal fourfold. The deleted segment most likely contained:`,
-            options: [`The TATA box of the core promoter`, `A silencer bound by a repressor`, `The luciferase reporter coding sequence`, `An enhancer bound by an activator`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Read deletions by their direction of effect: removing an ACTIVATING element (enhancer, core promoter) drops output — deleting the TATA box would nearly abolish it — while removing a REPRESSIVE element releases the brake and output rises. A fourfold gain means the segment was restraining transcription: a silencer. Deleting luciferase itself would kill all signal. This up-means-brake, down-means-gas rule solves reporter-dissection figures almost mechanically.`
+            question: `A cell line expresses a mutant hormone receptor that binds hormone normally but cannot dimerize, so gene G is no longer induced. Which change would restore hormone induction of gene G?`,
+            options: [`Adding far more hormone to the culture medium`, `Inserting an extra copy of the palindromic element`, `Supplying wild-type receptor from a separate gene`, `Deleting the palindromic element upstream of G`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The receptor is a diffusible, trans-acting protein, so wild-type receptor made from another gene can bind the response element as a dimer and restore induction. The mutant already binds hormone, so more hormone does not fix dimerization. An extra copy of the element still needs a dimer to bind it, and deleting the element removes the cis site that every receptor needs.`
           }
         ]
       }

@@ -229,7 +229,7 @@ $$NH_3 + H^+ \\rightarrow NH_4^+$$
       id: 'bf5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Preparing Buffers** ✅
+**Part Check: Preparing Buffers** ✅
       `,
       exercise: {
         questions: [

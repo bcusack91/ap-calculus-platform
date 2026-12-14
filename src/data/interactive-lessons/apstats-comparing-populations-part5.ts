@@ -195,7 +195,7 @@ Before collecting data, researchers choose $n$ to achieve desired power (typical
       id: 'apstats-comparingpopulations-p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Power & Sample Size** ✅
+**Part Check: Power & Sample Size** ✅
       `,
       exercise: {
         questions: [

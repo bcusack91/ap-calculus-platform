@@ -18,7 +18,7 @@ export const microFactorMarketsPart4Data = {
 | The Profit-Maximizing Rule |
 | When an Input Price Changes |
 
-> 🔑 **Key Concept:** A firm that uses labor **and** capital asks two questions. **Least cost:** is it producing its output as cheaply as possible? Yes when the last dollar spent on each input buys the same extra output, **MP_L/P_L = MP_K/P_K**. **Profit maximizing:** is it using the right amount of each input? Yes when each input's MRP equals its price, **MRP_L/P_L = MRP_K/P_K = 1**.
+> 🔑 **Key Concept:** A firm that uses labor **and** capital asks two questions. **Least cost:** is it producing its output as cheaply as possible? Yes when the last dollar spent on each input buys the same extra output, **$\\text{MP}_L$/$P_L$ = $\\text{MP}_K$/$P_K$**. **Profit maximizing:** is it using the right amount of each input? Yes when each input's MRP equals its price, **$\\text{MRP}_L$/$P_L$ = $\\text{MRP}_K$/$P_K$ = 1**.
 `
     },
     {
@@ -31,20 +31,20 @@ Comparing marginal products alone is misleading, because inputs have different p
 
 $$\\frac{MP_L}{P_L} \\;=\\; \\frac{MP_K}{P_K}$$
 
-- **MP_L** = marginal product of the last unit of labor; **P_L** = the wage.
-- **MP_K** = marginal product of the last unit of capital; **P_K** = the rental price of capital.
+- **$\\text{MP}_L$** = marginal product of the last unit of labor; **$P_L$** = the wage.
+- **$\\text{MP}_K$** = marginal product of the last unit of capital; **$P_K$** = the rental price of capital.
 
 ### What to Do When the Ratios Differ
 
 | Situation | What it means | How to lower cost |
 |---|---|---|
-| MP_L/P_L > MP_K/P_K | A dollar on labor buys more output than a dollar on capital | Shift spending **toward labor** and away from capital |
-| MP_L/P_L < MP_K/P_K | A dollar on capital buys more output | Shift spending **toward capital** and away from labor |
-| MP_L/P_L = MP_K/P_K | No reallocation can raise output for the same cost | Least-cost combination reached |
+| $\\text{MP}_L$/$P_L$ > $\\text{MP}_K$/$P_K$ | A dollar on labor buys more output than a dollar on capital | Shift spending **toward labor** and away from capital |
+| $\\text{MP}_L$/$P_L$ < $\\text{MP}_K$/$P_K$ | A dollar on capital buys more output | Shift spending **toward capital** and away from labor |
+| $\\text{MP}_L$/$P_L$ = $\\text{MP}_K$/$P_K$ | No reallocation can raise output for the same cost | Least-cost combination reached |
 
-**Why the ratios move toward each other:** as the firm adds labor, diminishing marginal returns lower MP_L, so MP_L/P_L falls. As it cuts capital, the last remaining machine is more productive, so MP_K/P_K rises. Shifting dollars closes the gap.
+**Why the ratios move toward each other:** as the firm adds labor, diminishing marginal returns lower $\\text{MP}_L$, so $\\text{MP}_L$/$P_L$ falls. As it cuts capital, the last remaining machine is more productive, so $\\text{MP}_K$/$P_K$ rises. Shifting dollars closes the gap.
 
-> 🔑 **AP Connection:** This is the same logic as the consumer's utility-maximizing rule, MU_x/P_x = MU_y/P_y, with "output" in place of "utility." If you can do one, you can do the other.
+> 🔑 **AP Connection:** This is the same logic as the consumer's utility-maximizing rule, $\\text{MU}_x$/$P_x$ = $\\text{MU}_y$/$P_y$, with "output" in place of "utility." If you can do one, you can do the other.
 `
     },
     {
@@ -75,7 +75,7 @@ $$\\frac{MP_L}{P_L} \\;=\\; \\frac{MP_K}{P_K}$$
               'each input\'s price equals its own marginal product'
             ],
             correctAnswer: 0,
-            explanation: 'The least-cost rule compares output per dollar: MP_L/P_L = MP_K/P_K. Equal marginal products ignore that the inputs have different prices, and equal spending has no special meaning.'
+            explanation: 'The least-cost rule compares output per dollar: $\\text{MP}_L$/$P_L$ = $\\text{MP}_K$/$P_K$. Equal marginal products ignore that the inputs have different prices, and equal spending has no special meaning.'
           }
         ]
       }
@@ -88,7 +88,7 @@ $$\\frac{MP_L}{P_L} \\;=\\; \\frac{MP_K}{P_K}$$
 
 Threadline prints T-shirts. It hires workers at **\\$8 an hour** and rents screen-printing machines at **\\$16 an hour**, both in competitive factor markets. To keep the arithmetic simple, the table treats each input's marginal product as depending only on how many units of that input the shop uses.
 
-| Units | MP_L (shirts) | MP_L / P_L | MP_K (shirts) | MP_K / P_K |
+| Units | $\\text{MP}_L$ (shirts) | $\\text{MP}_L$ / $P_L$ | $\\text{MP}_K$ (shirts) | $\\text{MP}_K$ / $P_K$ |
 |---|---|---|---|---|
 | 1 | 20 | 2.5 | 48 | 3 |
 | 2 | 16 | **2** | 40 | 2.5 |
@@ -99,8 +99,8 @@ Threadline prints T-shirts. It hires workers at **\\$8 an hour** and rents scree
 
 ### Step 1: Spot an Inefficient Mix
 Suppose Threadline spends **\\$64** an hour on 4 workers (\\$32) and 2 machines (\\$32).
-- Last worker: MP_L/P_L = 10 ÷ \\$8 = **1.25** shirts per dollar.
-- Last machine: MP_K/P_K = 40 ÷ \\$16 = **2.5** shirts per dollar.
+- Last worker: $\\text{MP}_L$/$P_L$ = 10 ÷ \\$8 = **1.25** shirts per dollar.
+- Last machine: $\\text{MP}_K$/$P_K$ = 40 ÷ \\$16 = **2.5** shirts per dollar.
 - Capital is the better deal at the margin, so move dollars from labor to capital.
 
 ### Step 2: Reallocate the Same \\$64
@@ -110,7 +110,7 @@ Drop 2 workers (saves \\$16) and rent 1 more machine (costs \\$16). Spending sta
 - Net: **10 more shirts** for the same cost.
 
 ### Step 3: Check the New Mix
-With **2 workers and 3 machines**: MP_L/P_L = 16 ÷ \\$8 = 2 and MP_K/P_K = 32 ÷ \\$16 = 2. The ratios are equal, so no further shift helps. Output is 36 + 120 = **156** shirts, the most that \\$64 an hour can buy from this table.
+With **2 workers and 3 machines**: $\\text{MP}_L$/$P_L$ = 16 ÷ \\$8 = 2 and $\\text{MP}_K$/$P_K$ = 32 ÷ \\$16 = 2. The ratios are equal, so no further shift helps. Output is 36 + 120 = **156** shirts, the most that \\$64 an hour can buy from this table.
 
 ### Other Least-Cost Combinations
 Every row pair with equal ratios is the cheapest way to make its own level of output.
@@ -131,7 +131,7 @@ Every row pair with equal ratios is the cheapest way to make its own level of ou
 
 A bakery hires workers at **\\$10 an hour** and rents ovens at **\\$20 an hour**.
 
-| Units | MP_L (loaves) | MP_K (loaves) |
+| Units | $\\text{MP}_L$ (loaves) | $\\text{MP}_K$ (loaves) |
 |---|---|---|
 | 1 | 40 | 100 |
 | 2 | 30 | 80 |
@@ -139,7 +139,7 @@ A bakery hires workers at **\\$10 an hour** and rents ovens at **\\$20 an hour**
 | 4 | 15 | 40 |
 | 5 | 10 | 30 |
 
-1) What is MP_L/P_L for the 2nd worker (loaves per dollar)?
+1) What is $\\text{MP}_L$/$P_L$ for the 2nd worker (loaves per dollar)?
 
 2) If the bakery hires 2 workers, how many ovens make it a least-cost combination?
 
@@ -149,9 +149,9 @@ A bakery hires workers at **\\$10 an hour** and rents ovens at **\\$20 an hour**
         boxes: 3,
         correctAnswers: ['3', '3', '80'],
         hint1: 'Divide the 2nd worker\'s MP by the wage.',
-        hint2: 'Find the oven whose MP_K ÷ \\$20 equals your answer to question 1.',
+        hint2: 'Find the oven whose $\\text{MP}_K$ ÷ \\$20 equals your answer to question 1.',
         hint3: 'Workers × \\$10 plus ovens × \\$20.',
-        explanation: '1) 30 ÷ \\$10 = 3 loaves per dollar. 2) The 3rd oven gives 60 ÷ \\$20 = 3, so 2 workers and 3 ovens satisfy MP_L/P_L = MP_K/P_K. 3) 2 × \\$10 + 3 × \\$20 = \\$80.'
+        explanation: '1) 30 ÷ \\$10 = 3 loaves per dollar. 2) The 3rd oven gives 60 ÷ \\$20 = 3, so 2 workers and 3 ovens satisfy $\\text{MP}_L$/$P_L$ = $\\text{MP}_K$/$P_K$. 3) 2 × \\$10 + 3 × \\$20 = \\$80.'
       }
     },
     {
@@ -164,12 +164,12 @@ The least-cost rule says **how** to mix inputs. It does not say **how much** to 
 
 $$\\frac{MRP_L}{P_L} \\;=\\; \\frac{MRP_K}{P_K} \\;=\\; 1$$
 
-Each ratio equal to 1 means **MRP_L = P_L** and **MRP_K = P_K**: every input is hired up to the point where its MRP equals its MFC, the rule from Part 3 applied to two inputs at once.
+Each ratio equal to 1 means **$\\text{MRP}_L$ = $P_L$** and **$\\text{MRP}_K$ = $P_K$**: every input is hired up to the point where its MRP equals its MFC, the rule from Part 3 applied to two inputs at once.
 
 ### Threadline at a \\$1 Shirt Price
 If each shirt sells for \\$1 in a competitive market, MRP = MP × \\$1, so MRP/P has the same values as the MP/P columns above.
 
-| Combination | MRP_L / P_L | MRP_K / P_K | Least cost? | Profit maximizing? |
+| Combination | $\\text{MRP}_L$ / $P_L$ | $\\text{MRP}_K$ / $P_K$ | Least cost? | Profit maximizing? |
 |---|---|---|---|---|
 | 2 workers, 3 machines | 2 | 2 | Yes | **No:** each input still returns \\$2 per \\$1 spent |
 | 4 workers, 2 machines | 1.25 | 2.5 | No | No |
@@ -181,7 +181,7 @@ At 2 workers and 3 machines, one more dollar on either input brings in two dolla
 
 ## When an Input Price Changes
 
-Suppose the wage rises. MP_L/P_L falls, so at the old mix a dollar on capital now buys more output: the firm **substitutes capital for labor**. What happens to labor demand when the price of **capital** changes depends on how the inputs are related.
+Suppose the wage rises. $\\text{MP}_L$/$P_L$ falls, so at the old mix a dollar on capital now buys more output: the firm **substitutes capital for labor**. What happens to labor demand when the price of **capital** changes depends on how the inputs are related.
 
 | Price of capital falls, and capital is a... | Example | Effect on demand for labor |
 |---|---|---|
@@ -200,7 +200,7 @@ A rise in the price of capital reverses each arrow. This is one of the labor-dem
       exercise: {
         questions: [
           {
-            question: 'A competitive firm finds that MRP_L/P_L = MRP_K/P_K = 2 at its current input mix. What should it do to raise its profit?',
+            question: 'A competitive firm finds that $\\text{MRP}_L$/$P_L$ = $\\text{MRP}_K$/$P_K$ = 2 at its current input mix. What should it do to raise its profit?',
             options: [
               'Hire more labor and rent more capital',
               'Keep the same amounts of both inputs, since the ratios are equal',
@@ -213,13 +213,13 @@ A rise in the price of capital reverses each arrow. This is one of the labor-dem
           {
             question: 'A firm sells its output for \\$2 per unit, pays a wage of \\$10 and rents capital for \\$20. At which marginal products is it maximizing profit?',
             options: [
-              'MP_L = 5 and MP_K = 10',
-              'MP_L = 10 and MP_K = 20',
-              'MP_L = 5 and MP_K = 5',
-              'MP_L = 20 and MP_K = 10'
+              '$\\text{MP}_L$ = 5 and $\\text{MP}_K$ = 10',
+              '$\\text{MP}_L$ = 10 and $\\text{MP}_K$ = 20',
+              '$\\text{MP}_L$ = 5 and $\\text{MP}_K$ = 5',
+              '$\\text{MP}_L$ = 20 and $\\text{MP}_K$ = 10'
             ],
             correctAnswer: 0,
-            explanation: 'Profit maximization needs MRP_L = \\$10 and MRP_K = \\$20. With a \\$2 price, MP_L × \\$2 = \\$10 gives MP_L = 5, and MP_K × \\$2 = \\$20 gives MP_K = 10. Marginal products of 10 and 20 make each MRP twice its input price, so the firm should hire more.'
+            explanation: 'Profit maximization needs $\\text{MRP}_L$ = \\$10 and $\\text{MRP}_K$ = \\$20. With a \\$2 price, $\\text{MP}_L$ × \\$2 = \\$10 gives $\\text{MP}_L$ = 5, and $\\text{MP}_K$ × \\$2 = \\$20 gives $\\text{MP}_K$ = 10. Marginal products of 10 and 20 make each MRP twice its input price, so the firm should hire more.'
           },
           {
             question: 'Robotic welders and human welders are substitutes in production. If the rental price of robotic welders falls, the demand for human welders',

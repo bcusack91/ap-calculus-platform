@@ -190,7 +190,7 @@ A hydrogen atom transitions from the $n = 5$ level to the $n = 2$ level.
       id: 'mp3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Bohr Model**
+**Part Check: Bohr Model**
       `,
       exercise: {
         questions: [

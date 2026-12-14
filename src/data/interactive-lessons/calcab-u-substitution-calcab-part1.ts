@@ -20,7 +20,7 @@ export const calcabUSubPart1Data = {
 
 ### The Big Idea
 
-$$\\boxed{\\text{u-Substitution is the REVERSE of the Chain Rule}}$$
+**u-Substitution is the REVERSE of the Chain Rule**
 
 The Chain Rule says: $\\frac{d}{dx}[F(g(x))] = F'(g(x)) \\cdot g'(x) = f(g(x)) \\cdot g'(x)$.
 

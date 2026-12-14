@@ -18,7 +18,7 @@ export const govConstitutionalFoundationsPart5Data = {
 | Progressive amendments (16–19) |
 | 20th-century amendments (20–27) |
 
-> 🔑 Key idea: The U.S. Constitution has been amended only 27 times in 230+ years — but those amendments have transformed the constitutional order, especially the Reconstruction Amendments (13, 14, 15) which created national citizenship, equal protection, and a new federal authority over the states.
+> 🔑 Key idea: The U.S. Constitution has been amended only 27 times in 230+ years: but those amendments have transformed the constitutional order, especially the Reconstruction Amendments (13, 14, 15) which created national citizenship, equal protection, and a new federal authority over the states.
       `
     },
     {
@@ -38,33 +38,9 @@ export const govConstitutionalFoundationsPart5Data = {
 | Amendment | Year | Provision | Significance |
 |---|---|---|---|
 | **16th** | 1913 | Authorizes federal income tax | Overruled *Pollock v. Farmers\' Loan & Trust Co.* (1895); foundation of modern federal revenue and the regulatory/welfare state |
-| **17th** | 1913 | Direct popular election of U.S. senators | Replaced election by state legislatures (Article I, § 3); democratized the Senate; remains constitutionally controversial in some circles |
+| **17th** | 1913 | Direct popular election of U.S. senators | Replaced election by state legislatures (Article I, § 3); democratized the Senate; a few critics have proposed repealing it |
 | **18th** | 1919 | Prohibition of "intoxicating liquors" | Effective Jan 1920; product of decades of temperance movement; produced bootlegging, organized crime, jury nullification; repealed by 21st Amendment (1933) |
 | **19th** | 1920 | Voting rights cannot be denied "on account of sex" | Women\'s national suffrage after 70+ years of organizing (Seneca Falls 1848 → 1920); did NOT enfranchise Black women in the South (Jim Crow nullification) until 1965 |
-
-## Mid-to-Late 20th Century Amendments
-
-| Amendment | Year | Provision | Significance |
-|---|---|---|---|
-| **20th** | 1933 | Lame-duck amendment: presidential term begins Jan 20 (was March 4); congressional term begins Jan 3 | Reduced the lame-duck period that had created the 1933 banking crisis transition |
-| **21st** | 1933 | Repealed 18th (Prohibition) | Only amendment ratified by state ratifying conventions rather than state legislatures (proposed by Congress, then ratified through Article V's state-convention route) |
-| **22nd** | 1951 | Two-term limit on the presidency | Enshrined the Washington precedent (broken by FDR\'s 4 terms 1933–45) |
-| **23rd** | 1961 | Granted DC presidential electors (3) | DC residents could vote for President for the first time |
-| **24th** | 1964 | Abolished poll tax in federal elections | One of several Civil Rights Era amendments; *Harper v. Virginia Board of Elections* (1966) extended the ban to state elections under Equal Protection |
-| **25th** | 1967 | Presidential succession and disability procedures | Enabled vice-presidential vacancy to be filled (used 1973 Ford, 1974 Rockefeller); § 4 procedure for removing a disabled president has never been invoked |
-| **26th** | 1971 | Lowered voting age to 18 in federal and state elections | Response to Vietnam-era "old enough to fight, old enough to vote" argument; ratified in record 100 days |
-| **27th** | 1992 | Congressional pay raises take effect only after the next election | Originally proposed 1789 by Madison; ratified 203 years later |
-
-## Constitutional Change Without Amendment
-
-| Mechanism | Description | Example |
-|---|---|---|
-| **Judicial reinterpretation** | The Court substantially shifts constitutional meaning without textual change | *Plessy v. Ferguson* (1896, "separate but equal") → *Brown v. Board* (1954, separate is unequal); pre-*Dobbs* substantive due process → *Dobbs v. Jackson Women\'s Health* (2022) |
-| **Constitutional convention** | Practices that develop into binding norms not in text | Cabinet (no constitutional basis); judicial review (not in text but established 1803); Washington two-term precedent (binding 1797–1940; constitutionalized as 22nd Amendment 1951) |
-| **Statutory build-out** | Federal statutes that fill in constitutional architecture | Judiciary Act of 1789 (created lower federal courts and Supreme Court structure); Civil Rights Act of 1964 (expanded 14th Amendment authority); Voting Rights Act of 1965 (enforced 15th Amendment); Help America Vote Act 2002 (federalized election administration) |
-| **Executive practice** | Sustained presidential action establishes constitutional norms | Executive agreements (~90% of international agreements vs. treaties); executive orders; signing statements; recess appointments (limited by *NLRB v. Noel Canning* 2014) |
-
-> 🔑 Key takeaway: The Constitution evolves through three channels — formal amendment (rare and difficult), judicial reinterpretation (constant), and political-institutional practice (continuous). The Reconstruction Amendments are the most consequential formal change; selective incorporation is the most consequential interpretive change; the rise of the administrative state is the most consequential institutional change.
       `
     },
     {
@@ -115,7 +91,54 @@ export const govConstitutionalFoundationsPart5Data = {
             answer: '16th Amendment',
             acceptableAnswers: ['16th Amendment', '16', 'Sixteenth Amendment', '16th'],
             hint: 'Foundation of modern federal revenue and the regulatory/welfare state.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'govconst5-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — Constitutional Change**`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which best describes the relationship between the 14th Amendment (1868) and the modern doctrine of selective incorporation?',
+            options: [
+              "Its Due Process Clause has been the vehicle for applying most Bill of Rights guarantees to the states case by case, from Gitlow in 1925 to McDonald in 2010",
+              "Its Privileges or Immunities Clause has been the vehicle for incorporation since the Slaughter-House Cases of 1873 applied the whole Bill of Rights to the states",
+              "Its Equal Protection Clause incorporated the Bill of Rights in 1868, so the Court has never needed to apply rights to the states case by case",
+              "Its Citizenship Clause made the Bill of Rights binding on states only for citizens, a rule the Court adopted in Barron v. Baltimore"
+            ],
+            correctAnswer: 0,
+            explanation: '14th Amendment (1868) Due Process Clause = textual hook for selective incorporation — applied Bill of Rights to states one provision at a time starting with Gitlow 1925 (1st speech), McDonald 2010 (2nd), Timbs 2019 (8th excessive fines). Dramatic transformation of federal-state balance. Unincorporated: 3rd, 5th grand jury, 7th civil jury.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govconst5-content-2',
+      type: 'text' as const,
+      content: `
+## Mid-to-Late 20th Century Amendments
+
+| Amendment | Year | Provision | Significance |
+|---|---|---|---|
+| **20th** | 1933 | Lame-duck amendment: presidential term begins Jan 20 (was March 4); congressional term begins Jan 3 | Reduced the lame-duck period that had created the 1933 banking crisis transition |
+| **21st** | 1933 | Repealed 18th (Prohibition) | Only amendment ratified by state ratifying conventions rather than state legislatures (proposed by Congress, then ratified through Article V's state-convention route) |
+| **22nd** | 1951 | Two-term limit on the presidency | Enshrined the Washington precedent (broken by FDR\'s 4 terms 1933–45) |
+| **23rd** | 1961 | Granted DC presidential electors (3) | DC residents could vote for President for the first time |
+| **24th** | 1964 | Abolished poll tax in federal elections | One of several Civil Rights Era amendments; *Harper v. Virginia Board of Elections* (1966) extended the ban to state elections under Equal Protection |
+| **25th** | 1967 | Presidential succession and disability procedures | Enabled vice-presidential vacancy to be filled (used 1973 Ford, 1974 Rockefeller); § 4 procedure for removing a disabled president has never been invoked |
+| **26th** | 1971 | Lowered voting age to 18 in federal and state elections | Response to Vietnam-era "old enough to fight, old enough to vote" argument; ratified in record 100 days |
+| **27th** | 1992 | Congressional pay raises take effect only after the next election | Originally proposed 1789 by Madison; ratified 203 years later |
+      `
+    },
+    {
+      id: 'govconst5-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — name the amendment**`,
+      exercise: {
+        questions: [
           {
             prompt: 'The 1971 amendment that lowered the voting age to 18 in federal and state elections.',
             answer: '26th Amendment',
@@ -152,22 +175,27 @@ export const govConstitutionalFoundationsPart5Data = {
       }
     },
     {
-      id: 'govconst5-applied',
+      id: 'govconst5-content-3',
+      type: 'text' as const,
+      content: `
+## Constitutional Change Without Amendment
+
+| Mechanism | Description | Example |
+|---|---|---|
+| **Judicial reinterpretation** | The Court substantially shifts constitutional meaning without textual change | *Plessy v. Ferguson* (1896, "separate but equal") → *Brown v. Board* (1954, separate is unequal); pre-*Dobbs* substantive due process → *Dobbs v. Jackson Women\'s Health* (2022) |
+| **Constitutional convention** | Practices that develop into binding norms not in text | Cabinet (no constitutional basis); judicial review (not in text but established 1803); Washington two-term precedent (binding 1797–1940; constitutionalized as 22nd Amendment 1951) |
+| **Statutory build-out** | Federal statutes that fill in constitutional architecture | Judiciary Act of 1789 (created lower federal courts and Supreme Court structure); Civil Rights Act of 1964 (expanded 14th Amendment authority); Voting Rights Act of 1965 (enforced 15th Amendment); Help America Vote Act 2002 (federalized election administration) |
+| **Executive practice** | Sustained presidential action establishes constitutional norms | Executive agreements (~90% of international agreements vs. treaties); executive orders; signing statements; recess appointments (limited by *NLRB v. Noel Canning* 2014) |
+
+> 🔑 Key takeaway: The Constitution evolves through three channels: formal amendment (rare and difficult), judicial reinterpretation (constant), and political-institutional practice (continuous). The Reconstruction Amendments are the most consequential formal change; selective incorporation is the most consequential interpretive change; the rise of the administrative state is the most consequential institutional change.
+      `
+    },
+    {
+      id: 'govconst5-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — Constitutional Change**`,
       exercise: {
         questions: [
-          {
-            question: 'Which best describes the relationship between the 14th Amendment (1868) and the modern doctrine of selective incorporation?',
-            options: [
-              "Its Due Process Clause has been the vehicle for applying most Bill of Rights guarantees to the states case by case, from Gitlow in 1925 to McDonald in 2010",
-              "Its Privileges or Immunities Clause has been the vehicle for incorporation since the Slaughter-House Cases of 1873 applied the whole Bill of Rights to the states",
-              "Its Equal Protection Clause incorporated the Bill of Rights in 1868, so the Court has never needed to apply rights to the states case by case",
-              "Its Citizenship Clause made the Bill of Rights binding on states only for citizens, a rule the Court adopted in Barron v. Baltimore"
-            ],
-            correctAnswer: 0,
-            explanation: '14th Amendment (1868) Due Process Clause = textual hook for selective incorporation — applied Bill of Rights to states one provision at a time starting with Gitlow 1925 (1st speech), McDonald 2010 (2nd), Timbs 2019 (8th excessive fines). Dramatic transformation of federal-state balance. Unincorporated: 3rd, 5th grand jury, 7th civil jury.'
-          },
           {
             question: 'Which AP "complexity" claim best illuminates the difficulty of formal constitutional amendment?',
             options: [

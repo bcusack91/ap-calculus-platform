@@ -37,9 +37,12 @@ $$\\text{rate} = k[\\text{A}]^m[\\text{B}]^n$$
 
 Compare experiments where all concentrations except one are held constant:
 
-$$\\frac{\\text{rate}_2}{\\text{rate}_1} = \\left(\\frac{[\\text{A}]_2}{[\\text{A}]_1}\\right)^m$$
-
-**Example:**
+$$\\frac{\\text{rate}_2}{\\text{rate}_1} = \\left(\\frac{[\\text{A}]_2}{[\\text{A}]_1}\\right)^m$$`
+    },
+    {
+      id: 'kin1-intro-2',
+      type: 'text' as const,
+      content: `**Example:**
 
 | Exp. | [A] (M) | [B] (M) | Rate (M/s) |
 |------|---------|---------|-----------|
@@ -94,8 +97,7 @@ Check: (M/s) ÷ M² gives $\\text{M}^{-1}\\text{s}^{-1}$, the second-order units
 Rate is **constant**, independent of concentration:
 $$\\text{rate} = k$$
 
-Example: enzyme-catalyzed reactions at substrate saturation; zero-order because the active sites are all occupied.
-`
+Example: enzyme-catalyzed reactions at substrate saturation; zero-order because the active sites are all occupied.`
     },
     {
       id: 'kin1-quiz',

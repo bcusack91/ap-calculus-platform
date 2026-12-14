@@ -1,8 +1,11 @@
+import { meVersusNFig } from './stats-figures'
+
 export const apStatsConfIntPart4Data = {
   topicSlug: 'confidence-intervals-apstats',
   sections: [
     {
       id: 'apstats-confidenceintervals-p4-intro',
+      figure: meVersusNFig,
       type: 'text' as const,
       content: `# 📊 Choosing Sample Size
 
@@ -176,7 +179,7 @@ $$\\boxed{n = 62}$$`
       id: 'apstats-confidenceintervals-p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Choosing Sample Size** ✅
+**Part Check: Choosing Sample Size** ✅
       `,
       exercise: {
         questions: [

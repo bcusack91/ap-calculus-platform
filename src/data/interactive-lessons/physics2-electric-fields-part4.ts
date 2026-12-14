@@ -184,7 +184,7 @@ But consider **two equal positive charges** $+Q$ at $x = -d/2$ and $x = +d/2$:
       id: 'ef4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

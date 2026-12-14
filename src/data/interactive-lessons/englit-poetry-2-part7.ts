@@ -88,6 +88,28 @@ Gerard Manley Hopkins wrote this poem in 1880; it was published in 1918, decades
 `
     },
     {
+      id: 'englitpo7-poem-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The final line, "It is Margaret you mourn for," primarily serves to`,
+            options: [
+              `shift the speaker's sympathy away from the child and onto the falling leaves`,
+              `rebuke Margaret for caring more about herself than about the golden grove`,
+              `reveal that the child's grief for the leaves is grief for her own mortality`,
+              `suggest that Margaret has already lost someone close to her in the family`
+            ],
+            correctAnswer: 2,
+            explanation: `Following "It is the blight man was born for," the line names the true object of her sorrow: the decay all people share, including Margaret. The tone is tender, not scolding, so the line does not rebuke her for self-concern.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo7-layers',
       type: 'text' as const,
       content: `
@@ -98,7 +120,12 @@ Gerard Manley Hopkins wrote this poem in 1880; it was published in 1918, decades
 **Layer 2: Speaker and listener.** An adult addresses a child by name. The address is tender ("child"), yet what he tells her is hard. The poem is an **apostrophe** to a listener who is present but too young to follow the argument.
 
 **Layer 3: Syntax.** Lines 3-4 are **inverted**: "Leáves ... you / With your fresh thoughts care for, can you?" Normal order would be "Can you, with your fresh thoughts, care for leaves?" Putting "Leáves" first, with a stress mark, makes the leaves the object of all her attention. In lines 12-13 the syntax compresses again: "Nor mouth had, no nor mind, expressed / What heart heard of, ghost guessed." The halting sentence enacts its meaning: this is knowledge the mind cannot articulate.
-
+`
+    },
+    {
+      id: 'englitpo7-layers-2',
+      type: 'text' as const,
+      content: `
 **Layer 4: The turn.** The first eight lines predict that she will grow "colder." Line 9 reverses: "And yet you wíll weep and know why." The stressed "wíll" insists. Her tears will return, but with knowledge.
 
 **Layer 5: Figures and title.** "Leáves, like the things of man" is a simile that makes the fall of leaves an image of human mortality. The title works on two levels. **Spring** is Margaret's youth and **Fall** is autumn, but "Fall" is also an **allusion** to the biblical Fall of humankind in Genesis, which in Christian teaching brought death into the world. "The blight man was born for" completes the allusion. Hopkins was a Jesuit priest, so the theological sense is hard to ignore.

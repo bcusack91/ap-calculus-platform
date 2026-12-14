@@ -1,3 +1,5 @@
+import { barDroppedFig, barFrictionFig, barThrownFig } from './physics1-figures'
+
 export const physics1GravitationalPotentialEnergyPart5Data = {
   topicSlug: 'gravitational-potential-energy',
   sections: [
@@ -15,6 +17,7 @@ Energy bar charts (also called LOL diagrams) are a powerful visual tool for trac
     {
       id: 'gp5-how-to-read',
       type: 'text' as const,
+      figure: barDroppedFig,
       content: `
 ## Reading Energy Bar Charts
 
@@ -38,6 +41,7 @@ The PE bar shrinks to zero while the KE bar grows to the same height. Total ener
     {
       id: 'gp5-drawing-charts',
       type: 'text' as const,
+      figure: barThrownFig,
       content: `
 ## Drawing Energy Bar Charts
 
@@ -49,7 +53,7 @@ The PE bar shrinks to zero while the KE bar grows to the same height. Total ener
 4. **Draw** bars proportional to energy values
 5. **Check** that total energy is conserved (or account for non-conservative work)
 
-### Example: Ball Thrown Upward (1 kg, $v_i = 20$ m/s, $g = 10$ $m/s^{2}$)
+### Example: Ball Thrown Upward (1 kg, $v_i = 20$ m/s, $g = 10$ $\\text{m/s}^{2}$)
 
 **Initial state** (ground level, $h = 0$):
 - KE$_i = \\frac{1}{2}(1)(20)^2 = 200$ J
@@ -75,6 +79,7 @@ The PE bar shrinks to zero while the KE bar grows to the same height. Total ener
     {
       id: 'gp5-with-friction',
       type: 'text' as const,
+      figure: barFrictionFig,
       content: `
 ## Bar Charts with Friction
 
@@ -82,7 +87,7 @@ When friction is present, some energy is converted to **thermal energy** ($E_{\\
 
 ### Example: Block Sliding Down a Rough Ramp
 
-A 2 kg block slides 5 m down a $30°$ rough ramp ($\\mu_k = 0.2$, $g = 10$ $m/s^{2}$):
+A 2 kg block slides 5 m down a $30°$ rough ramp ($\\mu_k = 0.2$, $g = 10$ $\\text{m/s}^{2}$):
 
 - $\\Delta h = 5\\sin(30°) = 2.5$ m
 - Initial PE = $2(10)(2.5) = 50$ J
@@ -148,7 +153,7 @@ A 2 kg block slides 5 m down a $30°$ rough ramp ($\\mu_k = 0.2$, $g = 10$ $m/s^
       content: `
 **Bar Chart Calculations** 🧮
 
-A 4 kg ball is thrown upward at 15 m/s from ground level. Use $g = 10$ $m/s^{2}$.
+A 4 kg ball is thrown upward at 15 m/s from ground level. Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) What is the initial KE (in J)?
 
@@ -208,12 +213,12 @@ A ball is dropped from a height and bounces back to a lower height.
       id: 'gp5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Energy Bar Charts** ✅
+**Part Check: Energy Bar Charts** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A 5 kg ball is dropped from 10 m. It hits the ground and bounces back to 6 m. How much energy was lost to thermal energy ($g = 10$ $m/s^{2}$)?',
+            question: 'A 5 kg ball is dropped from 10 m. It hits the ground and bounces back to 6 m. How much energy was lost to thermal energy ($g = 10$ $\\text{m/s}^{2}$)?',
             options: [
               '20 J',
               '200 J',

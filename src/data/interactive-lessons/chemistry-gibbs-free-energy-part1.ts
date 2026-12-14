@@ -1,3 +1,5 @@
+import { gibbsCrossoverFig } from './chem-figures'
+
 export const chemGibbsFreeEnergyPart1Data = {
   topicSlug: 'gibbs-free-energy',
   sections: [
@@ -85,6 +87,7 @@ $$\\boxed{\\Delta G° < 0 \\quad \\text{(thermodynamically favored)}}$$
     },
     {
       id: 'gf1-temperature',
+      figure: gibbsCrossoverFig,
       type: 'text' as const,
       content: `
 ## ⚡ Temperature and Spontaneity
@@ -219,7 +222,7 @@ Above 273 K: melting is spontaneous ($\\Delta G < 0$). Below 273 K: freezing is 
       id: 'gf1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Gibbs Free Energy** ✅
+**Part Check: Gibbs Free Energy** ✅
       `,
       exercise: {
         questions: [

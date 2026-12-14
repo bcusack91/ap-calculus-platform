@@ -171,7 +171,7 @@ $h(t) = 5\\cos\\!\\left(\\frac{\\pi}{6}t\\right) + 8$, $0 \\le t < 12$. When is 
       id: 'p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

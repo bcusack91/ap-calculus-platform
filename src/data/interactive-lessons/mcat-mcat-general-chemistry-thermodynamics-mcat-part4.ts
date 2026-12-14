@@ -32,9 +32,40 @@ A **heating curve** shows temperature vs. heat added for a substance. Its two ki
 - **Slanted region:** temperature rises; $q = mc\\Delta T$, and the specific heat sets the slope — steeper slope = lower specific heat, gentle slope = higher specific heat
 - **Flat region (plateau):** phase change at constant $T$; $q = n\\Delta H_{\\text{fus}}$ or $q = n\\Delta H_{\\text{vap}}$
 
-**Water's numbers to know (MCAT):** liquid water $c = 4.18$ J/g·°C (the highest of common substances), ice $2.09$ and steam $2.01$ J/g·°C; $\\Delta H_{\\text{fus}} = 6.01$ kJ/mol and $\\Delta H_{\\text{vap}} = 40.7$ kJ/mol.
-
-### Worked Example — Ice at −10°C to Steam at 110°C
+**Water's numbers to know (MCAT):** liquid water $c = 4.18$ J/g·°C (the highest of common substances), ice $2.09$ and steam $2.01$ J/g·°C; $\\Delta H_{\\text{fus}} = 6.01$ kJ/mol and $\\Delta H_{\\text{vap}} = 40.7$ kJ/mol.`
+    },
+    {
+      id: 'thermo4-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Phase Changes & Heating Curves** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which of the following phase transitions releases heat to the surroundings?`,
+            options: [`Melting`, `Sublimation`, `Vaporization`, `Condensation`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `**Condensation** (gas → liquid) releases heat — it is exothermic ($\\Delta H < 0$). Melting, sublimation, and vaporization are all endothermic (require heat input to overcome intermolecular forces).`
+          },
+          {
+            question: `On a heating curve for water, what is happening during the flat plateau at 100°C?`,
+            options: [
+              `Temperature is rising as molecular kinetic energy increases`,
+              `Hydrogen bonds are forming as steam condenses, releasing heat`,
+              `Heat breaks intermolecular forces as the water boils`,
+              `The specific heat of water has dropped to zero at 100°C`
+            ],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The plateau is vaporization. During a phase transition, all energy input goes into breaking intermolecular forces (potential energy), not into increasing kinetic energy, so the temperature stays at 100°C until all the liquid has vaporized. Heat is being absorbed, not released, and specific heat describes the sloped regions, not the plateau.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'thermo4-intro-2',
+      type: 'text' as const,
+      content: `### Worked Example — Ice at −10°C to Steam at 110°C
 
 **Problem 1.** $18.0$ g ($1.00$ mol) of ice at $-10$°C is heated to liquid water at $100$°C. Use $c_{\\text{ice}} = 2.09$ and $c_{\\text{water}} = 4.18$ J/g·°C, and $\\Delta H_{\\text{fus}} = 6.01$ kJ/mol.
 
@@ -84,34 +115,14 @@ Colligative properties depend on the **number of solute particles**, not their i
 | Osmotic pressure | $\\Pi = iMRT$ | $R = 0.0821$ L·atm/mol·K |
 | Vapor pressure lowering | $\\Delta P = \\chi_{\\text{solute}} P°_\\text{solvent}$ | Raoult's law |
 
-$i$ = van 't Hoff factor (particles per formula unit); $m$ = molality (mol solute / kg solvent); $M$ = molarity (mol solute / L solution); $\\chi_{\\text{solute}}$ = mole fraction of solute.
-`
+$i$ = van 't Hoff factor (particles per formula unit); $m$ = molality (mol solute / kg solvent); $M$ = molarity (mol solute / L solution); $\\chi_{\\text{solute}}$ = mole fraction of solute.`
     },
     {
-      id: 'thermo4-quiz',
+      id: 'thermo4-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Phase Changes & Heating Curves** 🎯`,
+      content: `**Quick check: Ice at −10°C to Steam at 110°C** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Which of the following phase transitions releases heat to the surroundings?`,
-            options: [`Melting`, `Sublimation`, `Vaporization`, `Condensation`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `**Condensation** (gas → liquid) releases heat — it is exothermic ($\\Delta H < 0$). Melting, sublimation, and vaporization are all endothermic (require heat input to overcome intermolecular forces).`
-          },
-          {
-            question: `On a heating curve for water, what is happening during the flat plateau at 100°C?`,
-            options: [
-              `Temperature is rising as molecular kinetic energy increases`,
-              `Hydrogen bonds are forming as steam condenses, releasing heat`,
-              `Heat breaks intermolecular forces as the water boils`,
-              `The specific heat of water has dropped to zero at 100°C`
-            ],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The plateau is vaporization. During a phase transition, all energy input goes into breaking intermolecular forces (potential energy), not into increasing kinetic energy, so the temperature stays at 100°C until all the liquid has vaporized. Heat is being absorbed, not released, and specific heat describes the sloped regions, not the plateau.`
-          },
           {
             question: `How much heat is required to heat 2.00 mol of water vapor from 100°C to 120°C? ($c_{\\text{steam}} = 2.01$ J/g·°C; $M_{\\text{H}_2\\text{O}} = 18.0$ g/mol)`,
             options: [`361.8 J`, `723.6 J`, `1447 J`, `3618 J`],

@@ -212,7 +212,7 @@ Initial concentrations: $[\\text{N}_2\\text{O}_4] = 0.50$ M, $[\\text{NO}_2] = 0
       id: 'ic1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — ICE Table Setup** ✅
+**Part Check: ICE Table Setup** ✅
       `,
       exercise: {
         questions: [

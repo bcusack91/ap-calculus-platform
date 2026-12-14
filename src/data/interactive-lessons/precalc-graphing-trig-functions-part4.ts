@@ -213,7 +213,7 @@ A weight on a spring bobs between $10$ cm and $30$ cm above a table, completing 
       id: 'sf4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
 
 The table below is for the second question. A sinusoidal function $f$ has these values:
 

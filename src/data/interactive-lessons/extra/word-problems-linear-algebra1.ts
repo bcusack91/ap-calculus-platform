@@ -630,7 +630,7 @@ Width $= 7$ cm, length $= 11$ cm.
         type: 'text' as const,
         content: `# 📝 Linear Equation Word Problems
 
-**Part 5 of 5 — Mixed Mastery & Exit Quiz**
+**Part 5 of 5 — Mixed Mastery & Part Check**
 
 ---
 
@@ -717,7 +717,7 @@ Solve each fully and enter the requested value.
       {
         id: 'wplin5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

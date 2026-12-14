@@ -28,9 +28,35 @@ where $V_{\\text{sub}}$ is the submerged volume of the object, which is the volu
 
 - It uses the FLUID's density, not the object's: equal submerged volumes in the same fluid feel equal buoyant forces, whether the object is lead or cork.
 - Only the submerged volume counts, so $F_B$ grows as more of an object goes under and stops growing once it is fully under.
-- For a fully submerged object it does **not depend on depth**: a liquid is incompressible, so the top-to-bottom pressure difference is the same at any depth.
-
-**Two routes, one answer.** For a block you can add up the face forces ($F = PA$, using the gauge pressure $\\rho g h$ at each face, because $P_0$ pushes on both faces and cancels) or use Archimedes in one line. Take a cube of side $0.10\\;\\text{m}$ with its top face $0.20\\;\\text{m}$ under water: the bottom face feels $(3000)(0.01) = 30\\;\\text{N}$ up and the top face $(2000)(0.01) = 20\\;\\text{N}$ down, a net $10\\;\\text{N}$ up. Archimedes agrees: $(1000)(10^{-3})(10) = 10\\;\\text{N}$.
+- For a fully submerged object it does **not depend on depth**: a liquid is incompressible, so the top-to-bottom pressure difference is the same at any depth.`
+    },
+    {
+      id: 'fl2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Archimedes' Principle** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Three balls of equal volume, made of lead, aluminum and wood, are each held completely under water: the lead ball 1 m deep, the wood ball 2 m deep and the aluminum ball 3 m deep. How do the buoyant forces on them compare?`,
+            options: [`The same on all three balls`, `Largest on the lead ball, the densest`, `Largest on the wood ball, the least dense`, `Largest on the aluminum ball, the deepest`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `$F_B = \\rho_{\\text{fluid}} V_{\\text{sub}} g$: same fluid, same submerged volume, same buoyant force. The object's own density decides whether it sinks or floats once released, not how hard the water pushes up on it. Depth does not matter either, because the pressure difference between the top and bottom of each ball is the same at every depth.`
+          },
+          {
+            question: `A $0.40\\;\\text{kg}$ block with a volume of $1.0 \\times 10^{-3}\\;\\text{m}^3$ is held completely under fresh water. What buoyant force acts on it? ($g = 10\\;\\text{m/s}^2$)`,
+            options: [`$4.0\\;\\text{N}$`, `$6.0\\;\\text{N}$`, `$10\\;\\text{N}$`, `$14\\;\\text{N}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$F_B = \\rho_{\\text{fluid}} V_{\\text{sub}} g = (1000)(1.0 \\times 10^{-3})(10) = 10\\;\\text{N}$. The buoyant force uses the water's density and the displaced volume, not the block's mass: 4.0 N is the block's weight, 6.0 N is the net upward force once that weight is subtracted, and 14 N adds the two.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fl2-intro-2',
+      type: 'text' as const,
+      content: `**Two routes, one answer.** For a block you can add up the face forces ($F = PA$, using the gauge pressure $\\rho g h$ at each face, because $P_0$ pushes on both faces and cancels) or use Archimedes in one line. Take a cube of side $0.10\\;\\text{m}$ with its top face $0.20\\;\\text{m}$ under water: the bottom face feels $(3000)(0.01) = 30\\;\\text{N}$ up and the top face $(2000)(0.01) = 20\\;\\text{N}$ down, a net $10\\;\\text{N}$ up. Archimedes agrees: $(1000)(10^{-3})(10) = 10\\;\\text{N}$.
 
 **Float, hover or sink?** Compare the object's **average density** (its total mass divided by its total volume, including any air inside) with the fluid's density.
 
@@ -50,21 +76,12 @@ $$\\frac{V_{\\text{sub}}}{V} = \\frac{\\rho_{\\text{object}}}{\\rho_{\\text{flui
 
 In water, the fraction submerged equals the object's specific gravity: ice ($920\\;\\text{kg/m}^3$) floats with 92% of its volume below the surface. Keep the two cases apart: a FLOATING object displaces its own WEIGHT of fluid; a fully SUBMERGED object displaces its own VOLUME of fluid.
 
-**Loading a boat.** Start every floating problem with $F_B = W$; the $g$ cancels, leaving $\\rho_{\\text{fluid}} V_{\\text{sub}} = m$. A flat-bottomed hull of base area $A$ sitting a depth $d$ into the water displaces $V_{\\text{sub}} = Ad$. The greatest load is reached when the whole hull is under: the total mass is then $\\rho_{\\text{fluid}} V_{\\text{hull}}$, and the load is that minus the hull's own mass.
-
-### Sinking, Apparent Weight and Free-Body Diagrams
-
-A fully submerged object's weight, $\\rho_{\\text{object}} V g$, and the buoyant force on it, $\\rho_{\\text{fluid}} V g$, share the same $V$. If the object is denser than the fluid, its weight beats $F_B$ at every depth, so it sinks all the way to the bottom. Being under water never changes the weight itself. Every submerged problem is a free-body diagram: the weight $W$ down, $F_B$ up, then whatever else touches the object.
-
-- **Hung from a scale:** $T + F_B = W$, so the scale reads the **apparent weight**, $W_{\\text{apparent}} = W - F_B$. The object has not become lighter; the fluid carries part of its weight. This is why patients recovering muscle strength often exercise in a pool: the water supports part of their weight.
-- **Resting on the bottom:** $N + F_B = W$, so the floor supplies $N = W - F_B$, the same as the scale would read.
-- **A floater held under** by a string or a push: $F_B = W + T$, so the downward pull is $T = F_B - W$, the same at any depth.
-- **Released:** remove the third force and the other two no longer balance. The net force, $F_B - W$, gives the acceleration through $F_{\\text{net}} = ma$, with the OBJECT's mass.`
+**Loading a boat.** Start every floating problem with $F_B = W$; the $g$ cancels, leaving $\\rho_{\\text{fluid}} V_{\\text{sub}} = m$. A flat-bottomed hull of base area $A$ sitting a depth $d$ into the water displaces $V_{\\text{sub}} = Ad$. The greatest load is reached when the whole hull is under: the total mass is then $\\rho_{\\text{fluid}} V_{\\text{hull}}$, and the load is that minus the hull's own mass.`
     },
     {
-      id: 'fl2-quiz1',
+      id: 'fl2-quiz2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Archimedes' Principle** 🎯`,
+      content: `**Practice: Specific Gravity & Surface Effects** 🎯`,
       exercise: {
         questions: [
           {
@@ -75,20 +92,6 @@ A fully submerged object's weight, $\\rho_{\\text{object}} V g$, and the buoyant
             explanation: `For a floater, $V_{\\text{sub}}/V = \\rho_{\\text{object}}/\\rho_{\\text{fluid}} = 800/1000 = 0.80$, so 80% is submerged. 20% is the fraction ABOVE the surface. 100% confuses floating with full submersion, and 50% is a "half in, half out" picture that only holds when the object is half as dense as the fluid.`
           },
           {
-            question: `Three balls of equal volume, made of lead, aluminum and wood, are each held completely under water: the lead ball 1 m deep, the wood ball 2 m deep and the aluminum ball 3 m deep. How do the buoyant forces on them compare?`,
-            options: [`The same on all three balls`, `Largest on the lead ball, the densest`, `Largest on the wood ball, the least dense`, `Largest on the aluminum ball, the deepest`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `$F_B = \\rho_{\\text{fluid}} V_{\\text{sub}} g$: same fluid, same submerged volume, same buoyant force. The object's own density decides whether it sinks or floats once released, not how hard the water pushes up on it. Depth does not matter either, because the pressure difference between the top and bottom of each ball is the same at every depth.`
-          },
-          {
-            question: `A $5.0\\;\\text{kg}$ rock with a volume of $2.0 \\times 10^{-3}\\;\\text{m}^3$ hangs from a spring scale while fully submerged in water. What does the scale read? ($g = 10\\;\\text{m/s}^2$)`,
-            options: [`$50\\;\\text{N}$`, `$20\\;\\text{N}$`, `$30\\;\\text{N}$`, `$70\\;\\text{N}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Weight $= (5.0)(10) = 50\\;\\text{N}$; buoyant force $= (1000)(2.0 \\times 10^{-3})(10) = 20\\;\\text{N}$; the scale reads $50 - 20 = 30\\;\\text{N}$. 50 N ignores buoyancy, 20 N is the buoyant force itself rather than what the scale supports, and 70 N adds the buoyant force as if it pushed down.`
-          },
-          {
             question: `A sealed, empty steel can floats in a tank of water. The same can, crushed flat without losing any steel, sinks. Which statement explains the change?`,
             options: [`The steel itself became denser when the can was crushed`, `Its volume shrank, so its average density exceeded water's`, `The flat shape spread its weight over more water`, `Crushing pushed out air, which had made the can lighter`],
             correctAnswer: 1,
@@ -96,14 +99,26 @@ A fully submerged object's weight, $\\rho_{\\text{object}} V g$, and the buoyant
             explanation: `The mass is unchanged, but crushing removes the enclosed volume, so the can's average density (mass over total volume) rises above water's and it can no longer displace its own weight of water. The steel's density never changed; it was always greater than water's. A flat plate of steel still sinks, and air has weight, so it never made the can lighter; it only made the can bigger.`
           },
           {
-            question: `A cork ball of volume $2.0 \\times 10^{-3}\\;\\text{m}^3$ and mass $0.50\\;\\text{kg}$ is held completely under water by a string tied to the bottom of a tank. What is the tension in the string? ($g = 10\\;\\text{m/s}^2$)`,
-            options: [`$25\\;\\text{N}$`, `$15\\;\\text{N}$`, `$5\\;\\text{N}$`, `$20\\;\\text{N}$`],
-            correctAnswer: 1,
+            question: `A loaded cargo ship sails from a freshwater river into the denser water of the sea. How do the buoyant force on the ship and its submerged volume change?`,
+            options: [`The buoyant force increases and the submerged volume stays the same`, `The buoyant force increases and the submerged volume decreases`, `The buoyant force stays the same and the submerged volume decreases`, `The buoyant force stays the same and the submerged volume increases`],
+            correctAnswer: 2,
             yield: 'HIGH',
-            explanation: `The ball is at rest, so the buoyant force up balances the weight and the string tension down. $F_B = (1000)(2.0 \\times 10^{-3})(10) = 20\\;\\text{N}$ and $W = (0.50)(10) = 5\\;\\text{N}$, so $T = 20 - 5 = 15\\;\\text{N}$. 20 N leaves out the weight, 5 N is the weight alone, and 25 N adds the two forces as if the weight also pulled the ball upward.`
+            explanation: `A floating ship is in equilibrium, so the buoyant force equals its weight in both waters and does not change. Because $F_B = \\rho_{\\text{fluid}} V_{\\text{sub}} g$ is fixed while the fluid's density rises, the submerged volume must fall, and the ship rides higher. A larger buoyant force would exceed the weight and accelerate the ship upward, and a larger submerged volume is what a LESS dense fluid would require.`
           }
         ]
       }
+    },
+    {
+      id: 'fl2-intro-3',
+      type: 'text' as const,
+      content: `### Sinking, Apparent Weight and Free-Body Diagrams
+
+A fully submerged object's weight, $\\rho_{\\text{object}} V g$, and the buoyant force on it, $\\rho_{\\text{fluid}} V g$, share the same $V$. If the object is denser than the fluid, its weight beats $F_B$ at every depth, so it sinks all the way to the bottom. Being under water never changes the weight itself. Every submerged problem is a free-body diagram: the weight $W$ down, $F_B$ up, then whatever else touches the object.
+
+- **Hung from a scale:** $T + F_B = W$, so the scale reads the **apparent weight**, $W_{\\text{apparent}} = W - F_B$. The object has not become lighter; the fluid carries part of its weight. This is why patients recovering muscle strength often exercise in a pool: the water supports part of their weight.
+- **Resting on the bottom:** $N + F_B = W$, so the floor supplies $N = W - F_B$, the same as the scale would read.
+- **A floater held under** by a string or a push: $F_B = W + T$, so the downward pull is $T = F_B - W$, the same at any depth.
+- **Released:** remove the third force and the other two no longer balance. The net force, $F_B - W$, gives the acceleration through $F_{\\text{net}} = ma$, with the OBJECT's mass.`
     },
     {
       id: 'fl2-more',
@@ -126,9 +141,35 @@ The same two readings also give a volume and a density step by step: $F_B = W - 
 
 **One object, two fluids.** The submerged fraction is $\\rho_{\\text{object}}/\\rho_{\\text{fluid}}$, so the same object rides higher in a denser fluid: a swimmer floats more easily in seawater (SG about 1.03) than in a pool. The buoyant force itself is unchanged, still equal to the swimmer's weight; the denser fluid supplies it with less submerged volume. An object whose density lies between two liquids that do not mix, such as oil floating on water, comes to rest at the boundary, partly in each layer.
 
-**Melting ice.** An ice cube floating in a glass of water displaces exactly its own weight of water. When it melts it becomes exactly that weight of water, so the water level does not change.
-
-### Surface Tension, Cohesion and Adhesion
+**Melting ice.** An ice cube floating in a glass of water displaces exactly its own weight of water. When it melts it becomes exactly that weight of water, so the water level does not change.`
+    },
+    {
+      id: 'fl2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Specific Gravity Reasoning** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A $5.0\\;\\text{kg}$ rock with a volume of $2.0 \\times 10^{-3}\\;\\text{m}^3$ hangs from a spring scale while fully submerged in water. What does the scale read? ($g = 10\\;\\text{m/s}^2$)`,
+            options: [`$50\\;\\text{N}$`, `$20\\;\\text{N}$`, `$30\\;\\text{N}$`, `$70\\;\\text{N}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Weight $= (5.0)(10) = 50\\;\\text{N}$; buoyant force $= (1000)(2.0 \\times 10^{-3})(10) = 20\\;\\text{N}$; the scale reads $50 - 20 = 30\\;\\text{N}$. 50 N ignores buoyancy, 20 N is the buoyant force itself rather than what the scale supports, and 70 N adds the buoyant force as if it pushed down.`
+          },
+          {
+            question: `A cork ball of volume $2.0 \\times 10^{-3}\\;\\text{m}^3$ and mass $0.50\\;\\text{kg}$ is held completely under water by a string tied to the bottom of a tank. What is the tension in the string? ($g = 10\\;\\text{m/s}^2$)`,
+            options: [`$25\\;\\text{N}$`, `$15\\;\\text{N}$`, `$5\\;\\text{N}$`, `$20\\;\\text{N}$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The ball is at rest, so the buoyant force up balances the weight and the string tension down. $F_B = (1000)(2.0 \\times 10^{-3})(10) = 20\\;\\text{N}$ and $W = (0.50)(10) = 5\\;\\text{N}$, so $T = 20 - 5 = 15\\;\\text{N}$. 20 N leaves out the weight, 5 N is the weight alone, and 25 N adds the two forces as if the weight also pulled the ball upward.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fl2-more-2',
+      type: 'text' as const,
+      content: `### Surface Tension, Cohesion and Adhesion
 
 - **Cohesion** is the attraction between molecules of the same substance (water to water, through hydrogen bonds). **Adhesion** is the attraction between a liquid and a different material (water to glass).
 - A molecule inside a liquid is pulled equally in every direction; a molecule at the surface has neighbors only below and beside it, so it feels a net inward pull. The surface behaves like a stretched elastic skin.
@@ -150,6 +191,29 @@ The narrower the tube, the larger the rise (or fall). Capillary action draws a d
 - The pressure needed to keep a spherical bubble inflated against surface tension is $\\Delta P = 2\\gamma/r$ (the law of Laplace), so smaller bubbles need more pressure.
 - The capillary rise in a tube of radius $r$ is $h = 2\\gamma\\cos\\theta/(\\rho g r)$ (Jurin's law), where $\\theta$ is the contact angle.
 <!-- /yield -->`
+    },
+    {
+      id: 'fl2-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Surface Tension, Cohesion and Adhesion** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Ice has SG $0.92$ and seawater has SG $1.03$. About what fraction of a floating iceberg's volume is ABOVE the surface of the sea?`,
+            options: [`About $8\\%$`, `About $11\\%$`, `About $89\\%$`, `About $92\\%$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Submerged fraction $= 0.92/1.03 \\approx 0.89$, so about 11% shows above the surface. 8% is the answer for fresh water, where the submerged fraction would be 0.92. 89% and 92% are submerged fractions (in seawater and fresh water), not the part above.`
+          },
+          {
+            question: `A bracelet weighs $2.0\\;\\text{N}$ in air and $1.8\\;\\text{N}$ when hung fully submerged in water. What is its specific gravity?`,
+            options: [`$0.1$`, `$1.1$`, `$9.0$`, `$10.0$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `$F_B = 2.0 - 1.8 = 0.2\\;\\text{N}$, the weight of an equal volume of water, so $SG = W/F_B = 2.0/0.2 = 10.0$. 0.1 inverts the ratio, 1.1 divides the two scale readings ($2.0/1.8$), and 9.0 divides the apparent weight, not the true weight, by the buoyant force.`
+          }
+        ]
+      }
     },
     {
       id: 'fl2-worked',
@@ -205,25 +269,11 @@ The submerged fraction IS the specific gravity: 0.6.
 **(d) Shortcut check.** $SG = W/F_B = 50/10 = 5$, the same answer in one line. Gold's SG is about 19, so this is not gold.`
     },
     {
-      id: 'fl2-quiz2',
+      id: 'fl2-quiz2-3',
       type: 'multiple-choice' as const,
-      content: `**Practice: Specific Gravity & Surface Effects** 🎯`,
+      content: `**Quick check: The Block That Floats 60% Submerged** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Ice has SG $0.92$ and seawater has SG $1.03$. About what fraction of a floating iceberg's volume is ABOVE the surface of the sea?`,
-            options: [`About $8\\%$`, `About $11\\%$`, `About $89\\%$`, `About $92\\%$`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Submerged fraction $= 0.92/1.03 \\approx 0.89$, so about 11% shows above the surface. 8% is the answer for fresh water, where the submerged fraction would be 0.92. 89% and 92% are submerged fractions (in seawater and fresh water), not the part above.`
-          },
-          {
-            question: `A bracelet weighs $2.0\\;\\text{N}$ in air and $1.8\\;\\text{N}$ when hung fully submerged in water. What is its specific gravity?`,
-            options: [`$0.1$`, `$1.1$`, `$9.0$`, `$10.0$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `$F_B = 2.0 - 1.8 = 0.2\\;\\text{N}$, the weight of an equal volume of water, so $SG = W/F_B = 2.0/0.2 = 10.0$. 0.1 inverts the ratio, 1.1 divides the two scale readings ($2.0/1.8$), and 9.0 divides the apparent weight, not the true weight, by the buoyant force.`
-          },
           {
             question: `One narrow glass tube is dipped into water and an identical tube into mercury. Which result is observed?`,
             options: [`Water rises with a concave meniscus; mercury drops with a convex one`, `Water rises with a convex meniscus; mercury drops with a concave one`, `Water drops with a concave meniscus; mercury rises with a convex one`, `Water drops with a convex meniscus; mercury rises with a concave one`],
@@ -237,13 +287,6 @@ The submerged fraction IS the specific gravity: 0.6.
             correctAnswer: 2,
             yield: 'MEDIUM',
             explanation: `Surfactant LOWERS the surface tension of the fluid lining the alveoli; without it the surface tension stays high and pulls inward, collapsing small alveoli (respiratory distress syndrome). Saying surface tension falls has surfactant's role backwards. Surfactant acts on surface tension, not on viscosity or turbulence, and the problem is collapse of the air sacs, not fluid climbing the airways.`
-          },
-          {
-            question: `A loaded cargo ship sails from a freshwater river into the denser water of the sea. How do the buoyant force on the ship and its submerged volume change?`,
-            options: [`The buoyant force increases and the submerged volume stays the same`, `The buoyant force increases and the submerged volume decreases`, `The buoyant force stays the same and the submerged volume decreases`, `The buoyant force stays the same and the submerged volume increases`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `A floating ship is in equilibrium, so the buoyant force equals its weight in both waters and does not change. Because $F_B = \\rho_{\\text{fluid}} V_{\\text{sub}} g$ is fixed while the fluid's density rises, the submerged volume must fall, and the ship rides higher. A larger buoyant force would exceed the weight and accelerate the ship upward, and a larger submerged volume is what a LESS dense fluid would require.`
           }
         ]
       }

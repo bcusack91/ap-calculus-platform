@@ -1,3 +1,5 @@
+import { coffeeCupFig } from './chem-figures'
+
 export const chemEnthalpyCalorimetryPart3Data = {
   topicSlug: 'enthalpy-calorimetry',
   sections: [
@@ -65,6 +67,7 @@ Water has an unusually **high** specific heat, meaning it can absorb a lot of he
     },
     {
       id: 'eh3-coffee-cup',
+      figure: coffeeCupFig,
       type: 'text' as const,
       content: `
 ## 📌 The Coffee-Cup Calorimeter
@@ -227,26 +230,26 @@ $$q_p = \\Delta H$$
             options: ['exothermic', 'endothermic', 'thermoneutral', 'reversible']
           },
           {
-            label: 'The relationship between q_rxn and q_solution is',
-            options: ['they are equal', 'q_rxn = -q_solution', 'q_rxn = 2q_solution', 'they are unrelated']
+            label: 'The relationship between $q_{\\text{rxn}}$ and $q_{\\text{solution}}$ is',
+            options: ['they are equal', '$q_{\\text{rxn}}$ = -$q_{\\text{solution}}$', '$q_{\\text{rxn}}$ = 2q_solution', 'they are unrelated']
           },
           {
             label: 'The main assumption in coffee-cup calorimetry is that',
             options: ['no heat escapes the cup', 'the reaction is fast', 'the cup absorbs most of the heat', 'temperature is constant']
           }
         ],
-        correctAnswers: ['specific heat capacity', 'endothermic', 'q_rxn = -q_solution', 'no heat escapes the cup'],
+        correctAnswers: ['specific heat capacity', 'endothermic', '$q_{\\text{rxn}}$ = -$q_{\\text{solution}}$', 'no heat escapes the cup'],
         hint1: 'c is the specific heat capacity — energy per gram per degree.',
         hint2: 'If temperature decreases, the solution lost heat to the reaction (the reaction absorbed heat).',
         hint3: 'Heat gained by one = heat lost by the other.',
-        explanation: 'c = specific heat capacity [J/(g·°C)]. Temperature decrease means endothermic (system absorbs heat from solution). q_rxn = −q_solution by conservation of energy. The key assumption is perfect insulation — no heat escapes.'
+        explanation: 'c = specific heat capacity [J/(g·°C)]. Temperature decrease means endothermic (system absorbs heat from solution). $q_{\\text{rxn}}$ = −$q_{\\text{solution}}$ by conservation of energy. The key assumption is perfect insulation — no heat escapes.'
       }
     },
     {
       id: 'eh3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Calorimetry** ✅
+**Part Check: Calorimetry** ✅
       `,
       exercise: {
         questions: [
@@ -264,9 +267,9 @@ $$q_p = \\Delta H$$
           {
             question: 'Why does a coffee-cup calorimeter give ΔH directly?',
             options: [
-              'It operates at constant volume, so q_v = ΔH',
+              'It operates at constant volume, so $q_v$ = ΔH',
               'It measures the work done on the air',
-              'It operates at constant pressure, so q_p = ΔH',
+              'It operates at constant pressure, so $q_p$ = ΔH',
               'It measures the entropy change of the water'
             ],
             correctAnswer: 2,

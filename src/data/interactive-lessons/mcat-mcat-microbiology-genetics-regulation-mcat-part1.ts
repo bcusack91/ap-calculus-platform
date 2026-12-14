@@ -17,9 +17,12 @@ Transposons are DNA segments that move from one site to another **within** a cel
 
 - **Insertion sequence (IS):** the simplest element, a transposase gene flanked by short **inverted repeats** that the transposase recognizes as the element's ends.
 - **Composite transposon:** cargo genes, often antibiotic resistance, flanked by two IS elements. The flanking IS elements supply transposase and ends, so the whole block hops as one unit.
-- **Cut-and-paste (conservative) transposition** excises the element and reinserts it elsewhere, leaving a break at the donor site. **Replicative transposition** copies it, leaving one copy behind and adding one at the target.
-
-<!-- yield:low -->
+- **Cut-and-paste (conservative) transposition** excises the element and reinserts it elsewhere, leaving a break at the donor site. **Replicative transposition** copies it, leaving one copy behind and adding one at the target.`
+    },
+    {
+      id: 'mg3-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - Target-site duplication: the transposase makes staggered cuts in the target, and host repair fills the gaps, so short direct repeats of target DNA flank every inserted element.
 - Replicative transposition passes through a cointegrate (donor and target fused) that a resolvase separates; Tn10 (tetracycline resistance) is the classic composite transposon.
 - Integrons capture circular resistance-gene cassettes with an integrase and stack them behind one shared promoter, often riding on transposons and plasmids.
@@ -31,9 +34,35 @@ Transposons are DNA segments that move from one site to another **within** a cel
 1. **Insertional inactivation:** landing in a coding sequence knocks the gene out. Transposons are a natural mutagen, and labs use them for insertional mutagenesis, since the resistance marker makes every insertion selectable.
 2. **Polar effects:** an insertion in an upstream gene of an operon can silence the downstream genes of the same polycistronic transcript, though those genes are intact.
 3. **Mobilization:** a resistance gene can move from the chromosome onto a conjugative plasmid, then leave the cell by conjugation.
-4. **Rearrangement:** recombination between two copies of an IS element can delete, invert or fuse DNA, and IS homology is how the F plasmid integrates into the chromosome to form an Hfr donor.
-
-### Restriction-Modification: Innate Defense
+4. **Rearrangement:** recombination between two copies of an IS element can delete, invert or fuse DNA, and IS homology is how the F plasmid integrates into the chromosome to form an Hfr donor.`
+    },
+    {
+      id: 'mg3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Transposons, Defense & Operons** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A gene is inactivated by a large insertion that also makes the cell kanamycin-resistant. The insertion is flanked at both ends by copies of the same insertion sequence. The insertion is best identified as:`,
+            options: [`A prophage carrying a lysogenic toxin gene`, `A composite transposon whose cargo is a resistance gene`, `An integrated F plasmid that created an Hfr strain`, `A captured CRISPR spacer from a resistance plasmid`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `A resistance gene flanked by two copies of an insertion sequence is the structure of a composite transposon, and its insertion knocks out the gene it lands in. A prophage brings phage genes, not a resistance block between IS copies; an F plasmid integrated into the chromosome makes an Hfr donor and carries no kanamycin resistance; CRISPR spacers are short fragments that encode no resistance.`
+          },
+          {
+            question: `In an operon of genes 1, 2 and 3 (transcribed in that order), a transposon insertion in gene 1 eliminates all three enzymes, while an insertion in gene 3 eliminates only enzyme 3. Sequencing shows the uninterrupted genes are intact in both mutants. The difference is best explained by:`,
+            options: [`Deletion of genes 2 and 3 by the first transposase`, `Repressor binding to the first insertion's inverted repeats`, `A polar effect on genes downstream of the insertion`, `Recombination moving genes 1 and 2 onto a plasmid`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `All three genes share one polycistronic transcript, so an insertion silences what lies downstream of it but nothing upstream: in gene 1 it costs all three enzymes, in gene 3 only the last. Sequencing shows the other genes intact, which rules out deletion; repressor binding to the element's ends would not give this position-dependent pattern, and moving genes onto a plasmid would not silence intact genes.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'mg3-intro-3',
+      type: 'text' as const,
+      content: `### Restriction-Modification: Innate Defense
 
 A **restriction endonuclease** cuts DNA at a short recognition sequence, often a palindrome (EcoRI cuts GAATTC). Its partner **methyltransferase** methylates the same sequence in the host's own DNA, and the enzyme cuts only **unmethylated** sites. Incoming phage DNA, unmethylated, is cut and degraded; the chromosome is spared.
 
@@ -51,9 +80,35 @@ The memory is **acquired, sequence-specific and heritable**: daughter cells inhe
 
 <!-- yield:low -->
 - Targets must sit next to a short PAM motif that the Cas protein recognizes. The array's own spacers lack a PAM, which keeps the cell from cutting its own CRISPR locus.
-<!-- /yield -->
-
-### Operons: Regulation You Can Map with Mutants
+<!-- /yield -->`
+    },
+    {
+      id: 'mg3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Restriction-Modification: Innate Defense** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A phage grown in strain A infects strain B, and its DNA is cut, while B's own chromosome, which contains the same recognition sequences, stays intact. B's chromosome is protected because:`,
+            options: [`B methylates its own recognition sites`, `B keeps its restriction enzyme outside the cytoplasm`, `B's CRISPR array holds spacers matching its genome`, `B's chromosome is too supercoiled to be reached`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `The methyltransferase of a restriction-modification system marks the host's own sites, and the restriction enzyme cuts only unmethylated copies, so foreign DNA is cut and the chromosome is not. The enzyme works inside the cell, spacers matching the cell's own genome would make it attack itself, and supercoiling does not shield specific sites.`
+          },
+          {
+            question: `A bacterium survives a phage attack and is afterward resistant to that phage but not to an unrelated one, and its daughter cells inherit the resistance. Its CRISPR array now has one extra spacer. The new spacer most likely:`,
+            options: [`Encodes a repressor that blocks the lytic genes of every phage`, `Methylates the phage DNA so the host can recognize it as foreign`, `Matches the phage genome and guides a Cas nuclease to cut it`, `Silences the receptor gene that this phage uses to attach`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `A spacer is a copied fragment of the invader. Its RNA guides a Cas nuclease to the matching phage DNA, which explains immunity that is specific to that phage and inherited with the array. A repressor blocking every phage would not be specific, methylation protects DNA rather than marking it for attack, and the spacer works on the phage's DNA, not on the host's receptor gene.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'mg3-intro-4',
+      type: 'text' as const,
+      content: `### Operons: Regulation You Can Map with Mutants
 
 An **operon** is a set of genes transcribed from one promoter into one polycistronic mRNA, controlled by an **operator** next to the promoter.
 
@@ -92,6 +147,29 @@ A cell that cannot make cAMP (no adenylyl cyclase) expresses lac poorly even wit
 > Catabolic operons are inducible (the substrate turns them ON); anabolic operons are repressible (the product turns them OFF).`
     },
     {
+      id: 'mg3-quiz1-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Operons: Regulation You Can Map with Mutants** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `E. coli is grown with lactose present. Expression of the lac operon is highest when:`,
+            options: [`Glucose is present, so CAP-cAMP binds and the repressor is released`, `Glucose is absent, so cAMP is low and the repressor stays bound`, `Glucose is absent, so CAP-cAMP is active and the repressor is released`, `Glucose is present, so cAMP rises and the repressor leaves the operator`],
+            correctAnswer: 2,
+            yield: 'ULTRA_HIGH',
+            explanation: `Lactose (as allolactose) pulls the repressor off the operator, and low glucose raises cAMP so that CAP-cAMP recruits RNA polymerase. Both conditions together give maximal transcription. Glucose lowers cAMP rather than raising it, and when glucose is absent cAMP is high, not low.`
+          },
+          {
+            question: `A merodiploid has lacO$^c$ lacZ$^+$ on its chromosome and lacO$^+$ lacZ$^-$ on an F′; both copies have wild-type lacI. Without lactose, β-galactosidase is:`,
+            options: [`Made constitutively from the chromosomal copy`, `Not made, because the F′ repressor binds both operators`, `Made only after induction, as in a wild-type cell`, `Not made, because lacZ$^-$ is dominant over lacZ$^+$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The O$^c$ operator cannot bind repressor and controls only the genes on its own DNA (cis). It sits next to the working lacZ$^+$, so enzyme is made without inducer. The repressor is present, but it cannot bind an O$^c$ operator, and the lacZ$^-$ copy simply makes no active enzyme rather than suppressing the other copy.`
+          }
+        ]
+      }
+    },
+    {
       id: 'mg3-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Mobile DNA and Regulation
@@ -109,9 +187,12 @@ A cell that cannot make cAMP (no adenylyl cyclase) expresses lac poorly even wit
 
 **(c) A built-in tag.** The resistance gene now tags the mutated gene, so it can be mapped or cloned by selecting for kanamycin resistance.
 
-**(d) A polar effect.** If the insertion hit the first gene of an operon, it can also silence the downstream genes, so one insertion can cost a whole pathway. Transposon = mutagen + built-in selectable tag.
-
-**Problem 2.** Predict the β-galactosidase level with no lactose, then with lactose (no glucose), for each strain below; every gene not named as mutant is wild type.
+**(d) A polar effect.** If the insertion hit the first gene of an operon, it can also silence the downstream genes, so one insertion can cost a whole pathway. Transposon = mutagen + built-in selectable tag.`
+    },
+    {
+      id: 'mg3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Predict the β-galactosidase level with no lactose, then with lactose (no glucose), for each strain below; every gene not named as mutant is wild type.
 
 - **(a)** lacI$^-$ / F′ lacI$^+$: what are the two levels?
 - **(b)** lacO$^c$ lacZ$^-$ / F′ lacO$^+$ lacZ$^+$: what are the two levels?
@@ -124,9 +205,35 @@ A cell that cannot make cAMP (no adenylyl cyclase) expresses lac poorly even wit
 
 **(c) No cAMP.** Lactose releases the repressor, but without cAMP there is no CAP activation: off, then low. Adding cAMP to the medium restores high induction.
 
-**(d) Cis or trans.** Proteins (repressor, CAP) act in trans; DNA sites (operator, promoter) act in cis. Locate each mutation: is it in a gene for a diffusible product, or in a site on the DNA? That answer alone predicts the merodiploid.
-
-**Problem 3.** A phage stock grown on strain X forms many plaques on X but very few on Y. Phage picked from one of those rare plaques on Y now forms many plaques on Y but few on X.
+**(d) Cis or trans.** Proteins (repressor, CAP) act in trans; DNA sites (operator, promoter) act in cis. Locate each mutation: is it in a gene for a diffusible product, or in a site on the DNA? That answer alone predicts the merodiploid.`
+    },
+    {
+      id: 'mg3-quiz1-4',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Problem 2** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `When tryptophan is abundant, the trp operon is shut off because tryptophan:`,
+            options: [`Binds the operator directly and blocks RNA polymerase`, `Releases the trp repressor from the operator`, `Binds the trp repressor, enabling it to bind the operator`, `Inactivates CAP so polymerase cannot be recruited`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Tryptophan is a corepressor: the trp repressor is inactive on its own, and binding tryptophan lets it bind the operator and block transcription. Releasing a repressor is how an inducer works (lac), tryptophan does not bind DNA itself, and CAP is not the control point of trp.`
+          },
+          {
+            question: `Two E. coli mutants make little β-galactosidase even with lactose present and glucose absent: one lacks adenylyl cyclase, the other lacks CAP. Adding cAMP to the medium will:`,
+            options: [`Restore high expression in both mutants`, `Restore high expression in the CAP mutant alone`, `Restore high expression in neither mutant`, `Restore high expression in the cyclase mutant`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `The adenylyl cyclase mutant simply cannot make cAMP, so supplying cAMP lets CAP-cAMP form and activate the operon. The CAP mutant lacks the protein that cAMP must bind, so extra cAMP has nothing to work through. Lactose has already released the repressor in both strains, so the missing activator is the only block.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'mg3-worked-examples-3',
+      type: 'text' as const,
+      content: `**Problem 3.** A phage stock grown on strain X forms many plaques on X but very few on Y. Phage picked from one of those rare plaques on Y now forms many plaques on Y but few on X.
 
 - **(a)** What difference between X and Y explains the first result?
 - **(b)** How do the rare phage escape on Y?
@@ -140,64 +247,6 @@ A cell that cannot make cAMP (no adenylyl cyclase) expresses lac poorly even wit
 **(c) A new mark.** Progeny from that escape carry Y's methylation, not X's, so they now grow well on Y and are restricted by X.
 
 **(d) Modification, not mutation.** No: its protection is a methylation mark set by the last host it grew in. A change that flips back after one passage through a different host is modification; a mutation would persist on every host.`
-    },
-    {
-      id: 'mg3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Transposons, Defense & Operons** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A gene is inactivated by a large insertion that also makes the cell kanamycin-resistant. The insertion is flanked at both ends by copies of the same insertion sequence. The insertion is best identified as:`,
-            options: [`A prophage carrying a lysogenic toxin gene`, `A composite transposon whose cargo is a resistance gene`, `An integrated F plasmid that created an Hfr strain`, `A captured CRISPR spacer from a resistance plasmid`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `A resistance gene flanked by two copies of an insertion sequence is the structure of a composite transposon, and its insertion knocks out the gene it lands in. A prophage brings phage genes, not a resistance block between IS copies; an F plasmid integrated into the chromosome makes an Hfr donor and carries no kanamycin resistance; CRISPR spacers are short fragments that encode no resistance.`
-          },
-          {
-            question: `In an operon of genes 1, 2 and 3 (transcribed in that order), a transposon insertion in gene 1 eliminates all three enzymes, while an insertion in gene 3 eliminates only enzyme 3. Sequencing shows the uninterrupted genes are intact in both mutants. The difference is best explained by:`,
-            options: [`Deletion of genes 2 and 3 by the first transposase`, `Repressor binding to the first insertion's inverted repeats`, `A polar effect on genes downstream of the insertion`, `Recombination moving genes 1 and 2 onto a plasmid`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `All three genes share one polycistronic transcript, so an insertion silences what lies downstream of it but nothing upstream: in gene 1 it costs all three enzymes, in gene 3 only the last. Sequencing shows the other genes intact, which rules out deletion; repressor binding to the element's ends would not give this position-dependent pattern, and moving genes onto a plasmid would not silence intact genes.`
-          },
-          {
-            question: `A phage grown in strain A infects strain B, and its DNA is cut, while B's own chromosome, which contains the same recognition sequences, stays intact. B's chromosome is protected because:`,
-            options: [`B methylates its own recognition sites`, `B keeps its restriction enzyme outside the cytoplasm`, `B's CRISPR array holds spacers matching its genome`, `B's chromosome is too supercoiled to be reached`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `The methyltransferase of a restriction-modification system marks the host's own sites, and the restriction enzyme cuts only unmethylated copies, so foreign DNA is cut and the chromosome is not. The enzyme works inside the cell, spacers matching the cell's own genome would make it attack itself, and supercoiling does not shield specific sites.`
-          },
-          {
-            question: `A bacterium survives a phage attack and is afterward resistant to that phage but not to an unrelated one, and its daughter cells inherit the resistance. Its CRISPR array now has one extra spacer. The new spacer most likely:`,
-            options: [`Encodes a repressor that blocks the lytic genes of every phage`, `Methylates the phage DNA so the host can recognize it as foreign`, `Matches the phage genome and guides a Cas nuclease to cut it`, `Silences the receptor gene that this phage uses to attach`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `A spacer is a copied fragment of the invader. Its RNA guides a Cas nuclease to the matching phage DNA, which explains immunity that is specific to that phage and inherited with the array. A repressor blocking every phage would not be specific, methylation protects DNA rather than marking it for attack, and the spacer works on the phage's DNA, not on the host's receptor gene.`
-          },
-          {
-            question: `E. coli is grown with lactose present. Expression of the lac operon is highest when:`,
-            options: [`Glucose is present, so CAP-cAMP binds and the repressor is released`, `Glucose is absent, so cAMP is low and the repressor stays bound`, `Glucose is absent, so CAP-cAMP is active and the repressor is released`, `Glucose is present, so cAMP rises and the repressor leaves the operator`],
-            correctAnswer: 2,
-            yield: 'ULTRA_HIGH',
-            explanation: `Lactose (as allolactose) pulls the repressor off the operator, and low glucose raises cAMP so that CAP-cAMP recruits RNA polymerase. Both conditions together give maximal transcription. Glucose lowers cAMP rather than raising it, and when glucose is absent cAMP is high, not low.`
-          },
-          {
-            question: `A merodiploid has lacO$^c$ lacZ$^+$ on its chromosome and lacO$^+$ lacZ$^-$ on an F′; both copies have wild-type lacI. Without lactose, β-galactosidase is:`,
-            options: [`Made constitutively from the chromosomal copy`, `Not made, because the F′ repressor binds both operators`, `Made only after induction, as in a wild-type cell`, `Not made, because lacZ$^-$ is dominant over lacZ$^+$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The O$^c$ operator cannot bind repressor and controls only the genes on its own DNA (cis). It sits next to the working lacZ$^+$, so enzyme is made without inducer. The repressor is present, but it cannot bind an O$^c$ operator, and the lacZ$^-$ copy simply makes no active enzyme rather than suppressing the other copy.`
-          },
-          {
-            question: `When tryptophan is abundant, the trp operon is shut off because tryptophan:`,
-            options: [`Binds the operator directly and blocks RNA polymerase`, `Releases the trp repressor from the operator`, `Binds the trp repressor, enabling it to bind the operator`, `Inactivates CAP so polymerase cannot be recruited`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Tryptophan is a corepressor: the trp repressor is inactive on its own, and binding tryptophan lets it bind the operator and block transcription. Releasing a repressor is how an inducer works (lac), tryptophan does not bind DNA itself, and CAP is not the control point of trp.`
-          }
-        ]
-      }
     },
     {
       id: 'mg3-summary',

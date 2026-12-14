@@ -1,8 +1,11 @@
+import { normalityBoxplotsFig } from './stats-figures'
+
 export const apStatsProbDistPart4Data = {
   topicSlug: 'probability-distributions-apstats',
   sections: [
     {
       id: 'probdistributions-p4-intro',
+      figure: normalityBoxplotsFig,
       type: 'text' as const,
       content: `# 🔍 Assessing Normality
 

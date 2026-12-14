@@ -1,8 +1,11 @@
+import { alphaBetaTradeoffFig } from './stats-figures'
+
 export const apStatsErrorsPart2Data = {
   topicSlug: 'type-errors-power-apstats',
   sections: [
     {
       id: 'typeerrorspower-p2-intro',
+      figure: alphaBetaTradeoffFig,
       type: 'text' as const,
       content: `# 📊 Significance Level and Errors
 

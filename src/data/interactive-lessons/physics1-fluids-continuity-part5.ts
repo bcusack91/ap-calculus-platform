@@ -62,9 +62,9 @@ For water ($\\rho = 1000$): $\\dot m = 1000\\, Q$.
         questions: [
           {
             question: 'Mass flow rate $\\dot m$ has units of:',
-            options: ['$m^{3}/s$', 'kg/s', 'N/s', 'm/s'],
+            options: ['$\\text{m}^{3}/\\text{s}$', 'kg/s', 'N/s', 'm/s'],
             correctAnswer: 1,
-            explanation: '$\\dot m = \\rho A v$ → $kg/m^{3}$ × $m^{2}$ × m/s = kg/s.'
+            explanation: '$\\dot m = \\rho A v$ → $\\text{kg/m}^{3}$ × $m^{2}$ × m/s = kg/s.'
           },
           {
             question: 'For an incompressible fluid, mass flow rate equals:',
@@ -78,7 +78,7 @@ For water ($\\rho = 1000$): $\\dot m = 1000\\, Q$.
             explanation: '$\\dot m = \\rho A v = \\rho Q$. Multiplying by $g$ as well gives a weight flow rate (N/s), and $\\rho Q/A = \\rho v$ is mass per area per time, not mass per time.'
           },
           {
-            question: 'A pipe carries water at $Q = 0.020$ $m^{3}/s$. The mass flow rate is:',
+            question: 'A pipe carries water at $Q = 0.020$ $\\text{m}^{3}/\\text{s}$. The mass flow rate is:',
             options: [
               '0.020 kg/s',
               '20 kg/s',
@@ -97,11 +97,11 @@ For water ($\\rho = 1000$): $\\dot m = 1000\\, Q$.
       content: `
 **Mass Flow Calculations** 🧮 ($\\rho_w = 1000$, $\\rho_{oil} = 850$)
 
-1) Pipe area $A = 0.0040$ $m^{2}$, $v = 5.0$ m/s carries water. $\\dot m$ (kg/s)?
+1) Pipe area $A = 0.0040$ $\\text{m}^{2}$, $v = 5.0$ m/s carries water. $\\dot m$ (kg/s)?
 
 2) Same pipe carrying oil instead. $\\dot m$ (kg/s)?
 
-3) A 0.50 $m^{2}$ pipe with $v = 2.0$ m/s carries air ($\\rho = 1.2$). $\\dot m$ (kg/s)?
+3) A 0.50 $\\text{m}^{2}$ pipe with $v = 2.0$ m/s carries air ($\\rho = 1.2$). $\\dot m$ (kg/s)?
       `,
       exercise: {
         boxes: 3,
@@ -142,7 +142,7 @@ For water ($\\rho = 1000$): $\\dot m = 1000\\, Q$.
             label: 'A liquid pipeline delivers 50 kg/s of water. The volume flow rate $(m^{3}/s)$ is:',
             options: ['0.05', '0.005', '50000', '50'],
             correctIndex: 0,
-            explanation: '$Q = \\dot m/\\rho = 50/1000 = 0.05$ $m^{3}/s$ = 50 L/s. Forgetting $\\rho$ gives 50; multiplying by $\\rho$ gives 50000; also dividing by $g$ gives 0.005.'
+            explanation: '$Q = \\dot m/\\rho = 50/1000 = 0.05$ $\\text{m}^{3}/\\text{s}$ = 50 L/s. Forgetting $\\rho$ gives 50; multiplying by $\\rho$ gives 50000; also dividing by $g$ gives 0.005.'
           }
         ]
       }
@@ -151,12 +151,12 @@ For water ($\\rho = 1000$): $\\dot m = 1000\\, Q$.
       id: 'fc5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Mass Flow Rate** ✅
+**Part Check: Mass Flow Rate** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A pipe carries oil ($\\rho = 850$ $kg/m^{3}$) at $v = 3.0$ m/s through cross-section $A = 0.020$ $m^{2}$. Mass flow rate?',
+            question: 'A pipe carries oil ($\\rho = 850$ $\\text{kg/m}^{3}$) at $v = 3.0$ m/s through cross-section $A = 0.020$ $\\text{m}^{2}$. Mass flow rate?',
             options: [
               '0.06 kg/s',
               '17 kg/s',
@@ -167,7 +167,7 @@ For water ($\\rho = 1000$): $\\dot m = 1000\\, Q$.
             explanation: '$\\dot m = \\rho A v = 850 \\times 0.020 \\times 3.0 = 51$ kg/s. Forgetting $\\rho$ gives 0.06, forgetting $v$ gives 17, and forgetting $A$ gives 2550.'
           },
           {
-            question: 'A fan moves air ($\\rho = 1.2$ $kg/m^{3}$) through a 0.40 $m^{2}$ duct at 5 m/s. Mass flow rate?',
+            question: 'A fan moves air ($\\rho = 1.2$ $\\text{kg/m}^{3}$) through a 0.40 $\\text{m}^{2}$ duct at 5 m/s. Mass flow rate?',
             options: [
               '6.0 kg/s',
               '2.4 kg/s',

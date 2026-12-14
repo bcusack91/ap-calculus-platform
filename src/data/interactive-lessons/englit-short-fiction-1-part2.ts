@@ -63,6 +63,28 @@ Authors reveal character in two broad ways.
 `
     },
     {
+      id: 'englitsh2-sources-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A narrator calls a man "the most generous person in town," but when his brother needs a few dollars for medicine, he refuses. A careful reader should`,
+            options: [
+              `accept the label, since direct statements are the most reliable evidence`,
+              `test the label against his refusal, a choice that suggests it is ironic`,
+              `treat the refusal as his motive and the narrator's label as his perspective`,
+              `set both details aside, since they contradict and so cancel each other`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson warns that a narrator's label "can be ironic, mistaken or incomplete," and a costly choice under pressure reveals a value, so the refusal tests the label. Accepting the label outright is the mistake the lesson's note corrects.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh2-mallard',
       type: 'text' as const,
       content: `
@@ -86,16 +108,6 @@ A few paragraphs later the narrator gives a direct description:
 > She was young, with a fair, calm face, whose lines bespoke repression and even a certain strength.
 
 "Repression" and "strength" sit side by side. The face records something held down for a long time, and the force needed to hold it. Both words prepare the reader for what she will discover in the armchair by the window.
-
-### Perspective and Motive in the Same Woman
-
-> There would be no one to live for her during those coming years; she would live for herself.
-
-This sentence is her **perspective** at the story's turning point: she now sees marriage, even a kind one, as a life lived for someone else. Her **motive** for welcoming the future is self-possession, not hatred of her husband. Chopin makes that clear:
-
-> And yet she had loved him—sometimes. Often she had not. What did it matter!
-
-The dash and the one-word qualification "sometimes" show a character being honest with herself in a way she could not be aloud. That honesty is part of her complexity: she is neither a grieving widow nor a cold one.
 `
     },
     {
@@ -118,17 +130,6 @@ The dash and the one-word qualification "sometimes" show a character being hones
             explanation: `"Repression" and "strength" describe something held down and the force that holds it, which prepares for the feeling she recognizes by the window. The story calls her young, never doubts her tears, and does not link her face to the doctors' diagnosis.`
           },
           {
-            question: `The sentence "There would be no one to live for her during those coming years; she would live for herself" most directly reveals Mrs. Mallard's`,
-            options: [
-              `growing fear of solitude`,
-              `hidden anger at her husband`,
-              `new view of her life`,
-              `plan to move far away`
-            ],
-            correctAnswer: 2,
-            explanation: `The sentence shows her perspective changing: she now sees her future as her own. The story says Brently was kind, so anger is not the point, and nothing suggests fear of solitude or a plan to move.`
-          },
-          {
             question: `Mrs. Mallard's insistence that she "would have no one follow her" to her room is best described as an example of`,
             options: [
               `direct characterization through a narrator's label`,
@@ -138,6 +139,43 @@ The dash and the one-word qualification "sometimes" show a character being hones
             ],
             correctAnswer: 1,
             explanation: `The narrator reports what she chooses to do, and the reader infers her independence from it. No trait is named directly, no other character reacts, and no physical feature is described.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitsh2-mallard-2',
+      type: 'text' as const,
+      content: `
+### Perspective and Motive in the Same Woman
+
+> There would be no one to live for her during those coming years; she would live for herself.
+
+This sentence is her **perspective** at the story's turning point: she now sees marriage, even a kind one, as a life lived for someone else. Her **motive** for welcoming the future is self-possession, not hatred of her husband. Chopin makes that clear:
+
+> And yet she had loved him—sometimes. Often she had not. What did it matter!
+
+The dash and the one-word qualification "sometimes" show a character being honest with herself in a way she could not be aloud. That honesty is part of her complexity: she is neither a grieving widow nor a cold one.
+`
+    },
+    {
+      id: 'englitsh2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The sentence "There would be no one to live for her during those coming years; she would live for herself" most directly reveals Mrs. Mallard's`,
+            options: [
+              `growing fear of solitude`,
+              `hidden anger at her husband`,
+              `new view of her life`,
+              `plan to move far away`
+            ],
+            correctAnswer: 2,
+            explanation: `The sentence shows her perspective changing: she now sees her future as her own. The story says Brently was kind, so anger is not the point, and nothing suggests fear of solitude or a plan to move.`
           }
         ]
       }

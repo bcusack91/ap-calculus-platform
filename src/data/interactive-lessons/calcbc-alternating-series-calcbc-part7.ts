@@ -19,7 +19,7 @@ export const calcbcAlternatingPart7Data = {
 | Conditional | $\\sum a_n$ conv. but $\\sum \\lvert a_n\\rvert$ div. |
 | Abs. ⇒ conv. | If $\\sum \\lvert a_n\\rvert$ converges, so does $\\sum a_n$ |
 
-$$\\boxed{\\text{Alternating series: check conditions, bound the error, classify the convergence.}}$$`
+**Alternating series: check conditions, bound the error, classify the convergence.**`
     },
     {
       id: 'as7-mc1',

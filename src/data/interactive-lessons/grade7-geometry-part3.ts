@@ -25,7 +25,7 @@ $\\pi \\approx 3.14$
 **Circle with radius 5 cm.**
 
 $C = 2\\pi(5) = 10\\pi \\approx 31.4$ cm
-$A = \\pi(5)^2 = 25\\pi \\approx 78.5$ $cm^{2}$ ✅
+$A = \\pi(5)^2 = 25\\pi \\approx 78.5$ $\\text{cm}^{2}$ ✅
     
     `
     },

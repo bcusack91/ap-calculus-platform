@@ -1,3 +1,5 @@
+import { calvinCycleFig } from './bio-figures'
+
 export const bioPhotosynthesisPart3Data = {
   topicSlug: 'photosynthesis',
   sections: [
@@ -16,6 +18,7 @@ The Calvin cycle uses the ATP and NADPH produced by the light reactions to build
     },
     {
       id: 'ps3-phases',
+      figure: calvinCycleFig,
       type: 'text' as const,
       content: `
 ### Inputs, Outputs, and Logic of the Cycle

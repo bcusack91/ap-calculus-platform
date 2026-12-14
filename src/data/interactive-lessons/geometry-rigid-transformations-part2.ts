@@ -203,7 +203,7 @@ $$
     {
       id: 'translation-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `### Exit Quiz: Translation Mastery`,
+      content: `### Part Check: Translation Mastery`,
       exercise: {
         questions: [
           {

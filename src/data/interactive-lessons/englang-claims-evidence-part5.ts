@@ -105,7 +105,12 @@ The most common sufficiency problem is a **mismatch in scope**: the claim covers
 | "Nonviolent protest always succeeds." | The Greensboro sit-ins | "Always" needs every case; one success cannot rule out failures | Replace "always" with a defensible degree |
 
 The fix is not always more evidence. Often it is a **qualified claim** (Part 4) that fits the evidence you have.
-
+`
+    },
+    {
+      id: 'englangc5-sufficiency-2',
+      type: 'text' as const,
+      content: `
 ### Case Study: Twain's "Corn-pone Opinions" (written 1901)
 
 Mark Twain's essay, published after his death, begins with a maxim he says he heard as a boy from an enslaved man named Jerry, who preached to him from a woodpile: "You tell me whar a man gits his corn pone, en I'll tell you what his 'pinions is." The maxim claims that people's opinions follow their livelihood.

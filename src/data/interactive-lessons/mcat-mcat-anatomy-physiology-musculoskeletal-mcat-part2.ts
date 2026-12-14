@@ -34,9 +34,35 @@ The perennial exam question: filaments do NOT shorten — they SLIDE. Because th
 4. **Pi release triggers the power stroke** — the head pivots, pulling the thin filament toward the sarcomere center; ADP then leaves.
 5. The head stays bound (rigor state) until a NEW ATP binds — return to step 1.
 
-ATP therefore does two different jobs: binding DETACHES; hydrolysis RE-COCKS. Confusing these is the most common student error in this chapter.
-
-### Regulation: Tropomyosin, Troponin & Calcium
+ATP therefore does two different jobs: binding DETACHES; hydrolysis RE-COCKS. Confusing these is the most common student error in this chapter.`
+    },
+    {
+      id: 'msk2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Sarcomere & E-C Coupling** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `During skeletal muscle contraction, which regions of the sarcomere decrease in length?`,
+            options: [`The I band and H zone`, `The A band and I band`, `The A band only`, `The H zone and A band`],
+            correctAnswer: 0,
+            yield: 'ULTRA_HIGH',
+            explanation: `Filaments slide; they do not shorten. The A band equals thick-filament length and is ALWAYS constant, so any option including it is wrong. The I band (thin-only region) and H zone (thick-only region) are the non-overlap zones consumed as thin filaments slide toward the M line while Z lines approach.`
+          },
+          {
+            question: `In the cross-bridge cycle, the immediate role of ATP BINDING (before hydrolysis) is to:`,
+            options: [`Trigger the power stroke that pulls the thin filament`, `Expose the myosin-binding sites on actin`, `Cause myosin to detach from actin`, `Pump calcium back into the sarcoplasmic reticulum`],
+            correctAnswer: 2,
+            yield: 'ULTRA_HIGH',
+            explanation: `ATP binding releases the myosin head from actin; the subsequent HYDROLYSIS re-cocks the head, and Pi release later triggers the power stroke (crediting ATP binding with the power stroke confuses these steps). Exposing actin's binding sites is calcium-troponin-tropomyosin business, and calcium pumping is SERCA's separate use of ATP. Binding-releases is why rigor mortis locks cross-bridges when ATP runs out.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'msk2-intro-2',
+      type: 'text' as const,
+      content: `### Regulation: Tropomyosin, Troponin & Calcium
 
 At rest, **tropomyosin** lies along the actin filament covering myosin-binding sites, held in place by the **troponin** complex. When cytosolic calcium rises, **Ca binds troponin C**, the complex shifts tropomyosin aside, and binding sites are exposed. Remove calcium and the block returns — contraction is a calcium-gated permission system layered on an ATP-powered motor.
 
@@ -73,52 +99,14 @@ Muscle action potential → travels down **T-tubules** deep into the fiber → v
 
 **(b) The I band.** The sarcomere shortened by $0.4\\;\\mu\\text{m}$. Since the A band is constant, ALL shortening comes out of the I band: $Y = 0.8 - 0.4 = 0.4\\;\\mu\\text{m}$.
 
-**(c) The H zone.** It shrinks by the same $0.4\\;\\mu\\text{m}$, as thin filaments slide inward from both sides toward the M line: $0.4 - 0.4 = 0\\;\\mu\\text{m}$. The thin filaments now meet at the center.
-
-**Problem 2.** The researchers bathe a skinned fiber in calcium but replace ATP with a non-hydrolyzable ATP analog that still binds myosin.
-
-- **(a)** Does the analog detach myosin heads from actin?
-- **(b)** Can the heads perform power strokes?
-- **(c)** What state does the fiber settle into, and what does this show about ATP's two roles?
-
-**(a) Detachment.** Yes. Binding of the analog still DETACHES myosin from actin, because release requires only binding.
-
-**(b) Power strokes.** No. Without hydrolysis the head cannot re-cock, so no power strokes occur.
-
-**(c) The result.** The fiber relaxes and stays relaxed. This dissects the two ATP roles: detachment (binding) vs. energization (hydrolysis).
-
-**Problem 3.** In another fiber, the researchers add a drug that locks tropomyosin permanently over the myosin-binding sites, then stimulate the fiber through its motor nerve.
-
-- **(a)** Do the NMJ and the muscle action potential still work?
-- **(b)** Is SR calcium released, and does it bind troponin?
-- **(c)** How much tension does the fiber develop, and why?
-
-**(a) Upstream signaling.** Yes. The NMJ works normally (ACh, end-plate potential), and the action potential propagates along the sarcolemma and down the T-tubules.
-
-**(b) Calcium.** Yes. DHP-ryanodine coupling releases SR calcium, and Ca binds troponin.
-
-**(c) Tension.** Zero. Troponin cannot move the locked tropomyosin, so no cross-bridges form. Lesion-mapping questions like this reward knowing WHERE each molecule sits in the chain.`
+**(c) The H zone.** It shrinks by the same $0.4\\;\\mu\\text{m}$, as thin filaments slide inward from both sides toward the M line: $0.4 - 0.4 = 0\\;\\mu\\text{m}$. The thin filaments now meet at the center.`
     },
     {
-      id: 'msk2-quiz1',
+      id: 'msk2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Sarcomere & E-C Coupling** 🎯`,
+      content: `**Quick check: Worked Example: Reading Band Measurements Like an MCAT Passage** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `During skeletal muscle contraction, which regions of the sarcomere decrease in length?`,
-            options: [`The I band and H zone`, `The A band and I band`, `The A band only`, `The H zone and A band`],
-            correctAnswer: 0,
-            yield: 'ULTRA_HIGH',
-            explanation: `Filaments slide; they do not shorten. The A band equals thick-filament length and is ALWAYS constant, so any option including it is wrong. The I band (thin-only region) and H zone (thick-only region) are the non-overlap zones consumed as thin filaments slide toward the M line while Z lines approach.`
-          },
-          {
-            question: `In the cross-bridge cycle, the immediate role of ATP BINDING (before hydrolysis) is to:`,
-            options: [`Trigger the power stroke that pulls the thin filament`, `Expose the myosin-binding sites on actin`, `Cause myosin to detach from actin`, `Pump calcium back into the sarcoplasmic reticulum`],
-            correctAnswer: 2,
-            yield: 'ULTRA_HIGH',
-            explanation: `ATP binding releases the myosin head from actin; the subsequent HYDROLYSIS re-cocks the head, and Pi release later triggers the power stroke (crediting ATP binding with the power stroke confuses these steps). Exposing actin's binding sites is calcium-troponin-tropomyosin business, and calcium pumping is SERCA's separate use of ATP. Binding-releases is why rigor mortis locks cross-bridges when ATP runs out.`
-          },
           {
             question: `Calcium initiates contraction in skeletal muscle by binding to:`,
             options: [`Tropomyosin, rolling it directly off actin's groove`, `Troponin, shifting tropomyosin off the binding sites`, `Myosin heads, cocking them into a high-energy state`, `The sarcolemma, opening ligand-gated Na+ channels`],
@@ -142,6 +130,33 @@ Muscle action potential → travels down **T-tubules** deep into the fiber → v
           }
         ]
       }
+    },
+    {
+      id: 'msk2-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** The researchers bathe a skinned fiber in calcium but replace ATP with a non-hydrolyzable ATP analog that still binds myosin.
+
+- **(a)** Does the analog detach myosin heads from actin?
+- **(b)** Can the heads perform power strokes?
+- **(c)** What state does the fiber settle into, and what does this show about ATP's two roles?
+
+**(a) Detachment.** Yes. Binding of the analog still DETACHES myosin from actin, because release requires only binding.
+
+**(b) Power strokes.** No. Without hydrolysis the head cannot re-cock, so no power strokes occur.
+
+**(c) The result.** The fiber relaxes and stays relaxed. This dissects the two ATP roles: detachment (binding) vs. energization (hydrolysis).
+
+**Problem 3.** In another fiber, the researchers add a drug that locks tropomyosin permanently over the myosin-binding sites, then stimulate the fiber through its motor nerve.
+
+- **(a)** Do the NMJ and the muscle action potential still work?
+- **(b)** Is SR calcium released, and does it bind troponin?
+- **(c)** How much tension does the fiber develop, and why?
+
+**(a) Upstream signaling.** Yes. The NMJ works normally (ACh, end-plate potential), and the action potential propagates along the sarcolemma and down the T-tubules.
+
+**(b) Calcium.** Yes. DHP-ryanodine coupling releases SR calcium, and Ca binds troponin.
+
+**(c) Tension.** Zero. Troponin cannot move the locked tropomyosin, so no cross-bridges form. Lesion-mapping questions like this reward knowing WHERE each molecule sits in the chain.`
     },
     {
       id: 'msk2-summary',

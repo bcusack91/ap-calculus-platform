@@ -191,7 +191,7 @@ Write $\\pi$ as \`pi\` (e.g. \`3pi/2\`).
       id: 'sf1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

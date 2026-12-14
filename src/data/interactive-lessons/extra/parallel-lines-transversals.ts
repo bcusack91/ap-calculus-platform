@@ -676,12 +676,12 @@ A transversal cuts two lines. For each measured pair, decide whether the lines a
         type: 'text' as const,
         content: `## One Last Check
 
-You can now name every angle pair, apply *equal* or *supplementary*, solve for $x$, and run the rules backward to prove (or disprove) that lines are parallel. The Exit Quiz below pulls from all five parts.`,
+You can now name every angle pair, apply *equal* or *supplementary*, solve for $x$, and run the rules backward to prove (or disprove) that lines are parallel. The Part Check below pulls from all five parts.`,
       },
       {
         id: 'plt5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

@@ -16,7 +16,7 @@ The idea, in two moves:
 1. **Promotion.** One $2s$ electron is promoted into the empty $2p$ orbital, giving carbon **four** singly-occupied valence orbitals: $2s^1\\,2p^1\\,2p^1\\,2p^1$. The small energy cost of promotion is repaid many times over by forming two extra bonds.
 2. **Mixing.** The pure $s$ and $p$ orbitals — which point in incompatible directions and have different energies — are mathematically **combined (hybridized)** into a new set of **equivalent** orbitals that point toward the corners of a regular shape and are perfectly suited for bonding.
 
-The number of atomic orbitals you mix always equals the number of hybrid orbitals you get out (orbitals are conserved). Mix 1 $s$ + 3 $p$ and you get **four** $sp^3$ orbitals; mix 1 $s$ + 2 $p$ and you get **three** $sp^2$ (leaving one pure $p$ untouched); mix 1 $s$ + 1 $p$ and you get **two** $sp$ (leaving two pure $p$).
+The number of atomic orbitals you mix always equals the number of hybrid orbitals you get out (orbitals are conserved). Mix 1 $\\text{s}$ + 3 $p$ and you get **four** $sp^3$ orbitals; mix 1 $\\text{s}$ + 2 $p$ and you get **three** $sp^2$ (leaving one pure $p$ untouched); mix 1 $\\text{s}$ + 1 $p$ and you get **two** $sp$ (leaving two pure $p$).
       `
     },
     {

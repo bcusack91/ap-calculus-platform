@@ -1,3 +1,5 @@
+import { dipoleCancelFig } from './chem-figures'
+
 export const chemVseprMolecularGeometryPart6Data = {
   topicSlug: 'vsepr-molecular-geometry',
   sections: [
@@ -26,6 +28,7 @@ A polar bond is not enough to make a polar molecule. Whether the bond dipoles ad
     },
     {
       id: 'vg-6-2',
+      figure: dipoleCancelFig,
       type: 'text',
       title: 'Symmetric vs. Asymmetric Geometries',
       content: `## Symmetry Is the Key
@@ -249,7 +252,7 @@ The dramatic difference in boiling points is largely due to water\'s strong hydr
     {
       id: 'vg-6-8',
       type: 'multiple-choice',
-      title: 'Part 6 Exit Quiz',
+      title: 'Part 6 Check',
       content: 'Test your understanding of molecular polarity.',
       exercise: {
         questions: [

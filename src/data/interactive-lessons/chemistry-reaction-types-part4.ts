@@ -258,7 +258,7 @@ Balance each equation. Enter the coefficient of the indicated substance.
       id: 'rt4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Balancing Equations** ✅
+**Part Check: Balancing Equations** ✅
       `,
       exercise: {
         questions: [

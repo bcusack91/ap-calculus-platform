@@ -1,3 +1,5 @@
+import { chloroplastFig, lightReactionsFig } from './bio-figures'
+
 export const bioPhotosynthesisPart1Data = {
   topicSlug: 'photosynthesis',
   sections: [
@@ -24,6 +26,7 @@ This lesson focuses on the light reactions.
     },
     {
       id: 'ps1-chloroplast',
+      figure: chloroplastFig,
       type: 'text' as const,
       content: `
 ### Chloroplast Anatomy
@@ -136,6 +139,7 @@ Visible light is a small portion of the electromagnetic spectrum, with wavelengt
     },
     {
       id: 'ps1-light-rxns',
+      figure: lightReactionsFig,
       type: 'text' as const,
       content: `
 ### The Light Reactions: Overview

@@ -67,7 +67,7 @@ Check: 15.0 min is 1.5 half-lives, so the fraction should fall between 1/2 (one 
       content: `
 **First-Order Half-Life Problems** 🧮
 
-**1)** A first-order reaction has $k = 0.0462$ $s^{-1}$. What is the half-life? (in seconds, to 3 significant figures)
+**1)** A first-order reaction has $k = 0.0462$ $\\text{s}^{-1}$. What is the half-life? (in seconds, to 3 significant figures)
 
 **2)** If 93.75% of a first-order reactant has decomposed, how many half-lives have passed? (integer)
 
@@ -192,7 +192,7 @@ $$\\text{Age} = 2 \\times 5{,}730 = 11{,}460 \\text{ years}$$
       id: 'ir5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Half-Life Problems** ✅
+**Part Check: Half-Life Problems** ✅
       `,
       exercise: {
         questions: [

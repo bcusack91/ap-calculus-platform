@@ -176,7 +176,7 @@ Now find the force direction on an **electron** ($q = -e$).
       id: 'mf2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Magnetic Force** ✅
+**Part Check: Magnetic Force** ✅
       `,
       exercise: {
         questions: [

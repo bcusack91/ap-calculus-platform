@@ -192,7 +192,7 @@ Use the AP-style circuit above with $\\varepsilon = 15$ V and $R = 5\\;\\Omega$ 
       id: 'kl4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

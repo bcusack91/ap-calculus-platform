@@ -1,8 +1,11 @@
+import { lsrlResidualsFig } from './stats-figures'
+
 export const apStatsLinRegPart2Data = {
   topicSlug: 'linear-regression-apstats',
   sections: [
     {
       id: 'apstats-linearregression-p2-intro',
+      figure: lsrlResidualsFig,
       type: 'text' as const,
       content: `# 📊 Least-Squares Regression Line
 
@@ -183,7 +186,7 @@ $\\hat{y} = 50 - 0.8x$ where $x$ = temperature (°F), $y$ = hot chocolate sales 
       id: 'apstats-linearregression-p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — LSRL** ✅
+**Part Check: LSRL** ✅
       `,
       exercise: {
         questions: [

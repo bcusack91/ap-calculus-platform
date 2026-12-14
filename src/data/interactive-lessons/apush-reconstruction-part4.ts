@@ -50,6 +50,39 @@ Families needed food, clothing and supplies **before** the harvest. A local merc
       `
     },
     {
+      id: 'apushrec4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which of the following best explains why sharecropping spread across the cotton South after 1865?',
+            options: [
+              'Planters had land but no cash, and freedpeople had labor but no land',
+              'Congress required former planters to rent land to Black farmers',
+              'Freedpeople preferred work gangs with overseers to family plots',
+              'Northern banks lent planters money on condition they hire tenants'
+            ],
+            correctAnswer: 0,
+            explanation: 'Sharecropping let cash-poor planters get their land worked and let landless freedpeople farm as families without overseers. Congress passed no such requirement, freedpeople rejected gang labor, and Northern banks did not finance the arrangement.'
+          },
+          {
+            question: 'In the crop-lien system, a merchant\'s lien was',
+            options: [
+              'a federal loan that helped freedpeople buy small plots of land',
+              'a legal claim on a family\'s future crop in exchange for credit',
+              'a tax on cotton that the state collected from the landowner',
+              'a contract that set a fixed daily wage for field workers'
+            ],
+            correctAnswer: 1,
+            explanation: 'A lien gave the merchant a legal claim on the harvest to secure the supplies he advanced. It was not a federal loan, a state tax or a wage contract.'
+          }
+        ]
+      }
+    },
+    {
       id: 'apushrec4-worked',
       type: 'text' as const,
       content: `
@@ -82,35 +115,13 @@ Suppose cotton prices fall to 8 cents per lb. The crop is now worth \\$256, the 
       `
     },
     {
-      id: 'apushrec4-quiz1',
+      id: 'apushrec4-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Concept Check** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'Which of the following best explains why sharecropping spread across the cotton South after 1865?',
-            options: [
-              'Planters had land but no cash, and freedpeople had labor but no land',
-              'Congress required former planters to rent land to Black farmers',
-              'Freedpeople preferred work gangs with overseers to family plots',
-              'Northern banks lent planters money on condition they hire tenants'
-            ],
-            correctAnswer: 0,
-            explanation: 'Sharecropping let cash-poor planters get their land worked and let landless freedpeople farm as families without overseers. Congress passed no such requirement, freedpeople rejected gang labor, and Northern banks did not finance the arrangement.'
-          },
-          {
-            question: 'In the crop-lien system, a merchant\'s lien was',
-            options: [
-              'a federal loan that helped freedpeople buy small plots of land',
-              'a legal claim on a family\'s future crop in exchange for credit',
-              'a tax on cotton that the state collected from the landowner',
-              'a contract that set a fixed daily wage for field workers'
-            ],
-            correctAnswer: 1,
-            explanation: 'A lien gave the merchant a legal claim on the harvest to secure the supplies he advanced. It was not a federal loan, a state tax or a wage contract.'
-          },
           {
             question: 'In the worked example, what most directly turned a \\$10 surplus into a \\$22 debt?',
             options: [
@@ -168,7 +179,32 @@ From 1868 the new state governments were run by a Republican coalition of three 
 - Built or rebuilt hospitals, asylums, roads and railroads; railroad subsidies and some corruption raised state debts and taxes, which opponents used to attack the governments.
 
 **Context for the corruption charge:** These years were also the era of the Tweed Ring in New York and scandals in the Grant administration. Corruption was national, but Southern Democrats used it to argue that Black voters could not govern.
-
+      `
+    },
+    {
+      id: 'apushrec4-governments-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which achievement of the Reconstruction state governments had the most lasting effect on Southern society?',
+            options: [
+              'Redistributing planters\' land to freedpeople across the South',
+              'Desegregating public schools throughout the former Confederacy',
+              'Electing Black governors in most former Confederate states',
+              'Founding statewide public school systems in most Southern states'
+            ],
+            correctAnswer: 3,
+            explanation: 'The Republican governments established public school systems for Black and white children in most Southern states, usually the first statewide systems there. They did not redistribute land, most schools were segregated, and no Southern state elected a Black governor.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushrec4-governments-2',
+      type: 'text' as const,
+      content: `
 ## Reading the Data: Education and Officeholding
 
 ### Illiteracy Among Black Americans (U.S. Census)

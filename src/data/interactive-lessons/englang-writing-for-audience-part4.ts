@@ -38,7 +38,34 @@ export const englangWritingForAudiencePart4Data = {
 | **Purpose** | To give his side of the war and win support for a just settlement and a return to the Northwest |
 
 One more fact shapes every reading. Joseph came to Washington, he says, with "our interpreter," and the account reached readers in English. When we analyze its choices, we are analyzing the published text, shaped by translation, not a word-for-word record of Joseph's own speech.
-
+`
+    },
+    {
+      id: 'englangw4-situation-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The lesson's note that Joseph's account reached readers in English through "our interpreter" most affects analysis by requiring a student to`,
+            options: [
+              `dismiss the article's word choices as too uncertain to analyze`,
+              `credit every choice in the text to the magazine's editors alone`,
+              `analyze the published, translated text rather than exact speech`,
+              `set aside the English version and look for the Nez Percé original`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson says students analyze "the published text, shaped by translation, not a word-for-word record" of Joseph's speech. That does not make the choices unanalyzable; it only changes what the analysis is of.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangw4-situation-2',
+      type: 'text' as const,
+      content: `
 ## Naming the Reader's Misconception
 
 > My friends, I have been asked to show you my heart. I am glad to have a chance to do so. I want the white people to understand my people. Some of you think an Indian is like a wild animal. This is a great mistake. I will tell you all about our people, and then you can judge whether an Indian is a man or not. I believe much trouble and blood would be saved if we opened our hearts more. I will tell you in my way how the Indian sees things. The white man has more words to tell you how they look to him, but it does not require many words to speak the truth.
@@ -105,7 +132,34 @@ Joseph's central legal claim was that his band never sold the Wallowa Valley; ot
 - **It uses the reader's values, not the writer's.** Readers who believed in contracts and property would see at once that a neighbor cannot sell your horses. Joseph does not ask them to understand Nez Percé law first.
 - **It lets the reader reach the verdict.** The last sentence does not say "the treaty was a fraud." It says "this is the way they were bought," and leaves the judgment to the reader, as the opening promised.
 - **It is concrete.** Horses, a neighbor, money changing hands: the reader can picture each step, which a bare reference to the 1863 treaty could never make them do.
-
+`
+    },
+    {
+      id: 'englangw4-translate-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the last sentence of the horse passage, the conditional "If we sold our lands to the Government" most directly suggests that Joseph`,
+            options: [
+              `admits his band sold the valley but regrets the price they received`,
+              `denies any sale while showing how the so-called sale really happened`,
+              `is uncertain whether the 1863 treaty was ever signed by any chiefs`,
+              `accuses his neighbors of having stolen his horses during the war`
+            ],
+            correctAnswer: 1,
+            explanation: `The "If" refuses to grant that a sale took place, and "this is the way they were bought" shows that any sale was made by someone who did not own the land. Reading it as an admission ignores the lesson's point that his band "never sold the Wallowa Valley."`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangw4-translate-2',
+      type: 'text' as const,
+      content: `
 ### Qualifying to earn trust
 
 Joseph is careful not to overstate. Of the settlers who crowded into the valley he says, "Some of these were good men, and we lived on peaceful terms with them, but they were not all good." His contemporary reader noticed. Bishop Hare's introduction observes that "so careful is he to qualify his statements, when qualification seems necessary, that every reader will give him credit" for honesty. That is skill 4.C seen from the reader's side: a qualified claim from a writer the reader doubts is often **more** persuasive than an absolute one.
@@ -185,7 +239,12 @@ Her strongest passage answers a belief many in her audience held: that women sho
 > The talk of sheltering woman from the fierce storms of life is the sheerest mockery, for they beat on her from every point of the compass, just as they do on man, and with more fatal results, for he has been trained to protect himself, to resist, to conquer.
 
 She does not attack the men's wish to protect women. She accepts the premise that life is stormy and shows that it leads to her conclusion: if storms strike everyone, everyone needs the training and rights to meet them.
-
+`
+    },
+    {
+      id: 'englangw4-stanton-2',
+      type: 'text' as const,
+      content: `
 ## Two Kinds of Distance
 
 | | Chief Joseph, 1879 | Stanton, 1892 |

@@ -772,7 +772,7 @@ A student differentiated $y = 4x^3 + 6$ and got $12x^2 + 6$. Diagnose it.`,
         type: 'text' as const,
         content: `# ➗ Constant Multiple & Sum Rules
 
-**Part 7 of 7 — Mixed Mastery & Exit Quiz**
+**Part 7 of 7 — Mixed Mastery & Part Check**
 
 ---
 
@@ -841,12 +841,12 @@ Three quick reminders that catch the most points:
 - **Standalone constants vanish:** the $+8$ in $12x^2 - 5x + 8$ contributes nothing to the derivative.
 - **Slope at a point = differentiate, then plug in** — in that order.
 
-Ready? The Exit Quiz below has three questions covering all of it.`,
+Ready? The Part Check below has three questions covering all of it.`,
       },
       {
         id: 'cmsr7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

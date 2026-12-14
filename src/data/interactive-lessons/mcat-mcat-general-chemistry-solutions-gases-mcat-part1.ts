@@ -19,9 +19,12 @@ export const mcatSolutionsGasesPart1Data = {
 | Mole fraction ($\\chi$) | $\\chi_A = n_A / n_{\\text{total}}$ | dimensionless |
 | Mass percent | $(m_{\\text{solute}}/m_{\\text{solution}}) \\times 100$ | % |
 
-**MCAT emphasis:** Molarity is by far the most frequently tested. Molality appears in colligative property problems.
-
-## Preparing a Solution
+**MCAT emphasis:** Molarity is by far the most frequently tested. Molality appears in colligative property problems.`
+    },
+    {
+      id: 'st3-intro-2',
+      type: 'text' as const,
+      content: `## Preparing a Solution
 
 To make a solution of known molarity, find the moles it must hold from $n = M \\times V$ (volume in litres), then weigh out that many moles of solute.
 
@@ -90,8 +93,7 @@ $i$ = van 't Hoff factor (number of particles per formula unit after dissociatio
 **Example — Osmotic pressure:**  
 $1.0\\text{ M}$ NaCl solution at 37°C ($T = 310$ K):
 
-$$\\Pi = iMRT = 2 \\times 1.0 \\times 0.0821 \\times 310 \\approx \\mathbf{50.9\\text{ atm}}$$
-`
+$$\\Pi = iMRT = 2 \\times 1.0 \\times 0.0821 \\times 310 \\approx \\mathbf{50.9\\text{ atm}}$$`
     },
     {
       id: 'st3-quiz1',

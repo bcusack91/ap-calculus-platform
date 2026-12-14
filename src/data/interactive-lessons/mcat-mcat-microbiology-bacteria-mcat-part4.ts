@@ -12,9 +12,12 @@ export const mcatBacteriaPart4Data = {
 
 Infection proceeds through recognizable stages, each with a molecular tool: **adhesion** (pili, adhesins binding host receptors) → **colonization/invasion** (invasins, degradative enzymes that break down host tissue) → **immune evasion** (capsule, IgA proteases, antigenic variation, intracellular hiding) → **damage** (toxins, or the host's own inflammation).
 
-Not all colonists cause disease: **normal flora** occupy niches, compete for nutrients, and even prime immunity. Clearing them with broad-spectrum antibiotics opens the door to opportunists — Clostridioides difficile colitis, Candida overgrowth.
-
-<!-- yield:low -->
+Not all colonists cause disease: **normal flora** occupy niches, compete for nutrients, and even prime immunity. Clearing them with broad-spectrum antibiotics opens the door to opportunists — Clostridioides difficile colitis, Candida overgrowth.`
+    },
+    {
+      id: 'bac4-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 Named spreading enzymes: hyaluronidase and collagenase digest connective-tissue matrix.
 <!-- /yield -->
 
@@ -42,6 +45,36 @@ Many exotoxins are two-part machines: the **B (binding) subunit** docks onto a s
 Ask in order: (1) Which stage of infection is the experiment probing — adhesion, evasion, or damage? (2) Is the damage molecule a secreted protein (mutable, vaccinable, neutralizable by antitoxin) or structural LPS? (3) Where does the gene live — chromosome, plasmid, or prophage — and what does that predict about spread (Part 3) and about antibiotic strategy (the Antimicrobials lesson)? Bacterial vignettes are integration tests: structure (Part 1) sets drug access, growth phase (Part 2) sets drug timing, genetics (Part 3) sets resistance spread, and virulence factors (this part) set the clinical picture.`
     },
     {
+      id: 'bac4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Pathogenesis & Toxins** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A vaccine is made by formalin-inactivating a purified bacterial product, and it elicits protective antibodies. The product must be:`,
+            options: [`Lipopolysaccharide from the outer membrane`, `Peptidoglycan wall fragments`, `A secreted protein exotoxin`, `A capsular lipid anchor`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Toxoids are denatured protein exotoxins: antigenic enough to raise neutralizing antitoxin, but catalytically dead (tetanus and diphtheria vaccines). LPS is poorly antigenic, structurally required, and cannot be 'inactivated' into a useful protein-like immunogen.`
+          },
+          {
+            question: `Cholera toxin causes profuse watery diarrhea WITHOUT destroying intestinal cells. Its A subunit acts by:`,
+            options: [`ADP-ribosylating a stimulatory G protein`, `Cleaving SNARE proteins in enterocytes`, `Forming pores in the apical membrane`, `ADP-ribosylating elongation factor EF-2`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Cholera toxin's ADP-ribosylation freezes G-alpha-s in its GTP-bound (active) state; runaway cAMP drives CFTR-mediated chloride secretion, and water follows osmotically. The epithelium stays intact — pure signaling hijack. EF-2 ADP-ribosylation is DIPHTHERIA toxin's move.`
+          },
+          {
+            question: `Botulinum and tetanus toxins both cleave SNARE proteins, yet botulism causes flaccid paralysis while tetanus causes spastic paralysis. The difference arises because the toxins:`,
+            options: [`Use entirely different catalytic mechanisms`, `Act on different types of neurons`, `Differ in heat stability, not in target site`, `Are endotoxin vs exotoxin respectively`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Same enzymatic step — SNARE cleavage stops vesicle fusion — but location decides the sign: silencing motor-neuron ACh output relaxes muscle (flaccid); silencing inhibitory interneurons disinhibits motor neurons (spastic). A beautiful example of context determining phenotype.`
+          }
+        ]
+      }
+    },
+    {
       id: 'bac4-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Pathogenesis Integration
@@ -56,9 +89,12 @@ Ask in order: (1) Which stage of infection is the experiment probing — adhesio
 
 **(b) An LPS bolus.** A cidal drug lysing a large bacterial load dumps a bolus of LPS at once; lipid A activates TLR4 on macrophages → TNF/IL-1 surge → vasodilation and capillary leak.
 
-**(c) Two separate problems.** The bacteria are dying, but the inflammatory cargo peaks: killing the organism and neutralizing its products are separate problems. A bacteriostatic drug would not dump this bolus; the risk tracks how fast the drug lyses cells.
-
-**Problem 2.** Purified subunit A of a toxin does nothing to intact cells but halts protein synthesis when microinjected into the cytoplasm. Purified subunit B binds cells but is harmless.
+**(c) Two separate problems.** The bacteria are dying, but the inflammatory cargo peaks: killing the organism and neutralizing its products are separate problems. A bacteriostatic drug would not dump this bolus; the risk tracks how fast the drug lyses cells.`
+    },
+    {
+      id: 'bac4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Purified subunit A of a toxin does nothing to intact cells but halts protein synthesis when microinjected into the cytoplasm. Purified subunit B binds cells but is harmless.
 
 - **(a)** What job does each subunit do?
 - **(b)** What does the microinjection result prove?
@@ -86,32 +122,11 @@ Ask in order: (1) Which stage of infection is the experiment probing — adhesio
 **(d) Resistance enzyme.** Beta-lactamase = "destroy the drug": pair the beta-lactam with an inhibitor (clavulanate) or switch class. This layering — envelope, growth phase, gene mobility, resistance and virulence factors — is how the MCAT builds microbiology passages.`
     },
     {
-      id: 'bac4-quiz1',
+      id: 'bac4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Pathogenesis & Toxins** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A vaccine is made by formalin-inactivating a purified bacterial product, and it elicits protective antibodies. The product must be:`,
-            options: [`Lipopolysaccharide from the outer membrane`, `Peptidoglycan wall fragments`, `A secreted protein exotoxin`, `A capsular lipid anchor`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Toxoids are denatured protein exotoxins: antigenic enough to raise neutralizing antitoxin, but catalytically dead (tetanus and diphtheria vaccines). LPS is poorly antigenic, structurally required, and cannot be 'inactivated' into a useful protein-like immunogen.`
-          },
-          {
-            question: `Cholera toxin causes profuse watery diarrhea WITHOUT destroying intestinal cells. Its A subunit acts by:`,
-            options: [`ADP-ribosylating a stimulatory G protein`, `Cleaving SNARE proteins in enterocytes`, `Forming pores in the apical membrane`, `ADP-ribosylating elongation factor EF-2`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Cholera toxin's ADP-ribosylation freezes G-alpha-s in its GTP-bound (active) state; runaway cAMP drives CFTR-mediated chloride secretion, and water follows osmotically. The epithelium stays intact — pure signaling hijack. EF-2 ADP-ribosylation is DIPHTHERIA toxin's move.`
-          },
-          {
-            question: `Botulinum and tetanus toxins both cleave SNARE proteins, yet botulism causes flaccid paralysis while tetanus causes spastic paralysis. The difference arises because the toxins:`,
-            options: [`Use entirely different catalytic mechanisms`, `Act on different types of neurons`, `Differ in heat stability, not in target site`, `Are endotoxin vs exotoxin respectively`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Same enzymatic step — SNARE cleavage stops vesicle fusion — but location decides the sign: silencing motor-neuron ACh output relaxes muscle (flaccid); silencing inhibitory interneurons disinhibits motor neurons (spastic). A beautiful example of context determining phenotype.`
-          },
           {
             question: `A patient on broad-spectrum antibiotics for pneumonia develops severe colitis caused by toxin-producing C. difficile. The predisposing event was:`,
             options: [`Direct stimulation of C. difficile growth by the antibiotic`, `Transfer of toxin genes from the pneumonia pathogen`, `Antibiotic-induced mutation of gut commensals into pathogens`, `Elimination of competing normal gut flora`],
@@ -128,7 +143,8 @@ Ask in order: (1) Which stage of infection is the experiment probing — adhesio
           }
         ]
       }
-    },    {
+    },
+    {
       id: 'bac4-summary',
       type: 'text' as const,
       content: `### Key Takeaways — Part 4

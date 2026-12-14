@@ -18,9 +18,12 @@ export const mcatTranslationPart3Data = {
 | Nonsense | Codon becomes UAA/UAG/UGA | Truncated protein; transcript often degraded |
 | Frameshift | Indel not divisible by 3 | Garbled downstream + usually a premature stop |
 | In-frame indel | Indel of 3n bases | Whole residues added/removed (CFTR deltaF508) |
-| Splice-site | Intron boundary destroyed | Intron retention or exon skipping; acts like either |
-
-<!-- yield:low -->
+| Splice-site | Intron boundary destroyed | Intron retention or exon skipping; acts like either |`
+    },
+    {
+      id: 'tln3-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - The surveillance pathway that destroys premature-stop transcripts is **nonsense-mediated decay**.
 <!-- /yield -->
 
@@ -45,6 +48,36 @@ export const mcatTranslationPart3Data = {
 
 - **Two disposal systems, two jobs**: proteasome = tagged, individual cytosolic/nuclear proteins (cell-cycle regulators like cyclins; misfolded ER proteins retrotranslocated out to the cytosol); lysosome = bulk material and things arriving by vesicle (endocytosed receptors, autophagy). Choosing the right one is a standard question.
 - Zymogen logic: synthesize the knife folded but sheathed; unsheath (cleave) only at the destination. Pancreatitis = premature activation in the wrong compartment.`
+    },
+    {
+      id: 'tln3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Mutations & Protein Maturation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Sickle cell disease results from a GAG-to-GTG change converting glutamate 6 of beta-globin to valine. This mutation is classified as:`,
+            options: [`A conservative missense mutation`, `A nonsense mutation causing truncation`, `A nonconservative missense mutation`, `A frameshift mutation in codon 6`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `One codon, one substituted amino acid, chain length unchanged: missense. It is NONconservative because the chemistry flips — negatively charged, water-loving glutamate becomes hydrophobic valine, whose surface exposure lets deoxygenated hemoglobin molecules polymerize into fibers that deform the cell. The classification vocabulary maps directly to consequence severity, and the exam expects you to justify "nonconservative" by side-chain chemistry, not memorization.`
+          },
+          {
+            question: `Anfinsen showed that denatured ribonuclease spontaneously refolds into active enzyme when denaturant and reducing agent are removed. The principle established is that:`,
+            options: [`All proteins fold without needing chaperones`, `The primary sequence specifies the native fold`, `Disulfide bonds form at random`, `Folding requires contact with the ribosome`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Refolding succeeded with no cellular machinery present — no ribosome, no chaperones, no template — so the tertiary structure must be encoded in the primary sequence (the thermodynamic hypothesis: the native state is the free-energy minimum). Chaperones remain important IN CELLS, but as aggregation-preventers and kinetics-helpers, not information sources; claiming all proteins fold without chaperones overreaches the finding. Correct disulfides reformed because the folded conformation brings the right cysteines together.`
+          },
+          {
+            question: `A regulatory protein must be destroyed within minutes at a specific cell-cycle transition. The machinery responsible for this targeted, ATP-dependent destruction is:`,
+            options: [`Polyubiquitination and the 26S proteasome`, `Lysosomal acid hydrolases after autophagy`, `Extracellular proteases after secretion`, `Calpain cleavage triggered by calcium`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Selectivity and speed are the requirements, and only the ubiquitin-proteasome system offers both: an E3 ligase recognizes ONE substrate (often only after a phosphorylation mark), builds a polyubiquitin chain, and the proteasome unfolds and shreds that molecule while its neighbors are untouched — cyclin destruction at anaphase is the textbook case. Lysosomes handle bulk and vesicle-delivered cargo on slower timescales, with no per-molecule addressing. Match disposal system to precision required.`
+          }
+        ]
+      }
     },
     {
       id: 'tln3-worked',
@@ -75,9 +108,35 @@ A secreted enzyme (mature form: 55 kDa) is studied in several patient cell lines
 
 **(b) Degradation.** The protein is being DEGRADED. The proteasome-inhibitor rescue is the deciding experiment.
 
-**(c) Misfolding.** A mutation causing **misfolding** (often a missense change) lets ER quality control ubiquitinate the protein for proteasomal destruction. This is the deltaF508-CFTR pattern (there an in-frame deletion): a functional-if-it-could-fold protein lost to surveillance.
-
-**Problem 3.** Line 3: the lysate and medium both show the 55 kDa enzyme at normal levels, but the secreted enzyme is catalytically dead.
+**(c) Misfolding.** A mutation causing **misfolding** (often a missense change) lets ER quality control ubiquitinate the protein for proteasomal destruction. This is the deltaF508-CFTR pattern (there an in-frame deletion): a functional-if-it-could-fold protein lost to surveillance.`
+    },
+    {
+      id: 'tln3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: From Gel Bands to Mutation Mechanism** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Trypsin is synthesized in pancreatic acinar cells as inactive trypsinogen and activated by cleavage only upon reaching the intestine. The biological logic of this zymogen strategy is to:`,
+            options: [`Improve the enzyme's catalytic rate`, `Allow the enzyme to be translated faster`, `Make the protein small enough to secrete`, `Keep it from digesting the cell that makes it`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Irreversible activation demands spatial control: the active site is built but conformationally masked until enteropeptidase cleaves trypsinogen in the duodenum — after which trypsin activates more trypsinogen and the other zymogens (autocatalytic cascade). Premature intrapancreatic activation is pancreatitis: self-digestion. The same synthesize-inactive-activate-on-site logic governs clotting factors, caspases, and insulin processing — cleavage as a one-way switch, contrasted with reversible phosphorylation.`
+          },
+          {
+            question: `In prion diseases, the infectious agent contains no nucleic acid, yet the disease propagates and can be transmitted. The replication mechanism is:`,
+            options: [`Reverse transcription of a protein sequence into DNA`, `A hidden viral genome inside the prion particle`, `Misfolded PrP templating conversion of normal PrP`, `Mutation of the host's PrP gene by the incoming protein`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Prions replicate SHAPE, not sequence: the pathological beta-sheet-rich conformer binds native alpha-helical PrP and catalyzes its conversion, and the growing aggregates fragment into new seeds — exponential, protein-only propagation that defies the DNA/RNA-based definitions of infectious agents. The host gene is untouched (though PrP mutations cause familial forms by easing conversion). Conceptually this is Anfinsen's exception: here two stable conformations exist, and kinetics — seeded templating — decides which wins.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'tln3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Line 3: the lysate and medium both show the 55 kDa enzyme at normal levels, but the secreted enzyme is catalytically dead.
 
 - **(a)** Which steps from synthesis to secretion are intact?
 - **(b)** Where must the lesion sit?
@@ -100,50 +159,6 @@ A secreted enzyme (mature form: 55 kDa) is studied in several patient cell lines
 **(c) Targeting.** Yes. A protein never imported into the ER also keeps its signal, so the band alone cannot decide. Locating the 57 kDa form (ER vs cytosol) separates failed cleavage from failed ER TARGETING.
 
 **(d) The method.** Order the checkpoints — transcribed? translated full-length? folded/stable? localized? catalytically active? — and let each line's ONE anomalous readout name the failed checkpoint.`
-    },
-    {
-      id: 'tln3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Mutations & Protein Maturation** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `Sickle cell disease results from a GAG-to-GTG change converting glutamate 6 of beta-globin to valine. This mutation is classified as:`,
-            options: [`A conservative missense mutation`, `A nonsense mutation causing truncation`, `A nonconservative missense mutation`, `A frameshift mutation in codon 6`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `One codon, one substituted amino acid, chain length unchanged: missense. It is NONconservative because the chemistry flips — negatively charged, water-loving glutamate becomes hydrophobic valine, whose surface exposure lets deoxygenated hemoglobin molecules polymerize into fibers that deform the cell. The classification vocabulary maps directly to consequence severity, and the exam expects you to justify "nonconservative" by side-chain chemistry, not memorization.`
-          },
-          {
-            question: `Anfinsen showed that denatured ribonuclease spontaneously refolds into active enzyme when denaturant and reducing agent are removed. The principle established is that:`,
-            options: [`All proteins fold without needing chaperones`, `The primary sequence specifies the native fold`, `Disulfide bonds form at random`, `Folding requires contact with the ribosome`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Refolding succeeded with no cellular machinery present — no ribosome, no chaperones, no template — so the tertiary structure must be encoded in the primary sequence (the thermodynamic hypothesis: the native state is the free-energy minimum). Chaperones remain important IN CELLS, but as aggregation-preventers and kinetics-helpers, not information sources; claiming all proteins fold without chaperones overreaches the finding. Correct disulfides reformed because the folded conformation brings the right cysteines together.`
-          },
-          {
-            question: `A regulatory protein must be destroyed within minutes at a specific cell-cycle transition. The machinery responsible for this targeted, ATP-dependent destruction is:`,
-            options: [`Polyubiquitination and the 26S proteasome`, `Lysosomal acid hydrolases after autophagy`, `Extracellular proteases after secretion`, `Calpain cleavage triggered by calcium`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Selectivity and speed are the requirements, and only the ubiquitin-proteasome system offers both: an E3 ligase recognizes ONE substrate (often only after a phosphorylation mark), builds a polyubiquitin chain, and the proteasome unfolds and shreds that molecule while its neighbors are untouched — cyclin destruction at anaphase is the textbook case. Lysosomes handle bulk and vesicle-delivered cargo on slower timescales, with no per-molecule addressing. Match disposal system to precision required.`
-          },
-          {
-            question: `Trypsin is synthesized in pancreatic acinar cells as inactive trypsinogen and activated by cleavage only upon reaching the intestine. The biological logic of this zymogen strategy is to:`,
-            options: [`Improve the enzyme's catalytic rate`, `Allow the enzyme to be translated faster`, `Make the protein small enough to secrete`, `Keep it from digesting the cell that makes it`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Irreversible activation demands spatial control: the active site is built but conformationally masked until enteropeptidase cleaves trypsinogen in the duodenum — after which trypsin activates more trypsinogen and the other zymogens (autocatalytic cascade). Premature intrapancreatic activation is pancreatitis: self-digestion. The same synthesize-inactive-activate-on-site logic governs clotting factors, caspases, and insulin processing — cleavage as a one-way switch, contrasted with reversible phosphorylation.`
-          },
-          {
-            question: `In prion diseases, the infectious agent contains no nucleic acid, yet the disease propagates and can be transmitted. The replication mechanism is:`,
-            options: [`Reverse transcription of a protein sequence into DNA`, `A hidden viral genome inside the prion particle`, `Misfolded PrP templating conversion of normal PrP`, `Mutation of the host's PrP gene by the incoming protein`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Prions replicate SHAPE, not sequence: the pathological beta-sheet-rich conformer binds native alpha-helical PrP and catalyzes its conversion, and the growing aggregates fragment into new seeds — exponential, protein-only propagation that defies the DNA/RNA-based definitions of infectious agents. The host gene is untouched (though PrP mutations cause familial forms by easing conversion). Conceptually this is Anfinsen's exception: here two stable conformations exist, and kinetics — seeded templating — decides which wins.`
-          }
-        ]
-      }
     },
     {
       id: 'tln3-summary',

@@ -25,9 +25,35 @@ Variable region = WHAT is bound; constant region = WHAT HAPPENS next.
 | IgG | Monomer | Most abundant in serum; opsonization, neutralization; ONLY class that crosses the placenta |
 | IgA | Dimer (secretory) | Mucosal surfaces — saliva, tears, gut, breast milk |
 | IgE | Monomer | Binds mast cells/basophils; allergy and anti-parasite responses |
-| IgD | Monomer | Membrane-bound B-cell receptor on naive B cells (with monomeric IgM) |
-
-### What Antibodies Actually Do
+| IgD | Monomer | Membrane-bound B-cell receptor on naive B cells (with monomeric IgM) |`
+    },
+    {
+      id: 'imm3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Antibodies & Immunological Memory** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which part of an antibody determines whether it can activate complement and which phagocyte receptors it engages?`,
+            options: [`The variable domains of the light chains`, `The epitope it recognizes on the antigen`, `The Fc (constant) region of the heavy chains`, `The disulfide bonds between chains`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Effector functions — complement activation, Fc-receptor binding, placental transfer — are set by the heavy-chain constant region (Fc), which defines the isotype. Variable domains of both heavy and light chains determine antigen SPECIFICITY, not effector behavior. The epitope is part of the ANTIGEN, not the antibody, and disulfide bonds merely hold the chains together.`
+          },
+          {
+            question: `A newborn has protective levels of antibody against measles despite never being infected or vaccinated. The most likely explanation is:`,
+            options: [`Maternal IgG that crossed the placenta`, `Maternal IgM that crossed the placental barrier`, `The newborn's own secondary immune response`, `Vaccine-induced active immunity acquired in utero`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `IgG is the ONLY isotype that crosses the placenta, giving the infant temporary natural passive immunity. IgM is a large pentamer that cannot cross, ruling out maternal IgM. The newborn has had no antigen exposure, so neither a secondary response nor active immunity is possible — and passive protection will fade over months as maternal IgG degrades.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'imm3-intro-2',
+      type: 'text' as const,
+      content: `### What Antibodies Actually Do
 
 Antibodies **never kill pathogens directly** — they tag and disable:
 
@@ -74,52 +100,14 @@ Passive immunity is immediate but temporary — transferred antibodies degrade o
 
 **(b) IgM first.** Naive B cells secrete IgM by default. Helper-T cytokines then drive class switching, joining the SAME variable regions to gamma constant regions, so antigen-specific IgG appears later.
 
-**(c) Specificity.** Yes. Class switching swaps only the heavy-chain constant region and keeps the variable region, so the epitope is the same (somatic hypermutation only fine-tunes affinity).
-
-**Problem 2.** The volunteers from Problem 1 get a booster on day 60. Within about 3-4 days their IgG climbs to roughly 10-fold the first peak and stays elevated for months; IgM rises only slightly.
-
-- **(a)** Which cells respond to the booster, and how do they differ from the naive clones that met the first dose?
-- **(b)** Why is the response so much faster and larger?
-- **(c)** Why is it mostly IgG rather than IgM?
-
-**(a) Memory B cells.** The primary response left memory B cells that are more numerous than the original naive clones, already class-switched, and carrying affinity-matured receptors.
-
-**(b) Faster and larger.** It is a short expansion from a much larger starting pool: antibody appears within days, not weeks, and peaks about 10-fold higher.
-
-**(c) High-affinity IgG.** The memory cells switched to IgG and were affinity-matured during the primary response, so the booster yields mostly high-affinity IgG: the fingerprint of a secondary response.
-
-**Problem 3.** A different volunteer receives no vaccine. Instead he is given pre-formed IgG against the same antigen on day 0, and his specific titer is tested on day 120.
-
-- **(a)** Is he protected right after the injection?
-- **(b)** What will his specific titer be on day 120?
-- **(c)** Has he formed memory cells against the antigen?
-
-**(a) Immediate protection.** Yes. Passive antibody transfer protects at once, with no lag.
-
-**(b) Day 120.** Near zero. The transferred antibody decays with the IgG half-life of weeks.
-
-**(c) No memory.** No. His own B cells were never activated, so passive transfer generates NO memory cells.`
+**(c) Specificity.** Yes. Class switching swaps only the heavy-chain constant region and keeps the variable region, so the epitope is the same (somatic hypermutation only fine-tunes affinity).`
     },
     {
-      id: 'imm3-quiz1',
+      id: 'imm3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Antibodies & Immunological Memory** 🎯`,
+      content: `**Quick check: Worked Example: Reading Titer Curves After Vaccination** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Which part of an antibody determines whether it can activate complement and which phagocyte receptors it engages?`,
-            options: [`The variable domains of the light chains`, `The epitope it recognizes on the antigen`, `The Fc (constant) region of the heavy chains`, `The disulfide bonds between chains`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Effector functions — complement activation, Fc-receptor binding, placental transfer — are set by the heavy-chain constant region (Fc), which defines the isotype. Variable domains of both heavy and light chains determine antigen SPECIFICITY, not effector behavior. The epitope is part of the ANTIGEN, not the antibody, and disulfide bonds merely hold the chains together.`
-          },
-          {
-            question: `A newborn has protective levels of antibody against measles despite never being infected or vaccinated. The most likely explanation is:`,
-            options: [`Maternal IgG that crossed the placenta`, `Maternal IgM that crossed the placental barrier`, `The newborn's own secondary immune response`, `Vaccine-induced active immunity acquired in utero`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `IgG is the ONLY isotype that crosses the placenta, giving the infant temporary natural passive immunity. IgM is a large pentamer that cannot cross, ruling out maternal IgM. The newborn has had no antigen exposure, so neither a secondary response nor active immunity is possible — and passive protection will fade over months as maternal IgG degrades.`
-          },
           {
             question: `A B-cell clone secreting IgM against a flu surface epitope class-switches to IgA. What does the new IgA bind, and where does it mainly act?`,
             options: [`A new epitope picked during the switch, at mucosal surfaces`, `The same flu epitope, mainly at mucosal surfaces`, `The same flu epitope, mainly on mast cells as an allergy trigger`, `A new epitope picked during the switch, mainly in the serum`],
@@ -143,6 +131,33 @@ Passive immunity is immediate but temporary — transferred antibodies degrade o
           }
         ]
       }
+    },
+    {
+      id: 'imm3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** The volunteers from Problem 1 get a booster on day 60. Within about 3-4 days their IgG climbs to roughly 10-fold the first peak and stays elevated for months; IgM rises only slightly.
+
+- **(a)** Which cells respond to the booster, and how do they differ from the naive clones that met the first dose?
+- **(b)** Why is the response so much faster and larger?
+- **(c)** Why is it mostly IgG rather than IgM?
+
+**(a) Memory B cells.** The primary response left memory B cells that are more numerous than the original naive clones, already class-switched, and carrying affinity-matured receptors.
+
+**(b) Faster and larger.** It is a short expansion from a much larger starting pool: antibody appears within days, not weeks, and peaks about 10-fold higher.
+
+**(c) High-affinity IgG.** The memory cells switched to IgG and were affinity-matured during the primary response, so the booster yields mostly high-affinity IgG: the fingerprint of a secondary response.
+
+**Problem 3.** A different volunteer receives no vaccine. Instead he is given pre-formed IgG against the same antigen on day 0, and his specific titer is tested on day 120.
+
+- **(a)** Is he protected right after the injection?
+- **(b)** What will his specific titer be on day 120?
+- **(c)** Has he formed memory cells against the antigen?
+
+**(a) Immediate protection.** Yes. Passive antibody transfer protects at once, with no lag.
+
+**(b) Day 120.** Near zero. The transferred antibody decays with the IgG half-life of weeks.
+
+**(c) No memory.** No. His own B cells were never activated, so passive transfer generates NO memory cells.`
     },
     {
       id: 'imm3-summary',

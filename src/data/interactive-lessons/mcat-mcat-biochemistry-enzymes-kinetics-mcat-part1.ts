@@ -78,20 +78,6 @@ MCAT trap: **kinase** (transfers phosphate from ATP to substrate) vs. **phosphat
             explanation: `Enzymes bind the transition state more tightly than the substrate itself, so a stable mimic of that state binds extremely tightly. Catalysis works by complementing the transition state's geometry and charge, and the analog exploits those tightest binding interactions, giving very low dissociation constants. No covalent chemistry is required; the analog occupies the active site rather than an allosteric site, and no inhibitor can shift an equilibrium position.`
           },
           {
-            question: `A patient with severe thiamine (vitamin B1) deficiency shows impaired activity of pyruvate dehydrogenase. In this context, thiamine pyrophosphate is best described as a:`,
-            options: [`Substrate consumed by the reaction`, `Coenzyme required by the enzyme`, `Competitive inhibitor of the enzyme`, `Tightly bound prosthetic heme group`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `TPP is an organic, vitamin-derived helper molecule — a coenzyme. Without it the apoenzyme cannot function. It is regenerated each cycle (not consumed like a substrate) and it promotes, not inhibits, catalysis. It is also not a heme group: heme is an iron porphyrin, not a vitamin-B1 derivative.`
-          },
-          {
-            question: `The enzyme that catalyzes glucose-6-phosphate to fructose-6-phosphate belongs to which enzyme class?`,
-            options: [`Isomerase`, `Transferase`, `Hydrolase`, `Ligase`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The reaction rearranges atoms within a single molecule (aldose to ketose) — an isomerization. No group is transferred between molecules, no water is used, and no ATP-dependent joining occurs.`
-          },
-          {
             question: `In chymotrypsin's catalytic triad (Ser-His-Asp), the role of histidine is to:`,
             options: [`Form the covalent acyl-enzyme intermediate by attacking the carbonyl`, `Act as a general base that deprotonates serine`, `Coordinate a zinc ion that polarizes the carbonyl`, `Form the oxyanion hole that stabilizes the intermediate`],
             correctAnswer: 1,
@@ -116,9 +102,35 @@ MCAT trap: **kinase** (transfers phosphate from ATP to substrate) vs. **phosphat
 
 **(b) The peak.** The transition state drops: $E_a$ might fall from 80 to, say, 30 kJ/mol.
 
-**(c) Both barriers.** The forward and reverse barriers both decrease by the same absolute amount at the peak, so their difference (still −20 kJ/mol) is preserved. On any energy-diagram question, the enzyme only moves the hump, never the endpoints.
-
-**Problem 2.** Three metabolic reactions each carry the signature of one enzyme class. Read the signature, then name the class.
+**(c) Both barriers.** The forward and reverse barriers both decrease by the same absolute amount at the peak, so their difference (still −20 kJ/mol) is preserved. On any energy-diagram question, the enzyme only moves the hump, never the endpoints.`
+    },
+    {
+      id: 'ek1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Catalysis Concepts** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A patient with severe thiamine (vitamin B1) deficiency shows impaired activity of pyruvate dehydrogenase. In this context, thiamine pyrophosphate is best described as a:`,
+            options: [`Substrate consumed by the reaction`, `Coenzyme required by the enzyme`, `Competitive inhibitor of the enzyme`, `Tightly bound prosthetic heme group`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `TPP is an organic, vitamin-derived helper molecule — a coenzyme. Without it the apoenzyme cannot function. It is regenerated each cycle (not consumed like a substrate) and it promotes, not inhibits, catalysis. It is also not a heme group: heme is an iron porphyrin, not a vitamin-B1 derivative.`
+          },
+          {
+            question: `The enzyme that catalyzes glucose-6-phosphate to fructose-6-phosphate belongs to which enzyme class?`,
+            options: [`Isomerase`, `Transferase`, `Hydrolase`, `Ligase`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The reaction rearranges atoms within a single molecule (aldose to ketose) — an isomerization. No group is transferred between molecules, no water is used, and no ATP-dependent joining occurs.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ek1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Three metabolic reactions each carry the signature of one enzyme class. Read the signature, then name the class.
 
 - **(a)** Which class catalyzes pyruvate + CO$_2$ + ATP → oxaloacetate + ADP + P$_i$?
 - **(b)** Which class catalyzes glucose-6-phosphate + H$_2$O → glucose + P$_i$?

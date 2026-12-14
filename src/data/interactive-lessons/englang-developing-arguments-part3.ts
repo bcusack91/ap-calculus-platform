@@ -32,6 +32,28 @@ The catalog answers "how often?" The extended example answers "how?" and "why?" 
 `
     },
     {
+      id: 'englangd3-intro-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student arguing that public praise motivates people names five famous athletes in one clause each. Based on the lesson's table, this paragraph can best prove`,
+            options: [
+              `why praise motivates people, since five cases outweigh one detailed case`,
+              `what the pattern looks like in a single, representative kind of person`,
+              `that the pattern is widespread, but not how or why praise motivates`,
+              `where the pattern stops, since five varied cases reveal its exceptions`
+            ],
+            correctAnswer: 2,
+            explanation: `A catalog of names, a clause each, shows only that a pattern is widespread; it answers "how often?" but not "how?" or "why?" A composite portrait would show what the pattern looks like in a person, but the student builds no single type.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangd3-hazlitt',
       type: 'text' as const,
       content: `
@@ -59,7 +81,12 @@ A shorter catalog shows the weakness more plainly:
 > Gray and Collins were among the instances of this wayward disposition.
 
 Two poets are named as evidence that geniuses are poor students, and the essay moves on. A reader who knows nothing of Thomas Gray or William Collins has been given names, not evidence.
-
+`
+    },
+    {
+      id: 'englangd3-hazlitt-2',
+      type: 'text' as const,
+      content: `
 ### A Composite Portrait: Showing the Pattern in a Person
 
 Hazlitt's real development is a portrait of "the learned man," a type built from pointed contrasts.
@@ -134,7 +161,12 @@ After mocking two unnamed scholars, Hazlitt names a famous Greek scholar of his 
 > Such was not Porson. He was an exception that confirmed the general rule, a man that, by uniting talents and knowledge with learning, made the distinction between them more striking and palpable.
 
 This is development, not just a caveat. Porson could have destroyed the argument: a learned man who was not ignorant. Hazlitt turns him into support by drawing a **distinction** between three things the essay had blurred: **talents**, **knowledge**, and **learning**. Learning alone makes a pedant; learning joined to talent and knowledge makes a Porson. The counterexample sharpens the claim instead of sinking it.
-
+`
+    },
+    {
+      id: 'englangd3-anecdote-2',
+      type: 'text' as const,
+      content: `
 ### The Extended Anecdote: Baxter at Kidderminster
 
 > The celebrated nonconformist divine, Baxter, was almost stoned to death by the good women of Kidderminster, for asserting from the pulpit that "hell was paved with infants' skulls;" but, by the force of argument, and of learned quotations from the Fathers, the reverend preacher at length prevailed over the scruples of his congregation, and over reason and humanity.
@@ -192,7 +224,12 @@ The anecdote does what the catalog could not: it shows the **mechanism** by whic
 *Student paragraph written for this lesson.*
 
 Four examples, none explained. The paragraph cannot say **why** learning misled anyone, so its final sentence simply repeats Hazlitt.
-
+`
+    },
+    {
+      id: 'englangd3-build-2',
+      type: 'text' as const,
+      content: `
 ### Version 2: The Extended Example
 
 > (1) Formal learning hinders understanding when it tells people what they will see before they look. (2) In 1847, in the maternity wards of the Vienna General Hospital, the physician Ignaz Semmelweis noticed that mothers in the clinic staffed by doctors and medical students died of childbed fever far more often than mothers in the clinic staffed by midwives. (3) After a colleague died from a cut received during an autopsy, with symptoms like the mothers', Semmelweis concluded that the doctors, who came from the dissecting room to the delivery room, were carrying the disease on their hands. (4) He required everyone who examined patients there to wash in a chlorine solution, and deaths in the doctors' clinic fell sharply. (5) Yet many leading physicians rejected his conclusion, and the reason is the point: their training had already taught them what fever was, and that explanation did not include their own hands. (6) The learned were not ignorant of medicine; they were too certain of it to count. (7) Semmelweis was himself a trained doctor, which complicates Hazlitt's claim: learning did not blind him, because he kept testing it against what he saw. (8) Learning becomes "a foil to common sense," then, not when people know too much, but when what they know stops answering to what they observe.
@@ -207,13 +244,6 @@ Four examples, none explained. The paragraph cannot say **why** learning misled 
 | 5–6 | **Interpret**: why the experts resisted | Commentary that explains the mechanism, as Hazlitt's Baxter sentence does |
 | 7 | **Complicate**: the hero was learned too | Uses the example against the prompt's absolute version |
 | 8 | **Extend**: return to the claim, now refined | The line of reasoning has moved |
-
-### Four Rules for Extended Examples
-
-1. **Choose the example for its turn.** The best extended example contains a moment where things could have gone either way.
-2. **Use details you are sure of.** Every fact in Version 2 is one a student could know; it has no invented statistics.
-3. **Spend more words interpreting than narrating.** Sentences 5–8 are half the paragraph.
-4. **Let the example push back.** Sentence 7 is where a strong example earns more than agreement: it shows the writer what the claim gets wrong.
 `
     },
     {
@@ -245,7 +275,30 @@ Four examples, none explained. The paragraph cannot say **why** learning misled 
             ],
             correctAnswer: 0,
             explanation: 'By noting that the discoverer was learned too, the student narrows the claim to learning that no longer answers to observation, which sentence 8 then states. The sentence does not abandon the example, change the subject, or credit his training as the cause.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangd3-build-3',
+      type: 'text' as const,
+      content: `
+### Four Rules for Extended Examples
+
+1. **Choose the example for its turn.** The best extended example contains a moment where things could have gone either way.
+2. **Use details you are sure of.** Every fact in Version 2 is one a student could know; it has no invented statistics.
+3. **Spend more words interpreting than narrating.** Sentences 5–8 are half the paragraph.
+4. **Let the example push back.** Sentence 7 is where a strong example earns more than agreement: it shows the writer what the claim gets wrong.
+`
+    },
+    {
+      id: 'englangd3-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'A student has room for one more sentence after sentence 4. Which addition would best continue the development of the extended example?',
             options: [

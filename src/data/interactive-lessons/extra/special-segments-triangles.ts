@@ -455,7 +455,7 @@ $$\\overline{DE} \\parallel \\overline{BC} \\qquad \\text{and} \\qquad DE = \\tf
 | Known | Find | How |
 |-------|------|-----|
 | Third side $= 14$ | midsegment | $\\frac{1}{2}(14) = 7$ |
-| Midsegment $= 9$ | third side | \\$2(9) = 18$ |
+| Midsegment $= 9$ | third side | $2(9) = 18$ |
 
 > ⚠️ **Direction matters.** Going *third side → midsegment* you **halve**; going *midsegment → third side* you **double**. Mixing these up is the classic midsegment error.`,
       },
@@ -577,7 +577,7 @@ Identify the concurrency point described.`,
       {
         id: 'sst5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

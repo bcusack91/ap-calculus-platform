@@ -47,7 +47,12 @@ After the Senate rejected the Treaty of Versailles and the League of Nations (19
 2. **The Nye Committee (1934–1936):** A Senate investigation led by Gerald Nye suggested that bankers and arms makers, the "merchants of death," had pulled the nation into war for profit.
 3. **The Depression:** Domestic recovery seemed far more urgent than events abroad.
 4. **Defaults:** Most European nations stopped paying their war debts in the early 1930s, which angered Americans.
-
+      `
+    },
+    {
+      id: 'apushdep4-twenties-2',
+      type: 'text' as const,
+      content: `
 ### The Good Neighbor Policy
 
 Roosevelt announced a **Good Neighbor** policy in 1933. At the Montevideo Conference (1933) the U.S. accepted that no state had the right to intervene in another's affairs, withdrew the Marines from Haiti (1934), and gave up the Platt Amendment's right to intervene in Cuba (1934). When Mexico nationalized foreign oil companies in 1938, Roosevelt did not send troops.
@@ -117,7 +122,12 @@ By 1937 Japan had invaded Manchuria (1931) and launched full-scale war on China,
 | **Point of view** | A president who privately favored collective action but feared the political cost |
 
 Reaction was mixed, with strong criticism from isolationist newspapers and members of Congress. Roosevelt did not follow the speech with any concrete program. Two months later, when Japanese planes sank the U.S. gunboat *Panay* in China (December 1937), most Americans were relieved to accept Japan's apology and payment. In January 1938 the House only narrowly blocked a vote on the **Ludlow Amendment**, which would have required a national referendum before Congress could declare war, except in case of invasion.
-
+      `
+    },
+    {
+      id: 'apushdep4-quarantine-2',
+      type: 'text' as const,
+      content: `
 ## Steps Short of War, 1939–1941
 
 | Date | Event | Significance |
@@ -192,7 +202,12 @@ Britain was running out of money to buy American weapons. Seven weeks after his 
 | July 1941 | Occupies southern Indochina | Roosevelt **freezes Japanese assets**, cutting off American oil, on which Japan depended |
 | Nov 1941 | Negotiations stall; the U.S. demands withdrawal from China | Japan prepares to seize the oil of the Dutch East Indies and to strike the U.S. fleet first |
 | Dec 7, 1941 | Attack on **Pearl Harbor**, Hawaii; more than 2,400 Americans killed | Congress declares war on Japan on December 8; Germany and Italy declare war on the U.S. on December 11 |
-
+      `
+    },
+    {
+      id: 'apushdep4-arsenal-2',
+      type: 'text' as const,
+      content: `
 ## Skill Focus: Continuity and Change in Foreign Policy
 
 **Prompt:** Explain the extent to which U.S. foreign policy changed between 1921 and 1941.

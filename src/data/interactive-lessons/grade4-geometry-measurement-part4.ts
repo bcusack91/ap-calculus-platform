@@ -23,7 +23,7 @@ For squares: $A = s^2$
       content: `
 ## Worked Example
 
-**Rectangle: 8 m × 5 m.** $A = 8 \\times 5 = 40$ $m^{2}$ ✅
+**Rectangle: 8 m × 5 m.** $A = 8 \\times 5 = 40$ $\\text{m}^{2}$ ✅
     
     `
     },
@@ -38,13 +38,13 @@ For squares: $A = s^2$
           {
                     "question": "Area of rectangle 12 cm × 3 cm?",
                     "options": [
-                              "36 $cm^{2}$",
-                              "30 $cm^{2}$",
-                              "15 $cm^{2}$",
-                              "72 $cm^{2}$"
+                              "36 $\\text{cm}^{2}$",
+                              "30 $\\text{cm}^{2}$",
+                              "15 $\\text{cm}^{2}$",
+                              "72 $\\text{cm}^{2}$"
                     ],
                     "correctAnswer": 0,
-                    "explanation": "A = 12 × 3 = 36 $cm^{2}$."
+                    "explanation": "A = 12 × 3 = 36 $\\text{cm}^{2}$."
           }
 ]
       }
@@ -78,7 +78,7 @@ For squares: $A = s^2$
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"Area is measured in","options":["Square units","Linear units","Cubic units","No units"]},{"label":"Rectangle area 30 $m^{2}$, length 6 m. Width?","options":["5 m","24 m","180 m","36 m"]}],
+        dropdowns: [{"label":"Area is measured in","options":["Square units","Linear units","Cubic units","No units"]},{"label":"Rectangle area 30 $\\text{m}^{2}$, length 6 m. Width?","options":["5 m","24 m","180 m","36 m"]}],
         correctAnswers: ["Square units","5 m"],
         hint1: "Area describes a 2D region.",
         hint2: "30 = 6 × w → w = ?",
@@ -108,7 +108,7 @@ For squares: $A = s^2$
       exercise: {
         questions: [
           {
-                    "question": "Square garden, area 49 $m^{2}$. Side length?",
+                    "question": "Square garden, area 49 $\\text{m}^{2}$. Side length?",
                     "options": [
                               "7 m",
                               "24.5 m",

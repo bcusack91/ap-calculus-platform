@@ -85,7 +85,7 @@ So "$3$ to $4$", "$3 : 4$", and $\\dfrac{3}{4}$ are **three names for the same r
             },
             {
               question: 'Which of these is NOT another way to write the ratio "5 to 2"?',
-              options: ['$5 : 2$', '$\\dfrac{5}{2}$', '$2 : 5$', '5 to 2'],
+              options: ['$5 : 2$', '$\\dfrac{5}{2}$', '$2 : 5$', '$5 to 2$'],
               correctAnswer: 2,
               explanation: '"5 to 2", $5:2$, and $\\dfrac{5}{2}$ all name the same ratio. But $2 : 5$ reverses the order, so it is a different ratio.',
             },
@@ -575,7 +575,7 @@ You can now (1) write ratios three ways, (2) build equivalent ratios and simplif
       {
         id: 'ratio5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

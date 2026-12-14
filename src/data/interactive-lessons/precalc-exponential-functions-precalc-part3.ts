@@ -195,7 +195,7 @@ To convert $A = Pe^{rt}$ to $A = P \\cdot b^t$: $b = e^r$. To convert $A = P \\c
       id: 'p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

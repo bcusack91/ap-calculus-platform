@@ -38,27 +38,6 @@ $KE_{max} = hf - \\phi$
 Below the threshold frequency, no electrons are emitted no matter how bright the light, because each single photon lacks the energy to overcome $\\phi$.`
     },
     {
-      id: 'pe6-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Photon Energy of Green Light
-
-Green light has a wavelength of $\\lambda = 500\\;\\text{nm} = 5.0 \\times 10^{-7}\\;\\text{m}$. What is the energy of a single green photon?
-
-**Step 1 — Use the photon-energy relation.**
-
-$E = \\frac{hc}{\\lambda}$
-
-**Step 2 — Substitute constants.**
-
-$E = \\frac{(6.63 \\times 10^{-34})(3.0 \\times 10^{8})}{5.0 \\times 10^{-7}}$
-
-**Step 3 — Evaluate.** Numerator $= 1.99 \\times 10^{-25}$, so
-
-$E = \\frac{1.99 \\times 10^{-25}}{5.0 \\times 10^{-7}} \\approx 4.0 \\times 10^{-19}\\;\\text{J}$
-
-**Step 4 — Convert to electron-volts (optional MCAT shortcut).** Dividing by $1.6 \\times 10^{-19}\\;\\text{J/eV}$ gives about $2.5\\;\\text{eV}$, a typical visible-photon energy. Remember the inverse relationship: shorter wavelength means higher energy per photon.`
-    },
-    {
       id: 'pe6-quiz1',
       type: 'multiple-choice' as const,
       content: `**Light & Quantum** 🎯`,
@@ -102,6 +81,27 @@ $E = \\frac{1.99 \\times 10^{-25}}{5.0 \\times 10^{-7}} \\approx 4.0 \\times 10^
           }
         ]
       }
+    },
+    {
+      id: 'pe6-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Photon Energy of Green Light
+
+Green light has a wavelength of $\\lambda = 500\\;\\text{nm} = 5.0 \\times 10^{-7}\\;\\text{m}$. What is the energy of a single green photon?
+
+**Step 1 — Use the photon-energy relation.**
+
+$E = \\frac{hc}{\\lambda}$
+
+**Step 2 — Substitute constants.**
+
+$E = \\frac{(6.63 \\times 10^{-34})(3.0 \\times 10^{8})}{5.0 \\times 10^{-7}}$
+
+**Step 3 — Evaluate.** Numerator $= 1.99 \\times 10^{-25}$, so
+
+$E = \\frac{1.99 \\times 10^{-25}}{5.0 \\times 10^{-7}} \\approx 4.0 \\times 10^{-19}\\;\\text{J}$
+
+**Step 4 — Convert to electron-volts (optional MCAT shortcut).** Dividing by $1.6 \\times 10^{-19}\\;\\text{J/eV}$ gives about $2.5\\;\\text{eV}$, a typical visible-photon energy. Remember the inverse relationship: shorter wavelength means higher energy per photon.`
     },
     {
       id: 'pe6-summary',

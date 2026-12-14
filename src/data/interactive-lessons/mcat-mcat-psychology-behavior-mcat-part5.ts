@@ -27,9 +27,12 @@ export const mcatPsychBehavPart5Data = {
 | Displacement | Redirecting emotion to safer target | Angry at boss → kicks dog |
 | Rationalization | Logical excuse for unacceptable behavior | "I deserved to cheat — the test was unfair" |
 | Reaction formation | Acting opposite to true feelings | Being overly kind to someone you hate |
-| Sublimation | Channeling unacceptable impulses into acceptable ones | Aggression → contact sports |
-
-### Psychological Disorders
+| Sublimation | Channeling unacceptable impulses into acceptable ones | Aggression → contact sports |`
+    },
+    {
+      id: 'pb5-intro-2',
+      type: 'text' as const,
+      content: `### Psychological Disorders
 
 | Disorder | Key Features |
 |----------|-------------|

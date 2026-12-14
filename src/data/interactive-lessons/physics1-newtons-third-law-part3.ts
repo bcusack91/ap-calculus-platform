@@ -69,7 +69,7 @@ A person (60 kg) stands on a frictionless floor with a box (20 kg) held against 
 - The person–box contact forces are internal (a Third Law pair inside the system), so they cancel
 - The only horizontal external force is the wall\'s 100 N push on the person
 - System mass: $60 + 20 = 80$ kg
-- $a = 100/80 = 1.25$ $m/s^{2}$ for the whole system
+- $a = 100/80 = 1.25$ $\\text{m/s}^{2}$ for the whole system
 
 **Individual analysis (box only):**
 - The only horizontal force on the box is the person\'s contact push
@@ -156,7 +156,7 @@ In every case, the object accelerates because the **net external force on that o
       content: `
 **System and Object Analysis** 🧮
 
-A person (80 kg) pushes a cart (40 kg) along level ground; friction on the cart's wheels is negligible. The person and cart accelerate together at 2 $m/s^{2}$.
+A person (80 kg) pushes a cart (40 kg) along level ground; friction on the cart's wheels is negligible. The person and cart accelerate together at 2 $\\text{m/s}^{2}$.
 
 1) What is the net external force on the system (in N)?
 
@@ -206,7 +206,7 @@ A person (80 kg) pushes a cart (40 kg) along level ground; friction on the cart'
       id: 'nt3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Why Things Move** ✅
+**Part Check: Why Things Move** ✅
       `,
       exercise: {
         questions: [

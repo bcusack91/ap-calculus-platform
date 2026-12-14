@@ -68,23 +68,6 @@ In February 1791 Washington asked his cabinet whether the bank bill was constitu
 - **Intended audience:** One reader, President Washington, who had to decide whether to sign or veto.
 - **Purpose:** To persuade Washington to veto the bill on constitutional grounds.
 - **Point of view:** A Virginia planter and Secretary of State who distrusted banks, paper money and northern financial interests.
-
-> **Source B. Alexander Hamilton, *Opinion on the Constitutionality of a National Bank*, February 23, 1791**
->
-> "It is certain that neither the grammatical nor popular sense of the term requires that construction. According to both, necessary often means no more than needful, requisite, incidental, useful, or conducive to."
-
-**Pass 1 (claim):** "Necessary" in the Necessary and Proper Clause means useful or helpful, not indispensable.
-**Pass 2 (reason):** A government charged with taxing, borrowing and regulating commerce must be free to choose reasonable means.
-**Pass 3 (HIPP):**
-- **Historical situation:** Written after Washington showed Hamilton the objections of Jefferson and Attorney General Edmund Randolph.
-- **Intended audience:** Washington again; Hamilton is answering Jefferson point by point.
-- **Purpose:** To save the Bank, the centerpiece of his financial program.
-- **Point of view:** A New York lawyer and Treasury Secretary who believed national credit and energetic government secured independence.
-
-### Why This Exchange Matters
-- Washington signed the bill (February 25, 1791), siding with Hamilton.
-- The two readings of "necessary" became the **strict versus loose construction** divide. Chief Justice Marshall adopted Hamilton's reasoning in *McCulloch v. Maryland* (1819).
-- Neither opinion was published at the time. Their arguments reached the public through the party newspapers and debates in Congress.
       `
     },
     {
@@ -105,7 +88,41 @@ In February 1791 Washington asked his cabinet whether the bank bill was constitu
             ],
             correctAnswer: 2,
             explanation: 'Jefferson treats the reserved-powers principle as the foundation of the Constitution: anything not delegated to Congress belongs to the states or the people. He does not argue that a state bank should serve the nation or that taxing power should be shared.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcon3-bank-2',
+      type: 'text' as const,
+      content: `
+> **Source B. Alexander Hamilton, *Opinion on the Constitutionality of a National Bank*, February 23, 1791**
+>
+> "It is certain that neither the grammatical nor popular sense of the term requires that construction. According to both, necessary often means no more than needful, requisite, incidental, useful, or conducive to."
+
+**Pass 1 (claim):** "Necessary" in the Necessary and Proper Clause means useful or helpful, not indispensable.
+**Pass 2 (reason):** A government charged with taxing, borrowing and regulating commerce must be free to choose reasonable means.
+**Pass 3 (HIPP):**
+- **Historical situation:** Written after Washington showed Hamilton the objections of Jefferson and Attorney General Edmund Randolph.
+- **Intended audience:** Washington again; Hamilton is answering Jefferson point by point.
+- **Purpose:** To save the Bank, the centerpiece of his financial program.
+- **Point of view:** A New York lawyer and Treasury Secretary who believed national credit and energetic government secured independence.
+
+### Why This Exchange Matters
+
+- Washington signed the bill (February 25, 1791), siding with Hamilton.
+- The two readings of "necessary" became the **strict versus loose construction** divide. Chief Justice Marshall adopted Hamilton's reasoning in *McCulloch v. Maryland* (1819).
+- Neither opinion was published at the time. Their arguments reached the public through the party newspapers and debates in Congress.
+      `
+    },
+    {
+      id: 'apushcon3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Source Check** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Which of the following best explains the difference between Source A and Source B?',
             options: [
@@ -137,7 +154,12 @@ In February 1791 Washington asked his cabinet whether the bank bill was constitu
 - **Audience:** At first a few educated Europeans and friends; Jefferson printed only a small number of copies in Paris.
 - **Purpose:** To describe Virginia and defend its society, and to argue for an agrarian future.
 - **Point of view:** A slaveholding Virginia planter. His ideal of the independent farmer left out the enslaved people who worked his own land, a contradiction worth naming in an essay.
-
+      `
+    },
+    {
+      id: 'apushcon3-economy-2',
+      type: 'text' as const,
+      content: `
 > **Source D. Alexander Hamilton, *Report on the Subject of Manufactures*, December 5, 1791**
 >
 > "The expediency of encouraging manufactures in the United States, which was not long since deemed very questionable, appears at this time to be pretty generally admitted."

@@ -1,3 +1,5 @@
+import { predatorPreyFig } from './bio-figures'
+
 export const bioFeedbackPart4Data = {
   topicSlug: 'feedback-mechanisms',
   sections: [
@@ -90,6 +92,7 @@ Hypothetical data for a songbird population on a small island:
     },
     {
       id: 'bio-feedback-mechanisms-p4-s4-predator-prey',
+      figure: predatorPreyFig,
       type: 'text' as const,
       content: `
 ### Negative feedback 2: predator and prey cycles

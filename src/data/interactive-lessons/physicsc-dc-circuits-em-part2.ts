@@ -1,3 +1,5 @@
+import { mixedNetworkFig } from './physicsc-em-figures'
+
 export const physCEMCircuitsPart2Data = {
   topicSlug: 'dc-circuits-physics-c-em',
   sections: [
@@ -41,6 +43,7 @@ In series the largest resistor dissipates the most power ($P = I^2R$ with shared
     {
       id: 'physicsc-dc-circuits-em-p2-worked',
       type: 'text' as const,
+      figure: mixedNetworkFig,
       content: `### Worked Example — Reducing a Mixed Network
 
 **Problem.** A $12\\,\\text{V}$ battery (no internal resistance) is connected to a $4\\,\\Omega$ resistor in series with the *parallel* combination of a $6\\,\\Omega$ and a $3\\,\\Omega$ resistor. Find (a) the total current from the battery and (b) the power dissipated in the $6\\,\\Omega$ resistor.

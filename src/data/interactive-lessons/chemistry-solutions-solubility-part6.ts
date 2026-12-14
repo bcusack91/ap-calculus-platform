@@ -228,7 +228,7 @@ Net ionic equation: $Ag^{+}(aq) + Cl^{-}(aq) \\rightarrow AgCl(s)$
       id: 'ss6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

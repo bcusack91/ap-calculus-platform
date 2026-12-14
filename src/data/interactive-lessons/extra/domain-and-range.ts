@@ -606,7 +606,7 @@ You can now (1) define domain and range, (2) read them off a graph, (3) find a d
       {
         id: 'dr5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

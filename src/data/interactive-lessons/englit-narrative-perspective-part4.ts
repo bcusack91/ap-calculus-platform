@@ -45,6 +45,28 @@ In 1918 the novelist May Sinclair borrowed the phrase to describe Dorothy Richar
 `
     },
     {
+      id: 'englitna4-james-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which sentence is the clearest example of interior monologue as the lesson defines it?`,
+            options: [
+              `She must buy the gloves first; the shop would shut at four, and then there was the letter.`,
+              `Gloves first the shop shuts at four and then that letter oh I must not forget the letter`,
+              `"I must buy the gloves first," she thought, worried that the shop would soon be closing.`,
+              `She remembered that she had to buy the gloves before the shop closed at four o'clock.`
+            ],
+            correctAnswer: 1,
+            explanation: `Interior monologue gives thoughts directly in the first person and present tense, with no narrator's tags and loose punctuation, as in the unpunctuated sentence about the letter. The version with "She must" in the past tense is free indirect discourse, third person in the character's idiom.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna4-dalloway',
       type: 'text' as const,
       content: `
@@ -59,7 +81,12 @@ Virginia Woolf's *Mrs. Dalloway* (1925) covers a single June day in London in 19
 > What a lark! What a plunge! For so it had always seemed to her, when, with a little squeak of the hinges, which she could hear now, she had burst open the French windows and plunged at Bourton into the open air. How fresh, how calm, stiller than this of course, the air was in the early morning; like the flap of a wave; the kiss of a wave; chill and sharp and yet (for a girl of eighteen as she then was) solemn, feeling as she did, standing there at the open window, that something awful was about to happen...
 >
 > — Virginia Woolf, *Mrs. Dalloway*, 1925
-
+`
+    },
+    {
+      id: 'englitna4-dalloway-2',
+      type: 'text' as const,
+      content: `
 ### Tracing the Associations
 
 | Step | Text | How the mind moves |

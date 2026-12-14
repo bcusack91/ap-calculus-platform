@@ -51,6 +51,28 @@ Notice what the prompt does **not** ask. It does not ask you to find every devic
 `
     },
     {
+      id: 'englitpo6-prompt-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which plan for a body paragraph best fits what the Question 1 prompt actually asks?`,
+            options: [
+              `List every device in the poem, stanza by stanza, with a quotation for each`,
+              `Paraphrase each stanza so the reader understands what happens in the poem`,
+              `Judge whether the poem's ending is convincing and explain your verdict`,
+              `Explain how the shift in stanza 3 turns the speaker's grief into gratitude`
+            ],
+            correctAnswer: 3,
+            explanation: `The prompt asks how choices create a meaning, and explaining what a shift does to the speaker's attitude does that. Listing every device is one of the three things the lesson says the prompt does not ask for, along with paraphrase and judging quality.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo6-thesis',
       type: 'text' as const,
       content: `

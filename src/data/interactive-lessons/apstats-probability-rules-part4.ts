@@ -1,8 +1,11 @@
+import { diseaseTreeFig } from './stats-figures'
+
 export const apStatsProbabilityPart4Data = {
   topicSlug: 'probability-rules-apstats',
   sections: [
     {
       id: 'apstats-probability-rules-p4-intro',
+      figure: diseaseTreeFig,
       type: 'text' as const,
       content: `# 📈 Conditional Probability
 
@@ -190,7 +193,7 @@ $$P(\\text{disease}|\\text{positive}) = \\frac{P(\\text{disease} \\cap \\text{po
       id: 'apstats-probability-rules-p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Conditional Probability** ✅
+**Part Check: Conditional Probability** ✅
       `,
       exercise: {
         questions: [

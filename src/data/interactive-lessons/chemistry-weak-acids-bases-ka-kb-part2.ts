@@ -237,7 +237,7 @@ Compare: 0.10 M $HCl$ has $pH = 1.00$. Same concentration, but the weak acid has
       id: 'wk2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — ICE Tables for Weak Acids** ✅
+**Part Check: ICE Tables for Weak Acids** ✅
       `,
       exercise: {
         questions: [

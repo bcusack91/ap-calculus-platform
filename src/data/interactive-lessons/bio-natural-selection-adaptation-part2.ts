@@ -1,3 +1,5 @@
+import { selectionModesFig } from './bio-figures'
+
 export const bioNatSelectionPart2Data = {
   topicSlug: 'natural-selection-adaptation',
   sections: [
@@ -22,6 +24,7 @@ The key analytical tools are the **mean** (where the peak of the curve sits) and
     },
     {
       id: 'nsp2-three-modes',
+      figure: selectionModesFig,
       type: 'text' as const,
       content: `
 ### The Three Modes — Comparison Table

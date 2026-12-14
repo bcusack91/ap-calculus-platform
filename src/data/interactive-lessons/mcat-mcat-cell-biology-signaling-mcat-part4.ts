@@ -17,9 +17,12 @@ export const mcatCellSignalingPart4Data = {
 | Kinase phosphorylates substrate | **Phosphatases** remove the phosphate (PP1 reverses PKA targets; tyrosine phosphatases reset RTKs) |
 | cAMP/cGMP rise | **Phosphodiesterases** hydrolyze them |
 | Ca$^{2+}$ rises | SERCA/PMCA pumps and Na$^+$/Ca$^{2+}$ exchange restore ~100 nM |
-| Receptor active at surface | Desensitization and downregulation (below) |
-
-<!-- yield:low -->
+| Receptor active at surface | Desensitization and downregulation (below) |`
+    },
+    {
+      id: 'sig4-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - The GAPs that accelerate G-alpha's GTPase are the **RGS proteins** (regulators of G-protein signaling).
 <!-- /yield -->
 
@@ -114,26 +117,6 @@ Both cholera and pertussis raise cAMP — one by jamming the accelerator ON, one
 - Signaling ↔ endocrine: every hormone in the endocrine chapters uses one of these four receptor classes; classify the ligand's chemistry first and the mechanism follows`
     },
     {
-      id: 'sig4-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Signal That Will Not Switch Off
-
-**Problem 1.** Intestinal cells raise cAMP when a Gs-coupled hormone is added, and cAMP returns to baseline minutes after the hormone is washed out. A second batch is pretreated with cholera toxin before the hormone is added.
-
-- **(a)** In untreated cells, which two OFF steps return cAMP to baseline after washout?
-- **(b)** In toxin-treated cells, what happens to cAMP after washout, and why?
-- **(c)** In toxin-treated cells, would a receptor antagonist lower cAMP?
-- **(d)** In toxin-treated cells, would an adenylyl cyclase inhibitor lower cAMP?
-
-**(a) Normal shutdown.** G-alpha-s hydrolyzes its GTP with its intrinsic GTPase, so adenylyl cyclase stops; phosphodiesterases then hydrolyze the cAMP already made.
-
-**(b) Toxin.** cAMP stays high. Cholera toxin ADP-ribosylates G-alpha-s and blocks its GTPase, so G-alpha-s stays ON and keeps stimulating adenylyl cyclase. A response that outlasts its ligand marks a termination defect; in the gut, the cAMP hyperactivates CFTR and causes secretory diarrhea.
-
-**(c) Receptor antagonist.** No. The lesion sits at G-alpha-s, downstream of the receptor. The locked G protein no longer needs receptor input, so blocking the receptor cannot switch it off.
-
-**(d) Cyclase inhibitor.** Yes. Adenylyl cyclase lies downstream of the locked G-alpha-s, so blocking it stops cAMP synthesis, and the phosphodiesterases, which still work, clear the cAMP already made.`
-    },
-    {
       id: 'sig4-quiz2',
       type: 'multiple-choice' as const,
       content: `**MCAT Integration** 🎯`,
@@ -155,6 +138,26 @@ Both cholera and pertussis raise cAMP — one by jamming the accelerator ON, one
           }
         ]
       }
+    },
+    {
+      id: 'sig4-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Signal That Will Not Switch Off
+
+**Problem 1.** Intestinal cells raise cAMP when a Gs-coupled hormone is added, and cAMP returns to baseline minutes after the hormone is washed out. A second batch is pretreated with cholera toxin before the hormone is added.
+
+- **(a)** In untreated cells, which two OFF steps return cAMP to baseline after washout?
+- **(b)** In toxin-treated cells, what happens to cAMP after washout, and why?
+- **(c)** In toxin-treated cells, would a receptor antagonist lower cAMP?
+- **(d)** In toxin-treated cells, would an adenylyl cyclase inhibitor lower cAMP?
+
+**(a) Normal shutdown.** G-alpha-s hydrolyzes its GTP with its intrinsic GTPase, so adenylyl cyclase stops; phosphodiesterases then hydrolyze the cAMP already made.
+
+**(b) Toxin.** cAMP stays high. Cholera toxin ADP-ribosylates G-alpha-s and blocks its GTPase, so G-alpha-s stays ON and keeps stimulating adenylyl cyclase. A response that outlasts its ligand marks a termination defect; in the gut, the cAMP hyperactivates CFTR and causes secretory diarrhea.
+
+**(c) Receptor antagonist.** No. The lesion sits at G-alpha-s, downstream of the receptor. The locked G protein no longer needs receptor input, so blocking the receptor cannot switch it off.
+
+**(d) Cyclase inhibitor.** Yes. Adenylyl cyclase lies downstream of the locked G-alpha-s, so blocking it stops cAMP synthesis, and the phosphodiesterases, which still work, clear the cAMP already made.`
     },
     {
       id: 'sig4-summary',

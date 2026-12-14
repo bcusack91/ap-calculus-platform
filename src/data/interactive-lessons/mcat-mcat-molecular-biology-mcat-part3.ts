@@ -15,9 +15,12 @@ export const mcatMolBioPart3Data = {
 - **Start codon**: AUG = methionine (eukaryotic ribosomes scan from the 5' cap to the first AUG; prokaryotes start with fMet)
 - **Degenerate** (redundant): Multiple codons per amino acid (especially at 3rd "wobble" position)
 - **NOT ambiguous**: Each codon specifies exactly ONE amino acid
-- **Universal** (nearly): Same code in almost all organisms (minor exceptions in mitochondria)
-
-### Wobble Position — Why Degeneracy Matters
+- **Universal** (nearly): Same code in almost all organisms (minor exceptions in mitochondria)`
+    },
+    {
+      id: 'mb3-intro-2',
+      type: 'text' as const,
+      content: `### Wobble Position — Why Degeneracy Matters
 
 The 3rd base of a codon has "relaxed" base-pairing rules:
 - One tRNA can recognize multiple codons that differ only at position 3

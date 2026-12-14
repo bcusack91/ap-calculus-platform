@@ -32,7 +32,7 @@ These are the rotational twins of "area under $F$–$t$ = $\\Delta p$" and "slop
       type: 'text' as const,
       content: `### Worked Example — A Flywheel Spun Up by a Motor
 
-A flywheel with $I = 3.0$ $kg\\cdot m^{2}$ starts from rest. The motor's torque graph rises in a straight line from $0$ to $8.0$ N·m during $0$–$2.0$ s, stays at $8.0$ N·m from $2.0$ s to $5.0$ s, then falls linearly to $0$ at $6.0$ s. Find the final angular speed.
+A flywheel with $I = 3.0$ $\\text{kg·m}^{2}$ starts from rest. The motor's torque graph rises in a straight line from $0$ to $8.0$ N·m during $0$–$2.0$ s, stays at $8.0$ N·m from $2.0$ s to $5.0$ s, then falls linearly to $0$ at $6.0$ s. Find the final angular speed.
 
 **Step 1 — Split the area into shapes.**
 
@@ -42,7 +42,7 @@ A flywheel with $I = 3.0$ $kg\\cdot m^{2}$ starts from rest. The motor's torque 
 
 **Step 2 — Add.** $J_{\\text{ang}} = 8.0 + 24 + 4.0 = 36$ N·m·s $= \\Delta L$.
 
-**Step 3 — Convert to angular speed.** Starting from rest, $L_f = 36$ $kg\\cdot m^{2}/s$:
+**Step 3 — Convert to angular speed.** Starting from rest, $L_f = 36$ $\\text{kg·m}^{2}/\\text{s}$:
 
 $$\\omega_f = \\frac{L_f}{I} = \\frac{36}{3.0} = 12 \\text{ rad/s}$$
 
@@ -53,7 +53,7 @@ $$\\omega_f = \\frac{L_f}{I} = \\frac{36}{3.0} = 12 \\text{ rad/s}$$
     {
       id: 'am5-mcq1',
       type: 'mcq' as const,
-      question: 'A net torque $\\tau(t) = 3t^2$ (N·m) acts on a wheel with $I = 2$ $kg\\cdot m^{2}$, starting from rest. Its angular speed at $t = 2$ s is:',
+      question: 'A net torque $\\tau(t) = 3t^2$ (N·m) acts on a wheel with $I = 2$ $\\text{kg·m}^{2}$, starting from rest. Its angular speed at $t = 2$ s is:',
       options: ['$4$ rad/s', '$12$ rad/s', '$16$ rad/s', '$24$ rad/s'],
       correctAnswer: 0,
       explanation: 'The angular impulse is $\\int_0^2 3t^2\\,dt = t^3\\big|_0^2 = 8$ N·m·s $= \\Delta L$, so $\\omega = 8/2 = 4$ rad/s. Treating the torque as constant at its final value of 12 N·m overestimates the impulse.'
@@ -87,7 +87,7 @@ The system's total $L$ changes only if something **outside** the system exerts a
 
 ### Worked Example — Two Disks Coupled by Friction
 
-Disk A ($I_A = 2.0$ $kg\\cdot m^{2}$) spins at $10$ rad/s. Disk B ($I_B = 3.0$ $kg\\cdot m^{2}$) is at rest on the same frictionless axle. B is lowered onto A, and friction between them brings them to a common angular speed.
+Disk A ($I_A = 2.0$ $\\text{kg·m}^{2}$) spins at $10$ rad/s. Disk B ($I_B = 3.0$ $\\text{kg·m}^{2}$) is at rest on the same frictionless axle. B is lowered onto A, and friction between them brings them to a common angular speed.
 
 **System A + B:** no external torque about the axle, so
 
@@ -95,8 +95,8 @@ $$L_i = (2.0)(10) = 20 = (2.0 + 3.0)\\,\\omega_f \\implies \\omega_f = 4.0 \\tex
 
 **Each disk separately:**
 
-- Angular impulse on B: $\\Delta L_B = 3.0(4.0) - 0 = +12$ $kg\\cdot m^{2}/s$
-- Angular impulse on A: $\\Delta L_A = 2.0(4.0) - 20 = -12$ $kg\\cdot m^{2}/s$
+- Angular impulse on B: $\\Delta L_B = 3.0(4.0) - 0 = +12$ $\\text{kg·m}^{2}/\\text{s}$
+- Angular impulse on A: $\\Delta L_A = 2.0(4.0) - 20 = -12$ $\\text{kg·m}^{2}/\\text{s}$
 
 Equal and opposite, as Newton's third law requires. If the coupling took $0.50$ s, the average friction torque on each disk had magnitude $12/0.50 = 24$ N·m.
 
@@ -108,15 +108,15 @@ Equal and opposite, as Newton's third law requires. If the coupling took $0.50$ 
       question: 'In the two-disk example, which statement about the angular impulse that disk B exerts on disk A is correct?',
       options: ['It is equal and opposite to the impulse on B', 'It is larger, because A was the one spinning at first', 'It is smaller, because A has less rotational inertia', 'It is zero, because friction is internal to the pair'],
       correctAnswer: 0,
-      explanation: 'The friction torques on the two disks are a Newton\'s-third-law pair, so the angular impulses are equal in size and opposite in direction ($-12$ and $+12$ $kg\\cdot m^{2}/s$). Friction is internal to the pair, which keeps the total angular momentum fixed, but each disk still receives an impulse.'
+      explanation: 'The friction torques on the two disks are a Newton\'s-third-law pair, so the angular impulses are equal in size and opposite in direction ($-12$ and $+12$ $\\text{kg·m}^{2}/\\text{s}$). Friction is internal to the pair, which keeps the total angular momentum fixed, but each disk still receives an impulse.'
     },
     {
       id: 'am5-mcq5',
       type: 'mcq' as const,
-      question: 'A wheel with $I = 0.40$ $kg\\cdot m^{2}$ spinning at $15$ rad/s is stopped by a brake in $3.0$ s. The average braking torque has magnitude:',
+      question: 'A wheel with $I = 0.40$ $\\text{kg·m}^{2}$ spinning at $15$ rad/s is stopped by a brake in $3.0$ s. The average braking torque has magnitude:',
       options: ['$6.0$ N·m', '$18$ N·m', '$2.0$ N·m', '$45$ N·m'],
       correctAnswer: 2,
-      explanation: 'The change in angular momentum is $0.40(15) = 6.0$ $kg\\cdot m^{2}/s$, so $\\tau_{\\text{avg}} = \\Delta L/\\Delta t = 6.0/3.0 = 2.0$ N·m. The value 6.0 is the angular impulse itself, not the torque.'
+      explanation: 'The change in angular momentum is $0.40(15) = 6.0$ $\\text{kg·m}^{2}/\\text{s}$, so $\\tau_{\\text{avg}} = \\Delta L/\\Delta t = 6.0/3.0 = 2.0$ N·m. The value 6.0 is the angular impulse itself, not the torque.'
     },
     {
       id: 'am5-mcq6',

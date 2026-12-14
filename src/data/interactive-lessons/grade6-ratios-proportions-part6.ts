@@ -38,12 +38,12 @@ Sale price: $40 - 8 = 32$ → **\\$32** ✅
       exercise: {
         questions: [
           {
-                    "question": "$60 shirt, 25% off. Sale price?",
+                    "question": "\\$60 shirt, 25% off. Sale price?",
                     "options": [
-                              "$45",
-                              "$15",
-                              "$42",
-                              "$35"
+                              "\\$45",
+                              "\\$15",
+                              "\\$42",
+                              "\\$35"
                     ],
                     "correctAnswer": 0,
                     "explanation": "Discount: 0.25 × 60 = 15. Sale: 60 − 15 = 45."
@@ -80,8 +80,8 @@ Sale price: $40 - 8 = 32$ → **\\$32** ✅
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"A 20% discount on $50 saves you","options":["$10","$20","$40","$5"]},{"label":"Unit rate helps you","options":["Compare prices","Add totals","Multiply quantities","Find averages"]}],
-        correctAnswers: ["$10","Compare prices"],
+        dropdowns: [{"label":"A 20% discount on \\$50 saves you","options":["\\$10","\\$20","\\$40","\\$5"]},{"label":"Unit rate helps you","options":["Compare prices","Add totals","Multiply quantities","Find averages"]}],
+        correctAnswers: ["\\$10","Compare prices"],
         hint1: "0.20 × 50 = ?",
         hint2: "Price per unit lets you compare.",
         explanation: "0.20 × 50 = 10. Unit rate = comparison tool."

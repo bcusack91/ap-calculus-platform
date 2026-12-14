@@ -41,6 +41,28 @@ Two points matter most:
 `
     },
     {
+      id: 'englitpl5-stated-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Near the end of a story, a bitter shopkeeper tells his nephew, "Trust no one, and you'll never be hurt." A student calls this line the story's theme. The best advice is to`,
+            options: [
+              `accept it, since a stated theme settles the question of meaning`,
+              `ignore it, since only implied themes count as a work's meaning`,
+              `test it against who says it, when, and what the plot shows`,
+              `replace it with a broader claim about human nature in general`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson says a stated theme "is still evidence, not a verdict," and a character's maxim belongs to a person at a moment in the plot, here a bitter one. Ignoring it goes too far the other way, since stated themes are still evidence to weigh.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpl5-magi',
       type: 'text' as const,
       content: `
@@ -60,7 +82,12 @@ The narrator has been commenting all along. On the first page, Della's crying "i
 > They are the magi.
 >
 > — O. Henry, "The Gift of the Magi," 1905
-
+`
+    },
+    {
+      id: 'englitpl5-magi-2',
+      type: 'text' as const,
+      content: `
 ### Reading the Stated Theme
 
 | Move in the paragraph | What it does |
@@ -135,7 +162,12 @@ Early in the affair, at dawn above the sea at Oreanda, Gurov's thoughts sound li
 > And in this constancy, in this complete indifference to the life and death of each of us, there lies hid, perhaps, a pledge of our eternal salvation, of the unceasing movement of life upon earth, of unceasing progress towards perfection.
 
 He concludes that "everything is beautiful in this world when one reflects: everything except what we think or do ourselves when we forget our human dignity and the higher aims of our existence." Notice who is thinking it and when: a man in the middle of a casual affair, soothed by scenery. The story will test this calm thought rather than adopt it. (Compare Crane's correspondent, who finds in the same indifference of the sea no comfort at all.)
-
+`
+    },
+    {
+      id: 'englitpl5-chekhov-2',
+      type: 'text' as const,
+      content: `
 ### The Ending
 
 The lovers now meet in secret in Moscow. The last paragraph:
@@ -190,7 +222,12 @@ Chekhov's story supports more than one theme, and they pull against each other.
 | **Love does not free people from the lives they have made.** | The lovers are "a pair of birds of passage, caught and forced to live in different cages"; they ask how to escape "this intolerable bondage" |
 
 The first theme says love transforms; the third says it changes nothing outside the self. The story's meaning lives in that **tension**: love transforms the lovers, but not their situation.
-
+`
+    },
+    {
+      id: 'englitpl5-competing-2',
+      type: 'text' as const,
+      content: `
 ### Handling Competing Themes in an Essay
 
 | Weak | Strong |

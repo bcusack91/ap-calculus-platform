@@ -1,3 +1,5 @@
+import { twoLoopFig } from './physicsc-em-figures'
+
 export const physCEMCircuitsPart3Data = {
   topicSlug: 'dc-circuits-physics-c-em',
   sections: [
@@ -37,6 +39,7 @@ Around any closed loop, the total change in potential is zero — a statement of
     {
       id: 'physicsc-dc-circuits-em-p3-worked',
       type: 'text' as const,
+      figure: twoLoopFig,
       content: `### Worked Example — A Two-Loop Circuit
 
 **Problem.** A battery $\\mathcal{E} = 12\\,\\text{V}$ connects to node A. From A, two parallel branches run to node B: branch 1 has $R_1 = 4\\,\\Omega$, branch 2 has $R_2 = 6\\,\\Omega$. From B the current returns through $R_3 = 2\\,\\Omega$ back to the battery. Find the current $I_3$ through $R_3$.

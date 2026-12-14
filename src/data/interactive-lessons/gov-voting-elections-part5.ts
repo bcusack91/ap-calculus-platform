@@ -19,8 +19,28 @@ export const govVotingElectionsPart5Data = {
 | Voting access evolution (Jim Crow 1877-1965 → 15th Amendment enforced through the VRA 1965 + reauthorizations → ongoing debates over state voting laws → 2020 COVID expansion of mail and early voting) |
 | Polarization + partisan voting evolution (more crossover voting in the 1960s-70s → about 95% of partisans backing their own nominee today; declining ticket-splitting; nationalization of politics) |
 
-> 🔑 Key idea: AMERICAN ELECTIONS have undergone DRAMATIC TRANSFORMATIONS over 235 years. SUFFRAGE expanded from a small fraction of adults (1789, mostly White male property owners) to nearly all adult citizens — through CONSTITUTIONAL AMENDMENTS (15th 1870 race + 19th 1920 women + 23rd 1961 DC + 24th 1964 poll tax + 26th 1971 age 18) + LEGISLATION (VRA 1965 + reauthorizations) + COURT DECISIONS; and states still set many voting rules, so debates over voter ID, early voting and mail voting continue (EK 5.1). CAMPAIGNS evolved from FRONT-PORCH (1880s candidates didn't actively campaign) → WHISTLE-STOPS (1900s-30s train tours) → RADIO ERA (1930s-50s; FDR Fireside Chats) → TELEVISION ERA (1960-2000; Kennedy-Nixon 1960; Reagan media age) → DIGITAL ERA (2008 Obama transformed online organizing + fundraising) → PODCAST/SOCIAL/AI ERA (2020s; manosphere podcasts + TikTok + X + AI deepfakes). CAMPAIGN FINANCE evolved from minimal regulation (Tillman 1907 + Taft-Hartley 1947 unenforced) → COMPREHENSIVE REGULATION POST-WATERGATE (FECA 1971 + 1974 amendments) → BUCKLEY 1976 (struck spending limits + created independent expenditure loophole) → BCRA 2002 (banned soft money) → CITIZENS UNITED 2010 + SpeechNow 2010 (created SUPER PAC era + corporate political spending) → MCCUTCHEON 2014 (struck aggregate individual limits); 2024 was the most expensive federal election cycle on record. VOTING ACCESS — Jim Crow 1877-1965 systematically excluded Black voters via poll taxes + literacy tests + grandfather clauses + white primaries + violence; VRA 1965 + reauthorizations (1970/75/82/2006) enforced the 15th Amendment and restored access; states continue to change voting rules (voter ID, early and mail voting), and those changes remain contested; 2020 COVID expansion (mail/early voting surged). PARTISAN POLARIZATION — crossover voting was common in the 1960s-70s, but today about 95% of partisans vote for their own party's presidential nominee; ticket-splitting (D pres + R Senate) is RARE; politics has nationalized; members of Congress vote with their party far more often than in the 1960s-70s.
+> 🔑 Key idea: This part tracks four long-term changes. Suffrage grew from mainly White male property owners in 1789 to nearly all adult citizens through amendments (15th, 19th, 23rd, 24th, 26th), the Voting Rights Act of 1965 and court rulings, after Jim Crow laws blocked Black voters for almost a century. Campaigns moved from front-porch speeches to train tours, radio, television, the internet and now podcasts and social media, each giving candidates new ways to reach voters. Campaign finance moved from little regulation to post-Watergate rules: FECA (1971, amended 1974) created the FEC and disclosure; Buckley v. Valeo (1976) struck spending limits and opened the door to unlimited independent spending; BCRA (2002) banned soft money; Citizens United and SpeechNow (2010) produced super PACs; and McCutcheon (2014) struck aggregate limits. Meanwhile, voters became far more loyal to one party.
       `
+    },
+    {
+      id: 'govvotin5-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: campaign finance over time**`,
+      exercise: {
+        questions: [
+          {
+            question: "According to the overview, what did Buckley v. Valeo (1976) do to campaign finance?",
+            options: [
+                "Created the Federal Election Commission and the first disclosure rules",
+                "Struck down spending limits and opened an independent-spending loophole",
+                "Banned unlimited soft-money donations to the national party committees",
+                "Struck down aggregate limits on how much one person can give in total"
+            ],
+            correctAnswer: 1,
+            explanation: "The overview says BUCKLEY (1976) struck spending limits and created the independent-expenditure loophole. FECA (1971, with its 1974 amendments) created the FEC and disclosure rules, BCRA (2002) banned soft money, and McCutcheon (2014) struck aggregate individual limits."
+          }
+        ]
+      }
     },
     {
       id: 'govvotin5-content',
@@ -60,8 +80,33 @@ Following Compromise of 1877 + federal abandonment of enforcement:
 - **PROGRESSIVE ERA** — state-by-state expansion 1890s-1910s
 - **NAWSA** (Carrie Chapman Catt) + **NWP** (Alice Paul) — leadership organizations
 - **19TH AMENDMENT (Aug 18 1920)** — TN was 36th state to ratify; "Anthony Amendment" — vote cannot be denied based on sex
-- **EFFECT** — added ~26M women voters; doubled electorate; women slightly more cautious about new freedom (lower turnout initially)
-
+- **EFFECT**: added about 26M potential women voters, roughly doubling the electorate; women's turnout was lower at first and has exceeded men's since 1980
+      `
+    },
+    {
+      id: 'govvotin5-check-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: suffrage and Jim Crow**`,
+      exercise: {
+        questions: [
+          {
+            question: "Why did the 15th Amendment (1870) fail to protect most Black Southerners' voting rights until 1965?",
+            options: [
+                "It covered only federal elections and left state elections unregulated",
+                "Congress formally repealed it as part of the Compromise of 1877 deal",
+                "The Supreme Court struck it down in the 1915 case Guinn v. United States",
+                "After 1877, states blocked them with poll taxes and literacy tests"
+            ],
+            correctAnswer: 3,
+            explanation: "The lesson says the 15th Amendment was effectively suspended from 1877 to 1965: after federal enforcement ended, Jim Crow states used poll taxes, literacy tests, grandfather clauses, white primaries and violence. The amendment was never repealed and covers all elections, and Guinn v. United States (1915) struck down grandfather clauses rather than the amendment."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govvotin5-content-2',
+      type: 'text' as const,
+      content: `
 ### Civil Rights Era (1957-1968)
 
 - **CIVIL RIGHTS ACT 1957** — Eisenhower-era; created Civil Rights Commission + DOJ Civil Rights Division
@@ -86,9 +131,49 @@ Following Compromise of 1877 + federal abandonment of enforcement:
 - **AFTER THE VRA** — Congress reauthorized the act several times (most recently in 2006); states still set many voting rules, and debates over voter ID, early voting and mail voting continue. Note: later court rulings on the VRA's coverage formula are not tested; the exam focuses on the 15th Amendment → VRA → state voting laws sequence (EK 5.1)
 - **AUTOMATIC VOTER REGISTRATION** — adopted by about two dozen states + DC since 2015
 - **2020 COVID EXPANSION** — more than 40% of voters cast ballots by mail; early voting expanded
-- **POST-2020 RESTRICTIONS** — GA SB 202 2021; AZ + FL + IA + TX + WI new laws; courts blocked some
-- **2024 TRUMP GOP MAIL VOTE SHIFT** — Trump reversed GOP opposition; encouraged GOP mail voting; Republicans embraced early voting
-
+- **POST-2020 CHANGES**: some states tightened rules on mail voting, drop boxes and ID (for example Georgia's SB 202 in 2021, Florida and Texas), while others expanded mail and early voting; courts blocked some provisions
+- **2024 SHIFT**: after discouraging mail voting in 2020, the Trump campaign and the Republican Party urged supporters to vote early and by mail
+      `
+    },
+    {
+      id: 'govvotin5-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which 1965 LANDMARK LEGISLATION restored BLACK VOTING ACCESS by banning literacy tests + creating PRECLEARANCE for jurisdictions with HISTORY OF DISCRIMINATION?",
+            options: [
+              "The Voting Rights Act of 1965, suspending literacy tests and requiring preclearance in covered jurisdictions",
+              "The Civil Rights Act of 1964, banning segregation in public accommodations and creating preclearance for school jurisdictions",
+              "The 24th Amendment, banning poll taxes and literacy tests for voting in federal and state elections",
+              "The Civil Rights Act of 1957, creating the Civil Rights Commission and a Justice Department division",
+            ],
+            correctAnswer: 0,
+            explanation: "The Voting Rights Act of 1965, passed after the Selma marches, suspended literacy tests and required jurisdictions with a history of discrimination to get federal preclearance before changing voting rules (Section 5). Black registration in Mississippi rose from 6.7% in 1964 to 59.8% in 1967. The Civil Rights Act of 1964 targeted segregation in public accommodations and jobs and created no preclearance. The 24th Amendment banned poll taxes only, and only in federal elections. The Civil Rights Act of 1957 created the Civil Rights Commission but was far weaker."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govvotin5-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year that 26TH AMENDMENT lowered VOTING AGE from 21 to 18 during VIETNAM WAR (fastest amendment ratification ever).",
+            answer: '1971',
+            acceptableAnswers: ['1971'],
+            hint: '26TH AMENDMENT (1971) — lowered voting age 21 → 18; Vietnam War context ("old enough to fight, old enough to vote"); FASTEST amendment ratification in US history (3 months 8 days from Congress passage); expanded electorate by ~11M young voters; followed Oregon v. Mitchell 1970 SCOTUS decision that Congress could lower voting age for federal but not state elections (would have created chaos); 18-29 turnout has historically been LOWEST.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govvotin5-content-3',
+      type: 'text' as const,
+      content: `
 ## Campaign + Media Evolution
 
 ### Front-Porch Campaigns (1880s-1900s)
@@ -118,24 +203,90 @@ Following Compromise of 1877 + federal abandonment of enforcement:
 - **DAISY AD 1964** — Johnson campaign nuclear war ad against Goldwater; ran ONCE but became famous
 - **REAGAN MEDIA AGE 1980-1988** — "Great Communicator"; daily message discipline; theatrical campaign events
 - **NEGATIVE ADS EXPLOSION** — Willie Horton 1988; Swift Boat 2004; defining genre of TV politics
-- **CABLE NEWS** — CNN founded 1980; Fox News 1996; MSNBC 1996; transformed news cycle from daily to 24/7
-
+- **CABLE NEWS** — CNN founded 1980; Fox News 1996 (launched by Rupert Murdoch with Roger Ailes as its chief; it became the most-watched cable news channel, with a largely conservative audience); MSNBC 1996; transformed news cycle from daily to 24/7
+      `
+    },
+    {
+      id: 'govvotin5-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Cable news network launched in 1996 by Rupert Murdoch, with Roger Ailes as its chief, that became the most-watched cable news channel, with a largely conservative audience.",
+            answer: 'Fox News',
+            acceptableAnswers: ['Fox News', 'Fox', 'fox news', 'Fox News Channel', 'FOX', 'FOX News'],
+            hint: 'Launched the same year as MSNBC (1996); Roger Ailes had been a Republican media consultant. It helped move cable news toward opinion programming.'
+          },
+          {
+            prompt: "Democratic president who won the 1948 election in an upset after a whistle-stop tour, defeating Tom DEWEY, whom pollsters predicted would win.",
+            answer: 'Truman',
+            acceptableAnswers: ['Truman', 'Harry Truman', 'TRUMAN', 'truman', 'President Truman'],
+            hint: 'HARRY TRUMAN 1948 — defeated Tom DEWEY in upset (Chicago Daily Tribune\'s "DEWEY DEFEATS TRUMAN" headline became iconic); famous WHISTLE-STOP TOUR through Midwest with "Give \'em Hell, Harry" rallying cry; pollsters used FLAWED QUOTA SAMPLING + stopped polling weeks before election; 1948 marked end of pre-scientific quota polling + transition to systematic random sampling; 303-189 EC + 49.6-45.1 popular vote.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govvotin5-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each CAMPAIGN ERA to its DOMINANT MEDIUM/CHARACTERISTICS.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "FRONT-PORCH ERA (1880s-1900s) — _______:",
+            options: ['Candidates did not actively campaign; voters came to candidate; Garfield + Harrison + McKinley exemplars', 'FDR Fireside Chats transformed presidential communication; first political radio ads; Long + Coughlin populist voices', 'Kennedy-Nixon 1960 first televised debate; Daisy Ad 1964; Reagan Great Communicator; negative ads explosion (Horton 1988; Swift Boat 2004)', 'Obama 2008 transformative digital operation; small donor Internet fundraising; social media; Big Data analytics', 'Long-form podcast interviews + TikTok and other social platforms + concern over AI deepfakes']
+          },
+          {
+            label: "TELEVISION ERA (1960-2004) — _______:",
+            options: ['Candidates did not actively campaign; voters came to candidate; Garfield + Harrison + McKinley exemplars', 'FDR Fireside Chats transformed presidential communication; first political radio ads; Long + Coughlin populist voices', 'Kennedy-Nixon 1960 first televised debate; Daisy Ad 1964; Reagan Great Communicator; negative ads explosion (Horton 1988; Swift Boat 2004)', 'Obama 2008 transformative digital operation; small donor Internet fundraising; social media; Big Data analytics', 'Long-form podcast interviews + TikTok and other social platforms + concern over AI deepfakes']
+          }
+        ],
+        correctAnswers: ['Candidates did not actively campaign; voters came to candidate; Garfield + Harrison + McKinley exemplars', 'Kennedy-Nixon 1960 first televised debate; Daisy Ad 1964; Reagan Great Communicator; negative ads explosion (Horton 1988; Swift Boat 2004)'],
+        hint1: 'FRONT-PORCH ERA (1880s-1900s) — considered undignified for candidates to actively seek office; voters came to candidate\'s home; James Garfield 1880 (Mentor OH) + Benjamin Harrison 1888 (Indianapolis) + William McKinley 1896 (Canton OH ~750,000 visitors); William Jennings Bryan 1896 BROKE convention by traveling country giving speeches (lost to McKinley but established precedent for active campaigning).',
+        hint2: 'TELEVISION ERA (1960-2000) — Kennedy-Nixon 1960 first televised presidential debate (Kennedy looked young + tan + relaxed; Nixon sweaty + 5 o\'clock shadow + recovering from illness; radio listeners thought Nixon won; TV viewers thought Kennedy won — signaled TV importance); Daisy Ad 1964 LBJ nuclear war ad against Goldwater (ran ONCE but became famous); Reagan 1980-88 "Great Communicator" daily message discipline + theatrical events; negative ads explosion — Willie Horton 1988 (Bush vs Dukakis) + Swift Boat 2004 (anti-Kerry); cable news (CNN 1980 + Fox 1996 + MSNBC 1996) transformed news cycle to 24/7.'
+      }
+    },
+    {
+      id: 'govvotin5-content-4',
+      type: 'text' as const,
+      content: `
 ### Digital Era (2000-present)
 
 - **DEAN 2004** — first major digital campaign; Internet fundraising + organizing; collapsed
 - **OBAMA 2008** — transformative digital operation; small donor fundraising via Internet; social media use; Big Data analytics
-- **ROMNEY 2012** — Big Data Operation Orca crashed Election Day
+- **ROMNEY 2012**: its Election Day turnout app, Orca, failed
 - **OBAMA 2012** — sophisticated Project Narwhal data + microtargeting
-- **TRUMP 2016** — exploited Twitter + Facebook; Cambridge Analytica controversy; Russia interference; Brad Parscale digital director
-- **BIDEN 2020 + 2024** — sophisticated digital + traditional ground game
+- **TRUMP 2016**: used Twitter for free media and heavily targeted Facebook ads (digital director Brad Parscale); the campaign era also brought disputes over Cambridge Analytica's data use and Russian social-media interference
+- **BIDEN 2020 + HARRIS 2024**: digital fundraising plus a traditional ground game
 
 ### Podcast + Social Media + AI Era (2020s)
 
 - **PODCASTS** — Joe Rogan #1 podcast; The Daily NYT; Pod Save America (left); Ben Shapiro + Megyn Kelly (right)
-- **MANOSPHERE 2024** — Joe Rogan + Theo Von + Andrew Schulz + Lex Fridman + Shawn Ryan + Adin Ross + Nelk Boys + Patrick Bet-David + Tucker Carlson + Logan Paul; reached YOUNG MEN; Trump did extensive interviews; central to the young-men shift to Trump 2020-2024
-- **SOCIAL MEDIA** — TikTok rising; Instagram + YouTube + X (Musk's X especially openly pro-Trump 2024); Facebook declining for politics
-- **AI + DEEPFAKES** — Trump fake AI Taylor Swift endorsement; Biden robocall NH primary; emerging concern
-
+- **PODCAST INTERVIEWS 2024**: candidates sat for long-form interviews to reach audiences that skip traditional news (Trump on shows popular with young men such as The Joe Rogan Experience; Harris on Call Her Daddy); young men moved toward Trump between 2020 and 2024
+- **SOCIAL MEDIA**: TikTok rising; Instagram, YouTube and X (whose owner, Elon Musk, backed Trump in 2024); Facebook less central for politics
+- **AI + DEEPFAKES**: an emerging concern (for example an AI robocall imitating President Biden before the 2024 New Hampshire primary)
+      `
+    },
+    {
+      id: 'govvotin5-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each CAMPAIGN ERA to its DOMINANT MEDIUM/CHARACTERISTICS.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "PODCAST + SOCIAL + AI ERA (2020s) — _______:",
+            options: ['Candidates did not actively campaign; voters came to candidate; Garfield + Harrison + McKinley exemplars', 'FDR Fireside Chats transformed presidential communication; first political radio ads; Long + Coughlin populist voices', 'Kennedy-Nixon 1960 first televised debate; Daisy Ad 1964; Reagan Great Communicator; negative ads explosion (Horton 1988; Swift Boat 2004)', 'Obama 2008 transformative digital operation; small donor Internet fundraising; social media; Big Data analytics', 'Long-form podcast interviews + TikTok and other social platforms + concern over AI deepfakes']
+          }
+        ],
+        correctAnswers: ['Long-form podcast interviews + TikTok and other social platforms + concern over AI deepfakes'],
+        hint1: 'PODCAST + SOCIAL + AI ERA (2020s): candidates use long podcast interviews and social platforms to reach voters directly, and AI-made fakes are a new worry.'
+      }
+    },
+    {
+      id: 'govvotin5-content-5',
+      type: 'text' as const,
+      content: `
 ## Campaign Finance Evolution
 
 ### Pre-Regulation Era (Pre-1907)
@@ -159,7 +310,7 @@ Following Compromise of 1877 + federal abandonment of enforcement:
 
 ### BCRA Era (2002-2010)
 
-- **BIPARTISAN CAMPAIGN REFORM ACT 2002 (McCAIN-FEINGOLD)** — banned SOFT MONEY to parties + ELECTIONEERING COMMUNICATIONS; signed by Bush 2002
+- **BIPARTISAN CAMPAIGN REFORM ACT 2002 (McCAIN-FEINGOLD)** : banned SOFT MONEY to national parties + limited corporate- and union-funded ELECTIONEERING COMMUNICATIONS near elections; signed by Bush 2002
 - **MCCONNELL v. FEC (2003)** — upheld most BCRA provisions
 - **WISCONSIN RIGHT TO LIFE (2007)** — narrowed BCRA's electioneering definition
 
@@ -171,106 +322,7 @@ Following Compromise of 1877 + federal abandonment of enforcement:
 - **DARK MONEY ERA** — 501(c)(4) groups spending undisclosed
 - **SUPER PAC + MEGA-DONOR ERA** — Adelson + Soros + Bloomberg + Musk + Mercer + Koch
 - **2024 SPENDING** — the most expensive federal cycle on record (about \\$16 billion by OpenSecrets' estimate); Elon Musk alone spent more than \\$250 million backing Trump
-
-## Voting Access Evolution
-
-| Era | Voting Access |
-|---|---|
-| **Founding 1789-1850s** | A small fraction of adults; mostly White male property owners |
-| **Jacksonian 1828-1860** | Property requirements dropped; most White men could vote |
-| **Reconstruction 1865-77** | Black men + 15th Am 1870; brief surge then suppression |
-| **Jim Crow 1877-1965** | Black voters systematically excluded via poll taxes + literacy tests + grandfather clauses + white primaries + violence |
-| **Women's Suffrage 1920** | 19th Am added ~26M women voters; doubled electorate |
-| **Civil Rights 1965** | VRA 1965 restored Black voting access; transformed Southern politics |
-| **Vietnam 1971** | 26th Am lowered voting age to 18; +11M young voters |
-| **Motor Voter 1993** | DMV registration; expanded access |
-| **2000s-Present** | States keep changing voting rules (voter ID, early and mail voting); the changes remain contested |
-| **COVID 2020** | More than 40% voted by mail; early voting expanded |
-| **Post-2020** | Some states tightened (GA SB 202); 2024 Trump GOP mail vote shift |
-
-## Polarization Evolution
-
-| Year | Party Loyalty (Pres) | Ticket-Splitting | Congressional Party Voting |
-|---|---|---|---|
-| **1960** | ~75% | High (cross-party voting common) | ~70% |
-| **1980** | ~85% | Declining | ~80% |
-| **2000** | ~90% | Significantly declining | ~88% |
-| **2024** | ~95% | RARE | ~95%+ |
-
-> 🔑 Key takeaway: AMERICAN ELECTIONS underwent DRAMATIC TRANSFORMATIONS over 235 years. SUFFRAGE expanded from a small fraction of adults (1789, mostly White male property owners) to nearly all adult citizens through 5 amendments (15th 1870 race + 19th 1920 women + 23rd 1961 DC + 24th 1964 poll tax + 26th 1971 age 18) + VRA 1965 + reauthorizations (1970/75/82/2006) + court decisions (Smith v. Allwright 1944 white primaries + Harper 1966 state poll taxes); Jim Crow 1877-1965 systematically excluded Black voters via poll taxes + literacy tests + grandfather clauses (Guinn 1915 struck) + white primaries + violence; the VRA (1965) enforced the 15th Amendment, and state voting laws remain contested. CAMPAIGN ERA EVOLUTION — FRONT-PORCH 1880s-1900s (Garfield + Harrison + McKinley; candidates didn't actively campaign; Bryan 1896 broke convention) → WHISTLE-STOP 1900s-40s (TR + Wilson + FDR + Truman 1948 "Give 'em Hell" tour) → RADIO 1930s-50s (FDR Fireside Chats + Long + Coughlin) → TELEVISION 1960-2000 (Kennedy-Nixon 1960 first debate visual victory + Daisy Ad 1964 + Reagan Great Communicator + negative ads explosion Willie Horton 1988 + Swift Boat 2004 + cable news CNN 1980 + Fox 1996 + MSNBC 1996) → DIGITAL 2000-present (Dean 2004 first digital + Obama 2008 transformed online + Cambridge Analytica + Trump Twitter) → PODCAST/SOCIAL/AI 2020s (Rogan + manosphere 2024 + TikTok + X/Musk + AI deepfakes). CAMPAIGN FINANCE EVOLUTION — pre-regulation (Tillman 1907 + Taft-Hartley 1947 unenforced) → FECA 1971 + 1974 (FEC + disclosure + limits + public financing post-Watergate) → BUCKLEY 1976 (struck spending limits + created independent expenditure loophole) → SOFT MONEY 1990s-2002 (party unlimited "party building" workaround) → BCRA 2002 (banned soft money + electioneering ads) → CITIZENS UNITED 2010 (corporate 1st Am rights for independent expenditures) + SPEECHNOW 2010 (created Super PACs unlimited contributions) → MCCUTCHEON 2014 (struck aggregate limits); 2024 set a spending record. POLARIZATION EVOLUTION — crossover voting common in the 1960s-70s → about 95% party loyalty in presidential voting today; ticket-splitting RARE; nationalization of politics; far more party-line voting in Congress than in the 1960s-70s.
       `
-    },
-    {
-      id: 'govvotin5-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "Which 1965 LANDMARK LEGISLATION restored BLACK VOTING ACCESS by banning literacy tests + creating PRECLEARANCE for jurisdictions with HISTORY OF DISCRIMINATION?",
-            options: [
-              "The Voting Rights Act of 1965, suspending literacy tests and requiring preclearance in covered jurisdictions",
-              "The Civil Rights Act of 1964, banning segregation in public accommodations and creating preclearance for school jurisdictions",
-              "The 24th Amendment, banning poll taxes and literacy tests for voting in federal and state elections",
-              "The Civil Rights Act of 1957, creating the Civil Rights Commission and a Justice Department division",
-            ],
-            correctAnswer: 0,
-            explanation: 'VOTING RIGHTS ACT 1965 — THE most important voting rights law in US history; signed by LBJ Aug 6 1965 after SELMA BLOODY SUNDAY March 7 1965 (state troopers + posse beat marchers crossing Edmund Pettus Bridge; televised images shocked country) + LBJ "WE SHALL OVERCOME" SPEECH March 15 1965 to joint session; Section 2 bans racial discrimination in voting nationwide (permanent); Section 5 PRECLEARANCE required covered jurisdictions to get federal approval; Section 4(b) coverage formula; REAUTHORIZED 1970+1975+1982 (Reagan; added RESULTS test) + 2006 (Bush 25 years); IMPACT — Black voter registration in MS rose 6.7% (1964) → 59.8% (1967); transformed Southern politics + created MAJORITY-MINORITY DISTRICTS; debates over state voting laws such as voter ID continue today.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govvotin5-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
-      exercise: {
-        questions: [
-          {
-            prompt: "Year that 26TH AMENDMENT lowered VOTING AGE from 21 to 18 during VIETNAM WAR (fastest amendment ratification ever).",
-            answer: '1971',
-            acceptableAnswers: ['1971'],
-            hint: '26TH AMENDMENT (1971) — lowered voting age 21 → 18; Vietnam War context ("old enough to fight, old enough to vote"); FASTEST amendment ratification in US history (3 months 8 days from Congress passage); expanded electorate by ~11M young voters; followed Oregon v. Mitchell 1970 SCOTUS decision that Congress could lower voting age for federal but not state elections (would have created chaos); 18-29 turnout has historically been LOWEST.'
-          },
-          {
-            prompt: "1996 NETWORK launched by Rupert Murdoch + Roger Ailes that became dominant Republican-aligned cable news outlet.",
-            answer: 'Fox News',
-            acceptableAnswers: ['Fox News', 'Fox', 'fox news', 'Fox News Channel', 'FOX', 'FOX News'],
-            hint: 'FOX NEWS (1996) — launched by Rupert Murdoch + Roger Ailes (former Republican media consultant); fundamentally changed cable news with explicit conservative editorial stance; ~2.4M primetime viewers (2024); central to Republican political ecosystem; Sean Hannity + Tucker Carlson (until 2023) + Laura Ingraham + Jesse Watters; transformed news from mostly neutral broadcast network era to partisan cable era; matched by MSNBC 1996 (Dem-aligned ~1.2M).'
-          },
-          {
-            prompt: "Democratic president who won the 1948 election in an upset after a whistle-stop tour, defeating Tom DEWEY, whom pollsters predicted would win.",
-            answer: 'Truman',
-            acceptableAnswers: ['Truman', 'Harry Truman', 'TRUMAN', 'truman', 'President Truman'],
-            hint: 'HARRY TRUMAN 1948 — defeated Tom DEWEY in upset (Chicago Daily Tribune\'s "DEWEY DEFEATS TRUMAN" headline became iconic); famous WHISTLE-STOP TOUR through Midwest with "Give \'em Hell, Harry" rallying cry; pollsters used FLAWED QUOTA SAMPLING + stopped polling weeks before election; 1948 marked end of pre-scientific quota polling + transition to systematic random sampling; 303-189 EC + 49.6-45.1 popular vote.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govvotin5-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each CAMPAIGN ERA to its DOMINANT MEDIUM/CHARACTERISTICS.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "FRONT-PORCH ERA (1880s-1900s) — _______:",
-            options: ['Candidates did not actively campaign; voters came to candidate; Garfield + Harrison + McKinley exemplars', 'FDR Fireside Chats transformed presidential communication; first political radio ads; Long + Coughlin populist voices', 'Kennedy-Nixon 1960 first televised debate; Daisy Ad 1964; Reagan Great Communicator; negative ads explosion (Horton 1988; Swift Boat 2004)', 'Obama 2008 transformative digital operation; small donor Internet fundraising; social media; Big Data analytics', 'Joe Rogan + manosphere podcast circuit + TikTok + Musk\'s X + AI deepfakes; Trump 2024 sharp young-men shift']
-          },
-          {
-            label: "TELEVISION ERA (1960-2004) — _______:",
-            options: ['Candidates did not actively campaign; voters came to candidate; Garfield + Harrison + McKinley exemplars', 'FDR Fireside Chats transformed presidential communication; first political radio ads; Long + Coughlin populist voices', 'Kennedy-Nixon 1960 first televised debate; Daisy Ad 1964; Reagan Great Communicator; negative ads explosion (Horton 1988; Swift Boat 2004)', 'Obama 2008 transformative digital operation; small donor Internet fundraising; social media; Big Data analytics', 'Joe Rogan + manosphere podcast circuit + TikTok + Musk\'s X + AI deepfakes; Trump 2024 sharp young-men shift']
-          },
-          {
-            label: "PODCAST + SOCIAL + AI ERA (2020s) — _______:",
-            options: ['Candidates did not actively campaign; voters came to candidate; Garfield + Harrison + McKinley exemplars', 'FDR Fireside Chats transformed presidential communication; first political radio ads; Long + Coughlin populist voices', 'Kennedy-Nixon 1960 first televised debate; Daisy Ad 1964; Reagan Great Communicator; negative ads explosion (Horton 1988; Swift Boat 2004)', 'Obama 2008 transformative digital operation; small donor Internet fundraising; social media; Big Data analytics', 'Joe Rogan + manosphere podcast circuit + TikTok + Musk\'s X + AI deepfakes; Trump 2024 sharp young-men shift']
-          }
-        ],
-        correctAnswers: ['Candidates did not actively campaign; voters came to candidate; Garfield + Harrison + McKinley exemplars', 'Kennedy-Nixon 1960 first televised debate; Daisy Ad 1964; Reagan Great Communicator; negative ads explosion (Horton 1988; Swift Boat 2004)', 'Joe Rogan + manosphere podcast circuit + TikTok + Musk\'s X + AI deepfakes; Trump 2024 sharp young-men shift'],
-        hint1: 'FRONT-PORCH ERA (1880s-1900s) — considered undignified for candidates to actively seek office; voters came to candidate\'s home; James Garfield 1880 (Mentor OH) + Benjamin Harrison 1888 (Indianapolis) + William McKinley 1896 (Canton OH ~750,000 visitors); William Jennings Bryan 1896 BROKE convention by traveling country giving speeches (lost to McKinley but established precedent for active campaigning).',
-        hint2: 'TELEVISION ERA (1960-2000) — Kennedy-Nixon 1960 first televised presidential debate (Kennedy looked young + tan + relaxed; Nixon sweaty + 5 o\'clock shadow + recovering from illness; radio listeners thought Nixon won; TV viewers thought Kennedy won — signaled TV importance); Daisy Ad 1964 LBJ nuclear war ad against Goldwater (ran ONCE but became famous); Reagan 1980-88 "Great Communicator" daily message discipline + theatrical events; negative ads explosion — Willie Horton 1988 (Bush vs Dukakis) + Swift Boat 2004 (anti-Kerry); cable news (CNN 1980 + Fox 1996 + MSNBC 1996) transformed news cycle to 24/7.',
-        hint3: 'PODCAST + SOCIAL + AI ERA (2020s) — Joe Rogan #1 podcast; MANOSPHERE PODCAST CIRCUIT 2024 (Joe Rogan + Theo Von + Andrew Schulz + Lex Fridman + Shawn Ryan + Adin Ross + Nelk Boys + Patrick Bet-David + Tucker Carlson + Logan Paul); Trump did extensive interviews + drove a sharp YOUNG MEN SHIFT toward Trump 2020-2024; TikTok rising; Instagram + YouTube + X/Musk openly pro-Trump 2024; AI + DEEPFAKES emerging concern (Trump fake AI Taylor Swift endorsement + Biden robocall NH primary).'
-      }
     },
     {
       id: 'govvotin5-applied',
@@ -287,10 +339,47 @@ Following Compromise of 1877 + federal abandonment of enforcement:
               "Buckley banned independent spending, McCutcheon restored it in 1976, and Citizens United applied those limits to unions but not to corporations.",
             ],
             correctAnswer: 0,
-            explanation: 'COMPREHENSIVE CAMPAIGN FINANCE TRAJECTORY: (1) PRE-FECA — Tillman 1907 + Taft-Hartley 1947 + Publicity Act 1910 unenforced; Mark Hanna McKinley 1896. (2) FECA 1971 + 1974 (Watergate) — FEC + disclosure + contribution + spending limits + public financing. (3) BUCKLEY v. VALEO 1976 — upheld contribution limits + disclosure + public financing as preventing corruption; struck spending limits + independent expenditures + self-funding as 1st Am violations; established "MONEY = SPEECH"; created INDEPENDENT EXPENDITURE LOOPHOLE. (4) SOFT MONEY 1990s-2002 — party "party building" workaround. (5) BCRA / McCAIN-FEINGOLD 2002 — banned soft money + electioneering communications; McConnell v. FEC 2003 upheld; Wisconsin Right to Life 2007 narrowed. (6) CITIZENS UNITED 2010 — 5-4 Kennedy struck BCRA on corporate/union independent expenditures; 1st Am protects speaker identity-neutral approach; reversed Austin 1990; Obama criticized at 2010 SOTU (Alito "not true"). (7) SPEECHNOW 2010 DC Circuit — created Super PACs (unlimited contributions to independent expenditure-only PACs). (8) McCUTCHEON 2014 — 5-4 Roberts struck aggregate limits. (9) DARK MONEY — 501(c)(4) undisclosed (Crossroads GPS + Heritage Action). (10) MEGA-DONOR ERA — Adelson + Soros + Bloomberg + Mercer + Koch + 2024 MUSK (more than \\$250M backing Trump); a tiny share of donors supplies a large share of the money. (11) 2024 was the costliest cycle on record (about \\$16B, OpenSecrets estimate), with Super PACs spending billions. (12) CONSTITUTIONAL SHIFT — corruption prevention → speech protection + speaker identity-neutral. (13) POLITICAL EFFECTS — money flow shifted to Super PACs + 501(c)(4)s; mega-donor influence; costs exploded. (14) REFORMS — DISCLOSE Act + Freedom to Vote Act fail filibuster; small donor matching (NYC + DC); amendment requires impossible supermajorities. (15) LEGITIMACY CONCERNS — transparency more achievable than spending limits.'
+            explanation: "The law moved from building limits to protecting spending. FECA (1971, amended 1974 after Watergate) created the FEC, disclosure and limits; Buckley v. Valeo (1976) kept contribution limits but struck spending limits as limits on speech; BCRA (2002) banned soft money to national parties; Citizens United (2010) protected corporate and union independent spending; SpeechNow (2010) produced super PACs; McCutcheon (2014) struck aggregate limits. The other options reverse these: Buckley kept disclosure, BCRA cut soft money, Citizens United loosened limits, and McCutcheon came in 2014, not 1976."
           }
         ]
       }
+    },
+    {
+      id: 'govvotin5-content-6',
+      type: 'text' as const,
+      content: `
+## Voting Access Evolution
+
+| Era | Voting Access |
+|---|---|
+| **Founding 1789-1850s** | A small fraction of adults; mostly White male property owners |
+| **Jacksonian 1828-1860** | Property requirements dropped; most White men could vote |
+| **Reconstruction 1865-77** | Black men + 15th Am 1870; brief surge then suppression |
+| **Jim Crow 1877-1965** | Black voters systematically excluded via poll taxes + literacy tests + grandfather clauses + white primaries + violence |
+| **Women's Suffrage 1920** | 19th Am added ~26M potential women voters; roughly doubled the electorate |
+| **Civil Rights 1965** | VRA 1965 restored Black voting access; transformed Southern politics |
+| **Vietnam 1971** | 26th Am lowered voting age to 18; +11M young voters |
+| **Motor Voter 1993** | DMV registration; expanded access |
+| **2000s-Present** | States keep changing voting rules (voter ID, early and mail voting); the changes remain contested |
+| **COVID 2020** | More than 40% voted by mail; early voting expanded |
+| **Post-2020** | Some states tightened rules (GA SB 202), others expanded access; in 2024 Republicans urged supporters to vote early and by mail |
+      `
+    },
+    {
+      id: 'govvotin5-content-7',
+      type: 'text' as const,
+      content: `
+## Polarization Evolution
+
+| Year | Party Loyalty (Pres) | Ticket-Splitting | Congressional Party Voting |
+|---|---|---|---|
+| **1960** | ~75% | High (cross-party voting common) | ~70% |
+| **1980** | ~85% | Declining | ~80% |
+| **2000** | ~90% | Significantly declining | ~88% |
+| **2024** | ~95% | RARE | ~95%+ |
+
+> 🔑 Key takeaway: Change in American elections has come in bursts, usually after a crisis or a movement: Reconstruction, the women's suffrage campaign, the civil rights movement, Vietnam and Watergate each produced new amendments or laws. Expansion was not one-way: the 15th Amendment was undercut for nearly a century until the Voting Rights Act enforced it, and states still revise rules on ID, registration and mail voting. New media have repeatedly let candidates bypass gatekeepers, from FDR's radio chats to 2020s podcasts. Campaign finance law has swung from limits toward protecting spending as speech, so money now flows heavily through independent groups. And partisanship has hardened: crossover voting and ticket-splitting were common in the 1960s, but today about 95% of partisans back their own party's presidential nominee.
+      `
     }
   ]
 }

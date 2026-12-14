@@ -75,7 +75,7 @@ All of electromagnetic induction flows from one principle: **a changing magnetic
       exercise: {
         questions: [
           {
-            question: 'A 500-turn coil of area 0.02 $m^{2}$ is in a field that changes from 0.4 T to 0 T in 0.1 s. A 10 Ω resistor is connected across the coil. The average current through the resistor is:',
+            question: 'A 500-turn coil of area 0.02 $\\text{m}^{2}$ is in a field that changes from 0.4 T to 0 T in 0.1 s. A 10 Ω resistor is connected across the coil. The average current through the resistor is:',
             options: [
               '0.4 A',
               '4 A',
@@ -196,7 +196,7 @@ Test your understanding of the entire electromagnetic induction unit.
               '12.6 mA'
             ],
             correctAnswer: 1,
-            explanation: '$A = \\pi(0.1)^2 = 0.0314$ $m^{2}$. $|\\varepsilon| = A \\cdot dB/dt = (0.0314)(0.2) = 6.28 \\times 10^{-3}$ V. $I = \\varepsilon/R = 6.28 \\times 10^{-3}/5 = 1.26 \\times 10^{-3}$ A = 1.26 mA.'
+            explanation: '$A = \\pi(0.1)^2 = 0.0314$ $\\text{m}^{2}$. $|\\varepsilon| = A \\cdot dB/dt = (0.0314)(0.2) = 6.28 \\times 10^{-3}$ V. $I = \\varepsilon/R = 6.28 \\times 10^{-3}/5 = 1.26 \\times 10^{-3}$ A = 1.26 mA.'
           },
           {
             question: 'A long straight wire carries a steady current up the page. A conducting loop to the right of the wire is moved directly away from it. The induced current in the loop is:',
@@ -210,7 +210,7 @@ Test your understanding of the entire electromagnetic induction unit.
             explanation: 'The wire\'s field points into the page at the loop and weakens with distance, so the into-page flux decreases; the induced current adds into-page field, which is clockwise. A steady current still gives a changing flux when the loop moves through the nonuniform field.'
           },
           {
-            question: 'The field through a stationary loop of area 0.040 $m^{2}$ changes steadily from 0.50 T in one direction to 0.50 T in the opposite direction in 0.20 s. The magnitude of the average induced EMF is:',
+            question: 'The field through a stationary loop of area 0.040 $\\text{m}^{2}$ changes steadily from 0.50 T in one direction to 0.50 T in the opposite direction in 0.20 s. The magnitude of the average induced EMF is:',
             options: [
               '0 V',
               '0.10 V',

@@ -156,7 +156,7 @@ $$I_{\\text{total}} = \\frac{18}{8.5} \\approx 2.12 \\text{ A}$$
       id: 'sp3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Combination Circuits**
+**Part Check: Combination Circuits**
       `,
       exercise: {
         questions: [

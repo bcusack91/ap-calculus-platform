@@ -1,3 +1,5 @@
+import { electroplatingFig } from './chem-figures'
+
 export const chemElectrolyticCellsFaradayPart5Data = {
   topicSlug: 'electrolytic-cells-faraday',
   sections: [
@@ -31,6 +33,7 @@ export const chemElectrolyticCellsFaradayPart5Data = {
     },
     {
       id: 'ef5-electroplating',
+      figure: electroplatingFig,
       type: 'text' as const,
       content: `
 ## 🔋 Electroplating
@@ -177,7 +180,7 @@ $\\text{Ag}^+ + e^- \\rightarrow \\text{Ag}$, $n = 1$, $M_{\\text{Ag}} = 107.87$
       id: 'ef5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Applications** ✅
+**Part Check: Applications** ✅
       `,
       exercise: {
         questions: [

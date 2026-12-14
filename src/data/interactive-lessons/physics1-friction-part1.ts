@@ -1,3 +1,5 @@
+import { frictionVsPushFig } from './physics1-figures'
+
 export const physics1FrictionPart1Data = {
   topicSlug: 'friction',
   sections: [
@@ -42,6 +44,7 @@ Understanding the **two types** of friction — static and kinetic — is essent
     {
       id: 'fr1-static-friction',
       type: 'text' as const,
+      figure: frictionVsPushFig,
       content: `
 ## Static Friction in Detail
 
@@ -149,7 +152,7 @@ When surfaces are stationary relative to each other, microscopic bonds form betw
       content: `
 **Friction Calculations** 🧮
 
-A 20 kg box sits on a horizontal surface. $\\mu_s = 0.50$, $\\mu_k = 0.40$, $g = 10$ $m/s^{2}$.
+A 20 kg box sits on a horizontal surface. $\\mu_s = 0.50$, $\\mu_k = 0.40$, $g = 10$ $\\text{m/s}^{2}$.
 
 1) What is the maximum static friction force (in N)?
 
@@ -205,12 +208,12 @@ A 20 kg box sits on a horizontal surface. $\\mu_s = 0.50$, $\\mu_k = 0.40$, $g =
       id: 'fr1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Static vs. Kinetic Friction** ✅
+**Part Check: Static vs. Kinetic Friction** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A 10 kg block on a surface has $\\mu_s = 0.6$ and $\\mu_k = 0.4$. You gradually increase the force you apply. The block just begins to slide when the force reaches ($g = 10$ $m/s^{2}$):',
+            question: 'A 10 kg block on a surface has $\\mu_s = 0.6$ and $\\mu_k = 0.4$. You gradually increase the force you apply. The block just begins to slide when the force reaches ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '40 N',
               '6 N',

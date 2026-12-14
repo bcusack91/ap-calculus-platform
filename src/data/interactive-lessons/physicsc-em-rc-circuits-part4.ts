@@ -1,3 +1,5 @@
+import { rcGraphsFig } from './physicsc-em-figures'
+
 export const physCEMRCPart4Data = {
   topicSlug: "rc-circuits-physics-c-em",
   sections: [
@@ -36,6 +38,7 @@ Understanding the shapes of RC circuit graphs is essential for the AP exam. Ever
     {
       id: 'rc4-charging-graphs',
       type: 'text' as const,
+      figure: rcGraphsFig[0],
       content: `## Charging graphs
 
 ### Capacitor voltage $V_C$
@@ -80,6 +83,7 @@ At any instant, $V_R$ and $V_C$ are **complementary**: they add up to $\\mathcal
     {
       id: 'rc4-discharge-graphs',
       type: 'text' as const,
+      figure: rcGraphsFig[1],
       content: `## Discharging graphs
 
 All quantities decay exponentially:

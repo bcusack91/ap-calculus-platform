@@ -48,6 +48,28 @@ Before 1846 the Missouri Compromise line (36°30') seemed to settle where slaver
       `
     },
     {
+      id: 'apushciv2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'The voting pattern on the Wilmot Proviso (1846) was significant mainly because it showed that',
+            options: [
+              'members of Congress divided over slavery by section rather than by party',
+              'the Whig Party had become the main defender of slavery in the territories',
+              'most Northern voters wanted slavery abolished in the states where it existed',
+              'the Senate was more willing than the House to restrict slavery in new lands'
+            ],
+            correctAnswer: 0,
+            explanation: 'Northerners of both parties backed the Proviso and Southerners of both parties opposed it, an early sign that slavery could split the national parties. The Senate, not the House, blocked it, and the Proviso concerned territories, not existing slave states.'
+          }
+        ]
+      }
+    },
+    {
       id: 'apushciv2-ideology',
       type: 'text' as const,
       content: `
@@ -81,24 +103,13 @@ Southern defenders moved from calling slavery a "necessary evil" to calling it a
       `
     },
     {
-      id: 'apushciv2-quiz1',
+      id: 'apushciv2-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Concept Check** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'The voting pattern on the Wilmot Proviso (1846) was significant mainly because it showed that',
-            options: [
-              'members of Congress divided over slavery by section rather than by party',
-              'the Whig Party had become the main defender of slavery in the territories',
-              'most Northern voters wanted slavery abolished in the states where it existed',
-              'the Senate was more willing than the House to restrict slavery in new lands'
-            ],
-            correctAnswer: 0,
-            explanation: 'Northerners of both parties backed the Proviso and Southerners of both parties opposed it, an early sign that slavery could split the national parties. The Senate, not the House, blocked it, and the Proviso concerned territories, not existing slave states.'
-          },
           {
             question: 'Which of the following best describes the free-labor ideology of the 1850s?',
             options: [
@@ -159,6 +170,26 @@ California's gold rush population applied for admission as a **free state** in 1
 
 > 🔑 **AP Connection:** The Fugitive Slave Act is a strong **unintended consequence** example. A law meant to calm the South made slavery visible in Northern cities and turned moderate Northerners against the "Slave Power."
       `
+    },
+    {
+      id: 'apushciv2-1850-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Why did the Fugitive Slave Act of 1850 turn many moderate Northerners against the "Slave Power"?',
+            options: [
+              'It reopened the African slave trade through Northern ports',
+              'It let Southern juries hear fugitive cases from free states',
+              'It drew Northern officials and bystanders into capturing people',
+              'It made free Black Northerners register with federal marshals'
+            ],
+            correctAnswer: 2,
+            explanation: 'The act made federal commissioners decide cases, denied the accused any testimony, and let marshals order bystanders to help, so slavery reached into Northern streets, as in the Anthony Burns case in Boston. It did not reopen the slave trade, used commissioners rather than juries, and created no registration rule.'
+          }
+        ]
+      }
     },
     {
       id: 'apushciv2-parties',

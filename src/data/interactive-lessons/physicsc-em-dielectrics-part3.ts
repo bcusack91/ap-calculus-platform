@@ -1,3 +1,5 @@
+import { dielectricFig } from './physicsc-em-figures'
+
 export const physCEMDielecPart3Data = {
   topicSlug: "dielectrics-physics-c-em",
   sections: [
@@ -31,6 +33,7 @@ In both cases, the net effect is an internal field $\\vec{E}_p$ that **opposes**
     {
       id: 'dielec3-polarization',
       type: 'text' as const,
+      figure: dielectricFig,
       content: `## The Polarization Vector $\\vec{P}$
 
 The **polarization** $\\vec{P}$ is the dipole moment per unit volume:
@@ -55,13 +58,13 @@ For a **uniform** dielectric in a uniform field, $\\nabla \\cdot \\vec{P} = 0$, 
       type: 'mcq' as const,
       question: 'A parallel-plate capacitor is filled with a dielectric ($\\kappa = 4$), and the field inside the dielectric is $E = 1000$ V/m. What is the bound surface charge density $\\sigma_b$?',
       options: [
-        '$3\\varepsilon_0 \\times 1000$ $C/m^{2}$',
-        '$4\\varepsilon_0 \\times 1000$ $C/m^{2}$',
-        '$\\varepsilon_0 \\times 1000$ $C/m^{2}$',
-        '$5\\varepsilon_0 \\times 1000$ $C/m^{2}$'
+        '$3\\varepsilon_0 \\times 1000$ $\\text{C/m}^{2}$',
+        '$4\\varepsilon_0 \\times 1000$ $\\text{C/m}^{2}$',
+        '$\\varepsilon_0 \\times 1000$ $\\text{C/m}^{2}$',
+        '$5\\varepsilon_0 \\times 1000$ $\\text{C/m}^{2}$'
       ],
       correctAnswer: 0,
-      explanation: '$P = \\varepsilon_0(\\kappa - 1)E = \\varepsilon_0(3)(1000) = 3000\\varepsilon_0$. The bound surface charge density equals $P$, so $\\sigma_b = 3\\varepsilon_0 \\times 1000$ $C/m^{2}$.'
+      explanation: '$P = \\varepsilon_0(\\kappa - 1)E = \\varepsilon_0(3)(1000) = 3000\\varepsilon_0$. The bound surface charge density equals $P$, so $\\sigma_b = 3\\varepsilon_0 \\times 1000$ $\\text{C/m}^{2}$.'
     },
     {
       id: 'dielec3-fields',

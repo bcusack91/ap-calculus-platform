@@ -30,9 +30,35 @@ Boiling separates molecules from each other, so stronger intermolecular attracti
 - **Intramolecular H-bonds do not count.** Only H-bonds BETWEEN molecules hold a liquid together. When an O-H sits next to an acceptor on the same molecule, it bonds inward and is no longer available to neighbors, so the boiling point drops: ortho-nitrophenol (O-H bonded to its own nitro group) boils at 216 °C, para-nitrophenol (groups too far apart, so it bonds to neighbors) at 279 °C. The ortho isomer is also less soluble in water for the same reason
 - Within a family: bp rises with chain length (dispersion) and FALLS with branching (less contact surface area — neopentane boils 27 °C below n-pentane)
 
-Reference ladder at comparable molecular weight: **acid > alcohol > amine ≈ ketone/aldehyde > ester > ether ≈ alkane** (e.g., acetic acid 118 °C vs 1-propanol 97 °C vs propanal 49 °C). Primary amines and small carbonyls boil within a few degrees of each other.
-
-### Solubility Logic
+Reference ladder at comparable molecular weight: **acid > alcohol > amine ≈ ketone/aldehyde > ester > ether ≈ alkane** (e.g., acetic acid 118 °C vs 1-propanol 97 °C vs propanal 49 °C). Primary amines and small carbonyls boil within a few degrees of each other.`
+    },
+    {
+      id: 'fgrp2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Properties & Forces** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Rank by boiling point (highest first) for these similar-MW compounds: butanal, 1-butanol, propanoic acid, diethyl ether.`,
+            options: [`1-Butanol > propanoic acid > butanal > diethyl ether`, `Butanal > 1-butanol > propanoic acid > diethyl ether`, `Propanoic acid > 1-butanol > butanal > diethyl ether`, `Diethyl ether > butanal > 1-butanol > propanoic acid`],
+            correctAnswer: 2,
+            yield: 'ULTRA_HIGH',
+            explanation: `The acid H-bonds as a dimer (two H-bonds per pair) — highest. The alcohol self H-bonds — second. Butanal has only dipole-dipole; the ether has the weakest dipole and no donor H — lowest. Force inventory first, then rank.`
+          },
+          {
+            question: `Diethyl ether and 1-butanol have identical molecular formulas ($C_4H_{10}O$), yet the alcohol boils about 83 degrees higher. Both, however, show similar modest solubility in water. Why the asymmetry?`,
+            options: [`The ether is more polar, so it binds water just as well as the alcohol`, `The alcohol partly ionizes in water, while the ether stays neutral`, `Boiling reflects forces with water; solubility reflects self-association`, `Only the alcohol self H-bonds, but both accept H-bonds from water`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Boiling point measures molecule-to-molecule attraction in the pure liquid: only the alcohol has a donor O-H, so only it self-associates. Solubility measures interaction with WATER, and water donates H-bonds to the ether's oxygen just fine. Acceptor-only groups behave differently in the two contexts — a classic discrimination question. The ether is actually the less polar compound, neither compound ionizes appreciably in water, and the roles of the two properties are the other way around: boiling reflects self-association, solubility reflects interaction with water.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fgrp2-intro-2',
+      type: 'text' as const,
+      content: `### Solubility Logic
 
 "Like dissolves like" quantified: each H-bonding group can drag roughly **4-5 carbons** into water. So 1-butanol is somewhat soluble, 1-octanol is not; glucose (six carbons, five OH + ring O) is freely soluble. Additional levers:
 
@@ -77,9 +103,35 @@ Melting also rewards **crystal packing**: symmetric molecules pack well and melt
 
 **(c) The alkanes.** n-Pentane has dispersion only (36 °C). Neopentane has the same formula but is nearly spherical, so it has the least surface contact and boils lowest (9 °C).
 
-**(d) The order.** Acid > alcohol > amine > straight alkane > branched alkane. When two compounds share the strongest force, break the tie with electronegativity (O-H > N-H) or shape (linear > branched).
-
-**Problem 3.** Sodium stearate disperses grease in water, but stearic acid itself does not.
+**(d) The order.** Acid > alcohol > amine > straight alkane > branched alkane. When two compounds share the strongest force, break the tie with electronegativity (O-H > N-H) or shape (linear > branched).`
+    },
+    {
+      id: 'fgrp2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Properties** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which compound is most soluble in water?`,
+            options: [`Glucose`, `1-Hexanol`, `Hexanal`, `Hexane`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Glucose carries five hydroxyls plus a ring oxygen on a six-carbon frame — the OH-per-carbon ratio overwhelms the hydrophobic surface (rule of thumb: one H-bonding group carries 4-5 carbons). 1-Hexanol's single OH cannot carry six carbons well; hexanal is worse; hexane has no polar group at all.`
+          },
+          {
+            question: `An ether solution contains a phenol (pKa 10) and a neutral ether. Which aqueous wash moves the phenol into the water layer and leaves the ether behind?`,
+            options: [`$NaHCO_3$, which turns the phenol into a water-soluble phenoxide`, `NaOH, which turns the phenol into a water-soluble phenoxide`, `HCl, which turns the phenol into a water-soluble cation`, `Plain water, which pulls the phenol out by hydrogen bonding`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Bicarbonate is too weak a base to deprotonate a phenol (pKa 10); it removes only true acids with pKa below about 5. NaOH is strong enough: it converts the phenol to phenoxide, an ion that moves into the water. HCl protonates bases such as amines, not phenols, and a neutral phenol stays mostly in the ether.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fgrp2-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Sodium stearate disperses grease in water, but stearic acid itself does not.
 
 - **(a)** Why is stearic acid insoluble in water?
 - **(b)** What changes when its COOH becomes $COO^- Na^+$?
@@ -110,32 +162,11 @@ Melting also rewards **crystal packing**: symmetric molecules pack well and melt
 **(d) Most fluid.** The cis kink disrupts packing most, so the cis C18 membrane is most fluid: cis C18 > saturated C14 > saturated C18. Chain length sets the amount of dispersion; cis unsaturation is a packing defect. Cholesterol buffers fluidity in both directions.`
     },
     {
-      id: 'fgrp2-quiz1',
+      id: 'fgrp2-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Properties & Forces** 🎯`,
+      content: `**Quick check: Properties** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Rank by boiling point (highest first) for these similar-MW compounds: butanal, 1-butanol, propanoic acid, diethyl ether.`,
-            options: [`1-Butanol > propanoic acid > butanal > diethyl ether`, `Butanal > 1-butanol > propanoic acid > diethyl ether`, `Propanoic acid > 1-butanol > butanal > diethyl ether`, `Diethyl ether > butanal > 1-butanol > propanoic acid`],
-            correctAnswer: 2,
-            yield: 'ULTRA_HIGH',
-            explanation: `The acid H-bonds as a dimer (two H-bonds per pair) — highest. The alcohol self H-bonds — second. Butanal has only dipole-dipole; the ether has the weakest dipole and no donor H — lowest. Force inventory first, then rank.`
-          },
-          {
-            question: `Diethyl ether and 1-butanol have identical molecular formulas ($C_4H_{10}O$), yet the alcohol boils about 83 degrees higher. Both, however, show similar modest solubility in water. Why the asymmetry?`,
-            options: [`The ether is more polar, so it binds water just as well as the alcohol`, `The alcohol partly ionizes in water, while the ether stays neutral`, `Boiling reflects forces with water; solubility reflects self-association`, `Only the alcohol self H-bonds, but both accept H-bonds from water`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Boiling point measures molecule-to-molecule attraction in the pure liquid: only the alcohol has a donor O-H, so only it self-associates. Solubility measures interaction with WATER, and water donates H-bonds to the ether's oxygen just fine. Acceptor-only groups behave differently in the two contexts — a classic discrimination question. The ether is actually the less polar compound, neither compound ionizes appreciably in water, and the roles of the two properties are the other way around: boiling reflects self-association, solubility reflects interaction with water.`
-          },
-          {
-            question: `Which compound is most soluble in water?`,
-            options: [`Glucose`, `1-Hexanol`, `Hexanal`, `Hexane`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Glucose carries five hydroxyls plus a ring oxygen on a six-carbon frame — the OH-per-carbon ratio overwhelms the hydrophobic surface (rule of thumb: one H-bonding group carries 4-5 carbons). 1-Hexanol's single OH cannot carry six carbons well; hexanal is worse; hexane has no polar group at all.`
-          },
           {
             question: `A mixture of benzoic acid and neutral naphthalene in ether can be separated by shaking with aqueous NaHCO3 because:`,
             options: [`Bicarbonate deprotonates naphthalene, making it water-soluble`, `Bicarbonate deprotonates benzoic acid, making it water-soluble`, `Bicarbonate protonates benzoic acid, making it water-soluble`, `Bicarbonate hydrolyzes benzoic acid, making it water-soluble`],

@@ -1,3 +1,5 @@
+import { ucmThreeArrowsFig } from './physics1-figures'
+
 export const physics1UniformCircularMotionPart4Data = {
   topicSlug: 'uniform-circular-motion',
   sections: [
@@ -21,6 +23,7 @@ To describe circular motion, track three arrows at every instant: the position (
     {
       id: 'uc4-position-vector',
       type: 'text' as const,
+      figure: ucmThreeArrowsFig,
       content: `
 ## Three Arrows at Every Instant
 
@@ -66,7 +69,7 @@ $$\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T} = 2\\pi f$$
 |----------|--------|-------|-------------|
 | Angular velocity | $\\omega$ | rad/s | $\\omega = 2\\pi f = 2\\pi/T$ |
 | Linear speed | $v$ | m/s | $v = r\\omega$ |
-| Centripetal acceleration | $a_c$ | $m/s^{2}$ | $a_c = r\\omega^2 = v\\omega$ |
+| Centripetal acceleration | $a_c$ | $\\text{m/s}^{2}$ | $a_c = r\\omega^2 = v\\omega$ |
 
 ### Converting Between Linear and Angular
 
@@ -134,7 +137,7 @@ For a rotating solid object (like a wheel):
 
 2) A point on the rim of the wheel in problem 1 has what linear speed (in m/s, round to 3 significant figures)?
 
-3) What is the centripetal acceleration of that point (in $m/s^{2}$, round to nearest whole number)?
+3) What is the centripetal acceleration of that point (in $\\text{m/s}^{2}$, round to nearest whole number)?
       `,
       exercise: {
         boxes: 3,
@@ -142,7 +145,7 @@ For a rotating solid object (like a wheel):
         hint1: '$\\omega = 2\\pi f = 2\\pi(3)$.',
         hint2: '$v = r\\omega$.',
         hint3: '$a_c = r\\omega^2$ or $v^2/r$.',
-        explanation: '1) $\\omega = 2\\pi(3) = 6\\pi = 18.85 \\approx 18.8$ rad/s. 2) $v = 0.35 \\times 18.85 = 6.60 \\approx 6.6$ m/s. 3) $a_c = 0.35 \\times 18.85^2 = 0.35 \\times 355.3 = 124.4 \\approx 124$ $m/s^{2}$.'
+        explanation: '1) $\\omega = 2\\pi(3) = 6\\pi = 18.85 \\approx 18.8$ rad/s. 2) $v = 0.35 \\times 18.85 = 6.60 \\approx 6.6$ m/s. 3) $a_c = 0.35 \\times 18.85^2 = 0.35 \\times 355.3 = 124.4 \\approx 124$ $\\text{m/s}^{2}$.'
       }
     },
     {
@@ -178,7 +181,7 @@ For a rotating solid object (like a wheel):
       id: 'uc4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Vectors in Circular Motion** ✅
+**Part Check: Vectors in Circular Motion** ✅
       `,
       exercise: {
         questions: [

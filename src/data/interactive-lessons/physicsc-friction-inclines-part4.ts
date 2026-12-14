@@ -1,9 +1,12 @@
+import { terminalVelocityFig } from './physicsc-mech-figures'
+
 export const physCFrictionPart4Data = {
   topicSlug: "friction-inclines-physics-c",
   sections: [
     {
       id: 'fri4-intro',
       type: 'text' as const,
+      figure: terminalVelocityFig,
       content: `# Friction with Calculus (Velocity-Dependent)
 
 **Part 4 of 7 — Friction & Inclines**

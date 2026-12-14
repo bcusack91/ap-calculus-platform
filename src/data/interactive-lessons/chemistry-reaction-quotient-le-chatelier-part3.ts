@@ -1,3 +1,5 @@
+import { leChatelierFig } from './chem-figures'
+
 export const chemReactionQuotientLeChatPart3Data = {
   topicSlug: 'reaction-quotient-le-chatelier',
   sections: [
@@ -78,6 +80,7 @@ If we add more $NH_{3}$:
     },
     {
       id: 'ql3-worked-example',
+      figure: leChatelierFig,
       type: 'text' as const,
       content: `
 ## 🧪 Worked Example
@@ -208,7 +211,7 @@ For: $\\text{H}_2(g) + \\text{Cl}_2(g) \\rightleftharpoons 2\\,\\text{HCl}(g)$ a
       id: 'ql3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Concentration Stresses** ✅
+**Part Check: Concentration Stresses** ✅
       `,
       exercise: {
         questions: [

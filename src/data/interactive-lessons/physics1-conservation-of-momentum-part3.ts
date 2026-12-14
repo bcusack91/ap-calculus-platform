@@ -204,7 +204,7 @@ Piece 3 moves at $(-2, -2)$ m/s, with speed $|v_3| = \\sqrt{4 + 4} = 2\\sqrt{2} 
       id: 'cm3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Recoil** ✅
+**Part Check: Recoil** ✅
       `,
       exercise: {
         questions: [

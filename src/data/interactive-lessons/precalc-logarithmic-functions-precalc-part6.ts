@@ -237,7 +237,7 @@ For $y = a + b\\log_c x$, multiplying the input by $c$ adds $b$ to the output; m
       id: 'p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

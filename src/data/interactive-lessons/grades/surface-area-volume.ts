@@ -32,12 +32,12 @@ The key idea: **volume is the INSIDE, surface area is the OUTSIDE.** Keep that p
 
 **Think of it as:** How much liquid could it hold? Or, how many little **unit cubes** (1×1×1 cubes) fit inside?
 
-Because we are filling the shape with little cubes, volume is measured in **cubic units** — written with a little **3** like $cm^{3}$, $in^{3}$, $m^{3}$, or $ft^{3}$.
+Because we are filling the shape with little cubes, volume is measured in **cubic units** — written with a little **3** like $\\text{cm}^{3}$, $\\text{in}^{3}$, $m^{3}$, or $\\text{ft}^{3}$.
 
 **Example:** A box that is $3$ cm long, $4$ cm wide, and $2$ cm tall.
 - Bottom layer: $3 \\times 4 = 12$ cubes
 - It is $2$ layers tall, so $12 \\times 2 = 24$ cubes
-- **Volume $= 24$ $cm^{3}$** ✓ (24 cubic centimeters of space inside)
+- **Volume $= 24$ $\\text{cm}^{3}$** ✓ (24 cubic centimeters of space inside)
 
 That is exactly why the volume of a box is **length × width × height** — you're counting how many unit cubes fit inside!`
       },
@@ -50,12 +50,12 @@ That is exactly why the volume of a box is **length × width × height** — you
 
 **Think of it as:** How much wrapping paper do you need to cover it? Or how much paint to cover every side?
 
-To find it, you find the area of **each flat face** and **add them all up**. Because we're adding up areas, surface area is measured in **square units** like $cm^{2}$, $in^{2}$, $m^{2}$, or $ft^{2}$.
+To find it, you find the area of **each flat face** and **add them all up**. Because we're adding up areas, surface area is measured in **square units** like $\\text{cm}^{2}$, $\\text{in}^{2}$, $m^{2}$, or $\\text{ft}^{2}$.
 
 **Example:** A cube has **6 faces**. If each face is a $2$ cm × $2$ cm square:
-- Area of one face: $2 \\times 2 = 4$ $cm^{2}$
-- There are $6$ faces: $6 \\times 4 = 24$ $cm^{2}$
-- **Surface Area $= 24$ $cm^{2}$** ✓
+- Area of one face: $2 \\times 2 = 4$ $\\text{cm}^{2}$
+- There are $6$ faces: $6 \\times 4 = 24$ $\\text{cm}^{2}$
+- **Surface Area $= 24$ $\\text{cm}^{2}$** ✓
 
 > **Watch the units!** Volume uses **cubic** units $(cm^{3})$ because it fills space. Surface area uses **square** units $(cm^{2})$ because it covers a surface.`
       },
@@ -109,7 +109,7 @@ Find the volume of a box: $l = 5$ ft, $w = 3$ ft, $h = 4$ ft.
 
 - Formula: $V = l \\times w \\times h$
 - Plug in: $V = 5 \\times 3 \\times 4$
-- Compute: $V = 15 \\times 4 = 60$ $ft^{3}$ ✓
+- Compute: $V = 15 \\times 4 = 60$ $\\text{ft}^{3}$ ✓
 
 ---
 
@@ -120,7 +120,7 @@ Same box ($5$ ft × $3$ ft × $4$ ft). Find the surface area.
 - Formula: $SA = 2lw + 2lh + 2wh$
 - Plug in: $SA = 2(5 \\times 3) + 2(5 \\times 4) + 2(3 \\times 4)$
 - Each pair: $2(15) + 2(20) + 2(12) = 30 + 40 + 24$
-- Add: $SA = 94$ $ft^{2}$ ✓`
+- Add: $SA = 94$ $\\text{ft}^{2}$ ✓`
       },
       {
         id: 'p2-worked-cube',
@@ -138,10 +138,10 @@ $$V = s^3 \\qquad SA = 6s^2$$
 
 **Example 3 — A cube with side $6$ cm**
 
-- **Volume:** $V = s^3 = 6 \\times 6 \\times 6 = 36 \\times 6 = 216$ $cm^{3}$ ✓
-- **Surface area:** $SA = 6s^2 = 6 \\times (6 \\times 6) = 6 \\times 36 = 216$ $cm^{2}$ ✓
+- **Volume:** $V = s^3 = 6 \\times 6 \\times 6 = 36 \\times 6 = 216$ $\\text{cm}^{3}$ ✓
+- **Surface area:** $SA = 6s^2 = 6 \\times (6 \\times 6) = 6 \\times 36 = 216$ $\\text{cm}^{2}$ ✓
 
-> **Cool but tricky:** for this cube the volume and surface area are both **216**, but the **units are different** — $216$ $cm^{3}$ of space inside vs. $216$ $cm^{2}$ of surface outside. Same number, totally different meaning!
+> **Cool but tricky:** for this cube the volume and surface area are both **216**, but the **units are different** — $216$ $\\text{cm}^{3}$ of space inside vs. $216$ $\\text{cm}^{2}$ of surface outside. Same number, totally different meaning!
 
 Now try one in the boxes below.`
       },
@@ -152,15 +152,15 @@ Now try one in the boxes below.`
 
 A rectangular prism (box) is $\\textbf{8}$ cm long, $\\textbf{2}$ cm wide, and $\\textbf{3}$ cm tall.
 
-**Box 1:** The **volume** in $cm^{3}$ (use $V = l \\times w \\times h$)
-**Box 2:** The **surface area** in $cm^{2}$ (use $SA = 2lw + 2lh + 2wh$)
-**Box 3:** A **cube** has side $5$ cm. Its **volume** in $cm^{3}$ (use $V = s^3$)`,
+**Box 1:** The **volume** in $\\text{cm}^{3}$ (use $V = l \\times w \\times h$)
+**Box 2:** The **surface area** in $\\text{cm}^{2}$ (use $SA = 2lw + 2lh + 2wh$)
+**Box 3:** A **cube** has side $5$ cm. Its **volume** in $\\text{cm}^{3}$ (use $V = s^3$)`,
         exercise: {
           boxes: 3,
           correctAnswers: ['48', '92', '125'],
           hint1: 'Box 1: multiply all three numbers together. Box 2: find $2lw$, $2lh$, and $2wh$, then add. Box 3: multiply $5 \\times 5 \\times 5$.',
           hint2: 'Box 1: $8 \\times 2 \\times 3$. Box 2: $2(8 \\times 2) + 2(8 \\times 3) + 2(2 \\times 3) = 32 + 48 + 12$. Box 3: $5 \\times 5 \\times 5$.',
-          explanation: 'Box 1 (volume): $8 \\times 2 \\times 3 = 48$ $cm^{3}$. Box 2 (surface area): $2(16) + 2(24) + 2(6) = 32 + 48 + 12 = 92$ $cm^{2}$. Box 3 (cube volume): $5^3 = 125$ $cm^{3}$. ✓'
+          explanation: 'Box 1 (volume): $8 \\times 2 \\times 3 = 48$ $\\text{cm}^{3}$. Box 2 (surface area): $2(16) + 2(24) + 2(6) = 32 + 48 + 12 = 92$ $\\text{cm}^{2}$. Box 3 (cube volume): $5^3 = 125$ $\\text{cm}^{3}$. ✓'
         }
       }
     ]
@@ -177,30 +177,30 @@ A rectangular prism (box) is $\\textbf{8}$ cm long, $\\textbf{2}$ cm wide, and $
         type: 'multiple-choice',
         content: `## Guided Practice: Choose the Answer 🎯
 
-Remember: **volume** fills the inside (cubic units, $cm^{3}$), **surface area** covers the outside (square units, $cm^{2}$).`,
+Remember: **volume** fills the inside (cubic units, $\\text{cm}^{3}$), **surface area** covers the outside (square units, $\\text{cm}^{2}$).`,
         exercise: {
           questions: [
             {
               question: 'A box is $4$ m long, $2$ m wide, and $5$ m tall. What is its **volume**?',
               options: [
-                '$11$ $m^{3}$',
-                '$40$ $m^{3}$',
-                '$76$ $m^{3}$',
-                '$20$ $m^{3}$'
+                '$11$ $\\text{m}^{3}$',
+                '$40$ $\\text{m}^{3}$',
+                '$76$ $\\text{m}^{3}$',
+                '$20$ $\\text{m}^{3}$'
               ],
               correctAnswer: 1,
-              explanation: 'Volume of a box is $V = l \\times w \\times h = 4 \\times 2 \\times 5 = 40$ $m^{3}$. ✓'
+              explanation: 'Volume of a box is $V = l \\times w \\times h = 4 \\times 2 \\times 5 = 40$ $\\text{m}^{3}$. ✓'
             },
             {
               question: 'A cube has a side length of $4$ in. What is its **surface area**?',
               options: [
-                '$16$ $in^{2}$',
-                '$64$ $in^{2}$',
-                '$96$ $in^{2}$',
-                '$24$ $in^{2}$'
+                '$16$ $\\text{in}^{2}$',
+                '$64$ $\\text{in}^{2}$',
+                '$96$ $\\text{in}^{2}$',
+                '$24$ $\\text{in}^{2}$'
               ],
               correctAnswer: 2,
-              explanation: 'Surface area of a cube is $SA = 6s^2 = 6 \\times (4 \\times 4) = 6 \\times 16 = 96$ $in^{2}$. ($64$ $in^{3}$ would be the volume, $4^3$.)'
+              explanation: 'Surface area of a cube is $SA = 6s^2 = 6 \\times (4 \\times 4) = 6 \\times 16 = 96$ $\\text{in}^{2}$. ($64$ $\\text{in}^{3}$ would be the volume, $4^3$.)'
             }
           ]
         }
@@ -224,7 +224,7 @@ For each measurement, choose the correct **formula** and the correct **unit type
           ],
           correctAnswers: ['$V = s^3$', 'cubic units $(like cm^{3})$'],
           hint1: 'A cube has all three dimensions equal to $s$, so its volume multiplies $s$ three times. Because volume fills space, it uses cubic units.',
-          explanation: 'The volume of a cube is $V = s^3$ (that is $s \\times s \\times s$), and volume is always measured in **cubic units** like $cm^{3}$ because you are filling space with little cubes. ✓'
+          explanation: 'The volume of a cube is $V = s^3$ (that is $s \\times s \\times s$), and volume is always measured in **cubic units** like $\\text{cm}^{3}$ because you are filling space with little cubes. ✓'
         }
       }
     ]
@@ -252,7 +252,7 @@ These ideas show up everywhere! The trick is reading the problem and asking: *am
 | How many cubic feet a moving box holds | **Volume** (inside) |
 
 **Story example:** A fish tank is shaped like a box: $30$ in long, $12$ in wide, $15$ in tall. To find how much water it holds, you fill the *inside* → use **volume**:
-- $V = l \\times w \\times h = 30 \\times 12 \\times 15 = 5400$ $in^{3}$ of water. 🐠
+- $V = l \\times w \\times h = 30 \\times 12 \\times 15 = 5400$ $\\text{in}^{3}$ of water. 🐠
 
 Now use this idea on the problems below!`
       },
@@ -271,7 +271,7 @@ A moving company makes storage boxes that are $\\textbf{6}$ ft long, $\\textbf{3
           correctAnswers: ['36', '72', '64'],
           hint1: 'Box 1 fills the inside → $V = l \\times w \\times h$. Box 2 covers the outside → $SA = 2lw + 2lh + 2wh$. Box 3 is a cube → $V = s^3$.',
           hint2: 'Box 1: $6 \\times 3 \\times 2$. Box 2: $2(6 \\times 3) + 2(6 \\times 2) + 2(3 \\times 2) = 36 + 24 + 12$. Box 3: $4 \\times 4 \\times 4$.',
-          explanation: 'Box 1 (volume): $6 \\times 3 \\times 2 = 36$ $ft^{3}$. Box 2 (surface area): $2(18) + 2(12) + 2(6) = 36 + 24 + 12 = 72$ $ft^{2}$. Box 3 (cube volume): $4^3 = 64$ $ft^{3}$. ✓'
+          explanation: 'Box 1 (volume): $6 \\times 3 \\times 2 = 36$ $\\text{ft}^{3}$. Box 2 (surface area): $2(18) + 2(12) + 2(6) = 36 + 24 + 12 = 72$ $\\text{ft}^{2}$. Box 3 (cube volume): $4^3 = 64$ $\\text{ft}^{3}$. ✓'
         }
       },
       {
@@ -283,13 +283,13 @@ A moving company makes storage boxes that are $\\textbf{6}$ ft long, $\\textbf{3
             {
               question: 'A swimming pool shaped like a box is $10$ m long, $4$ m wide, and $2$ m deep. How much **water** (in cubic meters) does it hold when full?',
               options: [
-                '$16$ $m^{3}$',
-                '$80$ $m^{3}$',
-                '$56$ $m^{3}$',
-                '$48$ $m^{3}$'
+                '$16$ $\\text{m}^{3}$',
+                '$80$ $\\text{m}^{3}$',
+                '$56$ $\\text{m}^{3}$',
+                '$48$ $\\text{m}^{3}$'
               ],
               correctAnswer: 1,
-              explanation: 'Water fills the **inside** of the pool, so use volume: $V = l \\times w \\times h = 10 \\times 4 \\times 2 = 80$ $m^{3}$. ✓'
+              explanation: 'Water fills the **inside** of the pool, so use volume: $V = l \\times w \\times h = 10 \\times 4 \\times 2 = 80$ $\\text{m}^{3}$. ✓'
             }
           ]
         }
@@ -317,8 +317,8 @@ You can now find the **volume** and **surface area** of rectangular prisms and c
 
 **The two big ideas to never forget:**
 
-- **Volume** is the space **inside** → fills the shape → **cubic units** ($cm^{3}$, $ft^{3}$).
-- **Surface Area** is the total of the **outside** faces → covers the shape → **square units** ($cm^{2}$, $ft^{2}$).
+- **Volume** is the space **inside** → fills the shape → **cubic units** ($\\text{cm}^{3}$, $\\text{ft}^{3}$).
+- **Surface Area** is the total of the **outside** faces → covers the shape → **square units** ($\\text{cm}^{2}$, $\\text{ft}^{2}$).
 
 > **Quick gut-check:** Filling the *inside* with water or sand? Volume (cubic). Covering the *outside* with paint or paper? Surface area (square). Get that right and the formula does the rest! 💪`
       },
@@ -333,24 +333,24 @@ These mix together volume and surface area. Decide *inside or outside* first!`,
             {
               question: 'A cube has a side length of $3$ cm. What is its **volume**?',
               options: [
-                '$9$ $cm^{3}$',
-                '$27$ $cm^{3}$',
-                '$54$ $cm^{3}$',
-                '$18$ $cm^{3}$'
+                '$9$ $\\text{cm}^{3}$',
+                '$27$ $\\text{cm}^{3}$',
+                '$54$ $\\text{cm}^{3}$',
+                '$18$ $\\text{cm}^{3}$'
               ],
               correctAnswer: 1,
-              explanation: 'Volume of a cube is $V = s^3 = 3 \\times 3 \\times 3 = 27$ $cm^{3}$. ($54$ $cm^{2}$ would be its surface area, $6 \\times 3^2$.)'
+              explanation: 'Volume of a cube is $V = s^3 = 3 \\times 3 \\times 3 = 27$ $\\text{cm}^{3}$. ($54$ $\\text{cm}^{2}$ would be its surface area, $6 \\times 3^2$.)'
             },
             {
               question: 'A box has length $5$ m, width $2$ m, and height $1$ m. What is its **surface area**?',
               options: [
-                '$10$ $m^{2}$',
-                '$17$ $m^{2}$',
-                '$34$ $m^{2}$',
-                '$24$ $m^{2}$'
+                '$10$ $\\text{m}^{2}$',
+                '$17$ $\\text{m}^{2}$',
+                '$34$ $\\text{m}^{2}$',
+                '$24$ $\\text{m}^{2}$'
               ],
               correctAnswer: 2,
-              explanation: 'Surface area is $SA = 2lw + 2lh + 2wh = 2(5 \\times 2) + 2(5 \\times 1) + 2(2 \\times 1) = 20 + 10 + 4 = 34$ $m^{2}$. ✓'
+              explanation: 'Surface area is $SA = 2lw + 2lh + 2wh = 2(5 \\times 2) + 2(5 \\times 1) + 2(2 \\times 1) = 20 + 10 + 4 = 34$ $\\text{m}^{2}$. ✓'
             }
           ]
         }

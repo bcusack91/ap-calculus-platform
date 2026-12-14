@@ -94,10 +94,10 @@ For $y' = y(1 - y)$: equilibria at $y = 0$ (unstable) and $y = 1$ (stable).`
           },
           {
             label: 'For $1 < y < 3$, $y\' = (y-1)(y-3)$ is:',
-            options: ['Negative ($(+)(−) < 0$, so $y$ decreases)', 'Positive', 'Zero', 'Undefined'],
-            correctAnswers: ['Negative ($(+)(−) < 0$, so $y$ decreases)'],
+            options: ['Negative ($(+)(-) < 0$, so $y$ decreases)', 'Positive', 'Zero', 'Undefined'],
+            correctAnswers: ['Negative ($(+)(-) < 0$, so $y$ decreases)'],
             hints: ['$(y-1) > 0$ and $(y-3) < 0$ when $1 < y < 3$.'],
-            explanation: '$(+)(−) < 0$. Solutions decrease toward $y = 1$.'
+            explanation: '$(+)(-) < 0$. Solutions decrease toward $y = 1$.'
           },
           {
             label: 'For $y > 3$, $y\'$ is:',

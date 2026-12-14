@@ -192,7 +192,7 @@ This has a solution only when $-\\frac{k}{a} > 0$ (i.e., $k$ and $a$ have opposi
       id: 'p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

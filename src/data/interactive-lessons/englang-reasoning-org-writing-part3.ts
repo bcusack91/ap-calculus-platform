@@ -36,20 +36,6 @@ Read your claim for its **shape**, and the method usually follows.
 | "What happened to [person] shows..." | **Narration** | A brief, specific story followed by commentary on what it shows |
 | "X works differently for different groups" | **Division (classification)** | The parts, a principle for dividing them, and what each part reveals |
 | "X is common or widespread" | **Exemplification** | Several specific examples and a sentence on what they share |
-
-### Mentor texts
-
-**Definition — Emerson, "Self-Reliance" (1841).** Emerson does not define genius by talent; he redefines it by an act of trust:
-
-> "To believe your own thought, to believe that what is true for you in your private heart is true for all men, — that is genius."
-
-The sentence holds back the term until the end, so the reader meets the definition before the word. A student essay can borrow the move: *"To keep a promise after you have stopped wanting to keep it — that is what I mean by consistency."*
-
-**Division — Washington, Farewell Address (1796).** To argue that union serves every part of the country, Washington takes the regions one at a time (adapted summary): the North gains the South's raw materials for its shipping and manufacturing; the South gains the North's commerce and shipping; the East gains a market in the West; and the West gains secure outlets for its produce through the Atlantic states. Division lets him answer a reader in any region who asks, "What does union do for *us*?"
-
-**Narration — Franklin, *Autobiography*.** Franklin tells of going to hear the preacher George Whitefield ask for donations for an orphan house in Georgia. He had privately resolved to give nothing, because he thought the house should be built in Philadelphia instead. As the sermon went on, he decided to give his copper coins, then his silver, and finally, in his words, he "empty'd my pocket wholly into the collector's dish, gold and all." The story argues, without a thesis sentence, that skilled oratory can move even a listener who has decided against it.
-
-> 🔑 **AP Connection:** Section I reading questions ask you to *identify* methods in a passage (skill 5.C). On the essays, you *choose* them (6.C). Knowing why Washington divides by region helps you decide when your own argument needs division.
 `
     },
     {
@@ -70,7 +56,37 @@ The sentence holds back the term until the end, so the reader meets the definiti
             ],
             correctAnswer: 1,
             explanation: 'A claim that one thing does more than another needs a shared basis for comparing the two. Defining online classes, telling about one day, or sorting online classes into types never sets them against in-person classes.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangr3-methods-2',
+      type: 'text' as const,
+      content: `
+### Mentor texts
+
+**Definition — Emerson, "Self-Reliance" (1841).** Emerson does not define genius by talent; he redefines it by an act of trust:
+
+> "To believe your own thought, to believe that what is true for you in your private heart is true for all men, — that is genius."
+
+The sentence holds back the term until the end, so the reader meets the definition before the word. A student essay can borrow the move: *"To keep a promise after you have stopped wanting to keep it — that is what I mean by consistency."*
+
+**Division — Washington, Farewell Address (1796).** To argue that union serves every part of the country, Washington takes the regions one at a time (adapted summary): the North gains the South's raw materials for its shipping and manufacturing; the South gains the North's commerce and shipping; the East gains a market in the West; and the West gains secure outlets for its produce through the Atlantic states. Division lets him answer a reader in any region who asks, "What does union do for *us*?"
+
+**Narration — Franklin, *Autobiography*.** Franklin tells of going to hear the preacher George Whitefield ask for donations for an orphan house in Georgia. He had privately resolved to give nothing, because he thought the house should be built in Philadelphia instead. As the sermon went on, he decided to give his copper coins, then his silver, and finally, in his words, he "empty'd my pocket wholly into the collector's dish, gold and all." The story argues, without a thesis sentence, that skilled oratory can move even a listener who has decided against it.
+
+> 🔑 **AP Connection:** Section I reading questions ask you to *identify* methods in a passage (skill 5.C). On the essays, you *choose* them (6.C). Knowing why Washington divides by region helps you decide when your own argument needs division.
+`
+    },
+    {
+      id: 'englangr3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Why is division an appropriate method for Washington\'s argument that union benefits the whole country?',
             options: [
@@ -161,7 +177,12 @@ Narration is the method students use most and develop least. A story earns Row B
 > *Imitation is an important step in learning to write. Imitation means copying what someone else does. There are many kinds of imitation, such as copying style, copying ideas, and copying structure. Many famous writers imitated others. Therefore Emerson is wrong.*
 
 The claim is about **how imitation leads to skill**, a cause-and-effect claim. The draft instead defines the word, lists types, and gestures at examples, so it never shows the cause working.
-
+`
+    },
+    {
+      id: 'englangr3-revision-2',
+      type: 'text' as const,
+      content: `
 ### Revised paragraph (cause and effect, built on Franklin)
 
 > *Imitation builds skill because it forces a learner to notice what a model does before trying to do it. As a teenager, Franklin read essays in the Spectator, set them aside, and later tried to rewrite them in his own words from brief notes; he then compared his version with the original and, by his own account, discovered many faults and amended them. The comparison is the cause of his progress: rewriting from notes made him choose words and an order himself, and checking against the model showed him exactly where his choices fell short. Emerson is right that a writer should end by insisting on himself, but Franklin's practice suggests that a writer finds a self worth insisting on by first imitating closely enough to see the difference.*

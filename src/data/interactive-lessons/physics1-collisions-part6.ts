@@ -78,7 +78,7 @@ A 0.015 kg bullet at 600 m/s embeds in a 3.0 kg block at rest.
 
 2) What fraction of the bullet\'s kinetic energy is lost? (as a percentage, round to 3 significant figures)
 
-3) If the block+bullet slides on a surface with $\\mu_k = 0.30$, how far does it slide? (in m, to 3 significant figures, use $g = 10$ $m/s^{2}$)
+3) If the block+bullet slides on a surface with $\\mu_k = 0.30$, how far does it slide? (in m, to 3 significant figures, use $g = 10$ $\\text{m/s}^{2}$)
       `,
       exercise: {
         questions: [{ question: '1) Velocity right after impact (m/s)', answer: '2.99', acceptableAnswers: ['2.99', '2.985', '3.0', '3'] }, { question: '2) Percentage of kinetic energy lost (%)', answer: '99.5', acceptableAnswers: ['99.5', '99.50', '99.5%'] }, { question: '3) Sliding distance (m)', answer: '1.49', acceptableAnswers: ['1.49', '1.485', '1.5', '1.50'] }],
@@ -189,7 +189,7 @@ A 5 kg ball at +4 m/s and a 3 kg ball at −6 m/s collide. The 5 kg ball moves a
       id: 'co6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem Solving** ✅
+**Part Check: Problem Solving** ✅
       `,
       exercise: {
         questions: [
@@ -205,7 +205,7 @@ A 5 kg ball at +4 m/s and a 3 kg ball at −6 m/s collide. The 5 kg ball moves a
             explanation: 'Momentum: $v_2 = (20-8)/2 = 6$ m/s. $KE_i = \\frac{1}{2}(2)(100) = 100$ J. $KE_f = \\frac{1}{2}(2)(16) + \\frac{1}{2}(2)(36) = 16 + 36 = 52$ J. $KE_f < KE_i$, so it\'s inelastic. (For elastic: Ball 1 would stop and Ball 2 would move at 10 m/s.)'
           },
           {
-            question: 'A 3 kg block at 5 m/s hits a 1 kg block at rest. They stick together and slide on a surface ($\\mu_k = 0.25$). How far do they slide? (Use $g = 10$ $m/s^{2}$)',
+            question: 'A 3 kg block at 5 m/s hits a 1 kg block at rest. They stick together and slide on a surface ($\\mu_k = 0.25$). How far do they slide? (Use $g = 10$ $\\text{m/s}^{2}$)',
             options: [
               '1.41 m',
               '28.1 m',

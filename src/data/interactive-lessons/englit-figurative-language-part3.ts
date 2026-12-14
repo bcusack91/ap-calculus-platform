@@ -46,6 +46,28 @@ Poetry Analysis I named the oxymoron in Blake's "marriage hearse," and Poetry An
 `
     },
     {
+      id: 'englitfi3-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student labels the sentence "The tighter she held her son, the faster he slipped away" an oxymoron. Based on the lesson's distinctions, the better label is`,
+            options: [
+              `litotes, since it affirms her love for him by denying the opposite feeling`,
+              `hyperbole, since it exaggerates how quickly a son leaves his mother's home`,
+              `paradox, since the whole claim seems self-contradictory yet points to a truth`,
+              `understatement, since it presents a painful loss as milder than it really is`
+            ],
+            correctAnswer: 2,
+            explanation: `An oxymoron is compressed into two contradictory words, while a paradox is a whole claim that seems impossible but holds, like "The more you know, the more you realize you don't know." The sentence denies nothing, so it is not litotes.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitfi3-donne-sun',
       type: 'text' as const,
       content: `
@@ -87,7 +109,12 @@ A speaker in bed with his beloved is woken by the morning sun shining through th
 > This bed thy center is, these walls, thy spheare.
 >
 > — John Donne, "The Sunne Rising," published 1633
-
+`
+    },
+    {
+      id: 'englitfi3-donne-sun-2',
+      type: 'text' as const,
+      content: `
 ### Tracing the Exaggeration
 
 | Stanza | Hyperbole | What it claims |
@@ -206,7 +233,34 @@ A **paradox** stops the reader. It seems false or impossible, so you must find t
 > — Emily Dickinson, "Much madness is divinest sense," *Poems*, 1890
 
 **Resolving it.** The paradox holds because two standards of "sense" are at work. What looks like madness to the crowd may be the deepest wisdom to "a discerning eye," and what the crowd calls sense may be madness. The poem then names who decides: "the majority." The last four lines turn the paradox into social criticism. Sanity becomes a matter of agreement ("Assent"), and disagreement ("Demur") gets you treated as a dangerous lunatic in chains. Notice the mirrored structure of lines 1 and 3 ("madness ... sense" / "sense ... madness"): the words swap places just as their meanings do.
-
+`
+    },
+    {
+      id: 'englitfi3-quiz2',
+      type: 'multiple-choice' as const,
+      content: `
+**Apply It: Paradox** 🔍
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In "Much madness is divinest sense," the closing lines chiefly shift the poem from`,
+            options: [
+              `a celebration of madness to a warning against all forms of reason`,
+              `a paradox about perception to a criticism of how the majority enforces conformity`,
+              `a personal confession to a description of a hospital for the insane`,
+              `a statement about God to a statement about nature`
+            ],
+            correctAnswer: 1,
+            explanation: `After the paradox, the speaker names "the majority" as the power that decides what counts as sanity and punishes those who "Demur." The poem does not reject reason, describe an asylum or turn from God to nature.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitfi3-paradox-2',
+      type: 'text' as const,
+      content: `
 ### Donne's Prayer of Force
 
 > Batter my heart, three person'd God; for, you
@@ -238,24 +292,13 @@ Notice also the verbs: God's gentle "knocke, breathe, shine" are answered by the
 `
     },
     {
-      id: 'englitfi3-quiz2',
+      id: 'englitfi3-quiz2-2',
       type: 'multiple-choice' as const,
       content: `
 **Apply It: Paradox** 🔍
       `,
       exercise: {
         questions: [
-          {
-            question: `In "Much madness is divinest sense," the closing lines chiefly shift the poem from`,
-            options: [
-              `a celebration of madness to a warning against all forms of reason`,
-              `a paradox about perception to a criticism of how the majority enforces conformity`,
-              `a personal confession to a description of a hospital for the insane`,
-              `a statement about God to a statement about nature`
-            ],
-            correctAnswer: 1,
-            explanation: `After the paradox, the speaker names "the majority" as the power that decides what counts as sanity and punishes those who "Demur." The poem does not reject reason, describe an asylum or turn from God to nature.`
-          },
           {
             question: `The paradox "Except you'enthrall mee, never shall be free" most likely conveys the speaker's belief that`,
             options: [

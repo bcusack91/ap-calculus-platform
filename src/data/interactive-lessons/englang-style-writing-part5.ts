@@ -48,7 +48,34 @@ A colon follows a **complete clause** and announces that what comes next will ex
 | The plan had one flaw: it ignored night riders. | The plan's flaw was: it ignored night riders. | The words before a colon must form a complete clause |
 
 Rhetorically, the colon is a reveal. The clause before it raises a question ("one flaw"), and the words after it answer that question with the emphasis of an ending.
-
+`
+    },
+    {
+      id: 'englangs5-marks-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which sentence follows Strunk's rule for joining two independent clauses?`,
+            options: [
+              `The bridge was closed, therefore we waited an hour for the ferry.`,
+              `The bridge was closed therefore, we waited an hour for the ferry.`,
+              `The bridge was closed, we waited an hour for the next ferry home.`,
+              `The bridge was closed; therefore we waited an hour for the ferry.`
+            ],
+            correctAnswer: 3,
+            explanation: `Strunk says the semicolon is still required when the second clause begins with an adverb such as "therefore." The version with a comma before "therefore" is still a comma splice, because the adverb is not a conjunction.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs5-marks-2',
+      type: 'text' as const,
+      content: `
 ### The Dash
 
 A dash interrupts. A single dash can attach an emphatic afterthought; a pair can set off an aside the writer wants noticed. Dashes are louder than commas, so their force depends on scarcity. Three in a paragraph read as breathlessness.
@@ -132,6 +159,28 @@ Punctuation can change what a sentence claims. Each version below uses the same 
 `
     },
     {
+      id: 'englangs5-same-words-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes, "The council cut the library's hours; attendance fell." To present the drop in attendance as the consequence of the cut, the student should`,
+            options: [
+              `replace the semicolon with a colon, so the second clause reads as the result`,
+              `replace the semicolon with a comma and "and," so the events read as linked`,
+              `replace the semicolon with a dash, so the second clause reads as a sequel`,
+              `keep the semicolon, since it already states that the cut caused the drop`
+            ],
+            correctAnswer: 0,
+            explanation: `The lesson's table shows that a colon presents the second clause as the consequence of the first. A semicolon only lets the reader infer a connection, and a dash makes the second event an emphatic, perhaps ironic, sequel rather than a stated result.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs5-myths',
       type: 'text' as const,
       content: `
@@ -146,7 +195,12 @@ Punctuation can change what a sentence claims. Each version below uses the same 
 | **"Semicolons make writing sound smart."** | A semicolon has one main job, joining closely related independent clauses (or separating list items that already contain commas). Anywhere else it is an error. |
 | **"More devices means more style."** | Three rhetorical questions in a row, alliteration in every sentence, or a metaphor per line is **over-ornament**. Each device competes with the others, and the claim gets lost. |
 | **"*While* works for any contrast."** | Strunk warns against "the indiscriminate use of this word for *and*, *but*, and *although*." Use *while* for time, or choose the exact connector. |
-
+`
+    },
+    {
+      id: 'englangs5-myths-2',
+      type: 'text' as const,
+      content: `
 ### When Breaking a Rule Works
 
 In his introductory chapter, Strunk admits that the rules are not absolute:

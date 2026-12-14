@@ -1,3 +1,5 @@
+import { growthCurvesFig } from './bio-figures'
+
 export const bioPopulationPart2Data = {
   topicSlug: 'population-community-ecology',
   sections: [
@@ -99,7 +101,7 @@ The population is stable. Births balance deaths exactly.
       exercise: {
         questions: [
           {
-            question: 'A fish population grows logistically with r_max = 1.0 per year and K = 2,000. At what population size N is the growth rate dN/dt the GREATEST, and approximately what is that rate?',
+            question: 'A fish population grows logistically with $r_{\\text{max}}$ = 1.0 per year and K = 2,000. At what population size N is the growth rate dN/dt the GREATEST, and approximately what is that rate?',
             options: [
               'N = 2,000 (at K), where dN/dt = 2,000 per year',
               'N = 1,000 (at K/2), where dN/dt = 500 per year',
@@ -110,7 +112,7 @@ The population is stable. Births balance deaths exactly.
             explanation: 'Logistic growth peaks at N = K/2 = 1,000. There dN/dt = (1.0)(1000)(2000-1000)/2000 = (1000)(0.5) = 500/yr. The "N = 2,000 (at K)" choice is the classic trap: at K the braking term (K-N)/K = 0, so dN/dt = 0 — growth is slowest, not fastest. "Near K" is also a trap: large N is offset by the tiny remaining-resource fraction.'
           },
           {
-            question: 'A beetle population follows logistic growth with r_max = 0.4 per week and K = 5,000. The current population is N = 4,500. What is dN/dt?',
+            question: 'A beetle population follows logistic growth with $r_{\\text{max}}$ = 0.4 per week and K = 5,000. The current population is N = 4,500. What is dN/dt?',
             options: [
               '1,800 beetles per week',
               '180 beetles per week',
@@ -118,7 +120,7 @@ The population is stable. Births balance deaths exactly.
               '900 beetles per week'
             ],
             correctAnswer: 1,
-            explanation: 'dN/dt = r_max × N × (K-N)/K = 0.4 × 4500 × (5000-4500)/5000 = 0.4 × 4500 × 0.1 = 180 beetles/week. The trap "1,800 per week" omits the braking term — that is the EXPONENTIAL value (0.4 × 4500), which ignores that the population is nearly at K. Near carrying capacity the (K-N)/K factor (here 0.1) is essential and drastically reduces growth.'
+            explanation: 'dN/dt = $r_{\\text{max}}$ × N × (K-N)/K = 0.4 × 4500 × (5000-4500)/5000 = 0.4 × 4500 × 0.1 = 180 beetles/week. The trap "1,800 per week" omits the braking term — that is the EXPONENTIAL value (0.4 × 4500), which ignores that the population is nearly at K. Near carrying capacity the (K-N)/K factor (here 0.1) is essential and drastically reduces growth.'
           },
           {
             question: 'During an unusually severe winter, 40% of a songbird population dies regardless of how dense the population was. Which best classifies this limiting factor?',
@@ -160,6 +162,7 @@ Suppose at low density a songbird has $b = 0.5$ and $d = 0.1$, giving $r = 0.4$.
     },
     {
       id: 'pcp2-curves',
+      figure: growthCurvesFig,
       type: 'text' as const,
       content: `
 ### Exponential vs. Logistic — Side by Side
@@ -195,10 +198,10 @@ Real populations rarely glide smoothly to a flat plateau. Many **overshoot** $K$
               'N = 3,500 fastest, then 2,000, then 1,000',
               'N = 2,000 fastest, then 1,000, then 3,500',
               'N = 1,000 fastest, then 2,000, then 3,500',
-              'All three equal, since r_max is the same'
+              'All three equal, since $r_{\\text{max}}$ is the same'
             ],
             correctAnswer: 1,
-            explanation: 'Growth peaks at N = K/2 = 2,000, so that is fastest. For the other two, use dN/dt = r_max × N × (K-N)/K: at N = 1,000 the braking factor is 0.75, giving 750 × r_max; at N = 3,500 it is only 0.125, giving about 438 × r_max. So the order is 2,000, then 1,000, then 3,500. Picking N = 3,500 first assumes bigger is always faster, but near K the (K-N)/K factor chokes growth despite the large population — the hump in dN/dt peaks in the MIDDLE, not at the largest N. Picking N = 1,000 first assumes smaller is always faster, which ignores that a tiny population has few individuals to reproduce.'
+            explanation: 'Growth peaks at N = K/2 = 2,000, so that is fastest. For the other two, use dN/dt = $r_{\\text{max}}$ × N × (K-N)/K: at N = 1,000 the braking factor is 0.75, giving 750 × $r_{\\text{max}}$; at N = 3,500 it is only 0.125, giving about 438 × $r_{\\text{max}}$. So the order is 2,000, then 1,000, then 3,500. Picking N = 3,500 first assumes bigger is always faster, but near K the (K-N)/K factor chokes growth despite the large population — the hump in dN/dt peaks in the MIDDLE, not at the largest N. Picking N = 1,000 first assumes smaller is always faster, which ignores that a tiny population has few individuals to reproduce.'
           },
           {
             question: 'A logistic model gives a population of N = 6,000 when its carrying capacity is K = 5,000, and the growth rate is observed to be negative. Which interpretation is correct?',
@@ -206,10 +209,10 @@ Real populations rarely glide smoothly to a flat plateau. Many **overshoot** $K$
               'The model is impossible because N can never exceed K',
               'It has overshot K, so N declines back toward carrying capacity',
               'It is exactly at carrying capacity and therefore stable',
-              'r_max must have become negative for this to happen'
+              '$r_{\\text{max}}$ must have become negative for this to happen'
             ],
             correctAnswer: 1,
-            explanation: 'When a real population overshoots K, N > K makes (K - N) negative, so dN/dt is negative and the population shrinks back toward K — exactly the oscillation/overshoot behavior described for reindeer. The trap "impossible because N can never exceed K" is wrong: K is a sustainable ceiling, not a hard wall, and overshoot is common. The negative growth comes from the (K-N) sign flip, not from r_max turning negative.'
+            explanation: 'When a real population overshoots K, N > K makes (K - N) negative, so dN/dt is negative and the population shrinks back toward K — exactly the oscillation/overshoot behavior described for reindeer. The trap "impossible because N can never exceed K" is wrong: K is a sustainable ceiling, not a hard wall, and overshoot is common. The negative growth comes from the (K-N) sign flip, not from $r_{\\text{max}}$ turning negative.'
           }
         ]
       }

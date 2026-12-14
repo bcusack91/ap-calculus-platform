@@ -20,7 +20,7 @@ Biodiversity is not just an abstract concept — it directly supports the goods 
 | **Cultural** | Nonmaterial benefits from ecosystems | Recreation, ecotourism, aesthetic value, spiritual significance, education |
 
 ### Why This Matters
-- The global value of ecosystem services has been estimated at **$125–145 trillion per year** — far exceeding global GDP.
+- The global value of ecosystem services has been estimated at **\\$125–145 trillion per year** — far exceeding global GDP.
 - Many ecosystem services have **no market price** (clean air, pollination, flood control), so they are often undervalued in economic decisions.
 - Loss of biodiversity degrades ecosystem services, sometimes abruptly when **ecological thresholds** are crossed.
 `
@@ -78,7 +78,7 @@ Biodiversity is not just an abstract concept — it directly supports the goods 
 - **Biological pest control**: Natural predators and parasitoids regulate pest populations (e.g., lady beetles eating aphids).
 
 ### Cultural Services
-- **Ecotourism**: Generates revenue that incentivizes conservation ($600+ billion/year globally).
+- **Ecotourism**: Generates revenue that incentivizes conservation (\\$600+ billion/year globally).
 - **Aesthetic and spiritual values**: Natural landscapes inspire art, religion, and mental well-being.
 - **Education and scientific discovery**: Ecosystems are living laboratories for research and learning.
 

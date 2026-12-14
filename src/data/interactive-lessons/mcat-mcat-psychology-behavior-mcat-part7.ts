@@ -19,9 +19,12 @@ export const mcatPsychBehavPart7Data = {
 | Identity vs. Role Confusion | 12-18 | Adolescent finds self |
 | Intimacy vs. Isolation | 18-40 | Young adult forms close relationships |
 | Generativity vs. Stagnation | 40-65 | Contributing to society |
-| Integrity vs. Despair | 65+ | Reflecting on life's meaning |
-
-### Kohlberg's Moral Development
+| Integrity vs. Despair | 65+ | Reflecting on life's meaning |`
+    },
+    {
+      id: 'pb7-intro-2',
+      type: 'text' as const,
+      content: `### Kohlberg's Moral Development
 
 | Level | Reasoning | Example |
 |-------|-----------|---------|

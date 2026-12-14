@@ -52,7 +52,7 @@ The amplitude is measured from the equilibrium position, not from the spring's r
       exercise: {
         questions: [
           {
-            question: 'A 0.40 kg block hangs at rest from a spring with $k = 80$ N/m. How far is the spring stretched from its relaxed length? ($g = 10$ $m/s^{2}$)',
+            question: 'A 0.40 kg block hangs at rest from a spring with $k = 80$ N/m. How far is the spring stretched from its relaxed length? ($g = 10$ $\\text{m/s}^{2}$)',
             options: [
               '0.0050 m',
               '0.050 m',
@@ -121,7 +121,7 @@ The same speed comes from treating the motion as SHM about the new equilibrium: 
       content: `
 **Vertical Spring Energy Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$. A 0.20 kg block hangs from a spring with $k = 20$ N/m. It is pulled 0.05 m below its equilibrium position and released.
+Use $g = 10$ $\\text{m/s}^{2}$. A 0.20 kg block hangs from a spring with $k = 20$ N/m. It is pulled 0.05 m below its equilibrium position and released.
 
 1) How far is the spring stretched from its relaxed length when the block is at equilibrium? (in m)
 
@@ -191,7 +191,7 @@ AP Physics 1 treats oscillators as ideal, so the total mechanical energy of the 
       id: 'se5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Vertical Springs** ✅
+**Part Check: Vertical Springs** ✅
       `,
       exercise: {
         questions: [

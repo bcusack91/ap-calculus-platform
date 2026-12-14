@@ -1,3 +1,5 @@
+import { boyleFig, charlesFig } from './chem-figures'
+
 export const chemIdealGasLawPart2Data = {
   topicSlug: 'ideal-gas-law',
   sections: [
@@ -31,6 +33,7 @@ export const chemIdealGasLawPart2Data = {
     },
     {
       id: 'gl2-boyles',
+      figure: boyleFig,
       type: 'text' as const,
       content: `
 ## 📏 Boyle's Law (Pressure–Volume)
@@ -62,6 +65,7 @@ When volume decreases, molecules hit the walls more often → more collisions pe
     },
     {
       id: 'gl2-charles',
+      figure: charlesFig,
       type: 'text' as const,
       content: `
 ## 📏 Charles's Law (Volume–Temperature)
@@ -236,7 +240,7 @@ $$V_2 = V_1 \\times \\frac{n_2}{n_1} = 6.00 \\times \\frac{5.00}{3.00} = 10.0 \\
       id: 'gl2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Gas Laws** ✅
+**Part Check: Gas Laws** ✅
       `,
       exercise: {
         questions: [

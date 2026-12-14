@@ -47,6 +47,50 @@ For each sp2 carbon separately, rank its two substituents by CIP:
 cis/trans works only when each carbon has one H; E/Z always works. Beware: cis does not always equal Z — priorities, not "size," decide.`
     },
     {
+      id: 'stereo2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Assigning Configuration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Rank these substituents from highest to lowest CIP priority: $-OH$, $-NH_2$, $-CH_3$, $-H$`,
+            options: [`$OH > NH_2 > CH_3 > H$`, `$NH_2 > OH > CH_3 > H$`, `$CH_3 > OH > NH_2 > H$`, `$OH > CH_3 > NH_2 > H$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Priority follows atomic number of the FIRST atom: O (8) > N (7) > C (6) > H (1). Size and mass of the whole group are irrelevant when the first atoms differ.`
+          },
+          {
+            question: `Which group has higher CIP priority: $-CHO$ or $-CH_2OH$?`,
+            options: [`$-CH_2OH$, because it has more atoms`, `$-CHO$, because its C=O oxygen is counted twice`, `$-CH_2OH$, because its oxygen also bears an H`, `Neither; each carbon bears one O`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Both first atoms are carbon — tie. Duplicate the C=O: the CHO carbon "sees" (O,O,H), while the CH2OH carbon sees (O,H,H). At the first point of difference O beats H, so CHO wins. This exact comparison decides R/S in sugars.`
+          },
+          {
+            question: `A stereocenter is drawn with its lowest-priority group pointing toward the viewer. Tracing priorities 1 to 2 to 3 appears clockwise. The actual configuration is:`,
+            options: [`R`, `S`, `Cannot be determined`, `R only if the molecule is a Fischer projection`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `The assignment assumes the lowest group points AWAY. When it points toward you, you are viewing the mirror-image sense of rotation — reverse the call: apparent clockwise (R) is actually S.`
+          },
+          {
+            question: `In a Fischer projection, exchanging the positions of any two substituents on a stereocenter:`,
+            options: [`Leaves the configuration unchanged`, `Inverts the configuration at that center`, `Converts the molecule to a meso form`, `Is equivalent to rotating the projection 180°`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `One pairwise swap always inverts a stereocenter (R becomes S). Two successive swaps restore the original. A 180° in-plane rotation of the whole projection is the move that preserves the molecule.`
+          },
+          {
+            question: `Rotating a Fischer projection by 90° within the plane of the page produces:`,
+            options: [`The same compound`, `Its enantiomer`, `One of its diastereomers`, `A constitutional isomer`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `A 90° rotation moves horizontal (toward-viewer) bonds onto vertical (away) positions, silently inverting every depicted center — you get the enantiomer of what you meant. Only a 180° in-plane rotation (or holding one group fixed and rotating the other three) keeps the molecule.`
+          }
+        ]
+      }
+    },
+    {
       id: 'stereo2-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Assigning Configuration
@@ -64,9 +108,12 @@ cis/trans works only when each carbon has one H; E/Z always works. Beware: cis d
 
 **(c) Trace.** OH (right) → CHO (top) → CH2OH (bottom), sweeping through the left side, is counterclockwise.
 
-**(d) Assign.** With the lowest priority toward you from (b), reverse the counterclockwise trace from (c): the true configuration is **R**. D-glyceraldehyde = (R)-glyceraldehyde anchors the entire D/L sugar system (Part 4 of this lesson).
-
-**Problem 2.** In one isomer of 2-bromo-2-butene, CH3-CBr=CH-CH3, the two methyl groups are on the same side of the double bond, so it looks "cis".
+**(d) Assign.** With the lowest priority toward you from (b), reverse the counterclockwise trace from (c): the true configuration is **R**. D-glyceraldehyde = (R)-glyceraldehyde anchors the entire D/L sugar system (Part 4 of this lesson).`
+    },
+    {
+      id: 'stereo2-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In one isomer of 2-bromo-2-butene, CH3-CBr=CH-CH3, the two methyl groups are on the same side of the double bond, so it looks "cis".
 
 - **(a)** Which group wins on C2?
 - **(b)** Which group wins on C3?
@@ -103,52 +150,17 @@ cis/trans works only when each carbon has one H; E/Z always works. Beware: cis d
 **(c) The rule.** An EVEN number of pairwise swaps returns the original configuration; an odd number gives the enantiomer. Count swaps instead of re-deriving R/S; to compare two Fischer drawings, find how many swaps map one onto the other.`
     },
     {
-      id: 'stereo2-quiz1',
+      id: 'stereo2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Assigning Configuration** 🎯`,
+      content: `**Quick check: Assigning Configuration** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Rank these substituents from highest to lowest CIP priority: $-OH$, $-NH_2$, $-CH_3$, $-H$`,
-            options: [`$OH > NH_2 > CH_3 > H$`, `$NH_2 > OH > CH_3 > H$`, `$CH_3 > OH > NH_2 > H$`, `$OH > CH_3 > NH_2 > H$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Priority follows atomic number of the FIRST atom: O (8) > N (7) > C (6) > H (1). Size and mass of the whole group are irrelevant when the first atoms differ.`
-          },
-          {
-            question: `Which group has higher CIP priority: $-CHO$ or $-CH_2OH$?`,
-            options: [`$-CH_2OH$, because it has more atoms`, `$-CHO$, because its C=O oxygen is counted twice`, `$-CH_2OH$, because its oxygen also bears an H`, `Neither; each carbon bears one O`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Both first atoms are carbon — tie. Duplicate the C=O: the CHO carbon "sees" (O,O,H), while the CH2OH carbon sees (O,H,H). At the first point of difference O beats H, so CHO wins. This exact comparison decides R/S in sugars.`
-          },
-          {
-            question: `A stereocenter is drawn with its lowest-priority group pointing toward the viewer. Tracing priorities 1 to 2 to 3 appears clockwise. The actual configuration is:`,
-            options: [`R`, `S`, `Cannot be determined`, `R only if the molecule is a Fischer projection`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `The assignment assumes the lowest group points AWAY. When it points toward you, you are viewing the mirror-image sense of rotation — reverse the call: apparent clockwise (R) is actually S.`
-          },
-          {
-            question: `In a Fischer projection, exchanging the positions of any two substituents on a stereocenter:`,
-            options: [`Leaves the configuration unchanged`, `Inverts the configuration at that center`, `Converts the molecule to a meso form`, `Is equivalent to rotating the projection 180°`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `One pairwise swap always inverts a stereocenter (R becomes S). Two successive swaps restore the original. A 180° in-plane rotation of the whole projection is the move that preserves the molecule.`
-          },
           {
             question: `An alkene has Br and Cl on one sp2 carbon, and CH3 and H on the other. In the Z isomer, bromine is on the same side as:`,
             options: [`H, because Z pairs the largest with the smallest group`, `CH3, because Br and CH3 each win on their carbon`, `Cl, because Z groups the two halogens together`, `Neither, since Z requires one H on each alkene carbon`],
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Rank each carbon separately: Br > Cl on the first (atomic number 35 vs 17); CH3 > H on the second. Z means the two winners (Br and CH3) are cis to each other. E/Z needs no H on either carbon — only cis/trans naming does.`
-          },
-          {
-            question: `Rotating a Fischer projection by 90° within the plane of the page produces:`,
-            options: [`The same compound`, `Its enantiomer`, `One of its diastereomers`, `A constitutional isomer`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `A 90° rotation moves horizontal (toward-viewer) bonds onto vertical (away) positions, silently inverting every depicted center — you get the enantiomer of what you meant. Only a 180° in-plane rotation (or holding one group fixed and rotating the other three) keeps the molecule.`
           },
           {
             question: `A wedge-dash drawing of 2-butanol shows C2 with OH pointing up and the ethyl group pointing down-right, both in the plane of the page; the methyl is on a wedge pointing down-left, and H is on a dash behind C2. The configuration at C2 is:`,

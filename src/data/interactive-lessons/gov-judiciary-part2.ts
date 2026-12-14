@@ -51,57 +51,7 @@ Almost every Supreme Court case arrives on APPEAL from a federal court of appeal
 | **Plurality** | When no single opinion gets 5 votes, the opinion with the most votes announces the judgment |
 | **Per curiam** | Unsigned opinion of the Court |
 | **In chambers** | Single-justice opinion (e.g., emergency stay) |
-
-## Stare Decisis + Overturning Precedent
-
-| Element | Detail |
-|---|---|
-| **Stare decisis defined** | 'Stand by what is decided' — respect for prior judicial decisions; provides PREDICTABILITY + STABILITY |
-| **Major overrulings** | *Brown v. Board* (1954) overruled the 'separate but equal' doctrine of *Plessy v. Ferguson* (1896); *Dobbs v. Jackson Women's Health* (2022) overruled *Roe v. Wade* (1973) + *Casey* (1992) |
-| **Why precedent changes** | EK 2.9.A.2: ideological changes in the Court's composition due to PRESIDENTIAL APPOINTMENTS have led the Court to establish new precedents or reject existing ones — e.g., the 6-3 majority formed by 2017-2020 appointments decided *Dobbs* |
-| **The debate** | Overturning precedent fuels the activism vs restraint debate (EK 2.11.A.1): critics call it activism; supporters say a wrongly decided precedent should not stand |
-
-## Judicial Nominations + Confirmations
-
-| Step | Detail |
-|---|---|
-| **Vacancy** | Vacancy occurs (death, retirement, resignation); president nominates |
-| **Vetting** | White House counsel + ABA review nominee (Trump dropped ABA pre-nomination role) |
-| **Senate Judiciary Committee** | Committee hearings (sometimes contentious — Bork 1987, Thomas 1991, Kavanaugh 2018); committee vote |
-| **Floor vote** | Simple majority confirms; tie broken by VP |
-| **Modern partisan tilt** | Trump's 3 SCOTUS appointments (Gorsuch 2017, Kavanaugh 2018, Barrett 2020) cemented 6-3 conservative majority — the president's longest-lasting influence comes from life-tenured judicial appointments (EK 2.5.A.2) |
       `
-    },
-    {
-      id: 'govjudic2-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check — Precedent & Opinions** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "Three new justices joined the Supreme Court between 2017 and 2020, and in 2022, in *Dobbs v. Jackson Women's Health Organization*, the Court overruled its 1973 precedent recognizing a constitutional right to abortion. Which concept does this sequence best illustrate?",
-            options: [
-              "Ideological changes in the Court's membership through presidential appointments can lead it to reject existing precedents",
-              "Congress can pass legislation that modifies the impact of a prior Supreme Court decision",
-              "Judicial restraint requires the Court to keep its earlier precedents in place in every case",
-              "Life tenure keeps the Court's ideological balance the same from one decade to the next"
-            ],
-            correctAnswer: 0,
-            explanation: 'EK 2.9.A.2: ideological changes in the composition of the Court due to presidential appointments have led it to establish new precedents or reject existing ones. Dobbs (2022) overruled a 1973 precedent after appointments created a 6-3 majority. Congress did not pass a law here; restraint favors keeping precedent but does not require it; and life tenure is exactly why each new appointment can shift the Court for decades (EK 2.5.A.2).'
-          },
-          {
-            question: "Which best describes the doctrine of stare decisis and recent SCOTUS practice?",
-            options: [
-              "Courts follow precedent for stability, yet the Court has overruled long-standing decisions as in Dobbs",
-              "Courts must follow every precedent forever, so the Roberts Court has never overruled a prior constitutional decision",
-              "Precedents bind only when set by unanimous votes, so the Roberts Court has overruled every split decision since 2020",
-              "Stare decisis binds Congress to its past statutes, so the Roberts Court has struck down laws that conflict with older acts"
-            ],
-            correctAnswer: 0,
-            explanation: 'STARE DECISIS = "stand by what is decided" → PREDICTABILITY + STABILITY. Courts usually follow precedent (EK 2.9.A.1), but appointments that change the Court\'s ideology can lead it to reject precedent (EK 2.9.A.2): Dobbs (2022) overruled nearly 50 years of abortion precedent; Brown (1954) rejected Plessy\'s separate-but-equal doctrine. Significant debate whether stare decisis remains a meaningful constraint.'
-          }
-        ]
-      }
     },
     {
       id: 'govjudic2-input',
@@ -153,6 +103,61 @@ Almost every Supreme Court case arrives on APPEAL from a federal court of appeal
         hint1: 'Concurring = agrees with result, different reasoning.',
         hint2: 'Dissenting = disagrees with majority; e.g., Harlan in Plessy vindicated by Brown.',
         hint3: 'Majority = the opinion of the Court; lower courts must follow it.'
+      }
+    },
+    {
+      id: 'govjudic2-content-2',
+      type: 'text' as const,
+      content: `
+## Stare Decisis + Overturning Precedent
+
+| Element | Detail |
+|---|---|
+| **Stare decisis defined** | 'Stand by what is decided' — respect for prior judicial decisions; provides PREDICTABILITY + STABILITY |
+| **Major overrulings** | *Brown v. Board* (1954) overruled the 'separate but equal' doctrine of *Plessy v. Ferguson* (1896); *Dobbs v. Jackson Women's Health* (2022) overruled *Roe v. Wade* (1973) + *Casey* (1992) |
+| **Why precedent changes** | EK 2.9.A.2: ideological changes in the Court's composition due to PRESIDENTIAL APPOINTMENTS have led the Court to establish new precedents or reject existing ones — e.g., the 6-3 majority formed by 2017-2020 appointments decided *Dobbs* |
+| **The debate** | Overturning precedent fuels the activism vs restraint debate (EK 2.11.A.1): critics call it activism; supporters say a wrongly decided precedent should not stand |
+
+## Judicial Nominations + Confirmations
+
+| Step | Detail |
+|---|---|
+| **Vacancy** | Vacancy occurs (death, retirement, resignation); president nominates |
+| **Vetting** | White House counsel + ABA review nominee (Trump dropped ABA pre-nomination role) |
+| **Senate Judiciary Committee** | Committee hearings (sometimes contentious — Bork 1987, Thomas 1991, Kavanaugh 2018); committee vote |
+| **Floor vote** | Simple majority confirms; tie broken by VP |
+| **Modern partisan tilt** | Trump's 3 SCOTUS appointments (Gorsuch 2017, Kavanaugh 2018, Barrett 2020) cemented 6-3 conservative majority — the president's longest-lasting influence comes from life-tenured judicial appointments (EK 2.5.A.2) |
+      `
+    },
+    {
+      id: 'govjudic2-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Precedent & Opinions** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Three new justices joined the Supreme Court between 2017 and 2020, and in 2022, in *Dobbs v. Jackson Women's Health Organization*, the Court overruled its 1973 precedent recognizing a constitutional right to abortion. Which concept does this sequence best illustrate?",
+            options: [
+              "Ideological changes in the Court's membership through presidential appointments can lead it to reject existing precedents",
+              "Congress can pass legislation that modifies the impact of a prior Supreme Court decision",
+              "Judicial restraint requires the Court to keep its earlier precedents in place in every case",
+              "Life tenure keeps the Court's ideological balance the same from one decade to the next"
+            ],
+            correctAnswer: 0,
+            explanation: 'EK 2.9.A.2: ideological changes in the composition of the Court due to presidential appointments have led it to establish new precedents or reject existing ones. Dobbs (2022) overruled a 1973 precedent after appointments created a 6-3 majority. Congress did not pass a law here; restraint favors keeping precedent but does not require it; and life tenure is exactly why each new appointment can shift the Court for decades (EK 2.5.A.2).'
+          },
+          {
+            question: "Which best describes the doctrine of stare decisis and recent SCOTUS practice?",
+            options: [
+              "Courts follow precedent for stability, yet the Court has overruled long-standing decisions as in Dobbs",
+              "Courts must follow every precedent forever, so the Roberts Court has never overruled a prior constitutional decision",
+              "Precedents bind only when set by unanimous votes, so the Roberts Court has overruled every split decision since 2020",
+              "Stare decisis binds Congress to its past statutes, so the Roberts Court has struck down laws that conflict with older acts"
+            ],
+            correctAnswer: 0,
+            explanation: 'STARE DECISIS = "stand by what is decided" → PREDICTABILITY + STABILITY. Courts usually follow precedent (EK 2.9.A.1), but appointments that change the Court\'s ideology can lead it to reject precedent (EK 2.9.A.2): Dobbs (2022) overruled nearly 50 years of abortion precedent; Brown (1954) rejected Plessy\'s separate-but-equal doctrine. Significant debate whether stare decisis remains a meaningful constraint.'
+          }
+        ]
       }
     },
     {

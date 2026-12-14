@@ -49,25 +49,11 @@ Catalytic efficiency is often summarized by $k_{cat}/K_m$, useful for comparing 
             explanation: `Uncompetitive inhibitors bind ONLY to the ES complex (not free enzyme). This decreases both $V_{max}$ and $K_m$ (apparent). On a Lineweaver-Burk plot, lines are parallel.`
           },
           {
-            question: `An enzyme has $K_m = 2$ mM and $V_{max} = 100$ $\\mu$mol/min. At $[S] = 18$ mM, the reaction velocity is approximately:`,
-            options: [`90 $\\mu$mol/min`, `50 $\\mu$mol/min`, `100 $\\mu$mol/min`, `10 $\\mu$mol/min`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `$v = V_{max}[S]/(K_m + [S]) = 100(18)/(2 + 18) = 1800/20 = 90$ $\\mu$mol/min. At high [S] relative to $K_m$, the enzyme approaches $V_{max}$.`
-          },
-          {
             question: `A competitive inhibitor can often be overcome by:`,
             options: [`Lowering substrate concentration`, `Increasing substrate concentration`, `Removing enzyme`, `Increasing pH only`],
             correctAnswer: 1,
             yield: 'ULTRA_HIGH',
             explanation: `Competitive inhibitors compete at the active site, so higher substrate concentration can outcompete inhibitor binding.`
-          },
-          {
-            question: `At $[S]=K_m$, reaction velocity equals:`,
-            options: [`$V_{max}$`, `$V_{max}/2$`, `$2V_{max}$`, `$V_{max}/4$`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `By definition of Michaelis-Menten kinetics, $K_m$ is the substrate concentration at half-maximal velocity.`
           }
         ]
       }
@@ -134,12 +120,38 @@ Classify each inhibitor type.
    - On Lineweaver-Burk, lines intersect off both axes (left of the y-axis)
 
 **MCAT Strategy**: Rapid classification: if only $V_{max}$ changes → noncompetitive; if only $K_m$ changes → competitive; if both change → mixed or uncompetitive (uncompetitive is rare but decreases both proportionally).
-</details>
-
-<details>
+</details>`
+    },
+    {
+      id: 'bc2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Enzyme Kinetics** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An enzyme has $K_m = 2$ mM and $V_{max} = 100$ $\\mu$mol/min. At $[S] = 18$ mM, the reaction velocity is approximately:`,
+            options: [`90 $\\mu$mol/min`, `50 $\\mu$mol/min`, `100 $\\mu$mol/min`, `10 $\\mu$mol/min`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `$v = V_{max}[S]/(K_m + [S]) = 100(18)/(2 + 18) = 1800/20 = 90$ $\\mu$mol/min. At high [S] relative to $K_m$, the enzyme approaches $V_{max}$.`
+          },
+          {
+            question: `At $[S]=K_m$, reaction velocity equals:`,
+            options: [`$V_{max}$`, `$V_{max}/2$`, `$2V_{max}$`, `$V_{max}/4$`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `By definition of Michaelis-Menten kinetics, $K_m$ is the substrate concentration at half-maximal velocity.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'bc2-worked-examples-2',
+      type: 'text' as const,
+      content: `<details>
 <summary><b>Example 3: Compare catalytic efficiency of two enzymes at low substrate concentration</b></summary>
 
-**Question:** Enzyme A: $K_m = 0.5$ mM, $k_{cat} = 500$ $s^{-1}$. Enzyme B: $K_m = 5$ mM, $k_{cat} = 2000$ $s^{-1}$. Which enzyme is more efficient when cellular [S] ≈ 0.1 mM?
+**Question:** Enzyme A: $K_m = 0.5$ mM, $k_{cat} = 500$ $\\text{s}^{-1}$. Enzyme B: $K_m = 5$ mM, $k_{cat} = 2000$ $\\text{s}^{-1}$. Which enzyme is more efficient when cellular [S] ≈ 0.1 mM?
 
 **Solution:**
 1. **Catalytic efficiency** = $k_{cat}/K_m$ (velocity per unit substrate at low [S])
@@ -153,8 +165,8 @@ Classify each inhibitor type.
 4. **Result**: Enzyme A is more efficient (2.5× higher $k_{cat}/K_m$)
 
 5. **At [S] = 0.1 mM**:
-   - Enzyme A: $v_A = 500(0.1)/(0.5 + 0.1) ≈ 83$ $s^{-1}$ (relative to $[E]$)
-   - Enzyme B: $v_B = 2000(0.1)/(5 + 0.1) ≈ 40$ $s^{-1}$
+   - Enzyme A: $v_A = 500(0.1)/(0.5 + 0.1) ≈ 83$ $\\text{s}^{-1}$ (relative to $[E]$)
+   - Enzyme B: $v_B = 2000(0.1)/(5 + 0.1) ≈ 40$ $\\text{s}^{-1}$
    - Enzyme A wins at low [S] ✓
 
 **Why this matters**: Under cellular conditions where substrate is limiting, high $k_{cat}/K_m$ predicts enzyme performance better than either parameter alone.

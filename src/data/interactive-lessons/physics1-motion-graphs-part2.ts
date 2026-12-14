@@ -1,3 +1,5 @@
+import { vtCrossingFig, vtSlopeAreaFig } from './physics1-figures'
+
 export const physics1MotionGraphsPart2Data = {
   topicSlug: 'motion-graphs',
   sections: [
@@ -15,6 +17,7 @@ Velocity-time ($v$-$t$) graphs are arguably the most information-rich graphs in 
     {
       id: 'mg2-slope',
       type: 'text' as const,
+      figure: vtSlopeAreaFig[0],
       content: `
 ## Slope = Acceleration
 
@@ -40,6 +43,7 @@ $$a = \\frac{16 - 4}{6 - 0} = \\frac{12}{6} = 2 \\text{ m/s}^2$$
     {
       id: 'mg2-area',
       type: 'text' as const,
+      figure: vtSlopeAreaFig[1],
       content: `
 ## Area Under the Curve = Displacement
 
@@ -73,6 +77,7 @@ A constant velocity of $v = 5$ m/s for $t = 4$ s:
     {
       id: 'mg2-combined',
       type: 'text' as const,
+      figure: vtCrossingFig,
       content: `
 ## Putting It Together
 
@@ -103,10 +108,10 @@ When the $v$-$t$ graph crosses the time axis ($v = 0$):
           {
             question: 'On a $v$-$t$ graph, what does a horizontal line at $v = -3$ m/s represent?',
             options: [
-              'An object slowing down steadily at a rate of 3 $m/s^{2}$',
+              'An object slowing down steadily at a rate of 3 $\\text{m/s}^{2}$',
               'An object sitting at rest 3 m to the negative side of the origin',
               'An object moving steadily in the negative direction',
-              'An object with a constant negative acceleration of 3 $m/s^{2}$'
+              'An object with a constant negative acceleration of 3 $\\text{m/s}^{2}$'
             ],
             correctAnswer: 2,
             explanation: 'A horizontal line on a $v$-$t$ graph means constant velocity (zero slope = zero acceleration). The value $v = -3$ m/s means it\'s moving at 3 m/s in the negative direction. The graph gives velocity, not position, so it does not place the object 3 m from the origin.'
@@ -146,7 +151,7 @@ A velocity-time graph shows:
 - From $t = 0$ to $t = 4$ s: velocity increases linearly from 0 to 12 m/s
 - From $t = 4$ to $t = 8$ s: velocity stays constant at 12 m/s
 
-1) What is the acceleration during the first 4 seconds? (in $m/s^{2}$)
+1) What is the acceleration during the first 4 seconds? (in $\\text{m/s}^{2}$)
 
 2) What is the displacement from $t = 0$ to $t = 4$ s? (in meters)
 
@@ -158,7 +163,7 @@ A velocity-time graph shows:
         hint1: 'Slope = $\\Delta v / \\Delta t = 12/4$',
         hint2: 'Area of a triangle: $\\frac{1}{2}(4)(12)$',
         hint3: 'Triangle (0–4 s) + rectangle (4–8 s): $24 + 12(4)$',
-        explanation: '1) $a = 12/4 = 3$ $m/s^{2}$. 2) Triangle area: $\\frac{1}{2}(4)(12) = 24$ m. 3) $24 + 12(4) = 24 + 48 = 72$ m.'
+        explanation: '1) $a = 12/4 = 3$ $\\text{m/s}^{2}$. 2) Triangle area: $\\frac{1}{2}(4)(12) = 24$ m. 3) $24 + 12(4) = 24 + 48 = 72$ m.'
       }
     },
     {
@@ -194,7 +199,7 @@ A velocity-time graph shows:
       id: 'mg2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Velocity-Time Graphs** ✅
+**Part Check: Velocity-Time Graphs** ✅
       `,
       exercise: {
         questions: [

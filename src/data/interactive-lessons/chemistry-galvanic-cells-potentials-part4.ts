@@ -1,3 +1,5 @@
+import { zincIronCellFig } from './chem-figures'
+
 export const chemGalvanicCellsPotentialsPart4Data = {
   topicSlug: 'galvanic-cells-potentials',
   sections: [
@@ -132,6 +134,7 @@ When a half-reaction produces a gas, bubbles appear at that electrode. When a ga
     },
     {
       id: 'gc4-worked-example',
+      figure: zincIronCellFig,
       type: 'text' as const,
       content: `
 ## 🧪 Worked Example — Zinc and Iron(III)
@@ -192,7 +195,7 @@ A platinum electrode dips into 1 M HCl with $\\text{H}_2$ gas at 1 atm bubbling 
       id: 'gc4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Reading Cell Diagrams** ✅
+**Part Check: Reading Cell Diagrams** ✅
       `,
       exercise: {
         questions: [

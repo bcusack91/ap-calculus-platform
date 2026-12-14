@@ -18,7 +18,7 @@ export const govCivilLibertiesPart7Data = {
 | Sprint terms (key civil liberties terms) |
 | AP free-response strategy |
 
-> 🔑 Key idea: AP REVIEW pulls together the entire civil liberties unit. HIGH-YIELD DATES — 1791 Bill of Rights → 1833 Barron → 1868 14th Am → 1925 Gitlow first incorporation → 1962 Engel → 1963 Gideon → 1965 Griswold → 1969 Tinker + Brandenburg → 1971 NYT v. US → 1972 Yoder → 1973 Roe → 2008 Heller → 2010 McDonald + Citizens United → 2015 Obergefell → 2022 Dobbs. 7 REQUIRED CIVIL-LIBERTIES SCOTUS CASES — Engel + Yoder + Tinker + NYT v. US + Schenck + Gideon + McDonald (Citizens United, also required, is usually taught with campaign finance; Griswold, Roe and Dobbs are NOT required cases, but EK 3.9.A.2 names them, so know their holdings). SPRINT TERMS — selective incorporation, Brandenburg test, time-place-manner, undue burden (rejected 2022), exclusionary rule, Miranda warnings, RFRA, Patriot Act, USA Freedom Act. AP FRQ STRATEGY — concept application + quantitative analysis + SCOTUS comparison + argument essay.
+> 🔑 Key idea: This review gathers the civil liberties unit into four tasks. First, place the turning points in order, from the Bill of Rights (1791) and Barron (1833) through incorporation after Gitlow (1925) to recent cases like McDonald (2010) and Dobbs (2022). Second, master the seven required civil liberties cases: Engel, Yoder, Tinker, New York Times v. United States, Schenck, Gideon and McDonald. (Citizens United, also required, is usually studied with campaign finance.) Third, review sprint terms such as selective incorporation, the exclusionary rule and time, place and manner rules. Fourth, practice the four FRQ types.
       `
     },
     {
@@ -55,151 +55,7 @@ export const govCivilLibertiesPart7Data = {
 | 1972 | Furman v. Georgia — death penalty as administered = cruel and unusual |
 | 1972 | YODER v. WISCONSIN — Amish Free Exercise exemption from compulsory schooling |
 | 1973 | ROE v. WADE — right to abortion (overruled Dobbs 2022) |
-| 1973 | Miller v. California — obscenity 3-part test |
-| 1976 | Buckley v. Valeo — spending = speech; campaign finance |
-| 1976 | Gregg v. Georgia — death penalty constitutional with bifurcated trials |
-| 1989 | Texas v. Johnson — flag burning protected as symbolic speech |
-| 1990 | Employment Division v. Smith — neutral generally-applicable laws don't require religious exemption |
-| 1992 | Casey — replaced trimester with UNDUE BURDEN |
-| 1993 | RFRA — Religious Freedom Restoration Act (Congressional response to Smith) |
-| 2001 | USA Patriot Act — expanded surveillance authorities |
-| 2003 | Lawrence v. Texas — struck anti-sodomy laws |
-| 2008 | DC v. HELLER — 2nd Am individual right |
-| 2010 | MCDONALD v. CHICAGO — 2nd Am incorporated to states |
-| 2010 | Citizens United v. FEC — corporate independent expenditures protected |
-| 2014 | Burwell v. Hobby Lobby — RFRA contraceptive exemption for closely-held corporations |
-| 2014 | Riley v. California — cell phone search requires warrant |
-| 2015 | OBERGEFELL v. HODGES — same-sex marriage right |
-| 2015 | USA Freedom Act — reformed NSA bulk metadata collection (post-Snowden 2013) |
-| 2017 | Trinity Lutheran v. Comer — religious schools cannot be excluded from neutral funding |
-| 2018 | Carpenter v. US — cell-site location info requires warrant |
-| 2019 | Timbs v. Indiana — incorporated 8th Am excessive fines |
-| 2020 | Espinoza v. Montana — religious schools cannot be excluded from neutral tax credits |
-| 2020 | Bostock v. Clayton County — 1964 CRA protects LGBTQ+ employment |
-| 2021 | Mahanoy v. B.L. — student off-campus social media speech protected |
-| 2022 | DOBBS v. JACKSON — overruled Roe + Casey |
-| 2022 | Carson v. Makin — religious schools cannot be excluded from tuition assistance |
-| 2022 | Respect for Marriage Act — codified protection for same-sex + interracial marriage |
-| 2023 | 303 Creative v. Elenis — web designer's 1st Am right not to design same-sex wedding sites |
-
-## 7 Required Civil-Liberties SCOTUS Cases — Comprehensive Review (plus Griswold and Roe, named in EK 3.9.A.2)
-
-| Case | Year | Holding | Why It Matters |
-|---|---|---|---|
-| **Schenck v. US** | 1919 | Holmes — speech presenting CLEAR AND PRESENT DANGER (anti-draft pamphlets during WWI) can be punished | Established BALANCING TEST for speech in wartime; later REPLACED by Brandenburg 1969 imminent lawless action; demonstrates EVOLUTION of speech doctrine |
-| **Engel v. Vitale** | 1962 | Black — government CANNOT compose + sponsor non-denominational prayer in public schools even if voluntary | Major ESTABLISHMENT CLAUSE precedent; widespread negative reaction; failed constitutional amendments; foundation for school religion cases |
-| **Gideon v. Wainwright** | 1963 | Black — 6TH AM right to counsel INCORPORATED to states for FELONIES (later extended to misdemeanors with imprisonment in Argersinger 1972) | Criminal procedure revolution; public defender systems; immortalized in Anthony Lewis's 'Gideon's Trumpet' |
-| **Griswold v. Connecticut** (named in EK 3.9.A.2 — NOT a required case) | 1965 | Douglas — RIGHT TO PRIVACY in marital contraception found in 'PENUMBRAS' + 'EMANATIONS' of multiple amendments | Foundation for privacy doctrine extending to Eisenstadt 1972 + ROE 1973 + Lawrence 2003 + Obergefell 2015; partially repudiated Dobbs 2022 |
-| **Tinker v. Des Moines** | 1969 | Fortas — students do NOT 'shed their constitutional rights at the schoolhouse gate'; symbolic speech (black armbands protesting Vietnam) protected absent SUBSTANTIAL DISRUPTION | Foundation for student speech doctrine; later modified by Bethel 1986 (lewd) + Hazelwood 1988 (school-sponsored) + Morse 2007 (drug advocacy) + Mahanoy 2021 (off-campus) |
-| **NYT v. US** | 1971 | Per curiam — Nixon administration could NOT enjoin publication of Pentagon Papers; HEAVY PRESUMPTION AGAINST PRIOR RESTRAINT even for classified materials | Press freedom landmark; Brennan + Black + Douglas concurrences strong; demonstrates judicial check on executive |
-| **Wisconsin v. Yoder** | 1972 | Burger — Amish parents EXEMPT from compulsory schooling beyond 8th grade under 1ST AM FREE EXERCISE + parental rights | Major Free Exercise precedent; later limited by Smith 1990 (neutral generally-applicable laws); demonstrates RELIGIOUS LIBERTY balancing |
-| **Roe v. Wade** (named in EK 3.9.A.2 — NOT a required case) | 1973 | Blackmun — right to abortion under 14TH AM DUE PROCESS PRIVACY; trimester framework | Major + still-controversial; modified Casey 1992 (undue burden); OVERRULED Dobbs 2022 — 'NOT deeply rooted in history and tradition' |
-| **McDonald v. Chicago** | 2010 | Alito — 2ND AM right to keep and bear arms INCORPORATED to states via 14th Am Due Process | Combined with Heller 2008 made 2nd Am individual right enforceable against state + local handgun bans; example of selective incorporation |
-
-## Sprint Terms (Key Civil Liberties Terms)
-
-| Term | Definition |
-|---|---|
-| **Civil liberties** | Constitutional protections against government action — Bill of Rights + 14th Am Due Process |
-| **Civil rights** | Equal treatment claims to government action against discrimination — 14th Am Equal Protection + civil rights statutes |
-| **Selective incorporation** | Process by which Bill of Rights protections are applied to states via 14th Am Due Process Clause; began Gitlow 1925 |
-| **Substantive due process** | 14th Am Due Process protects fundamental rights from state interference (e.g., privacy, marriage) |
-| **Establishment Clause** | 1st Am — government cannot establish religion; incorporated Everson 1947; Engel 1962 struck state-sponsored school prayer |
-| **Free Exercise Clause** | 1st Am — government cannot prohibit free exercise of religion; incorporated Cantwell 1940; Smith 1990 narrowed; RFRA 1993 restored |
-| **Schenck/clear-and-present-danger** | Holmes 1919 — speech presenting clear and present danger can be punished; replaced Brandenburg 1969 |
-| **Brandenburg/imminent lawless action** | 1969 — speech can only be punished if directed to + likely to incite imminent lawless action |
-| **Symbolic speech** | Non-verbal expressive conduct (e.g., armbands Tinker 1969, flag burning Texas v. Johnson 1989) |
-| **Prior restraint** | Government suppression of speech before publication; HEAVY PRESUMPTION AGAINST (Near 1931, NYT v. US 1971) |
-| **Time, place, manner** | Government can impose reasonable restrictions on when, where and how loudly speech occurs, e.g., limits on event hours, locations and noise (EK 3.3.A.2.i) |
-| **Obscenity (Miller test)** | 3-part test from Miller v. California 1973 — average person + applying contemporary community standards + appeals to prurient interest + lacks serious value |
-| **Fighting words/true threats** | Categorical exceptions to 1st Am — Chaplinsky 1942 + Watts 1969 |
-| **Campaign finance/Citizens United** | Buckley 1976 (spending = speech) + Citizens United 2010 (corporate independent expenditures) |
-| **Heller/individual right** | DC v. Heller 2008 — 2nd Am as INDIVIDUAL right to keep arms; rejected collective militia-only |
-| **Exclusionary rule** | Mapp v. Ohio 1961 — evidence obtained in 4th Am violation excluded from criminal trial |
-| **Probable cause** | 4th Am standard for warrants + arrests; more than reasonable suspicion |
-| **Reasonable suspicion** | Terry v. Ohio 1968 — lower standard for stop-and-frisk |
-| **Miranda warnings** | Miranda v. Arizona 1966 — right to silence + counsel + appointed counsel before custodial interrogation |
-| **Right to counsel** | Gideon v. Wainwright 1963 — 6th Am right to counsel in state felonies |
-| **Double jeopardy** | 5th Am — cannot be tried twice for same offense; incorporated Benton 1969 |
-| **Excessive fines** | 8th Am — incorporated Timbs v. Indiana 2019 |
-| **Cruel and unusual punishment** | 8th Am — death penalty cases (Furman 1972, Gregg 1976, Atkins 2002, Roper 2005) |
-| **Privacy/penumbras** | Griswold 1965 — privacy in penumbras + emanations of multiple amendments |
-| **Undue burden** | Casey 1992 — abortion restriction unconstitutional if undue burden on pre-viability abortion; OVERRULED Dobbs 2022 |
-| **Deeply rooted in history and tradition** | Glucksberg 1997 + Dobbs 2022 — test for substantive due process |
-| **RFRA (Religious Freedom Restoration Act)** | 1993 — restored compelling interest test for religious exemptions; signed Clinton; Boerne 1997 limited to federal |
-| **Patriot Act** | 2001 — expanded post-9/11 surveillance authorities |
-| **USA Freedom Act** | 2015 — reformed NSA bulk metadata collection post-Snowden 2013 |
-| **State action doctrine** | 1st Am only restricts STATE actors not PRIVATE entities (Manhattan Community Access v. Halleck 2019) |
-
-## AP Free-Response Strategy
-
-| Type | Strategy |
-|---|---|
-| **Concept Application (Q1)** | Read scenario carefully; identify constitutional concepts; apply 5-step framework if civil liberties; explicit application + reasoning |
-| **Quantitative Analysis (Q2)** | Identify trends + relationships; reference data specifically; explain implications for civil liberties or democratic process |
-| **SCOTUS Comparison (Q3)** | NON-REQUIRED case + REQUIRED case; identify similar/different facts + legal reasoning + holding; explain HOW required case applies |
-| **Argument Essay (Q4)** | Defensible thesis + 2 pieces of evidence (1 from foundational document) + reasoning + alternative perspective response |
-
-> 🔑 Key takeaway: AP REVIEW pulls together civil liberties unit. HIGH-YIELD DATES — 1791 Bill of Rights → 1833 Barron → 1868 14th Am → 1925 Gitlow → 1962 Engel → 1963 Gideon → 1965 Griswold → 1969 Tinker + Brandenburg → 1971 NYT v. US → 1972 Yoder → 1973 Roe → 2008 Heller → 2010 McDonald + Citizens United → 2015 Obergefell → 2022 Dobbs. 7 REQUIRED CIVIL-LIBERTIES CASES — Engel + Yoder + Tinker + NYT v. US + Schenck + Gideon + McDonald (Griswold, Roe and Dobbs are named in EK 3.9.A.2 but are not required cases). SPRINT TERMS — selective incorporation, Brandenburg, time-place-manner, undue burden (rejected), exclusionary rule, Miranda, RFRA, Patriot Act, USA Freedom Act. AP FRQ — concept application + quantitative + SCOTUS comparison + argument essay.
       `
-    },
-    {
-      id: 'govcivil7-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "Which set lists the required AP Gov SCOTUS cases that deal with civil liberties?",
-            options: [
-              "Schenck, Engel, Gideon, Tinker, New York Times v. US, Wisconsin v. Yoder and McDonald",
-              "Brandenburg, Lemon, Mapp, Miranda, Hazelwood, Smith, Casey and Heller",
-              "Marbury, McCulloch, Brown, Baker, Shaw, Lopez, Citizens United and Engel",
-              "Engel, Schenck, Gideon, Griswold, Miranda, Mapp, Korematsu and Heller"
-            ],
-            correctAnswer: 0,
-            explanation: 'Seven of the 14 required cases deal with civil liberties: SCHENCK v. US 1919 (clear and present danger); ENGEL v. VITALE 1962 (no state-sponsored school prayer); GIDEON v. WAINWRIGHT 1963 (counsel for poor felony defendants in state courts); TINKER v. DES MOINES 1969 (student symbolic speech); NYT v. US 1971 (heavy presumption against prior restraint); WISCONSIN v. YODER 1972 (Amish free exercise); McDONALD v. CHICAGO 2010 (2nd Am incorporated). Griswold, Roe and Dobbs are named in EK 3.9.A.2 but are NOT required cases. The Brandenburg/Lemon set and the Griswold/Miranda/Korematsu set mix in non-required cases; the Marbury set is mostly required cases from other units.'
-          },
-          {
-            question: "How would you write a strong AP SCOTUS COMPARISON answer comparing US v. Lopez (1995) with McDonald v. Chicago (2010)?",
-            options: [
-              "Lopez limited Congress's commerce power over guns near schools, while McDonald applied the Second Amendment to the states",
-              "Lopez incorporated the Second Amendment to the states, while McDonald limited Congress's commerce power over gun-free zones",
-              "Lopez and McDonald both rested on the Second Amendment, so a strong answer stresses their identical legal reasoning on guns",
-              "Lopez upheld a federal gun ban under the Commerce Clause, while McDonald upheld Chicago's handgun ban under the Tenth Amendment"
-            ],
-            correctAnswer: 0,
-            explanation: 'SCOTUS COMPARISON US v. LOPEZ (1995) vs MCDONALD v. CHICAGO (2010) — both are required cases (the exam\'s comparison question pairs a non-required case with a required one, but this pairing practices the same skills): (1) LOPEZ — Rehnquist struck Gun-Free School Zones Act 1990 as exceeding Commerce Clause; first ~60 yrs Commerce limit; gun in school zone NOT economic activity; (2) MCDONALD — Alito plurality + Thomas concurrence INCORPORATED 2nd Am to states via 14th Am Due Process (Thomas via P&I); applied Heller 2008; struck Chicago handgun ban; (3) SIMILARITIES — federalism + gun regulation; constitutional limits on firearm regulation; both struck firearm regulations; (4) DIFFERENCES — Lopez = CONGRESSIONAL POWER (Commerce limits) on FEDERAL law; McDonald = INDIVIDUAL RIGHT (2nd Am) on STATE/LOCAL; Lopez federal; McDonald state/local; Lopez = SEPARATION OF POWERS (Article I); McDonald = FEDERALISM/INCORPORATION (14th Am DP); Lopez NOT 2nd Am; (5) APPLICATION — McDonald incorporated 2nd Am to states completing Heller; constitutional federalism in civil liberties — Bill of Rights to states via 14th Am DP; differs from Lopez Commerce limit but BOTH constrain firearm regulation.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govcivil7-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
-      exercise: {
-        questions: [
-          {
-            prompt: "Total number of Supreme Court cases on the AP Gov required list (all units).",
-            answer: '14',
-            acceptableAnswers: ['14', 'fourteen'],
-            hint: 'Seven are civil-liberties cases (Schenck, Engel, Gideon, Tinker, NYT v. US, Yoder, McDonald); the rest include Marbury, McCulloch, Brown, Baker, Shaw, Lopez and Citizens United.'
-          },
-          {
-            prompt: "Required AP Gov SCOTUS case from 2010 that incorporated the 2nd Amendment to states via the 14th Am Due Process Clause.",
-            answer: 'McDonald v. Chicago',
-            acceptableAnswers: ['mcdonald v. chicago', 'mcdonald v chicago', 'mcdonald'],
-            hint: 'Built on Heller 2008 individual right; struck Chicago handgun ban.'
-          },
-          {
-            prompt: "Year USA FREEDOM ACT reformed NSA bulk metadata collection in response to Snowden disclosures.",
-            answer: '2015',
-            acceptableAnswers: ['2015'],
-            hint: 'Same year as Obergefell; Obama signed; ended bulk § 215 collection.'
-          }
-        ]
-      }
     },
     {
       id: 'govcivil7-dropdown',
@@ -227,6 +83,100 @@ export const govCivilLibertiesPart7Data = {
       }
     },
     {
+      id: 'govcivil7-content-2',
+      type: 'text' as const,
+      content: `
+| Year | Event |
+|---|---|
+| 1973 | Miller v. California — obscenity 3-part test |
+| 1976 | Buckley v. Valeo — spending = speech; campaign finance |
+| 1976 | Gregg v. Georgia — death penalty constitutional with bifurcated trials |
+| 1989 | Texas v. Johnson — flag burning protected as symbolic speech |
+| 1990 | Employment Division v. Smith — neutral generally-applicable laws don't require religious exemption |
+| 1992 | Casey — replaced trimester with UNDUE BURDEN |
+| 1993 | RFRA — Religious Freedom Restoration Act (Congressional response to Smith) |
+| 2001 | USA Patriot Act — expanded surveillance authorities |
+| 2003 | Lawrence v. Texas — struck anti-sodomy laws |
+| 2008 | DC v. HELLER — 2nd Am individual right |
+| 2010 | MCDONALD v. CHICAGO — 2nd Am incorporated to states |
+| 2010 | Citizens United v. FEC — corporate independent expenditures protected |
+| 2014 | Burwell v. Hobby Lobby — RFRA contraceptive exemption for closely-held corporations |
+| 2014 | Riley v. California — cell phone search requires warrant |
+| 2015 | OBERGEFELL v. HODGES — same-sex marriage right |
+| 2015 | USA Freedom Act — reformed NSA bulk metadata collection (post-Snowden 2013) |
+| 2017 | Trinity Lutheran v. Comer — religious schools cannot be excluded from neutral funding |
+| 2018 | Carpenter v. US — cell-site location info requires warrant |
+| 2019 | Timbs v. Indiana — incorporated 8th Am excessive fines |
+| 2020 | Espinoza v. Montana — religious schools cannot be excluded from neutral tax credits |
+| 2020 | Bostock v. Clayton County — 1964 CRA protects LGBTQ+ employment |
+| 2021 | Mahanoy v. B.L. — student off-campus social media speech protected |
+| 2022 | DOBBS v. JACKSON — overruled Roe + Casey |
+| 2022 | Carson v. Makin — religious schools cannot be excluded from tuition assistance |
+| 2022 | Respect for Marriage Act — codified protection for same-sex + interracial marriage |
+| 2023 | 303 Creative v. Elenis — web designer's 1st Am right not to design same-sex wedding sites |
+      `
+    },
+    {
+      id: 'govcivil7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Required AP Gov SCOTUS case from 2010 that incorporated the 2nd Amendment to states via the 14th Am Due Process Clause.",
+            answer: 'McDonald v. Chicago',
+            acceptableAnswers: ['mcdonald v. chicago', 'mcdonald v chicago', 'mcdonald'],
+            hint: 'Built on Heller 2008 individual right; struck Chicago handgun ban.'
+          },
+          {
+            prompt: "Year USA FREEDOM ACT reformed NSA bulk metadata collection in response to Snowden disclosures.",
+            answer: '2015',
+            acceptableAnswers: ['2015'],
+            hint: 'Same year as Obergefell; Obama signed; ended bulk § 215 collection.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivil7-content-3',
+      type: 'text' as const,
+      content: `
+## 7 Required Civil-Liberties SCOTUS Cases — Comprehensive Review (plus Griswold and Roe, named in EK 3.9.A.2)
+
+| Case | Year | Holding | Why It Matters |
+|---|---|---|---|
+| **Schenck v. US** | 1919 | Holmes — speech presenting CLEAR AND PRESENT DANGER (anti-draft pamphlets during WWI) can be punished | Established BALANCING TEST for speech in wartime; later REPLACED by Brandenburg 1969 imminent lawless action; demonstrates EVOLUTION of speech doctrine |
+| **Engel v. Vitale** | 1962 | Black — government CANNOT compose + sponsor non-denominational prayer in public schools even if voluntary | Major ESTABLISHMENT CLAUSE precedent; widespread negative reaction; failed constitutional amendments; foundation for school religion cases |
+| **Gideon v. Wainwright** | 1963 | Black — 6TH AM right to counsel INCORPORATED to states for FELONIES (later extended to misdemeanors with imprisonment in Argersinger 1972) | Criminal procedure revolution; public defender systems; immortalized in Anthony Lewis's 'Gideon's Trumpet' |
+| **Griswold v. Connecticut** (named in EK 3.9.A.2 — NOT a required case) | 1965 | Douglas — RIGHT TO PRIVACY in marital contraception found in 'PENUMBRAS' + 'EMANATIONS' of multiple amendments | Foundation for privacy doctrine extending to Eisenstadt 1972 + ROE 1973 + Lawrence 2003 + Obergefell 2015; partially repudiated Dobbs 2022 |
+| **Tinker v. Des Moines** | 1969 | Fortas — students do NOT 'shed their constitutional rights at the schoolhouse gate'; symbolic speech (black armbands protesting Vietnam) protected absent SUBSTANTIAL DISRUPTION | Foundation for student speech doctrine; later modified by Bethel 1986 (lewd) + Hazelwood 1988 (school-sponsored) + Morse 2007 (drug advocacy) + Mahanoy 2021 (off-campus) |
+| **NYT v. US** | 1971 | Per curiam — Nixon administration could NOT enjoin publication of Pentagon Papers; HEAVY PRESUMPTION AGAINST PRIOR RESTRAINT even for classified materials | Press freedom landmark; Brennan + Black + Douglas concurrences strong; demonstrates judicial check on executive |
+| **Wisconsin v. Yoder** | 1972 | Burger — Amish parents EXEMPT from compulsory schooling beyond 8th grade under 1ST AM FREE EXERCISE + parental rights | Major Free Exercise precedent; later limited by Smith 1990 (neutral generally-applicable laws); demonstrates RELIGIOUS LIBERTY balancing |
+| **Roe v. Wade** (named in EK 3.9.A.2 — NOT a required case) | 1973 | Blackmun — right to abortion under 14TH AM DUE PROCESS PRIVACY; trimester framework | Major + still-controversial; modified Casey 1992 (undue burden); OVERRULED Dobbs 2022 — 'NOT deeply rooted in history and tradition' |
+| **McDonald v. Chicago** | 2010 | Alito — 2ND AM right to keep and bear arms INCORPORATED to states via 14th Am Due Process | Combined with Heller 2008 made 2nd Am individual right enforceable against state + local handgun bans; example of selective incorporation |
+      `
+    },
+    {
+      id: 'govcivil7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "How would you write a strong AP SCOTUS COMPARISON answer comparing US v. Lopez (1995) with McDonald v. Chicago (2010)?",
+            options: [
+              "Lopez limited Congress's commerce power over guns near schools, while McDonald applied the Second Amendment to the states",
+              "Lopez incorporated the Second Amendment to the states, while McDonald limited Congress's commerce power over gun-free zones",
+              "Lopez and McDonald both rested on the Second Amendment, so a strong answer stresses their identical legal reasoning on guns",
+              "Lopez upheld a federal gun ban under the Commerce Clause, while McDonald upheld Chicago's handgun ban under the Tenth Amendment"
+            ],
+            correctAnswer: 0,
+            explanation: 'Both cases involve guns but answer different constitutional questions. Lopez (1995) held that Congress exceeded its Commerce Clause power when it banned guns near schools, because carrying a gun there is not economic activity; it is about the limits of federal power. McDonald (2010) held that the 2nd Amendment right recognized in Heller applies to state and local governments through the 14th Amendment, striking Chicago\'s handgun ban; it is about incorporation of an individual right. A strong comparison names this difference. Lopez did not rest on the 2nd Amendment, did not uphold a federal ban, and McDonald did not rely on the Tenth Amendment.'
+          }
+        ]
+      }
+    },
+    {
       id: 'govcivil7-applied',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice**`,
@@ -241,8 +191,116 @@ export const govCivilLibertiesPart7Data = {
               "The law violates the Free Exercise Clause under Yoder, since only Amish students may refuse"
             ],
             correctAnswer: 0,
-            explanation: 'AP CONCEPT APPLICATION — REQUIRED SCHOOL PRAYER: (1) PROVISION — 1st Am ESTABLISHMENT CLAUSE; INCORPORATED via Everson 1947; applies to public schools; (2) GOVT ACTION — state law REQUIRING non-denominational prayer at school day start; mandatory + government-composed + religious; (3) STANDARD — government may not compose or sponsor school prayer; mandatory government-composed school prayer fails; (4) PRECEDENT — directly controlled by ENGEL v. VITALE 1962 (govt cannot compose + sponsor school prayer even voluntary); reinforced by Abington 1963, Wallace 1985, Lee 1992, Santa Fe 2000; Kennedy v. Bremerton 2022 ALLOWED coach\'s personal post-game prayer (NOT mandatory student prayer); (5) OUTCOME — LAW STRUCK as Establishment Clause violation; required prayer more clearly unconstitutional than voluntary Engel prayer; mandatory + coercion + government composition + religious purpose + effect + entanglement; not protected by Kennedy because coach personal capacity not student requirement; (6) IMPACT — protects religious minorities + non-believers in compulsory schools.'
-          },
+            explanation: 'The Establishment Clause, applied to the states through the 14th Amendment, controls. Engel v. Vitale (1962) held that a state may not compose or sponsor a school prayer even when it is nondenominational and voluntary. A law that requires students to recite a prayer is even more clearly unconstitutional because it adds coercion. Kennedy v. Bremerton (2022) protected a coach\'s personal, quiet prayer after games; it did not allow schools to require prayer. The Free Exercise Clause protects individuals\' religious practice and does not authorize state-led prayer, and Yoder concerned Amish families and compulsory schooling, not school prayer.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivil7-content-4',
+      type: 'text' as const,
+      content: `
+## Sprint Terms (Key Civil Liberties Terms)
+
+| Term | Definition |
+|---|---|
+| **Civil liberties** | Constitutional protections against government action — Bill of Rights + 14th Am Due Process |
+| **Civil rights** | Equal treatment claims to government action against discrimination — 14th Am Equal Protection + civil rights statutes |
+| **Selective incorporation** | Process by which Bill of Rights protections are applied to states via 14th Am Due Process Clause; began Gitlow 1925 |
+| **Substantive due process** | 14th Am Due Process protects fundamental rights from state interference (e.g., privacy, marriage) |
+| **Establishment Clause** | 1st Am — government cannot establish religion; incorporated Everson 1947; Engel 1962 struck state-sponsored school prayer |
+| **Free Exercise Clause** | 1st Am — government cannot prohibit free exercise of religion; incorporated Cantwell 1940; Smith 1990 narrowed; RFRA 1993 restored |
+| **Schenck/clear-and-present-danger** | Holmes 1919 — speech presenting clear and present danger can be punished; replaced by Brandenburg 1969 |
+| **Brandenburg/imminent lawless action** | 1969 — speech can only be punished if directed to + likely to incite imminent lawless action |
+| **Symbolic speech** | Non-verbal expressive conduct (e.g., armbands Tinker 1969, flag burning Texas v. Johnson 1989) |
+| **Prior restraint** | Government suppression of speech before publication; HEAVY PRESUMPTION AGAINST (Near 1931, NYT v. US 1971) |
+| **Time, place, manner** | Government can impose reasonable restrictions on when, where and how loudly speech occurs, e.g., limits on event hours, locations and noise (EK 3.3.A.2.i) |
+| **Obscenity (Miller test)** | 3-part test from Miller v. California 1973 — average person + applying contemporary community standards + appeals to prurient interest + lacks serious value |
+| **Fighting words/true threats** | Categorical exceptions to 1st Am — Chaplinsky 1942 + Watts 1969 |
+      `
+    },
+    {
+      id: 'govcivil7-content-5',
+      type: 'text' as const,
+      content: `
+| Term | Definition |
+|---|---|
+| **Campaign finance/Citizens United** | Buckley 1976 (spending = speech) + Citizens United 2010 (corporate independent expenditures) |
+| **Heller/individual right** | DC v. Heller 2008 — 2nd Am as INDIVIDUAL right to keep arms; rejected collective militia-only |
+| **Exclusionary rule** | Mapp v. Ohio 1961 — evidence obtained in 4th Am violation excluded from criminal trial |
+| **Probable cause** | 4th Am standard for warrants + arrests; more than reasonable suspicion |
+| **Reasonable suspicion** | Terry v. Ohio 1968 — lower standard for stop-and-frisk |
+| **Miranda warnings** | Miranda v. Arizona 1966 — right to silence + counsel + appointed counsel before custodial interrogation |
+| **Right to counsel** | Gideon v. Wainwright 1963 — 6th Am right to counsel in state felonies |
+| **Double jeopardy** | 5th Am — cannot be tried twice for same offense; incorporated Benton 1969 |
+| **Excessive fines** | 8th Am — incorporated Timbs v. Indiana 2019 |
+| **Cruel and unusual punishment** | 8th Am — death penalty cases (Furman 1972, Gregg 1976, Atkins 2002, Roper 2005) |
+| **Privacy/penumbras** | Griswold 1965 — privacy in penumbras + emanations of multiple amendments |
+| **Undue burden** | Casey 1992 — abortion restriction unconstitutional if undue burden on pre-viability abortion; OVERRULED Dobbs 2022 |
+| **Deeply rooted in history and tradition** | Glucksberg 1997 + Dobbs 2022 — test for substantive due process |
+| **RFRA (Religious Freedom Restoration Act)** | 1993 — restored compelling interest test for religious exemptions; signed Clinton; Boerne 1997 limited to federal |
+| **Patriot Act** | 2001 — expanded post-9/11 surveillance authorities |
+| **USA Freedom Act** | 2015 — reformed NSA bulk metadata collection post-Snowden 2013 |
+| **State action doctrine** | 1st Am only restricts STATE actors not PRIVATE entities (Manhattan Community Access v. Halleck 2019) |
+      `
+    },
+    {
+      id: 'govcivil7-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which set lists the required AP Gov SCOTUS cases that deal with civil liberties?",
+            options: [
+              "Schenck, Engel, Gideon, Tinker, New York Times v. US, Wisconsin v. Yoder and McDonald",
+              "Brandenburg, Lemon, Mapp, Miranda, Hazelwood, Smith, Casey and Heller",
+              "Marbury, McCulloch, Brown, Baker, Shaw, Lopez, Citizens United and Engel",
+              "Engel, Schenck, Gideon, Griswold, Miranda, Mapp, Korematsu and Heller"
+            ],
+            correctAnswer: 0,
+            explanation: 'Seven of the 14 required cases deal with civil liberties: SCHENCK v. US 1919 (clear and present danger); ENGEL v. VITALE 1962 (no state-sponsored school prayer); GIDEON v. WAINWRIGHT 1963 (counsel for poor felony defendants in state courts); TINKER v. DES MOINES 1969 (student symbolic speech); NYT v. US 1971 (heavy presumption against prior restraint); WISCONSIN v. YODER 1972 (Amish free exercise); McDONALD v. CHICAGO 2010 (2nd Am incorporated). Griswold, Roe and Dobbs are named in EK 3.9.A.2 but are NOT required cases. The Brandenburg/Lemon set and the Griswold/Miranda/Korematsu set mix in non-required cases; the Marbury set is mostly required cases from other units.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivil7-content-6',
+      type: 'text' as const,
+      content: `
+## AP Free-Response Strategy
+
+| Type | Strategy |
+|---|---|
+| **Concept Application (Q1)** | Read scenario carefully; identify constitutional concepts; apply 5-step framework if civil liberties; explicit application + reasoning |
+| **Quantitative Analysis (Q2)** | Identify trends + relationships; reference data specifically; explain implications for civil liberties or democratic process |
+| **SCOTUS Comparison (Q3)** | NON-REQUIRED case + REQUIRED case; identify similar/different facts + legal reasoning + holding; explain HOW required case applies |
+| **Argument Essay (Q4)** | Defensible thesis + 2 pieces of evidence (1 from foundational document) + reasoning + alternative perspective response |
+
+> 🔑 Key takeaway: Civil liberties answers score well when they connect a clause, a test and a case. Know which amendment each required case interprets and what test it set or applied: Schenck and Tinker for speech, New York Times v. United States for prior restraint, Engel and Yoder for religion, Gideon for the right to counsel, McDonald for incorporation of the 2nd Amendment. Know the EK-named privacy holdings (Griswold, Roe, Dobbs) without treating them as required cases. On the FRQs, apply concepts to scenarios, read data carefully, compare a new case to a required one, and build a supported argument.
+      `
+    },
+    {
+      id: 'govcivil7-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Total number of Supreme Court cases on the AP Gov required list (all units).",
+            answer: '14',
+            acceptableAnswers: ['14', 'fourteen'],
+            hint: 'Seven are civil-liberties cases (Schenck, Engel, Gideon, Tinker, NYT v. US, Yoder, McDonald); the rest include Marbury, McCulloch, Brown, Baker, Shaw, Lopez and Citizens United.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivil7-applied-2',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
           {
             question: "Write a strong AP ARGUMENT ESSAY response on the prompt: 'Develop an argument explaining whether or not the Supreme Court has appropriately balanced individual gun rights and public safety.'",
             options: [
@@ -252,7 +310,7 @@ export const govCivilLibertiesPart7Data = {
               "The Court has avoided every gun case since 1791, leaving the balance entirely to Congress"
             ],
             correctAnswer: 0,
-            explanation: 'AP ARGUMENT ESSAY — gun rights vs. public safety (EK 3.6.A.2): (1) THESIS — a defensible claim, e.g., the Court has tilted the balance toward individual gun rights; (2) EVIDENCE — the 2nd Amendment text, and McDONALD v. CHICAGO 2010 (required case), which applied the right to keep and bear arms to states and struck down Chicago\'s handgun ban (building on Heller 2008, which recognized an individual right); (3) REASONING — incorporation limits how far states and cities can go in regulating firearms to address gun violence; (4) ALTERNATIVE PERSPECTIVE — the text protects a right "of the people," and self-defense is a core liberty, while states still keep room for many regulations; (5) REBUT or CONCEDE. Lopez (1995) was a Commerce Clause case, not a 2nd Amendment ruling, and the Court has decided major gun cases.'
+            explanation: 'A defensible thesis might argue that the Court has tilted the balance toward individual gun rights. Evidence: the 2nd Amendment and McDonald v. Chicago (2010), a required case that applied the right to keep and bear arms to the states and struck down Chicago\'s handgun ban, building on Heller (2008). Reasoning: incorporation limits how far states and cities can go in regulating firearms. A full essay would also answer the opposing view that states still keep room for many regulations (EK 3.6.A.2). Heller and McDonald did not allow handgun bans, Lopez was a Commerce Clause case, and the Court has decided major gun cases.'
           }
         ]
       }

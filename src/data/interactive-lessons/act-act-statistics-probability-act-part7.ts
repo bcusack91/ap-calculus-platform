@@ -203,7 +203,7 @@ A larger sample gives a more precise estimate only if it is also chosen randomly
         questions: [
           {
             question: `For the data set 2, 5, 5, 8, 20, what is the mean minus the median?`,
-            options: [`$-3$`, `12`, `18`, `3`],
+            options: [`-3`, `12`, `18`, `3`],
             correctAnswer: 3,
             explanation: `The mean is $40 \\div 5 = 8$ and the median, the middle value, is 5, so the difference is 3. The value $-3$ subtracts in the wrong order (median minus mean). The value 12 is the maximum minus the mean, and 18 is the range.`
           },

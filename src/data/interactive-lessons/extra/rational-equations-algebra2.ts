@@ -587,7 +587,7 @@ You can now (1) find restrictions, (2) build the LCD, (3) clear fractions and so
       {
         id: 're5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

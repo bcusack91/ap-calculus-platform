@@ -10,7 +10,7 @@ export const calcabAntiderivativesPart2Data = {
 
 ### The Complete Table
 
-$$\\boxed{\\text{Memorize these — they are the building blocks of ALL integration}}$$
+**Memorize these — they are the building blocks of ALL integration**
 
 | Function $f(x)$ | Antiderivative $\\int f(x)\\,dx$ | Derivative Check |
 |:---:|:---:|:---:|
@@ -172,7 +172,7 @@ $= \\tan x - (-\\cot x) + C = \\tan x + \\cot x + C$
       type: 'text' as const,
       content: `### Key Takeaways — Part 2
 
-$$\\boxed{\\text{A co-function answer carries a minus sign: } \\int \\sin x\\,dx = -\\cos x + C, \\quad \\int \\csc^2 x\\,dx = -\\cot x + C}$$
+**A co-function answer carries a minus sign: $\\int \\sin x\\,dx = -\\cos x + C, \\quad \\int \\csc^2 x\\,dx = -\\cot x + C$**
 
 | Category | Key Formulas |
 |:---:|:---:|

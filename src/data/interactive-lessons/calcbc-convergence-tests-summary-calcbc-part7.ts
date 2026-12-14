@@ -126,7 +126,7 @@ You've mastered:
 - Absolute vs. conditional convergence
 - AP exam strategy and justification writing
 
-$$\\boxed{\\text{Master the flowchart. Verify all conditions. Write clear conclusions.}}$$`
+**Master the flowchart. Verify all conditions. Write clear conclusions.**`
     }
   ]
 };

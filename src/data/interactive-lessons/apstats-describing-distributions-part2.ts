@@ -1,8 +1,11 @@
+import { binWidthFig, dotplotReadingFig } from './stats-figures'
+
 export const apStatsDistributionsPart2Data = {
   topicSlug: 'describing-distributions-apstats',
   sections: [
     {
       id: 'apstats-describing-distributions-p2-intro',
+      figure: binWidthFig,
       type: 'text' as const,
       content: `# 📊 Histograms & Dotplots
 
@@ -121,6 +124,7 @@ Key: 2|1 = 21 years
     },
     {
       id: 'apstats-describing-distributions-p2-input',
+      figure: dotplotReadingFig,
       type: 'input-boxes' as const,
       content: `
 **Dotplot Reading** 🧮
@@ -189,7 +193,7 @@ Key: 2|1 = 21 years
       id: 'apstats-describing-distributions-p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Histograms & Dotplots** ✅
+**Part Check: Histograms & Dotplots** ✅
       `,
       exercise: {
         questions: [

@@ -1,3 +1,5 @@
+import { etcChemiosmosisFig } from './bio-figures'
+
 export const bioCellRespirationPart5Data = {
   topicSlug: 'cellular-respiration',
   sections: [
@@ -19,6 +21,7 @@ Oxidative phosphorylation is the culminating stage of aerobic respiration and pr
     },
     {
       id: 'cr5-etc',
+      figure: etcChemiosmosisFig,
       type: 'text' as const,
       content: `
 ### The Electron Transport Chain

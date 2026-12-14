@@ -44,20 +44,6 @@ export const englangClaimsEvidencePart4Data = {
 | **Refutation** | Shows, with evidence, that all or part of the opposing argument is false | "In fact," "The record shows," "That figure counts only" |
 
 A concession followed by a rebuttal is a familiar pattern, but they are separate moves. A writer can concede without rebutting, which is a real limit on the claim, or rebut without conceding anything.
-
-### 3. Alternative Perspectives
-
-Sometimes a writer acknowledges another way of seeing the issue without treating it as an opponent to defeat. That acknowledgment marks the edge of the writer's own claim.
-
-### Qualification in Classic Arguments
-
-| Writer | Unqualified version | What the writer actually says |
-|---|---|---|
-| Thoreau, "Civil Disobedience" (1849) | Government is best when it governs not at all | "But, to speak practically and as a citizen, unlike those who call themselves no-government men, I ask for, not at once no government, but at once a better government." |
-| Woolf, *A Room of One's Own* (1929) | Money and privacy explain women's place in literature | "All I could do was to offer you an opinion upon one minor point—a woman must have money and a room of her own if she is to write fiction" |
-| Twain, "Corn-pone Opinions" (written 1901) | Jerry's saying explains where opinions come from | "I think Jerry was right, in the main, but I think he did not go far enough." |
-
-Thoreau separates himself from the "no-government men," so his radical motto becomes a practical demand. Woolf calls her thesis "one minor point," which narrows its **scope** to the conditions for writing and leaves larger questions open. Twain **concedes** that the maxim is right "in the main" and then **extends** it, a qualification that makes his own claim broader rather than narrower.
 `
     },
     {
@@ -78,7 +64,37 @@ Thoreau separates himself from the "no-government men," so his radical motto bec
             ],
             correctAnswer: 2,
             explanation: 'Limiting the claim to teenagers who use social media heavily at night narrows the group the claim covers, which is a scope modifier. "May possibly" limits certainty rather than scope, and the other two revisions intensify the claim instead of qualifying it.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangc4-tools-2',
+      type: 'text' as const,
+      content: `
+### 3. Alternative Perspectives
+
+Sometimes a writer acknowledges another way of seeing the issue without treating it as an opponent to defeat. That acknowledgment marks the edge of the writer's own claim.
+
+### Qualification in Classic Arguments
+
+| Writer | Unqualified version | What the writer actually says |
+|---|---|---|
+| Thoreau, "Civil Disobedience" (1849) | Government is best when it governs not at all | "But, to speak practically and as a citizen, unlike those who call themselves no-government men, I ask for, not at once no government, but at once a better government." |
+| Woolf, *A Room of One's Own* (1929) | Money and privacy explain women's place in literature | "All I could do was to offer you an opinion upon one minor point—a woman must have money and a room of her own if she is to write fiction" |
+| Twain, "Corn-pone Opinions" (written 1901) | Jerry's saying explains where opinions come from | "I think Jerry was right, in the main, but I think he did not go far enough." |
+
+Thoreau separates himself from the "no-government men," so his radical motto becomes a practical demand. Woolf calls her thesis "one minor point," which narrows its **scope** to the conditions for writing and leaves larger questions open. Twain **concedes** that the maxim is right "in the main" and then **extends** it, a qualification that makes his own claim broader rather than narrower.
+`
+    },
+    {
+      id: 'englangc4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'In the sentence beginning "But, to speak practically and as a citizen," Thoreau mainly',
             options: [
@@ -121,7 +137,12 @@ On August 20, 1862, Horace Greeley, editor of the *New York Tribune*, published 
 The letter closes:
 
 > "I have here stated my purpose according to my view of official duty; and I intend no modification of my oft-expressed personal wish that all men every where could be free."
-
+`
+    },
+    {
+      id: 'englangc4-lincoln-2',
+      type: 'text' as const,
+      content: `
 ### Worked Analysis
 
 | Element | Text | What it does |
@@ -178,7 +199,12 @@ Overstated claim: *"Standardized tests measure nothing useful."*
 | Alternative perspective | "**For a student whose school offers few advanced courses,** a strong test score may be the clearest signal of ability, which is why the tests should be optional rather than abolished." |
 
 Each version is still a position someone could dispute. Each is also harder to refute than the original, because it no longer claims more than the evidence can show.
-
+`
+    },
+    {
+      id: 'englangc4-writing-2',
+      type: 'text' as const,
+      content: `
 ### Student Model: Concession and Rebuttal in a Body Paragraph
 
 > **(1)** Admittedly, conforming to a group is not always a failure of thought. **(2)** A new employee who follows the safety habits of experienced coworkers is borrowing their judgment, and that borrowing is often wise. **(3)** Yet the habits Twain describes in "Corn-pone Opinions" are different, because they concern questions of politics and belief, where the group's approval, not its expertise, is what the conformer seeks. **(4)** The employee copies coworkers because they know the job; the partisan copies a party because disagreement would cost friends. **(5)** Conformity, then, is defensible when it borrows knowledge and indefensible when it buys acceptance.

@@ -170,7 +170,12 @@ The South largely rejected the Northern reform agenda. Leaders tied abolitionism
 - The **Fugitive Slave Act (1850)** drew Northerners into resisting federal law; several Northern states passed **personal liberty laws**.
 - Harriet Beecher Stowe's *Uncle Tom's Cabin* (1852) sold about 300,000 copies in the United States in its first year, bringing abolitionist arguments to readers who had never attended an antislavery meeting.
 - **John Brown's raid** on Harpers Ferry (1859) showed some abolitionists had given up on persuasion altogether.
-
+      `
+    },
+    {
+      id: 'apushref5-backlash-2',
+      type: 'text' as const,
+      content: `
 ## Continuity and Change: What Reform Achieved
 
 | Reform Goal (by 1848) | Status in 1860 | Later Outcome |

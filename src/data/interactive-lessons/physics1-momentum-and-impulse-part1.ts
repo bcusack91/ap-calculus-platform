@@ -181,9 +181,9 @@ This means doubling velocity:
           },
           {
             label: 'The SI unit of momentum is:',
-            options: ['$kg\\cdot m/s^{2}$', 'kg·m/s', 'N·m', 'J'],
+            options: ['$\\text{kg·m/s}^{2}$', 'kg·m/s', 'N·m', '$J$'],
             correctIndex: 1,
-            explanation: 'Momentum $p = mv$ has units of kg·m/s. Note that $kg\\cdot m/s^{2}$ is the unit of force (Newtons).'
+            explanation: 'Momentum $p = mv$ has units of kg·m/s. Note that $\\text{kg·m/s}^{2}$ is the unit of force (Newtons).'
           },
           {
             label: 'If you double an object\'s velocity, its momentum:',
@@ -198,7 +198,7 @@ This means doubling velocity:
       id: 'mi1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Momentum** ✅
+**Part Check: Momentum** ✅
       `,
       exercise: {
         questions: [

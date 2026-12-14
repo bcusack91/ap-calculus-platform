@@ -62,7 +62,7 @@ Euler starting at $y(0) = 1$:
 
 ### Equilibrium Behavior
 
-$$\\boxed{\\text{Euler steps follow the same slope signs as the exact solution}}$$
+**Euler steps follow the same slope signs as the exact solution**
 
 Starting between $y = 0$ and $y = 2$, the Euler slopes are positive, so with a small step size the approximations rise toward $y = 2$, just as the slope field predicts.`
     },

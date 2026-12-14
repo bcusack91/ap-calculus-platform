@@ -13,9 +13,12 @@ export const mcatOchemFunctionalGroupsPart3Data = {
 1. **Element**: across a row, more electronegative = more stable ($CH_4 < NH_3 < H_2O < HF$); down a column, LARGER wins ($H_2O < H_2S$; HF < HCl < HBr < HI) — charge spreads over a bigger orbital
 2. **Resonance**: delocalized charge is stabilized charge — when both charges sit on the same element (two O-acids), resonance usually decides
 3. **Induction**: nearby electronegative atoms pull charge through sigma bonds; falls off sharply with distance
-4. **Hybridization**: more s-character holds electrons closer (a terminal alkyne's sp C-H, pKa ~25, is acidic for a hydrocarbon)
-
-### The pKa Ladder to Memorize
+4. **Hybridization**: more s-character holds electrons closer (a terminal alkyne's sp C-H, pKa ~25, is acidic for a hydrocarbon)`
+    },
+    {
+      id: 'fgrp3-intro-2',
+      type: 'text' as const,
+      content: `### The pKa Ladder to Memorize
 
 | Acid | pKa |
 |------|-----|
@@ -56,6 +59,29 @@ $$pH = pK_a + \\log\\frac{[A^-]}{[HA]}$$
 Below the pKa the protonated form dominates; above it, the deprotonated form. At physiological pH 7.4: carboxylic acids are **deprotonated** (anionic), amines are **protonated** (cationic) — amino acids are zwitterions.`
     },
     {
+      id: 'fgrp3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Acidity & Basicity** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Trifluoroacetic acid (pKa 0.2) is about 40,000 times more acidic than acetic acid (pKa 4.8) because:`,
+            options: [`Fluorine donates lone-pair density by resonance`, `The fluorines withdraw electron density inductively`, `The C-F bonds are weaker than the C-H bonds they replace`, `Trifluoroacetate is stabilized by aromaticity`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Induction: highly electronegative fluorines pull density through the sigma framework, dispersing the conjugate base's negative charge and stabilizing the carboxylate. Fluorine's lone-pair donation is negligible here (no pi system adjacent to F) and would destabilize the anion anyway, and the effect would fade if the fluorines were moved farther from the carboxylate — the distance dependence is a favorite follow-up question. C-F bonds are in fact stronger than C-H bonds and are not the bonds that ionize, and trifluoroacetate has no ring, so aromaticity cannot apply.`
+          },
+          {
+            question: `The nitrogen of acetamide is far less basic than the nitrogen of ethylamine because:`,
+            options: [`Acetamide's nitrogen is more electronegative`, `The acetyl group sterically blocks the nitrogen`, `The nitrogen lone pair is delocalized into the C=O`, `Ethylamine's lone pair is in an sp orbital`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Amide resonance ties up the nitrogen lone pair (the same delocalization that makes peptide bonds planar and hydrolysis slow), so it is not available for protonation. Protonating that nitrogen would cost the resonance energy, so amides protonate — weakly, and on oxygen — only in strong acid. Basicity = lone pair availability. Any change in nitrogen's effective electronegativity is minor next to the resonance that ties up the lone pair, an acetyl group is too small to block protonation, and ethylamine's nitrogen is sp3 (an sp lone pair would make it LESS basic, not more).`
+          }
+        ]
+      }
+    },
+    {
       id: 'fgrp3-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Acid-Base Reasoning
@@ -88,9 +114,35 @@ Below the pKa the protonated form dominates; above it, the deprotonated form. At
 
 **(c) Amine drug.** pH is 1.6 units below the conjugate acid's pKa, so the drug is mostly protonated (ammonium), with ~2-3% neutral free base available to cross.
 
-**(d) Absorption sites.** The acidic stomach (pH ~2) leaves the acid drug neutral, so weak acids absorb from the stomach and weak bases from the intestine. Every pharmacokinetics passage is Henderson-Hasselbalch: compute pH minus pKa, then convert to a power of ten.
-
-**Problem 3.** One equivalent of NaOH is added to a molecule bearing a phenol OH, an alcohol OH and a carboxylic acid COOH.
+**(d) Absorption sites.** The acidic stomach (pH ~2) leaves the acid drug neutral, so weak acids absorb from the stomach and weak bases from the intestine. Every pharmacokinetics passage is Henderson-Hasselbalch: compute pH minus pKa, then convert to a power of ten.`
+    },
+    {
+      id: 'fgrp3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Acid-Base Reasoning** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Rank in order of increasing acidity: ethanol, phenol, acetic acid, ethane.`,
+            options: [`Acetic acid < phenol < ethanol < ethane`, `Phenol < acetic acid < ethane < ethanol`, `Ethanol < ethane < phenol < acetic acid`, `Ethane < ethanol < phenol < acetic acid`],
+            correctAnswer: 3,
+            yield: 'ULTRA_HIGH',
+            explanation: `pKa's: ethane ~50, ethanol ~16, phenol 10, acetic acid 4.8. The order is set by conjugate-base stabilization: carbanion (none) < alkoxide (localized on O) < phenoxide (ring resonance) < carboxylate (two equivalent oxygens). Increasing acidity = decreasing pKa.`
+          },
+          {
+            question: `Pyrrole's nitrogen is essentially non-basic while pyridine's nitrogen is a reasonable base. The key difference is that:`,
+            options: [`Pyrrole's lone pair is part of its aromatic sextet`, `Pyridine's lone pair sits in a p orbital perpendicular to the ring`, `Pyrrole's lone pair is held in an sp3 hybrid orbital`, `Pyrrole's lone pair is sterically shielded by ring H atoms`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Pyrrole needs its N lone pair to complete the 6 pi-electron aromatic count — using it for a proton would destroy aromaticity and wreck the ring's stability. Pyridine's sextet is complete without the lone pair, which points outward in an sp2 orbital in the ring plane, free to grab a proton (conjugate acid pKa 5.2) — not in a p orbital perpendicular to the ring. Pyrrole's nitrogen is sp2 with its lone pair in a p orbital (an sp3 lone pair would be basic, as in an amine), and a flat five-membered ring offers no steric shield. Apply the same test to histidine's imidazole and the nucleobases.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'fgrp3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** One equivalent of NaOH is added to a molecule bearing a phenol OH, an alcohol OH and a carboxylic acid COOH.
 
 - **(a)** How do the three protons rank in acidity?
 - **(b)** Which proton does the one equivalent of hydroxide remove?
@@ -115,45 +167,24 @@ Below the pKa the protonated form dominates; above it, the deprotonated form. At
 **(c) Lysine and aspartate.** Lysine (pKa 10.5) is locked protonated and aspartate (3.9) locked deprotonated at pH 7.4, so each can play only one role. Hence catalytic triads (e.g., serine proteases) use His as the proton shuttle: only it has a pKa within ~1 unit of neutral.`
     },
     {
-      id: 'fgrp3-quiz1',
+      id: 'fgrp3-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Acidity & Basicity** 🎯`,
+      content: `**Quick check: Acid-Base Reasoning** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Rank in order of increasing acidity: ethanol, phenol, acetic acid, ethane.`,
-            options: [`Acetic acid < phenol < ethanol < ethane`, `Phenol < acetic acid < ethane < ethanol`, `Ethanol < ethane < phenol < acetic acid`, `Ethane < ethanol < phenol < acetic acid`],
-            correctAnswer: 3,
-            yield: 'ULTRA_HIGH',
-            explanation: `pKa's: ethane ~50, ethanol ~16, phenol 10, acetic acid 4.8. The order is set by conjugate-base stabilization: carbanion (none) < alkoxide (localized on O) < phenoxide (ring resonance) < carboxylate (two equivalent oxygens). Increasing acidity = decreasing pKa.`
-          },
-          {
-            question: `Trifluoroacetic acid (pKa 0.2) is about 40,000 times more acidic than acetic acid (pKa 4.8) because:`,
-            options: [`Fluorine donates lone-pair density by resonance`, `The fluorines withdraw electron density inductively`, `The C-F bonds are weaker than the C-H bonds they replace`, `Trifluoroacetate is stabilized by aromaticity`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Induction: highly electronegative fluorines pull density through the sigma framework, dispersing the conjugate base's negative charge and stabilizing the carboxylate. Fluorine's lone-pair donation is negligible here (no pi system adjacent to F) and would destabilize the anion anyway, and the effect would fade if the fluorines were moved farther from the carboxylate — the distance dependence is a favorite follow-up question. C-F bonds are in fact stronger than C-H bonds and are not the bonds that ionize, and trifluoroacetate has no ring, so aromaticity cannot apply.`
-          },
-          {
-            question: `The nitrogen of acetamide is far less basic than the nitrogen of ethylamine because:`,
-            options: [`Acetamide's nitrogen is more electronegative`, `The acetyl group sterically blocks the nitrogen`, `The nitrogen lone pair is delocalized into the C=O`, `Ethylamine's lone pair is in an sp orbital`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Amide resonance ties up the nitrogen lone pair (the same delocalization that makes peptide bonds planar and hydrolysis slow), so it is not available for protonation. Protonating that nitrogen would cost the resonance energy, so amides protonate — weakly, and on oxygen — only in strong acid. Basicity = lone pair availability. Any change in nitrogen's effective electronegativity is minor next to the resonance that ties up the lone pair, an acetyl group is too small to block protonation, and ethylamine's nitrogen is sp3 (an sp lone pair would make it LESS basic, not more).`
-          },
-          {
-            question: `Pyrrole's nitrogen is essentially non-basic while pyridine's nitrogen is a reasonable base. The key difference is that:`,
-            options: [`Pyrrole's lone pair is part of its aromatic sextet`, `Pyridine's lone pair sits in a p orbital perpendicular to the ring`, `Pyrrole's lone pair is held in an sp3 hybrid orbital`, `Pyrrole's lone pair is sterically shielded by ring H atoms`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Pyrrole needs its N lone pair to complete the 6 pi-electron aromatic count — using it for a proton would destroy aromaticity and wreck the ring's stability. Pyridine's sextet is complete without the lone pair, which points outward in an sp2 orbital in the ring plane, free to grab a proton (conjugate acid pKa 5.2) — not in a p orbital perpendicular to the ring. Pyrrole's nitrogen is sp2 with its lone pair in a p orbital (an sp3 lone pair would be basic, as in an amine), and a flat five-membered ring offers no steric shield. Apply the same test to histidine's imidazole and the nucleobases.`
-          },
           {
             question: `At physiological pH 7.4, the side chain carboxyl of aspartate (pKa ~3.9) and the side chain amine of lysine (conjugate acid pKa ~10.5) exist predominantly as:`,
             options: [`Aspartate: neutral COOH; lysine: neutral NH2`, `Aspartate: neutral COOH; lysine: NH3+ cation`, `Aspartate: COO- anion; lysine: NH3+ cation`, `Aspartate: COO- anion; lysine: neutral NH2`],
             correctAnswer: 2,
             yield: 'ULTRA_HIGH',
             explanation: `Henderson-Hasselbalch: pH 7.4 is ~3.5 units ABOVE aspartate's pKa (deprotonated, -1 charge) and ~3 units BELOW lysine's conjugate-acid pKa (protonated, +1 charge). Rule: pH above pKa = deprotonated form dominates, each unit of separation is a factor of ten.`
+          },
+          {
+            question: `A weakly basic drug (an amine whose conjugate acid has pKa 9) is taken by mouth. Where is it mainly absorbed, and why?`,
+            options: [`The stomach, where more of it is the neutral free base`, `The stomach, where its protonated form crosses membranes best`, `The small intestine, where more of it is the neutral free base`, `The small intestine, where its protonated form crosses membranes best`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Lipid membranes admit the neutral form; ions stay in water. In the acidic stomach (pH about 2) the amine is almost entirely protonated, while in the less acidic intestine a larger fraction is the neutral free base. So weak bases absorb mainly from the intestine, and weak acids from the stomach.`
           }
         ]
       }

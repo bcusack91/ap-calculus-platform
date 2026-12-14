@@ -251,7 +251,7 @@ Molar masses: $Fe_{2}O_{3}$ = 159.7 g/mol, CO = 28.01 g/mol, Fe = 55.85 g/mol, $
       id: 'sl2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Mass-to-Mass Stoichiometry** ✅
+**Part Check: Mass-to-Mass Stoichiometry** ✅
       `,
       exercise: {
         questions: [

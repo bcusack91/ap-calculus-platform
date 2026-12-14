@@ -271,7 +271,7 @@ For each equation, identify the correct FIRST step.
       id: 'part3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Part 3 Exit Quiz** ✅
+**Part 3 Check** ✅
 
 These require multiple steps. Take your time and work carefully.
       `,

@@ -40,7 +40,7 @@ $2\\frac{1}{2} \\div \\frac{3}{4} = \\frac{5}{2} \\times \\frac{4}{3} = \\frac{2
           {
                     "question": "$\\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6} = ?$",
                     "options": [
-                              "1",
+                              "$1$",
                               "$\\frac{3}{6}$",
                               "$\\frac{1}{6}$",
                               "$\\frac{5}{6}$"
@@ -112,9 +112,9 @@ $2\\frac{1}{2} \\div \\frac{3}{4} = \\frac{5}{2} \\times \\frac{4}{3} = \\frac{2
           {
                     "question": "After multiplying and dividing fractions: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{1}{2}$. Then $\\frac{1}{2} \\div \\frac{1}{2} = ?$",
                     "options": [
-                              "1",
+                              "$1$",
                               "$\\frac{1}{4}$",
-                              "2",
+                              "$2$",
                               "$\\frac{1}{2}$"
                     ],
                     "correctAnswer": 0,

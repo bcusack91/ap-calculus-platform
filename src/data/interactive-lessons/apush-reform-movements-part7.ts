@@ -48,7 +48,12 @@ export const apushReformMovementsPart7Data = {
 | 1854 | Republican Party founded; Kansas-Nebraska Act | Antislavery becomes major-party platform |
 | 1857 | *Dred Scott* decision | Court rules Black Americans cannot be citizens |
 | 1859 | John Brown's raid on Harpers Ferry | Armed abolitionism; sectional alarm peaks |
-
+      `
+    },
+    {
+      id: 'apushref7-content-2',
+      type: 'text' as const,
+      content: `
 ## Strands of Abolitionism
 
 | Strand | Strategy | Key Figures | Trajectory |
@@ -67,7 +72,32 @@ export const apushReformMovementsPart7Data = {
 | Black feminist abolitionism | Race-and-gender as inseparable | Sojourner Truth, Frances Harper, Maria Stewart |
 | Religious-perfectionist reform | Moral influence within evangelical frameworks | Catharine Beecher (cult of domesticity), Lyman Beecher's daughters |
 | Labor activism | Wages and conditions in textile mills | Lowell Mill Girls, Sarah Bagley |
-
+      `
+    },
+    {
+      id: 'apushref7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Date & Comparison Recall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which of the following best describes a difference between Garrisonian abolitionists and political abolitionists after 1840?',
+            options: [
+              'Garrisonians shunned elections and called the Constitution proslavery',
+              'Garrisonians backed the Liberty Party and called the Constitution antislavery',
+              'Political abolitionists rejected immediate emancipation in favor of colonization',
+              'Political abolitionists refused to let Black speakers address their meetings'
+            ],
+            correctAnswer: 0,
+            explanation: 'Garrison rejected voting and called the Constitution a "covenant with death," while political abolitionists formed the Liberty, Free Soil and later Republican parties. The Liberty Party answer reverses the two camps, political abolitionists did not return to colonization, and Black abolitionists spoke in both camps.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushref7-content-3',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms
 
 | Term | Definition |
@@ -100,7 +130,32 @@ export const apushReformMovementsPart7Data = {
 | **Cult of domesticity** | Ideology of separate spheres |
 | **Lowell Mill Girls** | Early female industrial workforce |
 | **Underground Railroad** | Network aiding escape from slavery |
-
+      `
+    },
+    {
+      id: 'apushref7-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — DBQ thesis & complexity**`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which piece of outside evidence would best support an argument that moral abolitionism developed into electoral politics?',
+            options: [
+              'The Liberty Party nominated James G. Birney for president in 1840 and 1844',
+              'The American Colonization Society began settling free Black emigrants in Liberia in 1822',
+              'Nat Turner led a revolt in Southampton County, Virginia, in August 1831',
+              'Harriet Tubman guided enslaved people north on the Underground Railroad'
+            ],
+            correctAnswer: 0,
+            explanation: 'The Liberty Party turned antislavery conviction into a presidential campaign, and its voters later flowed into the Free Soil (1848) and Republican (1854) parties. Colonization, Turner\'s revolt and the Underground Railroad are real evidence, but none of them shows abolitionism entering electoral politics.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushref7-content-4',
+      type: 'text' as const,
+      content: `
 ## AP Free-Response Strategy for Antebellum Reform
 
 > ⚡ Sample DBQ-style prompt:
@@ -120,22 +175,11 @@ export const apushReformMovementsPart7Data = {
       `
     },
     {
-      id: 'apushref7-quiz',
+      id: 'apushref7-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Date & Comparison Recall** 🎯`,
       exercise: {
         questions: [
-          {
-            question: 'Which of the following best describes a difference between Garrisonian abolitionists and political abolitionists after 1840?',
-            options: [
-              'Garrisonians shunned elections and called the Constitution proslavery',
-              'Garrisonians backed the Liberty Party and called the Constitution antislavery',
-              'Political abolitionists rejected immediate emancipation in favor of colonization',
-              'Political abolitionists refused to let Black speakers address their meetings'
-            ],
-            correctAnswer: 0,
-            explanation: 'Garrison rejected voting and called the Constitution a "covenant with death," while political abolitionists formed the Liberty, Free Soil and later Republican parties. The Liberty Party answer reverses the two camps, political abolitionists did not return to colonization, and Black abolitionists spoke in both camps.'
-          },
           {
             question: 'Which of the following best describes the relationship between abolitionism and the early women\'s rights movement?',
             options: [
@@ -204,7 +248,7 @@ export const apushReformMovementsPart7Data = {
       }
     },
     {
-      id: 'apushref7-applied',
+      id: 'apushref7-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — DBQ thesis & complexity**`,
       exercise: {
@@ -219,17 +263,6 @@ export const apushReformMovementsPart7Data = {
             ],
             correctAnswer: 1,
             explanation: 'This thesis takes a position on the extent of religious influence and names the other forces that shaped reform, which also sets up the complexity point. The camp-meeting thesis and the factory-owner thesis each overstate one cause, and the "many different factors" thesis lists factors without making a claim about extent.'
-          },
-          {
-            question: 'Which piece of outside evidence would best support an argument that moral abolitionism developed into electoral politics?',
-            options: [
-              'The Liberty Party nominated James G. Birney for president in 1840 and 1844',
-              'The American Colonization Society began settling free Black emigrants in Liberia in 1822',
-              'Nat Turner led a revolt in Southampton County, Virginia, in August 1831',
-              'Harriet Tubman guided enslaved people north on the Underground Railroad'
-            ],
-            correctAnswer: 0,
-            explanation: 'The Liberty Party turned antislavery conviction into a presidential campaign, and its voters later flowed into the Free Soil (1848) and Republican (1854) parties. Colonization, Turner\'s revolt and the Underground Railroad are real evidence, but none of them shows abolitionism entering electoral politics.'
           }
         ]
       }

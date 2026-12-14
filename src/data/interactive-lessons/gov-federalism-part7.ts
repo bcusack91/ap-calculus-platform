@@ -18,7 +18,7 @@ export const govFederalismPart7Data = {
 | Sprint terms |
 | AP free-response strategy |
 
-> 🔑 Key idea: Federalism is one of three foundational constitutional structures (along with separation of powers and the Bill of Rights) that organize the entire AP Gov curriculum. Mastery of the federalism cases, doctrines, and timeline is essential for high performance on every unit.
+> 🔑 Key idea: Federalism divides power between the national government and the states. This review ties together the constitutional sources of that division, the required documents (Federalist No. 10, Brutus No. 1 and Federalist No. 39), the required cases *McCulloch v. Maryland* and *United States v. Lopez*, and the tools Washington uses to influence states, such as grants and mandates.
       `
     },
     {
@@ -66,7 +66,33 @@ export const govFederalismPart7Data = {
 | 2015 | Every Student Succeeds Act + *Obergefell v. Hodges* | NCLB partial rollback + same-sex marriage federal rule |
 | 2020-22 | COVID-19 pandemic + ARPA | State variation in pandemic response; \\$350B ARPA federal aid |
 | 2022 | *Dobbs v. Jackson Women\'s Health* | Abortion regulation returned to states |
-
+      `
+    },
+    {
+      id: 'govfed7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — name the year**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year of *McCulloch v. Maryland* — Marshall Court established implied federal powers + Supremacy Clause supremacy over state taxation of federal instrumentalities.",
+            answer: '1819',
+            acceptableAnswers: ['1819'],
+            hint: 'Same Marshall Court era as Marbury (1803) and Gibbons v. Ogden (1824).'
+          },
+          {
+            prompt: "Year the 14th Amendment was ratified — subjected states to federal individual-rights guarantees through Citizenship + Due Process + Equal Protection + § 5 enforcement.",
+            answer: '1868',
+            acceptableAnswers: ['1868'],
+            hint: 'Reconstruction Amendments: 13th (1865), 14th (1868), 15th (1870).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govfed7-content-2',
+      type: 'text' as const,
+      content: `
 ## Required AP Gov SCOTUS Cases on Federalism
 
 | Case | Year | Holding | Federalism direction |
@@ -87,7 +113,27 @@ If the exam uses one of these, the question supplies the facts and holding.
 | *United States v. Morrison* | 2000 | VAWA civil-suit provision exceeds commerce |
 | *Gonzales v. Raich* | 2005 | CSA applies to home-grown medical marijuana |
 | *NFIB v. Sebelius* | 2012 | ACA mandate as tax + Medicaid expansion coercive |
-
+      `
+    },
+    {
+      id: 'govfed7-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — name the year**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year of *United States v. Lopez* — Rehnquist Court 5-4 struck Gun-Free School Zones Act as first Commerce Clause limit since 1937.",
+            answer: '1995',
+            acceptableAnswers: ['1995'],
+            hint: 'Same year as the Unfunded Mandates Reform Act and the Republican Contract with America Congress.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govfed7-content-3',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms
 
 | Term | Definition |
@@ -122,21 +168,6 @@ If the exam uses one of these, the question supplies the facts and holding.
 | **Conditions of aid** | Federal \\$ conditioned on state compliance (Dole 1987 — drinking age + highway \\$) |
 | **Crossover sanctions** | Failure to comply in one area triggers loss of funding in different area |
 | **Crosscutting requirements** | Federal regulations across all federal-grant programs (Title VI, Title IX, ADA) |
-
-## AP Free-Response Strategy
-
-> ⚡ Sample concept-application prompt structure:
-> *"In 1984 Congress passed the National Minimum Drinking Age Act, which withheld part of each state's federal highway funds unless the state raised its minimum drinking age to 21. Within a few years every state had complied. (A) Describe the power Congress used to influence state drinking-age laws. (B) Explain how this law illustrates the distribution of power between the national and state governments. (C) Explain how a state that opposed the law could respond."*
-
-**Approach:**
-
-| Part | What to do |
-|---|---|
-| **(A) Describe the power** | Congress used its SPENDING power — a CONDITION attached to federal grant money — rather than a direct command, because setting a drinking age is a power reserved to the states (10th Amendment, EK 1.7.A.3). This is national funding used to steer state policy (EK 1.7.A.5) |
-| **(B) Explain the distribution of power** | Federalism shares power between levels (EK 1.7.A.1), but federal money lets the national government shape policy in areas it cannot regulate directly; because states depend on that money, the balance shifts toward the national government even over reserved powers. States still had to ACT — national policy depended on state cooperation (EK 1.9.A.2) |
-| **(C) Explain a state response** | A state could refuse the funds and keep its own drinking age; sue (South Dakota did, and the Court upheld the condition in 1987); or use other ACCESS POINTS (EK 1.9.A.1) — lobbying its congressional delegation, joining with other governors to push for fewer strings or block-grant flexibility |
-
-> 🔑 Key takeaway: Mastery of the AP Gov federalism content (Articles failure → Constitution → 10th Amendment → 14th Amendment → cooperative federalism → modern revival → Dobbs) is essential for the unit-1 + unit-2 portions of the AP exam. The required cases (*McCulloch v. Maryland* 1819 and *United States v. Lopez* 1995) anchor the federalism arc — federal expansion via implied powers vs. modern Commerce Clause limits.
       `
     },
     {
@@ -145,17 +176,6 @@ If the exam uses one of these, the question supplies the facts and holding.
       content: `**Concept Check — Required Cases & Doctrines** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best contrasts the AP Gov required federalism cases *McCulloch v. Maryland* (1819) and *United States v. Lopez* (1995)?",
-            options: [
-              "McCulloch read implied federal powers broadly and barred state taxation of the bank, while Lopez held that gun possession near schools fell outside the commerce power",
-              "McCulloch limited Congress to its enumerated powers, while Lopez expanded the commerce power to cover gun possession near schools",
-              "McCulloch let Maryland tax the national bank, while Lopez barred states from regulating firearms near schools",
-              "McCulloch and Lopez both upheld federal statutes, treating the Necessary and Proper Clause as a limit on state power"
-            ],
-            correctAnswer: 0,
-            explanation: 'McCulloch (1819, Marshall) = foundational pro-federal-authority: Necessary and Proper authorized Bank ("all means appropriate, plainly adapted") + Supremacy prevented MD tax ("power to tax is power to destroy"). Lopez (1995, Rehnquist 5-4) = modern revival anchor: struck Gun-Free School Zones Act 1990 as exceeding Commerce Clause — possession in school zone NOT commerce + no substantial effect + state police-power domain. FIRST Commerce Clause limit since 1937. Together frame federal authority arc — expansion 1819-1995 + partial limit 1995-present.'
-          },
           {
             question: "Which best describes the importance of the 14th Amendment (1868) for modern federalism?",
             options: [
@@ -166,33 +186,6 @@ If the exam uses one of these, the question supplies the facts and holding.
             ],
             correctAnswer: 0,
             explanation: '14th Amendment (1868) most consequential federalism provision since original Constitution: § 1 = Citizenship (overruled Dred Scott 1857) + Due Process (basis for selective incorporation of most Bill of Rights to states throughout 20thC) + Equal Protection (Brown 1954, Loving 1967, Obergefell 2015). § 5 enforcement (CRA 1875, CRA 1964, VRA 1965, ADA 1990). Subjected states to federal individual-rights guarantees framers never imposed → modern "federalism BOUNDED by federal individual-rights protections."'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govfed7-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
-      exercise: {
-        questions: [
-          {
-            prompt: "Year of *McCulloch v. Maryland* — Marshall Court established implied federal powers + Supremacy Clause supremacy over state taxation of federal instrumentalities.",
-            answer: '1819',
-            acceptableAnswers: ['1819'],
-            hint: 'Same Marshall Court era as Marbury (1803) and Gibbons v. Ogden (1824).'
-          },
-          {
-            prompt: "Year of *United States v. Lopez* — Rehnquist Court 5-4 struck Gun-Free School Zones Act as first Commerce Clause limit since 1937.",
-            answer: '1995',
-            acceptableAnswers: ['1995'],
-            hint: 'Same year as the Unfunded Mandates Reform Act and the Republican Contract with America Congress.'
-          },
-          {
-            prompt: "Year the 14th Amendment was ratified — subjected states to federal individual-rights guarantees through Citizenship + Due Process + Equal Protection + § 5 enforcement.",
-            answer: '1868',
-            acceptableAnswers: ['1868'],
-            hint: 'Reconstruction Amendments: 13th (1865), 14th (1868), 15th (1870).'
           }
         ]
       }
@@ -221,6 +214,46 @@ If the exam uses one of these, the question supplies the facts and holding.
         hint2: 'Rehnquist 5-4, 1995 — Gun-Free School Zones Act struck.',
         hint3: 'Chicago handgun ban — selective incorporation of the 2nd Amendment.',
         explanation: 'Required AP Gov federalism cases: McCulloch v. Maryland (1819, Marshall — implied powers + supremacy). United States v. Lopez (1995, Rehnquist 5-4 — first Commerce Clause limit since 1937). McDonald v. Chicago (2010 — Second Amendment incorporated against the states; the 14th Amendment binds states to national rights standards). Gibbons v. Ogden is a non-required commerce case.'
+      }
+    },
+    {
+      id: 'govfed7-content-4',
+      type: 'text' as const,
+      content: `
+## AP Free-Response Strategy
+
+> ⚡ Sample concept-application prompt structure:
+> *"In 1984 Congress passed the National Minimum Drinking Age Act, which withheld part of each state's federal highway funds unless the state raised its minimum drinking age to 21. Within a few years every state had complied. (A) Describe the power Congress used to influence state drinking-age laws. (B) Explain how this law illustrates the distribution of power between the national and state governments. (C) Explain how a state that opposed the law could respond."*
+
+**Approach:**
+
+| Part | What to do |
+|---|---|
+| **(A) Describe the power** | Congress used its SPENDING power — a CONDITION attached to federal grant money — rather than a direct command, because setting a drinking age is a power reserved to the states (10th Amendment, EK 1.7.A.3). This is national funding used to steer state policy (EK 1.7.A.5) |
+| **(B) Explain the distribution of power** | Federalism shares power between levels (EK 1.7.A.1), but federal money lets the national government shape policy in areas it cannot regulate directly; because states depend on that money, the balance shifts toward the national government even over reserved powers. States still had to ACT — national policy depended on state cooperation (EK 1.9.A.2) |
+| **(C) Explain a state response** | A state could refuse the funds and keep its own drinking age; sue (South Dakota did, and the Court upheld the condition in 1987); or use other ACCESS POINTS (EK 1.9.A.1) — lobbying its congressional delegation, joining with other governors to push for fewer strings or block-grant flexibility |
+
+> 🔑 Key takeaway: The balance between national and state power has shifted over time. The weak Articles of Confederation led to a stronger Constitution; *McCulloch* (1819) read national power broadly through the Necessary and Proper Clause; the New Deal and cooperative federalism expanded the national role; and *Lopez* (1995) set limits on the Commerce Clause. Grants and mandates let Congress shape state policy without direct commands, and the debate over the right balance continues.
+      `
+    },
+    {
+      id: 'govfed7-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Required Cases & Doctrines** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best contrasts the AP Gov required federalism cases *McCulloch v. Maryland* (1819) and *United States v. Lopez* (1995)?",
+            options: [
+              "McCulloch read implied federal powers broadly and barred state taxation of the bank, while Lopez held that gun possession near schools fell outside the commerce power",
+              "McCulloch limited Congress to its enumerated powers, while Lopez expanded the commerce power to cover gun possession near schools",
+              "McCulloch let Maryland tax the national bank, while Lopez barred states from regulating firearms near schools",
+              "McCulloch and Lopez both upheld federal statutes, treating the Necessary and Proper Clause as a limit on state power"
+            ],
+            correctAnswer: 0,
+            explanation: 'McCulloch (1819, Marshall) = foundational pro-federal-authority: Necessary and Proper authorized Bank ("all means appropriate, plainly adapted") + Supremacy prevented MD tax ("power to tax is power to destroy"). Lopez (1995, Rehnquist 5-4) = modern revival anchor: struck Gun-Free School Zones Act 1990 as exceeding Commerce Clause — possession in school zone NOT commerce + no substantial effect + state police-power domain. FIRST Commerce Clause limit since 1937. Together frame federal authority arc — expansion 1819-1995 + partial limit 1995-present.'
+          }
+        ]
       }
     },
     {

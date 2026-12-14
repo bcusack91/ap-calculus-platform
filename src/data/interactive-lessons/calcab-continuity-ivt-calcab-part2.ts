@@ -141,7 +141,7 @@ Since $e^x$ is continuous and $\\cos x$ is continuous, $e^{\\cos x}$ is continuo
     {
       id: 'ci2-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz** ✅`,
+      content: `**Part Check** ✅`,
       exercise: {
         questions: [
           {

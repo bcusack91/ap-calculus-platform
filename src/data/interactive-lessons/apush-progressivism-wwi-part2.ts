@@ -38,7 +38,34 @@ export const apushProgressivismWwiPart2Data = {
 A fifth idea framed the others: the census bulletin of 1891 and **Frederick Jackson Turner** (1893) said the continental frontier had closed. Many Americans worried that without new frontiers the nation would lose its energy and its safety valve for discontent.
 
 > 🔑 **AP Connection:** When an LEQ asks about the causes of American imperialism, name at least two motives and show how they **reinforced** each other. Mahan's navy needed bases, the bases protected trade, and trade was justified by claims of racial and religious mission.
-
+      `
+    },
+    {
+      id: 'apushpro2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check: Motives and War** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Alfred Thayer Mahan\'s *The Influence of Sea Power upon History* (1890) most directly encouraged which of the following?',
+            options: [
+              'Ending American trade with European colonial powers',
+              'Building a modern navy and acquiring overseas bases',
+              'Reducing the army to pay for domestic reform programs',
+              'Signing treaties that limited the size of world navies'
+            ],
+            correctAnswer: 1,
+            explanation: 'Mahan argued that national greatness depended on sea power, which required a strong navy, coaling stations and a canal. He did not oppose trade with Europe, and naval limitation treaties came only after World War I.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushpro2-motives-2',
+      type: 'text' as const,
+      content: `
 ## Hawaii and the War with Spain
 
 ### Hawaii
@@ -62,24 +89,13 @@ Congress declared war in April 1898 and passed the **Teller Amendment**, pledgin
       `
     },
     {
-      id: 'apushpro2-quiz1',
+      id: 'apushpro2-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Concept Check: Motives and War** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'Alfred Thayer Mahan\'s *The Influence of Sea Power upon History* (1890) most directly encouraged which of the following?',
-            options: [
-              'Ending American trade with European colonial powers',
-              'Building a modern navy and acquiring overseas bases',
-              'Reducing the army to pay for domestic reform programs',
-              'Signing treaties that limited the size of world navies'
-            ],
-            correctAnswer: 1,
-            explanation: 'Mahan argued that national greatness depended on sea power, which required a strong navy, coaling stations and a canal. He did not oppose trade with Europe, and naval limitation treaties came only after World War I.'
-          },
           {
             question: 'The Teller Amendment of 1898 is best understood as evidence of which of the following?',
             options: [
@@ -110,7 +126,12 @@ The **Treaty of Paris** was signed on December 10, 1898. Read its terms carefull
 | **Philippines** | Ceded to the United States, which paid Spain \\$20 million | Filipino independence fighters resisted American rule |
 
 The Senate approved the treaty in February 1899 by 57 to 27, only one vote more than the two-thirds required.
-
+      `
+    },
+    {
+      id: 'apushpro2-treaty-2',
+      type: 'text' as const,
+      content: `
 ### Two Voices in the Debate
 
 > "The Opposition tells us that we ought not to govern a people without their consent. I answer, The rule of liberty that all just government derives its authority from the consent of the governed, applies only to those who are capable of self-government."
@@ -180,7 +201,12 @@ Use the standard name or term.
 | **Theodore Roosevelt** | **"Big Stick"** | Backed Panama's revolt against Colombia (1903) to win the Canal Zone; the canal opened in 1914; mediated the end of the Russo-Japanese War (1905); sent the Great White Fleet around the world (1907–1909) |
 | **Taft** | **Dollar diplomacy** | Encouraged American bank loans to Latin American and Chinese governments; Marines landed in Nicaragua (1912) to protect U.S. interests |
 | **Wilson** | **Moral diplomacy** | Promised to support democracy, yet occupied Veracruz, Mexico (1914), Haiti (1915) and the Dominican Republic (1916) and sent General Pershing after Pancho Villa (1916–1917) |
-
+      `
+    },
+    {
+      id: 'apushpro2-empire-2',
+      type: 'text' as const,
+      content: `
 ### The Roosevelt Corollary (1904)
 
 > "Chronic wrongdoing, or an impotence which results in a general loosening of the ties of civilized society, may in America, as elsewhere, ultimately require intervention by some civilized nation, and in the Western Hemisphere the adherence of the United States to the Monroe Doctrine may force the United States, however reluctantly, in flagrant cases of such wrongdoing or impotence, to the exercise of an international police power."

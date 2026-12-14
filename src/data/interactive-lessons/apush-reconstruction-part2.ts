@@ -49,6 +49,28 @@ The moderates were the majority. Reconstruction became "Radical" only because Jo
       `
     },
     {
+      id: 'apushrec2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which statement best describes the moderate Republicans in 1865?',
+            options: [
+              'They wanted to seize planters\' land and redistribute it to freedpeople',
+              'They hoped to protect basic civil rights, then restore Southern states',
+              'They agreed with Johnson that freedpeople needed no federal protection',
+              'They believed former Confederate states should be governed as colonies'
+            ],
+            correctAnswer: 1,
+            explanation: 'Moderates such as Lyman Trumbull wanted to guarantee freedpeople\'s civil rights and then readmit the states. Land redistribution and territorial rule were Radical ideas, and moderates broke with Johnson when he rejected even basic protections.'
+          }
+        ]
+      }
+    },
+    {
       id: 'apushrec2-lincoln',
       type: 'text' as const,
       content: `
@@ -68,7 +90,7 @@ In his last public speech (April 11, 1865), Lincoln regretted that Louisiana's n
       `
     },
     {
-      id: 'apushrec2-quiz1',
+      id: 'apushrec2-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Concept Check** 🎯
@@ -85,17 +107,6 @@ In his last public speech (April 11, 1865), Lincoln regretted that Louisiana's n
             ],
             correctAnswer: 0,
             explanation: 'Wade-Davis raised the threshold from 10 percent to a majority and barred anyone who had supported the Confederacy from the new state conventions. Black male suffrage and military districts came with the 1867 Reconstruction Acts, and Congress never passed a land grant.'
-          },
-          {
-            question: 'Which statement best describes the moderate Republicans in 1865?',
-            options: [
-              'They wanted to seize planters\' land and redistribute it to freedpeople',
-              'They hoped to protect basic civil rights, then restore Southern states',
-              'They agreed with Johnson that freedpeople needed no federal protection',
-              'They believed former Confederate states should be governed as colonies'
-            ],
-            correctAnswer: 1,
-            explanation: 'Moderates such as Lyman Trumbull wanted to guarantee freedpeople\'s civil rights and then readmit the states. Land redistribution and territorial rule were Radical ideas, and moderates broke with Johnson when he rejected even basic protections.'
           }
         ]
       }
@@ -185,7 +196,12 @@ The other ten former Confederate states, encouraged by Johnson, **rejected** the
 | **5** | Congress may enforce the amendment with legislation | The basis of the Enforcement Acts (1870–1871) |
 
 > 🔑 **AP Connection:** Section 1 is the part of the amendment you are most likely to see on the exam. Know its three clauses and connect them to later events: the Court narrowed them in the *Slaughterhouse Cases* (1873) and *Plessy v. Ferguson* (1896), then revived equal protection in *Brown v. Board of Education* (1954).
-
+      `
+    },
+    {
+      id: 'apushrec2-fourteenth-2',
+      type: 'text' as const,
+      content: `
 ## Military Reconstruction, Impeachment and the Fifteenth Amendment
 
 ### The Reconstruction Acts (March 1867)

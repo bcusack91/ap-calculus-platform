@@ -175,7 +175,7 @@ An atom surrounded by **two** electron domains is described as **sp hybridized**
 
 ### The Quick Rule
 
-$$\\boxed{\\text{Hybridization} = \\text{based on number of electron domains (steric number)}}$$
+**Hybridization = based on number of electron domains (steric number)**
 
 | Electron Domains | Hybridization |
 |-----------------|---------------|
@@ -226,7 +226,7 @@ $$\\boxed{\\text{Hybridization} = \\text{based on number of electron domains (st
     {
       id: 'hy-2-8',
       type: 'multiple-choice',
-      title: 'Exit Quiz — $sp^{2}$ and sp',
+      title: 'Part Check: $sp^{2}$ and sp',
       content: 'Verify your mastery of $sp^{2}$ and sp hybridization.',
       exercise: {
         questions: [

@@ -720,7 +720,7 @@ You've reached the end. The **Exit Quiz** below has three questions that touch t
       {
         id: 'upv5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

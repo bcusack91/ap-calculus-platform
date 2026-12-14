@@ -1,8 +1,11 @@
+import { vennFig } from './stats-figures'
+
 export const apStatsProbabilityPart2Data = {
   topicSlug: 'probability-rules-apstats',
   sections: [
     {
       id: 'apstats-probability-rules-p2-intro',
+      figure: vennFig,
       type: 'text' as const,
       content: `# 📊 Addition Rule
 
@@ -170,7 +173,7 @@ $$P(M \\cup F) = P(M) + P(F) - P(M \\cap F) = \\frac{80}{200} + \\frac{110}{200}
       id: 'apstats-probability-rules-p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Addition Rule** ✅
+**Part Check: Addition Rule** ✅
       `,
       exercise: {
         questions: [

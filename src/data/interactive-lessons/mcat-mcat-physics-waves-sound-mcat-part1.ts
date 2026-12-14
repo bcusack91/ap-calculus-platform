@@ -33,9 +33,35 @@ Most wave errors come from changing the wrong variable. Before writing a formula
 
 The last row is a passage favourite: whenever a length fixes the wavelength, the frequency must follow the speed of sound.
 
-- Helium voice: the vocal folds vibrate at about the same rate, but sound travels faster in helium, so the vocal tract's resonances rise and the voice's timbre (its blend of harmonics, covered later in this part) shifts toward the higher harmonics.
-
-### Intensity and the Inverse-Square Law
+- Helium voice: the vocal folds vibrate at about the same rate, but sound travels faster in helium, so the vocal tract's resonances rise and the voice's timbre (its blend of harmonics, covered later in this part) shifts toward the higher harmonics.`
+    },
+    {
+      id: 'ws3-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Distance, Attenuation & Hearing** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `The air inside an open organ pipe warms up while the pipe's length stays the same. What happens to the pipe's resonant frequencies?`,
+            options: [`They fall, since the warmer air stretches every resonant wavelength`, `They stay the same, since the length alone fixes the resonant frequencies`, `They rise, since sound speeds up while the length fixes each wavelength`, `They fall, since the less dense warm air vibrates more slowly`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The pipe's length fixes each standing-wave wavelength $\\lambda_n$. Sound travels faster in warmer air, and $f_n = v/\\lambda_n$, so every resonant frequency rises. The length fixes the wavelengths, not the frequencies, and the source's vibration rate is not what sets a pipe's resonances.`
+          },
+          {
+            question: `A speaker in a room switches from a $500\\;\\text{Hz}$ tone to a $1000\\;\\text{Hz}$ tone. How does the wavelength of the sound in the room change?`,
+            options: [`It doubles, because a higher pitch spreads out further`, `It halves, because the speed in the same air stays fixed`, `It stays the same, because the room's air sets the wavelength`, `It doubles, because the speed of sound doubles as well`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The medium sets the speed of sound, so in the same air $v$ is fixed and $\\lambda = v/f$. Doubling the frequency halves the wavelength, from about 0.69 m to about 0.34 m. The speed does not change with frequency, and the air sets the speed, not the wavelength.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ws3-intro-2',
+      type: 'text' as const,
+      content: `### Intensity and the Inverse-Square Law
 
 **Intensity** is the power a wave carries through each square metre of area perpendicular to its travel:
 
@@ -91,13 +117,6 @@ Rough landmarks (approximate; no need to memorize): a whisper about $30\\;\\text
             explanation: `The level rose by $20\\;\\text{dB}$, and every $10\\;\\text{dB}$ is a factor of $10$ in intensity, so the factor is $10 \\times 10 = 100$. A factor of $20$ reads decibels as a linear multiplier, $2$ treats the two steps of $10\\;\\text{dB}$ as a doubling, and $10$ counts only one step of ten.`
           },
           {
-            question: `One ventilator alarm produces $70\\;\\text{dB}$ at the nursing station. A second, identical alarm beside it starts sounding too. What is the combined sound level at the station, approximately?`,
-            options: [`$73\\;\\text{dB}$`, `$140\\;\\text{dB}$`, `$80\\;\\text{dB}$`, `$70\\;\\text{dB}$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Two identical sources double the intensity, and doubling adds $10\\log 2 \\approx 3\\;\\text{dB}$: about $73\\;\\text{dB}$. Adding the levels to get $140\\;\\text{dB}$ treats a log scale as linear. $80\\;\\text{dB}$ would require ten alarms, and $70\\;\\text{dB}$ ignores the second alarm's energy.`
-          },
-          {
             question: `A sound reaching a listener has an intensity of $10^{-4}\\;\\text{W/m}^2$. What is its sound level? ($I_0 = 10^{-12}\\;\\text{W/m}^2$)`,
             options: [`$40\\;\\text{dB}$`, `$8\\;\\text{dB}$`, `$-40\\;\\text{dB}$`, `$80\\;\\text{dB}$`],
             correctAnswer: 3,
@@ -126,9 +145,12 @@ Thirty decibels is three factors of ten. Never treat the levels as a ratio ($70/
 
 Shortcut: count the powers of ten above $10^{-12}$ and multiply by 10.
 
-**(c) From level to intensity.** Run the shortcut from (b) backward: $90\\;\\text{dB}$ is nine powers of ten above $I_0$, so $I = 10^{9} \\times 10^{-12} = 10^{-3}\\;\\text{W/m}^2$.
-
-**Problem 2 — Ratios that are not powers of ten.** A factor of 10 in intensity is $10\\;\\text{dB}$, and a factor of 2 is about $3\\;\\text{dB}$ (because $\\log 2 \\approx 0.3$).
+**(c) From level to intensity.** Run the shortcut from (b) backward: $90\\;\\text{dB}$ is nine powers of ten above $I_0$, so $I = 10^{9} \\times 10^{-12} = 10^{-3}\\;\\text{W/m}^2$.`
+    },
+    {
+      id: 'ws3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2 — Ratios that are not powers of ten.** A factor of 10 in intensity is $10\\;\\text{dB}$, and a factor of 2 is about $3\\;\\text{dB}$ (because $\\log 2 \\approx 0.3$).
 
 - **(a)** A sound becomes five times as intense. About how much does its level rise?
 - **(b)** About how much does it rise if the sound becomes four times as intense?
@@ -154,6 +176,29 @@ Shortcut: count the powers of ten above $10^{-12}$ and multiply by 10.
 **(c) Ten times as far.** The intensity is $1/10^2 = 1/100$ as great, which is $-20\\;\\text{dB}$, so $70\\;\\text{dB}$.
 
 **(d) Twice as far.** The intensity is $1/4$, about $-6\\;\\text{dB}$, so about $84\\;\\text{dB}$. The strategy in every case: convert the question into an INTENSITY RATIO, then turn each factor of 10 into $10\\;\\text{dB}$ and each factor of 2 into $3\\;\\text{dB}$.`
+    },
+    {
+      id: 'ws3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Decibel Arithmetic Without a Calculator** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `One ventilator alarm produces $70\\;\\text{dB}$ at the nursing station. A second, identical alarm beside it starts sounding too. What is the combined sound level at the station, approximately?`,
+            options: [`$73\\;\\text{dB}$`, `$140\\;\\text{dB}$`, `$80\\;\\text{dB}$`, `$70\\;\\text{dB}$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Two identical sources double the intensity, and doubling adds $10\\log 2 \\approx 3\\;\\text{dB}$: about $73\\;\\text{dB}$. Adding the levels to get $140\\;\\text{dB}$ treats a log scale as linear. $80\\;\\text{dB}$ would require ten alarms, and $70\\;\\text{dB}$ ignores the second alarm's energy.`
+          },
+          {
+            question: `A jackhammer produces a sound level of $100\\;\\text{dB}$ at a distance of $10\\;\\text{m}$. Treating it as a point source and ignoring absorption, what is the level at $100\\;\\text{m}$?`,
+            options: [`$90\\;\\text{dB}$`, `$80\\;\\text{dB}$`, `$10\\;\\text{dB}$`, `$50\\;\\text{dB}$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Ten times the distance gives $1/10^2 = 1/100$ of the intensity, which is two factors of ten, or $-20\\;\\text{dB}$: $80\\;\\text{dB}$. $90\\;\\text{dB}$ treats intensity as falling with $1/r$ instead of $1/r^2$. Dividing the level by ten ($10\\;\\text{dB}$) or halving it ($50\\;\\text{dB}$) treats decibels as if they were intensities.`
+          }
+        ]
+      }
     },
     {
       id: 'ws3-hearing',
@@ -188,18 +233,11 @@ A violin and a flute playing the same note share the same fundamental frequency,
 - Amplitude changes loudness, not pitch: strike a tuning fork harder and it gets louder at the same frequency.`
     },
     {
-      id: 'ws3-quiz2',
+      id: 'ws3-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Distance, Attenuation & Hearing** 🎯`,
+      content: `**Quick check: Attenuation: Sound Fades for Two Reasons** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A jackhammer produces a sound level of $100\\;\\text{dB}$ at a distance of $10\\;\\text{m}$. Treating it as a point source and ignoring absorption, what is the level at $100\\;\\text{m}$?`,
-            options: [`$90\\;\\text{dB}$`, `$80\\;\\text{dB}$`, `$10\\;\\text{dB}$`, `$50\\;\\text{dB}$`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Ten times the distance gives $1/10^2 = 1/100$ of the intensity, which is two factors of ten, or $-20\\;\\text{dB}$: $80\\;\\text{dB}$. $90\\;\\text{dB}$ treats intensity as falling with $1/r$ instead of $1/r^2$. Dividing the level by ten ($10\\;\\text{dB}$) or halving it ($50\\;\\text{dB}$) treats decibels as if they were intensities.`
-          },
           {
             question: `An audiogram (a chart of hearing thresholds across frequencies) shows that a patient's hearing threshold at $4\\;\\text{kHz}$ is $40\\;\\text{dB}$, while a typical young adult's is $0\\;\\text{dB}$. To be just audible to this patient, how intense must a $4\\;\\text{kHz}$ tone be, compared with the typical threshold?`,
             options: [`$4$ times as intense`, `$40$ times as intense`, `$10\\,000$ times as intense`, `$400$ times as intense`],

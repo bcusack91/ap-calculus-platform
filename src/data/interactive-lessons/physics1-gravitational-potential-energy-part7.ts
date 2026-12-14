@@ -86,7 +86,7 @@ This final lesson integrates all gravitational PE concepts: reference levels, co
       content: `
 **AP-Style Calculations** 🧮
 
-Use $g = 10$ $m/s^{2}$.
+Use $g = 10$ $\\text{m/s}^{2}$.
 
 1) A roller coaster starts at rest at height 25 m and passes over a 10 m hill. What is its speed at the top of the 10 m hill (in m/s, to 1 decimal)?
 
@@ -144,12 +144,12 @@ Use $g = 10$ $m/s^{2}$.
       id: 'gp7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final AP Exit Quiz — Gravitational PE** ✅
+**Final AP Part Check: Gravitational PE** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A 0.2 kg ball is dropped from 5 m onto a spring. Just before touching the spring, the ball\'s KE is ($g = 10$ $m/s^{2}$):',
+            question: 'A 0.2 kg ball is dropped from 5 m onto a spring. Just before touching the spring, the ball\'s KE is ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '1 J',
               '5 J',
@@ -160,7 +160,7 @@ Use $g = 10$ $m/s^{2}$.
             explanation: 'All PE converts to KE: $KE = mgh = 0.2(10)(5) = 10$ J. Leaving out $g$ gives 1 J, an extra $\\frac{1}{2}$ gives 5 J, and leaving out the mass gives 50 J.'
           },
           {
-            question: 'A block slides down a 45° incline of length 4 m with friction ($\\mu_k = 0.3$). Its speed at the bottom, starting from rest, is closest to ($g = 10$ $m/s^{2}$):',
+            question: 'A block slides down a 45° incline of length 4 m with friction ($\\mu_k = 0.3$). Its speed at the bottom, starting from rest, is closest to ($g = 10$ $\\text{m/s}^{2}$):',
             options: [
               '5.7 m/s',
               '7.5 m/s',

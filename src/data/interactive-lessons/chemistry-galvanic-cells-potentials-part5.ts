@@ -241,7 +241,7 @@ $$K = e^{85.66} = \\boxed{1.6 \\times 10^{37}}$$
       id: 'gc5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — $\\Delta G^\\circ$ and $E^\\circ$** ✅
+**Part Check: $\\Delta G^\\circ$ and $E^\\circ$** ✅
       `,
       exercise: {
         questions: [

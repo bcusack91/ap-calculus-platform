@@ -133,7 +133,34 @@ The text below follows James Madison's notes of the Convention.
 | **Backing** | Any assembly brings "all their prejudices, their passions, their errors of opinion," so perfection is impossible; his long experience of changing his mind shows that present objections may be mistaken |
 | **Qualifier** | "with all its faults, if they are such"; "likely"; "for a course of years"; later, "I am not sure, that it is not the best" |
 | **Rebuttal** | It "can only end in despotism... when the people shall become so corrupted as to need despotic government" |
-
+`
+    },
+    {
+      id: 'englanga3-map-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the first paragraph, Franklin's report that he has often had to change opinions "which I once thought right" primarily serves to`,
+            options: [
+              `model the self-doubt he hopes the holdouts will turn on their own objections`,
+              `claim that his age gives him more authority than the younger delegates`,
+              `concede that his present support for the Constitution may prove mistaken`,
+              `show that the Convention has already revised its own document many times`
+            ],
+            correctAnswer: 0,
+            explanation: `Franklin applies his doubt to his objections ("I am not sure I shall never approve them"), inviting the delegates who still object to doubt theirs too. Reading it as a concession that his support may be wrong reverses its direction: the doubt targets objections, not the decision to sign.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englanga3-map-2',
+      type: 'text' as const,
+      content: `
 ### Three Things the Map Reveals
 
 **1. The opening is backing, not confession.** Franklin begins by admitting he disapproves of "several parts." That admission looks like a weakness, but it does structural work: his story of changing his mind is the backing for a second warrant, that a delegate's present objections might be wrong. He invites the holdouts to apply the same humility to themselves.

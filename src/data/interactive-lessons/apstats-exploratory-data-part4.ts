@@ -1,8 +1,11 @@
+import { boxplotAnatomyFig } from './stats-figures'
+
 export const apStatsEDAPart4Data = {
   topicSlug: 'exploratory-data-apstats',
   sections: [
     {
       id: 'exploratorydata-p4-intro',
+      figure: boxplotAnatomyFig,
       type: 'text' as const,
       content: `# 📏 Measures of Spread
 

@@ -1,3 +1,5 @@
+import { rateSlopesFig } from './chem-figures'
+
 export const chemReactionRatesAndRateLawsPart1Data = {
   topicSlug: 'reaction-rates-and-rate-laws',
   sections: [
@@ -116,6 +118,7 @@ $$\\boxed{\\text{Rate} = -\\frac{1}{a}\\frac{\\Delta[A]}{\\Delta t} = -\\frac{1}
     },
     {
       id: 'rr1-average-vs-instantaneous',
+      figure: rateSlopesFig,
       type: 'text' as const,
       content: `
 ## ⏱️ Average Rate vs. Instantaneous Rate
@@ -254,7 +257,7 @@ Consider the reaction: $2\\text{NO}_2 \\rightarrow 2\\text{NO} + \\text{O}_2$
       id: 'rr1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Measuring Reaction Rates** ✅
+**Part Check: Measuring Reaction Rates** ✅
       `,
       exercise: {
         questions: [

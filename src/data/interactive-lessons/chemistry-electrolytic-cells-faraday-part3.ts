@@ -1,3 +1,5 @@
+import { moltenNaClFig } from './chem-figures'
+
 export const chemElectrolyticCellsFaradayPart3Data = {
   topicSlug: 'electrolytic-cells-faraday',
   sections: [
@@ -31,6 +33,7 @@ export const chemElectrolyticCellsFaradayPart3Data = {
     },
     {
       id: 'ef3-molten-salts',
+      figure: moltenNaClFig,
       type: 'text' as const,
       content: `
 ## 🔋 Electrolysis of Molten Salts
@@ -275,7 +278,7 @@ What product forms at the named electrode during electrolysis of:
       id: 'ef3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Electrolysis Products** ✅
+**Part Check: Electrolysis Products** ✅
       `,
       exercise: {
         questions: [

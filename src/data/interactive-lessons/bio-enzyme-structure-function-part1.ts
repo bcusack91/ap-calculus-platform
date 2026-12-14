@@ -1,3 +1,5 @@
+import { activationEnergyFig } from './bio-figures'
+
 export const bioEnzymesPart1Data = {
   topicSlug: 'enzyme-structure-function',
   sections: [
@@ -50,6 +52,7 @@ The **induced fit model** explains enzyme action:
     },
     {
       id: 'enzy1-energy',
+      figure: activationEnergyFig,
       type: 'text' as const,
       content: `
 ## Activation Energy

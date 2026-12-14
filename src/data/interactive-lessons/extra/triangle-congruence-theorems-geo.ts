@@ -640,7 +640,7 @@ $\\triangle ABC \\cong \\triangle PQR$. From the diagram, $AB = 2x + 1$ and its 
       {
         id: 'tct5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

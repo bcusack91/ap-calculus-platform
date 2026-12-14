@@ -239,7 +239,7 @@ $$H_2SO_4(aq) + 2KOH(aq) \\rightarrow K_2SO_4(aq) + 2H_2O(l)$$
       id: 'ab1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Acid-Base Definitions** ✅
+**Part Check: Acid-Base Definitions** ✅
       `,
       exercise: {
         questions: [

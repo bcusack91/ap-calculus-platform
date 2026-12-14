@@ -28,9 +28,35 @@ A signature MCAT question format: "Which intervention targets the mechanism iden
 | Encounter | Provider judgment, communication | Decision support, standardized criteria, bias feedback, shared decision-making training |
 | Individual/behavioral | Knowledge, trust, navigation | Health literacy programs, community health workers, patient navigation |
 
-Two exam-grade principles: (1) interventions relying on personal resources (information campaigns, opt-in programs) are captured fastest by the advantaged and can WIDEN gaps (fundamental cause logic); default/automatic designs narrow them. (2) "Downstream" fixes do not discharge "upstream" causes — a navigation program does not answer a hospital-closure finding.
-
-### The Disparities Passage Playbook
+Two exam-grade principles: (1) interventions relying on personal resources (information campaigns, opt-in programs) are captured fastest by the advantaged and can WIDEN gaps (fundamental cause logic); default/automatic designs narrow them. (2) "Downstream" fixes do not discharge "upstream" causes — a navigation program does not answer a hospital-closure finding.`
+    },
+    {
+      id: 'hdis4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Integration & Passage Strategy** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A theorist argues that pharmaceutical firms shape which conditions get researched, that care is rationed by ability to pay, and that the resulting disparities are predictable outputs of a profit-organized system rather than correctable accidents. This account of medicine is:`,
+            options: [`Functionalism`, `Interactionism`, `Conflict theory`, `Fundamental cause theory`],
+            correctAnswer: 2,
+            yield: 'ULTRA_HIGH',
+            explanation: `Power, profit, gatekeeping, and disparities-as-structure are conflict theory's signature reading of medicine. A functionalist would foreground medicine's system-maintaining role and treat disparities as dysfunctions; an interactionist would analyze encounter-level meaning-making. Fundamental cause theory, though compatible, is specifically about flexible resources tracking new health technologies, which this account does not invoke.`
+          },
+          {
+            question: `A city finds that ITS opt-in diabetes-prevention workshops enrolled mostly college-educated residents, widening the participation gap. Which redesign follows most directly from fundamental cause reasoning?`,
+            options: [`More sessions with better advertising`, `Automatic enrollment with an easy opt-out`, `A small enrollment fee to boost commitment`, `Enrollment limited to likely completers`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Fundamental cause theory locates the widening in resource dependence: opt-in designs reward information, time, and confidence — flexible resources concentrated up the SES ladder. The corrective is architectural: defaults that require no resources to enter. More advertising is more information (same failure mode, larger), fees add a resource barrier, and limiting enrollment to likely completers abandons the disadvantaged entirely.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'hdis4-intro-2',
+      type: 'text' as const,
+      content: `### The Disparities Passage Playbook
 
 **Step 1 — Inventory the studies.** For each, note design (ecological, cohort, vignette experiment, audit, interview), level (structural/institutional/encounter/individual), and the measure used (incidence vs. prevalence, crude vs. adjusted, absolute vs. relative).
 
@@ -63,9 +89,42 @@ A state replaces its physician-referral system with automatic (opt-out) colorect
 
 **(b) The fingerprint in reverse.** The differential gain (27 vs. 12 points) is the theory's fingerprint in reverse: remove resource dependence and the disadvantaged gain most, because the barrier was never motivation.
 
-**(c) The individual-choice trap.** The claim converts a DESIGN effect into a trait ("responsibility"). The same residents screened less under referral; what changed was the system's architecture, not their character. It is also the interactionist point about "compliance" language assigning moral blame.
-
-**Problem 2.** Study 1 is a before/after ecological study of the one state: statewide screening completion rose from 55 to 74 percent after the mailers began.
+**(c) The individual-choice trap.** The claim converts a DESIGN effect into a trait ("responsibility"). The same residents screened less under referral; what changed was the system's architecture, not their character. It is also the interactionist point about "compliance" language assigning moral blame.`
+    },
+    {
+      id: 'hdis4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: A Capstone Passage, Played by the Book** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An ecological study shows counties with more fast-food outlets have higher cardiovascular mortality. Which additional finding would MOST strengthen a causal interpretation at the individual level?`,
+            options: [`A larger sample of counties showing the same correlation`, `A county time series showing mortality rose after outlets opened`, `A cross-sectional survey linking individuals' intake to heart disease`, `An SES-controlled cohort linking individuals' intake to later events`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `The ecological design's two fatal gaps are level (county correlations cannot transfer to individuals — the ecological fallacy) and temporality/confounding. Only the SES-controlled individual cohort repairs both: individual-level exposure and outcome, temporal ordering (consumption BEFORE events), and control of the SES confounding that plagues neighborhood food environments. More counties replicate the same limitation at larger scale; a county time series adds timing but remains ecological; an individual cross-sectional survey fixes the level but not temporal order or confounding.`
+          },
+          {
+            question: `Hospital data show minority patients rated as "noncompliant" with follow-up at higher rates; chart review reveals their follow-up clinics average three bus transfers away and offer no evening hours. A sociologist's principal objection to the "noncompliance" framing is that it:`,
+            options: [`Relabels a structural access barrier as individual failing`, `Relies on too small a sample to support group comparisons`, `Ignores genetic differences in treatment response`, `Understates patients' personal responsibility for attendance`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `The chart review localizes the mechanism in institutional geography and scheduling — structural facts patients cannot choose their way around — while the "noncompliant" label moralizes the outcome as individual failing (the interactionist critique of compliance language, and the individual-choice trap in disparities reading). The framing error matters practically: it points interventions at lectures for patients instead of clinic hours and locations. Objecting that the label understates personal responsibility repeats the very trait attribution the chart review undercuts.`
+          },
+          {
+            question: `Researchers propose studying stress biomarkers in a historically exploited community. Which approach best reflects the research-ethics standard the MCAT's sociology section rewards?`,
+            options: [`Minimize community contact to keep the collected data objective`, `Offer large payments to guarantee enrollment and retention`, `Co-design with community partners, sharing data use and benefits`, `Inform the community only after publication to avoid bias`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `For communities with documented histories of research exploitation, the recognized standard is community-based partnership: shared design authority, transparency about data use, and reciprocal benefit — rebuilding the trust whose absence both harms health and undermines research validity. Distance masquerading as objectivity repeats the exploitative pattern; oversized payments raise undue-inducement concerns; informing after publication forecloses consent.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'hdis4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Study 1 is a before/after ecological study of the one state: statewide screening completion rose from 55 to 74 percent after the mailers began.
 
 - **(a)** What weakness leaves the program's causal claim open?
 - **(b)** Which additional finding would MOST strengthen the causal claim?
@@ -97,50 +156,6 @@ A state replaces its physician-referral system with automatic (opt-out) colorect
 **(b) An equity leak.** The complaint identifies a health-literacy refinement: a real equity leak inside a successful program.
 
 **(c) No.** As interview data, they quantify nothing; using them to estimate effect sizes would be the wrong-tool answer.`
-    },
-    {
-      id: 'hdis4-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Integration & Passage Strategy** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A theorist argues that pharmaceutical firms shape which conditions get researched, that care is rationed by ability to pay, and that the resulting disparities are predictable outputs of a profit-organized system rather than correctable accidents. This account of medicine is:`,
-            options: [`Functionalism`, `Interactionism`, `Conflict theory`, `Fundamental cause theory`],
-            correctAnswer: 2,
-            yield: 'ULTRA_HIGH',
-            explanation: `Power, profit, gatekeeping, and disparities-as-structure are conflict theory's signature reading of medicine. A functionalist would foreground medicine's system-maintaining role and treat disparities as dysfunctions; an interactionist would analyze encounter-level meaning-making. Fundamental cause theory, though compatible, is specifically about flexible resources tracking new health technologies, which this account does not invoke.`
-          },
-          {
-            question: `A city finds that ITS opt-in diabetes-prevention workshops enrolled mostly college-educated residents, widening the participation gap. Which redesign follows most directly from fundamental cause reasoning?`,
-            options: [`More sessions with better advertising`, `Automatic enrollment with an easy opt-out`, `A small enrollment fee to boost commitment`, `Enrollment limited to likely completers`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Fundamental cause theory locates the widening in resource dependence: opt-in designs reward information, time, and confidence — flexible resources concentrated up the SES ladder. The corrective is architectural: defaults that require no resources to enter. More advertising is more information (same failure mode, larger), fees add a resource barrier, and limiting enrollment to likely completers abandons the disadvantaged entirely.`
-          },
-          {
-            question: `An ecological study shows counties with more fast-food outlets have higher cardiovascular mortality. Which additional finding would MOST strengthen a causal interpretation at the individual level?`,
-            options: [`A larger sample of counties showing the same correlation`, `A county time series showing mortality rose after outlets opened`, `A cross-sectional survey linking individuals' intake to heart disease`, `An SES-controlled cohort linking individuals' intake to later events`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `The ecological design's two fatal gaps are level (county correlations cannot transfer to individuals — the ecological fallacy) and temporality/confounding. Only the SES-controlled individual cohort repairs both: individual-level exposure and outcome, temporal ordering (consumption BEFORE events), and control of the SES confounding that plagues neighborhood food environments. More counties replicate the same limitation at larger scale; a county time series adds timing but remains ecological; an individual cross-sectional survey fixes the level but not temporal order or confounding.`
-          },
-          {
-            question: `Hospital data show minority patients rated as "noncompliant" with follow-up at higher rates; chart review reveals their follow-up clinics average three bus transfers away and offer no evening hours. A sociologist's principal objection to the "noncompliance" framing is that it:`,
-            options: [`Relabels a structural access barrier as individual failing`, `Relies on too small a sample to support group comparisons`, `Ignores genetic differences in treatment response`, `Understates patients' personal responsibility for attendance`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `The chart review localizes the mechanism in institutional geography and scheduling — structural facts patients cannot choose their way around — while the "noncompliant" label moralizes the outcome as individual failing (the interactionist critique of compliance language, and the individual-choice trap in disparities reading). The framing error matters practically: it points interventions at lectures for patients instead of clinic hours and locations. Objecting that the label understates personal responsibility repeats the very trait attribution the chart review undercuts.`
-          },
-          {
-            question: `Researchers propose studying stress biomarkers in a historically exploited community. Which approach best reflects the research-ethics standard the MCAT's sociology section rewards?`,
-            options: [`Minimize community contact to keep the collected data objective`, `Offer large payments to guarantee enrollment and retention`, `Co-design with community partners, sharing data use and benefits`, `Inform the community only after publication to avoid bias`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `For communities with documented histories of research exploitation, the recognized standard is community-based partnership: shared design authority, transparency about data use, and reciprocal benefit — rebuilding the trust whose absence both harms health and undermines research validity. Distance masquerading as objectivity repeats the exploitative pattern; oversized payments raise undue-inducement concerns; informing after publication forecloses consent.`
-          }
-        ]
-      }
     },
     {
       id: 'hdis4-summary',

@@ -50,6 +50,28 @@ An ironic narrator can be fond of a character while mocking the expectations a r
 `
     },
     {
+      id: 'englitto4-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A narrator treats a heroine fondly but gently mocks the romantic plot a reader expects for her. A student calls the narrator "harsh." The best correction is that`,
+            options: [
+              `the irony is aimed at the reader's expectations, not at the heroine`,
+              `any sustained irony shows contempt, so the student's label is right`,
+              `the narrator mocks the heroine while treating the reader as a pupil`,
+              `irony as tone means that the narrator's praise is meant sincerely`
+            ],
+            correctAnswer: 0,
+            explanation: `The lesson says an ironic narrator "can be fond of a character while mocking the expectations a reader brings to her," and keeping targets apart prevents calling such a narrator harsh. The idea that the narrator mocks the heroine contradicts the fondness described.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitto4-opening',
       type: 'text' as const,
       content: `
@@ -62,7 +84,12 @@ An ironic narrator can be fond of a character while mocking the expectations a r
 > — Jane Austen, *Northanger Abbey*, chapter 1, published 1817
 
 **Glossary:** *independence* = private income; *livings* = church positions that pay a clergyman.
-
+`
+    },
+    {
+      id: 'englitto4-opening-2',
+      type: 'text' as const,
+      content: `
 ### A Worked Reading of the Voice
 
 | Evidence | What the narrator does | Tone |
@@ -131,7 +158,12 @@ In chapter 2 Catherine leaves home for six weeks in Bath with family friends. Th
 > When the hour of departure drew near, the maternal anxiety of Mrs. Morland will be naturally supposed to be most severe. A thousand alarming presentiments of evil to her beloved Catherine from this terrific separation must oppress her heart with sadness, and drown her in tears for the last day or two of their being together; and advice of the most important and applicable nature must of course flow from her wise lips in their parting conference in her closet. Cautions against the violence of such noblemen and baronets as delight in forcing young ladies away to some remote farm-house, must, at such a moment, relieve the fulness of her heart. Who would not think so? But Mrs. Morland knew so little of lords and baronets, that she entertained no notion of their general mischievousness, and was wholly unsuspicious of danger to her daughter from their machinations. Her cautions were confined to the following points. "I beg, Catherine, you will always wrap yourself up very warm about the throat, when you come from the Rooms at night; and I wish you would try to keep some account of the money you spend; I will give you this little book on purpose."
 >
 > — Jane Austen, *Northanger Abbey*, chapter 2, published 1817
-
+`
+    },
+    {
+      id: 'englitto4-mock-2',
+      type: 'text' as const,
+      content: `
 ### Anatomy of the Deflation
 
 | Stage | Evidence | Effect |

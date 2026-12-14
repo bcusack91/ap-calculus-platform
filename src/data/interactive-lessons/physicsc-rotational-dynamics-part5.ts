@@ -1,9 +1,12 @@
+import { rollingVelocityFig } from './physics1-figures'
+
 export const physCRotationPart5Data = {
   topicSlug: "rotational-dynamics-physics-c",
   sections: [
     {
       id: 'physicsc-rotational-dynamics-p5-intro',
       type: 'text' as const,
+      figure: rollingVelocityFig,
       content: `
 # ⚛️ Rolling Motion
 

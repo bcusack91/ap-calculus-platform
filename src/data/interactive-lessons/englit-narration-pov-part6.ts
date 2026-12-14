@@ -48,6 +48,28 @@ export const englitNarrationPovPart6Data = {
 `
     },
     {
+      id: 'englitna6-stems-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A Section I question asks, "The narrator's attitude toward the young heiress is best described as..." Following the lesson, which answer is most likely correct?`,
+            options: [
+              `worshipful admiration of her beauty and her many talents`,
+              `amused affection tempered by a gentle note of criticism`,
+              `contemptuous scorn for her wealth and her obvious vanity`,
+              `an account of how she came into her father's fortune`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson advises choosing a precise, often mixed tone pair, because exam passages are chosen for subtle attitudes. Words like "worshipful" and "contemptuous" are the extreme tone trap, and an account of the inheritance restates the plot.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna6-passage',
       type: 'text' as const,
       content: `
@@ -182,7 +204,12 @@ The strongest thesis makes **narration itself** part of the argument: not "the n
 ## An Annotated Model Paragraph
 
 > (1) From its first sentence, Austen's narrator praises Emma in language that quietly qualifies itself, inviting the reader to admire her while recognizing what she cannot yet see. (2) The opening list, "handsome, clever, and rich," sounds like a tribute, yet its verb is "seemed": Emma only seemed to "unite some of the best blessings of existence." (3) The single word turns a portrait into an appearance and makes the reader ask what the appearance hides. (4) The answer arrives in a sentence that names "the real evils" of her situation in the mildest terms possible: "the power of having rather too much her own way, and a disposition to think a little too well of herself." (5) The qualifiers "rather" and "a little" keep the judgment affectionate, but the noun "evils" refuses to let the faults pass as charms. (6) Most telling is the remark that the danger was "so unperceived, that they did not by any means rank as misfortunes with her": the narrator knows something Emma does not, and the reader is invited to share that knowledge. (7) By opening a gap between what Emma perceives and what the reader is told, Austen makes the novel's real plot not a courtship but an education, in which Emma must learn to see herself as clearly as the narrator already does.
-
+`
+    },
+    {
+      id: 'englitna6-model-2',
+      type: 'text' as const,
+      content: `
 ### How the paragraph earns its points
 
 | Sentence | Move | Rubric |

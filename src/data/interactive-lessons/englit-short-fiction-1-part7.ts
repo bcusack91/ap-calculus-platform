@@ -49,6 +49,28 @@ Part 1's ideas run through all of these. **Compression** means small details car
 `
     },
     {
+      id: 'englitsh7-toolkit-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `On a second read, a student notices that a character's cheerful remarks keep falling in scenes of rain and closed doors. According to the workflow, the student's next step should be to`,
+            options: [
+              `write a claim at once that names the rain imagery as the technique`,
+              `return to a first read to settle who is present and where they are`,
+              `ask what that tension suggests about the character or an idea`,
+              `stop annotating, since one pattern is enough to build an essay`
+            ],
+            correctAnswer: 2,
+            explanation: `Finding a pattern or tension is step 3; step 4 asks "so what?" about it before any claim is written. Writing a claim at once skips that step, so the claim would name a technique without a meaning.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh7-passage',
       type: 'text' as const,
       content: `

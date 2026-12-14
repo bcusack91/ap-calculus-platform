@@ -15,9 +15,12 @@ For any gene, only ONE strand is copied:
 - **Template (antisense) strand**: the strand RNA polymerase actually reads, 3' to 5'.
 - **Coding (sense) strand**: the OTHER strand — identical in sequence to the mRNA (with T in place of U). Genes are written out as their coding strand.
 
-So: mRNA = coding strand with U substituted; mRNA = reverse complement of the template strand. Different genes on one chromosome can use different strands as template — "the" template strand is defined per gene, not per chromosome.
-
-### RNA Polymerase vs DNA Polymerase
+So: mRNA = coding strand with U substituted; mRNA = reverse complement of the template strand. Different genes on one chromosome can use different strands as template — "the" template strand is defined per gene, not per chromosome.`
+    },
+    {
+      id: 'txn1-intro-2',
+      type: 'text' as const,
+      content: `### RNA Polymerase vs DNA Polymerase
 
 | Property | RNA polymerase | DNA polymerase |
 |----------|----------------|----------------|
@@ -59,6 +62,36 @@ No primer requirement is why primase (an RNA polymerase) can start replication �
 <!-- /yield -->`
     },
     {
+      id: 'txn1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Polymerases, Promoters & Strands** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A gene's coding strand reads 5'-CATGTC-3'. The mRNA transcribed from this gene reads:`,
+            options: [`5'-GACAUG-3'`, `5'-GUACAG-3'`, `5'-CAUGUC-3'`, `5'-CATGTC-3'`],
+            correctAnswer: 2,
+            yield: 'ULTRA_HIGH',
+            explanation: `The coding (sense) strand matches the mRNA exactly, with the single substitution of U for T — no complementing, no reversing: 5'-CAUGUC-3'. Students who reflexively take the complement produce wrong answers built from the template-strand procedure. Fix the vocabulary first: template = what polymerase reads (3' to 5'); coding = what the mRNA looks like. 5'-CATGTC-3' is disqualified by containing T, a DNA-only base.`
+          },
+          {
+            question: `Unlike DNA polymerase, RNA polymerase requires no primer. The property that makes this acceptable for the cell is that:`,
+            options: [`RNA polymerase transcribes only short genes`, `Transcripts are temporary, so their errors are not heritable`, `RNA polymerase synthesizes in the 3' to 5' direction instead`, `The sigma factor performs proofreading for the polymerase`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The primer requirement of DNA polymerase is intimately tied to fidelity — extension from a base-paired 3'-OH allows proofreading of every addition. RNA polymerase trades that accuracy for the ability to start fresh, which is fine: a bad transcript is degraded and replaced, and each gene yields many transcripts. This cost-benefit logic also explains why primase leaves RNA (not DNA) primers — they are marked as temporary for later removal. All polymerases synthesize 5' to 3', and sigma finds promoters; it does not proofread.`
+          },
+          {
+            question: `In eukaryotes, tRNA genes and protein-coding genes are transcribed by different enzymes. A toxin that selectively inactivates RNA polymerase II would directly halt synthesis of:`,
+            options: [`Both mRNA and tRNA equally`, `Large rRNAs in the nucleolus`, `Small tRNAs and the 5S rRNA`, `mRNA but not rRNA or tRNA`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Division of labor: Pol I makes the large rRNAs in the nucleolus, Pol II makes all mRNA (plus most regulatory RNAs), Pol III makes tRNA and 5S rRNA. Alpha-amanitin is the real toxin with this profile — mRNA production collapses while the other polymerases, far less sensitive, continue. A passage showing new protein synthesis decaying as existing mRNAs are degraded, with ribosome assembly initially intact, is describing exactly this selectivity.`
+          }
+        ]
+      }
+    },
+    {
       id: 'txn1-worked',
       type: 'text' as const,
       content: `### Worked Example — Strand Bookkeeping Under Pressure
@@ -85,32 +118,11 @@ No primer requirement is why primase (an RNA polymerase) can start replication �
 **(c) The trap to anticipate.** The mRNA would change identically at that position, G to U, because the coding strand mirrors the mRNA: no complementation step. Misapplying the complement to the coding strand is the most common error on strand questions, so label the given strand as template or coding BEFORE touching the bases.`
     },
     {
-      id: 'txn1-quiz1',
+      id: 'txn1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Polymerases, Promoters & Strands** 🎯`,
+      content: `**Quick check: Worked Example: Strand Bookkeeping Under Pressure** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A gene's coding strand reads 5'-CATGTC-3'. The mRNA transcribed from this gene reads:`,
-            options: [`5'-GACAUG-3'`, `5'-GUACAG-3'`, `5'-CAUGUC-3'`, `5'-CATGTC-3'`],
-            correctAnswer: 2,
-            yield: 'ULTRA_HIGH',
-            explanation: `The coding (sense) strand matches the mRNA exactly, with the single substitution of U for T — no complementing, no reversing: 5'-CAUGUC-3'. Students who reflexively take the complement produce wrong answers built from the template-strand procedure. Fix the vocabulary first: template = what polymerase reads (3' to 5'); coding = what the mRNA looks like. 5'-CATGTC-3' is disqualified by containing T, a DNA-only base.`
-          },
-          {
-            question: `Unlike DNA polymerase, RNA polymerase requires no primer. The property that makes this acceptable for the cell is that:`,
-            options: [`RNA polymerase transcribes only short genes`, `Transcripts are temporary, so their errors are not heritable`, `RNA polymerase synthesizes in the 3' to 5' direction instead`, `The sigma factor performs proofreading for the polymerase`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `The primer requirement of DNA polymerase is intimately tied to fidelity — extension from a base-paired 3'-OH allows proofreading of every addition. RNA polymerase trades that accuracy for the ability to start fresh, which is fine: a bad transcript is degraded and replaced, and each gene yields many transcripts. This cost-benefit logic also explains why primase leaves RNA (not DNA) primers — they are marked as temporary for later removal. All polymerases synthesize 5' to 3', and sigma finds promoters; it does not proofread.`
-          },
-          {
-            question: `In eukaryotes, tRNA genes and protein-coding genes are transcribed by different enzymes. A toxin that selectively inactivates RNA polymerase II would directly halt synthesis of:`,
-            options: [`Both mRNA and tRNA equally`, `Large rRNAs in the nucleolus`, `Small tRNAs and the 5S rRNA`, `mRNA but not rRNA or tRNA`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Division of labor: Pol I makes the large rRNAs in the nucleolus, Pol II makes all mRNA (plus most regulatory RNAs), Pol III makes tRNA and 5S rRNA. Alpha-amanitin is the real toxin with this profile — mRNA production collapses while the other polymerases, far less sensitive, continue. A passage showing new protein synthesis decaying as existing mRNAs are degraded, with ribosome assembly initially intact, is describing exactly this selectivity.`
-          },
           {
             question: `A bacterial mutation changes the -10 promoter element of a single gene so that sigma factor binds it poorly. The expected result is:`,
             options: [`Reduced transcription of that gene only, with normal protein`, `A mutant protein with altered amino acid sequence`, `Reduced transcription of all genes in the genome`, `Normal transcript levels but failed translation`],

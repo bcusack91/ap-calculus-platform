@@ -212,7 +212,7 @@ Enter numbers only.
         hint1: 'Multiply the decimals: 0.50 × 0.90 × 0.80, then convert to a percent.',
         hint2: '900 × 3,412.',
         hint3: 'Heat needed = 3.6 ÷ 0.30 = 12 MJ. Then divide by 15 MJ/kg.',
-        explanation: '1) 0.50 × 0.90 × 0.80 = 0.36 = 36 percent. 2) 900 × 3,412 = 3,070,800 BTU, about 3.07 × 10^6 BTU. 3) 12 MJ ÷ 15 MJ/kg = 0.8 kg of lignite, twice the 0.4 kg of bituminous coal in the worked example.'
+        explanation: '1) 0.50 × 0.90 × 0.80 = 0.36 = 36 percent. 2) 900 × 3,412 = 3,070,800 BTU, about $3.07 \\times 10^{6}$ BTU. 3) 12 MJ ÷ 15 MJ/kg = 0.8 kg of lignite, twice the 0.4 kg of bituminous coal in the worked example.'
       }
     },
     {

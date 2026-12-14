@@ -39,7 +39,34 @@ In the later 1800s, playwrights such as Henrik Ibsen in Norway turned away from 
 | **Contemporary problems** | Debt, law, marriage, reputation, public health | The conflict is one the audience is living through |
 
 Realism also uses the soliloquy and the aside sparingly. People in real living rooms rarely explain themselves aloud, so a realist play makes you infer motives from behavior, which is why its commentary is usually **implied** rather than announced.
-
+`
+    },
+    {
+      id: 'englitso2-realism-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Because a realist play uses soliloquies and asides sparingly, an audience that wants to know why a character hides a letter must usually`,
+            options: [
+              `wait for the character to explain the motive aloud in a private speech`,
+              `rely on a chorus to comment on the action and frame it for the audience`,
+              `infer the motive from what the character does and how the others react`,
+              `assume the letter is a minor prop that carries no real significance`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson says realism makes you infer motives from behavior, which is why its commentary is usually implied. Waiting for an explanatory speech assumes the very soliloquy that realism uses sparingly.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitso2-realism-2',
+      type: 'text' as const,
+      content: `
 ## The Problem Play
 
 A **problem play** dramatizes a current social question (the rights of wives, the treatment of the poor, the honesty of public officials) and leaves the audience to argue about it on the way home. Ibsen's prose plays of the late 1870s and 1880s are the classic examples. George Bernard Shaw championed them in *The Quintessence of Ibsenism* (1891) and went on to write problem plays of his own.
@@ -153,7 +180,34 @@ The play opens on the day before Christmas. The first stage direction describes 
 | Macaroons eaten in secret, mouth wiped | A small treat | Obedience in this house is a performance; she keeps his rules where he can see |
 | "my little lark," "my little squirrel," "my little spendthrift" | Affectionate pet names | Each name makes her small; the last is a verdict on her spending |
 | He stays in his study, "pen in hand" | He is working | Paper, money and decisions belong to his room; parcels belong to hers |
-
+`
+    },
+    {
+      id: 'englitso2-close-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Helmer's questions "Bought, did you say? All these things?" shift the dialogue chiefly from`,
+            options: [
+              `suspicion of Nora's habits to warm approval of her generous gifts`,
+              `a discussion of his own work to a discussion of her many parcels`,
+              `teasing affection to open anger that he no longer tries to hide`,
+              `playful pet names to scrutiny of how Nora spends the money`
+            ],
+            correctAnswer: 3,
+            explanation: `Before these questions Helmer calls Nora his lark and squirrel; with "Bought" he turns to checking her spending, ending on "my little spendthrift." He still speaks in pet names, so the shift is to scrutiny, not open anger.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitso2-close-2',
+      type: 'text' as const,
+      content: `
 ### Money and rules
 
 A few lines later Nora suggests they could borrow until Torvald's new salary arrives:

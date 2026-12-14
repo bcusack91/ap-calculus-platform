@@ -1,3 +1,5 @@
+import { floatingFractionFig } from './physics1-figures'
+
 export const physics1FluidsBuoyancyPart3Data = {
   topicSlug: 'fluids-buoyancy',
   sections: [
@@ -21,6 +23,7 @@ The simplest rule of buoyancy: compare the object's average density to the fluid
     {
       id: 'fb3-rule',
       type: 'text' as const,
+      figure: floatingFractionFig,
       content: `
 ## The Density Rule
 
@@ -78,21 +81,21 @@ A coin (solid steel) has no air → density = 7800 → sinks.
             explanation: '$\\rho_{obj} < \\rho_{fluid}$ ⇒ object floats.'
           },
           {
-            question: 'Ice has density 917 $kg/m^{3}$. The fraction of an iceberg submerged in fresh water is approximately:',
+            question: 'Ice has density 917 $\\text{kg/m}^{3}$. The fraction of an iceberg submerged in fresh water is approximately:',
             options: ['8%', '50%', '92%', '100%'],
             correctAnswer: 2,
             explanation: '$V_{sub}/V_{obj} = 917/1000 ≈ 0.92$ — the famous "92% below the surface."'
           },
           {
-            question: 'A hollow sphere weighing 5 N has volume 0.001 $m^{3}$. In water (g = 10):',
+            question: 'A hollow sphere weighing 5 N has volume 0.001 $\\text{m}^{3}$. In water (g = 10):',
             options: [
-              'It sinks, since its density is 5000 $kg/m^{3}$',
+              'It sinks, since its density is 5000 $\\text{kg/m}^{3}$',
               'It hovers fully submerged at whatever depth it is released',
-              'It floats with $V_{sub} = 0.00005$ $m^{3}$',
-              'It floats with $V_{sub} = 0.0005$ $m^{3}$'
+              'It floats with $V_{sub} = 0.00005$ $\\text{m}^{3}$',
+              'It floats with $V_{sub} = 0.0005$ $\\text{m}^{3}$'
             ],
             correctAnswer: 3,
-            explanation: 'Mass $= 5/10 = 0.5$ kg, so $\\rho_{avg} = 0.5/0.001 = 500$ $kg/m^{3}$ < 1000 → it floats. $V_{sub} = W/(\\rho_w g) = 5/(1000 \\cdot 10) = 0.0005$ $m^{3}$ (half its volume). Using 5 N as the mass gives 5000 $kg/m^{3}$; dividing by $g$ a second time gives 0.00005 $m^{3}$.'
+            explanation: 'Mass $= 5/10 = 0.5$ kg, so $\\rho_{avg} = 0.5/0.001 = 500$ $\\text{kg/m}^{3}$ < 1000 → it floats. $V_{sub} = W/(\\rho_w g) = 5/(1000 \\cdot 10) = 0.0005$ $\\text{m}^{3}$ (half its volume). Using 5 N as the mass gives 5000 $\\text{kg/m}^{3}$; dividing by $g$ a second time gives 0.00005 $\\text{m}^{3}$.'
           }
         ]
       }
@@ -103,9 +106,9 @@ A coin (solid steel) has no air → density = 7800 → sinks.
       content: `
 **Floating Calculations** 🧮 (g = 10, $\\rho_w = 1000$, $\\rho_{sw} = 1030$)
 
-1) An object of density 600 $kg/m^{3}$ floats in water. Fraction submerged (decimal)?
+1) An object of density 600 $\\text{kg/m}^{3}$ floats in water. Fraction submerged (decimal)?
 
-2) A 0.20 $m^{3}$ block of density 800 $kg/m^{3}$ floats in water. Volume submerged $(m^{3})$?
+2) A 0.20 $\\text{m}^{3}$ block of density 800 $\\text{kg/m}^{3}$ floats in water. Volume submerged $(m^{3})$?
 
 3) Same block in seawater. Fraction submerged (decimal, 4 sig figs)?
       `,
@@ -115,7 +118,7 @@ A coin (solid steel) has no air → density = 7800 → sinks.
         hint1: 'Fraction = $\\rho_{obj}/\\rho_{fluid}$.',
         hint2: '$V_{sub} = (\\rho_{obj}/\\rho_{fluid}) V_{obj}$.',
         hint3: '$\\rho_{obj}/\\rho_{sw} = 800/1030$.',
-        explanation: '1) $0.600$. 2) $0.80 \\times 0.20 = 0.16$ $m^{3}$. 3) $800/1030 = 0.7767$.'
+        explanation: '1) $0.600$. 2) $0.80 \\times 0.20 = 0.16$ $\\text{m}^{3}$. 3) $800/1030 = 0.7767$.'
       }
     },
     {
@@ -130,7 +133,7 @@ A coin (solid steel) has no air → density = 7800 → sinks.
             label: 'A solid steel cube and a steel ship of equal mass — in water:',
             options: ['Both float, since equal masses get equal buoyancy', 'Both sink, since both are made of the same steel', 'Cube sinks; ship floats, since its hull holds air', 'Cube floats; ship sinks under its larger area'],
             correctIndex: 2,
-            explanation: 'A ship\'s hull encloses air, so its average density (steel + air) is below water\'s and it can displace its own weight of water. A solid cube has steel\'s full density (about 7800 $kg/m^{3}$), so it sinks.'
+            explanation: 'A ship\'s hull encloses air, so its average density (steel + air) is below water\'s and it can displace its own weight of water. A solid cube has steel\'s full density (about 7800 $\\text{kg/m}^{3}$), so it sinks.'
           },
           {
             label: 'When you carry a block from fresh water to denser saltwater, the fraction submerged:',
@@ -157,28 +160,28 @@ A coin (solid steel) has no air → density = 7800 → sinks.
       id: 'fb3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Floating vs Sinking** ✅
+**Part Check: Floating vs Sinking** ✅
       `,
       exercise: {
         questions: [
           {
             question: 'A wooden raft floats with 65% of its volume submerged in fresh water. Its density is approximately:',
             options: [
-              '350 $kg/m^{3}$',
-              '650 $kg/m^{3}$',
-              '1538 $kg/m^{3}$',
-              '1000 $kg/m^{3}$'
+              '350 $\\text{kg/m}^{3}$',
+              '650 $\\text{kg/m}^{3}$',
+              '1538 $\\text{kg/m}^{3}$',
+              '1000 $\\text{kg/m}^{3}$'
             ],
             correctAnswer: 1,
-            explanation: 'Fraction submerged = $\\rho_{obj}/\\rho_{fluid}$ → $\\rho_{obj} = 0.65 \\times 1000 = 650$ $kg/m^{3}$.'
+            explanation: 'Fraction submerged = $\\rho_{obj}/\\rho_{fluid}$ → $\\rho_{obj} = 0.65 \\times 1000 = 650$ $\\text{kg/m}^{3}$.'
           },
           {
-            question: 'In which fluid will the same wooden block (density 700 $kg/m^{3}$) sit highest above the surface?',
+            question: 'In which fluid will the same wooden block (density 700 $\\text{kg/m}^{3}$) sit highest above the surface?',
             options: [
-              'Fresh water (1000 $kg/m^{3}$)',
-              'Sea water (1030 $kg/m^{3}$)',
-              'Mercury (13600 $kg/m^{3}$)',
-              'Cooking oil (920 $kg/m^{3}$)'
+              'Fresh water (1000 $\\text{kg/m}^{3}$)',
+              'Sea water (1030 $\\text{kg/m}^{3}$)',
+              'Mercury (13600 $\\text{kg/m}^{3}$)',
+              'Cooking oil (920 $\\text{kg/m}^{3}$)'
             ],
             correctAnswer: 2,
             explanation: 'Highest above = smallest fraction submerged = largest $\\rho_{fluid}$. Mercury wins by a huge margin (700/13600 ≈ 5%).'

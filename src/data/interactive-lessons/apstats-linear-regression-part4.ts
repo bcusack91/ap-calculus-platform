@@ -35,7 +35,7 @@ Technology reports it directly (often as "R-sq" or "$R^2$", sometimes as a perce
 
 ### Interpretation Template
 
-$$\\text{"[}r^2 \\times 100\\text{]\\% of the variation in [y context] is explained by the linear relationship with [x context]."}$$
+"[$r^2 \\times 100$]% of the variation in [y context] is explained by the linear relationship with [x context]."
 
 **Example:** $r^2 = 0.72$, $x$ = hours studied, $y$ = exam score.
 
@@ -168,7 +168,7 @@ The rest, $1 - r^2$, is the proportion of variation in $y$ that the linear model
       id: 'apstats-linearregression-p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — $r^2$** ✅
+**Part Check: $r^2$** ✅
       `,
       exercise: {
         questions: [

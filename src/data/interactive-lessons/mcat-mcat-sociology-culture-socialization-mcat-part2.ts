@@ -28,9 +28,35 @@ Case studies of extreme isolation ("feral" and severely neglected children who n
 
 The self-concept is built from three imaginative steps: (1) we imagine how we APPEAR to others, (2) we imagine their JUDGMENT of that appearance, (3) we develop feelings (pride, shame) and a self from that imagined judgment.
 
-Two exam-critical details: the process runs on our IMAGINATION of others' judgments — which can be wrong and still shape the self (connect to the Thomas theorem) — and it never stops; the self stays socially reflective for life.
-
-### Mead — Taking the Role of the Other
+Two exam-critical details: the process runs on our IMAGINATION of others' judgments — which can be wrong and still shape the self (connect to the Thomas theorem) — and it never stops; the self stays socially reflective for life.`
+    },
+    {
+      id: 'cult2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Socialization & the Self** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Cooley's looking-glass self implies that a student who WRONGLY believes his classmates see him as incompetent will:`,
+            options: [`Develop a self-concept of incompetence anyway`, `Be unaffected, since only actual judgments count`, `Correct it automatically via the generalized other`, `Advance from the play stage into the game stage`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The looking-glass process runs entirely on our IMAGINATION of others' appraisals: imagine appearance, imagine judgment, feel and internalize the result. Accuracy is nowhere required — a mistaken imagined judgment shapes the self exactly as an accurate one would (the Thomas theorem inside the self). No mechanism guarantees automatic correction.`
+          },
+          {
+            question: `Children raised in extreme isolation often fail to develop normal language or reciprocal interaction, even after rescue. Sociologists use such cases mainly to argue that:`,
+            options: [`Capacities that feel innate still require social interaction to develop`, `Language ability depends on genes far more than on upbringing`, `Isolation harms the brain directly rather than through lost contact`, `Schools matter more than families for early language learning`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Extreme-isolation cases are sociology's standing evidence that human nature requires social nurture: abilities that seem built in do not develop without interaction. If language were fixed by genes alone, isolation would not prevent it. These children lacked all interaction, so the cases say nothing about schools outranking families.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'cult2-intro-2',
+      type: 'text' as const,
+      content: `### Mead — Taking the Role of the Other
 
 Mead gave the developmental sequence:
 
@@ -52,41 +78,9 @@ Mead's self has two phases in constant dialogue: the **"I"** (spontaneous, impul
 The sociological position is not that biology is irrelevant — it is that biological potentials are RECRUITED and ORGANIZED by social experience. Twin and adoption designs (from the psych/genetics lesson) partition variance; socialization theory explains the mechanisms filling the "environment" share.`
     },
     {
-      id: 'cult2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Reading a Self Under Construction
-
-**Problem 1.** A researcher follows Ana. At 2 she waves a toy stethoscope as a nurse did, but presses it to a doll's foot. At 5 she plays "Dr. Ruiz" to her toys in his exact phrases, scolding them for skipping vegetables. At 9 she runs a clinic game, tracking surgeon, anesthetist, nurse and patient at once.
-
-- **(a)** Which of Mead's stages is Ana in at age 2, and what detail shows it?
-- **(b)** Which stage is she in at age 5, and what makes it more than imitation?
-- **(c)** Which stage is she in at age 9?
-
-**(a) Age 2: preparatory stage.** Imitation without role comprehension: she copies the motions with no sense of what a nurse is for. The misapplied stethoscope is the giveaway that no role is being TAKEN, only mimicked.
-
-**(b) Age 5: play stage.** She genuinely takes the role of ONE significant other, a specific person (Dr. Ruiz): she adopts his perspective toward her "patients" and enforces his rules, instead of only copying motions. One role at a time is the play stage's limit.
-
-**(c) Age 9: game stage.** She coordinates multiple roles at once within an organized activity; adjusting her actions to each position shows she holds the whole structure in mind.
-
-**Problem 2.** Ana, age 12, interviewed: "I want to sit with the new kid, and honestly part of me just does things like that without thinking — but then I hear how the whole class talks about people who sit there, and I stop myself."
-
-- **(a)** Which phase of Mead's self is the unthinking impulse to sit with the new kid?
-- **(b)** Is "how the whole class talks" a significant other or the generalized other?
-- **(c)** In Mead's terms, what is her stopping herself?
-- **(d)** Suppose the class secretly admires kindness. Would Cooley expect that to change how the judgment shapes her?
-
-**(a) The impulse.** The **"I"**: the spontaneous, impulsive phase of the self that acts without thinking.
-
-**(b) The class.** The **generalized other**: no particular person, but the class as an organized attitude. Had she cited one specific friend's expected reaction, that would be a significant other instead, a distinction the MCAT tests directly.
-
-**(c) The restraint.** The generalized other speaks through the **"me"**, and her self-restraint is the negotiation between the "I" and the "me".
-
-**(d) Cooley cross-check.** No. She responds to an IMAGINED collective judgment, and nothing requires the class to actually disapprove. That is the looking-glass self's key property: imagined judgments, accurate or not, do the shaping.`
-    },
-    {
-      id: 'cult2-quiz1',
+      id: 'cult2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Socialization & the Self** 🎯`,
+      content: `**Quick check: Mead: Taking the Role of the Other** 🎯`,
       exercise: {
         questions: [
           {
@@ -102,20 +96,39 @@ The sociological position is not that biology is irrelevant — it is that biolo
             correctAnswer: 2,
             yield: 'MEDIUM',
             explanation: `Boot camp is the model total institution: a single authority administers every life domain, and entry rituals (uniforms, shaved heads, numbers) mortify the self — strip the prior civilian identity so a new one can be built — resocialization. Anticipatory socialization happens BEFORE entering a role, and peers matter inside the institution but are not the distinctive engine Goffman identified.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'cult2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Reading a Self Under Construction
+
+**Problem 1.** A researcher follows Ana. At 2 she waves a toy stethoscope as a nurse did, but presses it to a doll's foot. At 5 she plays "Dr. Ruiz" to her toys in his exact phrases, scolding them for skipping vegetables. At 9 she runs a clinic game, tracking surgeon, anesthetist, nurse and patient at once.
+
+- **(a)** Which of Mead's stages is Ana in at age 2, and what detail shows it?
+- **(b)** Which stage is she in at age 5, and what makes it more than imitation?
+- **(c)** Which stage is she in at age 9?
+
+**(a) Age 2: preparatory stage.** Imitation without role comprehension: she copies the motions with no sense of what a nurse is for. The misapplied stethoscope is the giveaway that no role is being TAKEN, only mimicked.
+
+**(b) Age 5: play stage.** She genuinely takes the role of ONE significant other, a specific person (Dr. Ruiz): she adopts his perspective toward her "patients" and enforces his rules, instead of only copying motions. One role at a time is the play stage's limit.
+
+**(c) Age 9: game stage.** She coordinates multiple roles at once within an organized activity; adjusting her actions to each position shows she holds the whole structure in mind.`
+    },
+    {
+      id: 'cult2-quiz1-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Reading a Self Under Construction** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A premedical student begins wearing professional dress to volunteer shifts, practices delivering bad news aloud, and adopts physicians' vocabulary years before medical school. This is best described as:`,
             options: [`Resocialization within a total institution`, `A degradation ceremony stripping identity`, `Primary socialization within the family`, `Anticipatory socialization`],
             correctAnswer: 3,
             yield: 'MEDIUM',
             explanation: `Anticipatory socialization is the advance rehearsal of a future role's norms, easing the eventual transition. Nothing here dismantles an existing identity under institutional control (resocialization), no ritual strips her prior self (degradation ceremony), and primary socialization is the childhood acquisition of basic culture in the family — long since complete.`
-          },
-          {
-            question: `Cooley's looking-glass self implies that a student who WRONGLY believes his classmates see him as incompetent will:`,
-            options: [`Develop a self-concept of incompetence anyway`, `Be unaffected, since only actual judgments count`, `Correct it automatically via the generalized other`, `Advance from the play stage into the game stage`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The looking-glass process runs entirely on our IMAGINATION of others' appraisals: imagine appearance, imagine judgment, feel and internalize the result. Accuracy is nowhere required — a mistaken imagined judgment shapes the self exactly as an accurate one would (the Thomas theorem inside the self). No mechanism guarantees automatic correction.`
           },
           {
             question: `In Mead's account, a purely conforming person whose every act merely executes internalized social expectations would be exhibiting:`,
@@ -126,6 +139,24 @@ The sociological position is not that biology is irrelevant — it is that biolo
           }
         ]
       }
+    },
+    {
+      id: 'cult2-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Ana, age 12, interviewed: "I want to sit with the new kid, and honestly part of me just does things like that without thinking — but then I hear how the whole class talks about people who sit there, and I stop myself."
+
+- **(a)** Which phase of Mead's self is the unthinking impulse to sit with the new kid?
+- **(b)** Is "how the whole class talks" a significant other or the generalized other?
+- **(c)** In Mead's terms, what is her stopping herself?
+- **(d)** Suppose the class secretly admires kindness. Would Cooley expect that to change how the judgment shapes her?
+
+**(a) The impulse.** The **"I"**: the spontaneous, impulsive phase of the self that acts without thinking.
+
+**(b) The class.** The **generalized other**: no particular person, but the class as an organized attitude. Had she cited one specific friend's expected reaction, that would be a significant other instead, a distinction the MCAT tests directly.
+
+**(c) The restraint.** The generalized other speaks through the **"me"**, and her self-restraint is the negotiation between the "I" and the "me".
+
+**(d) Cooley cross-check.** No. She responds to an IMAGINED collective judgment, and nothing requires the class to actually disapprove. That is the looking-glass self's key property: imagined judgments, accurate or not, do the shaping.`
     },
     {
       id: 'cult2-summary',

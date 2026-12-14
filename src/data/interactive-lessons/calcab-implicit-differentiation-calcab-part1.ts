@@ -17,7 +17,7 @@ export const calcabImplicitDiffPart1Data = {
       { label: '$\\frac{d}{dx}[x^2y^3] = $', options: ['$2xy^3$', '$2xy^3 + 3x^2y^2\\frac{dy}{dx}$', '$2xy^3 \\cdot 3x^2y^2\\frac{dy}{dx}$', '$2xy^3 + 3x^2y^2$'] },
       { label: '$\\frac{d}{dx}[\\ln y] = $', options: ['$\\frac{1}{y}$', '$\\frac{1}{y}\\frac{dy}{dx}$', '$\\frac{1}{x}$', '$\\frac{1}{y\\frac{dy}{dx}}$'] }
     ], correctAnswers: ['$\\cos y \\cdot \\frac{dy}{dx}$', '$e^y \\cdot \\frac{dy}{dx}$', '$2xy^3 + 3x^2y^2\\frac{dy}{dx}$', '$\\frac{1}{y}\\frac{dy}{dx}$'], hint1: 'Chain rule: derivative of outer × derivative of inner ($y$ with respect to $x$).', hint2: '$e^y$ stays, then multiply by $dy/dx$.', hint3: 'Product rule: $2xy^3 + x^2 \\cdot 3y^2 \\cdot \\frac{dy}{dx}$.', explanation: 'Every $y$-containing term gets a $\\frac{dy}{dx}$ factor from the chain rule. Product rule applies when $x$ and $y$ multiply.' } },
-    { id: 'id1-exit-quiz', type: 'multiple-choice' as const, content: `**Exit Quiz** ✅`, exercise: { questions: [
+    { id: 'id1-exit-quiz', type: 'multiple-choice' as const, content: `**Part Check** ✅`, exercise: { questions: [
       { question: 'The slope of $x^2 + y^2 = 25$ at $(0, 5)$ is:', options: ['$0$', '$5$', 'Undefined', '$-5$'], correctAnswer: 0, explanation: '$\\frac{dy}{dx} = -x/y = 0/5 = 0$. The tangent is horizontal at the top of the circle.' },
       { question: 'For $y^2 = x$ at $(4, 2)$, the tangent line is:', options: ['$y - 2 = \\frac{1}{4}(x - 4)$', '$y - 2 = 4(x - 4)$', '$y - 2 = \\frac{1}{2}(x - 4)$', '$y - 2 = 2(x - 4)$'], correctAnswer: 0, explanation: '$2y\\frac{dy}{dx} = 1$, so $\\frac{dy}{dx} = \\frac{1}{2y} = \\frac{1}{4}$ at $(4,2)$.' }
     ] } }

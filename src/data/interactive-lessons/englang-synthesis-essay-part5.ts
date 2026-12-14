@@ -102,7 +102,12 @@ The Part 3 model essay left Source C unused. Here a different student uses it to
 | 5 | States what the comparison reveals | Commentary that turns sources into an insight |
 | 6 | Follows each meaning to its consequence for a real district | Implications in a broader context |
 | 7 | Restates the thesis in sharper terms, earned by the paragraph | Effective rhetorical choice: the paragraph ends on its strongest formulation |
-
+`
+    },
+    {
+      id: 'englangs5-worked-2',
+      type: 'text' as const,
+      content: `
 ### Why This Is More Than "Some People Say"
 
 The paragraph does not merely note that people disagree. It **explains the source of the disagreement** (three meanings of one word), **represents each source accurately**, and **follows the disagreement to its consequences**. That is the difference between hinting at complexity and exploring it. Sentence 2 also avoids a trap from Part 4: it attributes the economic claim to the manufacturers Huxley describes, not to Huxley.

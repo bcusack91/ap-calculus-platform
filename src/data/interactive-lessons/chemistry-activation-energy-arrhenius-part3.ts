@@ -1,3 +1,5 @@
+import { arrheniusFig } from './chem-figures'
+
 export const chemActivationEnergyArrheniusPart3Data = {
   topicSlug: 'activation-energy-arrhenius',
   sections: [
@@ -111,6 +113,7 @@ The equation is a compact statement of the collision model (CED 5.6.A.4).
     },
     {
       id: 'ae3-temperature-effects',
+      figure: arrheniusFig,
       type: 'text' as const,
       content: `
 ## 🌡️ Temperature Sensitivity and Ea
@@ -221,7 +224,7 @@ The frequency factor $A$ captures the parts of the collision model that are **no
       id: 'ae3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Arrhenius Equation** ✅
+**Part Check: Arrhenius Equation** ✅
       `,
       exercise: {
         questions: [

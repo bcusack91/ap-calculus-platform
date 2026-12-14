@@ -30,8 +30,8 @@ export const apesEcosystemStructurePart2Data = {
 
 | Common unit | Read it as | Used for |
 |---|---|---|
-| $kcal/m^{2}/yr$ | kilocalories per square meter per year | Energy budgets on land |
-| $g\\,C/m^{2}/yr$ | grams of carbon fixed per square meter per year | Carbon-cycle studies |
+| $\\text{kcal/m}^{2}/\\text{yr}$ | kilocalories per square meter per year | Energy budgets on land |
+| $\\text{g·C/m}^{2}/\\text{yr}$ | grams of carbon fixed per square meter per year | Carbon-cycle studies |
 | $mg\\,O_{2}/L/day$ | milligrams of dissolved oxygen per liter per day | Lake and ocean samples |
 
 $$\\text{NPP} = \\text{GPP} - R_{\\text{autotrophs}}$$
@@ -40,9 +40,9 @@ Only the producers' own respiration ($R$) is subtracted. NPP is the energy left 
 
 ### Worked Example 1: NPP as a Share of GPP
 
-A temperate forest has a GPP of 12,000 $kcal/m^{2}/yr$. Its trees and shrubs use 7,200 $kcal/m^{2}/yr$ in cellular respiration.
+A temperate forest has a GPP of 12,000 $\\text{kcal/m}^{2}/\\text{yr}$. Its trees and shrubs use 7,200 $\\text{kcal/m}^{2}/\\text{yr}$ in cellular respiration.
 
-1. NPP $= 12{,}000 - 7{,}200 = 4{,}800$ $kcal/m^{2}/yr$
+1. NPP $= 12{,}000 - 7{,}200 = 4{,}800$ $\\text{kcal/m}^{2}/\\text{yr}$
 2. NPP as a percent of GPP $= \\dfrac{4{,}800}{12{,}000} \\times 100 = 40\\%$
 3. Respiration used the other $60\\%$.
 
@@ -53,12 +53,12 @@ Areas you must know cold:
 | Conversion | Value |
 |---|---|
 | 1 hectare (ha) | $10{,}000\\ m^{2}$ |
-| 1 square kilometer ($km^{2}$) | $1{,}000{,}000\\ m^{2} = 100$ ha |
+| 1 square kilometer ($\\text{km}^{2}$) | $1{,}000{,}000\\ m^{2} = 100$ ha |
 
-A salt marsh has an NPP of 3,000 $kcal/m^{2}/yr$ and covers 2.5 $km^{2}$. What is its total NPP per year?
+A salt marsh has an NPP of 3,000 $\\text{kcal/m}^{2}/\\text{yr}$ and covers 2.5 $\\text{km}^{2}$. What is its total NPP per year?
 
 1. Convert the area: $2.5\\ km^{2} \\times 1{,}000{,}000\\ m^{2}/km^{2} = 2.5 \\times 10^{6}\\ m^{2}$
-2. Multiply by the rate: $3{,}000 \\times 2.5 \\times 10^{6} = 7.5 \\times 10^{9}$ $kcal/yr$
+2. Multiply by the rate: $3{,}000 \\times 2.5 \\times 10^{6} = 7.5 \\times 10^{9}$ $\\text{kcal/yr}$
 3. Per hectare, the same marsh produces $3{,}000 \\times 10{,}000 = 3.0 \\times 10^{7}$ $kcal/ha/yr$.
 
 > 🔑 **AP Connection:** Write the units on every line and cancel them like algebra. AP free-response scoring usually requires the **setup** with units, not just the final number, and a missing unit conversion is the most common lost point.
@@ -73,7 +73,7 @@ A salt marsh has an NPP of 3,000 $kcal/m^{2}/yr$ and covers 2.5 $km^{2}$. What i
       exercise: {
         questions: [
           {
-            question: 'A grassland has a GPP of 6,000 $kcal/m^{2}/yr$ and an NPP of 2,400 $kcal/m^{2}/yr$. What percentage of the GPP did the grasses use in their own respiration?',
+            question: 'A grassland has a GPP of 6,000 $\\text{kcal/m}^{2}/\\text{yr}$ and an NPP of 2,400 $\\text{kcal/m}^{2}/\\text{yr}$. What percentage of the GPP did the grasses use in their own respiration?',
             options: [
               '40 percent',
               '60 percent',
@@ -95,7 +95,7 @@ A salt marsh has an NPP of 3,000 $kcal/m^{2}/yr$ and covers 2.5 $km^{2}$. What i
             explanation: 'Producers spend part of their captured energy on their own cellular respiration; only what remains as stored biomass (NPP) can be eaten. GPP counts only energy actually fixed by photosynthesis, so reflected light is never part of it.'
           },
           {
-            question: 'A wetland covering 40 hectares has an NPP of 2,000 $kcal/m^{2}/yr$. What is its total NPP?',
+            question: 'A wetland covering 40 hectares has an NPP of 2,000 $\\text{kcal/m}^{2}/\\text{yr}$. What is its total NPP?',
             options: [
               '$8.0 \\times 10^{4}$ kcal/yr',
               '$8.0 \\times 10^{6}$ kcal/yr',
@@ -103,7 +103,7 @@ A salt marsh has an NPP of 3,000 $kcal/m^{2}/yr$ and covers 2.5 $km^{2}$. What i
               '$5.0 \\times 10^{2}$ kcal/yr'
             ],
             correctAnswer: 2,
-            explanation: 'Forty hectares is 40 × 10,000 = 400,000 square meters, and 400,000 × 2,000 = 8.0 × 10^8 kcal per year. Forgetting to convert hectares to square meters gives the far smaller 8.0 × 10^4.'
+            explanation: 'Forty hectares is 40 × 10,000 = 400,000 square meters, and 400,000 × 2,000 = $8.0 \\times 10^{8}$ kcal per year. Forgetting to convert hectares to square meters gives the far smaller $8.0 \\times 10^{4}$.'
           }
         ]
       }
@@ -145,7 +145,7 @@ You cannot weigh every alga in a lake, so aquatic ecologists measure productivit
 
 Photosynthesis fixes one carbon atom for each $O_{2}$ molecule released, so 32 g of $O_{2}$ corresponds to 12 g of carbon. Multiply by $\\dfrac{12}{32} = 0.375$:
 
-$$4.3\\ mg\\,O_{2}/L/day \\times 0.375 = 1.6\\ mg\\,C/L/day$$
+$$4.3\\ mg\\,O_{2}/L/day \\times 0.375 = 1.6\\ \\text{mg·C/L/day}$$
 
 > 🔑 **AP Connection:** If a question gives the light and dark bottles but no initial value, you can still find **GPP** (light − dark), but you cannot separate NPP from respiration. Check which values you actually have before choosing a formula.
       `
@@ -198,7 +198,7 @@ The sunlit layer where photosynthesis exceeds respiration is the **photic zone**
 | Aquatic system | NPP per area | Main reason |
 |---|---|---|
 | Estuaries, salt marshes, coral reefs | Very high | Shallow, sunlit, nutrient-rich |
-| Open ocean | Low per $m^{2}$ | Nutrient-poor surface water, far from runoff and upwelling |
+| Open ocean | Low per $\\text{m}^{2}$ | Nutrient-poor surface water, far from runoff and upwelling |
 | Upwelling zones | High | Cold, nutrient-rich deep water rises to the photic zone |
 
 The open ocean still contributes a very large share of **global** NPP because it covers about 70% of Earth's surface: low rate × enormous area = large total.
@@ -207,7 +207,7 @@ The open ocean still contributes a very large share of **global** NPP because it
 
 Producers capture only a tiny fraction of incoming sunlight.
 
-**Worked example:** A meadow receives 1,500,000 $kcal/m^{2}/yr$ of sunlight and has a GPP of 15,000 $kcal/m^{2}/yr$.
+**Worked example:** A meadow receives 1,500,000 $\\text{kcal/m}^{2}/\\text{yr}$ of sunlight and has a GPP of 15,000 $\\text{kcal/m}^{2}/\\text{yr}$.
 
 $$\\text{Efficiency} = \\frac{15{,}000}{1{,}500{,}000} \\times 100 = 1\\%$$
 
@@ -261,7 +261,7 @@ About 1% is typical. Most sunlight is reflected, passes through leaves, falls on
 | NPP | GPP minus producer respiration; the only energy available to consumers |
 | Light-and-dark bottles | R = initial − dark; NPP = light − initial; GPP = light − dark |
 | $O_{2}$ to carbon | Multiply mg $O_{2}$ by 0.375 to get mg C |
-| Area units | 1 ha = 10,000 $m^{2}$; 1 $km^{2}$ = 100 ha = 1,000,000 $m^{2}$ |
+| Area units | 1 ha = 10,000 $\\text{m}^{2}$; 1 $\\text{km}^{2}$ = 100 ha = 1,000,000 $\\text{m}^{2}$ |
 | Limits on land | Water and temperature (then nutrients) |
 | Limits in water | Light (falls with depth) and nutrients |
 | Efficiency | Producers fix only about 1% of incoming sunlight |

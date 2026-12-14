@@ -173,7 +173,7 @@ $$\\boxed{\\Delta G^{\\circ} = -RT\\ln K}$$
       id: 'gc7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Galvanic Cells Mastery** ✅
+**Part Check: Galvanic Cells Mastery** ✅
       `,
       exercise: {
         questions: [

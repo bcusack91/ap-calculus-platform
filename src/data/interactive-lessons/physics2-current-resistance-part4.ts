@@ -165,7 +165,7 @@ A real lightbulb filament gets much hotter at higher potential differences, so i
       id: 'cr4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

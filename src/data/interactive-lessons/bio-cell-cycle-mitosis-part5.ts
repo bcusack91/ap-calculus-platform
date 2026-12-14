@@ -1,3 +1,5 @@
+import { cyclinCdkFig } from './bio-figures'
+
 export const bioCellCyclePart5Data = {
   topicSlug: 'cell-cycle-mitosis',
   sections: [
@@ -16,6 +18,7 @@ Loss of cell cycle control is the fundamental basis of **cancer**.
     },
     {
       id: 'cc5-cdks',
+      figure: cyclinCdkFig,
       type: 'text' as const,
       content: `
 ### Cyclins and Cdks — The Engine of the Cell Cycle

@@ -56,22 +56,6 @@ Key's case shows the two "loopholes" in the law that Virginia's planters soon cl
 **Reading closely.** The phrase "children got by any Englishman upon a negro woman" acknowledges, in the law's own words, sexual relations between English men and enslaved women, often coerced. The law then makes those children's enslavement certain.
 
 ---
-
-## Source 2: Virginia, 1667 — Baptism Does Not Free
-
-> "WHEREAS some doubts have risen whether children that are slaves by birth, and by the charity and piety of their owners made pertakers of the blessed sacrament of baptisme, should be vertue of their baptisme be made ffree; It is enacted and declared by this grand assembly, and the authority thereof, that the conferring of baptisme doth not alter the condition of the person as to his bondage or ffreedome..."
->
-> — Virginia General Assembly, "An act declaring that baptisme of slaves doth not exempt them from bondage," September 1667 (original spelling)
-
-**Purpose.** Many English people believed Christians should not hold fellow Christians as slaves. The law closed that door, and the act itself claims a pious motive: with the doubt removed, masters "may more carefully endeavor the propagation of christianity" by allowing baptism.
-
-**Point of view.** The law presents itself as encouraging Christianity, but its effect was to protect slaveholders' property. Sourcing means noticing that gap between a law's stated purpose and its practical effect.
-
-### The pattern so far
-| Law | Loophole closed | Effect |
-|---|---|---|
-| 1662 | Freedom through an English father | Slavery becomes **hereditary** through the mother |
-| 1667 | Freedom through Christian baptism | Slavery no longer depends on religion |
       `
     },
     {
@@ -92,7 +76,40 @@ Key's case shows the two "loopholes" in the law that Virginia's planters soon cl
             ],
             correctAnswer: 0,
             explanation: 'English common law generally traced a child\'s status through the father, and the 1662 law reversed that rule so that the children of enslaved women were enslaved. It closed rather than opened paths to freedom and was passed by Virginia\'s own assembly.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcol3-1662-1667-2',
+      type: 'text' as const,
+      content: `
+## Source 2: Virginia, 1667 — Baptism Does Not Free
+
+> "WHEREAS some doubts have risen whether children that are slaves by birth, and by the charity and piety of their owners made pertakers of the blessed sacrament of baptisme, should be vertue of their baptisme be made ffree; It is enacted and declared by this grand assembly, and the authority thereof, that the conferring of baptisme doth not alter the condition of the person as to his bondage or ffreedome..."
+>
+> — Virginia General Assembly, "An act declaring that baptisme of slaves doth not exempt them from bondage," September 1667 (original spelling)
+
+**Purpose.** Many English people believed Christians should not hold fellow Christians as slaves. The law closed that door, and the act itself claims a pious motive: with the doubt removed, masters "may more carefully endeavor the propagation of christianity" by allowing baptism.
+
+**Point of view.** The law presents itself as encouraging Christianity, but its effect was to protect slaveholders' property. Sourcing means noticing that gap between a law's stated purpose and its practical effect.
+
+### The pattern so far
+
+| Law | Loophole closed | Effect |
+|---|---|---|
+| 1662 | Freedom through an English father | Slavery becomes **hereditary** through the mother |
+| 1667 | Freedom through Christian baptism | Slavery no longer depends on religion |
+      `
+    },
+    {
+      id: 'apushcol3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Source Check: The 1662 and 1667 Laws** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'The "doubts" mentioned in the 1667 law most likely arose from which belief?',
             options: [
@@ -171,7 +188,12 @@ Use the exact historical term.
 **Significance and limits.** It is one of the earliest written protests against slavery in the English colonies, but the meetings that received it **took no action**. Quakers as a body did not move decisively against slaveholding until the 1750s–1770s, led by figures such as John Woolman and Anthony Benezet. Use it as evidence that **opposition existed**, not that it was widespread.
 
 ---
-
+      `
+    },
+    {
+      id: 'apushcol3-voices-2',
+      type: 'text' as const,
+      content: `
 ## Source 5: Olaudah Equiano on the Middle Passage
 
 > "The closeness of the place, and the heat of the climate, added to the number in the ship, which was so crowded that each had scarcely room to turn himself, almost suffocated us. This produced copious perspirations, so that the air soon became unfit for respiration, from a variety of loathsome smells, and brought on a sickness among the slaves, of which many died..."

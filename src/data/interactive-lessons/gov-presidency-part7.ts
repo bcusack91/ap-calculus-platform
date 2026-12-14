@@ -18,7 +18,7 @@ export const govPresidencyPart7Data = {
 | Sprint terms |
 | AP free-response strategy |
 
-> 🔑 Key idea: The Presidency is the central institution of modern American government. Mastery of Article II powers + Federalist 70 + the 22nd Amendment + illustrative cases (US v. Nixon) + modern executive practice (executive orders, agreements, signing statements, vetoes) is essential for AP Gov success.
+> 🔑 Key idea: Article II gives the president a short list of formal powers, but presidents have expanded their influence through informal powers. This review connects Federalist No. 70's case for a single, energetic executive, the 22nd Amendment's two-term limit, the checks Congress and the courts apply, and tools such as executive orders, executive agreements, signing statements and the bully pulpit.
       `
     },
     {
@@ -62,11 +62,31 @@ export const govPresidencyPart7Data = {
 | 2001 | 9/11 + AUMF + USA PATRIOT Act | Beginning of post-9/11 imperial presidency revival |
 | 2008 | Obama elected | Historic first African-American president |
 | 2010 | ACA passed | Largest health-care expansion since 1965 |
-| 2017 | Trump inauguration + travel ban + tax cuts | Disruptive outsider presidency |
+| 2017 | Trump inauguration + travel ban + tax cuts | First president with no prior government or military service |
 | 2019, 2021 | Trump impeached twice | Senate acquits both times |
-| 2021 | January 6 + Biden inauguration + ARPA | Constitutional crisis + modern transition |
-| 2025 | Trump second term begins | Day-1 executive-order blitz; mass pardons of January 6 defendants |
-
+| 2021 | January 6 Capitol attack during the electoral count + Biden inauguration + ARPA | Second Trump impeachment; Senate acquits |
+| 2025 | Trump second term begins | Many first-day executive orders; pardons and commutations for about 1,500 January 6 defendants |
+      `
+    },
+    {
+      id: 'govpres7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — name the year**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year of *United States v. Nixon* — Court orders release of Watergate tapes; Nixon resigns 16 days later.",
+            answer: '1974',
+            acceptableAnswers: ['1974'],
+            hint: 'Same year as Budget Act + War Powers Resolution\'s 1st full year.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres7-content-2',
+      type: 'text' as const,
+      content: `
 ## Required AP Gov SCOTUS Cases on the Presidency
 
 | Case | Year | Holding | Significance |
@@ -86,7 +106,12 @@ export const govPresidencyPart7Data = {
 | *Korematsu v. United States* | 1944 | Japanese-American internment upheld (since repudiated) |
 | *Youngstown Sheet & Tube v. Sawyer* | 1952 | Truman's steel-mill seizure unconstitutional |
 | *US v. Nixon* (CED illustrative) | 1974 | Executive privilege qualified, not absolute; tape release ordered |
-
+      `
+    },
+    {
+      id: 'govpres7-content-3',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms
 
 | Term | Definition |
@@ -121,19 +146,6 @@ export const govPresidencyPart7Data = {
 | **Impeachment** | House majority impeaches; Senate 2/3 convicts; 4 presidents impeached, 0 convicted |
 | **Federalist 70** | Hamilton on energetic unitary executive |
 | **Brutus 1** | Anti-Federalist warning against expansive federal authority |
-
-## AP Free-Response Strategy
-
-> ⚡ Sample concept-application prompt:
-> *"In 2012, after Congress failed to pass the DREAM Act, President Obama directed the Department of Homeland Security to stop deporting many undocumented immigrants who had been brought to the United States as children (the DACA program). (A) Identify the presidential power Obama used. (B) Explain why a president might use this power instead of waiting for Congress. (C) Explain one way Congress could respond to the president's action."*
-
-| Part | Approach |
-|---|---|
-| **(A) Identify the power** | An EXECUTIVE ORDER / directive to the bureaucracy — implied by the president's vested executive power and used to manage how the executive branch enforces the law (EK 2.4.A.2.iv) |
-| **(B) Explain why** | When the president's agenda conflicts with the congressional agenda, presidents use executive orders and directives to the bureaucracy to address their own priorities (EK 2.5.A.3); in a polarized or divided Congress, gridlock makes new legislation unlikely (EK 2.3.A.1). The DREAM Act debate is a CED illustrative example (Topic 4.8) |
-| **(C) Explain a congressional response** | Congress could pass a law overriding the program (subject to veto and a 2/3 override); use the POWER OF THE PURSE to bar funds for it; hold OVERSIGHT HEARINGS on how DHS carries it out (EK 2.14.A.1); or pass the DREAM Act itself and make the policy permanent |
-
-> 🔑 Key takeaway: Mastery of the AP Gov Presidency content (Article II powers + formal vs. informal powers + Federalist 70 + 22nd Amendment + Senate confirmation + modern executive practice via executive orders + agreements + signing statements + the bully pulpit) anchors strong unit-2 + unit-3 performance.
       `
     },
     {
@@ -168,7 +180,7 @@ export const govPresidencyPart7Data = {
       }
     },
     {
-      id: 'govpres7-input',
+      id: 'govpres7-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz — name the year**`,
       exercise: {
@@ -178,12 +190,6 @@ export const govPresidencyPart7Data = {
             answer: '1797',
             acceptableAnswers: ['1797'],
             hint: 'Farewell Address was published the year before.'
-          },
-          {
-            prompt: "Year of *United States v. Nixon* — Court orders release of Watergate tapes; Nixon resigns 16 days later.",
-            answer: '1974',
-            acceptableAnswers: ['1974'],
-            hint: 'Same year as Budget Act + War Powers Resolution\'s 1st full year.'
           },
           {
             prompt: "Year the 22nd Amendment, limiting presidents to two terms, was ratified.",
@@ -218,6 +224,24 @@ export const govPresidencyPart7Data = {
         hint2: 'Take Care Clause = "he shall take Care that the Laws be faithfully executed" — basis of bureaucratic supervision.',
         hint3: 'Treaty + Appointment = "by and with the Advice and Consent of the Senate, shall appoint Ambassadors, other public Ministers and Consuls, Judges of the supreme Court."'
       }
+    },
+    {
+      id: 'govpres7-content-4',
+      type: 'text' as const,
+      content: `
+## AP Free-Response Strategy
+
+> ⚡ Sample concept-application prompt:
+> *"In 2012, after Congress failed to pass the DREAM Act, President Obama directed the Department of Homeland Security to stop deporting many undocumented immigrants who had been brought to the United States as children (the DACA program). (A) Identify the presidential power Obama used. (B) Explain why a president might use this power instead of waiting for Congress. (C) Explain one way Congress could respond to the president's action."*
+
+| Part | Approach |
+|---|---|
+| **(A) Identify the power** | An EXECUTIVE ORDER / directive to the bureaucracy — implied by the president's vested executive power and used to manage how the executive branch enforces the law (EK 2.4.A.2.iv) |
+| **(B) Explain why** | When the president's agenda conflicts with the congressional agenda, presidents use executive orders and directives to the bureaucracy to address their own priorities (EK 2.5.A.3); in a polarized or divided Congress, gridlock makes new legislation unlikely (EK 2.3.A.1). The DREAM Act debate is a CED illustrative example (Topic 4.8) |
+| **(C) Explain a congressional response** | Congress could pass a law overriding the program (subject to veto and a 2/3 override); use the POWER OF THE PURSE to bar funds for it; hold OVERSIGHT HEARINGS on how DHS carries it out (EK 2.14.A.1); or pass the DREAM Act itself and make the policy permanent |
+
+> 🔑 Key takeaway: Presidential power grows most through informal tools that need no new law, such as executive orders, executive agreements and appeals to the public. Each tool has limits: Congress can refuse funding or override a veto, the Senate can reject nominees and treaties, courts can strike down actions (as in *United States v. Nixon*), and a successor can reverse executive orders. Federalist No. 70 explains why the framers wanted energy in one executive; the checks explain why that energy is bounded.
+      `
     },
     {
       id: 'govpres7-applied',

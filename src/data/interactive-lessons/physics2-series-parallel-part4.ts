@@ -158,7 +158,7 @@ A total current of 10 A enters a node and splits between $R_1 = 6 \\; \\Omega$ a
       id: 'sp4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Dividers**
+**Part Check: Dividers**
       `,
       exercise: {
         questions: [

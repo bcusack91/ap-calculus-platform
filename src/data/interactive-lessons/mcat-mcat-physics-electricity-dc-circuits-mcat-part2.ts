@@ -18,9 +18,12 @@ $$V = IR$$
 
 - **Fixed $R$:** current is proportional to voltage. Double $V$, double $I$.
 - **Fixed $V$** (an outlet, or a branch wired straight across a battery): $I \\propto 1/R$. Halve the resistance, double the current.
-- **Fixed $I$** (elements in one series path): $V \\propto R$. The bigger resistor takes the bigger share of the voltage.
-
-### Resistivity and Wire Geometry
+- **Fixed $I$** (elements in one series path): $V \\propto R$. The bigger resistor takes the bigger share of the voltage.`
+    },
+    {
+      id: 'dc2-intro-2',
+      type: 'text' as const,
+      content: `### Resistivity and Wire Geometry
 
 $$R = \\rho\\frac{L}{A}$$
 
@@ -114,6 +117,36 @@ An **ohmic** element keeps the same $R$ whatever the voltage. Its graph of $I$ a
 **Open branches.** A broken branch carries no current and can be erased from the drawing. If an ideal source sits directly across a parallel bank, the remaining branches keep their voltage and current. (The *Circuits Part 2: Kirchhoff's Rules & Power* lesson shows what changes when a series resistor sits in front of the bank.)`
     },
     {
+      id: 'dc2-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Series, Parallel & Shorts** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Three resistors of $6\\;\\Omega$, $6\\;\\Omega$ and $3\\;\\Omega$ are connected in parallel. Their equivalent resistance is:`,
+            options: [`$1.5\\;\\Omega$`, `$15\\;\\Omega$`, `$5\\;\\Omega$`, `$0.67\\;\\Omega$`],
+            correctAnswer: 0,
+            yield: 'ULTRA_HIGH',
+            explanation: `The two $6\\;\\Omega$ resistors combine to $6/2 = 3\\;\\Omega$, and that $3\\;\\Omega$ in parallel with the other $3\\;\\Omega$ gives $1.5\\;\\Omega$, below the smallest branch. $0.67\\;\\Omega$ is the sum of reciprocals ($2/3$) left un-inverted; $15\\;\\Omega$ is the series sum.`
+          },
+          {
+            question: `Three identical resistors are in series across an ideal battery. A wire of negligible resistance is then connected across the middle resistor. The current drawn from the battery:`,
+            options: [`Triples`, `Is unchanged`, `Rises by a factor of $3/2$`, `Falls by one-third`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The shorted resistor drops out, so $R_{eq}$ falls from $3R$ to $2R$ and the current rises from $V/3R$ to $V/2R$, a factor of $3/2$. The middle resistor itself now carries no current. "Triples" would require all of the resistance to vanish, not just one-third.`
+          },
+          {
+            question: `A lab report states that an unknown resistor wired in parallel with an $8\\;\\Omega$ resistor produced a measured equivalent resistance of $12\\;\\Omega$. What is the best conclusion?`,
+            options: [`The unknown must be $4\\;\\Omega$, since $8 + 4 = 12$`, `The data are consistent; the unknown is $24\\;\\Omega$`, `The unknown must be $20\\;\\Omega$, since $8 + 12 = 20$`, `The data are flawed: the pair must be below $8\\;\\Omega$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `A parallel combination is always smaller than its smallest branch, so no resistor in parallel with $8\\;\\Omega$ can give $12\\;\\Omega$. Solving $1/12 = 1/8 + 1/R$ gives $R = -24\\;\\Omega$, which is unphysical; reporting $24\\;\\Omega$ drops that sign. The $4\\;\\Omega$ answer treats the pair as series.`
+          }
+        ]
+      }
+    },
+    {
       id: 'dc2-worked',
       type: 'text' as const,
       content: `### Worked Example — Series String, Parallel Bank, Identical Branches
@@ -159,36 +192,6 @@ An **ohmic** element keeps the same $R$ whatever the voltage. Its graph of $I$ a
 **(b) In series.** $R_{eq} = 4 \\times 20 = 80\\;\\Omega$, so $I = 10/80 = 0.125\\;\\text{A}$.
 
 **(c) The ratio.** With $2\\;\\text{A}$ from (a) and $0.125\\;\\text{A}$ from (b), the parallel bank draws $2/0.125 = 16$ times as much current, that is $n^2$ for $n = 4$: the resistance fell by $n$ in one arrangement and rose by $n$ in the other.`
-    },
-    {
-      id: 'dc2-quiz2',
-      type: 'multiple-choice' as const,
-      content: `**Practice: Series, Parallel & Shorts** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `Three resistors of $6\\;\\Omega$, $6\\;\\Omega$ and $3\\;\\Omega$ are connected in parallel. Their equivalent resistance is:`,
-            options: [`$1.5\\;\\Omega$`, `$15\\;\\Omega$`, `$5\\;\\Omega$`, `$0.67\\;\\Omega$`],
-            correctAnswer: 0,
-            yield: 'ULTRA_HIGH',
-            explanation: `The two $6\\;\\Omega$ resistors combine to $6/2 = 3\\;\\Omega$, and that $3\\;\\Omega$ in parallel with the other $3\\;\\Omega$ gives $1.5\\;\\Omega$, below the smallest branch. $0.67\\;\\Omega$ is the sum of reciprocals ($2/3$) left un-inverted; $15\\;\\Omega$ is the series sum.`
-          },
-          {
-            question: `Three identical resistors are in series across an ideal battery. A wire of negligible resistance is then connected across the middle resistor. The current drawn from the battery:`,
-            options: [`Triples`, `Is unchanged`, `Rises by a factor of $3/2$`, `Falls by one-third`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The shorted resistor drops out, so $R_{eq}$ falls from $3R$ to $2R$ and the current rises from $V/3R$ to $V/2R$, a factor of $3/2$. The middle resistor itself now carries no current. "Triples" would require all of the resistance to vanish, not just one-third.`
-          },
-          {
-            question: `A lab report states that an unknown resistor wired in parallel with an $8\\;\\Omega$ resistor produced a measured equivalent resistance of $12\\;\\Omega$. What is the best conclusion?`,
-            options: [`The unknown must be $4\\;\\Omega$, since $8 + 4 = 12$`, `The data are consistent; the unknown is $24\\;\\Omega$`, `The unknown must be $20\\;\\Omega$, since $8 + 12 = 20$`, `The data are flawed: the pair must be below $8\\;\\Omega$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `A parallel combination is always smaller than its smallest branch, so no resistor in parallel with $8\\;\\Omega$ can give $12\\;\\Omega$. Solving $1/12 = 1/8 + 1/R$ gives $R = -24\\;\\Omega$, which is unphysical; reporting $24\\;\\Omega$ drops that sign. The $4\\;\\Omega$ answer treats the pair as series.`
-          }
-        ]
-      }
     },
     {
       id: 'dc2-summary',

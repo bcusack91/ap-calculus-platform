@@ -1,9 +1,12 @@
+import { dielectricFig } from './physicsc-em-figures'
+
 export const physCEMCapacitorsPart5Data = {
   topicSlug: "capacitors-dielectrics-physics-c-em",
   sections: [
     {
       id: 'physicsc-em-capacitors-p5-intro',
       type: 'text' as const,
+      figure: dielectricFig,
       content: `
 # ⚡ Dielectrics
 

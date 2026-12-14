@@ -99,7 +99,12 @@ export const englangEthosPathosLogosPart4Data = {
 | **Outcome** | The House rejected Burke's resolutions; fighting began at Lexington and Concord four weeks later |
 
 Text from the Gutenberg edition of *Burke's Speech on Conciliation with America*; an editor's footnote markers have been removed.
-
+`
+    },
+    {
+      id: 'englange4-passage-2',
+      type: 'text' as const,
+      content: `
 **The proposition**
 
 > The proposition is peace. Not peace through the medium of war; not peace to be hunted through the labyrinth of intricate and endless negotiations; not peace to arise out of universal discord fomented, from principle, in all parts of the Empire, not peace to depend on the juridical determination of perplexing questions, or the precise marking the shadowy boundaries of a complex government. It is simple peace; sought in its natural course, and in its ordinary haunts.
@@ -139,7 +144,34 @@ Burke states his claim in four words, "The proposition is peace," then defines i
 | **4. No experience supports force** | Argument from precedent | The colonies grew under lenient rule; nothing in their history shows force works. |
 
 Numbering the objections ("First," "My next," "A further," "Lastly") lets the House follow and remember the argument, and it makes the case look complete.
-
+`
+    },
+    {
+      id: 'englange4-reading-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the paragraph on distance, the comparison to the Turk's rule over Egypt, Arabia and Kurdistan primarily serves to`,
+            options: [
+              `warn Parliament that the colonies may join with foreign empires against Britain`,
+              `show that distance weakens even an absolute ruler, a limit force cannot remove`,
+              `praise the Turkish model of rule as one that Britain would do well to imitate`,
+              `prove that a firm armament can overcome distance if it is applied steadily`
+            ],
+            correctAnswer: 1,
+            explanation: `Burke says "No contrivance can prevent the effect of this distance"; if even the Turk cannot rule far provinces as he rules Thrace, the weakened government in America is a natural effect of geography, not something force could fix. The comparison supports conciliation, so it cannot be read as proof that an armament overcomes distance.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englange4-reading-2',
+      type: 'text' as const,
+      content: `
 ### Logic Delivered with Style
 
 "Conciliation failing, force remains; but, force failing, no further hope of reconciliation is left" is a **chiasmus** (A-B, B-A). The mirrored form makes the logical asymmetry audible: the two options are not reversible. Style here serves logos.

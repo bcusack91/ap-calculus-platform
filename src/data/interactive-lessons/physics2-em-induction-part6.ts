@@ -123,7 +123,7 @@ Every row obeys Lenz's law: the force always opposes the change in flux — push
       content: `
 **Changing-Field Calculation Drill** 📐
 
-A stationary loop of area 0.020 $m^{2}$ and resistance 0.40 Ω sits in a perpendicular field that increases steadily from 0.10 T to 0.30 T in 0.50 s.
+A stationary loop of area 0.020 $\\text{m}^{2}$ and resistance 0.40 Ω sits in a perpendicular field that increases steadily from 0.10 T to 0.30 T in 0.50 s.
 
 1) Change in flux through the loop (in Wb)
 
@@ -170,7 +170,7 @@ At terminal speed the magnet's kinetic energy is constant, so the gravitational 
       id: 'ei6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Changing Fields and Braking** ✅
+**Part Check: Changing Fields and Braking** ✅
       `,
       exercise: {
         questions: [

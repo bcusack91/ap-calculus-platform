@@ -622,7 +622,7 @@ You can now (1) test whether a number is a factor, (2) find factor pairs, (3) li
       {
         id: 'ffp5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

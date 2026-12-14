@@ -221,7 +221,7 @@ This connection between VSEPR geometry and orbital hybridization is fundamental 
     {
       id: 'vg-2-8',
       type: 'multiple-choice',
-      title: 'Part 2 Exit Quiz',
+      title: 'Part 2 Check',
       content: 'Comprehensive check on linear, trigonal planar, and tetrahedral geometries.',
       exercise: {
         questions: [

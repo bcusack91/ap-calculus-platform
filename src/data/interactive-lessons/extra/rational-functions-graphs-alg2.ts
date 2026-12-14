@@ -618,7 +618,7 @@ Analyze $f(x) = \\dfrac{(x - 5)(x + 1)}{(x + 1)(x - 2)}$ completely.
       {
         id: 'rf5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

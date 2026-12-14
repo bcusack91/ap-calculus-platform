@@ -26,9 +26,35 @@ The **social determinants of health** are the conditions in which people are bor
 
 **Fundamental cause theory** explains a puzzle: specific diseases and risk factors change across history, yet the SES-health association persists. Because SES embodies flexible resources — money, knowledge, power, beneficial connections — advantaged groups redeploy those resources against WHATEVER the current health threat is (from cholera to cigarettes to novel screening technology).
 
-Prediction: disparities are LARGEST for diseases we know how to prevent or treat, and smallest where medicine is helpless — a signature the exam loves to test with data.
-
-<!-- yield:low -->
+Prediction: disparities are LARGEST for diseases we know how to prevent or treat, and smallest where medicine is helpless — a signature the exam loves to test with data.`
+    },
+    {
+      id: 'hdis1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Social Determinants & the Gradient** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Within a single government agency where every employee has stable pay and identical health coverage, mortality still falls step-by-step with each increase in civil-service grade. This finding is most damaging to the claim that health disparities are primarily caused by:`,
+            options: [`Chronic stress differences between ranks`, `Differential access to medical care`, `Work autonomy differences between ranks`, `Health behavior differences between ranks`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The design holds healthcare access (and employment itself) essentially constant, yet the gradient persists across every grade — so unequal access to doctors cannot be the main engine. The gradient's fine-grained, every-step character instead implicates psychosocial factors that vary continuously with rank, such as control over work and chronic stress, which the other options name and the data leave standing.`
+          },
+          {
+            question: `Which disease-specific finding would most WEAKEN fundamental cause theory?`,
+            options: [`A gradient that widened after an effective treatment arrived`, `A gradient that persists under universal health coverage`, `A gradient that emerged after a risk behavior was publicized`, `A steep gradient for a disease no one can prevent or treat`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `The theory's mechanism is flexible resources (money, knowledge, power, connections) deployed against current threats, so advantage should pay off where something CAN be bought (prevention or treatment) and nowhere else. A steep gradient for a disease no one can prevent or treat is the one pattern the theory says should not exist, so it weakens the theory most. A gradient that widened after an effective treatment arrived and one that emerged after a risk behavior was publicized are the theory's core predictions, and a gradient that persists under universal health coverage fits its claim that resources find new routes to advantage.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'hdis1-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - Fundamental cause theory was proposed by the sociologists Bruce Link and Jo Phelan.
 <!-- /yield -->
 
@@ -68,52 +94,14 @@ Early environments program later health: childhood poverty predicts adult cardio
 
 **(c) The biology trap.** No. The data show slower diffusion to the bottom quintile, not differential biology. The treatment still cut low-SES mortality by 35 percent.
 
-**(d) Defaults win.** Interventions that do not depend on personal flexible resources (automatic screening defaults, universal outreach, treatment brought to neighborhoods) beat information campaigns, which the advantaged use faster. Adding MORE technology without changing who can deploy it preserves or widens the gap.
-
-**Problem 2.** In Country X, Disease C's major risk behavior was spread EVENLY across classes in 1950. After mass publicity of the risk in 1970, the behavior declined fastest among the educated, and Disease C mortality now shows a steep gradient.
-
-- **(a)** Which flexible resource produced this gradient?
-- **(b)** What does this imply about today's behavioral gradients, such as smoking?
-- **(c)** Country X's findings are ecological time series. What can they not license, and why does the theory survive anyway?
-
-**(a) Information.** Same logic, behavioral channel: information is also a resource, and the educated converted the publicity into behavior change faster.
-
-**(b) Recent, not timeless.** Risk behaviors that were once class-neutral became class-patterned, so TODAY'S behavioral gradients (smoking) are historically recent products, not timeless class traits.
-
-**(c) Method check.** Ecological time series license no individual-level causation. The theory survives because its distinctive PATTERN appears where rival accounts predict none: gradients that open only once something can be done, after treatment for Disease B and after publicity for Disease C.
-
-**Problem 3.** In Country X, deaths from Disease A, which had no known prevention or treatment in 1950 and still has none in 2020, show almost no SES gradient in either year.
-
-- **(a)** Why does no gradient form for Disease A, according to fundamental cause theory?
-- **(b)** What job does Disease A do in a passage that tests the theory?
-- **(c)** What kind of question should you expect it to set up?
-
-**(a) Nothing to buy.** Where medicine and prevention are powerless, flexible resources have nothing to purchase, so no gradient forms.
-
-**(b) The negative control.** Disease A is the theory's negative control: it shows that a gradient appears only where something CAN be done. Its presence in a passage is never decorative.
-
-**(c) The contrast item.** Expect a question contrasting Disease A with Diseases B and C: same country and same classes, but a gradient only where prevention or treatment exists. That pattern is the theory's fingerprint.`
+**(d) Defaults win.** Interventions that do not depend on personal flexible resources (automatic screening defaults, universal outreach, treatment brought to neighborhoods) beat information campaigns, which the advantaged use faster. Adding MORE technology without changing who can deploy it preserves or widens the gap.`
     },
     {
-      id: 'hdis1-quiz1',
+      id: 'hdis1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Social Determinants & the Gradient** 🎯`,
+      content: `**Quick check: Worked Example: Testing Fundamental Cause Theory Against Data** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Within a single government agency where every employee has stable pay and identical health coverage, mortality still falls step-by-step with each increase in civil-service grade. This finding is most damaging to the claim that health disparities are primarily caused by:`,
-            options: [`Chronic stress differences between ranks`, `Differential access to medical care`, `Work autonomy differences between ranks`, `Health behavior differences between ranks`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `The design holds healthcare access (and employment itself) essentially constant, yet the gradient persists across every grade — so unequal access to doctors cannot be the main engine. The gradient's fine-grained, every-step character instead implicates psychosocial factors that vary continuously with rank, such as control over work and chronic stress, which the other options name and the data leave standing.`
-          },
-          {
-            question: `Which disease-specific finding would most WEAKEN fundamental cause theory?`,
-            options: [`A gradient that widened after an effective treatment arrived`, `A gradient that persists under universal health coverage`, `A gradient that emerged after a risk behavior was publicized`, `A steep gradient for a disease no one can prevent or treat`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `The theory's mechanism is flexible resources (money, knowledge, power, connections) deployed against current threats, so advantage should pay off where something CAN be bought (prevention or treatment) and nowhere else. A steep gradient for a disease no one can prevent or treat is the one pattern the theory says should not exist, so it weakens the theory most. A gradient that widened after an effective treatment arrived and one that emerged after a risk behavior was publicized are the theory's core predictions, and a gradient that persists under universal health coverage fits its claim that resources find new routes to advantage.`
-          },
           {
             question: `A researcher measures blood pressure, cortisol regulation, inflammatory markers, and metabolic indicators in adults, combining them into a single index of cumulative physiological wear that rises with years of economic hardship. The construct being measured is:`,
             options: [`The socioeconomic gradient in health`, `Weathering, which applies only to elderly subjects`, `Allostatic load from chronic stress exposure`, `Health inequity between income groups`],
@@ -137,6 +125,33 @@ Early environments program later health: childhood poverty predicts adult cardio
           }
         ]
       }
+    },
+    {
+      id: 'hdis1-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In Country X, Disease C's major risk behavior was spread EVENLY across classes in 1950. After mass publicity of the risk in 1970, the behavior declined fastest among the educated, and Disease C mortality now shows a steep gradient.
+
+- **(a)** Which flexible resource produced this gradient?
+- **(b)** What does this imply about today's behavioral gradients, such as smoking?
+- **(c)** Country X's findings are ecological time series. What can they not license, and why does the theory survive anyway?
+
+**(a) Information.** Same logic, behavioral channel: information is also a resource, and the educated converted the publicity into behavior change faster.
+
+**(b) Recent, not timeless.** Risk behaviors that were once class-neutral became class-patterned, so TODAY'S behavioral gradients (smoking) are historically recent products, not timeless class traits.
+
+**(c) Method check.** Ecological time series license no individual-level causation. The theory survives because its distinctive PATTERN appears where rival accounts predict none: gradients that open only once something can be done, after treatment for Disease B and after publicity for Disease C.
+
+**Problem 3.** In Country X, deaths from Disease A, which had no known prevention or treatment in 1950 and still has none in 2020, show almost no SES gradient in either year.
+
+- **(a)** Why does no gradient form for Disease A, according to fundamental cause theory?
+- **(b)** What job does Disease A do in a passage that tests the theory?
+- **(c)** What kind of question should you expect it to set up?
+
+**(a) Nothing to buy.** Where medicine and prevention are powerless, flexible resources have nothing to purchase, so no gradient forms.
+
+**(b) The negative control.** Disease A is the theory's negative control: it shows that a gradient appears only where something CAN be done. Its presence in a passage is never decorative.
+
+**(c) The contrast item.** Expect a question contrasting Disease A with Diseases B and C: same country and same classes, but a gradient only where prevention or treatment exists. That pattern is the theory's fingerprint.`
     },
     {
       id: 'hdis1-summary',

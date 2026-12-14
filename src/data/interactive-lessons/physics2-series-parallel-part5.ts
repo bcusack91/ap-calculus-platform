@@ -191,7 +191,7 @@ $$\\frac{P_{\\text{parallel}}}{P_{\\text{series}}} = \\frac{V^2/R}{V^2/(4R)} = 4
       id: 'sp5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Power in Circuits**
+**Part Check: Power in Circuits**
       `,
       exercise: {
         questions: [

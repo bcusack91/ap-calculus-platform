@@ -64,7 +64,7 @@ $mgh = \\frac{1}{2}mv^2 \\implies v = \\sqrt{2(10)(2.5)} = \\sqrt{50} \\approx 7
 
 2) A 1.0 kg ball is launched by this spring on a level, frictionless surface. What is the launch speed (m/s)?
 
-3) A 2 kg block slides 5 m down a ramp that drops 2.5 m in height, against a 6 N kinetic friction force. What net work (J) do all the forces do on it? ($g = 10$ $m/s^{2}$)
+3) A 2 kg block slides 5 m down a ramp that drops 2.5 m in height, against a 6 N kinetic friction force. What net work (J) do all the forces do on it? ($g = 10$ $\\text{m/s}^{2}$)
     
     `,
       exercise: {

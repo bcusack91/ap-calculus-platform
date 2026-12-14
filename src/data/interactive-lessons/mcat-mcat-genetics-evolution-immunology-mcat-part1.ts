@@ -33,9 +33,12 @@ Before any immune cell acts, **physical and chemical barriers** exclude most pat
 - **Macrophages**: tissue-resident phagocytes (from monocytes); engulf pathogens, release cytokines, present antigen
 - **Dendritic cells**: the **innate→adaptive bridge** and premier antigen-presenting cell — they sample antigen in tissue, migrate to lymph nodes and present it to naive T cells
 - **NK cells**: lymphocyte-lineage but innate; kill host cells that **LACK MHC I** ("missing self") — the very trick virus-infected and tumor cells use to hide from T cells
-- **Eosinophils** (parasites, allergy), **basophils** and **mast cells** (histamine release, allergy and inflammation)
-
-### Pattern Recognition: PRRs and PAMPs
+- **Eosinophils** (parasites, allergy), **basophils** and **mast cells** (histamine release, allergy and inflammation)`
+    },
+    {
+      id: 'imm1-intro-2',
+      type: 'text' as const,
+      content: `### Pattern Recognition: PRRs and PAMPs
 
 Innate receptors are **pattern recognition receptors (PRRs)** — e.g., **Toll-like receptors (TLRs)** — that bind **pathogen-associated molecular patterns (PAMPs)**: conserved microbial signatures like LPS, flagellin, and double-stranded RNA. This is why innate immunity is "nonspecific" yet not random: it recognizes broad classes of invaders with fixed, germline-encoded receptors, no prior exposure needed.
 
@@ -58,38 +61,6 @@ Activation routes at concept level: the **classical pathway** is triggered by an
 The inflammation cascade: tissue damage → mast cells release **histamine** → **vasodilation** (redness, heat) and increased capillary permeability (swelling) → neutrophils adhere to endothelium and squeeze out via **diapedesis** → follow chemical gradients (**chemotaxis**, e.g., toward complement fragments and bacterial products) to the site.
 
 **Fever**: pyrogens (e.g., IL-1) reset the hypothalamic set point; moderate fever inhibits some pathogens and speeds immune reactions. **Interferons** are cytokines released by virus-infected cells that warn NEIGHBORING cells to degrade RNA and dampen protein synthesis — an antiviral state that slows viral spread before adaptive immunity arrives.`
-    },
-    {
-      id: 'imm1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Splinter, Hour by Hour
-
-**Problem 1.** A student gets a wooden splinter carrying soil bacteria in her finger. Within hours the site is red, warm, swollen and tender. By day 2 a small amount of pus has formed.
-
-- **(a)** Had she taken an antihistamine at the start, which of the early signs would be blunted, and why?
-- **(b)** Suppose instead her neutrophils could not adhere to endothelium. Where would they end up?
-- **(c)** What is the pus made of?
-- **(d)** With that adhesion defect, would pus still form at the site?
-
-**(a) An antihistamine.** Redness, heat and swelling. Damaged tissue and mast cells release histamine, which dilates arterioles (more warm blood: redness, heat) and makes capillaries leaky (plasma leaks out: swelling). No strain-specific recognition is involved.
-
-**(b) An adhesion defect.** They would stay in the blood. A neutrophil must first tether to activated endothelium, then exit by diapedesis and crawl up the chemical gradient (chemotaxis); without adhesion it flows past the site.
-
-**(c) Pus.** Largely dead neutrophils and debris: neutrophils phagocytose the bacteria and die at the site.
-
-**(d) No pus.** Little or none. With the neutrophils unable to leave the blood, few reach the site to fight and die there.
-
-**Problem 2.** The splinter infection from Problem 1 clears by day 4 without antibiotics. The strain is new to her immune system, and a first adaptive response takes a week or more.
-
-- **(a)** How do her innate cells recognize a strain they have never met?
-- **(b)** What tags the bacteria for phagocytes before any antibody exists?
-- **(c)** Meanwhile, what are dendritic cells at the wound doing?
-
-**(a) Pattern recognition.** Innate recognition needs no prior exposure: TLRs on macrophages and neutrophils bind conserved PAMPs shared by whole microbial classes, such as LPS on Gram-negative walls.
-
-**(b) Complement without antibody.** The alternative complement pathway fires spontaneously on the bacterial surface and coats it with C3b. Phagocytes engulf the C3b-coated bacteria and clear the small inoculum before an adaptive response is even necessary.
-
-**(c) Dendritic cells.** They sample bacterial antigen at the wound, then migrate through lymphatics to the draining lymph node to present peptides to naive T cells. Innate immunity wins this round, but the adaptive system is being briefed: that hand-off is the dendritic cell's defining job.`
     },
     {
       id: 'imm1-quiz1',
@@ -117,7 +88,36 @@ The inflammation cascade: tissue damage → mast cells release **histamine** →
             correctAnswer: 0,
             yield: 'MEDIUM',
             explanation: `Complement's three outcomes are opsonization (C3b tags microbes for phagocytosis), the MAC lytic pore, and anaphylatoxins (small complement fragments) that amplify inflammation. Antibody production, memory, and clonal expansion are adaptive B-cell events; histamine, fever, and interferon are mast-cell and cytokine effects that are not complement products; neutralization, agglutination, and class switching are antibody functions (and class switching is a B-cell process).`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'imm1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Splinter, Hour by Hour
+
+**Problem 1.** A student gets a wooden splinter carrying soil bacteria in her finger. Within hours the site is red, warm, swollen and tender. By day 2 a small amount of pus has formed.
+
+- **(a)** Had she taken an antihistamine at the start, which of the early signs would be blunted, and why?
+- **(b)** Suppose instead her neutrophils could not adhere to endothelium. Where would they end up?
+- **(c)** What is the pus made of?
+- **(d)** With that adhesion defect, would pus still form at the site?
+
+**(a) An antihistamine.** Redness, heat and swelling. Damaged tissue and mast cells release histamine, which dilates arterioles (more warm blood: redness, heat) and makes capillaries leaky (plasma leaks out: swelling). No strain-specific recognition is involved.
+
+**(b) An adhesion defect.** They would stay in the blood. A neutrophil must first tether to activated endothelium, then exit by diapedesis and crawl up the chemical gradient (chemotaxis); without adhesion it flows past the site.
+
+**(c) Pus.** Largely dead neutrophils and debris: neutrophils phagocytose the bacteria and die at the site.
+
+**(d) No pus.** Little or none. With the neutrophils unable to leave the blood, few reach the site to fight and die there.`
+    },
+    {
+      id: 'imm1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: A Splinter, Hour by Hour** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `During inflammation, the correct order of neutrophil events is:`,
             options: [`Chemotaxis → diapedesis → adhesion to endothelium`, `Diapedesis → adhesion to endothelium → chemotaxis`, `Phagocytosis → diapedesis → vasodilation`, `Adhesion to endothelium → diapedesis → chemotaxis`],
@@ -134,6 +134,21 @@ The inflammation cascade: tissue damage → mast cells release **histamine** →
           }
         ]
       }
+    },
+    {
+      id: 'imm1-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** The splinter infection from Problem 1 clears by day 4 without antibiotics. The strain is new to her immune system, and a first adaptive response takes a week or more.
+
+- **(a)** How do her innate cells recognize a strain they have never met?
+- **(b)** What tags the bacteria for phagocytes before any antibody exists?
+- **(c)** Meanwhile, what are dendritic cells at the wound doing?
+
+**(a) Pattern recognition.** Innate recognition needs no prior exposure: TLRs on macrophages and neutrophils bind conserved PAMPs shared by whole microbial classes, such as LPS on Gram-negative walls.
+
+**(b) Complement without antibody.** The alternative complement pathway fires spontaneously on the bacterial surface and coats it with C3b. Phagocytes engulf the C3b-coated bacteria and clear the small inoculum before an adaptive response is even necessary.
+
+**(c) Dendritic cells.** They sample bacterial antigen at the wound, then migrate through lymphatics to the draining lymph node to present peptides to naive T cells. Innate immunity wins this round, but the adaptive system is being briefed: that hand-off is the dendritic cell's defining job.`
     },
     {
       id: 'imm1-summary',

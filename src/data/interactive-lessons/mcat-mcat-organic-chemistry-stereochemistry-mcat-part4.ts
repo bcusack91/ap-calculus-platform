@@ -19,9 +19,12 @@ Draw the Fischer projection with the most oxidized carbon on top. Look at the ch
 
 The reference is glyceraldehyde: D-glyceraldehyde = (R)-glyceraldehyde. D/L describes ONE reference center; R/S must still be assigned per-center. And like R/S, **D/L does not predict (+)/(−)**.
 
-Biology's defaults: **carbohydrates are D; amino acids are L.** The enantiomer of a D sugar (mirror ALL centers) is the L sugar of the same name.
-
-### Amino Acid Configuration
+Biology's defaults: **carbohydrates are D; amino acids are L.** The enantiomer of a D sugar (mirror ALL centers) is the L sugar of the same name.`
+    },
+    {
+      id: 'stereo4-intro-2',
+      type: 'text' as const,
+      content: `### Amino Acid Configuration
 
 - L-amino acids have the amino group on the LEFT in a Fischer projection (COOH on top)
 - Nearly all L-amino acids are **(S)** — except **cysteine, which is (R)**: the $-CH_2SH$ side chain outranks $-COOH$ because sulfur (Z = 16) beats oxygen at the first point of difference
@@ -49,6 +52,43 @@ Receptors and enzymes are chiral, so enantiomers can be different drugs:
 <!-- yield:low -->
 - "Racemic switches": esomeprazole is the pure (S) enantiomer of omeprazole
 <!-- /yield -->`
+    },
+    {
+      id: 'stereo4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Biomolecular Stereochemistry** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `D-Glucose and D-galactose differ in configuration only at C4. They are best described as:`,
+            options: [`Enantiomers`, `Anomers`, `Epimers`, `Constitutional isomers`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Diastereomers that differ at exactly one stereocenter are epimers. Enantiomers would differ at EVERY center; anomers are the special epimers at the ring-closure (anomeric) carbon, which C4 is not.`
+          },
+          {
+            question: `A freshly prepared solution of pure alpha-D-glucose shows a specific rotation that gradually changes over hours before stabilizing. This is because:`,
+            options: [`The glucose is slowly oxidized by air`, `Ring opening lets alpha and beta anomers interconvert`, `Glucose epimerizes to galactose in water`, `The solution racemizes to L-glucose`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Mutarotation: the hemiacetal ring opens to the open-chain aldehyde and recloses on either face, so alpha and beta anomers equilibrate (final mix roughly one-third alpha, two-thirds beta for glucose). No oxidation, epimerization at other centers, or racemization occurs.`
+          },
+          {
+            question: `The beta-2 receptor binds (R)-albuterol (levalbuterol) tightly but its enantiomer weakly. The most accurate structural explanation is:`,
+            options: [`The two enantiomers differ in their covalent bond strengths`, `The (S) form is a different constitutional isomer`, `The chiral pocket allows three-point fit for one enantiomer`, `The (R) form is more water-soluble in plasma`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Enantiomers have identical internal bonding and achiral-environment properties. A chiral pocket requiring three simultaneous contacts can be satisfied by only one hand — the mirror form can align at most two of the three groups at once.`
+          },
+          {
+            question: `A monosaccharide is drawn as a Fischer projection with its carbonyl at the top. The OH on the stereocenter farthest from the carbonyl points left. The sugar is:`,
+            options: [`D`, `Dextrorotatory (+)`, `Levorotatory (−)`, `L`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `D/L is read at the stereocenter farthest from the carbonyl (the bottom-most one): OH on the left means L; OH on the right would mean D. The drawing says nothing about the sign of rotation: like R/S, D/L never predicts whether a sugar is dextrorotatory or levorotatory, so that must be measured.`
+          }
+        ]
+      }
     },
     {
       id: 'stereo4-worked-examples',
@@ -80,9 +120,35 @@ Receptors and enzymes are chiral, so enantiomers can be different drugs:
 
 **(b) Priorities.** NH2 (1) > COOH (2) > CH2OH (3) > H (4). COOH beats CH2OH because (O,O,O) beats (O,H,H).
 
-**(c) Assign.** H is on a horizontal bond (toward the viewer). Trace NH2 (left) → COOH (top) → CH2OH (bottom), sweeping through the right side: clockwise. Reverse for the forward-pointing H → **(S)**. Serine is L and (S). Standard L-amino acids land on (S); only cysteine's sulfur reshuffles priorities to give (R).
-
-**Problem 3.** D-amino acid oxidase acts only on D-amino acids. Racemic alanine is fed to the enzyme.
+**(c) Assign.** H is on a horizontal bond (toward the viewer). Trace NH2 (left) → COOH (top) → CH2OH (bottom), sweeping through the right side: clockwise. Reverse for the forward-pointing H → **(S)**. Serine is L and (S). Standard L-amino acids land on (S); only cysteine's sulfur reshuffles priorities to give (R).`
+    },
+    {
+      id: 'stereo4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Biomolecular Stereochemistry** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Alpha-D-glucopyranose and beta-D-glucopyranose differ at:`,
+            options: [`C5, the D/L reference carbon`, `C1, the anomeric carbon`, `Every stereocenter in the ring`, `C6, the primary CH2OH carbon`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Ring closure converts the planar C1 aldehyde into a NEW stereocenter (the hemiacetal/anomeric carbon), which can form with OH in either orientation. Anomers = epimers at that carbon only; C5 (the D/L reference) and every other center are unchanged, and C6 is not a stereocenter.`
+          },
+          {
+            question: `L-Cysteine is (R) while nearly all other L-amino acids are (S) because:`,
+            options: [`Cysteine's Fischer projection is drawn differently`, `Its CH2SH group outranks COOH in CIP priority`, `In proteins, cysteine is actually the D enantiomer`, `The thiol group hydrogen-bonds to the amino group`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `At the first point of difference, CH2SH presents S (Z = 16) while COOH presents O (Z = 8) — sulfur wins, so the side chain outranks the carboxyl, reordering ranks 2 and 3. The spatial arrangement is unchanged (still L); only the priority bookkeeping, and hence the letter, flips. Cysteine is drawn with the same Fischer convention as every amino acid, proteins use L-cysteine, and hydrogen bonding plays no part in CIP ranking.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'stereo4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** D-amino acid oxidase acts only on D-amino acids. Racemic alanine is fed to the enzyme.
 
 - **(a)** Which enantiomer is consumed, and why?
 - **(b)** What happens to the composition of the unreacted alanine over time?
@@ -105,57 +171,6 @@ Receptors and enzymes are chiral, so enantiomers can be different drugs:
 **(b) Racemization in vivo.** Because the center racemizes in vivo (a), pure (R) converts to an R/S mixture in the body → the teratogenic (S) form appears regardless.
 
 **(c) The lesson.** Only when the stereocenter is configurationally STABLE in vivo. Any stereocenter bearing an acidic alpha-H next to a carbonyl can racemize via the planar enol/enolate — a cross-topic link the MCAT loves.`
-    },
-    {
-      id: 'stereo4-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Biomolecular Stereochemistry** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `D-Glucose and D-galactose differ in configuration only at C4. They are best described as:`,
-            options: [`Enantiomers`, `Anomers`, `Epimers`, `Constitutional isomers`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Diastereomers that differ at exactly one stereocenter are epimers. Enantiomers would differ at EVERY center; anomers are the special epimers at the ring-closure (anomeric) carbon, which C4 is not.`
-          },
-          {
-            question: `Alpha-D-glucopyranose and beta-D-glucopyranose differ at:`,
-            options: [`C5, the D/L reference carbon`, `C1, the anomeric carbon`, `Every stereocenter in the ring`, `C6, the primary CH2OH carbon`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Ring closure converts the planar C1 aldehyde into a NEW stereocenter (the hemiacetal/anomeric carbon), which can form with OH in either orientation. Anomers = epimers at that carbon only; C5 (the D/L reference) and every other center are unchanged, and C6 is not a stereocenter.`
-          },
-          {
-            question: `L-Cysteine is (R) while nearly all other L-amino acids are (S) because:`,
-            options: [`Cysteine's Fischer projection is drawn differently`, `Its CH2SH group outranks COOH in CIP priority`, `In proteins, cysteine is actually the D enantiomer`, `The thiol group hydrogen-bonds to the amino group`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `At the first point of difference, CH2SH presents S (Z = 16) while COOH presents O (Z = 8) — sulfur wins, so the side chain outranks the carboxyl, reordering ranks 2 and 3. The spatial arrangement is unchanged (still L); only the priority bookkeeping, and hence the letter, flips. Cysteine is drawn with the same Fischer convention as every amino acid, proteins use L-cysteine, and hydrogen bonding plays no part in CIP ranking.`
-          },
-          {
-            question: `A freshly prepared solution of pure alpha-D-glucose shows a specific rotation that gradually changes over hours before stabilizing. This is because:`,
-            options: [`The glucose is slowly oxidized by air`, `Ring opening lets alpha and beta anomers interconvert`, `Glucose epimerizes to galactose in water`, `The solution racemizes to L-glucose`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Mutarotation: the hemiacetal ring opens to the open-chain aldehyde and recloses on either face, so alpha and beta anomers equilibrate (final mix roughly one-third alpha, two-thirds beta for glucose). No oxidation, epimerization at other centers, or racemization occurs.`
-          },
-          {
-            question: `The beta-2 receptor binds (R)-albuterol (levalbuterol) tightly but its enantiomer weakly. The most accurate structural explanation is:`,
-            options: [`The two enantiomers differ in their covalent bond strengths`, `The (S) form is a different constitutional isomer`, `The chiral pocket allows three-point fit for one enantiomer`, `The (R) form is more water-soluble in plasma`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Enantiomers have identical internal bonding and achiral-environment properties. A chiral pocket requiring three simultaneous contacts can be satisfied by only one hand — the mirror form can align at most two of the three groups at once.`
-          },
-          {
-            question: `A monosaccharide is drawn as a Fischer projection with its carbonyl at the top. The OH on the stereocenter farthest from the carbonyl points left. The sugar is:`,
-            options: [`D`, `Dextrorotatory (+)`, `Levorotatory (−)`, `L`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `D/L is read at the stereocenter farthest from the carbonyl (the bottom-most one): OH on the left means L; OH on the right would mean D. The drawing says nothing about the sign of rotation: like R/S, D/L never predicts whether a sugar is dextrorotatory or levorotatory, so that must be measured.`
-          }
-        ]
-      }
     },
     {
       id: 'stereo4-summary',

@@ -165,7 +165,7 @@ A double-slit experiment uses $\\lambda = 550$ nm, slit separation $d = 0.25$ mm
       id: 'id2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Double-Slit Mastery** ✅
+**Part Check: Double-Slit Mastery** ✅
       `,
       exercise: {
         questions: [

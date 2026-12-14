@@ -45,6 +45,28 @@ Organization is one of the strongest subjects for Row B commentary, because expl
 `
     },
     {
+      id: 'englangr6-exam-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `One student writes that a speaker "uses an anecdote, a statistic and a metaphor." Another explains why the speaker places the anecdote before the statistic. The second approach is more likely to earn Row B credit because it`,
+            options: [
+              `names more devices than the first student's list of three choices`,
+              `retells the speech's content more fully and in more precise detail`,
+              `explains how the order of the choices builds the speaker's argument`,
+              `guarantees the sophistication point by discussing the organization`
+            ],
+            correctAnswer: 2,
+            explanation: `Row B rewards commentary that explains how choices contribute to the argument, and the lesson says explaining why a choice comes where it does is explanation, not summary. Organization can support sophistication, but Row C is earned across the essay, not guaranteed by one paragraph.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangr6-passage',
       type: 'text' as const,
       content: `
@@ -166,11 +188,43 @@ The pattern Paine uses, first "even if your premise were true, your conclusion w
 ### Thesis
 
 *Writing for readers inclined to let the majority decide which opinions deserve a hearing, Mill orders his argument so that they concede the dissenter's right before they see what they have conceded: he first sets one person against all of mankind to dissolve the argument from numbers, then divides every case in two to show that silencing harms the silencers themselves.*
-
+`
+    },
+    {
+      id: 'englangr6-model-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The model thesis says Mill's readers "concede the dissenter's right before they see what they have conceded." This suggests that the second move of the passage`,
+            options: [
+              `repeats the argument from numbers in plainer and more forceful language`,
+              `withdraws a concession that Mill had made to the majority in the opening`,
+              `turns from the majority-minded readers to address the dissenters instead`,
+              `shows those readers that silencing harms the majority who do the silencing`
+            ],
+            correctAnswer: 3,
+            explanation: `According to the thesis, the second move divides each case in two to show that silencing harms the silencers themselves, so readers learn the right they granted also protects them. The argument from numbers is dissolved in the first move, not repeated in the second.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangr6-model-2',
+      type: 'text' as const,
+      content: `
 ### Body Paragraph
 
 *Mill begins not with a principle but with the most extreme case he can imagine, "all mankind minus one." By setting the whole human race against a single dissenter, he turns a question of numbers into a question of right: mankind would be "no more justified in silencing that one person" than that person would be in "silencing mankind." The balanced sentence makes the two acts of silencing mirror images, so a reader who would reject tyranny by one person must reject it from everyone else. With the argument from numbers cleared away, Mill moves the injury from the speaker to the audience. Silencing, he writes, is "robbing the human race," and he extends the victims in a series, "posterity as well as the existing generation," until the dissenter's loss belongs to everyone. He then splits the possibilities: "If the opinion is right," the hearers lose the chance to correct an error, and "if wrong," they lose "the clearer perception and livelier impression of truth." Since both branches end in loss, no case remains in which censorship helps the people it claims to protect. The order is essential: only after Mill has made the lone dissenter's claim equal to the majority's can he argue that the majority is the injured party, and that sequence turns a plea for tolerance into an appeal to the censor's own interest.*
-
+`
+    },
+    {
+      id: 'englangr6-model-3',
+      type: 'text' as const,
+      content: `
 ### Mapping the Model to the Rubric
 
 | Feature of the model | Rubric row | Why it counts |

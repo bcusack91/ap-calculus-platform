@@ -615,7 +615,7 @@ Bulk almonds: $3$ lb for \\$13.50. Small bag: $1$ lb for \\$4.80. Find the bette
       {
         id: 'ur5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

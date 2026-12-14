@@ -665,7 +665,7 @@ You've used every tangent tool in this lesson. The exit quiz below pulls from al
       {
         id: 'tl5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

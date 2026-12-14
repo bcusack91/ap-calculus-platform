@@ -574,7 +574,7 @@ You can now (1) recognize rational numbers, (2) compare with common denominators
       {
         id: 'cor5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

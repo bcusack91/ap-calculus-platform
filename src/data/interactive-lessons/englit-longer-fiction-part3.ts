@@ -45,6 +45,28 @@ Many Victorian novels were written in installments. *Great Expectations* first a
 `
     },
     {
+      id: 'englitlo3-units-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A chapter of a novel first published in weekly installments ends just as a stranger tells the hero, "I know who your mother was." The placement of the break most likely`,
+            options: [
+              `marks a new volume and a new phase in the hero's growth toward adulthood`,
+              `opens a frame narrative in which the stranger becomes the novel's teller`,
+              `uses an installment's ending to hold a revelation as a suspended question`,
+              `shifts the novel from moment-by-moment scene into compressed summary`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson says chapters often end on a revelation or a suspended question and that serial publication led many chapters to end on a hook. Nothing signals a frame: the stranger speaks a line inside the story rather than taking over the telling.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitlo3-stages',
       type: 'text' as const,
       content: `
@@ -66,6 +88,28 @@ Dickens divides *Great Expectations* into three "stages" and marks the first two
 
 The sentence is a revelation and an accusation at once: the "gentleman" Pip thought was his own nature turns out to be another man's handiwork.
 `
+    },
+    {
+      id: 'englitlo3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Dickens's decision to end the second stage of *Great Expectations* with the convict's "I've made a gentleman on you!" primarily serves to`,
+            options: [
+              `place Pip's reversal at the structural center of the novel`,
+              `introduce the convict as a new character for the third stage`,
+              `resolve the mystery of Estella's parentage before the ending`,
+              `signal that Pip will now return to the forge and to Joe`
+            ],
+            correctAnswer: 0,
+            explanation: `The stage break falls exactly where Pip's belief in Miss Havisham as his patron collapses, so structure and recognition coincide. The convict appeared in Chapter 1, Estella's parentage is revealed later, and Pip does not return to the forge here.`
+          }
+        ]
+      }
     },
     {
       id: 'englitlo3-frame',
@@ -96,24 +140,13 @@ The novel opens not with Victor but with Walton's cheerful letter:
 `
     },
     {
-      id: 'englitlo3-quiz1',
+      id: 'englitlo3-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: `Dickens's decision to end the second stage of *Great Expectations* with the convict's "I've made a gentleman on you!" primarily serves to`,
-            options: [
-              `place Pip's reversal at the structural center of the novel`,
-              `introduce the convict as a new character for the third stage`,
-              `resolve the mystery of Estella's parentage before the ending`,
-              `signal that Pip will now return to the forge and to Joe`
-            ],
-            correctAnswer: 0,
-            explanation: `The stage break falls exactly where Pip's belief in Miss Havisham as his patron collapses, so structure and recognition coincide. The convict appeared in Chapter 1, Estella's parentage is revealed later, and Pip does not return to the forge here.`
-          },
           {
             question: `Which of the following best describes the function of Robert Walton's letters in *Frankenstein*?`,
             options: [

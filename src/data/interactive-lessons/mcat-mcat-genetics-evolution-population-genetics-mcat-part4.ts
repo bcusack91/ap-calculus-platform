@@ -21,9 +21,12 @@ Males are hemizygous: one X means one allele, so a male's phenotype directly rep
 Two exam-ready consequences:
 
 - The frequency of affected MALES equals the allele frequency itself — the fastest way to read $q$ from a passage.
-- The male-to-female ratio of an X-linked recessive condition is $q / q^2 = 1/q$, so the rarer the allele, the more male-biased the condition. Color blindness at $q = 0.08$ gives a ratio of $1/0.08 = 12.5$.
-
-### Multiple Alleles: ABO Blood Groups
+- The male-to-female ratio of an X-linked recessive condition is $q / q^2 = 1/q$, so the rarer the allele, the more male-biased the condition. Color blindness at $q = 0.08$ gives a ratio of $1/0.08 = 12.5$.`
+    },
+    {
+      id: 'pg4-intro-2',
+      type: 'text' as const,
+      content: `### Multiple Alleles: ABO Blood Groups
 
 With three alleles ($I^A$ at frequency $p$, $I^B$ at $q$, $i$ at $r$): $p + q + r = 1$, and genotypes expand as
 
@@ -64,6 +67,36 @@ The chi-square only says "not H-W" — the pattern of deviation names the culpri
 Passages love hybrid problems: get the CARRIER probability of an outside partner from population data ($2pq$, or the shortcut $2q$ for rare alleles), get the family member's carrier probability from Mendelian logic (e.g., an unaffected sibling of an affected child is a carrier with probability $2/3$), then multiply: risk of an affected child $= P(\\text{both carriers}) \\times \\tfrac{1}{4}$.`
     },
     {
+      id: 'pg4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Passage-Style Hardy-Weinberg** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An X-linked recessive disorder affects 1 in 100 males in a randomly mating population. The expected frequency of affected females is:`,
+            options: [`1 in 100`, `1 in 10,000`, `1 in 200`, `1 in 5,000`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Affected males give the allele frequency directly: $q = 0.01$. Affected females are homozygous: $q^2 = 0.0001 = 1/10{,}000$. Choosing 1 in 100 forgets that females need two copies; 1 in 200 incorrectly halves the male frequency instead of squaring the allele frequency.`
+          },
+          {
+            question: `In a population at H-W equilibrium for the ABO locus, the allele frequencies are p(I-A) = 0.3, q(I-B) = 0.3, r(i) = 0.4. The expected frequency of blood type AB is:`,
+            options: [`0.09`, `0.12`, `0.24`, `0.18`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Type AB has exactly one genotype, the heterozygote $I^A I^B$, at frequency $2pq = 2(0.3)(0.3) = 0.18$. Answer 0.09 is $pq$ without the factor of 2 (heterozygotes form two ways); 0.24 is $2pr$, the A-carrier heterozygote with i, which contributes to type A, not AB.`
+          },
+          {
+            question: `Researchers genotype a wide sample drawn from across an island and find significantly FEWER heterozygotes than H-W predicts, though allele frequencies are stable across generations. The most likely explanation is:`,
+            options: [`Nonrandom mating or pooled subpopulations`, `Heterozygote advantage or balancing selection`, `A high mutation rate at this locus`, `Strong directional selection against the recessive allele`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `A heterozygote deficit with unchanged allele frequencies is the signature of nonrandom mating or hidden substructure — pooling two H-W subpopulations with different allele frequencies mimics inbreeding in the combined sample. Inbreeding, assortative mating, or the unrecognized pooling of distinct subpopulations all fit. Heterozygote advantage, a form of balancing selection, would produce an EXCESS of heterozygotes, and selection or recurrent mutation would shift allele frequencies over time, which was ruled out.`
+          }
+        ]
+      }
+    },
+    {
       id: 'pg4-worked',
       type: 'text' as const,
       content: `### Worked Example — X-Linked Color Blindness, Both Sexes
@@ -101,32 +134,11 @@ Passages love hybrid problems: get the CARRIER probability of an outside partner
 **(c) Multiply.** Both must be carriers, then the child must be $aa$: with $2/3$ from (b) and $1/15$ from (a), risk $= \\tfrac{2}{3} \\times \\tfrac{1}{15} \\times \\tfrac{1}{4} = \\tfrac{1}{90}$.`
     },
     {
-      id: 'pg4-quiz1',
+      id: 'pg4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Passage-Style Hardy-Weinberg** 🎯`,
+      content: `**Quick check: Worked Example: X-Linked Color Blindness, Both Sexes** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `An X-linked recessive disorder affects 1 in 100 males in a randomly mating population. The expected frequency of affected females is:`,
-            options: [`1 in 100`, `1 in 10,000`, `1 in 200`, `1 in 5,000`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Affected males give the allele frequency directly: $q = 0.01$. Affected females are homozygous: $q^2 = 0.0001 = 1/10{,}000$. Choosing 1 in 100 forgets that females need two copies; 1 in 200 incorrectly halves the male frequency instead of squaring the allele frequency.`
-          },
-          {
-            question: `In a population at H-W equilibrium for the ABO locus, the allele frequencies are p(I-A) = 0.3, q(I-B) = 0.3, r(i) = 0.4. The expected frequency of blood type AB is:`,
-            options: [`0.09`, `0.12`, `0.24`, `0.18`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Type AB has exactly one genotype, the heterozygote $I^A I^B$, at frequency $2pq = 2(0.3)(0.3) = 0.18$. Answer 0.09 is $pq$ without the factor of 2 (heterozygotes form two ways); 0.24 is $2pr$, the A-carrier heterozygote with i, which contributes to type A, not AB.`
-          },
-          {
-            question: `Researchers genotype a wide sample drawn from across an island and find significantly FEWER heterozygotes than H-W predicts, though allele frequencies are stable across generations. The most likely explanation is:`,
-            options: [`Nonrandom mating or pooled subpopulations`, `Heterozygote advantage or balancing selection`, `A high mutation rate at this locus`, `Strong directional selection against the recessive allele`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `A heterozygote deficit with unchanged allele frequencies is the signature of nonrandom mating or hidden substructure — pooling two H-W subpopulations with different allele frequencies mimics inbreeding in the combined sample. Inbreeding, assortative mating, or the unrecognized pooling of distinct subpopulations all fit. Heterozygote advantage, a form of balancing selection, would produce an EXCESS of heterozygotes, and selection or recurrent mutation would shift allele frequencies over time, which was ruled out.`
-          },
           {
             question: `A chi-square test compares observed AA/Aa/aa counts to H-W expectations, with the allele frequency estimated from the same sample. The appropriate degrees of freedom is:`,
             options: [`3`, `2`, `1`, `0`],

@@ -186,7 +186,7 @@ A two-way table has row totals of 80 and 120, column totals of 90 and 110, and a
       id: 'apstats-chisquaretests-p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Test for Independence** ✅
+**Part Check: Test for Independence** ✅
       `,
       exercise: {
         questions: [

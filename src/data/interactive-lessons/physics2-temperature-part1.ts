@@ -155,7 +155,7 @@ Convert the following temperatures. Round to the nearest whole number.
       id: 'te1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

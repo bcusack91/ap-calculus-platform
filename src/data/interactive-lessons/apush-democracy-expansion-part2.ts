@@ -47,20 +47,6 @@ Spain had secretly returned Louisiana to France in 1800. Jefferson saw the dange
 Napoleon, who had lost an army to disease and the Haitian Revolution in Saint-Domingue and was preparing for war with Britain, offered the whole territory. Livingston and James Monroe agreed to a price of **\\$15 million** (treaty signed April 30, 1803), roughly doubling the size of the country. Lewis and Clark's expedition (1804–1806) then mapped a route to the Pacific.
 
 > 💡 **Interpretation point:** The purchase is a classic example of a president bending his constitutional theory for a national goal. Jefferson justified it because it served his vision of an **agrarian republic**: land for generations of independent farmers.
-
-## The Marshall Court Builds National Power
-
-John Marshall, appointed by John Adams in 1801, served as Chief Justice until 1835. Republicans won the presidency, but Federalist ideas lived on in the Court.
-
-| Case | Year | Ruling | Effect on Federal Power |
-|---|---|---|---|
-| ***Marbury v. Madison*** | 1803 | Part of the Judiciary Act of 1789 was unconstitutional | Established **judicial review** of acts of Congress |
-| ***Fletcher v. Peck*** | 1810 | Georgia could not cancel land sales it had already made | A state law was struck down for violating the Contract Clause |
-| ***McCulloch v. Maryland*** | 1819 | Congress could charter the Second Bank (implied powers); Maryland could not tax it | Broad reading of the Necessary and Proper Clause; federal supremacy over the states |
-| ***Dartmouth College v. Woodward*** | 1819 | New Hampshire could not rewrite the college's charter | Charters are protected contracts, which encouraged private corporations |
-| ***Gibbons v. Ogden*** | 1824 | New York's steamboat monopoly conflicted with a federal license | Broad federal power over **interstate commerce** |
-
-> 🔑 **AP Connection:** The pattern to remember is that the Marshall Court consistently strengthened **federal power** over the states and protected **contracts and property**, which encouraged the market economy you will study in Part 4.
       `
     },
     {
@@ -81,7 +67,37 @@ John Marshall, appointed by John Adams in 1801, served as Chief Justice until 18
             ],
             correctAnswer: 0,
             explanation: 'Jefferson doubted the Constitution allowed the purchase and drafted an amendment, then went ahead without it because the territory secured New Orleans and land for farmers. Most Federalists opposed the purchase, and no Court ruling was involved.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushdem2-jefferson-2',
+      type: 'text' as const,
+      content: `
+## The Marshall Court Builds National Power
+
+John Marshall, appointed by John Adams in 1801, served as Chief Justice until 1835. Republicans won the presidency, but Federalist ideas lived on in the Court.
+
+| Case | Year | Ruling | Effect on Federal Power |
+|---|---|---|---|
+| ***Marbury v. Madison*** | 1803 | Part of the Judiciary Act of 1789 was unconstitutional | Established **judicial review** of acts of Congress |
+| ***Fletcher v. Peck*** | 1810 | Georgia could not cancel land sales it had already made | A state law was struck down for violating the Contract Clause |
+| ***McCulloch v. Maryland*** | 1819 | Congress could charter the Second Bank (implied powers); Maryland could not tax it | Broad reading of the Necessary and Proper Clause; federal supremacy over the states |
+| ***Dartmouth College v. Woodward*** | 1819 | New Hampshire could not rewrite the college's charter | Charters are protected contracts, which encouraged private corporations |
+| ***Gibbons v. Ogden*** | 1824 | New York's steamboat monopoly conflicted with a federal license | Broad federal power over **interstate commerce** |
+
+> 🔑 **AP Connection:** The pattern to remember is that the Marshall Court consistently strengthened **federal power** over the states and protected **contracts and property**, which encouraged the market economy you will study in Part 4.
+      `
+    },
+    {
+      id: 'apushdem2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Which of the following best describes the overall effect of the Marshall Court\'s decisions?',
             options: [
@@ -103,9 +119,11 @@ John Marshall, appointed by John Adams in 1801, served as Chief Justice until 18
 ## 📌 The Road to the War of 1812: A Causation Case
 
 ### Step 1: Pressure From the Atlantic
+
 Britain and Napoleonic France each tried to stop neutral trade with the other. Britain's **Orders in Council** and France's decrees led both to seize American ships. The Royal Navy also **impressed** (forcibly drafted) thousands of sailors from American ships, some of them American citizens. In June 1807 the British warship *Leopard* fired on the U.S. frigate *Chesapeake*, killing three Americans.
 
 ### Step 2: Economic Coercion Fails
+
 | Measure | Year | What It Did | Result |
 |---|---|---|---|
 | **Embargo Act** | 1807 | Barred American ships from sailing to foreign ports | Exports fell from about \\$108 million (1807) to about \\$22 million (1808); New England's ports were devastated; smuggling spread |
@@ -113,11 +131,18 @@ Britain and Napoleonic France each tried to stop neutral trade with the other. B
 | **Macon's Bill No. 2** | 1810 | Promised to cut off trade with whichever power kept violating American rights | Napoleon tricked Madison into turning against Britain |
 
 ### Step 3: Pressure From the West
+
 - The Shawnee leader **Tecumseh** and his brother **Tenskwatawa** (the Prophet) built a pan-Indian movement to stop land cessions, based at **Prophetstown** in Indiana Territory.
 - In November 1811 Governor William Henry Harrison's force fought the Battle of **Tippecanoe** and burned Prophetstown. Americans found British-made weapons and blamed Britain for arming Native resistance.
 - Young western and southern congressmen, the **War Hawks** led by Henry Clay and John C. Calhoun, demanded war and looked toward British Canada.
-
+      `
+    },
+    {
+      id: 'apushdem2-war-2',
+      type: 'text' as const,
+      content: `
 ### Step 4: The Decision
+
 Madison asked for war in June 1812. Congress voted for it by **79–49** in the House and **19–13** in the Senate; New England and most Federalists voted no. Two days before the declaration, unknown to Americans, Britain had announced it would suspend the Orders in Council.
 
 ### Ranking the Causes (Worked Example)
@@ -125,6 +150,7 @@ Madison asked for war in June 1812. Congress voted for it by **79–49** in the 
 > **Claim:** Maritime grievances, especially impressment, were the main public justification for war, but the votes show western and southern land and security concerns drove the decision. The coastal states that suffered most from impressment, in New England, voted against the war, while the interior states that feared British-backed Native resistance voted for it.
 
 ### Outcomes
+
 | Event | Significance |
 |---|---|
 | Battle of the Thames (1813) | Tecumseh killed; Native resistance in the Old Northwest broken |

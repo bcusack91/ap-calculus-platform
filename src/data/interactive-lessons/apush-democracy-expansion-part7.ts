@@ -58,7 +58,52 @@ export const apushDemocracyExpansionPart7Data = {
 | Indigenous policy | Removal (Jefferson advocated) | Forced removal (Indian Removal Act 1830) | Mixed; some Whig opposition (Frelinghuysen) |
 | Federal vs. state power | State-leaning | State-leaning (selectively) | More federal-leaning |
 | Voter base | Southern + western farmers | Southern + western farmers + new immigrants + urban workers | Northern industrialists + Southern planters + reform-minded evangelicals |
-
+      `
+    },
+    {
+      id: 'apushdem7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Date & Comparison Recall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which statement best contrasts the Jacksonian Democrats with the Whigs on economic policy?',
+            options: [
+              'Democrats backed a national bank and high tariffs; Whigs opposed both.',
+              'Democrats and Whigs both opposed tariffs but split over selling public land.',
+              'Democrats favored federal canals; Whigs wanted the states to build them all.',
+              'Democrats opposed a national bank and federal road building; Whigs supported both.'
+            ],
+            correctAnswer: 3,
+            explanation: 'Jackson vetoed the Bank recharter and the Maysville Road bill, while Whigs backed Clay\'s American System of a national bank, protective tariffs and federally funded internal improvements.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushdem7-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — DBQ thesis & complexity**`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which piece of evidence would best serve as outside evidence for an essay arguing that opposition to Jackson reshaped party politics?',
+            options: [
+              'The founding of the Federalist Party to support Hamilton\'s program',
+              'The founding of the Whig Party in 1833–34 to resist "King Andrew"',
+              'The founding of the Republican Party in response to the Bank War',
+              'The founding of the Free-Soil Party to protest the Bank veto'
+            ],
+            correctAnswer: 1,
+            explanation: 'Clay, Webster and other opponents of Jackson\'s Bank War and use of executive power formed the Whig Party, creating the Second Party System. The Federalists date from the 1790s, the Free-Soil Party (1848) opposed slavery\'s expansion, and the Republicans formed in 1854 over the Kansas-Nebraska Act.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushdem7-content-2',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms
 
 | Term | Definition |
@@ -85,7 +130,32 @@ export const apushDemocracyExpansionPart7Data = {
 | **Second Great Awakening** | Religious revival fueling abolitionism, temperance, women's rights |
 | **Market Revolution** | Canals, railroads, telegraphs, factories transform economy |
 | **Cotton gin (1793)** | Made short-staple cotton profitable; entrenched slavery |
-
+      `
+    },
+    {
+      id: 'apushdem7-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Date & Comparison Recall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which statement best describes the relationship between Worcester v. Georgia (1832) and the Trail of Tears (1838–39)?',
+            options: [
+              'The ruling upheld Georgia\'s laws, which the army then enforced during the removal.',
+              'The ruling ended removal from Georgia, so the march took only Alabama\'s Cherokee.',
+              'The ruling favored the Cherokee, but without enforcement it did not stop removal.',
+              'The ruling came after the march and awarded the Cherokee payment for their losses.'
+            ],
+            correctAnswer: 2,
+            explanation: 'Marshall held that Georgia\'s laws had no force in Cherokee territory, but Georgia ignored the decision and Jackson declined to enforce it. The Treaty of New Echota (1835) then supplied a legal basis for the forced removal of 1838–39, in which about 4,000 Cherokee died.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushdem7-content-3',
+      type: 'text' as const,
+      content: `
 ## AP Free-Response Strategy for 1800–1848
 
 > ⚡ Sample DBQ-style prompt:
@@ -101,37 +171,6 @@ export const apushDemocracyExpansionPart7Data = {
 
 > 🔑 Key takeaway: Period 4 is bound together by mass democracy + market revolution + territorial expansion + Indigenous dispossession + the Marshall Court — and shows the costs as well as the benefits of "the rise of the common man."
       `
-    },
-    {
-      id: 'apushdem7-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check — Date & Comparison Recall** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: 'Which statement best describes the relationship between Worcester v. Georgia (1832) and the Trail of Tears (1838–39)?',
-            options: [
-              'The ruling upheld Georgia\'s laws, which the army then enforced during the removal.',
-              'The ruling ended removal from Georgia, so the march took only Alabama\'s Cherokee.',
-              'The ruling favored the Cherokee, but without enforcement it did not stop removal.',
-              'The ruling came after the march and awarded the Cherokee payment for their losses.'
-            ],
-            correctAnswer: 2,
-            explanation: 'Marshall held that Georgia\'s laws had no force in Cherokee territory, but Georgia ignored the decision and Jackson declined to enforce it. The Treaty of New Echota (1835) then supplied a legal basis for the forced removal of 1838–39, in which about 4,000 Cherokee died.'
-          },
-          {
-            question: 'Which statement best contrasts the Jacksonian Democrats with the Whigs on economic policy?',
-            options: [
-              'Democrats backed a national bank and high tariffs; Whigs opposed both.',
-              'Democrats and Whigs both opposed tariffs but split over selling public land.',
-              'Democrats favored federal canals; Whigs wanted the states to build them all.',
-              'Democrats opposed a national bank and federal road building; Whigs supported both.'
-            ],
-            correctAnswer: 3,
-            explanation: 'Jackson vetoed the Bank recharter and the Maysville Road bill, while Whigs backed Clay\'s American System of a national bank, protective tariffs and federally funded internal improvements.'
-          }
-        ]
-      }
     },
     {
       id: 'apushdem7-input',
@@ -187,7 +226,7 @@ export const apushDemocracyExpansionPart7Data = {
       }
     },
     {
-      id: 'apushdem7-applied',
+      id: 'apushdem7-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — DBQ thesis & complexity**`,
       exercise: {
@@ -202,17 +241,6 @@ export const apushDemocracyExpansionPart7Data = {
             ],
             correctAnswer: 3,
             explanation: 'This thesis makes a claim that evidence can support on both sides: turnout rose from about 27% (1824) to about 80% (1840) as states dropped property requirements, while removal, new limits on free Black voters and the exclusion of women narrowed who belonged. The other theses are contradicted by the evidence.'
-          },
-          {
-            question: 'Which piece of evidence would best serve as outside evidence for an essay arguing that opposition to Jackson reshaped party politics?',
-            options: [
-              'The founding of the Federalist Party to support Hamilton\'s program',
-              'The founding of the Whig Party in 1833–34 to resist "King Andrew"',
-              'The founding of the Republican Party in response to the Bank War',
-              'The founding of the Free-Soil Party to protest the Bank veto'
-            ],
-            correctAnswer: 1,
-            explanation: 'Clay, Webster and other opponents of Jackson\'s Bank War and use of executive power formed the Whig Party, creating the Second Party System. The Federalists date from the 1790s, the Free-Soil Party (1848) opposed slavery\'s expansion, and the Republicans formed in 1854 over the Kansas-Nebraska Act.'
           }
         ]
       }

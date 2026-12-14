@@ -28,9 +28,12 @@ Light is unusual: photoreceptors **hyperpolarize** to light and *depolarize in t
 $$\\text{Dark: cGMP high} \\to \\text{Na}^+ \\text{ channels OPEN} \\to \\text{depolarized} \\to \\text{glutamate released}$$
 
 - Light → photon isomerizes **11-cis-retinal** to **all-trans-retinal** → activates opsin → transducin (G-protein) → activates **phosphodiesterase** → cGMP falls → $Na^{+}$ channels CLOSE → cell **hyperpolarizes** → less glutamate.
-- Net retinal wiring: photoreceptor → bipolar cell → ganglion cell (axons form the optic nerve).
-
-### Visual Pathway & Field Defects
+- Net retinal wiring: photoreceptor → bipolar cell → ganglion cell (axons form the optic nerve).`
+    },
+    {
+      id: 'ap5-intro-2',
+      type: 'text' as const,
+      content: `### Visual Pathway & Field Defects
 
 $$\\text{Retina} \\to \\text{optic nerve} \\to \\text{optic chiasm} \\to \\text{optic tract} \\to \\text{LGN (thalamus)} \\to \\text{V1 (occipital)}$$
 
@@ -124,9 +127,12 @@ Stereocilia bend toward the tallest → **tip links** pull open $K^{+}$ channels
 5. Hair-cell stereocilia bend → tip links open $K^{+}$ channels → depolarization → glutamate → CN VIII → A1 (temporal lobe).
 
 **MCAT note:** Damage to the cochlear BASE (e.g., noise/age-related) preferentially destroys **high-frequency** hearing first — explaining presbycusis.
-</details>
-
-<details>
+</details>`
+    },
+    {
+      id: 'ap5-worked-examples-2',
+      type: 'text' as const,
+      content: `<details>
 <summary><b>Example 2: Explain a negative (red) afterimage</b></summary>
 
 **Question:** A subject stares at a saturated green square for 30 s, then looks at a white wall and sees a red square. Which theory explains this, and why does trichromatic theory alone fail?

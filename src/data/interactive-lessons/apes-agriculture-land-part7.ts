@@ -125,7 +125,7 @@ The nitrogen reaching the river falls by 60 percent, with the same fertilizer ap
 |---|---|---|
 | Percent change | (new − old) ÷ old × 100, with the sign | 2, 4, 6, 7 |
 | Percentage points vs percent | 15% → 80% is +65 points but +433% | 4 |
-| Yield units | 1 t/ha = 100 g/$m^{2}$; 1 ha = 10,000 $m^{2}$ | 2 |
+| Yield units | 1 t/ha = 100 g/$m^{2}$; 1 ha = 10,000 $\\text{m}^{2}$ | 2 |
 | People fed | Harvest (kg) ÷ need per person (kg) | 2 |
 | Feed conversion ratio | Feed eaten ÷ weight gained | 3, 6 |
 | Stocking rate | Area ÷ area needed per animal | 3 |

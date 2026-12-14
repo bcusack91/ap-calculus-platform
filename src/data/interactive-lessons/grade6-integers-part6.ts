@@ -39,10 +39,10 @@ $-8 + 15 = 7$°F ✅
           {
                     "question": "Bank balance \\$50, withdraw \\$75. Balance?",
                     "options": [
-                              "−$25",
-                              "$125",
-                              "$25",
-                              "−$125"
+                              "−\\$25",
+                              "\\$125",
+                              "\\$25",
+                              "−\\$125"
                     ],
                     "correctAnswer": 0,
                     "explanation": "\\$50 − \\$75 = −\\$25 (overdrawn)."
@@ -117,7 +117,7 @@ $-8 + 15 = 7$°F ✅
                               "−13°F"
                     ],
                     "correctAnswer": 0,
-                    "explanation": "$3 − 10 = −7$°F."
+                    "explanation": "$3 - 10 = -7$°F."
           }
 ]
       }

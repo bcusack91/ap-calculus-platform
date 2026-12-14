@@ -242,7 +242,7 @@ Calculate the electronegativity difference ($\\Delta EN$) for each bond. Use the
     {
       id: 'pt5-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `### Exit Quiz`,
+      content: `### Part Check`,
       exercise: {
         questions: [
           {

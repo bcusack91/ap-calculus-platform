@@ -17,9 +17,12 @@ Vesicular (bulk) transport is always **active** (requires ATP/GTP) and moves mat
 | **Phagocytosis** | In | "Cell eating" — pseudopodia engulf large particles (bacteria, debris); mainly macrophages/neutrophils |
 | **Pinocytosis** | In | "Cell drinking" — nonspecific uptake of extracellular fluid |
 | **Receptor-mediated endocytosis** | In | Specific: ligand binds receptor → clathrin-coated pit → coated vesicle |
-| **Exocytosis** | Out | Vesicle fuses with plasma membrane; constitutive (continuous) or regulated (Ca$^{2+}$-triggered, e.g., neurotransmitter release) |
-
-### Receptor-Mediated Endocytosis: The LDL Paradigm
+| **Exocytosis** | Out | Vesicle fuses with plasma membrane; constitutive (continuous) or regulated (Ca$^{2+}$-triggered, e.g., neurotransmitter release) |`
+    },
+    {
+      id: 'mt4-intro-2',
+      type: 'text' as const,
+      content: `### Receptor-Mediated Endocytosis: The LDL Paradigm
 
 The LDL receptor story is the canonical MCAT passage:
 
@@ -116,26 +119,6 @@ A single intestinal enterocyte uses nearly every transport mode at once:
 > When a passage gives you a polarized epithelium, immediately sketch which transporter sits on which membrane — the answer usually falls out of the geometry.`
     },
     {
-      id: 'mt4-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Following LDL Through the Cell
-
-**Problem.** Normal fibroblasts take up fluorescent LDL at 37°C. Parallel dishes are either depleted of ATP or treated with a drug that blocks the endosomal V-type H$^+$ ATPase.
-
-- **(a)** Where does the LDL go in untreated cells?
-- **(b)** Where does the LDL end up in ATP-depleted cells?
-- **(c)** Where does the LDL stall when the V-type H$^+$ ATPase is blocked?
-- **(d)** If that pump stays blocked for hours, what happens to LDL binding at the cell surface?
-
-**(a) To the lysosome.** LDL binds receptors in clathrin-coated pits, dynamin pinches the pits off, the vesicles fuse with early endosomes, acidification releases LDL from its receptor, the receptors recycle, and the LDL reaches lysosomes, where cholesteryl esters become free cholesterol.
-
-**(b) Bound at the surface.** Binding is a simple association, but vesicular transport is always active, so without ATP the LDL stays on its receptors at the surface and is not internalized.
-
-**(c) In early endosomes, still on its receptor.** The LDL is internalized, but without acidification it never lets go of its receptor, so it is not delivered to lysosomes.
-
-**(d) Binding falls.** Receptors still holding their LDL cannot recycle to the surface. As internalization continues, the number of surface receptors drops, so less new LDL can bind.`
-    },
-    {
       id: 'mt4-quiz2',
       type: 'multiple-choice' as const,
       content: `**MCAT Integration** 🎯`,
@@ -157,6 +140,26 @@ A single intestinal enterocyte uses nearly every transport mode at once:
           }
         ]
       }
+    },
+    {
+      id: 'mt4-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Following LDL Through the Cell
+
+**Problem.** Normal fibroblasts take up fluorescent LDL at 37°C. Parallel dishes are either depleted of ATP or treated with a drug that blocks the endosomal V-type H$^+$ ATPase.
+
+- **(a)** Where does the LDL go in untreated cells?
+- **(b)** Where does the LDL end up in ATP-depleted cells?
+- **(c)** Where does the LDL stall when the V-type H$^+$ ATPase is blocked?
+- **(d)** If that pump stays blocked for hours, what happens to LDL binding at the cell surface?
+
+**(a) To the lysosome.** LDL binds receptors in clathrin-coated pits, dynamin pinches the pits off, the vesicles fuse with early endosomes, acidification releases LDL from its receptor, the receptors recycle, and the LDL reaches lysosomes, where cholesteryl esters become free cholesterol.
+
+**(b) Bound at the surface.** Binding is a simple association, but vesicular transport is always active, so without ATP the LDL stays on its receptors at the surface and is not internalized.
+
+**(c) In early endosomes, still on its receptor.** The LDL is internalized, but without acidification it never lets go of its receptor, so it is not delivered to lysosomes.
+
+**(d) Binding falls.** Receptors still holding their LDL cannot recycle to the surface. As internalization continues, the number of surface receptors drops, so less new LDL can bind.`
     },
     {
       id: 'mt4-summary',

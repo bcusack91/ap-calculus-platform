@@ -29,6 +29,33 @@ Ultrasound imaging reflects megahertz sound off tissue interfaces; **Doppler ult
 4. Doppler: identify WHO moves, then force the sign so approach raises frequency.`
     },
     {
+      id: 'flw4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**MCAT Integration: Fluids & Waves** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Blood moves far more slowly through the capillaries than through the aorta primarily because:`,
+            options: [`Blood viscosity is far higher inside the narrow capillaries`, `Capillary blood pressure is higher than aortic pressure`, `Their total cross-sectional area far exceeds the aorta's`, `Gravity opposes flow through the capillary beds`],
+            correctAnswer: 2,
+            explanation: `Continuity with the summed area of all parallel capillaries: $v = Q/A_{total}$, and $A_{total}$ is hundreds of times the aortic area. The single-narrow-tube intuition (narrow = fast) is exactly the trap this physiology defeats.`
+          },
+          {
+            question: `In Doppler ultrasound, echoes returning from blood flowing TOWARD the transducer are received at:`,
+            options: [`A higher frequency than was transmitted`, `A lower frequency than was transmitted`, `The transmitted frequency, with greater intensity`, `The transmitted frequency, with a phase inversion only`],
+            correctAnswer: 0,
+            explanation: `Approaching scatterers compress the reflected wavefronts, shifting the echo up in frequency; receding flow shifts it down. The machine converts that shift into a velocity — the basis of flow imaging.`
+          },
+          {
+            question: `A passage applies Bernoulli's equation to flow in a large artery. The equation's validity rests on the assumption that the flow is:`,
+            options: [`Turbulent and compressible`, `Driven by osmotic pressure`, `Nonviscous, incompressible, and laminar`, `Slower than the speed of sound in blood`],
+            correctAnswer: 2,
+            explanation: `Bernoulli is ideal-fluid energy conservation: no viscous losses, constant density, smooth streamlines. In capillaries — where viscosity dominates — Bernoulli fails and Poiseuille takes over; recognizing the regime is the tested skill.`
+          }
+        ]
+      }
+    },
+    {
       id: 'flw4-worked',
       type: 'text' as const,
       content: `### Worked Example — Why Capillary Blood Crawls
@@ -56,17 +83,11 @@ A carotid ultrasound shows peak systolic velocity jumping from $60\\;\\text{cm/s
 **Step 3 — Poiseuille's warning.** With radius halved, the segment's flow capacity at a given pressure difference is down to $(1/2)^4 = 1/16$ — the physiologic cost is far steeper than "half blocked" sounds.`
     },
     {
-      id: 'flw4-quiz1',
+      id: 'flw4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**MCAT Integration: Fluids & Waves** 🎯`,
+      content: `**Quick check: Why Capillary Blood Crawls** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Blood moves far more slowly through the capillaries than through the aorta primarily because:`,
-            options: [`Blood viscosity is far higher inside the narrow capillaries`, `Capillary blood pressure is higher than aortic pressure`, `Their total cross-sectional area far exceeds the aorta's`, `Gravity opposes flow through the capillary beds`],
-            correctAnswer: 2,
-            explanation: `Continuity with the summed area of all parallel capillaries: $v = Q/A_{total}$, and $A_{total}$ is hundreds of times the aortic area. The single-narrow-tube intuition (narrow = fast) is exactly the trap this physiology defeats.`
-          },
           {
             question: `Within an arterial stenosis, compared with the segment just upstream, blood velocity and pressure are respectively:`,
             options: [`Lower and higher`, `Higher and lower`, `Higher and higher`, `Unchanged and lower`],
@@ -78,18 +99,6 @@ A carotid ultrasound shows peak systolic velocity jumping from $60\\;\\text{cm/s
             options: [`One-half of the original`, `One-fourth of the original`, `One-eighth of the original`, `One-sixteenth of the original`],
             correctAnswer: 3,
             explanation: `$Q \\propto r^4$ and $(1/2)^4 = 1/16$. The fourth power makes small radius changes a powerful physiological control — and a favorite MCAT calculation.`
-          },
-          {
-            question: `In Doppler ultrasound, echoes returning from blood flowing TOWARD the transducer are received at:`,
-            options: [`A higher frequency than was transmitted`, `A lower frequency than was transmitted`, `The transmitted frequency, with greater intensity`, `The transmitted frequency, with a phase inversion only`],
-            correctAnswer: 0,
-            explanation: `Approaching scatterers compress the reflected wavefronts, shifting the echo up in frequency; receding flow shifts it down. The machine converts that shift into a velocity — the basis of flow imaging.`
-          },
-          {
-            question: `A passage applies Bernoulli's equation to flow in a large artery. The equation's validity rests on the assumption that the flow is:`,
-            options: [`Turbulent and compressible`, `Driven by osmotic pressure`, `Nonviscous, incompressible, and laminar`, `Slower than the speed of sound in blood`],
-            correctAnswer: 2,
-            explanation: `Bernoulli is ideal-fluid energy conservation: no viscous losses, constant density, smooth streamlines. In capillaries — where viscosity dominates — Bernoulli fails and Poiseuille takes over; recognizing the regime is the tested skill.`
           }
         ]
       }

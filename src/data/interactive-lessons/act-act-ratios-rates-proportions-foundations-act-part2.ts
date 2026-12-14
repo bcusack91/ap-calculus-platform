@@ -79,7 +79,7 @@ To tell them apart: $y = 7x$ and $y = \\frac{x}{7}$ are direct, $y = \\frac{7}{x
       id: 'rrpf2-q3',
       type: 'quiz' as const,
       question: `The weight of a stack of identical books varies directly with the number of books. A stack of 6 books weighs 15 pounds. How many pounds does a stack of 14 books weigh?`,
-      options: [`5.6`, `$6\\frac{3}{7}$`, `23`, `35`],
+      options: [`$5.6$`, `$6\\frac{3}{7}$`, `$23$`, `$35$`],
       correctAnswer: 3,
       explanation: `Write weight $= k \\times$ books: $15 = 6k$, so $k = 2.5$ and 14 books weigh $2.5 \\times 14 = 35$ pounds. 23 adds 8 pounds because there are 8 more books. $6\\frac{3}{7}$ treats the variation as inverse ($90 \\div 14$), and 5.6 divides 14 by $k$ instead of multiplying.`
     },

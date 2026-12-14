@@ -56,18 +56,58 @@ export const govPresidencyPart3Data = {
 | Watergate (1972-74) | Burglary cover-up → impeachment investigation → resignation August 1974 |
 | *US v. Nixon* (1974) | Executive privilege qualified, not absolute — Court ordered tape release |
 | War Powers Resolution 1973 | Congressional reaction limiting presidential war power |
-
-### Reagan (1981-89) — Conservative Restoration
+      `
+    },
+    {
+      id: 'govpres3-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — major presidencies + cases**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year the 22nd Amendment was ratified, limiting the President to two elected terms (in response to FDR's 4 terms).",
+            answer: '1951',
+            acceptableAnswers: ['1951'],
+            hint: 'Two years before Korean War armistice (1953).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres3-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each modern president to a defining constitutional/political achievement.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Hundred Days legislative blitz (1933) + court-packing failure (1937): ___",
+            options: ['FDR', 'LBJ', 'Reagan', 'Obama']
+          },
+          {
+            label: "Great Society — Civil Rights Act 1964 + Voting Rights Act 1965 + Medicare/Medicaid 1965: ___",
+            options: ['FDR', 'LBJ', 'Reagan', 'Obama']
+          }
+        ],
+        correctAnswers: ['FDR', 'LBJ'],
+        hint1: 'FDR launched the modern activist presidency through the Hundred Days + New Deal.',
+        hint2: 'LBJ engineered the most dramatic peacetime legislative achievement in modern American history during the Great Society peak.'
+      }
+    },
+    {
+      id: 'govpres3-content-2',
+      type: 'text' as const,
+      content: `
+### Reagan (1981-89)
 
 | Achievement | Significance |
 |---|---|
 | Reaganomics + tax cuts 1981 | Dramatic federal tax reduction; supply-side economic theory |
-| Defense buildup | Annual defense spending growth → contributed to USSR collapse 1991 |
+| Defense buildup | Large increases in Cold War defense spending |
 | Cold War end | Reykjavik 1986, INF Treaty 1987, Berlin Wall fall 1989 |
 | Conservative judiciary | O'Connor, Rehnquist (CJ), Scalia, Kennedy SCOTUS appointments |
 | Iran-Contra 1986-87 | Major scandal but no presidential conviction |
 
-### Obama (2009-17) — Activist Modern Democrat
+### Obama (2009-17)
 
 | Achievement | Significance |
 |---|---|
@@ -77,7 +117,7 @@ export const govPresidencyPart3Data = {
 | 2 SCOTUS appointments | Sotomayor + Kagan |
 | Foreign policy | Iran nuclear deal 2015 (executive agreement), Paris Climate 2015 (executive agreement) |
 
-### Trump (2017-21, 2025-) — Disruptive Outsider
+### Trump (2017-21, 2025-)
 
 | Achievement | Significance |
 |---|---|
@@ -85,7 +125,7 @@ export const govPresidencyPart3Data = {
 | 3 SCOTUS appointments (Gorsuch, Kavanaugh, Barrett) | Largest SCOTUS impact since Reagan |
 | Withdrawals (Paris Climate, Iran deal, TPP) | Used executive agreement reversibility |
 | Impeached twice (2019, 2021) | Acquitted both times |
-| 2025 second term | Massive day-1 EO blitz; TGV-style federal-agency reductions |
+| 2025 second term | Many executive orders early in the term; agency workforce reductions and restructuring (as of 2025) |
 
 ### Biden (2021-25)
 
@@ -104,7 +144,62 @@ None of the 14 required cases is mainly about presidential power; *United States
 |---|---|---|---|
 | *Youngstown Sheet & Tube v. Sawyer* | 1952 | Truman's seizure of steel mills during Korean War unconstitutional | No law authorized the seizure — a judicial check on executive action |
 | *US v. Nixon* | 1974 | Executive privilege qualified — Court ordered tape release | Limits absolute executive privilege; established judicial review of presidential claims |
-
+      `
+    },
+    {
+      id: 'govpres3-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — major presidencies + cases**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year of *United States v. Nixon* — Court holds executive privilege qualified, not absolute; Nixon resigns weeks later.",
+            answer: '1974',
+            acceptableAnswers: ['1974'],
+            hint: 'Same year as War Powers Resolution\'s 1st year + Nixon\'s resignation August 9.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres3-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each modern president to a defining constitutional/political achievement.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Affordable Care Act 2010 + Iran nuclear deal 2015 + Paris Climate 2015: ___",
+            options: ['FDR', 'LBJ', 'Reagan', 'Obama']
+          }
+        ],
+        correctAnswers: ['Obama'],
+        hint1: 'Obama signed the ACA and used executive agreements for major foreign-policy initiatives.'
+      }
+    },
+    {
+      id: 'govpres3-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — Modern Presidential Power**`,
+      exercise: {
+        questions: [
+          {
+            question: "AP scenario: 'A president nominates a Supreme Court justice. The Senate confirms the nominee on a party-line 52-48 vote.' What does this illustrate about modern Supreme Court confirmation politics?",
+            options: [
+              "Confirmations have become partisan contests, and a simple majority of senators is enough to confirm a justice",
+              "Confirmations still need 60 votes to end debate, so a 52-48 vote shows the nominee won a broad bipartisan compromise",
+              "Supreme Court confirmations now require a two-thirds Senate vote, so a 52-48 tally means the nomination failed",
+              "The House must also confirm justices, so a 52-48 Senate vote completes only half of the process"
+            ],
+            correctAnswer: 0,
+            explanation: 'Party-line ~52-48 SCOTUS confirmations = modern norm. Gorsuch 54-45 (2017), Kavanaugh 50-48 (2018), Barrett 52-48 (2020), Jackson 53-47 (2022). Illustrates: (1) END of bipartisan tradition (Scalia 98-0 1986; Ginsburg 96-3 1993; Kennedy 97-0 1988); (2) SIMPLE MAJORITY confirms — the Senate needs no supermajority for nominees; (3) INCREASED IDEOLOGICAL STAKES — 6-3 conservative majority post-Barrett; each appointment shapes doctrine for decades (Dobbs 2022 overturned Roe 1973 — made possible by 3 Trump appointees).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govpres3-content-3',
+      type: 'text' as const,
+      content: `
 ## CED Illustrative Examples for the Presidency (Topics 2.5-2.6)
 
 | Example | What it shows |
@@ -142,7 +237,7 @@ None of the 14 required cases is mainly about presidential power; *United States
 | **Unilateralism via EOs + agreements** | When Congress is gridlocked, presidents act unilaterally (Obama, Trump, Biden, Trump 2025) |
 | **Polarized confirmation politics** | SCOTUS + judicial nominations increasingly party-line (post-Bork 1987) |
 
-> 🔑 Key takeaway: The modern presidency since FDR has expanded through statutory delegations, national security authority, EOP growth, public persuasion, and unilateral action — but remains checked by impeachment, judicial review, congressional override, advice and consent, and election outcomes.
+> 🔑 Key takeaway: The modern presidency since FDR has expanded through statutory delegations, national security authority, EOP growth, public persuasion, and unilateral action: but remains checked by impeachment, judicial review, congressional override, advice and consent, and election outcomes.
       `
     },
     {
@@ -177,59 +272,22 @@ None of the 14 required cases is mainly about presidential power; *United States
       }
     },
     {
-      id: 'govpres3-input',
+      id: 'govpres3-input-3',
       type: 'input-boxes' as const,
       content: `**Sprint quiz — major presidencies + cases**`,
       exercise: {
         questions: [
           {
-            prompt: "Year of *United States v. Nixon* — Court holds executive privilege qualified, not absolute; Nixon resigns weeks later.",
-            answer: '1974',
-            acceptableAnswers: ['1974'],
-            hint: 'Same year as War Powers Resolution\'s 1st year + Nixon\'s resignation August 9.'
-          },
-          {
             prompt: "Year the Senate rejected Robert Bork's Supreme Court nomination, a CED illustrative failed appointment.",
             answer: '1987',
             acceptableAnswers: ['1987'],
             hint: 'Reagan\'s second term; vote was 42-58.'
-          },
-          {
-            prompt: "Year the 22nd Amendment was ratified, limiting the President to two elected terms (in response to FDR's 4 terms).",
-            answer: '1951',
-            acceptableAnswers: ['1951'],
-            hint: 'Two years before Korean War armistice (1953).'
           }
         ]
       }
     },
     {
-      id: 'govpres3-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each modern president to a defining constitutional/political achievement.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "Hundred Days legislative blitz (1933) + court-packing failure (1937): ___",
-            options: ['FDR', 'LBJ', 'Reagan', 'Obama']
-          },
-          {
-            label: "Great Society — Civil Rights Act 1964 + Voting Rights Act 1965 + Medicare/Medicaid 1965: ___",
-            options: ['FDR', 'LBJ', 'Reagan', 'Obama']
-          },
-          {
-            label: "Affordable Care Act 2010 + Iran nuclear deal 2015 + Paris Climate 2015: ___",
-            options: ['FDR', 'LBJ', 'Reagan', 'Obama']
-          }
-        ],
-        correctAnswers: ['FDR', 'LBJ', 'Obama'],
-        hint1: 'FDR launched the modern activist presidency through the Hundred Days + New Deal.',
-        hint2: 'LBJ engineered the most dramatic peacetime legislative achievement in modern American history during the Great Society peak.',
-        hint3: 'Obama signed the ACA and used executive agreements for major foreign-policy initiatives.'
-      }
-    },
-    {
-      id: 'govpres3-applied',
+      id: 'govpres3-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — Modern Presidential Power**`,
       exercise: {
@@ -244,17 +302,6 @@ None of the 14 required cases is mainly about presidential power; *United States
               ],
               correctAnswer: 0,
               explanation: '2001 AUMF (Sept 14, 3 days after 9/11) — "those nations, organizations, or persons" responsible for 9/11. Used by Bush (Afghanistan, al-Qaeda), Obama (drone strikes Pakistan/Yemen/Somalia, Libya 2011), Trump (Syria, ISIS), Biden (Afghanistan withdrawal 2021, ISIS) — ~20 countries, 20+ years. Illustrates: (1) MASSIVE EXEC WAR POWER EXPANSION via OPEN-ENDED authorization (no geographic/temporal/target limits); (2) CONGRESSIONAL ABDICATION (no declaration since WWII; no revision despite proposals); (3) WAR POWERS RESOLUTION 1973 IRRELEVANT (withdrawal requirement doesn\'t apply to authorized ops); (4) CED illustrative conflicts (Iraq, Libya, Syria) show the continuing tension between the commander-in-chief role and Congress\'s war power.'
-          },
-          {
-            question: "AP scenario: 'A president nominates a Supreme Court justice. The Senate confirms the nominee on a party-line 52-48 vote.' What does this illustrate about modern Supreme Court confirmation politics?",
-            options: [
-              "Confirmations have become partisan contests, and a simple majority of senators is enough to confirm a justice",
-              "Confirmations still need 60 votes to end debate, so a 52-48 vote shows the nominee won a broad bipartisan compromise",
-              "Supreme Court confirmations now require a two-thirds Senate vote, so a 52-48 tally means the nomination failed",
-              "The House must also confirm justices, so a 52-48 Senate vote completes only half of the process"
-            ],
-            correctAnswer: 0,
-            explanation: 'Party-line ~52-48 SCOTUS confirmations = modern norm. Gorsuch 54-45 (2017), Kavanaugh 50-48 (2018), Barrett 52-48 (2020), Jackson 53-47 (2022). Illustrates: (1) END of bipartisan tradition (Scalia 98-0 1986; Ginsburg 96-3 1993; Kennedy 97-0 1988); (2) SIMPLE MAJORITY confirms — the Senate needs no supermajority for nominees; (3) INCREASED IDEOLOGICAL STAKES — 6-3 conservative majority post-Barrett; each appointment shapes doctrine for decades (Dobbs 2022 overturned Roe 1973 — made possible by 3 Trump appointees).'
           }
         ]
       }

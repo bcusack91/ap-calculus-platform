@@ -830,7 +830,7 @@ Find the tangent to $y = x^{2x}$ at $x = 1$, using $y' = x^{2x}(2\\ln x + 2)$.`,
         type: 'text' as const,
         content: `# 📈 Logarithmic Differentiation
 
-**Part 7 of 7 — Mixed Mastery & Exit Quiz**
+**Part 7 of 7 — Mixed Mastery & Part Check**
 
 ---
 
@@ -946,7 +946,7 @@ You can recognize when to reach for logs, run the four steps cleanly, flatten an
       {
         id: 'logdiff7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

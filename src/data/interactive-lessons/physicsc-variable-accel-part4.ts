@@ -108,7 +108,7 @@ You can always find terminal speed by setting the net force to zero, even when y
     {
       id: 'varaccel4-mcq3',
       type: 'mcq' as const,
-      question: 'An object falls with $a = 10 - 0.4v^2$ $m/s^{2}$. The terminal velocity is:',
+      question: 'An object falls with $a = 10 - 0.4v^2$ $\\text{m/s}^{2}$. The terminal velocity is:',
       options: ['$5$ m/s', '$25$ m/s', '$4$ m/s', '$\\sqrt{10}$ m/s'],
       correctAnswer: 0,
       explanation: 'At terminal velocity, $a = 0$: $10 - 0.4v_T^2 = 0 \\implies v_T^2 = 25 \\implies v_T = 5$ m/s.'

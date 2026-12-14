@@ -240,7 +240,7 @@ $r$ runs from $0$ to $6$ and is never negative. It equals $0$ only when $\\sin\\
       id: 'p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

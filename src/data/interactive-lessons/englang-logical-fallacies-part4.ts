@@ -52,7 +52,34 @@ Most weaknesses live at steps 3 and 4. The support may be true and the claim may
 | Scope | "Unnecessary" is absolute; the evidence is one sample |
 
 **The negation test.** To check an assumption, deny it and see whether the argument survives. "One winter morning is **not** typical of the lane's use." Now the count tells us almost nothing, and the argument collapses. An assumption that passes this test is one the argument **depends on**. A statement that does not pass it (for example, "cyclists dislike cold weather") may be true, but the argument does not need it.
-
+`
+    },
+    {
+      id: 'englangl4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'The bike-lane argument in the worked example is most vulnerable to the objection that it',
+            options: [
+              'relies on a count that may not reflect how the lane is used in other seasons',
+              'attacks the people who proposed the lane rather than the lane itself',
+              'assumes that cyclists and drivers want the same things from a street',
+              'uses the word "unnecessary" in two different senses within one claim'
+            ],
+            correctAnswer: 0,
+            explanation: 'A single January morning is an unrepresentative sample, so the strongest objection targets the evidence\'s typicality. The argument does not attack anyone, compares nothing between cyclists and drivers, and uses "unnecessary" in one sense.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangl4-routine-2',
+      type: 'text' as const,
+      content: `
 ## Section I Stems for Reasoning
 
 | Stem | What it is really asking | How to answer |
@@ -67,7 +94,7 @@ Most weaknesses live at steps 3 and 4. The support may be true and the claim may
 `
     },
     {
-      id: 'englangl4-quiz1',
+      id: 'englangl4-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
@@ -84,17 +111,6 @@ Most weaknesses live at steps 3 and 4. The support may be true and the claim may
             ],
             correctAnswer: 0,
             explanation: 'The argument needs the program to have made no difference, so it must assume these students would have done no worse without it. Deny that assumption and the low grades no longer show the program failed. Cost, comparison grades, and the tutors\' training are possible concerns, but the argument as stated does not depend on any of them.'
-          },
-          {
-            question: 'The bike-lane argument in the worked example is most vulnerable to the objection that it',
-            options: [
-              'relies on a count that may not reflect how the lane is used in other seasons',
-              'attacks the people who proposed the lane rather than the lane itself',
-              'assumes that cyclists and drivers want the same things from a street',
-              'uses the word "unnecessary" in two different senses within one claim'
-            ],
-            correctAnswer: 0,
-            explanation: 'A single January morning is an unrepresentative sample, so the strongest objection targets the evidence\'s typicality. The argument does not attack anyone, compares nothing between cyclists and drivers, and uses "unnecessary" in one sense.'
           }
         ]
       }
@@ -113,7 +129,12 @@ Most weaknesses live at steps 3 and 4. The support may be true and the claim may
 | **Text** | *The Subjection of Women* (1869), chapter 1 |
 | **Audience** | Victorian readers, most of whom regarded men's legal authority over women as natural and proved by long experience |
 | **Purpose** | To show that the usual defenses of that authority (custom, nature, experience) do not support it |
-
+`
+    },
+    {
+      id: 'englangl4-mill-2',
+      type: 'text' as const,
+      content: `
 The three paragraphs below appear in this order in chapter 1, with other material between them. The text follows the Project Gutenberg edition, including its British spellings.
 
 > **[1]** The generality of a practice is in some cases a strong presumption that it is, or at all events once was, conducive to laudable ends. This is the case, when the practice was first adopted, or afterwards kept up, as a means to such ends, and was grounded on experience of the mode in which they could be most effectually attained.... But the state of the case is in every respect the reverse of this. In the first place, the opinion in favour of the present system, which entirely subordinates the weaker sex to the stronger, rests upon theory only; for there never has been trial made of any other: so that experience, in the sense in which it is vulgarly opposed to theory, cannot be pretended to have pronounced any verdict.
@@ -145,7 +166,34 @@ Applying the routine to Mill's own reasoning:
 | Support | Historical cases (slavery, among others) once called natural |
 | Assumption | The feeling of naturalness arose the same way in the case of women as in the rejected cases |
 | Possible objection | The cases may differ in a way that matters, which is exactly the objection Mill voices first and then answers |
-
+`
+    },
+    {
+      id: 'englangl4-mill-reading-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `According to the lesson's analysis of paragraph 2, Mill's argument would be most weakened if an opponent could show that`,
+            options: [
+              `many cultivated writers of the past defended slavery as natural and just`,
+              `custom has sometimes preserved practices that truly served laudable ends`,
+              `the sense that women's subordination is natural arose from unlike causes`,
+              `no society has yet made a trial of full legal equality between the sexes`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson names the paragraph's assumption: the feeling of naturalness arose the same way for women as in the rejected cases, so proof that it arose differently would break the analogy. Mill already grants in paragraph 1 that custom can serve laudable ends, so showing that would not touch his reply about nature.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangl4-mill-reading-2',
+      type: 'text' as const,
+      content: `
 ### Paragraph 3: "Experience of One" and a Qualified Claim
 
 "Experience cannot possibly have decided between two courses, so long as there has only been experience of one." This sentence exposes the hidden assumption in "experience has decided": that a system's **survival** shows it is **better** than an alternative never tried. Mill then makes his own evidence-based claim: improvement in civilization has been "accompanied by" improvement in women's position.

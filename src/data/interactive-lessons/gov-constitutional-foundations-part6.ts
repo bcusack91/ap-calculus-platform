@@ -36,7 +36,12 @@ For any AP Gov foundational-document scenario, ask:
 | What competing argument exists in another document? | The strongest essays acknowledge counter-evidence (e.g., Federalist No. 10 + Brutus No. 1 together) |
 | How does the document apply to the specific scenario? | The application step is where most students lose points |
 | What real-world example reinforces the argument? | Required for the evidence point on argument essays |
-
+      `
+    },
+    {
+      id: 'govconst6-content-2',
+      type: 'text' as const,
+      content: `
 ## Six of the 13 Required Documents — Deep Dive
 
 > **Declaration of Independence** (Jefferson, July 4, 1776)
@@ -63,30 +68,6 @@ For any AP Gov foundational-document scenario, ask:
 > **Brutus No. 1** (likely Robert Yates, Oct 18, 1787)
 
 - **Application scenarios:** Anti-Federalist concerns about federal authority; Necessary and Proper Clause critique; commerce-clause expansion critique; concerns about a standing army; concerns about consolidated federal taxation; arguments for state sovereignty; contemporary federalism revival arguments
-
-## AP Argumentative Essay Structure
-
-| Component | Description | Worth |
-|---|---|---|
-| **Defensible thesis** | A claim that establishes a line of reasoning AND responds to the prompt | 1 point |
-| **Evidence** | Two pieces of specific, relevant evidence that support the thesis, at least one of them from a required foundational document (the second can be another required document or specific course content) | 0–3 points |
-| **Reasoning** | Explain how/why your evidence supports your thesis | 1 point |
-| **Responding to alternative perspective** | Identify a counter-argument AND respond to it (refute, concede, OR rebut) | 1 point |
-| **Total** | | 6 points |
-
-## Common AP Traps
-
-| Trap | Why It Costs Points |
-|---|---|
-| Summarizing rather than applying | The College Board wants you to use the document, not just describe it |
-| Failing to take a position | Argument essays require a defensible thesis (yes/no, more/less, etc.) |
-| Citing only one document | Strongest essays use 2+ documents to construct an argument |
-| Missing the alternative perspective | Without addressing the counter-argument, you cap your score at 5/6 |
-| Using only a single example | Specific real-world examples (cases, statutes, contemporary debates) earn the evidence point |
-| Vague or general language | "The government does things" earns nothing; "Congress, under its commerce-clause authority, regulated X in 1965 statute Y" earns the evidence point |
-| Ignoring SCOTUS-required cases | Argument essays often reward connecting required documents to required cases (e.g., Federalist 51 + *Marbury v. Madison*) |
-
-> 🔑 Key takeaway: Foundational documents are tools, not just facts. Your job is to apply them to argue about contemporary scenarios — the AP rubric rewards thesis + evidence + reasoning + counter-argument.
       `
     },
     {
@@ -180,17 +161,6 @@ For any AP Gov foundational-document scenario, ask:
       exercise: {
         questions: [
           {
-            question: 'AP argumentative essay prompt: "Develop an argument that explains whether the constitutional design of the U.S. national government is more democratic or more anti-democratic in character." Which thesis is most defensible?',
-            options: [
-              "The design mixes democratic and counter-majoritarian features, with an elected House alongside institutions like the Senate and Electoral College that restrain majorities",
-              'The design is purely democratic, since the Constitution has required direct popular election of the President and senators since 1789',
-              'The design is anti-democratic, since the Constitution still gives voters no direct role in choosing any federal officeholder',
-              "The design became fully democratic in 1913, when the 17th Amendment abolished both the Electoral College and the Senate filibuster and gave voters direct control over every federal office"
-            ],
-            correctAnswer: 0,
-            explanation: 'Defensible thesis: hybrid — democratic foundationally (We the People + House direct + 17th + 19th + 26th) BUT counter-majoritarian operationally (Senate over-rep + Electoral College popular-vote losers 1824/1876/1888/2000/2016 + filibuster + unelected Court + Article V supermajorities → only 27 amendments). Reflects Fed 10 + Anti-Fed Bill of Rights compromise.'
-          },
-          {
             question: 'Which response best uses AP foundational documents to address an alternative perspective?',
             options: [
               "Conceding that Federalist No. 10's theory has held up, then showing that Brutus No. 1 correctly predicted the growth of federal power",
@@ -200,6 +170,55 @@ For any AP Gov foundational-document scenario, ask:
             ],
             correctAnswer: 0,
             explanation: 'Strong AP alternative-perspective: BOTH partially vindicated — Fed 10 vindicated (no national majority tyranny; coalition politics norm; no rapid factional reversals) AND Brutus 1 vindicated (Necessary and Proper + Supremacy → federal absorbs state — Wickard 1942 + post-1965 civil-rights; standing army → ~\\$800B defense; consolidated taxation → federal-grant dependence). Earns thesis + evidence + counter-argument.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govconst6-content-3',
+      type: 'text' as const,
+      content: `
+## AP Argumentative Essay Structure
+
+| Component | Description | Worth |
+|---|---|---|
+| **Defensible thesis** | A claim that establishes a line of reasoning AND responds to the prompt | 1 point |
+| **Evidence** | Two pieces of specific, relevant evidence that support the thesis, at least one of them from a required foundational document (the second can be another required document or specific course content) | 0–3 points |
+| **Reasoning** | Explain how/why your evidence supports your thesis | 1 point |
+| **Responding to alternative perspective** | Identify a counter-argument AND respond to it (refute, concede, OR rebut) | 1 point |
+| **Total** | | 6 points |
+
+## Common AP Traps
+
+| Trap | Why It Costs Points |
+|---|---|
+| Summarizing rather than applying | The College Board wants you to use the document, not just describe it |
+| Failing to take a position | Argument essays require a defensible thesis (yes/no, more/less, etc.) |
+| Citing only one document | Strongest essays use 2+ documents to construct an argument |
+| Missing the alternative perspective | Without addressing the counter-argument, you cap your score at 5/6 |
+| Using only a single example | Specific real-world examples (cases, statutes, contemporary debates) earn the evidence point |
+| Vague or general language | "The government does things" earns nothing; "Congress, under its commerce-clause authority, regulated X in 1965 statute Y" earns the evidence point |
+| Ignoring SCOTUS-required cases | Argument essays often reward connecting required documents to required cases (e.g., Federalist 51 + *Marbury v. Madison*) |
+
+> 🔑 Key takeaway: Foundational documents are tools, not just facts. Your job is to apply them to argue about contemporary scenarios: the AP rubric rewards thesis + evidence + reasoning + counter-argument.
+      `
+    },
+    {
+      id: 'govconst6-applied-2',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — Argument Essay Construction**`,
+      exercise: {
+        questions: [
+          {
+            question: 'AP argumentative essay prompt: "Develop an argument that explains whether the constitutional design of the U.S. national government is more democratic or more anti-democratic in character." Which thesis is most defensible?',
+            options: [
+              "The design mixes democratic and counter-majoritarian features, with an elected House alongside institutions like the Senate and Electoral College that restrain majorities",
+              'The design is purely democratic, since the Constitution has required direct popular election of the President and senators since 1789',
+              'The design is anti-democratic, since the Constitution still gives voters no direct role in choosing any federal officeholder',
+              "The design became fully democratic in 1913, when the 17th Amendment abolished both the Electoral College and the Senate filibuster and gave voters direct control over every federal office"
+            ],
+            correctAnswer: 0,
+            explanation: 'Defensible thesis: hybrid — democratic foundationally (We the People + House direct + 17th + 19th + 26th) BUT counter-majoritarian operationally (Senate over-rep + Electoral College popular-vote losers 1824/1876/1888/2000/2016 + filibuster + unelected Court + Article V supermajorities → only 27 amendments). Reflects Fed 10 + Anti-Fed Bill of Rights compromise.'
           }
         ]
       }

@@ -201,7 +201,7 @@ Follow these steps for **any** rational function $f(x) = \\frac{p(x)}{q(x)}$:
       id: 'p5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Graphing** ✅
+**Part Check: Graphing** ✅
       `,
       exercise: {
         questions: [
@@ -219,8 +219,8 @@ Follow these steps for **any** rational function $f(x) = \\frac{p(x)}{q(x)}$:
           {
             question: 'The graph of $f(x) = \\frac{-2}{x + 3} - 1$ is in which quadrants relative to its asymptotes?',
             options: [
-              'Above-left and below-right of the intersection $(−3, −1)$',
-              'Below-left and above-right of the intersection $(−3, −1)$',
+              'Above-left and below-right of the intersection $(-3, -1)$',
+              'Below-left and above-right of the intersection $(-3, -1)$',
               'Above on both sides',
               'Below on both sides'
             ],

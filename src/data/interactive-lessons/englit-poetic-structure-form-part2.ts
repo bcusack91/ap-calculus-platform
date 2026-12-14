@@ -173,7 +173,12 @@ A poem's lines need not all be the same length, and a sudden change in length is
 > — Alfred, Lord Tennyson, "Break, Break, Break," 1842
 
 The first line is only three words, all stressed. Each "break" is a wave hitting the rocks, and the reader cannot hurry past any of them. The longer lines that follow, with their many light syllables, sound like speech straining to come out, which is just what the speaker says he cannot manage: he wishes his tongue "could utter / The thoughts that arise in me."
-
+`
+    },
+    {
+      id: 'englitpo2-lines-2',
+      type: 'text' as const,
+      content: `
 ## Line Breaks: End-Stopped, Enjambed, Interrupted
 
 | Term | What happens | Effect to look for |

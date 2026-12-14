@@ -92,13 +92,13 @@ A massive, slowly spinning flywheel can have the same $L$ as a tiny, rapidly spi
           {
             question: 'A 2 kg ball moves at 5 m/s in a circle of radius 3 m. Its angular momentum is:',
             options: [
-              '10 $kg\\cdot m^{2}/s$',
-              '15 $kg\\cdot m^{2}/s$',
-              '30 $kg\\cdot m^{2}/s$',
-              '90 $kg\\cdot m^{2}/s$'
+              '10 $\\text{kg·m}^{2}/\\text{s}$',
+              '15 $\\text{kg·m}^{2}/\\text{s}$',
+              '30 $\\text{kg·m}^{2}/\\text{s}$',
+              '90 $\\text{kg·m}^{2}/\\text{s}$'
             ],
             correctAnswer: 2,
-            explanation: '$L = mvr = (2)(5)(3) = 30$ $kg\\cdot m^{2}/s$.'
+            explanation: '$L = mvr = (2)(5)(3) = 30$ $\\text{kg·m}^{2}/\\text{s}$.'
           },
           {
             question: 'Which has greater angular momentum: a hoop ($I = MR^2$) or a disk ($I = \\frac{1}{2}MR^2$) with the same $M$, $R$, and $\\omega$?',
@@ -124,15 +124,15 @@ A massive, slowly spinning flywheel can have the same $L$ as a tiny, rapidly spi
 
 2) A particle of mass 0.5 kg moves at 8 m/s in a circle of radius 2 m. What is its angular momentum? $(in kg\\cdot m^{2}/s)$
 
-3) A flywheel has $L = 200$ $kg\\cdot m^{2}/s$ and $I = 25$ $kg\\cdot m^{2}$. What is its angular velocity? (in rad/s)
+3) A flywheel has $L = 200$ $\\text{kg·m}^{2}/\\text{s}$ and $I = 25$ $\\text{kg·m}^{2}$. What is its angular velocity? (in rad/s)
       `,
       exercise: {
         boxes: 3,
         correctAnswers: ['5', '8', '8'],
-        hint1: '$I = \\frac{1}{2}MR^2 = \\frac{1}{2}(4)(0.25) = 0.5$ $kg\\cdot m^{2}$. $L = I\\omega$',
+        hint1: '$I = \\frac{1}{2}MR^2 = \\frac{1}{2}(4)(0.25) = 0.5$ $\\text{kg·m}^{2}$. $L = I\\omega$',
         hint2: '$L = mvr = (0.5)(8)(2)$',
         hint3: '$\\omega = L/I = 200/25$',
-        explanation: '1) $I = \\frac{1}{2}(4)(0.25) = 0.5$ $kg\\cdot m^{2}$. $L = (0.5)(10) = 5$ $kg\\cdot m^{2}/s$. 2) $L = (0.5)(8)(2) = 8$ $kg\\cdot m^{2}/s$. 3) $\\omega = 200/25 = 8$ rad/s.'
+        explanation: '1) $I = \\frac{1}{2}(4)(0.25) = 0.5$ $\\text{kg·m}^{2}$. $L = (0.5)(10) = 5$ $\\text{kg·m}^{2}/\\text{s}$. 2) $L = (0.5)(8)(2) = 8$ $\\text{kg·m}^{2}/\\text{s}$. 3) $\\omega = 200/25 = 8$ rad/s.'
       }
     },
     {
@@ -145,9 +145,9 @@ A massive, slowly spinning flywheel can have the same $L$ as a tiny, rapidly spi
         dropdowns: [
           {
             label: 'The SI units of angular momentum are:',
-            options: ['kg·m/s', '$kg\\cdot m^{2}/s$', 'N·m', '$kg\\cdot m/s^{2}$'],
+            options: ['kg·m/s', '$\\text{kg·m}^{2}/\\text{s}$', 'N·m', '$\\text{kg·m/s}^{2}$'],
             correctIndex: 1,
-            explanation: 'Angular momentum has units of $kg\\cdot m^{2}/s$ (rotational inertia × angular velocity).'
+            explanation: 'Angular momentum has units of $\\text{kg·m}^{2}/\\text{s}$ (rotational inertia × angular velocity).'
           },
           {
             label: 'The equation that defines angular momentum for a rigid body is:',
@@ -168,20 +168,20 @@ A massive, slowly spinning flywheel can have the same $L$ as a tiny, rapidly spi
       id: 'am1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Angular Momentum Basics** ✅
+**Part Check: Angular Momentum Basics** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'Earth has a rotational inertia of about $9.7 \\times 10^{37}$ $kg\\cdot m^{2}$ and rotates once every 24 hours. Its angular momentum is approximately:',
+            question: 'Earth has a rotational inertia of about $9.7 \\times 10^{37}$ $\\text{kg·m}^{2}$ and rotates once every 24 hours. Its angular momentum is approximately:',
             options: [
-              '$7.1 \\times 10^{33}$ $kg\\cdot m^{2}/s$',
-              '$7.1 \\times 10^{37}$ $kg\\cdot m^{2}/s$',
-              '$9.7 \\times 10^{37}$ $kg\\cdot m^{2}/s$',
-              '$2.4 \\times 10^{39}$ $kg\\cdot m^{2}/s$'
+              '$7.1 \\times 10^{33}$ $\\text{kg·m}^{2}/\\text{s}$',
+              '$7.1 \\times 10^{37}$ $\\text{kg·m}^{2}/\\text{s}$',
+              '$9.7 \\times 10^{37}$ $\\text{kg·m}^{2}/\\text{s}$',
+              '$2.4 \\times 10^{39}$ $\\text{kg·m}^{2}/\\text{s}$'
             ],
             correctAnswer: 0,
-            explanation: '$\\omega = 2\\pi/(24 \\times 3600) = 7.27 \\times 10^{-5}$ rad/s. $L = I\\omega = (9.7 \\times 10^{37})(7.27 \\times 10^{-5}) \\approx 7.1 \\times 10^{33}$ $kg\\cdot m^{2}/s$.'
+            explanation: '$\\omega = 2\\pi/(24 \\times 3600) = 7.27 \\times 10^{-5}$ rad/s. $L = I\\omega = (9.7 \\times 10^{37})(7.27 \\times 10^{-5}) \\approx 7.1 \\times 10^{33}$ $\\text{kg·m}^{2}/\\text{s}$.'
           },
           {
             question: 'Two identical disks rotate about the same axis. Disk A spins at $\\omega$ and Disk B at $2\\omega$. The ratio $L_B/L_A$ is:',

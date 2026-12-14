@@ -1,3 +1,5 @@
+import { vseprSN4Fig } from './chem-figures'
+
 export const chemVseprMolecularGeometryPart4Data = {
   topicSlug: 'vsepr-molecular-geometry',
   sections: [
@@ -32,6 +34,7 @@ export const chemVseprMolecularGeometryPart4Data = {
     },
     {
       id: 'vg-4-2',
+      figure: vseprSN4Fig,
       type: 'text',
       title: 'Geometries from Tetrahedral (Steric Number 4)',
       content: `## Molecular Shapes from Steric Number 4
@@ -251,7 +254,7 @@ If the 2 lone pairs were adjacent (cis), they would be only 90° apart — very 
     {
       id: 'vg-4-8',
       type: 'multiple-choice',
-      title: 'Part 4 Exit Quiz',
+      title: 'Part 4 Check',
       content: 'Comprehensive lone pair effects quiz.',
       exercise: {
         questions: [

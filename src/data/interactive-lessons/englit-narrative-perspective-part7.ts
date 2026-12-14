@@ -47,6 +47,28 @@ export const englitNarrativePerspectivePart7Data = {
 `
     },
     {
+      id: 'englitna7-toolkit-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Annotating a passage, a student marks one sentence as free indirect discourse and the next as direct thought. Which step of the workflow is the student completing?`,
+            options: [
+              `Movement, which traces what triggers each shift in thought or time`,
+              `Gaps, which asks what each perspective misses and who reveals it`,
+              `Meaning, which links the handling of perspective to a larger concern`,
+              `Distance, which rates each sentence from report through monologue`
+            ],
+            correctAnswer: 3,
+            explanation: `The Distance step asks the reader to mark each sentence as report, psychonarration, FID, direct thought or monologue, which is exactly what the student is doing. Movement concerns what triggers a shift, not how close the narration sits to a character's mind.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna7-passage',
       type: 'text' as const,
       content: `

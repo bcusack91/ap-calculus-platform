@@ -172,7 +172,7 @@ Every model **assumes the observed pattern continues**. State the limits:
       id: 'elm4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

@@ -47,6 +47,28 @@ Note that a transition word names a relationship; it does not create one. "There
 `
     },
     {
+      id: 'englangr4-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes: "Public libraries now lend far more than books. Therefore, many branches lend tools, seeds and telescopes." Based on the lesson, the main problem is that`,
+            options: [
+              `the second sentence strays from the paragraph's controlling idea`,
+              `the second sentence needs a pronoun pointing back to the first`,
+              `the two sentences should be built on the same parallel pattern`,
+              `the transition signals a result where the link is an example`
+            ],
+            correctAnswer: 3,
+            explanation: `The second sentence illustrates the first rather than following from it, so "Therefore" names a relationship that is not there; the lesson calls this a broken link. Unity is not the problem, since tools and seeds are exactly what "more than books" refers to.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangr4-fed51',
       type: 'text' as const,
       content: `
@@ -57,7 +79,12 @@ Note that a transition word names a relationship; it does not create one. "There
 > It may be a reflection on human nature, that such devices should be necessary to control the abuses of government. But what is government itself, but the greatest of all reflections on human nature? If men were angels, no government would be necessary. If angels were to govern men, neither external nor internal controls on government would be necessary. In framing a government which is to be administered by men over men, the great difficulty lies in this: you must first enable the government to control the governed; and in the next place oblige it to control itself. A dependence on the people is, no doubt, the primary control on the government; but experience has taught mankind the necessity of auxiliary precautions.
 >
 > — James Madison, *The Federalist* No. 51, 1788
-
+`
+    },
+    {
+      id: 'englangr4-fed51-2',
+      type: 'text' as const,
+      content: `
 ### Tracing the Connections
 
 | Sentence | Coherence device | Relationship to what came before |
@@ -122,7 +149,12 @@ John Stuart Mill's *On Liberty* (1859) argues in its second chapter, "Of the Lib
 > — John Stuart Mill, *On Liberty*, 1859, Chapter II
 
 The fourth ground, introduced with "And not only this, but, fourthly," adds that a belief never challenged loses its meaning and its effect on conduct, becoming a formula people repeat without conviction.
-
+`
+    },
+    {
+      id: 'englangr4-mill-2',
+      type: 'text' as const,
+      content: `
 ### Two Layers of Coherence
 
 **Layer 1: Enumeration.** "First... Secondly... Thirdly... fourthly" tells the reader that each ground is a separate step and that all four belong to one case.

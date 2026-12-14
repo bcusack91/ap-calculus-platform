@@ -103,7 +103,12 @@ Read only the right-hand column and you can follow the whole argument. That is t
 | "The conclusion should summarize the essay." | A summary adds no reasoning, and an AP reader has just read the essay. | End on an implication, a limit, or what follows if the reader accepts the claim. |
 | "More evidence raises the Row B score." | The difference between Row B levels is mostly **commentary**: whether it explains how the evidence supports the reasoning, and how consistently. | Cut the third example and explain the first two. |
 | "Sophistication means advanced vocabulary." | Row C rewards complexity of thought. The style route requires prose that is **consistently** vivid and persuasive, not scattered big words. | Build a tension into the plan, as in the "misunderstood" skeleton. |
-
+`
+    },
+    {
+      id: 'englangr5-myths-2',
+      type: 'text' as const,
+      content: `
 ### Before and after: a body paragraph that drifts
 
 > **Before:** *Being misunderstood is hard. Galileo was put on trial. Many artists today are criticized online. Furthermore, Socrates was executed. This shows that great people are misunderstood.*

@@ -118,7 +118,7 @@ As $t \\to \\infty$: $T \\to 70°F$ (room temperature).
             options: ['$dN/dt = kN$ with $k > 0$', '$dN/dt = kN$ with $k < 0$', '$dN/dt = -kN^2$', '$N = N_0 - kt$'],
             correctAnswers: ['$dN/dt = kN$ with $k < 0$'],
             hints: ['"Decays" means decreasing, so the rate constant is negative.'],
-            explanation: '"Proportional to amount" → $kN$. "Decays" → $k < 0$.'
+            explanation: '"Proportional to amount" → $\\text{kN}$. "Decays" → $k < 0$.'
           },
           {
             label: 'For Newton\'s Law of Cooling with $T_{env} = 25$ and $T_0 = 95$, a solution looks like:',

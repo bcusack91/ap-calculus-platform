@@ -862,7 +862,7 @@ You can now (1) find a secant slope / average rate of change, (2) shrink it into
       {
         id: 'das7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

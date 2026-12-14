@@ -54,10 +54,10 @@ $$\\boxed{\\text{Units of } k = \\frac{\\text{M/s}}{\\text{M}^{m+n}} = \\text{M}
 
 | Overall Order | Units of $k$ | Example |
 |--------------|-------------|---------|
-| 0 | $M\\cdot s^{-1}$ (or M/s) | $k = \\frac{\\text{M/s}}{\\text{M}^0} = \\text{M/s}$ |
-| 1 | $s^{-1}$ | $k = \\frac{\\text{M/s}}{\\text{M}^1} = \\text{s}^{-1}$ |
-| 2 | $M^{-1}\\cdot s^{-1}$ | $k = \\frac{\\text{M/s}}{\\text{M}^2} = \\text{M}^{-1}\\text{s}^{-1}$ |
-| 3 | $M^{-2}\\cdot s^{-1}$ | $k = \\frac{\\text{M/s}}{\\text{M}^3} = \\text{M}^{-2}\\text{s}^{-1}$ |
+| 0 | $\\text{M·s}^{-1}$ (or M/s) | $k = \\frac{\\text{M/s}}{\\text{M}^0} = \\text{M/s}$ |
+| 1 | $\\text{s}^{-1}$ | $k = \\frac{\\text{M/s}}{\\text{M}^1} = \\text{s}^{-1}$ |
+| 2 | $\\text{M}^{-1}\\cdot \\text{s}^{-1}$ | $k = \\frac{\\text{M/s}}{\\text{M}^2} = \\text{M}^{-1}\\text{s}^{-1}$ |
+| 3 | $\\text{M}^{-2}\\cdot \\text{s}^{-1}$ | $k = \\frac{\\text{M/s}}{\\text{M}^3} = \\text{M}^{-2}\\text{s}^{-1}$ |
 
 
 ---
@@ -83,15 +83,15 @@ where $n$ = overall order. As order increases by 1, the power of M decreases by 
             question: 'A reaction has Rate = k[A]$ {}^{2}$. What are the units of k?',
             options: [
               'M/s',
-              '$s^{-1}$',
+              '$\\text{s}^{-1}$',
               '$M^{-1}s^{-1}$',
               '$M^{-2}s^{-1}$'
             ],
             correctAnswer: 2,
-            explanation: 'Overall order = 2. Units of k = $M^{1-2}\\cdot s^{-1}$ = $M^{-1}\\cdot s^{-1}$. You can verify: k × $M^{2}$ = $M^{-1}s^{-1}$ × $M^{2}$ = $M\\cdot s^{-1}$ = M/s ✓'
+            explanation: 'Overall order = 2. Units of k = $M^{1-2}\\cdot s^{-1}$ = $\\text{M}^{-1}\\cdot \\text{s}^{-1}$. You can verify: k × $M^{2}$ = $M^{-1}s^{-1}$ × $M^{2}$ = $\\text{M·s}^{-1}$ = M/s ✓'
           },
           {
-            question: 'If the units of k are $s^{-1}$, the overall order of the reaction is:',
+            question: 'If the units of k are $\\text{s}^{-1}$, the overall order of the reaction is:',
             options: [
               '0',
               '1',
@@ -99,18 +99,18 @@ where $n$ = overall order. As order increases by 1, the power of M decreases by 
               '3'
             ],
             correctAnswer: 1,
-            explanation: '$s^{-1}$ = $M^{0}\\cdot s^{-1}$ = $M^{1-n}\\cdot s^{-1}$. So 1 − n = 0, n = 1. This is a first-order reaction.'
+            explanation: '$\\text{s}^{-1}$ = $\\text{M}^{0}\\cdot \\text{s}^{-1}$ = $M^{1-n}\\cdot s^{-1}$. So 1 − n = 0, n = 1. This is a first-order reaction.'
           },
           {
             question: 'A zero-order reaction has Rate = k. What are the units of k?',
             options: [
-              '$s^{-1}$',
-              '$M\\cdot s^{-1}$',
-              '$M^{-1}\\cdot s^{-1}$',
+              '$\\text{s}^{-1}$',
+              '$\\text{M·s}^{-1}$',
+              '$\\text{M}^{-1}\\cdot \\text{s}^{-1}$',
               'dimensionless'
             ],
             correctAnswer: 1,
-            explanation: 'For zero-order: Rate = k, so k has the same units as rate: M/s or $M\\cdot s^{-1}$.'
+            explanation: 'For zero-order: Rate = k, so k has the same units as rate: M/s or $\\text{M·s}^{-1}$.'
           }
         ]
       }
@@ -155,7 +155,7 @@ $$\\boxed{\\text{Rate} = k}$$
 
 $$\\boxed{\\text{Rate} = k[A]}$$
 
-- Units of $k$: **$s^{-1}$**
+- Units of $k$: **$\\text{s}^{-1}$**
 - Half-life: $\\boxed{t_{1/2} = \\frac{0.693}{k}}$ (**independent** of concentration!)
 - Examples: Radioactive decay, many decomposition reactions
 
@@ -196,7 +196,7 @@ $$\\boxed{\\text{Rate} = k[A]^2 \\quad \\text{or} \\quad \\text{Rate} = k[A][B]}
             options: ['0', '1', '2', '3']
           },
           {
-            label: 'A reaction with k = 0.045 $s^{-1}$ is',
+            label: 'A reaction with k = 0.045 $\\text{s}^{-1}$ is',
             options: ['zero-order', 'first-order', 'second-order', 'third-order']
           },
           {
@@ -207,8 +207,8 @@ $$\\boxed{\\text{Rate} = k[A]^2 \\quad \\text{or} \\quad \\text{Rate} = k[A][B]}
         correctAnswers: ['is independent of [A]$ {}_{0}$', '2', 'first-order', 'is constant'],
         hint1: 'First-order: $t_{1}/_{2}$ = 0.693/k — no [A]$ {}_{0}$ in the formula.',
         hint2: '$M^{1-n}s^{-1}$ = $M^{-1}s^{-1}$ → 1 − n = −1 → n = 2.',
-        hint3: 'Units $s^{-1}$ → first-order.',
-        explanation: 'First-order half-life depends only on k. $M^{-1}s^{-1}$ → order 2. Units $s^{-1}$ → first-order. Zero-order: Rate = k (constant).'
+        hint3: 'Units $\\text{s}^{-1}$ → first-order.',
+        explanation: 'First-order half-life depends only on k. $M^{-1}s^{-1}$ → order 2. Units $\\text{s}^{-1}$ → first-order. Zero-order: Rate = k (constant).'
       }
     },
     {
@@ -219,7 +219,7 @@ $$\\boxed{\\text{Rate} = k[A]^2 \\quad \\text{or} \\quad \\text{Rate} = k[A][B]}
 
 **1)** A third-order reaction has Rate = k[A][B][C]. What is the power of M in the units of k? (e.g., for $M^{-1}$, enter −1)
 
-**2)** A first-order reaction has k = 0.0250 $s^{-1}$. What is the half-life in seconds? (3 significant figures)
+**2)** A first-order reaction has k = 0.0250 $\\text{s}^{-1}$. What is the half-life in seconds? (3 significant figures)
 
 **3)** A zero-order reaction has k = 0.0040 M/s and [A]$ {}_{0}$ = 0.80 M. How many seconds until A is used up? (whole number)
       `,
@@ -236,7 +236,7 @@ $$\\boxed{\\text{Rate} = k[A]^2 \\quad \\text{or} \\quad \\text{Rate} = k[A][B]}
       id: 'rr5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Units of k** ✅
+**Part Check: Units of k** ✅
       `,
       exercise: {
         questions: [
@@ -246,7 +246,7 @@ $$\\boxed{\\text{Rate} = k[A]^2 \\quad \\text{or} \\quad \\text{Rate} = k[A][B]}
               '$M^{-1}s^{-1}$',
               '$M^{-2}s^{-1}$',
               '$M^{-3}s^{-1}$',
-              '$s^{-1}$'
+              '$\\text{s}^{-1}$'
             ],
             correctAnswer: 1,
             explanation: 'Overall order = 2 + 1 = 3. Units = $M^{1-3}s^{-1}$ = $M^{-2}s^{-1}$.'

@@ -32,9 +32,12 @@ At constant temperature, $P_1 V_1 = P_2 V_2$ — changing thoracic **volume** ch
 
 - Muscles relax; elastic recoil of lungs and chest wall shrinks thoracic volume.
 - Alveolar pressure rises above atmospheric → air flows **out**.
-- Forced expiration recruits the abdominal muscles and internal intercostals (active).
-
-### The Pleural Seal — Why Lungs Follow the Chest Wall
+- Forced expiration recruits the abdominal muscles and internal intercostals (active).`
+    },
+    {
+      id: 'rsp1-intro-2',
+      type: 'text' as const,
+      content: `### The Pleural Seal — Why Lungs Follow the Chest Wall
 
 - The **intrapleural pressure** between the visceral and parietal pleurae is **negative** relative to the alveoli (about −4 to −6 cmH2O at rest) because the lungs recoil inward while the chest wall springs outward.
 - This negative pressure couples lung to chest wall like suction. Puncture the pleura (**pneumothorax**) → air rushes in, intrapleural pressure equalizes with atmosphere → the lung collapses from its own elastic recoil.
@@ -73,6 +76,36 @@ $$P = \\frac{2T}{r}$$
 $$\\dot{V}_A = (TV - V_{dead}) \\times f$$
 
 Rapid shallow breathing wastes a larger fraction of each breath on dead space: 250 mL × 24 breaths moves 6 L/min total but only $(250-150)\\times 24 = 2.4$ L/min reaches alveoli, versus $(500-150)\\times 12 = 4.2$ L/min at normal depth — same total ventilation, very different gas exchange.`
+    },
+    {
+      id: 'rsp1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Ventilation Mechanics** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `During quiet inspiration, air enters the lungs because:`,
+            options: [`Diaphragm contraction raises thoracic pressure, pushing air into the alveoli`, `Thoracic expansion drops alveolar pressure below atmospheric`, `Elastic recoil of the lungs actively draws air into the alveoli`, `Active transport proteins move air across the alveolar membrane`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `Breathing is Boyle's law: the diaphragm and external intercostals expand the thorax, alveolar pressure falls below atmospheric, and air flows passively down the pressure gradient. The muscles act on VOLUME, not by raising pressure; alveolar pressure FALLS and flow follows. The lung's elastic recoil pulls inward and powers quiet expiration, not inspiration, and gases are never actively transported.`
+          },
+          {
+            question: `A stab wound opens the right pleural cavity to the atmosphere. The right lung collapses because:`,
+            options: [`Air enters at positive pressure and squeezes the lung`, `The diaphragm on that side loses its ability to contract`, `Intrapleural pressure rises to atmospheric, freeing lung recoil`, `Surfactant escapes through the wound, raising surface tension`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The lung is held expanded only by the negative (sub-alveolar) intrapleural pressure coupling it to the chest wall. Venting the pleural space to atmosphere abolishes that pressure difference, and the lung's own inward elastic recoil — always present — collapses it. The diaphragm and surfactant are untouched.`
+          },
+          {
+            question: `Which measurement CANNOT be obtained from simple spirometry?`,
+            options: [`Tidal volume`, `Forced expiratory volume in one second`, `Inspiratory reserve volume`, `Functional residual capacity`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `FRC = ERV + RV, and residual volume can never be exhaled into a spirometer, so any capacity containing RV (FRC, TLC) requires helium-dilution or body-plethysmography methods. TV, IRV, ERV, VC, and FEV1 are all exhalable/inhalable air movements a spirometer records directly.`
+          }
+        ]
+      }
     },
     {
       id: 'rsp1-worked-examples',
@@ -114,36 +147,6 @@ Rapid shallow breathing wastes a larger fraction of each breath on dead space: 2
 **(b) Functional residual capacity.** $FRC = ERV + RV = 1100 + 1200 = 2300$ mL
 
 **(c) Total lung capacity.** With VC from (a): $TLC = VC + RV = 4500 + 1200 = 5700$ mL. Pattern: every "capacity" is a sum of two or more non-overlapping "volumes"; only the four volumes are primitive.`
-    },
-    {
-      id: 'rsp1-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Ventilation Mechanics** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `During quiet inspiration, air enters the lungs because:`,
-            options: [`Diaphragm contraction raises thoracic pressure, pushing air into the alveoli`, `Thoracic expansion drops alveolar pressure below atmospheric`, `Elastic recoil of the lungs actively draws air into the alveoli`, `Active transport proteins move air across the alveolar membrane`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `Breathing is Boyle's law: the diaphragm and external intercostals expand the thorax, alveolar pressure falls below atmospheric, and air flows passively down the pressure gradient. The muscles act on VOLUME, not by raising pressure; alveolar pressure FALLS and flow follows. The lung's elastic recoil pulls inward and powers quiet expiration, not inspiration, and gases are never actively transported.`
-          },
-          {
-            question: `A stab wound opens the right pleural cavity to the atmosphere. The right lung collapses because:`,
-            options: [`Air enters at positive pressure and squeezes the lung`, `The diaphragm on that side loses its ability to contract`, `Intrapleural pressure rises to atmospheric, freeing lung recoil`, `Surfactant escapes through the wound, raising surface tension`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The lung is held expanded only by the negative (sub-alveolar) intrapleural pressure coupling it to the chest wall. Venting the pleural space to atmosphere abolishes that pressure difference, and the lung's own inward elastic recoil — always present — collapses it. The diaphragm and surfactant are untouched.`
-          },
-          {
-            question: `Which measurement CANNOT be obtained from simple spirometry?`,
-            options: [`Tidal volume`, `Forced expiratory volume in one second`, `Inspiratory reserve volume`, `Functional residual capacity`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `FRC = ERV + RV, and residual volume can never be exhaled into a spirometer, so any capacity containing RV (FRC, TLC) requires helium-dilution or body-plethysmography methods. TV, IRV, ERV, VC, and FEV1 are all exhalable/inhalable air movements a spirometer records directly.`
-          }
-        ]
-      }
     },
     {
       id: 'rsp1-summary',

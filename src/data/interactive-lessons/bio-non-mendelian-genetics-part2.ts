@@ -1,3 +1,5 @@
+import { polygenicFig } from './bio-figures'
+
 export const bioNonMendelianPart2Data = {
   topicSlug: 'non-mendelian-genetics',
   sections: [
@@ -179,6 +181,7 @@ Assume additive alleles at unlinked genes.
     },
     {
       id: 'non-2-continuous',
+      figure: polygenicFig,
       type: 'text' as const,
       content: `
 ### From Steps to a Smooth Curve

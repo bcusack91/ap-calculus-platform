@@ -43,6 +43,28 @@ The last rung belongs to Part 4. This part concentrates on the middle of the sca
 `
     },
     {
+      id: 'englitna3-scale-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In a third-person, past-tense passage, a narrator writes: "She stared at the empty table. How could he have forgotten her birthday again?" On the distance scale, the second sentence is`,
+            options: [
+              `psychonarration, since the narrator sums up her feeling in the narrator's words`,
+              `indirect thought, since a tag and "that" report her thought with a tense shift`,
+              `free indirect discourse, giving her own question in the narration with no tag`,
+              `direct thought, since it presents her question in her own first-person words`
+            ],
+            correctAnswer: 2,
+            explanation: `The scale identifies free indirect discourse as third person and past tense carrying the character's own words, questions and exclamations, with no tag, which is what this question does. It is not direct thought, because there are no quotation marks, no tag and no first-person present tense.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna3-bovary',
       type: 'text' as const,
       content: `

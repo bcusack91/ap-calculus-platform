@@ -15,9 +15,12 @@ IR spectroscopy measures **bond vibrations** (stretching and bending). A vibrati
 
 Everything below about $1500\\ \\text{cm}^{-1}$ is the **fingerprint region** — a complex pattern used to match spectra, not to identify individual groups. Work in the diagnostic region above it, except for the strong C-O stretch (1000-1300), which confirms esters, ethers and alcohols.
 
-**Degrees of unsaturation** (rings + π bonds) come straight from a molecular formula: $\\text{DoU} = (2C + 2 + N - H - X)/2$, where X counts halogens and oxygen is ignored. Each ring or double bond uses one; a triple bond uses two; a benzene ring uses four.
-
-### The Band Table (memorize these)
+**Degrees of unsaturation** (rings + π bonds) come straight from a molecular formula: $\\text{DoU} = (2C + 2 + N - H - X)/2$, where X counts halogens and oxygen is ignored. Each ring or double bond uses one; a triple bond uses two; a benzene ring uses four.`
+    },
+    {
+      id: 'spect1-intro-2',
+      type: 'text' as const,
+      content: `### The Band Table (memorize these)
 
 | Bond / group | Frequency ($\\text{cm}^{-1}$) | Appearance |
 |--------------|-------------------------------|------------|
@@ -64,20 +67,6 @@ Everything below about $1500\\ \\text{cm}^{-1}$ is the **fingerprint region** �
       content: `**IR Interpretation** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `An IR spectrum shows a very broad absorption from 2500-3300 $\\text{cm}^{-1}$ overlapping the C-H stretches, plus a strong band at 1710 $\\text{cm}^{-1}$. The compound is most likely:`,
-            options: [`An aliphatic alcohol`, `A carboxylic acid`, `A methyl ester`, `A primary amine`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `The combination is diagnostic: strongly hydrogen-bonded (dimeric) O-H gives the extremely broad 2500-3300 smear, and the C=O appears near 1710. An alcohol's O-H is broad but sits higher (3200-3550) and has no C=O; an ester has C=O but no O-H.`
-          },
-          {
-            question: `Both an aldehyde and a ketone show strong absorption near 1715-1730 $\\text{cm}^{-1}$. The feature that identifies the aldehyde is:`,
-            options: [`A broad O-H band at 3200-3550 $\\text{cm}^{-1}$`, `A sharp nitrile band near 2250 $\\text{cm}^{-1}$`, `Two N-H spikes at 3350 and 3450 $\\text{cm}^{-1}$`, `Weak C-H bands near 2720 and 2850 $\\text{cm}^{-1}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `The aldehydic C-H stretch produces two characteristic weak bands (~2720 and ~2850), the lower one clear of other absorptions. Ketones have no C-H on the carbonyl carbon. A broad 3200-3550 band = alcohol O-H; a sharp 2250 band = nitrile; paired N-H spikes = primary amine/amide. None of these distinguishes an aldehyde from a ketone.`
-          },
           {
             question: `A spectrum shows two sharp spikes of similar intensity at 3350 and 3420 $\\text{cm}^{-1}$ and no carbonyl band. This indicates:`,
             options: [`A primary amine`, `A secondary amine`, `A carboxylic acid`, `An aliphatic alcohol`],
@@ -136,9 +125,35 @@ Everything below about $1500\\ \\text{cm}^{-1}$ is the **fingerprint region** �
 
 **(c) Why B differs.** Carboxylic acids form strongly hydrogen-bonded **dimers**. The dimer's paired hydrogen bonds broaden the acid O-H dramatically and drag it down across the C-H region.
 
-**MCAT Strategy:** The breadth and position of the O-H tell you the class before you even look at the carbonyl region. An acid is the only group whose O-H swallows the C-H stretches.
-
-**Problem 3.** You must tell propanamide apart from a mixture of a primary amine and a ketone, using IR band positions alone.
+**MCAT Strategy:** The breadth and position of the O-H tell you the class before you even look at the carbonyl region. An acid is the only group whose O-H swallows the C-H stretches.`
+    },
+    {
+      id: 'spect1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: IR Interpretation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An IR spectrum shows a very broad absorption from 2500-3300 $\\text{cm}^{-1}$ overlapping the C-H stretches, plus a strong band at 1710 $\\text{cm}^{-1}$. The compound is most likely:`,
+            options: [`An aliphatic alcohol`, `A carboxylic acid`, `A methyl ester`, `A primary amine`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `The combination is diagnostic: strongly hydrogen-bonded (dimeric) O-H gives the extremely broad 2500-3300 smear, and the C=O appears near 1710. An alcohol's O-H is broad but sits higher (3200-3550) and has no C=O; an ester has C=O but no O-H.`
+          },
+          {
+            question: `Both an aldehyde and a ketone show strong absorption near 1715-1730 $\\text{cm}^{-1}$. The feature that identifies the aldehyde is:`,
+            options: [`A broad O-H band at 3200-3550 $\\text{cm}^{-1}$`, `A sharp nitrile band near 2250 $\\text{cm}^{-1}$`, `Two N-H spikes at 3350 and 3450 $\\text{cm}^{-1}$`, `Weak C-H bands near 2720 and 2850 $\\text{cm}^{-1}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `The aldehydic C-H stretch produces two characteristic weak bands (~2720 and ~2850), the lower one clear of other absorptions. Ketones have no C-H on the carbonyl carbon. A broad 3200-3550 band = alcohol O-H; a sharp 2250 band = nitrile; paired N-H spikes = primary amine/amide. None of these distinguishes an aldehyde from a ketone.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'spect1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** You must tell propanamide apart from a mixture of a primary amine and a ketone, using IR band positions alone.
 
 - **(a)** Which bands do the two samples share?
 - **(b)** Where does each sample's C=O absorb, and why is the amide's so low?

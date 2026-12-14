@@ -34,6 +34,33 @@ export const mcatOrgChemPart7Data = {
 4. Use reagent strength and solvent to resolve competing pathways.`
     },
     {
+      id: 'oc7-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Final Review** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A passage describes a molecule with a chiral center that rotates plane-polarized light +15°. Its enantiomer rotates light:`,
+            options: [`-15°`, `+15°`, `+30°`, `-30°`],
+            correctAnswer: 0,
+            explanation: `Enantiomers rotate plane-polarized light by equal magnitude but opposite direction. If one is +15°, the other must be -15°.`
+          },
+          {
+            question: `A tertiary alkyl bromide in methanol under heat is most likely to undergo:`,
+            options: [`SN2 only`, `SN1 and E1`, `E2 only`, `SN2 and E2`],
+            correctAnswer: 1,
+            explanation: `Tertiary substrate blocks SN2. Protic solvent and heat often give carbocation pathways with SN1/E1 competition.`
+          },
+          {
+            question: `Which reagent pair most often indicates oxidation of a secondary alcohol to a ketone?`,
+            options: [`PCC or Jones reagent`, `LiAlH$_4$ or NaBH$_4$`, `H$_2$SO$_4$ or H$_3$PO$_4$ with heat`, `NaOEt or KOtBu with heat`],
+            correctAnswer: 0,
+            explanation: `PCC and Jones are oxidizing reagents. Secondary alcohols are oxidized to ketones by either reagent. LiAlH$_4$ and NaBH$_4$ are reducing agents (they convert ketones back to alcohols), hot H$_2$SO$_4$ or H$_3$PO$_4$ dehydrates an alcohol to an alkene, and ethoxide or tert-butoxide with heat is an elimination base, not an oxidant.`
+          }
+        ]
+      }
+    },
+    {
       id: 'oc7-worked',
       type: 'text' as const,
       content: `### Worked Example — Predicting an Amino Acid's Charge at a Given pH
@@ -53,9 +80,9 @@ export const mcatOrgChemPart7Data = {
 > **MCAT takeaway:** Charge follows the pH-vs-p$K_a$ comparison. Below p$K_a$ → protonated; above p$K_a$ → deprotonated. At pH 7.4, Lys/Arg are typically +1, Asp/Glu are –1, and His (p$K_a \\approx 6$) sits near the transition, which is why it is a flexible catalytic residue.`
     },
     {
-      id: 'oc7-quiz1',
+      id: 'oc7-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Final Review** 🎯`,
+      content: `**Quick check: Predicting an Amino Acid's Charge at a Given pH** 🎯`,
       exercise: {
         questions: [
           {
@@ -63,24 +90,6 @@ export const mcatOrgChemPart7Data = {
             options: [`Lysine`, `Aspartate`, `Serine`, `Alanine`],
             correctAnswer: 0,
             explanation: `At pH 7, Lys side chain ($-NH_3^+$, pKa ~10.5) is protonated and positive. Arg (pKa ~12.5) and His (pKa ~6.0) are the other basic residues. His may or may not be protonated at pH 7.`
-          },
-          {
-            question: `A passage describes a molecule with a chiral center that rotates plane-polarized light +15°. Its enantiomer rotates light:`,
-            options: [`-15°`, `+15°`, `+30°`, `-30°`],
-            correctAnswer: 0,
-            explanation: `Enantiomers rotate plane-polarized light by equal magnitude but opposite direction. If one is +15°, the other must be -15°.`
-          },
-          {
-            question: `A tertiary alkyl bromide in methanol under heat is most likely to undergo:`,
-            options: [`SN2 only`, `SN1 and E1`, `E2 only`, `SN2 and E2`],
-            correctAnswer: 1,
-            explanation: `Tertiary substrate blocks SN2. Protic solvent and heat often give carbocation pathways with SN1/E1 competition.`
-          },
-          {
-            question: `Which reagent pair most often indicates oxidation of a secondary alcohol to a ketone?`,
-            options: [`PCC or Jones reagent`, `LiAlH$_4$ or NaBH$_4$`, `H$_2$SO$_4$ or H$_3$PO$_4$ with heat`, `NaOEt or KOtBu with heat`],
-            correctAnswer: 0,
-            explanation: `PCC and Jones are oxidizing reagents. Secondary alcohols are oxidized to ketones by either reagent. LiAlH$_4$ and NaBH$_4$ are reducing agents (they convert ketones back to alcohols), hot H$_2$SO$_4$ or H$_3$PO$_4$ dehydrates an alcohol to an alkene, and ethoxide or tert-butoxide with heat is an elimination base, not an oxidant.`
           },
           {
             question: `At physiological pH 7.4, the side chain of glutamate (side-chain p$K_a \\approx 4.1$) is best described as:`,

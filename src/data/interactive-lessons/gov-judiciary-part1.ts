@@ -19,7 +19,7 @@ export const govJudiciaryPart1Data = {
 | Judicial philosophies |
 | Federalist 78 — the "least dangerous branch" |
 
-> 🔑 Key idea: The federal judiciary derives its authority from ARTICLE III, exercises the power of JUDICIAL REVIEW (established in *Marbury v. Madison* 1803), and operates as the LEAST DANGEROUS BRANCH (Hamilton, *Federalist 78*) — possessing 'neither force nor will' but only JUDGMENT.
+> 🔑 Key idea: The federal judiciary derives its authority from ARTICLE III, exercises the power of JUDICIAL REVIEW (established in *Marbury v. Madison* 1803), and operates as the LEAST DANGEROUS BRANCH (Hamilton, *Federalist 78*): possessing 'neither force nor will' but only JUDGMENT.
       `
     },
     {
@@ -54,7 +54,67 @@ export const govJudiciaryPart1Data = {
 | Holding | Marshall: Marbury entitled to commission BUT Judiciary Act 1789 § 13 was UNCONSTITUTIONAL because it expanded SCOTUS's original jurisdiction beyond Art III § 2 cl. 2 — therefore SCOTUS could not issue the writ |
 | Significance | Established JUDICIAL REVIEW — the power of federal courts to declare acts of Congress (and executive) unconstitutional |
 | Famous quote | 'It is emphatically the province and duty of the Judicial Department to say what the law is' |
-
+      `
+    },
+    {
+      id: 'govjudic1-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Article III & Judicial Review** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the significance of *Marbury v. Madison* (1803)?",
+            options: [
+              "It established judicial review, letting federal courts strike down laws that conflict with the Constitution",
+              "It established national supremacy, letting Congress create a national bank under its implied powers",
+              "It established that courts must order officials to deliver any commission a President has signed",
+              "It established that states may nullify federal laws they judge to conflict with the Constitution"
+            ],
+            correctAnswer: 0,
+            explanation: 'Marbury v. Madison (1803) established JUDICIAL REVIEW. Marshall: Marbury entitled to commission BUT Judiciary Act 1789 § 13 UNCONSTITUTIONAL because it expanded SCOTUS\'s ORIGINAL jurisdiction beyond Art III § 2 cl. 2. Famous: "It is emphatically the province and duty of the Judicial Department to say what the law is." Made federal judiciary CO-EQUAL — without judicial review Constitution merely advisory.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic1-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year *Marbury v. Madison* established judicial review.",
+            answer: '1803',
+            acceptableAnswers: ['1803'],
+            hint: 'Two years after Adams left office; Marshall on the Court since 1801.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic1-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — Article III + Federal Court Structure**`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the federal court structure created by Article III + the Judiciary Act of 1789?",
+            options: [
+              "Article III creates one Supreme Court and leaves lower courts to Congress, now 94 district courts and 13 courts of appeals",
+              "Article III creates the Supreme Court and all 50 state supreme courts, now joined by 13 federal circuit courts",
+              "Article III fixes the Court at nine justices and creates 94 district courts directly, leaving Congress no role in their design",
+              "The Judiciary Act of 1789 created the Supreme Court, and Article III lets the President add 13 appeals courts by order"
+            ],
+            correctAnswer: 0,
+            explanation: 'FEDERAL COURT STRUCTURE: (1) Art III creates "one supreme Court" + leaves inferior courts to Congress; (2) Judiciary Act 1789: 13 district courts + 3 circuit courts. (3) Modern: 94 DISTRICT COURTS (~677 judges) trial; 13 COURTS OF APPEALS (12 regional + Federal Circuit, ~179 judges) — 3-judge panels + en banc; SCOTUS 9 justices ~70-80 cases/yr from ~7,000-8,000 petitions. (4) Art III judges = LIFE TENURE during "good Behaviour" + SALARY PROTECTION (vs Art I judges — bankruptcy/tax court — fixed terms).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic1-content-2',
+      type: 'text' as const,
+      content: `
 ## Judicial Philosophies
 
 | Philosophy | Core principle | Modern proponents |
@@ -79,22 +139,11 @@ export const govJudiciaryPart1Data = {
       `
     },
     {
-      id: 'govjudic1-quiz',
+      id: 'govjudic1-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Article III & Judicial Review** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes the significance of *Marbury v. Madison* (1803)?",
-            options: [
-              "It established judicial review, letting federal courts strike down laws that conflict with the Constitution",
-              "It established national supremacy, letting Congress create a national bank under its implied powers",
-              "It established that courts must order officials to deliver any commission a President has signed",
-              "It established that states may nullify federal laws they judge to conflict with the Constitution"
-            ],
-            correctAnswer: 0,
-            explanation: 'Marbury v. Madison (1803) established JUDICIAL REVIEW. Marshall: Marbury entitled to commission BUT Judiciary Act 1789 § 13 UNCONSTITUTIONAL because it expanded SCOTUS\'s ORIGINAL jurisdiction beyond Art III § 2 cl. 2. Famous: "It is emphatically the province and duty of the Judicial Department to say what the law is." Made federal judiciary CO-EQUAL — without judicial review Constitution merely advisory.'
-          },
           {
             question: "Which best describes Hamilton's argument in *Federalist 78*?",
             options: [
@@ -110,17 +159,11 @@ export const govJudiciaryPart1Data = {
       }
     },
     {
-      id: 'govjudic1-input',
+      id: 'govjudic1-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
-          {
-            prompt: "Year *Marbury v. Madison* established judicial review.",
-            answer: '1803',
-            acceptableAnswers: ['1803'],
-            hint: 'Two years after Adams left office; Marshall on the Court since 1801.'
-          },
           {
             prompt: "Year *Federalist 78* was published as part of the ratification debate.",
             answer: '1788',
@@ -162,22 +205,11 @@ export const govJudiciaryPart1Data = {
       }
     },
     {
-      id: 'govjudic1-applied',
+      id: 'govjudic1-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — Article III + Federal Court Structure**`,
       exercise: {
         questions: [
-          {
-            question: "Which best describes the federal court structure created by Article III + the Judiciary Act of 1789?",
-            options: [
-              "Article III creates one Supreme Court and leaves lower courts to Congress, now 94 district courts and 13 courts of appeals",
-              "Article III creates the Supreme Court and all 50 state supreme courts, now joined by 13 federal circuit courts",
-              "Article III fixes the Court at nine justices and creates 94 district courts directly, leaving Congress no role in their design",
-              "The Judiciary Act of 1789 created the Supreme Court, and Article III lets the President add 13 appeals courts by order"
-            ],
-            correctAnswer: 0,
-            explanation: 'FEDERAL COURT STRUCTURE: (1) Art III creates "one supreme Court" + leaves inferior courts to Congress; (2) Judiciary Act 1789: 13 district courts + 3 circuit courts. (3) Modern: 94 DISTRICT COURTS (~677 judges) trial; 13 COURTS OF APPEALS (12 regional + Federal Circuit, ~179 judges) — 3-judge panels + en banc; SCOTUS 9 justices ~70-80 cases/yr from ~7,000-8,000 petitions. (4) Art III judges = LIFE TENURE during "good Behaviour" + SALARY PROTECTION (vs Art I judges — bankruptcy/tax court — fixed terms).'
-          },
           {
             question: "How does *Marbury v. Madison* establish the foundational logic of judicial review under Federalist 78?",
             options: [

@@ -205,7 +205,7 @@ $$[H^+] = 10^{-pH} \\qquad [OH^-] = 10^{-pOH}$$
       id: 'ab7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Acid-Base Theories & pH** ✅
+**Part Check: Acid-Base Theories & pH** ✅
       `,
       exercise: {
         questions: [

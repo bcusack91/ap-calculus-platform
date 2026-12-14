@@ -220,7 +220,7 @@ $$p(x) = (2x - 1)(x + 3)(x^2 - 4x + 5), \\qquad \\text{zeros: } \\tfrac{1}{2},\\
       id: 'p7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Polynomial Functions** ✅
+**Part Check: Polynomial Functions** ✅
       `,
       exercise: {
         questions: [

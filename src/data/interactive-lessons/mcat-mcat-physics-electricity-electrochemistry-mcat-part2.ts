@@ -48,6 +48,36 @@ $\\text{mass deposited} = \\frac{It}{F} \\times \\frac{M_{molar}}{n}$
 Same charge deposits HALF as many moles of a $2+$ ion as of a $1+$ ion — the charge on the ion is the exchange rate.`
     },
     {
+      id: 'echem2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Electrolytic Cells & Faraday's Laws** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which statement is true of BOTH galvanic and electrolytic cells?`,
+            options: [`Reduction occurs at the cathode`, `The anode carries a negative sign`, `The reaction is spontaneous`, `Electrical energy is converted to chemical energy`],
+            correctAnswer: 0,
+            yield: 'ULTRA_HIGH',
+            explanation: `RED CAT is universal (as is AN OX). Signs, spontaneity, and the energy-flow direction are exactly what DIFFER between the two cell types.`
+          },
+          {
+            question: `The charge required to deposit $0.10\\;\\text{mol}$ of silver from $\\text{Ag}^+$ solution is approximately:`,
+            options: [`$965\\;\\text{C}$`, `$96{,}500\\;\\text{C}$`, `$4825\\;\\text{C}$`, `$9650\\;\\text{C}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `$\\text{Ag}^+$ takes one electron each: $0.10\\;\\text{mol} \\times 96{,}500\\;\\text{C/mol} = 9650\\;\\text{C}$. A $2+$ ion would need twice this for the same moles of metal. $96{,}500\\;\\text{C}$ deposits a full mole, ten times too much; $965\\;\\text{C}$ is a tenth of the right charge (a slipped decimal); $4825\\;\\text{C}$ halves it, as if each $\\text{Ag}^+$ needed only half an electron.`
+          },
+          {
+            question: `An electrolytic cell converts:`,
+            options: [`Electrical energy into chemical energy`, `Chemical energy into electrical energy`, `Thermal energy into electrical energy`, `Chemical energy into thermal energy only`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The external supply pushes a nonspontaneous reaction uphill, storing electrical energy in higher-energy products. Chemical-to-electrical is the galvanic direction.`
+          }
+        ]
+      }
+    },
+    {
       id: 'echem2-worked',
       type: 'text' as const,
       content: `### Worked Example — Copper Electroplating (Passage Style)
@@ -88,18 +118,11 @@ $n_{Cu} = \\frac{0.020}{2} = 0.010\\;\\text{mol}, \\quad m = (0.010)(63.5) = 0.6
 **(c) Sanity check.** Both products are higher-energy than the salt — exactly what "pumping energy in" should produce. Left alone, they would happily react back.`
     },
     {
-      id: 'echem2-quiz1',
+      id: 'echem2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Electrolytic Cells & Faraday's Laws** 🎯`,
+      content: `**Quick check: Copper Electroplating (Passage Style)** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Which statement is true of BOTH galvanic and electrolytic cells?`,
-            options: [`Reduction occurs at the cathode`, `The anode carries a negative sign`, `The reaction is spontaneous`, `Electrical energy is converted to chemical energy`],
-            correctAnswer: 0,
-            yield: 'ULTRA_HIGH',
-            explanation: `RED CAT is universal (as is AN OX). Signs, spontaneity, and the energy-flow direction are exactly what DIFFER between the two cell types.`
-          },
           {
             question: `In an electrolytic cell, the anode is:`,
             options: [`Negative, because oxidation releases electrons`, `Neutral, since no net charge flows`, `Positive, because it is wired to the power supply's positive terminal`, `Alternately positive and negative`],
@@ -108,25 +131,11 @@ $n_{Cu} = \\frac{0.020}{2} = 0.010\\;\\text{mol}, \\quad m = (0.010)(63.5) = 0.6
             explanation: `The supply's $+$ terminal pulls electrons out of the anode to force oxidation there. (In a GALVANIC cell the anode is the negative terminal — same chemistry, flipped sign.)`
           },
           {
-            question: `The charge required to deposit $0.10\\;\\text{mol}$ of silver from $\\text{Ag}^+$ solution is approximately:`,
-            options: [`$965\\;\\text{C}$`, `$96{,}500\\;\\text{C}$`, `$4825\\;\\text{C}$`, `$9650\\;\\text{C}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `$\\text{Ag}^+$ takes one electron each: $0.10\\;\\text{mol} \\times 96{,}500\\;\\text{C/mol} = 9650\\;\\text{C}$. A $2+$ ion would need twice this for the same moles of metal. $96{,}500\\;\\text{C}$ deposits a full mole, ten times too much; $965\\;\\text{C}$ is a tenth of the right charge (a slipped decimal); $4825\\;\\text{C}$ halves it, as if each $\\text{Ag}^+$ needed only half an electron.`
-          },
-          {
             question: `A current of $5.0\\;\\text{A}$ runs for $1930\\;\\text{s}$. The number of moles of electrons passed is:`,
             options: [`$0.05$`, `$0.10$`, `$0.20$`, `$1.0$`],
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `$Q = It = 9650\\;\\text{C}$; $9650/96{,}500 = 0.10\\;\\text{mol}\\;e^-$ (9650 is 10 percent of a faraday). $0.05$ halves the answer, as if counting moles of a $2+$ metal rather than moles of electrons; $0.20$ doubles it; $1.0$ treats $9650\\;\\text{C}$ as a full faraday.`
-          },
-          {
-            question: `An electrolytic cell converts:`,
-            options: [`Electrical energy into chemical energy`, `Chemical energy into electrical energy`, `Thermal energy into electrical energy`, `Chemical energy into thermal energy only`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The external supply pushes a nonspontaneous reaction uphill, storing electrical energy in higher-energy products. Chemical-to-electrical is the galvanic direction.`
           }
         ]
       }

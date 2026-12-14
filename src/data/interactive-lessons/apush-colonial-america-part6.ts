@@ -45,42 +45,6 @@ export const apushColonialAmericaPart6Data = {
 > "We shall be as a city upon a hill, the eyes of all people are upon us."
 
 - **HIPP:** Lay sermon delivered in 1630 as the Winthrop fleet sailed for Massachusetts Bay (traditionally placed aboard the *Arbella*; some historians think it was given in England just before departure), at the start of the Puritan Great Migration; intended audience is fellow Puritan colonists about to found a new commonwealth; purpose is to articulate the religious and communal purpose of the colony as a visible model to England and the world; POV is Puritan layman and incoming governor with a covenantal theology.
-
-> **3. Nathaniel Bacon, "Declaration in the Name of the People" (July 30, 1676)**
-> "For haveing wronged his Majesties prerogative and interest, by assumeing Monopoly of the Beaver trade, and for haveing in that unjust gaine betrayed and sold his Majesties Country and the lives of his loyall subjects, to the barbarous heathen."
-> (One of the charges the Declaration lists against Governor Sir William Berkeley; original spelling.)
-
-- **HIPP:** Published manifesto issued during Bacon's Rebellion against Virginia Governor William Berkeley; intended audience is Virginia colonists, Berkeley's faction, and the Crown; purpose is to justify the armed uprising against the colonial elite by appealing to royal prerogative and frontier grievances; POV is upcountry planter leading a coalition of frontier settlers, indentured servants, and enslaved people against tidewater elites.
-
-> **4. William Penn, "Frame of Government of Pennsylvania" (1682)**
-> "Any government is free to the people under it... where the laws rule, and the people are a party to those laws."
-
-- **HIPP:** Constitutional document for the new Quaker proprietary colony; intended audience is prospective European settlers (especially Quakers and German Pietists) and the English Crown; purpose is to recruit migrants by promising religious toleration, representative government, and orderly land distribution; POV is Quaker proprietor implementing the religious and political ideals of his sect.
-
-> **5. Phillis Wheatley, "On Being Brought from Africa to America" (1773)**
-> "Some view our sable race with scornful eye, / 'Their colour is a diabolic die.' / Remember, Christians, Negroes, black as Cain, / May be refin'd, and join th' angelic train."
-
-- **HIPP:** Poem published in London in *Poems on Various Subjects, Religious and Moral* (1773), one of the earliest books published by an African American author; intended audience is white Anglo-American readers in Boston and London; purpose is to demonstrate Black literary and spiritual capacity to white skeptics while critiquing racial hierarchy through ironic Christian framing; POV is enslaved African woman in Boston writing under the patronage of the Wheatley family.
-
-## AP SAQ Structure
-
-From May 2027, all three SAQs are **required** and all are **sourced**: Q1 uses a secondary text (a historian's argument), Q2 a primary text, and Q3 a primary or secondary non-text source such as a map, image or chart, each from a different period between 1491 and 2001. A colonial document like the ones above could anchor Q2. Each SAQ has three tasks, for example:
-
-- **A. Identify or describe** something in the source, such as the author's point of view or purpose
-- **B. Explain** how a specific development (a colony, conflict or institution) relates to the source
-- **C. Explain** a further piece of evidence that supports, or a development that complicates, the source's claim
-
-## Common AP Traps
-
-| Trap | Why It Costs Points |
-|---|---|
-| Treating "the colonies" as one entity | New England, Middle, Chesapeake, and Lower South colonies had distinct economies, demographies, and religions |
-| Ignoring slavery's seventeenth-century origins | The shift from indentured servitude to racial slavery (esp. after Bacon's Rebellion 1676) is central |
-| Forgetting Indigenous nations | Powhatan, Wampanoag, and Iroquois Confederacy were active players, not passive backdrops |
-| Treating the Great Awakening as purely religious | It also democratized authority, split denominations, and prefigured Revolutionary rhetoric |
-| Quoting documents without HIPP | The complexity point requires sourcing |
-
-> 🔑 Key takeaway: Treat every colonial document as evidence about its specific moment and its specific author's position within the colonial Atlantic world. Winthrop's "City upon a Hill" tells you what one Puritan layman wanted Massachusetts Bay to become — not what Massachusetts Bay actually was.
       `
     },
     {
@@ -99,7 +63,37 @@ From May 2027, all three SAQs are **required** and all are **sourced**: Q1 uses 
             ],
             correctAnswer: 2,
             explanation: "Winthrop spoke as the Great Migration began, to settlers about to found Massachusetts Bay, and he defined the colony's covenant with God and its duty to be an example. The Mayflower Compact came ten years earlier, and the Awakening and independence debates came over a century later."
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcol6-content-2',
+      type: 'text' as const,
+      content: `
+> **3. Nathaniel Bacon, "Declaration in the Name of the People" (July 30, 1676)**
+> "For haveing wronged his Majesties prerogative and interest, by assumeing Monopoly of the Beaver trade, and for haveing in that unjust gaine betrayed and sold his Majesties Country and the lives of his loyall subjects, to the barbarous heathen."
+> (One of the charges the Declaration lists against Governor Sir William Berkeley; original spelling.)
+
+- **HIPP:** Published manifesto issued during Bacon's Rebellion against Virginia Governor William Berkeley; intended audience is Virginia colonists, Berkeley's faction, and the Crown; purpose is to justify the armed uprising against the colonial elite by appealing to royal prerogative and frontier grievances; POV is upcountry planter leading a coalition of frontier settlers, indentured servants, and enslaved people against tidewater elites.
+
+> **4. William Penn, "Frame of Government of Pennsylvania" (1682)**
+> "Any government is free to the people under it... where the laws rule, and the people are a party to those laws."
+
+- **HIPP:** Constitutional document for the new Quaker proprietary colony; intended audience is prospective European settlers (especially Quakers and German Pietists) and the English Crown; purpose is to recruit migrants by promising religious toleration, representative government, and orderly land distribution; POV is Quaker proprietor implementing the religious and political ideals of his sect.
+
+> **5. Phillis Wheatley, "On Being Brought from Africa to America" (1773)**
+> "Some view our sable race with scornful eye, / 'Their colour is a diabolic die.' / Remember, Christians, Negroes, black as Cain, / May be refin'd, and join th' angelic train."
+
+- **HIPP:** Poem published in London in *Poems on Various Subjects, Religious and Moral* (1773), one of the earliest books published by an African American author; intended audience is white Anglo-American readers in Boston and London; purpose is to demonstrate Black literary and spiritual capacity to white skeptics while critiquing racial hierarchy through ironic Christian framing; POV is enslaved African woman in Boston writing under the patronage of the Wheatley family.
+      `
+    },
+    {
+      id: 'apushcol6-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Document Sourcing** 🎯`,
+      exercise: {
+        questions: [
           {
             question: "Which best identifies the point of view of Nathaniel Bacon's 1676 'Declaration in the Name of the People'?",
             options: [
@@ -166,6 +160,31 @@ From May 2027, all three SAQs are **required** and all are **sourced**: Q1 uses 
         hint3: 'Targeting prospective settlers identifies the rhetorical target — that is audience.',
         explanation: 'Each HIPP element does different work: situation → context; identity → POV; rhetorical target → audience.'
       }
+    },
+    {
+      id: 'apushcol6-content-3',
+      type: 'text' as const,
+      content: `
+## AP SAQ Structure
+
+From May 2027, all three SAQs are **required** and all are **sourced**: Q1 uses a secondary text (a historian's argument), Q2 a primary text, and Q3 a primary or secondary non-text source such as a map, image or chart, each from a different period between 1491 and 2001. A colonial document like the ones above could anchor Q2. Each SAQ has three tasks, for example:
+
+- **A. Identify or describe** something in the source, such as the author's point of view or purpose
+- **B. Explain** how a specific development (a colony, conflict or institution) relates to the source
+- **C. Explain** a further piece of evidence that supports, or a development that complicates, the source's claim
+
+## Common AP Traps
+
+| Trap | Why It Costs Points |
+|---|---|
+| Treating "the colonies" as one entity | New England, Middle, Chesapeake, and Lower South colonies had distinct economies, demographies, and religions |
+| Ignoring slavery's seventeenth-century origins | The shift from indentured servitude to racial slavery (esp. after Bacon's Rebellion 1676) is central |
+| Forgetting Indigenous nations | Powhatan, Wampanoag, and Iroquois Confederacy were active players, not passive backdrops |
+| Treating the Great Awakening as purely religious | It also democratized authority, split denominations, and prefigured Revolutionary rhetoric |
+| Quoting documents without HIPP | The complexity point requires sourcing |
+
+> 🔑 Key takeaway: Treat every colonial document as evidence about its specific moment and its specific author's position within the colonial Atlantic world. Winthrop's "City upon a Hill" tells you what one Puritan layman wanted Massachusetts Bay to become — not what Massachusetts Bay actually was.
+      `
     },
     {
       id: 'apushcol6-applied',

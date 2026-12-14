@@ -61,37 +61,7 @@ The 5-step decision model: **notice → interpret as emergency → assume respon
 
 **(c) The crowd.** Deindividuation: anonymity plus arousal strip away self-awareness and restraint, so individual identity is lost in the group.
 
-**(d) A complex task.** No. The same arousal impairs complex or unfamiliar tasks, so performance would likely drop with coworkers watching.
-
-**Problem 2.** At a party, someone slumps over. Several guests glance over, see that no one else is reacting, and go back to their conversations.
-
-- **(a)** Did the guests complete step 1 (notice) of the bystander decision model?
-- **(b)** At which step did the helping process break down?
-- **(c)** What phenomenon blocked that step?
-- **(d)** What happens to the steps after it?
-
-**(a) Notice.** Yes: they glanced over, so they DID notice.
-
-**(b) Where it broke.** Step 2, interpreting the event as an emergency: because everyone else looked calm, each guest assumed it was not serious.
-
-**(c) The phenomenon.** Pluralistic ignorance: each person reads the others' calm as evidence that nothing is wrong.
-
-**(d) The rest of the chain.** Without an emergency to respond to, no one assumes responsibility, works out how to help or acts. Helping can fail at any stage; diffusion of responsibility would block step 3, but here the chain broke earlier.
-
-**Problem 3.** An animal will sacrifice itself if doing so saves enough relatives.
-
-- **(a)** By Hamilton's rule, when is kin-selected altruism favored?
-- **(b)** What share of genes do siblings and first cousins have in common?
-- **(c)** Must more siblings or more cousins be saved for the sacrifice to pay off?
-- **(d)** How does this explanation of altruism differ from reciprocal altruism?
-
-**(a) Hamilton's rule.** Altruism is favored when (relatedness × benefit to recipient) > (cost to actor).
-
-**(b) Relatedness.** Siblings share about 50% of their genes; first cousins about 12.5%.
-
-**(c) Siblings vs. cousins.** More cousins. With their higher relatedness, fewer siblings are needed for the inequality to hold: if each saved relative gains as much as the actor loses, the sacrifice pays off only for more than 2 siblings, versus more than 8 cousins.
-
-**(d) Inclusive fitness.** It reframes altruism as propagating shared genes. Reciprocal altruism instead expects a future return, and empathy-driven helping is a third explanation.`
+**(d) A complex task.** No. The same arousal impairs complex or unfamiliar tasks, so performance would likely drop with coworkers watching.`
     },
     {
       id: 'sp5-quiz1',
@@ -122,6 +92,39 @@ The 5-step decision model: **notice → interpret as emergency → assume respon
           }
         ]
       }
+    },
+    {
+      id: 'sp5-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** At a party, someone slumps over. Several guests glance over, see that no one else is reacting, and go back to their conversations.
+
+- **(a)** Did the guests complete step 1 (notice) of the bystander decision model?
+- **(b)** At which step did the helping process break down?
+- **(c)** What phenomenon blocked that step?
+- **(d)** What happens to the steps after it?
+
+**(a) Notice.** Yes: they glanced over, so they DID notice.
+
+**(b) Where it broke.** Step 2, interpreting the event as an emergency: because everyone else looked calm, each guest assumed it was not serious.
+
+**(c) The phenomenon.** Pluralistic ignorance: each person reads the others' calm as evidence that nothing is wrong.
+
+**(d) The rest of the chain.** Without an emergency to respond to, no one assumes responsibility, works out how to help or acts. Helping can fail at any stage; diffusion of responsibility would block step 3, but here the chain broke earlier.
+
+**Problem 3.** An animal will sacrifice itself if doing so saves enough relatives.
+
+- **(a)** By Hamilton's rule, when is kin-selected altruism favored?
+- **(b)** What share of genes do siblings and first cousins have in common?
+- **(c)** Must more siblings or more cousins be saved for the sacrifice to pay off?
+- **(d)** How does this explanation of altruism differ from reciprocal altruism?
+
+**(a) Hamilton's rule.** Altruism is favored when (relatedness × benefit to recipient) > (cost to actor).
+
+**(b) Relatedness.** Siblings share about 50% of their genes; first cousins about 12.5%.
+
+**(c) Siblings vs. cousins.** More cousins. With their higher relatedness, fewer siblings are needed for the inequality to hold: if each saved relative gains as much as the actor loses, the sacrifice pays off only for more than 2 siblings, versus more than 8 cousins.
+
+**(d) Inclusive fitness.** It reframes altruism as propagating shared genes. Reciprocal altruism instead expects a future return, and empathy-driven helping is a third explanation.`
     },
     {
       id: 'sp5-summary',

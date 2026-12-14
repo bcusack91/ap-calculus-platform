@@ -1,3 +1,5 @@
+import { couponFig } from './stats-figures'
+
 export const apStatsBinomGeomPart3Data = {
   topicSlug: 'binomial-geometric-apstats',
   sections: [
@@ -62,6 +64,7 @@ A store finds that 35% of customers use a coupon. Let $X$ = the number of coupon
       }
     },    {
       id: 'binomialgeometric-p3-context',
+      figure: couponFig,
       type: 'text' as const,
       content: `### Is a Result Surprising?
 

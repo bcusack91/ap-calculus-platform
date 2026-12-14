@@ -251,7 +251,7 @@ For the reaction: $\\text{2Al}(s) + 3\\text{Cl}_2(g) \\rightarrow 2\\text{AlCl}_
       id: 'or2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Identifying Redox** ✅
+**Part Check: Identifying Redox** ✅
       `,
       exercise: {
         questions: [

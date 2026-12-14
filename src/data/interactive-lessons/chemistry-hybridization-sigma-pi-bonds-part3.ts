@@ -237,7 +237,7 @@ $$\\boxed{\\text{Triple bond} = 1\\sigma + 2\\pi}$$
     {
       id: 'hy-3-8',
       type: 'multiple-choice',
-      title: 'Exit Quiz — Sigma and Pi Bonds',
+      title: 'Part Check: Sigma and Pi Bonds',
       content: 'Verify your understanding of sigma and pi bond concepts.',
       exercise: {
         questions: [

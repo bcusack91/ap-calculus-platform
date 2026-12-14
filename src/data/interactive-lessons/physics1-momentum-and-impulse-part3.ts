@@ -192,7 +192,7 @@ So the average force is the area under the graph divided by $\\Delta t$. This is
       id: 'mi3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Impulse-Momentum Theorem** ✅
+**Part Check: Impulse-Momentum Theorem** ✅
       `,
       exercise: {
         questions: [

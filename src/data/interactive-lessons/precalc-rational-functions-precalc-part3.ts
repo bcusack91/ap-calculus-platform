@@ -177,7 +177,7 @@ A hole is a **point**, not just an $x$-value. To find the full coordinates:
       id: 'p3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Holes & Removable Discontinuities** ✅
+**Part Check: Holes & Removable Discontinuities** ✅
       `,
       exercise: {
         questions: [

@@ -163,7 +163,7 @@ Two parallel plates are separated by $d = 5.0$ mm. The top plate is at $+600$ V 
       id: 'ef6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

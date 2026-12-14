@@ -195,7 +195,7 @@ Write each answer as a single trig function of $\\theta$ (type \`sec\` or \`sec(
       id: 'p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

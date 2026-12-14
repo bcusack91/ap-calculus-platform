@@ -165,7 +165,7 @@ The town has a finite number of households, so the model cannot remain valid ind
       id: 'elm7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Data Modeling** ✅
+**Part Check: Data Modeling** ✅
       `,
       exercise: {
         questions: [

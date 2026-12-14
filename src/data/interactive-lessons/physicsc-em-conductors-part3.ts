@@ -1,3 +1,5 @@
+import { concentricShellsFig } from './physicsc-em-figures'
+
 export const physCEMCondPart3Data = {
   topicSlug: "conductors-equilibrium-physics-c-em",
   sections: [
@@ -108,6 +110,7 @@ Combined with the constraint that total charge on plate 1 is $+Q$: $\\sigma_1 + 
     {
       id: 'ce3-concentric',
       type: 'text' as const,
+      figure: concentricShellsFig,
       content: `## Concentric Conducting Shells
 
 Inner shell (radius $a$, charge $+Q$) surrounded by outer shell (inner radius $b$, outer radius $c$, charge $-Q$).

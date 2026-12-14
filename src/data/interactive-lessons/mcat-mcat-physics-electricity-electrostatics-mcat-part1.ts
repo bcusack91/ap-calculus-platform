@@ -24,9 +24,12 @@ export const electrostaticsMcatPart1: LessonData = {
 | neutron | $0$ | locked in the nucleus |
 | electron | $-e$ | outside the nucleus, able to move |
 
-The **elementary charge** is $e = 1.6 \\times 10^{-19}\\;\\text{C}$. The SI unit, the **coulomb** (C), is an enormous amount of charge, so everyday static charges are measured in microcoulombs ($1\\;\\mu\\text{C} = 10^{-6}\\;\\text{C}$) or nanocoulombs ($1\\;\\text{nC} = 10^{-9}\\;\\text{C}$).
-
-**Neutral versus charged.** A neutral object has equal numbers of protons and electrons. A net charge means an imbalance:
+The **elementary charge** is $e = 1.6 \\times 10^{-19}\\;\\text{C}$. The SI unit, the **coulomb** (C), is an enormous amount of charge, so everyday static charges are measured in microcoulombs ($1\\;\\mu\\text{C} = 10^{-6}\\;\\text{C}$) or nanocoulombs ($1\\;\\text{nC} = 10^{-9}\\;\\text{C}$).`
+    },
+    {
+      id: 'esc1-intro-2',
+      type: 'text' as const,
+      content: `**Neutral versus charged.** A neutral object has equal numbers of protons and electrons. A net charge means an imbalance:
 
 - **In a solid, only electrons move**, because protons are locked in nuclei.
 - Gaining electrons makes an object **negative**; losing electrons makes it **positive**.
@@ -53,13 +56,6 @@ Here $n$ is the number of extra or missing electrons. Extra electrons give a neg
       exercise: {
         questions: [
           {
-            question: `A glass rod is rubbed with silk and becomes positively charged. This happens because:`,
-            options: [`The rod gains protons rubbed off the silk`, `Friction creates new positive charge on it`, `The rod loses electrons to the silk`, `Electrons flow from the silk onto the rod`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Charging by friction only ever transfers electrons: protons are locked in nuclei, and charge is never created. Losing electrons leaves the rod with more protons than electrons, a net positive charge. Electrons flowing ONTO the rod would make it negative.`
-          },
-          {
             question: `During a burst of activity, $5.0 \\times 10^{6}$ calcium ions ($\\text{Ca}^{2+}$) enter a cell. How much charge do they carry into the cell? ($e = 1.6 \\times 10^{-19}\\;\\text{C}$)`,
             options: [`$+1.6 \\times 10^{-12}\\;\\text{C}$`, `$+8.0 \\times 10^{-13}\\;\\text{C}$`, `$-1.6 \\times 10^{-12}\\;\\text{C}$`, `$+6.3 \\times 10^{25}\\;\\text{C}$`],
             correctAnswer: 0,
@@ -72,13 +68,6 @@ Here $n$ is the number of extra or missing electrons. Extra electrons give a neg
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `Charge is quantized, so every net charge divided by $e$ must give a whole number. $2.4 \\times 10^{-19}\\;\\text{C}$ is $1.5e$, which would need half an electron. The other values are $2e$, $5e$ and $30e$; the last one looks different only because of its power of ten.`
-          },
-          {
-            question: `A neutral plastic rod is rubbed with a neutral wool cloth, and the rod ends with a charge of $-3.2\\;\\text{nC}$. Which statement describes the cloth? ($e = 1.6 \\times 10^{-19}\\;\\text{C}$)`,
-            options: [`It has $-3.2\\;\\text{nC}$, having gained $2.0 \\times 10^{10}$ electrons`, `It has $+3.2\\;\\text{nC}$, having lost $2.0 \\times 10^{10}$ electrons`, `It has $+3.2\\;\\text{nC}$, having gained $2.0 \\times 10^{10}$ protons`, `It has $+1.6\\;\\text{nC}$, having lost $1.0 \\times 10^{10}$ electrons`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Charge is conserved and the pair started neutral, so the cloth must carry $+3.2\\;\\text{nC}$. It got there by losing $n = (3.2 \\times 10^{-9})/(1.6 \\times 10^{-19}) = 2.0 \\times 10^{10}$ electrons to the rod. Giving the cloth $-3.2\\;\\text{nC}$ would make the total $-6.4\\;\\text{nC}$, protons do not move between solids, and $+1.6\\;\\text{nC}$ halves the charge as if the two had shared it by contact.`
           }
         ]
       }
@@ -93,9 +82,35 @@ Here $n$ is the number of extra or missing electrons. Extra electrons give a neg
 
 Put a dab of extra charge on a metal object and it spreads over the whole **outer surface**, because like charges repel and get as far apart as they can. The same dab on a plastic object stays in one spot. Charge on a conductor settles where the free charges inside feel no net push; the next lesson describes this as zero electric field inside the metal.
 
-**The same split runs biology.** The fluids inside and outside a cell are salt solutions, so they conduct: their ions move. The lipid bilayer between them is an insulator. That is why a membrane can hold excess negative charge on its inner face and positive charge on its outer face, and why the many lipid layers of **myelin** insulate an axon. The short version: body fluids conduct, membranes insulate.
-
-### Charging by Friction, Conduction and Induction
+**The same split runs biology.** The fluids inside and outside a cell are salt solutions, so they conduct: their ions move. The lipid bilayer between them is an insulator. That is why a membrane can hold excess negative charge on its inner face and positive charge on its outer face, and why the many lipid layers of **myelin** insulate an axon. The short version: body fluids conduct, membranes insulate.`
+    },
+    {
+      id: 'esc1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Conductors and Insulators** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A glass rod is rubbed with silk and becomes positively charged. This happens because:`,
+            options: [`The rod gains protons rubbed off the silk`, `Friction creates new positive charge on it`, `The rod loses electrons to the silk`, `Electrons flow from the silk onto the rod`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Charging by friction only ever transfers electrons: protons are locked in nuclei, and charge is never created. Losing electrons leaves the rod with more protons than electrons, a net positive charge. Electrons flowing ONTO the rod would make it negative.`
+          },
+          {
+            question: `A neutral plastic rod is rubbed with a neutral wool cloth, and the rod ends with a charge of $-3.2\\;\\text{nC}$. Which statement describes the cloth? ($e = 1.6 \\times 10^{-19}\\;\\text{C}$)`,
+            options: [`It has $-3.2\\;\\text{nC}$, having gained $2.0 \\times 10^{10}$ electrons`, `It has $+3.2\\;\\text{nC}$, having lost $2.0 \\times 10^{10}$ electrons`, `It has $+3.2\\;\\text{nC}$, having gained $2.0 \\times 10^{10}$ protons`, `It has $+1.6\\;\\text{nC}$, having lost $1.0 \\times 10^{10}$ electrons`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Charge is conserved and the pair started neutral, so the cloth must carry $+3.2\\;\\text{nC}$. It got there by losing $n = (3.2 \\times 10^{-9})/(1.6 \\times 10^{-19}) = 2.0 \\times 10^{10}$ electrons to the rod. Giving the cloth $-3.2\\;\\text{nC}$ would make the total $-6.4\\;\\text{nC}$, protons do not move between solids, and $+1.6\\;\\text{nC}$ halves the charge as if the two had shared it by contact.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'esc1-charging-2',
+      type: 'text' as const,
+      content: `### Charging by Friction, Conduction and Induction
 
 There are three ways to give an object a net charge. In all three, electrons move and the total charge is conserved.
 
@@ -120,9 +135,12 @@ The sphere keeps a charge **OPPOSITE** to the rod's, and the rod loses none of i
 |---|---|---|
 | friction | yes (rubbing) | the two objects end opposite |
 | conduction | yes | same as the charged object |
-| induction | no (ground needed) | opposite to the charged object |
-
-**Polarization: why a charged object attracts a neutral one.** A charged rod attracts neutral scraps of paper, and a charged balloon sticks to a neutral wall. Nothing has been transferred; the charges inside the neutral object have only shifted.
+| induction | no (ground needed) | opposite to the charged object |`
+    },
+    {
+      id: 'esc1-charging-3',
+      type: 'text' as const,
+      content: `**Polarization: why a charged object attracts a neutral one.** A charged rod attracts neutral scraps of paper, and a charged balloon sticks to a neutral wall. Nothing has been transferred; the charges inside the neutral object have only shifted.
 
 - In a conductor, electrons move so that charge opposite to the rod gathers on the near side.
 - In an insulator, each atom's electron cloud shifts slightly, so every atom has a side a little nearer the rod.
@@ -133,6 +151,29 @@ This has a consequence worth memorizing. A charged object attracts both an oppos
 <!-- yield:low -->
 - The ranking of materials by how readily they give up electrons when rubbed is called the triboelectric series. You never need to memorize it.
 <!-- /yield -->`
+    },
+    {
+      id: 'esc1-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Conductors, Insulators & Charging** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A negatively charged balloon is pressed against a neutral painted wall and sticks there. Why is there a net attraction between the balloon and the wall?`,
+            options: [`The wall takes on a net charge opposite to the balloon's`, `Electrons jump across from the balloon and charge the wall`, `The wall's nearer, positive side is pulled harder than its farther, negative side is pushed`, `A neutral object is always pulled toward any nearby object`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The balloon polarizes the wall: electron clouds in the wall's atoms shift away, leaving positive charge slightly nearer the balloon than negative charge. The electric force is stronger at shorter distance, so the attraction wins. The wall stays neutral overall, so it has no net charge, and any electrons that did cross would make the wall negative and cause repulsion.`
+          },
+          {
+            question: `At rest, a neuron holds a thin layer of excess negative charge on the inner face of its membrane and excess positive charge on the outer face. Which electrical property makes this separation possible?`,
+            options: [`The membrane conducts, while the fluids on each side insulate`, `The lipid bilayer insulates, keeping apart the charges in two conducting fluids`, `Charge placed in a conducting fluid stays wherever it is put`, `The ions in the fluids on each side are fixed in place`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `The fluids on both sides are salt solutions whose ions move freely, so they conduct; the lipid bilayer between them is an insulator that ions cannot simply cross. That lets opposite charges sit on the two faces without flowing together. Swapping the roles fails because a conducting membrane would let the charges meet and cancel, and charge in a conductor does not stay put, since its ions are mobile.`
+          }
+        ]
+      }
     },
     {
       id: 'esc1-worked',
@@ -176,18 +217,11 @@ They flowed from A to B. As a check, A went from $-12$ to $-4.0\\;\\mu\\text{C}$
 **(d) Contact instead.** Negative. Contact shares the rod's own charge, so conduction gives the SAME sign as the rod, while induction gave the OPPOSITE sign in (c).`
     },
     {
-      id: 'esc1-quiz2',
+      id: 'esc1-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Conductors, Insulators & Charging** 🎯`,
+      content: `**Quick check: Sharing Charge Between Identical Spheres** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A negatively charged balloon is pressed against a neutral painted wall and sticks there. Why is there a net attraction between the balloon and the wall?`,
-            options: [`The wall takes on a net charge opposite to the balloon's`, `Electrons jump across from the balloon and charge the wall`, `The wall's nearer, positive side is pulled harder than its farther, negative side is pushed`, `A neutral object is always pulled toward any nearby object`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The balloon polarizes the wall: electron clouds in the wall's atoms shift away, leaving positive charge slightly nearer the balloon than negative charge. The electric force is stronger at shorter distance, so the attraction wins. The wall stays neutral overall, so it has no net charge, and any electrons that did cross would make the wall negative and cause repulsion.`
-          },
           {
             question: `A negatively charged rod is held near a neutral metal sphere on an insulating stand. A student touches the far side of the sphere with a finger, takes the finger away, and only then removes the rod. What is the sphere's final charge?`,
             options: [`Positive: electrons left through the finger`, `Negative: electrons arrived from the charged rod`, `Zero: the rod never made contact with the sphere`, `Negative: electrons came up through the finger`],
@@ -201,13 +235,6 @@ They flowed from A to B. As a check, A went from $-12$ to $-4.0\\;\\mu\\text{C}$
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `Take one contact at a time. X and Y share $+8.0\\;\\text{nC}$, so Y leaves with $+4.0\\;\\text{nC}$; then Y and Z share $+4.0 + (-4.0) = 0$, so each ends neutral. $+4.0\\;\\text{nC}$ stops after the first contact, $+2.0\\;\\text{nC}$ lets X share directly with Z, and $-2.0\\;\\text{nC}$ halves Z's charge while ignoring the charge Y brought to the contact.`
-          },
-          {
-            question: `At rest, a neuron holds a thin layer of excess negative charge on the inner face of its membrane and excess positive charge on the outer face. Which electrical property makes this separation possible?`,
-            options: [`The membrane conducts, while the fluids on each side insulate`, `The lipid bilayer insulates, keeping apart the charges in two conducting fluids`, `Charge placed in a conducting fluid stays wherever it is put`, `The ions in the fluids on each side are fixed in place`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `The fluids on both sides are salt solutions whose ions move freely, so they conduct; the lipid bilayer between them is an insulator that ions cannot simply cross. That lets opposite charges sit on the two faces without flowing together. Swapping the roles fails because a conducting membrane would let the charges meet and cancel, and charge in a conductor does not stay put, since its ions are mobile.`
           }
         ]
       }

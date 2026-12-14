@@ -235,7 +235,7 @@ Use $R = 0.0821$ L·atm/(mol·K).
       id: 'gl4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Molar Mass & Density** ✅
+**Part Check: Molar Mass & Density** ✅
       `,
       exercise: {
         questions: [

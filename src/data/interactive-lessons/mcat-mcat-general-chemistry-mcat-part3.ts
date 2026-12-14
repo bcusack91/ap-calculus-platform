@@ -155,7 +155,7 @@ $$V_1 = \\frac{M_2 V_2}{M_1} = \\frac{0.50 \\times 0.250}{12} = 0.0104 \\text{ L
 
 Colligative properties depend only on the **number of dissolved particles**, not their identity.
 
-$$i = \\text{van't Hoff factor (particles per formula unit in solution)}$$
+$i =$ van't Hoff factor (particles per formula unit in solution)
 
 | Solute | $i$ | Reason |
 |--------|-----|--------|

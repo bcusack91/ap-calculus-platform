@@ -48,6 +48,28 @@ export const englitShortFiction2Part7Data = {
 `
     },
     {
+      id: 'englitsh7-recap-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which draft thesis best follows the workflow's final step, naming a tension and a movement through the passage?`,
+            options: [
+              `The narrator uses repetition, imagery and exclamation to describe one tense night in an old house.`,
+              `As the narrator's confident claims give way to frantic repetition, the passage exposes his guilt.`,
+              `The passage tells of a man who commits a crime and then confesses it to the visiting officers.`,
+              `The narrator is clearly insane, and every detail in the passage proves he cannot be trusted.`
+            ],
+            correctAnswer: 1,
+            explanation: `Step 6 asks for a thesis that names a tension and a movement, and only the thesis about confidence giving way to frantic repetition traces a change across the passage. A list of devices names tools but makes no interpretation, and the claim that he is "clearly insane" offers no movement.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh7-passage',
       type: 'text' as const,
       content: `

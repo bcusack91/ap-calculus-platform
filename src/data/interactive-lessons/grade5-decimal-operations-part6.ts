@@ -41,12 +41,12 @@ Apply decimal skills to real-world problems:
       exercise: {
         questions: [
           {
-                    "question": "You buy 3 items at $4.25 each. Total cost?",
+                    "question": "You buy 3 items at \\$4.25 each. Total cost?",
                     "options": [
-                              "$12.75",
-                              "$7.25",
-                              "$12.25",
-                              "$42.50"
+                              "\\$12.75",
+                              "\\$7.25",
+                              "\\$12.25",
+                              "\\$42.50"
                     ],
                     "correctAnswer": 0,
                     "explanation": "3 × \\$4.25 = \\$12.75."
@@ -83,8 +83,8 @@ Apply decimal skills to real-world problems:
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"To find the total cost of multiple items, you","options":["Multiply price × quantity","Divide price by quantity","Add all prices then multiply","Subtract"]},{"label":"If you pay \\$10 for a \\$3.80 item, your change is","options":["$6.20","$7.20","$6.80","$33.80"]}],
-        correctAnswers: ["Multiply price × quantity","$6.20"],
+        dropdowns: [{"label":"To find the total cost of multiple items, you","options":["Multiply price × quantity","Divide price by quantity","Add all prices then multiply","Subtract"]},{"label":"If you pay \\$10 for a \\$3.80 item, your change is","options":["\\$6.20","\\$7.20","\\$6.80","\\$33.80"]}],
+        correctAnswers: ["Multiply price × quantity","\\$6.20"],
         hint1: "Price per item × number of items.",
         hint2: "\\$10.00 − \\$3.80.",
         explanation: "Total = price × quantity. \\$10.00 − \\$3.80 = \\$6.20."
@@ -115,10 +115,10 @@ Apply decimal skills to real-world problems:
           {
                     "question": "\\$10.00 − \\$3.47 = ?",
                     "options": [
-                              "$6.53",
-                              "$7.53",
-                              "$6.47",
-                              "$3.47"
+                              "\\$6.53",
+                              "\\$7.53",
+                              "\\$6.47",
+                              "\\$3.47"
                     ],
                     "correctAnswer": 0,
                     "explanation": "\\$10.00 − \\$3.47 = \\$6.53."

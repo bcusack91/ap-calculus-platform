@@ -50,6 +50,37 @@ $2x + 7(-2) = -2$ → $2x = 12$ → $x = +6$ (Cr is +6, a strong oxidizing agent
 `
     },
     {
+      id: 'gc7-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Redox & Cell Potentials** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `What is the oxidation state of Mn in $\\text{KMnO}_4$?`,
+            options: [
+              `$+7$`,
+              `$+4$`,
+              `$+2$`,
+              `$+6$`
+            ],
+            correctAnswer: 0,
+            explanation: `$K = +1$, each $O = -2$. Total: $1 + x + 4(-2) = 0$ → $x = +7$. $\\text{KMnO}_4$ is permanganate, Mn(VII), a powerful oxidizing agent commonly used in MCAT redox passages.`
+          },
+          {
+            question: `In the reaction $\\text{Mg} + \\text{CuSO}_4 \\to \\text{MgSO}_4 + \\text{Cu}$, magnesium is:`,
+            options: [
+              `The oxidizing agent (gains electrons)`,
+              `The reducing agent (loses electrons, is oxidized)`,
+              `Neither reduced nor oxidized`,
+              `The catalyst`
+            ],
+            correctAnswer: 1,
+            explanation: `Mg goes from 0 to +2: loss of electrons = oxidation. Mg is oxidized → it is the reducing agent (reduces $\\text{Cu}^{2+}$ to Cu). $Cu^{2+}$ is the oxidizing agent.`
+          }
+        ]
+      }
+    },
+    {
       id: 'gc7-cells',
       type: 'text' as const,
       content: `## Galvanic & Electrolytic Cells
@@ -94,9 +125,9 @@ Also: $\\Delta G° = -RT\\ln K$, so a positive $E°_{cell}$ → $K > 1$ → prod
 `
     },
     {
-      id: 'gc7-quiz1',
+      id: 'gc7-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Redox & Cell Potentials** 🎯`,
+      content: `**Quick check: Galvanic & Electrolytic Cells** 🎯`,
       exercise: {
         questions: [
           {
@@ -120,28 +151,6 @@ Also: $\\Delta G° = -RT\\ln K$, so a positive $E°_{cell}$ → $K > 1$ → prod
             ],
             correctAnswer: 1,
             explanation: `$\\text{Cu}^{2+} + 2e^- \\to \\text{Cu}$ is a reduction. Reduction occurs at the cathode. In electroplating, the object to be plated is the cathode.`
-          },
-          {
-            question: `What is the oxidation state of Mn in $\\text{KMnO}_4$?`,
-            options: [
-              `$+7$`,
-              `$+4$`,
-              `$+2$`,
-              `$+6$`
-            ],
-            correctAnswer: 0,
-            explanation: `$K = +1$, each $O = -2$. Total: $1 + x + 4(-2) = 0$ → $x = +7$. $\\text{KMnO}_4$ is permanganate, Mn(VII), a powerful oxidizing agent commonly used in MCAT redox passages.`
-          },
-          {
-            question: `In the reaction $\\text{Mg} + \\text{CuSO}_4 \\to \\text{MgSO}_4 + \\text{Cu}$, magnesium is:`,
-            options: [
-              `The oxidizing agent (gains electrons)`,
-              `The reducing agent (loses electrons, is oxidized)`,
-              `Neither reduced nor oxidized`,
-              `The catalyst`
-            ],
-            correctAnswer: 1,
-            explanation: `Mg goes from 0 to +2: loss of electrons = oxidation. Mg is oxidized → it is the reducing agent (reduces $\\text{Cu}^{2+}$ to Cu). $Cu^{2+}$ is the oxidizing agent.`
           },
           {
             question: `If $E°_{cell}$ is positive under standard conditions, which statement is true?`,

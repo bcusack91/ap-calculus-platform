@@ -1,3 +1,5 @@
+import { mitochondrionFig } from './bio-figures'
+
 export const bioCellStructurePart5Data = {
   topicSlug: 'cell-structure-organelles',
   sections: [
@@ -22,6 +24,7 @@ export const bioCellStructurePart5Data = {
     },
     {
       id: 'cs5-mitochondria',
+      figure: mitochondrionFig,
       type: 'text' as const,
       content: `
 ## 🔋 Mitochondria — Powerhouses of the Cell
@@ -246,7 +249,7 @@ Enter the correct term for each description.
       id: 'cs5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Energy Organelles** ✅
+**Part Check: Energy Organelles** ✅
       `,
       exercise: {
         questions: [

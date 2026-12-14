@@ -196,7 +196,7 @@ At equilibrium: $[\\text{NO}_2] = 0.40$ M
       id: 'ic2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Solving for K** ✅
+**Part Check: Solving for K** ✅
       `,
       exercise: {
         questions: [

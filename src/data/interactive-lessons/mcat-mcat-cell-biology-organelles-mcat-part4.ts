@@ -19,9 +19,12 @@ export const mcatCellOrganellesPart4Data = {
 <!-- /yield -->
 
 - **Nucleolus**: not membrane-bound; the site of rRNA transcription (RNA Pol I) and ribosomal subunit assembly. Cells ramping up protein synthesis grow larger nucleoli.
-- Key consequence of the envelope: **transcription and translation are uncoupled in eukaryotes** — splicing happens before export, so introns never meet a ribosome. Prokaryotes, lacking a nucleus, translate mRNA while it is still being made.
-
-### Organelles Are Not Static — Dynamics & Contact Sites
+- Key consequence of the envelope: **transcription and translation are uncoupled in eukaryotes** — splicing happens before export, so introns never meet a ribosome. Prokaryotes, lacking a nucleus, translate mRNA while it is still being made.`
+    },
+    {
+      id: 'org4-intro-2',
+      type: 'text' as const,
+      content: `### Organelles Are Not Static — Dynamics & Contact Sites
 
 | Process | Machinery | Why it matters |
 |---------|-----------|----------------|
@@ -51,44 +54,6 @@ Organelle passages almost never ask "what does the Golgi do?" They give you an *
 4. **Check the gradient**: pH, Ca$^{2+}$, redox, or Ran-GTP — many answers reduce to "the gradient that powers this step collapsed."`
     },
     {
-      id: 'org4-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Nuclear Transport Experiment
-
-**Problem 1.** Fluorescent proteins are microinjected into fibroblast cytosol and imaged 30 minutes later. **Protein A** (25 kDa, no targeting sequences) equilibrates between cytosol and nucleus; **Protein B** (90 kDa, carries an NLS) concentrates strongly in the nucleus.
-
-- **(a)** Why does Protein A enter the nucleus without an NLS, and why does it equilibrate rather than accumulate?
-- **(b)** How does Protein B get into the nucleus?
-- **(c)** What does Protein B's bright nucleus say about energy, and where does that energy come from?
-
-**(a) Passive diffusion.** At 25 kDa, Protein A is below the ~40 kDa passive-diffusion limit of the nuclear pore. Diffusion cannot concentrate anything, so it reaches equal brightness on both sides rather than accumulating.
-
-**(b) Signal-dependent import.** At 90 kDa, Protein B is too large to diffuse through. Importins bind its NLS and ferry it through the pore — receptor-mediated import.
-
-**(c) Uphill transport.** The nucleus becomes BRIGHTER than the cytosol: movement against a concentration gradient, which requires energy. The energy source is the Ran-GTP gradient, not ATP hydrolysis at the pore itself.
-
-**Problem 2.** **Protein C** is the same 90 kDa NLS protein, injected into cells pretreated with a drug that locks Ran in its GDP-bound state everywhere. Its fluorescence stays cytosolic.
-
-- **(a)** Why does the drug block import of Protein C?
-- **(b)** Would 25 kDa Protein A still reach the nucleus in drug-treated cells?
-- **(c)** Which step of import does the drug leave intact, and which does it break?
-
-**(a) No cargo release.** Cargo release inside the nucleus requires Ran-GTP binding to importin. With Ran trapped as Ran-GDP, import complexes cannot be dissociated and importins cannot be recycled, so signal-dependent transport stalls.
-
-**(b) Diffusion is unaffected.** Yes. Passive diffusion of small proteins does not use Ran, so Protein A still equilibrates between cytosol and nucleus.
-
-**(c) Recognition vs direction.** The drug separates the **recognition step** (NLS binding by importin, intact) from the **directionality step** (the Ran gradient, broken).
-
-**Problem 3.** A passage reports that a protein kept out of the nucleus in interphase suddenly gains access to chromatin only in M phase.
-
-- **(a)** Does this observation need a nuclear-transport explanation?
-- **(b)** What molecular event removes the barrier, and when is it restored?
-
-**(a) No transport needed.** During mitosis the whole pore system is moot: the nuclear envelope breaks down, so compartmentalization vanishes and any protein can reach chromatin.
-
-**(b) Lamin phosphorylation.** Mitotic CDKs phosphorylate the lamins, dissolving the envelope in prometaphase; dephosphorylation rebuilds it in telophase, restoring the barrier.`
-    },
-    {
       id: 'org4-quiz1',
       type: 'multiple-choice' as const,
       content: `**Nucleus, Dynamics & Integration** 🎯`,
@@ -114,7 +79,57 @@ Organelle passages almost never ask "what does the Golgi do?" They give you an *
             correctAnswer: 2,
             yield: 'MEDIUM',
             explanation: `The lamina is a shell of lamin intermediate filaments; mitotic CDK (cyclin B-CDK1) phosphorylation makes lamins disassemble, and the envelope fragments into vesicles/ER until telophase, when phosphatases reverse the modification. It is a reversible phosphorylation switch — no proteolysis or membrane fusion with the cell surface is involved. The same add-phosphate/remove-phosphate logic runs the whole cell cycle lesson.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'org4-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Nuclear Transport Experiment
+
+**Problem 1.** Fluorescent proteins are microinjected into fibroblast cytosol and imaged 30 minutes later. **Protein A** (25 kDa, no targeting sequences) equilibrates between cytosol and nucleus; **Protein B** (90 kDa, carries an NLS) concentrates strongly in the nucleus.
+
+- **(a)** Why does Protein A enter the nucleus without an NLS, and why does it equilibrate rather than accumulate?
+- **(b)** How does Protein B get into the nucleus?
+- **(c)** What does Protein B's bright nucleus say about energy, and where does that energy come from?
+
+**(a) Passive diffusion.** At 25 kDa, Protein A is below the ~40 kDa passive-diffusion limit of the nuclear pore. Diffusion cannot concentrate anything, so it reaches equal brightness on both sides rather than accumulating.
+
+**(b) Signal-dependent import.** At 90 kDa, Protein B is too large to diffuse through. Importins bind its NLS and ferry it through the pore — receptor-mediated import.
+
+**(c) Uphill transport.** The nucleus becomes BRIGHTER than the cytosol: movement against a concentration gradient, which requires energy. The energy source is the Ran-GTP gradient, not ATP hydrolysis at the pore itself.`
+    },
+    {
+      id: 'org4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** **Protein C** is the same 90 kDa NLS protein, injected into cells pretreated with a drug that locks Ran in its GDP-bound state everywhere. Its fluorescence stays cytosolic.
+
+- **(a)** Why does the drug block import of Protein C?
+- **(b)** Would 25 kDa Protein A still reach the nucleus in drug-treated cells?
+- **(c)** Which step of import does the drug leave intact, and which does it break?
+
+**(a) No cargo release.** Cargo release inside the nucleus requires Ran-GTP binding to importin. With Ran trapped as Ran-GDP, import complexes cannot be dissociated and importins cannot be recycled, so signal-dependent transport stalls.
+
+**(b) Diffusion is unaffected.** Yes. Passive diffusion of small proteins does not use Ran, so Protein A still equilibrates between cytosol and nucleus.
+
+**(c) Recognition vs direction.** The drug separates the **recognition step** (NLS binding by importin, intact) from the **directionality step** (the Ran gradient, broken).
+
+**Problem 3.** A passage reports that a protein kept out of the nucleus in interphase suddenly gains access to chromatin only in M phase.
+
+- **(a)** Does this observation need a nuclear-transport explanation?
+- **(b)** What molecular event removes the barrier, and when is it restored?
+
+**(a) No transport needed.** During mitosis the whole pore system is moot: the nuclear envelope breaks down, so compartmentalization vanishes and any protein can reach chromatin.
+
+**(b) Lamin phosphorylation.** Mitotic CDKs phosphorylate the lamins, dissolving the envelope in prometaphase; dephosphorylation rebuilds it in telophase, restoring the barrier.`
+    },
+    {
+      id: 'org4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Problem 2** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Cells expressing a dominant-negative Drp1 (blocking mitochondrial fission) accumulate elongated, hyperfused mitochondria. Which downstream defect is the most direct prediction?`,
             options: [`Damaged segments cannot be pinched off and sent to mitophagy`, `Loss of the proton gradient across the inner membrane`, `Failure to transcribe nuclear-encoded mitochondrial genes`, `Immediate arrest of glycolysis in the cytosol`],

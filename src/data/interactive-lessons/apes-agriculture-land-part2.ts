@@ -206,7 +206,7 @@ $$\\text{Percent change} = \\frac{3.0 - 1.2}{1.2} \\times 100 = \\frac{1.8}{1.2}
 
 ### Worked Example 2: Converting Units (illustrative data)
 
-Convert 3.0 t/ha to grams per square meter. Use 1 t = 1,000,000 g and 1 ha = 10,000 $m^{2}$:
+Convert 3.0 t/ha to grams per square meter. Use 1 t = 1,000,000 g and 1 ha = 10,000 $\\text{m}^{2}$:
 
 $$3.0\\ \\frac{\\text{t}}{\\text{ha}} \\times \\frac{1{,}000{,}000\\ \\text{g}}{1\\ \\text{t}} \\times \\frac{1\\ \\text{ha}}{10{,}000\\ m^{2}} = 300\\ \\text{g}/m^{2}$$
 

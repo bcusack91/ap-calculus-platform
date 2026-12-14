@@ -218,7 +218,7 @@ This chart is essential for the AP exam — memorize it!
     {
       id: 'vg-5-8',
       type: 'multiple-choice',
-      title: 'Part 5 Exit Quiz',
+      title: 'Part 5 Check',
       content: 'Test the full prediction method.',
       exercise: {
         questions: [

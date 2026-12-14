@@ -608,7 +608,7 @@ You can now (1) tell a rate from a ratio, (2) find a unit rate, (3) compare deal
       {
         id: 'rur5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

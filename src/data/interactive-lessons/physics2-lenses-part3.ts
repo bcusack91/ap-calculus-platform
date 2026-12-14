@@ -169,7 +169,7 @@ For a converging lens, select the correct image type for each object position:
       id: 'ln3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

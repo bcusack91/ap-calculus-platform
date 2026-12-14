@@ -121,7 +121,7 @@ const questions: EntranceQuizQuestion[] = [
     id: 'bnmg-ent-4a',
     question:
       'Red-green color blindness is X-linked recessive. A color-blind man ($X^cY$) and a carrier woman ($X^CX^c$) have a daughter. What is the probability that she is color-blind?',
-    options: ['0', '$\\frac{1}{4}$', '$\\frac{1}{2}$', '1'],
+    options: ['$0$', '$\\frac{1}{4}$', '$\\frac{1}{2}$', '$1$'],
     correctIndex: 2,
     explanation:
       'A daughter always receives her father\'s only X, here $X^c$. From her carrier mother she receives $X^c$ half the time, so she is $X^cX^c$ (color-blind) with probability $\\frac{1}{2}$. $\\frac{1}{4}$ is the chance for a child of unknown sex.',

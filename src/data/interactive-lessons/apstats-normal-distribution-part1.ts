@@ -1,8 +1,11 @@
+import { empiricalRuleIqFig } from './stats-figures'
+
 export const apStatsNormalDistPart1Data = {
   topicSlug: 'normal-distribution-apstats',
   sections: [
     {
       id: 'apstats-normaldistribution-p1-intro',
+      figure: empiricalRuleIqFig,
       type: 'text' as const,
       content: `# 📊 The Normal Distribution
 

@@ -103,7 +103,7 @@ $F_{lift} \\approx \\Delta P \\cdot A = \\tfrac{1}{2}\\rho_{air}(v_{top}^2 - v_{
 
 2) An airfoil has $v_{top} = 80$ m/s, $v_{bot} = 60$ m/s. Pressure difference $\\Delta P = P_{bot} - P_{top}$ (Pa)?
 
-3) Wing area = 12 $m^{2}$. Lift force using the $\\Delta P$ from Q2 (N)?
+3) Wing area = 12 $\\text{m}^{2}$. Lift force using the $\\Delta P$ from Q2 (N)?
       `,
       exercise: {
         boxes: 3,
@@ -153,12 +153,12 @@ $F_{lift} \\approx \\Delta P \\cdot A = \\tfrac{1}{2}\\rho_{air}(v_{top}^2 - v_{
       id: 'fbe5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Real-World Applications** ✅
+**Part Check: Real-World Applications** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'An airfoil with surface area $A = 10$ $m^{2}$ has air speeds $v_{top} = 100$ m/s and $v_{bot} = 90$ m/s ($\\rho_{air} = 1.2$). Approximate lift force?',
+            question: 'An airfoil with surface area $A = 10$ $\\text{m}^{2}$ has air speeds $v_{top} = 100$ m/s and $v_{bot} = 90$ m/s ($\\rho_{air} = 1.2$). Approximate lift force?',
             options: [
               '$600$ N',
               '$1140$ N',
@@ -169,7 +169,7 @@ $F_{lift} \\approx \\Delta P \\cdot A = \\tfrac{1}{2}\\rho_{air}(v_{top}^2 - v_{
             explanation: '$\\Delta P = \\tfrac{1}{2}(1.2)(100^2 - 90^2) = 0.6(1900) = 1140$ Pa. $F = \\Delta P \\cdot A = 1140 \\times 10 = 11{,}400$ N. Stopping at $\\Delta P$ gives 1140; forgetting the ½ gives 22,800 N; using $(v_{top} - v_{bot})^2$ gives only 600 N.'
           },
           {
-            question: 'A Pitot tube on a small plane shows $P_{stag} - P_{static} = 1500$ Pa. The airspeed ($\\rho_{air} = 1.2$ $kg/m^{3}$)?',
+            question: 'A Pitot tube on a small plane shows $P_{stag} - P_{static} = 1500$ Pa. The airspeed ($\\rho_{air} = 1.2$ $\\text{kg/m}^{3}$)?',
             options: [
               '$35$ m/s',
               '$50$ m/s',

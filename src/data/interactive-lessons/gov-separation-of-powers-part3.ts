@@ -18,7 +18,7 @@ export const govSeparationOfPowersPart3Data = {
 | Landmark "constitutional moments" |
 | Patterns of branch supremacy over time |
 
-> 🔑 Key idea: Inter-branch conflicts are not exceptional — they are the NORMAL operation of separation of powers. Studying landmark conflicts reveals patterns of when and how each branch dominates.
+> 🔑 Key idea: Inter-branch conflicts are not exceptional: they are the NORMAL operation of separation of powers. Studying landmark conflicts reveals patterns of when and how each branch dominates.
       `
     },
     {
@@ -58,33 +58,6 @@ export const govSeparationOfPowersPart3Data = {
 | *Cooper v. Aaron* | 1958 | Judicial → State | Court establishes judicial supremacy over constitutional interpretation |
 | *Baker v. Carr* (REQUIRED) | 1962 | Judicial → State | "One person, one vote" — judicial review of legislative apportionment |
 | *United States v. Nixon* | 1974 | Judicial → Executive | Executive privilege not absolute; Nixon must turn over tapes |
-
-## Landmark "Constitutional Moments"
-
-| Constitutional moment | Year(s) | Significance |
-|---|---|---|
-| **Federalist Era** | 1789-1800 | Establishment of federal government; Bill of Rights; Marbury foundation |
-| **Reconstruction** | 1865-77 | 13th, 14th, 15th Amendments; Andrew Johnson impeachment; federal authority over states |
-| **Progressive Era** | 1890s-1920s | 16th, 17th, 18th, 19th Amendments; growth of federal regulation |
-| **New Deal Constitutional Revolution** | 1933-37 | Massive expansion of federal commerce + spending power; cooperative federalism |
-| **Civil Rights Era** | 1954-65 | Brown v. Board, CRA, VRA; federal supremacy over state segregation |
-| **Watergate Era** | 1973-74 | Limits on executive power; restoration of congressional authority |
-| **Modern Federalism Revival** | 1995-present | Lopez (required), Morrison, NFIB |
-
-## Patterns of Branch Supremacy
-
-| Era | Dominant branch | Why |
-|---|---|---|
-| 1789-1800 | Legislative (Federalist Era) | Constitutional novelty; presidential restraint |
-| 1801-29 | Judicial (Marshall Court) | Marbury 1803, McCulloch 1819, Gibbons 1824 |
-| 1829-50 | Executive (Jackson era) | Strong populist presidency; veto used aggressively |
-| 1865-77 | Legislative (Radical Reconstruction) | Civil War aftermath; Andrew Johnson impeachment |
-| 1877-1933 | Mixed | Gilded Age + Progressive Era; Court limits federal regulation |
-| 1933-69 | Executive (New Deal/Cold War/Great Society) | Crisis-driven expansion; "Imperial Presidency" (Schlesinger 1973) |
-| 1973-2000 | Mixed/Legislative resurgence | Watergate; War Powers Resolution 1973; Budget Act 1974 |
-| 2001-present | Executive resurgence | Post-9/11 expansion; unitary-executive theory; gridlocked Congress |
-
-> 🔑 Key takeaway: The framers designed checks and balances to PREVENT permanent dominance by any one branch — but historical patterns show that crisis (Civil War, New Deal, 9/11) typically tilts power toward the executive. Restoration of inter-branch balance has historically required either constitutional amendment (post-Civil War) or major scandal (Watergate).
       `
     },
     {
@@ -135,12 +108,6 @@ export const govSeparationOfPowersPart3Data = {
             answer: 'impeachment',
             acceptableAnswers: ['impeachment', 'Impeachment', 'impeach'],
             hint: 'EK 1.6.B.2 — the Senate then holds the trial.'
-          },
-          {
-            prompt: "The Federalist paper in which Madison explains how separation of powers and checks and balances control abuses by majorities: Federalist No. ___.",
-            answer: '51',
-            acceptableAnswers: ['51', 'No. 51', 'Federalist 51', 'Federalist No. 51'],
-            hint: '"Ambition must be made to counteract ambition."'
           }
         ]
       }
@@ -169,6 +136,53 @@ export const govSeparationOfPowersPart3Data = {
         hint2: 'EK 1.6.B.2 — the House charges, the Senate tries.',
         hint3: 'EK 2.5.A.1 — the Senate checks the appointment power; Bork is a CED illustrative failed appointment.',
         explanation: 'Each example is a different check (EK 1.6.A.1, 1.6.B.2, 2.5.A.1): judicial review (Marbury) lets courts strike laws; impeachment (Johnson, Clinton — CED illustrative examples) lets Congress charge and try officials; Senate confirmation lets the Senate reject nominees (Bork). A presidential veto is the President\'s check on Congress.'
+      }
+    },
+    {
+      id: 'govsep3-content-2',
+      type: 'text' as const,
+      content: `
+## Landmark "Constitutional Moments"
+
+| Constitutional moment | Year(s) | Significance |
+|---|---|---|
+| **Federalist Era** | 1789-1800 | Establishment of federal government; Bill of Rights; Marbury foundation |
+| **Reconstruction** | 1865-77 | 13th, 14th, 15th Amendments; Andrew Johnson impeachment; federal authority over states |
+| **Progressive Era** | 1890s-1920s | 16th, 17th, 18th, 19th Amendments; growth of federal regulation |
+| **New Deal Constitutional Revolution** | 1933-37 | Massive expansion of federal commerce + spending power; cooperative federalism |
+| **Civil Rights Era** | 1954-65 | Brown v. Board, CRA, VRA; federal supremacy over state segregation |
+| **Watergate Era** | 1973-74 | Limits on executive power; restoration of congressional authority |
+| **Modern Federalism Revival** | 1995-present | Lopez (required), Morrison, NFIB |
+
+## Patterns of Branch Supremacy
+
+| Era | Dominant branch | Why |
+|---|---|---|
+| 1789-1800 | Legislative (Federalist Era) | Constitutional novelty; presidential restraint |
+| 1801-29 | Judicial (Marshall Court) | Marbury 1803, McCulloch 1819, Gibbons 1824 |
+| 1829-50 | Executive (Jackson era) | Strong populist presidency; veto used aggressively |
+| 1865-77 | Legislative (Radical Reconstruction) | Civil War aftermath; Andrew Johnson impeachment |
+| 1877-1933 | Mixed | Gilded Age + Progressive Era; Court limits federal regulation |
+| 1933-69 | Executive (New Deal/Cold War/Great Society) | Crisis-driven expansion; "Imperial Presidency" (Schlesinger 1973) |
+| 1973-2000 | Mixed/Legislative resurgence | Watergate; War Powers Resolution 1973; Budget Act 1974 |
+| 2001-present | Executive resurgence | Post-9/11 expansion; unitary-executive theory; gridlocked Congress |
+
+> 🔑 Key takeaway: The framers designed checks and balances to PREVENT permanent dominance by any one branch: but historical patterns show that crisis (Civil War, New Deal, 9/11) typically tilts power toward the executive. Restoration of inter-branch balance has historically required either constitutional amendment (post-Civil War) or major scandal (Watergate).
+      `
+    },
+    {
+      id: 'govsep3-input-2',
+      type: 'input-boxes' as const,
+      content: `**Quick recall — cases and checks**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "The Federalist paper in which Madison explains how separation of powers and checks and balances control abuses by majorities: Federalist No. ___.",
+            answer: '51',
+            acceptableAnswers: ['51', 'No. 51', 'Federalist 51', 'Federalist No. 51'],
+            hint: '"Ambition must be made to counteract ambition."'
+          }
+        ]
       }
     },
     {

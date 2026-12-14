@@ -588,7 +588,7 @@ Condense $\\log_b a + 3\\log_b c - \\log_b d$ one step at a time.`,
       {
         id: 'log5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

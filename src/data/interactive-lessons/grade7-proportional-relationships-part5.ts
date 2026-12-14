@@ -39,12 +39,12 @@ Tip: $0.20 \\times 45 = 9$. Total: $45 + 9 = 54$ → **\\$54** ✅
       exercise: {
         questions: [
           {
-                    "question": "$80 item + 10% tax. Total?",
+                    "question": "\\$80 item + 10% tax. Total?",
                     "options": [
-                              "$88",
-                              "$80",
-                              "$8",
-                              "$90"
+                              "\\$88",
+                              "\\$80",
+                              "\\$8",
+                              "\\$90"
                     ],
                     "correctAnswer": 0,
                     "explanation": "Tax: 0.10 × 80 = 8. Total: 80 + 8 = 88."
@@ -81,11 +81,11 @@ Tip: $0.20 \\times 45 = 9$. Total: $45 + 9 = 54$ → **\\$54** ✅
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"To find tax on an item, multiply price by","options":["Tax rate as a decimal","Tax rate as a whole number","100","The price again"]},{"label":"A 20% discount on $100 saves you","options":["$20","$80","$120","$2"]}],
-        correctAnswers: ["Tax rate as a decimal","$20"],
+        dropdowns: [{"label":"To find tax on an item, multiply price by","options":["Tax rate as a decimal","Tax rate as a whole number","100","The price again"]},{"label":"A 20% discount on \\$100 saves you","options":["\\$20","\\$80","\\$120","\\$2"]}],
+        correctAnswers: ["Tax rate as a decimal","\\$20"],
         hint1: "Convert percent to decimal.",
         hint2: "0.20 × 100.",
-        explanation: "Tax = price × rate. 0.20 × 100 = $20 saved."
+        explanation: "Tax = price × rate. 0.20 × 100 = \\$20 saved."
       }
     },
     {

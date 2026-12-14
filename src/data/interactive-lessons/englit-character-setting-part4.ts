@@ -46,6 +46,28 @@ The critic John Ruskin coined the term in *Modern Painters*, volume III (1856), 
 `
     },
     {
+      id: 'englitch4-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes, "The atmosphere of the story is the reader's growing unease." The best correction is that`,
+            options: [
+              `mood names the unease; atmosphere is the felt quality of the place`,
+              `atmosphere and mood are two names for one and the same effect`,
+              `atmosphere refers only to weather, not to rooms or to landscape`,
+              `setting is the right term, since setting includes the social world`
+            ],
+            correctAnswer: 0,
+            explanation: `The lesson says you name the atmosphere by pointing to the place and the mood by pointing to the reader, so the reader's unease is mood. Treating the two as interchangeable is the confusion the student's sentence already shows.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitch4-usher',
       type: 'text' as const,
       content: `
@@ -63,18 +85,6 @@ Poe's narrator rides toward the house of his boyhood friend, Roderick Usher.
 | The dashes: "upon the bleak walls—upon the vacant eye-like windows—..." | The syntax makes the narrator's gaze move item by item, each detail adding weight |
 | "vacant eye-like windows" | **Mirror**: the house has a face, and the face is empty |
 | "white trunks of decayed trees" | Decay in nature as well as in the building |
-
-### The house as the family
-
-The narrator explains that the local "peasantry" use the phrase "House of Usher" for "both the family and the family mansion." The name is a pun the story will make literal. Look at how closely Poe matches building and owner:
-
-| The house | Roderick Usher |
-|---|---|
-| "Minute fungi ... hanging in a fine tangled web-work from the eaves" | "hair of a more than web-like softness and tenuity" |
-| Stones crumbling while the whole stands: "a wild inconsistency between its still perfect adaptation of parts, and the crumbling condition of the individual stones" | A mind holding together while its parts give way |
-| "a barely perceptible fissure ... in a zigzag direction" down the wall | A hidden crack in the family line |
-
-At the end, the narrator flees and looks back. The "once barely-discernible fissure" widens under a "blood-red moon," the "mighty walls" rush "asunder," and the "tarn at my feet closed sullenly and silently over the fragments of the 'House of Usher.'" The family and the house end together. The setting does not just reflect the characters; it **enacts** their fate.
 `
     },
     {
@@ -95,7 +105,35 @@ At the end, the narrator flees and looks back. The "once barely-discernible fiss
             ],
             correctAnswer: 3,
             explanation: `"Eye-like" turns the windows into eyes and "vacant" empties them, so the house becomes a face with no life behind it. Roderick still lives there, the narrator sees clearly enough to list every detail, and the image concerns expression, not craftsmanship.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitch4-usher-2',
+      type: 'text' as const,
+      content: `
+### The house as the family
+
+The narrator explains that the local "peasantry" use the phrase "House of Usher" for "both the family and the family mansion." The name is a pun the story will make literal. Look at how closely Poe matches building and owner:
+
+| The house | Roderick Usher |
+|---|---|
+| "Minute fungi ... hanging in a fine tangled web-work from the eaves" | "hair of a more than web-like softness and tenuity" |
+| Stones crumbling while the whole stands: "a wild inconsistency between its still perfect adaptation of parts, and the crumbling condition of the individual stones" | A mind holding together while its parts give way |
+| "a barely perceptible fissure ... in a zigzag direction" down the wall | A hidden crack in the family line |
+
+At the end, the narrator flees and looks back. The "once barely-discernible fissure" widens under a "blood-red moon," the "mighty walls" rush "asunder," and the "tarn at my feet closed sullenly and silently over the fragments of the 'House of Usher.'" The family and the house end together. The setting does not just reflect the characters; it **enacts** their fate.
+`
+    },
+    {
+      id: 'englitch4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: `The narrator's remark that the peasantry use "House of Usher" for "both the family and the family mansion" chiefly prepares the reader to`,
             options: [
@@ -203,13 +241,40 @@ Jack London's "To Build a Fire" follows a man walking alone, except for a dog, t
 | "just precisely fifty degrees below zero" | He reduces the setting to a number, and his literal-mindedness becomes his fatal trait |
 
 The narrator then corrects him: "In reality, it was not merely colder than fifty below zero; it was colder than sixty below, than seventy below. It was seventy-five below zero." The gap between the man's reading of the setting and the setting itself is where the story's tension lives.
-
+`
+    },
+    {
+      id: 'englitch4-london-2',
+      type: 'text' as const,
+      content: `
 ### An antagonist without malice
 
 The cold in London's story never "hates" anyone; it has no feelings at all. That is why the story is not pathetic fallacy. The setting is an **indifferent** antagonist, and the man's tragedy is that he treats it as a fact rather than a force. In this story, reading a setting badly is a character flaw.
 
 > 💡 London's man is a warning for AP readers too. A student who sees only "the things, and not ... the significances" of a setting writes "the story is set in the cold Yukon" and stops. The essay point is in the significances.
 `
+    },
+    {
+      id: 'englitch4-quiz2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The narrator's statement that the man was "quick and alert in the things of life, but only in the things, and not in the significances" chiefly suggests that he`,
+            options: [
+              `registers the cold as a fact but cannot grasp what it means for him`,
+              `is too frightened by the cold to think clearly about his route`,
+              `is a careful, experienced planner who will survive the journey through skill`,
+              `cares more about reaching his gold claim than about his safety`
+            ],
+            correctAnswer: 0,
+            explanation: `He knows the temperature but not its "significances," such as his "frailty as a creature of temperature." He is not frightened, the narrator presents his alertness as a limitation rather than a strength, and nothing in the passage ranks gold above safety.`
+          }
+        ]
+      }
     },
     {
       id: 'englitch4-functions',
@@ -235,24 +300,13 @@ The cold in London's story never "hates" anyone; it has no feelings at all. That
 `
     },
     {
-      id: 'englitch4-quiz2',
+      id: 'englitch4-quiz2-2',
       type: 'multiple-choice' as const,
       content: `
 **AP-Style Practice** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: `The narrator's statement that the man was "quick and alert in the things of life, but only in the things, and not in the significances" chiefly suggests that he`,
-            options: [
-              `registers the cold as a fact but cannot grasp what it means for him`,
-              `is too frightened by the cold to think clearly about his route`,
-              `is a careful, experienced planner who will survive the journey through skill`,
-              `cares more about reaching his gold claim than about his safety`
-            ],
-            correctAnswer: 0,
-            explanation: `He knows the temperature but not its "significances," such as his "frailty as a creature of temperature." He is not frightened, the narrator presents his alertness as a limitation rather than a strength, and nothing in the passage ranks gold above safety.`
-          },
           {
             question: `Which of the following best describes the function of the setting in the opening of "To Build a Fire"?`,
             options: [

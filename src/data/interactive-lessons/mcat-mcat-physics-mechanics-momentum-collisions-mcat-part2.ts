@@ -35,45 +35,11 @@ Truly elastic collisions are rare macroscopically (billiard balls approximately;
 Equal masses, head-on **elastic** collision, one initially at rest: they **exchange velocities**. The mover stops dead; the target departs at the incoming speed — the Newton's-cradle result.`
     },
     {
-      id: 'mom2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Perfectly Inelastic Collision, Fully Audited
-
-**Problem.** A $2\\;\\text{kg}$ cart moving at $6\\;\\text{m/s}$ hits a stationary $4\\;\\text{kg}$ cart and couples to it.
-
-- **(a)** What is the total momentum before the collision?
-- **(b)** How fast does the coupled pair move, and is that speed sensible?
-- **(c)** How much kinetic energy is lost in the collision?
-- **(d)** What speed would a kinetic-energy equation wrongly predict, and why is it wrong?
-
-**(a) Momentum before.** $p = (2)(6) + (4)(0) = 12\\;\\text{kg}\\cdot\\text{m/s}$
-
-**(b) Final velocity.** With $p = 12\\;\\text{kg}\\cdot\\text{m/s}$ from (a): $v' = \\dfrac{p}{m_{total}} = \\dfrac{12}{6} = 2\\;\\text{m/s}$. Sanity check: the stuck pair moves slower than the incoming cart (mass grew, momentum did not), and its velocity lies between the two initial velocities.
-
-**(c) Kinetic energy audit.** $KE_{before} = \\tfrac{1}{2}(2)(6)^2 = 36\\;\\text{J}$ and, with $v' = 2\\;\\text{m/s}$ from (b), $KE_{after} = \\tfrac{1}{2}(6)(2)^2 = 12\\;\\text{J}$. Two-thirds ($24\\;\\text{J}$) became heat, sound and deformation: momentum survived, kinetic energy did not.
-
-**(d) The classic trap.** Setting $\\tfrac{1}{2}m_1v_1^2 = \\tfrac{1}{2}(m_1+m_2)v'^2$ assumes an elastic collision and gives $v' = \\sqrt{12} \\approx 3.5\\;\\text{m/s}$, which is wrong. When objects stick, momentum is the ONLY conserved quantity you may use across the impact.`
-    },
-    {
       id: 'mom2-quiz1',
       type: 'multiple-choice' as const,
       content: `**Conservation & Collision Types** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `In a collision between two carts with no external forces, which quantity is conserved regardless of the collision type?`,
-            options: [`Total momentum`, `Total kinetic energy`, `Both momentum and kinetic energy`, `Each cart's individual momentum`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Momentum conservation follows from Newton's third law alone, so it holds for elastic, inelastic, and perfectly inelastic collisions alike. Kinetic energy is conserved only in the elastic case, and individual momenta certainly change — that is what colliding means.`
-          },
-          {
-            question: `A $3\\;\\text{kg}$ cart moving at $4\\;\\text{m/s}$ collides with a stationary $1\\;\\text{kg}$ cart and they stick together. Their common final speed is:`,
-            options: [`$4\\;\\text{m/s}$`, `$1\\;\\text{m/s}$`, `$3\\;\\text{m/s}$`, `$12\\;\\text{m/s}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `$p = (3)(4) = 12\\;\\text{kg}\\cdot\\text{m/s}$ shared by $4\\;\\text{kg}$: $v' = 12/4 = 3\\;\\text{m/s}$. Check: slower than the incoming $4\\;\\text{m/s}$, as sticking requires.`
-          },
           {
             question: `Which collision type loses the maximum kinetic energy consistent with momentum conservation?`,
             options: [`Elastic`, `Any collision between unequal masses`, `Any collision where one object is initially at rest`, `Perfectly inelastic`],
@@ -94,6 +60,49 @@ Equal masses, head-on **elastic** collision, one initially at rest: they **excha
             correctAnswer: 2,
             yield: 'MEDIUM',
             explanation: `Equal masses in an elastic head-on collision exchange velocities. Both-at-$v/2$ is the perfectly INELASTIC outcome — it conserves momentum but loses half the KE, so it cannot be the elastic answer. The incoming ball cannot pass through unchanged, and both balls rebounding would give the system backward momentum it never had.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'mom2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Perfectly Inelastic Collision, Fully Audited
+
+**Problem.** A $2\\;\\text{kg}$ cart moving at $6\\;\\text{m/s}$ hits a stationary $4\\;\\text{kg}$ cart and couples to it.
+
+- **(a)** What is the total momentum before the collision?
+- **(b)** How fast does the coupled pair move, and is that speed sensible?
+- **(c)** How much kinetic energy is lost in the collision?
+- **(d)** What speed would a kinetic-energy equation wrongly predict, and why is it wrong?
+
+**(a) Momentum before.** $p = (2)(6) + (4)(0) = 12\\;\\text{kg}\\cdot\\text{m/s}$
+
+**(b) Final velocity.** With $p = 12\\;\\text{kg}\\cdot\\text{m/s}$ from (a): $v' = \\dfrac{p}{m_{total}} = \\dfrac{12}{6} = 2\\;\\text{m/s}$. Sanity check: the stuck pair moves slower than the incoming cart (mass grew, momentum did not), and its velocity lies between the two initial velocities.
+
+**(c) Kinetic energy audit.** $KE_{before} = \\tfrac{1}{2}(2)(6)^2 = 36\\;\\text{J}$ and, with $v' = 2\\;\\text{m/s}$ from (b), $KE_{after} = \\tfrac{1}{2}(6)(2)^2 = 12\\;\\text{J}$. Two-thirds ($24\\;\\text{J}$) became heat, sound and deformation: momentum survived, kinetic energy did not.
+
+**(d) The classic trap.** Setting $\\tfrac{1}{2}m_1v_1^2 = \\tfrac{1}{2}(m_1+m_2)v'^2$ assumes an elastic collision and gives $v' = \\sqrt{12} \\approx 3.5\\;\\text{m/s}$, which is wrong. When objects stick, momentum is the ONLY conserved quantity you may use across the impact.`
+    },
+    {
+      id: 'mom2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: A Perfectly Inelastic Collision, Fully Audited** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In a collision between two carts with no external forces, which quantity is conserved regardless of the collision type?`,
+            options: [`Total momentum`, `Total kinetic energy`, `Both momentum and kinetic energy`, `Each cart's individual momentum`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Momentum conservation follows from Newton's third law alone, so it holds for elastic, inelastic, and perfectly inelastic collisions alike. Kinetic energy is conserved only in the elastic case, and individual momenta certainly change — that is what colliding means.`
+          },
+          {
+            question: `A $3\\;\\text{kg}$ cart moving at $4\\;\\text{m/s}$ collides with a stationary $1\\;\\text{kg}$ cart and they stick together. Their common final speed is:`,
+            options: [`$4\\;\\text{m/s}$`, `$1\\;\\text{m/s}$`, `$3\\;\\text{m/s}$`, `$12\\;\\text{m/s}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$p = (3)(4) = 12\\;\\text{kg}\\cdot\\text{m/s}$ shared by $4\\;\\text{kg}$: $v' = 12/4 = 3\\;\\text{m/s}$. Check: slower than the incoming $4\\;\\text{m/s}$, as sticking requires.`
           }
         ]
       }

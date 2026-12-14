@@ -1,3 +1,5 @@
+import { deltaVFig } from './physicsc-mech-figures'
+
 export const physCCircMotionPart2Data = {
   topicSlug: "circular-motion-physics-c",
   sections: [
@@ -48,6 +50,7 @@ The minus sign in $\\vec{a} = -\\omega^2\\vec{r}$ shows the acceleration is **an
     {
       id: 'cm2-geometric',
       type: 'text' as const,
+      figure: deltaVFig,
       content: `## Method 2: Geometric/Limit Derivation
 
 Consider an object moving at constant speed $v$ around a circle of radius $r$. In a small time $\\Delta t$, the velocity vector rotates by angle $\\Delta\\theta = \\omega\\Delta t$.
@@ -113,13 +116,13 @@ At a fixed rotation rate, $a_c \\propto r$: points farther from the axle have la
       type: 'mcq' as const,
       question: 'A point on a wheel of radius $0.20$ m completes $5.0$ revolutions per second. Its centripetal acceleration is about:',
       options: [
-        '$197$ $m/s^{2}$',
-        '$39$ $m/s^{2}$',
-        '$6.3$ $m/s^{2}$',
-        '$987$ $m/s^{2}$'
+        '$197$ $\\text{m/s}^{2}$',
+        '$39$ $\\text{m/s}^{2}$',
+        '$6.3$ $\\text{m/s}^{2}$',
+        '$987$ $\\text{m/s}^{2}$'
       ],
       correctAnswer: 0,
-      explanation: '$a_c = 4\\pi^2 r f^2 = 4\\pi^2(0.20)(25) \\approx 197$ $m/s^{2}$. Forgetting to square $f$ gives 39, and 6.3 is the speed in m/s, not an acceleration.'
+      explanation: '$a_c = 4\\pi^2 r f^2 = 4\\pi^2(0.20)(25) \\approx 197$ $\\text{m/s}^{2}$. Forgetting to square $f$ gives 39, and 6.3 is the speed in m/s, not an acceleration.'
     },
     {
       id: 'cm2-mcq4',

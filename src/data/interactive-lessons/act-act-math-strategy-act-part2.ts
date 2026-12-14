@@ -19,11 +19,11 @@ Your calculator does exactly what you type, in order-of-operations order. Most c
 
 | You mean | Type it as | Common wrong entry → result |
 |----------|------------|-----------------------------|
-| $-3^2 = -9$ | -3^2 | correct as typed; but $(-3)^2 = 9$ needs parentheses |
+| $-3^2 = -9$ | \`-3^2\` | correct as typed; but $(-3)^2 = 9$ needs parentheses |
 | $\\frac{12}{2 \\cdot 3} = 2$ | 12 ÷ (2 × 3) | 12 ÷ 2 × 3 → 18 |
 | $\\frac{4 + 8}{2} = 6$ | (4 + 8) ÷ 2 | 4 + 8 ÷ 2 → 8 |
 | $\\sqrt{16 + 9} = 5$ | √(16 + 9) | √16 + 9 → 13 |
-| $2^{3 + 1} = 16$ | 2^(3 + 1) | 2^3 + 1 → 9 |
+| $2^{3 + 1} = 16$ | \`2^(3 + 1)\` | \`2^3 + 1\` → 9 |
 | $\\sin 30^\\circ = 0.5$ | sin(30) in **degree** mode | radian mode → about $-0.988$ |
 
 **Rule of thumb:** whenever a fraction bar, square root, or exponent covers more than one term, wrap that group in parentheses.

@@ -673,7 +673,7 @@ Did you notice the $x$-terms vanished in both problems above? That is completely
       {
         id: 'poly5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

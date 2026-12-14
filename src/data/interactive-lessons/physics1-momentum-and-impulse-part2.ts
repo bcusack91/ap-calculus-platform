@@ -180,7 +180,7 @@ NOT $|20 - 15| = 5$ m/s! Always use signed velocities.
           },
           {
             label: 'The SI unit of impulse is:',
-            options: ['N/s', 'N·s', '$kg\\cdot m/s^{2}$', 'J/s'],
+            options: ['N/s', 'N·s', '$\\text{kg·m/s}^{2}$', 'J/s'],
             correctIndex: 1,
             explanation: 'Impulse has units of N·s, which is equivalent to kg·m/s — the same units as momentum.'
           },
@@ -197,7 +197,7 @@ NOT $|20 - 15| = 5$ m/s! Always use signed velocities.
       id: 'mi2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Impulse** ✅
+**Part Check: Impulse** ✅
       `,
       exercise: {
         questions: [

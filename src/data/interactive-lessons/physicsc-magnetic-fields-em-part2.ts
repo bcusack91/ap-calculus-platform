@@ -1,3 +1,5 @@
+import { loopBesideWireFig } from './physicsc-em-figures'
+
 export const physCEMMagFieldsPart2Data = {
   topicSlug: 'magnetic-fields-physics-c-em',
   sections: [
@@ -50,6 +52,7 @@ where $L$ is the length of the parallel sides, $a$ the distance to the near side
     {
       id: 'physicsc-magnetic-fields-em-p2-worked',
       type: 'text' as const,
+      figure: loopBesideWireFig,
       content: `### Worked Example — Net Force on a Loop Beside a Long Wire
 
 A long straight wire carries $I_1 = 20\\text{ A}$. A rectangular loop in the same plane carries $I_2 = 5.0\\text{ A}$; its sides parallel to the wire have length $L = 0.30\\text{ m}$, the near side is $a = 0.050\\text{ m}$ from the wire, and the far side is $0.15\\text{ m}$ from it. The near-side current runs parallel to $I_1$. Find the net force on the loop.

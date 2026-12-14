@@ -42,7 +42,12 @@ The synthesis prompt tells you to indicate clearly which sources you use, throug
 - **Cite paraphrase and summary too.** A citation marks borrowed ideas, not just borrowed words.
 - **Name the author at least once.** "Olmsted" means more to a reader than "Source A," and his role as a park designer is often part of your point.
 - **Use the identity when it matters.** "Budget officials" and "a reformer who worked in the neighborhood" tell the reader why the source knows what it claims.
-
+`
+    },
+    {
+      id: 'englangs5-attribution-2',
+      type: 'text' as const,
+      content: `
 ## Signal Verbs That Tell the Truth
 
 A signal verb is a claim about the source's stance. "Riis says" is neutral but flat. "Riis insists" adds force. "Riis admits" would be wrong, because he concedes nothing in that passage.
@@ -152,25 +157,6 @@ Quote short. A phrase of three to ten words usually carries the meaning and leav
 ### Why Cherry-Picking Backfires
 
 Readers of a synthesis essay have the same sources you do. If you cite Olmsted's praise of crowds but your essay depends on parks being reachable, a reader who knows his phrase "may easily go" and Riis's three boys out of forty-eight sees what you left out. Using the inconvenient evidence yourself, and explaining why your claim survives it, is both more honest and more persuasive.
-
-## Using a Source as a Counterargument
-
-The strongest synthesis essays bring in a source that disagrees and respond to it. The pattern has three moves:
-
-1. **Concede fairly.** State the opposing source's point in its strongest, accurate form.
-2. **Respond.** Refute it, qualify your claim to absorb it, or reframe the issue.
-3. **Return.** Show how your claim stands after the exchange.
-
-> **Model (concede, qualify, return):** Admittedly, new parks are expensive: a four-acre park in the Mill District would cost \\$14 million to build and \\$600,000 a year to keep up (Source F). Yet that price buys a neighborhood what wealthier ones already have, since barely half of Mill District residents live within a ten-minute walk of a park, compared with 94 percent in Northgate (Source E). The budget office's stronger point is not the cost but the tenants' fear of being pushed out, a fear Addams's evicted neighbors confirm from a century ago (Source C). A city that builds where need is greatest must therefore build protections for current residents into the plan itself.
-
-| Move | Where it happens |
-|---|---|
-| Concede | "Admittedly, new parks are expensive..." (Source F stated accurately, with figures) |
-| Respond | "Yet that price buys..." (Source E reframes cost as a question of fairness) |
-| Qualify | "The budget office's stronger point..." (the writer adopts part of the opposing source) |
-| Return | "A city that builds where need is greatest must therefore..." (the refined claim) |
-
-> 🔑 **AP Connection:** A counterargument drawn from the sources does double duty. It adds a source toward Row B's minimum of three, and engaging real tensions among sources is one of the ways essays earn the sophistication point in Row C.
 `
     },
     {
@@ -202,7 +188,42 @@ The strongest synthesis essays bring in a source that disagrees and respond to i
             ],
             correctAnswer: 3,
             explanation: 'Leaving out the tenants, the part of Addams\'s account that cuts against the claim, is cherry-picking. Nothing in the scenario involves over-quoting, the prompt accepts any kind of source evidence, and author citations are acceptable.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs5-misuses-2',
+      type: 'text' as const,
+      content: `
+## Using a Source as a Counterargument
+
+The strongest synthesis essays bring in a source that disagrees and respond to it. The pattern has three moves:
+
+1. **Concede fairly.** State the opposing source's point in its strongest, accurate form.
+2. **Respond.** Refute it, qualify your claim to absorb it, or reframe the issue.
+3. **Return.** Show how your claim stands after the exchange.
+
+> **Model (concede, qualify, return):** Admittedly, new parks are expensive: a four-acre park in the Mill District would cost \\$14 million to build and \\$600,000 a year to keep up (Source F). Yet that price buys a neighborhood what wealthier ones already have, since barely half of Mill District residents live within a ten-minute walk of a park, compared with 94 percent in Northgate (Source E). The budget office's stronger point is not the cost but the tenants' fear of being pushed out, a fear Addams's evicted neighbors confirm from a century ago (Source C). A city that builds where need is greatest must therefore build protections for current residents into the plan itself.
+
+| Move | Where it happens |
+|---|---|
+| Concede | "Admittedly, new parks are expensive..." (Source F stated accurately, with figures) |
+| Respond | "Yet that price buys..." (Source E reframes cost as a question of fairness) |
+| Qualify | "The budget office's stronger point..." (the writer adopts part of the opposing source) |
+| Return | "A city that builds where need is greatest must therefore..." (the refined claim) |
+
+> 🔑 **AP Connection:** A counterargument drawn from the sources does double duty. It adds a source toward Row B's minimum of three, and engaging real tensions among sources is one of the ways essays earn the sophistication point in Row C.
+`
+    },
+    {
+      id: 'englangs5-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Which sentence best uses Practice Source F as a counterargument and then responds to it?',
             options: [

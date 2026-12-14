@@ -91,19 +91,19 @@ Because everything flows downhill to the outlet, a problem anywhere in a watersh
 
 ### Worked Example: Runoff Volume
 
-A storm drops 2.0 cm of rain on a 50 $km^{2}$ watershed. In its forested condition, 10% of the rain becomes surface runoff. How many cubic meters of runoff is that?
+A storm drops 2.0 cm of rain on a 50 $\\text{km}^{2}$ watershed. In its forested condition, 10% of the rain becomes surface runoff. How many cubic meters of runoff is that?
 
 1. Convert rainfall depth to meters: $2.0\\ \\text{cm} \\div 100 = 0.020\\ \\text{m}$
 2. Convert area to $m^{2}$: $50\\ km^{2} \\times 1{,}000{,}000\\ m^{2}/km^{2} = 5.0 \\times 10^{7}\\ m^{2}$
 3. Total rain volume: $0.020\\ \\text{m} \\times 5.0 \\times 10^{7}\\ m^{2} = 1.0 \\times 10^{6}\\ m^{3}$
-4. Runoff at 10%: $1.0 \\times 10^{6} \\times 0.10 = 1.0 \\times 10^{5}\\ m^{3}$
+4. Runoff at 10%: $1.0 \\times 10^{6} \\times 0.10 = 1.0 \\times 10^{5}\\ \\text{m}^{3}$
 5. In liters ($1\\ m^{3} = 1{,}000$ L): $1.0 \\times 10^{8}$ L
 
 ### Worked Example: After Development
 
 Suburbs and roads are built across the watershed, and runoff rises to 40% of rainfall.
 
-1. New runoff: $1.0 \\times 10^{6} \\times 0.40 = 4.0 \\times 10^{5}\\ m^{3}$
+1. New runoff: $1.0 \\times 10^{6} \\times 0.40 = 4.0 \\times 10^{5}\\ \\text{m}^{3}$
 2. Percent change: $\\dfrac{4.0 \\times 10^{5} - 1.0 \\times 10^{5}}{1.0 \\times 10^{5}} \\times 100 = +300\\%$
 
 Four times as much water now reaches the streams, and it arrives faster, raising flood peaks, eroding stream banks and carrying more pollutants. Less water soaks in to recharge groundwater.
@@ -117,7 +117,7 @@ Four times as much water now reaches the streams, and it arrives faster, raising
       content: `
 **Calculate It** 🧮
 
-A storm drops 3.0 cm of rain on a 20 $km^{2}$ watershed.
+A storm drops 3.0 cm of rain on a 20 $\\text{km}^{2}$ watershed.
 
 1) What is the total volume of rain, in cubic meters? (no commas)
 
@@ -131,7 +131,7 @@ A storm drops 3.0 cm of rain on a 20 $km^{2}$ watershed.
         hint1: '0.030 m × 20,000,000 m².',
         hint2: 'Multiply the total rain volume by 0.25.',
         hint3: 'New runoff is 0.60 × total rain. Percent change = (new − old) ÷ old × 100.',
-        explanation: '1) 0.030 m × 2.0 × 10^7 m² = 600,000 m³. 2) 600,000 × 0.25 = 150,000 m³. 3) New runoff is 360,000 m³, and (360,000 − 150,000) ÷ 150,000 × 100 = 140 percent.'
+        explanation: '1) 0.030 m × $2.0 \\times 10^{7}$ m² = 600,000 m³. 2) 600,000 × 0.25 = 150,000 m³. 3) New runoff is 360,000 m³, and (360,000 − 150,000) ÷ 150,000 × 100 = 140 percent.'
       }
     },
     {

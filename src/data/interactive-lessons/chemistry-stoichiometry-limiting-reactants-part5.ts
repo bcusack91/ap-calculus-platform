@@ -241,7 +241,7 @@ Here: $M_A \\times V_A \\times 1 = M_B \\times V_B \\times \\frac{1}{2}$, or sim
       id: 'sl5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Solution Stoichiometry** ✅
+**Part Check: Solution Stoichiometry** ✅
       `,
       exercise: {
         questions: [

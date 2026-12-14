@@ -1,3 +1,5 @@
+import { summationFig } from './bio-figures'
+
 export const bioNervousSystemSignalingPart5Data = {
   topicSlug: 'nervous-system-signaling',
   sections: [
@@ -58,6 +60,7 @@ When an action potential reaches the axon terminal, the electrical signal must b
     },
     {
       id: 'ner5-epsp-ipsp',
+      figure: summationFig,
       type: 'text' as const,
       content: `## Excitatory & Inhibitory Postsynaptic Potentials
 
@@ -70,7 +73,7 @@ Neurotransmitters can have different effects on the postsynaptic cell depending 
 | **Effect on membrane potential** | Depolarization (more positive) | Hyperpolarization (more negative) |
 | **Ion channels that open** | $Na^{+}$ or $Ca^{2+}$ channels (positive ions in) | $K^{+}$ channels (positive ions out) or $Cl^{-}$ channels (negative ions in) |
 | **Effect on action potential** | Makes firing MORE likely | Makes firing LESS likely |
-| **Example** | Glutamate binding to AMPA receptor | GABA binding to GABA_A receptor |
+| **Example** | Glutamate binding to AMPA receptor | GABA binding to $\\text{GABA}_A$ receptor |
 
 ### Key Principles
 - EPSPs and IPSPs are **graded potentials** — their size varies with the amount of neurotransmitter released and the number of receptors activated.

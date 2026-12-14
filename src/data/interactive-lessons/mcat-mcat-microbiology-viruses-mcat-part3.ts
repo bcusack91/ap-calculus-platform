@@ -24,9 +24,12 @@ Host ribosomes only translate mRNA. Every genome type is a different distance fr
 | dsRNA (rota) | (−) strand transcribed by packaged RdRp | **Yes** | Cytoplasm |
 | Retrovirus (+) ssRNA (HIV) | RNA → DNA → integrate → host RNA pol | **Yes** — RT (+ integrase) | RT in cytoplasm, integration in nucleus |
 
-Two corollaries worth deriving, not memorizing: purified (+)RNA genomes alone can launch an infection (ribosomes accept them directly); purified (−)RNA or dsRNA genomes CANNOT (the required RdRp was in the discarded virion). And host cells have NO RNA-dependent RNA polymerase — virtually every RNA virus except retroviruses must encode one.
-
-### The Retrovirus Exception to the Central Dogma
+Two corollaries worth deriving, not memorizing: purified (+)RNA genomes alone can launch an infection (ribosomes accept them directly); purified (−)RNA or dsRNA genomes CANNOT (the required RdRp was in the discarded virion). And host cells have NO RNA-dependent RNA polymerase — virtually every RNA virus except retroviruses must encode one.`
+    },
+    {
+      id: 'vir3-intro-2',
+      type: 'text' as const,
+      content: `### The Retrovirus Exception to the Central Dogma
 
 HIV carries two (+)RNA copies plus **reverse transcriptase (RT)**: RNA → dsDNA, which **integrase** inserts into the host genome as a **provirus** — permanent, replicated with every cell division (the molecular reason HIV cannot be cured by suppressing replication alone; compare lysogeny).
 
@@ -51,6 +54,36 @@ Most viral RdRps also lack proofreading (coronaviruses are a rare exception): mu
 Enveloped animal viruses bud through a host membrane pre-studded with viral glycoproteins — plasma membrane (HIV, flu) or internal membranes (herpesviruses first bud through the nuclear envelope). Some DNA viruses establish **latency** without integration: herpesviruses persist as circular episomes in neurons, reactivating under stress — same strategic idea as lysogeny, different molecular bookkeeping (episome vs provirus vs prophage).`
     },
     {
+      id: 'vir3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Replication Strategies** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Purified genomic RNA from poliovirus initiates a full infection when transfected into cells, but purified rabies virus RNA does not. The difference exists because:`,
+            options: [`Rabies RNA is degraded faster by cytoplasmic host nucleases`, `Poliovirus RNA is circular and so resists nucleases`, `Polio RNA is (+) sense; rabies RNA needs packaged RdRp`, `Rabies needs the host nucleus to transcribe its RNA`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Ribosomes translate (+) sense RNA immediately — including making new RdRp — so the naked poliovirus genome suffices. A (−) sense genome like rabies is untranslatable; without the RdRp packaged in the virion, which is discarded when only RNA is transfected, there is no way to produce mRNA, and host cells possess no RNA-dependent RNA polymerase to help. Poliovirus RNA is linear, and rabies replicates in the cytoplasm, not the nucleus.`
+          },
+          {
+            question: `Antiretroviral therapy fully suppresses HIV replication for years, yet stopping the drugs allows the virus to rebound from the patient's own cells. The reservoir exists because:`,
+            options: [`Reverse transcriptase remains active in plasma`, `Extracellular virions persist in bone marrow`, `The envelope protects virions from drugs indefinitely`, `Integrated provirus persists in long-lived cells`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Integrase writes the viral genome permanently into host chromosomes; resting memory T cells carry this provirus for decades, invisible to drugs that only block NEW infection events. Cell division faithfully copies the provirus like any other gene through normal cellular DNA replication — the same persistence logic as a prophage.`
+          },
+          {
+            question: `Influenza virus, unusually for an RNA virus, replicates in the nucleus, and herpesvirus establishes lifelong latency in neurons WITHOUT integrating. Herpes latency is maintained as:`,
+            options: [`A linear genome inserted by viral integrase`, `A circular episome persisting in the nucleus`, `Continuous low-level lytic replication`, `A dsRNA intermediate kept in the cytoplasm`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Herpesviral DNA circularizes and persists as a nonintegrated episome in the nucleus; latency-associated transcripts keep it quiet, expressing few genes, and stress reactivates full lytic gene expression. Contrast the three persistence bookkeeping systems: prophage (integrated, phage), provirus (integrated, retrovirus), episome (not integrated, herpes).`
+          }
+        ]
+      }
+    },
+    {
       id: 'vir3-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Strategy Deduction
@@ -68,9 +101,12 @@ Enveloped animal viruses bud through a host membrane pre-studded with viral glyc
 
 **(c) Probe 3.** A packaged polymerase confirms an RdRp-carrying RNA virus: **(−) ssRNA or dsRNA**.
 
-**(d) Splitting the pair.** Treat the genome with an RNase that cuts single-stranded RNA: dsRNA resists it, ssRNA is destroyed. These three classic probes (DNA-transcription blocker, naked-genome infectivity, virion polymerase) bin every genome class.
-
-<!-- yield:low -->
+**(d) Splitting the pair.** Treat the genome with an RNase that cuts single-stranded RNA: dsRNA resists it, ssRNA is destroyed. These three classic probes (DNA-transcription blocker, naked-genome infectivity, virion polymerase) bin every genome class.`
+    },
+    {
+      id: 'vir3-worked-examples-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - The classic DNA-templated transcription inhibitor used in this test is actinomycin D.
 <!-- /yield -->
 
@@ -102,25 +138,11 @@ Enveloped animal viruses bud through a host membrane pre-studded with viral glyc
 **(c) Segments.** Reassortment swaps whole genome pieces, so it needs a segmented genome like influenza's 8 RNA segments; non-segmented viruses can only drift. Ask: heritable or cosmetic? Gradual or wholesale?`
     },
     {
-      id: 'vir3-quiz1',
+      id: 'vir3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Replication Strategies** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Purified genomic RNA from poliovirus initiates a full infection when transfected into cells, but purified rabies virus RNA does not. The difference exists because:`,
-            options: [`Rabies RNA is degraded faster by cytoplasmic host nucleases`, `Poliovirus RNA is circular and so resists nucleases`, `Polio RNA is (+) sense; rabies RNA needs packaged RdRp`, `Rabies needs the host nucleus to transcribe its RNA`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Ribosomes translate (+) sense RNA immediately — including making new RdRp — so the naked poliovirus genome suffices. A (−) sense genome like rabies is untranslatable; without the RdRp packaged in the virion, which is discarded when only RNA is transfected, there is no way to produce mRNA, and host cells possess no RNA-dependent RNA polymerase to help. Poliovirus RNA is linear, and rabies replicates in the cytoplasm, not the nucleus.`
-          },
-          {
-            question: `Antiretroviral therapy fully suppresses HIV replication for years, yet stopping the drugs allows the virus to rebound from the patient's own cells. The reservoir exists because:`,
-            options: [`Reverse transcriptase remains active in plasma`, `Extracellular virions persist in bone marrow`, `The envelope protects virions from drugs indefinitely`, `Integrated provirus persists in long-lived cells`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Integrase writes the viral genome permanently into host chromosomes; resting memory T cells carry this provirus for decades, invisible to drugs that only block NEW infection events. Cell division faithfully copies the provirus like any other gene through normal cellular DNA replication — the same persistence logic as a prophage.`
-          },
           {
             question: `A newly isolated virus has a genome that resists an RNase that cuts only single-stranded RNA, and its virions carry an RNA-dependent RNA polymerase. Its genome is most likely:`,
             options: [`(+) single-stranded RNA`, `Double-stranded RNA`, `(−) single-stranded RNA`, `Double-stranded DNA`],
@@ -134,13 +156,6 @@ Enveloped animal viruses bud through a host membrane pre-studded with viral glyc
             correctAnswer: 2,
             yield: 'MEDIUM',
             explanation: `Selectivity is quantitative: RT's active site is sloppier — it binds and incorporates the 3'-azido analog far more readily than host DNA polymerases do and, lacking 3'-to-5' exonuclease proofreading, cannot remove it. High-fidelity host replicases discriminate against and excise such analogs far better. Host kinases do phosphorylate AZT, and it enters uninfected cells too, so the selectivity must come from the polymerase.`
-          },
-          {
-            question: `Influenza virus, unusually for an RNA virus, replicates in the nucleus, and herpesvirus establishes lifelong latency in neurons WITHOUT integrating. Herpes latency is maintained as:`,
-            options: [`A linear genome inserted by viral integrase`, `A circular episome persisting in the nucleus`, `Continuous low-level lytic replication`, `A dsRNA intermediate kept in the cytoplasm`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Herpesviral DNA circularizes and persists as a nonintegrated episome in the nucleus; latency-associated transcripts keep it quiet, expressing few genes, and stress reactivates full lytic gene expression. Contrast the three persistence bookkeeping systems: prophage (integrated, phage), provirus (integrated, retrovirus), episome (not integrated, herpes).`
           }
         ]
       }

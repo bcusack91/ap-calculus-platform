@@ -160,7 +160,7 @@ For each scenario, determine the direction of the induced current (as viewed fro
       id: 'ei3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Lenz's Law** ✅
+**Part Check: Lenz's Law** ✅
       `,
       exercise: {
         questions: [

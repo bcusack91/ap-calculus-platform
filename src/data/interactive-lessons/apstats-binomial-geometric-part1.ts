@@ -1,8 +1,11 @@
+import { freeThrowsFig } from './stats-figures'
+
 export const apStatsBinomGeomPart1Data = {
   topicSlug: 'binomial-geometric-apstats',
   sections: [
     {
       id: 'binomialgeometric-p1-intro',
+      figure: freeThrowsFig,
       type: 'text' as const,
       content: `# 🎰 Binomial Distributions
 

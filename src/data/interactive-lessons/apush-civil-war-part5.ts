@@ -100,7 +100,12 @@ About **180,000** Black men served in the Union army, roughly one in ten Union s
 Black soldiers faced extra dangers: the Confederate government threatened to **enslave or execute** captured Black soldiers and their white officers, and the exchange of prisoners broke down in part because the Confederacy refused to treat Black soldiers as prisoners of war.
 
 > 🔑 **AP Connection:** Black military service links the war to Reconstruction. Men who had fought for the Union pressed for **citizenship and the vote** after 1865, and many became Reconstruction-era officeholders.
-
+      `
+    },
+    {
+      id: 'apushciv5-soldiers-2',
+      type: 'text' as const,
+      content: `
 ## From Proclamation to Amendment
 
 Lincoln worried that the courts or a future Congress might treat the Proclamation as a temporary war measure. The **13th Amendment** made abolition permanent.
@@ -162,6 +167,26 @@ In Indian Territory (present-day Oklahoma), the Cherokee, Creek, Choctaw, Chicka
 
 > 🔑 **AP Connection:** These events connect Period 5 to Period 6. The same federal power that ended slavery was turned on Western Native nations, and the Homestead and Pacific Railway Acts (Part 4) accelerated settlement on their lands.
       `
+    },
+    {
+      id: 'apushciv5-west-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'After the Civil War, how did the United States use the treaties that nations in Indian Territory had signed with the Confederacy?',
+            options: [
+              'As grounds for granting those nations statehood ahead of Kansas',
+              'As grounds to force land cessions and citizenship for freedpeople',
+              'As the legal basis for the Dakota trials held at Mankato in 1862',
+              'As a reason to pay the annuities that had been withheld in wartime'
+            ],
+            correctAnswer: 1,
+            explanation: 'Because the Cherokee, Creek, Choctaw, Chickasaw and Seminole governments had signed Confederate treaties, the United States forced them after the war to give up land and, in most cases, to accept the people they had enslaved as citizens. The treaties brought no statehood or back payments, and the Mankato trials concerned the Dakota in Minnesota.'
+          }
+        ]
+      }
     },
     {
       id: 'apushciv5-historiography',

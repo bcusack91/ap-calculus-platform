@@ -1,3 +1,5 @@
+import { beamWeightFig, seesawFig } from './physics1-figures'
+
 export const physics1TorqueAndEquilibriumPart5Data = {
   topicSlug: 'torque-and-equilibrium',
   sections: [
@@ -15,6 +17,7 @@ See-saws, balance beams, and supported structures are the bread and butter of to
     {
       id: 'te5-seesaw',
       type: 'text' as const,
+      figure: seesawFig,
       content: `
 ## The See-Saw Principle
 
@@ -42,6 +45,7 @@ $$\\sum m_i g \\cdot d_i \\text{ (left)} = \\sum m_j g \\cdot d_j \\text{ (right
     {
       id: 'te5-beam-weight',
       type: 'text' as const,
+      figure: beamWeightFig,
       content: `
 ## Including the Beam's Weight
 
@@ -113,7 +117,7 @@ $$600 - 120 - 4F = 0 \\Rightarrow F = 120 \\text{ N}$$
 
 2) A 10 m uniform beam (weight 200 N) has its fulcrum 3 m from the left end. A 500 N weight hangs at the left end. What downward force (in N) is needed at the right end to balance? (Round to nearest whole number)
 
-3) Two children sit on a see-saw: 30 kg at 2 m left and 20 kg at 3 m right. What is the net torque about the fulcrum? (in N·m, use $g = 10$ $m/s^{2}$, positive = CCW)
+3) Two children sit on a see-saw: 30 kg at 2 m left and 20 kg at 3 m right. What is the net torque about the fulcrum? (in N·m, use $g = 10$ $\\text{m/s}^{2}$, positive = CCW)
       `,
       exercise: {
         boxes: 3,
@@ -157,7 +161,7 @@ $$600 - 120 - 4F = 0 \\Rightarrow F = 120 \\text{ N}$$
       id: 'te5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Beam and See-Saw Problems** ✅
+**Part Check: Beam and See-Saw Problems** ✅
       `,
       exercise: {
         questions: [

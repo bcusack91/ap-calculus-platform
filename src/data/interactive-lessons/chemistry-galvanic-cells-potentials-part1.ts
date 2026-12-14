@@ -212,7 +212,7 @@ Determine the oxidation state of the underlined element:
       id: 'gc1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Redox Review** ✅
+**Part Check: Redox Review** ✅
       `,
       exercise: {
         questions: [

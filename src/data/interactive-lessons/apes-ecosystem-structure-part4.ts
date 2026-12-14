@@ -107,7 +107,7 @@ Use the lake food web above.
 
 | Pyramid | What each bar shows | Can it be inverted? |
 |---|---|---|
-| **Energy** | Energy per area per time at each level ($kcal/m^{2}/yr$) | **Never**: the second law guarantees each level has less |
+| **Energy** | Energy per area per time at each level ($\\text{kcal/m}^{2}/\\text{yr}$) | **Never**: the second law guarantees each level has less |
 | **Biomass** | Mass of living tissue at one moment ($g/m^{2}$) | Sometimes, in aquatic systems |
 | **Numbers** | Count of individuals at each level | Sometimes, when producers are large |
 

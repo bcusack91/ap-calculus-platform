@@ -1,3 +1,5 @@
+import { skaterFig } from './physics1-figures'
+
 export const physics1AngularMomentumPart5Data = {
   topicSlug: 'angular-momentum',
   sections: [
@@ -15,15 +17,16 @@ The conservation of angular momentum produces some of nature's most dramatic phe
     {
       id: 'am5-skater',
       type: 'text' as const,
+      figure: skaterFig,
       content: `
 ## The Figure Skater
 
 A figure skater begins a spin with arms extended:
-- $I_i = 4.0$ $kg\\cdot m^{2}$, $\\omega_i = 3$ rad/s
-- $L = I_i\\omega_i = 12$ $kg\\cdot m^{2}/s$
+- $I_i = 4.0$ $\\text{kg·m}^{2}$, $\\omega_i = 3$ rad/s
+- $L = I_i\\omega_i = 12$ $\\text{kg·m}^{2}/\\text{s}$
 
 She pulls her arms in:
-- $I_f = 1.2$ $kg\\cdot m^{2}$
+- $I_f = 1.2$ $\\text{kg·m}^{2}$
 - $\\omega_f = L/I_f = 12/1.2 = 10$ rad/s
 
 ### Speed increase: $\\omega_f/\\omega_i = 10/3 \\approx 3.3\\times$ faster!
@@ -115,19 +118,19 @@ The period goes from ~30 days to **milliseconds**! This explains why pulsars (ro
       content: `
 **Application Calculations** 🧮
 
-1) A diver ($I = 14$ $kg\\cdot m^{2}$ extended) rotates at 2 rad/s. She tucks to $I = 3.5$ $kg\\cdot m^{2}$. What is her angular velocity while tucked? (in rad/s)
+1) A diver ($I = 14$ $\\text{kg·m}^{2}$ extended) rotates at 2 rad/s. She tucks to $I = 3.5$ $\\text{kg·m}^{2}$. What is her angular velocity while tucked? (in rad/s)
 
 2) What is the ratio of her tucked KE to her extended KE?
 
-3) A merry-go-round ($I = 800$ $kg\\cdot m^{2}$ without the child, $\\omega = 2$ rad/s) carries a 40 kg child at $r = 2$ m from the center. The child steps off tangentially, leaving with the same 4 m/s speed (relative to the ground) she had while riding. What is the merry-go-round's new $\\omega$? (in rad/s, round to 3 significant figures)
+3) A merry-go-round ($I = 800$ $\\text{kg·m}^{2}$ without the child, $\\omega = 2$ rad/s) carries a 40 kg child at $r = 2$ m from the center. The child steps off tangentially, leaving with the same 4 m/s speed (relative to the ground) she had while riding. What is the merry-go-round's new $\\omega$? (in rad/s, round to 3 significant figures)
       `,
       exercise: {
         boxes: 3,
         correctAnswers: ['8', '4', '2.00'],
         hint1: '$I_i\\omega_i = I_f\\omega_f$: $(14)(2) = (3.5)\\omega_f$',
         hint2: '$KE_f/KE_i = I_i/I_f$',
-        hint3: 'Child\'s $I = mr^2 = 40(2)^2 = 160$ $kg\\cdot m^{2}$, so $L_{\\text{total}} = (800 + 160)(2) = 1920$ $kg\\cdot m^{2}/s$. The child leaves with $L_{\\text{child}} = mvr = 40(4)(2) = 320$. Set $1920 = 320 + 800\\omega_f$.',
-        explanation: '1) $\\omega_f = 28/3.5 = 8$ rad/s. 2) $KE_f/KE_i = I_i/I_f = 14/3.5 = 4$. 3) $L_{\\text{total}} = (800 + 160)(2) = 1920$ $kg\\cdot m^{2}/s$. The child leaves with $L = mvr = 40(4)(2) = 320$ $kg\\cdot m^{2}/s$, exactly her share $I_{\\text{child}}\\omega = 160(2)$. Then $800\\omega_f = 1920 - 320 = 1600$, so $\\omega_f = 2.00$ rad/s: the merry-go-round keeps the same angular velocity, because the child carried away only her own angular momentum and exerted no tangential push on it.'
+        hint3: 'Child\'s $I = mr^2 = 40(2)^2 = 160$ $\\text{kg·m}^{2}$, so $L_{\\text{total}} = (800 + 160)(2) = 1920$ $\\text{kg·m}^{2}/\\text{s}$. The child leaves with $L_{\\text{child}} = mvr = 40(4)(2) = 320$. Set $1920 = 320 + 800\\omega_f$.',
+        explanation: '1) $\\omega_f = 28/3.5 = 8$ rad/s. 2) $KE_f/KE_i = I_i/I_f = 14/3.5 = 4$. 3) $L_{\\text{total}} = (800 + 160)(2) = 1920$ $\\text{kg·m}^{2}/\\text{s}$. The child leaves with $L = mvr = 40(4)(2) = 320$ $\\text{kg·m}^{2}/\\text{s}$, exactly her share $I_{\\text{child}}\\omega = 160(2)$. Then $800\\omega_f = 1920 - 320 = 1600$, so $\\omega_f = 2.00$ rad/s: the merry-go-round keeps the same angular velocity, because the child carried away only her own angular momentum and exerted no tangential push on it.'
       }
     },
     {
@@ -163,12 +166,12 @@ The period goes from ~30 days to **milliseconds**! This explains why pulsars (ro
       id: 'am5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Conservation Examples** ✅
+**Part Check: Conservation Examples** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A pottery wheel ($I = 5$ $kg\\cdot m^{2}$, $\\omega = 10$ rad/s) has a lump of clay ($I = 1$ $kg\\cdot m^{2}$) dropped on it. The final angular velocity is:',
+            question: 'A pottery wheel ($I = 5$ $\\text{kg·m}^{2}$, $\\omega = 10$ rad/s) has a lump of clay ($I = 1$ $\\text{kg·m}^{2}$) dropped on it. The final angular velocity is:',
             options: [
               '10 rad/s',
               '12.5 rad/s',
@@ -176,7 +179,7 @@ The period goes from ~30 days to **milliseconds**! This explains why pulsars (ro
               '9.1 rad/s'
             ],
             correctAnswer: 2,
-            explanation: '$L_i = (5)(10) = 50$ $kg\\cdot m^{2}/s$. $L_f = (5 + 1)\\omega_f$, so $\\omega_f = 50/6 = 8.33$ rad/s. Subtracting the clay\'s inertia gives $50/4 = 12.5$ rad/s, and assuming kinetic energy is conserved gives $10\\sqrt{5/6} \\approx 9.1$ rad/s.'
+            explanation: '$L_i = (5)(10) = 50$ $\\text{kg·m}^{2}/\\text{s}$. $L_f = (5 + 1)\\omega_f$, so $\\omega_f = 50/6 = 8.33$ rad/s. Subtracting the clay\'s inertia gives $50/4 = 12.5$ rad/s, and assuming kinetic energy is conserved gives $10\\sqrt{5/6} \\approx 9.1$ rad/s.'
           },
           {
             question: 'A student on a freely rotating stool pulls two dumbbells in from arm\'s length. Her rotational kinetic energy:',

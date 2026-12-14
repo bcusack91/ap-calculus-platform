@@ -14,11 +14,12 @@ export const govFederalismPart1Data = {
 | Section |
 |---|
 | What is federalism? |
+| Federalist No. 39 (required document) |
 | Constitutional foundations of federalism |
 | Enumerated, reserved, and concurrent powers |
 | Why federalism matters in AP Gov |
 
-> 🔑 Key idea: Federalism is the constitutional division of sovereign authority between a national government and sub-national (state) governments — neither can abolish the other, both derive authority from the same constitutional source ('We the People'), and both act directly on individual citizens within their respective spheres.
+> 🔑 Key idea: Federalism is the constitutional division of sovereign authority between a national government and sub-national (state) governments: neither can abolish the other, both derive authority from the same constitutional source ('We the People'), and both act directly on individual citizens within their respective spheres.
       `
     },
     {
@@ -46,28 +47,6 @@ Federalism is one of three principal forms of constitutional organization for di
 | **Article VI cl. 2 (Supremacy Clause)** | Constitution + federal law + treaties = "supreme law of the land"; state judges bound notwithstanding state law to the contrary |
 | **10th Amendment (1791)** | "The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people" |
 | **14th Amendment (1868)** | Selective incorporation of Bill of Rights against states; Equal Protection Clause; § 5 enforcement power |
-
-## Three Categories of Power
-
-| Category | Definition | Examples |
-|---|---|---|
-| **Enumerated (delegated)** | Powers explicitly granted to the federal government by the Constitution | Coin money; declare war; regulate interstate and foreign commerce; establish post offices; raise armies/navy; naturalization; copyrights/patents; admiralty; treaties |
-| **Implied** | Powers not enumerated but plainly adapted to enumerated ends, derived from the Necessary and Proper Clause (per *McCulloch v. Maryland* 1819) | Charter a national bank; create the FBI; minimum wage; environmental regulation; ACA mandate |
-| **Reserved** | Powers reserved to the states (or people) by the 10th Amendment — not delegated to the federal government and not prohibited to states | Police power (general regulation for health, safety, welfare, morals); criminal law (most); family law (marriage, divorce, custody); local government; education; intrastate commerce; election administration |
-| **Concurrent** | Powers shared by federal and state governments | Taxing; borrowing; spending; making and enforcing laws; establishing courts; eminent domain; chartering banks |
-| **Denied to federal government** | Express prohibitions in Article I § 9 + Bill of Rights | Bills of attainder; ex post facto laws; suspending habeas corpus (except rebellion/invasion); religious tests; titles of nobility; direct taxes without apportionment (overruled by 16th Amendment) |
-| **Denied to states** | Article I § 10 prohibitions | Treaties with foreign powers; coining money; emit bills of credit; impair contracts; titles of nobility; tax imports/exports (without consent); maintain troops in peacetime |
-
-> 🔑 The Necessary and Proper Clause (Art I § 8 cl 18) and the 10th Amendment are in constant tension — the central tension of all federalism jurisprudence from 1819 (*McCulloch*) to 2012 (*NFIB v. Sebelius*).
-
-## Why Federalism Matters in AP Gov
-
-> ⚡ Federalism is one of three foundational constitutional structures (along with separation of powers and the Bill of Rights) that organize the entire AP Gov curriculum:
-> - **Unit 1** (Foundations): federalism as constitutional architecture
-> - **Unit 2** (Branches): federal-state interaction in policymaking
-> - **Unit 3** (Civil Liberties/Rights): selective incorporation through 14th Amendment Due Process
-> - **Unit 4** (Ideologies): conservatives generally favor states\' rights; liberals generally favor federal authority (with significant historical inversions: 1830s nullification = states\' rights = pro-slavery; 1950s school integration = federal authority = pro-civil rights)
-> - **Unit 5** (Political Participation): election administration is overwhelmingly state authority
       `
     },
     {
@@ -86,7 +65,43 @@ Federalism is one of three principal forms of constitutional organization for di
             ],
             correctAnswer: 0,
             explanation: 'Three systems: Federal = constitutional division of sovereignty + both act directly on citizens (US, Germany, Canada, Australia, India). Confederal = sovereignty in sub-national units; central exists by their delegation; no direct citizen relation (Articles 1781-89, partial EU). Unitary = sovereignty in national; sub-national exists by national delegation, can be abolished (France, UK, Japan, China).'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'govfed1-content-2',
+      type: 'text' as const,
+      content: `
+## Three Categories of Power
+
+| Category | Definition | Examples |
+|---|---|---|
+| **Enumerated (delegated)** | Powers explicitly granted to the federal government by the Constitution | Coin money; declare war; regulate interstate and foreign commerce; establish post offices; raise armies/navy; naturalization; copyrights/patents; admiralty; treaties |
+| **Implied** | Powers not enumerated but plainly adapted to enumerated ends, derived from the Necessary and Proper Clause (per *McCulloch v. Maryland* 1819) | Charter a national bank; create the FBI; minimum wage; environmental regulation; ACA mandate |
+| **Reserved** | Powers reserved to the states (or people) by the 10th Amendment — not delegated to the federal government and not prohibited to states | Police power (general regulation for health, safety, welfare, morals); criminal law (most); family law (marriage, divorce, custody); local government; education; intrastate commerce; election administration |
+| **Concurrent** | Powers shared by federal and state governments | Taxing; borrowing; spending; making and enforcing laws; establishing courts; eminent domain; chartering banks |
+| **Denied to federal government** | Express prohibitions in Article I § 9 + Bill of Rights | Bills of attainder; ex post facto laws; suspending habeas corpus (except rebellion/invasion); religious tests; titles of nobility; direct taxes without apportionment (overruled by 16th Amendment) |
+| **Denied to states** | Article I § 10 prohibitions | Treaties with foreign powers; coining money; emit bills of credit; impair contracts; titles of nobility; tax imports/exports (without consent); maintain troops in peacetime |
+
+> 🔑 The Necessary and Proper Clause (Art I § 8 cl 18) and the 10th Amendment are in constant tension: the central tension of all federalism jurisprudence from 1819 (*McCulloch*) to 2012 (*NFIB v. Sebelius*).
+
+## Why Federalism Matters in AP Gov
+
+> ⚡ Federalism is one of three foundational constitutional structures (along with separation of powers and the Bill of Rights) that organize the entire AP Gov curriculum:
+> - **Unit 1** (Foundations): federalism as constitutional architecture
+> - **Unit 2** (Branches): federal-state interaction in policymaking
+> - **Unit 3** (Civil Liberties/Rights): selective incorporation through 14th Amendment Due Process
+> - **Unit 4** (Ideologies): ideology shapes views on the federal-state balance, and those positions have shifted with the issue (for example, federal authority was used to enforce school desegregation in the 1950s, while states have led on other policies)
+> - **Unit 5** (Political Participation): election administration is overwhelmingly state authority
+      `
+    },
+    {
+      id: 'govfed1-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — What Is Federalism?** 🎯`,
+      exercise: {
+        questions: [
           {
             question: 'Which best describes the constitutional foundations of U.S. federalism?',
             options: [
@@ -153,6 +168,37 @@ Federalism is one of three principal forms of constitutional organization for di
         hint3: "Taxing/borrowing/spending = exercised by BOTH levels.",
         explanation: 'Power categories: Enumerated = explicitly granted to federal (war, coin money, regulate interstate commerce, post offices). Reserved = states under 10th Amendment (police power, criminal law, family law, education, intrastate commerce). Concurrent = shared (taxing, borrowing, spending, courts). Denied to both = bills of attainder, ex post facto laws, religious tests.'
           }
+    },
+    {
+      id: 'govfed1-fed39',
+      type: 'text' as const,
+      content: `
+## A Required Document: Federalist No. 39 (1788)
+
+In *Federalist No. 39*, James Madison answered critics who said the Constitution would swallow the states. He argued that the new system is "neither a national nor a federal Constitution, but a composition of both." It is ratified by the people acting as separate states (federal); the House represents the people of the whole nation while the Senate represents the states (partly national, partly federal); and national laws act directly on individuals (national). Because the national government's powers cover "certain enumerated objects only," the states keep "a residuary and inviolable sovereignty over all other objects."
+
+The CED (EK 1.7.A.1) draws two lessons from this mixed design: dividing authority between levels limits the concentration of power in any one part of government, and it gives citizens **multiple access points** (national, state and local) for political participation.
+      `
+    },
+    {
+      id: 'govfed1-check-fed39',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Federalist No. 39**`,
+      exercise: {
+        questions: [
+          {
+            question: "A state official claims the Constitution created a purely national government that leaves the states no independent authority. Which response draws most directly on Federalist No. 39?",
+            options: [
+              "Madison called the system a mix of national and federal features, with the states keeping sovereignty over every object not enumerated",
+              "Madison argued that a large republic controls the effects of faction better than a small one, so state authority is no longer needed",
+              "Madison argued that the states gave up all of their sovereignty at ratification, so Congress may act on any object it chooses",
+              "Madison argued that ambition must counteract ambition among the three branches, so the states play no part in limiting power"
+            ],
+            correctAnswer: 0,
+            explanation: 'Federalist No. 39 describes the Constitution as "a composition of both" national and federal features: national powers reach only enumerated objects, and the states keep "a residuary and inviolable sovereignty" over the rest. That directly answers the claim. The large-republic argument about faction is Federalist No. 10, and ambition counteracting ambition is Federalist No. 51; neither says state authority disappears. Madison never said the states surrendered all sovereignty.'
+          }
+        ]
+      }
     },
     {
       id: 'govfed1-applied',

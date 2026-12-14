@@ -79,7 +79,7 @@ $(-2.5)(4) = -10$ (different signs → negative) ✅
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"Two negatives multiplied give","options":["Positive","Negative","Zero","Undefined"]},{"label":"$(−1)(−1)(−1) =$","options":["−1","1","0","3"]}],
+        dropdowns: [{"label":"Two negatives multiplied give","options":["Positive","Negative","Zero","Undefined"]},{"label":"$(-1)(-1)(-1) =$","options":["−1","1","0","3"]}],
         correctAnswers: ["Positive","−1"],
         hint1: "Same sign rule.",
         hint2: "Odd number of negatives.",

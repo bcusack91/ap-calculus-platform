@@ -216,12 +216,12 @@ Use $F = 96{,}485$ C/mol, $M_{\\text{Ag}} = 107.87$ g/mol
       id: 'ef4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Faraday\'s Laws** ✅
+**Part Check: Faraday's Laws** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A current of 10.0 A runs for 30.0 min through a solution of $AuCl_{3}$. How many grams of Au deposit? ($Au^{3+}$ + $3e^{-}$ → Au, M_Au = 197.0 g/mol)',
+            question: 'A current of 10.0 A runs for 30.0 min through a solution of $AuCl_{3}$. How many grams of Au deposit? ($Au^{3+}$ + $3e^{-}$ → Au, $M_{\\text{Au}}$ = 197.0 g/mol)',
             options: [
               '12.3 g',
               '36.8 g',

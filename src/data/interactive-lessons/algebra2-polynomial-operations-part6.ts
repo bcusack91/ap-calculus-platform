@@ -83,7 +83,7 @@ $x^2 - 1 = (x+1)(x-?)$
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"The zeros of a polynomial are where","options":["$p(x) = 0$","$p(x)$ is maximum","x = 0","The graph is steep"]},{"label":"Area of a rectangle is","options":["Length × Width","Length + Width","2(L+W)","$L^{2}$"]}],
+        dropdowns: [{"label":"The zeros of a polynomial are where","options":["$p(x) = 0$","$p(x)$ is maximum","$x = 0$","The graph is steep"]},{"label":"Area of a rectangle is","options":["Length × Width","Length + Width","$2(L+W)$","$L^{2}$"]}],
         correctAnswers: ["$p(x) = 0$","Length × Width"],
         hint1: "x-intercepts.",
         hint2: "Area = LW.",

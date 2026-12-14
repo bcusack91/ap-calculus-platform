@@ -255,7 +255,7 @@ A table has equally spaced inputs $x = 0, 1, 2, 3, 4$ and outputs $3, 5, 11, 21,
       id: 'p1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Degree & End Behavior** ✅
+**Part Check: Degree & End Behavior** ✅
       `,
       exercise: {
         questions: [

@@ -164,7 +164,7 @@ This is about 120 km/s. The proton's electric potential energy has been converte
       id: 'ef5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

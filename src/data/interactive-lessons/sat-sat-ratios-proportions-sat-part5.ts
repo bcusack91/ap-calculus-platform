@@ -41,13 +41,13 @@ Scale factors appear in:
 
 ### Worked Example 1 — Area from Scale Factor
 
-**Two similar pentagons have perimeters of 20 cm and 30 cm. If the smaller has an area of 50 $cm^{2}$, what is the area of the larger?**
+**Two similar pentagons have perimeters of 20 cm and 30 cm. If the smaller has an area of 50 $\\text{cm}^{2}$, what is the area of the larger?**
 
 | Step | Work |
 |------|------|
 | Scale factor | $k = 30/20 = 1.5$ |
 | Area factor | $k^2 = 2.25$ |
-| Larger area | $50  \\times  2.25 = 112.5$ $cm^{2}$ |
+| Larger area | $50  \\times  2.25 = 112.5$ $\\text{cm}^{2}$ |
 
 ### Worked Example 2 — Volume from Scale Factor
 
@@ -66,10 +66,10 @@ Scale factors appear in:
       exercise: {
         questions: [
           {
-            question: 'Two similar rectangles have lengths 4 cm and 12 cm. If the area of the smaller is 20 $cm^{2}$, what is the area of the larger?',
-            options: ['$180$ $cm^{2}$', '$60$ $cm^{2}$', '$240$ $cm^{2}$', '$80$ $cm^{2}$'],
+            question: 'Two similar rectangles have lengths 4 cm and 12 cm. If the area of the smaller is 20 $\\text{cm}^{2}$, what is the area of the larger?',
+            options: ['$180$ $\\text{cm}^{2}$', '$60$ $\\text{cm}^{2}$', '$240$ $\\text{cm}^{2}$', '$80$ $\\text{cm}^{2}$'],
             correctAnswer: 0,
-            explanation: 'Scale factor $k = 12/4 = 3$. Area scales by $k^2 = 9$. Larger area $= 20 \\times 9 = 180$ $cm^{2}$.'
+            explanation: 'Scale factor $k = 12/4 = 3$. Area scales by $k^2 = 9$. Larger area $= 20 \\times 9 = 180$ $\\text{cm}^{2}$.'
           },
           {
             question: 'On a scale model, 2 cm represents 5 meters. If the model building is 14 cm tall, how tall is the actual building?',
@@ -135,10 +135,10 @@ The SAT loves problems where you must first identify similar triangles, then set
             explanation: '$\\frac{h}{21} = \\frac{5}{3}$ → $h = 5  \\times  7 = 35$ feet.'
           },
           {
-            question: 'Two similar cylinders have heights 4 and 10. If the smaller has surface area 48 $cm^{2}$, what is the larger\'s surface area?',
-            options: ['$300$ $cm^{2}$', '$120$ $cm^{2}$', '$192$ $cm^{2}$', '$750$ $cm^{2}$'],
+            question: 'Two similar cylinders have heights 4 and 10. If the smaller has surface area 48 $\\text{cm}^{2}$, what is the larger\'s surface area?',
+            options: ['$300$ $\\text{cm}^{2}$', '$120$ $\\text{cm}^{2}$', '$192$ $\\text{cm}^{2}$', '$750$ $\\text{cm}^{2}$'],
             correctAnswer: 0,
-            explanation: '$k = 10/4 = 2.5$. Surface area $= 48  \\times  (2.5)^2 = 48  \\times  6.25 = 300$ $cm^{2}$.'
+            explanation: '$k = 10/4 = 2.5$. Surface area $= 48  \\times  (2.5)^2 = 48  \\times  6.25 = 300$ $\\text{cm}^{2}$.'
           },
           {
             question: 'If you double every dimension of a box, by what factor does the volume increase?',

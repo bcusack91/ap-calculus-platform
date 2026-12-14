@@ -641,7 +641,7 @@ For $y = x^2 + 8x + 15$:
       {
         id: 'gq5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

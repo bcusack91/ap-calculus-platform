@@ -572,7 +572,7 @@ $$A = (10 \\times 6) - (4 \\times 3) = 60 - 12 = 48\\text{ units}^2$$
       {
         id: 'pa5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

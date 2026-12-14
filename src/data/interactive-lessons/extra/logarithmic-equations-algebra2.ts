@@ -577,7 +577,7 @@ $$M = \\log(1000) = \\log(10^3) = 3 \\ \\text{points stronger}$$
       {
         id: 'loge5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

@@ -132,7 +132,34 @@ Use the Franklin draft above.
 | (1)–(2) | Uses the prompt's source fairly, including Washington's own concession |
 | (3) | A **bridge** (6.B): "That admission" names the antecedent and turns the essay toward its thesis |
 | (4) | **Row A**: a defensible, qualified thesis whose two halves preview a line of reasoning (6.A) |
-
+`
+    },
+    {
+      id: 'englangr6-model-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the student introduction, sentence (3), "That admission holds the key to the problem," chiefly serves to`,
+            options: [
+              `restate Washington's warning about parties in the student's own words`,
+              `link Washington's concession to the qualified thesis that comes next`,
+              `introduce a second source that challenges Washington's view of parties`,
+              `concede that the student's own position may be wrong in some cases`
+            ],
+            correctAnswer: 1,
+            explanation: `The annotation labels sentence (3) a bridge: "That admission" points back to Washington's concession in sentence (2) and turns the essay toward the thesis in sentence (4). It does more than restate the warning, brings in no new source, and concedes nothing about the student's own position.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangr6-model-2',
+      type: 'text' as const,
+      content: `
 ### Student model: first body paragraph
 
 > *(5) Loyalty to winning damages decisions first by deciding them in advance. (6) Last year our student council split into two friend groups over whether to spend its budget on a spring dance or on supplies for clubs. (7) Before any data was presented, each group had chosen its side, and the vote ended 6–5 along friendship lines, even after a survey showed that more students belonged to clubs than had attended the previous dance. (8) The survey did not lose the argument; it was never part of the argument, because the members were loyal to their side rather than to the students they represented. (9) This is the distraction Washington named: not disagreement, which a council needs, but disagreement settled by membership instead of evidence. (10) If loyalty to a side shuts evidence out, the question becomes what kind of loyalty would let it back in.*

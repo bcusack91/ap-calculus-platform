@@ -18,9 +18,12 @@ export const mcatAnatPhysPart3Data = {
 | Blastocyst | Hollow ball: **inner cell mass** (→ embryo) + **trophoblast** (→ placenta) | Day 5–6 |
 | Implantation | Blastocyst embeds in endometrium; trophoblast secretes hCG | Day 6–12 |
 | Gastrulation | Three germ layers form via the **primitive streak** | Week 3 |
-| Neurulation | Notochord induces neural plate → neural tube | Week 3–4 |
-
-### Cleavage Geometry
+| Neurulation | Notochord induces neural plate → neural tube | Week 3–4 |`
+    },
+    {
+      id: 'ap3-intro-2',
+      type: 'text' as const,
+      content: `### Cleavage Geometry
 
 \`\`\`
 Zygote → 2-cell → 4-cell → 8-cell → Morula (solid) → Blastocyst (hollow)

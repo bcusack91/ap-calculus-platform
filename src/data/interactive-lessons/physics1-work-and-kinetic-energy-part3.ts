@@ -26,7 +26,7 @@ $$KE = \\frac{1}{2}mv^2$$
 
 | Property | Detail |
 |----------|--------|
-| **Units** | Joules (J) = $kg\\cdot m^{2}/s^{2}$ |
+| **Units** | Joules (J) = $\\text{kg·m}^{2}/\\text{s}^{2}$ |
 | **Sign** | Always $\\geq 0$ (mass and $v^2$ are both non-negative) |
 | **Scalar** | Not a vector — depends on speed, not direction |
 | **Zero when** | $v = 0$ (object is at rest) |
@@ -187,7 +187,7 @@ Unlike total energy, kinetic energy alone is **not necessarily conserved**. It c
           },
           {
             label: 'The SI unit of kinetic energy is the Joule, which equals:',
-            options: ['$kg\\cdot m/s$', '$kg\\cdot m^{2}/s^{2}$', '$kg\\cdot m^{2}/s$', '$kg\\cdot m/s^{2}$'],
+            options: ['$\\text{kg·m/s}$', '$\\text{kg·m}^{2}/\\text{s}^{2}$', '$\\text{kg·m}^{2}/\\text{s}$', '$\\text{kg·m/s}^{2}$'],
             correctIndex: 1,
             explanation: '$[KE] = \\text{kg} \\cdot (\\text{m/s})^2 = \\text{kg} \\cdot \\text{m}^2/\\text{s}^2 = $ J. The units kg·m/s (momentum), kg·m²/s (angular momentum) and kg·m/s² (force) come from dropping a square or a time factor.'
           }
@@ -198,7 +198,7 @@ Unlike total energy, kinetic energy alone is **not necessarily conserved**. It c
       id: 'wk3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Kinetic Energy** ✅
+**Part Check: Kinetic Energy** ✅
       `,
       exercise: {
         questions: [

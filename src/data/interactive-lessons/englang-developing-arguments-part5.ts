@@ -43,6 +43,28 @@ An implication must **follow from** the essay's reasoning. A conclusion that sud
 `
     },
     {
+      id: 'englangd5-intro-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student's essay argues that school uniforms reduce peer pressure. The conclusion adds, "Yet a uniform rule also narrows the ways students can show who they are." This sentence extends the argument by offering`,
+            options: [
+              `a recommendation, since it says what the school should do next`,
+              `a consequence, since it says what follows if the claim is right`,
+              `a limitation, since it names what the policy costs its students`,
+              `a new audience, since it says for whom the argument matters`
+            ],
+            correctAnswer: 2,
+            explanation: `The sentence weighs a trade-off, answering "At what cost?" by naming what students lose under the policy. It does not answer "What follows if I am right?" because it qualifies the claim rather than extending its benefits.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangd5-endings',
       type: 'text' as const,
       content: `
@@ -69,7 +91,12 @@ And he closes by stating what his argument implies about the claim he set out to
 > Great indeed is fear; but it is not, as our military enthusiasts believe and try to make us believe, the only stimulus known for awakening the higher ranges of men's spiritual energy.
 
 The first half concedes ("Great indeed is fear"); the second half limits the opposing claim ("not... the only stimulus"). The whole essay's method, concession followed by a moved point, is compressed into one closing sentence.
-
+`
+    },
+    {
+      id: 'englangd5-endings-2',
+      type: 'text' as const,
+      content: `
 ### Hazlitt: The Crystallizing Contrast
 
 > If we wish to know the force of human genius, we should read Shakespear. If we wish to see the insignificance of human learning, we may study his commentators.
@@ -142,7 +169,12 @@ Hazlitt ends on two parallel sentences that sort the essay's two terms, genius a
 | **"The essay must have five paragraphs."** | No length or paragraph count is required. Readers score the line of reasoning, not the shape. | Use as many body paragraphs as your claims need; three well-developed ones are common, but not a rule. |
 | **"A famous quotation or advanced vocabulary earns sophistication."** | The sophistication point is awarded only when it is part of the argument, not merely a phrase or a reference. | Earn Row C through what the argument **does**: tensions, implications, limits. |
 | **"The conclusion should restate the thesis."** | A restated thesis adds nothing for the reader. The rubric does not require a conclusion at all. | If you write one, use it for an implication or a limitation. |
-
+`
+    },
+    {
+      id: 'englangd5-misconceptions-2',
+      type: 'text' as const,
+      content: `
 ### A Note on Personal Experience
 
 Personal examples fail when they are thin ("My friend studied hard and got an A"), not because they are personal. Compare:

@@ -233,7 +233,7 @@ Convert the following gas measurements:
       id: 'gl1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Gas Properties & KMT** ✅
+**Part Check: Gas Properties & KMT** ✅
       `,
       exercise: {
         questions: [

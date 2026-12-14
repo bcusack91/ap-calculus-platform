@@ -79,7 +79,7 @@ Energy in electromagnetic fields flows according to the **Poynting vector**:
 
 $$\\vec{S} = \\frac{1}{\\mu_0}\\vec{E} \\times \\vec{B}$$
 
-$\\vec{S}$ has units of $W/m^{2}$ and represents the power per unit area flowing through a surface.
+$\\vec{S}$ has units of $\\text{W/m}^{2}$ and represents the power per unit area flowing through a surface.
 
 ### Poynting's Theorem
 
@@ -110,7 +110,7 @@ $$P = |S| \\cdot (2\\pi a \\ell) = \\frac{V}{\\ell} \\cdot \\frac{\\mu_0 I}{2\\p
     {
       id: 'pwr5-mcq4',
       type: 'mcq' as const,
-      question: 'In an LC circuit oscillating with $C = 10\\,\\mu F$ and peak voltage 100 V, the maximum energy stored in the inductor is:',
+      question: 'In an LC circuit oscillating with $C = 10\\,\\mu\\text{F}$ and peak voltage 100 V, the maximum energy stored in the inductor is:',
       options: ['0.05 J', '0.1 J', '0.025 J', '0.5 J'],
       correctAnswer: 0,
       explanation: 'Total energy $= \\frac{1}{2}CV_{\\max}^2 = \\frac{1}{2}(10^{-5})(10^4) = 0.05$ J. At max inductor energy, all energy is magnetic, so $U_L = 0.05$ J.'

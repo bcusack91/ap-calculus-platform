@@ -40,6 +40,29 @@ Muscles routinely exert forces several times the load's weight. The trade-off: t
 **Lever-problem recipe:** (1) draw the bar, pivot, and every force with its distance; (2) put the pivot where the ugliest unknown acts; (3) use torque balance for the muscle force, then force balance for the joint force. Data-table versions repeat this at several angles — only the perpendicular component $F\\sin\\theta$ contributes.`
     },
     {
+      id: 'frc4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Torque, Equilibrium & Levers** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A force applied directly at the pivot point of a lever produces:`,
+            options: [`Maximum torque`, `Torque equal to $F$ times the lever's length`, `Zero torque`, `Torque equal to $F\\sin\\theta$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Torque needs a lever arm: with $r = 0$, $\\tau = rF\\sin\\theta = 0$ regardless of the force's size. The lever's length is irrelevant, because $r$ is measured from the pivot to where the force acts, and $F\\sin\\theta$ is a force, not a torque. This is also why choosing the pivot at an unknown force's location removes it from the torque equation.`
+          },
+          {
+            question: `For an object to be in complete static equilibrium, which must be true?`,
+            options: [`Zero net force and zero net torque`, `Zero net force; any net torque`, `Zero net torque; any net force`, `Neither; it need only be at rest`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Zero net force alone still allows spinning (a couple of equal, opposite, offset forces); zero net torque alone still allows linear acceleration. Statics requires both conditions. Being at rest for an instant is not enough: a ball thrown straight up is momentarily at rest at the top but still accelerating.`
+          }
+        ]
+      }
+    },
+    {
       id: 'frc4-worked',
       type: 'text' as const,
       content: `### Worked Example — The Forearm as a Lever
@@ -70,9 +93,9 @@ The humerus presses **down** on the forearm with $140\\;\\text{N}$, seven times 
 **(d) Tilted forearm.** No. Each vertical force's perpendicular lever arm is its distance times $\\cos 30^\\circ$, so both lever arms shrink by the same factor. Their ratio stays $40/5 = 8$, and $F_{biceps} = 8(20) = 160\\;\\text{N}$ still.`
     },
     {
-      id: 'frc4-quiz1',
+      id: 'frc4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Torque, Equilibrium & Levers** 🎯`,
+      content: `**Quick check: The Forearm as a Lever** 🎯`,
       exercise: {
         questions: [
           {
@@ -88,20 +111,6 @@ The humerus presses **down** on the forearm with $140\\;\\text{N}$, seven times 
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `Torque balance: $(30)(2) = (40)d \\Rightarrow d = 60/40 = 1.5$ m. The heavier child sits closer; $2.67$ m inverts the ratio, $2$ m ignores the mass difference, and $1$ m halves the distance although the mass ratio is only $3/4$.`
-          },
-          {
-            question: `A force applied directly at the pivot point of a lever produces:`,
-            options: [`Maximum torque`, `Torque equal to $F$ times the lever's length`, `Zero torque`, `Torque equal to $F\\sin\\theta$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Torque needs a lever arm: with $r = 0$, $\\tau = rF\\sin\\theta = 0$ regardless of the force's size. The lever's length is irrelevant, because $r$ is measured from the pivot to where the force acts, and $F\\sin\\theta$ is a force, not a torque. This is also why choosing the pivot at an unknown force's location removes it from the torque equation.`
-          },
-          {
-            question: `For an object to be in complete static equilibrium, which must be true?`,
-            options: [`Zero net force and zero net torque`, `Zero net force; any net torque`, `Zero net torque; any net force`, `Neither; it need only be at rest`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Zero net force alone still allows spinning (a couple of equal, opposite, offset forces); zero net torque alone still allows linear acceleration. Statics requires both conditions. Being at rest for an instant is not enough: a ball thrown straight up is momentarily at rest at the top but still accelerating.`
           },
           {
             question: `The biceps inserts much closer to the elbow than the load held in the hand. To hold the load stationary, the biceps force must be:`,

@@ -1,3 +1,5 @@
+import { slidingRodFig } from './physicsc-em-figures'
+
 export const physCEMInductionPart2Data = {
   topicSlug: 'em-induction-physics-c-em',
   sections: [
@@ -53,6 +55,7 @@ When you pull the rod at constant speed, you supply mechanical power $P_{\\text{
     {
       id: 'physicsc-em-induction-em-p2-worked',
       type: 'text' as const,
+      figure: slidingRodFig,
       content: `### Worked Example — Terminal Velocity of a Sliding Rod
 
 A conducting rod of mass $m = 0.10\\text{ kg}$ and length $L = 0.50\\text{ m}$ slides on frictionless **vertical** rails joined by a resistor $R = 2.0\\,\\Omega$, in a uniform **horizontal** field $B = 0.80\\text{ T}$ perpendicular to the plane of the rails. It is released from rest and falls under gravity while staying horizontal. Find its terminal velocity.

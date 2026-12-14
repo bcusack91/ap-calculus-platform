@@ -18,9 +18,12 @@ During **prophase I**, homologous chromosomes synapse and exchange segments (cro
 
 - Parental (nonrecombinant) gametes carry the same allele combinations as the parent's own chromosomes
 - Recombinant gametes carry new combinations
-- Because a crossover between two genes is the exception rather than the rule when genes are close together, **parental classes outnumber recombinant classes**
-
-### Recombination Frequency (RF)
+- Because a crossover between two genes is the exception rather than the rule when genes are close together, **parental classes outnumber recombinant classes**`
+    },
+    {
+      id: 'men2-intro-2',
+      type: 'text' as const,
+      content: `### Recombination Frequency (RF)
 
 $RF = \\frac{\\text{number of recombinant offspring}}{\\text{total offspring}} \\times 100\\%$
 
@@ -51,34 +54,6 @@ If the parent were in **trans** (repulsion) configuration ($Ab/aB$), the identit
 <!-- yield:low -->
 - Y-linked inheritance is also called **holandric** inheritance.
 <!-- /yield -->`
-    },
-    {
-      id: 'men2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Two-Point Mapping From Test-Cross Data
-
-**Problem.** A fly heterozygous for body color (b, black recessive) and wing shape (vg, vestigial recessive) is test-crossed to a $b\\,vg/b\\,vg$ fly. Offspring:
-
-| Class | Count |
-|-------|-------|
-| Gray, normal wings ($b^+ vg^+$) | 415 |
-| Black, vestigial ($b\\ vg$) | 405 |
-| Gray, vestigial ($b^+ vg$) | 92 |
-| Black, normal ($b\\ vg^+$) | 88 |
-
-- **(a)** How do these data show the genes are linked?
-- **(b)** Which classes are parental, which are recombinant, and what was the parent's configuration?
-- **(c)** What is the recombination frequency?
-- **(d)** How far apart are the two genes on the map?
-
-**(a) Linkage check.** If the genes were unlinked, all four classes would be about 250 each ($1:1:1:1$). The strong excess of two classes proves linkage. On the MCAT, expect exactly this move: spot the skewed test-cross table, name the two rare classes as recombinants, and compute RF.
-
-**(b) Parental vs. recombinant.** The two largest classes (415 + 405) are parental, so the heterozygous parent's chromosomes were $b^+ vg^+ / b\\ vg$ (cis configuration). The two smallest (92 + 88) are recombinant.
-
-**(c) Recombination frequency.** Both rare classes from (b) count as recombinants:
-$RF = \\frac{92 + 88}{415 + 405 + 92 + 88} = \\frac{180}{1000} = 18\\%$
-
-**(d) Map distance.** With $18\\%$ recombination from (c), the genes are **18 map units (cM)** apart.`
     },
     {
       id: 'men2-quiz1',
@@ -123,6 +98,34 @@ $RF = \\frac{92 + 88}{415 + 405 + 92 + 88} = \\frac{180}{1000} = 18\\%$
           }
         ]
       }
+    },
+    {
+      id: 'men2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Two-Point Mapping From Test-Cross Data
+
+**Problem.** A fly heterozygous for body color (b, black recessive) and wing shape (vg, vestigial recessive) is test-crossed to a $b\\,vg/b\\,vg$ fly. Offspring:
+
+| Class | Count |
+|-------|-------|
+| Gray, normal wings ($b^+ vg^+$) | 415 |
+| Black, vestigial ($b\\ vg$) | 405 |
+| Gray, vestigial ($b^+ vg$) | 92 |
+| Black, normal ($b\\ vg^+$) | 88 |
+
+- **(a)** How do these data show the genes are linked?
+- **(b)** Which classes are parental, which are recombinant, and what was the parent's configuration?
+- **(c)** What is the recombination frequency?
+- **(d)** How far apart are the two genes on the map?
+
+**(a) Linkage check.** If the genes were unlinked, all four classes would be about 250 each ($1:1:1:1$). The strong excess of two classes proves linkage. On the MCAT, expect exactly this move: spot the skewed test-cross table, name the two rare classes as recombinants, and compute RF.
+
+**(b) Parental vs. recombinant.** The two largest classes (415 + 405) are parental, so the heterozygous parent's chromosomes were $b^+ vg^+ / b\\ vg$ (cis configuration). The two smallest (92 + 88) are recombinant.
+
+**(c) Recombination frequency.** Both rare classes from (b) count as recombinants:
+$RF = \\frac{92 + 88}{415 + 405 + 92 + 88} = \\frac{180}{1000} = 18\\%$
+
+**(d) Map distance.** With $18\\%$ recombination from (c), the genes are **18 map units (cM)** apart.`
     },
     {
       id: 'men2-summary',

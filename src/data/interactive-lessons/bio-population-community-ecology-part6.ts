@@ -88,7 +88,7 @@ Growth has nearly stopped — the herd is leveling off at carrying capacity, the
       content: `
 ### Problem 3 — Diversity Index
 
-A biologist surveys a 1 $m^{2}$ quadrat of tide-pool invertebrates and records the counts below. Compute Simpson's Diversity Index, $D = 1 - \\sum (p_i)^2$.
+A biologist surveys a 1 $\\text{m}^{2}$ quadrat of tide-pool invertebrates and records the counts below. Compute Simpson's Diversity Index, $D = 1 - \\sum (p_i)^2$.
 
 | Species | Count | $p_i$ | $(p_i)^2$ |
 |---|---|---|---|
@@ -156,7 +156,7 @@ Because $N = K/2$, this is the **maximum** growth rate the population will ever 
             explanation: 'N = MC/R = (50 × 40)/10 = 2000/10 = 200 turtles. The trap "80 turtles" just counts the different turtles handled (50 + 40 − 10) instead of scaling up by the recapture ratio, and "500 turtles" multiplies M by R (50 × 10) instead of dividing by R. Keep the formula straight: marked (M) times second-catch (C) over recaptures (R). Here recaptures = 10 in the denominator gives 200.'
           },
           {
-            question: 'A population grows logistically with r_max = 0.6 per year and K = 800. Which population size produces the FASTEST growth, and what is that maximum dN/dt?',
+            question: 'A population grows logistically with $r_{\\text{max}}$ = 0.6 per year and K = 800. Which population size produces the FASTEST growth, and what is that maximum dN/dt?',
             options: [
               'N = 800, dN/dt = 480 per year',
               'N = 400, dN/dt = 120 per year',
@@ -164,7 +164,7 @@ Because $N = K/2$, this is the **maximum** growth rate the population will ever 
               'N = 700, dN/dt = 420 per year'
             ],
             correctAnswer: 1,
-            explanation: 'Fastest growth is at N = K/2 = 400. There dN/dt = (0.6)(400)(800-400)/800 = (0.6)(400)(0.5) = 120/yr. The trap "N = 400, dN/dt = 240" forgets the (K-N)/K = 0.5 factor and just computes r_max × N (0.6 × 400 = 240) — that is the exponential value, double the true logistic maximum. The "N = 800" choice is the always-wrong peak-at-K trap (dN/dt = 0 at K).'
+            explanation: 'Fastest growth is at N = K/2 = 400. There dN/dt = (0.6)(400)(800-400)/800 = (0.6)(400)(0.5) = 120/yr. The trap "N = 400, dN/dt = 240" forgets the (K-N)/K = 0.5 factor and just computes $r_{\\text{max}}$ × N (0.6 × 400 = 240) — that is the exponential value, double the true logistic maximum. The "N = 800" choice is the always-wrong peak-at-K trap (dN/dt = 0 at K).'
           },
           {
             question: 'A meadow contains 4 species with proportions 0.5, 0.3, 0.1, and 0.1. What is Simpson\'s index D = 1 - $\\Sigma (pi)^{2}$, and what does it represent?',
@@ -200,7 +200,7 @@ Because $N = K/2$, this is the **maximum** growth rate the population will ever 
             explanation: 'Tag loss reduces the count of recaptures R. Since R is in the denominator of N = MC/R, a smaller R produces a LARGER (overestimated) N. The trap "underestimates N" misplaces R — it is in the denominator, not the numerator, so fewer recaptures inflates rather than deflates the estimate. This is why "no tag loss" is a key assumption of the method.'
           },
           {
-            question: 'A mark-recapture estimate puts a deer population at N = 300 on a reserve with K = 1,000 and r_max = 0.4 per year. Roughly how fast is the population growing now, and is this near its maximum possible growth rate?',
+            question: 'A mark-recapture estimate puts a deer population at N = 300 on a reserve with K = 1,000 and $r_{\\text{max}}$ = 0.4 per year. Roughly how fast is the population growing now, and is this near its maximum possible growth rate?',
             options: [
               'dN/dt = 120 per year; yes, this is the maximum because 300 is a large population',
               'dN/dt = 84 per year; no, the maximum occurs later at N = K/2 = 500',

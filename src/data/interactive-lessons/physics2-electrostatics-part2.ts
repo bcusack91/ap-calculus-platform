@@ -22,7 +22,7 @@ $$F_E = k\\frac{|q_1 q_2|}{r^2}$$
 
 Where:
 - $F_E$ = electrostatic force (N)
-- $k = 8.99 \\times 10^9$ $N\\cdot m^{2}/C^{2}$ (Coulomb's constant)
+- $k = 8.99 \\times 10^9$ $\\text{N·m}^{2}/\\text{C}^{2}$ (Coulomb's constant)
 - $q_1, q_2$ = the two charges (C)
 - $r$ = distance between charge centers (m)
 
@@ -151,7 +151,7 @@ Use fractions like \`1/4\` or whole numbers like \`4\`.
             question: 'If distance changes from r to 3r, force magnitude changes by what factor?',
             options: ['1/9', '1/3', '3', '9'],
             correctAnswer: 0,
-            explanation: 'Inverse-square law: F ∝ $1/r^{2}$. Distance tripled → F_new = F_old / 9.'
+            explanation: 'Inverse-square law: F ∝ $1/r^{2}$. Distance tripled → $F_{\\text{new}}$ = $F_{\\text{old}}$ / 9.'
           },
           {
             question: 'What does Coulomb\'s Law equation directly give you?',

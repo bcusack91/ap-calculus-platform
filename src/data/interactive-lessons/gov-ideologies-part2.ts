@@ -19,7 +19,7 @@ export const govIdeologiesPart2Data = {
 | Ideology → the courts (judicial activism vs judicial restraint; appointments) |
 | Federalism preference by ideology (devolution vs federal power) |
 
-> 🔑 Key idea: Ideology is FORMED via political socialization (childhood family imprint → adolescent peer + education refinement → young adult experience-based crystallization → midlife stability with periodic generational shifts), MEASURED via PUBLIC OPINION POLLS (random sampling for ~3-4% margin of error at n=1000; weighting for representativeness; LITERARY DIGEST 1936 disaster from non-random sample missed FDR landslide; modern polls struggle with declining response rates + cell phone vs landline + 2016/2020 polling errors), and TRANSLATED INTO POLICY through partisan elected officials (KEYNESIAN demand-side stimulus vs SUPPLY-SIDE / Reagan-era tax cuts), JUDICIAL APPOINTMENTS and the debate over JUDICIAL ACTIVISM vs JUDICIAL RESTRAINT, and FEDERALISM preferences (conservatives + libertarians favor DEVOLUTION to states, especially after Reagan; liberals + progressives favor FEDERAL action when states fail to protect rights or provide social welfare).
+> 🔑 Key idea: This part follows ideology from formation to measurement to policy. Socialization shapes ideology across the life cycle, and young adulthood is the stage when shared events leave their strongest mark. Polls measure ideology, and they are accurate only when they use random samples. Ideology then shapes policy in three arenas: economic policy (Keynesian spending versus supply-side tax cuts), the courts (appointments and the debate over judicial activism versus judicial restraint) and federalism (whether power should rest with the states or the national government).
       `
     },
     {
@@ -35,7 +35,32 @@ export const govIdeologiesPart2Data = {
 | **YOUNG ADULTHOOD (18-29)** | College + entry into workforce + first elections — IDEOLOGY CRYSTALLIZES via direct political experience; GENERATIONAL EVENT IMPRINT strongest (e.g., Vietnam shaped Boomers; Great Recession 2008 shaped Millennials; COVID-19 + BLM 2020 shaping Gen Z); voter participation lowest at this stage but lifelong patterns established |
 | **MIDLIFE (30-65)** | RELATIVE STABILITY of ideology + party ID; punctuated by major events (e.g., 9/11 brief rally-around-flag effect; Great Recession 2008 + COVID-19 reshaped trust in government) |
 | **OLDER ADULTHOOD (65+)** | High turnout + stable ideology; Social Security + Medicare = HIGH-SALIENCE issues; older voters skew Republican (since ~2000) due to generational composition (older cohorts skew White, religious, less college-educated) |
-
+      `
+    },
+    {
+      id: 'govideol2-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: the socialization lifecycle**`,
+      exercise: {
+        questions: [
+          {
+            question: "According to the lifecycle table, at which stage do generational events such as the Great Recession or COVID-19 leave their strongest lasting imprint on a person's ideology?",
+            options: [
+                "Early childhood (ages 3 through 12)",
+                "Middle adulthood (ages 30 to 65)",
+                "Young adulthood (ages 18 to 29)",
+                "Older adulthood (ages 65 and up)"
+            ],
+            correctAnswer: 2,
+            explanation: "The table says ideology crystallizes in YOUNG ADULTHOOD, when the imprint of generational events is strongest (Vietnam for Boomers, the 2008 Great Recession for Millennials). Childhood is when party identification is first inherited from family, midlife is a period of relative stability, and older adulthood brings stable ideology and high turnout."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govideol2-content-2',
+      type: 'text' as const,
+      content: `
 ## Measuring Ideology — Public Opinion Polls
 
 | Concept | Definition |
@@ -46,12 +71,38 @@ export const govIdeologiesPart2Data = {
 | **SAMPLING ERROR / MARGIN OF ERROR** | Statistical range capturing likely population value at given confidence level — typically reported as ±3-4 percentage points |
 | **STRATIFIED SAMPLING** | Sample organized by demographic groups (region, race, age, gender) proportional to population — improves representativeness |
 | **WEIGHTING** | Statistical adjustment to make sample match known population demographics — essential when certain groups are under-sampled (low cell-phone-only response, low non-college response) |
-| **LITERACY DIGEST 1936 FAIL** | Magazine predicted Landon over FDR by ~14 points using 2.4M responses from auto + telephone owners — non-random sample missed Depression-era FDR landslide; demonstrated importance of RANDOM sampling over large convenience samples |
-| **GALLUP / ROPER 1936 SUCCESS** | New scientific polling firms used 1,500-3,000 random samples + correctly predicted FDR victory — established modern polling methodology |
+| **LITERARY DIGEST 1936 FAIL** | Magazine predicted Landon over FDR by ~14 points using 2.4M responses from auto + telephone owners — non-random sample missed Depression-era FDR landslide; demonstrated importance of RANDOM sampling over large convenience samples |
+| **GALLUP / ROPER 1936 SUCCESS** | New scientific polling firms used far smaller, demographically balanced samples (Gallup's was about 50,000) and correctly predicted FDR's victory, launching modern polling methods |
 | **TRUMAN-DEWEY 1948 FAIL** | All major polls predicted Dewey; Gallup stopped polling weeks before election + missed late shift to Truman → Chicago Tribune "Dewey Defeats Truman" headline |
-| **2016 + 2020 POLLING ERRORS** | National polls underestimated Trump support by ~3-4 points in both elections; Iowa + Wisconsin + Pennsylvania state polls especially off; theories: SHY TRUMP voters; weighting errors (under-representing non-college Whites); 2020 specifically: COVID-19 differential response between parties |
+| **2016 + 2020 POLLING ERRORS** | National polls underestimated Trump slightly in 2016 (about 1 point) and by about 4 points in 2020; state polls in Wisconsin, Michigan and Pennsylvania especially off; theories: SHY TRUMP voters; weighting errors (under-representing non-college Whites); 2020 specifically: COVID-19 differential response between parties |
 | **POLL TYPES** | TRACKING POLL (daily rolling sample to detect shifts); ENTRANCE POLL (interviewed before voting at caucus); EXIT POLL (interviewed after voting at precincts; basis for election-night network projections); BENCHMARK POLL (early in campaign to measure baseline); BRUSHFIRE POLL (mid-campaign for candidate strategy); FOCUS GROUP (qualitative discussion with 8-12 participants); DELIBERATIVE POLL (random sample given balanced information then re-polled to measure informed opinion) |
-
+      `
+    },
+    {
+      id: 'govideol2-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Statistical range capturing likely population value at given confidence level — typically reported as ±3-4 percentage points for a sample of 1,000 respondents.",
+            answer: 'margin of error',
+            acceptableAnswers: ['margin of error', 'Margin of error', 'Margin of Error', 'sampling error'],
+            hint: 'Critical metric for evaluating poll reliability; smaller sample = larger margin; affects whether candidates within margin can be called.'
+          },
+          {
+            prompt: "Magazine that predicted Landon over FDR in 1936 by ~14 points using 2.4M responses from auto + telephone owners — biased non-random sample missed Depression-era FDR landslide.",
+            answer: 'Literary Digest',
+            acceptableAnswers: ['Literary Digest', 'literary digest', 'The Literary Digest'],
+            hint: 'Famous polling fail; demonstrated importance of RANDOM sampling over large convenience samples; Gallup + Roper used far smaller, demographically balanced samples + correctly predicted FDR victory.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govideol2-content-3',
+      type: 'text' as const,
+      content: `
 ## Ideology → Economic Policy
 
 | Approach | Theory | Policy Tools | Associated With |
@@ -68,27 +119,6 @@ export const govIdeologiesPart2Data = {
 | **STARE DECISIS** | Courts follow precedent when deciding cases with similar facts (EK 2.9.A.1) | Later rulings applying Brown's reasoning to other segregated public facilities |
 | **APPOINTMENTS + IDEOLOGY** | Presidents nominate justices who share their ideology; ideological changes in the Court's composition have led it to establish new precedents or reject existing ones (EK 2.9.A.2) | The liberal Warren Court (1953-1969) expanded the rights of the accused; a more conservative Court overruled Roe in Dobbs 2022 |
 | **ACTIVISM IS NOT ONE IDEOLOGY** | Liberal and conservative majorities have both overturned precedent; "activist" describes a willingness to overturn, not a side | Brown 1954 (liberal outcome); Citizens United 2010 and Dobbs 2022 (conservative outcomes) |
-
-## Ideology → Federalism Preference
-
-| Ideology | Federalism Preference | Examples |
-|---|---|---|
-| **CONSERVATIVE / LIBERTARIAN** | DEVOLUTION to states + 10TH AMENDMENT + states' rights; opposes federal mandates; favors block grants over categorical grants | Reagan New Federalism 1981+; welfare reform 1996 PRWORA; opposition to ACA Medicaid expansion (NFIB v. Sebelius 2012); opposition to federal mask/vaccine mandates COVID-19 |
-| **LIBERAL / PROGRESSIVE** | FEDERAL ACTION when states fail to protect rights or provide adequate social welfare | New Deal 1933+; Civil Rights Act 1964 + VRA 1965 (federal override of state segregation); ACA 2010 (federal individual mandate, Medicaid expansion); environmental regulation (EPA 1970) |
-| **CONTEXT-DEPENDENT** | Both parties switch when convenient — conservatives favor FEDERAL preemption of state regulation when business prefers (federal arbitration, immigration enforcement); liberals favor STATE action on cannabis legalization, sanctuary cities, climate (CA cap-and-trade) | Conservatives: federal abortion ban proposals post-Dobbs; liberals: state DACA-like protections + state public option |
-
-## Public Opinion Polls — Reliability Issues
-
-**Random Sampling Crisis:**
-- DECLINING RESPONSE RATES — typical phone polls now <10% (vs ~30-40% in 1990s); cell phones harder to reach + caller ID lets people screen; younger + non-college Americans especially under-respond
-- COVERAGE — pure landline polls miss cell-phone-only households (now 60%+); proper polls require cell phone supplement
-- SOCIAL DESIRABILITY BIAS — respondents may misreport on sensitive topics (race, abortion, voter fraud beliefs)
-- WEIGHTING — when certain groups under-sampled, statistical weighting can correct but introduces error if weighting categories wrong (2016 + 2020 errors partly from under-weighting non-college Whites)
-
-**House Effects:**
-Different polling firms produce systematically different results due to methodology choices (likely-voter screens, weighting decisions, question wording). Aggregators (FiveThirtyEight, RealClearPolitics) average polls + adjust for house effects.
-
-> 🔑 Key takeaway: Ideology FORMED through socialization stages (childhood family imprint → adolescent peer/education → young adult crystallization → midlife stability → older adulthood). MEASURED via public opinion polls (RANDOM SAMPLING crucial; ~3-4% margin of error at n=1000; LITERARY DIGEST 1936 + Truman-Dewey 1948 + 2016/2020 errors illustrate methodology importance). TRANSLATED into policy through partisan elected officials (KEYNESIAN demand-side vs SUPPLY-SIDE), the courts (appointments; JUDICIAL ACTIVISM vs RESTRAINT), and FEDERALISM preferences (conservative devolution vs liberal federal action; both switch when convenient).
       `
     },
     {
@@ -112,23 +142,11 @@ Different polling firms produce systematically different results due to methodol
       }
     },
     {
-      id: 'govideol2-input',
+      id: 'govideol2-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
-          {
-            prompt: "Statistical range capturing likely population value at given confidence level — typically reported as ±3-4 percentage points for a sample of 1,000 respondents.",
-            answer: 'margin of error',
-            acceptableAnswers: ['margin of error', 'Margin of error', 'Margin of Error', 'sampling error'],
-            hint: 'Critical metric for evaluating poll reliability; smaller sample = larger margin; affects whether candidates within margin can be called.'
-          },
-          {
-            prompt: "Magazine that predicted Landon over FDR in 1936 by ~14 points using 2.4M responses from auto + telephone owners — biased non-random sample missed Depression-era FDR landslide.",
-            answer: 'Literary Digest',
-            acceptableAnswers: ['Literary Digest', 'literary digest', 'The Literary Digest'],
-            hint: 'Famous polling fail; demonstrated importance of RANDOM sampling over large convenience samples; Gallup + Roper used 1,500-3,000 random samples + correctly predicted FDR victory.'
-          },
           {
             prompt: "View that courts should decide cases in line with existing constitutional and case precedent and defer to the elected branches rather than overturn laws (EK 2.11.A.1).",
             answer: 'judicial restraint',
@@ -164,6 +182,32 @@ Different polling firms produce systematically different results due to methodol
       }
     },
     {
+      id: 'govideol2-content-4',
+      type: 'text' as const,
+      content: `
+## Ideology → Federalism Preference
+
+| Ideology | Federalism Preference | Examples |
+|---|---|---|
+| **CONSERVATIVE / LIBERTARIAN** | DEVOLUTION to states + 10TH AMENDMENT + states' rights; opposes federal mandates; favors block grants over categorical grants | Reagan New Federalism 1981+; welfare reform 1996 PRWORA; opposition to ACA Medicaid expansion (NFIB v. Sebelius 2012); opposition to federal mask/vaccine mandates COVID-19 |
+| **LIBERAL / PROGRESSIVE** | FEDERAL ACTION when states fail to protect rights or provide adequate social welfare | New Deal 1933+; Civil Rights Act 1964 + VRA 1965 (federal override of state segregation); ACA 2010 (federal individual mandate, Medicaid expansion); environmental regulation (EPA 1970) |
+| **CONTEXT-DEPENDENT** | Both parties switch when convenient — conservatives favor FEDERAL preemption of state regulation when business prefers (federal arbitration, immigration enforcement); liberals favor STATE action on cannabis legalization, sanctuary cities, climate (CA cap-and-trade) | Conservatives: federal abortion ban proposals post-Dobbs; liberals: state DACA-like protections + state public option |
+
+## Public Opinion Polls — Reliability Issues
+
+**Random Sampling Crisis:**
+- DECLINING RESPONSE RATES — typical phone polls now <10% (vs ~30-40% in 1990s); cell phones harder to reach + caller ID lets people screen; younger + non-college Americans especially under-respond
+- COVERAGE — pure landline polls miss cell-phone-only households (now 60%+); proper polls require cell phone supplement
+- SOCIAL DESIRABILITY BIAS — respondents may misreport on sensitive topics (race, abortion, voter fraud beliefs)
+- WEIGHTING — when certain groups under-sampled, statistical weighting can correct but introduces error if weighting categories wrong (2016 + 2020 errors partly from under-weighting non-college Whites)
+
+**House Effects:**
+Different polling firms produce systematically different results due to methodology choices (likely-voter screens, weighting decisions, question wording). Aggregators (FiveThirtyEight, RealClearPolitics) average polls + adjust for house effects.
+
+> 🔑 Key takeaway: Ideology is learned over a lifetime, measured by polls that depend on random sampling, and turned into policy by elected officials and judges. Liberals tend to favor Keynesian spending to fight recessions; conservatives tend to favor supply-side tax cuts. Presidents shape the courts through appointments, which can move the Supreme Court toward judicial restraint (following precedent and deferring to the elected branches) or toward activism (overturning laws or precedent). On federalism, conservatives usually favor devolution to the states and liberals favor national standards, though both sides switch when the other party controls Washington.
+      `
+    },
+    {
       id: 'govideol2-applied',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice**`,
@@ -178,7 +222,7 @@ Different polling firms produce systematically different results due to methodol
               "Both sides oppose federal action on principle, and switching happens only when the Supreme Court orders states to run a federal welfare program.",
             ],
             correctAnswer: 0,
-            explanation: 'FEDERALISM PREFERENCE: (1) CONSERVATIVE/LIBERTARIAN — DEVOLUTION + 10th Am + block grants over categorical; Reagan NEW FEDERALISM 1981+; 1996 PRWORA welfare TANF block grants; opposition to ACA Medicaid expansion (NFIB v. Sebelius 2012); opposition to COVID mandates (NFIB v. OSHA 2022); block voting rights legislation. (2) LIBERAL/PROGRESSIVE — FEDERAL ACTION when states fail; New Deal 1933+; CRA 1964 + VRA 1965; ACA 2010; EPA + Clean Air/Water 1970-1972; Obergefell 2015. (3) STRATEGIC SWITCHING — conservatives federal preemption (federal arbitration AT&T v. Concepcion 2011, immigration Arizona v. US 2012, federal abortion ban post-Dobbs, Trump CA emissions waiver 2019); liberals STATE action (sanctuary cities, cannabis legalization, state public option, state climate, state min wage, state AG suits). (4) Both sides — LAB OF DEMOCRACIES Brandeis 1932 + SUPREMACY CLAUSE when control federal.'
+            explanation: 'Conservatives and libertarians usually favor devolution: they cite the 10th Amendment, prefer block grants with few strings, and backed Reagan\'s New Federalism and the block grants in the 1996 welfare law. Liberals and progressives usually favor national action when states fail to protect rights or provide services, as in the Civil Rights Act of 1964, the Voting Rights Act of 1965 and the ACA. Each side also switches when it serves its goals: conservatives have backed federal preemption of state laws when Republicans held power in Washington, and liberals have embraced state action, such as state climate rules and sanctuary policies, when they did not. Neither side holds one fixed position under every president.'
           }
         ]
       }

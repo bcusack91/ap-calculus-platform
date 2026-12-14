@@ -154,7 +154,7 @@ This predicts ~44% species loss from a 90% habitat reduction.
       exercise: {
         questions: [
           {
-            question: 'An island originally covered by 1,000 $km^{2}$ of forest containing an estimated 200 bird species is reduced to 100 $km^{2}$ of forest. Using $z = 0.30$, the predicted number of remaining bird species is approximately:',
+            question: 'An island originally covered by 1,000 $\\text{km}^{2}$ of forest containing an estimated 200 bird species is reduced to 100 $\\text{km}^{2}$ of forest. Using $z = 0.30$, the predicted number of remaining bird species is approximately:',
             options: [
               '200 (no change)',
               '140 (30% loss)',

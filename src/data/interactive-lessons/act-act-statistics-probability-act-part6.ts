@@ -284,7 +284,7 @@ A person who does NOT prefer action games is chosen at random. What is the proba
 | Total | 60 | 80 | 140 |
 
 One of the 140 people is chosen at random. What is the probability that the person is under 18 or prefers puzzle games?`,
-            options: [`1`, `$\\frac{23}{35}$`, `$\\frac{29}{35}$`, `$\\frac{4}{7}$`],
+            options: [`$1$`, `$\\frac{23}{35}$`, `$\\frac{29}{35}$`, `$\\frac{4}{7}$`],
             correctAnswer: 2,
             explanation: `Add the under-18 total and the puzzle total, then subtract the 24 people in both: $\\frac{80 + 60 - 24}{140} = \\frac{116}{140} = \\frac{29}{35}$. Skipping the subtraction gives $\\frac{140}{140} = 1$, which would wrongly mean every person qualifies, including adults who prefer action. Subtracting the overlap twice gives $\\frac{92}{140} = \\frac{23}{35}$, and $\\frac{4}{7}$ counts the under-18 group alone.`
           }

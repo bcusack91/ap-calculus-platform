@@ -160,7 +160,7 @@ $$= \\lim_{x \\to \\infty} \\frac{\\ln 3 + \\ln x}{\\ln 5 + \\ln x} = \\lim_{x \
     {
       id: 'lai6-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `**Workshop Exit Quiz** ✅`,
+      content: `**Workshop Part Check** ✅`,
       exercise: {
         questions: [
           {

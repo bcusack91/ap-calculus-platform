@@ -111,6 +111,28 @@ Edwards could not show his listeners hell. He could only make them **feel** how 
 `
     },
     {
+      id: 'englangs3-situation-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Based on the situation table, Edwards's reliance on comparisons fits his purpose chiefly because`,
+            options: [
+              `his revival audience already feared hell and needed comfort more than warning`,
+              `his scriptural text required that every doctrine be explained through analogy`,
+              `his guest role at Enfield kept him from quoting scripture to the congregation`,
+              `his complacent listeners had to be made to feel a danger they could not see`
+            ],
+            correctAnswer: 3,
+            explanation: `Edwards believed his audience was complacent and unaware of their danger, and his stated purpose was "awakening"; since he could not show them hell, comparisons gave abstract doctrine a body they could picture. Reading the audience as already fearful reverses the table's description of them.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs3-passage1',
       type: 'text' as const,
       content: `
@@ -127,7 +149,12 @@ Edwards could not show his listeners hell. He could only make them **feel** how 
 > The bow of God's wrath is bent, and the arrow made ready on the string, and justice bends the arrow at your heart, and strains the bow, and it is nothing but the mere pleasure of God, and that of an angry God, without any promise or obligation at all, that keeps the arrow one moment from being made drunk with your blood.
 >
 > — Jonathan Edwards, "Sinners in the Hands of an Angry God" (1741)
-
+`
+    },
+    {
+      id: 'englangs3-passage1-2',
+      type: 'text' as const,
+      content: `
 ### What Each Comparison Transfers
 
 | Comparison | Subject | Image | What carries over |
@@ -190,7 +217,12 @@ Earlier, the spider's **web** stood for the listener's useless defenses. Now the
 | Helplessness | "holds you," "hang by a slender thread" |
 | Disgust | "loathsome insect," "abhors," "abominable," "venomous serpent" |
 | Imminence | "over the fire," "ready every moment to singe it" |
-
+`
+    },
+    {
+      id: 'englangs3-passage2-2',
+      type: 'text' as const,
+      content: `
 ### The Order of the Comparisons
 
 Read in sequence, the major images **close the distance** between the listener and the danger.
@@ -207,6 +239,39 @@ The tone hardens as the distance shrinks: from warning, to threat, to something 
 
 The spider image omits innocence and pity. Edwards chooses an animal his listeners would find repellent, not one they would want to rescue. That choice keeps the sermon's tone severe, and it saves the possibility of mercy for the end of the sermon, where Edwards announces that "Christ has flung the door of mercy wide open."
 `
+    },
+    {
+      id: 'englangs3-quiz2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'The comparison of the listener\'s "care and prudence" to "a spider\'s web" that would "stop a falling rock" primarily serves to',
+            options: [
+              'praise the listeners for their caution even though it cannot save them',
+              'show that the defenses the listeners rely on are utterly useless',
+              'suggest that sin, like a web, can trap the unwary over time',
+              'introduce the spider imagery that Edwards later drops entirely'
+            ],
+            correctAnswer: 1,
+            explanation: 'A web has no power to stop a falling rock, so the image strips the listeners\' defenses of any value. The passage does not praise caution, does not use the web to describe sin, and returns to the spider rather than dropping it.'
+          },
+          {
+            question: 'The progression from the waters, to the bow, to the spider held over the fire primarily serves to',
+            options: [
+              'move from human examples to natural ones',
+              'soften the threat as the sermon nears its end',
+              'bring the danger steadily closer',
+              'show the variety of the preacher\'s reading'
+            ],
+            correctAnswer: 2,
+            explanation: 'The images move from a distant force, to a weapon aimed at the listener, to the listener held in God\'s hand, so the danger draws ever closer. The sequence intensifies rather than softens, it does not move from human to natural, and it serves the sermon\'s purpose rather than displaying learning.'
+          }
+        ]
+      }
     },
     {
       id: 'englangs3-method',
@@ -234,24 +299,13 @@ The spider image omits innocence and pity. Edwards chooses an animal his listene
 `
     },
     {
-      id: 'englangs3-quiz2',
+      id: 'englangs3-quiz2-2',
       type: 'multiple-choice' as const,
       content: `
 **AP-Style Practice** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'The comparison of the listener\'s "care and prudence" to "a spider\'s web" that would "stop a falling rock" primarily serves to',
-            options: [
-              'praise the listeners for their caution even though it cannot save them',
-              'show that the defenses the listeners rely on are utterly useless',
-              'suggest that sin, like a web, can trap the unwary over time',
-              'introduce the spider imagery that Edwards later drops entirely'
-            ],
-            correctAnswer: 1,
-            explanation: 'A web has no power to stop a falling rock, so the image strips the listeners\' defenses of any value. The passage does not praise caution, does not use the web to describe sin, and returns to the spider rather than dropping it.'
-          },
           {
             question: 'The phrase "they increase more and more, and rise higher and higher" reinforces the extended metaphor of the waters chiefly by',
             options: [
@@ -273,17 +327,6 @@ The spider image omits innocence and pity. Edwards chooses an animal his listene
             ],
             correctAnswer: 1,
             explanation: 'The arrow is bent "at your heart," which makes judgment personal and targeted. Slow growth belongs to the water image, nature\'s power is not the point of a weapon, and mercy is absent from both images.'
-          },
-          {
-            question: 'The progression from the waters, to the bow, to the spider held over the fire primarily serves to',
-            options: [
-              'move from human examples to natural ones',
-              'soften the threat as the sermon nears its end',
-              'bring the danger steadily closer',
-              'show the variety of the preacher\'s reading'
-            ],
-            correctAnswer: 2,
-            explanation: 'The images move from a distant force, to a weapon aimed at the listener, to the listener held in God\'s hand, so the danger draws ever closer. The sequence intensifies rather than softens, it does not move from human to natural, and it serves the sermon\'s purpose rather than displaying learning.'
           }
         ]
       }

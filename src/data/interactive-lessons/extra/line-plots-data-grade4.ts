@@ -672,7 +672,7 @@ Here is everything you learned in this lesson:
       {
         id: 'lp5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson. Use this jump-rope line plot: **5 → 2 X's, 10 → 4 X's, 15 → 5 X's, 20 → 1 X**.`,
         exercise: {

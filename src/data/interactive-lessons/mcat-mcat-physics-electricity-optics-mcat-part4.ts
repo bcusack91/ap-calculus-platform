@@ -16,9 +16,12 @@ Geometric optics treats light as rays; wave optics is what happens when light me
 
 Passing through a slit, light spreads. The spreading is dramatic when the slit width is comparable to $\\lambda$ and negligible when the opening is huge by comparison — why sound (meter wavelengths) bends around doorways but light (half a micron) seems to travel in straight lines. Diffraction sets the resolution limit of microscopes: you cannot resolve detail much smaller than the wavelength used. Electron microscopes win by using far shorter effective wavelengths.
 
-**Single slit** (width $a$): the DARK fringes sit at $a\\sin\\theta = m\\lambda$ ($m = 1, 2, \\ldots$), so a narrower slit gives a wider central maximum. Note the contrast: the double-slit formula below marks BRIGHT fringes.
-
-### Interference — Waves Add
+**Single slit** (width $a$): the DARK fringes sit at $a\\sin\\theta = m\\lambda$ ($m = 1, 2, \\ldots$), so a narrower slit gives a wider central maximum. Note the contrast: the double-slit formula below marks BRIGHT fringes.`
+    },
+    {
+      id: 'opt4-strategy-2',
+      type: 'text' as const,
+      content: `### Interference — Waves Add
 
 Light obeys the same superposition rules that the *Waves & Interference* lesson applied to sound. Two coherent waves meeting:
 
@@ -49,6 +52,36 @@ Optically active molecules (chiral sugars, amino acids) rotate the plane of pola
 1. **Choose the model first.** Image locations and magnification: ray model, lens/mirror equation. Fringes, resolution limits, iridescence: wave model.
 2. **Multi-lens systems** (microscope, telescope, corrective lens + eye): march left to right — the image of the first lens is the OBJECT of the second, and the total magnification multiplies: $m = m_1 m_2$.
 3. **Estimate with clean fractions.** Optics arithmetic is reciprocals of small integers; get common denominators, never decimals.`
+    },
+    {
+      id: 'opt4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**MCAT Integration: Wave Optics** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `The fact that light can be polarized demonstrates that light waves are:`,
+            options: [`Longitudinal`, `Transverse`, `Faster than sound`, `Unable to interfere with one another`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Polarization filters a sideways oscillation direction — something only transverse waves possess. Longitudinal waves like sound have no plane to select and cannot be polarized. Light's speed has nothing to do with polarization, and light interferes readily (the double slit).`
+          },
+          {
+            question: `Two coherent waves interfere constructively when their path difference equals:`,
+            options: [`A whole number of wavelengths`, `An odd number of half-wavelengths`, `A quarter wavelength`, `Any difference, provided the amplitudes match`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Path difference $m\\lambda$ delivers crest-on-crest. Odd half-wavelength offsets ($\\lambda/2$, $3\\lambda/2$, ...) put crest on trough — destructive, the dark fringes. A quarter-wavelength offset gives only partial reinforcement, and matched amplitudes decide how complete a cancellation is, not whether the waves reinforce.`
+          },
+          {
+            question: `Slits separated by $1.2\\;\\mu\\text{m}$ produce a first-order ($m = 1$) bright fringe at $30^\\circ$. The wavelength is:`,
+            options: [`$300\\;\\text{nm}$`, `$1200\\;\\text{nm}$`, `$2400\\;\\text{nm}$`, `$600\\;\\text{nm}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `$\\lambda = d\\sin\\theta/m = (1.2 \\times 10^{-6})(0.5)/1 = 6 \\times 10^{-7}\\;\\text{m} = 600\\;\\text{nm}$ — visible orange, a plausibility check the MCAT rewards. $1200\\;\\text{nm}$ drops the sine, $2400\\;\\text{nm}$ divides by it instead of multiplying, and $300\\;\\text{nm}$ treats the fringe as second order.`
+          }
+        ]
+      }
     },
     {
       id: 'opt4-worked',
@@ -82,38 +115,17 @@ Optically active molecules (chiral sugars, amino acids) rotate the plane of pola
 **(c) Lens 2.** An object at the focal point sends rays out PARALLEL, so the final image is at infinity, ideal for a relaxed eye (how eyepieces are set). With the final image at infinity, $m_1 m_2$ has no finite value; eyepieces are rated by angular magnification instead.`
     },
     {
-      id: 'opt4-quiz1',
+      id: 'opt4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**MCAT Integration: Wave Optics** 🎯`,
+      content: `**Quick check: Reading a Double-Slit Experiment (Passage Style)** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `The fact that light can be polarized demonstrates that light waves are:`,
-            options: [`Longitudinal`, `Transverse`, `Faster than sound`, `Unable to interfere with one another`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Polarization filters a sideways oscillation direction — something only transverse waves possess. Longitudinal waves like sound have no plane to select and cannot be polarized. Light's speed has nothing to do with polarization, and light interferes readily (the double slit).`
-          },
           {
             question: `In a double-slit experiment, switching to light of LONGER wavelength causes the bright fringes to:`,
             options: [`Crowd together`, `Stay fixed`, `Spread farther apart`, `Vanish entirely`],
             correctAnswer: 2,
             yield: 'HIGH',
             explanation: `$\\sin\\theta = m\\lambda/d$: bigger $\\lambda$, bigger angles. Red light spreads more than blue — the same reason red sits on the outside of each side fringe with white light.`
-          },
-          {
-            question: `Two coherent waves interfere constructively when their path difference equals:`,
-            options: [`A whole number of wavelengths`, `An odd number of half-wavelengths`, `A quarter wavelength`, `Any difference, provided the amplitudes match`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Path difference $m\\lambda$ delivers crest-on-crest. Odd half-wavelength offsets ($\\lambda/2$, $3\\lambda/2$, ...) put crest on trough — destructive, the dark fringes. A quarter-wavelength offset gives only partial reinforcement, and matched amplitudes decide how complete a cancellation is, not whether the waves reinforce.`
-          },
-          {
-            question: `Slits separated by $1.2\\;\\mu\\text{m}$ produce a first-order ($m = 1$) bright fringe at $30^\\circ$. The wavelength is:`,
-            options: [`$300\\;\\text{nm}$`, `$1200\\;\\text{nm}$`, `$2400\\;\\text{nm}$`, `$600\\;\\text{nm}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `$\\lambda = d\\sin\\theta/m = (1.2 \\times 10^{-6})(0.5)/1 = 6 \\times 10^{-7}\\;\\text{m} = 600\\;\\text{nm}$ — visible orange, a plausibility check the MCAT rewards. $1200\\;\\text{nm}$ drops the sine, $2400\\;\\text{nm}$ divides by it instead of multiplying, and $300\\;\\text{nm}$ treats the fringe as second order.`
           },
           {
             question: `Electron microscopes resolve far finer detail than light microscopes chiefly because, compared with photons of visible light, their electrons have:`,

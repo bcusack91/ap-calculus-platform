@@ -219,7 +219,7 @@ $n = 16$ pairs, $\\bar{d} = 5.0$, $s_d = 8.0$
       id: 'apstats-comparingpopulations-p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Paired $t$-Test** ✅
+**Part Check: Paired $t$-Test** ✅
       `,
       exercise: {
         questions: [

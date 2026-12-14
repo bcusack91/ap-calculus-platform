@@ -102,7 +102,12 @@ The CED groups North American societies into regional patterns. For each one, le
 | **Northwest coast and California** | Rich in salmon, shellfish, acorns, cedar | Fishing, hunting, gathering; little or no farming | **Settled** villages without agriculture; ranked societies; potlatch gift-giving | Chinook, Tlingit, Kwakwaka'wakw; Chumash and Pomo in California |
 | **Mississippi River Valley** | Fertile floodplain | Intensive maize farming plus hunting and fishing | Large towns, earthen mounds, chiefdoms; Cahokia at its height about 1050–1200 CE | Mississippian societies |
 | **Northeast and Atlantic seaboard** | Forests, rivers, coasts | **Mixed** agriculture (Three Sisters) and hunting and gathering | Permanent or seasonal villages; confederacies | Haudenosaunee (Iroquois), Algonquian-speaking peoples, Powhatan |
-
+      `
+    },
+    {
+      id: 'apushnat2-regions-2',
+      type: 'text' as const,
+      content: `
 ### Two Patterns That Break the Stereotype
 
 1. **Settled without farming.** Northwest coast and California peoples show that agriculture is not the only route to permanent villages. Salmon runs and acorn harvests (leached of bitter tannins and stored) gave them a reliable, storable food supply. Their societies developed hereditary rank, elaborate art, and the potlatch, a ceremonial distribution of goods that displayed and confirmed a family's status.

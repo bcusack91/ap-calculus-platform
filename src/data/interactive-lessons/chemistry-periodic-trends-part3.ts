@@ -1,3 +1,5 @@
+import { firstIEFig, successiveIEFig } from './chem-figures'
+
 export const chemPeriodicTrendsPart3Data = {
   topicSlug: 'periodic-trends',
   sections: [
@@ -53,6 +55,7 @@ $$\\boxed{X(g) \\rightarrow X^+(g) + e^- \\qquad \\Delta E = IE_1}$$
     },
     {
       id: 'pt3-across-period',
+      figure: firstIEFig,
       type: 'text' as const,
       content: `## 📈 Trend Across a Period (Left → Right)
 
@@ -164,6 +167,7 @@ This explains why cesium is more reactive than lithium — its valence electron 
     },
     {
       id: 'pt3-successive-ie',
+      figure: successiveIEFig,
       type: 'text' as const,
       content: `## ⚛️ Successive Ionization Energies
 

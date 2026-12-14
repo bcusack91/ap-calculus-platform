@@ -54,6 +54,28 @@ The profiles come before the drafting. As Lincoln's address showed, the move fol
 `
     },
     {
+      id: 'englangw5-core-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Based on the reader profiles, which sentence would best open the version written for the school board?`,
+            options: [
+              `Picture a quiet table, your friends nearby, and a printer that still works at 6:45 at night.`,
+              `Every evening a librarian and an aide would supervise students until the doors close at 7.`,
+              `In a one-semester pilot, missing homework among users fell from 22% to 13%, at \\$36,000 per school.`,
+              `It is incumbent upon the district to ascertain the paramount value of extended library hours.`
+            ],
+            correctAnswer: 2,
+            explanation: `The board profile calls for numbers up front and evidence led by "the pilot's homework result and the cost," in a formal, concise register. The supervision sentence answers the parents' concern about safety, not the board's concern about spending and results.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangw5-versions',
       type: 'text' as const,
       content: `
@@ -70,7 +92,12 @@ The profiles come before the drafting. As Lincoln's address showed, the move fol
 > You know the problem: the kitchen table is loud, the bedroom has a phone in it, and the coffee shop wants you to buy something every hour. Last spring, about sixty Eastview students a night found another option, a library that stayed open until seven. They did homework, ran study groups for chemistry, and printed things without begging a teacher. If the board expands the program, show up the first week. Empty tables are the fastest way to lose it.
 
 **Moves:** opens with the reader's own experience; describes what students did, not test scores; the call to action asks for the one thing peers can give, attendance; diction is plain but not slangy.
-
+`
+    },
+    {
+      id: 'englangw5-versions-2',
+      type: 'text' as const,
+      content: `
 ### For skeptical parents (an excerpt from a letter to the PTA newsletter)
 
 > Many parents have asked a fair question: who is watching our children at 6:30 on a weeknight? In the Eastview pilot, a certified librarian and a trained aide were present every evening, students signed in and out, and the school reported no safety incidents during the semester. The library closes at seven, and a late bus leaves at 7:10 for students who do not have a ride. Parents of pilot students also saw homework completion improve.

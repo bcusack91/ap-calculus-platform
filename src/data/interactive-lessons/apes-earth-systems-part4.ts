@@ -27,11 +27,11 @@ export const apesEarthSystemsPart4Data = {
       content: `
 ## 📖 Insolation and the Angle of Sunlight
 
-**Insolation** (incoming solar radiation) is the solar energy reaching a given area, measured in watts per square meter ($W/m^{2}$).
+**Insolation** (incoming solar radiation) is the solar energy reaching a given area, measured in watts per square meter ($\\text{W/m}^{2}$).
 
 Picture a flashlight shining straight down on a table: it makes a small, bright circle. Tilt it, and the same light spreads into a larger, dimmer oval. Sunlight behaves the same way.
 
-| Location | Sun angle | Same beam spread over | Insolation per $m^{2}$ |
+| Location | Sun angle | Same beam spread over | Insolation per $\\text{m}^{2}$ |
 |---|---|---|---|
 | Equator | High, close to directly overhead | Small area | Highest |
 | Mid-latitudes | Moderate | Larger area | Moderate |
@@ -41,7 +41,7 @@ Low-angle sunlight also passes through **more atmosphere**, so more of it is sca
 
 ### Worked Example: Spreading a Beam
 
-A beam carrying 1,000 W of solar power covers 1 $m^{2}$ when the sun is directly overhead. When the sun is 30° above the horizon, the same beam spreads over 2 $m^{2}$ of ground.
+A beam carrying 1,000 W of solar power covers 1 $\\text{m}^{2}$ when the sun is directly overhead. When the sun is 30° above the horizon, the same beam spreads over 2 $\\text{m}^{2}$ of ground.
 
 1. Overhead sun: $1{,}000\\ W \\div 1\\ m^{2} = 1{,}000\\ W/m^{2}$
 2. Sun at 30°: $1{,}000\\ W \\div 2\\ m^{2} = 500\\ W/m^{2}$
@@ -119,10 +119,10 @@ $$\\text{Albedo} = \\frac{\\text{reflected radiation}}{\\text{incoming radiation
 
 ### Worked Example: Melting Sea Ice
 
-Sunlight of 300 $W/m^{2}$ reaches sea ice with an albedo of 0.60. The ice melts, exposing ocean with an albedo of 0.06.
+Sunlight of 300 $\\text{W/m}^{2}$ reaches sea ice with an albedo of 0.60. The ice melts, exposing ocean with an albedo of 0.06.
 
-1. Absorbed by ice: $300 \\times (1 - 0.60) = 120\\ W/m^{2}$
-2. Absorbed by ocean: $300 \\times (1 - 0.06) = 282\\ W/m^{2}$
+1. Absorbed by ice: $300 \\times (1 - 0.60) = 120\\ \\text{W/m}^{2}$
+2. Absorbed by ocean: $300 \\times (1 - 0.06) = 282\\ \\text{W/m}^{2}$
 3. Percent change: $\\dfrac{282 - 120}{120} \\times 100 = +135\\%$
 
 More absorbed energy warms the water, which melts more ice, which lowers albedo further. This is a **positive feedback loop**, one reason the Arctic is warming faster than the global average.
@@ -136,11 +136,11 @@ The same idea explains the **urban heat island**: dark roofs and pavement absorb
       content: `
 **Calculate It** 🧮
 
-1) A surface receives 800 $W/m^{2}$ and reflects 200 $W/m^{2}$. What is its albedo, as a decimal?
+1) A surface receives 800 $\\text{W/m}^{2}$ and reflects 200 $\\text{W/m}^{2}$. What is its albedo, as a decimal?
 
-2) Sunlight of 500 $W/m^{2}$ falls on fresh snow with albedo 0.85. How many $W/m^{2}$ does the snow absorb?
+2) Sunlight of 500 $\\text{W/m}^{2}$ falls on fresh snow with albedo 0.85. How many $\\text{W/m}^{2}$ does the snow absorb?
 
-3) A beam that covers 1 $m^{2}$ with the sun overhead covers 4 $m^{2}$ near the poles. What is the percent change in insolation? (include the sign)
+3) A beam that covers 1 $\\text{m}^{2}$ with the sun overhead covers 4 $\\text{m}^{2}$ near the poles. What is the percent change in insolation? (include the sign)
       `,
       exercise: {
         boxes: 3,

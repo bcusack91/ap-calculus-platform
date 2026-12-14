@@ -1,3 +1,5 @@
+import { survivorshipFig } from './bio-figures'
+
 export const bioPopulationPart3Data = {
   topicSlug: 'population-community-ecology',
   sections: [
@@ -99,6 +101,7 @@ The framework states that different organisms use various reproductive strategie
     },
     {
       id: 'pcp3-continuum',
+      figure: survivorshipFig,
       type: 'text' as const,
       content: `
 ### Reading Survival Data

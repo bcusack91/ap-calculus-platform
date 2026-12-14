@@ -1,3 +1,5 @@
+import { mechanismProfileFig } from './chem-figures'
+
 export const chemReactionMechanismsPart2Data = {
   topicSlug: 'reaction-mechanisms',
   sections: [
@@ -207,6 +209,7 @@ Consider:
     },
     {
       id: 'rm2-energy-diagram-intermediates',
+      figure: mechanismProfileFig,
       type: 'text' as const,
       content: `
 ## 📌 Intermediates on Energy Diagrams
@@ -273,7 +276,7 @@ Step 4: H + D → P + A (fast)
       id: 'rm2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Intermediates & Catalysts** ✅
+**Part Check: Intermediates & Catalysts** ✅
       `,
       exercise: {
         questions: [

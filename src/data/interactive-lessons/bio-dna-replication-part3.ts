@@ -1,3 +1,5 @@
+import { replicationForkFig } from './bio-figures'
+
 export const bioDnaReplicationPart3Data = {
   topicSlug: 'dna-replication',
   sections: [
@@ -67,6 +69,7 @@ The CED names five enzymes for DNA replication and transcription. Four of them w
     },
     {
       id: 'dr3-leading-lagging',
+      figure: replicationForkFig,
       type: 'text' as const,
       content: `
 ### Leading and Lagging Strands

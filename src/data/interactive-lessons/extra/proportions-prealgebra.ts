@@ -632,7 +632,7 @@ You can now (1) write and compare ratios, (2) cross multiply, (3) solve for any 
       {
         id: 'prop5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

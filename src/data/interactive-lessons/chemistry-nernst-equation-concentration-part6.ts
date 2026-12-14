@@ -146,7 +146,7 @@ Cell: $\\text{Pb}(s) + \\text{Cu}^{2+}(aq) \\rightarrow \\text{Pb}^{2+}(aq) + \\
       id: 'ne6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Practice and Integration** ✅
+**Part Check: Practice and Integration** ✅
       `,
       exercise: {
         questions: [

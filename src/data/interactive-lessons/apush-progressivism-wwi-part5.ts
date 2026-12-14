@@ -167,7 +167,32 @@ The end of wartime controls released pent-up conflict. Prices had risen by about
 - Wartime agencies had taught Americans to see dissent as disloyalty.
 - Many radicals were immigrants, so the scare fed **nativism**, which led to the immigration quotas of the 1920s.
 - The scare faded in 1920 when Palmer's predicted May Day uprising never came.
-
+      `
+    },
+    {
+      id: 'apushpro5-1919-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which action best shows the civil-liberties cost of the Red Scare of 1919–1920?',
+            options: [
+              'Governor Calvin Coolidge broke the Boston police strike',
+              'Federal agents arrested thousands, often without warrants',
+              'About 350,000 steelworkers struck for union recognition',
+              'Some 60,000 Seattle workers joined a general strike'
+            ],
+            correctAnswer: 1,
+            explanation: 'In the Palmer Raids, federal agents arrested thousands of suspected radicals, often without warrants, and hundreds were deported. The police strike, the steel strike and the Seattle walkout were labor conflicts that fed the scare, not government actions against civil liberties.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushpro5-1919-2',
+      type: 'text' as const,
+      content: `
 ## Red Summer and the New Negro
 
 Black veterans returned expecting the democracy they had fought for. In the summer and fall of 1919 white mobs attacked Black communities in more than two dozen cities. In **Chicago** (July 1919), a riot that began when a Black teenager drifted toward a whites-only beach left 38 dead and more than 500 injured. In **Elaine, Arkansas** (October 1919), white mobs and soldiers killed Black sharecroppers who had organized a union.
@@ -182,7 +207,12 @@ Jamaican-born poet Claude McKay answered with a sonnet that became an anthem of 
 > — Claude McKay, "If We Must Die," *The Liberator*, July 1919
 
 McKay's poem expresses the spirit of the **"New Negro"**: Black Americans, many of them veterans and Great Migration newcomers, who would defend themselves and demand rights. That spirit fed the Harlem Renaissance and Marcus Garvey's movement in the 1920s.
-
+      `
+    },
+    {
+      id: 'apushpro5-1919-3',
+      type: 'text' as const,
+      content: `
 ## 📌 How Historians Explain Progressivism
 
 | Historian | Interpretation | Key Point |

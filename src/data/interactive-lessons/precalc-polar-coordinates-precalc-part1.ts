@@ -220,7 +220,7 @@ Rewrite each point with $r > 0$ and $0 \\le \\theta < 2\\pi$.
       id: 'p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

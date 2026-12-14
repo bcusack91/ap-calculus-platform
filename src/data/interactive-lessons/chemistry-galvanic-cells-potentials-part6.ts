@@ -165,7 +165,7 @@ For a galvanic cell built from an aluminum electrode in $Al^{3+}(aq)$ and a silv
       id: 'gc6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
 
 | Half-Reaction | $E^\\circ$ (V) |
 |---|---|

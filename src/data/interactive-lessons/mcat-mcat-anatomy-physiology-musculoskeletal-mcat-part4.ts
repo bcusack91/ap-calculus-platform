@@ -24,9 +24,12 @@ Result: muscles lock stiff for 1-3 days, until enzymatic degradation of the mach
 | Myasthenia gravis | AUTOANTIBODIES against nicotinic ACh receptors (type II hypersensitivity) | Weakness that WORSENS with use (fewer receptors to catch the ACh); droopy eyelids; improves with AChE inhibitors |
 | Botulinum toxin | Blocks ACh RELEASE from the motor neuron | FLACCID paralysis — no signal reaches the muscle (silences) |
 | Tetanus toxin | Blocks release of INHIBITORY transmitters (glycine/GABA) in the spinal cord | SPASTIC paralysis — motor neurons fire unchecked, lockjaw (disinhibits) |
-| Curare / nicotinic blockers | Competitively block the nicotinic receptor | Flaccid paralysis; overcome by raising ACh (AChE inhibitors) |
-
-### Deeper Muscle Pathology (concept level)
+| Curare / nicotinic blockers | Competitively block the nicotinic receptor | Flaccid paralysis; overcome by raising ACh (AChE inhibitors) |`
+    },
+    {
+      id: 'msk4-intro-2',
+      type: 'text' as const,
+      content: `### Deeper Muscle Pathology (concept level)
 
 - **Malignant hyperthermia**: an inherited hyperactive **ryanodine receptor**; certain anesthetics trigger massive SR calcium release → sustained contraction, runaway ATP consumption, and dangerous heat production. Treated by blocking the ryanodine receptor.
 - **Duchenne muscular dystrophy (DMD)**: X-linked loss of **dystrophin**, the protein anchoring the sarcomere lattice to the sarcolemma; contraction shears the unanchored membrane, fibers die and are replaced by fat and fibrous tissue → progressive weakness in boys.
@@ -47,38 +50,6 @@ Result: muscles lock stiff for 1-3 days, until enzymatic degradation of the mach
 - **Fatigue curves**: type II fiber preparations decline within seconds to a minute; type I preparations hold. A preparation that maintains force under nitrogen (no oxygen) briefly is running on phosphagen + glycolysis.
 
 The universal strategy: place the lesion ON THE CHAIN — neuron → ACh release → receptor → sarcolemma AP → T-tubule → DHP → ryanodine → Ca → troponin/tropomyosin → cross-bridge → SERCA — then predict everything downstream fails while everything upstream still works.`
-    },
-    {
-      id: 'msk4-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Drug X on an Isolated Muscle Preparation
-
-**Problem 1.** An isolated frog skeletal muscle with intact nerve sits on a force transducer; at baseline, single twitches and 50 Hz tetanus both relax fully. It is then perfused with Drug X, a selective SERCA inhibitor, and the protocol is repeated.
-
-- **(a)** The first twitch after Drug X has near-normal amplitude. Why?
-- **(b)** Force now fails to return to baseline between stimuli, and after a brief train the muscle stays partially contracted for minutes. Why?
-- **(c)** What happens to twitch amplitude over a LONG stimulus train with Drug X?
-
-**(a) A normal first twitch.** Everything upstream of SERCA is intact: ACh release, end-plate potential, action potential, DHP-ryanodine coupling, and SR calcium release all proceed, and the SR still holds its pre-drug calcium load. Only reuptake is blocked.
-
-**(b) Failure to relax.** Relaxation requires cytosolic calcium removal by SERCA. With the pump blocked, calcium lingers, troponin stays occupied, tropomyosin stays displaced, and cross-bridges keep cycling: a contracture. "Contraction is active, relaxation is passive" is false; relaxation costs ATP.
-
-**(c) A long train.** Amplitude declines. Calcium that cannot return to the SR is slowly extruded from the cell or buffered, so the SR store empties and each ryanodine-mediated release is smaller. Early: sustained force from cytosolic calcium; late: a shrinking releasable pool.
-
-**Problem 2.** The same preparation is tested with Drug Y, which blocks nicotinic receptors (curare-like), and with Drug Z, which locks ryanodine receptors open (malignant-hyperthermia-like).
-
-- **(a)** What does nerve stimulation produce with Drug Y?
-- **(b)** Would DIRECT electrical stimulation of the muscle membrane still work with Drug Y?
-- **(c)** What does Drug Z do to the muscle without any nerve input?
-- **(d)** Drug X and Drug Z both end in a rigid muscle. How do they differ?
-
-**(a) Drug Y, via the nerve.** Drug Y acts at the nicotinic receptor: no end-plate potential, no AP, no calcium release. The preparation is flaccid, with zero force.
-
-**(b) Drug Y, direct stimulation.** Yes. Stimulating the muscle membrane directly bypasses the blocked receptor, so the AP, calcium release and contraction still occur.
-
-**(c) Drug Z.** It floods the cytosol with SR calcium independent of stimulation: sustained contracture WITHOUT nerve input, plus heavy ATP consumption (cycling cross-bridges and futile pumping) that generates heat.
-
-**(d) X vs. Z.** Same rigid endpoint, but Drug X requires stimulation to start whereas Drug Z self-triggers. Locate the lesion on the chain and the phenotypes separate cleanly.`
     },
     {
       id: 'msk4-quiz1',
@@ -106,7 +77,51 @@ The universal strategy: place the lesion ON THE CHAIN — neuron → ACh release
             correctAnswer: 2,
             yield: 'MEDIUM',
             explanation: `Botulinum blocks ACh release at the NMJ, silencing the excitatory signal — muscles receive nothing and go flaccid. Tetanus toxin blocks glycine/GABA release from spinal inhibitory interneurons, removing INHIBITION upstream, so motor neurons fire unchecked and muscles lock in spasm (lockjaw). Swapping the two toxins' targets would swap the phenotypes. Neither toxin acts by receptor activation or destruction, and "same mechanism, different speed" cannot yield opposite phenotypes.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'msk4-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Drug X on an Isolated Muscle Preparation
+
+**Problem 1.** An isolated frog skeletal muscle with intact nerve sits on a force transducer; at baseline, single twitches and 50 Hz tetanus both relax fully. It is then perfused with Drug X, a selective SERCA inhibitor, and the protocol is repeated.
+
+- **(a)** The first twitch after Drug X has near-normal amplitude. Why?
+- **(b)** Force now fails to return to baseline between stimuli, and after a brief train the muscle stays partially contracted for minutes. Why?
+- **(c)** What happens to twitch amplitude over a LONG stimulus train with Drug X?
+
+**(a) A normal first twitch.** Everything upstream of SERCA is intact: ACh release, end-plate potential, action potential, DHP-ryanodine coupling, and SR calcium release all proceed, and the SR still holds its pre-drug calcium load. Only reuptake is blocked.
+
+**(b) Failure to relax.** Relaxation requires cytosolic calcium removal by SERCA. With the pump blocked, calcium lingers, troponin stays occupied, tropomyosin stays displaced, and cross-bridges keep cycling: a contracture. "Contraction is active, relaxation is passive" is false; relaxation costs ATP.
+
+**(c) A long train.** Amplitude declines. Calcium that cannot return to the SR is slowly extruded from the cell or buffered, so the SR store empties and each ryanodine-mediated release is smaller. Early: sustained force from cytosolic calcium; late: a shrinking releasable pool.`
+    },
+    {
+      id: 'msk4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** The same preparation is tested with Drug Y, which blocks nicotinic receptors (curare-like), and with Drug Z, which locks ryanodine receptors open (malignant-hyperthermia-like).
+
+- **(a)** What does nerve stimulation produce with Drug Y?
+- **(b)** Would DIRECT electrical stimulation of the muscle membrane still work with Drug Y?
+- **(c)** What does Drug Z do to the muscle without any nerve input?
+- **(d)** Drug X and Drug Z both end in a rigid muscle. How do they differ?
+
+**(a) Drug Y, via the nerve.** Drug Y acts at the nicotinic receptor: no end-plate potential, no AP, no calcium release. The preparation is flaccid, with zero force.
+
+**(b) Drug Y, direct stimulation.** Yes. Stimulating the muscle membrane directly bypasses the blocked receptor, so the AP, calcium release and contraction still occur.
+
+**(c) Drug Z.** It floods the cytosol with SR calcium independent of stimulation: sustained contracture WITHOUT nerve input, plus heavy ATP consumption (cycling cross-bridges and futile pumping) that generates heat.
+
+**(d) X vs. Z.** Same rigid endpoint, but Drug X requires stimulation to start whereas Drug Z self-triggers. Locate the lesion on the chain and the phenotypes separate cleanly.`
+    },
+    {
+      id: 'msk4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Problem 2** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Chronic hyperparathyroidism causes net bone loss, yet intermittent low-dose PTH injections are used to TREAT osteoporosis. The best resolution of this paradox is:`,
             options: [`Injected PTH is a chemically different form that binds only osteoclasts`, `Chronic PTH acts on the kidney, while intermittent PTH acts only on the intestine`, `Bone loss in hyperparathyroidism is really caused by calcitonin, not PTH`, `Continuous PTH sustains resorption, while brief pulses favor bone formation`],

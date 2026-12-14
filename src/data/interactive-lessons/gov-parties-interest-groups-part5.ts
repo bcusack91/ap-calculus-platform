@@ -13,15 +13,35 @@ export const govPartiesInterestGroupsPart5Data = {
 
 | Section |
 |---|
-| Party system evolution (1st 1790s Federalists v. Democratic-Republicans → 2nd 1828 Jacksonian Democrats v. Whigs → 3rd 1854 Republicans rise → New Deal 1932 → Sun Belt 1968 → 2024?) |
-| Major realignments (1860 Lincoln Civil War + 1896 McKinley industrial + 1932 FDR New Deal + 1968 Nixon Sun Belt + 2024 Trump working-class multiracial?) |
+| Party system evolution (1st 1790s Federalists v. Democratic-Republicans → 2nd 1828 Jacksonian Democrats v. Whigs → 3rd 1854 Republicans rise → New Deal 1932 → Sun Belt 1968 → 2016-2024 shift?) |
+| Major realignments (1860 Lincoln Civil War + 1896 McKinley industrial + 1932 FDR New Deal + 1968 Nixon Sun Belt + debate over 2016-2024) |
 | Interest group EXPLOSION since 1960s (Putnam 2000 Bowling Alone; Skocpol 2003 Diminished Democracy; from federated membership to professional advocacy) |
 | Lobbying evolution (early limited → modern \\$4.4B + 13,000 registered + ALEC + revolving door) |
 | Campaign finance evolution (Tillman Act 1907 → FECA 1971/1974 → Buckley v. Valeo 1976 → BCRA 2002 McCain-Feingold → Citizens United 2010 → SpeechNow 2010 → McCutcheon 2014) |
 | Polarization evolution (1960 ~75% party loyalty → 2024 ~95%; congressional polarization Poole + Rosenthal DW-NOMINATE; affective polarization Iyengar 2012) |
 
-> 🔑 Key idea: PARTY SYSTEM EVOLUTION — 1st PARTY SYSTEM (1790s-1820s) Federalists (Hamilton + Adams; strong central government + commerce + Britain) v. Democratic-Republicans (Jefferson + Madison; states' rights + agrarian + France); 2nd PARTY SYSTEM (1828-1854) Jacksonian Democrats (Jackson + Van Buren; expanded suffrage + spoils system + Indian Removal + states' rights; built modern party with grassroots organization + national conventions) v. Whigs (Clay + Webster; protective tariffs + American System internal improvements + national bank); 3rd PARTY SYSTEM (1854-1896) Republicans rise from anti-slavery (1854 Ripon WI founding; Lincoln 1860; Civil War + Reconstruction; pro-business + pro-tariff) v. Democrats (Bourbon Democrats + Solid South + Catholic immigrants + machine politics); 4th PARTY SYSTEM (1896-1932) Republicans dominate (McKinley 1896 industrial realignment + gold standard v. Bryan populism + silver; Progressive Era; Republican dominance broken by Wilson 1912 + 1916; Republicans 1920s prosperity); 5th PARTY SYSTEM (1932-1968) FDR NEW DEAL COALITION (urban workers + Catholics + Jews + Black Americans + Southern whites + farmers + intellectuals + labor; Democratic dominance 36 years); 6th PARTY SYSTEM (1968-?) Nixon Sun Belt strategy + Reagan + Trump working-class multiracial 2024; some scholars argue 7th PARTY SYSTEM beginning 2024 (Trump realignment? working-class multiracial; uncertain). MAJOR REALIGNMENTS (V.O. Key 1955 critical elections; Walter Dean Burnham 1970 critical realignments; David Mayhew 2002 critique gradual change more typical) — 1860 Lincoln Civil War; 1896 McKinley industrial; 1932 FDR New Deal; 1968 Nixon Sun Belt/Southern Strategy; 2024 Trump working-class multiracial?. INTEREST GROUP EXPLOSION since 1960s — Robert Putnam (2000 Bowling Alone) declining membership in traditional federated groups (Elks + Rotary + bowling leagues + churches); Theda Skocpol (2003 Diminished Democracy) shift from FEDERATED MEMBERSHIP organizations (Veterans + Masons + cross-class membership rooted in local communities) to PROFESSIONAL ADVOCACY (Washington-based + staff-driven + foundation-funded + narrow-issue); ADVOCACY EXPLOSION since 1960s (~5,000 groups in 1960 → ~25,000+ today); causes — civil rights movement model + foundation funding + tax law changes + technology + public interest law movement (Nader 1970s); CONSEQUENCES — interest groups more PROFESSIONAL + SPECIALIZED + WASHINGTON-BASED + LESS GRASSROOTS; weaker connection to citizens. LOBBYING EVOLUTION — early limited (Tillman Act 1907 banned corporate contributions to federal campaigns; small federal government + few regulations); modern explosion (\\$4.4B 2024 federal spending + 13,000 registered + ALEC model bills + revolving door + think tanks Brookings + AEI + Heritage + CAP); CAUSES — federal government growth + regulatory state explosion + tax code complexity + national security spending. CAMPAIGN FINANCE EVOLUTION — Tillman Act (1907) banned corporate contributions; Federal Corrupt Practices Act (1925); Hatch Act (1939); FECA Federal Election Campaign Act (1971; amended 1974 post-Watergate); FEC created 1975; Buckley v. Valeo (1976) struck spending limits as unconstitutional + upheld contribution limits + 'money = speech' framework + struck individual independent expenditure limits; First National Bank v. Bellotti (1978) corporate political speech rights; BCRA Bipartisan Campaign Reform Act (2002 McCain-Feingold) banned soft money + electioneering communications; McConnell v. FEC (2003) upheld BCRA; Wisconsin Right to Life (2007) limited electioneering communications; Citizens United v. FEC (2010) struck BCRA Section 203 + corporate independent expenditure rights; SpeechNow.org v. FEC (2010 DC Circuit) created Super PACs; McCutcheon v. FEC (2014) struck aggregate individual limits; modern era — unlimited Super PAC spending + dark money 501(c)(4)s + mega-donor era + ~\\$16B 2024 cycle. POLARIZATION EVOLUTION — congressional polarization measured by DW-NOMINATE (Poole + Rosenthal) shows steady increase since 1970s; party loyalty 1960 ~75% → 2024 ~95%; affective polarization Iyengar 2012 (out-party feeling thermometers ~50° 1980 → ~20° 2024); cross-pressured voters declined dramatically; ticket-splitting rare; nationalization of politics.
+> 🔑 Key idea: This part tracks how parties and interest groups have changed over time. The United States has moved through several party systems, each ended by a realignment, a lasting shift in which groups support which party (1860, 1896, 1932, and the gradual Southern shift after the 1960s). Scholars debate whether such shifts come in sudden critical elections (V.O. Key) or gradually (David Mayhew). Interest groups multiplied after the 1960s and changed form: Robert Putnam documented falling membership in civic clubs like the Elks and Rotary, and Theda Skocpol showed a shift from federated, local membership groups to professionally staffed, Washington-based advocacy groups. Lobbying grew with the federal government. Campaign finance law moved from bans and limits (Tillman Act, FECA) toward fewer limits after Buckley v. Valeo and Citizens United. Polarization in Congress and among voters has risen since the 1970s.
       `
+    },
+    {
+      id: 'govparti5-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: the interest group explosion**`,
+      exercise: {
+        questions: [
+          {
+            question: "According to Theda Skocpol's argument in the overview, how did American interest groups change after the 1960s?",
+            options: [
+                "Their number fell sharply as the federal regulatory state shrank",
+                "Most of them merged into the two parties as official committees",
+                "Civic clubs like the Elks and Rotary gained members and influence",
+                "Local membership groups gave way to Washington-based advocacy groups"
+            ],
+            correctAnswer: 3,
+            explanation: "Skocpol (Diminished Democracy, 2003) describes a shift from FEDERATED MEMBERSHIP organizations rooted in local communities to PROFESSIONAL ADVOCACY groups that are Washington-based and staff-driven. The number of groups exploded rather than fell, groups did not merge into the parties, and Putnam documents declining membership in clubs like the Elks and Rotary."
+          }
+        ]
+      }
     },
     {
       id: 'govparti5-content',
@@ -79,15 +99,39 @@ export const govPartiesInterestGroupsPart5Data = {
 - **REAGAN 1980/1984** — expanded with EVANGELICALS (Moral Majority Falwell 1979) + Reagan Democrats
 - **CLINTON 1992/96** — DLC + Third Way + reclaimed Reagan Democrats
 - **OBAMA 2008/2012** — "rising American electorate" minorities + young + women + college-educated
-- **TRUMP 2016/2024** — WORKING-CLASS MULTIRACIAL coalition (Latino men 54% + Black men 21% + evangelicals + rural + non-college whites)
+- **TRUMP 2016-2024**: Republican gains among non-college voters of all races (in 2024 exit polls, about 55% of Latino men and 21% of Black men), alongside white evangelicals and rural voters
 
 ### 7th Party System? (2024-?)
 
-- Some scholars argue 2024 Trump represents NEW REALIGNMENT
-- WORKING-CLASS MULTIRACIAL coalition for GOP
-- DIPLOMA DIVIDE solidified
-- Premature to confirm — 2026 + 2028 elections will test
-
+- Some scholars argue 2016-2024 is a NEW REALIGNMENT, with non-college voters of all races moving Republican
+- The DIPLOMA DIVIDE (education gap) has widened
+- Others see a candidate-specific or gradual shift; later elections will show whether it lasts
+      `
+    },
+    {
+      id: 'govparti5-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each PARTY SYSTEM to its KEY CHARACTERISTICS + ERA.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "2nd PARTY SYSTEM (1828-1854) — _______:",
+            options: ['Federalists (Hamilton + Adams; strong central government + commerce + Britain) v. Democratic-Republicans (Jefferson + Madison; states rights + agrarian + France); ended Hartford Convention 1814-15', 'Jacksonian Democrats (Jackson + Van Buren; expanded suffrage + spoils + Indian Removal) v. Whigs (Clay + Webster; tariffs + American System + national bank); 1828-1854', 'Republicans rise from anti-slavery (1854 Ripon WI; Lincoln 1860); Civil War + Reconstruction; pro-business + pro-tariff v. Democrats Bourbon Democrats + Solid South + Catholic immigrants + machine politics', 'FDR NEW DEAL COALITION 1932-1968 — urban workers + Catholics + Jews + Black Americans + Southern whites + farmers + intellectuals + labor; Democratic dominance 36 years; fractured by Civil Rights + Vietnam', 'Nixon SUN BELT STRATEGY 1968-? — Sun Belt + suburbs + business + religious right + neocons; Reagan evangelicals; Clinton DLC; Obama rising electorate; Trump working-class multiracial 2016/2024']
+          },
+          {
+            label: "5th PARTY SYSTEM (1932-1968) — _______:",
+            options: ['Federalists (Hamilton + Adams; strong central government + commerce + Britain) v. Democratic-Republicans (Jefferson + Madison; states rights + agrarian + France); ended Hartford Convention 1814-15', 'Jacksonian Democrats (Jackson + Van Buren; expanded suffrage + spoils + Indian Removal) v. Whigs (Clay + Webster; tariffs + American System + national bank); 1828-1854', 'Republicans rise from anti-slavery (1854 Ripon WI; Lincoln 1860); Civil War + Reconstruction; pro-business + pro-tariff v. Democrats Bourbon Democrats + Solid South + Catholic immigrants + machine politics', 'FDR NEW DEAL COALITION 1932-1968 — urban workers + Catholics + Jews + Black Americans + Southern whites + farmers + intellectuals + labor; Democratic dominance 36 years; fractured by Civil Rights + Vietnam', 'Nixon SUN BELT STRATEGY 1968-? — Sun Belt + suburbs + business + religious right + neocons; Reagan evangelicals; Clinton DLC; Obama rising electorate; Trump working-class multiracial 2016/2024']
+          }
+        ],
+        correctAnswers: ['Jacksonian Democrats (Jackson + Van Buren; expanded suffrage + spoils + Indian Removal) v. Whigs (Clay + Webster; tariffs + American System + national bank); 1828-1854', 'FDR NEW DEAL COALITION 1932-1968 — urban workers + Catholics + Jews + Black Americans + Southern whites + farmers + intellectuals + labor; Democratic dominance 36 years; fractured by Civil Rights + Vietnam'],
+        hint1: '2nd PARTY SYSTEM (1828-1854) — JACKSONIAN DEMOCRATS (Andrew Jackson + Van Buren; expanded suffrage to all white men + spoils system + Indian Removal Trail of Tears 1838-39 + states rights + agrarian; built MODERN PARTY with grassroots organization + national conventions) v. WHIGS (Henry Clay + Daniel Webster; protective tariffs + American System internal improvements + national bank + anti-Jackson coalition); PARTY MACHINES emerged in cities (Tammany Hall NY 1789-1960s); foundation of modern American party politics.',
+        hint2: '5th PARTY SYSTEM (1932-1968) — FDR NEW DEAL COALITION — urban workers + Catholics + Jews + Black Americans (shifted from Republican post-Reconstruction; FDR economic recovery + later civil rights) + Southern whites (still Democratic from Civil War era) + farmers + intellectuals + labor; DEMOCRATIC DOMINANCE 36 years; FDR won 4 elections (1932/36/40/44); fractured over CIVIL RIGHTS (1948 Strom Thurmond Dixiecrats split; 1964 Civil Rights Act + 1965 Voting Rights Act began Southern shift; LBJ "lost the South for a generation") + VIETNAM WAR (1968 Hubert Humphrey lost Democratic nominee; George Wallace took 13.5% as American Independent winning 5 Deep South states).'
+      }
+    },
+    {
+      id: 'govparti5-content-2',
+      type: 'text' as const,
+      content: `
 ## Major Realignments
 
 ### Critical Election Theory
@@ -116,7 +160,7 @@ export const govPartiesInterestGroupsPart5Data = {
 | **1896** | McKinley | Industrial | Republican dominance until 1932 |
 | **1932** | FDR | New Deal | Democratic dominance 36 years |
 | **1968** | Nixon | Sun Belt/Southern Strategy | GOP gains South + suburbs |
-| **2024?** | Trump | Working-class multiracial? | Latino men 54% + Black men 21% Trump |
+| **2016-2024?** | Trump | Debated | Non-college voters of all races move Republican |
 
 ## Interest Group Explosion
 
@@ -135,10 +179,30 @@ export const govPartiesInterestGroupsPart5Data = {
 
 ### Advocacy Explosion
 
-- **NUMBERS** — ~5,000 groups in 1960 → ~25,000+ today
+- **NUMBERS**: roughly 5,000 national associations in 1960 versus more than 20,000 by the 2000s (estimates vary)
 - **CAUSES** — Civil Rights movement model + foundation funding + tax law changes + technology + Public Interest Law movement (Nader 1970s)
 - **CONSEQUENCES** — interest groups more PROFESSIONAL + SPECIALIZED + WASHINGTON-BASED + LESS GRASSROOTS; weaker connection to citizens
-
+      `
+    },
+    {
+      id: 'govparti5-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each PARTY SYSTEM to its KEY CHARACTERISTICS + ERA.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "1st PARTY SYSTEM (1790s-1820s) — _______:",
+            options: ['Federalists (Hamilton + Adams; strong central government + commerce + Britain) v. Democratic-Republicans (Jefferson + Madison; states rights + agrarian + France); ended Hartford Convention 1814-15', 'Jacksonian Democrats (Jackson + Van Buren; expanded suffrage + spoils + Indian Removal) v. Whigs (Clay + Webster; tariffs + American System + national bank); 1828-1854', 'Republicans rise from anti-slavery (1854 Ripon WI; Lincoln 1860); Civil War + Reconstruction; pro-business + pro-tariff v. Democrats Bourbon Democrats + Solid South + Catholic immigrants + machine politics', 'FDR NEW DEAL COALITION 1932-1968 — urban workers + Catholics + Jews + Black Americans + Southern whites + farmers + intellectuals + labor; Democratic dominance 36 years; fractured by Civil Rights + Vietnam', 'Nixon SUN BELT STRATEGY 1968-? — Sun Belt + suburbs + business + religious right + neocons; Reagan evangelicals; Clinton DLC; Obama rising electorate; Trump working-class multiracial 2016/2024']
+          }
+        ],
+        correctAnswers: ['Federalists (Hamilton + Adams; strong central government + commerce + Britain) v. Democratic-Republicans (Jefferson + Madison; states rights + agrarian + France); ended Hartford Convention 1814-15'],
+        hint1: '1st PARTY SYSTEM (1790s-1820s) — FEDERALISTS (Hamilton + Adams; strong central government + commerce + manufacturing + pro-British + loose construction) v. DEMOCRATIC-REPUBLICANS (Jefferson + Madison; states rights + agrarian + farmers + pro-French + strict construction); FEDERALISTS DECLINED after Hartford Convention 1814-15 + War of 1812; ERA OF GOOD FEELINGS 1817-1825 one-party rule under James Monroe; first competitive party system in American history.'
+      }
+    },
+    {
+      id: 'govparti5-content-3',
+      type: 'text' as const,
+      content: `
 ## Lobbying Evolution
 
 | Era | Characteristics |
@@ -175,7 +239,79 @@ export const govPartiesInterestGroupsPart5Data = {
 - **MEGA-DONOR ERA** (Adelson + Soros + Mercer + Koch + Bloomberg + Musk)
 - **TOTAL 2024** — ~\\$16B record cycle
 - **0.01% of donors** give ~25-40% of disclosed political money
-
+      `
+    },
+    {
+      id: 'govparti5-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which 2010 SCOTUS DECISION held that CORPORATIONS HAVE 1ST AMENDMENT SPEECH RIGHTS for INDEPENDENT POLITICAL EXPENDITURES + struck BCRA Section 203?",
+            options: [
+              "Citizens United v. FEC, overruling Austin v. Michigan Chamber",
+              "McConnell v. FEC, upholding Section 203 against a facial challenge",
+              "FEC v. Wisconsin Right to Life, narrowing Section 203 for issue ads",
+              "Buckley v. Valeo, striking limits on independent expenditures by individuals",
+            ],
+            correctAnswer: 0,
+            explanation: "Citizens United v. FEC (2010), decided 5-4 with Justice Kennedy writing, held that the First Amendment protects independent political spending by corporations and unions, because government may not restrict political speech based on the speaker's identity. It overruled Austin v. Michigan Chamber of Commerce (1990) and struck BCRA Section 203, which had barred corporate and union electioneering ads shortly before elections; the ban on direct corporate contributions and the disclosure rules remained. McConnell v. FEC (2003) had upheld Section 203, FEC v. Wisconsin Right to Life (2007) only narrowed it for issue ads, and Buckley v. Valeo (1976) concerned individual spending rather than corporations."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govparti5-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Unregulated money given to political parties for 'party building' that the Bipartisan Campaign Reform Act of 2002 banned (EK 5.11.A.1.i): ___ money.",
+            answer: 'soft',
+            acceptableAnswers: ['soft', 'soft money', 'Soft', 'Soft money'],
+            hint: 'Contrast with "hard money" — contributions to candidates that are capped and disclosed.'
+          },
+          {
+            prompt: "2002 CAMPAIGN FINANCE REFORM ACT (BCRA) commonly called by the names of its 2 SENATE SPONSORS — first name McCain (R-AZ); second name?:",
+            answer: 'Feingold',
+            acceptableAnswers: ['Feingold', 'feingold', 'FEINGOLD', 'Russ Feingold', 'McCain-Feingold', 'McCain Feingold'],
+            hint: "Russ Feingold (D-WI) co-sponsored the Bipartisan Campaign Reform Act of 2002 with John McCain (R-AZ). It banned soft money to national parties, restricted corporate and union electioneering ads close to elections, and added the 'I approve this message' disclaimer. The Court upheld it in McConnell v. FEC (2003) but struck the electioneering limits in Citizens United v. FEC (2010)."
+          },
+          {
+            prompt: "Committee formed by an interest group, corporation or union to raise and spend money on elections (EK 5.11.A.3): political action ___.",
+            answer: 'committee',
+            acceptableAnswers: ['committee', 'Committee', 'committee (PAC)', 'PAC'],
+            hint: 'Abbreviated PAC; super PACs are the version that can raise unlimited sums for independent spending.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govparti5-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
+          {
+            question: "An AP FRQ asks students to ANALYZE the EVOLUTION of CAMPAIGN FINANCE LAW from TILLMAN ACT (1907) to CITIZENS UNITED v. FEC (2010) + SPEECHNOW v. FEC (2010) + McCUTCHEON v. FEC (2014). Which response BEST CAPTURES the COMPREHENSIVE TRANSFORMATION?",
+            options: [
+              "It traces the Tillman Act ban, FECA limits, Buckley's money-as-speech rule, then Citizens United, SpeechNow and McCutcheon loosening limits on outside and aggregate giving.",
+              "It traces the Tillman Act as a limit on union dues, FECA as a ban on PACs, and Citizens United, SpeechNow and McCutcheon as rulings that tightened aggregate limits.",
+              "It claims the Tillman Act was struck in 2010 along with every disclosure rule and contribution limit, so donors now give unlimited sums directly to candidates.",
+              "It summarizes each law's sponsors, dates and vote counts in order, but it never explains the constitutional reasoning or the effects on campaigns.",
+            ],
+            correctAnswer: 0,
+            explanation: "The strongest response traces both the laws and the reasoning. The Tillman Act (1907) banned corporate contributions. FECA (1971, strengthened in 1974 after Watergate) required disclosure, set contribution limits and created the FEC. Buckley v. Valeo (1976) treated spending money as speech: it upheld contribution limits to prevent corruption but struck spending limits. Citizens United (2010) extended that logic to corporate and union independent spending, SpeechNow.org v. FEC (2010) allowed unlimited donations to super PACs, and McCutcheon v. FEC (2014) struck aggregate limits on an individual's total giving. The Tillman Act did not limit union dues, the later cases loosened rather than tightened limits, and direct contributions to candidates are still limited."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govparti5-content-4',
+      type: 'text' as const,
+      content: `
 ## Polarization Evolution
 
 ### Congressional Polarization
@@ -201,107 +337,15 @@ export const govPartiesInterestGroupsPart5Data = {
 
 1. **PARTISAN SORTING** (Levendusky 2009)
 2. **MEDIA FRAGMENTATION** (cable + social media + podcasts)
-3. **PRIMARY ELECTORATES** more extreme
+3. **PRIMARY ELECTORATES** more ideological than general electorates
 4. **DECLINE of CROSS-CUTTING CLEAVAGES** (race + religion + region + class + party aligned)
-5. **GERRYMANDERING** (creates safe seats + extreme primaries)
+5. **GERRYMANDERING** (creates safe seats where the primary is the real contest)
 6. **CAMPAIGN FINANCE** (Citizens United enabled ideological mega-donors)
 7. **GLOBALIZATION + TRADE** (working-class realignment)
 8. **CULTURAL CHANGES** (LGBTQ rights + immigration + secularization)
 
-> 🔑 Key takeaway: PARTY SYSTEM EVOLUTION through 6 (or 7?) party systems — 1st (1790s-1820s Federalists v. D-R) + 2nd (1828-1854 Jacksonian Democrats v. Whigs + Tammany Hall machines) + 3rd (1854-1896 Republicans rise from anti-slavery + Civil War/Reconstruction + Solid South Democrats) + 4th (1896-1932 Republican dominance + McKinley industrial + Progressive + 1920s prosperity) + 5th (1932-1968 FDR New Deal coalition urban workers + Catholics + Jews + Black Americans + Southern whites + labor) + 6th (1968-? Nixon Sun Belt + Reagan evangelicals + Clinton DLC + Obama rising electorate + Trump working-class multiracial) + 7th? (2024 Trump realignment uncertain). MAJOR REALIGNMENTS (V.O. Key 1955 critical elections + Burnham 1970 + Mayhew 2002 critique gradual change) — 1860 Lincoln + 1896 McKinley + 1932 FDR + 1968 Nixon + 2024 Trump?. INTEREST GROUP EXPLOSION since 1960s — Putnam 2000 Bowling Alone declining traditional membership; Skocpol 2003 Diminished Democracy shift FEDERATED MEMBERSHIP → PROFESSIONAL ADVOCACY; advocacy explosion ~5,000 groups 1960 → ~25,000+ today; causes Civil Rights model + foundations + tax law + technology + Nader public interest law; consequences professional + specialized + Washington-based + less grassroots. LOBBYING EVOLUTION early limited → modern \\$4.4B + 13,000 registered + ALEC + revolving door + think tanks. CAMPAIGN FINANCE EVOLUTION — Tillman 1907 → FECA 1971/74 + FEC 1975 → Buckley v. Valeo 1976 (money=speech) → BCRA 2002 McCain-Feingold → Citizens United 2010 → SpeechNow 2010 → McCutcheon 2014; modern era unlimited Super PAC + dark money + mega-donors + ~\\$16B 2024 + 0.01% give ~25-40%. POLARIZATION EVOLUTION — congressional Poole + Rosenthal DW-NOMINATE most polarized since Reconstruction; party loyalty 1960 ~75% → 2024 ~95%; affective polarization Iyengar 2012 ~50° → ~20°; causes — partisan sorting + media fragmentation + extreme primaries + decline cross-cutting cleavages + gerrymandering + campaign finance + globalization + cultural changes.
+> 🔑 Key takeaway: Change in party politics usually comes through shifting coalitions: the New Deal coalition held from 1932 into the 1960s, then broke apart over civil rights and Vietnam as the South moved toward the Republicans. Interest groups are more numerous and more professional than ever, but fewer rely on active local members. Campaign finance law has swung between regulation and deregulation: Congress limited contributions (FECA) and banned soft money to national parties (BCRA, 2002), while the Court, treating political spending as speech, struck limits on independent spending (Buckley, Citizens United) and on an individual's total giving (McCutcheon). Polarization grew from several causes at once, including partisan sorting, media fragmentation, primaries, safe districts and the loss of cross-cutting identities.
       `
-    },
-    {
-      id: 'govparti5-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "Which 2010 SCOTUS DECISION held that CORPORATIONS HAVE 1ST AMENDMENT SPEECH RIGHTS for INDEPENDENT POLITICAL EXPENDITURES + struck BCRA Section 203?",
-            options: [
-              "Citizens United v. FEC, overruling Austin v. Michigan Chamber",
-              "McConnell v. FEC, upholding Section 203 against a facial challenge",
-              "FEC v. Wisconsin Right to Life, narrowing Section 203 for issue ads",
-              "Buckley v. Valeo, striking limits on independent expenditures by individuals",
-            ],
-            correctAnswer: 0,
-            explanation: 'CITIZENS UNITED v. FEC (2010) — 5-4 SCOTUS; Kennedy majority (joined by Roberts + Scalia + Thomas + Alito); HELD corporations have 1st Am speech rights for INDEPENDENT POLITICAL EXPENDITURES; reasoning — government cannot restrict political speech based on SPEAKER IDENTITY; corporations associations of individuals with speech rights; REVERSED Austin v. Michigan Chamber 1990; STRUCK BCRA Section 203 (electioneering communications by corporations/unions in 30/60 days before election); PRESERVED direct contributions banned (Tillman 1907) + disclosure requirements; FOLLOWED 2 months later by SpeechNow.org v. FEC (2010 DC Circuit) — individuals unlimited contributions to independent expenditure-only PACs creating SUPER PACs; together transformed campaign finance — unlimited Super PACs + dark money 501(c)(4)s + mega-donor era + ~\\$16B 2024 + 0.01% give ~25-40%; CONTROVERSIAL — Obama criticized 2010 State of Union (Alito mouthed "not true"); CASE — Citizens United sought to air "Hillary: The Movie" in 30 days before 2008 primary; FEC blocked; SCOTUS struck restriction; followed by McCutcheon v. FEC 2014 striking aggregate limits.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govparti5-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
-      exercise: {
-        questions: [
-          {
-            prompt: "Unregulated money given to political parties for 'party building' that the Bipartisan Campaign Reform Act of 2002 banned (EK 5.11.A.1.i): ___ money.",
-            answer: 'soft',
-            acceptableAnswers: ['soft', 'soft money', 'Soft', 'Soft money'],
-            hint: 'Contrast with "hard money" — contributions to candidates that are capped and disclosed.'
-          },
-          {
-            prompt: "2002 CAMPAIGN FINANCE REFORM ACT (BCRA) commonly called by the names of its 2 SENATE SPONSORS — first name McCain (R-AZ); second name?:",
-            answer: 'Feingold',
-            acceptableAnswers: ['Feingold', 'feingold', 'FEINGOLD', 'Russ Feingold', 'McCain-Feingold', 'McCain Feingold'],
-            hint: 'FEINGOLD — Russ Feingold (D-WI) Senator co-sponsor of BCRA Bipartisan Campaign Reform Act 2002 with John McCain (R-AZ); commonly called McCain-Feingold; BANNED SOFT MONEY (unlimited contributions to political parties for "party-building"); BANNED ELECTIONEERING COMMUNICATIONS by corporations + unions in 30/60 days before election; INCREASED individual contribution limits + indexed to inflation; UPHELD by McConnell v. FEC 2003; LIMITED by Wisconsin Right to Life 2007; STRUCK Section 203 by Citizens United v. FEC 2010 (electioneering); foundation collapsed by SpeechNow 2010 + Citizens United 2010 + McCutcheon 2014 era of unlimited Super PAC spending + dark money + mega-donors.'
-          },
-          {
-            prompt: "Committee formed by an interest group, corporation or union to raise and spend money on elections (EK 5.11.A.3): political action ___.",
-            answer: 'committee',
-            acceptableAnswers: ['committee', 'Committee', 'committee (PAC)', 'PAC'],
-            hint: 'Abbreviated PAC; super PACs are the version that can raise unlimited sums for independent spending.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govparti5-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each PARTY SYSTEM to its KEY CHARACTERISTICS + ERA.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "1st PARTY SYSTEM (1790s-1820s) — _______:",
-            options: ['Federalists (Hamilton + Adams; strong central government + commerce + Britain) v. Democratic-Republicans (Jefferson + Madison; states rights + agrarian + France); ended Hartford Convention 1814-15', 'Jacksonian Democrats (Jackson + Van Buren; expanded suffrage + spoils + Indian Removal) v. Whigs (Clay + Webster; tariffs + American System + national bank); 1828-1854', 'Republicans rise from anti-slavery (1854 Ripon WI; Lincoln 1860); Civil War + Reconstruction; pro-business + pro-tariff v. Democrats Bourbon Democrats + Solid South + Catholic immigrants + machine politics', 'FDR NEW DEAL COALITION 1932-1968 — urban workers + Catholics + Jews + Black Americans + Southern whites + farmers + intellectuals + labor; Democratic dominance 36 years; fractured by Civil Rights + Vietnam', 'Nixon SUN BELT STRATEGY 1968-? — Sun Belt + suburbs + business + religious right + neocons; Reagan evangelicals; Clinton DLC; Obama rising electorate; Trump working-class multiracial 2016/2024']
-          },
-          {
-            label: "2nd PARTY SYSTEM (1828-1854) — _______:",
-            options: ['Federalists (Hamilton + Adams; strong central government + commerce + Britain) v. Democratic-Republicans (Jefferson + Madison; states rights + agrarian + France); ended Hartford Convention 1814-15', 'Jacksonian Democrats (Jackson + Van Buren; expanded suffrage + spoils + Indian Removal) v. Whigs (Clay + Webster; tariffs + American System + national bank); 1828-1854', 'Republicans rise from anti-slavery (1854 Ripon WI; Lincoln 1860); Civil War + Reconstruction; pro-business + pro-tariff v. Democrats Bourbon Democrats + Solid South + Catholic immigrants + machine politics', 'FDR NEW DEAL COALITION 1932-1968 — urban workers + Catholics + Jews + Black Americans + Southern whites + farmers + intellectuals + labor; Democratic dominance 36 years; fractured by Civil Rights + Vietnam', 'Nixon SUN BELT STRATEGY 1968-? — Sun Belt + suburbs + business + religious right + neocons; Reagan evangelicals; Clinton DLC; Obama rising electorate; Trump working-class multiracial 2016/2024']
-          },
-          {
-            label: "5th PARTY SYSTEM (1932-1968) — _______:",
-            options: ['Federalists (Hamilton + Adams; strong central government + commerce + Britain) v. Democratic-Republicans (Jefferson + Madison; states rights + agrarian + France); ended Hartford Convention 1814-15', 'Jacksonian Democrats (Jackson + Van Buren; expanded suffrage + spoils + Indian Removal) v. Whigs (Clay + Webster; tariffs + American System + national bank); 1828-1854', 'Republicans rise from anti-slavery (1854 Ripon WI; Lincoln 1860); Civil War + Reconstruction; pro-business + pro-tariff v. Democrats Bourbon Democrats + Solid South + Catholic immigrants + machine politics', 'FDR NEW DEAL COALITION 1932-1968 — urban workers + Catholics + Jews + Black Americans + Southern whites + farmers + intellectuals + labor; Democratic dominance 36 years; fractured by Civil Rights + Vietnam', 'Nixon SUN BELT STRATEGY 1968-? — Sun Belt + suburbs + business + religious right + neocons; Reagan evangelicals; Clinton DLC; Obama rising electorate; Trump working-class multiracial 2016/2024']
-          }
-        ],
-        correctAnswers: ['Federalists (Hamilton + Adams; strong central government + commerce + Britain) v. Democratic-Republicans (Jefferson + Madison; states rights + agrarian + France); ended Hartford Convention 1814-15', 'Jacksonian Democrats (Jackson + Van Buren; expanded suffrage + spoils + Indian Removal) v. Whigs (Clay + Webster; tariffs + American System + national bank); 1828-1854', 'FDR NEW DEAL COALITION 1932-1968 — urban workers + Catholics + Jews + Black Americans + Southern whites + farmers + intellectuals + labor; Democratic dominance 36 years; fractured by Civil Rights + Vietnam'],
-        hint1: '1st PARTY SYSTEM (1790s-1820s) — FEDERALISTS (Hamilton + Adams; strong central government + commerce + manufacturing + pro-British + loose construction) v. DEMOCRATIC-REPUBLICANS (Jefferson + Madison; states rights + agrarian + farmers + pro-French + strict construction); FEDERALISTS DECLINED after Hartford Convention 1814-15 + War of 1812; ERA OF GOOD FEELINGS 1817-1825 one-party rule under James Monroe; first competitive party system in American history.',
-        hint2: '2nd PARTY SYSTEM (1828-1854) — JACKSONIAN DEMOCRATS (Andrew Jackson + Van Buren; expanded suffrage to all white men + spoils system + Indian Removal Trail of Tears 1838-39 + states rights + agrarian; built MODERN PARTY with grassroots organization + national conventions) v. WHIGS (Henry Clay + Daniel Webster; protective tariffs + American System internal improvements + national bank + anti-Jackson coalition); PARTY MACHINES emerged in cities (Tammany Hall NY 1789-1960s); foundation of modern American party politics.',
-        hint3: '5th PARTY SYSTEM (1932-1968) — FDR NEW DEAL COALITION — urban workers + Catholics + Jews + Black Americans (shifted from Republican post-Reconstruction; FDR economic recovery + later civil rights) + Southern whites (still Democratic from Civil War era) + farmers + intellectuals + labor; DEMOCRATIC DOMINANCE 36 years; FDR won 4 elections (1932/36/40/44); fractured over CIVIL RIGHTS (1948 Strom Thurmond Dixiecrats split; 1964 Civil Rights Act + 1965 Voting Rights Act began Southern shift; LBJ "lost the South for a generation") + VIETNAM WAR (1968 Hubert Humphrey lost Democratic nominee; George Wallace took 13.5% as American Independent winning 5 Deep South states).'
-      }
-    },
-    {
-      id: 'govparti5-applied',
-      type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
-      exercise: {
-        questions: [
-          {
-            question: "An AP FRQ asks students to ANALYZE the EVOLUTION of CAMPAIGN FINANCE LAW from TILLMAN ACT (1907) to CITIZENS UNITED v. FEC (2010) + SPEECHNOW v. FEC (2010) + McCUTCHEON v. FEC (2014). Which response BEST CAPTURES the COMPREHENSIVE TRANSFORMATION?",
-            options: [
-              "It traces the Tillman Act ban, FECA limits, Buckley's money-as-speech rule, then Citizens United, SpeechNow and McCutcheon loosening limits on outside and aggregate giving.",
-              "It traces the Tillman Act as a limit on union dues, FECA as a ban on PACs, and Citizens United, SpeechNow and McCutcheon as rulings that tightened aggregate limits.",
-              "It claims the Tillman Act was struck in 2010 along with every disclosure rule and contribution limit, so donors now give unlimited sums directly to candidates.",
-              "It summarizes each law's sponsors, dates and vote counts in order, but it never explains the constitutional reasoning or the effects on campaigns.",
-            ],
-            correctAnswer: 0,
-            explanation: 'COMPREHENSIVE CAMPAIGN FINANCE EVOLUTION 1907-2024: (1) Tillman Act 1907 banned corporate contributions (still in force). (2) Federal Corrupt Practices Act 1925 disclosure. (3) Hatch Act 1939 federal employee restrictions. (4) FECA 1971 disclosure + contribution limits + matching funds. (5) FECA 1974 amendments post-Watergate + FEC 1975. (6) Buckley v. Valeo 1976 — struck spending limits ("money = speech") + upheld contribution limits. (7) First National Bank v. Bellotti 1978 corporate speech (limited). (8) BCRA 2002 McCain-Feingold banned soft money + electioneering; upheld McConnell 2003; limited WRTL 2007. (9) Citizens United v. FEC 2010 — 5-4 Kennedy held corporations have 1st Am speech rights for independent expenditures; struck BCRA Section 203; reversed Austin 1990; "Hillary: The Movie" case. (10) SpeechNow.org v. FEC 2010 DC Circuit created Super PACs (unlimited individual contributions to independent expenditure-only PACs). (11) McCutcheon v. FEC 2014 5-4 Roberts struck aggregate individual limits. (12) MODERN ERA — unlimited Super PAC + dark money 501(c)(4)s + mega-donors (Adelson + Soros + Mercer + Koch + Bloomberg + Musk in 2024, each giving tens or hundreds of millions in some cycles); 2024 set a spending record (about \\$16B); a tiny share of donors gives a large share of the money. (13) Super PACs (American Bridge + American Crossroads + Senate Majority PAC + Senate Leadership Fund + Future Forward + MAGA Inc. + America PAC). (14) Dark money (Crossroads GPS + CAP + AFP + One Nation). (15) Failed reform — DISCLOSE + Freedom to Vote + constitutional amendment all fail; NY/AZ/ME state reforms. (16) 1st Am + Federalist 10/78. (17) Legitimacy concerns + partisan asymmetry.'
-          }
-        ]
-      }
     }
   ]
 }

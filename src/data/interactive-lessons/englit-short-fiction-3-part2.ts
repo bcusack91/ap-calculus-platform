@@ -46,6 +46,28 @@ The third kind is the most common in short fiction because the form is so compre
 `
     },
     {
+      id: 'englitsh2-concept-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A character is generous in one scene and stingy in the next, with no motive or pattern given. A student calls this complexity. The best response is that`,
+            options: [
+              `any change in a trait makes a character round and therefore complex`,
+              `with no motive or pattern, it is inconsistency rather than complexity`,
+              `the character is flat, since each scene can be summed up in a phrase`,
+              `it is a thought-versus-speech tension, since we hear what she thinks`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson defines inconsistency as "a trait that changes with no motive or pattern," a weakness rather than a tension to analyze; complexity can be stated as "X, yet Y." Treating any change as complexity ignores that the tension must be specific and explainable.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh2-brill',
       type: 'text' as const,
       content: `

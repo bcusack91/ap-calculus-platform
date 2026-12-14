@@ -76,7 +76,7 @@ Hexokinase (most tissues) has a LOW $K_m$ — it works at full speed even at low
             explanation: `$V_{max} = k_{cat}[E]_{total}$, so it scales with enzyme concentration. $K_m$ reflects the intrinsic enzyme-substrate interaction (binding and catalysis rate constants) and is independent of how much enzyme is present.`
           },
           {
-            question: `Enzyme A has $k_{cat} = 100\\ s^{-1}$ and $K_m = 10\\ \\mu M$; enzyme B has $k_{cat} = 1000\\ s^{-1}$ and $K_m = 1000\\ \\mu M$. At very low substrate concentrations, which enzyme converts substrate faster (per enzyme molecule)?`,
+            question: `Enzyme A has $k_{cat} = 100\\ \\text{s}^{-1}$ and $K_m = 10\\ \\mu M$; enzyme B has $k_{cat} = 1000\\ \\text{s}^{-1}$ and $K_m = 1000\\ \\mu M$. At very low substrate concentrations, which enzyme converts substrate faster (per enzyme molecule)?`,
             options: [`Enzyme A, because its $k_{cat}/K_m$ is ten times higher`, `Enzyme B, because its $k_{cat}$ is ten times higher`, `They are identical, because $k_{cat}/K_m$ ratios cancel`, `Enzyme B, because a larger $K_m$ means tighter binding`],
             correctAnswer: 0,
             yield: 'HIGH',

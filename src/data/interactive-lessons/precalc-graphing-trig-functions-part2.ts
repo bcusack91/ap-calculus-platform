@@ -166,7 +166,7 @@ For $y = 5\\sin(2x) - 3$, give each value exactly (write $\\pi$ as \`pi\`).
       id: 'sf2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

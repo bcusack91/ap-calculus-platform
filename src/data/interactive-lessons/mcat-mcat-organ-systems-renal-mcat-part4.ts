@@ -16,9 +16,12 @@ export const mcatRenalSubPart4Data = {
 | Carbonic-anhydrase inhibitor | HCO3$^-$ reclamation | PCT | Mild; HCO3$^-$ loss → metabolic acidosis |
 | **Loop diuretic** | Na$^+$-K$^+$-2Cl$^-$ cotransporter | Ascending limb | Strongest; **erases the medullary gradient**; K$^+$ wasting |
 | Thiazide | NaCl cotransporter | DCT | Moderate; spares the gradient; K$^+$ wasting |
-| K$^+$-sparing (aldosterone antagonists, Na$^+$-channel blockers) | Principal-cell Na$^+$ entry | Collecting duct | Weak; spares K$^+$ |
-
-<!-- yield:low -->
+| K$^+$-sparing (aldosterone antagonists, Na$^+$-channel blockers) | Principal-cell Na$^+$ entry | Collecting duct | Weak; spares K$^+$ |`
+    },
+    {
+      id: 'ren4-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - Thiazides also INCREASE Ca$^{2+}$ reabsorption in the DCT (the opposite of loop diuretics, which lose Ca$^{2+}$).
 <!-- /yield -->
 
@@ -50,6 +53,29 @@ The pre-renal signature is the highest-yield: a **healthy kidney responding corr
 - **The two-hormone diabetes discrimination:** mellitus = osmotic diuresis with glucosuria; insipidus = pure water diuresis, dilute urine, no glucose.`
     },
     {
+      id: 'ren4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Renal Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A patient on a powerful loop diuretic becomes unable to produce concentrated urine even when severely dehydrated with maximal ADH levels. The best explanation is:`,
+            options: [`The drug blocks V2 ADH receptors on the collecting duct's principal cells`, `The drug prevents aquaporin-2 insertion into the apical membrane`, `Loss of ascending-limb NaCl transport has dissipated the medullary gradient`, `The drug increases GFR so much that fluid moves too quickly to be concentrated`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `ADH only opens water channels — water then leaves the collecting duct ONLY if the surrounding medulla is hypertonic. Loop diuretics block the Na$^+$-K$^+$-2Cl$^-$ cotransporter of the ascending limb that builds that gradient, so even wide-open aquaporins have nowhere to send water; the drug does not act on V2 receptors or aquaporin trafficking. Concentrating ability = ADH x gradient; either factor at zero gives dilute urine.`
+          },
+          {
+            question: `A dehydrated patient has very concentrated urine with almost no urinary sodium, and plasma creatinine is mildly elevated. This picture indicates:`,
+            options: [`Pre-renal failure from hypoperfusion of healthy kidneys`, `Acute tubular necrosis with loss of reabsorptive function`, `Nephrogenic diabetes insipidus with ADH resistance`, `Acute glomerulonephritis with red cell casts in urine`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Concentrated, sodium-poor urine is what a WORKING kidney produces under RAAS and ADH drive — the appropriate response to low perfusion, so the kidneys are hypoperfused but intrinsically healthy. The creatinine bump reflects reduced GFR from low pressure, not nephron damage. Tubular necrosis would show dilute, sodium-wasting urine (broken transporters); DI would show dilute urine; and glomerulonephritis would add hematuria and red cell casts.`
+          }
+        ]
+      }
+    },
+    {
       id: 'ren4-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — MCAT-Style Passages
@@ -67,9 +93,12 @@ The pre-renal signature is the highest-yield: a **healthy kidney responding corr
 
 **(c) Net transport.** Filtered load $= 120 \\times 0.1 = 12$ mg/min; excreted $= 12 \\times 1.5 = 18$ mg/min; so $18 - 12 = 6$ mg/min is secreted, matching the verdict in (b).
 
-**(d) Identity.** Q behaves like an organic acid or base handled by PCT secretory pumps (PAH-like). If $C_Q$ approached renal plasma flow (~600 mL/min), extraction would be nearly complete.
-
-**Problem 2.** A patient's LEFT renal artery is severely narrowed. An ACE inhibitor makes the left kidney's GFR plummet, while the right kidney's GFR barely changes.
+**(d) Identity.** Q behaves like an organic acid or base handled by PCT secretory pumps (PAH-like). If $C_Q$ approached renal plasma flow (~600 mL/min), extraction would be nearly complete.`
+    },
+    {
+      id: 'ren4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A patient's LEFT renal artery is severely narrowed. An ACE inhibitor makes the left kidney's GFR plummet, while the right kidney's GFR barely changes.
 
 - **(a)** How does the left kidney maintain its GFR before the drug?
 - **(b)** Why does the ACE inhibitor collapse GFR on the stenotic side?
@@ -101,31 +130,24 @@ The pre-renal signature is the highest-yield: a **healthy kidney responding corr
 <!-- /yield -->`
     },
     {
-      id: 'ren4-quiz1',
+      id: 'ren4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Renal Integration** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A patient on a powerful loop diuretic becomes unable to produce concentrated urine even when severely dehydrated with maximal ADH levels. The best explanation is:`,
-            options: [`The drug blocks V2 ADH receptors on the collecting duct's principal cells`, `The drug prevents aquaporin-2 insertion into the apical membrane`, `Loss of ascending-limb NaCl transport has dissipated the medullary gradient`, `The drug increases GFR so much that fluid moves too quickly to be concentrated`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `ADH only opens water channels — water then leaves the collecting duct ONLY if the surrounding medulla is hypertonic. Loop diuretics block the Na$^+$-K$^+$-2Cl$^-$ cotransporter of the ascending limb that builds that gradient, so even wide-open aquaporins have nowhere to send water; the drug does not act on V2 receptors or aquaporin trafficking. Concentrating ability = ADH x gradient; either factor at zero gives dilute urine.`
-          },
-          {
-            question: `A dehydrated patient has very concentrated urine with almost no urinary sodium, and plasma creatinine is mildly elevated. This picture indicates:`,
-            options: [`Pre-renal failure from hypoperfusion of healthy kidneys`, `Acute tubular necrosis with loss of reabsorptive function`, `Nephrogenic diabetes insipidus with ADH resistance`, `Acute glomerulonephritis with red cell casts in urine`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Concentrated, sodium-poor urine is what a WORKING kidney produces under RAAS and ADH drive — the appropriate response to low perfusion, so the kidneys are hypoperfused but intrinsically healthy. The creatinine bump reflects reduced GFR from low pressure, not nephron damage. Tubular necrosis would show dilute, sodium-wasting urine (broken transporters); DI would show dilute urine; and glomerulonephritis would add hematuria and red cell casts.`
-          },
           {
             question: `A researcher gives a drug that blocks aldosterone receptors. Compared with a loop diuretic, this drug's effect on potassium is different because:`,
             options: [`It increases potassium secretion by raising distal sodium delivery`, `It blocks principal-cell sodium uptake that drives potassium secretion`, `It stimulates the sodium-potassium ATPase throughout the nephron`, `It acidifies the urine, forcing extra potassium into the tubule`],
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `Potassium secretion in the collecting duct is coupled to sodium reabsorption through principal cells (aldosterone's target). An aldosterone antagonist shuts that exchange down, so potassium is retained — potassium-SPARING. It also reduces H$^+$ secretion, making the urine less acidic, not more. Loop diuretics do the opposite: they deliver a flood of sodium to those same principal cells, accelerating the exchange and wasting K$^+$. Same ion, opposite fates, depending on where in the nephron you act.`
+          },
+          {
+            question: `In a glucose titration plot, plasma glucose rises until the filtered load exceeds the transport maximum. As plasma glucose keeps rising beyond that point, glucose excretion:`,
+            options: [`Stays at zero, because reabsorption keeps pace`, `Levels off, because the carriers are saturated`, `Falls, as extra carriers are recruited to the tubule`, `Rises in parallel with the filtered-load line`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Past the transport maximum, reabsorption is flat at its ceiling, so every extra milligram filtered is excreted and excretion rises parallel to filtration. Saturation is why reabsorption levels off, not excretion. Excretion is zero only below threshold, and carriers are not recruited to rescue the excess.`
           }
         ]
       }

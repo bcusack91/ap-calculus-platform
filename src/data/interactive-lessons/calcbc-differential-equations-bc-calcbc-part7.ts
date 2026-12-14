@@ -18,7 +18,7 @@ export const calcbcDiffEqPart7Data = {
 | Half-life | $k = -\\ln 2 / t_{1/2}$ |
 | Equilibrium | $F(x, c) = 0$ for all $x$ |
 
-$$\\boxed{\\text{Only method: separation of variables + integration}}$$`
+**Only method: separation of variables + integration**`
     },
     {
       id: 'de7-mc1',

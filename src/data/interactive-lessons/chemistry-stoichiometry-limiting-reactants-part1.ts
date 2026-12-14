@@ -230,7 +230,7 @@ Use the equation: $2\\text{C}_2\\text{H}_6 + 7\\text{O}_2 \\rightarrow 4\\text{C
       id: 'sl1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Mole Ratios** ✅
+**Part Check: Mole Ratios** ✅
       `,
       exercise: {
         questions: [

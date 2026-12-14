@@ -59,7 +59,7 @@ In "shaded region" problems, make sure you subtract the RIGHT shape. Draw the ov
             question: 'A rectangle has area 48 and width 6. What is its perimeter?',
             options: ['$28$', '$24$', '$20$', '$54$'],
             correctAnswer: 0,
-            explanation: 'Length $= 48 ÷ 6 = 8$. Perimeter $= 2(8) + 2(6) = 16 + 12 = 28$.'
+            explanation: 'Length $= 48 \\div 6 = 8$. Perimeter $= 2(8) + 2(6) = 16 + 12 = 28$.'
           },
           {
             question: 'A square has a diagonal of $6\\sqrt{2}$. What is its area?',

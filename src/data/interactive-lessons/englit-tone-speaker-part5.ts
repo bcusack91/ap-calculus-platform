@@ -48,6 +48,28 @@ A good description has four parts: **from** what attitude, **to** what attitude,
 `
     },
     {
+      id: 'englitto5-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A speaker describes her late grandmother's kitchen in long, fond sentences, then ends with three short sentences listing what the new owners have torn out. The change in sentence length most likely signals a shift from`,
+            options: [
+              `affectionate memory to clipped resentment`,
+              `bitter complaint to calm acceptance`,
+              `detached report to sentimental longing`,
+              `comic exaggeration to sudden fear`
+            ],
+            correctAnswer: 0,
+            explanation: `Long, fond sentences carry the affection; the abrupt list of losses carries the anger. The order runs from warmth to resentment, not the reverse, and nothing in the description is detached, comic or frightened.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitto5-kinds',
       type: 'text' as const,
       content: `
@@ -78,24 +100,13 @@ Some statements are both. Housman's "Smart lad" is ironic praise (dying is not c
 `
     },
     {
-      id: 'englitto5-quiz1',
+      id: 'englitto5-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Check Your Understanding** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: `A speaker describes her late grandmother's kitchen in long, fond sentences, then ends with three short sentences listing what the new owners have torn out. The change in sentence length most likely signals a shift from`,
-            options: [
-              `affectionate memory to clipped resentment`,
-              `bitter complaint to calm acceptance`,
-              `detached report to sentimental longing`,
-              `comic exaggeration to sudden fear`
-            ],
-            correctAnswer: 0,
-            explanation: `Long, fond sentences carry the affection; the abrupt list of losses carries the anger. The order runs from warmth to resentment, not the reverse, and nothing in the description is detached, comic or frightened.`
-          },
           {
             question: `Austen's narrator mocks romance conventions while treating Catherine's sensible parents warmly. This is best described as`,
             options: [
@@ -139,7 +150,12 @@ The sonnet was first published in Wordsworth's *Poems* of 1815 and is usually re
 > — William Wordsworth, "Surprised by joy," *Poems*, 1815; text from Palgrave's *The Golden Treasury*
 
 **Glossary:** *transport* = rapture, overwhelming delight; *vicissitude* = change of fortune; *beguiled* = deceived, distracted.
-
+`
+    },
+    {
+      id: 'englitto5-wordsworth-2',
+      type: 'text' as const,
+      content: `
 ### A Tone Map
 
 | Lines | Evidence | Tone | Marker |

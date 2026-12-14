@@ -231,7 +231,7 @@ For each buffer, identify the missing component:
       id: 'bf1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — What Is a Buffer?** ✅
+**Part Check: What Is a Buffer?** ✅
       `,
       exercise: {
         questions: [

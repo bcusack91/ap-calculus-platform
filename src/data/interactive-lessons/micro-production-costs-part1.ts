@@ -98,7 +98,7 @@ In the table: MP peaks at worker 2 (14 units), then decreases. This is NOT becau
 
 ### Critical Relationships
 
-$$MC \\text{ intersects AVC and ATC at their minimum points}$$
+$MC$ intersects AVC and ATC at their minimum points
 
 Why? Same logic as MP/AP:
 - When MC < ATC → ATC is falling (adding units cheaper than average)

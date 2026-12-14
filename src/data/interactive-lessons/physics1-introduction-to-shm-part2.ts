@@ -123,7 +123,7 @@ A spring that sags 0.10 m under its load oscillates with $T = 2\\pi\\sqrt{0.10/1
 
 2) A mass-spring system has $T = 0.8$ s and $k = 50$ N/m. What is the mass? (in kg, round to 3 significant figures)
 
-3) A 0.50 kg mass hangs at rest from a vertical spring and stretches it 0.20 m. It is pulled down slightly and released. What is the period? (use $g = 10$ $m/s^{2}$; in seconds, round to 3 significant figures)
+3) A 0.50 kg mass hangs at rest from a vertical spring and stretches it 0.20 m. It is pulled down slightly and released. What is the period? (use $g = 10$ $\\text{m/s}^{2}$; in seconds, round to 3 significant figures)
       `,
       exercise: {
         boxes: 3,
@@ -167,7 +167,7 @@ A spring that sags 0.10 m under its load oscillates with $T = 2\\pi\\sqrt{0.10/1
       id: 'sh2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Mass-Spring System** ✅
+**Part Check: Mass-Spring System** ✅
       `,
       exercise: {
         questions: [

@@ -174,11 +174,11 @@ An **ecological footprint** compares the land and water area needed to supply a 
 
 ### Worked Example: Sustainable Timber Harvest (illustrative data)
 
-A managed forest holds **50,000 $m^{3}$** of timber, and its trees add volume at **2% per year**.
+A managed forest holds **50,000 $\\text{m}^{3}$** of timber, and its trees add volume at **2% per year**.
 
 $$\\text{Sustainable yield} = 50{,}000 \\times 0.02 = 1{,}000\\ m^{3}\\ \\text{per year}$$
 
-If the company harvests 1,500 $m^{3}$ a year instead, the standing timber shrinks by about 500 $m^{3}$ in the first year, and the next year's growth is smaller, because growth depends on how much timber remains.
+If the company harvests 1,500 $\\text{m}^{3}$ a year instead, the standing timber shrinks by about 500 $\\text{m}^{3}$ in the first year, and the next year's growth is smaller, because growth depends on how much timber remains.
       `
     },
     {

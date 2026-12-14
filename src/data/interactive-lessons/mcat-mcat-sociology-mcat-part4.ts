@@ -21,9 +21,12 @@ export const mcatSociologyPart4Data = {
 |----------|-------|---------------------|
 | **Functionalism** | Macro | Deviance is normal and useful: it clarifies moral boundaries, promotes solidarity, and can drive change (Durkheim). Includes **strain theory** (Merton). |
 | **Conflict theory** | Macro | Laws and labels reflect the interests of the powerful; the disadvantaged are disproportionately criminalized. |
-| **Symbolic interactionism** | Micro | Deviance is learned and labeled through interaction: **differential association** (Sutherland) and **labeling theory** (Becker). |
-
-### Major Theories of Deviance
+| **Symbolic interactionism** | Micro | Deviance is learned and labeled through interaction: **differential association** (Sutherland) and **labeling theory** (Becker). |`
+    },
+    {
+      id: 'so4-intro-2',
+      type: 'text' as const,
+      content: `### Major Theories of Deviance
 
 | Theory | Thinker | Key idea |
 |--------|---------|----------|

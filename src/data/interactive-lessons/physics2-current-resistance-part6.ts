@@ -165,7 +165,7 @@ A graph of $\\frac{1}{I}$ (vertical) versus $R$ (horizontal) is a straight line 
       id: 'cr6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

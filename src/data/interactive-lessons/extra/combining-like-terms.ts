@@ -574,7 +574,7 @@ Simplify to $(\\text{coefficient})x + (\\text{constant})$. Enter the coefficient
       {
         id: 'clt5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

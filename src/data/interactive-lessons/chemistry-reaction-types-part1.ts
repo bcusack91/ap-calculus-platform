@@ -208,7 +208,7 @@ Classify each reaction. Type **acid-base**, **redox**, or **precipitation**.
       id: 'rt1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — The Three Reaction Types** ✅
+**Part Check: The Three Reaction Types** ✅
       `,
       exercise: {
         questions: [

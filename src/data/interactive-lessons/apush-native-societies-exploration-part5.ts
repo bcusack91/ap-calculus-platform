@@ -39,18 +39,6 @@ export const apushNativeSocietiesExplorationPart5Data = {
 ### Reading Adoption Carefully
 
 Adoption did not mean surrender. A Native nation that traded for iron kettles and guns could use them to strengthen itself against rivals, and many did. On the exam, the phrase "maintained their political and cultural autonomy" is the CED's way of describing Native peoples who used selective adoption to stay independent.
-
-## Resistance: Native and African Responses to Spanish Rule
-
-| Response | Example | Outcome |
-|---|---|---|
-| **Armed revolt** | The Taíno leader Enriquillo led a revolt in the mountains of Hispaniola (about 1519–1533) | Ended in a negotiated peace that granted his followers freedom |
-| **Large-scale war** | The Mixtón War (1540–1542) in western Mexico; the long Chichimeca War on the northern silver frontier (about 1550–1590) | Spain eventually shifted to gifts, missions and settlement to end the Chichimeca conflict |
-| **Defense of a town** | Acoma Pueblo resisted Oñate's colonists (1599) | Brutal Spanish punishment; resentment that fed the later Pueblo Revolt |
-| **Flight and maroon communities** | Enslaved Africans escaped to form free settlements (palenques) in the mountains and forests of the Caribbean and Mexico | Some won recognition from Spanish authorities in later decades |
-| **Legal and cultural resistance** | Native communities sued in Spanish courts over land and tribute; elders preserved histories in Nahuatl | Shaped the records historians use today |
-
-> 🔑 **AP Connection:** The exam rewards students who show **agency**: Native and African peoples making choices within constraints. "Native Americans were conquered" is a description; "Some Native groups allied with the Spanish against rivals while others resisted through revolt or flight" is analysis.
       `
     },
     {
@@ -71,7 +59,35 @@ Adoption did not mean surrender. A Native nation that traded for iron kettles an
             ],
             correctAnswer: 0,
             explanation: 'Selective adoption of European goods to strengthen a nation is exactly how many Native peoples preserved independence. Abandoning all earlier beliefs, moving to Spain, or requesting Spanish governors would each reduce autonomy rather than maintain it.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushnat5-interaction-2',
+      type: 'text' as const,
+      content: `
+## Resistance: Native and African Responses to Spanish Rule
+
+| Response | Example | Outcome |
+|---|---|---|
+| **Armed revolt** | The Taíno leader Enriquillo led a revolt in the mountains of Hispaniola (about 1519–1533) | Ended in a negotiated peace that granted his followers freedom |
+| **Large-scale war** | The Mixtón War (1540–1542) in western Mexico; the long Chichimeca War on the northern silver frontier (about 1550–1590) | Spain eventually shifted to gifts, missions and settlement to end the Chichimeca conflict |
+| **Defense of a town** | Acoma Pueblo resisted Oñate's colonists (1599) | Brutal Spanish punishment; resentment that fed the later Pueblo Revolt |
+| **Flight and maroon communities** | Enslaved Africans escaped to form free settlements (palenques) in the mountains and forests of the Caribbean and Mexico | Some won recognition from Spanish authorities in later decades |
+| **Legal and cultural resistance** | Native communities sued in Spanish courts over land and tribute; elders preserved histories in Nahuatl | Shaped the records historians use today |
+
+> 🔑 **AP Connection:** The exam rewards students who show **agency**: Native and African peoples making choices within constraints. "Native Americans were conquered" is a description; "Some Native groups allied with the Spanish against rivals while others resisted through revolt or flight" is analysis.
+      `
+    },
+    {
+      id: 'apushnat5-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Palenques in the Spanish Caribbean and Mexico are best described as which of the following?',
             options: [

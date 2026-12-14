@@ -223,7 +223,7 @@ A radioactive isotope has a half-life of 8.0 days. You start with $6.4 \\times 1
       id: 'mp6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Radioactive Decay**
+**Part Check: Radioactive Decay**
       `,
       exercise: {
         questions: [

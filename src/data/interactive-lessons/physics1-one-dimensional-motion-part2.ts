@@ -165,7 +165,7 @@ A runner goes 100 m east in 10 s, then 60 m west in 6 s:
       id: 'om2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Average Velocity & Speed** ✅
+**Part Check: Average Velocity & Speed** ✅
       `,
       exercise: {
         questions: [

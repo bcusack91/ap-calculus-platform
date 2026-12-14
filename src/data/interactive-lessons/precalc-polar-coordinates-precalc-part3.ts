@@ -171,7 +171,7 @@ Here $a = 0$, so neither formula applies. The point $(0, 6)$ is on the positive 
       id: 'p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

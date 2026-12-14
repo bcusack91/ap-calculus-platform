@@ -6,7 +6,7 @@ export const chemSolubilityKspPart7Data = {
       type: 'text' as const,
       content: `# 🎓 Synthesis & AP Review
 
-**Part 7 of 7 — Solubility Equilibria and K_sp**
+**Part 7 of 7 — Solubility Equilibria and $K_{\\text{sp}}$**
 
 ---
 
@@ -29,7 +29,7 @@ This comprehensive review connects every concept from Parts 1–6 with AP-style 
       content: `
 ## 📋 Complete Solubility Summary
 
-### K_sp Expression
+### $K_{\\text{sp}}$ Expression
 
 For $\\text{M}_a\\text{X}_b(s) \\rightleftharpoons a\\,\\text{M}^{n+} + b\\,\\text{X}^{m-}$:
 
@@ -144,26 +144,26 @@ $\\text{Mg(OH)}_2(s) \\rightleftharpoons \\text{Mg}^{2+}(aq) + 2\\,\\text{OH}^-(
       exercise: {
         dropdowns: [
           {
-            label: 'The solid phase is excluded from K_sp because',
+            label: 'The solid phase is excluded from $K_{\\text{sp}}$ because',
             options: ['it has zero concentration', 'pure solids have activity = 1', 'it doesn\'t participate in equilibrium', 'it is always in excess']
           },
           {
             label: 'The common ion effect decreases solubility by',
-            options: ['lowering the value of K_sp at that temperature', 'shifting the equilibrium toward the solid', 'raising the temperature of the saturated solution', 'removing some of the undissolved solid from the beaker']
+            options: ['lowering the value of $K_{\\text{sp}}$ at that temperature', 'shifting the equilibrium toward the solid', 'raising the temperature of the saturated solution', 'removing some of the undissolved solid from the beaker']
           },
           {
             label: 'Precipitation occurs when',
-            options: ['Q_sp < K_sp', 'Q_sp = K_sp', 'Q_sp > K_sp', 'Q_sp = 0']
+            options: ['$Q_{\\text{sp}}$ < $K_{\\text{sp}}$', '$Q_{\\text{sp}}$ = $K_{\\text{sp}}$', '$Q_{\\text{sp}}$ > $K_{\\text{sp}}$', '$Q_{\\text{sp}}$ = 0']
           },
           {
-            label: 'In selective precipitation, the salt with the smallest K_sp',
+            label: 'In selective precipitation, the salt with the smallest $K_{\\text{sp}}$',
             options: ['precipitates last', 'never precipitates', 'precipitates first', 'dissolves more']
           }
         ],
         correctAnswers: [
           'pure solids have activity = 1',
           'shifting the equilibrium toward the solid',
-          'Q_sp > K_sp',
+          '$Q_{\\text{sp}}$ > $K_{\\text{sp}}$',
           'precipitates first'
         ],
         hint1: 'Activity of a pure solid = 1 (constant), incorporated into K.',
@@ -176,7 +176,7 @@ $\\text{Mg(OH)}_2(s) \\rightleftharpoons \\text{Mg}^{2+}(aq) + 2\\,\\text{OH}^-(
       id: 'sk7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

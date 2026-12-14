@@ -1001,7 +1001,7 @@ You can now read direction from a superscript, pull one-sided limits off a graph
       {
         id: 'osl7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

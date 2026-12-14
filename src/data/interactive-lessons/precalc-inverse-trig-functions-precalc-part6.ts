@@ -184,7 +184,7 @@ Hours of daylight in a city are $L(t) = 2.5\\sin\\!\\left(\\frac{2\\pi}{365}(t -
       id: 'p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

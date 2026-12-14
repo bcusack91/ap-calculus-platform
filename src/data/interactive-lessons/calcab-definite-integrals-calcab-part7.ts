@@ -167,7 +167,7 @@ You have mastered:
 - ✅ Can distinguish displacement from total distance
 - ✅ Can analyze accumulation functions from graphs of $f$
 
-$$\\boxed{\\text{FTC connects differentiation and integration — they are INVERSE operations!}}$$`
+**FTC connects differentiation and integration — they are INVERSE operations!**`
     }
   ]
 };

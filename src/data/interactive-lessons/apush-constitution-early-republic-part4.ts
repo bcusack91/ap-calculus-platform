@@ -37,7 +37,34 @@ When revolutionary France went to war with Britain in **February 1793**, the Uni
 | **1794–95** | **Jay Treaty** (signed November 1794; Senate approved June 1795) | Britain agreed to leave its forts in the Northwest by 1796 and to arbitrate debts and ship seizures; it said nothing about impressment | John Jay was burned in effigy; the fight over the treaty organized the parties at the local level |
 | **1795** | **Pinckney's Treaty** (Treaty of San Lorenzo) with Spain | Spain opened the Mississippi River to American shipping, granted the right of deposit at New Orleans, and set the Florida border at the 31st parallel | Popular in the West and South; even Republicans approved |
 | **1796** | **Washington's Farewell Address** | Warned against parties and "permanent alliances" | Read by Republicans as a Federalist campaign document (see Part 6) |
-
+      `
+    },
+    {
+      id: 'apushcon4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Pinckney\'s Treaty (1795) was popular with western farmers mainly because it',
+            options: [
+              'removed British soldiers from forts along the Great Lakes',
+              'let them ship crops down the Mississippi through New Orleans',
+              'ended the federal excise tax on whiskey made from their grain',
+              'opened Spanish Florida to American settlement and trade'
+            ],
+            correctAnswer: 1,
+            explanation: 'Western farmers needed the Mississippi to get crops to market, and the treaty opened the river and the right of deposit at New Orleans. Removing British forts was part of the Jay Treaty, and Florida stayed Spanish until 1819–21.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcon4-foreign-2',
+      type: 'text' as const,
+      content: `
 ### Causation Practice: Why Did Washington Accept the Unpopular Jay Treaty?
 
 Separate **long-term** from **short-term** causes, then rank them.
@@ -50,7 +77,12 @@ Separate **long-term** from **short-term** causes, then rank them.
 | Short-term | The treaty's promise to evacuate the Northwest forts, which armed Native resistance |
 
 **Ranked claim:** The most important cause was military weakness, because a war with Britain would have destroyed the trade and revenue on which Hamilton's financial system rested.
-
+      `
+    },
+    {
+      id: 'apushcon4-foreign-3',
+      type: 'text' as const,
+      content: `
 ## From the XYZ Affair to the Alien and Sedition Acts
 
 The Jay Treaty angered France, which saw it as an Anglo-American alliance. One crisis led to the next:
@@ -73,7 +105,7 @@ About ten people, nearly all Republican printers, editors and politicians, were 
       `
     },
     {
-      id: 'apushcon4-quiz1',
+      id: 'apushcon4-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Concept Check** 🎯
@@ -90,17 +122,6 @@ About ten people, nearly all Republican printers, editors and politicians, were 
             ],
             correctAnswer: 2,
             explanation: 'France saw the Jay Treaty as siding with Britain and began seizing American ships; Adams\'s peace mission then met the bribe demands of the XYZ Affair, and the published dispatches set off the undeclared naval war.'
-          },
-          {
-            question: 'Pinckney\'s Treaty (1795) was popular with western farmers mainly because it',
-            options: [
-              'removed British soldiers from forts along the Great Lakes',
-              'let them ship crops down the Mississippi through New Orleans',
-              'ended the federal excise tax on whiskey made from their grain',
-              'opened Spanish Florida to American settlement and trade'
-            ],
-            correctAnswer: 1,
-            explanation: 'Western farmers needed the Mississippi to get crops to market, and the treaty opened the river and the right of deposit at New Orleans. Removing British forts was part of the Jay Treaty, and Florida stayed Spanish until 1819–21.'
           },
           {
             question: 'The Federalist-controlled Congress raised the residence requirement for citizenship to fourteen years in 1798 largely because',
@@ -192,12 +213,19 @@ Each elector cast **two votes** for president, with no separate vote for vice pr
 3. **Why did the Federalists lose?** The Quasi-War taxes, the unpopular Sedition Act, and the split between Adams and Hamilton all cost votes.
 4. **A structural factor:** The three-fifths clause added seats in the House, and therefore electors, for slaveholding states. Some historians argue that these extra electors made the difference for Jefferson, which is why Federalists mocked him as the "Negro President."
 5. **The fix:** The **Twelfth Amendment** (1804) gave electors separate ballots for president and vice president.
-
+      `
+    },
+    {
+      id: 'apushcon4-election-2',
+      type: 'text' as const,
+      content: `
 ### Why the Result Mattered
+
 - Adams handed power to his rival peacefully in March 1801. Jefferson called his victory the "Revolution of 1800," and his inaugural address struck a note of unity (Part 6).
 - Before leaving office, the Federalists passed the **Judiciary Act of 1801**, and Adams filled new judgeships and other posts at the last minute (the "midnight judges"). One undelivered commission, for justice of the peace William Marbury, led to *Marbury v. Madison* (1803), which belongs to the next topic.
 
 ### Contextualization Model
+
 An essay on the election of 1800 should open with the broader setting:
 
 > In the 1790s, disputes over Hamilton's financial program and the wars of the French Revolution divided Americans into Federalists and Democratic-Republicans. By 1798 a war scare with France had led the Federalists to restrict immigrants and the press, and Republicans answered with the Virginia and Kentucky Resolutions. The election of 1800 was a referendum on those conflicts.

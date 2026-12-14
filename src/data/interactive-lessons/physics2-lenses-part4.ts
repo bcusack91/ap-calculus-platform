@@ -152,7 +152,7 @@ An object is placed 20 cm from a lens. Calculate $s_i$ for each lens:
       id: 'ln4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

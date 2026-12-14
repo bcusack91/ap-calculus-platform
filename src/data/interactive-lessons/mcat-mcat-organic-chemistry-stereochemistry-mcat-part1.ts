@@ -32,9 +32,35 @@ A **chirality center** (stereocenter, stereogenic center) is a carbon bonded to 
 - 2-bromobutane: C2 carries H, Br, CH3, CH2CH3 — four different → chiral center
 - 2-bromopropane: C2 carries H, Br, and TWO methyls → not a stereocenter
 
-A molecule with exactly one chirality center is always chiral. With more than one, you must check for internal symmetry.
-
-### Counting Stereoisomers
+A molecule with exactly one chirality center is always chiral. With more than one, you must check for internal symmetry.`
+    },
+    {
+      id: 'stereo1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Isomers & Chirality: Core Concepts** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `cis-2-Butene and trans-2-butene are best classified as:`,
+            options: [`Constitutional isomers`, `Enantiomers`, `Diastereomers`, `Conformers`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `They have the same connectivity (stereoisomers) but are NOT mirror images of each other — that makes them diastereomers. Geometric (cis/trans) isomers are always diastereomers. They cannot interconvert by rotation because the pi bond blocks it.`
+          },
+          {
+            question: `Which molecule contains a chirality center?`,
+            options: [`2-bromopropane`, `2-bromobutane`, `1-bromobutane`, `2-bromo-2-methylpropane`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `In 2-bromobutane, C2 bears four different groups: H, Br, methyl, and ethyl. 2-Bromopropane has two identical methyls on C2; 1-bromobutane's C1 has two H atoms; 2-bromo-2-methylpropane's C2 has three identical methyls.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'stereo1-intro-2',
+      type: 'text' as const,
+      content: `### Counting Stereoisomers
 
 - Maximum number of stereoisomers $= 2^n$ where $n$ = number of stereocenters (plus double bonds capable of E/Z)
 - A double bond counts only when EACH alkene carbon carries two different groups; a terminal $=CH_2$ adds nothing
@@ -70,6 +96,29 @@ Conformers are the same compound in different rotational shapes: they interconve
 Enantiomers behave identically in every achiral environment. They differ only toward plane-polarized light and toward other chiral things (enzymes, receptors, chiral reagents).`
     },
     {
+      id: 'stereo1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Counting Stereoisomers** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A molecule has 3 stereocenters and no internal symmetry. The maximum number of stereoisomers is:`,
+            options: [`3`, `6`, `8`, `9`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Maximum stereoisomers $= 2^n = 2^3 = 8$. The count only drops below $2^n$ when internal symmetry creates a meso form, which the question excludes.`
+          },
+          {
+            question: `Two pure enantiomers of the same compound will differ in which property?`,
+            options: [`Boiling point`, `Sign of optical rotation`, `Solubility in water`, `Melting point`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `Enantiomers have identical physical properties in any achiral environment — same mp, bp, solubility, density. They differ only in the SIGN of optical rotation (equal magnitude, opposite direction) and in interactions with other chiral entities.`
+          }
+        ]
+      }
+    },
+    {
       id: 'stereo1-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Isomers & Chirality
@@ -102,9 +151,12 @@ Enantiomers behave identically in every achiral environment. They differ only to
 
 **(c) Relationship.** Same connectivity, so stereoisomers, but NOT mirror images: the mirror image of (R,R) is always (S,S). The meso form and (2R,3R) are **diastereomers**.
 
-**(d) Separation.** Yes. As diastereomers from (c), the meso form and (R,R) have different melting points and can be separated by ordinary physical means.
-
-**Problem 3.** 3-Bromo-2-butanol is CH3-CH(OH)-CH(Br)-CH3.
+**(d) Separation.** Yes. As diastereomers from (c), the meso form and (R,R) have different melting points and can be separated by ordinary physical means.`
+    },
+    {
+      id: 'stereo1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** 3-Bromo-2-butanol is CH3-CH(OH)-CH(Br)-CH3.
 
 - **(a)** Which carbons are stereocenters?
 - **(b)** Can the molecule have a meso form?
@@ -129,45 +181,17 @@ Enantiomers behave identically in every achiral environment. They differ only to
 **(c) Count.** Two independent stereochemical units from (a) and (b) → $2^2 = 4$ stereoisomers: (E,R), (E,S), (Z,R), (Z,S). Count E/Z-capable double bonds along with sp3 stereocenters.`
     },
     {
-      id: 'stereo1-quiz1',
+      id: 'stereo1-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Isomers & Chirality: Core Concepts** 🎯`,
+      content: `**Quick check: Isomers & Chirality** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A molecule has 3 stereocenters and no internal symmetry. The maximum number of stereoisomers is:`,
-            options: [`3`, `6`, `8`, `9`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Maximum stereoisomers $= 2^n = 2^3 = 8$. The count only drops below $2^n$ when internal symmetry creates a meso form, which the question excludes.`
-          },
-          {
-            question: `Two pure enantiomers of the same compound will differ in which property?`,
-            options: [`Boiling point`, `Sign of optical rotation`, `Solubility in water`, `Melting point`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `Enantiomers have identical physical properties in any achiral environment — same mp, bp, solubility, density. They differ only in the SIGN of optical rotation (equal magnitude, opposite direction) and in interactions with other chiral entities.`
-          },
-          {
-            question: `cis-2-Butene and trans-2-butene are best classified as:`,
-            options: [`Constitutional isomers`, `Enantiomers`, `Diastereomers`, `Conformers`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `They have the same connectivity (stereoisomers) but are NOT mirror images of each other — that makes them diastereomers. Geometric (cis/trans) isomers are always diastereomers. They cannot interconvert by rotation because the pi bond blocks it.`
-          },
           {
             question: `meso-Tartaric acid contains two stereocenters yet is optically inactive because:`,
             options: [`The two stereocenters rotate light in the same direction`, `It has an internal mirror plane, so it is its own mirror image`, `It rapidly interconverts with its enantiomer at room temperature`, `It is a 50:50 mixture of the (R,R) and (S,S) forms`],
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `A meso compound is achiral despite having stereocenters: an internal mirror plane means the molecule IS its own mirror image, so it cannot rotate plane-polarized light. If both centers rotated light the same way, the effects would add, not cancel. Stereocenters do not interconvert at room temperature without breaking bonds, and meso-tartaric acid is a single compound, not a 50:50 mixture of (R,R) and (S,S) — that would be racemic tartaric acid.`
-          },
-          {
-            question: `Which molecule contains a chirality center?`,
-            options: [`2-bromopropane`, `2-bromobutane`, `1-bromobutane`, `2-bromo-2-methylpropane`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `In 2-bromobutane, C2 bears four different groups: H, Br, methyl, and ethyl. 2-Bromopropane has two identical methyls on C2; 1-bromobutane's C1 has two H atoms; 2-bromo-2-methylpropane's C2 has three identical methyls.`
           },
           {
             question: `How many distinct stereoisomers exist for 2,3-dibromobutane?`,

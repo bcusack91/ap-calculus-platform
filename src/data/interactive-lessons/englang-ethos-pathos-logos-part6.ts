@@ -41,7 +41,12 @@ export const englangEthosPathosLogosPart6Data = {
 In October 1859 the abolitionist John Brown led an armed raid on the federal armory at Harpers Ferry, Virginia, intending to arm enslaved people and spark a war against slavery. The raid failed within two days, and several people on both sides were killed, including two of Brown's sons. Virginia tried Brown for treason against the Commonwealth, murder, and conspiring with enslaved people to rebel, and a jury convicted him. On November 2, before the judge pronounced the death sentence, Brown was asked if he had anything to say. Newspapers across the country printed his reply. He was hanged on December 2, 1859.
 
 Brown's denials in the passage are hard to square with the raid itself and with killings he had led in Kansas in 1856. Rhetorical analysis examines how he builds his case; it does not require accepting every claim.
-
+`
+    },
+    {
+      id: 'englange6-passage-2',
+      type: 'text' as const,
+      content: `
 Text as printed in W. E. B. Du Bois, *John Brown* (1909).
 
 > I have another objection; and that is, it is unjust that I should suffer such a penalty. Had I interfered in the manner which I admit, and which I admit has been fairly proved (for I admire the truthfulness and candor of the greater portion of the witnesses who have testified in this case),—had I so interfered in behalf of the rich, the powerful, the intelligent, the so-called great, or in behalf of any of their friends,—either father, mother, brother, sister, wife, or children, or any of that class,—and suffered and sacrificed what I have in this interference, it would have been all right; and every man in this court would have deemed it an act worthy of reward rather than punishment.
@@ -139,19 +144,6 @@ Text as printed in W. E. B. Du Bois, *John Brown* (1909).
 | Each appeal is named and then dropped | Identification without commentary |
 | "persuade the court that he is not guilty" | Misreads the purpose: Brown admits the acts and attacks the justice of the penalty |
 | "very effective" | Unsupported evaluation |
-
-### Version 2: Typical of a Row B score of 4
-
-> Brown begins by giving up the factual case so that he can win the moral one. **[claim about a choice and its purpose]** He grants that his "interference" has been "fairly proved" and even praises "the truthfulness and candor" of the witnesses, **[specific evidence]** a concession that makes him sound fair while shifting the question from what he did to whether it deserves death. **[commentary: what the concession accomplishes]** He then imagines the same acts performed "in behalf of the rich, the powerful, the intelligent, the so-called great," and claims that "every man in this court" would call them "worthy of reward." **[evidence]** The hypothetical forces his listeners to admit that their judgment depends on whom he helped, not on his conduct, so their verdict appears to rest on a double standard. **[commentary: how the reasoning works on this audience]** Brown seals the argument with the court's own authority: the Bible "kissed here" teaches the Golden Rule and to "remember them that are in bonds." **[evidence]** Because the court swears by that book, it cannot reject his premise without rejecting its own oath, and the man about to be sentenced becomes the one passing judgment. **[commentary linking the choice to the thesis]**
-
-| Feature | Rubric connection |
-|---|---|
-| Each claim names a **choice** and its **function** | A line of reasoning about the writer's strategy (Row B) |
-| Appeals are never named, yet ethos (fairness), logos (hypothetical), and shared authority are all analyzed | Explanation instead of identification |
-| Commentary follows every quotation | "Consistently explains how the evidence supports a line of reasoning" |
-| Accurately states the purpose (injustice of the penalty) | Responds to the prompt's task |
-
-> 🔑 **AP Connection:** Scores belong to whole essays; the annotations show which paragraph-level habits the Row B descriptors reward. Row C could come from explaining a **tension**: Brown praises the court's fairness while arguing its verdict is unjust, and that apparent contradiction is what lets his moral charge sound credible.
 `
     },
     {
@@ -172,7 +164,36 @@ Text as printed in W. E. B. Du Bois, *John Brown* (1909).
             ],
             correctAnswer: 1,
             explanation: 'The revision explains what the choice does to the audience\'s view of the execution. The other sentences restate the label, define it, or describe the topic without explaining a function.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englange6-q2-2',
+      type: 'text' as const,
+      content: `
+### Version 2: Typical of a Row B score of 4
+
+> Brown begins by giving up the factual case so that he can win the moral one. **[claim about a choice and its purpose]** He grants that his "interference" has been "fairly proved" and even praises "the truthfulness and candor" of the witnesses, **[specific evidence]** a concession that makes him sound fair while shifting the question from what he did to whether it deserves death. **[commentary: what the concession accomplishes]** He then imagines the same acts performed "in behalf of the rich, the powerful, the intelligent, the so-called great," and claims that "every man in this court" would call them "worthy of reward." **[evidence]** The hypothetical forces his listeners to admit that their judgment depends on whom he helped, not on his conduct, so their verdict appears to rest on a double standard. **[commentary: how the reasoning works on this audience]** Brown seals the argument with the court's own authority: the Bible "kissed here" teaches the Golden Rule and to "remember them that are in bonds." **[evidence]** Because the court swears by that book, it cannot reject his premise without rejecting its own oath, and the man about to be sentenced becomes the one passing judgment. **[commentary linking the choice to the thesis]**
+
+| Feature | Rubric connection |
+|---|---|
+| Each claim names a **choice** and its **function** | A line of reasoning about the writer's strategy (Row B) |
+| Appeals are never named, yet ethos (fairness), logos (hypothetical), and shared authority are all analyzed | Explanation instead of identification |
+| Commentary follows every quotation | "Consistently explains how the evidence supports a line of reasoning" |
+| Accurately states the purpose (injustice of the penalty) | Responds to the prompt's task |
+
+> 🔑 **AP Connection:** Scores belong to whole essays; the annotations show which paragraph-level habits the Row B descriptors reward. Row C could come from explaining a **tension**: Brown praises the court's fairness while arguing its verdict is unjust, and that apparent contradiction is what lets his moral charge sound credible.
+`
+    },
+    {
+      id: 'englange6-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Writing Practice** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Version 1 says Brown wants "to persuade the court that he is not guilty." Why does this weaken the paragraph?',
             options: [

@@ -48,6 +48,28 @@ export const englitPoetry1Part7Data = {
 `
     },
     {
+      id: 'englitpo7-toolkit-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Reading a new poem, a student notices that its first eight lines describe a frozen garden and its last six imagine spring returning. This observation completes which step of the reading sequence, using which tool?`,
+            options: [
+              `Circling loaded words, using word choice and connotation`,
+              `Naming the central comparison, using simile and metaphor`,
+              `Identifying the speaker and situation, using speaker and tone`,
+              `Marking the structure and the turn, using contrast and shift`
+            ],
+            correctAnswer: 3,
+            explanation: `Step 3 asks the reader to mark stanzas, sentences and "the turn," and the contrast-and-shift tool asks "where does the poem turn?" The move from frozen garden to spring is a turn, not a comparison in which qualities transfer from one thing to another.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo7-poem',
       type: 'text' as const,
       content: `

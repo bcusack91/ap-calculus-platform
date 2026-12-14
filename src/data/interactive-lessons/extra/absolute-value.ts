@@ -570,7 +570,7 @@ You can now (1) read absolute value as distance from zero, (2) evaluate expressi
       {
         id: 'abs5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

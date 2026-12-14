@@ -1,3 +1,5 @@
+import { maxPowerFig } from './physicsc-em-figures'
+
 export const physCEMPwrCircPart3Data = {
   topicSlug: "power-circuits-physics-c-em",
   sections: [
@@ -39,6 +41,7 @@ Maximum power is transferred when the load resistance equals the internal resist
     {
       id: 'pwr3-analysis',
       type: 'text' as const,
+      figure: maxPowerFig,
       content: `### The Maximum Power Formula
 
 Substituting $R = r$ into $P(R)$:

@@ -1,9 +1,12 @@
+import { rlFig } from './physicsc-em-figures'
+
 export const physCEMInductionPart4Data = {
   topicSlug: 'em-induction-physics-c-em',
   sections: [
     {
       id: 'physicsc-em-induction-em-p4-intro',
       type: 'text' as const,
+      figure: rlFig,
       content: `# ⏱️ RL Circuits
 
 **Part 4 of 7 — Inductors in DC Circuits**

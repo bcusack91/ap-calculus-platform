@@ -18,7 +18,7 @@ export const govSeparationOfPowersPart4Data = {
 | Separation of powers × political parties |
 | The administrative state and the "fourth branch" |
 
-> 🔑 Key idea: Separation of powers does not operate in isolation — it interacts with federalism, civil rights, parties, and the administrative state to shape how government actually functions.
+> 🔑 Key idea: Separation of powers does not operate in isolation: it interacts with federalism, civil rights, parties, and the administrative state to shape how government actually functions.
       `
     },
     {
@@ -50,7 +50,47 @@ export const govSeparationOfPowersPart4Data = {
 | 2000-present | Mixed — Court active on both expansive and restrictive sides | *Citizens United* 2010 (corporate speech ↑), *Obergefell* 2015 (same-sex marriage), *Dobbs* 2022 (abortion to states) |
 
 **Counter-majoritarian dilemma:** Federal courts (especially Supreme Court) are LEAST democratically accountable (life tenure, no election); but they often protect minority rights AGAINST majority preferences — a tension the framers viewed as a feature, not a bug. The political branches respond through (a) confirmation politics (controlling who sits on the court), (b) Court size (Art III § 1) — though no successful change since 1869, (c) jurisdiction stripping (rare), (d) constitutional amendment (rare).
-
+      `
+    },
+    {
+      id: 'govsep4-input',
+      type: 'input-boxes' as const,
+      content: `**Quick recall — connections**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "The Federalist Paper in which Madison described federalism as providing a 'double security' alongside separation of powers.",
+            answer: 'Federalist 51',
+            acceptableAnswers: ['Federalist 51', 'Federalist No. 51', 'Federalist No 51', 'No. 51', 'no 51', 'federalist 51'],
+            hint: 'Same paper that contains "ambition must be made to counteract ambition."'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep4-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — System Interactions**`,
+      exercise: {
+        questions: [
+          {
+            question: "How does the counter-majoritarian dilemma illustrate the tension between separation of powers and democratic accountability?",
+            options: [
+              "Life tenure frees judges to protect minority rights, yet it also lets unelected judges overturn laws passed by elected majorities",
+              "Judges are elected to fixed terms, so their rulings always reflect the preferences of the current majority",
+              "Lifetime appointment makes judges accountable to Congress, which can reverse any decision by majority vote, so no real tension with democracy exists",
+              "Judges may strike down only state laws, so the federal branches never face rulings that override elected majorities"
+            ],
+            correctAnswer: 0,
+            explanation: 'Counter-majoritarian dilemma (Bickel 1962): federal judges life tenure (Art III § 1) + not elected → LEAST accountable branch by design. Insulation enables minority-rights protection against majority (Federalist 78: judiciary has "neither force nor will, but merely judgment"). Tension when courts strike majority-passed laws / executive actions. Political-branch tools: (a) confirmation politics (Garland 2016, ACB 2020); (b) Court size (no change since 1869; FDR packing failed 1937); (c) jurisdiction stripping (rare); (d) constitutional amendment (only 4 successful: 11th, 14th, 16th, 26th). Maintain ULTIMATE democratic control with short-term judicial independence.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govsep4-content-2',
+      type: 'text' as const,
+      content: `
 ## Separation of Powers × Political Parties
 
 | Phenomenon | Effect on separation of powers |
@@ -59,7 +99,7 @@ export const govSeparationOfPowersPart4Data = {
 | **Divided government** (different parties) | Inter-branch checking stronger; legislative gridlock; budget standoffs (Obama 2011 + 2013 + Trump 2018-19 shutdowns) |
 | **Polarization** | Even unified government can struggle (filibuster, factional conflict); divided government → near-paralysis |
 | **Senate filibuster** | Effective 60-vote threshold for most legislation; concentrates power in pivotal senators (1995-2024 nuclear-option exceptions: nominations) |
-| **Judicial confirmation politics** | Increasingly partisan — McConnell refusal to consider Garland 2016; ACB rushed confirmation 2020 |
+| **Judicial confirmation politics** | Increasingly partisan — Senate majority declined to consider Garland in 2016, then confirmed Barrett weeks before the 2020 election |
 
 > 🔑 Key takeaway: The framers did not anticipate political parties. Strong parties + divided government create inter-branch dysfunction the framers' design did not anticipate; strong parties + unified government weaken the inter-branch checking the framers built in.
 
@@ -75,7 +115,7 @@ export const govSeparationOfPowersPart4Data = {
 
 **Holding agencies accountable (EK 2.15.A.1):** Congress uses oversight hearings and the power of the purse, the President uses appointments and executive orders, and the courts hear suits claiming an agency exceeded its statute. Each check is also an access point for interest groups (EK 2.15.B.1).
 
-> 🔑 Key idea: The "fourth branch" of administrative agencies is not a constitutional category but a practical reality. Its growth has shifted real authority away from elected officials (Congress) and toward unelected experts (agencies) — a tension at the heart of modern separation-of-powers debates.
+> 🔑 Key idea: The "fourth branch" of administrative agencies is not a constitutional category but a practical reality. Its growth has shifted real authority away from elected officials (Congress) and toward unelected experts (agencies): a tension at the heart of modern separation-of-powers debates.
       `
     },
     {
@@ -110,7 +150,7 @@ export const govSeparationOfPowersPart4Data = {
       }
     },
     {
-      id: 'govsep4-input',
+      id: 'govsep4-input-2',
       type: 'input-boxes' as const,
       content: `**Quick recall — connections**`,
       exercise: {
@@ -126,12 +166,6 @@ export const govSeparationOfPowersPart4Data = {
             answer: 'gridlock',
             acceptableAnswers: ['gridlock', 'Gridlock', 'legislative gridlock'],
             hint: 'EK 2.3.A.1 — partisan voting + polarization can produce it.'
-          },
-          {
-            prompt: "The Federalist Paper in which Madison described federalism as providing a 'double security' alongside separation of powers.",
-            answer: 'Federalist 51',
-            acceptableAnswers: ['Federalist 51', 'Federalist No. 51', 'Federalist No 51', 'No. 51', 'no 51', 'federalist 51'],
-            hint: 'Same paper that contains "ambition must be made to counteract ambition."'
           }
         ]
       }
@@ -163,22 +197,11 @@ export const govSeparationOfPowersPart4Data = {
       }
     },
     {
-      id: 'govsep4-applied',
+      id: 'govsep4-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — System Interactions**`,
       exercise: {
         questions: [
-          {
-            question: "How does the counter-majoritarian dilemma illustrate the tension between separation of powers and democratic accountability?",
-            options: [
-              "Life tenure frees judges to protect minority rights, yet it also lets unelected judges overturn laws passed by elected majorities",
-              "Judges are elected to fixed terms, so their rulings always reflect the preferences of the current majority",
-              "Lifetime appointment makes judges accountable to Congress, which can reverse any decision by majority vote, so no real tension with democracy exists",
-              "Judges may strike down only state laws, so the federal branches never face rulings that override elected majorities"
-            ],
-            correctAnswer: 0,
-            explanation: 'Counter-majoritarian dilemma (Bickel 1962): federal judges life tenure (Art III § 1) + not elected → LEAST accountable branch by design. Insulation enables minority-rights protection against majority (Federalist 78: judiciary has "neither force nor will, but merely judgment"). Tension when courts strike majority-passed laws / executive actions. Political-branch tools: (a) confirmation politics (Garland 2016, ACB 2020); (b) Court size (no change since 1869; FDR packing failed 1937); (c) jurisdiction stripping (rare); (d) constitutional amendment (only 4 successful: 11th, 14th, 16th, 26th). Maintain ULTIMATE democratic control with short-term judicial independence.'
-          },
           {
             question: "How does the rise of the administrative state challenge the framers' separation-of-powers design?",
             options: [

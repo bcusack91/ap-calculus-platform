@@ -196,7 +196,7 @@ $$(4.866, 11.734)$$
       id: 'apstats-comparingpopulations-p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — CIs for Differences** ✅
+**Part Check: CIs for Differences** ✅
       `,
       exercise: {
         questions: [

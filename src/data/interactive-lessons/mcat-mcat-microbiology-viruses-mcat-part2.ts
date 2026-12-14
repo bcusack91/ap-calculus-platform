@@ -12,9 +12,12 @@ export const mcatVirusesPart2Data = {
 
 **Bacteriophages** — viruses of bacteria — include the iconic tailed phages (T4, lambda): an icosahedral head packed with dsDNA, a contractile or non-contractile tail, and **tail fibers** that recognize receptors on the bacterial surface (LPS, pili, teichoic acids). Injection is distinctive: the tail contracts like a syringe and drives the DNA through the envelope — **the capsid stays outside**.
 
-Hershey and Chase exploited exactly this: $^{32}$P-labeled DNA entered cells, $^{35}$S-labeled protein did not, proving DNA is the genetic material.
-
-### The Lytic Cycle (Virulent Phages, e.g., T4)
+Hershey and Chase exploited exactly this: $^{32}$P-labeled DNA entered cells, $^{35}$S-labeled protein did not, proving DNA is the genetic material.`
+    },
+    {
+      id: 'vir2-intro-2',
+      type: 'text' as const,
+      content: `### The Lytic Cycle (Virulent Phages, e.g., T4)
 
 Injection → immediate takeover: host transcription is redirected, **early genes** (nucleases, replication enzymes) degrade host DNA and copy the phage genome; **late genes** build capsids and lysis proteins. Assembly, then **lysozyme-mediated wall rupture** releases a burst of progeny. Virulent phages have exactly one setting: kill.
 
@@ -47,6 +50,36 @@ A temperate phage has a choice. Instead of replicating, its genome can integrate
 Plaque assays, transduction-based gene mapping, phage display, and modern **phage therapy** against multidrug-resistant bacteria all rest on this biology. CRISPR-Cas immunity is the bacterial counterattack: captured phage sequence fragments (spacers) guide Cas nucleases to destroy re-invading phage DNA — an adaptive immune system in a single cell.`
     },
     {
+      id: 'vir2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Phage Cycles & Lysogeny** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In the Hershey-Chase experiment, only 32P (not 35S) appeared inside infected bacteria because tailed phages:`,
+            options: [`Inject their nucleic acid, leaving the capsid outside`, `Contain protein that lacks any sulfur-containing residues`, `Degrade their own capsid proteins upon entry`, `Enter cells whole and export their sulfur atoms`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The phage tail pierces the envelope and injects DNA (32P-labeled) like a syringe; the protein shell (35S-labeled through its sulfur-containing methionine and cysteine) never enters and can be sheared off in a blender. Since only the injected component programmed progeny production, DNA had to be the genetic material.`
+          },
+          {
+            question: `A lysogen carrying prophage lambda is resistant to infection by additional lambda phage. The immunity is due to:`,
+            options: [`Loss of the lambda receptor from the cell surface`, `CRISPR spacers the host acquired from the prophage`, `Prophage-made repressor silencing incoming lambda genes`, `Restriction enzymes that cut only superinfecting DNA`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `The same diffusible repressor that keeps the resident prophage dormant is present in the cytoplasm and immediately binds the operators of any newly injected lambda genome, silencing its lytic genes — superinfection immunity. It is phage-specific (a different phage with different operators infects normally), which distinguishes it from receptor loss or restriction.`
+          },
+          {
+            question: `UV irradiation of a lysogenic culture causes a burst of phage release. The mechanistic chain is:`,
+            options: [`UV activates photolyase, which cuts the prophage out of the chromosome`, `UV damages host DNA, which leads to destruction of the phage repressor`, `UV mutates tail-fiber genes, which lets assembled phages escape the host`, `UV damages the host envelope, which frees phage particles stored inside`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `UV damages the host's DNA; the cell's DNA-damage response then triggers destruction of the phage repressor. With the repressor destroyed, lytic genes fire, the prophage loops out via excisionase/integrase, and progeny lyse the doomed host — the phage abandons a sinking ship. Photolyase repairs pyrimidine dimers and never excises prophage; a lysogen holds no assembled phages, only integrated prophage DNA, so there are no stored particles to free and no tail-fiber escape step to unlock.`
+          }
+        ]
+      }
+    },
+    {
       id: 'vir2-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Phage Genetics
@@ -61,9 +94,12 @@ Plaque assays, transduction-based gene mapping, phage display, and modern **phag
 
 **(b) Clear plaques.** NO survivors means the mutant cannot establish lysogeny. The classic lesion is a defective repressor gene: the phage still grows lytically but never forms stable lysogens.
 
-**(c) On lysogens.** No. The lysogens' resident repressor binds the incoming mutant's normal operators and silences its lytic genes (superinfection immunity), so no plaques form. Plaque morphology reads out the lysis-lysogeny circuit: turbidity = lysogens = functional repressor.
-
-<!-- yield:low -->
+**(c) On lysogens.** No. The lysogens' resident repressor binds the incoming mutant's normal operators and silences its lytic genes (superinfection immunity), so no plaques form. Plaque morphology reads out the lysis-lysogeny circuit: turbidity = lysogens = functional repressor.`
+    },
+    {
+      id: 'vir2-worked-examples-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - The lambda repressor gene is named cI; clear-plaque mutants are cI-minus.
 <!-- /yield -->
 
@@ -92,32 +128,11 @@ Plaque assays, transduction-based gene mapping, phage display, and modern **phag
 **(c) The trade-off.** Pili are adhesins, so phage resistance here made the pathogen less able to adhere to host tissue. Phage-host coevolution mirrors antibiotic-resistance logic: receptor alteration, restriction, CRISPR.`
     },
     {
-      id: 'vir2-quiz1',
+      id: 'vir2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Phage Cycles & Lysogeny** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `In the Hershey-Chase experiment, only 32P (not 35S) appeared inside infected bacteria because tailed phages:`,
-            options: [`Inject their nucleic acid, leaving the capsid outside`, `Contain protein that lacks any sulfur-containing residues`, `Degrade their own capsid proteins upon entry`, `Enter cells whole and export their sulfur atoms`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The phage tail pierces the envelope and injects DNA (32P-labeled) like a syringe; the protein shell (35S-labeled through its sulfur-containing methionine and cysteine) never enters and can be sheared off in a blender. Since only the injected component programmed progeny production, DNA had to be the genetic material.`
-          },
-          {
-            question: `A lysogen carrying prophage lambda is resistant to infection by additional lambda phage. The immunity is due to:`,
-            options: [`Loss of the lambda receptor from the cell surface`, `CRISPR spacers the host acquired from the prophage`, `Prophage-made repressor silencing incoming lambda genes`, `Restriction enzymes that cut only superinfecting DNA`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `The same diffusible repressor that keeps the resident prophage dormant is present in the cytoplasm and immediately binds the operators of any newly injected lambda genome, silencing its lytic genes — superinfection immunity. It is phage-specific (a different phage with different operators infects normally), which distinguishes it from receptor loss or restriction.`
-          },
-          {
-            question: `UV irradiation of a lysogenic culture causes a burst of phage release. The mechanistic chain is:`,
-            options: [`UV activates photolyase, which cuts the prophage out of the chromosome`, `UV damages host DNA, which leads to destruction of the phage repressor`, `UV mutates tail-fiber genes, which lets assembled phages escape the host`, `UV damages the host envelope, which frees phage particles stored inside`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `UV damages the host's DNA; the cell's DNA-damage response then triggers destruction of the phage repressor. With the repressor destroyed, lytic genes fire, the prophage loops out via excisionase/integrase, and progeny lyse the doomed host — the phage abandons a sinking ship. Photolyase repairs pyrimidine dimers and never excises prophage; a lysogen holds no assembled phages, only integrated prophage DNA, so there are no stored particles to free and no tail-fiber escape step to unlock.`
-          },
           {
             question: `A previously harmless bacterial strain begins producing a potent exotoxin after becoming a lysogen. Curing the strain of its prophage abolishes toxin production. This is an example of:`,
             options: [`Generalized transduction of host genes`, `Conjugative transfer of a toxin plasmid`, `Transformation by free DNA from lysed cells`, `Lysogenic conversion by the prophage`],

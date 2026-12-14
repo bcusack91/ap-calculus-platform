@@ -193,7 +193,7 @@ This form describes an ideal **blackbody**, an object that absorbs all radiation
       id: 'ht4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Heat Transfer Mechanisms**
+**Part Check: Heat Transfer Mechanisms**
       `,
       exercise: {
         questions: [

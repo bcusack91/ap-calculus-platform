@@ -210,7 +210,7 @@ Using the quadratic formula:
       id: 'ic5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Quadratic Formula** ✅
+**Part Check: Quadratic Formula** ✅
       `,
       exercise: {
         questions: [

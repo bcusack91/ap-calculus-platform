@@ -52,26 +52,6 @@ $$v = \\frac{V_{max}[S]}{K_m + [S]}$$
 - A charged solute can be at equilibrium with unequal concentrations if the membrane potential balances the chemical gradient — so a steep ratio alone does not mean an ion is out of equilibrium`
     },
     {
-      id: 'mt2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Predicting Water Movement from Tonicity
-
-**Problem.** Red blood cells (cytosol about 300 mOsm) go into three beakers: 150 mM NaCl; 150 mM NaCl + 100 mM urea; and 100 mM NaCl + 200 mM urea. The membrane is impermeable to NaCl but permeable to urea.
-
-- **(a)** What is the osmolarity of each solution?
-- **(b)** What happens to the cells in 150 mM NaCl?
-- **(c)** What happens to the cells in 150 mM NaCl + 100 mM urea?
-- **(d)** What happens to the cells in 100 mM NaCl + 200 mM urea?
-
-**(a) Count particles.** NaCl gives two particles ($i \\approx 2$) and urea one ($i = 1$): 150 mM NaCl ≈ 300 mOsm, 150 mM NaCl + 100 mM urea ≈ 400 mOsm, and 100 mM NaCl + 200 mM urea ≈ 400 mOsm.
-
-**(b) Isotonic.** About 300 mOsm of impermeant solute matches the cytosol, so there is no net water movement and the cells keep their normal shape.
-
-**(c) Hyperosmotic yet isotonic.** Urea crosses the membrane and equilibrates, so only the 300 mOsm from NaCl counts toward tonicity. Once the urea equilibrates the solution is isotonic, and the cells show no lasting change in volume.
-
-**(d) Hyperosmotic yet hypotonic.** Only the 200 mOsm from NaCl is impermeant, less than the cytosol's 300 mOsm, so water moves in and the cells swell and can lyse. Osmolarity alone (400 mOsm) would wrongly predict shrinking.`
-    },
-    {
       id: 'mt2-quiz1',
       type: 'multiple-choice' as const,
       content: `**Passive Transport** 🎯`,
@@ -100,6 +80,26 @@ $$v = \\frac{V_{max}[S]}{K_m + [S]}$$
           }
         ]
       }
+    },
+    {
+      id: 'mt2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Predicting Water Movement from Tonicity
+
+**Problem.** Red blood cells (cytosol about 300 mOsm) go into three beakers: 150 mM NaCl; 150 mM NaCl + 100 mM urea; and 100 mM NaCl + 200 mM urea. The membrane is impermeable to NaCl but permeable to urea.
+
+- **(a)** What is the osmolarity of each solution?
+- **(b)** What happens to the cells in 150 mM NaCl?
+- **(c)** What happens to the cells in 150 mM NaCl + 100 mM urea?
+- **(d)** What happens to the cells in 100 mM NaCl + 200 mM urea?
+
+**(a) Count particles.** NaCl gives two particles ($i \\approx 2$) and urea one ($i = 1$): 150 mM NaCl ≈ 300 mOsm, 150 mM NaCl + 100 mM urea ≈ 400 mOsm, and 100 mM NaCl + 200 mM urea ≈ 400 mOsm.
+
+**(b) Isotonic.** About 300 mOsm of impermeant solute matches the cytosol, so there is no net water movement and the cells keep their normal shape.
+
+**(c) Hyperosmotic yet isotonic.** Urea crosses the membrane and equilibrates, so only the 300 mOsm from NaCl counts toward tonicity. Once the urea equilibrates the solution is isotonic, and the cells show no lasting change in volume.
+
+**(d) Hyperosmotic yet hypotonic.** Only the 200 mOsm from NaCl is impermeant, less than the cytosol's 300 mOsm, so water moves in and the cells swell and can lyse. Osmolarity alone (400 mOsm) would wrongly predict shrinking.`
     },
     {
       id: 'mt2-deep',

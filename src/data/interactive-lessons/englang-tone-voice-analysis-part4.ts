@@ -98,7 +98,12 @@ export const englangToneVoiceAnalysisPart4Data = {
 | **Purpose** | To expose slavery through one slaveholder's conduct and to assert Douglass's equality |
 
 The text follows the reprint in *My Bondage and My Freedom* (1855). The excerpts appear in the order of the letter.
-
+`
+    },
+    {
+      id: 'englangt4-passage-2',
+      type: 'text' as const,
+      content: `
 **Movement 1 (opening)**
 
 > SIR—The long and intimate, though by no means friendly, relation which unhappily subsisted between you and myself, leads me to hope that you will easily account for the great liberty which I now take in addressing you in this open and public manner. The same fact may remove any disagreeable surprise which you may experience on again finding your name coupled with mine, in any other way than in an advertisement, accurately describing my person, and offering a large sum for my arrest.
@@ -132,7 +137,34 @@ The text follows the reprint in *My Bondage and My Freedom* (1855). The excerpts
 | 2. Wages | Mockingly understated | "to say the best, I thought it a little mean"; "But let that pass." | Plain, short sentences; deliberate shrinking of a great wrong |
 | 3. Children | Tender, then anguished | "Dear fellows!"; "Oh! sir"; "my feelings rise above my control" | Exclamations, interjection, direct address, the writer naming his own loss of control |
 | 4. Closing | Magnanimous, dignified, defiant | "no malice"; "no roof under which you would be more safe"; "fellow-man, but not your slave" | Return to calm, balanced sentences |
-
+`
+    },
+    {
+      id: 'englangt4-map-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Douglass's offer that "There is no roof under which you would be more safe than mine" gains force chiefly because it`,
+            options: [
+              `reveals that he has forgiven Auld and hopes to renew their old relationship`,
+              `admits that his household now depends on Auld's goodwill for its security`,
+              `echoes his children safe under his own roof, offering a safety Auld denied`,
+              `returns to the mocking understatement he used in the passage about his wages`
+            ],
+            correctAnswer: 2,
+            explanation: `The roof echoes Movement 3, where his children sleep "secure under my own roof" with no slaveholder to snatch them, so the generous offer exposes Auld's conduct by contrast. The table calls the closing magnanimous and defiant, and "fellow-man, but not your slave" rules out a renewed relationship.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangt4-map-2',
+      type: 'text' as const,
+      content: `
 ### The Pivots
 
 - **Understatement as irony (Movement 2).** Taking every cent a man earns is theft. Calling it "a little mean" shrinks the crime so drastically that the reader supplies the outrage Douglass withholds. "But let that pass" pretends to drop the subject while making sure no one forgets it.

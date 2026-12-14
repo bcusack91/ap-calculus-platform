@@ -1,3 +1,5 @@
+import { rollingVelocityFig } from './physics1-figures'
+
 export const physics1RotationalKinematicsPart4Data = {
   topicSlug: 'rotational-kinematics',
   sections: [
@@ -49,6 +51,7 @@ The distance the center moves equals the arc length "unrolled."
     {
       id: 'rk4-velocity-at-points',
       type: 'text' as const,
+      figure: rollingVelocityFig,
       content: `
 ## Velocity at Different Points
 
@@ -91,7 +94,7 @@ This is why the contact point has zero velocity — it's the condition for no sl
           {
             question: 'For a ball rolling without slipping, the speed of the top of the ball relative to the ground is:',
             options: [
-              '0',
+              '$0$',
               '$v_{\\text{cm}}$',
               '$2v_{\\text{cm}}$',
               '$v_{\\text{cm}}/2$'
@@ -104,7 +107,7 @@ This is why the contact point has zero velocity — it's the condition for no sl
             options: [
               '$v_{\\text{cm}}$',
               '$2v_{\\text{cm}}$',
-              '0',
+              '$0$',
               '$R\\omega$'
             ],
             correctAnswer: 2,
@@ -167,7 +170,7 @@ This is why the contact point has zero velocity — it's the condition for no sl
       id: 'rk4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Rolling Without Slipping** ✅
+**Part Check: Rolling Without Slipping** ✅
       `,
       exercise: {
         questions: [

@@ -143,7 +143,7 @@ Mechanism:
 
 **1)** How many intermediates? (number)
 
-**2)** The rate law from the slow step contains an intermediate. After elimination, the rate law is Rate = k_obs[NO]$ {}^{n}$[$H_{2}$]$ {}^{m}$. What is n? (number)
+**2)** The rate law from the slow step contains an intermediate. After elimination, the rate law is Rate = $k_{\\text{obs}}$[NO]$ {}^{n}$[$H_{2}$]$ {}^{m}$. What is n? (number)
 
 **3)** What is m? (number)
       `,
@@ -153,7 +153,7 @@ Mechanism:
         hint1: '$N_{2}O_{2}$ (produced Step 1, consumed Step 2) and $N_{2}O$ (produced Step 2, consumed Step 3) = 2 intermediates.',
         hint2: 'Step 2: rate = $k_{2}$[$N_{2}O_{2}$][$H_{2}$]. [$N_{2}O_{2}$] = Keq[NO]$ {}^{2}$. Rate = $k_{2}Keq$[NO]$ {}^{2}$[$H_{2}$]. n = 2.',
         hint3: '[$H_{2}$] appears once in the slow step. m = 1.',
-        explanation: '1) $N_{2}O_{2}$ and $N_{2}O$ are both intermediates (2 total). 2) Rate = $k_{2}$[$N_{2}O_{2}$][$H_{2}$] → [$N_{2}O_{2}$] = Keq[NO]$ {}^{2}$ → Rate = k_obs[NO]$ {}^{2}$[$H_{2}$]. n = 2. 3) m = 1. Overall third order.'
+        explanation: '1) $N_{2}O_{2}$ and $N_{2}O$ are both intermediates (2 total). 2) Rate = $k_{2}$[$N_{2}O_{2}$][$H_{2}$] → [$N_{2}O_{2}$] = Keq[NO]$ {}^{2}$ → Rate = $k_{\\text{obs}}$[NO]$ {}^{2}$[$H_{2}$]. n = 2. 3) m = 1. Overall third order.'
       }
     },
     {
@@ -271,7 +271,7 @@ A student proposes:
       id: 'rm7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Reaction Mechanisms** ✅
+**Part Check: Reaction Mechanisms** ✅
       `,
       exercise: {
         questions: [

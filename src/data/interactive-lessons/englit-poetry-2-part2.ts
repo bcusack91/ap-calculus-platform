@@ -48,6 +48,28 @@ The lyric "I" in many poems is close to the poet's own voice. A dramatic monolog
 `
     },
     {
+      id: 'englitpo2-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In an original dramatic monologue, a miser tells a visitor, "I give to every beggar who asks," while describing how he bolts his gate each dawn so that no one can knock. The chief irony is best described as`,
+            options: [
+              `verbal, since the miser deliberately means the opposite of what he says`,
+              `situational, since the beggars receive gifts that they did not expect`,
+              `dramatic, since readers see a stinginess that the miser does not admit`,
+              `verbal, since the poet openly mocks the miser through his own words`
+            ],
+            correctAnswer: 2,
+            explanation: `The miser believes his boast, so he is not saying one thing and meaning another; only the reader sees that a bolted gate means no beggar ever gets to ask, which is dramatic irony. Verbal irony would require the miser to intend the gap himself.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo2-opening',
       type: 'text' as const,
       content: `
@@ -221,7 +243,12 @@ Only now do we learn who the listener is: an agent of a Count, sent to arrange t
 | "his fair daughter's self ... is my object" | He insists he wants the daughter, not the dowry, right after naming the dowry. "Object" also fits a man who collects wives like art |
 | "Nay, we'll go / Together down" | The envoy seems to step back to let the Duke lead; the Duke insists they walk together. Is it courtesy or a man keeping his witness close? |
 | Neptune "Taming a sea-horse" | The last image is a god subduing an animal, a fit emblem for how the Duke sees marriage |
-
+`
+    },
+    {
+      id: 'englitpo2-ending-2',
+      type: 'text' as const,
+      content: `
 ### Is the Speech a Warning or a Blunder?
 
 Readers disagree, and the poem supports both views. Perhaps the Duke deliberately sends a message to his next wife's family. Perhaps he is so sure of his own rightness that he does not see what he has revealed. Weighing both readings is exactly the kind of complexity that earns credit on the AP essay.

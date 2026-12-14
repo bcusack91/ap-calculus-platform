@@ -1,3 +1,5 @@
+import { bufferParticlesFig } from './chem-figures'
+
 export const chemBufferSolutionsHendersonHasselbalchPart2Data = {
   topicSlug: 'buffer-solutions-henderson-hasselbalch',
   sections: [
@@ -97,11 +99,12 @@ The added hydroxide ions are converted into water and the conjugate base, which 
     },
     {
       id: 'bf2-particle-counts',
+      figure: bufferParticlesFig,
       type: 'text' as const,
       content: `
 ## 🔬 Seeing It with Particle Counts
 
-Picture a buffer drawn with **10 HA** particles and **10 $A^-$** particles. The ratio $[A^-]/[HA] = 1$, so pH = p$K_a$.
+The buffer above is drawn with **10 HA** particles and **10 $A^-$** particles. The ratio $[A^-]/[HA] = 1$, so pH = p$K_a$.
 
 | Change | HA | $A^-$ | Ratio $[A^-]/[HA]$ | Effect on pH |
 |--------|----|-------|--------------------|--------------|
@@ -194,7 +197,7 @@ Buffer: 0.15 mol $HA$ + 0.15 mol $A^-$
       id: 'bf2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — How Buffers Work** ✅
+**Part Check: How Buffers Work** ✅
       `,
       exercise: {
         questions: [

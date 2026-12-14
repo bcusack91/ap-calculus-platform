@@ -63,63 +63,6 @@ RCT Gold Standard:
 \`\`\``
     },
     {
-      id: 'biostats4-diagnostic',
-      type: 'text' as const,
-      content: `### Diagnostic Tests: The 2×2 Table
-
-Every screening or diagnostic question on the MCAT can be laid out in one 2×2 table. Rows are the **test result**; columns are the **true disease status**.
-
-| Test result | Disease + | Disease − |
-|-------------|-----------|-----------|
-| Test + | **a** (true positive) | **b** (false positive) |
-| Test − | **c** (false negative) | **d** (true negative) |
-
-| Measure | Formula | Question it answers |
-|---------|---------|---------------------|
-| Sensitivity | $\\frac{a}{a+c}$ | Of people WITH the disease, what fraction test positive? (true positive rate) |
-| Specificity | $\\frac{d}{b+d}$ | Of people WITHOUT the disease, what fraction test negative? (true negative rate) |
-| Positive predictive value (PPV) | $\\frac{a}{a+b}$ | Of people who test POSITIVE, what fraction truly have the disease? |
-| Negative predictive value (NPV) | $\\frac{d}{c+d}$ | Of people who test NEGATIVE, what fraction are truly disease-free? |
-
-**Shortcut:** sensitivity and specificity read **down the columns** (start from disease status); PPV and NPV read **across the rows** (start from the test result).
-
-**Mnemonics:**
-- **SnNout**: a highly **S**e**n**sitive test, when **N**egative, rules **out** disease (few false negatives). Good for screening.
-- **SpPin**: a highly **Sp**ecific test, when **P**ositive, rules **in** disease (few false positives). Good for confirming.
-
-**Key reasoning:**
-- Sensitivity and specificity are **properties of the test**: they do not change with prevalence.
-- PPV and NPV **depend on prevalence**. Higher prevalence → **higher PPV, lower NPV**. Lower prevalence → lower PPV, higher NPV. This is why screening a low-prevalence population produces many false positives.
-- **Moving the cutoff trades one for the other.** Lowering the threshold for a "positive" result catches more true cases (sensitivity ↑, fewer false negatives) but flags more healthy people (specificity ↓, more false positives). Raising the threshold does the reverse.
-
-### Risk Measures
-
-For risk questions, rows are **exposure** and columns are **outcome**:
-
-| Exposure | Outcome + | Outcome − |
-|----------|-----------|-----------|
-| Exposed | **a** | **b** |
-| Unexposed | **c** | **d** |
-
-| Measure | Formula | Study design |
-|---------|---------|--------------|
-| Relative risk (RR) | $\\frac{a/(a+b)}{c/(c+d)}$ | **Cohort** (and RCT): you follow exposed and unexposed groups, so you can compute the risk (incidence) in each |
-| Odds ratio (OR) | $\\frac{ad}{bc}$ | **Case-control**: you pick people by outcome, so true risk cannot be computed; compare odds of exposure instead |
-
-- **RR or OR = 1** → no association (the null value for a ratio, as in Part 3). Greater than 1 → exposure linked to more of the outcome; less than 1 → exposure is protective.
-- When the disease is **rare**, the OR closely approximates the RR.
-
-**Treatment effect measures (RCTs):**
-- **Absolute risk reduction (ARR)** = risk in control group − risk in treated group
-- **Relative risk reduction (RRR)** = ARR ÷ risk in control group (equivalently, 1 − RR)
-- **Number needed to treat (NNT)** = $\\frac{1}{\\text{ARR}}$: how many patients must be treated to prevent one bad outcome
-
-**Example:** Heart attacks occur in 10% of placebo patients and 6% of drug patients.
-- RR = 0.06 ÷ 0.10 = **0.6** (drug patients have 60% of the placebo risk)
-- ARR = 10% − 6% = **4%** = 0.04, so RRR = 0.04 ÷ 0.10 = 40%
-- NNT = 1 ÷ 0.04 = **25** patients treated to prevent one heart attack`
-    },
-    {
       id: 'biostats4-quiz',
       type: 'multiple-choice' as const,
       content: `**Correlation, Causation, Diagnostic Tests & Risk** 🎯`,
@@ -148,7 +91,46 @@ For risk questions, rows are **exposure** and columns are **outcome**:
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `RCT randomization balances confounders on average, both measured and unknown, across groups, so it is the only option that addresses confounding in general; it does not guarantee zero confounding in any single trial, but it controls it better than the alternatives. Statistical adjustment and matching address only the specific confounders chosen (smoking, diet, exercise, age, sex, income), leaving unknown confounders in place, and a larger sample reduces random error but not confounding.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'biostats4-diagnostic',
+      type: 'text' as const,
+      content: `### Diagnostic Tests: The 2×2 Table
+
+Every screening or diagnostic question on the MCAT can be laid out in one 2×2 table. Rows are the **test result**; columns are the **true disease status**.
+
+| Test result | Disease + | Disease − |
+|-------------|-----------|-----------|
+| Test + | **a** (true positive) | **b** (false positive) |
+| Test − | **c** (false negative) | **d** (true negative) |
+
+| Measure | Formula | Question it answers |
+|---------|---------|---------------------|
+| Sensitivity | $\\frac{a}{a+c}$ | Of people WITH the disease, what fraction test positive? (true positive rate) |
+| Specificity | $\\frac{d}{b+d}$ | Of people WITHOUT the disease, what fraction test negative? (true negative rate) |
+| Positive predictive value (PPV) | $\\frac{a}{a+b}$ | Of people who test POSITIVE, what fraction truly have the disease? |
+| Negative predictive value (NPV) | $\\frac{d}{c+d}$ | Of people who test NEGATIVE, what fraction are truly disease-free? |
+
+**Shortcut:** sensitivity and specificity read **down the columns** (start from disease status); PPV and NPV read **across the rows** (start from the test result).
+
+**Mnemonics:**
+- **SnNout**: a highly **S**e**n**sitive test, when **N**egative, rules **out** disease (few false negatives). Good for screening.
+- **SpPin**: a highly **Sp**ecific test, when **P**ositive, rules **in** disease (few false positives). Good for confirming.
+
+**Key reasoning:**
+- Sensitivity and specificity are **properties of the test**: they do not change with prevalence.
+- PPV and NPV **depend on prevalence**. Higher prevalence → **higher PPV, lower NPV**. Lower prevalence → lower PPV, higher NPV. This is why screening a low-prevalence population produces many false positives.
+- **Moving the cutoff trades one for the other.** Lowering the threshold for a "positive" result catches more true cases (sensitivity ↑, fewer false negatives) but flags more healthy people (specificity ↓, more false positives). Raising the threshold does the reverse.`
+    },
+    {
+      id: 'biostats4-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Diagnostic Tests: The 2×2 Table** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A cohort study follows 1000 patients taking medication X for 5 years. Why is this better than a cross-sectional study for inferring causation?`,
             options: [
@@ -162,18 +144,6 @@ For risk questions, rows are **exposure** and columns are **outcome**:
             explanation: `Both designs are observational, but this cohort is prospective: exposure (medication X) is measured before the outcome occurs, whereas a cross-sectional study measures both at one time point. This temporal relationship (exposure precedes outcome) strengthens causal inference compared to cross-sectional data. Cohorts are not necessarily larger, are usually slower and more costly, and remain vulnerable to confounding.`
           },
           {
-            question: `A study reports: "Children watching violent TV shows are more aggressive." Which BEST explains the correlation?`,
-            options: [
-              `Violent TV must cause it, since viewing came first`,
-              `Aggression must drive viewing, since kids pick their shows`,
-              `A confounder, like low supervision, could drive both`,
-              `No link exists, since r = 0 for this relationship`
-            ],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `A confounding variable (parental supervision) could drive both outcomes: low supervision leads to more TV and more aggression. That explanation fits the reported association without claiming more than it shows. A correlational finding cannot establish either causal direction: the report gives no timing showing viewing came first, and no evidence that children's choices drive viewing, so neither "must" claim is supported. A reported association also means r is not 0. Only an experiment (e.g., RCT with random TV assignment) could establish causation.`
-          },
-          {
             question: `A blood test with 95% sensitivity and 90% specificity was used in a specialty clinic where 30% of patients have the disease. It is then used to screen the general population, where prevalence is 1%. What happens to the test's performance?`,
             options: [
               `Sensitivity and specificity fall, and PPV falls along with them`,
@@ -184,6 +154,57 @@ For risk questions, rows are **exposure** and columns are **outcome**:
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Sensitivity and specificity are properties of the test, so they stay at 95% and 90% in any population. Predictive values depend on prevalence. At 1% prevalence, among 10,000 people there are 100 true cases (95 true positives) but 9,900 healthy people, of whom 10% (990) test falsely positive, so PPV = 95/1,085 ≈ 9%, down from about 80% in the clinic. Fewer true cases to miss raises NPV, not PPV, and saying nothing changes ignores that the predictive values move with prevalence.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'biostats4-diagnostic-2',
+      type: 'text' as const,
+      content: `### Risk Measures
+
+For risk questions, rows are **exposure** and columns are **outcome**:
+
+| Exposure | Outcome + | Outcome − |
+|----------|-----------|-----------|
+| Exposed | **a** | **b** |
+| Unexposed | **c** | **d** |
+
+| Measure | Formula | Study design |
+|---------|---------|--------------|
+| Relative risk (RR) | $\\frac{a/(a+b)}{c/(c+d)}$ | **Cohort** (and RCT): you follow exposed and unexposed groups, so you can compute the risk (incidence) in each |
+| Odds ratio (OR) | $\\frac{ad}{bc}$ | **Case-control**: you pick people by outcome, so true risk cannot be computed; compare odds of exposure instead |
+
+- **RR or OR = 1** → no association (the null value for a ratio, as in Part 3). Greater than 1 → exposure linked to more of the outcome; less than 1 → exposure is protective.
+- When the disease is **rare**, the OR closely approximates the RR.
+
+**Treatment effect measures (RCTs):**
+- **Absolute risk reduction (ARR)** = risk in control group − risk in treated group
+- **Relative risk reduction (RRR)** = ARR ÷ risk in control group (equivalently, 1 − RR)
+- **Number needed to treat (NNT)** = $\\frac{1}{\\text{ARR}}$: how many patients must be treated to prevent one bad outcome
+
+**Example:** Heart attacks occur in 10% of placebo patients and 6% of drug patients.
+- RR = 0.06 ÷ 0.10 = **0.6** (drug patients have 60% of the placebo risk)
+- ARR = 10% − 6% = **4%** = 0.04, so RRR = 0.04 ÷ 0.10 = 40%
+- NNT = 1 ÷ 0.04 = **25** patients treated to prevent one heart attack`
+    },
+    {
+      id: 'biostats4-quiz-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Risk Measures** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A study reports: "Children watching violent TV shows are more aggressive." Which BEST explains the correlation?`,
+            options: [
+              `Violent TV must cause it, since viewing came first`,
+              `Aggression must drive viewing, since kids pick their shows`,
+              `A confounder, like low supervision, could drive both`,
+              `No link exists, since r = 0 for this relationship`
+            ],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `A confounding variable (parental supervision) could drive both outcomes: low supervision leads to more TV and more aggression. That explanation fits the reported association without claiming more than it shows. A correlational finding cannot establish either causal direction: the report gives no timing showing viewing came first, and no evidence that children's choices drive viewing, so neither "must" claim is supported. A reported association also means r is not 0. Only an experiment (e.g., RCT with random TV assignment) could establish causation.`
           },
           {
             question: `In a 5-year RCT, 12% of patients on placebo and 8% of patients on a new statin have a heart attack. What are the relative risk (statin vs placebo) and the number needed to treat?`,

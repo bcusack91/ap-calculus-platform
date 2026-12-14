@@ -19,7 +19,7 @@ export const govMediaTechnologyPart7Data = {
 | SCAR template for FRQ writing |
 | Sprint terms — 50+ vocabulary |
 
-> 🔑 Key idea: AP MEDIA + TECHNOLOGY mastery requires INTEGRATED understanding of HIGH-YIELD CONCEPTS (functions Lasswell 1948 surveillance/correlation/transmission/entertainment + Wright 1959 mobilization; types print/broadcast/cable/digital/social/podcasts; 4th estate Burke 1787/Carlyle 1841 + watchdog; bias frameworks gatekeeping White 1950/agenda-setting McCombs+Shaw 1972/framing Entman 1993/priming Iyengar+Kinder 1987/horse race Patterson 1993/hostile media Vallone+Ross+Lepper 1985; Section 230 of CDA 1996); FOUNDATIONAL DOCUMENTS (Federalist 10 Madison faction + Federalist 51 Madison separation/checks + Federalist 78 Hamilton judicial review least dangerous + Brutus 1 Anti-Federalist federal power skepticism); KEY SCOTUS CASES, of which only NYT v. US 1971 + Citizens United 2010 are AP-required (NYT v. Sullivan 1964 actual malice + Pentagon Papers 1971 prior restraint + Branzburg v. Hayes 1972 no reporter's privilege + Reno v. ACLU 1997 internet 1st Am + Citizens United v. FEC 2010 corporate independent expenditures + Moody v. NetChoice 2024 + NetChoice v. Paxton 2024 platform editorial discretion); SCAR TEMPLATE — Situation + Constitutional/Statutory framework + Application/Analysis + Resolution/Implications; SPRINT TERMS — 50+ vocabulary covering all course content; integrated review for AP exam.
+> 🔑 Key idea: This review pulls the unit together. Know the core concepts: the media's functions, the watchdog role, gatekeeping, agenda-setting, framing, priming, horse-race coverage, filter bubbles and echo chambers, and the CED's factors that affect democratic debate (more choices, ideologically oriented programming, belief-reinforcing technology and uncertain credibility). Know the foundational documents that apply (Federalist 10, 51 and 78 and Brutus 1) and the two required cases most tied to the media: NYT v. United States (1971), which set a heavy presumption against prior restraint, and Citizens United v. FEC (2010), which protected independent political spending by corporations and unions. Other cases here, such as NYT v. Sullivan, are enrichment. Practice writing with SCAR: State a claim, Cite evidence, Apply it, and Respond to an opposing view. The sprint terms give quick vocabulary review.
       `
     },
     {
@@ -30,10 +30,10 @@ export const govMediaTechnologyPart7Data = {
 
 | Concept | Definition + Example |
 |---|---|
-| **MEDIA FUNCTIONS** | Lasswell 1948 — SURVEILLANCE (info) + CORRELATION (interpretation) + TRANSMISSION (cultural) + ENTERTAINMENT; Wright 1959 added MOBILIZATION |
+| **MEDIA FUNCTIONS** | Lasswell 1948: SURVEILLANCE (information) + CORRELATION (interpretation) + TRANSMISSION (culture); Wright 1959 added ENTERTAINMENT; later scholars added MOBILIZATION |
 | **TYPES** | PRINT (newspapers + magazines) + BROADCAST (TV + radio) + CABLE (Fox + CNN + MSNBC) + DIGITAL (websites + apps) + SOCIAL (Facebook + X + Instagram + TikTok) + PODCASTS (Rogan + Pod Save America) |
-| **4TH ESTATE** | Burke 1787 (Reflections on Revolution in France) + Carlyle 1841 (Heroes and Hero Worship); press as 4TH branch beyond legislative + executive + judicial |
-| **WATCHDOG** | Watergate 1972-74 + Pentagon Papers 1971 + Spotlight 2002 (Boston Globe Catholic Church abuse Pulitzer 2003) + NSA 2013 (Snowden) + Panama Papers 2016 (ICIJ) + Jan 6 |
+| **4TH ESTATE** | Phrase Carlyle (1841, On Heroes and Hero-Worship) credited to Burke; the press as a fourth power beside the three estates of the realm (clergy, nobility, commons), and today an informal check on the three branches |
+| **WATCHDOG** | Watergate 1972-74 + Pentagon Papers 1971 + Spotlight 2002 (Boston Globe Catholic Church abuse Pulitzer 2003) + NSA 2013 (Snowden) + Panama Papers 2016 (ICIJ) |
 | **GATEKEEPING** | David Manning White 1950 "Mr. Gates" study; editors decide what news reaches public |
 | **AGENDA-SETTING** | McCombs + Shaw 1972 Chapel Hill; media tells people what to THINK ABOUT (issue salience) |
 | **FRAMING** | Entman 1993; how stories presented affects interpretation ("rioters" vs "protesters") |
@@ -46,7 +46,27 @@ export const govMediaTechnologyPart7Data = {
 | **FCC** | Federal Communications Commission (1934 Communications Act); regulates broadcasting + cable + telecom |
 | **FILTER BUBBLES + ECHO CHAMBERS** | Pariser 2011 Filter Bubble + Sunstein 2001 Republic.com / 2017 #Republic; algorithmic curation creates information silos |
 | **AFFECTIVE POLARIZATION** | Iyengar + Sood + Lelkes 2012; out-party feeling thermometers ~50° 1980 → ~20° 2024 |
-
+      `
+    },
+    {
+      id: 'govmedia7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Term for coverage that uses polls to treat elections as popularity contests rather than contests over qualifications and platforms (EK 5.12.A.2): ___ race.",
+            answer: 'horse',
+            acceptableAnswers: ['horse', 'Horse', 'horse race', 'horse-race'],
+            hint: 'Named after a sport in which the only question is who is ahead.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govmedia7-content-2',
+      type: 'text' as const,
+      content: `
 ## Foundational Documents
 
 | Document | Application to Media + Technology |
@@ -68,18 +88,58 @@ export const govMediaTechnologyPart7Data = {
 
 ## SCAR Template for FRQ Writing
 
-| Step | Content |
+| Step | What to do (example: the TikTok divestment law) |
 |---|---|
-| **S — SITUATION** | Identify the SITUATION + STAKEHOLDERS + CONTEXT (e.g., "TikTok PAFACAA requires ByteDance to divest within 270 days") |
-| **C — CONSTITUTIONAL/STATUTORY FRAMEWORK** | Apply 1st Am + relevant statutes (Section 230 of CDA 1996 + PAFACAA April 24 2024) + relevant precedents (Reno 1997 + Citizens United 2010 + Bluman v. FEC 2012 + Moody v. NetChoice 2024) + foundational documents (Federalist 10/51/78 + Brutus 1) |
-| **A — APPLICATION/ANALYSIS** | Apply principles (content-neutral rules vs rules aimed at content or viewpoint; foreign vs domestic speakers); consider counterarguments (1st Am absolutism vs reasonable regulation; government vs private power; foreign vs domestic) |
-| **R — RESOLUTION/IMPLICATIONS** | Conclude with implications (institutional design + democratic values + balancing competing interests + future challenges + comparative perspectives EU DSA 2022/EU AI Act 2024) |
-
+| **S: STATE a claim** | Write a defensible claim that answers the prompt (e.g., "The TikTok law is constitutional because it regulates foreign ownership, not what users say") |
+| **C: CITE evidence** | Use a required document or case plus course concepts (First Amendment; NYT v. United States; Citizens United; Federalist 10, 51 or 78; Brutus 1) |
+| **A: APPLY the evidence** | Explain how and why the evidence supports the claim (e.g., content-neutral rules get more leeway than rules aimed at content, and foreign participation in U.S. politics has long been limited) |
+| **R: RESPOND to another view** | Address an opposing or alternative perspective and refute, concede or rebut it (e.g., users' speech interests and less restrictive options such as data-security rules) |
+      `
+    },
+    {
+      id: 'govmedia7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "The First Amendment does not protect defamation. Which statement correctly distinguishes libel from slander?",
+            options: [
+              "Libel is written defamation; slander is spoken",
+              "Slander is written defamation; libel is spoken",
+              "Libel harms public officials only; slander harms private citizens",
+              "Both are fully protected political speech",
+            ],
+            correctAnswer: 0,
+            explanation: 'EK 3.3.A.2.iii: interpretations of the First Amendment include protections against DEFAMATION (language that harms another\'s reputation), including LIBEL (written communication) and SLANDER (oral communication). Defamation is not protected speech, and the written/spoken distinction — not the victim\'s status — separates the two. (For public officials, NYT v. Sullivan (1964) requires proof of actual malice.)'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govmedia7-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each REQUIRED speech/press case to its HOLDING.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "NYT v. UNITED STATES 1971 — _______:",
+            options: ['Heavy presumption against prior restraint; newspapers could publish the Pentagon Papers', 'Speech creating a clear and present danger, such as anti-draft leaflets in wartime, can be punished', 'Corporate and union independent political spending is protected speech', 'Public officials must prove actual malice to win libel suits', 'Students keep free-speech rights at school unless their speech substantially disrupts']
+          }
+        ],
+        correctAnswers: ['Heavy presumption against prior restraint; newspapers could publish the Pentagon Papers'],
+        hint1: 'NYT v. US (1971) — EK 3.4.A.1.'
+      }
+    },
+    {
+      id: 'govmedia7-content-3',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms — 50+ Vocabulary
 
 | Term | Definition |
 |---|---|
-| **MEDIA FUNCTIONS** | Lasswell 1948 surveillance/correlation/transmission/entertainment + Wright 1959 mobilization |
+| **MEDIA FUNCTIONS** | Lasswell 1948 surveillance/correlation/transmission + Wright 1959 entertainment; later, mobilization |
 | **GATEKEEPING** | White 1950 Mr. Gates; editorial decisions |
 | **AGENDA-SETTING** | McCombs + Shaw 1972 Chapel Hill |
 | **FRAMING** | Entman 1993 |
@@ -111,6 +171,29 @@ export const govMediaTechnologyPart7Data = {
 | **MCCUTCHEON v. FEC** | 2014; aggregate contribution limits unconstitutional |
 | **BUCKLEY v. VALEO** | 1976; money = speech |
 | **NYT v. SULLIVAN** | 1964; actual malice for public officials |
+      `
+    },
+    {
+      id: 'govmedia7-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each REQUIRED speech/press case to its HOLDING.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "CITIZENS UNITED v. FEC 2010 — _______:",
+            options: ['Heavy presumption against prior restraint; newspapers could publish the Pentagon Papers', 'Speech creating a clear and present danger, such as anti-draft leaflets in wartime, can be punished', 'Corporate and union independent political spending is protected speech', 'Public officials must prove actual malice to win libel suits', 'Students keep free-speech rights at school unless their speech substantially disrupts']
+          }
+        ],
+        correctAnswers: ['Corporate and union independent political spending is protected speech'],
+        hint1: 'Citizens United (2010) — EK 5.11.A.1.ii.'
+      }
+    },
+    {
+      id: 'govmedia7-content-4',
+      type: 'text' as const,
+      content: `
+| Term | Definition |
+|---|---|
 | **PENTAGON PAPERS 1971** | Prior restraint extraordinary |
 | **BRANZBURG v. HAYES** | 1972; no constitutional reporter's privilege |
 | **MIAMI HERALD v. TORNILLO** | 1974; newspaper editorial discretion |
@@ -120,13 +203,13 @@ export const govMediaTechnologyPart7Data = {
 | **SNYDER v. PHELPS** | 2011; offensive speech protected |
 | **BLUMAN v. FEC** | 2012; foreign nationals lack 1st Am electoral rights |
 | **HALLECK** | Manhattan Community Access v. Halleck 2019; private platforms not state actors |
-| **GONZALEZ v. GOOGLE** | 2023; punted on Section 230 + algorithmic |
+| **GONZALEZ v. GOOGLE** | 2023; Court declined to decide the Section 230 question about algorithmic recommendations |
 | **MOODY v. NETCHOICE** | 2024; platform editorial 1st Am protected |
 | **NETCHOICE v. PAXTON** | 2024; companion case |
 | **TIKTOK v. GARLAND** | 2025; PAFACAA upheld unanimously Jan 17 |
 | **DOMINION v. FOX NEWS** | \\$787.5M settlement April 18 2023 |
 | **DOBBS DRAFT LEAK** | May 2 2022 Politico; unprecedented SCOTUS draft leak |
-| **PROPUBLICA THOMAS** | 2023; Justice Thomas/Harlan Crow gifts |
+| **PROPUBLICA ETHICS REPORTING** | 2023 reporting on gifts to justices; the Court adopted a formal code of conduct (Nov 2023) |
 | **PANAMA PAPERS** | 2016 ICIJ leak |
 | **PENTAGON PAPERS** | 1971 Daniel Ellsberg |
 | **WATERGATE** | 1972-74 Woodward + Bernstein WaPo |
@@ -136,35 +219,13 @@ export const govMediaTechnologyPart7Data = {
 | **INSPECTORS GENERAL ACT** | 1978 |
 | **FOIA** | 1966 + 1974 amendments; ~800,000 requests/year |
 | **SUNSHINE WEEK** | March; ASNE-sponsored open government week |
-| **TRUMP 2024 PODCAST CIRCUIT** | Joe Rogan 3-hour Oct 25 2024 ~40M+ views; Theo Von + Lex Fridman + Logan Paul + Andrew Schulz + Adin Ross — manosphere |
-| **MUSK X ACQUISITION** | Oct 27 2022 \\$44B; restored Trump |
+| **2024 PODCAST CAMPAIGNING** | Both campaigns courted podcast audiences (Trump on The Joe Rogan Experience; Harris on Call Her Daddy) |
+| **MUSK X ACQUISITION** | Oct 27 2022, \\$44B; renamed X (2023); loosened moderation |
 | **NH BIDEN ROBOCALLS** | Jan 2024 AI deepfake; Steve Kramer \\$6M FCC fine 2024 |
-
-> 🔑 Key takeaway: AP MEDIA + TECHNOLOGY mastery requires (1) HIGH-YIELD CONCEPTS — functions (Lasswell 1948 + Wright 1959) + types (print/broadcast/cable/digital/social/podcasts) + 4th estate (Burke 1787 + Carlyle 1841) + watchdog (Watergate 1972-74 + Pentagon Papers 1971 + Spotlight 2002 + NSA 2013 + Panama Papers 2016 + Jan 6) + bias frameworks (gatekeeping White 1950 + agenda-setting McCombs + Shaw 1972 Chapel Hill + framing Entman 1993 + priming Iyengar + Kinder 1987 + horse race Patterson 1993 ~70% + hostile media Vallone + Ross + Lepper 1985) + filter bubbles/echo chambers (Pariser 2011 + Sunstein 2001/2017) + affective polarization (Iyengar 2012) + Section 230 of CDA 1996 + Fairness Doctrine 1949-87 + scarcity doctrine (Red Lion 1969); (2) FOUNDATIONAL DOCUMENTS — Federalist 10 (Madison faction extended republic; modern fragmented media undermines) + Federalist 51 (Madison separation/checks; branches in regulation) + Federalist 78 (Hamilton judicial review least dangerous; SCOTUS balance 1st Am + compelling interests) + Brutus 1 (Anti-Federalist federal power skepticism); (3) KEY SCOTUS CASES (AP-required: Pentagon Papers 1971 + Citizens United 2010; others enrichment) — Sullivan 1964 actual malice + Pentagon Papers 1971 prior restraint + Branzburg 1972 no privilege + Tornillo 1974 newspaper editorial + Hazelwood 1988 school + Reno 1997 internet full + Bartnicki 2001 + Citizens United 2010 + Snyder 2011 + Bluman 2012 foreign + Halleck 2019 private not state + Gonzalez 2023 + Moody/Paxton 2024 platform editorial + TikTok 2025 PAFACAA; (4) SCAR TEMPLATE — Situation + Constitutional/Statutory + Application/Analysis + Resolution/Implications; (5) SPRINT TERMS — 50+ vocabulary spanning concepts + cases + statutes + people + events; INTEGRATED ANALYSIS connects all topics.
       `
     },
     {
-      id: 'govmedia7-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "The First Amendment does not protect defamation. Which statement correctly distinguishes libel from slander?",
-            options: [
-              "Libel is written defamation; slander is spoken",
-              "Slander is written defamation; libel is spoken",
-              "Libel harms public officials only; slander harms private citizens",
-              "Both are fully protected political speech",
-            ],
-            correctAnswer: 0,
-            explanation: 'EK 3.3.A.2.iii: interpretations of the First Amendment include protections against DEFAMATION (language that harms another\'s reputation), including LIBEL (written communication) and SLANDER (oral communication). Defamation is not protected speech, and the written/spoken distinction — not the victim\'s status — separates the two. (For public officials, NYT v. Sullivan (1964) requires proof of actual malice.)'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govmedia7-input',
+      id: 'govmedia7-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
@@ -173,13 +234,7 @@ export const govMediaTechnologyPart7Data = {
             prompt: "1971 SCOTUS CASE allowing PUBLICATION of CLASSIFIED VIETNAM WAR documents (also known as PENTAGON PAPERS):",
             answer: "New York Times Co. v. United States",
             acceptableAnswers: ["New York Times Co. v. United States", "NYT v. United States", "NYT v. US", "Pentagon Papers", "Pentagon Papers case", "New York Times v. United States", "New York Times v. US"],
-            hint: "NEW YORK TIMES CO. v. UNITED STATES (1971) — Pentagon Papers case; 6-3 PER CURIAM SCOTUS decision JUNE 30, 1971; allowed NYT + WaPo to PUBLISH classified Pentagon Papers (DANIEL ELLSBERG leaked classified study of Vietnam War decision-making, 7,000 pages); Nixon administration sought PRIOR RESTRAINT injunction citing national security; SCOTUS held government FAILED to MEET HEAVY BURDEN required for PRIOR RESTRAINT; key concurrences — Justice Black + Douglas (1st Am ABSOLUTE; no prior restraint ever) + Justice Brennan (only when nation in peril akin to active war) + Justice Stewart + White (extraordinary burden); Justice Marshall (no congressional authority); dissents — Justice Burger + Harlan + Blackmun (executive deference); Pentagon Papers exposed deception about Vietnam (LBJ + McNamara escalation despite private doubts); Daniel Ellsberg charged under Espionage Act + dismissed 1973 due to government misconduct (Watergate-related); ESTABLISHED HEAVY PRESUMPTION against PRIOR RESTRAINT; foundation for press freedom in national security; LATER APPLIED — Snowden NSA 2013 (charged under Espionage Act + remains in Russia); Manning WikiLeaks 2010 (convicted Espionage Act sentence commuted Obama 2017); central case for AP Government press freedom + national security balance + Vietnam-era media-government relationship."
-          },
-          {
-            prompt: "Term for coverage that uses polls to treat elections as popularity contests rather than contests over qualifications and platforms (EK 5.12.A.2): ___ race.",
-            answer: 'horse',
-            acceptableAnswers: ['horse', 'Horse', 'horse race', 'horse-race'],
-            hint: 'Named after a sport in which the only question is who is ahead.'
+            hint: "New York Times Co. v. United States (1971), the Pentagon Papers case. The Nixon administration asked courts to stop the Times and the Washington Post from publishing a classified history of the Vietnam War leaked by Daniel Ellsberg. In a 6-3 per curiam decision, the Court held that the government had not met the heavy burden needed to justify prior restraint, so the papers could publish."
           },
           {
             prompt: "Required case (1969) protecting students' black armbands protesting the Vietnam War as symbolic speech.",
@@ -191,28 +246,25 @@ export const govMediaTechnologyPart7Data = {
       }
     },
     {
-      id: 'govmedia7-dropdown',
+      id: 'govmedia7-content-5',
+      type: 'text' as const,
+      content: `
+> 🔑 Key takeaway: The exam tests whether you can apply media concepts, not recite researchers' names. Be ready to explain how agenda-setting and horse-race coverage shape elections, how increased choice and algorithms reinforce beliefs and fragment audiences, and how uncertain credibility affects democratic debate (EK 5.12-5.13). Tie press freedom to the required cases: NYT v. United States protects publication against prior restraint, Schenck shows the wartime limits on speech, and Citizens United protects the independent spending that funds much political advertising. Use the foundational documents to frame regulation debates, such as Federalist 10 on faction or Brutus 1 on federal power. Build every argument with SCAR: State a claim, Cite evidence, Apply it, Respond to an opposing view.
+      `
+    },
+    {
+      id: 'govmedia7-dropdown-3',
       type: 'dropdown-select' as const,
       content: `**Match each REQUIRED speech/press case to its HOLDING.**`,
       exercise: {
         dropdowns: [
           {
-            label: "NYT v. UNITED STATES 1971 — _______:",
-            options: ['Heavy presumption against prior restraint; newspapers could publish the Pentagon Papers', 'Speech creating a clear and present danger, such as anti-draft leaflets in wartime, can be punished', 'Corporate and union independent political spending is protected speech', 'Public officials must prove actual malice to win libel suits', 'Students keep free-speech rights at school unless their speech substantially disrupts']
-          },
-          {
             label: "SCHENCK v. UNITED STATES 1919 — _______:",
-            options: ['Heavy presumption against prior restraint; newspapers could publish the Pentagon Papers', 'Speech creating a clear and present danger, such as anti-draft leaflets in wartime, can be punished', 'Corporate and union independent political spending is protected speech', 'Public officials must prove actual malice to win libel suits', 'Students keep free-speech rights at school unless their speech substantially disrupts']
-          },
-          {
-            label: "CITIZENS UNITED v. FEC 2010 — _______:",
             options: ['Heavy presumption against prior restraint; newspapers could publish the Pentagon Papers', 'Speech creating a clear and present danger, such as anti-draft leaflets in wartime, can be punished', 'Corporate and union independent political spending is protected speech', 'Public officials must prove actual malice to win libel suits', 'Students keep free-speech rights at school unless their speech substantially disrupts']
           }
         ],
-        correctAnswers: ['Heavy presumption against prior restraint; newspapers could publish the Pentagon Papers', 'Speech creating a clear and present danger, such as anti-draft leaflets in wartime, can be punished', 'Corporate and union independent political spending is protected speech'],
-        hint1: 'NYT v. US (1971) — EK 3.4.A.1.',
-        hint2: 'Schenck (1919) — EK 3.3.A.2.iv; later refined by Brandenburg (1969).',
-        hint3: 'Citizens United (2010) — EK 5.11.A.1.ii.'
+        correctAnswers: ['Speech creating a clear and present danger, such as anti-draft leaflets in wartime, can be punished'],
+        hint1: 'Schenck (1919) — EK 3.3.A.2.iv; later refined by Brandenburg (1969).'
       }
     },
     {
@@ -230,7 +282,7 @@ export const govMediaTechnologyPart7Data = {
               "It argues only the Supreme Court shapes media policy, since Citizens United bars Congress and platforms from acting under Section 230.",
             ],
             correctAnswer: 0,
-            explanation: 'INTEGRATED AP MASTERY requires (1) HIGH-YIELD CONCEPTS — functions (Lasswell 1948 + Wright 1959); types; 4th estate (Burke 1787 + Carlyle 1841); watchdog (Watergate 1972-74 + Spotlight 2002 + Snowden 2013 + Panama 2016 + Jan 6); bias (gatekeeping White 1950 + agenda-setting McCombs+Shaw 1972 + framing Entman 1993 + priming Iyengar+Kinder 1987 + horse race Patterson 1993 + hostile media Vallone+Ross+Lepper 1985); filter bubbles (Pariser 2011) + echo chambers (Sunstein 2001/2017); affective polarization (Iyengar 2012); Section 230 of CDA 1996; Fairness Doctrine 1949-87; scarcity (Red Lion 1969); (2) FOUNDATIONAL DOCUMENTS — Federalist 10 (Madison faction extended republic; modern fragmented media undermines) + Federalist 51 (Madison separation/checks) + Federalist 78 (Hamilton judicial review least dangerous; SCOTUS Moody/Paxton + TikTok) + Brutus 1 (Anti-Federalist federal power skepticism); (3) KEY SCOTUS CASES (AP-required: Pentagon Papers 1971 + Citizens United 2010; others enrichment) — Sullivan 1964 actual malice + Pentagon Papers 1971 prior restraint + Branzburg 1972 no privilege + Tornillo 1974 + Hazelwood 1988 + Reno 1997 internet full + Bartnicki 2001 + Citizens United 2010 + Snyder 2011 + Bluman 2012 foreign + Halleck 2019 + Gonzalez 2023 + Moody/Paxton 2024 + TikTok 2025; (4) SCAR TEMPLATE — Situation + Constitutional/Statutory + Application/Analysis + Resolution/Implications; (5) SPRINT TERMS — 50+ vocabulary; INTEGRATED ANALYSIS connects elections + public opinion + parties + interest groups + bureaucracy + judiciary; opportunities + challenges + future Section 230 reform + EU DSA + algorithmic transparency + nonprofit news + media literacy + AI governance + foreign interference defenses.'
+            explanation: 'The strongest response integrates the pieces: it connects media functions and the Section 230 debate to Federalist 10 (faction) and Federalist 51 (checks), applies the two required cases correctly (NYT v. United States on prior restraint, Citizens United on independent spending), and shows that Congress, courts and private platforms all shape media policy. The other responses fail. Brutus 1 and Federalist 78 are documents, not cases; Sullivan concerns libel and actual malice, not prior restraint; and nothing in the evidence supports direct FCC control of platforms. A detailed summary without connections does not integrate. Citizens United concerns campaign spending and does not bar Congress or platforms from acting.'
           }
         ]
       }

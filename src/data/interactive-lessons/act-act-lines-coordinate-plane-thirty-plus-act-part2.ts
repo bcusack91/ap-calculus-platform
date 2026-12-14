@@ -87,7 +87,7 @@ Every point equally far from $A$ and $B$ lies on it. Build it from the **midpoin
     {
       id: 'lcpt2-q3',
       type: 'quiz' as const,
-      question: `In the standard $(x, y)$ coordinate plane, the points $(3, -1)$, $(-1, 5)$, and $(7, m)$ all lie on the same line. What is the value of $m$?`,
+      question: `In the standard $(x, y)$ coordinate plane, the points $(3, -1)$, $(-1, 5)$, and $(7,\\ \\text{m})$ all lie on the same line. What is the value of $m$?`,
       options: [`$5$`, `$-1$`, `$-\\frac{11}{3}$`, `$-7$`],
       correctAnswer: 3,
       explanation: `The slope is $\\frac{5 - (-1)}{-1 - 3} = -\\frac{3}{2}$. From $(3, -1)$ a run of 4 to $x = 7$ means a drop of 6, so $m = -1 - 6 = -7$. A positive slope $\\frac{3}{2}$ gives $5$, and the upside-down slope $-\\frac{2}{3}$ gives $-\\frac{11}{3}$. Stepping from $(-1, 5)$ with a run of only 4 gives $-1$.`,

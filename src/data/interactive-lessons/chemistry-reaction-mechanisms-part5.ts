@@ -173,7 +173,7 @@ $$\\boxed{\\text{Rate law}_{\\text{mechanism}} = \\text{Rate law}_{\\text{experi
         ],
         correctAnswers: ['Yes', 'rate = k[$H_{2}$][$I_{2}$]', 'Yes', 'Both X and Y'],
         hint1: 'X: $I_{2}$ → 2I, then 2I + $H_{2}$ → 2HI. Sum: $H_{2}$ + $I_{2}$ → 2HI ✓.',
-        hint2: 'X Step 2: rate = $k_{2}$[I]$ {}^{2}$[$H_{2}$]. [I] = (Keq[$I_{2}$])^(1/2). [I]$ {}^{2}$ = Keq[$I_{2}$]. Rate = $k_{2}Keq$[$H_{2}$][$I_{2}$] = k_obs[$H_{2}$][$I_{2}$].',
+        hint2: 'X Step 2: rate = $k_{2}$[I]$ {}^{2}$[$H_{2}$]. [I] = (Keq[$I_{2}$])^(1/2). [I]$ {}^{2}$ = Keq[$I_{2}$]. Rate = $k_{2}Keq$[$H_{2}$][$I_{2}$] = $k_{\\text{obs}}$[$H_{2}$][$I_{2}$].',
         hint3: 'Y: one step → rate = k[$H_{2}$][$I_{2}$]. Both give the same rate law!',
         explanation: 'Both mechanisms sum correctly and both predict rate = k[$H_{2}$][$I_{2}$]. This illustrates that multiple mechanisms can be consistent with the same data — we cannot distinguish between them from rate law alone.'
       }
@@ -234,7 +234,7 @@ $$\\boxed{\\text{Rate law}_{\\text{mechanism}} = \\text{Rate law}_{\\text{experi
       id: 'rm5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Validating Mechanisms** ✅
+**Part Check: Validating Mechanisms** ✅
       `,
       exercise: {
         questions: [

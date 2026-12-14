@@ -39,6 +39,36 @@ $F_{in} d_{in} = F_{out} d_{out} \\quad \\text{(ideal)} \\qquad MA = \\frac{F_{o
 A ramp $5\\;\\text{m}$ long rising $1\\;\\text{m}$ has $MA = 5$: one fifth the force, five times the distance, same work. Real machines add friction, so the actual force needed always exceeds the ideal.`
     },
     {
+      id: 'wke3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Power, Efficiency & Machines** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A machine does $3000\\;\\text{J}$ of work in $60\\;\\text{s}$. Its power output is:`,
+            options: [`$180\\;\\text{kW}$`, `$0.02\\;\\text{W}$`, `$3000\\;\\text{W}$`, `$50\\;\\text{W}$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `$P = W/t = 3000/60 = 50$ W. Multiplying gives $180$ kW, dividing time by work gives $0.02$ W, and $3000$ W forgets the time altogether; power is a RATE, so divide work by time.`
+          },
+          {
+            question: `A car's engine provides a $2000\\;\\text{N}$ forward force while cruising at a constant $15\\;\\text{m/s}$. The engine's useful power output is:`,
+            options: [`$30\\;\\text{kW}$`, `$133\\;\\text{W}$`, `$2\\;\\text{kW}$`, `$15\\;\\text{kW}$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `$P = Fv = (2000)(15) = 30000$ W $= 30$ kW. Constant speed means this power all goes to fighting drag and friction. $133$ W divides force by speed instead of multiplying, and $2$ kW and $15$ kW each keep only one factor (the force or the speed) and drop the other.`
+          },
+          {
+            question: `An ideal simple machine can multiply:`,
+            options: [`Work`, `Force`, `Energy`, `Power`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Machines trade force for distance: $F_{in}d_{in} = F_{out}d_{out}$. Work and energy can never be multiplied (conservation of energy), and an ideal machine transmits power unchanged.`
+          }
+        ]
+      }
+    },
+    {
       id: 'wke3-worked',
       type: 'text' as const,
       content: `### Worked Example — A Construction Hoist
@@ -76,38 +106,17 @@ A ramp $5\\;\\text{m}$ long rising $1\\;\\text{m}$ has $MA = 5$: one fifth the f
 **(d) Friction.** Friction adds work over the whole $6\\;\\text{m}$, so the ramp route with friction actually costs MORE than $1200\\;\\text{J}$ in total.`
     },
     {
-      id: 'wke3-quiz1',
+      id: 'wke3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Power, Efficiency & Machines** 🎯`,
+      content: `**Quick check: A Construction Hoist** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A machine does $3000\\;\\text{J}$ of work in $60\\;\\text{s}$. Its power output is:`,
-            options: [`$180\\;\\text{kW}$`, `$0.02\\;\\text{W}$`, `$3000\\;\\text{W}$`, `$50\\;\\text{W}$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `$P = W/t = 3000/60 = 50$ W. Multiplying gives $180$ kW, dividing time by work gives $0.02$ W, and $3000$ W forgets the time altogether; power is a RATE, so divide work by time.`
-          },
-          {
-            question: `A car's engine provides a $2000\\;\\text{N}$ forward force while cruising at a constant $15\\;\\text{m/s}$. The engine's useful power output is:`,
-            options: [`$30\\;\\text{kW}$`, `$133\\;\\text{W}$`, `$2\\;\\text{kW}$`, `$15\\;\\text{kW}$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `$P = Fv = (2000)(15) = 30000$ W $= 30$ kW. Constant speed means this power all goes to fighting drag and friction. $133$ W divides force by speed instead of multiplying, and $2$ kW and $15$ kW each keep only one factor (the force or the speed) and drop the other.`
-          },
           {
             question: `A frictionless ramp is $8\\;\\text{m}$ long and rises $2\\;\\text{m}$. The force needed to push a $1000\\;\\text{N}$ crate up at constant speed is:`,
             options: [`$1000\\;\\text{N}$`, `$4000\\;\\text{N}$`, `$250\\;\\text{N}$`, `$125\\;\\text{N}$`],
             correctAnswer: 2,
             yield: 'HIGH',
             explanation: `$MA = 8/2 = 4$, so $F = 1000/4 = 250$ N. Equivalently $F = mg\\sin\\theta$ with $\\sin\\theta = 2/8 = 0.25$. The work, $2000$ J, is unchanged. $1000$ N is the force to lift the crate straight up with no ramp, $4000$ N multiplies by the mechanical advantage instead of dividing, and $125$ N divides the weight by the ramp length alone.`
-          },
-          {
-            question: `An ideal simple machine can multiply:`,
-            options: [`Work`, `Force`, `Energy`, `Power`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Machines trade force for distance: $F_{in}d_{in} = F_{out}d_{out}$. Work and energy can never be multiplied (conservation of energy), and an ideal machine transmits power unchanged.`
           },
           {
             question: `A motor consumes $2000\\;\\text{J}$ of electrical energy while doing $1500\\;\\text{J}$ of useful work. Its efficiency is:`,

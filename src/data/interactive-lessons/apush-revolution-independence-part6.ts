@@ -45,41 +45,6 @@ export const apushRevolutionIndependencePart6Data = {
 > "Of more worth is one honest man to society, and in the sight of God, than all the crowned ruffians that ever lived."
 
 - **HIPP:** Pamphlet published in Philadelphia in January 1776 in plain accessible English; intended audience is ordinary American colonists (widely reprinted; Paine claimed about 120,000 copies were sold in the first months, a figure many historians think is inflated); purpose is to convert moderate colonists from reconciliation with Britain to outright independence by demolishing the legitimacy of monarchy itself; POV is recently arrived English radical writer with no stake in colonial elite politics, deliberately writing in plain language for common readers.
-
-> **3. Declaration of Independence (1776)**
-> "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights."
-
-- **HIPP:** Document drafted by Thomas Jefferson and edited by the Continental Congress in July 1776; intended audience is the American colonies, the British Crown, and especially European powers (notably France) whose alliance was essential; purpose is to legally justify independence and recruit foreign support by enumerating grievances and asserting Enlightenment natural-rights theory; POV is Continental Congress representing the political class of thirteen colonies; the document's claim of universal equality coexists with Jefferson's role as enslaver and the Congress's removal of an anti-slave-trade clause.
-
-> **4. Abigail Adams to John Adams (March 31, 1776)**
-> "I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors... Do not put such unlimited power into the hands of the Husbands."
-
-- **HIPP:** Personal letter from Abigail Adams in Massachusetts to her husband John Adams in Philadelphia at the Continental Congress; intended audience is John (and through him, the framers); purpose is to apply Revolutionary natural-rights logic to the legal status of married women; POV is a politically literate Patriot wife pressing the implications of liberty on a male political class that did not extend it.
-
-> **5. Treaty of Paris (1783)**
-> "His Brittanic Majesty acknowledges the said United States... to be free Sovereign and independent States."
-
-- **HIPP:** Peace treaty negotiated by Benjamin Franklin, John Adams, and John Jay with Britain to end the Revolutionary War; intended audience is the American Congress, the British Parliament, and European powers; purpose is to formalize American independence, establish boundaries (Mississippi River as western border), and secure fishing rights; POV is American negotiators; notably ignores Indigenous nations whose territory was transferred without consultation.
-
-## AP SAQ Structure
-
-From May 2027 all three SAQs are required and all three are sourced: SAQ 1 uses a secondary text, SAQ 2 a primary text, and SAQ 3 a primary or secondary non-text source (an image, map or chart), each from a different period. A Period 3 SAQ built on one of these documents typically asks you to:
-
-- **A. Identify** one specific event, document, or development
-- **B. Explain** how that event/document/development shaped colonial-British relations or independence
-- **C. Compare** to a different event/document, OR explain a perspective (Loyalist, Indigenous, enslaved, women) that complicates the standard Patriot narrative
-
-## Common AP Traps
-
-| Trap | Why It Costs Points |
-|---|---|
-| Treating the Revolution as inevitable from 1754 | The imperial crisis escalated through specific decisions (Stamp Act 1765, Tea Act 1773, Coercive Acts 1774); reconciliation was a live option |
-| Ignoring Loyalists | ~20% of colonists; postwar exile and property confiscation are real events |
-| Ignoring Indigenous nations | Most Indigenous groups allied with Britain; the Revolution was a disaster for Indigenous sovereignty |
-| Ignoring enslaved Africans | Lord Dunmore's 1775 proclamation offered freedom for joining British forces; tens of thousands self-emancipated |
-| Quoting documents without HIPP | Required for the complexity point |
-
-> 🔑 Key takeaway: Revolutionary documents do political work. The Declaration's universal language, Common Sense's plain English, Abigail Adams's letter, and the Treaty of Paris's silence on Indigenous nations are each products of specific authors writing for specific audiences in specific moments.
       `
     },
     {
@@ -98,7 +63,36 @@ From May 2027 all three SAQs are required and all three are sourced: SAQ 1 uses 
             ],
             correctAnswer: 0,
             explanation: 'Common Sense appeared nine months after Lexington and Concord and six months before the Declaration, when many colonists and members of Congress still hoped to reconcile with Britain; Paine wrote to change their minds. The other situations come either a decade too early or after independence had already been declared.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushrev6-content-2',
+      type: 'text' as const,
+      content: `
+> **3. Declaration of Independence (1776)**
+> "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights."
+
+- **HIPP:** Document drafted by Thomas Jefferson and edited by the Continental Congress in July 1776; intended audience is the American colonies, the British Crown, and especially European powers (notably France) whose alliance was essential; purpose is to legally justify independence and recruit foreign support by enumerating grievances and asserting Enlightenment natural-rights theory; POV is Continental Congress representing the political class of thirteen colonies; the document's claim of universal equality coexists with Jefferson's role as enslaver and the Congress's removal of an anti-slave-trade clause.
+
+> **4. Abigail Adams to John Adams (March 31, 1776)**
+> "I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors... Do not put such unlimited power into the hands of the Husbands."
+
+- **HIPP:** Personal letter from Abigail Adams in Massachusetts to her husband John Adams in Philadelphia at the Continental Congress; intended audience is John (and through him, the framers); purpose is to apply Revolutionary natural-rights logic to the legal status of married women; POV is a politically literate Patriot wife pressing the implications of liberty on a male political class that did not extend it.
+
+> **5. Treaty of Paris (1783)**
+> "His Brittanic Majesty acknowledges the said United States... to be free Sovereign and independent States."
+
+- **HIPP:** Peace treaty negotiated by Benjamin Franklin, John Adams, and John Jay with Britain to end the Revolutionary War; intended audience is the American Congress, the British Parliament, and European powers; purpose is to formalize American independence, establish boundaries (Mississippi River as western border), and secure fishing rights; POV is American negotiators; notably ignores Indigenous nations whose territory was transferred without consultation.
+      `
+    },
+    {
+      id: 'apushrev6-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Document Sourcing** 🎯`,
+      exercise: {
+        questions: [
           {
             question: 'Which best identifies the point of view of the 1776 Declaration of Independence?',
             options: [
@@ -165,6 +159,31 @@ From May 2027 all three SAQs are required and all three are sourced: SAQ 1 uses 
         hint3: 'Pamphlet between Lexington/Concord and independence situates the moment — that is context.',
         explanation: 'Each HIPP element does different work: function → purpose; identity → POV; situation → context.'
       }
+    },
+    {
+      id: 'apushrev6-content-3',
+      type: 'text' as const,
+      content: `
+## AP SAQ Structure
+
+From May 2027 all three SAQs are required and all three are sourced: SAQ 1 uses a secondary text, SAQ 2 a primary text, and SAQ 3 a primary or secondary non-text source (an image, map or chart), each from a different period. A Period 3 SAQ built on one of these documents typically asks you to:
+
+- **A. Identify** one specific event, document, or development
+- **B. Explain** how that event/document/development shaped colonial-British relations or independence
+- **C. Compare** to a different event/document, OR explain a perspective (Loyalist, Indigenous, enslaved, women) that complicates the standard Patriot narrative
+
+## Common AP Traps
+
+| Trap | Why It Costs Points |
+|---|---|
+| Treating the Revolution as inevitable from 1754 | The imperial crisis escalated through specific decisions (Stamp Act 1765, Tea Act 1773, Coercive Acts 1774); reconciliation was a live option |
+| Ignoring Loyalists | ~20% of colonists; postwar exile and property confiscation are real events |
+| Ignoring Indigenous nations | Most Indigenous groups allied with Britain; the Revolution was a disaster for Indigenous sovereignty |
+| Ignoring enslaved Africans | Lord Dunmore's 1775 proclamation offered freedom for joining British forces; tens of thousands self-emancipated |
+| Quoting documents without HIPP | Required for the complexity point |
+
+> 🔑 Key takeaway: Revolutionary documents do political work. The Declaration's universal language, Common Sense's plain English, Abigail Adams's letter, and the Treaty of Paris's silence on Indigenous nations are each products of specific authors writing for specific audiences in specific moments.
+      `
     },
     {
       id: 'apushrev6-applied',

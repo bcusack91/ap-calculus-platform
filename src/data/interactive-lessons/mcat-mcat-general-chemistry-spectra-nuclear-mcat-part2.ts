@@ -24,9 +24,12 @@ where $A$ = mass number (protons + neutrons), $Z$ = atomic number (protons).
 
 **Alpha decay example:** $^{238}_{92}\\text{U} \\to {}^{234}_{90}\\text{Th} + {}^4_2\\text{He}$ — $A$ drops by 4 and $Z$ by 2.
 
-**Beta-minus decay example:** a neutron converts to a proton, $^{14}_{6}\\text{C} \\to {}^{14}_{7}\\text{N} + {}^0_{-1}e + \\bar{\\nu}$ — $A$ is unchanged and $Z$ rises by 1.
-
-## Conservation Laws in Nuclear Reactions
+**Beta-minus decay example:** a neutron converts to a proton, $^{14}_{6}\\text{C} \\to {}^{14}_{7}\\text{N} + {}^0_{-1}e + \\bar{\\nu}$ — $A$ is unchanged and $Z$ rises by 1.`
+    },
+    {
+      id: 'as4-intro-2',
+      type: 'text' as const,
+      content: `## Conservation Laws in Nuclear Reactions
 
 1. **Mass number ($A$)** is conserved: sum of $A$ on left = sum on right.
 2. **Atomic number ($Z$)** is conserved: sum of $Z$ on left = sum on right.
@@ -71,48 +74,7 @@ $$A = \\lambda N = \\frac{\\ln 2}{t_{1/2}}\\, N$$
 | 1 | 1/2 | 50% |
 | 2 | 1/4 | 25% |
 | 3 | 1/8 | 12.5% |
-| 4 | 1/16 | 6.25% |
-
-### Worked Example — An Iodine-131 Countdown
-
-**Problem.** A 40 g sample of $^{131}\\text{I}$ ($t_{1/2} = 8$ days) is left to decay for 32 days.
-
-- **(a)** How many half-lives pass?
-- **(b)** What fraction of the sample remains?
-- **(c)** How many grams are left, and how many have decayed?
-
-**(a) Half-lives.** $32 \\div 8 = 4$ half-lives.
-
-**(b) Fraction left.** With 4 half-lives from (a): $(1/2)^4 = 1/16$, or $6.25\\%$.
-
-**(c) Mass.** $\\text{Remaining} = 40 \\times 1/16 = \\boxed{2.5\\text{ g}}$, so $40 - 2.5 = 37.5$ g has decayed.
-
-## Binding Energy & Mass Defect
-
-Protons repel one another electrically, yet nuclei hold together. The **strong nuclear force** does it: it attracts protons and neutrons alike, is far stronger than the electrostatic repulsion, and acts only over about the width of a nucleus (around $10^{-15}$ m).
-
-The nucleus is lighter than the sum of its individual protons and neutrons. This **mass defect** $\\Delta m$ is the mass converted to energy that holds the nucleus together.
-
-$$E = \\Delta m \\cdot c^2 \\quad (\\text{Einstein's equation})$$
-
-With masses in atomic mass units, use $1\\text{ u} = 931.5\\text{ MeV}$ of energy, so $E\\,(\\text{MeV}) = \\Delta m\\,(\\text{u}) \\times 931.5$.
-
-**Binding energy per nucleon** is maximized around **iron-56 ($^{56}\\text{Fe}$)** — this is the most stable nucleus. Elements heavier than Fe release energy by fission; lighter elements release energy by fusion.
-
-### Worked Example — Binding Energy of Helium-4
-
-**Problem.** A $^4_2\\text{He}$ nucleus has a mass of $4.0015$ u. A proton is $1.0073$ u and a neutron $1.0087$ u.
-
-- **(a)** What is the mass of the separate nucleons?
-- **(b)** What is the mass defect?
-- **(c)** What is the binding energy, and the binding energy per nucleon?
-
-**(a) Separate nucleons.** Two protons and two neutrons: $2(1.0073) + 2(1.0087) = 4.0320$ u.
-
-**(b) Mass defect.** With $4.0320$ u from (a): $\\Delta m = 4.0320 - 4.0015 = 0.0305$ u.
-
-**(c) Binding energy.** $E = 0.0305 \\times 931.5 \\approx 28.4$ MeV for the nucleus, or $28.4 / 4 \\approx 7.1$ MeV per nucleon.
-`
+| 4 | 1/16 | 6.25% |`
     },
     {
       id: 'as4-quiz1',
@@ -155,13 +117,77 @@ With masses in atomic mass units, use $1\\text{ u} = 931.5\\text{ MeV}$ of energ
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `Electron capture: $Z$ decreases by 1, $A$ unchanged. So the parent has $Z = 25+1 = 26$, $A = 55$. $Z=26$ is **Iron (Fe)**: $^{55}_{26}\\text{Fe}$. $^{55}_{24}\\text{Cr}$ runs the change backward (it would be Mn-55's daughter, not its parent), and $^{59}_{27}\\text{Co}$ and $^{51}_{23}\\text{V}$ change $A$ by 4, which only alpha decay does.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'as4-intro-3',
+      type: 'text' as const,
+      content: `### Worked Example — An Iodine-131 Countdown
+
+**Problem.** A 40 g sample of $^{131}\\text{I}$ ($t_{1/2} = 8$ days) is left to decay for 32 days.
+
+- **(a)** How many half-lives pass?
+- **(b)** What fraction of the sample remains?
+- **(c)** How many grams are left, and how many have decayed?
+
+**(a) Half-lives.** $32 \\div 8 = 4$ half-lives.
+
+**(b) Fraction left.** With 4 half-lives from (a): $(1/2)^4 = 1/16$, or $6.25\\%$.
+
+**(c) Mass.** $\\text{Remaining} = 40 \\times 1/16 = \\boxed{2.5\\text{ g}}$, so $40 - 2.5 = 37.5$ g has decayed.
+
+## Binding Energy & Mass Defect
+
+Protons repel one another electrically, yet nuclei hold together. The **strong nuclear force** does it: it attracts protons and neutrons alike, is far stronger than the electrostatic repulsion, and acts only over about the width of a nucleus (around $10^{-15}$ m).
+
+The nucleus is lighter than the sum of its individual protons and neutrons. This **mass defect** $\\Delta m$ is the mass converted to energy that holds the nucleus together.
+
+$$E = \\Delta m \\cdot c^2 \\quad (\\text{Einstein's equation})$$
+
+With masses in atomic mass units, use $1\\text{ u} = 931.5\\text{ MeV}$ of energy, so $E\\,(\\text{MeV}) = \\Delta m\\,(\\text{u}) \\times 931.5$.
+
+**Binding energy per nucleon** is maximized around **iron-56 ($^{56}\\text{Fe}$)** — this is the most stable nucleus. Elements heavier than Fe release energy by fission; lighter elements release energy by fusion.
+
+### Worked Example — Binding Energy of Helium-4
+
+**Problem.** A $^4_2\\text{He}$ nucleus has a mass of $4.0015$ u. A proton is $1.0073$ u and a neutron $1.0087$ u.
+
+- **(a)** What is the mass of the separate nucleons?
+- **(b)** What is the mass defect?
+- **(c)** What is the binding energy, and the binding energy per nucleon?
+
+**(a) Separate nucleons.** Two protons and two neutrons: $2(1.0073) + 2(1.0087) = 4.0320$ u.
+
+**(b) Mass defect.** With $4.0320$ u from (a): $\\Delta m = 4.0320 - 4.0015 = 0.0305$ u.
+
+**(c) Binding energy.** $E = 0.0305 \\times 931.5 \\approx 28.4$ MeV for the nucleus, or $28.4 / 4 \\approx 7.1$ MeV per nucleon.`
+    },
+    {
+      id: 'as4-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Half-Life Calculations** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A deuteron (one proton, $1.0073$ u, and one neutron, $1.0087$ u) has a mass of $2.0136$ u. What is its binding energy? ($1\\text{ u} = 931.5$ MeV)`,
             options: [`$2.2$ MeV`, `$1.1$ MeV`, `$0.0024$ MeV`, `$1{,}876$ MeV`],
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `The separate nucleons total $1.0073 + 1.0087 = 2.0160$ u, so $\\Delta m = 2.0160 - 2.0136 = 0.0024$ u, and $E = 0.0024 \\times 931.5 \\approx 2.2$ MeV. $1.1$ MeV is the binding energy PER NUCLEON, $0.0024$ is the mass defect left in u, and $1{,}876$ MeV converts the whole deuteron mass instead of the defect.`
+          },
+          {
+            question: `After 3 half-lives, what fraction of the original radioactive nuclei remains?`,
+            options: [
+              `$1/6$`,
+              `$1/8$`,
+              `$3/8$`,
+              `$1/4$`
+            ],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `$(1/2)^3 = 1/8$. After each half-life, half of the remaining sample decays. Three half-lives: $100\\% \\to 50\\% \\to 25\\% \\to 12.5\\% = 1/8$.`
           }
         ]
       }
@@ -201,9 +227,9 @@ $^{14}\\text{C}$ ($t_{1/2} = 5{,}730$ years) is used to date organic materials u
 `
     },
     {
-      id: 'as4-quiz2',
+      id: 'as4-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Half-Life Calculations** 🎯`,
+      content: `**Quick check: Half-Life Applications in Medicine** 🎯`,
       exercise: {
         questions: [
           {
@@ -217,18 +243,6 @@ $^{14}\\text{C}$ ($t_{1/2} = 5{,}730$ years) is used to date organic materials u
             correctAnswer: 2,
             yield: 'HIGH',
             explanation: `$48\\text{ h} \\div 12\\text{ h} = 4$ half-lives. Remaining $= 100 \\times (1/2)^4 = 100/16 = \\mathbf{6.25\\text{ mg}}$.`
-          },
-          {
-            question: `After 3 half-lives, what fraction of the original radioactive nuclei remains?`,
-            options: [
-              `$1/6$`,
-              `$1/8$`,
-              `$3/8$`,
-              `$1/4$`
-            ],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `$(1/2)^3 = 1/8$. After each half-life, half of the remaining sample decays. Three half-lives: $100\\% \\to 50\\% \\to 25\\% \\to 12.5\\% = 1/8$.`
           },
           {
             question: `Which isotope is most appropriate for a diagnostic imaging scan where a patient should be exposed to radiation for the shortest possible time?`,

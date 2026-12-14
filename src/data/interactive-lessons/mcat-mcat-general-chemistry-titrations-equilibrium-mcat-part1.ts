@@ -19,9 +19,12 @@ $$\\text{moles acid} = \\text{moles base at equivalence point}$$
 $$M_a V_a = M_b V_b \\quad (\\text{for 1:1 reactions})$$
 
 For polyprotic acids, account for the proton-to-hydroxide ratio:
-$$n_a M_a V_a = n_b M_b V_b$$
-
-## Titration Curve Shapes
+$$n_a M_a V_a = n_b M_b V_b$$`
+    },
+    {
+      id: 'ab4-intro-2',
+      type: 'text' as const,
+      content: `## Titration Curve Shapes
 
 ### Strong Acid + Strong Base
 
@@ -73,8 +76,47 @@ Color changes at pH ≈ $pK_{a}$ (indicator). The indicator transitions over ~pH
 **Choosing the right indicator:** Pick one whose transition range includes the equivalence point pH.
 - Strong acid + strong base: any common indicator, because the near-vertical jump spans about pH 4–10
 - Weak acid + strong base: equivalence point pH > 7 → use phenolphthalein
-- Weak base + strong acid: equivalence point pH < 7 (about 5 for $NH_3$ + HCl) → an indicator changing on the acidic side, such as methyl red (4.4–6.2); methyl orange suits only a very acidic endpoint
-`
+- Weak base + strong acid: equivalence point pH < 7 (about 5 for $NH_3$ + HCl) → an indicator changing on the acidic side, such as methyl red (4.4–6.2); methyl orange suits only a very acidic endpoint`
+    },
+    {
+      id: 'ab4-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Titrations & Indicators** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `25.0 mL of 0.400 M NaOH is required to neutralize 50.0 mL of HCl. What is the concentration of the HCl?`,
+            options: [`0.100 M`, `0.200 M`, `0.400 M`, `0.800 M`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `$M_a V_a = M_b V_b$: $M_{\\text{HCl}} \\times 50.0 = 0.400 \\times 25.0$. $M_{\\text{HCl}} = 10.0/50.0 = \\mathbf{0.200\\text{ M}}$.`
+          },
+          {
+            question: `Which indicator is most appropriate for the titration of a weak acid with NaOH (equivalence point ≈ pH 9)?`,
+            options: [
+              `Methyl orange (transition pH 3.1–4.4)`,
+              `Bromothymol blue (transition pH 6.0–7.6)`,
+              `Phenolphthalein (transition pH 8.2–10.0)`,
+              `Litmus (transition pH 4.5–8.3)`
+            ],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `The indicator's transition range should contain the equivalence point pH. pH 9 falls within phenolphthalein's range (8.2–10.0). None of methyl orange (3.1–4.4), bromothymol blue (6.0–7.6) or litmus (4.5–8.3) covers pH 9.`
+          },
+          {
+            question: `A titration curve shows a nearly horizontal plateau region between 10 mL and 20 mL of titrant added, with minimum slope at 15 mL. What is happening at 15 mL?`,
+            options: [
+              `Equivalence point — moles of base equal moles of acid`,
+              `Half-equivalence point — pH equals $pK_{a}$`,
+              `Excess base is present — leftover $OH^{-}$ sets the pH`,
+              `Endpoint — the indicator changes color at this volume`
+            ],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The plateau region with minimum slope change is the **buffer region**. The midpoint of this plateau (15 mL) is the **half-equivalence point**, where $[\\text{HA}] = [\\text{A}^-]$ and pH = $pK_{a}$. The equivalence point and any endpoint sit on the steep jump, not the flat stretch, and excess base comes only after the jump.`
+          }
+        ]
+      }
     },
     {
       id: 'ab4-worked',
@@ -110,18 +152,11 @@ Color changes at pH ≈ $pK_{a}$ (indicator). The indicator transitions over ~pH
 `
     },
     {
-      id: 'ab4-quiz',
+      id: 'ab4-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Titrations & Indicators** 🎯`,
+      content: `**Quick check: Titrating Acetic Acid with NaOH** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `25.0 mL of 0.400 M NaOH is required to neutralize 50.0 mL of HCl. What is the concentration of the HCl?`,
-            options: [`0.100 M`, `0.200 M`, `0.400 M`, `0.800 M`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `$M_a V_a = M_b V_b$: $M_{\\text{HCl}} \\times 50.0 = 0.400 \\times 25.0$. $M_{\\text{HCl}} = 10.0/50.0 = \\mathbf{0.200\\text{ M}}$.`
-          },
           {
             question: `In the titration of 0.100 M acetic acid ($pK_{a}$ = 4.74) with NaOH, what is the pH at the half-equivalence point?`,
             options: [`3.87`, `4.74`, `7.00`, `8.87`],
@@ -142,35 +177,11 @@ Color changes at pH ≈ $pK_{a}$ (indicator). The indicator transitions over ~pH
             explanation: `At equivalence, all acetic acid has become sodium acetate ($\\text{CH}_3\\text{COO}^-$). Acetate is a weak base: $\\text{CH}_3\\text{COO}^- + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3\\text{COOH} + \\text{OH}^-$. This produces $OH^{-}$ → pH > 7. pH = 7.00 holds only for a strong acid + strong base, pH < 7 would need an acidic ion, but $\\text{Na}^+$ (from a strong base) does not hydrolyze, and pH = $pK_{a}$ is the half-equivalence point, not the equivalence point.`
           },
           {
-            question: `Which indicator is most appropriate for the titration of a weak acid with NaOH (equivalence point ≈ pH 9)?`,
-            options: [
-              `Methyl orange (transition pH 3.1–4.4)`,
-              `Bromothymol blue (transition pH 6.0–7.6)`,
-              `Phenolphthalein (transition pH 8.2–10.0)`,
-              `Litmus (transition pH 4.5–8.3)`
-            ],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `The indicator's transition range should contain the equivalence point pH. pH 9 falls within phenolphthalein's range (8.2–10.0). None of methyl orange (3.1–4.4), bromothymol blue (6.0–7.6) or litmus (4.5–8.3) covers pH 9.`
-          },
-          {
             question: `$\\text{H}_3\\text{PO}_4$ is titrated with excess NaOH. How many equivalence points does its titration curve have in principle?`,
             options: [`1`, `2`, `3`, `4`],
             correctAnswer: 2,
             yield: 'MEDIUM',
             explanation: `$\\text{H}_3\\text{PO}_4$ is triprotic — it has 3 ionizable protons. Titrating with NaOH gives **3 equivalence points**, one for each proton transferred.`
-          },
-          {
-            question: `A titration curve shows a nearly horizontal plateau region between 10 mL and 20 mL of titrant added, with minimum slope at 15 mL. What is happening at 15 mL?`,
-            options: [
-              `Equivalence point — moles of base equal moles of acid`,
-              `Half-equivalence point — pH equals $pK_{a}$`,
-              `Excess base is present — leftover $OH^{-}$ sets the pH`,
-              `Endpoint — the indicator changes color at this volume`
-            ],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `The plateau region with minimum slope change is the **buffer region**. The midpoint of this plateau (15 mL) is the **half-equivalence point**, where $[\\text{HA}] = [\\text{A}^-]$ and pH = $pK_{a}$. The equivalence point and any endpoint sit on the steep jump, not the flat stretch, and excess base comes only after the jump.`
           }
         ]
       }
@@ -192,9 +203,12 @@ Titrating ammonia or an amine with HCl flips the weak-acid curve upside down; th
 Two things the exam checks:
 
 - **The pH falls**, so the jump runs DOWNWARD through an acidic equivalence point (about pH 5 for ammonia); the indicator must change colour there: methyl red (4.4–6.2), not phenolphthalein.
-- **The half-equivalence pH is a $\\text{p}K_a$, not a $\\text{p}K_b$.** Reading pH 10.64 at the midpoint of a methylamine titration gives $\\text{p}K_a(\\text{CH}_3\\text{NH}_3^+) = 10.64$; the base's own $\\text{p}K_b = 14 - 10.64 = 3.36$.
-
-## Polyprotic Titrations
+- **The half-equivalence pH is a $\\text{p}K_a$, not a $\\text{p}K_b$.** Reading pH 10.64 at the midpoint of a methylamine titration gives $\\text{p}K_a(\\text{CH}_3\\text{NH}_3^+) = 10.64$; the base's own $\\text{p}K_b = 14 - 10.64 = 3.36$.`
+    },
+    {
+      id: 'ab4-mirror-2',
+      type: 'text' as const,
+      content: `## Polyprotic Titrations
 
 Titrating $\\text{H}_2\\text{CO}_3$ or $\\text{H}_3\\text{PO}_4$ with NaOH gives **multiple equivalence points**. The number of equivalence points = number of ionizable protons.
 
@@ -224,41 +238,6 @@ A diprotic acid $\\text{H}_2\\text{A}$ titrated with NaOH shows two jumps, the s
 The two jumps are distinct only when the $\\text{p}K_a$ values differ by about 3 or more; closer than that, the first jump is faint. Read backwards, the volume of the first jump gives the moles of acid and the pH at each half-step gives one $\\text{p}K_a$.`
     },
     {
-      id: 'ab4-worked2',
-      type: 'text' as const,
-      content: `### Worked Example — Ammonia with HCl and a Diprotic Curve
-
-**Problem 1.** $30.0$ mL of $0.100$ M ammonia ($K_b = 1.8 \\times 10^{-5}$, $\\text{p}K_b = 4.74$) is titrated with $0.100$ M HCl. Methyl red changes colour over pH 4.4–6.2 and phenolphthalein over 8.2–10.0.
-
-- **(a)** What volume of HCl reaches the equivalence point?
-- **(b)** What is the pH at the half-equivalence point?
-- **(c)** What is the pH at the equivalence point?
-- **(d)** Which of the two indicators suits this titration?
-
-**(a) Equivalence volume.** Moles of base $= (0.0300\\text{ L})(0.100\\text{ M}) = 3.00$ mmol, which needs $3.00$ mmol of $\\text{H}^+$: $V_a = 3.00\\text{ mmol}/0.100\\text{ M} = 30.0$ mL.
-
-**(b) Half-equivalence.** At $15.0$ mL, half the $\\text{NH}_3$ has become $\\text{NH}_4^+$, so $[\\text{NH}_3] = [\\text{NH}_4^+]$ and $\\text{pOH} = \\text{p}K_b = 4.74$: $\\text{pH} = 14.00 - 4.74 = 9.26$, the $\\text{p}K_a$ of $\\text{NH}_4^+$.
-
-**(c) Equivalence.** All $3.00$ mmol is now $\\text{NH}_4^+$ in $60.0$ mL, so $C = 0.0500$ M. It is a weak acid with $K_a = K_w/K_b = (1.0 \\times 10^{-14})/(1.8 \\times 10^{-5}) \\approx 5.6 \\times 10^{-10}$: $[\\text{H}^+] \\approx \\sqrt{(5.6 \\times 10^{-10})(0.0500)} \\approx 5.3 \\times 10^{-6}$ M, so $\\text{pH} \\approx 5.28$, below 7.
-
-**(d) Indicator.** The equivalence pH 5.28 from (c) lies inside methyl red's 4.4–6.2; phenolphthalein loses its colour as the pH passes 8.2, a full unit below the 9.26 of (b), when roughly a tenth of the ammonia is still untitrated: its endpoint comes too early.
-
-**Problem 2.** $20.0$ mL of $0.100$ M diprotic acid $\\text{H}_2\\text{A}$ ($\\text{p}K_{a1} = 4.0$, $\\text{p}K_{a2} = 9.0$) is titrated with $0.100$ M NaOH and the pH is recorded as a curve.
-
-- **(a)** At what volumes do the two equivalence points fall?
-- **(b)** What is the pH after $10.0$ mL of NaOH?
-- **(c)** What is the pH at the first equivalence point, and which species is present there?
-- **(d)** Halfway between the two equivalence points, which two species are present in equal amounts, and what is the pH?
-
-**(a) Two jumps.** The acid is $2.00$ mmol, so each proton takes $2.00$ mmol of $\\text{OH}^-$, or $20.0$ mL: the jumps come at $20.0$ mL and $40.0$ mL, the second at exactly twice the first.
-
-**(b) First buffer region.** $10.0$ mL is halfway to the first equivalence point from (a): $1.00$ mmol of $\\text{H}_2\\text{A}$ has become $\\text{HA}^-$ and $1.00$ mmol remains, so $\\text{pH} = \\text{p}K_{a1} = 4.0$.
-
-**(c) The amphiprotic midpoint.** At the first jump every molecule is the amphiprotic $\\text{HA}^-$, so the pH sits midway between the two constants: $(4.0 + 9.0)/2 = 6.5$, neither $\\text{p}K_a$ alone.
-
-**(d) Second buffer region.** At $30.0$ mL, halfway between the jumps from (a), half of the $\\text{HA}^-$ has become $\\text{A}^{2-}$: $[\\text{HA}^-] = [\\text{A}^{2-}]$ and $\\text{pH} = \\text{p}K_{a2} = 9.0$.`
-    },
-    {
       id: 'ab4-quiz2',
       type: 'multiple-choice' as const,
       content: `**Practice: Weak-Base and Polyprotic Curves** 🎯`,
@@ -282,7 +261,54 @@ The two jumps are distinct only when the $\\text{p}K_a$ values differ by about 3
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `At equivalence each flask holds only the conjugate acid $\\text{BH}^+$, with $K_a = K_w/K_b$: the weaker the base, the larger the $K_a$ of its conjugate acid and the lower the pH. Anilinium ($K_a \\approx 2.5 \\times 10^{-5}$) gives a pH near 3 at this concentration, ammonium ($K_a \\approx 5.6 \\times 10^{-10}$) about 5.3. Neither lands at 7, since both conjugate acids donate protons to water, and concentration matters only once $K_a$ is fixed.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'ab4-worked2',
+      type: 'text' as const,
+      content: `### Worked Example — Ammonia with HCl and a Diprotic Curve
+
+**Problem 1.** $30.0$ mL of $0.100$ M ammonia ($K_b = 1.8 \\times 10^{-5}$, $\\text{p}K_b = 4.74$) is titrated with $0.100$ M HCl. Methyl red changes colour over pH 4.4–6.2 and phenolphthalein over 8.2–10.0.
+
+- **(a)** What volume of HCl reaches the equivalence point?
+- **(b)** What is the pH at the half-equivalence point?
+- **(c)** What is the pH at the equivalence point?
+- **(d)** Which of the two indicators suits this titration?
+
+**(a) Equivalence volume.** Moles of base $= (0.0300\\text{ L})(0.100\\text{ M}) = 3.00$ mmol, which needs $3.00$ mmol of $\\text{H}^+$: $V_a = 3.00\\text{ mmol}/0.100\\text{ M} = 30.0$ mL.
+
+**(b) Half-equivalence.** At $15.0$ mL, half the $\\text{NH}_3$ has become $\\text{NH}_4^+$, so $[\\text{NH}_3] = [\\text{NH}_4^+]$ and $\\text{pOH} = \\text{p}K_b = 4.74$: $\\text{pH} = 14.00 - 4.74 = 9.26$, the $\\text{p}K_a$ of $\\text{NH}_4^+$.
+
+**(c) Equivalence.** All $3.00$ mmol is now $\\text{NH}_4^+$ in $60.0$ mL, so $C = 0.0500$ M. It is a weak acid with $K_a = K_w/K_b = (1.0 \\times 10^{-14})/(1.8 \\times 10^{-5}) \\approx 5.6 \\times 10^{-10}$: $[\\text{H}^+] \\approx \\sqrt{(5.6 \\times 10^{-10})(0.0500)} \\approx 5.3 \\times 10^{-6}$ M, so $\\text{pH} \\approx 5.28$, below 7.
+
+**(d) Indicator.** The equivalence pH 5.28 from (c) lies inside methyl red's 4.4–6.2; phenolphthalein loses its colour as the pH passes 8.2, a full unit below the 9.26 of (b), when roughly a tenth of the ammonia is still untitrated: its endpoint comes too early.`
+    },
+    {
+      id: 'ab4-worked2-2',
+      type: 'text' as const,
+      content: `**Problem 2.** $20.0$ mL of $0.100$ M diprotic acid $\\text{H}_2\\text{A}$ ($\\text{p}K_{a1} = 4.0$, $\\text{p}K_{a2} = 9.0$) is titrated with $0.100$ M NaOH and the pH is recorded as a curve.
+
+- **(a)** At what volumes do the two equivalence points fall?
+- **(b)** What is the pH after $10.0$ mL of NaOH?
+- **(c)** What is the pH at the first equivalence point, and which species is present there?
+- **(d)** Halfway between the two equivalence points, which two species are present in equal amounts, and what is the pH?
+
+**(a) Two jumps.** The acid is $2.00$ mmol, so each proton takes $2.00$ mmol of $\\text{OH}^-$, or $20.0$ mL: the jumps come at $20.0$ mL and $40.0$ mL, the second at exactly twice the first.
+
+**(b) First buffer region.** $10.0$ mL is halfway to the first equivalence point from (a): $1.00$ mmol of $\\text{H}_2\\text{A}$ has become $\\text{HA}^-$ and $1.00$ mmol remains, so $\\text{pH} = \\text{p}K_{a1} = 4.0$.
+
+**(c) The amphiprotic midpoint.** At the first jump every molecule is the amphiprotic $\\text{HA}^-$, so the pH sits midway between the two constants: $(4.0 + 9.0)/2 = 6.5$, neither $\\text{p}K_a$ alone.
+
+**(d) Second buffer region.** At $30.0$ mL, halfway between the jumps from (a), half of the $\\text{HA}^-$ has become $\\text{A}^{2-}$: $[\\text{HA}^-] = [\\text{A}^{2-}]$ and $\\text{pH} = \\text{p}K_{a2} = 9.0$.`
+    },
+    {
+      id: 'ab4-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Ammonia with HCl and a Diprotic Curve** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `On a diprotic acid's titration curve the first equivalence point comes at 16.0 mL of NaOH. Which two species are present in equal amounts after 24.0 mL?`,
             options: [

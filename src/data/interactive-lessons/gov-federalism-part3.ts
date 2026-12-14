@@ -61,7 +61,73 @@ Conscious effort to return authority and discretion from federal to state govern
 | **Reagan New Federalism** | 1981-89 | Ronald Reagan | Consolidated 77 categorical grants into 9 block grants (Omnibus Budget Reconciliation Act 1981); cuts to federal aid; "swap" proposal (federal takes welfare, state takes education) — never enacted |
 | **1994-96 devolution** | 1994-96 | Republican Congress + Clinton | Personal Responsibility and Work Opportunity Reconciliation Act 1996 — TANF block grant replaced AFDC; Unfunded Mandates Reform Act 1995 |
 | **Modern federalism revival** | 1995-present | Rehnquist + Roberts Courts | Renewed judicial limits on federal power: *Lopez* 1995 (required), *Morrison* 2000 (CED illustrative), *NFIB v. Sebelius* 2012 |
-
+      `
+    },
+    {
+      id: 'govfed3-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Federalism Eras** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best contrasts dual federalism and cooperative federalism?",
+            options: [
+              "Dual federalism kept national and state powers in separate spheres like a layer cake, while cooperative federalism blends them through shared programs and grants like a marble cake",
+              "Dual federalism let states nullify federal laws, while cooperative federalism requires states to approve each federal law before it takes effect",
+              "Dual federalism gave Congress authority over all commerce, while cooperative federalism returned commerce regulation to the states after 1937",
+              "Dual federalism describes the period after the New Deal, while cooperative federalism describes the period before the Civil War"
+                       ],
+            correctAnswer: 0,
+            explanation: 'Dual vs cooperative federalism: DUAL (1789-1937, "layer cake") = distinct non-overlapping spheres + 10th Amendment substantive limit (Hammer v. Dagenhart 1918 struck child-labor, Schechter Poultry 1935 struck NIRA). COOPERATIVE (1937-1969, Grodzins\' "marble cake") = intermingled federal money + federal regulations + state implementation; driven by Depression/New Deal/Great Society + expanded Commerce Clause (Wickard v. Filburn 1942 wheat for personal consumption).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govfed3-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — federalism eras**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "The 1980s-1990s push to return power and program control from the national government to the states (a CED illustrative example): the ___ revolution.",
+            answer: 'devolution',
+            acceptableAnswers: ['devolution', 'Devolution'],
+            hint: 'Reagan-era block grants consolidated dozens of categorical grants.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govfed3-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each era to its dominant federalism metaphor.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "1789-1937: federal and state governments operate in distinct, mostly non-overlapping spheres — ___ federalism.",
+            options: ['dual ("layer cake")', 'cooperative ("marble cake")', 'new (devolution)', 'coercive']
+          },
+          {
+            label: "1937-1969: federal and state authority intermingled; federal money + federal regulations + state implementation — ___ federalism.",
+            options: ['dual ("layer cake")', 'cooperative ("marble cake")', 'new (devolution)', 'coercive']
+          },
+          {
+            label: "1969-present: conscious effort to return authority and discretion from federal to state governments — ___ federalism.",
+            options: ['dual ("layer cake")', 'cooperative ("marble cake")', 'new (devolution)', 'coercive']
+          }
+        ],
+        correctAnswers: ['dual ("layer cake")', 'cooperative ("marble cake")', 'new (devolution)'],
+        hint1: 'Two distinct layers = strict separation; pre-New Deal.',
+        hint2: 'Marble cake = Grodzins; New Deal + Great Society.',
+        hint3: 'Devolution = Nixon GRS 1972, Reagan block grants 1981, TANF 1996.',
+        explanation: 'Federalism eras: Dual ("layer cake," 1789-1937) = distinct spheres. Cooperative ("marble cake," 1937-1969) = intermingled. New (devolution, 1969-present) = federal-to-state return. Coercive (1990s-present, modern overlay) = federal preemption + spending-clause coercion + simultaneous trends in opposite directions.'
+      }
+    },
+    {
+      id: 'govfed3-content-2',
+      type: 'text' as const,
+      content: `
 ## Era 4: Coercive Federalism and Contemporary Patterns (1990s-present)
 
 Modern federalism is characterized by simultaneous trends in opposite directions:
@@ -92,22 +158,11 @@ Only *McCulloch* and *Lopez* are required cases; the others show how Supreme Cou
       `
     },
     {
-      id: 'govfed3-quiz',
+      id: 'govfed3-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — Federalism Eras** 🎯`,
       exercise: {
         questions: [
-          {
-            question: "Which best contrasts dual federalism and cooperative federalism?",
-            options: [
-              "Dual federalism kept national and state powers in separate spheres like a layer cake, while cooperative federalism blends them through shared programs and grants like a marble cake",
-              "Dual federalism let states nullify federal laws, while cooperative federalism requires states to approve each federal law before it takes effect",
-              "Dual federalism gave Congress authority over all commerce, while cooperative federalism returned commerce regulation to the states after 1937",
-              "Dual federalism describes the period after the New Deal, while cooperative federalism describes the period before the Civil War"
-                       ],
-            correctAnswer: 0,
-            explanation: 'Dual vs cooperative federalism: DUAL (1789-1937, "layer cake") = distinct non-overlapping spheres + 10th Amendment substantive limit (Hammer v. Dagenhart 1918 struck child-labor, Schechter Poultry 1935 struck NIRA). COOPERATIVE (1937-1969, Grodzins\' "marble cake") = intermingled federal $ + federal regulations + state implementation; driven by Depression/New Deal/Great Society + expanded Commerce Clause (Wickard v. Filburn 1942 wheat for personal consumption).'
-          },
           {
             question: "Which best describes the modern federalism revival (1995-present)?",
             options: [
@@ -123,17 +178,11 @@ Only *McCulloch* and *Lopez* are required cases; the others show how Supreme Cou
       }
     },
     {
-      id: 'govfed3-input',
+      id: 'govfed3-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz — federalism eras**`,
       exercise: {
         questions: [
-          {
-            prompt: "The 1980s-1990s push to return power and program control from the national government to the states (a CED illustrative example): the ___ revolution.",
-            answer: 'devolution',
-            acceptableAnswers: ['devolution', 'Devolution'],
-            hint: 'Reagan-era block grants consolidated dozens of categorical grants.'
-          },
           {
             prompt: "The 1995 Supreme Court case (Rehnquist 5-4) that was the FIRST Commerce Clause limit on Congress since 1937: United States v. ___.",
             answer: 'Lopez',
@@ -147,32 +196,6 @@ Only *McCulloch* and *Lopez* are required cases; the others show how Supreme Cou
             hint: 'EK 1.8.A.2 — Congress regulates interstate ___.'
           }
         ]
-      }
-    },
-    {
-      id: 'govfed3-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each era to its dominant federalism metaphor.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "1789-1937: federal and state governments operate in distinct, mostly non-overlapping spheres — ___ federalism.",
-            options: ['dual ("layer cake")', 'cooperative ("marble cake")', 'new (devolution)', 'coercive']
-          },
-          {
-            label: "1937-1969: federal and state authority intermingled; federal money + federal regulations + state implementation — ___ federalism.",
-            options: ['dual ("layer cake")', 'cooperative ("marble cake")', 'new (devolution)', 'coercive']
-          },
-          {
-            label: "1969-present: conscious effort to return authority and discretion from federal to state governments — ___ federalism.",
-            options: ['dual ("layer cake")', 'cooperative ("marble cake")', 'new (devolution)', 'coercive']
-          }
-        ],
-        correctAnswers: ['dual ("layer cake")', 'cooperative ("marble cake")', 'new (devolution)'],
-        hint1: 'Two distinct layers = strict separation; pre-New Deal.',
-        hint2: 'Marble cake = Grodzins; New Deal + Great Society.',
-        hint3: 'Devolution = Nixon GRS 1972, Reagan block grants 1981, TANF 1996.',
-        explanation: 'Federalism eras: Dual ("layer cake," 1789-1937) = distinct spheres. Cooperative ("marble cake," 1937-1969) = intermingled. New (devolution, 1969-present) = federal-to-state return. Coercive (1990s-present, modern overlay) = federal preemption + spending-clause coercion + simultaneous trends in opposite directions.'
       }
     },
     {

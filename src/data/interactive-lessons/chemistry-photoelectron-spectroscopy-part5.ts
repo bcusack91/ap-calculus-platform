@@ -1,3 +1,5 @@
+import { pesNaMgFig } from './chem-figures'
+
 export const chemPhotoelectronSpectroscopyPart5Data = {
   topicSlug: 'photoelectron-spectroscopy',
   sections: [
@@ -87,6 +89,7 @@ As you move from left to right across Period 3 (Na to Ar), what happens to the b
     },
     {
       id: 'ps5-comparing',
+      figure: pesNaMgFig,
       type: 'text' as const,
       content: `## ⚖️ Comparing PES Spectra of Adjacent Elements
 

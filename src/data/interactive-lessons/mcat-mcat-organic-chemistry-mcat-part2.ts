@@ -44,12 +44,6 @@ export const mcatOrgChemPart2Data = {
             explanation: `3° substrate blocks SN2 (too sterically hindered). Hydroxide is a STRONG base, and concentrated base in ethanol with heat removes a $\\beta$-hydrogen in a single concerted E2 step, faster than the substrate can ionize to the carbocation that SN1 and E1 both require. Contrast a 3° halide with only a weak base/nucleophile such as methanol, where no strong base is present and SN1/E1 competition through a carbocation is the expected answer.`
           },
           {
-            question: `An SN2 reaction on a chiral substrate produces:`,
-            options: [`Inversion of configuration`, `Retention of configuration`, `Complete racemization`, `Random configuration`],
-            correctAnswer: 0,
-            explanation: `SN2 proceeds through a single backside-attack step, giving 100% inversion of stereochemistry at the carbon center (Walden inversion).`
-          },
-          {
             question: `Which condition most strongly favors E2 over SN2 for a secondary alkyl halide?`,
             options: [`Bulky strong base in t-BuOH with heat`, `Weak nucleophile in polar protic solvent`, `Strong nucleophile in DMSO at low temperature`, `Dilute aqueous acid at room temperature`],
             correctAnswer: 0,
@@ -144,9 +138,27 @@ export const mcatOrgChemPart2Data = {
 **Products**: ~70% (1-methylcyclohexan-1-ol); ~30% (1-methylcyclohexene)
 
 **MCAT Strategy**: At room temperature in water, nucleophilic attack dominates. Alcohol is major product. If the question said "heat," elimination would increase.
-</details>
-
-<details>
+</details>`
+    },
+    {
+      id: 'oc2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Substitution & Elimination** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An SN2 reaction on a chiral substrate produces:`,
+            options: [`Inversion of configuration`, `Retention of configuration`, `Complete racemization`, `Random configuration`],
+            correctAnswer: 0,
+            explanation: `SN2 proceeds through a single backside-attack step, giving 100% inversion of stereochemistry at the carbon center (Walden inversion).`
+          }
+        ]
+      }
+    },
+    {
+      id: 'oc2-worked-examples-2',
+      type: 'text' as const,
+      content: `<details>
 <summary><b>Example 3: SN2 on a hindered 2° substrate</b></summary>
 
 **Question:** (1S,2S)-1-bromo-2-methylcyclohexane is treated with KCN (strong nucleophile) in DMSO. What happens?

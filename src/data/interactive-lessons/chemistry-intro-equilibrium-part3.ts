@@ -221,7 +221,7 @@ For each species, determine whether it appears in the equilibrium expression.
       id: 'ie3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Heterogeneous Equilibrium** ✅
+**Part Check: Heterogeneous Equilibrium** ✅
       `,
       exercise: {
         questions: [

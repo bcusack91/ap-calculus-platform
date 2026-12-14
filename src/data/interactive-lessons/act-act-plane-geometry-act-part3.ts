@@ -117,7 +117,7 @@ A rectangle's length is 2 more than its width, and its diagonal is 10. Find the 
           },
           {
             question: 'A square has a diagonal of length 10. What is the area of the square?',
-            options: ['$50\\sqrt{2}$', '50', '100', '200'],
+            options: ['$50\\sqrt{2}$', '$50$', '$100$', '$200$'],
             correctAnswer: 1,
             explanation: `The side is $\\frac{10}{\\sqrt{2}} = 5\\sqrt{2}$, so the area is $(5\\sqrt{2})^2 = 50$; equivalently, Area $= \\frac{d^2}{2} = 50$. Squaring the diagonal as if it were a side gives 100. Multiplying by $\\sqrt{2}$ instead of dividing makes the side $10\\sqrt{2}$ and the area 200. Multiplying the side $5\\sqrt{2}$ by the diagonal 10 gives $50\\sqrt{2}$, but area is side times side.`
           },

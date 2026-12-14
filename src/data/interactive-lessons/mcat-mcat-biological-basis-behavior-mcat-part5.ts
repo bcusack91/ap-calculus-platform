@@ -64,31 +64,7 @@ $$\\text{Phenotype} = \\text{Genotype} \\times \\text{Environment (gene–enviro
 
 **(c) Yes.** Voluntary commands descend from the brain through the cord and leave by the intact ventral roots, so the efferent path still works.
 
-**(d) No.** The same afferent fibers also carry the pain signal up to the brain. Reflex and conscious pain share the afferent limb and split only inside the cord.
-
-**Problem 2.** A study reports that a trait has a heritability of 0.6 in a population.
-
-- **(a)** What does the 0.6 mean?
-- **(b)** Does it mean each person's trait is "60% genetic"?
-- **(c)** Does it mean environment is unimportant, or that the trait is fixed?
-- **(d)** Would the same estimate hold in a different environment?
-
-**(a) Population variance.** About 60% of the VARIANCE in the trait ACROSS the population is attributable to genetic differences.
-
-**(b) No.** Heritability describes population variance, not the make-up of one person's trait.
-
-**(c) No.** A heritable trait can still be shaped by environment; heritability does not make it fixed or unchangeable.
-
-**(d) Not necessarily.** Heritability is population- and environment-specific; change the environment and the estimate can change.
-
-**Problem 3.** A gene variant raises depression risk ONLY in people who also experience severe early-life stress; neither factor alone has much effect.
-
-- **(a)** What is this phenomenon called?
-- **(b)** What does it imply about "nature vs. nurture"?
-
-**(a) Gene–environment interaction.** The genotype's effect depends on the environment, and vice versa.
-
-**(b) Joint causes.** Behavior arises from the JOINT action of genes and environment, not either alone, which undermines strict "nature vs. nurture" framings. This interactionist view is the one the MCAT favors over single-cause explanations.`
+**(d) No.** The same afferent fibers also carry the pain signal up to the brain. Reflex and conscious pain share the afferent limb and split only inside the cord.`
     },
     {
       id: 'bbb5-quiz1',
@@ -119,6 +95,33 @@ $$\\text{Phenotype} = \\text{Genotype} \\times \\text{Environment (gene–enviro
           }
         ]
       }
+    },
+    {
+      id: 'bbb5-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A study reports that a trait has a heritability of 0.6 in a population.
+
+- **(a)** What does the 0.6 mean?
+- **(b)** Does it mean each person's trait is "60% genetic"?
+- **(c)** Does it mean environment is unimportant, or that the trait is fixed?
+- **(d)** Would the same estimate hold in a different environment?
+
+**(a) Population variance.** About 60% of the VARIANCE in the trait ACROSS the population is attributable to genetic differences.
+
+**(b) No.** Heritability describes population variance, not the make-up of one person's trait.
+
+**(c) No.** A heritable trait can still be shaped by environment; heritability does not make it fixed or unchangeable.
+
+**(d) Not necessarily.** Heritability is population- and environment-specific; change the environment and the estimate can change.
+
+**Problem 3.** A gene variant raises depression risk ONLY in people who also experience severe early-life stress; neither factor alone has much effect.
+
+- **(a)** What is this phenomenon called?
+- **(b)** What does it imply about "nature vs. nurture"?
+
+**(a) Gene–environment interaction.** The genotype's effect depends on the environment, and vice versa.
+
+**(b) Joint causes.** Behavior arises from the JOINT action of genes and environment, not either alone, which undermines strict "nature vs. nurture" framings. This interactionist view is the one the MCAT favors over single-cause explanations.`
     },
     {
       id: 'bbb5-summary',

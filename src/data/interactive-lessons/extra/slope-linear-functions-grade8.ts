@@ -642,7 +642,7 @@ A taxi charges \\$3 to start plus \\$2 per mile: $y = 2x + 3$, where $x$ is mile
       {
         id: 'slf5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

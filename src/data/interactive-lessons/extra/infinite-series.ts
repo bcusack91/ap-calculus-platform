@@ -653,12 +653,12 @@ You've covered the full arc: series and partial sums, summation notation, common
 
 > 💡 One last reminder before the quiz: an infinite sum *can* be finite — but only when the terms shrink fast enough, i.e. when $|r| < 1$. Keep that test front and center.
 
-Finish strong with the Exit Quiz below. ✅`,
+Finish strong with the Part Check below. ✅`,
       },
       {
         id: 'is5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

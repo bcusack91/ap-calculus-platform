@@ -164,7 +164,7 @@ The regression always produces *some* exponential curve. Whether that curve is a
       id: 'elm2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

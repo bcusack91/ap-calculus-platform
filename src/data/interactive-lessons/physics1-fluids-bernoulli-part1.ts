@@ -1,3 +1,5 @@
+import { bernoulliPipeFig } from './physics1-figures'
+
 export const physics1FluidsBernoulliPart1Data = {
   topicSlug: 'fluids-bernoulli',
   sections: [
@@ -21,6 +23,7 @@ Bernoulli's Equation captures conservation of energy for a flowing fluid. It's t
     {
       id: 'fbe1-equation',
       type: 'text' as const,
+      figure: bernoulliPipeFig,
       content: `
 ## Bernoulli's Equation
 
@@ -69,7 +72,7 @@ It's just **energy conservation per unit volume** of fluid.
               'The definition of pressure'
             ],
             correctAnswer: 1,
-            explanation: 'Each term has units of Pa = $J/m^{3}$ = energy per unit volume, and the sum is constant along a streamline. (Conservation of mass in a pipe is the continuity equation.)'
+            explanation: 'Each term has units of Pa = $\\text{J/m}^{3}$ = energy per unit volume, and the sum is constant along a streamline. (Conservation of mass in a pipe is the continuity equation.)'
           },
           {
             question: 'Bernoulli\'s equation requires the fluid to be:',
@@ -131,7 +134,7 @@ Calculate each TERM of Bernoulli at the given point — answer in pascals.
             label: 'In Bernoulli, the units of every term are:',
             options: ['Joules', 'Newtons', 'Pascals', 'Watts'],
             correctIndex: 2,
-            explanation: 'Each term is energy per unit volume = $J/m^{3}$ = Pa.'
+            explanation: 'Each term is energy per unit volume = $\\text{J/m}^{3}$ = Pa.'
           },
           {
             label: 'For Bernoulli to apply, the flow must be:',
@@ -141,7 +144,7 @@ Calculate each TERM of Bernoulli at the given point — answer in pascals.
           },
           {
             label: 'A reservoir surface open to air has $P =$:',
-            options: ['0', '$\\tfrac{1}{2}\\rho v^2$', '$P_{atm}$', '$\\rho g h$'],
+            options: ['$0$', '$\\tfrac{1}{2}\\rho v^2$', '$P_{atm}$', '$\\rho g h$'],
             correctIndex: 2,
             explanation: 'The free surface of a tank has atmospheric pressure on it.'
           },
@@ -158,7 +161,7 @@ Calculate each TERM of Bernoulli at the given point — answer in pascals.
       id: 'fbe1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Bernoulli Setup** ✅
+**Part Check: Bernoulli Setup** ✅
       `,
       exercise: {
         questions: [

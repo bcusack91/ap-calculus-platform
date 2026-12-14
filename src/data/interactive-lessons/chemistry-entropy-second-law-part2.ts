@@ -235,7 +235,7 @@ Type "+" or "−" for the sign of $\\Delta S$:
       id: 'en2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Predicting Entropy** ✅
+**Part Check: Predicting Entropy** ✅
       `,
       exercise: {
         questions: [

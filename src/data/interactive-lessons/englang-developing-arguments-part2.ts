@@ -19,7 +19,12 @@ export const englangDevelopingArgumentsPart2Data = {
 | Developing Through Definition: Douglass on "Self-Made Men" |
 
 > 🔑 **Key Concept:** The argument essay (Question 3) is the only essay on the exam that hands you **no sources**. Every example, every distinction, and every line of reasoning has to come from what you already know. Classical rhetoric called this stage **invention**: finding what can be said before deciding how to say it. This part teaches a repeatable invention routine and one of the most useful ways to develop a position, **definition**, using a lecture that Frederick Douglass delivered for more than thirty years.
-
+`
+    },
+    {
+      id: 'englangd2-intro-2',
+      type: 'text' as const,
+      content: `
 ## 📖 Reading a Q3 Prompt Before You Answer It
 
 A Question 3 prompt usually quotes or summarizes a claim, often from a well-known writer, and then asks you to "write an essay that argues your position" on it, frequently "on the extent to which" the claim is valid or on the value of something it names. Here is a practice prompt in that format.
@@ -98,7 +103,34 @@ Each question opens a different kind of development. Together they make a ready-
 | **So what?** | Implication | If we over-credit or under-credit individuals, what follows for how we treat people? |
 
 Douglass's third and fourth questions are the ones students skip. "What surrounds it?" keeps an argument from treating a person as if they lived in a vacuum, and "Who objects?" builds the counterargument into the plan instead of bolting it on at the end.
-
+`
+    },
+    {
+      id: 'englangd2-invent-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `On the practice prompt, a student jots: "Which teachers, scholarships or laws made one person's hard work pay off?" This note comes from which of Douglass's questions, and what development does it produce?`,
+            options: [
+              `What causes it, producing an analysis of cause and effect`,
+              `Who objects and why, producing a complication to answer`,
+              `What is it, producing a definition with a distinction drawn`,
+              `What surrounds it, producing context and conditions`
+            ],
+            correctAnswer: 3,
+            explanation: `The lesson's table applies "What surrounds it?" to the prompt by asking which institutions or people make individual effort pay off, which matches the note. The causes question is tempting, but it weighs effort, talent, luck and help as sources of success rather than the institutions around a person.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangd2-invent-2',
+      type: 'text' as const,
+      content: `
 ## Testing Evidence Before You Commit to It
 
 The routine produces a pile of possible evidence. Most writers grab the first three examples that seem to agree with them. Stronger writers ask a sharper question of each one: **does this example test my claim, or does it only illustrate it?** An illustration shows the claim in action. A test is an example where the claim could have failed, which is why it persuades.
@@ -172,7 +204,12 @@ A **solecism** is a mistake in grammar or logic. Douglass opens by conceding tha
 > I believe in individuality, but individuals are, to the mass, like waves to the ocean.
 
 > We differ as the waves, but are one as the sea.
-
+`
+    },
+    {
+      id: 'englangd2-define-2',
+      type: 'text' as const,
+      content: `
 ### Move 2: Keep the Term, for a Stated Purpose
 
 > Nevertheless, the title of my lecture is eminently descriptive of a class and is, moreover, a fit and convenient one for my purpose, in illustrating the idea which I have in view.
@@ -184,29 +221,6 @@ The word "Nevertheless" turns the concession into a **stipulation**: the term is
 > They are the men who owe little or nothing to birth, relationship, friendly surroundings; to wealth inherited or to early approved means of education
 
 This is a **negative definition**: it marks the class by the advantages its members did **not** have. Notice the qualifier "little or nothing." Douglass has already said nobody owes nothing to others, so he defines self-made people by **degree**, which is exactly what a "to what extent" prompt asks for.
-
-### Move 4: Fix the Definition in an Image
-
-> In fact they are the men who are not brought up but who are obliged to come up
-
-> If they have travelled far, they have made the road on which they travelled. If they have ascended high, they have built their own ladder.
-
-The paired verbs ("brought up" against "come up") compress the definition into a phrase the audience can remember. Then the definition widens to include the audience in front of him:
-
-> Such men as these, whether found in one position or another, whether in the college or in the factory; whether professors or plowmen; whether Caucasian or Indian; whether Anglo-Saxon or Anglo-African, are self-made men
-
-Speaking at a school for Native American students, Douglass places them explicitly inside the class he is praising. A definition can do audience work as well as logical work.
-
-### Using Definition in Your Own Essay
-
-| Definition move | Sentence frame | Where it goes |
-|---|---|---|
-| **Concede the term's limit** | "Strictly speaking, no one is ___; but the word still names something real: ___." | Introduction or first body paragraph |
-| **Stipulate a sense** | "By ___ I mean ___, not ___." | Right after the thesis |
-| **Define negatively** | "___ is marked less by what it has than by what it lacks: ___." | Body paragraph that sets the standard |
-| **Define by degree** | "The question is not whether ___, but how much." | Thesis or turn to counterargument |
-
-> 🔑 **AP Connection:** Definition is development, not decoration. A definition earns its place only if the essay **uses** it: every later example should be measured against it. Opening with a dictionary entry ("Webster's defines success as...") is not this move, because it defines a word without deciding anything about the argument.
 `
     },
     {
@@ -238,7 +252,46 @@ Speaking at a school for Native American students, Douglass places them explicit
             ],
             correctAnswer: 0,
             explanation: 'Having just said no one is wholly independent, Douglass defines the class by degree, so a person who received some help can still belong. The phrase does not deny the class exists, the list of advantages comes after it, and it is not a line between rich and poor births.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangd2-define-3',
+      type: 'text' as const,
+      content: `
+### Move 4: Fix the Definition in an Image
+
+> In fact they are the men who are not brought up but who are obliged to come up
+
+> If they have travelled far, they have made the road on which they travelled. If they have ascended high, they have built their own ladder.
+
+The paired verbs ("brought up" against "come up") compress the definition into a phrase the audience can remember. Then the definition widens to include the audience in front of him:
+
+> Such men as these, whether found in one position or another, whether in the college or in the factory; whether professors or plowmen; whether Caucasian or Indian; whether Anglo-Saxon or Anglo-African, are self-made men
+
+Speaking at a school for Native American students, Douglass places them explicitly inside the class he is praising. A definition can do audience work as well as logical work.
+
+### Using Definition in Your Own Essay
+
+| Definition move | Sentence frame | Where it goes |
+|---|---|---|
+| **Concede the term's limit** | "Strictly speaking, no one is ___; but the word still names something real: ___." | Introduction or first body paragraph |
+| **Stipulate a sense** | "By ___ I mean ___, not ___." | Right after the thesis |
+| **Define negatively** | "___ is marked less by what it has than by what it lacks: ___." | Body paragraph that sets the standard |
+| **Define by degree** | "The question is not whether ___, but how much." | Thesis or turn to counterargument |
+
+> 🔑 **AP Connection:** Definition is development, not decoration. A definition earns its place only if the essay **uses** it: every later example should be measured against it. Opening with a dictionary entry ("Webster's defines success as...") is not this move, because it defines a word without deciding anything about the argument.
+`
+    },
+    {
+      id: 'englangd2-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'A student writing on the practice prompt wants to develop the essay through definition. Which sentence best does so?',
             options: [

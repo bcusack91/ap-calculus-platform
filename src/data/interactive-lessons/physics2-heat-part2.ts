@@ -139,7 +139,7 @@ Use $Q = mc\\Delta T$. Round answers to the nearest whole number.
       id: 'ht2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Specific Heat Mastery**
+**Part Check: Specific Heat Mastery**
       `,
       exercise: {
         questions: [

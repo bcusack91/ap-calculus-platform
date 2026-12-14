@@ -1,3 +1,5 @@
+import { enthalpyLevelsFig } from './chem-figures'
+
 export const chemEnthalpyCalorimetryPart1Data = {
   topicSlug: 'enthalpy-calorimetry',
   sections: [
@@ -103,6 +105,7 @@ $$\\text{6CO}_2(g) + 6\\text{H}_2\\text{O}(l) \\rightarrow \\text{C}_6\\text{H}_
     },
     {
       id: 'eh1-energy-diagrams',
+      figure: enthalpyLevelsFig,
       type: 'text' as const,
       content: `
 ## 📌 Energy Diagrams
@@ -242,7 +245,7 @@ Type "exothermic" or "endothermic" for each process:
       id: 'eh1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Energy Fundamentals** ✅
+**Part Check: Energy Fundamentals** ✅
       `,
       exercise: {
         questions: [

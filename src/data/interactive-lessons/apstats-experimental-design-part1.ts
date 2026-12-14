@@ -1,8 +1,11 @@
+import { crdDrugFig } from './stats-figures'
+
 export const apStatsExpDesignPart1Data = {
   topicSlug: 'experimental-design-apstats',
   sections: [
     {
       id: 'experimentaldesign-p1-intro',
+      figure: crdDrugFig,
       type: 'text' as const,
       content: `# 🔬 Experimental Design
 

@@ -915,12 +915,12 @@ These three quick calculations touch every skill in the lesson: the power rule w
         type: 'text' as const,
         content: `## You're Ready
 
-Everything in this lesson reduces to one idea: **integration reverses differentiation.** Recognize the derivative pattern, run it backward, add $C$, and verify by differentiating. The Exit Quiz below confirms you've got it.`,
+Everything in this lesson reduces to one idea: **integration reverses differentiation.** Recognize the derivative pattern, run it backward, add $C$, and verify by differentiating. The Part Check below confirms you've got it.`,
       },
       {
         id: 'ind-int-7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

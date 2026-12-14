@@ -40,7 +40,34 @@ In 1888 George Bainton, an Englishman compiling a book of advice for young write
 *Quotation books often print "it's" for "'tis"; the wording above is the 1890 printing.*
 
 The comparison is itself a lesson in diction. A lightning-bug and lightning share a name and a glow. One is a flicker in the yard; the other splits a tree. An "almost right" word, such as *affected* where you meant *priced out*, shares a general meaning with the right one but delivers a fraction of its force.
-
+`
+    },
+    {
+      id: 'englangs2-sources-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In context, Twain's contrast between "the lightning-bug and the lightning" suggests that an almost right word`,
+            options: [
+              `shares the right word's general sense but only part of its force`,
+              `conveys the opposite of the meaning the writer intended to express`,
+              `pleases the reader more than the forceful right word would have done`,
+              `differs from the right word in its sound while keeping its full meaning`
+            ],
+            correctAnswer: 0,
+            explanation: `The lesson notes that a lightning-bug and lightning share a name and a glow, yet one is a flicker and the other splits a tree, just as an almost right word shares a general meaning but delivers a fraction of the force. The two are related, not opposites, so the contrast is about degree of force.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs2-sources-2',
+      type: 'text' as const,
+      content: `
 ### William Strunk Jr., 1918
 
 Strunk, a Cornell professor, printed *The Elements of Style* for his own students in 1918. Three of his entries apply directly to diction in an argument.
@@ -74,6 +101,28 @@ His own illustration: "A period of unfavorable weather set in" becomes "It raine
 `
     },
     {
+      id: 'englangs2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Applying Strunk\'s advice to put statements in positive form, the best revision of "The council did not have much confidence in the report" is',
+            options: [
+              'The council distrusted the report.',
+              'The council was not very sure of the report.',
+              'The council had little confidence at all in it.',
+              'The council did not fully trust the report.'
+            ],
+            correctAnswer: 0,
+            explanation: 'A single positive verb states what the council did think, which is Strunk\'s own pairing of "did not have much confidence in" with "distrusted." The other versions keep the hesitating negative or water it down with "little" and "not very."'
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs2-decisions',
       type: 'text' as const,
       content: `
@@ -99,7 +148,34 @@ Weak drafts lean on *is*, *has*, *shows*, and *there is*. A precise verb can do 
 | The report shows the plan's flaws. | The report **exposes** the plan's flaws. | The flaws were hidden |
 | The mayor has a different view. | The mayor **concedes** the point but **disputes** the cost. | Two distinct stances |
 | There is a problem with the data. | The data **omit** night riders. | The exact problem |
-
+`
+    },
+    {
+      id: 'englangs2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'A draft reads: "The new policy had a big effect on a lot of people in our town." Which revision best follows the advice to prefer the specific to the general?',
+            options: [
+              'The policy had a significant impact on a substantial portion of our town.',
+              'The policy closed the east-side branch library on weeknights after six.',
+              'The policy was felt in a variety of ways by many different people here.',
+              'The policy had a truly major and serious effect on many local residents.'
+            ],
+            correctAnswer: 1,
+            explanation: 'Naming the branch, the side of town, and the hours turns a vague effect into a concrete one the reader can picture and weigh. The other revisions only swap in longer abstract words such as "significant impact" or add intensifiers, so they stay just as general.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs2-decisions-2',
+      type: 'text' as const,
+      content: `
 ### 3. Which Register?
 
 **Register** is the level of formality. AP readers reward a voice that is formal but plain: the register of a thoughtful op-ed, not a text message and not a legal brief.
@@ -128,34 +204,23 @@ A loaded word can win a sentence and lose the argument. Calling a budget cut "gu
 `
     },
     {
-      id: 'englangs2-quiz1',
+      id: 'englangs2-decisions-check-2',
       type: 'multiple-choice' as const,
       content: `
-**Check Your Understanding** 🎯
+**Check Your Reading** 🎯
       `,
       exercise: {
         questions: [
           {
-            question: 'A draft reads: "The new policy had a big effect on a lot of people in our town." Which revision best follows the advice to prefer the specific to the general?',
+            question: `A student arguing against a library budget cut writes that the council plans to "gut" library funding. Based on the lesson, the main risk of this word is that it`,
             options: [
-              'The policy had a significant impact on a substantial portion of our town.',
-              'The policy closed the east-side branch library on weeknights after six.',
-              'The policy was felt in a variety of ways by many different people here.',
-              'The policy had a truly major and serious effect on many local residents.'
+              `sounds inflated, so readers must translate an academic term into plain words`,
+              `pleases readers who already agree but shows skeptical readers a slanted case`,
+              `is too casual for an AP essay, in the same way as calling students "kids"`,
+              `carries a favorable connotation that undercuts the student's opposition`
             ],
             correctAnswer: 1,
-            explanation: 'Naming the branch, the side of town, and the hours turns a vague effect into a concrete one the reader can picture and weigh. The other revisions only swap in longer abstract words such as "significant impact" or add intensifiers, so they stay just as general.'
-          },
-          {
-            question: 'Applying Strunk\'s advice to put statements in positive form, the best revision of "The council did not have much confidence in the report" is',
-            options: [
-              'The council distrusted the report.',
-              'The council was not very sure of the report.',
-              'The council had little confidence at all in it.',
-              'The council did not fully trust the report.'
-            ],
-            correctAnswer: 0,
-            explanation: 'A single positive verb states what the council did think, which is Strunk\'s own pairing of "did not have much confidence in" with "distrusted." The other versions keep the hesitating negative or water it down with "little" and "not very."'
+            explanation: `The lesson lists "gut" as the unfavorable word for reducing funding and warns that it may please readers who already agree while a skeptical reader notices "the thumb on the scale." The problem is slanted connotation, not inflated register, since "gut" is short and blunt.`
           }
         ]
       }
@@ -226,7 +291,12 @@ None of these tones is correct in the abstract. A letter to a skeptical principa
 ### The Revision (student model)
 
 > Ridership counts measure how many people a bus carries; they say nothing about what the ride is worth. The 11:40 route past the county hospital may carry only a dozen passengers, but those passengers are night-shift aides, line cooks, and janitors, workers whose shifts end after the last train and who cannot absorb a forty-dollar cab fare. For them the late bus is not a convenience; it is the reason they can keep the job. A city that cuts the route to save money has not trimmed waste. It has moved the cost onto the people least able to pay it.
-
+`
+    },
+    {
+      id: 'englangs2-revision-2',
+      type: 'text' as const,
+      content: `
 ### What Changed
 
 | Draft | Revision | Decision |

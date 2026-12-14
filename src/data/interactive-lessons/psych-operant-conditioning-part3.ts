@@ -176,7 +176,7 @@ Type the exact term.
       exercise: {
         questions: [
           {
-            question: 'A company fines employees $50 every time they arrive late. Tardiness decreases initially, but after a few months, some employees start calling in sick instead of arriving late. This outcome best illustrates:',
+            question: 'A company fines employees \\$50 every time they arrive late. Tardiness decreases initially, but after a few months, some employees start calling in sick instead of arriving late. This outcome best illustrates:',
             options: [
               'Positive reinforcement — the fine motivated employees to value punctuality',
               'A limitation of punishment — it suppressed lateness but bred avoidance',

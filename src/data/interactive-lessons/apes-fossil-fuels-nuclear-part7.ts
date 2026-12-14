@@ -181,7 +181,7 @@ Enter numbers only. (Illustrative data.)
         hint1: '0.40 × 0.95, then convert to a percent.',
         hint2: '87 ÷ 29 = 3 half-lives.',
         hint3: 'kWh = 300,000 kW × 6,000 h. Multiply by 490 g, then divide by 1,000,000 g per tonne.',
-        explanation: '1) 0.40 × 0.95 = 0.38 = 38 percent. 2) 120 → 60 → 30 → 15 g. 3) 1.8 × 10^9 kWh × 490 g = 8.82 × 10^11 g = 882,000 t.'
+        explanation: '1) 0.40 × 0.95 = 0.38 = 38 percent. 2) 120 → 60 → 30 → 15 g. 3) $1.8 \\times 10^{9}$ kWh × 490 g = $8.82 \\times 10^{11}$ g = 882,000 t.'
       }
     },
     {

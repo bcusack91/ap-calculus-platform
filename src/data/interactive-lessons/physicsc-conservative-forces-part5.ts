@@ -1,3 +1,5 @@
+import { pathIndependenceFig } from './physics1-figures'
+
 export const physCConsForcePart5Data = {
   topicSlug: "conservative-forces-physics-c",
   sections: [
@@ -97,6 +99,7 @@ For a force that varies with position in one dimension, the work is the **area**
     {
       id: 'cf5-applications',
       type: 'text' as const,
+      figure: pathIndependenceFig,
       content: `## Applications of Path Independence
 
 ### Work Done by Gravity on Any Path

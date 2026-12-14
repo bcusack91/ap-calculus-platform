@@ -26,9 +26,35 @@ with $k = 9.0 \\times 10^9\\;\\text{N}\\cdot\\text{m}^2/\\text{C}^2$, and $U = 0
 
 - **The signs go IN.** Coulomb's law is used with magnitudes, and you get the direction from like or unlike. Here the sign of each charge stays in the formula, because the sign of $U$ carries meaning.
 - **A scalar, in joules.** $U$ has no direction, and it belongs to the PAIR, not to either charge alone.
-- **$1/r$, not $1/r^2$.** Halve the separation and $U$ doubles, while the force quadruples.
-
-**Reading the sign**
+- **$1/r$, not $1/r^2$.** Halve the separation and $U$ doubles, while the force quadruples.`
+    },
+    {
+      id: 'esp1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Electric Potential Energy** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Two like ions, repelling with force $F$, are pushed together until the force between them has grown to $16F$. If the pair's potential energy was $U$ at the start, it is now:`,
+            options: [`$4U$`, `$16U$`, `$U/4$`, `$U/16$`],
+            correctAnswer: 0,
+            yield: 'ULTRA_HIGH',
+            explanation: `Force goes as $1/r^2$, so a force of $16F$ means the separation is 4 times smaller. Energy goes as $1/r$, so it rises to $4U$. $16U$ gives the energy the force's inverse-square law, and the two fractions have the energy of like charges falling as they are pushed together.`
+          },
+          {
+            question: `In a salt crystal a sodium ion (charge $+e$) and a chloride ion (charge $-e$) sit $3.0 \\times 10^{-10}\\;\\text{m}$ apart. Treating them as point charges, with $k = 9.0 \\times 10^9\\;\\text{N}\\cdot\\text{m}^2/\\text{C}^2$ and $e = 1.6 \\times 10^{-19}\\;\\text{C}$, the pair's potential energy is closest to:`,
+            options: [`$7.7 \\times 10^{-19}\\;\\text{J}$`, `$-2.6 \\times 10^{-9}\\;\\text{J}$`, `$-7.7 \\times 10^{-19}\\;\\text{J}$`, `$-4.8\\;\\text{J}$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$U = kq_1q_2/r = (9.0 \\times 10^9)(1.6 \\times 10^{-19})(-1.6 \\times 10^{-19})/(3.0 \\times 10^{-10}) = -7.7 \\times 10^{-19}\\;\\text{J}$, negative because unlike charges form a bound pair. The positive value drops the sign as if this were Coulomb's law with magnitudes, $-2.6 \\times 10^{-9}$ divides by $r^2$, and $-4.8$ uses only one factor of $e$.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'esp1-intro-2',
+      type: 'text' as const,
+      content: `**Reading the sign**
 
 | Pair | Sign of $U$ | What it means | If released |
 |---|---|---|---|
@@ -47,9 +73,9 @@ The two are equal and opposite. Push two protons closer: $U$ rises, you do posit
 **Three or more charges.** Add the energy of EVERY pair once, with signs. Three charges make three pairs: $U_{\\text{total}} = U_{12} + U_{13} + U_{23}$. The total is the work needed to assemble the arrangement from far apart.`
     },
     {
-      id: 'esp1-quiz1',
+      id: 'esp1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Electric Potential Energy** 🎯`,
+      content: `**Quick check: Reading the sign** 🎯`,
       exercise: {
         questions: [
           {
@@ -58,20 +84,6 @@ The two are equal and opposite. Push two protons closer: $U$ rises, you do posit
             correctAnswer: 3,
             yield: 'ULTRA_HIGH',
             explanation: `For unlike charges $U = kq_1q_2/r$ is negative, and a smaller $r$ makes it more negative, so $U$ falls; the field does positive work, $W = -\\Delta U$, as the charges move the way the force pulls them. Rising with closeness is what happens for two LIKE charges. $U$ depends on $r$ as well as on the charges, and zero is the value far apart, not close together.`
-          },
-          {
-            question: `Two like ions, repelling with force $F$, are pushed together until the force between them has grown to $16F$. If the pair's potential energy was $U$ at the start, it is now:`,
-            options: [`$4U$`, `$16U$`, `$U/4$`, `$U/16$`],
-            correctAnswer: 0,
-            yield: 'ULTRA_HIGH',
-            explanation: `Force goes as $1/r^2$, so a force of $16F$ means the separation is 4 times smaller. Energy goes as $1/r$, so it rises to $4U$. $16U$ gives the energy the force's inverse-square law, and the two fractions have the energy of like charges falling as they are pushed together.`
-          },
-          {
-            question: `In a salt crystal a sodium ion (charge $+e$) and a chloride ion (charge $-e$) sit $3.0 \\times 10^{-10}\\;\\text{m}$ apart. Treating them as point charges, with $k = 9.0 \\times 10^9\\;\\text{N}\\cdot\\text{m}^2/\\text{C}^2$ and $e = 1.6 \\times 10^{-19}\\;\\text{C}$, the pair's potential energy is closest to:`,
-            options: [`$7.7 \\times 10^{-19}\\;\\text{J}$`, `$-2.6 \\times 10^{-9}\\;\\text{J}$`, `$-7.7 \\times 10^{-19}\\;\\text{J}$`, `$-4.8\\;\\text{J}$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `$U = kq_1q_2/r = (9.0 \\times 10^9)(1.6 \\times 10^{-19})(-1.6 \\times 10^{-19})/(3.0 \\times 10^{-10}) = -7.7 \\times 10^{-19}\\;\\text{J}$, negative because unlike charges form a bound pair. The positive value drops the sign as if this were Coulomb's law with magnitudes, $-2.6 \\times 10^{-9}$ divides by $r^2$, and $-4.8$ uses only one factor of $e$.`
           },
           {
             question: `Charges $+q$, $+q$ and $-q$ sit at the corners of an equilateral triangle with sides of length $d$. What is the total electric potential energy of the arrangement?`,
@@ -106,9 +118,12 @@ $$V = k\\frac{q_1}{r_1} + k\\frac{q_2}{r_2} + \\dots$$
 
 No components and no angles; all you need is each charge's own distance to the point. This makes potential far easier to add than field.
 
-**Only differences matter.** What moves charges and stores energy is the potential difference $\\Delta V = V_B - V_A$, often called voltage. Where $V = 0$ is a choice: far from all charges for point charges, the ground wire in a circuit, the fluid outside the cell in physiology.
-
-### Potential vs. Potential Energy
+**Only differences matter.** What moves charges and stores energy is the potential difference $\\Delta V = V_B - V_A$, often called voltage. Where $V = 0$ is a choice: far from all charges for point charges, the ground wire in a circuit, the fluid outside the cell in physiology.`
+    },
+    {
+      id: 'esp1-potential-2',
+      type: 'text' as const,
+      content: `### Potential vs. Potential Energy
 
 This is the number one trap of the topic. The two names sound alike, but they are different quantities with different units.
 
@@ -149,6 +164,29 @@ Between two unlike charges of different size, $V = 0$ where $k q_1/r_1 = k|q_2|/
 <!-- /yield -->`
     },
     {
+      id: 'esp1-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Potential vs. Potential Energy** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Two equal positive charges $+Q$ are fixed a distance $2r$ apart. At the point midway between them:`,
+            options: [`$E = 0$ and $V = 0$`, `$E = 2kQ/r^2$ and $V = 0$`, `$E = 2kQ/r^2$ and $V = 2kQ/r$`, `$E = 0$ and $V = 2kQ/r$`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `The two fields at the midpoint are equal in size and opposite in direction, so they cancel: $E = 0$. Potentials are signed numbers, and both are positive, so they add to $2kQ/r$. A zero field with a zero potential assumes one implies the other, and a field of $2kQ/r^2$ with $V = 0$ is the pattern for $+Q$ and $-Q$.`
+          },
+          {
+            question: `Point P is $0.20\\;\\text{m}$ from a $+4.0\\;\\text{nC}$ charge and $0.30\\;\\text{m}$ from a $-2.0\\;\\text{nC}$ charge. What is the electric potential at P? ($k = 9.0 \\times 10^9\\;\\text{N}\\cdot\\text{m}^2/\\text{C}^2$)`,
+            options: [`$120\\;\\text{V}$`, `$240\\;\\text{V}$`, `$700\\;\\text{V}$`, `$180\\;\\text{V}$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `$V = \\dfrac{(9.0 \\times 10^9)(4.0 \\times 10^{-9})}{0.20} + \\dfrac{(9.0 \\times 10^9)(-2.0 \\times 10^{-9})}{0.30} = 180 - 60 = 120\\;\\text{V}$. $240\\;\\text{V}$ drops the minus sign of the negative charge, $700\\;\\text{V}$ divides by $r^2$ as for a field ($900 - 200$), and $180\\;\\text{V}$ leaves the negative charge out.`
+          }
+        ]
+      }
+    },
+    {
       id: 'esp1-worked',
       type: 'text' as const,
       content: `### Worked Example — Pushing Two Charges Together
@@ -186,9 +224,9 @@ Between two unlike charges of different size, $V = 0$ where $k q_1/r_1 = k|q_2|/
 **(d) An electron at P.** $U = qV = (-1.6 \\times 10^{-19})(54) = -8.6 \\times 10^{-18}\\;\\text{J}$. The potential at P is positive, yet the electron's potential energy there is negative: $V$ belongs to the point, $U$ to the charge you put there.`
     },
     {
-      id: 'esp1-quiz2',
+      id: 'esp1-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Potential vs. Potential Energy** 🎯`,
+      content: `**Quick check: Pushing Two Charges Together** 🎯`,
       exercise: {
         questions: [
           {
@@ -197,20 +235,6 @@ Between two unlike charges of different size, $V = 0$ where $k q_1/r_1 = k|q_2|/
             correctAnswer: 1,
             yield: 'ULTRA_HIGH',
             explanation: `Potential belongs to the point and is set by the source charge alone, so P has one value of $V$ whatever is placed there. Potential energy is $U = qV$, so charges of $+e$ and $-e$ at P have energies of opposite sign, and the work to bring each one in, $qV$, is opposite too. The forces also point opposite ways: the proton is repelled and the electron attracted.`
-          },
-          {
-            question: `Two equal positive charges $+Q$ are fixed a distance $2r$ apart. At the point midway between them:`,
-            options: [`$E = 0$ and $V = 0$`, `$E = 2kQ/r^2$ and $V = 0$`, `$E = 2kQ/r^2$ and $V = 2kQ/r$`, `$E = 0$ and $V = 2kQ/r$`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `The two fields at the midpoint are equal in size and opposite in direction, so they cancel: $E = 0$. Potentials are signed numbers, and both are positive, so they add to $2kQ/r$. A zero field with a zero potential assumes one implies the other, and a field of $2kQ/r^2$ with $V = 0$ is the pattern for $+Q$ and $-Q$.`
-          },
-          {
-            question: `Point P is $0.20\\;\\text{m}$ from a $+4.0\\;\\text{nC}$ charge and $0.30\\;\\text{m}$ from a $-2.0\\;\\text{nC}$ charge. What is the electric potential at P? ($k = 9.0 \\times 10^9\\;\\text{N}\\cdot\\text{m}^2/\\text{C}^2$)`,
-            options: [`$120\\;\\text{V}$`, `$240\\;\\text{V}$`, `$700\\;\\text{V}$`, `$180\\;\\text{V}$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `$V = \\dfrac{(9.0 \\times 10^9)(4.0 \\times 10^{-9})}{0.20} + \\dfrac{(9.0 \\times 10^9)(-2.0 \\times 10^{-9})}{0.30} = 180 - 60 = 120\\;\\text{V}$. $240\\;\\text{V}$ drops the minus sign of the negative charge, $700\\;\\text{V}$ divides by $r^2$ as for a field ($900 - 200$), and $180\\;\\text{V}$ leaves the negative charge out.`
           },
           {
             question: `The potential at a binding site on a membrane protein is $-150\\;\\text{mV}$ relative to a point far away. How much work must an outside agent do to bring a $\\text{Ca}^{2+}$ ion (charge $+2e$) slowly from far away to the site? ($e = 1.6 \\times 10^{-19}\\;\\text{C}$)`,

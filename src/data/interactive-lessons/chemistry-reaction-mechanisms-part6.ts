@@ -68,7 +68,7 @@ $$\\boxed{\\text{Rate} = k\\frac{[\\text{O}_3]^2}{[\\text{O}_2]}}$$
               'rate = k[$O_{3}$]'
             ],
             correctAnswer: 1,
-            explanation: 'Step 1 equilibrium: Keq = [$O_{2}$][O]/[$O_{3}$] → [O] = Keq[$O_{3}$]/[$O_{2}$]. Substituting: rate = $k_{2}$ × Keq[$O_{3}$]/[$O_{2}$] × [$O_{3}$] = k_obs[$O_{3}$]$ {}^{2}$/[$O_{2}$]. This matches the experimental rate law!'
+            explanation: 'Step 1 equilibrium: Keq = [$O_{2}$][O]/[$O_{3}$] → [O] = Keq[$O_{3}$]/[$O_{2}$]. Substituting: rate = $k_{2}$ × Keq[$O_{3}$]/[$O_{2}$] × [$O_{3}$] = $k_{\\text{obs}}$[$O_{3}$]$ {}^{2}$/[$O_{2}$]. This matches the experimental rate law!'
           },
           {
             question: 'The negative order in [$O_{2}$] means:',
@@ -109,8 +109,8 @@ where E = enzyme, S = substrate, ES = enzyme-substrate complex, P = product.
         correctAnswers: ['ES', 'E', 'E,S'],
         hint1: 'ES is produced in Step 1 and consumed in Step 2 → intermediate.',
         hint2: 'E is consumed in Step 1 and regenerated in Step 2 → catalyst (enzyme).',
-        hint3: 'Rate = $k_{2}$[ES]. From equilibrium: [ES] = Keq[E][S]. So Rate = $k_{2}Keq$[E][S] = k_obs[E][S].',
-        explanation: '1) ES is the intermediate. 2) E (enzyme) is the catalyst. 3) Rate = k_obs[E][S]. The enzyme–substrate complex is an example of an intermediate in which the catalyst is bound to the reactant (CED 5.11.A.3).'
+        hint3: 'Rate = $k_{2}$[ES]. From equilibrium: [ES] = Keq[E][S]. So Rate = $k_{2}Keq$[E][S] = $k_{\\text{obs}}$[E][S].',
+        explanation: '1) ES is the intermediate. 2) E (enzyme) is the catalyst. 3) Rate = $k_{\\text{obs}}$[E][S]. The enzyme–substrate complex is an example of an intermediate in which the catalyst is bound to the reactant (CED 5.11.A.3).'
       }
     },
     {
@@ -199,7 +199,7 @@ If reactants start at energy = 0 kJ:
       id: 'rm6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Mechanism Workshop** ✅
+**Part Check: Mechanism Workshop** ✅
       `,
       exercise: {
         questions: [
@@ -212,7 +212,7 @@ If reactants start at energy = 0 kJ:
               'Neither I nor II'
             ],
             correctAnswer: 1,
-            explanation: 'I: Step 1 slow → rate = k[X]$ {}^{2}$ ✗ (missing [Y]). II: Step 2 slow → rate = $k_{2}$[Z][X]. [Z] = Keq[X][Y]. Rate = k_obs[X]$ {}^{2}$[Y] ✓. Only II matches, so choosing both mechanisms is wrong: mechanism I fails Criterion 2.'
+            explanation: 'I: Step 1 slow → rate = k[X]$ {}^{2}$ ✗ (missing [Y]). II: Step 2 slow → rate = $k_{2}$[Z][X]. [Z] = Keq[X][Y]. Rate = $k_{\\text{obs}}$[X]$ {}^{2}$[Y] ✓. Only II matches, so choosing both mechanisms is wrong: mechanism I fails Criterion 2.'
           },
           {
             question: 'A negative-order dependence on a product (like rate ∝ 1/[P]) typically indicates:',

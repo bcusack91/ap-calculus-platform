@@ -16,9 +16,12 @@ No single feature suffices. The working standard combines:
 - **Distress** to the person and/or **impairment** in social, occupational, or daily functioning
 - NOT merely: statistical rarity, social deviance, or conflict with society — unusual beliefs, nonconformity, or protest alone never qualify
 
-The **DSM-5** is the classification standard: **categorical** (diagnosis met or not, via symptom-count and duration criteria), deliberately **atheoretical** about causes. The dominant explanatory frame is **biopsychosocial** — and the **diathesis-stress model** (a predisposition expressed only under sufficient stress) is its workhorse. Contrast with a purely **biomedical** model, which the MCAT usually presents as too narrow.
-
-### Anxiety Disorders (fear/worry disproportionate and impairing)
+The **DSM-5** is the classification standard: **categorical** (diagnosis met or not, via symptom-count and duration criteria), deliberately **atheoretical** about causes. The dominant explanatory frame is **biopsychosocial** — and the **diathesis-stress model** (a predisposition expressed only under sufficient stress) is its workhorse. Contrast with a purely **biomedical** model, which the MCAT usually presents as too narrow.`
+    },
+    {
+      id: 'dis1-intro-2',
+      type: 'text' as const,
+      content: `### Anxiety Disorders (fear/worry disproportionate and impairing)
 
 | Disorder | Core pattern | Discriminating detail |
 |----------|--------------|----------------------|
@@ -50,41 +53,6 @@ Duration boundary: symptoms **> 1 month** = PTSD; a similar picture lasting up t
 <!-- /yield -->`
     },
     {
-      id: 'dis1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — An Emergency-Department Vignette, Fully Read
-
-**Problem 1.** A 23-year-old student has had three episodes in six weeks of abrupt palpitations, breathlessness and a sense of dying, peaking within ten minutes and gone within the hour. Cardiac and thyroid workups are normal. The episodes "come out of nowhere," one waking her from sleep.
-
-- **(a)** What are the episodes themselves?
-- **(b)** Why does the normal medical workup matter?
-- **(c)** What does "out of nowhere," including from sleep, tell you?
-- **(d)** She also has long-standing, manageable nervousness before presentations. Does it justify a social anxiety diagnosis?
-
-**(a) Panic attacks.** An abrupt surge that peaks within minutes and resolves within the hour, a somatic storm, and catastrophic cognition make each episode a panic attack. An attack is an event, not yet a diagnosis.
-
-**(b) Mimics removed.** Cardiac and thyroid disease are the great mimics of panic, and any competent item mentions ruling them out. A normal workup is the vignette's signal to think panic.
-
-**(c) Unexpected attacks.** Attacks without a trigger, even from sleep, are UNEXPECTED. That points away from specific phobia and social anxiety, where attacks are cued by an identifiable trigger.
-
-**(d) No.** Her presentation nervousness is subclinical and situational. It is a distractor planted to invite an unjustified social anxiety diagnosis.
-
-**Problem 2.** The same student, since her first episode six weeks ago, has stopped attending lectures held in the large auditorium, sits near exits, and repeatedly checks her pulse.
-
-- **(a)** Does she now meet criteria for panic disorder?
-- **(b)** What does avoiding the auditorium and sitting near exits signal?
-- **(c)** What cycle keeps the attacks coming?
-- **(d)** Which behavioral treatment follows, and what must happen to the pulse-checking and exit-sitting?
-
-**(a) Yes, from the inter-attack syndrome.** The diagnosis rests on what happens BETWEEN attacks: recurrent unexpected attacks followed by a month-plus of worry about more attacks or maladaptive behavior change. Her six weeks of avoidance and pulse-checking supply it; attacks alone would not suffice.
-
-**(b) Early agoraphobia.** Avoiding places where escape would be hard if an attack struck is early agoraphobic avoidance. If it generalizes to two or more situation types (transit, crowds, leaving home) for 6+ months, agoraphobia becomes a second diagnosis.
-
-**(c) An interoceptive loop.** Bodily sensations → catastrophic appraisal → sympathetic surge → stronger sensations. Each pass through the loop confirms the fear.
-
-**(d) Interoceptive exposure.** Deliberately inducing the feared sensations breaks the association. The safety behaviors must be withdrawn, because they act as negative reinforcers that preserve the fear: the same operant engine as OCD rituals.`
-    },
-    {
       id: 'dis1-quiz1',
       type: 'multiple-choice' as const,
       content: `**DSM Logic, Anxiety & Trauma** 🎯`,
@@ -110,7 +78,36 @@ Duration boundary: symptoms **> 1 month** = PTSD; a similar picture lasting up t
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `The symptom clusters (intrusion, avoidance, negative mood, hyperarousal) are shared; DURATION draws the line — up to one month after trauma is acute stress disorder, beyond one month is PTSD. Adjustment disorder applies after a trauma only when PTSD or acute stress disorder criteria are not met, and both patients meet them; GAD requires pervasive multi-domain worry, not trauma-locked symptoms.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'dis1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — An Emergency-Department Vignette, Fully Read
+
+**Problem 1.** A 23-year-old student has had three episodes in six weeks of abrupt palpitations, breathlessness and a sense of dying, peaking within ten minutes and gone within the hour. Cardiac and thyroid workups are normal. The episodes "come out of nowhere," one waking her from sleep.
+
+- **(a)** What are the episodes themselves?
+- **(b)** Why does the normal medical workup matter?
+- **(c)** What does "out of nowhere," including from sleep, tell you?
+- **(d)** She also has long-standing, manageable nervousness before presentations. Does it justify a social anxiety diagnosis?
+
+**(a) Panic attacks.** An abrupt surge that peaks within minutes and resolves within the hour, a somatic storm, and catastrophic cognition make each episode a panic attack. An attack is an event, not yet a diagnosis.
+
+**(b) Mimics removed.** Cardiac and thyroid disease are the great mimics of panic, and any competent item mentions ruling them out. A normal workup is the vignette's signal to think panic.
+
+**(c) Unexpected attacks.** Attacks without a trigger, even from sleep, are UNEXPECTED. That points away from specific phobia and social anxiety, where attacks are cued by an identifiable trigger.
+
+**(d) No.** Her presentation nervousness is subclinical and situational. It is a distractor planted to invite an unjustified social anxiety diagnosis.`
+    },
+    {
+      id: 'dis1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: An Emergency-Department Vignette, Fully Read** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A political dissident is described by state media as mentally ill because her views are statistically rare and socially disruptive. Under the DSM's working definition of disorder, this attribution fails PRIMARILY because:`,
             options: [`Rarity and social deviance are not disorder absent dysfunction with distress or impairment`, `Mental disorders by definition cannot involve political or ideological beliefs`, `Only biological tests, such as brain imaging or blood markers, can establish a psychiatric diagnosis`, `Her views are held by too many people to count as statistically rare`],
@@ -127,6 +124,24 @@ Duration boundary: symptoms **> 1 month** = PTSD; a similar picture lasting up t
           }
         ]
       }
+    },
+    {
+      id: 'dis1-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** The same student, since her first episode six weeks ago, has stopped attending lectures held in the large auditorium, sits near exits, and repeatedly checks her pulse.
+
+- **(a)** Does she now meet criteria for panic disorder?
+- **(b)** What does avoiding the auditorium and sitting near exits signal?
+- **(c)** What cycle keeps the attacks coming?
+- **(d)** Which behavioral treatment follows, and what must happen to the pulse-checking and exit-sitting?
+
+**(a) Yes, from the inter-attack syndrome.** The diagnosis rests on what happens BETWEEN attacks: recurrent unexpected attacks followed by a month-plus of worry about more attacks or maladaptive behavior change. Her six weeks of avoidance and pulse-checking supply it; attacks alone would not suffice.
+
+**(b) Early agoraphobia.** Avoiding places where escape would be hard if an attack struck is early agoraphobic avoidance. If it generalizes to two or more situation types (transit, crowds, leaving home) for 6+ months, agoraphobia becomes a second diagnosis.
+
+**(c) An interoceptive loop.** Bodily sensations → catastrophic appraisal → sympathetic surge → stronger sensations. Each pass through the loop confirms the fear.
+
+**(d) Interoceptive exposure.** Deliberately inducing the feared sensations breaks the association. The safety behaviors must be withdrawn, because they act as negative reinforcers that preserve the fear: the same operant engine as OCD rituals.`
     },
     {
       id: 'dis1-summary',

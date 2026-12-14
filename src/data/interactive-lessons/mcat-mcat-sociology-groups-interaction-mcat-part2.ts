@@ -27,9 +27,35 @@ The shock-learner experiments (Milgram) shifted the question from peer pressure 
 - the victim's suffering became closer or more visible;
 - defiant peers modeled refusal.
 
-The sociological reading: obedience is a property of the SITUATION'S authority structure far more than of individual character — subjects entered an "agentic state," treating themselves as instruments of another's will.
-
-### Compliance Without Authority — the Foot in the Door
+The sociological reading: obedience is a property of the SITUATION'S authority structure far more than of individual character — subjects entered an "agentic state," treating themselves as instruments of another's will.`
+    },
+    {
+      id: 'grp2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Social Influence & Group Decisions** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In a line-judgment task with an obviously correct answer, a subject conforms to a unanimous wrong majority on public trials but answers correctly when responding in writing. Her public conformity reflected:`,
+            options: [`Informational influence: she doubted her eyes`, `Deindividuation within the anonymous majority`, `Obedience to the experimenter's authority`, `Normative social influence, to avoid disapproval`],
+            correctAnswer: 3,
+            yield: 'ULTRA_HIGH',
+            explanation: `The task was unambiguous and her private (written) answers stayed correct, so the group never changed her belief — she changed only her public behavior to avoid standing alone. That is normative influence's definition. Informational influence requires ambiguity and produces private acceptance; no authority figure issued orders, and her self-awareness was fully intact.`
+          },
+          {
+            question: `Newcomers to an unfamiliar lab copy the safety habits they see colleagues using, and keep those habits even when working alone. This is best explained by:`,
+            options: [`Informational influence, yielding private acceptance`, `Normative influence, yielding only public compliance`, `Obedience to a legitimate authority's orders`, `Group polarization of a shared initial lean`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `In an ambiguous situation others become data, so informational influence changes private belief, which is why the habits persist when no one is watching. Normative influence yields public compliance that fades in private. No one gave orders, so this is not obedience, and polarization describes discussion making a shared view more extreme.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'grp2-intro-2',
+      type: 'text' as const,
+      content: `### Compliance Without Authority — the Foot in the Door
 
 Between conformity and obedience sit compliance techniques: **foot-in-the-door** (small request first, large request later succeeds via self-perception consistency), **door-in-the-face** (large refused request makes the moderate follow-up look reasonable), and **lowballing** (commitment first, costs revealed after). Identify each by the SEQUENCE of requests.
 
@@ -48,6 +74,29 @@ In crowds, anonymity + arousal + diffused responsibility can suspend self-awaren
 - **Groupthink**: cohesive, insulated groups under directive leadership suppress dissent to protect unanimity — symptoms include illusions of invulnerability, self-censorship, "mindguards" (members who shield the leader or group from doubts and contrary information), and stereotyping outsiders. OUTPUT: a defective decision everyone doubts privately. Remedies: devil's advocates, outside opinions, leaders withholding preferences.
 - **Group polarization**: discussion among like-minded people shifts the group AVERAGE toward a more EXTREME version of its initial lean (risky or cautious). Mechanisms: hearing new arguments for the shared side (informational) and one-upping the valued position (normative).
 - Discriminator: groupthink is about suppressed dissent producing a bad consensus; polarization is about shared leanings AMPLIFYING. A jury that started slightly punitive and ends extremely punitive polarized; a cabinet that privately doubted but publicly approved a doomed plan groupthought.`
+    },
+    {
+      id: 'grp2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Compliance Without Authority: the Foot in the Door** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A charity first asks homeowners to display a small window sticker supporting a cause; two weeks later it asks the same homeowners to install a large lawn sign, and they agree at far higher rates than controls. The technique and its usual mechanism are:`,
+            options: [`Foot-in-the-door, working through self-perception`, `Door-in-the-face, working through reciprocal concessions`, `Lowballing, working through commitment to an initial deal`, `Normative influence, working through group pressure`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Small-request-first-then-large is foot-in-the-door; the standard mechanism is self-perception and consistency — the first compliance updates identity ("I'm someone who supports this"), and the larger request cashes in on that identity. Door-in-the-face runs in the opposite order (large refused, then moderate), and lowballing reveals hidden costs after commitment.`
+          },
+          {
+            question: `A jury whose members individually favored moderately high damages awards, after deliberating together, unanimously awards damages far above ANY member's initial figure — with no evidence of suppressed disagreement. This outcome exemplifies:`,
+            options: [`Groupthink, because the verdict was unanimous`, `Social loafing, as members deferred to the loudest juror`, `Group polarization, amplifying the shared initial lean`, `The bystander effect, as responsibility was diffused`],
+            correctAnswer: 2,
+            yield: 'ULTRA_HIGH',
+            explanation: `Everyone leaned the same way beforehand, and deliberation amplified that lean via new same-side arguments and normative one-upping — polarization's exact signature. Groupthink requires suppressed private dissent producing a defective consensus, which the stem explicitly rules out; unanimity alone never diagnoses groupthink. No effort-pooling or helping situation is involved.`
+          }
+        ]
+      }
     },
     {
       id: 'grp2-worked',
@@ -88,9 +137,35 @@ In crowds, anonymity + arousal + diffused responsibility can suspend self-awaren
 
 **(b) Responsibility transfer.** "He'd take responsibility" is the agentic state's signature: the nurses treated themselves as instruments of the attending's will.
 
-**(c) Not conformity.** The nurses responded to hierarchy, not to peer consensus.
-
-**Problem 4.** On group audit shifts where individual chart-review counts are not recorded, per-person review output drops 30 percent relative to solo shifts; publishing individual counts eliminates the drop.
+**(c) Not conformity.** The nurses responded to hierarchy, not to peer consensus.`
+    },
+    {
+      id: 'grp2-quiz1-3',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: One Hospital Committee, Five Mechanisms** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A choir member sings noticeably quieter in a 60-person ensemble where microphones cannot isolate voices, but at full effort during solo auditions. The intervention MOST directly targeted at this mechanism would be:`,
+            options: [`Adding more singers to diffuse the workload further`, `Recording and reviewing each singer's own channel`, `Having an audience watch rehearsals to increase arousal`, `Encouraging the group to bond so members like each other more`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Quieter effort when output is pooled and anonymous is social loafing, and its mechanism is unidentifiability of individual contribution — so the direct fix is making each contribution traceable. Adding singers worsens loafing; audiences engage facilitation (a different presence effect that would help only well-learned singing); cohesion helps somewhat but does not target the identifiability mechanism.`
+          },
+          {
+            question: `A panel whose members all mildly favored a cautious drug label meets and recommends a far more restrictive label; no member ever objected along the way. This illustrates:`,
+            options: [`Groupthink suppressing members' private dissent`, `Group polarization of a shared initial lean`, `Obedience to the panel chair's stated wishes`, `Social loafing by unidentifiable members`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Discussion among like-minded members made their shared lean more extreme, which is group polarization. Groupthink requires dissent to suppress, and here there was none. No authority gave orders, and loafing concerns reduced effort on pooled tasks, not the direction of a decision.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'grp2-worked-2',
+      type: 'text' as const,
+      content: `**Problem 4.** On group audit shifts where individual chart-review counts are not recorded, per-person review output drops 30 percent relative to solo shifts; publishing individual counts eliminates the drop.
 
 - **(a)** Which presence effect explains the drop?
 - **(b)** What does the effect of publishing counts reveal about the mechanism?
@@ -127,18 +202,11 @@ In crowds, anonymity + arousal + diffused responsibility can suspend self-awaren
 **(c) Separation.** Polarization: no like-minded discussion, no amplified lean. The MCAT rarely names these mechanisms; it gives finding-shaped descriptions and asks for the label, the mechanism, or the intervention.`
     },
     {
-      id: 'grp2-quiz1',
+      id: 'grp2-quiz1-4',
       type: 'multiple-choice' as const,
-      content: `**Social Influence & Group Decisions** 🎯`,
+      content: `**Quick check: Problem 4** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `In a line-judgment task with an obviously correct answer, a subject conforms to a unanimous wrong majority on public trials but answers correctly when responding in writing. Her public conformity reflected:`,
-            options: [`Informational influence: she doubted her eyes`, `Deindividuation within the anonymous majority`, `Obedience to the experimenter's authority`, `Normative social influence, to avoid disapproval`],
-            correctAnswer: 3,
-            yield: 'ULTRA_HIGH',
-            explanation: `The task was unambiguous and her private (written) answers stayed correct, so the group never changed her belief — she changed only her public behavior to avoid standing alone. That is normative influence's definition. Informational influence requires ambiguity and produces private acceptance; no authority figure issued orders, and her self-awareness was fully intact.`
-          },
           {
             question: `In the obedience experiments, which modification produced the LARGEST drop in subjects' willingness to continue?`,
             options: [`Moving the experiment to a prestigious university`, `Seeing two peer participants defy the experimenter`, `Increasing the payment offered to subjects`, `Having the experimenter emphasize that he bore full responsibility`],
@@ -147,25 +215,11 @@ In crowds, anonymity + arousal + diffused responsibility can suspend self-awaren
             explanation: `Defiant peers collapsed obedience more than almost any other variation — rebellion, like conformity, is socially licensed; models of refusal break the authority's monopoly on defining the situation. Prestige and explicit responsibility-taking INCREASE obedience (they strengthen legitimacy and the agentic state), and payment was never a meaningful lever.`
           },
           {
-            question: `A charity first asks homeowners to display a small window sticker supporting a cause; two weeks later it asks the same homeowners to install a large lawn sign, and they agree at far higher rates than controls. The technique and its usual mechanism are:`,
-            options: [`Foot-in-the-door, working through self-perception`, `Door-in-the-face, working through reciprocal concessions`, `Lowballing, working through commitment to an initial deal`, `Normative influence, working through group pressure`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Small-request-first-then-large is foot-in-the-door; the standard mechanism is self-perception and consistency — the first compliance updates identity ("I'm someone who supports this"), and the larger request cashes in on that identity. Door-in-the-face runs in the opposite order (large refused, then moderate), and lowballing reveals hidden costs after commitment.`
-          },
-          {
-            question: `A jury whose members individually favored moderately high damages awards, after deliberating together, unanimously awards damages far above ANY member's initial figure — with no evidence of suppressed disagreement. This outcome exemplifies:`,
-            options: [`Groupthink, because the verdict was unanimous`, `Social loafing, as members deferred to the loudest juror`, `Group polarization, amplifying the shared initial lean`, `The bystander effect, as responsibility was diffused`],
-            correctAnswer: 2,
-            yield: 'ULTRA_HIGH',
-            explanation: `Everyone leaned the same way beforehand, and deliberation amplified that lean via new same-side arguments and normative one-upping — polarization's exact signature. Groupthink requires suppressed private dissent producing a defective consensus, which the stem explicitly rules out; unanimity alone never diagnoses groupthink. No effort-pooling or helping situation is involved.`
-          },
-          {
-            question: `A choir member sings noticeably quieter in a 60-person ensemble where microphones cannot isolate voices, but at full effort during solo auditions. The intervention MOST directly targeted at this mechanism would be:`,
-            options: [`Adding more singers to diffuse the workload further`, `Recording and reviewing each singer's own channel`, `Having an audience watch rehearsals to increase arousal`, `Encouraging the group to bond so members like each other more`],
-            correctAnswer: 1,
+            question: `A pianist plays a long-mastered piece better in front of an audience but stumbles on a piece learned last week. Which statement best explains both results?`,
+            options: [`An audience impairs performance on any difficult music`, `Pooled effort lowers motivation when output is anonymous`, `An audience raises anxiety only for well-practiced pieces`, `An audience strengthens whichever response is dominant`],
+            correctAnswer: 3,
             yield: 'HIGH',
-            explanation: `Quieter effort when output is pooled and anonymous is social loafing, and its mechanism is unidentifiability of individual contribution — so the direct fix is making each contribution traceable. Adding singers worsens loafing; audiences engage facilitation (a different presence effect that would help only well-learned singing); cohesion helps somewhat but does not target the identifiability mechanism.`
+            explanation: `Social facilitation improves the dominant, well-practiced response and impairs a non-dominant, newly learned one, so the same audience helps one piece and hurts the other. A one-directional rule (audiences only help or only hurt) cannot explain both results. The pianist is identifiable, so loafing conditions do not apply.`
           }
         ]
       }

@@ -10,9 +10,12 @@ export const mcatSensoryPart1Data = {
 
 ### The Universal Pipeline
 
-Every sense follows the same logic: **stimulus energy → receptor potential (graded) → action potentials → labeled line to the brain**. The receptor converts one energy form into a membrane voltage change (transduction); the BRAIN assigns quality based on WHICH pathway fires (the labeled-line principle) — stimulate the optic nerve electrically and you perceive light, not electricity. Each receptor has an **adequate stimulus**, the energy form it transduces at lowest threshold.
-
-### Receptor Classes
+Every sense follows the same logic: **stimulus energy → receptor potential (graded) → action potentials → labeled line to the brain**. The receptor converts one energy form into a membrane voltage change (transduction); the BRAIN assigns quality based on WHICH pathway fires (the labeled-line principle) — stimulate the optic nerve electrically and you perceive light, not electricity. Each receptor has an **adequate stimulus**, the energy form it transduces at lowest threshold.`
+    },
+    {
+      id: 'sen1-intro-2',
+      type: 'text' as const,
+      content: `### Receptor Classes
 
 | Receptor | Adequate stimulus | Examples |
 |----------|-------------------|----------|
@@ -61,6 +64,36 @@ Every sense follows the same logic: **stimulus energy → receptor potential (gr
 - **Weber's law**: the JND is a constant FRACTION of the baseline: $\\Delta I / I = k$. Detecting 1 extra gram on 10 grams (k = 0.1) predicts you need 10 extra grams on 100 grams.`
     },
     {
+      id: 'sen1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Transduction & Somatosensation** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Direct electrical stimulation of the auditory nerve is perceived as sound, not as electricity. This observation best illustrates:`,
+            options: [`Weber's law of just-noticeable differences`, `The labeled-line principle`, `Sensory adaptation to a constant stimulus`, `Frequency coding of stimulus intensity`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `The brain interprets any activity in the auditory pathway as sound, regardless of what actually triggered it — quality is assigned by the line, not the stimulus. This is exactly why cochlear implants work. Weber's law concerns discriminating intensities; adaptation concerns responses fading; frequency coding concerns how strong a stimulus feels.`
+          },
+          {
+            question: `A subject can just detect the difference between 100 g and 105 g weights. By Weber's law, the smallest increase she should detect on a 400 g baseline is about:`,
+            options: [`5 g`, `10 g`, `40 g`, `20 g`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Weber's law: $\\Delta I / I = k$. Here $k = 5/100 = 0.05$, so on 400 g the JND is $0.05 \\times 400 = 20$ g. Answering 5 g treats the JND as an absolute constant — the exact misconception Weber's law corrects: discriminability scales with the baseline.`
+          },
+          {
+            question: `During a passive stretch of the quadriceps, which proprioceptor responds, and what does it encode?`,
+            options: [`The muscle spindle, in parallel with muscle fibers, encoding muscle length`, `The Golgi tendon organ, in parallel with muscle fibers, encoding muscle length`, `The muscle spindle, in series with the tendon, encoding tension`, `The Pacinian corpuscle in the joint capsule, encoding vibration`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Spindles lie IN PARALLEL with extrafusal fibers, so stretching the muscle stretches them — they report length and its rate of change (the stretch-reflex sensor). Golgi tendon organs lie IN SERIES at the tendon and report TENSION, not length. The Golgi-tendon-organ-in-parallel choice and the spindle-in-series-encoding-tension choice each swap attributes — the classic spindle/GTO confusion. Vibration receptors do not signal a passive stretch.`
+          }
+        ]
+      }
+    },
+    {
       id: 'sen1-worked',
       type: 'text' as const,
       content: `### Worked Example — Decoding a Receptor from Its Recording
@@ -75,9 +108,35 @@ Every sense follows the same logic: **stimulus energy → receptor potential (gr
 
 **(b) Identity.** Rapid adaptation, a deep ending in the dermis and a large receptive field mark a **Pacinian corpuscle**.
 
-**(c) The capsule.** Its lamellated capsule mechanically filters out sustained pressure and transmits only changing stimuli. A vibration is continuous change, which is WHY it is the high-frequency vibration specialist.
-
-**Problem 2.** During the same 5-second fingertip indentation, Fiber B fires throughout the hold at a rate that rises with indentation depth. Its receptive field is small and sharply bounded, and its ending is superficial.
+**(c) The capsule.** Its lamellated capsule mechanically filters out sustained pressure and transmits only changing stimuli. A vibration is continuous change, which is WHY it is the high-frequency vibration specialist.`
+    },
+    {
+      id: 'sen1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Decoding a Receptor from Its Recording** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In an experiment, the lamellated capsule of a Pacinian corpuscle is removed. The bare nerve ending now fires throughout a steady press instead of only at its onset and offset. The best explanation is that:`,
+            options: [`The capsule supplied the ion channels that open on pressure`, `Removing the capsule injured the axon, so it fires spontaneously`, `The capsule is the filter that makes it adapt rapidly`, `Stripped of its capsule, the ending has become a nociceptor`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `The lamellated capsule mechanically filters out sustained pressure and passes only changes to the ending inside. Without it, a steady press keeps deforming the ending, so the fiber fires for as long as the press lasts: its rapid adaptation came from the capsule, not the nerve. The pressure-gated channels sit in the nerve ending itself, which is why the bare ending still responds at all. Spontaneous injury firing would not start and stop with the press. The ending still reports pressure, its adequate stimulus, so it has not become a pain receptor.`
+          },
+          {
+            question: `Nociceptors show little sensory adaptation compared with olfactory receptors. The most sensible functional explanation is:`,
+            options: [`Nociceptors lack the ion channels required for adaptation`, `Pain fibers are unmyelinated, so they cannot adapt`, `Persistent pain protects by reporting ongoing tissue damage`, `Olfactory receptors are tonic receptors and nociceptors are phasic`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Adaptation suits stimuli where only CHANGE matters; tissue damage remains behaviorally urgent as long as it persists, so persistent nociceptor signaling protects the organism and nociceptors are tonic by design. The tonic-olfactory/phasic-nociceptor claim states the classification backwards — nociceptors are the tonic ones here. Myelination and conduction velocity are unrelated to adaptation (and many pain fibers are thinly myelinated A-delta fibers), and the channel claim is both false and non-explanatory.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'sen1-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** During the same 5-second fingertip indentation, Fiber B fires throughout the hold at a rate that rises with indentation depth. Its receptive field is small and sharply bounded, and its ending is superficial.
 
 - **(a)** Is Fiber B rapidly or slowly adapting?
 - **(b)** Which receptor is it?
@@ -109,50 +168,6 @@ Every sense follows the same logic: **stimulus energy → receptor potential (gr
 **(b) Cortical magnification.** The fingertip also claims a proportionally larger territory of somatosensory cortex.
 
 **(c) No.** The difference reflects receptive field size, innervation density and cortical territory, not different receptor types.`
-    },
-    {
-      id: 'sen1-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Transduction & Somatosensation** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `Direct electrical stimulation of the auditory nerve is perceived as sound, not as electricity. This observation best illustrates:`,
-            options: [`Weber's law of just-noticeable differences`, `The labeled-line principle`, `Sensory adaptation to a constant stimulus`, `Frequency coding of stimulus intensity`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `The brain interprets any activity in the auditory pathway as sound, regardless of what actually triggered it — quality is assigned by the line, not the stimulus. This is exactly why cochlear implants work. Weber's law concerns discriminating intensities; adaptation concerns responses fading; frequency coding concerns how strong a stimulus feels.`
-          },
-          {
-            question: `In an experiment, the lamellated capsule of a Pacinian corpuscle is removed. The bare nerve ending now fires throughout a steady press instead of only at its onset and offset. The best explanation is that:`,
-            options: [`The capsule supplied the ion channels that open on pressure`, `Removing the capsule injured the axon, so it fires spontaneously`, `The capsule is the filter that makes it adapt rapidly`, `Stripped of its capsule, the ending has become a nociceptor`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `The lamellated capsule mechanically filters out sustained pressure and passes only changes to the ending inside. Without it, a steady press keeps deforming the ending, so the fiber fires for as long as the press lasts: its rapid adaptation came from the capsule, not the nerve. The pressure-gated channels sit in the nerve ending itself, which is why the bare ending still responds at all. Spontaneous injury firing would not start and stop with the press. The ending still reports pressure, its adequate stimulus, so it has not become a pain receptor.`
-          },
-          {
-            question: `A subject can just detect the difference between 100 g and 105 g weights. By Weber's law, the smallest increase she should detect on a 400 g baseline is about:`,
-            options: [`5 g`, `10 g`, `40 g`, `20 g`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Weber's law: $\\Delta I / I = k$. Here $k = 5/100 = 0.05$, so on 400 g the JND is $0.05 \\times 400 = 20$ g. Answering 5 g treats the JND as an absolute constant — the exact misconception Weber's law corrects: discriminability scales with the baseline.`
-          },
-          {
-            question: `During a passive stretch of the quadriceps, which proprioceptor responds, and what does it encode?`,
-            options: [`The muscle spindle, in parallel with muscle fibers, encoding muscle length`, `The Golgi tendon organ, in parallel with muscle fibers, encoding muscle length`, `The muscle spindle, in series with the tendon, encoding tension`, `The Pacinian corpuscle in the joint capsule, encoding vibration`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Spindles lie IN PARALLEL with extrafusal fibers, so stretching the muscle stretches them — they report length and its rate of change (the stretch-reflex sensor). Golgi tendon organs lie IN SERIES at the tendon and report TENSION, not length. The Golgi-tendon-organ-in-parallel choice and the spindle-in-series-encoding-tension choice each swap attributes — the classic spindle/GTO confusion. Vibration receptors do not signal a passive stretch.`
-          },
-          {
-            question: `Nociceptors show little sensory adaptation compared with olfactory receptors. The most sensible functional explanation is:`,
-            options: [`Nociceptors lack the ion channels required for adaptation`, `Pain fibers are unmyelinated, so they cannot adapt`, `Persistent pain protects by reporting ongoing tissue damage`, `Olfactory receptors are tonic receptors and nociceptors are phasic`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Adaptation suits stimuli where only CHANGE matters; tissue damage remains behaviorally urgent as long as it persists, so persistent nociceptor signaling protects the organism and nociceptors are tonic by design. The tonic-olfactory/phasic-nociceptor claim states the classification backwards — nociceptors are the tonic ones here. Myelination and conduction velocity are unrelated to adaptation (and many pain fibers are thinly myelinated A-delta fibers), and the channel claim is both false and non-explanatory.`
-          }
-        ]
-      }
     },
     {
       id: 'sen1-summary',

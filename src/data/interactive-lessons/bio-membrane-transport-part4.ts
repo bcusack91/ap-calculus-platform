@@ -1,3 +1,5 @@
+import { naKPumpFig, symportFig } from './bio-figures'
+
 export const bioMembraneTransportPart4Data = {
   topicSlug: 'membrane-transport',
   sections: [
@@ -20,6 +22,7 @@ Active transport is essential for:
     },
     {
       id: 'mt4-primary',
+      figure: naKPumpFig,
       type: 'text' as const,
       content: `
 ### Primary Active Transport: The Na+/K+ ATPase
@@ -78,6 +81,7 @@ This creates and maintains steep concentration gradients:
     },
     {
       id: 'mt4-secondary',
+      figure: symportFig,
       type: 'text' as const,
       content: `
 ### Secondary Active Transport (Cotransport)

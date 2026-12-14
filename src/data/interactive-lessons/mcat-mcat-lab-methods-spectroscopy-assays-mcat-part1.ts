@@ -93,9 +93,12 @@ $$\\text{Low speed} \\to \\text{nuclei} \\to \\text{mitochondria} \\to \\text{mi
 
 **(c) Medium-speed spin (~10,000 g).** Spinning the post-nuclear supernatant from (b) faster pellets the MITOCHONDRIA: keep this pellet. The logic: remove the biggest contaminant first at low force, then collect the target at the next-higher force.
 
-**(d) What remains.** The remaining supernatant holds the microsomes (ER fragments) and the cytosol.
-
-**Problem 2.** In the Meselson–Stahl experiment, DNA labeled with heavy $ {}^{15}N$ is shifted to $ {}^{14}N$ medium. After one round of replication, a CsCl gradient shows a single band of intermediate density.
+**(d) What remains.** The remaining supernatant holds the microsomes (ER fragments) and the cytosol.`
+    },
+    {
+      id: 'lm3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In the Meselson–Stahl experiment, DNA labeled with heavy $ {}^{15}N$ is shifted to $ {}^{14}N$ medium. After one round of replication, a CsCl gradient shows a single band of intermediate density.
 
 - **(a)** What property does a CsCl gradient separate DNA by?
 - **(b)** What does a single intermediate band say about each duplex?

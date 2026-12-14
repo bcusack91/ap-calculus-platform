@@ -112,24 +112,6 @@ Newman is famous for the claim that knowledge "is its own reward" (Source A). A 
 | "Newman thinks education should ignore jobs." | Newman argues that a trained mind is **not** immediately a professional but is **ready** to become one, and he calls that readiness "emphatically useful." |
 
 Notice the shape of his sentence: a long catalogue of professions the graduate will **not** "at once" be, then the turn, "but he will be placed in that state of intellect in which he can take up any one" of them. The list makes the point by sheer range. For a synthesis essay, this means Newman supports a claim about **transferable** preparation, not a claim that preparation for work is beneath education.
-
-### Huxley: An Address to Working People
-
-Source C comes from an address at a college for working men. Its excerpt includes the manufacturers' claim "that ignorance makes bad workmen," and a student skimming for evidence might take that as Huxley's own view. The fuller passage, in which Huxley surveys why different groups wanted the public educated, shows where he actually stands.
-
-> The manufacturers and the capitalists swell the chorus lustily. They declare that ignorance makes bad workmen; that England will soon be unable to turn out cotton goods, or steam engines, cheaper than other people...
->
-> ...And a few voices are lifted up in favour of the doctrine that the masses should be educated because they are men and women with unlimited capacities of being, doing, and suffering, and that it is as true now, as ever it was, that the people perish for lack of knowledge.
->
-> These members of the minority, with whom I confess I have a good deal of sympathy, are doubtful whether any of the other reasons urged in favour of the education of the people are of much value...
->
-> — Thomas Henry Huxley, "A Liberal Education; and Where to Find It," 1868
-
-| Misreading | Accurate reading |
-|---|---|
-| "Huxley's chess image shows that education is about winning in the job market." | Huxley reports the manufacturers' economic case but confesses "a good deal of sympathy" with those who would educate people because of their "unlimited capacities." His "game" is life itself, not employment. |
-
-The phrase "swell the chorus lustily" is gently ironic: the manufacturers' voices are loud, but Huxley does not join them. A student who uses Huxley to support job training has borrowed his image while reversing his position.
 `
     },
     {
@@ -150,7 +132,41 @@ The phrase "swell the chorus lustily" is gently ironic: the manufacturers' voice
             ],
             correctAnswer: 2,
             explanation: 'The catalogue sets up the turn, "but he will be placed in that state of intellect in which he can take up any one" of them, so its length dramatizes the range of callings open to a trained mind. Newman does not propose training for each profession, call graduates unfit, or rank the professions.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs4-whole-2',
+      type: 'text' as const,
+      content: `
+### Huxley: An Address to Working People
+
+Source C comes from an address at a college for working men. Its excerpt includes the manufacturers' claim "that ignorance makes bad workmen," and a student skimming for evidence might take that as Huxley's own view. The fuller passage, in which Huxley surveys why different groups wanted the public educated, shows where he actually stands.
+
+> The manufacturers and the capitalists swell the chorus lustily. They declare that ignorance makes bad workmen; that England will soon be unable to turn out cotton goods, or steam engines, cheaper than other people...
+>
+> ...And a few voices are lifted up in favour of the doctrine that the masses should be educated because they are men and women with unlimited capacities of being, doing, and suffering, and that it is as true now, as ever it was, that the people perish for lack of knowledge.
+>
+> These members of the minority, with whom I confess I have a good deal of sympathy, are doubtful whether any of the other reasons urged in favour of the education of the people are of much value...
+>
+> — Thomas Henry Huxley, "A Liberal Education; and Where to Find It," 1868
+
+| Misreading | Accurate reading |
+|---|---|
+| "Huxley's chess image shows that education is about winning in the job market." | Huxley reports the manufacturers' economic case but confesses "a good deal of sympathy" with those who would educate people because of their "unlimited capacities." His "game" is life itself, not employment. |
+
+The phrase "swell the chorus lustily" is gently ironic: the manufacturers' voices are loud, but Huxley does not join them. A student who uses Huxley to support job training has borrowed his image while reversing his position.
+`
+    },
+    {
+      id: 'englangs4-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'Which sentence uses Source C most accurately in an essay on the Riverside prompt?',
             options: [

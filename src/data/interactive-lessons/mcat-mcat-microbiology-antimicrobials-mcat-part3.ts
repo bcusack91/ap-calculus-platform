@@ -46,6 +46,36 @@ Bacteria must SYNTHESIZE tetrahydrofolate (THF), the one-carbon carrier required
 Antifungals show the identical design principle with a different handle: fungal membranes use **ergosterol** where ours use cholesterol. Azoles block ergosterol synthesis; amphotericin B binds ergosterol and punches pores. Narrow chemical differences → usable selectivity, but much less margin than antibacterials (fungi are eukaryotes) — which is why antifungals are systematically more toxic.`
     },
     {
+      id: 'abx3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Folate, Nucleic Acid & Membrane Drugs** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Sulfonamides do not affect human cells because humans:`,
+            options: [`Express a sulfonamide-degrading esterase`, `Convert sulfonamides to inactive metabolites in the liver`, `Lack the enzyme pathway that synthesizes folate de novo`, `Have a mutated dihydropteroate synthase with low drug affinity`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Sulfonamides mimic PABA and jam dihydropteroate synthase, an enzyme humans do not possess at all — we import dietary folate with transporters. Selectivity by target ABSENCE is the cleanest kind (compare trimethoprim, which relies on an affinity difference).`
+          },
+          {
+            question: `Trimethoprim-sulfamethoxazole is synergistic primarily because the two drugs:`,
+            options: [`Inhibit two sequential enzymes in the THF-synthesis pathway`, `Bind one enzyme at two separate allosteric sites`, `Have identical spectra but different half-lives`, `Prevent each other's efflux from the bacterial cell`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Sulfamethoxazole blocks dihydropteroate synthase (upstream) and trimethoprim blocks dihydrofolate reductase (downstream). A sequential double blockade multiplies the reduction in THF flux and requires two independent resistance mutations to escape.`
+          },
+          {
+            question: `Fluoroquinolones are bactericidal rather than merely halting replication because poisoned gyrase:`,
+            options: [`Hydrolyzes ATP futilely until the cell's energy is depleted`, `Is trapped mid-cleavage, leaving double-strand DNA breaks`, `Overwinds DNA into positive supercoils that block only transcription`, `Releases endotoxin into the cytoplasm`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Quinolones stabilize the gyrase-DNA cleavage complex after the enzyme has cut both strands but before it reseals them. Colliding replication forks convert these frozen complexes into lethal chromosome fragmentation — the drug weaponizes the cell's own enzyme.`
+          }
+        ]
+      }
+    },
+    {
       id: 'abx3-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Pathway Pharmacology
@@ -60,9 +90,12 @@ Antifungals show the identical design principle with a different handle: fungal 
 
 **(b) No rescue by PABA.** Excess PABA would outcompete a sulfonamide, a competitive PABA analog. No rescue means the block lies DOWNSTREAM of the PABA-using step.
 
-**(c) The target.** A folate block downstream of the PABA step points to **dihydrofolate reductase**: Z acts like trimethoprim. Whatever restores growth lies downstream of the block; whatever fails to rescue is upstream or irrelevant.
-
-**Problem 2.** A gram-negative isolate loses a major porin protein. Consider three drugs: a small hydrophilic beta-lactam, polymyxin and trimethoprim.
+**(c) The target.** A folate block downstream of the PABA step points to **dihydrofolate reductase**: Z acts like trimethoprim. Whatever restores growth lies downstream of the block; whatever fails to rescue is upstream or irrelevant.`
+    },
+    {
+      id: 'abx3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A gram-negative isolate loses a major porin protein. Consider three drugs: a small hydrophilic beta-lactam, polymyxin and trimethoprim.
 
 - **(a)** How does porin loss change susceptibility to the beta-lactam?
 - **(b)** How does it change susceptibility to polymyxin?
@@ -90,32 +123,11 @@ Antifungals show the identical design principle with a different handle: fungal 
 **(c) The rule.** Toxicity scales inversely with the chemical distance between microbial and host targets: absent target > different enzyme family > similar molecule. Bacteria (prokaryotes) offer big distances; fungi (fellow eukaryotes) offer small ones.`
     },
     {
-      id: 'abx3-quiz1',
+      id: 'abx3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Folate, Nucleic Acid & Membrane Drugs** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Sulfonamides do not affect human cells because humans:`,
-            options: [`Express a sulfonamide-degrading esterase`, `Convert sulfonamides to inactive metabolites in the liver`, `Lack the enzyme pathway that synthesizes folate de novo`, `Have a mutated dihydropteroate synthase with low drug affinity`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Sulfonamides mimic PABA and jam dihydropteroate synthase, an enzyme humans do not possess at all — we import dietary folate with transporters. Selectivity by target ABSENCE is the cleanest kind (compare trimethoprim, which relies on an affinity difference).`
-          },
-          {
-            question: `Trimethoprim-sulfamethoxazole is synergistic primarily because the two drugs:`,
-            options: [`Inhibit two sequential enzymes in the THF-synthesis pathway`, `Bind one enzyme at two separate allosteric sites`, `Have identical spectra but different half-lives`, `Prevent each other's efflux from the bacterial cell`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Sulfamethoxazole blocks dihydropteroate synthase (upstream) and trimethoprim blocks dihydrofolate reductase (downstream). A sequential double blockade multiplies the reduction in THF flux and requires two independent resistance mutations to escape.`
-          },
-          {
-            question: `Fluoroquinolones are bactericidal rather than merely halting replication because poisoned gyrase:`,
-            options: [`Hydrolyzes ATP futilely until the cell's energy is depleted`, `Is trapped mid-cleavage, leaving double-strand DNA breaks`, `Overwinds DNA into positive supercoils that block only transcription`, `Releases endotoxin into the cytoplasm`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Quinolones stabilize the gyrase-DNA cleavage complex after the enzyme has cut both strands but before it reseals them. Colliding replication forks convert these frozen complexes into lethal chromosome fragmentation — the drug weaponizes the cell's own enzyme.`
-          },
           {
             question: `Metronidazole kills anaerobes but spares aerobic bacteria and human cells because:`,
             options: [`Aerobic bacteria export it through multidrug efflux pumps`, `It inhibits a cell wall enzyme found only in anaerobes`, `Human mitochondria degrade the drug before it reaches DNA`, `Only anaerobes reduce it to its active DNA-damaging form`],

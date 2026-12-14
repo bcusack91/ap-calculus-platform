@@ -28,14 +28,14 @@ function lesson(slug: string, topicTitle: string, picks: Pick[]): InteractiveTop
                 ...s,
                 content: s.content
                   .replace(/^# (?!#).*$/m, `# ${topicTitle}`)
-                  .replace(/^\*\*Part \d+ of \d+.*\*\*\s*$/m, `**Part ${i + 1} of ${picks.length} — ${p.title}**`)
+                  .replace(/^\*\*Part \d+ of \d+.*\*\*\s*$/m, `**Part ${i + 1} of ${picks.length}: ${p.title}**`)
                   .replace(/^## Part \d+ Summary\s*$/m, `## Part ${i + 1} Summary`),
               }
             : s))
         // A part cut from the middle of an old part has no heading of its own.
         const first = sections.findIndex((x) => typeof x.content === 'string')
         if (first >= 0 && !/^\*\*Part \d+ of \d+/m.test(String(sections[first].content))) {
-          sections[first] = { ...sections[first], content: `# ${topicTitle}\n\n**Part ${i + 1} of ${picks.length} — ${p.title}**\n\n${sections[first].content}` }
+          sections[first] = { ...sections[first], content: `# ${topicTitle}\n\n**Part ${i + 1} of ${picks.length}: ${p.title}**\n\n${sections[first].content}` }
         }
         return { ...data, topicSlug: slug, sections }
       },

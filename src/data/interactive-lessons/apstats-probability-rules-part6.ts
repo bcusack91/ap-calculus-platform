@@ -172,7 +172,7 @@ $$\\text{Read the problem} \\to \\begin{cases} \\text{"or" / "either"} &\\to \\t
       id: 'apstats-probability-rules-p6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

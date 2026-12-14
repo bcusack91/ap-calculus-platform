@@ -612,7 +612,7 @@ A rectangle has width $(x + 5)$ and length $(2x + 1)$. Its area is $2x^2 + bx + 
       {
         id: 'mp5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

@@ -212,7 +212,7 @@ AP free-response questions often ask how errors affect results:
       id: 'mx7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Complete Review** ✅
+**Part Check: Complete Review** ✅
       `,
       exercise: {
         questions: [

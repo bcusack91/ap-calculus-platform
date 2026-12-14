@@ -1,3 +1,5 @@
+import { imageChargeFig } from './physicsc-em-figures'
+
 export const physCEMCondPart5Data = {
   topicSlug: "conductors-equilibrium-physics-c-em",
   sections: [
@@ -33,6 +35,7 @@ When a charge is placed near a conductor, the conductor's surface charges rearra
     {
       id: 'ce5-plane',
       type: 'text' as const,
+      figure: imageChargeFig,
       content: `## Image Charge for an Infinite Grounded Plane
 
 A charge $+q$ at height $d$ above an infinite grounded conducting plane ($V = 0$).

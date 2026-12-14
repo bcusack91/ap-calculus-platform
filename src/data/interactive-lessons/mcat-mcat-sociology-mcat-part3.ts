@@ -26,9 +26,12 @@ export const mcatSociologyPart3Data = {
 | **Social facilitation** | Performance improves on simple tasks with audience |
 | **Social loafing** | Individuals exert less effort in groups |
 | **Deindividuation** | Loss of self-awareness in groups → impulsive behavior |
-| **Bystander effect** | Less likely to help when others are present |
-
-### Social Roles
+| **Bystander effect** | Less likely to help when others are present |`
+    },
+    {
+      id: 'so3-intro-2',
+      type: 'text' as const,
+      content: `### Social Roles
 
 - **Role**: Expected behaviors for a social position
 - **Role conflict**: Two roles with incompatible demands (doctor + parent)
@@ -53,7 +56,10 @@ export const mcatSociologyPart3Data = {
 
 ### Social Facilitation vs. Loafing (Resolve the Apparent Contradiction)
 
-$$\\text{Audience/co-actors} \\to \\text{arousal} \\to \\begin{cases} \\uparrow \\text{ performance on SIMPLE/well-learned tasks} \\\\ \\downarrow \\text{ performance on COMPLEX/novel tasks} \\end{cases}$$
+An audience or co-actors raise **arousal**, which:
+
+- ↑ performance on SIMPLE or well-learned tasks
+- ↓ performance on COMPLEX or novel tasks
 
 - **Social facilitation** applies when others are present (audience or co-actors) and individual performance is **identifiable**; evaluation strengthens it.
 - **Social loafing** appears when individual effort is **pooled and anonymous** in a group product → people slack. Make contributions identifiable and loafing disappears.
@@ -78,7 +84,7 @@ $$\\text{Audience/co-actors} \\to \\text{arousal} \\to \\begin{cases} \\uparrow 
             explanation: `Groupthink occurs when the desire for conformity/harmony overrides realistic appraisal. In medical settings, this is particularly dangerous — it can be combated by explicitly encouraging dissent and assigning a "devil's advocate" role.`
           },
           {
-            question: `In Milgram's obedience studies, the proportion of participants delivering the maximum shock DROPPED most when:`,
+            question: `Which of these changes to Milgram's procedure LOWERED the proportion of participants delivering the maximum shock?`,
             options: [`The experimenter gave orders by phone`, `Participants were paid twice the usual fee`, `The learner protested from a separate room`, `Participants were told the study was about memory`],
             correctAnswer: 0,
             yield: 'HIGH',

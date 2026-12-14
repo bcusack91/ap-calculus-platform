@@ -18,9 +18,35 @@ Pinna → auditory canal → **tympanic membrane** (eardrum) → ossicles (**mal
 
 ### Middle-Ear Impedance Matching
 
-Airborne sound striking fluid directly would mostly reflect. The middle ear amplifies pressure two ways: the tympanic membrane's area is far larger than the oval window's (same force, smaller area → higher pressure, $P = F/A$), and the ossicles add lever action. Together this impedance matching allows efficient air-to-fluid transfer.
-
-<!-- yield:low -->
+Airborne sound striking fluid directly would mostly reflect. The middle ear amplifies pressure two ways: the tympanic membrane's area is far larger than the oval window's (same force, smaller area → higher pressure, $P = F/A$), and the ossicles add lever action. Together this impedance matching allows efficient air-to-fluid transfer.`
+    },
+    {
+      id: 'sen3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Hearing & Vestibular** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which sequence correctly orders the structures sound energy traverses?`,
+            options: [`Tympanic membrane → oval window → malleus → incus → stapes → basilar membrane → hair cells`, `Tympanic membrane → malleus → incus → stapes → oval window → basilar membrane → hair cells`, `Oval window → tympanic membrane → ossicles → cochlea → hair cells`, `Tympanic membrane → malleus → incus → stapes → round window → basilar membrane → hair cells`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Eardrum → the ossicular chain in order (malleus, incus, stapes) → the stapes footplate on the OVAL window → cochlear fluid → basilar membrane → hair cells. The oval window comes AFTER the ossicles, not before them, and the tympanic membrane, not the oval window, receives sound first; the ROUND window is the pressure-relief outlet, not the entry point.`
+          },
+          {
+            question: `Hair cells depolarize when their stereocilia bend toward the tallest cilium because:`,
+            options: [`Voltage-gated Na+ channels open in the stereocilia`, `Mechanically gated channels let K+ flow out to perilymph`, `Mechanically gated channels admit Na+ from Na+-rich endolymph`, `Mechanically gated channels let K+ flow in from endolymph`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `The endolymph surrounding the stereocilia is unusually potassium-rich (and sodium-poor), so the electrochemical gradient drives K+ INTO the cell when tip-link-gated channels open — depolarization by K+ influx, the reverse of the usual neuronal role of K+. K+ flowing OUT would hyperpolarize, not depolarize. The channels are mechanically gated, not voltage-gated, and the trigger is not Na+.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'sen3-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - The numbers: the eardrum's area is roughly 17-20 times the oval window's, so the area ratio alone multiplies pressure by about that factor.
 <!-- /yield -->
 
@@ -73,9 +99,42 @@ Utricle ≈ horizontal accelerations (car speeding up); saccule ≈ vertical (el
 
 **(c) No impedance matching.** Fixed ossicles cannot perform impedance matching, so airborne sound reflects off the cochlear fluid instead of entering it.
 
-**(d) Yes.** A hearing AID (amplifying sound) or surgery helps, because the sensory machinery is intact.
-
-**Problem 2.** After a long career operating jackhammers, a patient has air- AND bone-conduction thresholds that are equally poor, with the loss concentrated above 4000 Hz.
+**(d) Yes.** A hearing AID (amplifying sound) or surgery helps, because the sensory machinery is intact.`
+    },
+    {
+      id: 'sen3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Localizing a Lesion Along the Auditory Chain** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A pure 8000 Hz tone maximally stimulates hair cells located:`,
+            options: [`At the apex of the basilar membrane, where it is wide and floppy`, `Uniformly along the entire basilar membrane`, `At the base of the basilar membrane, where it is narrow and stiff`, `On the cupula of the horizontal semicircular canal`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Tonotopy: the stiff, narrow BASE resonates at HIGH frequencies; the wide, compliant APEX handles LOW frequencies. (A useful anchor: noise-induced hearing loss starts with high frequencies because basal hair cells absorb the most energy.) The cupula belongs to the vestibular system and does not encode sound.`
+          },
+          {
+            question: `After spinning at constant velocity for 30 seconds, a dancer no longer feels rotation; when she abruptly stops, she feels she is spinning the opposite way. This is because the semicircular canals:`,
+            options: [`Detect angular acceleration, not constant rotation`, `Use otoliths to sense linear motion, and these fatigue during spinning`, `Adapt because their otoliths dissolve with prolonged motion`, `Are disabled by high K+ in the endolymph during rotation`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `The canals work by endolymph INERTIA: fluid lags during acceleration, deflecting the cupula. At constant velocity the fluid reaches the head's speed and the signal fades; deceleration then makes the still-moving fluid push the cupula the OTHER way — a false reversed-rotation signal. Otoliths belong to the utricle/saccule (linear acceleration), and they do not dissolve.`
+          },
+          {
+            question: `A patient hears a tuning fork poorly both when it is held next to the ear canal and when it is pressed against the mastoid bone, though still better by air than by bone. This pattern indicates:`,
+            options: [`Conductive loss from fixation of the ossicles`, `A unilateral lesion of the auditory cortex`, `Sensorineural loss from cochlear hair cell damage`, `Normal hearing, since air conduction always wins`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Bone conduction vibrates the skull and stimulates the cochlea directly, bypassing the eardrum and ossicles. When BOTH routes are poor, bypassing the middle ear gains nothing, so the cochlea (or CN VIII) is failing: sensorineural loss, with air keeping its normal advantage over bone. Fixed ossicles (a conductive loss) would leave bone conduction normal and better than air. A one-sided auditory cortex lesion leaves tuning-fork thresholds near normal, because each ear's input reaches both hemispheres. Air beating bone is the normal pattern, but normal hearing would not make both routes poor, and air does not always win: in conductive loss bone does.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'sen3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** After a long career operating jackhammers, a patient has air- AND bone-conduction thresholds that are equally poor, with the loss concentrated above 4000 Hz.
 
 - **(a)** Is the loss conductive or sensorineural?
 - **(b)** Where along the basilar membrane is the damage?
@@ -95,50 +154,6 @@ Utricle ≈ horizontal accelerations (car speeding up); saccule ≈ vertical (el
 **(a) Transmission.** This is a retrocochlear (nerve) lesion: transduction is normal but transmission along CN VIII is degraded, so speech comprehension suffers out of proportion to pure-tone thresholds.
 
 **(b) Balance problems.** CN VIII carries vestibular afferents too, so vertigo and unsteadiness are expected companions.`
-    },
-    {
-      id: 'sen3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Hearing & Vestibular** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `Which sequence correctly orders the structures sound energy traverses?`,
-            options: [`Tympanic membrane → oval window → malleus → incus → stapes → basilar membrane → hair cells`, `Tympanic membrane → malleus → incus → stapes → oval window → basilar membrane → hair cells`, `Oval window → tympanic membrane → ossicles → cochlea → hair cells`, `Tympanic membrane → malleus → incus → stapes → round window → basilar membrane → hair cells`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Eardrum → the ossicular chain in order (malleus, incus, stapes) → the stapes footplate on the OVAL window → cochlear fluid → basilar membrane → hair cells. The oval window comes AFTER the ossicles, not before them, and the tympanic membrane, not the oval window, receives sound first; the ROUND window is the pressure-relief outlet, not the entry point.`
-          },
-          {
-            question: `A pure 8000 Hz tone maximally stimulates hair cells located:`,
-            options: [`At the apex of the basilar membrane, where it is wide and floppy`, `Uniformly along the entire basilar membrane`, `At the base of the basilar membrane, where it is narrow and stiff`, `On the cupula of the horizontal semicircular canal`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Tonotopy: the stiff, narrow BASE resonates at HIGH frequencies; the wide, compliant APEX handles LOW frequencies. (A useful anchor: noise-induced hearing loss starts with high frequencies because basal hair cells absorb the most energy.) The cupula belongs to the vestibular system and does not encode sound.`
-          },
-          {
-            question: `Hair cells depolarize when their stereocilia bend toward the tallest cilium because:`,
-            options: [`Voltage-gated Na+ channels open in the stereocilia`, `Mechanically gated channels let K+ flow out to perilymph`, `Mechanically gated channels admit Na+ from Na+-rich endolymph`, `Mechanically gated channels let K+ flow in from endolymph`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `The endolymph surrounding the stereocilia is unusually potassium-rich (and sodium-poor), so the electrochemical gradient drives K+ INTO the cell when tip-link-gated channels open — depolarization by K+ influx, the reverse of the usual neuronal role of K+. K+ flowing OUT would hyperpolarize, not depolarize. The channels are mechanically gated, not voltage-gated, and the trigger is not Na+.`
-          },
-          {
-            question: `After spinning at constant velocity for 30 seconds, a dancer no longer feels rotation; when she abruptly stops, she feels she is spinning the opposite way. This is because the semicircular canals:`,
-            options: [`Detect angular acceleration, not constant rotation`, `Use otoliths to sense linear motion, and these fatigue during spinning`, `Adapt because their otoliths dissolve with prolonged motion`, `Are disabled by high K+ in the endolymph during rotation`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `The canals work by endolymph INERTIA: fluid lags during acceleration, deflecting the cupula. At constant velocity the fluid reaches the head's speed and the signal fades; deceleration then makes the still-moving fluid push the cupula the OTHER way — a false reversed-rotation signal. Otoliths belong to the utricle/saccule (linear acceleration), and they do not dissolve.`
-          },
-          {
-            question: `A patient hears a tuning fork poorly both when it is held next to the ear canal and when it is pressed against the mastoid bone, though still better by air than by bone. This pattern indicates:`,
-            options: [`Conductive loss from fixation of the ossicles`, `A unilateral lesion of the auditory cortex`, `Sensorineural loss from cochlear hair cell damage`, `Normal hearing, since air conduction always wins`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Bone conduction vibrates the skull and stimulates the cochlea directly, bypassing the eardrum and ossicles. When BOTH routes are poor, bypassing the middle ear gains nothing, so the cochlea (or CN VIII) is failing: sensorineural loss, with air keeping its normal advantage over bone. Fixed ossicles (a conductive loss) would leave bone conduction normal and better than air. A one-sided auditory cortex lesion leaves tuning-fork thresholds near normal, because each ear's input reaches both hemispheres. Air beating bone is the normal pattern, but normal hearing would not make both routes poor, and air does not always win: in conductive loss bone does.`
-          }
-        ]
-      }
     },
     {
       id: 'sen3-summary',

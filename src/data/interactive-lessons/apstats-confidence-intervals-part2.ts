@@ -1,3 +1,5 @@
+import { intervalOnLineFig } from './stats-figures'
+
 export const apStatsConfIntPart2Data = {
   topicSlug: 'confidence-intervals-apstats',
   sections: [
@@ -44,6 +46,7 @@ $$\\boxed{\\hat{p} \\pm z^* \\sqrt{\\frac{\\hat{p}(1-\\hat{p})}{n}}}$$
     },
     {
       id: 'apstats-confidenceintervals-p2-conditions',
+      figure: intervalOnLineFig,
       type: 'text' as const,
       content: `## ✅ Conditions for the One-Proportion $z$-Interval
 
@@ -189,7 +192,7 @@ A survey of 800 randomly selected teenagers finds that 480 use social media dail
       id: 'apstats-confidenceintervals-p2-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — One-Proportion Z-Interval** ✅
+**Part Check: One-Proportion Z-Interval** ✅
       `,
       exercise: {
         questions: [

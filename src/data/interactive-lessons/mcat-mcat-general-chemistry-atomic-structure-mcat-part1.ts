@@ -33,9 +33,12 @@ Every electron in an atom is described by a unique set of four quantum numbers:
 
 2. **Pauli Exclusion Principle:** No two electrons in the same atom can have the same set of all four quantum numbers. Each orbital holds at most **2 electrons with opposite spins**.
 
-3. **Hund's Rule:** Within a subshell, place one electron in each orbital before pairing. All singly-occupied orbitals have the **same spin**, which maximizes the number of parallel unpaired spins (the **multiplicity**).
-
-### Worked Example — Counting Orbitals and Electrons in a Shell
+3. **Hund's Rule:** Within a subshell, place one electron in each orbital before pairing. All singly-occupied orbitals have the **same spin**, which maximizes the number of parallel unpaired spins (the **multiplicity**).`
+    },
+    {
+      id: 'as1-intro-2',
+      type: 'text' as const,
+      content: `### Worked Example — Counting Orbitals and Electrons in a Shell
 
 **Problem.** Consider the $n = 3$ shell.
 
@@ -76,9 +79,66 @@ Noble-gas shorthand: write the preceding noble gas in brackets, then continue.
 
 **(c) Unpaired in Fe²⁺.** $\\text{Fe}^{2+}$ is $[\\text{Ar}]\\, 3d^6$ (from (a)). Hund's rule puts one electron in each of the five $3d$ orbitals before any pairs. Six electrons give five singles, then one pair: **4 unpaired electrons**.
 
-**(d) Stability of Fe³⁺.** Its $3d^5$ from (b) is a half-filled subshell, one electron in every $d$ orbital with parallel spins, which gives extra stability.
-
-## Paramagnetic vs. Diamagnetic
+**(d) Stability of Fe³⁺.** Its $3d^5$ from (b) is a half-filled subshell, one electron in every $d$ orbital with parallel spins, which gives extra stability.`
+    },
+    {
+      id: 'as1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Quantum Numbers & Configuration — Check Your Understanding** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which set of quantum numbers is **impossible**?`,
+            options: [
+              `$n=2,\\ \\ell=1,\\ m_\\ell=0,\\ m_s=+\\tfrac{1}{2}$`,
+              `$n=3,\\ \\ell=2,\\ m_\\ell=-2,\\ m_s=-\\tfrac{1}{2}$`,
+              `$n=2,\\ \\ell=2,\\ m_\\ell=1,\\ m_s=+\\tfrac{1}{2}$`,
+              `$n=4,\\ \\ell=0,\\ m_\\ell=0,\\ m_s=-\\tfrac{1}{2}$`
+            ],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `For $n=2$, $\\ell$ can only be $0$ or $1$ (values $0$ to $n-1$). $\\ell=2$ is not allowed when $n=2$. All other sets are valid.`
+          },
+          {
+            question: `How many unpaired electrons does $\\text{Co}^{2+}$ have? (Co: $Z=27$, $[\\text{Ar}]\\, 3d^7\\, 4s^2$)`,
+            options: [`2`, `3`, `4`, `5`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `$\\text{Co}^{2+}$ loses its two $4s$ electrons first → $[\\text{Ar}]\\, 3d^7$. By Hund's rule, the first 5 electrons fill the five $3d$ orbitals singly and the last 2 pair up, leaving **3 unpaired electrons**. Answering 5 removes the two $3d$ electrons first ($[\\text{Ar}]\\, 3d^5\\, 4s^2$); 4 is the count for $3d^6$, one electron too many; 2 pairs electrons before every orbital has one.`
+          },
+          {
+            question: `The $3d$ subshell can hold a maximum of how many electrons?`,
+            options: [`2`, `6`, `10`, `14`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$d$ orbitals have $\\ell=2$, so there are $2(2)+1=5$ orbitals, each holding 2 electrons = **10 electrons** maximum.`
+          },
+          {
+            question: `When forming $\\text{Co}^{2+}$ from neutral Co ($[\\text{Ar}]\\, 3d^7\\, 4s^2$), which electrons are removed first?`,
+            options: [
+              `The two $3d$ electrons of highest energy`,
+              `The two $4s$ electrons`,
+              `One $3d$ and one $4s$ electron`,
+              `The two electrons with $m_s = -\\tfrac{1}{2}$`
+            ],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Electrons are always removed from the **outermost principal shell first**. For Co, that is $4s$ (higher $n$ than $3d$). Removing both $4s$ electrons gives $[\\text{Ar}]\\, 3d^7$. Removing $3d$ electrons first confuses filling order with removal order, and spin ($m_s$) plays no part in which electrons leave.`
+          },
+          {
+            question: `Which ion is isoelectronic with the noble gas neon ($Z=10$)?`,
+            options: [`$\\text{Na}^+$`, `$\\text{K}^+$`, `$\\text{Cl}^-$`, `$\\text{O}^-$`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `$\\text{Na}$ has 11 electrons; losing 1 gives $\\text{Na}^+$ with 10 electrons — the same as Ne. $\\text{K}^+$ and $\\text{Cl}^-$ each have 18 electrons, so they are isoelectronic with Ar, not Ne. $\\text{O}^-$ has 9 (it takes $\\text{O}^{2-}$ to reach 10).`
+          }
+        ]
+      }
+    },
+    {
+      id: 'as1-intro-3',
+      type: 'text' as const,
+      content: `## Paramagnetic vs. Diamagnetic
 
 - A species with one or more **unpaired** electrons is **paramagnetic**: it is pulled into a magnetic field. $\\text{Fe}^{2+}$ (4 unpaired), O atoms and $\\text{O}_2$ are paramagnetic.
 - A species with **every electron paired** is **diamagnetic**: it is weakly pushed out of a field. $\\text{Zn}^{2+}$ ($3d^{10}$), Mg ($3s^2$) and every noble gas are diamagnetic.
@@ -108,27 +168,14 @@ Two common MCAT exceptions:
 
 **(b) Weighted average.** Adding the two contributions from (a): $26.507 + 8.947 = 35.454 \\approx 35.45$ u, the value on the periodic table.
 
-**(c) Abundance decides.** About three atoms in four are $^{35}\\text{Cl}$, so the average sits about a quarter of the way from 35 toward 37, not at the midpoint of 36.
-`
+**(c) Abundance decides.** About three atoms in four are $^{35}\\text{Cl}$, so the average sits about a quarter of the way from 35 toward 37, not at the midpoint of 36.`
     },
     {
-      id: 'as1-quiz1',
+      id: 'as1-quiz2',
       type: 'multiple-choice' as const,
-      content: `**Quantum Numbers & Configuration — Check Your Understanding** 🎯`,
+      content: `**Configuration Application Questions** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Which set of quantum numbers is **impossible**?`,
-            options: [
-              `$n=2,\\ \\ell=1,\\ m_\\ell=0,\\ m_s=+\\tfrac{1}{2}$`,
-              `$n=3,\\ \\ell=2,\\ m_\\ell=-2,\\ m_s=-\\tfrac{1}{2}$`,
-              `$n=2,\\ \\ell=2,\\ m_\\ell=1,\\ m_s=+\\tfrac{1}{2}$`,
-              `$n=4,\\ \\ell=0,\\ m_\\ell=0,\\ m_s=-\\tfrac{1}{2}$`
-            ],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `For $n=2$, $\\ell$ can only be $0$ or $1$ (values $0$ to $n-1$). $\\ell=2$ is not allowed when $n=2$. All other sets are valid.`
-          },
           {
             question: `What is the correct ground-state electron configuration of $\\text{Cu}$ ($Z=29$)?`,
             options: [
@@ -142,30 +189,40 @@ Two common MCAT exceptions:
             explanation: `Copper is an exception to Aufbau. A completely filled $3d^{10}$ subshell is extra stable, so one electron moves from $4s$ to $3d$: $[\\text{Ar}]\\, 3d^{10}\\, 4s^1$.`
           },
           {
-            question: `How many unpaired electrons does $\\text{Co}^{2+}$ have? (Co: $Z=27$, $[\\text{Ar}]\\, 3d^7\\, 4s^2$)`,
-            options: [`2`, `3`, `4`, `5`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `$\\text{Co}^{2+}$ loses its two $4s$ electrons first → $[\\text{Ar}]\\, 3d^7$. By Hund's rule, the first 5 electrons fill the five $3d$ orbitals singly and the last 2 pair up, leaving **3 unpaired electrons**. Answering 5 removes the two $3d$ electrons first ($[\\text{Ar}]\\, 3d^5\\, 4s^2$); 4 is the count for $3d^6$, one electron too many; 2 pairs electrons before every orbital has one.`
-          },
-          {
-            question: `The $3d$ subshell can hold a maximum of how many electrons?`,
-            options: [`2`, `6`, `10`, `14`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `$d$ orbitals have $\\ell=2$, so there are $2(2)+1=5$ orbitals, each holding 2 electrons = **10 electrons** maximum.`
-          },
-          {
-            question: `When forming $\\text{Co}^{2+}$ from neutral Co ($[\\text{Ar}]\\, 3d^7\\, 4s^2$), which electrons are removed first?`,
+            question: `A neutral atom has the configuration $[\\text{Ar}]\\, 3d^5\\, 4s^1$. What element is this, and why is this configuration preferred over $[\\text{Ar}]\\, 3d^4\\, 4s^2$?`,
             options: [
-              `The two $3d$ electrons of highest energy`,
-              `The two $4s$ electrons`,
-              `One $3d$ and one $4s$ electron`,
-              `The two electrons with $m_s = -\\tfrac{1}{2}$`
+              `Vanadium; lower energy with a half-filled $4s$`,
+              `Chromium; half-filled $3d$ provides extra stability`,
+              `Manganese; fully-filled subshells are preferred`,
+              `Iron; the $4s$ subshell is always filled last`
             ],
             correctAnswer: 1,
             yield: 'HIGH',
-            explanation: `Electrons are always removed from the **outermost principal shell first**. For Co, that is $4s$ (higher $n$ than $3d$). Removing both $4s$ electrons gives $[\\text{Ar}]\\, 3d^7$. Removing $3d$ electrons first confuses filling order with removal order, and spin ($m_s$) plays no part in which electrons leave.`
+            explanation: `$[\\text{Ar}]\\, 3d^5\\, 4s^1$ is **chromium ($Z=24$)**. A half-filled $d$ subshell ($3d^5$, all spins parallel) is extra stable due to exchange energy, making it lower in energy than the Aufbau-expected $3d^4\\, 4s^2$.`
+          },
+          {
+            question: `A species has the electron configuration $1s^2\\, 2s^2\\, 2p^6\\, 3s^2\\, 3p^6$. Which of the following could it be?`,
+            options: [
+              `$\\text{Na}^+$ or $\\text{F}^-$`,
+              `$\\text{S}$ or $\\text{Ca}$`,
+              `$\\text{Ne}$ or $\\text{Mg}^{2+}$`,
+              `$\\text{Cl}^-$ or $\\text{K}^+$`
+            ],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `This configuration has 18 electrons, the same as neutral Ar. $\\text{Cl}^-$ (17+1=18) and $\\text{K}^+$ (19−1=18) both have 18 electrons and exactly this configuration. $\\text{Na}^+$, $\\text{F}^-$, $\\text{Ne}$, and $\\text{Mg}^{2+}$ have only 10 electrons; neutral S has 16 and neutral Ca has 20.`
+          },
+          {
+            question: `Which species is **diamagnetic** in its ground state?`,
+            options: [
+              `$\\text{Zn}^{2+}$, $[\\text{Ar}]\\, 3d^{10}$`,
+              `$\\text{Fe}^{3+}$, $[\\text{Ar}]\\, 3d^5$`,
+              `$\\text{Cu}^{2+}$, $[\\text{Ar}]\\, 3d^9$`,
+              `$\\text{Na}$, $[\\text{Ne}]\\, 3s^1$`
+            ],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `A diamagnetic species has every electron paired. $3d^{10}$ fills all five $d$ orbitals with pairs, so $\\text{Zn}^{2+}$ is diamagnetic. $\\text{Fe}^{3+}$ ($3d^5$) has 5 unpaired electrons, $\\text{Cu}^{2+}$ ($3d^9$) has 1, and Na ($3s^1$) has 1, so all three are paramagnetic.`
           }
         ]
       }
@@ -194,58 +251,6 @@ Two common MCAT exceptions:
 
 Students often think $3d$ electrons (lower $n$) are removed before $4s$ when forming cations. This is **wrong**. The **outermost shell** electrons are always removed first (highest $n$). Once the $4s$ electrons are gone, the $3d$ orbitals become lower in energy than $4s$ due to reduced shielding.
 `
-    },
-    {
-      id: 'as1-quiz2',
-      type: 'multiple-choice' as const,
-      content: `**Configuration Application Questions** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A neutral atom has the configuration $[\\text{Ar}]\\, 3d^5\\, 4s^1$. What element is this, and why is this configuration preferred over $[\\text{Ar}]\\, 3d^4\\, 4s^2$?`,
-            options: [
-              `Vanadium; lower energy with a half-filled $4s$`,
-              `Chromium; half-filled $3d$ provides extra stability`,
-              `Manganese; fully-filled subshells are preferred`,
-              `Iron; the $4s$ subshell is always filled last`
-            ],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `$[\\text{Ar}]\\, 3d^5\\, 4s^1$ is **chromium ($Z=24$)**. A half-filled $d$ subshell ($3d^5$, all spins parallel) is extra stable due to exchange energy, making it lower in energy than the Aufbau-expected $3d^4\\, 4s^2$.`
-          },
-          {
-            question: `Which ion is isoelectronic with the noble gas neon ($Z=10$)?`,
-            options: [`$\\text{Na}^+$`, `$\\text{K}^+$`, `$\\text{Cl}^-$`, `$\\text{O}^-$`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `$\\text{Na}$ has 11 electrons; losing 1 gives $\\text{Na}^+$ with 10 electrons — the same as Ne. $\\text{K}^+$ and $\\text{Cl}^-$ each have 18 electrons, so they are isoelectronic with Ar, not Ne. $\\text{O}^-$ has 9 (it takes $\\text{O}^{2-}$ to reach 10).`
-          },
-          {
-            question: `A species has the electron configuration $1s^2\\, 2s^2\\, 2p^6\\, 3s^2\\, 3p^6$. Which of the following could it be?`,
-            options: [
-              `$\\text{Na}^+$ or $\\text{F}^-$`,
-              `$\\text{S}$ or $\\text{Ca}$`,
-              `$\\text{Ne}$ or $\\text{Mg}^{2+}$`,
-              `$\\text{Cl}^-$ or $\\text{K}^+$`
-            ],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `This configuration has 18 electrons, the same as neutral Ar. $\\text{Cl}^-$ (17+1=18) and $\\text{K}^+$ (19−1=18) both have 18 electrons and exactly this configuration. $\\text{Na}^+$, $\\text{F}^-$, $\\text{Ne}$, and $\\text{Mg}^{2+}$ have only 10 electrons; neutral S has 16 and neutral Ca has 20.`
-          },
-          {
-            question: `Which species is **diamagnetic** in its ground state?`,
-            options: [
-              `$\\text{Zn}^{2+}$, $[\\text{Ar}]\\, 3d^{10}$`,
-              `$\\text{Fe}^{3+}$, $[\\text{Ar}]\\, 3d^5$`,
-              `$\\text{Cu}^{2+}$, $[\\text{Ar}]\\, 3d^9$`,
-              `$\\text{Na}$, $[\\text{Ne}]\\, 3s^1$`
-            ],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `A diamagnetic species has every electron paired. $3d^{10}$ fills all five $d$ orbitals with pairs, so $\\text{Zn}^{2+}$ is diamagnetic. $\\text{Fe}^{3+}$ ($3d^5$) has 5 unpaired electrons, $\\text{Cu}^{2+}$ ($3d^9$) has 1, and Na ($3s^1$) has 1, so all three are paramagnetic.`
-          }
-        ]
-      }
     },
     {
       id: 'as1-summary',

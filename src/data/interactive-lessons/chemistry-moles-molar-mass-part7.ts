@@ -219,7 +219,7 @@ A student analyzes a pure sample of hydrated copper(II) sulfate, $CuSO_{4}\\cdot
       id: 'mm7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Moles & Molar Mass** ✅
+**Part Check: Moles & Molar Mass** ✅
       `,
       exercise: {
         questions: [

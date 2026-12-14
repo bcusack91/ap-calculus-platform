@@ -186,7 +186,7 @@ For $r = 3 - 3\\sin\\theta$:
       id: 'p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

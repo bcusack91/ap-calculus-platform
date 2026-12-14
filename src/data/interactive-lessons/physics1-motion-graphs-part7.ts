@@ -51,7 +51,7 @@ Let's consolidate everything about motion graphs. This review covers all three g
       exercise: {
         questions: [
           {
-            question: 'An object starts from rest and its $a$-$t$ graph shows constant $a = 5$ $m/s^{2}$ for 4 s. What shape is the $x$-$t$ graph?',
+            question: 'An object starts from rest and its $a$-$t$ graph shows constant $a = 5$ $\\text{m/s}^{2}$ for 4 s. What shape is the $x$-$t$ graph?',
             options: [
               'Horizontal line',
               'Rising straight line',
@@ -97,7 +97,7 @@ A $v$-$t$ graph shows the following:
 - $t = 2$ to $t = 6$ s: $v$ is constant at 6 m/s
 - $t = 6$ to $t = 10$ s: $v$ decreases linearly from 6 m/s to $-2$ m/s
 
-1) What is the acceleration during the interval $t = 6$ to $t = 10$ s? (in $m/s^{2}$)
+1) What is the acceleration during the interval $t = 6$ to $t = 10$ s? (in $\\text{m/s}^{2}$)
 
 2) At what time does the object reverse direction? (in seconds)
 
@@ -109,7 +109,7 @@ A $v$-$t$ graph shows the following:
         hint1: '$a = (-2 - 6)/(10 - 6) = -8/4$',
         hint2: 'The velocity is zero when $v = 6 + (-2)(t - 6) = 0$. Solve: $6 - 2(t-6) = 0$.',
         hint3: 'Sum areas: triangle (0-2) + rectangle (2-6) + trapezoid (6-10). The trapezoid from 6-10 has positive and negative parts.',
-        explanation: '1) $a = (-2 - 6)/4 = -8/4 = -2$ $m/s^{2}$. 2) $v = 6 - 2(t - 6) = 0 \\Rightarrow t = 9$ s. 3) Phase 1 (0–2 s): $\\frac{1}{2}(2)(6) = 6$ m. Phase 2 (2–6 s): $6(4) = 24$ m. Phase 3 (6–9 s, positive): $\\frac{1}{2}(3)(6) = 9$ m. Phase 3 (9–10 s, negative): $-\\frac{1}{2}(1)(2) = -1$ m. Total $= 6 + 24 + 9 - 1 = 38$ m. (Check: the 6–10 s trapezoid is $\\frac{1}{2}(6 + (-2))(4) = 8$ m, and $6 + 24 + 8 = 38$ m.)'
+        explanation: '1) $a = (-2 - 6)/4 = -8/4 = -2$ $\\text{m/s}^{2}$. 2) $v = 6 - 2(t - 6) = 0 \\Rightarrow t = 9$ s. 3) Phase 1 (0–2 s): $\\frac{1}{2}(2)(6) = 6$ m. Phase 2 (2–6 s): $6(4) = 24$ m. Phase 3 (6–9 s, positive): $\\frac{1}{2}(3)(6) = 9$ m. Phase 3 (9–10 s, negative): $-\\frac{1}{2}(1)(2) = -1$ m. Total $= 6 + 24 + 9 - 1 = 38$ m. (Check: the 6–10 s trapezoid is $\\frac{1}{2}(6 + (-2))(4) = 8$ m, and $6 + 24 + 8 = 38$ m.)'
       }
     },
     {

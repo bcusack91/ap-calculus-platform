@@ -75,72 +75,7 @@ export const govBureaucracyPart3Data = {
 - Multi-member; bipartisan limit (no more than bare majority from one party)
 - Fixed staggered terms — insulates from president
 - For-cause removal — the president generally cannot fire commissioners over policy disagreements, which limits presidential control (EK 2.14.B.1)
-
-## Major Government Corporations
-
-| Corporation | Created | Function |
-|---|---|---|
-| **TVA** | 1933 | Electricity in Tennessee Valley; New Deal program |
-| **FDIC** | 1933 | Bank deposit insurance; New Deal response to Great Depression |
-| **USPS** | 1971 (reorganized) | Mail service; Postal Reorganization Act |
-| **AMTRAK** | 1971 | Intercity passenger rail |
-| **FANNIE MAE** | 1968 (privatized) / **FREDDIE MAC** | Mortgage-backed securities; conservatorship since 2008 |
-
-## Sample Regulatory Programs in Action
-
-| Agency | Program | Description |
-|---|---|---|
-| **EPA** | NAAQS | Sets National Ambient Air Quality Standards for 6 'criteria pollutants' (ozone, particulates, CO, $SO_{2}$, $NO_{2}$, lead); states submit SIPs (state implementation plans) |
-| **OSHA** | PELs | Permissible exposure limits for workplace chemicals; roughly 35,000 federal inspections/year, with state-plan OSH agencies conducting more |
-| **FDA** | Drug approval | NDAs (new drug applications) require ~10-12 years + ~\\$2B average to develop + approve; clinical trials Phase 1-2-3 |
-| **SEC** | Disclosure | Public companies file 10-K (annual), 10-Q (quarterly), 8-K (material events), proxy statements |
-| **FCC** | Spectrum auctions | Auctions wireless spectrum to telecom carriers; >\\$200B raised since 1994 |
-| **NRC** | Reactor licensing | ~94 commercial nuclear reactors at ~54 plants; 40-year licenses + 20-year renewals |
-| **FAA** | Aviation safety | Certifies aircraft + pilots + airlines; FAR Part 121 (commercial), Part 135 (charter), Part 91 (private) |
-
-## Modern Debates About Controlling the Bureaucracy
-
-| Debate | Description |
-|---|---|
-| **REGULATORY REFORM** | Trump 2017 executive order 'two for one' rule (rescind 2 rules for every 1 issued); rescinded by Biden Jan 2021 — presidential ideology shapes how agencies regulate (EK 2.14.B.1) |
-| **DOGE (Department of Government Efficiency)** | Trump Jan 2025 advisory body pushing agency cuts and restructuring; controversial mass-firings + legal challenges — a president using authority and influence to redirect agencies (EK 2.14.B.1) |
-| **SUNSET CLAUSES** | Some statutes include automatic expiration unless Congress reauthorizes them (e.g., FISA Section 702 surveillance authority) — forces periodic congressional review |
-| **OVERSIGHT HEARINGS + FUNDING LIMITS** | Congress answers agency controversies with investigations, committee hearings, and appropriations limits (EK 2.14.A.1) |
-| **EXECUTIVE DIRECTION** | Recent presidents increasingly use executive orders + memoranda to direct agencies when Congress does not act on their agenda (EK 2.5.A.3) |
-
-> 🔑 Key takeaway: 15 CABINET DEPARTMENTS (State 1789 → DHS 2003); INDEPENDENT EXECUTIVE AGENCIES (EPA 1970, NASA 1958, CIA 1947); INDEPENDENT REGULATORY COMMISSIONS (Fed 1913, SEC + FCC 1934, NLRB 1935, FTC 1914, NRC 1974, CPSC 1972) with multi-member structure + fixed terms + for-cause removal; GOVERNMENT CORPORATIONS (TVA + FDIC 1933, USPS + Amtrak 1971); MODERN DEBATES pit presidential direction (executive orders, restructuring) against congressional oversight.
       `
-    },
-    {
-      id: 'govburea3-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "Which best describes the EPA and its founding context?",
-            options: [
-              "Nixon created it in 1970 by reorganization plan, uniting scattered programs in a single-administrator independent agency",
-              "Congress created it in 1970 as a multi-member commission whose members can be removed only for cause",
-              "FDR created it in 1935 as part of the New Deal to manage soil conservation and rural electrification",
-              "Carter created it in 1977 as a Cabinet department, merging the Interior and Energy departments"
-            ],
-            correctAnswer: 0,
-            explanation: 'EPA established 1970 by NIXON via EXECUTIVE REORGANIZATION (Reorganization Plan No. 3) — consolidated scattered environmental functions. INDEPENDENT EXECUTIVE AGENCY (single-administrator, NOT multi-member). FOUNDING CONTEXT: environmental movement (Earth Day 1970; Rachel Carson Silent Spring 1962). MAJOR STATUTES: Clean Air Act (1970, amendments 1977 + 1990), Clean Water Act (1972), SDWA (1974), RCRA (1976), CERCLA/Superfund (1980), TSCA (1976). PROGRAMS: NAAQS for 6 criteria pollutants; SIPs; pesticide registration; Superfund; GHG.'
-          },
-          {
-            question: "Which best describes the FEDERAL RESERVE SYSTEM and its independence from the President?",
-            options: [
-              "Its governors serve staggered 14-year terms and the Fed funds itself, shielding monetary policy from the President",
-              "Its chair serves at the President's pleasure, and Congress sets interest rates through the annual appropriations process",
-              "Fed governors are elected by member banks to life terms, and the President may overrule any Fed rate decision by order",
-              "It is a Cabinet department under the Treasury Secretary, so monetary policy follows the President's economic agenda closely"
-            ],
-            correctAnswer: 0,
-            explanation: 'FEDERAL RESERVE SYSTEM (Federal Reserve Act 1913) = U.S. central bank; INDEPENDENT REGULATORY COMMISSION. (1) STRUCTURE — 7 BOARD OF GOVERNORS + 12 REGIONAL FED BANKS + FOMC (12 voting: 7 Governors + NY Fed President + 4 rotating regional Fed Presidents); (2) GOVERNOR TERMS — 14 YRS (longest); chair + vice chair 4-yr designations; (3) FOR-CAUSE REMOVAL; Powell-Trump tension 2018-2020 + 2025; (4) FUNDING — interest income, NOT appropriations → budgetary independence; (5) DUAL MANDATE — max employment + price stability (~2% target since 2012); (6) BANK SUPERVISION + LENDER OF LAST RESORT (2008 Bernanke; COVID 2020 Powell).'
-          }
-        ]
-      }
     },
     {
       id: 'govburea3-input',
@@ -148,18 +83,6 @@ export const govBureaucracyPart3Data = {
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
-          {
-            prompt: "Year the FEDERAL RESERVE SYSTEM was created by the Federal Reserve Act.",
-            answer: '1913',
-            acceptableAnswers: ['1913'],
-            hint: 'Wilson era; same year as 16th + 17th Amendments.'
-          },
-          {
-            prompt: "Year the EPA was established by Nixon executive reorganization.",
-            answer: '1970',
-            acceptableAnswers: ['1970'],
-            hint: 'Same year as first Earth Day (April 22).'
-          },
           {
             prompt: "Year the DEPARTMENT OF HOMELAND SECURITY was created post-9/11.",
             answer: '2003',
@@ -176,22 +99,12 @@ export const govBureaucracyPart3Data = {
       exercise: {
         dropdowns: [
           {
-            label: "Created 1913 (Wilson) as the U.S. central bank: ___",
-            options: ['Federal Reserve', 'EPA', 'NASA', 'DHS']
-          },
-          {
             label: "Created 1958 (Eisenhower) in response to Sputnik for civilian space program: ___",
-            options: ['Federal Reserve', 'EPA', 'NASA', 'DHS']
-          },
-          {
-            label: "Created 2003 (G.W. Bush) post-9/11 consolidating 22 agencies: ___",
             options: ['Federal Reserve', 'EPA', 'NASA', 'DHS']
           }
         ],
-        correctAnswers: ['Federal Reserve', 'NASA', 'DHS'],
-        hint1: 'Federal Reserve Act 1913 — Wilson era; same year as 16th + 17th Amendments.',
-        hint2: 'NASA created 1958 (Eisenhower); Sputnik launched October 1957.',
-        hint3: 'DHS created November 2002 (took effect Jan 2003); largest fed reorganization since DoD 1947; consolidated 22 agencies post-9/11.'
+        correctAnswers: ['NASA'],
+        hint1: 'NASA created 1958 (Eisenhower); Sputnik launched October 1957.'
       }
     },
     {
@@ -223,6 +136,117 @@ export const govBureaucracyPart3Data = {
             explanation: 'DHS (2003) significance: (1) LARGEST FEDERAL REORGANIZATION SINCE 1947 (National Security Act → DoD); consolidated 22 agencies (~180,000 employees) — TSA (newly created 2001), Coast Guard (from DOT), Customs (from Treasury), Secret Service (from Treasury), INS broken into ICE + USCIS + CBP (from DOJ), FEMA (from independent); (2) RESPONSE TO 9/11 COMMISSION intelligence-sharing failures; (3) PRESIDENTIAL POWER EXPANSION — domestic security + immigration + border + cybersecurity; (4) ~90 congressional committees oversight (GAO criticized fragmentation); (5) ~\\$60-70B/yr budget; (6) CONTROVERSIES — TSA, ICE, FEMA (Katrina 2005, Maria 2017), border policies.'
           }
         ]
+      }
+    },
+    {
+      id: 'govburea3-content-2',
+      type: 'text' as const,
+      content: `
+## Major Government Corporations
+
+| Corporation | Created | Function |
+|---|---|---|
+| **TVA** | 1933 | Electricity in Tennessee Valley; New Deal program |
+| **FDIC** | 1933 | Bank deposit insurance; New Deal response to Great Depression |
+| **USPS** | 1971 (reorganized) | Mail service; Postal Reorganization Act |
+| **AMTRAK** | 1971 | Intercity passenger rail |
+| **FANNIE MAE** | 1968 (privatized) / **FREDDIE MAC** | Mortgage-backed securities; conservatorship since 2008 |
+
+## Sample Regulatory Programs in Action
+
+| Agency | Program | Description |
+|---|---|---|
+| **EPA** | NAAQS | Sets National Ambient Air Quality Standards for 6 'criteria pollutants' (ozone, particulates, CO, $SO_{2}$, $NO_{2}$, lead); states submit SIPs (state implementation plans) |
+| **OSHA** | PELs | Permissible exposure limits for workplace chemicals; roughly 35,000 federal inspections/year, with state-plan OSH agencies conducting more |
+| **FDA** | Drug approval | NDAs (new drug applications) require ~10-12 years + ~\\$2B average to develop + approve; clinical trials Phase 1-2-3 |
+| **SEC** | Disclosure | Public companies file 10-K (annual), 10-Q (quarterly), 8-K (material events), proxy statements |
+| **FCC** | Spectrum auctions | Auctions wireless spectrum to telecom carriers; >\\$200B raised since 1994 |
+| **NRC** | Reactor licensing | ~94 commercial nuclear reactors at ~54 plants; 40-year licenses + 20-year renewals |
+| **FAA** | Aviation safety | Certifies aircraft + pilots + airlines; FAR Part 121 (commercial), Part 135 (charter), Part 91 (private) |
+
+## Modern Debates About Controlling the Bureaucracy
+
+| Debate | Description |
+|---|---|
+| **REGULATORY REFORM** | Trump 2017 executive order 'two for one' rule (rescind 2 rules for every 1 issued); rescinded by Biden Jan 2021 — presidential ideology shapes how agencies regulate (EK 2.14.B.1) |
+| **DOGE (Department of Government Efficiency)** | Initiative created by President Trump in January 2025 to cut and restructure agencies; workforce reductions drew legal challenges (as of 2025). An example of a president using authority and influence to redirect agencies (EK 2.14.B.1) |
+| **SUNSET CLAUSES** | Some statutes include automatic expiration unless Congress reauthorizes them (e.g., FISA Section 702 surveillance authority) — forces periodic congressional review |
+| **OVERSIGHT HEARINGS + FUNDING LIMITS** | Congress answers agency controversies with investigations, committee hearings, and appropriations limits (EK 2.14.A.1) |
+| **EXECUTIVE DIRECTION** | Recent presidents increasingly use executive orders + memoranda to direct agencies when Congress does not act on their agenda (EK 2.5.A.3) |
+
+> 🔑 Key takeaway: The four agency types differ in how independent they are from the president. Cabinet departments (15, from State in 1789 to Homeland Security in 2003) and independent executive agencies such as the EPA and NASA answer directly to the president. Independent regulatory commissions such as the SEC and FCC are run by multi-member boards with fixed, staggered terms. Government corporations such as the U.S. Postal Service charge for services. Debates over presidential control of agencies turn on these differences.
+      `
+    },
+    {
+      id: 'govburea3-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "Which best describes the EPA and its founding context?",
+            options: [
+              "Nixon created it in 1970 by reorganization plan, uniting scattered programs in a single-administrator independent agency",
+              "Congress created it in 1970 as a multi-member commission whose members can be removed only for cause",
+              "FDR created it in 1935 as part of the New Deal to manage soil conservation and rural electrification",
+              "Carter created it in 1977 as a Cabinet department, merging the Interior and Energy departments"
+            ],
+            correctAnswer: 0,
+            explanation: 'EPA established 1970 by NIXON via EXECUTIVE REORGANIZATION (Reorganization Plan No. 3) — consolidated scattered environmental functions. INDEPENDENT EXECUTIVE AGENCY (single-administrator, NOT multi-member). FOUNDING CONTEXT: environmental movement (Earth Day 1970; Rachel Carson Silent Spring 1962). MAJOR STATUTES: Clean Air Act (1970, amendments 1977 + 1990), Clean Water Act (1972), SDWA (1974), RCRA (1976), CERCLA/Superfund (1980), TSCA (1976). PROGRAMS: NAAQS for 6 criteria pollutants; SIPs; pesticide registration; Superfund; GHG.'
+          },
+          {
+            question: "Which best describes the FEDERAL RESERVE SYSTEM and its independence from the President?",
+            options: [
+              "Its governors serve staggered 14-year terms and the Fed funds itself, shielding monetary policy from the President",
+              "Its chair serves at the President's pleasure, and Congress sets interest rates through the annual appropriations process",
+              "Fed governors are elected by member banks to life terms, and the President may overrule any Fed rate decision by order",
+              "It is a Cabinet department under the Treasury Secretary, so monetary policy follows the President's economic agenda closely"
+            ],
+            correctAnswer: 0,
+            explanation: 'FEDERAL RESERVE SYSTEM (Federal Reserve Act 1913) = U.S. central bank; INDEPENDENT REGULATORY COMMISSION. (1) STRUCTURE — 7 BOARD OF GOVERNORS + 12 REGIONAL FED BANKS + FOMC (12 voting: 7 Governors + NY Fed President + 4 rotating regional Fed Presidents); (2) GOVERNOR TERMS — 14 YRS (longest); chair + vice chair 4-yr designations; (3) FOR-CAUSE REMOVAL; presidents have publicly pressed Fed chairs on interest rates (e.g., Trump and Powell, 2018-2020 and 2025); (4) FUNDING — interest income, NOT appropriations → budgetary independence; (5) DUAL MANDATE — max employment + price stability (~2% target since 2012); (6) BANK SUPERVISION + LENDER OF LAST RESORT (2008 Bernanke; COVID 2020 Powell).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govburea3-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year the FEDERAL RESERVE SYSTEM was created by the Federal Reserve Act.",
+            answer: '1913',
+            acceptableAnswers: ['1913'],
+            hint: 'Wilson era; same year as 16th + 17th Amendments.'
+          },
+          {
+            prompt: "Year the EPA was established by Nixon executive reorganization.",
+            answer: '1970',
+            acceptableAnswers: ['1970'],
+            hint: 'Same year as first Earth Day (April 22).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govburea3-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each agency to its founding year + president.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Created 1913 (Wilson) as the U.S. central bank: ___",
+            options: ['Federal Reserve', 'EPA', 'NASA', 'DHS']
+          },
+          {
+            label: "Created 2003 (G.W. Bush) post-9/11 consolidating 22 agencies: ___",
+            options: ['Federal Reserve', 'EPA', 'NASA', 'DHS']
+          }
+        ],
+        correctAnswers: ['Federal Reserve', 'DHS'],
+        hint1: 'Federal Reserve Act 1913 — Wilson era; same year as 16th + 17th Amendments.',
+        hint2: 'DHS created November 2002 (took effect Jan 2003); largest fed reorganization since DoD 1947; consolidated 22 agencies post-9/11.'
       }
     }
   ]

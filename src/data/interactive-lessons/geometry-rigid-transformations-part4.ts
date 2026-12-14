@@ -212,7 +212,7 @@ So the image is $(0, 4)$.`
     {
       id: 'rotation-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `### Exit Quiz: Rotation Mastery`,
+      content: `### Part Check: Rotation Mastery`,
       exercise: {
         questions: [
           {

@@ -78,7 +78,7 @@ The Biological Dynamics of Forest Fragments Project (BDFFP) near Manaus, Brazil:
               'About 90%'
             ],
             correctAnswer: 2,
-            explanation: 'If 90% of habitat is destroyed, 10% remains. Using S = $cA^{z}$: S_new/S_original = $(0.1A/A)^{0.25}$ = $0.1^{0.25}$ = 0.562. So about 56% of species remain, meaning approximately 44% are predicted to be lost. Note: this is a long-term prediction; actual species loss may lag behind habitat loss ("extinction debt").'
+            explanation: 'If 90% of habitat is destroyed, 10% remains. Using S = $cA^{z}$: $S_{\\text{new}}$/$S_{\\text{original}}$ = $(0.1A/A)^{0.25}$ = $0.1^{0.25}$ = 0.562. So about 56% of species remain, meaning approximately 44% are predicted to be lost. Note: this is a long-term prediction; actual species loss may lag behind habitat loss ("extinction debt").'
           }
         ]
       }
@@ -111,7 +111,7 @@ Harvesting organisms faster than they can reproduce:
 
 - **Overfishing** — ~33% of marine fish stocks are overfished; collapse of Atlantic cod led to an ecosystem regime shift.
 - **Bushmeat hunting** — threatens primates and large mammals in tropical forests.
-- **Wildlife trade** — illegal trade in rhino horn, elephant ivory, pangolin scales; worth ~$23 billion/year.
+- **Wildlife trade** — illegal trade in rhino horn, elephant ivory, pangolin scales; worth ~\\$23 billion/year.
 - **Overharvesting plants** — medicinal plants, tropical hardwoods (mahogany, teak).
 
 > The **passenger pigeon**, once the most abundant bird in North America (3–5 billion individuals), was driven to extinction by 1914 through commercial hunting and habitat loss.
@@ -125,7 +125,7 @@ Harvesting organisms faster than they can reproduce:
 ### Pollution
 Chemical, physical, and biological contaminants that degrade ecosystems:
 
-- **Nutrient pollution (eutrophication)** — excess nitrogen and phosphorus from agriculture cause algal blooms → oxygen depletion → dead zones (e.g., Gulf of Mexico hypoxic zone: ~15,000 $km^{2}$).
+- **Nutrient pollution (eutrophication)** — excess nitrogen and phosphorus from agriculture cause algal blooms → oxygen depletion → dead zones (e.g., Gulf of Mexico hypoxic zone: ~15,000 $\\text{km}^{2}$).
 - **Pesticides** — DDT caused eggshell thinning in raptors; neonicotinoids linked to pollinator declines.
 - **Heavy metals** — mercury biomagnification through aquatic food chains.
 - **Plastic pollution** — ~8 million tons enter oceans annually; microplastics found in virtually all marine organisms.

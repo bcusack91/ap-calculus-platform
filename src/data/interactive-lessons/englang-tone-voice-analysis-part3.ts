@@ -119,7 +119,12 @@ The text follows the Nicolay and Hay edition of Lincoln's papers; editions made 
 > The older have learned ever to expect it. I am anxious to afford some alleviation of your present distress, perfect relief is not possible, except with time. You cannot now realize that you will ever feel better. Is not this so? And yet it is a mistake. You are sure to be happy again. To know this, which is certainly true, will make you some less miserable now. I have had experience enough to know what I say, and you need only to believe it to feel better at once. The memory of your dear father, instead of an agony, will yet be a sad, sweet feeling in your heart, of a purer and holier sort than you have known before.
 >
 > — Abraham Lincoln to Fanny McCullough, Executive Mansion, December 23, 1862
-
+`
+    },
+    {
+      id: 'englangt3-lincoln-2',
+      type: 'text' as const,
+      content: `
 ### Tone Toward the Subject: Grave and Unsentimental
 
 Lincoln does not soften death. "In this sad world of ours sorrow comes to all" is a plain, general truth stated without consolation. He even admits a limit: "perfect relief is not possible, except with time." The honesty about grief makes the later promise believable.
@@ -190,7 +195,12 @@ Lincoln's eleven-year-old son Willie had died in February 1862. The letter never
 > Brave woman! you have done your people and mine a service which can neither be weighed nor measured. If American conscience were only half alive, if the American church and clergy were only half christianized, if American moral sensibility were not hardened by persistent infliction of outrage and crime against colored people, a scream of horror, shame and indignation would rise to Heaven wherever your pamphlet shall be read.
 >
 > — Frederick Douglass to Ida B. Wells, Cedar Hill, Anacostia, D.C., October 25, 1892
-
+`
+    },
+    {
+      id: 'englangt3-douglass-2',
+      type: 'text' as const,
+      content: `
 ### Two Targets, Two Tones
 
 | Target | Tone | Evidence |

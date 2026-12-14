@@ -1,3 +1,5 @@
+import { bondEnergyCurveFig } from './chem-figures'
+
 export const chemTypesOfChemicalBondsPart2Data = {
   topicSlug: 'types-of-chemical-bonds',
   sections: [
@@ -172,6 +174,7 @@ The number of bonds an atom typically forms = **8 minus the number of valence el
     },
     {
       id: 'cb2-energy-length',
+      figure: bondEnergyCurveFig,
       type: 'text' as const,
       content: `## 🔗 Bond Energy and Bond Length
 

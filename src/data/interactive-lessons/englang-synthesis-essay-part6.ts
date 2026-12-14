@@ -39,11 +39,21 @@ export const englangSynthesisEssayPart6Data = {
 > Take proper care of your monuments, and you will not need to restore them. A few sheets of lead put in time upon the roof, a few dead leaves and sticks swept in time out of a water-course, will save both roof and walls from ruin.
 >
 > ...We have no right whatever to touch them. They are not ours. They belong partly to those who built them, and partly to all the generations of mankind who are to follow us.
-
+`
+    },
+    {
+      id: 'englangs6-sources1-2',
+      type: 'text' as const,
+      content: `
 **Source B.** From the founding statement of the Society for the Protection of Ancient Buildings, written in 1877 by the English designer and writer William Morris, as printed in J. W. Mackail's *The Life of William Morris* (1899).
 
 > It is for all these buildings, therefore, of all times and styles, that we plead, and call upon those who have to deal with them, to put Protection in the place of Restoration, to stave off decay by daily care, to prop a perilous wall or mend a leaky roof by such means as are obviously meant for support or covering, and show no pretence of other art, and otherwise to resist all tampering with either the fabric or ornament of the building as it stands; if it has become inconvenient for its present use, to raise another building rather than alter or enlarge the old one...
-
+`
+    },
+    {
+      id: 'englangs6-sources1-3',
+      type: 'text' as const,
+      content: `
 **Source C.** From *On Restoration* (London, 1875), Charles Wethered's English translation of an article by the French architect Eugène-Emmanuel Viollet-le-Duc, who directed the restoration of many medieval buildings, including the cathedral of Notre-Dame in Paris.
 
 > To restore a building is not to preserve it, to repair, or rebuild it; it is to reinstate it in a condition of completeness which could never have existed at any given time.
@@ -155,6 +165,28 @@ The plan uses six sources, but the essay would earn full Row B credit with any t
 `
     },
     {
+      id: 'englangs6-plan-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the model thesis, the phrase "preserved in name only" supports the writer's qualification chiefly by`,
+            options: [
+              `suggesting that most protected buildings in Harlow exist only on paper`,
+              `implying that protection without use fails the goal preservation serves`,
+              `dismissing preservation laws as dishonest gestures made by developers`,
+              `conceding that preservationists are right to oppose any conversion`
+            ],
+            correctAnswer: 1,
+            explanation: `The phrase says a building that serves no one is not truly saved, which justifies the limit on protecting empty buildings and matches Claim 2's point that vacancy is the enemy of preservation. Nothing in the thesis or plan blames developers; the qualification rests on what preservation is for.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs6-scored',
       type: 'text' as const,
       content: `
@@ -173,7 +205,34 @@ The plan uses six sources, but the essay would earn full Row B credit with any t
 | **A: 1** | The thesis may appear anywhere in a response, and the full essay later states a position ("cities should save most old buildings"). The introduction's "I will discuss both sides" takes no position and would not earn the point on its own |
 | **B: 2** | References at least three sources, and explains some evidence ("belong to everyone"), but mostly summarizes; no line of reasoning connects the sources, and G is mentioned without being answered |
 | **C: 0** | The tension between preservation and housing is named ("both are important") but never explored |
-
+`
+    },
+    {
+      id: 'englangs6-scored-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which revision of the last two sentences of Response 1's body paragraph would do the most to move the essay toward the Row C point?`,
+            options: [
+              `Both old buildings and housing are very important issues that every city must consider with care.`,
+              `Source G also reports that 1,400 families who need homes are now on the waiting list.`,
+              `Yet if buildings belong to future generations, as Ruskin says, those generations will need homes too.`,
+              `In conclusion, there are many good reasons on both sides of this debate about old buildings.`
+            ],
+            correctAnswer: 2,
+            explanation: `The table says Response 1 names the tension between preservation and housing but never explores it; turning Ruskin's own principle toward the families' claim makes the sources press on each other. Saying both issues are important is the same naming without exploring that cost the response its Row C point.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs6-scored-2',
+      type: 'text' as const,
+      content: `
 ### Response 2 (Full essay scored 1-4-1: 6 points)
 
 > Harlow has lost more than a third of its old downtown buildings since 1995, and 38 of those that remain stand empty (Source E). Both facts are usually read as arguments for stricter protection. They are better read as a warning about what protection without use produces. Communities should preserve old buildings when they can be kept in use, even if that slows new development, but they should not protect empty buildings at any cost; a building that serves no one is preserved in name only.

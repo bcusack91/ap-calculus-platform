@@ -51,7 +51,12 @@ Asked how they could best support themselves:
 > "The way we can best take care of ourselves is to have land, and turn it and till it by our own labor..."
 >
 > — Garrison Frazier, Colloquy with Black Ministers, Savannah, Georgia, January 12, 1865
-
+      `
+    },
+    {
+      id: 'apushrec3-savannah-2',
+      type: 'text' as const,
+      content: `
 ### Close Reading
 
 | Feature | What It Shows |
@@ -128,6 +133,26 @@ By June 1865 about **40,000** freedpeople had settled on roughly 400,000 acres. 
       `
     },
     {
+      id: 'apushrec3-sfo-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'The titles granted under Special Field Order No. 15 were "possessory," which meant that freedpeople',
+            options: [
+              'owned the land outright after farming it for one season',
+              'could use the land but did not hold full legal ownership',
+              'had to buy the land from the army at a fixed price per acre',
+              'shared ownership of the land with its former white owners'
+            ],
+            correctAnswer: 1,
+            explanation: 'A possessory title let families occupy and farm the land under a wartime order without full ownership, which is why President Johnson could order most of it returned to pardoned owners in the fall of 1865. The order gave no outright ownership, required no purchase and created no shared title.'
+          }
+        ]
+      }
+    },
+    {
       id: 'apushrec3-anderson',
       type: 'text' as const,
       content: `
@@ -202,7 +227,12 @@ A week later they petitioned President Johnson directly:
 > — Committee of Freedmen on Edisto Island to President Andrew Johnson, October 28, 1865
 
 (The spelling and capitalization are the committee's own.)
-
+      `
+    },
+    {
+      id: 'apushrec3-edisto-2',
+      type: 'text' as const,
+      content: `
 ### Close Reading
 
 | Feature | What It Shows |

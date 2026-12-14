@@ -1,3 +1,5 @@
+import { frictionGraphsFig } from './physics1-figures'
+
 export const physics1FrictionPart5Data = {
   topicSlug: 'friction',
   sections: [
@@ -76,6 +78,7 @@ $$\\mu_k = \\tan\\theta_{\\text{constant velocity}}$$
     {
       id: 'fr5-graphical-method',
       type: 'text' as const,
+      figure: frictionGraphsFig,
       content: `
 ## Method 3: Graphical Analysis
 
@@ -161,7 +164,7 @@ Plot $a$ vs. $F/m$:
       content: `
 **Experimental Calculations** 🧮
 
-1) A 3 kg block on a horizontal surface requires 12 N to just start sliding. What is $\\mu_s$? ($g = 10$ $m/s^{2}$)
+1) A 3 kg block on a horizontal surface requires 12 N to just start sliding. What is $\\mu_s$? ($g = 10$ $\\text{m/s}^{2}$)
 
 2) A block slides at constant velocity down a ramp inclined at 20°. What is $\\mu_k$? ($\\tan 20° = 0.364$, round to 3 significant figures)
 
@@ -208,7 +211,7 @@ Plot $a$ vs. $F/m$:
       id: 'fr5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Measuring Friction** ✅
+**Part Check: Measuring Friction** ✅
       `,
       exercise: {
         questions: [

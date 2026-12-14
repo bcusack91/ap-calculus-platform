@@ -239,7 +239,7 @@ $$m = 2.50 \\; \\cancel{\\text{mol Fe}} \\times \\frac{55.85 \\text{ g Fe}}{1 \\
       id: 'mm3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Mole-Mass Conversions** ✅
+**Part Check: Mole-Mass Conversions** ✅
       `,
       exercise: {
         questions: [

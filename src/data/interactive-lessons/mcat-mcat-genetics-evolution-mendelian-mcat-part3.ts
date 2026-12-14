@@ -51,32 +51,6 @@ Chain the probabilities of each required event with the product rule:
 (parent 1 is a carrier) $\\times$ (parent 2 is a carrier) $\\times$ (two carriers have an affected child, $\\tfrac{1}{4}$).`
     },
     {
-      id: 'men3-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Full Recurrence-Risk Calculation
-
-**Problem.** Cystic fibrosis (CF) is autosomal recessive. A healthy woman has a brother with CF; her parents are healthy. She marries a healthy man from the general population, where the carrier frequency is $\\tfrac{1}{25}$.
-
-- **(a)** What is the probability the woman is a carrier?
-- **(b)** What is the probability her husband is a carrier?
-- **(c)** If both are carriers, what is the chance a child has CF?
-- **(d)** What is the probability their first child has CF?
-
-**(a) The woman's carrier probability.** Her parents must both be $Aa$ (they are healthy with an $aa$ son). She is healthy, so among the unaffected outcomes of $Aa \\times Aa$:
-$P(\\text{she is } Aa) = \\frac{2}{3}$
-
-**(b) The husband's carrier probability.** No family history, so use the population figure:
-$P(\\text{he is } Aa) = \\frac{1}{25}$
-
-**(c) Two carriers.** $Aa \\times Aa$ gives $aa$ one time in four:
-$P(aa \\mid \\text{both } Aa) = \\frac{1}{4}$
-
-**(d) Multiply.** Chain (a), (b) and (c) with the product rule:
-$P(\\text{child has CF}) = \\frac{2}{3} \\times \\frac{1}{25} \\times \\frac{1}{4} = \\frac{2}{300} = \\frac{1}{150}$
-
-Using $\\tfrac{1}{2}$ instead of $\\tfrac{2}{3}$ for the woman is the most common error: it ignores that she is unaffected. Condition every probability on everything the problem tells you.`
-    },
-    {
       id: 'men3-quiz1',
       type: 'multiple-choice' as const,
       content: `**Pedigrees & Risk** 🎯`,
@@ -119,6 +93,32 @@ Using $\\tfrac{1}{2}$ instead of $\\tfrac{2}{3}$ for the woman is the most commo
           }
         ]
       }
+    },
+    {
+      id: 'men3-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Full Recurrence-Risk Calculation
+
+**Problem.** Cystic fibrosis (CF) is autosomal recessive. A healthy woman has a brother with CF; her parents are healthy. She marries a healthy man from the general population, where the carrier frequency is $\\tfrac{1}{25}$.
+
+- **(a)** What is the probability the woman is a carrier?
+- **(b)** What is the probability her husband is a carrier?
+- **(c)** If both are carriers, what is the chance a child has CF?
+- **(d)** What is the probability their first child has CF?
+
+**(a) The woman's carrier probability.** Her parents must both be $Aa$ (they are healthy with an $aa$ son). She is healthy, so among the unaffected outcomes of $Aa \\times Aa$:
+$P(\\text{she is } Aa) = \\frac{2}{3}$
+
+**(b) The husband's carrier probability.** No family history, so use the population figure:
+$P(\\text{he is } Aa) = \\frac{1}{25}$
+
+**(c) Two carriers.** $Aa \\times Aa$ gives $aa$ one time in four:
+$P(aa \\mid \\text{both } Aa) = \\frac{1}{4}$
+
+**(d) Multiply.** Chain (a), (b) and (c) with the product rule:
+$P(\\text{child has CF}) = \\frac{2}{3} \\times \\frac{1}{25} \\times \\frac{1}{4} = \\frac{2}{300} = \\frac{1}{150}$
+
+Using $\\tfrac{1}{2}$ instead of $\\tfrac{2}{3}$ for the woman is the most common error: it ignores that she is unaffected. Condition every probability on everything the problem tells you.`
     },
     {
       id: 'men3-summary',

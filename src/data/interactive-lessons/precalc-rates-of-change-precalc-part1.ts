@@ -188,7 +188,7 @@ The rate itself is increasing — the function curves upward faster and faster.
       id: 'p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

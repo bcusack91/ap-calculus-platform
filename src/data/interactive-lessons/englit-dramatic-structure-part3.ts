@@ -46,6 +46,28 @@ A soliloquy is not a lie the character tells the audience; the convention is tha
 `
     },
     {
+      id: 'englitdr3-types-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Alone onstage, a character says he has earned a friend's trust fairly and will never abuse it. Later he betrays her. By stage convention, the soliloquy is best read as`,
+            options: [
+              `a lie told to the audience, which his later betrayal plainly exposes`,
+              `a public performance meant to persuade the others who are onstage`,
+              `his honest thought at that moment, which may still be self-deception`,
+              `a choral comment that frames the action from outside the play itself`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson says a soliloquy is not a lie to the audience; it gives honest thought, but honest does not mean correct, and self-deception is often the point. A speech given alone is heard only by the audience, so it cannot be a performance for others onstage.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitdr3-hamlet',
       type: 'text' as const,
       content: `
@@ -155,7 +177,12 @@ In *Othello*, the ensign Iago tells the audience his plans in soliloquy after so
 | "Hell and night / Must bring this monstrous birth" | The plot is imagined as a monster being born; the rhyming couplet seals the scene |
 
 In Act 2 Iago even taunts us: "And what's he then, that says I play the villain?" He argues that his advice to Cassio is honest, then answers himself: "Divinity of hell!" He will "out of her own goodness make the net / That shall enmesh them all."
-
+`
+    },
+    {
+      id: 'englitdr3-iago-2',
+      type: 'text' as const,
+      content: `
 ### What Iago's soliloquies do to the audience
 
 - **Dramatic irony:** we know the plan; every character who calls him "honest Iago" does not.

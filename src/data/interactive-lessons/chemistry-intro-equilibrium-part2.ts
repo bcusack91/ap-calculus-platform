@@ -237,7 +237,7 @@ $$K_p = \\frac{(0.40)^2}{(2.0)(1.0)^3} = \\frac{0.16}{2.0} = 0.080$$
       id: 'ie2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Equilibrium Expressions** ✅
+**Part Check: Equilibrium Expressions** ✅
       `,
       exercise: {
         questions: [

@@ -1,3 +1,5 @@
+import { ringAxisFig } from './physicsc-em-figures'
+
 export const physCEMElecFieldPart3Data = {
   topicSlug: "electric-fields-physics-c-em",
   sections: [
@@ -17,8 +19,8 @@ $$\\vec{E} = \\frac{1}{4\\pi\\epsilon_0}\\int \\frac{dq}{r^2}\\hat{r}$$
 | Geometry | Symbol | Definition | Units |
 |:---:|:---:|:---:|:---:|
 | Line | $\\lambda$ | $dq = \\lambda\\,dl$ | C/m |
-| Surface | $\\sigma$ | $dq = \\sigma\\,dA$ | $C/m^{2}$ |
-| Volume | $\\rho$ | $dq = \\rho\\,dV$ | $C/m^{3}$ |
+| Surface | $\\sigma$ | $dq = \\sigma\\,dA$ | $\\text{C/m}^{2}$ |
+| Volume | $\\rho$ | $dq = \\rho\\,dV$ | $\\text{C/m}^{3}$ |
 
 ### Integration Strategy
 1. Choose a coordinate system exploiting symmetry.
@@ -69,6 +71,7 @@ $$\\boxed{E = \\frac{k\\lambda L}{d(d-L)} = \\frac{kQ}{d(d-L)}}$$
     {
       id: 'ef3-ring',
       type: 'text' as const,
+      figure: ringAxisFig,
       content: `## Electric Field on the Axis of a Charged Ring
 
 A ring of radius $R$ carries total charge $Q$ uniformly. Find $\\vec{E}$ at distance $z$ along the axis.

@@ -53,7 +53,12 @@ Near the end of *Pygmalion*, Eliza (called Liza in the speech headings) thanks C
 > 
 > **MRS. HIGGINS.** Please don't grind your teeth, Henry.
 > — George Bernard Shaw, *Pygmalion*, Act 5 (1913)
-
+`
+    },
+    {
+      id: 'englitso6-passage-2',
+      type: 'text' as const,
+      content: `
 ### Annotation notes
 
 | Detail | What to notice |
@@ -122,7 +127,12 @@ Plays count as works of fiction for Q3, and the suggested lists often include th
 **Practice prompt B.** *In some works of literature, a character gains or loses power over others. Either from your own reading or from the following list, choose a work of fiction in which a shift in power is significant. Then, in a well-written essay, analyze how that shift contributes to an interpretation of the work as a whole.*
 
 Each prompt ends with the same instructions: respond with a thesis that presents a defensible interpretation; provide evidence to support your line of reasoning; explain how the evidence supports your line of reasoning; use appropriate grammar and punctuation.
-
+`
+    },
+    {
+      id: 'englitso6-q3-2',
+      type: 'text' as const,
+      content: `
 ### Which play fits which prompt?
 
 | Play | Prompt A (conformity) | Prompt B (shift in power) |
@@ -150,6 +160,28 @@ Prepare 8-10 moments you can recall precisely. For this play:
 | Duties | 3 | "Duties to myself" |
 | The door | 3 | The sound of a door shutting, heard from below |
 `
+    },
+    {
+      id: 'englitso6-q3-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `For practice prompt A, which pair of moments from the evidence bank best shows a hidden independence beneath Nora's conformity in Act 1?`,
+            options: [
+              `the hidden macaroons and her secret copying work at night`,
+              `the pet names and Torvald's fear of looking "ridiculous"`,
+              `the rule about a wife's borrowing and the law ignoring motives`,
+              `the cry "I am saved!" and the sound of the door shutting`
+            ],
+            correctAnswer: 0,
+            explanation: `Both moments show Nora outwardly playing the obedient wife while acting on her own, eating forbidden sweets and secretly earning money, which she says felt "like being a man." The pet names and Torvald's worry about looking "ridiculous" show the pressure on her, not her hidden resistance to it.`
+          }
+        ]
+      }
     },
     {
       id: 'englitso6-context',
@@ -217,7 +249,12 @@ Responding to practice prompt A (pressure to conform):
 **Thesis:** In *A Doll's House*, Ibsen shows a marriage that conforms perfectly to its society's idea of a respectable home and suggests that such conformity turns love into a performance; yet by ending on a shutting door rather than a triumph, the play leaves open whether a self can be built outside the rules that formed it.
 
 **Body paragraph:**
-
+`
+    },
+    {
+      id: 'englitso6-model-2',
+      type: 'text' as const,
+      content: `
 (1) Torvald's horror at Nora's crime is less about what she did than about who might see it, and that gap shows what conformity has cost the marriage. (2) His first plan after reading Krogstad's letter is not to protect his wife but to manage appearances, insisting that "it must appear as if everything between us were just as before" but "naturally only in the eyes of the world." (3) The phrase "in the eyes of the world" turns the home into a stage set, a private life kept up for a public audience, which is exactly what the title's doll's house implies. (4) When the returned bond removes the danger, he cries "I am saved!", and Nora's two-word answer, "And I?", exposes a marriage whose sentences have only ever had one subject. (5) The play does not treat Torvald as a monster: Mrs. Linde's flat statement that "a wife cannot borrow without her husband's consent" shows that his authority is simply the rule of his world, so Ibsen's target is less one cruel husband than the respectable norm he embodies. (6) Even so, the ending refuses to turn Nora's exit into a simple victory. (7) She admits she has "no idea what is going to become of me," and the fact that Ibsen was pressed to write a softer ending for an early German production shows how threatening that open door seemed, which is why the play's final sound is a question rather than an answer.
 
 | Sentence | What it does | Rubric link |

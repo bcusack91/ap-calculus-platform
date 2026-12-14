@@ -222,7 +222,7 @@ If you know the percent composition, you can determine the **empirical formula**
       id: 'mm4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Percent Composition** ✅
+**Part Check: Percent Composition** ✅
       `,
       exercise: {
         questions: [

@@ -907,12 +907,12 @@ Everything in differential calculus builds on the move you just mastered:
 
 $$\\frac{d}{dx}\\left[x^n\\right] = n\\,x^{\\,n-1}$$
 
-Bring it down, subtract 1, handle coefficients and sums term by term, and rewrite roots and reciprocals first. The Exit Quiz below confirms you've got it.`,
+Bring it down, subtract 1, handle coefficients and sums term by term, and rewrite roots and reciprocals first. The Part Check below confirms you've got it.`,
       },
       {
         id: 'pwr7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

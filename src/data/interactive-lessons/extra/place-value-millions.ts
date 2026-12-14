@@ -317,7 +317,7 @@ $$42{,}569$$
 $$40{,}000 + 2{,}000 + 500 + 60 + 9$$
 
 **Word form** — say it the way you'd read it out loud:
-$$\\text{forty-two thousand, five hundred sixty-nine}$$
+**forty-two thousand, five hundred sixty-nine**
 
 | Form | $42{,}569$ |
 |------|------------|
@@ -612,7 +612,7 @@ Type just the digits (no commas).
       {
         id: 'pvm5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

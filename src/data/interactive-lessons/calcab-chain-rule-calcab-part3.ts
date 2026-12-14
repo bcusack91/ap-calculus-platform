@@ -18,7 +18,7 @@ This is a circle. We cannot easily write $y$ as a single function of $x$. But we
 
 ### The Key Idea
 
-$$\\boxed{\\text{Differentiate both sides with respect to } x.\\text{ Every time you differentiate } y, \\text{ multiply by } \\frac{dy}{dx}.}$$
+**Differentiate both sides with respect to $x$. Every time you differentiate $y$, multiply by $\\frac{dy}{dx}$.**
 
 Why? Because $y$ is implicitly a function of $x$, so:
 

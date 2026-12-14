@@ -1,9 +1,12 @@
+import { shmGraphsFig } from './physics1-figures'
+
 export const physCOscillationsPart2Data = {
   topicSlug: 'oscillations-physics-c',
   sections: [
     {
       id: 'physicsc-oscillations-p2-intro',
       type: 'text' as const,
+      figure: shmGraphsFig,
       content: `# 📐 SHM Kinematics
 
 **Part 2 of 7 — Position, Velocity, Acceleration**

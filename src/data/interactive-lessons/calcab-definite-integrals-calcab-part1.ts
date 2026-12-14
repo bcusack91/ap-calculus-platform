@@ -47,7 +47,7 @@ The exact answer is $\\frac{64}{3} \\approx 21.33$, so $L_4 = 14$ is an **undere
       type: 'text' as const,
       content: `### Over- and Underestimates — Essential AP Skill
 
-$$\\boxed{\\text{The relationship between the function's behavior and the estimate type determines over/under.}}$$
+**The relationship between the function's behavior and the estimate type determines over/under.**
 
 | Function Behavior | Left Sum | Right Sum | Midpoint | Trapezoidal |
 |:---:|:---:|:---:|:---:|:---:|

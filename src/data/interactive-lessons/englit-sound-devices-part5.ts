@@ -39,6 +39,28 @@ Parallelism with opposites in the paired slots is **antithesis**, which you met 
 `
     },
     {
+      id: 'englitso5-intro-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the sentence "I was born in this town, I married in this town, and I will be buried in this town," the repeated "in this town" is an example of`,
+            options: [
+              `anaphora, stressing the actions that open each of the clauses`,
+              `epistrophe, making the place the phrase that lands hardest`,
+              `a refrain, closing each stanza of a poem at regular intervals`,
+              `polysyndeton, piling up conjunctions to slow the sentence down`
+            ],
+            correctAnswer: 1,
+            explanation: `The same phrase ends each clause, which is epistrophe, so the place is what each clause comes to rest on. Anaphora would repeat words at the start of each clause, and here the openings ("born," "married," "buried") change.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitso5-london',
       type: 'text' as const,
       content: `
@@ -144,7 +166,34 @@ The repetition is not decoration. It turns a walk through the city into an **ind
 | "full of sound and fury, / Signifying nothing." | The long final sentence collapses into a two-word phrase on its own line, ending in "nothing" |
 
 Macbeth's speech starts just after a blunt five-word sentence: "She should have died hereafter." In this speech, sentence shape follows feeling, from flat exhaustion through a cry to a final collapse.
-
+`
+    },
+    {
+      id: 'englitso5-prose-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the Dickens passage, the break at "in short, the period was so far like the present period" primarily serves to`,
+            options: [
+              `add one more pair of opposites to the list of the era's extremes`,
+              `signal that the narrator will now describe the period in detail`,
+              `admit that the narrator cannot recall that period very clearly`,
+              `deflate the grand catalogue by saying that era resembled our own`
+            ],
+            correctAnswer: 3,
+            explanation: `After ten clauses of soaring contrasts, "in short" breaks the pattern and brings the reader down to earth: that era was much like the present. It adds no new pair of opposites; it stops the series instead.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitso5-prose-2',
+      type: 'text' as const,
+      content: `
 ## Hopkins's Crowded Lists
 
 > Glory be to God for dappled things—
@@ -214,7 +263,12 @@ A refrain is the same words, but its **meaning grows** each time it returns.
 | Final line | "Shall be lifted—nevermore!" | The speaker says the word himself, with no quotation marks: the bird's word has become his own sentence on his soul |
 
 The sound of the refrain never changes. Its meaning darkens because the **context** around it changes. That is why exam questions ask about a refrain's "function" or "effect," not just its presence.
-
+`
+    },
+    {
+      id: 'englitso5-raven-2',
+      type: 'text' as const,
+      content: `
 ## Common Misconceptions
 
 - **"Repetition just adds emphasis."** It can show obsession (the speaker of "The Raven"), exhaustion (Macbeth's "tomorrow"), ritual or accusation (Blake's "every").

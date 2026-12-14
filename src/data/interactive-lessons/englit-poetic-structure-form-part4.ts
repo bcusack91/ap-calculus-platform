@@ -56,7 +56,12 @@ Your teacher may call these the Petrarchan and Shakespearean sonnets; the exam w
 > Or hear old Triton blow his wreathed horn.
 >
 > — William Wordsworth, "The world is too much with us," *Poems, in Two Volumes*, 1807 (text from Palgrave's *Golden Treasury*, 1861)
-
+`
+    },
+    {
+      id: 'englitpo4-sonnets-2',
+      type: 'text' as const,
+      content: `
 ### A Worked Reading of the Form
 
 **Octave (lines 1-8).** soon / powers / ours / boon / moon / hours / flowers / tune. Only two rhyme sounds for eight lines: the octave is tightly bound, a single complaint. "We" are so busy "Getting and spending" that Nature no longer moves us. The sea and winds are beautiful, yet "we are out of tune."
@@ -138,7 +143,12 @@ Your teacher may call these the Petrarchan and Shakespearean sonnets; the exam w
 > That then I scorn to change my state with kings.
 >
 > — William Shakespeare, Sonnet 29, 1609
-
+`
+    },
+    {
+      id: 'englitpo4-sonnet29-2',
+      type: 'text' as const,
+      content: `
 ### A Worked Reading of the Form
 
 | Unit | Lines | Rhymes | What happens |
@@ -154,6 +164,28 @@ Your teacher may call these the Petrarchan and Shakespearean sonnets; the exam w
 
 **Two-syllable rhymes at the turn.** "Despising / arising" are the poem's only rhymes that end on a light extra syllable. That soft extra beat gives these lines a lifting, unfinished sound at the moment the mood begins to rise.
 `
+    },
+    {
+      id: 'englitpo4-sonnet29-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In lines 5-7, the repetition in "like him, like him" and the pairing "this man's art, and that man's scope" chiefly convey`,
+            options: [
+              `his admiration for one rival whose gifts he means to copy`,
+              `a calm survey of his friends that prepares for the turn`,
+              `his scorn for men whose good fortune seems undeserved`,
+              `an envy so scattered that he covets something from everyone`
+            ],
+            correctAnswer: 3,
+            explanation: `The shifting "this man's" and "that man's" show the speaker wanting a different gift from each man he sees, the envy the table assigns to Quatrain 2. There is no single rival to imitate; the wishes move from man to man.`
+          }
+        ]
+      }
     },
     {
       id: 'englitpo4-villanelle',
@@ -189,7 +221,12 @@ A **refrain** is a line that returns at set points in a poem. Robinson's poem is
 > There is nothing more to say.
 >
 > — Edwin Arlington Robinson, "The House on the Hill," *The Children of the Night*, 1897
-
+`
+    },
+    {
+      id: 'englitpo4-villanelle-2',
+      type: 'text' as const,
+      content: `
 ### How the Form Makes Meaning
 
 - **Refrains as obsession.** The two refrains keep returning however the middle lines vary, like thoughts the speaker cannot stop thinking. Loss is not something one gets over; it recurs.

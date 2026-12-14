@@ -1,9 +1,12 @@
+import { gaussCylinderFig } from './physicsc-em-figures'
+
 export const physCEMGaussPart4Data = {
   topicSlug: "gauss-law-physics-c-em",
   sections: [
     {
       id: 'physicsc-em-gauss-law-p4-intro',
       type: 'text' as const,
+      figure: gaussCylinderFig,
       content: `
 # ⚡ Cylindrical Symmetry
 

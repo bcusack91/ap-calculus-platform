@@ -217,7 +217,7 @@ A 0.25 M solution of an unknown weak acid has a pH of 2.72.
       id: 'wk6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

@@ -46,7 +46,12 @@ export const apushProgressivismWwiPart3Data = {
 | **Moral reform and social control** | Prohibition, campaigns against prostitution, and, for some reformers, immigration restriction and eugenics |
 
 > 🔑 **AP Connection:** The tension between **democracy** and **efficiency** is a strong complexity point. Progressives gave voters new tools such as the recall, but they also moved decisions to unelected experts and commissions.
-
+      `
+    },
+    {
+      id: 'apushpro3-who-2',
+      type: 'text' as const,
+      content: `
 ## Source 1: Exposure and Its Critics (1904, 1906)
 
 Lincoln Steffens's articles for *McClure's* on corrupt city governments became *The Shame of the Cities* (1904). He blamed not just bosses but the voters and businessmen who tolerated them:

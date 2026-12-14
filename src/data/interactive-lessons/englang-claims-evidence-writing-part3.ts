@@ -39,6 +39,28 @@ That thesis has two halves, so the essay needs at least two body paragraphs: one
 `
     },
     {
+      id: 'englangc3-prompt-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the Roosevelt passage, the clause "because there is no effort without error and shortcoming" primarily serves to`,
+            options: [
+              `concede that critics are right to point out the mistakes that doers make`,
+              `warn the audience that most efforts in a worthy cause will end in defeat`,
+              `show that the cold and timid souls also fail, though less often than doers`,
+              `treat error as a necessary cost of action rather than a mark against the doer`
+            ],
+            correctAnswer: 3,
+            explanation: `The clause explains why the man in the arena "comes short again and again": shortcoming is built into any effort, so it does not discredit him. It does not side with the critics, whom the passage dismisses as the ones who do not count.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangc3-choosing',
       type: 'text' as const,
       content: `
@@ -132,7 +154,12 @@ Explain what the evidence shows and why it supports the claim. (Part 4 develops 
 ### Step 4: The Link
 
 Close by tying the paragraph back to the thesis or forward to the next step.
-
+`
+    },
+    {
+      id: 'englangc3-build-2',
+      type: 'text' as const,
+      content: `
 ### The Finished Paragraph
 
 > **(1)** Roosevelt is right that the doer pays costs the critic never does, because only the doer can fail in public. **(2)** In 1903 Samuel Langley, head of the Smithsonian Institution, twice launched his aircraft from a houseboat on the Potomac, and twice it dropped into the river while newspapers mocked him. **(3)** The writers who laughed risked nothing: had Langley succeeded, they would simply have written a different story the next day. **(4)** Langley, by contrast, staked his reputation and years of work on each launch, and he never attempted to fly again. **(5)** Days after the second crash, two bicycle makers from Ohio flew at Kitty Hawk, and history remembers them, not the critics, as the authors of flight. **(6)** The arena is defined by this lopsided exposure: the doer can lose everything, while the critic, as Roosevelt says, will "neither know victory nor defeat."

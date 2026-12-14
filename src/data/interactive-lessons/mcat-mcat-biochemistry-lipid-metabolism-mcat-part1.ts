@@ -20,9 +20,12 @@ export const mcatLipidMetabPart1Data = {
 
 Two kinds of sphingolipid are worth telling apart. **Sphingomyelin** carries a phosphate + choline head group, so it is both a sphingolipid and a phospholipid, and it is abundant in the myelin sheath. **Glycosphingolipids** (cerebrosides, gangliosides) carry sugars instead of phosphate and sit on the outer face of the membrane for cell recognition. A quick identification test: hydrolysis that gives NO glycerol means a sphingolipid; one fatty acid + phosphate + choline means sphingomyelin.
 
-**Unsaturation lowers melting point** (kinks pack poorly) and increases membrane fluidity; cholesterol moderates fluidity in both directions.
-
-### Digestion & Absorption
+**Unsaturation lowers melting point** (kinks pack poorly) and increases membrane fluidity; cholesterol moderates fluidity in both directions.`
+    },
+    {
+      id: 'lm1-intro-2',
+      type: 'text' as const,
+      content: `### Digestion & Absorption
 
 1. **Bile salts** (amphipathic cholesterol derivatives, released from gallbladder on CCK signal) emulsify dietary fat into micelles.
 2. **Pancreatic lipase** hydrolyzes TG to 2-monoacylglycerol + 2 free fatty acids.
@@ -51,6 +54,36 @@ PKA also phosphorylates **perilipins**, the proteins coating the fat droplet, wh
 <!-- /yield -->`
     },
     {
+      id: 'lm1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Lipid Transport & Digestion** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Gram for gram, triacylglycerols store far more energy than glycogen mainly because fat is:`,
+            options: [`More oxidized and stored with water`, `More reduced and anhydrous`, `Less reduced but more compact`, `More reduced but hydrated like glycogen`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Fatty acid carbons are highly reduced (more electrons to harvest → ~9 kcal/g vs ~4) and TG droplets are anhydrous, while glycogen binds roughly 2 g of water per gram. Both factors compound to make fat ~6-fold denser as an energy store.`
+          },
+          {
+            question: `Dietary triglycerides reach systemic tissues BEFORE passing through the liver because chylomicrons:`,
+            options: [`Are secreted into capillaries that drain to the portal vein`, `Enter lacteals and reach blood via the thoracic duct`, `Are absorbed through the gastric mucosa`, `Are synthesized in hepatocytes and secreted into plasma`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Chylomicrons are too large for intestinal capillaries; they enter lacteals and bypass first-pass hepatic metabolism. Contrast with short- and medium-chain fatty acids, which are water-soluble enough to use the portal vein directly.`
+          },
+          {
+            question: `Familial hypercholesterolemia results from LDL-receptor mutations. In heterozygotes, plasma LDL is roughly doubled because:`,
+            options: [`The liver secretes twice as much VLDL`, `Receptor-mediated LDL clearance is halved`, `HDL cannot remove tissue cholesterol`, `Lipoprotein lipase is overactive`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `LDL levels reflect a balance of production and receptor-mediated uptake (apoB-100 recognition, clathrin-coated endocytosis). Half the receptors means slower clearance, higher steady-state LDL, and cholesterol deposition in arteries and tendons (xanthomas).`
+          }
+        ]
+      }
+    },
+    {
       id: 'lm1-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Transport Problems
@@ -68,9 +101,12 @@ PKA also phosphorylates **perilipins**, the proteins coating the fat droplet, wh
 
 **(c) Burning it.** Activation to fatty acyl-CoA, the carnitine shuttle into mitochondria, then beta-oxidation → acetyl-CoA → TCA → ETC → ATP.
 
-**(d) Never free.** No: from the gut it moved inside a lipoprotein; only adipose-mobilized FAs ride albumin. Distinguish the two modes: lipoprotein TG (fed state, LPL unloads) vs. albumin-bound FFA (fasting, HSL releases).
-
-**Problem 2.** A fasting patient's plasma is creamy, with a thick floating layer of apoB-48 particles on ultracentrifugation. Post-heparin plasma LPL protein is normal but inactive; adding normal HDL restores its activity.
+**(d) Never free.** No: from the gut it moved inside a lipoprotein; only adipose-mobilized FAs ride albumin. Distinguish the two modes: lipoprotein TG (fed state, LPL unloads) vs. albumin-bound FFA (fasting, HSL releases).`
+    },
+    {
+      id: 'lm1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A fasting patient's plasma is creamy, with a thick floating layer of apoB-48 particles on ultracentrifugation. Post-heparin plasma LPL protein is normal but inactive; adding normal HDL restores its activity.
 
 - **(a)** Which lipoprotein is persisting?
 - **(b)** What does HDL donate, so what is deficient?
@@ -98,38 +134,17 @@ PKA also phosphorylates **perilipins**, the proteins coating the fat droplet, wh
 **(c) Warming and cholesterol.** The reverse occurs on warming. In animal membranes, cholesterol buffers fluidity: it rigidifies fluid membranes and fluidizes rigid ones. Levers: unsaturation UP = fluid; chain length UP = rigid; cholesterol = buffer both ways.`
     },
     {
-      id: 'lm1-quiz1',
+      id: 'lm1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Lipid Transport & Digestion** 🎯`,
+      content: `**Quick check: Transport Problems** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Gram for gram, triacylglycerols store far more energy than glycogen mainly because fat is:`,
-            options: [`More oxidized and stored with water`, `More reduced and anhydrous`, `Less reduced but more compact`, `More reduced but hydrated like glycogen`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Fatty acid carbons are highly reduced (more electrons to harvest → ~9 kcal/g vs ~4) and TG droplets are anhydrous, while glycogen binds roughly 2 g of water per gram. Both factors compound to make fat ~6-fold denser as an energy store.`
-          },
           {
             question: `A patient with a nonfunctional apoC-II has severe hypertriglyceridemia after meals. The defective step is:`,
             options: [`Chylomicron assembly in enterocytes`, `Activation of capillary lipoprotein lipase`, `LDL receptor recognition of apoB-100`, `Pancreatic lipase hydrolysis of dietary TG`],
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `LPL on capillary walls requires apoC-II as an obligatory cofactor. Without it, TG-rich particles cannot unload their cargo and accumulate in plasma — biochemically identical in consequence to LPL deficiency itself (type I hyperlipoproteinemia).`
-          },
-          {
-            question: `Dietary triglycerides reach systemic tissues BEFORE passing through the liver because chylomicrons:`,
-            options: [`Are secreted into capillaries that drain to the portal vein`, `Enter lacteals and reach blood via the thoracic duct`, `Are absorbed through the gastric mucosa`, `Are synthesized in hepatocytes and secreted into plasma`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Chylomicrons are too large for intestinal capillaries; they enter lacteals and bypass first-pass hepatic metabolism. Contrast with short- and medium-chain fatty acids, which are water-soluble enough to use the portal vein directly.`
-          },
-          {
-            question: `Familial hypercholesterolemia results from LDL-receptor mutations. In heterozygotes, plasma LDL is roughly doubled because:`,
-            options: [`The liver secretes twice as much VLDL`, `Receptor-mediated LDL clearance is halved`, `HDL cannot remove tissue cholesterol`, `Lipoprotein lipase is overactive`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `LDL levels reflect a balance of production and receptor-mediated uptake (apoB-100 recognition, clathrin-coated endocytosis). Half the receptors means slower clearance, higher steady-state LDL, and cholesterol deposition in arteries and tendons (xanthomas).`
           },
           {
             question: `During a fast, adipocyte lipolysis accelerates because:`,

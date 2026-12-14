@@ -222,7 +222,7 @@ Convert to basic solution:
       id: 'or4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Balancing Redox in Basic Solution** ✅
+**Part Check: Balancing Redox in Basic Solution** ✅
       `,
       exercise: {
         questions: [

@@ -1,8 +1,11 @@
+import { typeErrorsFig } from './stats-figures'
+
 export const apStatsHypothesisPart4Data = {
   topicSlug: 'hypothesis-testing-apstats',
   sections: [
     {
       id: 'apstats-hypothesis-testing-p4-intro',
+      figure: typeErrorsFig,
       type: 'text' as const,
       content: `# 📈 Type I & Type II Errors
 
@@ -183,7 +186,7 @@ The justice system sets a very low $\\alpha$ ("beyond reasonable doubt") because
       id: 'apstats-hypothesis-testing-p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Type I & Type II Errors** ✅
+**Part Check: Type I & Type II Errors** ✅
       `,
       exercise: {
         questions: [

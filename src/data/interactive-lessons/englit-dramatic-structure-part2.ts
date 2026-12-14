@@ -150,7 +150,34 @@ Plays have to deliver background through dialogue. Weak exposition sounds like c
 | Night, cold, a watch on the battlements | A state on alert; something is wrong in Denmark before anyone says what |
 
 Only after the mood is set does Horatio explain the political background: the old King Hamlet's victory over the King of Norway, and young Fortinbras raising troops to win back the lost lands. The exposition is wrapped inside fear, so the audience absorbs facts while feeling the tension.
-
+`
+    },
+    {
+      id: 'englitdr2-quiz2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the opening exchange of *Hamlet*, the fact that the arriving guard, Barnardo, challenges the sentry on duty primarily serves to`,
+            options: [
+              `convey the men's dread and a sense that all is not well`,
+              `show that Barnardo outranks Francisco in the army`,
+              `reveal that Francisco has been plotting with Norway`,
+              `establish that the play will be a comedy of errors`
+            ],
+            correctAnswer: 0,
+            explanation: `The reversed challenge shows a nervous man jumping at shadows, which sets a mood of dread before any facts arrive. Nothing in the exchange concerns rank or treason, and the mood points toward tragedy, not comedy.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitdr2-exposition-2',
+      type: 'text' as const,
+      content: `
 ## A Prologue That Gives Away the Ending
 
 > Two households, both alike in dignity,
@@ -171,6 +198,28 @@ The Chorus speaks a sonnet that announces the ending: the lovers will die, and o
 | **Dramatic irony from the start** | When the lovers hope, the audience already knows better |
 | **The play declares itself a play** | "where we lay our scene" and "the two hours' traffic of our stage" remind us we are watching a made thing |
 `
+    },
+    {
+      id: 'englitdr2-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `By announcing in its Prologue that the lovers will die, *Romeo and Juliet* chiefly`,
+            options: [
+              `removes all tension, so the audience can focus on the poetry`,
+              `turns suspense toward how the known ending will come about`,
+              `proves that the Chorus misunderstands the play that follows`,
+              `suggests that the families will refuse to end their feud`
+            ],
+            correctAnswer: 1,
+            explanation: `Once the outcome is known, the audience watches each choice move the lovers toward it, so suspense shifts from what to how. Tension is not removed, the Chorus is accurate, and the Prologue says the deaths will end the feud.`
+          }
+        ]
+      }
     },
     {
       id: 'englitdr2-beyond',
@@ -197,35 +246,13 @@ Freytag's model describes the rise and fall of one line of action. Real plays al
 `
     },
     {
-      id: 'englitdr2-quiz2',
+      id: 'englitdr2-quiz2-3',
       type: 'multiple-choice' as const,
       content: `
 **AP-Style Practice** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: `In the opening exchange of *Hamlet*, the fact that the arriving guard, Barnardo, challenges the sentry on duty primarily serves to`,
-            options: [
-              `convey the men's dread and a sense that all is not well`,
-              `show that Barnardo outranks Francisco in the army`,
-              `reveal that Francisco has been plotting with Norway`,
-              `establish that the play will be a comedy of errors`
-            ],
-            correctAnswer: 0,
-            explanation: `The reversed challenge shows a nervous man jumping at shadows, which sets a mood of dread before any facts arrive. Nothing in the exchange concerns rank or treason, and the mood points toward tragedy, not comedy.`
-          },
-          {
-            question: `By announcing in its Prologue that the lovers will die, *Romeo and Juliet* chiefly`,
-            options: [
-              `removes all tension, so the audience can focus on the poetry`,
-              `turns suspense toward how the known ending will come about`,
-              `proves that the Chorus misunderstands the play that follows`,
-              `suggests that the families will refuse to end their feud`
-            ],
-            correctAnswer: 1,
-            explanation: `Once the outcome is known, the audience watches each choice move the lovers toward it, so suspense shifts from what to how. Tension is not removed, the Chorus is accurate, and the Prologue says the deaths will end the feud.`
-          },
           {
             question: `Placing the scene in which Hamlet spares the praying Claudius directly before the scene in which he kills Polonius invites the audience to compare`,
             options: [

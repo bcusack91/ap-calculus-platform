@@ -1,3 +1,5 @@
+import { nonUniformAccelFig } from './physics1-figures'
+
 export const physics1RotationalKinematicsPart3Data = {
   topicSlug: 'rotational-kinematics',
   sections: [
@@ -41,6 +43,7 @@ Both have the same $\\omega$ but different tangential speeds!
     {
       id: 'rk3-tangential-acceleration',
       type: 'text' as const,
+      figure: nonUniformAccelFig,
       content: `
 ## Tangential Acceleration
 
@@ -120,9 +123,9 @@ These components are always perpendicular, so we use the Pythagorean theorem.
 
 1) A wheel of radius 0.3 m rotates at 20 rad/s. What is the tangential speed of a point on the rim? (in m/s)
 
-2) A disk accelerates at $\\alpha = 4$ $rad/s^{2}$. What is the tangential acceleration of a point 0.5 m from the center? (in $m/s^{2}$)
+2) A disk accelerates at $\\alpha = 4$ $\\text{rad/s}^{2}$. What is the tangential acceleration of a point 0.5 m from the center? (in $\\text{m/s}^{2}$)
 
-3) A point on a spinning wheel has tangential velocity 12 m/s and is 0.6 m from the center. What is the centripetal acceleration? (in $m/s^{2}$)
+3) A point on a spinning wheel has tangential velocity 12 m/s and is 0.6 m from the center. What is the centripetal acceleration? (in $\\text{m/s}^{2}$)
       `,
       exercise: {
         boxes: 3,
@@ -130,7 +133,7 @@ These components are always perpendicular, so we use the Pythagorean theorem.
         hint1: '$v = r\\omega = (0.3)(20)$',
         hint2: '$a_t = r\\alpha = (0.5)(4)$',
         hint3: '$a_c = v^2/r = (12)^2/0.6$',
-        explanation: '1) $v = (0.3)(20) = 6$ m/s. 2) $a_t = (0.5)(4) = 2$ $m/s^{2}$. 3) $a_c = 144/0.6 = 240$ $m/s^{2}$.'
+        explanation: '1) $v = (0.3)(20) = 6$ m/s. 2) $a_t = (0.5)(4) = 2$ $\\text{m/s}^{2}$. 3) $a_c = 144/0.6 = 240$ $\\text{m/s}^{2}$.'
       }
     },
     {
@@ -166,20 +169,20 @@ These components are always perpendicular, so we use the Pythagorean theorem.
       id: 'rk3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Linear-Angular Relations** ✅
+**Part Check: Linear-Angular Relations** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A bicycle wheel (radius 0.35 m) has $\\omega = 10$ rad/s and $\\alpha = 2$ $rad/s^{2}$. The total acceleration of a point on the rim is closest to:',
+            question: 'A bicycle wheel (radius 0.35 m) has $\\omega = 10$ rad/s and $\\alpha = 2$ $\\text{rad/s}^{2}$. The total acceleration of a point on the rim is closest to:',
             options: [
-              '0.7 $m/s^{2}$',
-              '3.5 $m/s^{2}$',
-              '35.0 $m/s^{2}$',
-              '35.7 $m/s^{2}$'
+              '0.7 $\\text{m/s}^{2}$',
+              '3.5 $\\text{m/s}^{2}$',
+              '35.0 $\\text{m/s}^{2}$',
+              '35.7 $\\text{m/s}^{2}$'
             ],
             correctAnswer: 2,
-            explanation: '$a_t = r\\alpha = (0.35)(2) = 0.7$ $m/s^{2}$ and $a_c = r\\omega^2 = (0.35)(100) = 35$ $m/s^{2}$. These are perpendicular, so $a = \\sqrt{0.7^2 + 35^2} = \\sqrt{1225.49} \\approx 35.0$ $m/s^{2}$. Adding the two magnitudes directly gives 35.7; using $r\\omega$ instead of $r\\omega^2$ gives 3.5; 0.7 is the tangential part alone.'
+            explanation: '$a_t = r\\alpha = (0.35)(2) = 0.7$ $\\text{m/s}^{2}$ and $a_c = r\\omega^2 = (0.35)(100) = 35$ $\\text{m/s}^{2}$. These are perpendicular, so $a = \\sqrt{0.7^2 + 35^2} = \\sqrt{1225.49} \\approx 35.0$ $\\text{m/s}^{2}$. Adding the two magnitudes directly gives 35.7; using $r\\omega$ instead of $r\\omega^2$ gives 3.5; 0.7 is the tangential part alone.'
           },
           {
             question: 'Two gears are meshed together. Gear A (radius 10 cm) drives Gear B (radius 20 cm). If Gear A rotates at 100 rad/s, Gear B rotates at:',

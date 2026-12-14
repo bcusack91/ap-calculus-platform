@@ -17,9 +17,12 @@ export const mcatAnatPhysPart2Data = {
 - **Prostate**: Thin, milky, enzyme-rich fluid (e.g., PSA) that liquefies semen.
 - **Bulbourethral (Cowper's) glands**: Pre-ejaculate lubrication.
 
-**Spermatogenesis path:** spermatogonium (2n) → primary spermatocyte (2n) → [meiosis I] → secondary spermatocyte (n) → [meiosis II] → spermatid (n) → spermatozoon (n). Spermiogenesis adds the acrosome, flagellum, and midpiece (packed with mitochondria).
-
-### Female Reproductive System
+**Spermatogenesis path:** spermatogonium (2n) → primary spermatocyte (2n) → [meiosis I] → secondary spermatocyte (n) → [meiosis II] → spermatid (n) → spermatozoon (n). Spermiogenesis adds the acrosome, flagellum, and midpiece (packed with mitochondria).`
+    },
+    {
+      id: 'ap2-intro-2',
+      type: 'text' as const,
+      content: `### Female Reproductive System
 
 - **Ovaries**: Oogenesis; secrete estrogen and progesterone.
 - **Fallopian tubes (oviduct)**: Usual site of **fertilization**.

@@ -20,7 +20,7 @@ export const calcbcPowerSeriesPart7Data = {
 | Coefficients | $a_n = f^{(n)}(c)/n!$ |
 | DE solutions | Compute $y^{(n)}(0)$ from the DE, then $a_n = y^{(n)}(0)/n!$ |
 
-$$\\boxed{\\text{Power series = the bridge between algebra and analysis on the AP exam.}}$$`
+**Power series = the bridge between algebra and analysis on the AP exam.**`
     },
     {
       id: 'ps7-mc1',

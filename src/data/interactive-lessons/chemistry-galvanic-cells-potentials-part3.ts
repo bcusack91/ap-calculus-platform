@@ -208,7 +208,7 @@ $$\\boxed{E^\\circ_{\\text{cell}} = (+0.34) - (-0.76) = +1.10 \\text{ V}}$$
       id: 'gc3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Standard Reduction Potentials** ✅
+**Part Check: Standard Reduction Potentials** ✅
       `,
       exercise: {
         questions: [

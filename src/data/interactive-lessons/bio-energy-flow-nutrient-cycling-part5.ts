@@ -1,3 +1,5 @@
+import { nitrogenCycleFig } from './bio-figures'
+
 export const bioEnergyFlowPart5Data = {
   topicSlug: 'energy-flow-nutrient-cycling',
   sections: [
@@ -25,6 +27,7 @@ About **78%** of the atmosphere is nitrogen gas ($\\text{N}_2$), yet plants and 
     },
     {
       id: 'bio-energy-flow-nutrient-cycling-p5-s2-nitrogen',
+      figure: nitrogenCycleFig,
       type: 'text' as const,
       content: `
 ### The Nitrogen Cycle, Step by Step

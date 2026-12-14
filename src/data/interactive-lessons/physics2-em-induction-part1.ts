@@ -97,10 +97,10 @@ Each turn contributes the same flux, so we multiply by $N$.
               'Tesla-meter (T·m)'
             ],
             correctAnswer: 1,
-            explanation: 'Magnetic flux is measured in Webers: 1 Wb = 1 $T\\cdot m^{2}$.'
+            explanation: 'Magnetic flux is measured in Webers: 1 Wb = 1 $\\text{T·m}^{2}$.'
           },
           {
-            question: 'A circular loop of area 0.05 $m^{2}$ is in a uniform field $B = 0.3$ T. The field is perpendicular to the plane of the loop. The magnetic flux through the loop is:',
+            question: 'A circular loop of area 0.05 $\\text{m}^{2}$ is in a uniform field $B = 0.3$ T. The field is perpendicular to the plane of the loop. The magnetic flux through the loop is:',
             options: [
               '0 Wb',
               '0.015 Wb',
@@ -170,19 +170,19 @@ A rectangular loop has dimensions 20 cm × 30 cm and sits in a uniform magnetic 
         hint1: '$A = (0.20)(0.30)$ $m^{2}$.',
         hint2: 'Maximum flux occurs at $\\theta = 0°$: $\\Phi = BA = (0.5)(0.06)$.',
         hint3: '$\\Phi = BA\\cos 60° = (0.03)(0.5) = 0.015$ Wb.',
-        explanation: '$A = 0.20 \\times 0.30 = 0.06$ $m^{2}$. $\\Phi_{\\max} = (0.5)(0.06) = 0.03$ Wb. At $\\theta = 60°$: $\\Phi = 0.03 \\cos 60° = 0.03 \\times 0.5 = 0.015$ Wb.'
+        explanation: '$A = 0.20 \\times 0.30 = 0.06$ $\\text{m}^{2}$. $\\Phi_{\\max} = (0.5)(0.06) = 0.03$ Wb. At $\\theta = 60°$: $\\Phi = 0.03 \\cos 60° = 0.03 \\times 0.5 = 0.015$ Wb.'
       }
     },
     {
       id: 'ei1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Magnetic Flux** ✅
+**Part Check: Magnetic Flux** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A coil has 200 turns, each with area 0.01 $m^{2}$, in a field of 0.4 T perpendicular to the coil. The total flux linkage is:',
+            question: 'A coil has 200 turns, each with area 0.01 $\\text{m}^{2}$, in a field of 0.4 T perpendicular to the coil. The total flux linkage is:',
             options: [
               '0.004 Wb',
               '0.8 Wb',

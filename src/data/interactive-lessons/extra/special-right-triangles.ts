@@ -666,7 +666,7 @@ Keep the two ratios in front of you: $1 : 1 : \\sqrt{2}$ and $1 : \\sqrt{3} : 2$
       {
         id: 'srt5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

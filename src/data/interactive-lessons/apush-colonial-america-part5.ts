@@ -58,20 +58,6 @@ What Andros did:
 Colonists objected that they were being taxed without their consent, a claim rooted in their understanding of the **rights of Englishmen**. When the town of Ipswich refused to collect a tax in 1687, its leaders were arrested and fined.
 
 ---
-
-## The Glorious Revolution in America (1689)
-
-In **1688–89**, Parliament and leading English nobles replaced James II with his Protestant daughter **Mary** and her husband **William of Orange**. The English Bill of Rights (1689) limited royal power, and John Locke's *Two Treatises of Government* (published 1689, with 1690 on the title page) defended government by consent. News of the revolution set off uprisings in three colonies:
-
-| Colony | Event (1689) | Outcome |
-|---|---|---|
-| **Massachusetts** | Bostonians jailed Andros in April 1689; the Dominion collapsed | New charter (**1691**): a **royal governor**, an elected assembly, and voting based on **property** instead of church membership; Plymouth merged into Massachusetts |
-| **New York** | **Jacob Leisler** seized power in the name of William and Mary | Leisler was executed for treason in **1691** after a new royal governor arrived; New York gained a permanent elected assembly (1691) |
-| **Maryland** | Protestant Associators overthrew the Catholic proprietor's government | Maryland became a **royal colony** (1691); the Church of England was later established; the Calverts regained control in 1715 after converting to Anglicanism |
-
-### Why 1689 is a turning point
-- Colonists treated the Glorious Revolution as **their** revolution too: a victory of Protestantism, Parliament and representative government over a Catholic king.
-- The Crown did not try another Dominion. It kept royal governors but accepted **elected assemblies** in every colony.
       `
     },
     {
@@ -92,7 +78,38 @@ In **1688–89**, Parliament and leading English nobles replaced James II with h
             ],
             correctAnswer: 2,
             explanation: 'Andros and his appointed council taxed colonists after abolishing their assemblies, which colonists saw as taxation without consent. The Dominion enforced the Navigation Acts rather than ending them and promoted Anglican, not Puritan, worship.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcol5-dominion-2',
+      type: 'text' as const,
+      content: `
+## The Glorious Revolution in America (1689)
+
+In **1688–89**, Parliament and leading English nobles replaced James II with his Protestant daughter **Mary** and her husband **William of Orange**. The English Bill of Rights (1689) limited royal power, and John Locke's *Two Treatises of Government* (published 1689, with 1690 on the title page) defended government by consent. News of the revolution set off uprisings in three colonies:
+
+| Colony | Event (1689) | Outcome |
+|---|---|---|
+| **Massachusetts** | Bostonians jailed Andros in April 1689; the Dominion collapsed | New charter (**1691**): a **royal governor**, an elected assembly, and voting based on **property** instead of church membership; Plymouth merged into Massachusetts |
+| **New York** | **Jacob Leisler** seized power in the name of William and Mary | Leisler was executed for treason in **1691** after a new royal governor arrived; New York gained a permanent elected assembly (1691) |
+| **Maryland** | Protestant Associators overthrew the Catholic proprietor's government | Maryland became a **royal colony** (1691); the Church of England was later established; the Calverts regained control in 1715 after converting to Anglicanism |
+
+### Why 1689 is a turning point
+
+- Colonists treated the Glorious Revolution as **their** revolution too: a victory of Protestantism, Parliament and representative government over a Catholic king.
+- The Crown did not try another Dominion. It kept royal governors but accepted **elected assemblies** in every colony.
+      `
+    },
+    {
+      id: 'apushcol5-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check: 1660–1691** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'The Massachusetts charter of 1691 changed the colony\'s government most significantly by doing which of the following?',
             options: [

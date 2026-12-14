@@ -137,7 +137,34 @@ For each prepared novel, build a one-page bank: **8-10 moments from beginning, m
 | Ch. 59 | Pip meets Estella at the ruins of Satis House | "bent and broken, but... into a better shape" | Suffering as education |
 
 Notice the range: every stage of the novel is represented, and each entry already points toward an idea. Short phrases are enough. If you cannot recall exact words, describe the moment precisely and paraphrase; never invent a quotation.
-
+`
+    },
+    {
+      id: 'englitlo6-bank-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Taken together, the bank's entries for Chapter 39 and Chapter 59 would best support a thesis that`,
+            options: [
+              `Pip's notion of gentility is overturned, then remade by suffering`,
+              `Joe's goodness stays fixed while everyone around him changes`,
+              `Pip's class shame begins with his first visit to Satis House`,
+              `Estella is the hidden source of the fortune that changes Pip`
+            ],
+            correctAnswer: 0,
+            explanation: `Chapter 39 shows gentility as "another man's handiwork" when the convict claims Pip, and Chapter 59 shows Pip "bent and broken" into "a better shape," so the pair traces a reversal and a remaking. Joe's unchanged goodness rests on Chapter 57 and the start of class shame on Chapter 8, not on these entries.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitlo6-bank-2',
+      type: 'text' as const,
+      content: `
 ### A note on endings
 
 Dickens first wrote an ending in which Pip and Estella part for good, and changed it after his friend Edward Bulwer-Lytton urged a more hopeful close. The published ending says that Pip "saw no shadow of another parting from her," a phrase that can be read as hope or as Pip's old habit of seeing what he wishes. A detail like this is ideal for **Row C**, because it lets you account for an alternative interpretation.
@@ -164,6 +191,28 @@ A **line of reasoning** is the logical path from claim to claim that supports th
 `
     },
     {
+      id: 'englitlo6-reasoning-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student argues that *Great Expectations* ends in hope. The phrase "saw no shadow of another parting from her" would most help the essay earn Row C if the student`,
+            options: [
+              `quotes it as clear proof that Pip and Estella will spend their lives together`,
+              `notes that it could also show Pip's old habit of seeing what he wishes to see`,
+              `explains Bulwer-Lytton's advice to Dickens without tying it back to the text`,
+              `argues that the first, unhappy ending is the only one a reader should credit`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson says the phrase can be read as hope or as Pip's old habit of seeing what he wishes, and acknowledging that second reading accounts for an alternative interpretation, a Row C route. Treating the phrase as plain proof ignores the very ambiguity that makes it useful.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitlo6-model',
       type: 'text' as const,
       content: `
@@ -174,7 +223,12 @@ A **line of reasoning** is the logical path from claim to claim that supports th
 **Thesis:** In *Great Expectations*, Pip's ambition to become a gentleman teaches him to measure people by class, so Dickens defines true gentility through Joe, the man Pip's ambition leads him to abandon, and makes Pip's real education the unlearning of his own expectations.
 
 **Body paragraph (the middle of an arc-based essay):**
-
+`
+    },
+    {
+      id: 'englitlo6-model-2',
+      type: 'text' as const,
+      content: `
 **(1)** Pip's ambition does its damage most clearly in the way it changes how he sees Joe. **(2)** After Estella mocks his "coarse hands" and "thick boots," Pip finds that "it is a most miserable thing to feel ashamed of home," and the shame he first felt about his hands spreads to the forge and the man who works it. **(3)** When Joe visits him in London, Pip is embarrassed by his old friend's manners, and the visit ends with Joe taking the blame on himself: "If there's been any fault at all to-day, it's mine." **(4)** Dickens gives Joe the dignity Pip has lost, since Joe explains their separation through his own trade, as "partings welded together," while Pip, the would-be gentleman, shows none of a gentleman's generosity. **(5)** The irony is the novel's argument: the more Pip acquires the outward marks of gentility, the less he has of its substance. **(6)** Yet Dickens does not let the reader simply condemn Pip, because the narrator is Pip himself, an older man who calls his younger shame "black ingratitude." **(7)** The harshest judgment of Pip in the novel is his own, and that self-judgment is the beginning of the gentility he finally earns.
 
 | Sentence | What it does | Rubric link |

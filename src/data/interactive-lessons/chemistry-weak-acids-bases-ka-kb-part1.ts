@@ -1,3 +1,5 @@
+import { strongWeakAcidParticlesFig } from './chem-figures'
+
 export const chemWeakAcidsBasesKaKbPart1Data = {
   topicSlug: 'weak-acids-bases-ka-kb',
   sections: [
@@ -149,6 +151,7 @@ $$\\boxed{K_a = 10^{-pK_a} \\qquad pK_a = -\\log K_a}$$
     },
     {
       id: 'wk1-strong-vs-weak',
+      figure: strongWeakAcidParticlesFig,
       type: 'text' as const,
       content: `
 ## 🧪 Strong vs. Weak Acids: Key Differences
@@ -230,7 +233,7 @@ But 0.10 M $CH_3COOH$: $pH = 2.87$ (we\'ll calculate this in Part 2)
       id: 'wk1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Weak Acid Equilibrium** ✅
+**Part Check: Weak Acid Equilibrium** ✅
       `,
       exercise: {
         questions: [

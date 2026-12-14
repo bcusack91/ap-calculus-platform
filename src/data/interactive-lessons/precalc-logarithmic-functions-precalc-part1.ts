@@ -203,7 +203,7 @@ $$\\boxed{\\log_4 64 = 3}$$
       id: 'p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

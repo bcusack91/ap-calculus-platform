@@ -1,8 +1,11 @@
+import { threeDisplaysFig } from './stats-figures'
+
 export const apStatsEDAPart2Data = {
   topicSlug: 'exploratory-data-apstats',
   sections: [
     {
       id: 'exploratorydata-p2-intro',
+      figure: threeDisplaysFig,
       type: 'text' as const,
       content: `# 📊 Graphical Displays
 

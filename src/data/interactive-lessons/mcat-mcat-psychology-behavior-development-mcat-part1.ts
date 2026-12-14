@@ -42,44 +42,6 @@ Newborns arrive with diagnostic reflexes — **rooting** (turn toward cheek touc
 <!-- /yield -->`
     },
     {
-      id: 'dev1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — A Conservation-and-Critique Passage, Fully Read
-
-**Problem 1.** 120 children (ages 4-9) see two equal rows of 6 counters, then one row spread out: "same or more?" Conserving number: age 4 — 8%; age 6 — 41%; age 8 — 87%. In Condition 2, a "naughty teddy" spreads the row "by accident"; at age 5, conservation answers nearly double.
-
-- **(a)** Which Piagetian stage transition does the age trend track, and does it challenge Piaget?
-- **(b)** Which two limitations make most 4-year-olds answer "more"?
-- **(c)** In the standard procedure, what might the adult's deliberate spreading plus the repeated question signal?
-- **(d)** What does the teddy result imply about what the standard task measures?
-
-**(a) The transition.** The climb from 8% to 87% between ages 4 and 8 is the expected move from the preoperational stage (2-7) into concrete operations (7-11), when conservation is acquired. On the standard task that is pure Piaget; any challenge has to come from changing the procedure.
-
-**(b) Why they fail.** Centration: the child fixes on the row's length and ignores that the counters are spaced farther apart. Irreversibility: the child cannot mentally push the counters back. Both fade as operations consolidate.
-
-**(c) The hidden message.** A deliberate action followed by the same question again can SIGNAL that the answer is expected to change — a pragmatic, conversational demand layered on top of the conservation concept itself.
-
-**(d) Competence masked.** When the change looks accidental, the child is less likely to infer that the adult wants a different answer, so the social-interpretive load drops. Some 5-year-olds have the concept, but performance factors hid it: the standard task confounds competence with task demands.
-
-**Problem 2.** In Condition 3, 5-month-old infants watch a screen rotate through the space where a hidden block sits. They look far longer when the screen passes through the block's location than when it stops against it.
-
-- **(a)** Why is longer looking treated as evidence of an expectation?
-- **(b)** What do the infants appear to know, and how does that compare with Piaget's timeline?
-- **(c)** Why would Piaget's manual-search task miss this knowledge?
-- **(d)** Do Conditions 2 and 3 overturn Piaget's sequence of development?
-- **(e)** A synthesis option reads: "Piaget was wrong that developmental stages exist." Is it supported?
-
-**(a) Violation-of-expectation logic.** Infants look longer at what surprises them. Longer looking at the IMPOSSIBLE event (a screen passing through a hidden solid) means they detected an anomaly, so they held an expectation.
-
-**(b) Early object permanence.** To be surprised, they must have represented the unseen block — object permanence in some form at 5 months, well before the 8-month search benchmark.
-
-**(c) Task demands.** Reaching for a hidden object requires means-end motor planning the infant lacks. The search criterion tests that motor skill along with the concept, so it dates the concept too late.
-
-**(d) The sequence stands.** No. The standard task replicates the expected age gradient (Problem 1), and neither manipulation reverses the order in which abilities appear. Both show competence hidden by task demands — conversational pragmatics in Condition 2, motor search in Condition 3 — so Piaget's age norms run late.
-
-**(e) It overshoots.** No. The data revise Piaget's timing and methods; they say nothing against stages existing. The measured, both-things-true conclusion is the MCAT's favorite correct answer; extreme options overshoot the data.`
-    },
-    {
       id: 'dev1-quiz1',
       type: 'multiple-choice' as const,
       content: `**Piagetian Development** 🎯`,
@@ -105,7 +67,57 @@ Newborns arrive with diagnostic reflexes — **rooting** (turn toward cheek touc
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `Forcing the novel animal into the existing dog schema is assimilation; restructuring into separate dog and cat schemas after predictive failure is accommodation. The discomfort driving the change is equilibration, but the two behaviors themselves are the assimilation-accommodation pair — order matters, and the reversed option is the standard trap.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'dev1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — A Conservation-and-Critique Passage, Fully Read
+
+**Problem 1.** 120 children (ages 4-9) see two equal rows of 6 counters, then one row spread out: "same or more?" Conserving number: age 4 — 8%; age 6 — 41%; age 8 — 87%. In Condition 2, a "naughty teddy" spreads the row "by accident"; at age 5, conservation answers nearly double.
+
+- **(a)** Which Piagetian stage transition does the age trend track, and does it challenge Piaget?
+- **(b)** Which two limitations make most 4-year-olds answer "more"?
+- **(c)** In the standard procedure, what might the adult's deliberate spreading plus the repeated question signal?
+- **(d)** What does the teddy result imply about what the standard task measures?
+
+**(a) The transition.** The climb from 8% to 87% between ages 4 and 8 is the expected move from the preoperational stage (2-7) into concrete operations (7-11), when conservation is acquired. On the standard task that is pure Piaget; any challenge has to come from changing the procedure.
+
+**(b) Why they fail.** Centration: the child fixes on the row's length and ignores that the counters are spaced farther apart. Irreversibility: the child cannot mentally push the counters back. Both fade as operations consolidate.
+
+**(c) The hidden message.** A deliberate action followed by the same question again can SIGNAL that the answer is expected to change — a pragmatic, conversational demand layered on top of the conservation concept itself.
+
+**(d) Competence masked.** When the change looks accidental, the child is less likely to infer that the adult wants a different answer, so the social-interpretive load drops. Some 5-year-olds have the concept, but performance factors hid it: the standard task confounds competence with task demands.`
+    },
+    {
+      id: 'dev1-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** In Condition 3, 5-month-old infants watch a screen rotate through the space where a hidden block sits. They look far longer when the screen passes through the block's location than when it stops against it.
+
+- **(a)** Why is longer looking treated as evidence of an expectation?
+- **(b)** What do the infants appear to know, and how does that compare with Piaget's timeline?
+- **(c)** Why would Piaget's manual-search task miss this knowledge?
+- **(d)** Do Conditions 2 and 3 overturn Piaget's sequence of development?
+- **(e)** A synthesis option reads: "Piaget was wrong that developmental stages exist." Is it supported?
+
+**(a) Violation-of-expectation logic.** Infants look longer at what surprises them. Longer looking at the IMPOSSIBLE event (a screen passing through a hidden solid) means they detected an anomaly, so they held an expectation.
+
+**(b) Early object permanence.** To be surprised, they must have represented the unseen block — object permanence in some form at 5 months, well before the 8-month search benchmark.
+
+**(c) Task demands.** Reaching for a hidden object requires means-end motor planning the infant lacks. The search criterion tests that motor skill along with the concept, so it dates the concept too late.
+
+**(d) The sequence stands.** No. The standard task replicates the expected age gradient (Problem 1), and neither manipulation reverses the order in which abilities appear. Both show competence hidden by task demands — conversational pragmatics in Condition 2, motor search in Condition 3 — so Piaget's age norms run late.
+
+**(e) It overshoots.** No. The data revise Piaget's timing and methods; they say nothing against stages existing. The measured, both-things-true conclusion is the MCAT's favorite correct answer; extreme options overshoot the data.`
+    },
+    {
+      id: 'dev1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Problem 2** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Asked to determine what controls a pendulum's swing rate, a 14-year-old holds string length constant while varying weight, then holds weight constant while varying length, correctly isolating length. A 9-year-old varies both haphazardly. The teenager's approach marks which acquisition?`,
             options: [`Concrete operational reasoning about real objects`, `Conservation of number, mass, and volume`, `Formal operational hypothetico-deductive reasoning`, `Completion of the late sensorimotor substages`],

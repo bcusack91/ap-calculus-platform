@@ -168,7 +168,7 @@ A hydrogen atom in the $n = 4$ state can transition to several lower levels.
       id: 'mp4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Atomic Transitions**
+**Part Check: Atomic Transitions**
       `,
       exercise: {
         questions: [

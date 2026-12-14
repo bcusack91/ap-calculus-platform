@@ -229,7 +229,7 @@ Enter the correct term for each description.
       id: 'cs3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Membrane-Bound Organelles** ✅
+**Part Check: Membrane-Bound Organelles** ✅
       `,
       exercise: {
         questions: [

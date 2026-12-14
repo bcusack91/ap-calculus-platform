@@ -1,8 +1,11 @@
+import { cerealFillFig } from './stats-figures'
+
 export const apStatsNormalDistPart6Data = {
   topicSlug: 'normal-distribution-apstats',
   sections: [
     {
       id: 'apstats-normaldistribution-p6-intro',
+      figure: cerealFillFig,
       type: 'text' as const,
       content: `# 🛠️ Normal Distribution Workshop
 

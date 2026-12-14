@@ -30,7 +30,7 @@ Common moments of inertia:
 
 **Find I for a 3 kg point mass at 2 m from the axis.**
 
-$I = mr^2 = 3(4) = 12$ $kg\\cdot m^{2}$ ✅
+$I = mr^2 = 3(4) = 12$ $\\text{kg·m}^{2}$ ✅
     
     `
     },

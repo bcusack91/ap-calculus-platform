@@ -19,9 +19,12 @@ The hypothalamus is the anatomical answer to "how do neurons control hormones?" 
 <!-- /yield -->
 
 2. **Adrenal medulla**: a modified sympathetic ganglion — preganglionic sympathetic fibers (ACh, nicotinic) synapse directly on chromaffin cells, which dump epinephrine into blood. One synapse, then a hormone.
-3. **Anterior pituitary**: neurons release RELEASING hormones into the hypophyseal PORTAL system — neural timing (pulsatility, circadian rhythm) imposed on an endocrine cascade.
-
-### The Disorder-Localization Algorithm (Primary vs. Secondary)
+3. **Anterior pituitary**: neurons release RELEASING hormones into the hypophyseal PORTAL system — neural timing (pulsatility, circadian rhythm) imposed on an endocrine cascade.`
+    },
+    {
+      id: 'endn4-intro-2',
+      type: 'text' as const,
+      content: `### The Disorder-Localization Algorithm (Primary vs. Secondary)
 
 For any axis (hypothalamus → pituitary → gland), read the FINAL hormone and its TROPIC hormone as a pair:
 
@@ -53,6 +56,36 @@ The logic is pure negative feedback: an intact pituitary always moves its tropic
 A cell with no receptor is deaf to a hormone no matter the plasma level — receptor DENSITY and AFFINITY are the endocrine analog of synaptic wiring, and up-/down-regulation is the analog of synaptic plasticity.`
     },
     {
+      id: 'endn4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Neuroendocrine Integration & Disorder Logic** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Milk ejection during suckling is triggered within seconds. Which feature of this reflex identifies it as neuroendocrine rather than purely neural or purely endocrine?`,
+            options: [`Oxytocin is released from the anterior pituitary under portal-system control`, `The efferent limb is a sympathetic neuron releasing norepinephrine`, `A neural afferent limb drives neurons that secrete oxytocin into blood`, `Ejection is controlled entirely by local stretch of the mammary ducts`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The sensory (neural) limb — nipple mechanoreceptors to hypothalamus — is wired like any reflex, but the output is hormonal: hypothalamic neurons fire action potentials down axons ending in the posterior pituitary and release oxytocin into blood. Placing oxytocin release in the anterior pituitary under portal control is wrong: the anterior pituitary receives releasing hormones via the portal system instead of housing hypothalamic axon terminals. A sympathetic efferent would make the reflex purely neural, and local duct stretch would make it neither neural nor endocrine.`
+          },
+          {
+            question: `A patient has low free T4 with a LOW TSH. A TRH stimulation test produces a robust rise in TSH. The lesion is most likely in the:`,
+            options: [`Hypothalamus, as the pituitary still responds to TRH`, `Thyroid gland, because the primary defect is low T4 output`, `Pituitary, because TSH was already low before the test`, `Peripheral tissues, which fail to convert T4 into active T3`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Low T4 with low TSH is central (same-direction pair): gland failure would drive TSH UP. The stimulation test then splits the two central levels — a pituitary that answers exogenous TRH is healthy but understimulated, so the missing signal is hypothalamic TRH (tertiary hypofunction). Blaming the thyroid gland ignores the tropic-hormone pairing; blaming the pituitary is refuted by the positive TRH response. A failure to convert T4 to T3 in peripheral tissues would not lower T4 and TSH together.`
+          },
+          {
+            question: `A drug blocks nicotinic acetylcholine receptors at autonomic ganglia. Which stress response component survives the blockade?`,
+            options: [`Epinephrine release from adrenal medullary chromaffin cells`, `Sympathetic acceleration of heart rate via cardiac nerves`, `Cortisol secretion driven by the CRH-ACTH axis`, `Norepinephrine release from postganglionic sympathetic terminals`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Ganglionic blockade silences everything downstream of preganglionic neurons: postganglionic sympathetic firing (cardiac acceleration and norepinephrine release from sympathetic terminals) and the adrenal medulla's epinephrine release, since the medulla is itself innervated by preganglionic fibers acting on nicotinic receptors. The HPA axis is humoral — CRH travels in portal blood, ACTH in systemic blood — no autonomic synapse required, so cortisol still rises. This is the double-dissociation logic passages use to separate the two stress waves.`
+          }
+        ]
+      }
+    },
+    {
       id: 'endn4-worked-examples',
       type: 'text' as const,
       content: `### Worked Example — An Endocrine Passage, Read Like a Scientist
@@ -79,9 +112,12 @@ A cell with no receptor is deaf to a hormone no matter the plasma level — rece
 
 **(c) Patient 4.** An ECTOPIC ACTH source (e.g., a lung tumor secreting ACTH) has no hypothalamic-pituitary machinery to inhibit, so there is no suppression.
 
-**(d) Gland size.** Both have ENLARGED adrenal cortices, because chronic ACTH is trophic.
-
-**Problem 2.** Patient 2 has high cortisol with low ACTH, and her cortisol is not suppressed by dexamethasone.
+**(d) Gland size.** Both have ENLARGED adrenal cortices, because chronic ACTH is trophic.`
+    },
+    {
+      id: 'endn4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Patient 2 has high cortisol with low ACTH, and her cortisol is not suppressed by dexamethasone.
 
 - **(a)** Is feedback working at her pituitary?
 - **(b)** Where could her cortisol be coming from?
@@ -109,38 +145,17 @@ A cell with no receptor is deaf to a hormone no matter the plasma level — rece
 **(c) The transferable strategy.** (1) Pair final + tropic hormone to localize, (2) treat suppression/stimulation rows as feedback probes, (3) predict gland size from chronic tropic exposure. The hormone names change; this algorithm does not.`
     },
     {
-      id: 'endn4-quiz1',
+      id: 'endn4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Neuroendocrine Integration & Disorder Logic** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Milk ejection during suckling is triggered within seconds. Which feature of this reflex identifies it as neuroendocrine rather than purely neural or purely endocrine?`,
-            options: [`Oxytocin is released from the anterior pituitary under portal-system control`, `The efferent limb is a sympathetic neuron releasing norepinephrine`, `A neural afferent limb drives neurons that secrete oxytocin into blood`, `Ejection is controlled entirely by local stretch of the mammary ducts`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The sensory (neural) limb — nipple mechanoreceptors to hypothalamus — is wired like any reflex, but the output is hormonal: hypothalamic neurons fire action potentials down axons ending in the posterior pituitary and release oxytocin into blood. Placing oxytocin release in the anterior pituitary under portal control is wrong: the anterior pituitary receives releasing hormones via the portal system instead of housing hypothalamic axon terminals. A sympathetic efferent would make the reflex purely neural, and local duct stretch would make it neither neural nor endocrine.`
-          },
-          {
-            question: `A patient has low free T4 with a LOW TSH. A TRH stimulation test produces a robust rise in TSH. The lesion is most likely in the:`,
-            options: [`Hypothalamus, as the pituitary still responds to TRH`, `Thyroid gland, because the primary defect is low T4 output`, `Pituitary, because TSH was already low before the test`, `Peripheral tissues, which fail to convert T4 into active T3`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Low T4 with low TSH is central (same-direction pair): gland failure would drive TSH UP. The stimulation test then splits the two central levels — a pituitary that answers exogenous TRH is healthy but understimulated, so the missing signal is hypothalamic TRH (tertiary hypofunction). Blaming the thyroid gland ignores the tropic-hormone pairing; blaming the pituitary is refuted by the positive TRH response. A failure to convert T4 to T3 in peripheral tissues would not lower T4 and TSH together.`
-          },
           {
             question: `An athlete self-administers testosterone for a year. Compared with a patient whose Leydig-cell tumor autonomously secretes the same amount of testosterone, the athlete uniquely shows:`,
             options: [`High LH, driving enlargement of both testes`, `Atrophy of both testes rather than a unilateral mass`, `Normal testes, since exogenous testosterone escapes feedback`, `Low LH, a finding the tumor patient does not share`],
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `Both scenarios flood the circulation with androgen, so both suppress GnRH/LH — the tropic hormone is low in each, so low LH cannot distinguish them. The difference is anatomical: the tumor keeps one testis (its own) active and enlarging while feedback shrinks the other, whereas exogenous hormone supports NO testicular tissue, so both atrophy. Exogenous steroids absolutely engage feedback — that is why the normal-testes answer fails.`
-          },
-          {
-            question: `A drug blocks nicotinic acetylcholine receptors at autonomic ganglia. Which stress response component survives the blockade?`,
-            options: [`Epinephrine release from adrenal medullary chromaffin cells`, `Sympathetic acceleration of heart rate via cardiac nerves`, `Cortisol secretion driven by the CRH-ACTH axis`, `Norepinephrine release from postganglionic sympathetic terminals`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Ganglionic blockade silences everything downstream of preganglionic neurons: postganglionic sympathetic firing (cardiac acceleration and norepinephrine release from sympathetic terminals) and the adrenal medulla's epinephrine release, since the medulla is itself innervated by preganglionic fibers acting on nicotinic receptors. The HPA axis is humoral — CRH travels in portal blood, ACTH in systemic blood — no autonomic synapse required, so cortisol still rises. This is the double-dissociation logic passages use to separate the two stress waves.`
           },
           {
             question: `In an endocrine passage, patients W and X both have elevated hormone H. Patient W's tropic hormone T is elevated; patient X's is nearly undetectable. Without any further tests, the best conclusion is:`,

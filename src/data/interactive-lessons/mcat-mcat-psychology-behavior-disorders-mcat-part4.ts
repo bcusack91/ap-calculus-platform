@@ -29,9 +29,12 @@ export const mcatPsychDisordersPart4Data = {
 - **Exposure therapies** = classical extinction: present the CS (feared object, bodily sensation, memory) without the feared outcome until the fear response extinguishes. **Systematic desensitization** adds counterconditioning — relaxation paired stepwise up an anxiety hierarchy; **flooding** starts at the top; **exposure + response prevention** (OCD) blocks the negatively reinforcing ritual
 - **Token economies** = operant secondary reinforcement in institutional settings; **aversion therapy** = counterconditioning with an unpleasant US
 - **Drug-class map** (MCAT altitude): **SSRIs** — first-line for depression AND most anxiety disorders/OCD (weeks-long lag); **benzodiazepines** — rapid GABA-enhancing anxiolytics, dependence risk, short-term; **antipsychotics** — D2 blockade (positive symptoms; motor side effects); **lithium** — bipolar maintenance; cholinesterase inhibitors — Alzheimer's; L-DOPA — Parkinson's
-- Psychotherapy + medication generally outperforms either alone for many conditions
-
-### Labeling, Stigma & the Rosenhan Problem
+- Psychotherapy + medication generally outperforms either alone for many conditions`
+    },
+    {
+      id: 'dis4-intro-2',
+      type: 'text' as const,
+      content: `### Labeling, Stigma & the Rosenhan Problem
 
 - Diagnostic labels enable communication, prediction, and treatment — but carry **stigma**: labeled individuals face discrimination, and observers reinterpret normal behavior through the label (in Rosenhan's famous pseudopatient study, ordinary note-taking was charted as pathological "writing behavior"). Its methods have been seriously criticized, but the labeling lesson — expectation shapes clinical perception — remains the tested point
 - **Medicalization**: redefining human variation as disorder expands treatment but risks pathologizing normality (connect to the sociology lessons' social-construction thread)
@@ -44,6 +47,36 @@ export const mcatPsychDisordersPart4Data = {
 3. **Comorbidity** (disorders co-occurring at high rates) muddies specificity claims; **self-report scales** import reporting biases; dropout (attrition) biases completers toward success
 4. **Statistical vs. clinical significance**: a tiny symptom-scale difference can be "significant" in a huge sample yet meaningless at the bedside — check effect sizes and functional outcomes
 5. Diagnostic criteria in passages: count symptoms, check DURATION boundaries (2 weeks MDD; 6 months GAD/schizophrenia; 1 month PTSD/panic's inter-attack worry), and confirm impairment — most pseudo-diagnoses in answer choices fail on duration`
+    },
+    {
+      id: 'dis4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Etiology, Treatment & Trial Reading** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A therapist treats a flying phobia by teaching deep muscle relaxation, then pairing it with a graded hierarchy: photographs of planes, airport visits, sitting in a parked cabin, and finally a short flight. The technique and its learning-theory mechanism are:`,
+            options: [`Flooding, via operant punishment of the avoidance response`, `Systematic desensitization, via counterconditioning with relaxation`, `Token economy, via secondary reinforcement of approach behaviors`, `Free association, via insight into the phobia's unconscious origins`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Graded exposure plus a trained incompatible response is systematic desensitization: the feared stimulus is repeatedly presented without catastrophe (classical extinction) while relaxation replaces fear (counterconditioning). Flooding would begin at maximum intensity with no hierarchy; token economies are operant institutional programs; free association belongs to the psychodynamic framework entirely.`
+          },
+          {
+            question: `Patients with chronic pain enrolled in an uncontrolled trial "when symptoms became unbearable" improve markedly on a new supplement. Before crediting the supplement, the FIRST rival explanation a reader should raise is:`,
+            options: [`The supplement's dose was too low to produce a real effect`, `The supplement works only for patients with the most severe pain`, `The improvement proves the patients' pain was imaginary all along`, `Regression to the mean plus expectancy, given enrollment at peak symptoms`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Enrollment at an extreme guarantees average improvement by regression to the mean, and open-label treatment adds expectancy effects — together they can produce large "responses" to inert treatments. This is precisely what control arms exist to absorb. The other options either assume the supplement acted, posit a dosing problem that would not explain the improvement at all, or confuse improvement mechanisms with symptom reality.`
+          },
+          {
+            question: `Match the first-line maintenance pharmacotherapy to the condition: recurrent cycling between manic and depressive episodes is most specifically treated with:`,
+            options: [`Lithium, the prototype mood stabilizer`, `A benzodiazepine, such as lorazepam`, `A cholinesterase inhibitor, such as donepezil`, `L-DOPA, a dopamine precursor`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Lithium is the prototype mood stabilizer for bipolar disorder, reducing both poles and suicide risk; the paired exam fact is that unopposed antidepressants risk switching a bipolar patient into mania. Benzodiazepines are short-term GABAergic anxiolytics, cholinesterase inhibitors target Alzheimer's cholinergic deficit, and L-DOPA replaces striatal dopamine in Parkinson's.`
+          }
+        ]
+      }
     },
     {
       id: 'dis4-worked',
@@ -75,9 +108,12 @@ export const mcatPsychDisordersPart4Data = {
 
 **(b) Toward the drug.** Differential dropout (31% vs 12%) leaves the SSRI arm's completers a selected, better-tolerating group, biasing completer analyses toward the drug.
 
-**(c) Intention-to-treat.** Analyzing everyone as randomized, dropouts included, is the requested fix.
-
-**Problem 3.** Citing the trial's 8-week drug-placebo gap (11.2 vs 8.1 points), an editorial concludes: "Antidepressants barely beat sugar pills, so depression is not biological."
+**(c) Intention-to-treat.** Analyzing everyone as randomized, dropouts included, is the requested fix.`
+    },
+    {
+      id: 'dis4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Citing the trial's 8-week drug-placebo gap (11.2 vs 8.1 points), an editorial concludes: "Antidepressants barely beat sugar pills, so depression is not biological."
 
 - **(a)** Does a modest drug-placebo gap mean the drug does nothing?
 - **(b)** Can a treatment's success or failure tell you a disorder's cause?
@@ -102,32 +138,11 @@ export const mcatPsychDisordersPart4Data = {
 **(c) Only those studied.** It covers adults with moderate MDD like those enrolled, under trial conditions. Generalizing beyond them is an external-validity question the data cannot settle.`
     },
     {
-      id: 'dis4-quiz1',
+      id: 'dis4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Etiology, Treatment & Trial Reading** 🎯`,
+      content: `**Quick check: Problem 3** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A therapist treats a flying phobia by teaching deep muscle relaxation, then pairing it with a graded hierarchy: photographs of planes, airport visits, sitting in a parked cabin, and finally a short flight. The technique and its learning-theory mechanism are:`,
-            options: [`Flooding, via operant punishment of the avoidance response`, `Systematic desensitization, via counterconditioning with relaxation`, `Token economy, via secondary reinforcement of approach behaviors`, `Free association, via insight into the phobia's unconscious origins`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Graded exposure plus a trained incompatible response is systematic desensitization: the feared stimulus is repeatedly presented without catastrophe (classical extinction) while relaxation replaces fear (counterconditioning). Flooding would begin at maximum intensity with no hierarchy; token economies are operant institutional programs; free association belongs to the psychodynamic framework entirely.`
-          },
-          {
-            question: `Patients with chronic pain enrolled in an uncontrolled trial "when symptoms became unbearable" improve markedly on a new supplement. Before crediting the supplement, the FIRST rival explanation a reader should raise is:`,
-            options: [`The supplement's dose was too low to produce a real effect`, `The supplement works only for patients with the most severe pain`, `The improvement proves the patients' pain was imaginary all along`, `Regression to the mean plus expectancy, given enrollment at peak symptoms`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Enrollment at an extreme guarantees average improvement by regression to the mean, and open-label treatment adds expectancy effects — together they can produce large "responses" to inert treatments. This is precisely what control arms exist to absorb. The other options either assume the supplement acted, posit a dosing problem that would not explain the improvement at all, or confuse improvement mechanisms with symptom reality.`
-          },
-          {
-            question: `Match the first-line maintenance pharmacotherapy to the condition: recurrent cycling between manic and depressive episodes is most specifically treated with:`,
-            options: [`Lithium, the prototype mood stabilizer`, `A benzodiazepine, such as lorazepam`, `A cholinesterase inhibitor, such as donepezil`, `L-DOPA, a dopamine precursor`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Lithium is the prototype mood stabilizer for bipolar disorder, reducing both poles and suicide risk; the paired exam fact is that unopposed antidepressants risk switching a bipolar patient into mania. Benzodiazepines are short-term GABAergic anxiolytics, cholinesterase inhibitors target Alzheimer's cholinergic deficit, and L-DOPA replaces striatal dopamine in Parkinson's.`
-          },
           {
             question: `In a randomized drug trial, patients do not know whether they receive the drug or a placebo, but the clinicians rating symptom severity do know. Rated improvement favors the drug. The inferential threat this design leaves open is:`,
             options: [`Failure of random assignment to balance groups at baseline`, `Patient expectancy, since patients knew which arm they were in`, `Rater expectancy biasing the symptom scores toward the drug`, `Regression to the mean in patients enrolled at their worst`],

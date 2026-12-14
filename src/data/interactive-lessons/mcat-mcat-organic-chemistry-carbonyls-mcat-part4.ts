@@ -16,9 +16,12 @@ $$\\text{alkane} \\rightarrow \\text{alcohol} \\rightarrow \\text{aldehyde/keton
 
 - **Oxidants**: PCC takes a 1° alcohol only to the **aldehyde** (anhydrous, stops); Jones/$KMnO_4$/$K_2Cr_2O_7$ take it all the way to the **acid**; 2° alcohols → ketones (any of these); 3° alcohols resist oxidation (no H on the carbinol carbon)
 - **Reductants**: $NaBH_4$ (mild — aldehydes/ketones only, tolerates esters and acids); $LiAlH_4$ (strong — also reduces esters and acids to 1° alcohols, amides to amines)
-- **Tollens test**: $Ag(NH_3)_2^+$ oxidizes aldehydes (silver mirror) but not ordinary ketones — the classic aldehyde/ketone discriminator, and the "reducing sugar" test logic. The exception: alpha-hydroxy ketones such as fructose tautomerize to an aldehyde in the basic reagent and test positive
-
-### Biological Redox Is Carbonyl Chemistry
+- **Tollens test**: $Ag(NH_3)_2^+$ oxidizes aldehydes (silver mirror) but not ordinary ketones — the classic aldehyde/ketone discriminator, and the "reducing sugar" test logic. The exception: alpha-hydroxy ketones such as fructose tautomerize to an aldehyde in the basic reagent and test positive`
+    },
+    {
+      id: 'cnyl4-intro-2',
+      type: 'text' as const,
+      content: `### Biological Redox Is Carbonyl Chemistry
 
 - $NAD^+$/NADH interconverts alcohols and carbonyls: a **hydride transfer** to/from the nicotinamide ring (e.g., lactate ↔ pyruvate, ethanol ↔ acetaldehyde). Dehydrogenase = enzyme running the oxidation ladder
 - Oxidizing an aldehyde to the acid level in glycolysis (G3P dehydrogenase) captures the energy as a **thioester → acyl phosphate**, later cashed as ATP
@@ -61,13 +64,6 @@ $$\\text{alkane} \\rightarrow \\text{alcohol} \\rightarrow \\text{aldehyde/keton
             explanation: `PCC is the anhydrous, mild oxidant that stops primary alcohols at the aldehyde stage. Aqueous strong oxidants (Jones, KMnO4) hydrate the aldehyde to the gem-diol, which oxidizes again to the acid. LiAlH4 is a reductant, moving the wrong way on the ladder.`
           },
           {
-            question: `Lactate dehydrogenase oxidizes lactate to pyruvate. In carbonyl terms, the enzyme:`,
-            options: [`Forms an acetal at C2 of lactate`, `Catalyzes an aldol addition between lactate and $NAD^+$`, `Performs a nucleophilic acyl substitution on the carboxylate`, `Transfers a hydride from the alcohol carbon to $NAD^+$`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Alcohol → ketone is one rung up the oxidation ladder; biology climbs it by hydride transfer to the nicotinamide ring of NAD+ (plus loss of the O-H proton). The carboxylate of lactate is a spectator — it is the C2 secondary alcohol that becomes pyruvate's ketone.`
-          },
-          {
             question: `Glucose gives a positive Tollens/Benedict's test but methyl glucoside (the O-methyl acetal at the anomeric carbon) does not, because:`,
             options: [`Methylation destroys all hydroxyl groups`, `The glucoside is too large to enter the reagent solution`, `The acetal cannot reopen to the free aldehyde`, `Glucose has no anomeric carbon`],
             correctAnswer: 2,
@@ -80,13 +76,6 @@ $$\\text{alkane} \\rightarrow \\text{alcohol} \\rightarrow \\text{aldehyde/keton
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `Glycation begins exactly like any imine formation: the amine adds to glucose's open-chain aldehyde, then dehydration gives the Schiff base, which slowly rearranges to the stable ketoamine measured clinically. Recognizing textbook mechanisms inside clinical passages is the core MCAT skill here.`
-          },
-          {
-            question: `In fatty acid synthesis, the condensing enzyme joins malonyl-ACP to the growing acyl chain with loss of $CO_2$. The carbon-carbon bond-forming step is best classified as:`,
-            options: [`An E2 elimination across the acyl chain`, `A 1,2-hydride addition to the thioester`, `An electrophilic aromatic substitution`, `A decarboxylative Claisen-type condensation`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Losing CO2 from malonyl-ACP creates a stabilized carbanion (enolate equivalent) that attacks the thioester carbonyl of the acyl chain, expelling the sulfur leaving group — the biological Claisen condensation. The decarboxylation makes the step effectively irreversible, which is why synthesis uses malonyl (C3) rather than acetyl (C2) donors.`
           }
         ]
       }
@@ -121,9 +110,35 @@ $$\\text{alkane} \\rightarrow \\text{alcohol} \\rightarrow \\text{aldehyde/keton
 
 **(c) Acyl phosphate.** Phosphate attacks the thioester (acyl substitution; the thiolate leaves) → 1,3-BPG, a mixed **acyl phosphate**.
 
-**(d) Transfer potential.** The acyl phosphate's transfer potential exceeds ATP's, so phosphoglycerate kinase makes ATP: substrate-level phosphorylation. Follow the acyl group (thioester → acyl phosphate → carboxylate) and rank each rung by transfer potential.
-
-**Problem 3.** A scheme shows: (1) acetophenone + LDA (lithium diisopropylamide) at −78 °C; (2) addition of benzaldehyde; (3) warming with dilute acid.
+**(d) Transfer potential.** The acyl phosphate's transfer potential exceeds ATP's, so phosphoglycerate kinase makes ATP: substrate-level phosphorylation. Follow the acyl group (thioester → acyl phosphate → carboxylate) and rank each rung by transfer potential.`
+    },
+    {
+      id: 'cnyl4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: MCAT Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Lactate dehydrogenase oxidizes lactate to pyruvate. In carbonyl terms, the enzyme:`,
+            options: [`Forms an acetal at C2 of lactate`, `Catalyzes an aldol addition between lactate and $NAD^+$`, `Performs a nucleophilic acyl substitution on the carboxylate`, `Transfers a hydride from the alcohol carbon to $NAD^+$`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Alcohol → ketone is one rung up the oxidation ladder; biology climbs it by hydride transfer to the nicotinamide ring of NAD+ (plus loss of the O-H proton). The carboxylate of lactate is a spectator — it is the C2 secondary alcohol that becomes pyruvate's ketone.`
+          },
+          {
+            question: `In fatty acid synthesis, the condensing enzyme joins malonyl-ACP to the growing acyl chain with loss of $CO_2$. The carbon-carbon bond-forming step is best classified as:`,
+            options: [`An E2 elimination across the acyl chain`, `A 1,2-hydride addition to the thioester`, `An electrophilic aromatic substitution`, `A decarboxylative Claisen-type condensation`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Losing CO2 from malonyl-ACP creates a stabilized carbanion (enolate equivalent) that attacks the thioester carbonyl of the acyl chain, expelling the sulfur leaving group — the biological Claisen condensation. The decarboxylation makes the step effectively irreversible, which is why synthesis uses malonyl (C3) rather than acetyl (C2) donors.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'cnyl4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** A scheme shows: (1) acetophenone + LDA (lithium diisopropylamide) at −78 °C; (2) addition of benzaldehyde; (3) warming with dilute acid.
 
 - **(a)** What does step 1 make?
 - **(b)** What does step 2 make, and why is it clean?

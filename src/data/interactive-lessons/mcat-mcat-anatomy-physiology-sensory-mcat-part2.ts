@@ -29,9 +29,12 @@ Light traverses: cornea → aqueous humor → pupil (iris aperture) → lens →
 | Location | Peripheral retina | Concentrated in the **fovea** |
 | Count | Far more numerous | Far fewer |
 
-High **convergence** (many rods → one ganglion cell) pools signals — great sensitivity, poor resolution. The fovea's private-line wiring gives maximal acuity, which is why you look DIRECTLY at what you want to see, but a dim star is best seen slightly off-center.
-
-<!-- yield:low -->
+High **convergence** (many rods → one ganglion cell) pools signals — great sensitivity, poor resolution. The fovea's private-line wiring gives maximal acuity, which is why you look DIRECTLY at what you want to see, but a dim star is best seen slightly off-center.`
+    },
+    {
+      id: 'sen2-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - Approximate counts: about 120 million rods vs. about 6 million cones per retina.
 <!-- /yield -->
 
@@ -65,6 +68,36 @@ Central pathway: optic nerve → **optic chiasm**, where **NASAL retinal fibers 
 - **Light adaptation** (dim → bright): pupils constrict; pigments bleach and the system quickly shifts to cones`
     },
     {
+      id: 'sen2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Vision & Phototransduction** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A drug locks the rods' cGMP-gated channels in the open state. In bright light, a treated rod is:`,
+            options: [`Hyperpolarized, with glutamate release reduced`, `Depolarized, with glutamate release continuing`, `At rest at -70 mV, releasing no glutamate`, `Firing action potentials at a steady rate`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Light hyperpolarizes a rod only by lowering cGMP so that the channels close. With the channels locked open, the cascade still runs and cGMP still falls, but the dark current keeps flowing: the rod stays depolarized (~-40 mV) and keeps releasing glutamate, signalling "dark". Hyperpolarization with reduced release is the normal light response, which needs the channels to close. Sitting at -70 mV with no release would also require shut cation channels. Photoreceptors are graded-potential cells and never fire action potentials (only ganglion cells do in the retina).`
+          },
+          {
+            question: `Place the phototransduction steps in correct order after a photon is absorbed: (1) PDE activated, (2) cGMP-gated channels close, (3) retinal isomerizes and rhodopsin activates transducin, (4) cGMP concentration falls.`,
+            options: [`3 → 1 → 4 → 2`, `3 → 4 → 1 → 2`, `1 → 3 → 2 → 4`, `3 → 1 → 2 → 4`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `Photon → 11-cis-retinal isomerizes, activating rhodopsin → transducin (G protein) → phosphodiesterase → PDE hydrolyzes cGMP so its level FALLS → channels that cGMP held open now CLOSE → hyperpolarization. The channel closing must follow the cGMP drop (it is caused by it), which eliminates the 3 → 1 → 2 → 4 ordering.`
+          },
+          {
+            question: `A student sees a faint star best by looking slightly AWAY from it. The explanation is that:`,
+            options: [`The fovea contains mostly rods, which saturate when aimed at the star`, `Looking away engages the blind spot, which enhances contrast`, `The image then falls on the rod-rich, highly convergent periphery`, `Cones in the periphery have lower thresholds than foveal cones`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The fovea is nearly rod-free — it is packed with cones, which need bright light. Averting the gaze drops the image onto the peripheral retina, where many highly sensitive rods converge onto each ganglion cell, pooling the faint signal. The claim that the fovea contains mostly rods inverts foveal anatomy; the blind spot detects nothing at all.`
+          }
+        ]
+      }
+    },
+    {
       id: 'sen2-worked',
       type: 'text' as const,
       content: `### Worked Example — Tracing the Cascade Through a Knockout
@@ -94,32 +127,11 @@ Central pathway: optic nerve → **optic chiasm**, where **NASAL retinal fibers 
 **(c) Probe the middle of the cascade.** Supply PDE in a biochemical assay and ask whether light-activated rhodopsin, acting through transducin, can still turn it on: it can in the PDE knockout, not in the transducin knockout. This step-through-the-cascade logic is exactly how the MCAT tests phototransduction.`
     },
     {
-      id: 'sen2-quiz1',
+      id: 'sen2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Vision & Phototransduction** 🎯`,
+      content: `**Quick check: Worked Example: Tracing the Cascade Through a Knockout** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A drug locks the rods' cGMP-gated channels in the open state. In bright light, a treated rod is:`,
-            options: [`Hyperpolarized, with glutamate release reduced`, `Depolarized, with glutamate release continuing`, `At rest at -70 mV, releasing no glutamate`, `Firing action potentials at a steady rate`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Light hyperpolarizes a rod only by lowering cGMP so that the channels close. With the channels locked open, the cascade still runs and cGMP still falls, but the dark current keeps flowing: the rod stays depolarized (~-40 mV) and keeps releasing glutamate, signalling "dark". Hyperpolarization with reduced release is the normal light response, which needs the channels to close. Sitting at -70 mV with no release would also require shut cation channels. Photoreceptors are graded-potential cells and never fire action potentials (only ganglion cells do in the retina).`
-          },
-          {
-            question: `Place the phototransduction steps in correct order after a photon is absorbed: (1) PDE activated, (2) cGMP-gated channels close, (3) retinal isomerizes and rhodopsin activates transducin, (4) cGMP concentration falls.`,
-            options: [`3 → 1 → 4 → 2`, `3 → 4 → 1 → 2`, `1 → 3 → 2 → 4`, `3 → 1 → 2 → 4`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `Photon → 11-cis-retinal isomerizes, activating rhodopsin → transducin (G protein) → phosphodiesterase → PDE hydrolyzes cGMP so its level FALLS → channels that cGMP held open now CLOSE → hyperpolarization. The channel closing must follow the cGMP drop (it is caused by it), which eliminates the 3 → 1 → 2 → 4 ordering.`
-          },
-          {
-            question: `A student sees a faint star best by looking slightly AWAY from it. The explanation is that:`,
-            options: [`The fovea contains mostly rods, which saturate when aimed at the star`, `Looking away engages the blind spot, which enhances contrast`, `The image then falls on the rod-rich, highly convergent periphery`, `Cones in the periphery have lower thresholds than foveal cones`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `The fovea is nearly rod-free — it is packed with cones, which need bright light. Averting the gaze drops the image onto the peripheral retina, where many highly sensitive rods converge onto each ganglion cell, pooling the faint signal. The claim that the fovea contains mostly rods inverts foveal anatomy; the blind spot detects nothing at all.`
-          },
           {
             question: `A myopic (nearsighted) eye focuses distant objects in front of the retina. The appropriate corrective lens is:`,
             options: [`A converging lens, to add refractive power`, `A cylindrical lens, to correct the asymmetry`, `No lens; the ciliary muscle can compensate by contracting`, `A diverging lens, to reduce total refractive power`],

@@ -192,7 +192,7 @@ Evaluate each limit. Enter a number, "infinity", or "-infinity".
     {
       id: 'lai3-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz — Unbounded & Oscillating End Behavior** ✅`,
+      content: `**Part Check: Unbounded & Oscillating End Behavior** ✅`,
       exercise: {
         questions: [
           {

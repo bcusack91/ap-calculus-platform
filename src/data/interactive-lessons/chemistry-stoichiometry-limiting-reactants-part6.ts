@@ -213,7 +213,7 @@ A reaction starts with 28.02 g of $N_{2}$ and 8.064 g of $H_{2}$. Percent yield 
       id: 'sl6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Multi-Step Stoichiometry** ✅
+**Part Check: Multi-Step Stoichiometry** ✅
       `,
       exercise: {
         questions: [

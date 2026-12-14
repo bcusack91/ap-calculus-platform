@@ -879,7 +879,7 @@ You've moved from estimating area with rectangles all the way to the two halves 
       {
         id: 'def-int-7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

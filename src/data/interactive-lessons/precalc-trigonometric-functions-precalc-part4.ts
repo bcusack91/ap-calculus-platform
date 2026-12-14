@@ -187,7 +187,7 @@ $$\\boxed{\\sec\\theta = -\\frac{5}{4}}$$
       id: 'p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

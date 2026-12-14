@@ -1,3 +1,5 @@
+import { unequalChargesFig } from './physicsc-em-figures'
+
 export const physCEMCoulombPart5Data = {
   topicSlug: "coulombs-law-physics-c-em",
   sections: [
@@ -21,6 +23,7 @@ Rules for electric field lines:
     {
       id: 'physicsc-em-coulombs-law-p5-worked',
       type: 'text' as const,
+      figure: unequalChargesFig,
       content: `
 ## Worked Example
 

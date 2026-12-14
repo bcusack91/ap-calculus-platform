@@ -26,9 +26,12 @@ export const mcatPsychBehavPart2Data = {
 | Positive reinforcement | Increase (add pleasant) | Treat for good grades |
 | Negative reinforcement | Increase (remove unpleasant) | Seatbelt silences alarm |
 | Positive punishment | Decrease (add unpleasant) | Speeding ticket |
-| Negative punishment | Decrease (remove pleasant) | Phone taken away |
-
-### Memory Types
+| Negative punishment | Decrease (remove pleasant) | Phone taken away |`
+    },
+    {
+      id: 'pb2-intro-2',
+      type: 'text' as const,
+      content: `### Memory Types
 
 | Type | Duration | Capacity | Example |
 |------|----------|----------|---------|
@@ -49,7 +52,10 @@ export const mcatPsychBehavPart2Data = {
 
 ### Long-Term Memory Subtypes & Encoding
 
-$$\\text{Long-term} \\to \\begin{cases} \\textbf{Explicit (declarative)} & \\text{episodic, semantic — hippocampus} \\\\ \\textbf{Implicit (nondeclarative)} & \\text{procedural, conditioning — cerebellum/basal ganglia} \\end{cases}$$
+Long-term memory has two branches:
+
+- **Explicit (declarative):** episodic and semantic memory; hippocampus.
+- **Implicit (nondeclarative):** procedural memory and conditioning; cerebellum and basal ganglia.
 
 - **Encoding effects:** spacing effect (distributed > massed practice), serial position (primacy from LTM rehearsal + recency from STM), depth of processing (semantic > acoustic > visual), and state/context-dependent retrieval.
 - **Memory failures:** proactive interference (old disrupts new) vs. retroactive interference (new disrupts old); source monitoring errors; misinformation effect (Loftus) — misleading information received after an event (e.g., asking how fast cars were going when they "smashed" vs. "hit") distorts the memory of the event itself.

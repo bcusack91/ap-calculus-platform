@@ -180,7 +180,7 @@ $q_1 = +5\\ \\mu\\text{C}$ at $x = 0$, $q_2 = +5\\ \\mu\\text{C}$ at $x = 1.0$ m
       id: 'ef2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

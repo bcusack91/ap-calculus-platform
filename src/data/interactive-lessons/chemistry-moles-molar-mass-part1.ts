@@ -253,7 +253,7 @@ $$1.204 \\times 10^{24} + 6.022 \\times 10^{23} = 1.807 \\times 10^{24} \\text{ 
       id: 'mm1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — The Mole** ✅
+**Part Check: The Mole** ✅
       `,
       exercise: {
         questions: [

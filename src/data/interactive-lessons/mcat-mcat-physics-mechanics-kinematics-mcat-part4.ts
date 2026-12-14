@@ -28,6 +28,36 @@ The MCAT gives no calculator, so it gives clean numbers. Train these reflexes:
 **Answer-choice triage:** before computing, scan the options. If they differ by powers of ten, dimensional analysis or a one-digit estimate settles it. If two options are $x$ and $x^2$ (like $6$ and $36$), the test is checking whether you took the square root.`
     },
     {
+      id: 'kin4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Kinematics Integration & Passage Strategy** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A swimmer swims upstream at $1.5\\;\\text{m/s}$ relative to the water; the current flows at $2\\;\\text{m/s}$. Relative to the riverbank, the swimmer moves:`,
+            options: [`$0.5\\;\\text{m/s}$ downstream`, `$3.5\\;\\text{m/s}$ upstream`, `$1.5\\;\\text{m/s}$ upstream`, `$2\\;\\text{m/s}$ downstream`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Along one line, signed velocities add: taking downstream as positive, $-1.5 + 2 = +0.5$ m/s, so the swimmer drifts $0.5$ m/s downstream — the current wins. Adding the magnitudes to get $3.5$ m/s upstream reverses the current's direction; $1.5$ m/s upstream ignores the current, and $2$ m/s downstream ignores the swimming.`
+          },
+          {
+            question: `A skydiver has reached terminal velocity. Which statement is correct?`,
+            options: [`Velocity is zero and acceleration is $g$ downward`, `Both velocity and acceleration are at their maximum`, `Velocity is maximal and acceleration is zero`, `Velocity is constant because gravity has stopped acting`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `At terminal velocity, drag has grown to balance weight, so the net force and acceleration are zero while speed sits at its maximum. Gravity never stops acting — it is exactly canceled by drag. Zero velocity with acceleration $g$ describes the top of a vertical throw, not a falling skydiver, and acceleration cannot be at a maximum once it has dropped to zero.`
+          },
+          {
+            question: `A ball thrown straight up rises to $20\\;\\text{m}$ ($g = 10\\;\\text{m/s}^2$). Its launch speed was:`,
+            options: [`$10\\;\\text{m/s}$`, `$20\\;\\text{m/s}$`, `$40\\;\\text{m/s}$`, `$200\\;\\text{m/s}$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `From $H = v_0^2/2g$, $v_0 = \\sqrt{2gH} = \\sqrt{2(10)(20)} = \\sqrt{400} = 20$ m/s. The rise takes $2$ s, so $10$ m/s is the AVERAGE speed on the way up ($20/2$), not the launch speed; $40$ m/s multiplies $g$ by the $4$ s round trip instead of the $2$ s rise; $200$ m/s is $gH$, missing both the 2 and the square root.`
+          }
+        ]
+      }
+    },
+    {
       id: 'kin4-worked',
       type: 'text' as const,
       content: `### Worked Example — A Reaction-Time Passage
@@ -58,9 +88,9 @@ $0.20 = 5t^2 \\Rightarrow t^2 = 0.04 \\Rightarrow t = 0.2\\;\\text{s}$
 **(b) Two phases of motion.** During the reaction time the driver has not yet braked, so the car's speed is constant and $\\Delta x = vt$. Free fall, $d = 5t^2$, describes only the ruler. Keep the phases separate — the same discipline as splitting projectile motion into $x$ and $y$.`
     },
     {
-      id: 'kin4-quiz1',
+      id: 'kin4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Kinematics Integration & Passage Strategy** 🎯`,
+      content: `**Quick check: A Reaction-Time Passage** 🎯`,
       exercise: {
         questions: [
           {
@@ -76,27 +106,6 @@ $0.20 = 5t^2 \\Rightarrow t^2 = 0.04 \\Rightarrow t = 0.2\\;\\text{s}$
             correctAnswer: 3,
             yield: 'HIGH',
             explanation: `Distance is the area under the $v$-$t$ graph — here a triangle: $\\tfrac{1}{2}(8)(4) = 16$ m. Multiplying $8 \\times 4 = 32$ treats the motion as constant velocity; $8$ m reads the starting speed as a distance, and $4$ m reads the elapsed time as one.`
-          },
-          {
-            question: `A swimmer swims upstream at $1.5\\;\\text{m/s}$ relative to the water; the current flows at $2\\;\\text{m/s}$. Relative to the riverbank, the swimmer moves:`,
-            options: [`$0.5\\;\\text{m/s}$ downstream`, `$3.5\\;\\text{m/s}$ upstream`, `$1.5\\;\\text{m/s}$ upstream`, `$2\\;\\text{m/s}$ downstream`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Along one line, signed velocities add: taking downstream as positive, $-1.5 + 2 = +0.5$ m/s, so the swimmer drifts $0.5$ m/s downstream — the current wins. Adding the magnitudes to get $3.5$ m/s upstream reverses the current's direction; $1.5$ m/s upstream ignores the current, and $2$ m/s downstream ignores the swimming.`
-          },
-          {
-            question: `A skydiver has reached terminal velocity. Which statement is correct?`,
-            options: [`Velocity is zero and acceleration is $g$ downward`, `Both velocity and acceleration are at their maximum`, `Velocity is maximal and acceleration is zero`, `Velocity is constant because gravity has stopped acting`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `At terminal velocity, drag has grown to balance weight, so the net force and acceleration are zero while speed sits at its maximum. Gravity never stops acting — it is exactly canceled by drag. Zero velocity with acceleration $g$ describes the top of a vertical throw, not a falling skydiver, and acceleration cannot be at a maximum once it has dropped to zero.`
-          },
-          {
-            question: `A ball thrown straight up rises to $20\\;\\text{m}$ ($g = 10\\;\\text{m/s}^2$). Its launch speed was:`,
-            options: [`$10\\;\\text{m/s}$`, `$20\\;\\text{m/s}$`, `$40\\;\\text{m/s}$`, `$200\\;\\text{m/s}$`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `From $H = v_0^2/2g$, $v_0 = \\sqrt{2gH} = \\sqrt{2(10)(20)} = \\sqrt{400} = 20$ m/s. The rise takes $2$ s, so $10$ m/s is the AVERAGE speed on the way up ($20/2$), not the launch speed; $40$ m/s multiplies $g$ by the $4$ s round trip instead of the $2$ s rise; $200$ m/s is $gH$, missing both the 2 and the square root.`
           }
         ]
       }

@@ -66,6 +66,28 @@ Then add one sentence beneath the log: **What does the change across these appea
 `
     },
     {
+      id: 'englitsy4-log-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student logs five scenes in which a character locks a door, noting that she locks out her husband in the first and locks herself in by the last. According to the lesson, the student's next step should be to`,
+            options: [
+              `write one sentence on what the change across these scenes shows`,
+              `find a sixth appearance, since five returns are not enough for a motif`,
+              `drop the element, since a repeated gesture cannot develop an idea`,
+              `copy each full scene into the log's column for the exact words`
+            ],
+            correctAnswer: 0,
+            explanation: `The lesson's tip says five or more appearances with change make a motif worth an argument, and the log ends with one sentence on what the change shows, the beginning of a thesis. The log calls for a short quotation of a few words, not full scenes, and the lesson lists gesture motifs as a real kind.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsy4-scaffold',
       type: 'text' as const,
       content: `
@@ -90,7 +112,12 @@ When she presses him, he answers that they will stand together only "At the grea
 > "Hadst thou sought the whole earth over," said he, looking darkly at the clergyman, "there was no one place so secret,—no high place nor lowly place, where thou couldst have escaped me,—save on this very scaffold!"
 >
 > — Chapter 23
-
+`
+    },
+    {
+      id: 'englitsy4-scaffold-2',
+      type: 'text' as const,
+      content: `
 ### The Motif Log for the Scaffold
 
 | Scene | Who stands there | Light | Who sees | What is revealed |
@@ -165,7 +192,12 @@ Two chapters later, Hester unclasps the letter and throws it among the leaves:
 > — Chapter 18
 
 Pearl refuses to come to her until the letter is back. When Hester pins it on again, "her beauty, the warmth and richness of her womanhood, departed, like fading sunshine; and a gray shadow seemed to fall across her" (Chapter 19).
-
+`
+    },
+    {
+      id: 'englitsy4-sunshine-2',
+      type: 'text' as const,
+      content: `
 ### The Motif Log for Sunshine
 
 | Where | Exact words | Same | Changed |

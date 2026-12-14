@@ -195,7 +195,7 @@ On the AP Physics 2 exam you only need the **direction** of the field at a loop'
         dropdowns: [
           {
             label: 'B field of a long wire varies with distance as:',
-            options: ['$1/r^{2}$', '1/r', 'constant', 'r']
+            options: ['$1/r^{2}$', '$1/r$', 'constant', '$r$']
           },
           {
             label: 'Field lines around a long straight wire are:',
@@ -210,7 +210,7 @@ On the AP Physics 2 exam you only need the **direction** of the field at a loop'
             options: ['zero', 'twice one wire\'s field', 'equal to one wire\'s field', 'half of one wire\'s field']
           }
         ],
-        correctAnswers: ['1/r', 'concentric circles', 'out of the page', 'zero'],
+        correctAnswers: ['$1/r$', 'concentric circles', 'out of the page', 'zero'],
         hint1: '$B = \\mu_0 I/(2\\pi r)$ — inversely proportional to distance.',
         hint2: 'Curl your right fingers with the current around the loop; your thumb gives $\\vec{B}$ at the center.',
         hint3: 'Between two same-direction currents, the two fields point in opposite directions.',

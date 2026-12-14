@@ -35,9 +35,35 @@ An **electric dipole** is a $+q$ and a $-q$ a small distance $d$ apart. Every po
 **Field pattern.** The lines leave $+q$, loop around and end on $-q$.
 
 - Between the charges the field points from $+$ to $-$.
-- On the line halfway between them (the perpendicular bisector) the field is parallel to the dipole's axis, pointing from the $+$ side toward the $-$ side, as in the last worked example of Part 1.
-
-**Dipole moment.** A dipole's strength is its dipole moment:
+- On the line halfway between them (the perpendicular bisector) the field is parallel to the dipole's axis, pointing from the $+$ side toward the $-$ side, as in the last worked example of Part 1.`
+    },
+    {
+      id: 'esf2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Field Lines, Dipoles & Conductors** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `In a field-line diagram, 20 lines end on charge A. Five of them start on charge B, and the other 15 come in from the edges of the diagram. Charge B is $+2.0\\;\\text{nC}$. What is charge A?`,
+            options: [`$-8.0\\;\\text{nC}$`, `$+8.0\\;\\text{nC}$`, `$-6.0\\;\\text{nC}$`, `$-0.50\\;\\text{nC}$`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Lines end on negative charges, so A is negative, and line counts are proportional to charge: 20 lines for A against 5 for B makes A four times as large, $-8.0\\;\\text{nC}$. $+8.0\\;\\text{nC}$ misses that lines ENDING on a charge make it negative. $-6.0\\;\\text{nC}$ counts only the 15 lines that do not come from B, and $-0.50\\;\\text{nC}$ inverts the ratio.`
+          },
+          {
+            question: `A water molecule is modeled as an electric dipole. At a point on the perpendicular bisector of the dipole's axis, which way does its electric field point?`,
+            options: [`Parallel to the axis, from the $-$ side toward the $+$ side`, `Along the bisector, directly away from the dipole`, `Parallel to the axis, from the $+$ side toward the $-$ side`, `It is zero there, because the two fields cancel`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `The point is equally far from $+q$ and $-q$. The field from $+q$ points away from it and the field from $-q$ points toward it; their components along the bisector cancel, while their components parallel to the axis add. The net field is parallel to the axis, from the $+$ side toward the $-$ side. It is not zero, because the parallel components reinforce rather than cancel.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'esf2-intro-2',
+      type: 'text' as const,
+      content: `**Dipole moment.** A dipole's strength is its dipole moment:
 
 $$p = qd$$
 
@@ -64,18 +90,11 @@ A conductor holds charges that are free to move. If there were a field inside th
 Insulators, such as the lipid bilayer, do none of this: their charges are held in place, so a field can exist inside them.`
     },
     {
-      id: 'esf2-quiz1',
+      id: 'esf2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Field Lines, Dipoles & Conductors** 🎯`,
+      content: `**Quick check: Dipole moment** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `In a field-line diagram, 20 lines end on charge A. Five of them start on charge B, and the other 15 come in from the edges of the diagram. Charge B is $+2.0\\;\\text{nC}$. What is charge A?`,
-            options: [`$-8.0\\;\\text{nC}$`, `$+8.0\\;\\text{nC}$`, `$-6.0\\;\\text{nC}$`, `$-0.50\\;\\text{nC}$`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Lines end on negative charges, so A is negative, and line counts are proportional to charge: 20 lines for A against 5 for B makes A four times as large, $-8.0\\;\\text{nC}$. $+8.0\\;\\text{nC}$ misses that lines ENDING on a charge make it negative. $-6.0\\;\\text{nC}$ counts only the 15 lines that do not come from B, and $-0.50\\;\\text{nC}$ inverts the ratio.`
-          },
           {
             question: `A water molecule sits in a uniform electric field with its dipole moment at $90^\\circ$ to the field. At that moment the molecule experiences:`,
             options: [`No torque, and a net force along the field`, `The maximum torque, and a net force along the field`, `No torque, and no net force`, `The maximum torque, and no net force`],
@@ -122,9 +141,12 @@ $$a = \\frac{qE}{m}$$
 - **Released from rest**, a charge moves like a dropped ball: $v = at$ and $d = \\frac{1}{2}at^2$.
 - **Fired across the field**, a charge keeps its sideways velocity and accelerates along the line of the field, so it follows a PARABOLA, like a ball thrown horizontally. Crossing plates of length $L$ at speed $v$ takes $t = L/v$, and the deflection is $y = \\frac{1}{2}at^2$. This is how fields steer electron beams and charged ink drops. A circular path belongs to a magnetic field, not an electric one.
 
-**What about gravity?** For an electron or an ion it is negligible. An electron's weight is about $9 \\times 10^{-30}\\;\\text{N}$; a modest field of $100\\;\\text{N/C}$ pushes it with $1.6 \\times 10^{-17}\\;\\text{N}$, over a trillion times more. For a charged droplet or dust grain both forces matter, and the drop hovers when the electric force points up and balances its weight: $|q|E = mg$.
-
-### Gel Electrophoresis
+**What about gravity?** For an electron or an ion it is negligible. An electron's weight is about $9 \\times 10^{-30}\\;\\text{N}$; a modest field of $100\\;\\text{N/C}$ pushes it with $1.6 \\times 10^{-17}\\;\\text{N}$, over a trillion times more. For a charged droplet or dust grain both forces matter, and the drop hovers when the electric force points up and balances its weight: $|q|E = mg$.`
+    },
+    {
+      id: 'esf2-uniform-2',
+      type: 'text' as const,
+      content: `### Gel Electrophoresis
 
 A gel run is a uniform field put to work. A voltage across the gel sets up a field along its length, and a molecule of charge $q$ feels $F = qE$ toward the electrode of the OPPOSITE sign.
 
@@ -132,6 +154,29 @@ A gel run is a uniform field put to work. A voltage across the gel sets up a fie
 - **The field pulls, the gel sorts.** A fragment twice as long carries twice the charge and feels twice the force, so the force per unit charge is the same for all fragments. What differs is how much the gel's mesh holds each one back: shorter fragments slip through more easily and travel FARTHER in the same time.
 - **Proteins.** In SDS-PAGE, the detergent SDS coats each protein with negative charge in proportion to its length, so proteins also run toward the positive electrode and separate by size. Without SDS, a protein's net charge depends on the pH: at a pH equal to its isoelectric point (pI) the net charge is zero, so $F = qE = 0$ and it stops moving.
 - **Steady drift.** The molecules do not keep accelerating: drag from the gel balances the electric force almost at once, so each band drifts at a steady speed.`
+    },
+    {
+      id: 'esf2-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Practice: Charges in a Uniform Field** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A proton and an alpha particle (charge $+2e$, mass about four times the proton's) are released from rest in the same uniform electric field. Compared with the proton's acceleration, the alpha particle's acceleration is:`,
+            options: [`Twice as large`, `One quarter as large`, `Half as large`, `Exactly the same`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$a = qE/m$. The alpha particle has twice the charge, so twice the force, but four times the mass: $a_\\alpha = (2e)E/(4m_p) = \\frac{1}{2}a_p$. "Twice as large" compares the forces and ignores the mass, "one quarter" compares the masses and ignores the charge, and equal accelerations would need equal charge-to-mass ratios.`
+          },
+          {
+            question: `A tiny oil droplet of mass $3.2 \\times 10^{-15}\\;\\text{kg}$ carries two excess electrons and hovers motionless between two horizontal charged plates. What are the size and direction of the field between the plates? ($e = 1.6 \\times 10^{-19}\\;\\text{C}$, $g = 10\\;\\text{m/s}^2$)`,
+            options: [`$1.0 \\times 10^{4}\\;\\text{N/C}$, pointing downward`, `$1.0 \\times 10^{5}\\;\\text{N/C}$, pointing downward`, `$1.0 \\times 10^{4}\\;\\text{N/C}$, pointing upward`, `$1.0 \\times 10^{5}\\;\\text{N/C}$, pointing upward`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Hovering means $|q|E = mg$, so $E = mg/|q| = (3.2 \\times 10^{-15})(10)/(3.2 \\times 10^{-19}) = 1.0 \\times 10^{5}\\;\\text{N/C}$. The electric force must point up, and the droplet is negative, so the field points DOWN. An upward field would push the negative droplet down, adding to its weight, and $1.0 \\times 10^{4}\\;\\text{N/C}$ leaves out $g$, dividing the mass by the charge.`
+          }
+        ]
+      }
     },
     {
       id: 'esf2-worked',
@@ -171,25 +216,11 @@ A gel run is a uniform field put to work. A voltage across the gel sets up a fie
 **(d) The shorter one.** The gel's mesh holds back the longer fragment more, so it drifts more slowly even though it is pulled harder. The shorter fragment ends up nearer the positive electrode.`
     },
     {
-      id: 'esf2-quiz2',
+      id: 'esf2-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Practice: Charges in a Uniform Field** 🎯`,
+      content: `**Quick check: Electron Crossing a Uniform Field** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `A proton and an alpha particle (charge $+2e$, mass about four times the proton's) are released from rest in the same uniform electric field. Compared with the proton's acceleration, the alpha particle's acceleration is:`,
-            options: [`Twice as large`, `One quarter as large`, `Half as large`, `Exactly the same`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `$a = qE/m$. The alpha particle has twice the charge, so twice the force, but four times the mass: $a_\\alpha = (2e)E/(4m_p) = \\frac{1}{2}a_p$. "Twice as large" compares the forces and ignores the mass, "one quarter" compares the masses and ignores the charge, and equal accelerations would need equal charge-to-mass ratios.`
-          },
-          {
-            question: `A tiny oil droplet of mass $3.2 \\times 10^{-15}\\;\\text{kg}$ carries two excess electrons and hovers motionless between two horizontal charged plates. What are the size and direction of the field between the plates? ($e = 1.6 \\times 10^{-19}\\;\\text{C}$, $g = 10\\;\\text{m/s}^2$)`,
-            options: [`$1.0 \\times 10^{4}\\;\\text{N/C}$, pointing downward`, `$1.0 \\times 10^{5}\\;\\text{N/C}$, pointing downward`, `$1.0 \\times 10^{4}\\;\\text{N/C}$, pointing upward`, `$1.0 \\times 10^{5}\\;\\text{N/C}$, pointing upward`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Hovering means $|q|E = mg$, so $E = mg/|q| = (3.2 \\times 10^{-15})(10)/(3.2 \\times 10^{-19}) = 1.0 \\times 10^{5}\\;\\text{N/C}$. The electric force must point up, and the droplet is negative, so the field points DOWN. An upward field would push the negative droplet down, adding to its weight, and $1.0 \\times 10^{4}\\;\\text{N/C}$ leaves out $g$, dividing the mass by the charge.`
-          },
           {
             question: `An electron fired horizontally between two charged plates leaves them deflected by a distance $y$. A second electron enters the same field along the same line at twice the speed. Its deflection on leaving the plates is:`,
             options: [`$y/4$`, `$y/2$`, `$y$`, `$2y$`],

@@ -1,3 +1,5 @@
+import { torqueAngleFig } from './physics1-figures'
+
 export const physics1TorqueAndEquilibriumPart1Data = {
   topicSlug: 'torque-and-equilibrium',
   sections: [
@@ -17,6 +19,7 @@ Think about opening a door: pushing near the hinge barely moves it, but pushing 
     {
       id: 'te1-definition',
       type: 'text' as const,
+      figure: torqueAngleFig,
       content: `
 ## Defining Torque
 
@@ -166,7 +169,7 @@ The negative sign indicates **clockwise** rotation.
       id: 'te1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Torque Basics** ✅
+**Part Check: Torque Basics** ✅
       `,
       exercise: {
         questions: [

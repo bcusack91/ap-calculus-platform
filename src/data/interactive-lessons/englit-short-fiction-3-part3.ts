@@ -171,6 +171,39 @@ The "stunning blow upon the back of the neck" is the rope going taut. The two se
 `
     },
     {
+      id: 'englitsh3-quiz2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'The shift from past tense to present tense near the end of Section III ("now he sees another scene") primarily serves to',
+            options: [
+              'signal that the narrator has begun telling a new story',
+              'mark the height of the fantasy before it collapses',
+              'show that Farquhar has reached home on the following day',
+              'reveal that the whole story is Farquhar\'s retelling later'
+            ],
+            correctAnswer: 1,
+            explanation: 'The present tense makes the homecoming feel immediate and vivid at the very moment it is about to be cut off. It is still the same story, he never reaches home, and he does not survive to retell anything.'
+          },
+          {
+            question: 'The comparison of the road to "a diagram in a lesson in perspective" suggests that',
+            options: [
+              'Farquhar is an educated man who once studied drawing and design',
+              'the road was built recently by the Union army for its own use',
+              'the landscape is a mental construction rather than a real place',
+              'Farquhar has finally found the shortest way back to his home'
+            ],
+            correctAnswer: 2,
+            explanation: 'A textbook diagram is schematic and perfect, not lived-in, which hints that the road exists only in his mind. Nothing in the story supports a drawing education, Union road-building or a real shortcut home.'
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh3-function',
       type: 'text' as const,
       content: `
@@ -193,24 +226,13 @@ An ending that **recasts** forces the reader to reinterpret everything before it
 `
     },
     {
-      id: 'englitsh3-quiz2',
+      id: 'englitsh3-quiz2-2',
       type: 'multiple-choice' as const,
       content: `
 **AP-Style Practice** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'The shift from past tense to present tense near the end of Section III ("now he sees another scene") primarily serves to',
-            options: [
-              'signal that the narrator has begun telling a new story',
-              'mark the height of the fantasy before it collapses',
-              'show that Farquhar has reached home on the following day',
-              'reveal that the whole story is Farquhar\'s retelling later'
-            ],
-            correctAnswer: 1,
-            explanation: 'The present tense makes the homecoming feel immediate and vivid at the very moment it is about to be cut off. It is still the same story, he never reaches home, and he does not survive to retell anything.'
-          },
           {
             question: 'Which of the following best describes the function of the story\'s final sentence?',
             options: [
@@ -221,17 +243,6 @@ An ending that **recasts** forces the reader to reinterpret everything before it
             ],
             correctAnswer: 0,
             explanation: 'The flat report of the body "beneath the timbers of the Owl Creek bridge" shows that Section III took place in Farquhar\'s mind as he fell. The sentence does not explain the scout, confirm that he reached his wife or adopt the captain\'s view.'
-          },
-          {
-            question: 'The comparison of the road to "a diagram in a lesson in perspective" suggests that',
-            options: [
-              'Farquhar is an educated man who once studied drawing and design',
-              'the road was built recently by the Union army for its own use',
-              'the landscape is a mental construction rather than a real place',
-              'Farquhar has finally found the shortest way back to his home'
-            ],
-            correctAnswer: 2,
-            explanation: 'A textbook diagram is schematic and perfect, not lived-in, which hints that the road exists only in his mind. Nothing in the story supports a drawing education, Union road-building or a real shortcut home.'
           }
         ]
       }

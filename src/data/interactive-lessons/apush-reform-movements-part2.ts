@@ -36,7 +36,34 @@ Revivals had swept the colonies before (the First Great Awakening of the 1730s�
 | **Disestablishment** | After the Revolution, states stopped funding official churches (Massachusetts was last, in 1833). Churches now had to compete for members, which rewarded energetic, emotional preaching. |
 | **The market revolution** | Canals, factories and wage labor uprooted families and loosened old community controls. Revival offered order and meaning to people facing rapid change. |
 | **The frontier** | Settlers in Kentucky, Tennessee and Ohio had few churches. Itinerant Methodist circuit riders and Baptist farmer-preachers followed them west. |
-
+      `
+    },
+    {
+      id: 'apushref2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check: Causes of the Revival** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Disestablishment contributed to the Second Great Awakening chiefly by',
+            options: [
+              'requiring every state to adopt a single official Protestant church',
+              'forcing churches to compete for members without state support',
+              'giving the federal government power to license traveling preachers',
+              'banning the emotional camp meetings that had divided congregations'
+            ],
+            correctAnswer: 1,
+            explanation: 'Once states stopped funding official churches, denominations depended on voluntary members, which rewarded lively preaching and aggressive recruitment. Disestablishment did the opposite of creating official churches, the federal government licensed no preachers, and camp meetings were never banned.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushref2-causes-2',
+      type: 'text' as const,
+      content: `
 ### The Numbers Behind the Revival
 
 - **Cane Ridge, Kentucky (1801):** A camp meeting that drew crowds estimated at 10,000 to 20,000 people over several days, with preachers from several denominations.
@@ -59,7 +86,7 @@ Finney treated a revival as something people could **produce** by using the righ
       `
     },
     {
-      id: 'apushref2-quiz1',
+      id: 'apushref2-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Concept Check: Causes of the Revival** 🎯
@@ -76,17 +103,6 @@ Finney treated a revival as something people could **produce** by using the righ
             ],
             correctAnswer: 0,
             explanation: 'The canal turned small towns such as Rochester into booming commercial centers, and revival offered meaning and order amid that upheaval. New York did not pay revival preachers, Irish Catholic immigration peaked later and was not the source of Protestant revival, and plantation slavery did not exist in New York.'
-          },
-          {
-            question: 'Disestablishment contributed to the Second Great Awakening chiefly by',
-            options: [
-              'requiring every state to adopt a single official Protestant church',
-              'forcing churches to compete for members without state support',
-              'giving the federal government power to license traveling preachers',
-              'banning the emotional camp meetings that had divided congregations'
-            ],
-            correctAnswer: 1,
-            explanation: 'Once states stopped funding official churches, denominations depended on voluntary members, which rewarded lively preaching and aggressive recruitment. Disestablishment did the opposite of creating official churches, the federal government licensed no preachers, and camp meetings were never banned.'
           }
         ]
       }
@@ -110,7 +126,12 @@ Two ideas linked the new theology to social action:
 
 1. **Perfectionism.** If an individual could become free of sin, then sinful institutions, such as drunkenness, slavery and brutal prisons, could also be eliminated.
 2. **Disinterested benevolence.** True converts proved their faith by working for the good of others without seeking personal gain.
-
+      `
+    },
+    {
+      id: 'apushref2-theology-2',
+      type: 'text' as const,
+      content: `
 ## From Revival to Organization: The Benevolent Empire
 
 Converts did not wait for government to act. They built **voluntary associations**, national organizations with local branches, paid agents and printing presses. Historians call this network the "benevolent empire."
@@ -183,7 +204,12 @@ Temperance drew more members than any other antebellum reform. To see why, start
 - Consumption **fell by more than half** between 1830 and 1840, the same decade in which temperance societies multiplied. The timing fits reform as a major cause, though falling consumption also reflected new work discipline in shops and factories.
 - Hard cider almost disappeared from the figures by 1845, while spirits fell from about 4.3 to about 1.6 gallons: Americans gave up cider as well as whiskey.
 - The data describe averages. They do not show who drank. Reformers focused on male wage workers and on immigrants, especially after 1845.
-
+      `
+    },
+    {
+      id: 'apushref2-temperance-2',
+      type: 'text' as const,
+      content: `
 ### Three Stages of Temperance Strategy
 
 | Stage | Years | Method | Example |

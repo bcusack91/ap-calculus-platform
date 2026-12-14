@@ -136,7 +136,34 @@ The opening sentence reports that a mob destroyed her paper, but it does so in t
 ### Move 3: Framing the Work as Evidence
 
 "A contribution to truth, an array of facts." She presents herself as a reporter, not an agitator. For a skeptical audience, a writer who promises facts rather than feelings seems more trustworthy. Here a logos-like claim does ethos work.
-
+`
+    },
+    {
+      id: 'englange2-reading-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In context, Wells's statement that "it seems to have fallen upon me to do so" primarily presents her as`,
+            options: [
+              `an agitator eager to provoke the white readers she is addressing`,
+              `a victim asking readers to pity the loss of her Memphis newspaper`,
+              `a scholar who stands at a calm distance from the events reported`,
+              `a reluctant witness taking on a duty she did not seek for herself`
+            ],
+            correctAnswer: 3,
+            explanation: `Paired with "It is with no pleasure," the phrase casts the work as an unwanted duty, which supports her ethos as a reporter rather than an agitator. The lesson notes that her flat understatement keeps her from sounding like a victim seeking sympathy, so that reading misses her strategy.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englange2-reading-2',
+      type: 'text' as const,
+      content: `
 ### Move 4: Reluctance and Duty
 
 "It is with no pleasure I have dipped my hands in the corruption here exposed." The image of dirtied hands says that the work is distasteful to her, so she cannot be dismissed as a sensationalist who enjoys scandal. "It seems to have fallen upon me" casts her as someone who accepted an unwanted duty.

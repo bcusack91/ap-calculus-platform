@@ -122,7 +122,12 @@ A week before the planned July 1 march, Roosevelt issued an order:
 > "...there shall be no discrimination in the employment of workers in defense industries or government because of race, creed, color, or national origin..."
 >
 > — Executive Order 8802, June 25, 1941
-
+      `
+    },
+    {
+      id: 'apushdep5-opportunity-2',
+      type: 'text' as const,
+      content: `
 ### What the Order Did and Did Not Do
 
 | Did | Did Not |
@@ -185,7 +190,12 @@ The CED lists four factors: Allied political and military cooperation, industria
 | **Industrial production** | American output supplied U.S. forces and, through Lend-Lease, Britain and the Soviet Union |
 | **Technology and science** | Radar, code-breaking, the proximity fuze, and the Manhattan Project |
 | **Turning points** | Midway (June 1942) in the Pacific; Stalingrad (1942–1943) in the east; D-Day (June 6, 1944) in the west |
-
+      `
+    },
+    {
+      id: 'apushdep5-others-2',
+      type: 'text' as const,
+      content: `
 ## The Atomic Bomb: A Historians' Debate
 
 The CED states that the atomic bombings of Hiroshima (August 6, 1945) and Nagasaki (August 9, 1945) "raised questions about American values." Historians disagree about why the bombs were used. The interpretations below are summaries, not quotations.
@@ -197,7 +207,32 @@ The CED states that the atomic bombings of Hiroshima (August 6, 1945) and Nagasa
 | **Synthesis** (many historians since the 1990s) | Several motives overlapped, and few leaders questioned using a weapon already built | Soviet entry into the war on August 8 also shocked Japan's leaders |
 
 > 🔑 **AP Connection:** The May 2027 **SAQ 1** always uses a **secondary text**, such as a historian's argument. Practice by stating one historian's claim in your own words and naming one piece of evidence that supports it and one that challenges it.
-
+      `
+    },
+    {
+      id: 'apushdep5-others-2-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'A historian holding the revisionist view of the atomic bombings would most likely cite which evidence?',
+            options: [
+              'Fierce Japanese resistance on Iwo Jima and Okinawa in 1945',
+              'Plans for an American invasion of Japan\'s home islands in late 1945',
+              'Stimson\'s 1947 argument that the bombs saved American lives',
+              'Japanese peace feelers and Truman\'s attention to the Soviets'
+            ],
+            correctAnswer: 3,
+            explanation: 'Revisionists such as Gar Alperovitz argue that Japan was near defeat and that the bombs were used partly to intimidate the Soviet Union, so peace feelers and Truman\'s attention to the Soviets at Potsdam support that view. Resistance on Iwo Jima and Okinawa, invasion plans and Stimson\'s defense are the evidence of the traditional interpretation.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushdep5-others-3',
+      type: 'text' as const,
+      content: `
 ## Planning the Postwar World
 
 | Meeting | Date | Outcome |

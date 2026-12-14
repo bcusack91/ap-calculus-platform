@@ -45,6 +45,28 @@ export const englitNarrativeComplexityPart6Data = {
 `
     },
     {
+      id: 'englitna6-where-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A Section I passage is told by an old man recalling one summer of his youth, and a question asks what "the narrator's comment in the final sentence suggests." The lesson's recommended move is to`,
+            options: [
+              `name the signal, such as a date or tense, and the function of a shift`,
+              `compare what each of two voices in the passage knows and wants`,
+              `separate the narrating present from the events being recalled`,
+              `choose a work whose structure can be explained from memory`
+            ],
+            correctAnswer: 2,
+            explanation: `For narrator questions, the lesson says to "separate the narrating present from the events," since the old man's comment may judge his younger self. Naming a signal and its function is the move for shift questions, not for a narrator's comment.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna6-passage',
       type: 'text' as const,
       content: `
@@ -133,7 +155,34 @@ Q2 gives you a prose passage and asks how the author uses literary elements and 
 > In many works of fiction, a story reaches the reader through more than one teller, or is set inside another story. Choose a work of fiction in which the way the story is told shapes its meaning. Then, in a well-written essay, analyze how the method of telling contributes to an interpretation of the work as a whole.
 
 The Q3 instructions ask you to "Respond to the prompt with a thesis that presents a defensible interpretation," to provide evidence for your line of reasoning, and to "Explain how the evidence supports your line of reasoning." You will not have the book. Prepare a few compact, memorable details: a frame's first and last images, one key line, the order of narrators.
-
+`
+    },
+    {
+      id: 'englitna6-q3-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student's Q2 essay on a passage that shifts halfway from past to present has three body paragraphs covering lines 1 to 10, 11 to 20 and 21 to 30. Following the tip, a stronger plan would`,
+            options: [
+              `keep the line order, so a reader can follow the passage step by step`,
+              `add a fourth paragraph that lists each device found in the passage`,
+              `give one paragraph to each side of the shift and analyze the turn`,
+              `save the shift for the conclusion, so the essay builds toward it`
+            ],
+            correctAnswer: 2,
+            explanation: `The tip says to organize by ideas, not by the passage's order, and when the shift is key, one paragraph can treat what comes before it and the next what comes after, with commentary on the turn. Keeping the line order is exactly the habit the tip corrects.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitna6-q3-2',
+      type: 'text' as const,
+      content: `
 ## An Annotated Model: *Heart of Darkness*
 
 **Thesis:** In *Heart of Darkness*, Conrad sets Marlow's Congo story inside a frame on the Thames so that the darkness the tale uncovers cannot stay in Africa; the frame narrator's changing view of his own river shows that the listeners, like Marlow, are implicated in the empire they hear about.
@@ -141,7 +190,12 @@ The Q3 instructions ask you to "Respond to the prompt with a thesis that present
 **Body paragraph:**
 
 > Conrad opens not in Africa but on a yacht in the Thames, where the unnamed narrator celebrates the river as the road of England's heroes, "knights-errant of the sea." Marlow's first words puncture that celebration: the Thames, he says, "has been one of the dark places of the earth." The interruption matters because of who is listening. The audience is a Director of Companies, a Lawyer and an Accountant, men whose business depends on the trade Marlow will describe, so his tale of a trading company's brutality is told to the people it indicts. The final paragraph completes the reversal. Where the narrator began with a "waterway leading to the uttermost ends of the earth," he ends with the same waterway seeming "to lead into the heart of an immense darkness." The frame narrator has caught Marlow's way of seeing, and the reader is invited to catch it too: the darkness is not out there but here, at the heart of the city that sends the ships. Yet the frame also limits Marlow, since we hear his story through a listener who admires him, and Chinua Achebe's critique of the novella reminds us that Africa itself remains a backdrop in a story about European consciences.
-
+`
+    },
+    {
+      id: 'englitna6-q3-3',
+      type: 'text' as const,
+      content: `
 ### How the Paragraph Earns Its Points
 
 | Rubric row | What earns it here |

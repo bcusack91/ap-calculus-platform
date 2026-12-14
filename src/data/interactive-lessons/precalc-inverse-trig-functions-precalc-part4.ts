@@ -189,7 +189,7 @@ $\\arccos(\\frac{1}{2}) = \\frac{\\pi}{3}$
       id: 'p4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

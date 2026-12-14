@@ -27,7 +27,7 @@ Apply geometry and measurement skills to real-world problems!
 **Rectangular garden 12 m × 8 m. Find perimeter and area.**
 
 - $P = 2(12)+2(8) = 40$ m
-- $A = 12 \\times 8 = 96$ $m^{2}$ ✅
+- $A = 12 \\times 8 = 96$ $\\text{m}^{2}$ ✅
     
     `
     },
@@ -42,13 +42,13 @@ Apply geometry and measurement skills to real-world problems!
           {
                     "question": "Room 5 m × 4 m. Carpet needed?",
                     "options": [
-                              "20 $m^{2}$",
+                              "20 $\\text{m}^{2}$",
                               "18 m",
-                              "9 $m^{2}$",
-                              "40 $m^{2}$"
+                              "9 $\\text{m}^{2}$",
+                              "40 $\\text{m}^{2}$"
                     ],
                     "correctAnswer": 0,
-                    "explanation": "Carpet = area = 5×4 = 20 $m^{2}$."
+                    "explanation": "Carpet = area = 5×4 = 20 $\\text{m}^{2}$."
           }
 ]
       }
@@ -114,13 +114,13 @@ Apply geometry and measurement skills to real-world problems!
           {
                     "question": "Square park, perimeter 80 m. Area?",
                     "options": [
-                              "400 $m^{2}$",
-                              "20 $m^{2}$",
-                              "80 $m^{2}$",
-                              "160 $m^{2}$"
+                              "400 $\\text{m}^{2}$",
+                              "20 $\\text{m}^{2}$",
+                              "80 $\\text{m}^{2}$",
+                              "160 $\\text{m}^{2}$"
                     ],
                     "correctAnswer": 0,
-                    "explanation": "Side = 80÷4 = 20 m. Area = $20^{2}$ = 400 $m^{2}$."
+                    "explanation": "Side = 80÷4 = 20 m. Area = $20^{2}$ = 400 $\\text{m}^{2}$."
           }
 ]
       }

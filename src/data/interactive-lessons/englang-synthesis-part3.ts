@@ -38,6 +38,28 @@ Sources A through D are quoted exactly from their published texts. Sources E and
 `
     },
     {
+      id: 'englangs3-intro-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student plans to cite Source E as proof that low-income neighborhoods in American cities are hotter than wealthy ones. Based on the description of the set, the main problem with this plan is that Source E`,
+            options: [
+              `is a visual source, which cannot support claims about summer temperatures`,
+              `is older than the other sources, so its figures are likely to be outdated`,
+              `was written by a reformer with a personal stake in the outcome of the issue`,
+              `is practice material invented for the lesson, not a study of any real city`
+            ],
+            correctAnswer: 3,
+            explanation: `The lesson states that Sources E and F were written for practice and are "not real documents or studies," and Source E describes a fictional city. Being a visual source is no weakness; the lesson includes Source E precisely so the set has one.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs3-read-abc',
       type: 'text' as const,
       content: `
@@ -63,7 +85,34 @@ Recalling the early debate over Central Park, Olmsted also describes its opponen
 | **Limits** | Olmsted praises a kind of park he helped design; "may easily go" is a goal, not a measurement of who actually went |
 
 The phrase **"poor and rich"** is Olmsted's strongest claim for the crowded-neighborhood question: parks as places where classes meet. The phrase **"may easily go"** is the hinge another source will press on.
-
+`
+    },
+    {
+      id: 'englangs3-read-abc-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Olmsted's description of opponents who "feared that it would only add to their taxes" chiefly serves his purpose by`,
+            options: [
+              `casting resistance to parks as a failure to foresee their benefits`,
+              `conceding that the cost of parks is a strong reason to delay them`,
+              `showing that wealthy citizens were the chief users of Central Park`,
+              `proving with figures that parks lowered taxes for nearby owners`
+            ],
+            correctAnswer: 0,
+            explanation: `Olmsted says the opponents acted "through ignorance and lack of mature reflection" and were "unable to anticipate any personal advantage," so their objection becomes shortsightedness he can dismiss before civic leaders. He does not concede the tax worry; he frames it as a mistake.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs3-read-abc-2',
+      type: 'text' as const,
+      content: `
 ### Source B: Riis, *How the Other Half Lives* (1890)
 
 Riis, a police reporter, wrote to show comfortable New Yorkers how tenement families lived.
@@ -82,7 +131,34 @@ Riis, a police reporter, wrote to show comfortable New Yorkers how tenement fami
 | **Limits** | One class, reported by an unnamed "gentleman"; the riot claim rests on Riis's judgment, not shown evidence. The same chapter also generalizes about immigrant groups by nationality, a habit of much writing of the period, so his causal claims need corroboration. |
 
 Riis's numbers matter because Central Park was free and public. If only three of forty-eight boys living downtown had been there, a large park far uptown was not reaching them.
-
+`
+    },
+    {
+      id: 'englangs3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Riis writes that turning Tompkins Square into a park "put an end for good and all" to riots there. As evidence, this sentence is best described as',
+            options: [
+              'a statistic from police records that the author reprints in full',
+              'a causal claim resting on the author\'s judgment, not on proof',
+              'a concession that a park cannot by itself keep public order',
+              'a quotation from the city officials who designed the new square'
+            ],
+            correctAnswer: 1,
+            explanation: 'Riis asserts that the park caused the riots to end but offers no data or testimony, so the claim rests on his judgment. He cites no records, concedes nothing, and quotes no officials.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs3-read-abc-3',
+      type: 'text' as const,
+      content: `
 ### Source C: Addams, *Twenty Years at Hull-House* (1910)
 
 Addams co-founded Hull-House, a settlement house in a crowded immigrant neighborhood of Chicago. Here she recalls clearing a block of bad housing.
@@ -104,6 +180,28 @@ Addams is the most valuable source in the set for nuance, because she reports **
 `
     },
     {
+      id: 'englangs3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Why is Addams\'s playground account especially useful to a writer who wants a nuanced position?',
+            options: [
+              'It reports a benefit she worked for and a cost borne by evicted tenants.',
+              'It proves with data that playgrounds lowered youth crime in Chicago.',
+              'It argues that cities should never demolish housing to build parks.',
+              'It shows that the playground was built and run by the city from the start.'
+            ],
+            correctAnswer: 0,
+            explanation: 'Addams records the playground she sought and then, "On the other hand," the tenants who lost their homes, which lets a writer acknowledge both sides from one credible witness. She offers no crime data, does not reject demolition, and says Hull-House managed the playground for ten years before the city took it over.'
+          }
+        ]
+      }
+    },
+    {
       id: 'englangs3-read-def',
       type: 'text' as const,
       content: `
@@ -123,7 +221,34 @@ Thoreau's essay, published in *The Atlantic Monthly* shortly after his death, pr
 | **Limits** | About rural land and private owners, not public city parks; it states a value, not an outcome |
 
 Thoreau is easy to misuse. He is not arguing against parks. His usable claim is a **principle about exclusion**: green space fenced for a few loses its value. That principle applies to any park the poorest residents cannot reach.
-
+`
+    },
+    {
+      id: 'englangs3-quiz1-3',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which use of Thoreau\'s "Walking" is most accurate in an essay about parks in crowded neighborhoods?',
+            options: [
+              'Presenting him as an early critic of spending public money on parks',
+              'Treating his essay as evidence that green space lowers rates of crime',
+              'Applying his warning about fenced land as a principle about access',
+              'Presenting him as a supporter of large landscaped parks in cities'
+            ],
+            correctAnswer: 2,
+            explanation: 'Thoreau warns that land "partitioned off" for "a few" loses its value, a principle a writer can apply to parks the poor cannot reach. He says nothing about public spending, crime, or city parks.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs3-read-def-2',
+      type: 'text' as const,
+      content: `
 ### Source E: Practice Source (written for this lesson)
 
 *The city and all figures are invented for practice.* **Park Access, Tree Cover, and Summer Heat in Four Neighborhoods of a Fictional City**
@@ -154,50 +279,6 @@ Part 4 reads this table in depth. For now, the pattern: the two lower-income nei
 `
     },
     {
-      id: 'englangs3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `
-**Check Your Understanding** 🎯
-      `,
-      exercise: {
-        questions: [
-          {
-            question: 'Riis writes that turning Tompkins Square into a park "put an end for good and all" to riots there. As evidence, this sentence is best described as',
-            options: [
-              'a statistic from police records that the author reprints in full',
-              'a causal claim resting on the author\'s judgment, not on proof',
-              'a concession that a park cannot by itself keep public order',
-              'a quotation from the city officials who designed the new square'
-            ],
-            correctAnswer: 1,
-            explanation: 'Riis asserts that the park caused the riots to end but offers no data or testimony, so the claim rests on his judgment. He cites no records, concedes nothing, and quotes no officials.'
-          },
-          {
-            question: 'Which use of Thoreau\'s "Walking" is most accurate in an essay about parks in crowded neighborhoods?',
-            options: [
-              'Presenting him as an early critic of spending public money on parks',
-              'Treating his essay as evidence that green space lowers rates of crime',
-              'Applying his warning about fenced land as a principle about access',
-              'Presenting him as a supporter of large landscaped parks in cities'
-            ],
-            correctAnswer: 2,
-            explanation: 'Thoreau warns that land "partitioned off" for "a few" loses its value, a principle a writer can apply to parks the poor cannot reach. He says nothing about public spending, crime, or city parks.'
-          },
-          {
-            question: 'Why is Addams\'s playground account especially useful to a writer who wants a nuanced position?',
-            options: [
-              'It reports a benefit she worked for and a cost borne by evicted tenants.',
-              'It proves with data that playgrounds lowered youth crime in Chicago.',
-              'It argues that cities should never demolish housing to build parks.',
-              'It shows that the playground was built and run by the city from the start.'
-            ],
-            correctAnswer: 0,
-            explanation: 'Addams records the playground she sought and then, "On the other hand," the tenants who lost their homes, which lets a writer acknowledge both sides from one credible witness. She offers no crime data, does not reject demolition, and says Hull-House managed the playground for ten years before the city took it over.'
-          }
-        ]
-      }
-    },
-    {
       id: 'englangs3-map',
       type: 'text' as const,
       content: `
@@ -214,7 +295,34 @@ Part 1 introduced corroborating, qualifying, and complicating. Here is the full 
 | **Contradict** | The sources make incompatible claims about the same point | Can both be true at once? |
 
 Corroboration is strongest when the sources differ in **author, date, and evidence type**. A reformer's memoir and a budget memo written a century apart, agreeing on the same cost, are better corroboration than two reformers quoting each other.
-
+`
+    },
+    {
+      id: 'englangs3-map-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Source F recommends "pairing any new park with protections for current tenants." Measured against the claim that cities should build parks in crowded neighborhoods, this recommendation most clearly`,
+            options: [
+              `contradicts the claim, since the memo opposes building any new parks at all`,
+              `qualifies the claim by setting a condition under which building should proceed`,
+              `corroborates the claim independently, reaching it through separate evidence`,
+              `extends the claim by carrying it to a neighborhood the other sources ignore`
+            ],
+            correctAnswer: 1,
+            explanation: `A qualifying source says "yes, but only if," and the memo accepts a new park only if current tenants are protected. It does not contradict the claim, since the log describes its position as "Not anti-park."`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englangs3-map-2',
+      type: 'text' as const,
+      content: `
 ### The Map for This Set
 
 | Pair | Relationship | The textual link |

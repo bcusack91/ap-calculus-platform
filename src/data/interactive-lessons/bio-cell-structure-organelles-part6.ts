@@ -205,7 +205,7 @@ Identify the organelle described in each line.
       id: 'cs6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving** ✅
+**Part Check: Problem-Solving** ✅
       `,
       exercise: {
         questions: [

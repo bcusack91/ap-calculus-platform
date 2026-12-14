@@ -1,3 +1,5 @@
+import { hydrationFig } from './chem-figures'
+
 export const chemSolutionsSolubilityPart4Data = {
   topicSlug: 'solutions-solubility',
   sections: [
@@ -170,6 +172,7 @@ Each diagram box represents the same small volume of solution.
     },
     {
       id: 'ss4-interactions',
+      figure: hydrationFig,
       type: 'text' as const,
       content: `
 ## 💧 Drawing Solute–Solvent Interactions
@@ -273,7 +276,7 @@ Equal volumes of $AgNO_{3}$(aq) and NaCl(aq) with the same molarity are mixed.
       id: 'ss4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Particulate Representations** ✅
+**Part Check: Particulate Representations** ✅
       `,
       exercise: {
         questions: [

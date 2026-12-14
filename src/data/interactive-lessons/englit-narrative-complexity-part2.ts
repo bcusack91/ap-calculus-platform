@@ -48,6 +48,28 @@ One famous opening sentence uses both moves at once. Gabriel García Márquez's 
 `
     },
     {
+      id: 'englitna2-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the middle of a scene, a narrator writes: "Years later, standing at her mother's grave, she would remember this argument word for word." This sentence is best described as`,
+            options: [
+              `prolepsis, a move ahead to events that happen later than the scene`,
+              `analepsis, a move back to events earlier than the main line of story`,
+              `ellipsis, a stretch of story time that the narrative skips entirely`,
+              `in medias res, a beginning placed in the middle of the action`
+            ],
+            correctAnswer: 0,
+            explanation: `The sentence leaps from the ongoing argument to a moment "years later," a flash-forward like "I would regret that promise for years." It mentions remembering, but the remembering happens in the future, so it is not a move back to earlier events.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna2-moonstone',
       type: 'text' as const,
       content: `
@@ -141,7 +163,12 @@ William Faulkner's *The Sound and the Fury* (1929; public domain in the United S
 > *Caddy uncaught me and we crawled through. Uncle Maury said to not let anybody see us, so we better stoop over, Caddy said. Stoop over, Benjy. Like this, see. We stooped over and crossed the garden, where the flowers rasped and rattled against us. The ground was hard.*
 >
 > — William Faulkner, *The Sound and the Fury*, 1929
-
+`
+    },
+    {
+      id: 'englitna2-faulkner-2',
+      type: 'text' as const,
+      content: `
 ### A Worked Reading of the Shift
 
 | Detail | What it tells you |

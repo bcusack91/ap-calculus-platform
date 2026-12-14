@@ -637,7 +637,7 @@ You can now read a power, evaluate it (signs and all), and march through any exp
       {
         id: 'eoo5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

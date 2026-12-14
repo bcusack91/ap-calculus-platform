@@ -1,8 +1,11 @@
+import { powerFactorsFig } from './stats-figures'
+
 export const apStatsErrorsPart4Data = {
   topicSlug: 'type-errors-power-apstats',
   sections: [
     {
       id: 'typeerrorspower-p4-intro',
+      figure: powerFactorsFig,
       type: 'text' as const,
       content: `# 🔧 Factors Affecting Power
 

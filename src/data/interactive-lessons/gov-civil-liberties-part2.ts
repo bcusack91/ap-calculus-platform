@@ -18,7 +18,7 @@ export const govCivilLibertiesPart2Data = {
 | 2nd Amendment + 4th Amendment doctrine |
 | Right to privacy + due process evolution |
 
-> 🔑 Key idea: First Amendment religion: ESTABLISHMENT (Engel 1962) + FREE EXERCISE (Yoder 1972, Smith 1990, Hobby Lobby 2014). Speech evolution: CLEAR-AND-PRESENT-DANGER (Schenck 1919) → BRANDENBURG IMMINENT LAWLESS ACTION (1969); SYMBOLIC SPEECH (Tinker 1969, Texas v. Johnson 1989); UNPROTECTED SPEECH categories. 2nd Am: HELLER 2008 (individual right) → MCDONALD 2010 (incorporated to the states). 4th Am: WARRANT REQUIREMENT + EXCLUSIONARY RULE (Mapp 1961) + EXCEPTIONS. PRIVACY: Griswold 1965 → Roe 1973 → Casey 1992 → Dobbs 2022 (overruled Roe).
+> 🔑 Key idea: This part follows how the Court turns broad constitutional words into working tests. For religion, it balances the Establishment Clause (no state-sponsored school prayer in Engel v. Vitale) against the Free Exercise Clause (the Amish exemption in Wisconsin v. Yoder). For speech, it moves from Schenck's "clear and present danger" to Brandenburg's stricter imminent lawless action test, and it protects symbolic speech such as Tinker's armbands. You will also see the individual right to bear arms (Heller, McDonald), the warrant requirement and exclusionary rule of the 4th Amendment, and the privacy line from Griswold to Dobbs.
       `
     },
     {
@@ -50,7 +50,57 @@ UNPROTECTED categories: (1) INCITEMENT (Brandenburg); (2) FIGHTING WORDS (Chapli
 |---|---|---|
 | 2008 | DC v. Heller | INDIVIDUAL right to keep firearms in home for self-defense (5-4 Scalia majority); REJECTED collective militia-only interpretation |
 | 2010 | McDonald v. Chicago | INCORPORATED 2nd Am to states via 14th Am Due Process Clause |
-
+      `
+    },
+    {
+      id: 'govcivil2-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each landmark case to its constitutional doctrine.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Upheld a conviction for distributing anti-draft leaflets during World War I — clear-and-present-danger test (1919): ___",
+            options: ['*Schenck v. United States*', '*Tinker v. Des Moines*', '*Engel v. Vitale*', '*Wisconsin v. Yoder*']
+          },
+          {
+            label: "Symbolic speech via black armbands protesting Vietnam — student speech does not 'shed at schoolhouse gate' (1969): ___",
+            options: ['*Schenck v. United States*', '*Tinker v. Des Moines*', '*Engel v. Vitale*', '*Wisconsin v. Yoder*']
+          },
+          {
+            label: "Struck NY public school morning prayer under 1st Am Establishment Clause (1962): ___",
+            options: ['*Schenck v. United States*', '*Tinker v. Des Moines*', '*Engel v. Vitale*', '*Wisconsin v. Yoder*']
+          }
+        ],
+        correctAnswers: ['*Schenck v. United States*', '*Tinker v. Des Moines*', '*Engel v. Vitale*'],
+        hint1: 'Schenck 1919 — Holmes; Espionage Act conviction for anti-draft leaflets; "falsely shouting fire in a theatre"; clear-and-present-danger, later refined by Brandenburg 1969.',
+        hint2: 'Tinker 1969 — Iowa students suspended for black armbands protesting Vietnam; Fortas: "students do not shed their constitutional rights at the schoolhouse gate"; symbolic speech protected.',
+        hint3: 'Engel 1962 — NY Regents prayer; Black majority struck on 1st Am Establishment Clause grounds; major school prayer case.'
+      }
+    },
+    {
+      id: 'govcivil2-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
+          {
+            question: "In *Wisconsin v. Yoder* (1972), the Court ruled that Amish parents could not be required to keep their children in school past eighth grade. Which First Amendment tension does the case illustrate?",
+            options: [
+              "Free exercise of religion outweighed the state's interest in compulsory education",
+              "Establishment clause limits outweighed the parents' interest in practicing their faith",
+              "Freedom of the press outweighed the state's power to regulate what schools may teach about religion",
+              "The state's police power outweighed the Amish families' religious practice"
+            ],
+            correctAnswer: 0,
+            explanation: 'EK 3.2.A.1: the free exercise and establishment clauses reflect an ongoing tension between government power to make law and an individual\'s right to religious freedom. In YODER (1972, a required case) the Court held that Wisconsin\'s compulsory-attendance law, as applied to Amish children past eighth grade, burdened the parents\' FREE EXERCISE of religion more than the state\'s interest in two more years of schooling could justify — so the religious claim won, not the state. The establishment clause and freedom of the press were not the issue.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivil2-content-2',
+      type: 'text' as const,
+      content: `
 ## Fourth Amendment
 
 | Doctrine | Standard | Key case |
@@ -77,7 +127,7 @@ The Constitution does NOT explicitly mention 'privacy' but the Court has recogni
 | 2015 | Obergefell v. Hodges | Same-sex marriage right under 14th Am Due Process + Equal Protection |
 | 2022 | DOBBS v. JACKSON | OVERRULED Roe + Casey; 'right to abortion is not deeply rooted in this Nation\'s history and tradition'; returned abortion to state regulation |
 
-> 🔑 Key takeaway: First Amendment SPEECH evolved from CLEAR-AND-PRESENT-DANGER (Schenck 1919) to BRANDENBURG IMMINENT LAWLESS ACTION (1969). RELIGION clauses balance ESTABLISHMENT (Engel 1962) against FREE EXERCISE (Yoder 1972). 2ND AM: HELLER 2008 individual right + MCDONALD 2010 incorporated; the gun debate weighs public safety against individual rights (EK 3.6.A.2). 4TH AM: WARRANT + EXCLUSIONARY RULE + exceptions. PRIVACY: Griswold 1965 → Roe 1973 → Casey 1992 → DOBBS 2022 OVERRULED Roe; abortion returned to states.
+> 🔑 Key takeaway: Civil liberties doctrine changes as the Court refines its tests. Speech protection grew stronger when Brandenburg (1969) replaced clear and present danger with the imminent lawless action standard. The religion clauses pull in two directions, so the Court weighs government neutrality (Engel) against free exercise (Yoder). The 2nd Amendment now protects an individual right that applies to the states (Heller, McDonald), though debates continue over how to balance it with public safety. Privacy shows that precedent can reverse: Griswold and Roe recognized privacy rights, and Dobbs (2022) overruled Roe and returned abortion policy to the states.
       `
     },
     {
@@ -139,47 +189,11 @@ The Constitution does NOT explicitly mention 'privacy' but the Court has recogni
       }
     },
     {
-      id: 'govcivil2-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each landmark case to its constitutional doctrine.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "Upheld a conviction for distributing anti-draft leaflets during World War I — clear-and-present-danger test (1919): ___",
-            options: ['*Schenck v. United States*', '*Tinker v. Des Moines*', '*Engel v. Vitale*', '*Wisconsin v. Yoder*']
-          },
-          {
-            label: "Symbolic speech via black armbands protesting Vietnam — student speech does not 'shed at schoolhouse gate' (1969): ___",
-            options: ['*Schenck v. United States*', '*Tinker v. Des Moines*', '*Engel v. Vitale*', '*Wisconsin v. Yoder*']
-          },
-          {
-            label: "Struck NY public school morning prayer under 1st Am Establishment Clause (1962): ___",
-            options: ['*Schenck v. United States*', '*Tinker v. Des Moines*', '*Engel v. Vitale*', '*Wisconsin v. Yoder*']
-          }
-        ],
-        correctAnswers: ['*Schenck v. United States*', '*Tinker v. Des Moines*', '*Engel v. Vitale*'],
-        hint1: 'Schenck 1919 — Holmes; Espionage Act conviction for anti-draft leaflets; "falsely shouting fire in a theatre"; clear-and-present-danger, later refined by Brandenburg 1969.',
-        hint2: 'Tinker 1969 — Iowa students suspended for black armbands protesting Vietnam; Fortas: "students do not shed their constitutional rights at the schoolhouse gate"; symbolic speech protected.',
-        hint3: 'Engel 1962 — NY Regents prayer; Black majority struck on 1st Am Establishment Clause grounds; major school prayer case.'
-      }
-    },
-    {
-      id: 'govcivil2-applied',
+      id: 'govcivil2-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice**`,
       exercise: {
         questions: [
-          {
-            question: "In *Wisconsin v. Yoder* (1972), the Court ruled that Amish parents could not be required to keep their children in school past eighth grade. Which First Amendment tension does the case illustrate?",
-            options: [
-              "Free exercise of religion outweighed the state's interest in compulsory education",
-              "Establishment clause limits outweighed the parents' interest in practicing their faith",
-              "Freedom of the press outweighed the state's power to regulate what schools may teach about religion",
-              "The state's police power outweighed the Amish families' religious practice"
-            ],
-            correctAnswer: 0,
-            explanation: 'EK 3.2.A.1: the free exercise and establishment clauses reflect an ongoing tension between government power to make law and an individual\'s right to religious freedom. In YODER (1972, a required case) the Court held that Wisconsin\'s compulsory-attendance law, as applied to Amish children past eighth grade, burdened the parents\' FREE EXERCISE of religion more than the state\'s interest in two more years of schooling could justify — so the religious claim won, not the state. The establishment clause and freedom of the press were not the issue.'
-          },
           {
             question: "How did *Griswold v. Connecticut* (1965), the Court's 1973 abortion ruling and *Dobbs v. Jackson Women's Health Organization* (2022) shape the right to privacy?",
             options: [

@@ -1,3 +1,5 @@
+import { orbitFig } from './physics1-figures'
+
 export const physics1UniversalGravitationPart3Data = {
   topicSlug: 'universal-gravitation',
   sections: [
@@ -21,6 +23,7 @@ The most beautiful connection in physics: the gravitational force provides the c
     {
       id: 'ug3-derivation',
       type: 'text' as const,
+      figure: orbitFig,
       content: `
 ## Gravity = Centripetal Force
 
@@ -112,7 +115,7 @@ Total energy is **negative** (bound orbit) and equals half the PE.
       content: `
 **Orbital Calculations** 🧮
 
-Use $G = 6.67 \\times 10^{-11}$ $N\\cdot m^{2}/kg^{2}$, $M_E = 5.97 \\times 10^{24}$ kg, $R_E = 6.37 \\times 10^6$ m.
+Use $G = 6.67 \\times 10^{-11}$ $\\text{N·m}^{2}/\\text{kg}^{2}$, $M_E = 5.97 \\times 10^{24}$ kg, $R_E = 6.37 \\times 10^6$ m.
 
 1) What is the orbital speed of the ISS at altitude 400 km above Earth's surface (in m/s, round to nearest 100)? Hint: $r = R_E + h$.
 
@@ -162,7 +165,7 @@ Use $G = 6.67 \\times 10^{-11}$ $N\\cdot m^{2}/kg^{2}$, $M_E = 5.97 \\times 10^{
       id: 'ug3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Orbital Motion** ✅
+**Part Check: Orbital Motion** ✅
       `,
       exercise: {
         questions: [

@@ -38,7 +38,12 @@ After the war many former Confederates argued that the South had fought for **st
 | Letter to Horace Greeley | Aug 22, 1862 | U.S. president | What was the Union fighting for in 1862? |
 | Men of Color, To Arms! | Mar 1863 | Black abolitionist | Why should Black men fight? |
 | Second Inaugural Address | Mar 4, 1865 | Reelected U.S. president | What had the war been about? |
-
+      `
+    },
+    {
+      id: 'apushciv3-why-2',
+      type: 'text' as const,
+      content: `
 ## Source 1: South Carolina Explains Secession (December 24, 1860)
 
 Four days after voting to secede, South Carolina's convention issued a declaration explaining its reasons. Its central complaint was that Northern states were **refusing to enforce** the Fugitive Slave Act.
@@ -201,7 +206,12 @@ Later in the appeal he quoted a line from Lord Byron that abolitionists often us
 | "Who would be free themselves must strike the blow" | Military service would earn **citizenship**: those who fought for the nation could not be denied its rights |
 
 Douglass also knew the terms were unequal: Black soldiers served in segregated units under white officers and at first received **less pay** than white soldiers. He pressed Lincoln on this in person in August 1863.
-
+      `
+    },
+    {
+      id: 'apushciv3-douglass-2',
+      type: 'text' as const,
+      content: `
 ## Source 5: Lincoln's Second Inaugural Address (March 4, 1865)
 
 Five weeks before Lee's surrender, Lincoln looked back on the war's cause:

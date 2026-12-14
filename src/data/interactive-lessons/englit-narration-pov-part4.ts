@@ -46,6 +46,28 @@ Other naive narrators include Lemuel Gulliver in Swift's *Gulliver's Travels* (1
 `
     },
     {
+      id: 'englitna4-kinds-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A child narrator reports, "Papa sat by the window all winter after the bank took the farm and hardly ate, so I guess he was just lazy." Following the lesson, a reader should`,
+            options: [
+              `doubt the facts as well, since a naive narrator tends to shade reports`,
+              `accept the conclusion, since a naive narrator has no motive to mislead`,
+              `read for what the narrator's lie is meant to hide from the listener`,
+              `trust the reported facts but reject the narrator's judgment of them`
+            ],
+            correctAnswer: 3,
+            explanation: `A naive narrator's reports are trustworthy while the judgments are not, so the reader accepts what Papa did and sees grief where the child sees laziness. Accepting the conclusion confuses having no motive to mislead with understanding what one reports.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitna4-grangerford',
       type: 'text' as const,
       content: `
@@ -69,7 +91,12 @@ The ode goes on to list the illnesses that did *not* kill Stephen, and reaches i
 > If Emmeline Grangerford could make poetry like that before she was fourteen, there ain't no telling what she could a done by-and-by.
 
 He adds that "the undertaker never got in ahead of Emmeline but once, and then she hung fire on a rhyme for the dead person's name, which was Whistler."
-
+`
+    },
+    {
+      id: 'englitna4-grangerford-2',
+      type: 'text' as const,
+      content: `
 ### Where the gap opens
 
 | What Huck says | What Huck means | What the reader sees |
@@ -138,7 +165,12 @@ He remembers Jim "standing my watch on top of his'n, 'stead of calling me, so I 
 > "All right, then, I'll go to hell"—and tore it up.
 >
 > It was awful thoughts and awful words, but they was said. And I let them stay said; and never thought no more about reforming.
-
+`
+    },
+    {
+      id: 'englitna4-conscience-2',
+      type: 'text' as const,
+      content: `
 ### Close reading
 
 | Feature | Evidence | What it does |

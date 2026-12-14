@@ -49,6 +49,28 @@ Why it matters: in free indirect discourse the narrator neither endorses nor cor
 `
     },
     {
+      id: 'englitsh4-modes-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which sentence presents a character's thought in free indirect discourse?`,
+            options: [
+              `Surely the train would come soon; it was already ten past six!`,
+              `She wondered whether the train would be arriving soon that night.`,
+              `She thought, "Surely the train will come soon, it is ten past six."`,
+              `The train was late, and she stood alone on the cold platform.`
+            ],
+            correctAnswer: 0,
+            explanation: `Free indirect discourse keeps the narrator's third person and past tense ("would come," "was") but carries the character's own exclamation and conviction, with no tag. The version with quotation marks and present tense is direct discourse, and "She wondered whether" is indirect discourse summarizing the thought.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh4-brill',
       type: 'text' as const,
       content: `
@@ -167,23 +189,13 @@ By the last page Gabriel lies beside his sleeping wife, having learned that she 
 | The survey from the central plain westward to the Shannon | A widening view no single person could see | The perspective expands beyond Gabriel's room |
 | "falling softly... softly falling"; "falling faintly... faintly falling" | Neither and both: a rhythm of chiasmus (reversed repetition) | A hushed, circling music as his "identity was fading out" |
 | "upon all the living and the dead" | The story's final judgment, shared by Gabriel and narrator | Unites the party guests, the aunts and Michael Furey under one image |
-
-"Westward" carries the story's earlier quarrels. Miss Ivors urged Gabriel to visit the west instead of the Continent; Gretta lived as a girl in Galway, and Michael Furey lies buried in the west, in Oughterard. Because the voice belongs to Gabriel and to the narrator at once, readers disagree about whether the ending is a reconciliation, a surrender or an approach to death. Part 5 shows how to argue inside that kind of ambiguity.
 `
     },
     {
-      id: 'englitsh4-writing',
+      id: 'englitsh4-dead-2',
       type: 'text' as const,
       content: `
-## Writing About a Blended Voice
-
-| Weak move | Stronger move |
-|---|---|
-| "The narrator says Miss Brill is happy." | "The narration voices Miss Brill's delight in her own exclamations, so her happiness reaches us unfiltered and unquestioned." |
-| "Joyce uses third person." | "Joyce's third-person narration absorbs Gabriel's drowsy 'Yes,' so the vast closing view of Ireland reads as both his vision and the story's verdict." |
-| Treating every sentence as the author's opinion | Asking, sentence by sentence, whose words these are |
-
-> 🔑 **AP Connection:** Multiple-choice questions often ask what a phrase "suggests about" a character or whose perspective a detail reflects. When the narration is free indirect, the right answer usually describes the character's view, and the wrong answers treat it as objective fact. In essays, saying "the narration adopts her voice here" is precise analysis of point of view.
+"Westward" carries the story's earlier quarrels. Miss Ivors urged Gabriel to visit the west instead of the Continent; Gretta lived as a girl in Galway, and Michael Furey lies buried in the west, in Oughterard. Because the voice belongs to Gabriel and to the narrator at once, readers disagree about whether the ending is a reconciliation, a surrender or an approach to death. Part 5 shows how to argue inside that kind of ambiguity.
 `
     },
     {
@@ -229,6 +241,21 @@ By the last page Gabriel lies beside his sleeping wife, having learned that she 
           }
         ]
       }
+    },
+    {
+      id: 'englitsh4-writing',
+      type: 'text' as const,
+      content: `
+## Writing About a Blended Voice
+
+| Weak move | Stronger move |
+|---|---|
+| "The narrator says Miss Brill is happy." | "The narration voices Miss Brill's delight in her own exclamations, so her happiness reaches us unfiltered and unquestioned." |
+| "Joyce uses third person." | "Joyce's third-person narration absorbs Gabriel's drowsy 'Yes,' so the vast closing view of Ireland reads as both his vision and the story's verdict." |
+| Treating every sentence as the author's opinion | Asking, sentence by sentence, whose words these are |
+
+> 🔑 **AP Connection:** Multiple-choice questions often ask what a phrase "suggests about" a character or whose perspective a detail reflects. When the narration is free indirect, the right answer usually describes the character's view, and the wrong answers treat it as objective fact. In essays, saying "the narration adopts her voice here" is precise analysis of point of view.
+`
     }
   ]
 }

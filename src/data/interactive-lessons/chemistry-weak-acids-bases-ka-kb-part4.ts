@@ -123,8 +123,8 @@ $pK_b = -\\log(5.6 \\times 10^{-10}) = 9.25$
           {
             question: 'For any conjugate acid-base pair at 25°C, $pK_a + pK_b$ always equals:',
             options: [
-              '7',
-              '14',
+              '$7$',
+              '$14$',
               '$K_w$',
               'It depends on the pair'
             ],
@@ -222,7 +222,7 @@ $$pOH = 2.74 \\qquad pH = 11.26$$
       id: 'wk4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — $K_a \\times K_b = K_w$** ✅
+**Part Check: $K_a \\times K_b = K_w$** ✅
       `,
       exercise: {
         questions: [

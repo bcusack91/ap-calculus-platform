@@ -1,9 +1,12 @@
+import { physicalPendulumFig } from './physicsc-mech-figures'
+
 export const physCOscillationsPart3Data = {
   topicSlug: 'oscillations-physics-c',
   sections: [
     {
       id: 'physicsc-oscillations-p3-intro',
       type: 'text' as const,
+      figure: physicalPendulumFig,
       content: `# 🕐 Pendulums
 
 **Part 3 of 7 — Simple and Physical Pendulums**

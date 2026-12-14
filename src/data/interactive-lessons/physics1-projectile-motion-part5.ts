@@ -1,3 +1,5 @@
+import { projectileVelocitiesFig } from './physics1-figures'
+
 export const physics1ProjectileMotionPart5Data = {
   topicSlug: 'projectile-motion',
   sections: [
@@ -41,6 +43,7 @@ For a projectile launched from and landing at the **same height**:
     {
       id: 'pm5-diagram',
       type: 'text' as const,
+      figure: projectileVelocitiesFig,
       content: `
 ## Velocity at Key Points
 
@@ -110,7 +113,7 @@ Consider a projectile launched at speed $v_0$ at angle $\\theta$:
       content: `
 **Using Symmetry to Solve Problems** 🧮
 
-A ball is launched from the ground at 20 m/s at 30° above horizontal. Use $g = 10$ $m/s^{2}$, $\\sin 30° = 0.5$, $\\cos 30° \\approx 0.866$.
+A ball is launched from the ground at 20 m/s at 30° above horizontal. Use $g = 10$ $\\text{m/s}^{2}$, $\\sin 30° = 0.5$, $\\cos 30° \\approx 0.866$.
 
 1) Time to reach maximum height (in seconds)
 
@@ -179,12 +182,12 @@ In these cases, you must solve the full kinematic equations without relying on s
       id: 'pm5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'A ball launched at 53° with speed 25 m/s has $v_{0y} = 20$ m/s. Using $g = 10$ $m/s^{2}$, its speed 1 s after launch equals its speed at what other time?',
+            question: 'A ball launched at 53° with speed 25 m/s has $v_{0y} = 20$ m/s. Using $g = 10$ $\\text{m/s}^{2}$, its speed 1 s after launch equals its speed at what other time?',
             options: [
               '2 s',
               '3 s',

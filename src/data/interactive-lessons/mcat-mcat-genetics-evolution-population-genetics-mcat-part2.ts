@@ -15,9 +15,12 @@ export const mcatPopGenPart2Data = {
 - Strength scales **inversely with population size**: dramatic in small populations, negligible in huge ones
 - Direction is **random** — drift is not adaptive and can fix harmful alleles or eliminate beneficial ones
 - Given time, drift drives every allele to **fixation** (frequency 1) or **loss** (frequency 0); a neutral allele's chance of eventual fixation equals its current frequency
-- Drift always **reduces heterozygosity** within a population while making isolated populations **diverge** from each other
-
-### Two Named Drift Scenarios
+- Drift always **reduces heterozygosity** within a population while making isolated populations **diverge** from each other`
+    },
+    {
+      id: 'pg2-intro-2',
+      type: 'text' as const,
+      content: `### Two Named Drift Scenarios
 
 **Bottleneck effect**: a catastrophe (disease, hunting, natural disaster) randomly kills most of the population. The survivors' allele frequencies — determined by luck, not fitness — become the new gene pool. Example: northern elephant seals, hunted to about 20 individuals, retain very low genetic diversity even after rebounding to over 100,000.
 
@@ -42,43 +45,6 @@ The ultimate SOURCE of all new alleles, but per-locus mutation rates (roughly $1
 
 The **effective population size** $N_e$ is the size of an idealized population that would drift as much as the real one. Unequal sex ratios, variance in offspring number, and past bottlenecks all make $N_e$ smaller than the census count — often much smaller. Conservation passages use $N_e$ to explain why a species with thousands of individuals can still be drifting rapidly.
 <!-- /yield -->`
-    },
-    {
-      id: 'pg2-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Reading a Drift Experiment
-
-**Problem 1.** A researcher founds 100 fly populations of 20 and 100 of 500, all at frequency 0.5 for a neutral allele $bw^{75}$. After 19 generations the small populations have scattered widely, many already fixed (1) or lost (0); the large ones stay near 0.5.
-
-- **(a)** Why do the small populations scatter while the large ones stay near 0.5?
-- **(b)** Why does a population that reaches 0 or 1 stay there?
-- **(c)** What fraction of the small populations should ultimately fix $bw^{75}$?
-- **(d)** What is happening to heterozygosity within each small population?
-- **(e)** What happens to the spread across populations, and how would selection look instead?
-
-**(a) Drift and size.** With 20 breeding flies, each generation is a small random sample of gametes, so allele frequencies take large random steps: genetic drift. A sample of 500 flies is a far better copy of the parent gene pool, so those populations take tiny steps.
-
-**(b) Absorbing states.** Once a population hits 0 or 1, it stays: there is no mutation in the experiment, so a lost allele cannot return and a fixed one has no rival. Fixation and loss are absorbing states.
-
-**(c) Fixation probability.** For a neutral allele, the probability of eventual fixation equals its starting frequency, $0.5$, so in time about half the small populations fix it and half lose it. Had it started at 0.1, only about 10 of 100 would fix.
-
-**(d) Within: variation falls.** WITHIN each small population, heterozygosity falls generation after generation, heading toward zero, because drift removes variation.
-
-**(e) Between: populations diverge.** ACROSS populations, the variance in allele frequency grows as each drifts its own way. Selection would instead push the replicates in the SAME direction; this contrast is how MCAT data separate drift from selection.
-
-### Worked Example — Gene Flow Toward a Donor Population
-
-**Problem 2.** A resident population has $p = 0.40$. Each generation, 20% of its breeders are migrants from a large neighbouring population with $p = 0.90$.
-
-- **(a)** What is the resident $p$ after one generation?
-- **(b)** What is it after a second generation?
-- **(c)** How does the gap to the donor change each generation, and what does that show?
-
-**(a) One generation.** $p' = (1 - m)\\,p_{\\text{resident}} + m\\,p_{\\text{migrant}} = (0.8)(0.40) + (0.2)(0.90) = 0.32 + 0.18 = 0.50$
-
-**(b) Two generations.** Starting from $p = 0.50$ from (a): $p'' = (0.8)(0.50) + (0.2)(0.90) = 0.40 + 0.18 = 0.58$
-
-**(c) The gap shrinks.** The gap to the donor goes $0.50 \\to 0.40 \\to 0.32$, shrinking by a factor of $1 - m = 0.8$ each generation. Gene flow homogenizes: the resident's frequency closes in on the donor's.`
     },
     {
       id: 'pg2-quiz1',
@@ -106,7 +72,39 @@ The **effective population size** $N_e$ is the size of an idealized population t
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `For a neutral allele, the probability of eventual fixation equals its current frequency (each of the population's allele copies is equally likely to be the ultimate ancestor, and this allele is 20% of the copies). Drift guarantees fixation OR loss, but the two outcomes are not equally likely unless the frequency is 0.5. Rare neutral alleles are usually but not always lost, and drift fixes only one allele at a locus, so it cannot fix every allele.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'pg2-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Reading a Drift Experiment
+
+**Problem 1.** A researcher founds 100 fly populations of 20 and 100 of 500, all at frequency 0.5 for a neutral allele $bw^{75}$. After 19 generations the small populations have scattered widely, many already fixed (1) or lost (0); the large ones stay near 0.5.
+
+- **(a)** Why do the small populations scatter while the large ones stay near 0.5?
+- **(b)** Why does a population that reaches 0 or 1 stay there?
+- **(c)** What fraction of the small populations should ultimately fix $bw^{75}$?
+- **(d)** What is happening to heterozygosity within each small population?
+- **(e)** What happens to the spread across populations, and how would selection look instead?
+
+**(a) Drift and size.** With 20 breeding flies, each generation is a small random sample of gametes, so allele frequencies take large random steps: genetic drift. A sample of 500 flies is a far better copy of the parent gene pool, so those populations take tiny steps.
+
+**(b) Absorbing states.** Once a population hits 0 or 1, it stays: there is no mutation in the experiment, so a lost allele cannot return and a fixed one has no rival. Fixation and loss are absorbing states.
+
+**(c) Fixation probability.** For a neutral allele, the probability of eventual fixation equals its starting frequency, $0.5$, so in time about half the small populations fix it and half lose it. Had it started at 0.1, only about 10 of 100 would fix.
+
+**(d) Within: variation falls.** WITHIN each small population, heterozygosity falls generation after generation, heading toward zero, because drift removes variation.
+
+**(e) Between: populations diverge.** ACROSS populations, the variance in allele frequency grows as each drifts its own way. Selection would instead push the replicates in the SAME direction; this contrast is how MCAT data separate drift from selection.`
+    },
+    {
+      id: 'pg2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Reading a Drift Experiment** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `Two isolated island populations of the same species have drifted to very different allele frequencies. A bridge now allows individuals to move and interbreed freely between the islands. Over time, gene flow should:`,
             options: [`Increase the frequency difference between the islands`, `Drive both populations to fixation for different alleles`, `Make the two populations' allele frequencies converge`, `Have no effect on allele frequencies`],
@@ -123,6 +121,23 @@ The **effective population size** $N_e$ is the size of an idealized population t
           }
         ]
       }
+    },
+    {
+      id: 'pg2-worked-2',
+      type: 'text' as const,
+      content: `### Worked Example — Gene Flow Toward a Donor Population
+
+**Problem 2.** A resident population has $p = 0.40$. Each generation, 20% of its breeders are migrants from a large neighbouring population with $p = 0.90$.
+
+- **(a)** What is the resident $p$ after one generation?
+- **(b)** What is it after a second generation?
+- **(c)** How does the gap to the donor change each generation, and what does that show?
+
+**(a) One generation.** $p' = (1 - m)\\,p_{\\text{resident}} + m\\,p_{\\text{migrant}} = (0.8)(0.40) + (0.2)(0.90) = 0.32 + 0.18 = 0.50$
+
+**(b) Two generations.** Starting from $p = 0.50$ from (a): $p'' = (0.8)(0.50) + (0.2)(0.90) = 0.40 + 0.18 = 0.58$
+
+**(c) The gap shrinks.** The gap to the donor goes $0.50 \\to 0.40 \\to 0.32$, shrinking by a factor of $1 - m = 0.8$ each generation. Gene flow homogenizes: the resident's frequency closes in on the donor's.`
     },
     {
       id: 'pg2-summary',

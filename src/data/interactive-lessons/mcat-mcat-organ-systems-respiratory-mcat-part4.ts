@@ -14,9 +14,12 @@ At altitude, total pressure falls, so inspired $P_{O_2}$ falls (same 21% of a sm
 
 1. **Minutes:** low arterial $P_{O_2}$ (< ~60 mmHg) fires **peripheral chemoreceptors** → hyperventilation → CO2 blown off → **respiratory alkalosis** (which initially brakes the hypoxic drive).
 2. **Days:** kidneys excrete HCO3$^-$ to normalize pH (renal compensation), unleashing fuller hyperventilation; **2,3-BPG rises**, right-shifting the Hb curve to aid tissue unloading.
-3. **Weeks:** hypoxia-driven **EPO** from the kidney raises hematocrit (more O2 content per liter); chronic pulmonary vasoconstriction can produce pulmonary hypertension.
-
-### Exercise vs. Altitude — A Classic Discrimination
+3. **Weeks:** hypoxia-driven **EPO** from the kidney raises hematocrit (more O2 content per liter); chronic pulmonary vasoconstriction can produce pulmonary hypertension.`
+    },
+    {
+      id: 'rsp4-intro-2',
+      type: 'text' as const,
+      content: `### Exercise vs. Altitude — A Classic Discrimination
 
 | Variable | Vigorous exercise (sea level) | Acute altitude |
 |----------|-------------------------------|----------------|
@@ -49,6 +52,29 @@ $$\\text{Key ratio:} \\quad FEV_1 / FVC$$
 - **Opposite-rules table:** pulmonary vessels constrict in hypoxia (systemic dilate); CO2 mostly travels as HCO3$^-$ (O2 mostly on Hb); central chemoreceptors ignore O2.`
     },
     {
+      id: 'rsp4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Respiratory Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Two days after arriving at 4,000 m, a climber's arterial pH has returned toward normal from an initially alkalotic value. The mechanism is:`,
+            options: [`Ventilation has returned to sea-level rates, restoring CO2`, `The kidneys have excreted extra bicarbonate to lower pH`, `Increased 2,3-BPG has buffered the excess base in red cells`, `Erythropoietin has raised hematocrit and buffering capacity`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Hypoxia-driven hyperventilation persists (it is the adaptation, not the problem), so low CO2 remains. The kidneys correct pH on the days timescale by dumping HCO3$^-$, rebalancing the ratio of bicarbonate to CO2. 2,3-BPG affects Hb-O2 affinity, not plasma pH, and EPO's effect is on O2 content, weeks later.`
+          },
+          {
+            question: `A patient's spirometry shows FVC of 5.0 L with FEV1 of 2.5 L; total lung capacity is elevated. This pattern indicates:`,
+            options: [`Restrictive disease such as pulmonary fibrosis`, `Normal lungs with poor patient effort`, `Obstructive lung disease such as emphysema`, `Neuromuscular weakness of the diaphragm`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `$FEV_1/FVC = 2.5/5.0 = 0.5$, well below ~0.7 — airflow is slow relative to lung size, the obstructive signature. Elevated TLC (air trapping/hyperinflation) confirms it: floppy, recoil-poor airways collapse during forced exhalation. Restrictive disease and muscle weakness SHRINK volumes while keeping the ratio normal or high.`
+          }
+        ]
+      }
+    },
+    {
       id: 'rsp4-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Integration Passages
@@ -66,9 +92,35 @@ $$\\text{Key ratio:} \\quad FEV_1 / FVC$$
 
 **(c) Rate.** Rising CO2 fires central chemoreceptors → **rate increases**, partially offsetting — but rapid shallow breathing pays the dead-space tax more often, limiting the rescue.
 
-**(d) Net pattern.** Low TV, high f, elevated CO2, depressed pH. Skill: always let the reflex respond, then ask whether the compensation is efficient given dead-space arithmetic.
-
-**Problem 2.** A figure plots O2 CONTENT (mL/dL) versus $P_{O_2}$ for two patients: one with 50% anemia and one with 50% carboxyhemoglobin. Both curves plateau at half-normal content.
+**(d) Net pattern.** Low TV, high f, elevated CO2, depressed pH. Skill: always let the reflex respond, then ask whether the compensation is efficient given dead-space arithmetic.`
+    },
+    {
+      id: 'rsp4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Examples: Integration Passages** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `During moderate steady-state exercise, a healthy subject's arterial oxygen and carbon dioxide partial pressures are measured. Compared with rest, they are:`,
+            options: [`Essentially unchanged, as ventilation tracks metabolism`, `O2 decreased and CO2 increased, driving the hyperpnea`, `Both increased, due to greater alveolar gas exchange`, `O2 increased and CO2 decreased due to hyperventilation`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Exercise ventilation is largely feedforward (motor cortex and limb receptors) and scales with CO2 production, so arterial gases stay near resting values — the mean arterial chemistry never becomes abnormal enough to be the driver. Any hypoxemia or CO2 retention during moderate exercise signals pathology; true hyperventilation (CO2 falling) appears only near exhaustion.`
+          },
+          {
+            question: `A drug weakens the diaphragm, and the subject responds by breathing faster with much smaller breaths. Why does the faster rate fail to fully restore alveolar ventilation?`,
+            options: [`Faster breathing removes the CO2 drive that sustains the rate`, `Small breaths raise airway resistance enough to block airflow`, `Each breath still wastes the same dead space, so less reaches alveoli`, `Rapid breathing exhausts the central chemoreceptors within minutes`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Alveolar ventilation is (tidal volume minus dead space) times rate, and dead space is fixed per breath, so shallow breaths lose a larger share to it and rapid shallow breathing pays that cost more often. CO2 is still elevated, so the drive persists. Small breaths do not block airflow, and chemoreceptors do not fatigue in minutes.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'rsp4-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A figure plots O2 CONTENT (mL/dL) versus $P_{O_2}$ for two patients: one with 50% anemia and one with 50% carboxyhemoglobin. Both curves plateau at half-normal content.
 
 - **(a)** What does the anemia curve look like, and how is tissue unloading?
 - **(b)** What does the carbon monoxide curve look like, and how is tissue unloading?
@@ -91,36 +143,6 @@ $$\\text{Key ratio:} \\quad FEV_1 / FVC$$
 **(b) Recoil and area lost.** Elastin loss → ↓ elastic recoil → ↑ compliance; alveolar walls break down and airspaces merge → ↓ diffusion area (Fick).
 
 **(c) Obstructive pattern.** Exhalation depends on recoil, so airflow out is slow and airways collapse: low $FEV_1/FVC$, air trapping (↑RV, ↑TLC).`
-    },
-    {
-      id: 'rsp4-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Respiratory Integration** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `Two days after arriving at 4,000 m, a climber's arterial pH has returned toward normal from an initially alkalotic value. The mechanism is:`,
-            options: [`Ventilation has returned to sea-level rates, restoring CO2`, `The kidneys have excreted extra bicarbonate to lower pH`, `Increased 2,3-BPG has buffered the excess base in red cells`, `Erythropoietin has raised hematocrit and buffering capacity`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Hypoxia-driven hyperventilation persists (it is the adaptation, not the problem), so low CO2 remains. The kidneys correct pH on the days timescale by dumping HCO3$^-$, rebalancing the ratio of bicarbonate to CO2. 2,3-BPG affects Hb-O2 affinity, not plasma pH, and EPO's effect is on O2 content, weeks later.`
-          },
-          {
-            question: `A patient's spirometry shows FVC of 5.0 L with FEV1 of 2.5 L; total lung capacity is elevated. This pattern indicates:`,
-            options: [`Restrictive disease such as pulmonary fibrosis`, `Normal lungs with poor patient effort`, `Obstructive lung disease such as emphysema`, `Neuromuscular weakness of the diaphragm`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `$FEV_1/FVC = 2.5/5.0 = 0.5$, well below ~0.7 — airflow is slow relative to lung size, the obstructive signature. Elevated TLC (air trapping/hyperinflation) confirms it: floppy, recoil-poor airways collapse during forced exhalation. Restrictive disease and muscle weakness SHRINK volumes while keeping the ratio normal or high.`
-          },
-          {
-            question: `During moderate steady-state exercise, a healthy subject's arterial oxygen and carbon dioxide partial pressures are measured. Compared with rest, they are:`,
-            options: [`Essentially unchanged, as ventilation tracks metabolism`, `O2 decreased and CO2 increased, driving the hyperpnea`, `Both increased, due to greater alveolar gas exchange`, `O2 increased and CO2 decreased due to hyperventilation`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Exercise ventilation is largely feedforward (motor cortex and limb receptors) and scales with CO2 production, so arterial gases stay near resting values — the mean arterial chemistry never becomes abnormal enough to be the driver. Any hypoxemia or CO2 retention during moderate exercise signals pathology; true hyperventilation (CO2 falling) appears only near exhaustion.`
-          }
-        ]
-      }
     },
     {
       id: 'rsp4-summary',

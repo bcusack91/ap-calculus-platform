@@ -72,7 +72,7 @@ About 82,000 kWh of primary energy per American per year, roughly 225 kWh a day.
               '$4.0 \\times 10^{6}$'
             ],
             correctAnswer: 1,
-            explanation: 'Divide the coefficients (6.0 ÷ 2.0 = 3.0) and subtract the exponents (9 − 3 = 6). Multiplying instead of dividing gives the 12 × 10^12 option.'
+            explanation: 'Divide the coefficients (6.0 ÷ 2.0 = 3.0) and subtract the exponents (9 − 3 = 6). Multiplying instead of dividing gives the $12 \\times 10^{12}$ option.'
           },
           {
             question: 'A country generates 450 TWh of electricity in a year. How many kWh is that?',
@@ -83,7 +83,7 @@ About 82,000 kWh of primary energy per American per year, roughly 225 kWh a day.
               '$4.5 \\times 10^{12}$ kWh'
             ],
             correctAnswer: 0,
-            explanation: 'One TWh is 10^9 kWh, so 450 TWh = 450 × 10^9 = 4.5 × 10^11 kWh. The 10^14 option converts to watt-hours instead of kilowatt-hours.'
+            explanation: 'One TWh is $10^{9}$ kWh, so 450 TWh = $450 \\times 10^{9}$ = $4.5 \\times 10^{11}$ kWh. The $10^{14}$ option converts to watt-hours instead of kilowatt-hours.'
           },
           {
             question: 'Why is U.S. primary energy per person far larger than a typical household\'s electricity use?',

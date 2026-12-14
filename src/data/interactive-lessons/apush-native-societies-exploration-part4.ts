@@ -37,7 +37,12 @@ No one counted the population of the Americas in 1492. Every figure you see is a
 | **Archaeology** | Count house sites, burials, village sizes | Patchy coverage; dating is approximate |
 
 **Skill point:** When a question gives you a population figure, ask who produced it, from what evidence, and for what purpose. A Spanish tribute census was made to collect tribute, so it may undercount people who fled or hid.
-
+      `
+    },
+    {
+      id: 'apushnat4-data-2',
+      type: 'text' as const,
+      content: `
 ## Worked Example: Central Mexico, 1518–1605
 
 In the 1960s the historians Sherburne Cook and Woodrow Borah used Spanish tribute records to estimate the population of central Mexico. Their figures are among the most cited, and among the most debated; many scholars think the starting figure is too high. The **trend**, however, is accepted by nearly everyone.
@@ -104,7 +109,12 @@ Thomas Harriot was a scientist on Sir Walter Raleigh's 1585–1586 expedition to
 > "...within a few days after our departure from every such town, the people began to die very fast, and many in short space; in some towns about twenty, in some forty, and in one six score, which in truth was very many in respect of their numbers.... The disease also was so strange, that they neither knew what it was, nor how to cure it; the like by report of the oldest men in the country never happened before, time out of mind."
 >
 > — Thomas Harriot, *A Briefe and True Report of the New Found Land of Virginia*, 1588 (spelling modernized)
-
+      `
+    },
+    {
+      id: 'apushnat4-harriot-2',
+      type: 'text' as const,
+      content: `
 ### HIPP and What the Source Reveals
 
 | Element | Analysis |
@@ -173,24 +183,6 @@ The CED treats the Columbian Exchange as a cause of long-term change on **both s
 | **The sugar and slavery complex** | European demand for sugar created labor-hungry plantations | Brazil and the Caribbean; the largest forced migration in history before 1800 |
 | **Transformation of the Plains** | Horses escaped or were traded from Spanish settlements | Spread north after 1680; by the 1700s Comanche, Lakota and others built mounted bison-hunting societies |
 | **Environmental change** | Free-ranging cattle and pigs trampled Native fields; sugar planters cleared forests | Mexico, Caribbean, later English colonies |
-
-### Following One Chain: From Sugar to the Atlantic Slave Trade
-
-1. Europeans already valued sugar, grown with enslaved labor on Atlantic islands such as Madeira and São Tomé.
-2. The tropical Caribbean and Brazil offered vast new land for cane.
-3. Native labor collapsed in the Caribbean through disease and overwork.
-4. Planters bought captives from European traders who partnered with West African states and merchants.
-5. **Result:** Of the roughly 12.5 million Africans forced aboard slave ships between 1500 and 1866, the great majority went to Brazil and the Caribbean, not to North America.
-
-## Causation Skill: Three Ways to Classify a Cause
-
-| Distinction | Question | Example from Period 1 |
-|---|---|---|
-| **Proximate vs. underlying** | What triggered it, and what made it possible? | Proximate: smallpox in Tenochtitlán in 1520. Underlying: centuries of separation between the hemispheres |
-| **Intended vs. unintended** | Did anyone plan this outcome? | Intended: Spanish pursuit of silver. Unintended: the Plains horse culture |
-| **Short-term vs. long-term** | When did the effect appear? | Short-term: fall of the Mexica. Long-term: population growth in China from American crops |
-
-> 🔑 **AP Connection:** The highest-scoring causation answers sort causes this way without being asked. "Disease was the proximate cause of collapse, but Spanish labor demands and warfare were underlying conditions that prevented recovery" is a complexity-level sentence.
       `
     },
     {
@@ -222,7 +214,41 @@ The CED treats the Columbian Exchange as a cause of long-term change on **both s
             ],
             correctAnswer: 1,
             explanation: 'Potatoes, maize and sweet potatoes could grow where older staples did poorly, which helped feed growing populations across the Eastern Hemisphere. Trade with Asia expanded, sugar cultivation spread, and European migration to the Americas increased.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushnat4-global-2',
+      type: 'text' as const,
+      content: `
+### Following One Chain: From Sugar to the Atlantic Slave Trade
+
+1. Europeans already valued sugar, grown with enslaved labor on Atlantic islands such as Madeira and São Tomé.
+2. The tropical Caribbean and Brazil offered vast new land for cane.
+3. Native labor collapsed in the Caribbean through disease and overwork.
+4. Planters bought captives from European traders who partnered with West African states and merchants.
+5. **Result:** Of the roughly 12.5 million Africans forced aboard slave ships between 1500 and 1866, the great majority went to Brazil and the Caribbean, not to North America.
+
+## Causation Skill: Three Ways to Classify a Cause
+
+| Distinction | Question | Example from Period 1 |
+|---|---|---|
+| **Proximate vs. underlying** | What triggered it, and what made it possible? | Proximate: smallpox in Tenochtitlán in 1520. Underlying: centuries of separation between the hemispheres |
+| **Intended vs. unintended** | Did anyone plan this outcome? | Intended: Spanish pursuit of silver. Unintended: the Plains horse culture |
+| **Short-term vs. long-term** | When did the effect appear? | Short-term: fall of the Mexica. Long-term: population growth in China from American crops |
+
+> 🔑 **AP Connection:** The highest-scoring causation answers sort causes this way without being asked. "Disease was the proximate cause of collapse, but Spanish labor demands and warfare were underlying conditions that prevented recovery" is a complexity-level sentence.
+      `
+    },
+    {
+      id: 'apushnat4-applied-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Causation Practice** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'A student argues that disease alone explains the collapse of Native populations after 1492. Which evidence would best complicate that argument?',
             options: [

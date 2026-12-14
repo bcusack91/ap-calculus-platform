@@ -1,3 +1,5 @@
+import { atomicRadiiFig } from './chem-figures'
+
 export const chemPeriodicTrendsPart2Data = {
   topicSlug: 'periodic-trends',
   sections: [
@@ -31,6 +33,7 @@ export const chemPeriodicTrendsPart2Data = {
     },
     {
       id: 'pt2-definition',
+      figure: atomicRadiiFig,
       type: 'text' as const,
       content: `## 📖 What Is Atomic Radius?
 

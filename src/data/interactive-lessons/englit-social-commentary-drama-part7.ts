@@ -39,6 +39,28 @@ export const englitSocialCommentaryDramaPart7Data = {
 `
     },
     {
+      id: 'englitso7-toolkit-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In a play, a factory owner's daughter must ask her father's permission before she may speak at a town meeting, and the scene turns on who is allowed to speak. Which toolkit lens fits this observation most directly?`,
+            options: [
+              `satire, since it asks what target and implied norm the scene exposes`,
+              `indirect commentary, since it asks what a play shows without saying`,
+              `power and public versus private, since it asks who controls speech`,
+              `context on the exam, since it asks whether history sharpens a claim`
+            ],
+            correctAnswer: 2,
+            explanation: `The Part 3 lens asks who controls "money, law and speech" and where public pressure enters private life, and here a father's private authority decides whether his daughter may speak in public. Nothing marks the scene as mocking a target, so the satire lens is not the most direct fit.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitso7-play',
       type: 'text' as const,
       content: `
@@ -63,6 +85,28 @@ Peter draws the public/private line exactly where it protects power: a man may t
 `
     },
     {
+      id: 'englitso7-play-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Peter's distinction between his brother's "official capacity" and his life "As a private person" chiefly serves to`,
+            options: [
+              `show that Peter respects his brother's right to speak in any role`,
+              `concede that the report on the water is accurate but premature`,
+              `separate the family quarrel completely from the town's politics`,
+              `silence Thomas publicly while seeming to leave his mind free`
+            ],
+            correctAnswer: 3,
+            explanation: `The lesson says Peter draws the public/private line "exactly where it protects power": Thomas may think what he likes privately, but his public opinion belongs to his superiors. Far from separating family and politics, the scene makes the brothers' quarrel and the political conflict the same.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitso7-meeting',
       type: 'text' as const,
       content: `
@@ -71,7 +115,12 @@ Peter draws the public/private line exactly where it protects power: a man may t
 The newspaper and the householders have abandoned the Doctor, and no hall will rent to him, so he holds a meeting in a friend's house. The stage direction describes a platform with "a small table with two candles, a water-bottle and glass, and a bell": the furniture of orderly public procedure. Before he can speak, the crowd elects a chairman, Aslaksen, a printer and President of the Householders' Association:
 
 > **Aslaksen.** And now, as I am in this position, I should like to say a few brief words. I am a quiet and peaceable man, who believes in discreet moderation, and—and—in moderate discretion. All my friends can bear witness to that.
-
+`
+    },
+    {
+      id: 'englitso7-meeting-2',
+      type: 'text' as const,
+      content: `
 The Mayor then moves that the Doctor not be allowed to read or comment on his lecture. Before the motion can be put to a vote, the Doctor announces that he will not speak about the Baths at all, and instead attacks the town itself:
 
 > **Dr. Stockmann.** You may depend upon it—I shall name them! That is precisely the great discovery I made yesterday. *(Raises his voice.)* The most dangerous enemy of truth and freedom amongst us is the compact majority—yes, the damned compact Liberal majority—that is it! Now you know!
@@ -227,7 +276,12 @@ In Act 5 the Doctor's windows have been broken, he and his daughter Petra have l
 | **Both at once (the strongest reading):** integrity is real, and so is vanity | His daughter grasps his hands while his wife shakes her head; the family itself splits the verdict |
 
 Like the door in *A Doll's House*, the ending is a picture, not a summary. A strong essay names the tension between the heroic and ironic readings instead of choosing the simpler one.
-
+`
+    },
+    {
+      id: 'englitso7-ending-2',
+      type: 'text' as const,
+      content: `
 ## A Thesis That Uses the Whole Toolkit
 
 **Thesis:** In *An Enemy of the People*, Ibsen stages a town meeting as a satire of public opinion, in which procedure, gossip and a vote crush a true claim about poisoned water; yet by letting his hero slide from courage into contempt for "the stupid" and talk of extermination, Ibsen suggests that the lonely truth-teller can share the intolerance of the majority he condemns.

@@ -194,7 +194,7 @@ A single reflection multiplies the orientation by $-1$. So:
     {
       id: 'reflection-exit-quiz',
       type: 'multiple-choice' as const,
-      content: `### Exit Quiz: Reflection Mastery`,
+      content: `### Part Check: Reflection Mastery`,
       exercise: {
         questions: [
           {

@@ -971,7 +971,7 @@ Match each axis of revolution to the right slicing choice and radius type.`,
       {
         id: 'wash7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 You can now read a revolution problem and immediately know what kind of cross-section you have, which variable to integrate in, how to measure each radius, and how to combine them with $\\pi\\int (R^2 - r^2)$. Answer all three to finish the lesson.`,
         exercise: {

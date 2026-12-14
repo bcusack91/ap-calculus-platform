@@ -41,7 +41,7 @@ The #1 mistake students make on the AP exam is confusing negative reinforcement 
       exercise: {
         questions: [
           {
-            question: 'A child cleans their room and receives $5 as a reward. They clean their room more often. This is an example of:',
+            question: 'A child cleans their room and receives \\$5 as a reward. They clean their room more often. This is an example of:',
             options: [
               'Negative reinforcement — the messy room is removed, so cleaning increases',
               'Positive reinforcement — money is added, and cleaning increases',

@@ -93,7 +93,7 @@ A 25× speed boost from a 5× radius reduction. (We've ignored Bernoulli effects
 
 2) A garden hose of inner diameter 2.0 cm runs at 1.0 m/s. Nozzle diameter 0.50 cm. Speed at nozzle (m/s)?
 
-3) A pipe with $A_1 = 6.0\\times10^{-3}$ $m^{2}$ and $v_1 = 4.0$ m/s narrows to $A_2 = 1.0\\times10^{-3}$ $m^{2}$. New speed (m/s)?
+3) A pipe with $A_1 = 6.0\\times10^{-3}$ $\\text{m}^{2}$ and $v_1 = 4.0$ m/s narrows to $A_2 = 1.0\\times10^{-3}$ $\\text{m}^{2}$. New speed (m/s)?
       `,
       exercise: {
         boxes: 3,
@@ -143,7 +143,7 @@ A 25× speed boost from a 5× radius reduction. (We've ignored Bernoulli effects
       id: 'fc3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Pipe Narrowing** ✅
+**Part Check: Pipe Narrowing** ✅
       `,
       exercise: {
         questions: [
@@ -159,7 +159,7 @@ A 25× speed boost from a 5× radius reduction. (We've ignored Bernoulli effects
             explanation: 'Speed × $(d_1/d_2)^2 = 1.5 \\times 9 = 13.5$ m/s.'
           },
           {
-            question: 'A pipe carries 0.030 $m^{3}/s$ of water. In a section of radius 5 cm, the speed is approximately:',
+            question: 'A pipe carries 0.030 $\\text{m}^{3}/\\text{s}$ of water. In a section of radius 5 cm, the speed is approximately:',
             options: [
               '0.95 m/s',
               '3.8 m/s',
@@ -167,7 +167,7 @@ A 25× speed boost from a 5× radius reduction. (We've ignored Bernoulli effects
               '0.19 m/s'
             ],
             correctAnswer: 1,
-            explanation: '$A = \\pi (0.05)^2 ≈ 7.85\\times10^{-3}$ $m^{2}$. $v = Q/A = 0.030/7.85\\times10^{-3} ≈ 3.8$ m/s. Dropping $\\pi$ gives 12 m/s, forgetting to square $r$ gives 0.19 m/s, and using the diameter as the radius gives 0.95 m/s.'
+            explanation: '$A = \\pi (0.05)^2 ≈ 7.85\\times10^{-3}$ $\\text{m}^{2}$. $v = Q/A = 0.030/7.85\\times10^{-3} ≈ 3.8$ m/s. Dropping $\\pi$ gives 12 m/s, forgetting to square $r$ gives 0.19 m/s, and using the diameter as the radius gives 0.95 m/s.'
           }
         ]
       }

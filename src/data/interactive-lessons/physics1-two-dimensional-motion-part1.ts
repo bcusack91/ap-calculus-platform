@@ -1,3 +1,5 @@
+import { vectorComponentsFig } from './physics1-figures'
+
 export const physics1TwoDimensionalMotionPart1Data = {
   topicSlug: 'two-dimensional-motion',
   sections: [
@@ -39,6 +41,7 @@ A vector can be described by:
     {
       id: 'td1-components',
       type: 'text' as const,
+      figure: vectorComponentsFig,
       content: `
 ## Vector Components
 
@@ -186,7 +189,7 @@ Direction: $\\theta = \\tan^{-1}(4/3) = 53.1°$ above the $+x$ axis
       id: 'td1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Vectors** ✅
+**Part Check: Vectors** ✅
       `,
       exercise: {
         questions: [

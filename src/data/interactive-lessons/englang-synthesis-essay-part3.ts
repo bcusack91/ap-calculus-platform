@@ -34,7 +34,12 @@ A plan that lists "Source A, Source B, Source C" has already decided to write a 
 | 1. Specific job skills are learned quickly at work; general powers are not | F (equipment taught "in a few months"; applicants fail on writing and reasoning), A ("fill any post") | Skills that expire quickly are a poor use of limited school hours; the ones that transfer are the ones no employer has time to teach | Newman writes about universities, so explain why his point applies to high schools |
 | 2. People in the working world value broad skills most | E (61% writing and speaking vs 38% career and technical), B ("complete living"; even "gaining a livelihood" rests on general knowledge) | Earning a living is one part of living; even for that part, Spencer's answer was general knowledge, not a trade | E's 30% response rate limits what the numbers can prove |
 | 3. Concession: school must still connect to work, as a means | D ("isolation of the school"), E (72% of the 216 placement students) | Real work gives broad skills a purpose, so it belongs in school as a method, not a replacement | Answers the strongest objection to the thesis |
-
+`
+    },
+    {
+      id: 'englangs3-plan-2',
+      type: 'text' as const,
+      content: `
 ### Choosing the Order
 
 | Order | Use it when | This essay? |
@@ -90,13 +95,45 @@ Notice what the plan leaves out. Source C (Huxley) is not assigned to any claim.
 **[1]** When a heating and cooling company cannot fill eleven technician jobs (Source F), the obvious remedy seems to be training more technicians in high school. Yet the same employer explains that applicants rarely fail on the equipment; they fail on writing, explaining, and reasoning. That detail captures what is wrong with making job training the priority of high school. High schools should prepare students for work, but mainly by teaching the abilities every career demands, such as writing, explaining, and reasoning about how the world works, rather than by training them for one job; specific skills are learned quickly on the job, while the general powers that employers and graduates value most are not.
 
 **[2]** (1) The case for training students for a specific job assumes that its skills are hard to acquire anywhere else, but the employer who most wants such training says the opposite. (2) The owner in Source F teaches the equipment "on the job in a few months"; what he cannot teach is the ability to "write a clear note to a customer" or to "work out why a system failed instead of guessing." (3) Those are not trade skills but habits of mind, and they are what John Henry Newman claimed broad study produces. (4) Newman argued that a trained mind is prepared "to fill any post with credit, and to master any subject with facility" (Source A). (5) A high school is not the university Newman was describing, but his point applies with even more force to teenagers, whose first job is unlikely to be their last: the narrower the training, the sooner it expires, while the capacity to master a new subject travels from job to job. (6) A school that spends a student's limited hours on one trade's equipment teaches what an employer could teach in months and neglects what no employer has time to teach.
-
+`
+    },
+    {
+      id: 'englangs3-model-2',
+      type: 'text' as const,
+      content: `
 **[3]** (1) Graduates looking back confirm the employer's judgment. (2) In the Riverside survey, 61 percent of respondents named writing and speaking courses among the most useful parts of high school, compared with 38 percent for career and technical courses (Source E). (3) Because only 30 percent of the graduates contacted responded, the figures cannot speak for every graduate, but they suggest that people already at work value broad skills most. (4) Herbert Spencer offers a standard that explains why. (5) He insisted that an education be judged by how well it prepares us "for complete living" (Source B), and earning a living is only one part of a life. (6) Even for "gaining a livelihood," his answer was not training in a trade but "Science," a general understanding of how things work. (7) By Spencer's test, a curriculum built around one job fails twice: it prepares for only part of life, and it prepares for that part in the least lasting way.
-
+`
+    },
+    {
+      id: 'englangs3-model-3',
+      type: 'text' as const,
+      content: `
 **[4]** (1) None of this means that high schools should keep work at a distance. (2) John Dewey warned that the great "waste" of school lies in the student's inability "to apply in daily life what he is learning at school" (Source D), and the Riverside data suggest he was right: of the 216 graduates who had a work placement, 72 percent counted it among the most useful parts of high school (Source E). (3) Real work gives broad skills a purpose; a technician's note to a customer is a writing assignment with a reader who matters. (4) But Dewey's remedy was "an embryonic community life" filled with occupations and "permeated throughout with the spirit of art, history, and science," not a training program for a single employer. (5) Career experiences belong in high school, then, as a way of teaching general powers, not as a replacement for them.
 
 **[5]** The debate is often framed as a choice between preparing students for jobs and educating them broadly, but the sources suggest the choice dissolves once schools get the order right. Broad education is career preparation of the most durable kind, and specific training is most useful when it serves that education. A district that fills its schedule with one trade's equipment may answer this year's job openings while leaving its graduates unready for the jobs that replace them.
 `
+    },
+    {
+      id: 'englangs3-model-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In paragraph [1], the writer opens with the employer who cannot fill eleven technician jobs chiefly in order to`,
+            options: [
+              `establish that job shortages are the main problem that high schools must solve`,
+              `concede that training for specific jobs is the best remedy for the shortage`,
+              `turn the opposing side's strongest example into support for the writer's claim`,
+              `show the writer's personal experience working in the heating and cooling trade`
+            ],
+            correctAnswer: 2,
+            explanation: `The shortage makes job training seem "the obvious remedy," but the same employer says applicants fail on writing, explaining and reasoning, which supports the thesis about broad abilities. The paragraph raises the remedy only to undercut it, so it does not concede that job training is best.`
+          }
+        ]
+      }
     },
     {
       id: 'englangs3-map',

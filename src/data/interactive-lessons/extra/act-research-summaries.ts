@@ -685,7 +685,7 @@ Spot the passage type, map the variables, name the trend, respect the data's lim
       {
         id: 'rs5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

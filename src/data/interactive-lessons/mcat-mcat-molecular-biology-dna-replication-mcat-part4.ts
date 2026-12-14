@@ -12,9 +12,12 @@ export const mcatDnaReplicationPart4Data = {
 
 - Replication is confined to **S phase**, and every origin must fire **at most once per cycle**; re-replication means amplified, unstable DNA.
 - The trick is temporal separation: **licensing** (loading inactive helicases at origins) is allowed only in late M/G1 when CDK activity is LOW; **firing** (activating those helicases) requires the HIGH S-phase CDK activity that simultaneously forbids new licensing. The same signal that starts replication prevents relicensing — an elegant mutual-exclusion design the MCAT phrases as "why can't an origin fire twice?"
-- Checkpoint coupling: stalled forks and damage activate checkpoint kinases that halt the cycle (DNA damage also acts through p53); S does not hand off to M until replication completes (G2/M checkpoint).
-
-<!-- yield:low -->
+- Checkpoint coupling: stalled forks and damage activate checkpoint kinases that halt the cycle (DNA damage also acts through p53); S does not hand off to M until replication completes (G2/M checkpoint).`
+    },
+    {
+      id: 'dnar4-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - The sensor kinases are ATR (stalled forks, exposed single-stranded DNA) and ATM (double-strand breaks).
 <!-- /yield -->
 
@@ -47,6 +50,36 @@ export const mcatDnaReplicationPart4Data = {
 **Selectivity logic** to carry into pharmacology passages: a good drug exploits a difference — a viral enzyme (thymidine kinase, reverse transcriptase), a bacterial-only target (gyrase), or merely a KINETIC difference (cancer cells divide more; antimetabolites hit them hardest).`
     },
     {
+      id: 'dnar4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Replication Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Origin licensing (helicase loading) occurs only when CDK activity is low, while origin firing requires high CDK activity that also blocks new licensing. This arrangement guarantees that:`,
+            options: [`Replication can occur in any cell-cycle phase`, `Each origin fires no more than once in each cell cycle`, `Lagging strands are made before leading strands`, `Telomeres are always replicated first`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `Because loading and firing demand mutually exclusive CDK states, an origin that has fired cannot be reloaded until the next G1 — the cycle must pass through mitosis and CDK reset first. That is the whole point: once-and-only-once replication. The design generalizes: whenever a process must happen exactly once per cycle, look for two steps requiring opposite states of the same global signal.`
+          },
+          {
+            question: `AZT (zidovudine) is a thymidine analog bearing an azide group in place of the 3'-hydroxyl. After conversion to its triphosphate, it inhibits HIV replication because:`,
+            options: [`It prevents the viral RNA genome from entering the nucleus`, `It methylates the proviral DNA, silencing its transcription`, `It is incorporated and terminates the growing DNA chain`, `It binds the ribosome and stops translation of viral proteins`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Chain termination again: every polymerase, reverse transcriptase included, elongates only from a free 3'-OH. AZT-triphosphate competes with dTTP, and once incorporated the azide dead-ends the strand. Selectivity is kinetic — HIV reverse transcriptase incorporates the analog far more readily than host polymerases do (though mitochondrial polymerase gamma inhibition explains AZT toxicity). Link this chemistry to acyclovir and to Sanger dideoxy sequencing: one mechanism, three exam contexts.`
+          },
+          {
+            question: `Methotrexate inhibits dihydrofolate reductase, depleting the thymidylate (dTTP) supply. Bone marrow suppression and gut mucositis are predictable side effects because:`,
+            options: [`Methotrexate also poisons gyrase in gut bacteria`, `dTTP is required for RNA synthesis in all cells equally`, `Marrow and gut cells uniquely lack dihydrofolate reductase`, `These tissues divide rapidly and so need the most dNTPs`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Antimetabolites have no molecular selectivity for tumors — their only filter is replication rate. Any tissue in constant S phase (marrow, intestinal epithelium, hair follicles) starves alongside the cancer, producing the classic triad of myelosuppression, mucositis, and alopecia. dTTP is a DNA-only nucleotide (RNA uses uracil), and DHFR is present in all human cells. Expect passages to test whether you see side effects as the mechanism applied to normal tissue.`
+          }
+        ]
+      }
+    },
+    {
       id: 'dnar4-worked',
       type: 'text' as const,
       content: `### Worked Example — An Antiviral Passage, Fully Dissected
@@ -77,38 +110,17 @@ The standard example is foscarnet, a pyrophosphate analog that blocks the viral 
 <!-- /yield -->`
     },
     {
-      id: 'dnar4-quiz1',
+      id: 'dnar4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Replication Integration** 🎯`,
+      content: `**Quick check: Worked Example: An Antiviral Passage, Fully Dissected** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `Origin licensing (helicase loading) occurs only when CDK activity is low, while origin firing requires high CDK activity that also blocks new licensing. This arrangement guarantees that:`,
-            options: [`Replication can occur in any cell-cycle phase`, `Each origin fires no more than once in each cell cycle`, `Lagging strands are made before leading strands`, `Telomeres are always replicated first`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `Because loading and firing demand mutually exclusive CDK states, an origin that has fired cannot be reloaded until the next G1 — the cycle must pass through mitosis and CDK reset first. That is the whole point: once-and-only-once replication. The design generalizes: whenever a process must happen exactly once per cycle, look for two steps requiring opposite states of the same global signal.`
-          },
-          {
-            question: `AZT (zidovudine) is a thymidine analog bearing an azide group in place of the 3'-hydroxyl. After conversion to its triphosphate, it inhibits HIV replication because:`,
-            options: [`It prevents the viral RNA genome from entering the nucleus`, `It methylates the proviral DNA, silencing its transcription`, `It is incorporated and terminates the growing DNA chain`, `It binds the ribosome and stops translation of viral proteins`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Chain termination again: every polymerase, reverse transcriptase included, elongates only from a free 3'-OH. AZT-triphosphate competes with dTTP, and once incorporated the azide dead-ends the strand. Selectivity is kinetic — HIV reverse transcriptase incorporates the analog far more readily than host polymerases do (though mitochondrial polymerase gamma inhibition explains AZT toxicity). Link this chemistry to acyclovir and to Sanger dideoxy sequencing: one mechanism, three exam contexts.`
-          },
           {
             question: `Etoposide traps human topoisomerase II after it has cut both DNA strands but before it reseals them. The lesion this creates, and the repair pathway a G2 cell would prefer for it, are:`,
             options: [`A double-strand break; homologous recombination`, `A mismatched base pair; post-replicative mismatch repair`, `A thymine dimer; nucleotide excision repair`, `An unsealed Okazaki fragment; DNA ligase alone`],
             correctAnswer: 0,
             yield: 'MEDIUM',
             explanation: `Topo II's normal catalytic intermediate is a transient double-strand break held by the enzyme; the poison makes it permanent. In G2 a sister chromatid exists, so HR can repair the break faithfully — which is also why HR-deficient (BRCA-mutant) cells are hypersensitive to such drugs. The other options mispair lesion and pathway; matching lesion type to repair pathway is among the most re-tested skills in this unit.`
-          },
-          {
-            question: `Methotrexate inhibits dihydrofolate reductase, depleting the thymidylate (dTTP) supply. Bone marrow suppression and gut mucositis are predictable side effects because:`,
-            options: [`Methotrexate also poisons gyrase in gut bacteria`, `dTTP is required for RNA synthesis in all cells equally`, `Marrow and gut cells uniquely lack dihydrofolate reductase`, `These tissues divide rapidly and so need the most dNTPs`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Antimetabolites have no molecular selectivity for tumors — their only filter is replication rate. Any tissue in constant S phase (marrow, intestinal epithelium, hair follicles) starves alongside the cancer, producing the classic triad of myelosuppression, mucositis, and alopecia. dTTP is a DNA-only nucleotide (RNA uses uracil), and DHFR is present in all human cells. Expect passages to test whether you see side effects as the mechanism applied to normal tissue.`
           },
           {
             question: `A researcher finds that a new compound halts DNA synthesis in bacterial cells within seconds, while RNA synthesis continues for several minutes and protein synthesis even longer. The compound most likely directly targets:`,

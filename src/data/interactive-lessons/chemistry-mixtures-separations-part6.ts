@@ -216,7 +216,7 @@ $$\\boxed{c_{\\text{original}} = c_{\\text{measured}} \\times \\frac{V_{\\text{t
       id: 'mx6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem Solving** ✅
+**Part Check: Problem Solving** ✅
       `,
       exercise: {
         questions: [

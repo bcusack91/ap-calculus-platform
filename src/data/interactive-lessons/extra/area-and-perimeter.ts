@@ -577,7 +577,7 @@ A rectangle is $11$ cm long and $4$ cm wide.
       {
         id: 'ap5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

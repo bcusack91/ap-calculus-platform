@@ -47,6 +47,28 @@ A channel is any route by which information about a character reaches the reader
 `
     },
     {
+      id: 'englitch2-channels-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A narrator reports that a village calls a quiet widow "the Duchess" because she never comes to market day. Based on the lesson's cautions, a careful reader should treat the nickname as`,
+            options: [
+              `reliable proof of the widow's pride, since a whole community agrees on it`,
+              `irrelevant to her character, since it comes from minor figures in the book`,
+              `evidence about the village as well as the widow, to be tested by her actions`,
+              `the narrator's own direct judgment of the widow, voiced through the villagers`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson warns that community talk is evidence about two things, what a place believes about a character and the place itself, and that it should be tested against what the character actually does. A village's agreement does not make gossip reliable, so treating it as proof skips that test.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitch2-ethan',
       type: 'text' as const,
       content: `
@@ -69,7 +91,12 @@ A few lines later the narrator describes Ethan's daily routine:
 | Taken for "an old man" at fifty-two | Body | Hardship has aged him faster than time |
 | Comes "so punctually" but receives almost nothing | Habit | A routine kept up for its own sake; little reaches him from the wider world |
 | Envelopes from patent-medicine makers for Mrs. Zeena Frome | Possessions (his mail) | His wife's illness is the main thing that arrives for him |
-
+`
+    },
+    {
+      id: 'englitch2-ethan-2',
+      type: 'text' as const,
+      content: `
 Then comes community talk. When the narrator asks why Ethan looks this way, Harmon Gow answers: "Guess he's been in Starkfield too many winters. Most of the smart ones get away." And when the narrator asks why Ethan did not: "Somebody had to stay and care for the folks. There warn't ever anybody but Ethan. Fust his father—then his mother—then his wife."
 
 Harmon's idiom ("warn't," "Fust") is the speech of the place, and his verdict ties Ethan's damage to two things at once: winters and duty. Wharton gives the reader the same puzzle the narrator has. Every channel points to a man held in place.
@@ -195,36 +222,6 @@ George Eliot's weaver has lived alone near the village of Raveloe for fifteen ye
 | "a handle or a crooked tube, which has no meaning standing apart" | Narratorial comparison | He has become a part of his work, a tool with no meaning outside it |
 
 At night "he closed his shutters, and made fast his doors, and drew forth his gold." The coins "had become his familiars," and he thinks of the guineas still to be earned "as if they had been unborn children." The money has taken the place of companions and family.
-
-### One object that complicates the picture
-
-Eliot then adds "a little incident" that "showed that the sap of affection was not all gone." Silas has used the same brown earthenware water pot for twelve years. When it breaks, he "stuck the bits together and propped the ruin in its old place for a memorial."
-
-A miser who mourns a cracked pot is not simply a miser. The pot was loved for its use and its company, not its value. That small channel of evidence prepares the reader for the change the novel will bring when a child arrives at his hearth (Part 5).
-`
-    },
-    {
-      id: 'englitch2-writing',
-      type: 'text' as const,
-      content: `
-## From Channel to Claim
-
-| Level | Example sentence about Silas |
-|---|---|
-| Channel named | Eliot uses possessions to characterize Silas. |
-| Channel + evidence | Silas's guineas characterize him: they "had become his familiars." |
-| Channel + evidence + commentary | Eliot lets Silas's possessions do the work of companions: the coins become "his familiars" and future guineas are imagined "as if they had been unborn children," so the hoard measures exactly what his solitude has cost him. |
-
-The third sentence names what the channel **replaces**, which is the move that turns a list of details into an interpretation.
-
-### Common Misconceptions
-
-- **"Characterization means physical description."** Appearance is one channel among seven. Routines and possessions often carry more.
-- **"One detail proves a trait."** A single detail sits on rung 1. A trait claim needs a pattern, and an interpretation needs the pattern to matter.
-- **"The narrator's comparisons are decoration."** A narrator's simile is a judgment. "A crooked tube" tells you how the novel wants you to see Silas, at least for now.
-- **"Gossip is reliable because several people say it."** Community talk reveals what a place believes. Starkfield's talk turns out to be largely right; Raveloe's early talk about Silas (Part 3) is largely superstition.
-
-> 🔑 **AP Connection:** Section I questions often ask what a detail "suggests about" a character. Climb the ladder: pick the option that is one rung above the text, supported by its exact words, and not contradicted by anything else in the passage.
 `
     },
     {
@@ -249,17 +246,6 @@ Use the Silas Marner passage above.
             explanation: `A handle has meaning only when attached to something, so the image says Silas has bent into "a constant mechanical relation to the objects of his life." The passage mentions no accident, the comparison is the narrator's rather than the villagers', and nothing suggests pride.`
           },
           {
-            question: `The episode of the broken brown pot primarily serves to`,
-            options: [
-              `foreshadow the theft of his gold by a careless neighbor`,
-              `reveal that Silas is too poor to replace household goods`,
-              `mark the moment when Silas resolves to leave the village`,
-              `show that a capacity for attachment survives in him`
-            ],
-            correctAnswer: 3,
-            explanation: `Eliot introduces the episode as proof that "the sap of affection was not all gone," and Silas keeps the mended pot "for a memorial." The pot has no link to the later theft, his hoard proves he could afford another, and he makes no plan to leave.`
-          },
-          {
             question: `The narrator's remark that "the same sort of process has perhaps been undergone by wiser men" chiefly functions to`,
             options: [
               `mock Silas as less intelligent than most men`,
@@ -272,6 +258,65 @@ Use the Silas Marner passage above.
           }
         ]
       }
+    },
+    {
+      id: 'englitch2-silas-2',
+      type: 'text' as const,
+      content: `
+### One object that complicates the picture
+
+Eliot then adds "a little incident" that "showed that the sap of affection was not all gone." Silas has used the same brown earthenware water pot for twelve years. When it breaks, he "stuck the bits together and propped the ruin in its old place for a memorial."
+
+A miser who mourns a cracked pot is not simply a miser. The pot was loved for its use and its company, not its value. That small channel of evidence prepares the reader for the change the novel will bring when a child arrives at his hearth (Part 5).
+`
+    },
+    {
+      id: 'englitch2-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+
+Use the Silas Marner passage above.
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The episode of the broken brown pot primarily serves to`,
+            options: [
+              `foreshadow the theft of his gold by a careless neighbor`,
+              `reveal that Silas is too poor to replace household goods`,
+              `mark the moment when Silas resolves to leave the village`,
+              `show that a capacity for attachment survives in him`
+            ],
+            correctAnswer: 3,
+            explanation: `Eliot introduces the episode as proof that "the sap of affection was not all gone," and Silas keeps the mended pot "for a memorial." The pot has no link to the later theft, his hoard proves he could afford another, and he makes no plan to leave.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitch2-writing',
+      type: 'text' as const,
+      content: `
+## From Channel to Claim
+
+| Level | Example sentence about Silas |
+|---|---|
+| Channel named | Eliot uses possessions to characterize Silas. |
+| Channel + evidence | Silas's guineas characterize him: they "had become his familiars." |
+| Channel + evidence + commentary | Eliot lets Silas's possessions do the work of companions: the coins become "his familiars" and future guineas are imagined "as if they had been unborn children," so the hoard measures exactly what his solitude has cost him. |
+
+The third sentence names what the channel **replaces**, which is the move that turns a list of details into an interpretation.
+
+### Common Misconceptions
+
+- **"Characterization means physical description."** Appearance is one channel among seven. Routines and possessions often carry more.
+- **"One detail proves a trait."** A single detail sits on rung 1. A trait claim needs a pattern, and an interpretation needs the pattern to matter.
+- **"The narrator's comparisons are decoration."** A narrator's simile is a judgment. "A crooked tube" tells you how the novel wants you to see Silas, at least for now.
+- **"Gossip is reliable because several people say it."** Community talk reveals what a place believes. Starkfield's talk turns out to be largely right; Raveloe's early talk about Silas (Part 3) is largely superstition.
+
+> 🔑 **AP Connection:** Section I questions often ask what a detail "suggests about" a character. Climb the ladder: pick the option that is one rung above the text, supported by its exact words, and not contradicted by anything else in the passage.
+`
     }
   ]
 }

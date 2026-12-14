@@ -256,7 +256,7 @@ Adding inert gas at constant pressure:
       id: 'ql5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Catalysts and Inert Gas** ✅
+**Part Check: Catalysts and Inert Gas** ✅
       `,
       exercise: {
         questions: [

@@ -42,6 +42,39 @@ The buoyant force equals the **weight of displaced fluid** — fluid density, no
 - A fully SUBMERGED object displaces its own volume; it sinks if $\\rho_{object} > \\rho_{fluid}$, and the buoyant force does not change with depth (incompressible fluid)`
     },
     {
+      id: 'flw1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Fluid Statics** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An object with specific gravity $0.8$ floats in water. The fraction of its volume below the waterline is:`,
+            options: [`$20\\%$`, `$80\\%$`, `$100\\%$`, `$8\\%$`],
+            correctAnswer: 1,
+            explanation: `Floating equilibrium: $\\rho_{obj}Vg = \\rho_{water}V_{sub}g$, so $V_{sub}/V = SG = 0.8$. The submerged fraction equals the specific gravity — the 20% is the part you see.`
+          },
+          {
+            question: `The gauge pressure $20\\;\\text{m}$ below the surface of a freshwater lake ($g = 10\\;\\text{m/s}^2$) is:`,
+            options: [`$1 \\times 10^5\\;\\text{Pa}$`, `$2 \\times 10^4\\;\\text{Pa}$`, `$3 \\times 10^5\\;\\text{Pa}$`, `$2 \\times 10^5\\;\\text{Pa}$`],
+            correctAnswer: 3,
+            explanation: `$P_{gauge} = \\rho gh = (1000)(10)(20) = 2 \\times 10^5\\;\\text{Pa}$. The $3 \\times 10^5$ choice is the ABSOLUTE pressure (gauge plus 1 atm) — read which one the question asks for.`
+          },
+          {
+            question: `The hydrostatic pressure at the bottom of a container of fluid depends on:`,
+            options: [`The fluid's depth and density`, `The total volume of fluid in the container`, `The shape of the container`, `The surface area of the container's base`],
+            correctAnswer: 0,
+            explanation: `$P = P_0 + \\rho gh$: only depth, density, and $g$ matter. A narrow tube and a huge tank produce the same pressure at the same depth — the hydrostatic paradox that Pascal's barrel experiment made famous.`
+          },
+          {
+            question: `A stone is held fully submerged, displacing $0.002\\;\\text{m}^3$ of water ($g = 10\\;\\text{m/s}^2$). If it is lowered twice as deep (still submerged), the buoyant force on it:`,
+            options: [`Doubles to $40\\;\\text{N}$`, `Stays at $20\\;\\text{N}$`, `Halves to $10\\;\\text{N}$`, `Falls to exactly $0\\;\\text{N}$`],
+            correctAnswer: 1,
+            explanation: `$F_B = \\rho_{fluid}V_{sub}g = (1000)(0.002)(10) = 20\\;\\text{N}$, and it depends only on displaced volume and fluid density. Water is incompressible, so depth changes the surrounding pressure but not the buoyant force.`
+          }
+        ]
+      }
+    },
+    {
       id: 'flw1-worked',
       type: 'text' as const,
       content: `### Worked Example — Hydraulic Lift
@@ -71,40 +104,16 @@ The submerged fraction IS the specific gravity. Moved to oil ($SG = 0.8$), the s
 **Gauge check:** a diver at $20\\;\\text{m}$ in fresh water ($g = 10\\;\\text{m/s}^2$) feels gauge pressure $\\rho g h = (1000)(10)(20) = 2 \\times 10^5\\;\\text{Pa}$ — about 2 atm above the surface, 3 atm absolute.`
     },
     {
-      id: 'flw1-quiz1',
+      id: 'flw1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Fluid Statics** 🎯`,
+      content: `**Quick check: Hydraulic Lift** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `An object with specific gravity $0.8$ floats in water. The fraction of its volume below the waterline is:`,
-            options: [`$20\\%$`, `$80\\%$`, `$100\\%$`, `$8\\%$`],
-            correctAnswer: 1,
-            explanation: `Floating equilibrium: $\\rho_{obj}Vg = \\rho_{water}V_{sub}g$, so $V_{sub}/V = SG = 0.8$. The submerged fraction equals the specific gravity — the 20% is the part you see.`
-          },
-          {
-            question: `The gauge pressure $20\\;\\text{m}$ below the surface of a freshwater lake ($g = 10\\;\\text{m/s}^2$) is:`,
-            options: [`$1 \\times 10^5\\;\\text{Pa}$`, `$2 \\times 10^4\\;\\text{Pa}$`, `$3 \\times 10^5\\;\\text{Pa}$`, `$2 \\times 10^5\\;\\text{Pa}$`],
-            correctAnswer: 3,
-            explanation: `$P_{gauge} = \\rho gh = (1000)(10)(20) = 2 \\times 10^5\\;\\text{Pa}$. The $3 \\times 10^5$ choice is the ABSOLUTE pressure (gauge plus 1 atm) — read which one the question asks for.`
-          },
-          {
-            question: `The hydrostatic pressure at the bottom of a container of fluid depends on:`,
-            options: [`The fluid's depth and density`, `The total volume of fluid in the container`, `The shape of the container`, `The surface area of the container's base`],
-            correctAnswer: 0,
-            explanation: `$P = P_0 + \\rho gh$: only depth, density, and $g$ matter. A narrow tube and a huge tank produce the same pressure at the same depth — the hydrostatic paradox that Pascal's barrel experiment made famous.`
-          },
           {
             question: `A hydraulic lift's output piston has 20 times the area of the input piston. To support a $2000\\;\\text{N}$ engine on the output piston, the input force needed is:`,
             options: [`$40000\\;\\text{N}$`, `$2000\\;\\text{N}$`, `$100\\;\\text{N}$`, `$20\\;\\text{N}$`],
             correctAnswer: 2,
             explanation: `$F_1 = F_2 \\frac{A_1}{A_2} = 2000/20 = 100\\;\\text{N}$. The price is distance: the input piston must move 20 times farther, so no work is gained.`
-          },
-          {
-            question: `A stone is held fully submerged, displacing $0.002\\;\\text{m}^3$ of water ($g = 10\\;\\text{m/s}^2$). If it is lowered twice as deep (still submerged), the buoyant force on it:`,
-            options: [`Doubles to $40\\;\\text{N}$`, `Stays at $20\\;\\text{N}$`, `Halves to $10\\;\\text{N}$`, `Falls to exactly $0\\;\\text{N}$`],
-            correctAnswer: 1,
-            explanation: `$F_B = \\rho_{fluid}V_{sub}g = (1000)(0.002)(10) = 20\\;\\text{N}$, and it depends only on displaced volume and fluid density. Water is incompressible, so depth changes the surrounding pressure but not the buoyant force.`
           }
         ]
       }

@@ -118,7 +118,7 @@ If many firms competed for these workers, each would be a wage taker and hiring 
 The monopsony hires **fewer** workers at a **lower** wage, and it pays each worker less than the last worker's MRP. That \\$6 gap between the 4th worker's \\$20 MRP and the \\$14 wage is the source of the mill's extra profit.
 
 ### The Graph in Words
-Wage on the vertical axis, quantity of labor on the horizontal. MRP slopes down; S slopes up; MFC slopes up more steeply above S. Find **L_m** where MRP crosses MFC. Drop straight **down** from that point to the supply curve and read across: that is the wage **W_m**. The competitive point, where MRP crosses S, has a higher wage W_c and a larger quantity L_c.
+Wage on the vertical axis, quantity of labor on the horizontal. MRP slopes down; S slopes up; MFC slopes up more steeply above S. Find **$L_m$** where MRP crosses MFC. Drop straight **down** from that point to the supply curve and read across: that is the wage **$W_m$**. The competitive point, where MRP crosses S, has a higher wage $W_c$ and a larger quantity $L_c$.
 `
     },
     {
@@ -177,12 +177,12 @@ DWL = ½ × (20 − 15) × (\\$25 − \\$17.50) = ½ × 5 × \\$7.50 = **\\$18.7
 In a competitive labor market, a binding minimum wage **reduces** employment (see Labor Markets, Part 1). In a monopsony it can **raise both the wage and employment**.
 
 ### Why
-A minimum wage of W_min means the firm pays W_min to everyone up to the number of workers willing to work at W_min. Over that range, hiring one more worker no longer forces a raise for the others, so **MFC becomes flat at W_min**. The monopsony's reason for holding back hiring disappears.
+A minimum wage of $W_{\\text{min}}$ means the firm pays $W_{\\text{min}}$ to everyone up to the number of workers willing to work at $W_{\\text{min}}$. Over that range, hiring one more worker no longer forces a raise for the others, so **MFC becomes flat at $W_{\\text{min}}$**. The monopsony's reason for holding back hiring disappears.
 
 ### The Linear Example
 Monopsony: L = 15 at \\$17.50. Competitive: L = 20 at \\$20.
 
-| Minimum wage | Workers willing (supply) | Workers the firm wants (MRP = W_min) | Employment |
+| Minimum wage | Workers willing (supply) | Workers the firm wants (MRP = $W_{\\text{min}}$) | Employment |
 |---|---|---|---|
 | \\$19 | 18 | 21 | **18**, more than 15 |
 | \\$20 | 20 | 20 | **20**, the competitive outcome |
@@ -193,14 +193,14 @@ The firm hires the **smaller** of the two numbers: it cannot hire workers who wi
 
 | Where the minimum wage is set | Effect on wage | Effect on employment |
 |---|---|---|
-| Between W_m (\\$17.50) and W_c (\\$20) | Rises | **Rises** |
-| Exactly at W_c | Rises to W_c | Rises to the competitive level; DWL is eliminated |
-| Above W_c, up to the MRP at L_m (\\$25) | Rises | Above the monopsony level but below the competitive level |
-| Above the MRP at L_m | Rises | Falls **below** the monopsony level |
+| Between $W_m$ (\\$17.50) and $W_c$ (\\$20) | Rises | **Rises** |
+| Exactly at $W_c$ | Rises to $W_c$ | Rises to the competitive level; DWL is eliminated |
+| Above $W_c$, up to the MRP at $L_m$ (\\$25) | Rises | Above the monopsony level but below the competitive level |
+| Above the MRP at $L_m$ | Rises | Falls **below** the monopsony level |
 
-> ⚠️ **Common trap:** Saying a minimum wage "always causes unemployment." That is the competitive-market result. Against a monopsony, a minimum wage set between W_m and W_c raises employment and **moves the market toward the efficient quantity**.
+> ⚠️ **Common trap:** Saying a minimum wage "always causes unemployment." That is the competitive-market result. Against a monopsony, a minimum wage set between $W_m$ and $W_c$ raises employment and **moves the market toward the efficient quantity**.
 
-> 🔑 **AP Connection:** A minimum wage in a monopsony is the standard AP example of a government intervention that can **increase efficiency**. On a free-response question, show the new flat MFC at W_min and state that employment rises toward L_c.
+> 🔑 **AP Connection:** A minimum wage in a monopsony is the standard AP example of a government intervention that can **increase efficiency**. On a free-response question, show the new flat MFC at $W_{\\text{min}}$ and state that employment rises toward $L_c$.
 `
     },
     {

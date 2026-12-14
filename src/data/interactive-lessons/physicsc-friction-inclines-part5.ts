@@ -1,9 +1,12 @@
+import { inclineAtwoodFig } from './physics1-figures'
+
 export const physCFrictionPart5Data = {
   topicSlug: "friction-inclines-physics-c",
   sections: [
     {
       id: 'fri5-intro',
       type: 'text' as const,
+      figure: inclineAtwoodFig,
       content: `# Systems on Inclines
 
 **Part 5 of 7 — Friction & Inclines**
@@ -34,15 +37,15 @@ $$T = m_2(g - a) = \\frac{m_1 m_2 g(1 + \\sin\\theta + \\mu_k\\cos\\theta)}{m_1 
     {
       id: 'fri5-mcq1',
       type: 'mcq' as const,
-      question: 'In an Atwood-incline system: $m_1 = 4$ kg on a $30°$ rough incline ($\\mu_k = 0.2$), $m_2 = 3$ kg hanging. What is the acceleration? ($g = 10$ $m/s^{2}$)',
+      question: 'In an Atwood-incline system: $m_1 = 4$ kg on a $30°$ rough incline ($\\mu_k = 0.2$), $m_2 = 3$ kg hanging. What is the acceleration? ($g = 10$ $\\text{m/s}^{2}$)',
       options: [
-        '$\\approx 0.44$ $m/s^{2}$',
-        '$\\approx 1.43$ $m/s^{2}$',
-        '$\\approx 0.88$ $m/s^{2}$',
-        '$0$ $m/s^{2}$'
+        '$\\approx 0.44$ $\\text{m/s}^{2}$',
+        '$\\approx 1.43$ $\\text{m/s}^{2}$',
+        '$\\approx 0.88$ $\\text{m/s}^{2}$',
+        '$0$ $\\text{m/s}^{2}$'
       ],
       correctAnswer: 0,
-      explanation: '$a = \\frac{m_2 g - m_1 g(\\sin 30° + 0.2\\cos 30°)}{m_1 + m_2} = \\frac{30 - 40(0.673)}{7} = \\frac{3.07}{7} \\approx 0.44$ $m/s^{2}$, with the hanging mass descending. Leaving out friction gives $10/7 \\approx 1.43$ $m/s^{2}$.'
+      explanation: '$a = \\frac{m_2 g - m_1 g(\\sin 30° + 0.2\\cos 30°)}{m_1 + m_2} = \\frac{30 - 40(0.673)}{7} = \\frac{3.07}{7} \\approx 0.44$ $\\text{m/s}^{2}$, with the hanging mass descending. Leaving out friction gives $10/7 \\approx 1.43$ $\\text{m/s}^{2}$.'
     },
     {
       id: 'fri5-two-inclines',

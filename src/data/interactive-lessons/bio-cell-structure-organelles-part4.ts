@@ -1,3 +1,5 @@
+import { secretoryPathwayFig } from './bio-figures'
+
 export const bioCellStructurePart4Data = {
   topicSlug: 'cell-structure-organelles',
   sections: [
@@ -22,6 +24,7 @@ export const bioCellStructurePart4Data = {
     },
     {
       id: 'cs4-golgi',
+      figure: secretoryPathwayFig,
       type: 'text' as const,
       content: `
 ## 📦 The Golgi Apparatus
@@ -227,7 +230,7 @@ Enter the correct term for each description.
       id: 'cs4-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Endomembrane System** ✅
+**Part Check: Endomembrane System** ✅
       `,
       exercise: {
         questions: [

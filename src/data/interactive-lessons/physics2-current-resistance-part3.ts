@@ -176,7 +176,7 @@ A 100 W light bulb converts 100 joules of electrical energy per second — mostl
       id: 'cr3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

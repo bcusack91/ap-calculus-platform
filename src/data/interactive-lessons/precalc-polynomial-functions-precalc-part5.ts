@@ -205,7 +205,7 @@ A polynomial whose terms are **all even powers** (a constant counts as $x^0$) is
       id: 'p5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Complex Roots** ✅
+**Part Check: Complex Roots** ✅
       `,
       exercise: {
         questions: [

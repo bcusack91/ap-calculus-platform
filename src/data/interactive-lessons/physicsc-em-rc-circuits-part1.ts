@@ -1,9 +1,12 @@
+import { rcCircuitFig } from './physicsc-em-figures'
+
 export const physCEMRCPart1Data = {
   topicSlug: "rc-circuits-physics-c-em",
   sections: [
     {
       id: 'rc1-intro',
       type: 'text' as const,
+      figure: rcCircuitFig,
       content: `# RC Circuits — Part 1: RC Charging (Differential Equation)
 
 An RC circuit consists of a resistor $R$ and a capacitor $C$ connected to a voltage source. When the switch closes, the capacitor charges through the resistor.

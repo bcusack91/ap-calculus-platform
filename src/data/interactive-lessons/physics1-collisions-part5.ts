@@ -1,3 +1,5 @@
+import { twoDStickFig } from './physics1-figures'
+
 export const physics1CollisionsPart5Data = {
   topicSlug: 'collisions',
   sections: [
@@ -64,6 +66,7 @@ Two pucks moving at right angles collide and stick. Their combined momentum is t
     {
       id: 'co5-example',
       type: 'text' as const,
+      figure: twoDStickFig,
       content: `
 ## Worked Example: 2D Perfectly Inelastic
 
@@ -186,7 +189,7 @@ A 5 kg ball at 6 m/s ($+x$) and a 3 kg ball at 4 m/s ($+y$) collide and stick to
       id: 'co5-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — 2D Collisions** ✅
+**Part Check: 2D Collisions** ✅
       `,
       exercise: {
         questions: [

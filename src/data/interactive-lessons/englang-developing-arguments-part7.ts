@@ -43,6 +43,28 @@ export const englangDevelopingArgumentsPart7Data = {
 `
     },
     {
+      id: 'englangd7-intro-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A draft on whether ambition is a virtue uses "ambition" to mean both healthy drive and ruthless greed. According to the review table, the draft most needs to`,
+            options: [
+              `test its evidence by choosing cases where its claim might have failed`,
+              `extend one example by narrating the turn and interpreting what it shows`,
+              `draw an implication in the conclusion rather than restate the thesis`,
+              `define its term, such as by conceding one sense and stipulating the other`
+            ],
+            correctAnswer: 3,
+            explanation: `The table pairs a draft that uses the prompt's key term in more than one sense with the Define move: concede, stipulate, or define negatively or by degree. Testing evidence answers a different weakness, examples that only agree with the writer.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangd7-terms',
       type: 'text' as const,
       content: `

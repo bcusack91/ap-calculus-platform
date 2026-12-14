@@ -60,6 +60,28 @@ These overlap. The point of naming them is to ask **why** the account bends, bec
 `
     },
     {
+      id: 'englitsh2-terms-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A narrator keeps insisting, "I bear my sister no jealousy whatever," though no one in the story has accused her, and she dwells on each new dress her sister buys. Which signal and kind of unreliability does this most clearly show?`,
+            options: [
+              `interpretation outrunning evidence, pointing to a mind warped by illness`,
+              `a telling omission, pointing to a child who lacks the knowledge to understand`,
+              `protesting too much, pointing to a narrator with motives not to see her envy`,
+              `style contradicting claim, pointing to a narrator who means to mislead us`
+            ],
+            correctAnswer: 2,
+            explanation: `Denying a charge no one has made is the lesson's definition of protesting too much, and a narrator who believes her denial but has reasons not to see the truth is self-deceived. Nothing in her sentences is broken or exclamatory, so style contradicting claim does not fit.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitsh2-poe',
       type: 'text' as const,
       content: `
@@ -78,14 +100,6 @@ The story opens in the middle of an argument. Someone ("you") has apparently cal
 | "The disease had sharpened my senses" | He concedes he has a "disease" while denying madness, a contradiction he does not notice |
 | "I heard many things in hell" | The proof of his sanity is a claim that would make any listener doubt it |
 | "how healthily—how calmly" | The claim of calm arrives in a sentence broken by an exclamation and a dash |
-
-### His Reasoning About Motive
-
-> Object there was none. Passion there was none. I loved the old man. He had never wronged me. He had never given me insult. For his gold I had no desire. I think it was his eye! yes, it was this!
-
-Here the narrator clears away every rational motive one by one: no goal, no anger, no grievance, no greed. What is left is "his eye," and the narrator seems to discover it as he speaks ("I think it was his eye! yes, it was this!"). The short, balanced sentences sound orderly, but the order serves an argument that has no sane premise. That is the **strange logic** signal: careful reasoning from a premise the reader cannot accept.
-
-Later he makes the same move again: "You fancy me mad. Madmen know nothing. But you should have seen me." His evidence of sanity is the **care** with which he planned a murder, which is exactly what horrifies the reader.
 `
     },
     {
@@ -108,17 +122,6 @@ Later he makes the same move again: "You fancy me mad. Madmen know nothing. But 
             explanation: 'The dashes, exclamations and doubled intensifiers contradict the claim of calm, so the line makes readers doubt him. Nothing suggests he has recovered or that his account is trustworthy, and the line says nothing about chronology.'
           },
           {
-            question: 'The sequence "Object there was none. Passion there was none. I loved the old man" contributes to the characterization of the narrator by',
-            options: [
-              'proving that the killing was an accident he did not intend',
-              'presenting an orderly argument that rests on an irrational premise',
-              'suggesting that a hidden quarrel with the old man is being concealed',
-              'showing his regret for the crime before he describes committing it'
-            ],
-            correctAnswer: 1,
-            explanation: 'The balanced sentences sound logical, but after ruling out every sane motive he settles on the old man\'s eye. The murder was planned, he hides no quarrel, and he shows no regret here.'
-          },
-          {
             question: 'The narrator\'s repeated address to "you" most likely indicates that he',
             options: [
               'is writing entries in a private diary',
@@ -128,6 +131,41 @@ Later he makes the same move again: "You fancy me mad. Madmen know nothing. But 
             ],
             correctAnswer: 1,
             explanation: 'Questions such as "why will you say that I am mad?" answer someone who has already judged him, so the tale is a defense. It is spoken, not a diary, and the old man and the officers are referred to in the third person.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitsh2-poe-2',
+      type: 'text' as const,
+      content: `
+### His Reasoning About Motive
+
+> Object there was none. Passion there was none. I loved the old man. He had never wronged me. He had never given me insult. For his gold I had no desire. I think it was his eye! yes, it was this!
+
+Here the narrator clears away every rational motive one by one: no goal, no anger, no grievance, no greed. What is left is "his eye," and the narrator seems to discover it as he speaks ("I think it was his eye! yes, it was this!"). The short, balanced sentences sound orderly, but the order serves an argument that has no sane premise. That is the **strange logic** signal: careful reasoning from a premise the reader cannot accept.
+
+Later he makes the same move again: "You fancy me mad. Madmen know nothing. But you should have seen me." His evidence of sanity is the **care** with which he planned a murder, which is exactly what horrifies the reader.
+`
+    },
+    {
+      id: 'englitsh2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Understanding** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'The sequence "Object there was none. Passion there was none. I loved the old man" contributes to the characterization of the narrator by',
+            options: [
+              'proving that the killing was an accident he did not intend',
+              'presenting an orderly argument that rests on an irrational premise',
+              'suggesting that a hidden quarrel with the old man is being concealed',
+              'showing his regret for the crime before he describes committing it'
+            ],
+            correctAnswer: 1,
+            explanation: 'The balanced sentences sound logical, but after ruling out every sane motive he settles on the old man\'s eye. The murder was planned, he hides no quarrel, and he shows no regret here.'
           }
         ]
       }
@@ -152,7 +190,12 @@ Later he makes the same move again: "You fancy me mad. Madmen know nothing. But 
 | "perhaps... perhaps" | She hedges the very idea that her doctor might be the problem |
 | "You see" | She turns to an imagined reader, the only audience who will hear her |
 | "he does not believe I am sick!" | The exclamation carries the story's central complaint: her account of her own condition is dismissed |
-
+`
+    },
+    {
+      id: 'englitsh2-gilman-2',
+      type: 'text' as const,
+      content: `
 ### Reliability Is Not All-or-Nothing
 
 As the entries go on, the diarist sees a woman "stooping down and creeping about behind that pattern," and by the end she says, "I always lock the door when I creep by daylight." Her perceptions of the paper are clearly unreliable.

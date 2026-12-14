@@ -1,3 +1,5 @@
+import { passiveTransportFig } from './bio-figures'
+
 export const bioMembraneTransportPart2Data = {
   topicSlug: 'membrane-transport',
   sections: [
@@ -35,6 +37,7 @@ Simple diffusion is the net movement of molecules from a region of **higher conc
     },
     {
       id: 'mt2-facilitated',
+      figure: passiveTransportFig,
       type: 'text' as const,
       content: `
 ### Facilitated Diffusion

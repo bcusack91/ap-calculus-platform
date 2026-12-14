@@ -166,7 +166,7 @@ You are solving $\\cos\\theta = -0.3$ and your calculator gives $\\arccos(-0.3) 
       id: 'p5-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

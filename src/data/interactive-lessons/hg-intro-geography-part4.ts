@@ -31,7 +31,7 @@ export const hgIntroGeographyPart4Data = {
 |------|---------|-------------------|---------|
 | **Arithmetic density** | Total population ÷ total land area | Crude crowding | Bangladesh ≈ 1,$265/km^{2}$ (very crowded); Mongolia ≈ $2/km^{2}$ |
 | **Physiological density** | Population ÷ **arable** land area | Pressure on farmland | Egypt's arithmetic ≈ $100/km^{2}$, but physiological > 2,$500/km^{2}$ because the Nile valley is the only arable land |
-| **Agricultural density** | Number of **farmers** ÷ arable land | Mechanization & development level | U.S. agricultural density is *low* (few farmers per arable $km^{2}$) → highly mechanized; Vietnam's is high → labor-intensive |
+| **Agricultural density** | Number of **farmers** ÷ arable land | Mechanization & development level | U.S. agricultural density is *low* (few farmers per arable $\\text{km}^{2}$) → highly mechanized; Vietnam's is high → labor-intensive |
 
 > ⚠️ **AP Trap:** A *low* agricultural density is a sign of a **more developed** economy (machines replaced farmers). Students often reverse this.
 
@@ -46,7 +46,7 @@ export const hgIntroGeographyPart4Data = {
 | **Centralized** pattern | Around a node | Suburbs ringing Atlanta |
 | **Geometric** pattern | Grid / radial / hexagonal | Manhattan grid; Washington DC radial avenues |
 
-Two settlements can have **the same density** but **different concentrations** — picture 1,000 people scattered evenly across 10 $km^{2}$ versus 1,000 people packed into one corner. Density identical; concentration radically different.
+Two settlements can have **the same density** but **different concentrations** — picture 1,000 people scattered evenly across 10 $\\text{km}^{2}$ versus 1,000 people packed into one corner. Density identical; concentration radically different.
       `
     },
     {
@@ -58,7 +58,7 @@ Two settlements can have **the same density** but **different concentrations** �
       exercise: {
         questions: [
           {
-            question: "Egypt has an arithmetic density of about 100 people per $km^{2}$, but a physiological density above 2,500 per $km^{2}$. The gap is BEST explained by:",
+            question: "Egypt has an arithmetic density of about 100 people per $\\text{km}^{2}$, but a physiological density above 2,500 per $\\text{km}^{2}$. The gap is BEST explained by:",
             options: [
               "A high birth rate that is concentrated in Egypt's largest cities",
               "Desert covers most of Egypt, so its farmland is a thin Nile strip",
@@ -69,7 +69,7 @@ Two settlements can have **the same density** but **different concentrations** �
             explanation: "Physiological density divides population by **arable** land. Egypt's arable land (the Nile valley + delta) is a tiny slice of national territory, so the ratio explodes even though arithmetic density is moderate."
           },
           {
-            question: "Country A has 5 farmers per arable $km^{2}$; Country B has 200 farmers per arable $km^{2}$. The MOST defensible inference is that:",
+            question: "Country A has 5 farmers per arable $\\text{km}^{2}$; Country B has 200 farmers per arable $\\text{km}^{2}$. The MOST defensible inference is that:",
             options: [
               "Country A has richer, more fertile soil than Country B",
               "Country A's farming is more mechanized than Country B's",

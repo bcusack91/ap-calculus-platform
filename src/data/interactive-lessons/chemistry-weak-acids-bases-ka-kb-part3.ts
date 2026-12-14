@@ -241,7 +241,7 @@ This is why solutions of sodium acetate ($NaCH_3COO$) are **basic** — the acet
       id: 'wk3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Weak Bases** ✅
+**Part Check: Weak Bases** ✅
       `,
       exercise: {
         questions: [

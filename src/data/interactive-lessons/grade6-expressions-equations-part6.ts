@@ -82,8 +82,8 @@ $t = 60$ texts ✅
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"First step in solving a word problem is","options":["Define the variable","Guess the answer","Add all numbers","Draw a graph"]},{"label":"If 4 packs cost $20, one pack costs","options":["$5","$16","$24","$80"]}],
-        correctAnswers: ["Define the variable","$5"],
+        dropdowns: [{"label":"First step in solving a word problem is","options":["Define the variable","Guess the answer","Add all numbers","Draw a graph"]},{"label":"If 4 packs cost \\$20, one pack costs","options":["\\$5","\\$16","\\$24","\\$80"]}],
+        correctAnswers: ["Define the variable","\\$5"],
         hint1: "What are you solving for?",
         hint2: "20 ÷ 4 = ?",
         explanation: "Define variable first. \\$20 ÷ 4 = \\$5."

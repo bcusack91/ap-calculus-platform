@@ -159,15 +159,22 @@ Use the exact historical term.
 | **Others** | Port cities | French Huguenots (Protestants fleeing France), Dutch in New York, small Jewish communities in Newport, New York, Philadelphia and Charleston |
 
 ### Why it matters
+
 - **Religious pluralism** grew, especially in the Middle Colonies, making a single established church impossible there.
 - **Backcountry tensions** grew between frontier settlers who wanted protection and land and coastal assemblies dominated by older elites. That tension would explode in the 1760s (Period 3).
 - English colonists sometimes resented newcomers. Benjamin Franklin, in a 1751 essay, complained that German immigrants would never adopt English language and customs.
 
 ---
-
+      `
+    },
+    {
+      id: 'apushcol5-society-2',
+      type: 'text' as const,
+      content: `
 ## 📌 Women, Family and the Salem Debate
 
 ### Women's legal and social position
+
 - Under **coverture**, a married woman's legal identity was absorbed into her husband's: she generally could not own property, make contracts or sue in her own name.
 - **Widows** could own property and run businesses, and some ran shops, taverns and printing presses.
 - Women's household production (cloth, food, candles) was essential to the colonial economy. Historian Laurel Thatcher Ulrich used the term "deputy husbands" for wives who handled a husband's business while he was away.
@@ -175,6 +182,7 @@ Use the exact historical term.
 - The Great Awakening opened some new roles: women formed prayer groups and some spoke publicly about their conversions.
 
 ### Historians debate Salem (1692)
+
 Parts 6 and 7 treat Salem as a crisis of authority. Historians have explained it in different ways, and knowing the debate helps with SAQ Question 1, which uses a secondary source.
 
 | Historian(s) | Argument |
@@ -185,6 +193,26 @@ Parts 6 and 7 treat Salem as a crisis of authority. Historians have explained it
 
 Each interpretation emphasizes a different **cause**. On the exam, you might be asked to explain how evidence supports or challenges one of them.
       `
+    },
+    {
+      id: 'apushcol5-society-2-check',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which piece of evidence would most directly support Mary Beth Norton\'s interpretation of the Salem witch trials?',
+            options: [
+              'Many accused women stood to inherit property from male relatives',
+              'Many people involved had suffered in recent frontier wars in Maine',
+              'Most accusers lived in Salem Village and most accused in Salem Town',
+              'Most ministers in Boston quickly condemned the use of spectral evidence'
+            ],
+            correctAnswer: 1,
+            explanation: 'Norton argued that trauma and fear from the frontier wars with the Wabanaki in Maine shaped the accusations, so ties to those wars support her case. Inheritance fits Carol Karlsen\'s argument, the Village-Town divide fits Boyer and Nissenbaum, and ministers\' views on spectral evidence do not bear on the war-trauma claim.'
+          }
+        ]
+      }
     },
     {
       id: 'apushcol5-misconceptions',

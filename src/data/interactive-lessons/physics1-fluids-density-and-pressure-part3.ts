@@ -1,3 +1,5 @@
+import { pressureDepthFig } from './physics1-figures'
+
 export const physics1FluidsDensityPressurePart3Data = {
   topicSlug: 'fluids-density-and-pressure',
   sections: [
@@ -21,6 +23,7 @@ When you dive into a pool, you feel pressure on your ears within a few feet. The
     {
       id: 'fdp3-derivation',
       type: 'text' as const,
+      figure: pressureDepthFig,
       content: `
 ## Why Pressure Increases with Depth
 
@@ -42,7 +45,7 @@ $$P_{abs} = P_0 + \\rho g h$$
 
 Where:
 - $\\rho$: fluid density $(kg/m^{3})$
-- $g = 9.8$ $m/s^{2}$ (often $g = 10$ on AP estimates)
+- $g = 9.8$ $\\text{m/s}^{2}$ (often $g = 10$ on AP estimates)
 - $h$: depth **below the free surface** (m)
 - $P_0$: pressure at the surface (often $P_{atm} = 1.013\\times10^{5}$ Pa)
 
@@ -103,7 +106,7 @@ Pressure at depth $h$ is the same whether you're at the bottom of a thin tube or
       id: 'fdp3-calculations',
       type: 'input-boxes' as const,
       content: `
-**Hydrostatic Calculations** 🧮 (use $g = 9.8$ $m/s^{2}$, $\\rho_{water} = 1000$ $kg/m^{3}$, $\\rho_{Hg} = 13{,}600$ $kg/m^{3}$)
+**Hydrostatic Calculations** 🧮 (use $g = 9.8$ $\\text{m/s}^{2}$, $\\rho_{water} = 1000$ $\\text{kg/m}^{3}$, $\\rho_{Hg} = 13{,}600$ $\\text{kg/m}^{3}$)
 
 1) Gauge pressure at the bottom of a 3.0 m deep fresh water pool (Pa)?
 
@@ -159,7 +162,7 @@ Pressure at depth $h$ is the same whether you're at the bottom of a thin tube or
       id: 'fdp3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Hydrostatic Pressure** ✅
+**Part Check: Hydrostatic Pressure** ✅
       `,
       exercise: {
         questions: [

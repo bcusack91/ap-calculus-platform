@@ -169,7 +169,7 @@ $$P(\\text{HW}) = 0.60 \\neq 0.75 = P(\\text{HW}|\\text{E})$$
       id: 'apstats-probability-rules-p7-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Comprehensive Review** ✅
+**Part Check: Comprehensive Review** ✅
       `,
       exercise: {
         questions: [

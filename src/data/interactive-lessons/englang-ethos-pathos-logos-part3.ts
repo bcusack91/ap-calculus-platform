@@ -135,7 +135,34 @@ Reagan begins by setting aside the most formal speech of the presidential year. 
 | "we'll continue to follow them" | Converts loss into a promise of continuation |
 
 The children's emotion is **fear and confusion**. Reagan does not deny it; he reframes the event as part of exploration, so the feeling that remains is admiration for bravery.
-
+`
+    },
+    {
+      id: 'englange3-reading-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Reagan follows "We mourn seven heroes" with the crew members' names rather than stopping at the number. This choice chiefly serves to`,
+            options: [
+              `single out Christa McAuliffe as the crew member most deserving of grief`,
+              `supply the factual record that news reports had not yet made available`,
+              `make the loss individual and slow the audience to dwell on each person`,
+              `move the speech's focus from grief toward the space program's future`
+            ],
+            correctAnswer: 2,
+            explanation: `The lesson explains that "A number would be news; names are people": the list slows the speech and asks listeners to dwell on each crew member. Placing the teacher's name last gives her weight, but the list mourns all seven as "heroes" rather than ranking them.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englange3-reading-2',
+      type: 'text' as const,
+      content: `
 ### The Close: Elevated Language
 
 The final sentence returns to concrete detail ("waved goodbye") and then lifts into two phrases quoted from "High Flight," a 1941 sonnet by John Gillespie Magee Jr., a young American pilot killed that year while serving with the Royal Canadian Air Force: "slipped the surly bonds of earth" and "touch the face of God." The allusion moves the crew from a disaster to a kind of transcendence. The emotion at the end is not horror but reverence.

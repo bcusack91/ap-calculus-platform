@@ -246,7 +246,7 @@ For the net ionic equation $\\text{Ca}^{2+}(aq) + \\text{CO}_3^{2-}(aq) \\righta
       id: 'ni3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Net Ionic Equations** ✅
+**Part Check: Net Ionic Equations** ✅
       `,
       exercise: {
         questions: [

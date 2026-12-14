@@ -122,7 +122,7 @@ You've mastered:
 - Tangent lines and second derivatives for parametric curves
 - AP exam strategies and common pitfalls
 
-$$\\boxed{\\text{Motion in 2D} = \\text{component-wise calculus + vector analysis}}$$`
+**Motion in 2D = component-wise calculus + vector analysis**`
     }
   ]
 };

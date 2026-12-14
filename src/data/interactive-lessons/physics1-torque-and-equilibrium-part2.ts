@@ -1,3 +1,5 @@
+import { leverArmFig } from './physics1-figures'
+
 export const physics1TorqueAndEquilibriumPart2Data = {
   topicSlug: 'torque-and-equilibrium',
   sections: [
@@ -15,6 +17,7 @@ In Part 1 we computed torque as $\\tau = rF\\sin\\theta$. There is an equivalent
     {
       id: 'te2-lever-arm',
       type: 'text' as const,
+      figure: leverArmFig,
       content: `
 ## What Is the Lever Arm?
 
@@ -170,7 +173,7 @@ Choose whichever is easiest for the given problem!
       id: 'te2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Lever Arms** ✅
+**Part Check: Lever Arms** ✅
       `,
       exercise: {
         questions: [

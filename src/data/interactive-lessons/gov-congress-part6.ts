@@ -46,29 +46,6 @@ export const govCongressPart6Data = {
 | 3. **PROCEDURAL** | House Rules Committee chair Howard Smith (D-VA) bottled up the bill; Judiciary chair Emanuel Celler filed a DISCHARGE PETITION (EK 2.2.A.3.i), and although it fell short of a majority, mounting support pushed Smith to hold hearings and release the bill; in the Senate, Southern senators FILIBUSTERED for about 60 working days until the Senate voted CLOTURE 71-29 on June 10, 1964 (then 67 votes were required) — the first successful cloture vote on a civil rights bill |
 | 4. **INSTITUTIONAL** | Minority Leader Everett Dirksen (R-IL) delivered Republican votes in exchange for amendments; members weighed constituency pressure (delegate role) against their own judgment (trustee role) (EK 2.3.A.4) |
 | 5. **HISTORICAL** | Broke the Conservative Coalition's hold on civil rights; followed by the Voting Rights Act of 1965 (EK 3.11.A.1.iv); shows that the filibuster can be overcome when a broad, bipartisan coalition exists |
-
-## Required AP Documents Linkage
-
-| Document | Connection to Congress |
-|---|---|
-| **Federalist 10** (Madison) | Large republic + representation as check on majority faction; legislative outcomes reflect coalition-building |
-| **Federalist 51** (Madison) | Bicameralism + checks; "ambition counteract ambition" |
-| **Federalist 70** (Hamilton) | Energetic unitary executive necessary because Congress is slow + deliberative |
-| **Federalist 78** (Hamilton) | Judicial review checks congressional excess |
-| **Brutus 1** (Anti-Federalist) | Warning that Necessary and Proper Clause + Supremacy Clause will allow Congress to swallow state authority |
-| **Constitution Art I** | All congressional powers + procedures |
-
-## AP Argument Essay Structure (Recommended Approach)
-
-| Paragraph | Content |
-|---|---|
-| **Thesis** | Take a clear, defensible position on the prompt's claim about Congress; preview your reasoning |
-| **Supporting evidence 1** | Use one piece of evidence from the foundational documents (Federalist 10/51/70/78, Brutus 1, Constitution) to support your thesis |
-| **Supporting evidence 2** | Use one piece of evidence from a SECOND DIFFERENT source (e.g., a required SCOTUS case like McCulloch or Lopez; or a specific historical example like the New Deal, the Civil Rights Act of 1964, or a recent shutdown) |
-| **Reasoning** | Explain how your evidence proves your thesis; do not merely quote evidence — make explicit the logical link |
-| **Counter-argument + rebuttal** | Acknowledge a strong counter-claim (e.g., "Some argue that Congress's modern dysfunction shows the framers' design has failed"); rebut with reasoning + evidence (e.g., "But the framers explicitly anticipated faction in Federalist 10 and built procedural checks to slow rapid action") |
-
-> 🔑 The strongest AP responses link multiple analytical levels — constitutional + political + procedural + institutional + historical — and use specific named evidence rather than generalizations.
       `
     },
     {
@@ -87,17 +64,6 @@ export const govCongressPart6Data = {
             ],
             correctAnswer: 0,
             explanation: 'Strongest DOES-undermine argument: the Constitution spells out the few actions that need supermajorities (veto override, treaties, impeachment conviction, amendments); ordinary lawmaking was meant to need simple majorities in each chamber. A filibuster (EK 2.2.A.3.ii) that only CLOTURE can end lets a minority of 41 senators block bills, contributing to GRIDLOCK in polarized times (EK 2.3.A.1). The President does not write laws, filibusters have nothing to do with the Origination Clause, and Article I § 5 lets each chamber set its own rules.'
-          },
-          {
-            question: "What is the strongest counter-argument that the filibuster does NOT undermine the framers' design?",
-            options: [
-              "The framers built the Senate to slow hasty majorities, and a rule demanding broad support fits that design",
-              "Article I itself creates the filibuster, so using it simply follows the procedure the framers spelled out in the original Constitution",
-              "The filibuster requires two-thirds of the House to end debate, so it protects the people's chamber from the more aristocratic Senate",
-              "The Supreme Court has ordered the Senate to keep the filibuster, which means it cannot conflict with the framers' design in any way"
-            ],
-            correctAnswer: 0,
-            explanation: 'Strongest counter: the framers deliberately designed the Senate — six-year terms, equal state representation, smaller size — to cool popular passions and slow hasty majorities (Federalist 51\'s internal checks). Article I § 5 lets each chamber make its own rules, and a rule that forces broader coalitions fits that deliberative purpose. The filibuster is a Senate rule, not part of Article I; it has nothing to do with the House; and no court has ordered it.'
           }
         ]
       }
@@ -130,31 +96,6 @@ export const govCongressPart6Data = {
       }
     },
     {
-      id: 'govcong6-dropdown',
-      type: 'dropdown-select' as const,
-      content: `**Match each foundational document to its connection to Congress.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "Defends bicameralism + checks; 'ambition must be made to counteract ambition': ___",
-            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Brutus 1 (Anti-Federalist)']
-          },
-          {
-            label: "Argues that a large republic with many factions checks tyranny of any single majority faction: ___",
-            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Brutus 1 (Anti-Federalist)']
-          },
-          {
-            label: "Warns that the Necessary and Proper Clause will allow Congress to swallow state authority: ___",
-            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Brutus 1 (Anti-Federalist)']
-          }
-        ],
-        correctAnswers: ['Federalist 51 (Madison)', 'Federalist 10 (Madison)', 'Brutus 1 (Anti-Federalist)'],
-        hint1: 'Federalist 51 = double security via separation of powers + federalism.',
-        hint2: 'Federalist 10 = anti-faction; large republic refines + enlarges public views.',
-        hint3: 'Brutus 1 = leading Anti-Federalist warning against expansive federal authority.'
-      }
-    },
-    {
       id: 'govcong6-applied',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — Comprehensive Application**`,
@@ -183,6 +124,79 @@ export const govCongressPart6Data = {
             explanation: 'Mayhew reelection imperative: Congress: The Electoral Connection 1974 — members "single-minded seekers of reelection." Modern evidence: (1) advertising (franked mail, social media); credit-claiming (district projects); position-taking (high-visibility roll calls); (2) GERRYMANDERED safe districts → primaries the threat → party orthodoxy; (3) FUNDRAISING ~30% time; (4) PARTY HOMOGENEITY → voting with leadership = voting for reelection (cross-party = primary challenge); (5) NEGATIVE PARTISANSHIP punishes cooperation; (6) modern members vote with party ~95%; bipartisan deal-making electorally risky; institutional norms weaken. Mayhew remains dominant explanation.'
           }
         ]
+      }
+    },
+    {
+      id: 'govcong6-content-2',
+      type: 'text' as const,
+      content: `
+## Required AP Documents Linkage
+
+| Document | Connection to Congress |
+|---|---|
+| **Federalist 10** (Madison) | Large republic + representation as check on majority faction; legislative outcomes reflect coalition-building |
+| **Federalist 51** (Madison) | Bicameralism + checks; "ambition counteract ambition" |
+| **Federalist 70** (Hamilton) | Energetic unitary executive necessary because Congress is slow + deliberative |
+| **Federalist 78** (Hamilton) | Judicial review checks congressional excess |
+| **Brutus 1** (Anti-Federalist) | Warning that Necessary and Proper Clause + Supremacy Clause will allow Congress to swallow state authority |
+| **Constitution Art I** | All congressional powers + procedures |
+
+## AP Argument Essay Structure (Recommended Approach)
+
+| Paragraph | Content |
+|---|---|
+| **Thesis** | Take a clear, defensible position on the prompt's claim about Congress; preview your reasoning |
+| **Supporting evidence 1** | Use one piece of evidence from the foundational documents (Federalist 10/51/70/78, Brutus 1, Constitution) to support your thesis |
+| **Supporting evidence 2** | Use one piece of evidence from a SECOND DIFFERENT source (e.g., a required SCOTUS case like McCulloch or Lopez; or a specific historical example like the New Deal, the Civil Rights Act of 1964, or a recent shutdown) |
+| **Reasoning** | Explain how your evidence proves your thesis; do not merely quote evidence — make explicit the logical link |
+| **Counter-argument + rebuttal** | Acknowledge a strong counter-claim (e.g., "Some argue that Congress's modern dysfunction shows the framers' design has failed"); rebut with reasoning + evidence (e.g., "But the framers explicitly anticipated faction in Federalist 10 and built procedural checks to slow rapid action") |
+
+> 🔑 The strongest AP responses link multiple analytical levels (constitutional, political, procedural, institutional and historical) and use specific named evidence rather than generalizations.
+      `
+    },
+    {
+      id: 'govcong6-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Argument Application** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "What is the strongest counter-argument that the filibuster does NOT undermine the framers' design?",
+            options: [
+              "The framers built the Senate to slow hasty majorities, and a rule demanding broad support fits that design",
+              "Article I itself creates the filibuster, so using it simply follows the procedure the framers spelled out in the original Constitution",
+              "The filibuster requires two-thirds of the House to end debate, so it protects the people's chamber from the more aristocratic Senate",
+              "The Supreme Court has ordered the Senate to keep the filibuster, which means it cannot conflict with the framers' design in any way"
+            ],
+            correctAnswer: 0,
+            explanation: 'Strongest counter: the framers deliberately designed the Senate — six-year terms, equal state representation, smaller size — to cool popular passions and slow hasty majorities (Federalist 51\'s internal checks). Article I § 5 lets each chamber make its own rules, and a rule that forces broader coalitions fits that deliberative purpose. The filibuster is a Senate rule, not part of Article I; it has nothing to do with the House; and no court has ordered it.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcong6-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each foundational document to its connection to Congress.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Defends bicameralism + checks; 'ambition must be made to counteract ambition': ___",
+            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Brutus 1 (Anti-Federalist)']
+          },
+          {
+            label: "Argues that a large republic with many factions checks tyranny of any single majority faction: ___",
+            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Brutus 1 (Anti-Federalist)']
+          },
+          {
+            label: "Warns that the Necessary and Proper Clause will allow Congress to swallow state authority: ___",
+            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Brutus 1 (Anti-Federalist)']
+          }
+        ],
+        correctAnswers: ['Federalist 51 (Madison)', 'Federalist 10 (Madison)', 'Brutus 1 (Anti-Federalist)'],
+        hint1: 'Federalist 51 = double security via separation of powers + federalism.',
+        hint2: 'Federalist 10 = anti-faction; large republic refines + enlarges public views.',
+        hint3: 'Brutus 1 = leading Anti-Federalist warning against expansive federal authority.'
       }
     }
   ]

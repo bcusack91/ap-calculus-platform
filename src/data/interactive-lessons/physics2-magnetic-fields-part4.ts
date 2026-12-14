@@ -177,7 +177,7 @@ Use $\\mu_0 = 4\\pi \\times 10^{-7}$ T·m/A.
       id: 'mf4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Forces on Wires** ✅
+**Part Check: Forces on Wires** ✅
       `,
       exercise: {
         questions: [

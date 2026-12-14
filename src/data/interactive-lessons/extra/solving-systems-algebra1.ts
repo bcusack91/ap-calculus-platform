@@ -624,7 +624,7 @@ Enter the larger number $x$, then the smaller number $y$.`,
       {
         id: 'sys5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

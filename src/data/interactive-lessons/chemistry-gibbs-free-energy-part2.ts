@@ -1,3 +1,5 @@
+import { gibbsFourCasesFig } from './chem-figures'
+
 export const chemGibbsFreeEnergyPart2Data = {
   topicSlug: 'gibbs-free-energy',
   sections: [
@@ -31,6 +33,7 @@ export const chemGibbsFreeEnergyPart2Data = {
     },
     {
       id: 'gf2-four-cases',
+      figure: gibbsFourCasesFig,
       type: 'text' as const,
       content: `
 ## 📌 The Four Cases
@@ -237,14 +240,14 @@ For each combination, type "always", "never", "low T", or "high T" for when the 
         hint1: 'Freezing: ΔH < 0, ΔS < 0. At low T, the enthalpy term wins.',
         hint2: 'T = ΔH/ΔS must be positive (a real temperature).',
         hint3: 'Case 4: ΔH > 0, ΔS > 0 → spontaneous at high T.',
-        explanation: 'Freezing is exothermic (ΔH < 0) with ΔS < 0; at low T, |ΔH| > |TΔS| so ΔG < 0. The crossover T = ΔH/ΔS only gives a positive T when both have the same sign. Vaporization is Case 4 (high T). At T_crossover, ΔG = 0 → equilibrium.'
+        explanation: 'Freezing is exothermic (ΔH < 0) with ΔS < 0; at low T, |ΔH| > |TΔS| so ΔG < 0. The crossover T = ΔH/ΔS only gives a positive T when both have the same sign. Vaporization is Case 4 (high T). At $T_{\\text{crossover}}$, ΔG = 0 → equilibrium.'
       }
     },
     {
       id: 'gf2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Four Cases** ✅
+**Part Check: Four Cases** ✅
       `,
       exercise: {
         questions: [

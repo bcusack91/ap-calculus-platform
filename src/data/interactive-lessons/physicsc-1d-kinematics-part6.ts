@@ -30,7 +30,7 @@ This workshop focuses on developing systematic problem-solving skills for AP Phy
       type: 'text' as const,
       content: `## Worked Problem 1: Multi-Phase Motion
 
-**Problem:** A rocket launches vertically from rest. For $0 \\le t \\le 10$ s, its acceleration is $a(t) = 6t$ $m/s^{2}$. At $t = 10$ s, the engine cuts off and gravity takes over ($a = -10$ $m/s^{2}$). Find the maximum height.
+**Problem:** A rocket launches vertically from rest. For $0 \\le t \\le 10$ s, its acceleration is $a(t) = 6t$ $\\text{m/s}^{2}$. At $t = 10$ s, the engine cuts off and gravity takes over ($a = -10$ $\\text{m/s}^{2}$). Find the maximum height.
 
 ### Solution
 

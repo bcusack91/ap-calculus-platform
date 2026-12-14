@@ -791,7 +791,7 @@ For $f(x) = x^4 - 2x^2$ (so $f'(x)=4x^3-4x$ and $f''(x)=12x^2-4$):
       {
         id: 'sdt7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

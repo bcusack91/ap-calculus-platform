@@ -843,7 +843,7 @@ One-word, lowercase answers.
         type: 'text' as const,
         content: `# 🏁 Complex Poetic Analysis
 
-**Part 7 of 7 — Synthesis: The Full Close Reading & Exit Quiz**
+**Part 7 of 7 — Synthesis: The Full Close Reading & Part Check**
 
 ---
 
@@ -939,7 +939,7 @@ Single-word, lowercase answers.`,
       {
         id: 'cpa7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

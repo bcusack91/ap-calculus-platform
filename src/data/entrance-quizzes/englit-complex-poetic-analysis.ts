@@ -186,7 +186,7 @@ const questions: EntranceQuizQuestion[] = [
     partTitle: "Speaker, Tone & the Ambiguous Poem",
   },
 
-  // Part 7 — Synthesis: The Full Close Reading & Exit Quiz
+  // Part 7 — Synthesis: The Full Close Reading & Part Check
   {
     id: 'englit-complex-poetic-analysis-ent-7a',
     question: "Read the poem below.\n\n*In March my mother planted rows of beans\nand talked to them like children: grow, grow straight.\nIn August, when the doctors said the word,\nshe went out to the garden anyway\nand staked each vine, and tied it, and was late\nfor every appointment after that.*\n\nWhich thesis best accounts for the poem?",
@@ -199,7 +199,7 @@ const questions: EntranceQuizQuestion[] = [
     correctIndex: 2,
     explanation: "This thesis names the turn (the diagnosis), the action that follows and the tension within it. The others list devices, summarize, or reduce the poem to a moral.",
     partNumber: 7,
-    partTitle: "Synthesis: The Full Close Reading & Exit Quiz",
+    partTitle: "Synthesis: The Full Close Reading & Part Check",
   },
   {
     id: 'englit-complex-poetic-analysis-ent-7b',
@@ -213,7 +213,7 @@ const questions: EntranceQuizQuestion[] = [
     correctIndex: 1,
     explanation: "The repeated \"and\" stacks up her tasks right after the diagnosis, and the last item, being \"late\" for appointments, shows the work becoming a way of not facing what she has been told.",
     partNumber: 7,
-    partTitle: "Synthesis: The Full Close Reading & Exit Quiz",
+    partTitle: "Synthesis: The Full Close Reading & Part Check",
   },
 ]
 
@@ -229,6 +229,6 @@ export function getEntranceQuizParts(): { partNumber: number; partTitle: string 
     { partNumber: 4, partTitle: "Figurative Language & Imagery" },
     { partNumber: 5, partTitle: "Form, Structure & Syntax" },
     { partNumber: 6, partTitle: "Speaker, Tone & the Ambiguous Poem" },
-    { partNumber: 7, partTitle: "Synthesis: The Full Close Reading & Exit Quiz" },
+    { partNumber: 7, partTitle: "Synthesis: The Full Close Reading & Part Check" },
   ]
 }

@@ -53,18 +53,6 @@ Key developments in the evolution of colonial slavery:
 - **1739:** **Stono Rebellion** (South Carolina) — largest slave uprising in the British mainland colonies; about 20 rebels at the start, growing to perhaps 60–100; led to harsher slave codes
 
 > ⚠️ **AP Alert:** The transition from indentured servitude to race-based chattel slavery is one of the most heavily tested topics in Period 2. Know the **causes** (economic incentives, Bacon's Rebellion, racial ideology) and **legal mechanisms** (slave codes, hereditary status).
-
-### The Great Awakening (1730s–1740s)
-
-The **First Great Awakening** was a religious revival that swept the colonies:
-
-- **George Whitefield** — itinerant preacher; massive outdoor sermons; emotional "new birth" conversion
-- **Jonathan Edwards** — "Sinners in the Hands of an Angry God" (1741)
-- Challenged established church authority; emphasized **individual** religious experience
-- Crossed colonial boundaries: Whitefield preached from Georgia to New England in 1739–41, giving colonists a shared experience
-- **Split** existing churches: "Old Lights" vs. "New Lights" among Congregationalists, "Old Side" vs. "New Side" among Presbyterians
-- Spurred rapid growth of **Baptists**, who were not new (Roger Williams' church in Providence dates to 1638–39, and English Baptists to the early 1600s); Methodism grew mainly after the 1760s
-- Inspired questioning of **all** authority — social, political, and religious
       `
     },
     {
@@ -85,7 +73,35 @@ The **First Great Awakening** was a religious revival that swept the colonies:
             ],
             correctAnswer: 1,
             explanation: 'Under the 1662 law (partus sequitur ventrem), any child born to an enslaved woman was enslaved, which made slavery hereditary and self-reproducing and freed enslavers from acknowledging children they fathered. It reversed the English rule that status followed the father and was never repealed in the colonial era.'
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushcol1-society-2',
+      type: 'text' as const,
+      content: `
+### The Great Awakening (1730s–1740s)
+
+The **First Great Awakening** was a religious revival that swept the colonies:
+
+- **George Whitefield** — itinerant preacher; massive outdoor sermons; emotional "new birth" conversion
+- **Jonathan Edwards** — "Sinners in the Hands of an Angry God" (1741)
+- Challenged established church authority; emphasized **individual** religious experience
+- Crossed colonial boundaries: Whitefield preached from Georgia to New England in 1739–41, giving colonists a shared experience
+- **Split** existing churches: "Old Lights" vs. "New Lights" among Congregationalists, "Old Side" vs. "New Side" among Presbyterians
+- Spurred rapid growth of **Baptists**, who were not new (Roger Williams' church in Providence dates to 1638–39, and English Baptists to the early 1600s); Methodism grew mainly after the 1760s
+- Inspired questioning of **all** authority — social, political, and religious
+      `
+    },
+    {
+      id: 'apushcol1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
           {
             question: 'The First Great Awakening contributed to the American Revolution most directly by doing which of the following?',
             options: [

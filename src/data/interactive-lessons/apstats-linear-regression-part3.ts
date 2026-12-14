@@ -1,8 +1,11 @@
+import { residualPlotsFig } from './stats-figures'
+
 export const apStatsLinRegPart3Data = {
   topicSlug: 'linear-regression-apstats',
   sections: [
     {
       id: 'apstats-linearregression-p3-intro',
+      figure: residualPlotsFig,
       type: 'text' as const,
       content: `# 📊 Residuals and Residual Plots
 
@@ -168,7 +171,7 @@ LSRL: $\\hat{y} = 15 + 4x$
       id: 'apstats-linearregression-p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Residuals** ✅
+**Part Check: Residuals** ✅
       `,
       exercise: {
         questions: [

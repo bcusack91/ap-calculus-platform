@@ -44,9 +44,47 @@ For strong acids, $[\\text{H}^+]$ = initial concentration $C$. For strong bases,
 
 **Strong bases:**
 - Group 1 hydroxides: NaOH, KOH, LiOH, giving $[\\text{OH}^-] = C$
-- Heavy Group 2 hydroxides: $\\text{Ca(OH)}_2$, $\\text{Ba(OH)}_2$, $\\text{Sr(OH)}_2$, giving $[\\text{OH}^-] = 2C$
-
-**Example — Strong acid:** $[\\text{HCl}] = 0.010\\text{ M}$
+- Heavy Group 2 hydroxides: $\\text{Ca(OH)}_2$, $\\text{Ba(OH)}_2$, $\\text{Sr(OH)}_2$, giving $[\\text{OH}^-] = 2C$`
+    },
+    {
+      id: 'ab1-quiz',
+      type: 'multiple-choice' as const,
+      content: `**pH, Strong/Weak Acids — MCAT Questions** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `What is the pH of 0.00100 M $HNO_{3}$?`,
+            options: [`2`, `3`, `11`, `12`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `$HNO_{3}$ is a strong acid: $[\\text{H}^+] = 0.00100\\text{ M} = 10^{-3}\\text{ M}$. pH $= -\\log(10^{-3}) = \\mathbf{3}$.`
+          },
+          {
+            question: `A weak acid HA has $K_a = 4.0 \\times 10^{-5}$ at 25°C. What is $K_b$ for the conjugate base $\\text{A}^-$?`,
+            options: [
+              `$4.0 \\times 10^{-5}$`,
+              `$2.5 \\times 10^{-10}$`,
+              `$4.0 \\times 10^{-19}$`,
+              `$2.5 \\times 10^{-9}$`
+            ],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `$K_b = K_w/K_a = (1.0 \\times 10^{-14})/(4.0 \\times 10^{-5}) = \\mathbf{2.5 \\times 10^{-10}}$. Multiplying $K_a$ by $K_w$ instead of dividing gives $4.0 \\times 10^{-19}$, repeating $K_a$ itself confuses the acid with its conjugate base, and $2.5 \\times 10^{-9}$ is an exponent slip in the division.`
+          },
+          {
+            question: `Which of the following is NOT a strong acid?`,
+            options: [`HCl`, `$\\text{H}_2\\text{SO}_4$`, `$\\text{H}_3\\text{PO}_4$`, `$\\text{HClO}_4$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$\\text{H}_3\\text{PO}_4$ (phosphoric acid) is a **weak** polyprotic acid. HCl and $\\text{HClO}_4$ are strong acids, and $\\text{H}_2\\text{SO}_4$ is strong for its first proton.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'ab1-intro-2',
+      type: 'text' as const,
+      content: `**Example — Strong acid:** $[\\text{HCl}] = 0.010\\text{ M}$
 
 $$[\\text{H}^+] = 0.010\\text{ M} = 10^{-2}\\text{ M} \\Rightarrow \\text{pH} = 2$$
 
@@ -114,22 +152,14 @@ Check: the pH lies between 2 and 3, closer to 3.
 
 **(b) Hydroxide.** $[\\text{OH}^-] \\approx \\sqrt{5.6 \\times 10^{-10} \\times 0.10} = \\sqrt{5.6 \\times 10^{-11}} \\approx 7.5 \\times 10^{-6}$ M. Writing $5.6 \\times 10^{-11}$ as $56 \\times 10^{-12}$ makes the root easy: $\\sqrt{56} \\approx 7.5$.
 
-**(c) pOH, then pH.** $\\text{pOH} = 6 - \\log 7.5 \\approx 6 - 0.87 = 5.13$, so $\\text{pH} = 14 - 5.13 = 8.87$. The conjugate base of a weak acid makes the solution basic.
-`
+**(c) pOH, then pH.** $\\text{pOH} = 6 - \\log 7.5 \\approx 6 - 0.87 = 5.13$, so $\\text{pH} = 14 - 5.13 = 8.87$. The conjugate base of a weak acid makes the solution basic.`
     },
     {
-      id: 'ab1-quiz',
+      id: 'ab1-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**pH, Strong/Weak Acids — MCAT Questions** 🎯`,
+      content: `**Quick check: Acids, Bases & Buffers** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `What is the pH of 0.00100 M $HNO_{3}$?`,
-            options: [`2`, `3`, `11`, `12`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `$HNO_{3}$ is a strong acid: $[\\text{H}^+] = 0.00100\\text{ M} = 10^{-3}\\text{ M}$. pH $= -\\log(10^{-3}) = \\mathbf{3}$.`
-          },
           {
             question: `The pH of a solution is 11. What is $[\\text{H}^+]$?`,
             options: [`$10^{-3}$ M`, `$10^{-11}$ M`, `$10^{11}$ M`, `$11$ M`],
@@ -138,30 +168,11 @@ Check: the pH lies between 2 and 3, closer to 3.
             explanation: `$[\\text{H}^+] = 10^{-\\text{pH}} = 10^{-11}\\text{ M}$.`
           },
           {
-            question: `A weak acid HA has $K_a = 4.0 \\times 10^{-5}$ at 25°C. What is $K_b$ for the conjugate base $\\text{A}^-$?`,
-            options: [
-              `$4.0 \\times 10^{-5}$`,
-              `$2.5 \\times 10^{-10}$`,
-              `$4.0 \\times 10^{-19}$`,
-              `$2.5 \\times 10^{-9}$`
-            ],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `$K_b = K_w/K_a = (1.0 \\times 10^{-14})/(4.0 \\times 10^{-5}) = \\mathbf{2.5 \\times 10^{-10}}$. Multiplying $K_a$ by $K_w$ instead of dividing gives $4.0 \\times 10^{-19}$, repeating $K_a$ itself confuses the acid with its conjugate base, and $2.5 \\times 10^{-9}$ is an exponent slip in the division.`
-          },
-          {
             question: `Estimate the pH of 0.100 M HF ($K_a = 7.2 \\times 10^{-4}$) using the approximation $[\\text{H}^+] \\approx \\sqrt{K_a C}$.`,
             options: [`1.57`, `2.07`, `3.14`, `4.07`],
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `$[\\text{H}^+] = \\sqrt{7.2 \\times 10^{-4} \\times 0.100} = \\sqrt{7.2 \\times 10^{-5}} = 8.49 \\times 10^{-3}$. pH $= -\\log(8.49 \\times 10^{-3}) = 3 - \\log 8.49 \\approx 3 - 0.93 = \\mathbf{2.07}$. The shortcut is only rough here (8.5%, over 5%; exact pH ≈ 2.09). The value 3.14 is the $\\text{p}K_a$ itself, 1.57 is half the $\\text{p}K_a$, and 4.07 is roughly what skipping the square root gives ($-\\log(7.2 \\times 10^{-5}) \\approx 4.1$).`
-          },
-          {
-            question: `Which of the following is NOT a strong acid?`,
-            options: [`HCl`, `$\\text{H}_2\\text{SO}_4$`, `$\\text{H}_3\\text{PO}_4$`, `$\\text{HClO}_4$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `$\\text{H}_3\\text{PO}_4$ (phosphoric acid) is a **weak** polyprotic acid. HCl and $\\text{HClO}_4$ are strong acids, and $\\text{H}_2\\text{SO}_4$ is strong for its first proton.`
           },
           {
             question: `A solution has $[\\text{OH}^-] = 5.0 \\times 10^{-4}$ M at 25°C. What is the pH?`,

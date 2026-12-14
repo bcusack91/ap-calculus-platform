@@ -56,7 +56,27 @@ export const apushRevolutionIndependencePart7Data = {
 | Position on independence | For | Against | Mostly British-allied | Often pro-British (Dunmore 1775) |
 | Stake | Local self-rule + commercial freedom | Imperial economic stability + Crown loyalty | British promises to limit white settlement | British promises of freedom |
 | Postwar outcome | Founding citizens | ~60,000 in postwar exile + property confiscation | Land seizures + Treaty of Paris ignores them | Some emancipation in North; slavery hardens in South |
-
+      `
+    },
+    {
+      id: 'apushrev7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — High-Yield Recall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which battle is most commonly identified as the turning point of the Revolutionary War because it secured the French alliance?',
+            options: ['Saratoga (1777)', 'Yorktown (1781)', 'Bunker Hill (1775)', 'Trenton (1776)'],
+            correctAnswer: 0,
+            explanation: 'Burgoyne\'s surrender at Saratoga convinced France to sign the Treaty of Alliance in February 1778. Yorktown ended major fighting, Bunker Hill came before independence was declared, and Trenton revived Patriot morale but did not bring in France.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushrev7-content-2',
+      type: 'text' as const,
+      content: `
 ## CCOT Framework (1754–1800)
 
 | Continuity | Change |
@@ -98,17 +118,11 @@ export const apushRevolutionIndependencePart7Data = {
       `
     },
     {
-      id: 'apushrev7-quiz',
+      id: 'apushrev7-quiz-2',
       type: 'multiple-choice' as const,
       content: `**Concept Check — High-Yield Recall** 🎯`,
       exercise: {
         questions: [
-          {
-            question: 'Which battle is most commonly identified as the turning point of the Revolutionary War because it secured the French alliance?',
-            options: ['Saratoga (1777)', 'Yorktown (1781)', 'Bunker Hill (1775)', 'Trenton (1776)'],
-            correctAnswer: 0,
-            explanation: 'Burgoyne\'s surrender at Saratoga convinced France to sign the Treaty of Alliance in February 1778. Yorktown ended major fighting, Bunker Hill came before independence was declared, and Trenton revived Patriot morale but did not bring in France.'
-          },
           {
             question: 'Which best describes how the Treaty of Paris (1783) affected Native nations in the trans-Appalachian West?',
             options: [

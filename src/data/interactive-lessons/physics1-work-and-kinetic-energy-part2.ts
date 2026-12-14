@@ -207,7 +207,7 @@ The Work-Energy Theorem is especially powerful when you don\'t need to find acce
       id: 'wk2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Work-Energy Theorem** ✅
+**Part Check: Work-Energy Theorem** ✅
       `,
       exercise: {
         questions: [

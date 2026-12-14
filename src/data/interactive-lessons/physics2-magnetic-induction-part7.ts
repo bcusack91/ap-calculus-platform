@@ -14,7 +14,7 @@ export const physics2MagInductPart7Data = {
 
 | Topic | Equation | Units |
 |-------|----------|-------|
-| Magnetic flux | $\\Phi_B = BA\\cos\\theta$ | Wb = $T\\cdot m^{2}$ |
+| Magnetic flux | $\\Phi_B = BA\\cos\\theta$ | Wb = $\\text{T·m}^{2}$ |
 | Faraday's law | $\\mathcal{E} = -N\\frac{d\\Phi}{dt}$ | V |
 | Motional EMF | $\\mathcal{E} = BLv$ | V |
 | Induced current | $I = \\mathcal{E}/R$ | A |

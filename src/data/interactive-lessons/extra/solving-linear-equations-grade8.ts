@@ -807,7 +807,7 @@ Set up an equation and solve. Enter just the number.
       {
         id: 'sle5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

@@ -49,6 +49,28 @@ A list of setting details is only the first link. The essay point lies in the la
 `
     },
     {
+      id: 'englitch3-rules-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student writes, "In the village, everyone attends church, gossip spreads fast, and outsiders are distrusted." According to the lesson, the most useful next step is to`,
+            options: [
+              `add more details about the village's customs so the list is complete`,
+              `show how one of these norms pressures a character into a revealing choice`,
+              `research the real laws of the period in which the novel happens to be set`,
+              `sort each detail into the economic, legal, class or community category`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson's chain runs from rule to pressure to choice to what the choice reveals, and it says a list of setting details is only the first link. More details or neater categories still stop at that first link, and the tip says the rules come from the text, not from outside history.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitch3-chancery',
       type: 'text' as const,
       content: `
@@ -68,7 +90,12 @@ Charles Dickens opens *Bleak House* on a November afternoon in London. The first
 | "rawest ... densest ... muddiest near ... Temple Bar" | Three superlatives steer the reader toward one spot, as if the fog had a source |
 | "leaden-headed old obstruction" | Temple Bar, an old gateway, is mocked as dull and in the way, like the "corporation" it guards |
 | "at the very heart of the fog, sits the Lord High Chancellor" | The weather turns out to be a picture of an institution: the court is the center of the confusion |
-
+`
+    },
+    {
+      id: 'englitch3-chancery-2',
+      type: 'text' as const,
+      content: `
 The Court of Chancery handled disputes over wills, trusts and property. Dickens's narrator describes its lawyers "groping knee-deep in technicalities, running their goat-hair and horsehair warded heads against walls of words." Then he names the case at the center of the novel:
 
 > Jarndyce and Jarndyce drones on. This scarecrow of a suit has, in course of time, become so complicated that no man alive knows what it means. ... Innumerable children have been born into the cause; innumerable young people have married into it; innumerable old people have died out of it.
@@ -196,13 +223,77 @@ Years earlier, Ethan, in love with his wife's young cousin Mattie, sits down to 
 | Mortgaged land and a poor market | The farm cannot be sold for enough to provide for Zeena | Leaving would abandon her "destitute" |
 | No credit "without security" | He cannot borrow even the fare West | Escape with Mattie is impossible on money alone |
 | Duty: "Somebody had to stay" | He is the only one left to care for the family | Staying feels like the only decent choice |
+`
+    },
+    {
+      id: 'englitch3-quiz2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
 
+Use the *Ethan Frome* passages above.
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The simile "like prison-warders handcuffing a convict" presents Ethan's situation as`,
+            options: [
+              `a punishment he has earned through some wrong done to Zeena`,
+              `a temporary hardship that steady work will soon relieve`,
+              `a trap that Zeena has deliberately set to keep him home`,
+              `a confinement imposed by facts rather than by any person`
+            ],
+            correctAnswer: 3,
+            explanation: `The warders are "the inexorable facts" of mortgage, credit and cost, so the prison is made of circumstance. Ethan has committed no crime, the sentence is "for life" rather than temporary, and the facts, not Zeena, close in on him.`
+          },
+          {
+            question: `The image of Starkfield emerging from winter "like a starved garrison capitulating without quarter" primarily characterizes the village as`,
+            options: [
+              `proud of its history of resistance`,
+              `eager to welcome spring's visitors`,
+              `worn down by a long, losing struggle with its climate`,
+              `unaware of how harsh its own winters are`
+            ],
+            correctAnswer: 2,
+            explanation: `A garrison that surrenders "starved" and "without quarter" has fought and lost, so winter is an enemy that defeats the village every year. The image is military but not proud, it says nothing of visitors, and the villagers know their winters well.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitch3-starkfield-2',
+      type: 'text' as const,
+      content: `
 ### The rules narrow choices; they do not make them
 
 Ethan does set off to borrow money from the kindly Hales. Then he stops: "He was planning to take advantage of the Hales' sympathy to obtain money from them on false pretences." He "turned and walked slowly back to the farm."
 
 The place has made escape hard, but the decisive refusal is his own conscience. A strong reading holds both: Starkfield builds the prison, and Ethan's decency locks the door from inside.
 `
+    },
+    {
+      id: 'englitch3-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+
+Use the *Ethan Frome* passages above.
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Ethan's decision to turn back rather than borrow from the Hales "on false pretences" suggests that`,
+            options: [
+              `his own conscience helps to hold him on the farm`,
+              `he has stopped caring for Mattie and what will become of her`,
+              `the Hales have already refused to lend him the money he needs`,
+              `he fears that Zeena would discover the loan and punish him`
+            ],
+            correctAnswer: 0,
+            explanation: `He stops because he sees he would be deceiving "two kindly people who had pitied him," so a moral choice works alongside the economic trap. His feeling for Mattie has not changed, he never asks the Hales, and Zeena's reaction plays no part in his reasoning.`
+          }
+        ]
+      }
     },
     {
       id: 'englitch3-writing',
@@ -229,52 +320,6 @@ A model thesis built on the chain from rule to choice:
 
 > 🔑 **AP Connection:** Prose passages often open by describing a community before introducing a character. Ask what rules that opening sets up; the character who follows will usually test, obey or break them.
 `
-    },
-    {
-      id: 'englitch3-quiz2',
-      type: 'multiple-choice' as const,
-      content: `
-**AP-Style Practice** 🎯
-
-Use the *Ethan Frome* passages above.
-      `,
-      exercise: {
-        questions: [
-          {
-            question: `The simile "like prison-warders handcuffing a convict" presents Ethan's situation as`,
-            options: [
-              `a punishment he has earned through some wrong done to Zeena`,
-              `a temporary hardship that steady work will soon relieve`,
-              `a trap that Zeena has deliberately set to keep him home`,
-              `a confinement imposed by facts rather than by any person`
-            ],
-            correctAnswer: 3,
-            explanation: `The warders are "the inexorable facts" of mortgage, credit and cost, so the prison is made of circumstance. Ethan has committed no crime, the sentence is "for life" rather than temporary, and the facts, not Zeena, close in on him.`
-          },
-          {
-            question: `Ethan's decision to turn back rather than borrow from the Hales "on false pretences" suggests that`,
-            options: [
-              `his own conscience helps to hold him on the farm`,
-              `he has stopped caring for Mattie and what will become of her`,
-              `the Hales have already refused to lend him the money he needs`,
-              `he fears that Zeena would discover the loan and punish him`
-            ],
-            correctAnswer: 0,
-            explanation: `He stops because he sees he would be deceiving "two kindly people who had pitied him," so a moral choice works alongside the economic trap. His feeling for Mattie has not changed, he never asks the Hales, and Zeena's reaction plays no part in his reasoning.`
-          },
-          {
-            question: `The image of Starkfield emerging from winter "like a starved garrison capitulating without quarter" primarily characterizes the village as`,
-            options: [
-              `proud of its history of resistance`,
-              `eager to welcome spring's visitors`,
-              `worn down by a long, losing struggle with its climate`,
-              `unaware of how harsh its own winters are`
-            ],
-            correctAnswer: 2,
-            explanation: `A garrison that surrenders "starved" and "without quarter" has fought and lost, so winter is an enemy that defeats the village every year. The image is military but not proud, it says nothing of visitors, and the villagers know their winters well.`
-          }
-        ]
-      }
     }
   ]
 }

@@ -50,7 +50,39 @@ export const apushGildedAgePart7Data = {
 | 1895 | *United States v. E.C. Knight* (weakens Sherman Act) | "Manufacturing" exempt from federal commerce power |
 | 1896 | Bryan "Cross of Gold" speech; McKinley defeats Bryan; *Plessy v. Ferguson* | Realigning election; Jim Crow constitutionalized |
 | 1898 | Spanish-American War | U.S. emerges as overseas empire (covered in the Progressivism & World War I lesson) |
-
+      `
+    },
+    {
+      id: 'apushgil7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — name the year**`,
+      exercise: {
+        questions: [
+          {
+            prompt: 'Year of the Haymarket Affair in Chicago and the founding of the AFL.',
+            answer: '1886',
+            acceptableAnswers: ['1886'],
+            hint: 'During the same May 1 movement for the 8-hour workday.'
+          },
+          {
+            prompt: 'Year of the Sherman Antitrust Act, the McKinley Tariff, the Mississippi Plan, and the Wounded Knee Massacre.',
+            answer: '1890',
+            acceptableAnswers: ['1890'],
+            hint: 'Same year a Republican-dominated Congress passed major legislation across regulation and tariffs.'
+          },
+          {
+            prompt: 'Year of the Pullman Strike and Cleveland\'s use of federal troops to break it.',
+            answer: '1894',
+            acceptableAnswers: ['1894'],
+            hint: 'Eugene V. Debs imprisoned; emerged a socialist.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushgil7-content-2',
+      type: 'text' as const,
+      content: `
 ## Labor Organizations Compared
 
 | Organization | Years | Membership | Strategy | Key Events |
@@ -60,7 +92,32 @@ export const apushGildedAgePart7Data = {
 | **AFL (Gompers)** | 1886+ | Skilled craft workers (mostly white male) | "Bread and butter" — wages, hours, conditions; collective bargaining | Survived; basis of modern AFL-CIO |
 | **American Railway Union (Debs)** | 1893–94 | Industrial union — all railway workers | Sympathy strikes | Pullman Strike 1894 → broken by federal troops |
 | **IWW ("Wobblies")** | 1905+ | Inclusive industrial union | Direct action, general strikes | Beyond the Gilded Age; covered in the Progressivism & World War I lesson |
-
+      `
+    },
+    {
+      id: 'apushgil7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Comparison & Date Recall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which of the following best contrasts the Knights of Labor with the American Federation of Labor?',
+            options: [
+              'The Knights organized skilled crafts, but the AFL admitted unskilled workers',
+              'The Knights admitted unskilled workers, but the AFL organized skilled crafts',
+              'The Knights rejected all strikes, but the AFL refused to bargain with owners',
+              'The Knights excluded women, but the AFL recruited women and Black workers'
+            ],
+            correctAnswer: 1,
+            explanation: 'The Knights welcomed skilled and unskilled workers, women and Black workers (though not Chinese workers), while Gompers\'s AFL federated skilled craft unions and pursued wages and hours. The reversed pairing is the common error; the AFL relied on collective bargaining, and it was the Knights who admitted women.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushgil7-content-3',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms
 
 | Term | Definition |
@@ -97,80 +154,7 @@ export const apushGildedAgePart7Data = {
 | **Dawes Severalty Act (1887)** | Broke up reservations; reduced Indigenous land base |
 | **Wounded Knee (1890)** | U.S. Army massacre of Lakota |
 | **Plessy v. Ferguson (1896)** | "Separate but equal" upheld |
-
-## AP Free-Response Strategy for the Gilded Age
-
-> ⚡ Sample DBQ-style prompt:
-> *"Evaluate the extent to which industrialization transformed American society between 1865 and 1898."*
-
-**Approach:**
-
-1. **Thesis (defensible claim):** Industrialization between 1865 and 1898 transformed the American economy (shift from agrarian to industrial), labor (rise of factory wage work and labor organizing), demography (urbanization and "New Immigration"), and politics (regulation, antitrust, agrarian populism), but its benefits were unequally distributed and its costs (worker exploitation, urban poverty, Indigenous dispossession, racial segregation) provoked durable reform movements that would reshape Progressive- and New Deal-era politics.
-2. **Contextualization:** Connect to the post-Civil War expansion of railroads (transcontinental 1869), the Bessemer process, federal land grants and tariffs, and the end of Reconstruction (1877).
-3. **Evidence (specific):** Carnegie Steel + vertical integration; Standard Oil + horizontal integration + trust (1882); Sherman Antitrust Act (1890); Knights of Labor; AFL (Gompers 1886); Haymarket (1886); Homestead (1892); Pullman (1894); Populist Omaha Platform (1892); Bryan "Cross of Gold" (1896); Chinese Exclusion Act (1882); Dawes Act (1887); Wounded Knee (1890); Plessy (1896).
-4. **Analysis (sourcing):** Explain how or why HIPP matters to your argument for at least two documents (the rubric minimum; doing more is insurance).
-5. **Complexity (the elusive 7th point):** Argue that Gilded Age "laissez-faire" rhetoric (Sumner, Lochner-style "liberty of contract," *E.C. Knight* 1895) coexisted with active federal intervention on the side of capital (tariffs, RR land grants, federal troops vs. labor, Sherman Act vs. unions, Dawes Act); the period\'s reform responses (Populism, settlement houses, civil-service reform, ICC) laid the groundwork for Progressive-era and New Deal regulation.
-
-> 🔑 Key takeaway: The Gilded Age is the hinge between agrarian and industrial America — and the political-economic contests it staged (capital vs. labor, gold vs. silver, native-born vs. immigrant, white supremacy vs. Black citizenship) define the agenda of the next century.
       `
-    },
-    {
-      id: 'apushgil7-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check — Comparison & Date Recall** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: 'Which of the following best contrasts the Knights of Labor with the American Federation of Labor?',
-            options: [
-              'The Knights organized skilled crafts, but the AFL admitted unskilled workers',
-              'The Knights admitted unskilled workers, but the AFL organized skilled crafts',
-              'The Knights rejected all strikes, but the AFL refused to bargain with owners',
-              'The Knights excluded women, but the AFL recruited women and Black workers'
-            ],
-            correctAnswer: 1,
-            explanation: 'The Knights welcomed skilled and unskilled workers, women and Black workers (though not Chinese workers), while Gompers\'s AFL federated skilled craft unions and pursued wages and hours. The reversed pairing is the common error; the AFL relied on collective bargaining, and it was the Knights who admitted women.'
-          },
-          {
-            question: 'Which of the following best describes how the Sherman Antitrust Act was applied in the 1890s?',
-            options: [
-              'It broke up Standard Oil and the sugar trust within five years',
-              'It was struck down as unconstitutional in the E.C. Knight case',
-              'It let the ICC set the prices of most manufactured goods',
-              'Courts used it against unions more than against trusts'
-            ],
-            correctAnswer: 3,
-            explanation: 'Federal courts used the act to justify injunctions against strikes, as in the Pullman Strike, while the E.C. Knight decision (1895) held that manufacturing was not commerce. The act was narrowed, not struck down, Standard Oil was not broken up until 1911, and the ICC regulated railroads.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'apushgil7-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
-      exercise: {
-        questions: [
-          {
-            prompt: 'Year of the Haymarket Affair in Chicago and the founding of the AFL.',
-            answer: '1886',
-            acceptableAnswers: ['1886'],
-            hint: 'During the same May 1 movement for the 8-hour workday.'
-          },
-          {
-            prompt: 'Year of the Sherman Antitrust Act, the McKinley Tariff, the Mississippi Plan, and the Wounded Knee Massacre.',
-            answer: '1890',
-            acceptableAnswers: ['1890'],
-            hint: 'Same year a Republican-dominated Congress passed major legislation across regulation and tariffs.'
-          },
-          {
-            prompt: 'Year of the Pullman Strike and Cleveland\'s use of federal troops to break it.',
-            answer: '1894',
-            acceptableAnswers: ['1894'],
-            hint: 'Eugene V. Debs imprisoned; emerged a socialist.'
-          }
-        ]
-      }
     },
     {
       id: 'apushgil7-dropdown',
@@ -196,6 +180,46 @@ export const apushGildedAgePart7Data = {
         hint2: 'Knights, AFL, ARU = labor.',
         hint3: 'ICC + Sherman = federal regulatory response.',
         explanation: 'Gilded Age sorts into: industrial consolidation (Carnegie/Standard Oil/U.S. Steel), labor (Knights/AFL/ARU), agrarian-political reform (Grange/Populists), federal regulation (ICC/Sherman) — different actors responding to industrialization.'
+      }
+    },
+    {
+      id: 'apushgil7-content-4',
+      type: 'text' as const,
+      content: `
+## AP Free-Response Strategy for the Gilded Age
+
+> ⚡ Sample DBQ-style prompt:
+> *"Evaluate the extent to which industrialization transformed American society between 1865 and 1898."*
+
+**Approach:**
+
+1. **Thesis (defensible claim):** Industrialization between 1865 and 1898 transformed the American economy (shift from agrarian to industrial), labor (rise of factory wage work and labor organizing), demography (urbanization and "New Immigration"), and politics (regulation, antitrust, agrarian populism), but its benefits were unequally distributed and its costs (worker exploitation, urban poverty, Indigenous dispossession, racial segregation) provoked durable reform movements that would reshape Progressive- and New Deal-era politics.
+2. **Contextualization:** Connect to the post-Civil War expansion of railroads (transcontinental 1869), the Bessemer process, federal land grants and tariffs, and the end of Reconstruction (1877).
+3. **Evidence (specific):** Carnegie Steel + vertical integration; Standard Oil + horizontal integration + trust (1882); Sherman Antitrust Act (1890); Knights of Labor; AFL (Gompers 1886); Haymarket (1886); Homestead (1892); Pullman (1894); Populist Omaha Platform (1892); Bryan "Cross of Gold" (1896); Chinese Exclusion Act (1882); Dawes Act (1887); Wounded Knee (1890); Plessy (1896).
+4. **Analysis (sourcing):** Explain how or why HIPP matters to your argument for at least two documents (the rubric minimum; doing more is insurance).
+5. **Complexity (the elusive 7th point):** Argue that Gilded Age "laissez-faire" rhetoric (Sumner, Lochner-style "liberty of contract," *E.C. Knight* 1895) coexisted with active federal intervention on the side of capital (tariffs, RR land grants, federal troops vs. labor, Sherman Act vs. unions, Dawes Act); the period\'s reform responses (Populism, settlement houses, civil-service reform, ICC) laid the groundwork for Progressive-era and New Deal regulation.
+
+> 🔑 Key takeaway: The Gilded Age is the hinge between agrarian and industrial America — and the political-economic contests it staged (capital vs. labor, gold vs. silver, native-born vs. immigrant, white supremacy vs. Black citizenship) define the agenda of the next century.
+      `
+    },
+    {
+      id: 'apushgil7-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Comparison & Date Recall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which of the following best describes how the Sherman Antitrust Act was applied in the 1890s?',
+            options: [
+              'It broke up Standard Oil and the sugar trust within five years',
+              'It was struck down as unconstitutional in the E.C. Knight case',
+              'It let the ICC set the prices of most manufactured goods',
+              'Courts used it against unions more than against trusts'
+            ],
+            correctAnswer: 3,
+            explanation: 'Federal courts used the act to justify injunctions against strikes, as in the Pullman Strike, while the E.C. Knight decision (1895) held that manufacturing was not commerce. The act was narrowed, not struck down, Standard Oil was not broken up until 1911, and the ICC regulated railroads.'
+          }
+        ]
       }
     },
     {

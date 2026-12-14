@@ -224,7 +224,7 @@ $$[HCl] = \\frac{2.775 \\times 10^{-3}}{0.0250} = 0.111 \\text{ M}$$
       id: 'at1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Titration Fundamentals** ✅
+**Part Check: Titration Fundamentals** ✅
       `,
       exercise: {
         questions: [

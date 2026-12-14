@@ -42,6 +42,36 @@ For a ball thrown straight up and caught at the same height:
 - At the top: $v = 0$ but $a = g$ (never zero)`
     },
     {
+      id: 'kin2-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Kinematic Equations** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `An object with $v_0 = 5\\;\\text{m/s}$ accelerates at $2\\;\\text{m/s}^2$ for $4\\;\\text{s}$. The displacement is:`,
+            options: [`20 m`, `52 m`, `16 m`, `36 m`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `$\\Delta x = v_0 t + \\tfrac{1}{2}at^2 = (5)(4) + \\tfrac{1}{2}(2)(16) = 20 + 16 = 36$ m. Forgetting the $\\tfrac{1}{2}$ gives $20 + 32 = 52$; dropping the acceleration term gives 20, and dropping the $v_0 t$ term leaves only 16.`
+          },
+          {
+            question: `A stone is dropped from a bridge $80\\;\\text{m}$ above the water ($g = 10\\;\\text{m/s}^2$). The fall takes:`,
+            options: [`4 s`, `8 s`, `16 s`, `2 s`],
+            correctAnswer: 0,
+            yield: 'HIGH',
+            explanation: `$80 = \\tfrac{1}{2}(10)t^2 = 5t^2 \\Rightarrow t^2 = 16 \\Rightarrow t = 4$ s. Forgetting the square root gives 16 s; dividing the height by $g$ ($80/10$) gives 8 s, which is not a valid kinematic step; 2 s puts the 2 on the wrong side, using $t^2 = h/(2g) = 4$.`
+          },
+          {
+            question: `An object with $v_0 = 10\\;\\text{m/s}$ accelerates at $3\\;\\text{m/s}^2$ over $50\\;\\text{m}$. Its final speed is:`,
+            options: [`400 m/s`, `25 m/s`, `20 m/s`, `15 m/s`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `$v^2 = v_0^2 + 2a\\Delta x = 100 + 2(3)(50) = 100 + 300 = 400$, so $v = \\sqrt{400} = 20$ m/s. Answering 400 forgets the square root. Treating the speed as constant gives $t = 50/10 = 5$ s, and then $v_0 + at = 10 + 15 = 25$ m/s, or $15$ m/s if $v_0$ is dropped too.`
+          }
+        ]
+      }
+    },
+    {
       id: 'kin2-worked',
       type: 'text' as const,
       content: `### Worked Example — A Vertical Throw
@@ -75,9 +105,9 @@ $0 = (30)^2 - 2(10)H \\Rightarrow H = \\frac{900}{20} = 45\\;\\text{m}$
 **(c) Check with the average velocity.** With $v = 12\\;\\text{m/s}$ from (a): $\\Delta x = \\tfrac{1}{2}(0 + 12)(6) = 36\\;\\text{m}$ ✓. Averaging initial and final velocity is often the fastest MCAT route when acceleration is constant.`
     },
     {
-      id: 'kin2-quiz1',
+      id: 'kin2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Kinematic Equations** 🎯`,
+      content: `**Quick check: A Vertical Throw** 🎯`,
       exercise: {
         questions: [
           {
@@ -86,27 +116,6 @@ $0 = (30)^2 - 2(10)H \\Rightarrow H = \\frac{900}{20} = 45\\;\\text{m}$
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `$a = \\Delta v / \\Delta t = 24/8 = 3\\;\\text{m/s}^2$. Multiplying ($24 \\times 8 = 192$) or inverting the ratio ($8/24$) are the standard traps, and 16 subtracts the time from the speed ($24 - 8$).`
-          },
-          {
-            question: `An object with $v_0 = 5\\;\\text{m/s}$ accelerates at $2\\;\\text{m/s}^2$ for $4\\;\\text{s}$. The displacement is:`,
-            options: [`20 m`, `52 m`, `16 m`, `36 m`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `$\\Delta x = v_0 t + \\tfrac{1}{2}at^2 = (5)(4) + \\tfrac{1}{2}(2)(16) = 20 + 16 = 36$ m. Forgetting the $\\tfrac{1}{2}$ gives $20 + 32 = 52$; dropping the acceleration term gives 20, and dropping the $v_0 t$ term leaves only 16.`
-          },
-          {
-            question: `A stone is dropped from a bridge $80\\;\\text{m}$ above the water ($g = 10\\;\\text{m/s}^2$). The fall takes:`,
-            options: [`4 s`, `8 s`, `16 s`, `2 s`],
-            correctAnswer: 0,
-            yield: 'HIGH',
-            explanation: `$80 = \\tfrac{1}{2}(10)t^2 = 5t^2 \\Rightarrow t^2 = 16 \\Rightarrow t = 4$ s. Forgetting the square root gives 16 s; dividing the height by $g$ ($80/10$) gives 8 s, which is not a valid kinematic step; 2 s puts the 2 on the wrong side, using $t^2 = h/(2g) = 4$.`
-          },
-          {
-            question: `An object with $v_0 = 10\\;\\text{m/s}$ accelerates at $3\\;\\text{m/s}^2$ over $50\\;\\text{m}$. Its final speed is:`,
-            options: [`400 m/s`, `25 m/s`, `20 m/s`, `15 m/s`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `$v^2 = v_0^2 + 2a\\Delta x = 100 + 2(3)(50) = 100 + 300 = 400$, so $v = \\sqrt{400} = 20$ m/s. Answering 400 forgets the square root. Treating the speed as constant gives $t = 50/10 = 5$ s, and then $v_0 + at = 10 + 15 = 25$ m/s, or $15$ m/s if $v_0$ is dropped too.`
           },
           {
             question: `A ball is thrown straight up at $40\\;\\text{m/s}$ ($g = 10\\;\\text{m/s}^2$). It returns to the thrower's hand after:`,

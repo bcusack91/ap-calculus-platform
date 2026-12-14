@@ -836,7 +836,7 @@ Using the pen from above with $A(x) = 40x - 2x^2$ on $[0, 20]$, work through the
           hint1: 'Differentiate $40x - 2x^2$ term by term.',
           hint2: 'Set $40 - 4x = 0 \\Rightarrow x = 10$, which is inside $[0,20]$.',
           hint3: 'Candidates $x = 0, 10, 20$ give $A = 0,\\ 200,\\ 0$. The biggest is at $x=10$.',
-          explanation: '$A\'(x) = 40 - 4x = 0 \\Rightarrow x = 10$. Then $A(10) = 40(10) - 2(100) = 400 - 200 = 200$ $m^{2}$. Endpoints give $A=0$, so the max area is $200$ $m^{2}$.',
+          explanation: '$A\'(x) = 40 - 4x = 0 \\Rightarrow x = 10$. Then $A(10) = 40(10) - 2(100) = 400 - 200 = 200$ $\\text{m}^{2}$. Endpoints give $A=0$, so the max area is $200$ $\\text{m}^{2}$.',
         },
       },
       {
@@ -960,7 +960,7 @@ For instance, $f(x) = x + \\dfrac{4}{x}$ has $f'(x) = 1 - \\dfrac{4}{x^2}$, whic
       {
         id: 'abx7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

@@ -24,9 +24,12 @@ An **operon** = one promoter driving several genes onto ONE polycistronic mRNA �
 - **Negative control**: the LacI repressor sits on the **operator** (DNA between promoter and genes) until the inducer **allolactose** pulls it off.
 - **Positive control**: low glucose raises **cAMP**; cAMP-CAP binds upstream and recruits polymerase. Both conditions must be right — use lactose only when the better fuel is gone.
 
-**The trp operon (repressible, anabolic)**: the repressor is INACTIVE alone; **tryptophan is a corepressor** that activates it. Product shuts off its own synthesis — end-product feedback at the gene level.
-
-<!-- yield:low -->
+**The trp operon (repressible, anabolic)**: the repressor is INACTIVE alone; **tryptophan is a corepressor** that activates it. Product shuts off its own synthesis — end-product feedback at the gene level.`
+    },
+    {
+      id: 'txn3-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 Attenuation adds a second, translation-coupled brake on the trp operon.
 <!-- /yield -->
 
@@ -42,48 +45,6 @@ Attenuation adds a second, translation-coupled brake on the trp operon.
 1. **Enhancers/silencers**: cis elements that work at huge distances, in either orientation, upstream or downstream — DNA **looping** brings their bound activators to the promoter's mediator complex. Contrast with the fixed, close-range prokaryotic operator.
 2. **Chromatin**: **histone acetylation** (HATs) neutralizes lysine's positive charge, loosening DNA-histone grip → transcription up; **HDACs** reverse it. **DNA methylation** of CpG islands (promoter regions) silences — stable, heritable through division = **epigenetics** (genomic imprinting, where a gene is silenced according to which parent it came from; X-inactivation/Barr body).
 3. **Combinatorial control**: each gene's promoter integrates many transcription factors; tissue identity = the combination of factors present. No polycistronic mRNAs — each eukaryotic mRNA is monocistronic (one gene, one message).`
-    },
-    {
-      id: 'txn3-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Merodiploid Operon Genetics
-
-Each E. coli strain has the chromosomal lac region plus an F' plasmid copy; LacZ activity is measured with and without inducer, no glucose. I = lacI (repressor), O = operator, Z = lacZ; + is wild type, minus is loss of function, O$^c$ is an operator that cannot bind repressor.
-
-**Problem 1.** Strain 1 is I$^+$ O$^c$ Z$^+$ / F' I$^+$ O$^+$ Z$^-$. It makes enzyme even WITHOUT inducer (constitutive).
-
-- **(a)** Which Z gene is functional, and which operator controls it?
-- **(b)** Why can't repressor from either lacI copy shut that gene off?
-- **(c)** What does the plasmid's normal operator accomplish, and what does the strain show about O$^c$?
-
-**(a) The working gene.** Ask of each Z$^+$ gene: what controls MY operator? The only functional Z$^+$ is on the chromosome, downstream of O$^c$.
-
-**(b) Cis protection.** O$^c$ cannot bind any repressor, from either lacI copy: repressor acts in trans, but an operator only protects its own DNA (cis). So Z$^+$ is always on.
-
-**(c) The verdict.** The plasmid's normal operator dutifully represses... a dead Z$^-$. Constitutive expression confirmed: **O$^c$ is cis-dominant**.
-
-**Problem 2.** Strain 2 is I$^-$ O$^+$ Z$^+$ / F' I$^+$ O$^+$ Z$^-$. Its enzyme is inducible (normal regulation).
-
-- **(a)** The chromosome makes no repressor. How is the chromosomal Z$^+$ still controlled?
-- **(b)** What does this strain show about I$^+$ and I$^-$?
-- **(c)** What algorithm solves any merodiploid strain?
-
-**(a) Repressor in trans.** The plasmid's I$^+$ produces diffusible repressor that finds and binds the chromosomal O$^+$, restoring control of Z$^+$.
-
-**(b) The verdict.** **I$^+$ is trans-dominant over I$^-$**: the defining demonstration that repressor is a diffusible product.
-
-**(c) The algorithm.** (1) Inventory every functional Z; (2) examine only the operator physically attached to it; (3) let all repressor genes contribute one shared repressor pool; (4) remember O$^c$ = cis-constitutive, I$^-$ = trans-recessive.
-
-<!-- yield:low -->
-**Problem 3.** Strain 3 is I$^s$ (super-repressor that cannot bind allolactose) O$^+$ Z$^+$ / F' I$^+$ O$^+$ Z$^-$. It makes NO enzyme even WITH inducer.
-
-- **(a)** How does the I$^s$ repressor behave at the operators?
-- **(b)** Why can't wild-type repressor rescue the strain, and how is I$^s$ classified?
-
-**(a) A repressor that never lets go.** I$^s$ repressor binds operators normally but ignores the inducer. Because it diffuses, it clamps every O$^+$ in the cell.
-
-**(b) The verdict.** Wild-type repressor cannot displace it (an empty operator is instantly rebound). **I$^s$ is trans-dominant negative**: the super-repressor is uninducible, and adds a fifth rule to the algorithm.
-<!-- /yield -->`
     },
     {
       id: 'txn3-quiz1',
@@ -111,7 +72,35 @@ Each E. coli strain has the chromosomal lac region plus an F' plasmid copy; LacZ
             correctAnswer: 1,
             yield: 'HIGH',
             explanation: `Distance does not make something trans — physical connectivity is the criterion. Enhancers act on genes sharing their DNA molecule (cis), which is exactly why a detached plasmid copy fails: looping can only deliver activators to promoters on the same chromosome. Trans factors are the diffusible PROTEINS that bind the enhancer. Positioning (40 kb away, orientation-independent, downstream-capable) distinguishes enhancers from promoters, which sit at fixed short range and set the start site.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'txn3-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Merodiploid Operon Genetics
+
+Each E. coli strain has the chromosomal lac region plus an F' plasmid copy; LacZ activity is measured with and without inducer, no glucose. I = lacI (repressor), O = operator, Z = lacZ; + is wild type, minus is loss of function, O$^c$ is an operator that cannot bind repressor.
+
+**Problem 1.** Strain 1 is I$^+$ O$^c$ Z$^+$ / F' I$^+$ O$^+$ Z$^-$. It makes enzyme even WITHOUT inducer (constitutive).
+
+- **(a)** Which Z gene is functional, and which operator controls it?
+- **(b)** Why can't repressor from either lacI copy shut that gene off?
+- **(c)** What does the plasmid's normal operator accomplish, and what does the strain show about O$^c$?
+
+**(a) The working gene.** Ask of each Z$^+$ gene: what controls MY operator? The only functional Z$^+$ is on the chromosome, downstream of O$^c$.
+
+**(b) Cis protection.** O$^c$ cannot bind any repressor, from either lacI copy: repressor acts in trans, but an operator only protects its own DNA (cis). So Z$^+$ is always on.
+
+**(c) The verdict.** The plasmid's normal operator dutifully represses... a dead Z$^-$. Constitutive expression confirmed: **O$^c$ is cis-dominant**.`
+    },
+    {
+      id: 'txn3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Merodiploid Operon Genetics** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A drug inhibiting histone deacetylases (HDACs) is applied to cells. The predicted direct consequence for chromatin and transcription is:`,
             options: [`Increased DNA methylation and gene silencing`, `Tighter DNA-histone binding and heterochromatin spread`, `Complete loss of nucleosomes from promoters`, `More acetylated histones and increased transcription`],
@@ -128,6 +117,32 @@ Each E. coli strain has the chromosomal lac region plus an F' plasmid copy; LacZ
           }
         ]
       }
+    },
+    {
+      id: 'txn3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Strain 2 is I$^-$ O$^+$ Z$^+$ / F' I$^+$ O$^+$ Z$^-$. Its enzyme is inducible (normal regulation).
+
+- **(a)** The chromosome makes no repressor. How is the chromosomal Z$^+$ still controlled?
+- **(b)** What does this strain show about I$^+$ and I$^-$?
+- **(c)** What algorithm solves any merodiploid strain?
+
+**(a) Repressor in trans.** The plasmid's I$^+$ produces diffusible repressor that finds and binds the chromosomal O$^+$, restoring control of Z$^+$.
+
+**(b) The verdict.** **I$^+$ is trans-dominant over I$^-$**: the defining demonstration that repressor is a diffusible product.
+
+**(c) The algorithm.** (1) Inventory every functional Z; (2) examine only the operator physically attached to it; (3) let all repressor genes contribute one shared repressor pool; (4) remember O$^c$ = cis-constitutive, I$^-$ = trans-recessive.
+
+<!-- yield:low -->
+**Problem 3.** Strain 3 is I$^s$ (super-repressor that cannot bind allolactose) O$^+$ Z$^+$ / F' I$^+$ O$^+$ Z$^-$. It makes NO enzyme even WITH inducer.
+
+- **(a)** How does the I$^s$ repressor behave at the operators?
+- **(b)** Why can't wild-type repressor rescue the strain, and how is I$^s$ classified?
+
+**(a) A repressor that never lets go.** I$^s$ repressor binds operators normally but ignores the inducer. Because it diffuses, it clamps every O$^+$ in the cell.
+
+**(b) The verdict.** Wild-type repressor cannot displace it (an empty operator is instantly rebound). **I$^s$ is trans-dominant negative**: the super-repressor is uninducible, and adds a fifth rule to the algorithm.
+<!-- /yield -->`
     },
     {
       id: 'txn3-summary',

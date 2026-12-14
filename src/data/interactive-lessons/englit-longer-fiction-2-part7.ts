@@ -40,6 +40,28 @@ export const englitLongerFiction2Part7Data = {
 `
     },
     {
+      id: 'englitlo7-toolkit-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A student drafts: "Lydgate's weaknesses in Chapter 15 are interesting." Which revision best answers the unit table's exam-use question?`,
+            options: [
+              `Lydgate's early flaws prepare his later failure, implying that talent offers no shield against weakness.`,
+              `Lydgate's weaknesses appear in Chapter 15, early in the novel, shortly after he arrives in Middlemarch.`,
+              `Lydgate is a brilliant young doctor who arrives in Middlemarch with ambitious plans to reform medicine.`,
+              `The narrator describes Lydgate's weaknesses in Chapter 15 with many interesting and well-chosen words.`
+            ],
+            correctAnswer: 0,
+            explanation: `The exam-use row asks which tool, explained, supports a claim about the work as a whole; this revision links an early detail to a later event (foreshadowing) and draws a claim about the novel from it. The other versions only summarize the plot or praise the writing without making a claim.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitlo7-passage',
       type: 'text' as const,
       content: `
@@ -79,7 +101,34 @@ The narrator uses a **narrator's hint** ("it was to be feared"): the novel tells
 The phrase "of course" is Lydgate's confidence in his own voice, and the narrator lets it sound foolish. The reader now knows more than Lydgate does: that his judgment about women is his weak spot, and that he expects to be safe. This is **dramatic irony** in a novel, created by an all-knowing narrator. Its tension is not "Will he fall?" but "**How**, and how far?"
 
 The conflict of values is inside him: "noble intention and sympathy" and "intellectual ardor" against "the vulgarity of feeling" about furniture and status.
-
+`
+    },
+    {
+      id: 'englitlo7-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Mixed Review: The Passage** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The narrator's statement that Lydgate's "distinction of mind... did not penetrate his feeling and judgment about furniture, or women" suggests chiefly that`,
+            options: [
+              `his intellect and his everyday tastes are strangely divided`,
+              `Lydgate is a fraud who only pretends to have scientific gifts`,
+              `furniture and women are subjects unsuited to serious novels`,
+              `Middlemarch society cares little for a doctor's intelligence`
+            ],
+            correctAnswer: 0,
+            explanation: `The sentence separates his real "intellectual ardor" from commonplace judgments in other areas of life, a division the plot will exploit. His gifts are real, the narrator is not dismissing the subjects, and the claim concerns Lydgate, not the town.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitlo7-lenses-2',
+      type: 'text' as const,
+      content: `
 ### 4. Ending: what the Finale confirms
 
 In the Finale, Lydgate builds a profitable practice, writes "a treatise on Gout, a disease which has a good deal of wealth on its side," and dies at fifty. The narrator's judgment is exact:
@@ -98,7 +147,7 @@ The ending completes the foreshadowing. The "spots of commonness" did not ruin h
 `
     },
     {
-      id: 'englitlo7-quiz1',
+      id: 'englitlo7-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Mixed Review: The Passage** 🎯
@@ -115,17 +164,6 @@ The ending completes the foreshadowing. The "spots of commonness" did not ruin h
             ],
             correctAnswer: 1,
             explanation: `The phrase echoes Lydgate's own certainty, and the narrator's framing lets the reader see that certainty as misplaced. The narrator does not approve, Lydgate has no one in mind, and the passage makes no claim that marriage should be avoided.`
-          },
-          {
-            question: `The narrator's statement that Lydgate's "distinction of mind... did not penetrate his feeling and judgment about furniture, or women" suggests chiefly that`,
-            options: [
-              `his intellect and his everyday tastes are strangely divided`,
-              `Lydgate is a fraud who only pretends to have scientific gifts`,
-              `furniture and women are subjects unsuited to serious novels`,
-              `Middlemarch society cares little for a doctor's intelligence`
-            ],
-            correctAnswer: 0,
-            explanation: `The sentence separates his real "intellectual ardor" from commonplace judgments in other areas of life, a division the plot will exploit. His gifts are real, the narrator is not dismissing the subjects, and the claim concerns Lydgate, not the town.`
           }
         ]
       }

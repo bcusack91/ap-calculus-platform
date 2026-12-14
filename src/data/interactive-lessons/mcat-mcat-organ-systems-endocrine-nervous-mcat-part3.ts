@@ -19,9 +19,12 @@ export const mcatEndoNervSubPart3Data = {
 
 - The **liver and brain** take up glucose without insulin (brain is insulin-independent — why hypoglycemia is a neural emergency).
 - **Type 1 diabetes:** autoimmune beta-cell destruction → no insulin. **Type 2:** receptor/post-receptor **resistance**, insulin initially high. Both starve cells amid plenty; unopposed glucagon-like metabolism in type 1 drives ketogenesis (DKA).
-- Epinephrine, cortisol, and GH also raise glucose — insulin stands alone against four counter-regulators, which is why the failure mode is almost always hyperglycemia.
-
-### Thyroid — The Metabolic Thermostat
+- Epinephrine, cortisol, and GH also raise glucose — insulin stands alone against four counter-regulators, which is why the failure mode is almost always hyperglycemia.`
+    },
+    {
+      id: 'endn3-intro-2',
+      type: 'text' as const,
+      content: `### Thyroid — The Metabolic Thermostat
 
 - Axis: TRH → TSH → thyroid follicles make **T4/T3** (iodinated tyrosines on thyroglobulin; T3 is the active form, mostly converted peripherally). Nuclear receptors → transcription of metabolic machinery.
 - Effects: ↑ basal metabolic rate, heat production, beta-receptor sensitivity (tachycardia in excess); essential for **CNS development** (congenital deficiency → irreversible intellectual disability — why newborns are screened).
@@ -56,53 +59,6 @@ PTH is the hormone that matters clinically: losing the parathyroids (thyroid sur
 - **Prolactin:** milk **production** (oxytocin handles ejection); unusual control — hypothalamic **dopamine tonically inhibits** it, so cutting the pituitary stalk RAISES prolactin while every other anterior hormone falls.`
     },
     {
-      id: 'endn3-worked-examples',
-      type: 'text' as const,
-      content: `### Worked Examples — Systems Under Load
-
-**Problem 1.** An untreated type 1 diabetic has a blood glucose of 500 mg/dL, yet is losing weight and producing ketones.
-
-- **(a)** Why do muscle and fat cells starve while glucose stays high in the blood?
-- **(b)** What does unopposed glucagon do in the liver?
-- **(c)** How does the patient's breathing change, and why?
-- **(d)** Why is the patient losing weight?
-
-**(a) No GLUT4.** Without insulin, muscle and fat cannot insert GLUT4, so glucose stays in blood and the cells run a fasting program despite hyperglycemia.
-
-**(b) Unopposed glucagon.** The liver adds MORE glucose (gluconeogenesis) and shunts liberated fatty acids to **ketone bodies**, producing ketoacidosis, a metabolic acidosis.
-
-**(c) Kussmaul breathing.** The ketoacidosis from (b) drives deep, rapid breaths that blow off CO$_2$ to partially compensate.
-
-**(d) Weight loss.** Fat and muscle are being catabolized, and glucose above the renal $T_m$ spills into urine, wasting calories and water. One hormone's absence links four organ systems, the MCAT's favorite kind of question.
-
-**Problem 2.** A pituitary tumor destroys the TSH-secreting cells.
-
-- **(a)** What happens to TSH and T4?
-- **(b)** What happens to hypothalamic TRH?
-- **(c)** Does a goiter form?
-- **(d)** How do these labs differ from those of primary hypothyroidism?
-
-**(a) TSH and T4.** TSH falls because its source is destroyed, so the understimulated thyroid makes less hormone: **T4 low**.
-
-**(b) TRH.** Low T4 removes feedback at the hypothalamus, so **TRH is high**, but the pituitary cannot answer.
-
-**(c) Gland size.** With TSH low there is no trophic drive, so the gland **shrinks**; no goiter forms.
-
-**(d) The secondary signature.** In a SECONDARY (central) disorder the final hormone and its pituitary tropic hormone are low TOGETHER. Primary hypothyroidism shows low T4 with HIGH TSH.
-
-**Problem 3.** Rats exposed to a sudden stressor show a faster heart rate within seconds and a rise in blood glucose in two phases: immediate and sustained (hours).
-
-- **(a)** What produces the immediate phase?
-- **(b)** What produces the sustained phase?
-- **(c)** Which phase does blocking ACTH abolish, and which does ganglionic blockade abolish?
-
-**(a) Seconds.** Sympathetic nerves plus adrenal **medulla** epinephrine: beta-1 cardiac acceleration and instant glycogenolysis (GPCR/cAMP speed).
-
-**(b) Hours.** CRH → ACTH → adrenal **cortex** cortisol: transcription-level induction of gluconeogenic enzymes (steroid/nuclear-receptor speed).
-
-**(c) Double dissociation.** Blocking ACTH abolishes only the sustained phase; ganglionic blockade abolishes only the immediate one. Passages love this clean double dissociation.`
-    },
-    {
       id: 'endn3-quiz1',
       type: 'multiple-choice' as const,
       content: `**Hormone Systems** 🎯`,
@@ -131,6 +87,56 @@ PTH is the hormone that matters clinically: losing the parathyroids (thyroid sur
           }
         ]
       }
+    },
+    {
+      id: 'endn3-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — Systems Under Load
+
+**Problem 1.** An untreated type 1 diabetic has a blood glucose of 500 mg/dL, yet is losing weight and producing ketones.
+
+- **(a)** Why do muscle and fat cells starve while glucose stays high in the blood?
+- **(b)** What does unopposed glucagon do in the liver?
+- **(c)** How does the patient's breathing change, and why?
+- **(d)** Why is the patient losing weight?
+
+**(a) No GLUT4.** Without insulin, muscle and fat cannot insert GLUT4, so glucose stays in blood and the cells run a fasting program despite hyperglycemia.
+
+**(b) Unopposed glucagon.** The liver adds MORE glucose (gluconeogenesis) and shunts liberated fatty acids to **ketone bodies**, producing ketoacidosis, a metabolic acidosis.
+
+**(c) Kussmaul breathing.** The ketoacidosis from (b) drives deep, rapid breaths that blow off CO$_2$ to partially compensate.
+
+**(d) Weight loss.** Fat and muscle are being catabolized, and glucose above the renal $T_m$ spills into urine, wasting calories and water. One hormone's absence links four organ systems, the MCAT's favorite kind of question.`
+    },
+    {
+      id: 'endn3-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A pituitary tumor destroys the TSH-secreting cells.
+
+- **(a)** What happens to TSH and T4?
+- **(b)** What happens to hypothalamic TRH?
+- **(c)** Does a goiter form?
+- **(d)** How do these labs differ from those of primary hypothyroidism?
+
+**(a) TSH and T4.** TSH falls because its source is destroyed, so the understimulated thyroid makes less hormone: **T4 low**.
+
+**(b) TRH.** Low T4 removes feedback at the hypothalamus, so **TRH is high**, but the pituitary cannot answer.
+
+**(c) Gland size.** With TSH low there is no trophic drive, so the gland **shrinks**; no goiter forms.
+
+**(d) The secondary signature.** In a SECONDARY (central) disorder the final hormone and its pituitary tropic hormone are low TOGETHER. Primary hypothyroidism shows low T4 with HIGH TSH.
+
+**Problem 3.** Rats exposed to a sudden stressor show a faster heart rate within seconds and a rise in blood glucose in two phases: immediate and sustained (hours).
+
+- **(a)** What produces the immediate phase?
+- **(b)** What produces the sustained phase?
+- **(c)** Which phase does blocking ACTH abolish, and which does ganglionic blockade abolish?
+
+**(a) Seconds.** Sympathetic nerves plus adrenal **medulla** epinephrine: beta-1 cardiac acceleration and instant glycogenolysis (GPCR/cAMP speed).
+
+**(b) Hours.** CRH → ACTH → adrenal **cortex** cortisol: transcription-level induction of gluconeogenic enzymes (steroid/nuclear-receptor speed).
+
+**(c) Double dissociation.** Blocking ACTH abolishes only the sustained phase; ganglionic blockade abolishes only the immediate one. Passages love this clean double dissociation.`
     },
     {
       id: 'endn3-summary',

@@ -42,6 +42,28 @@ An **ironic reversal** is a turn in which an outcome proves to be the opposite o
 `
     },
     {
+      id: 'englitpl4-outcome-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In a story, a man spends years building a high wall to protect his garden from a neighbor, and the wall's shade kills the garden. Which reading treats this ironic reversal as thematic?`,
+            options: [
+              `The ending is a clever twist meant chiefly to surprise the reader.`,
+              `His fear of the neighbor destroyed the very thing he meant to save.`,
+              `The story shows that a garden needs sunlight in order to grow well.`,
+              `The story argues that a neighbor can never be trusted near a garden.`
+            ],
+            correctAnswer: 1,
+            explanation: `The lesson says an ironic reversal comments on the effort itself, its motive or blindness, so the reading that blames the man's fear treats the outcome as a claim. Calling it a surprise twist is the decorative reading the lesson rejects.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpl4-ending',
       type: 'text' as const,
       content: `

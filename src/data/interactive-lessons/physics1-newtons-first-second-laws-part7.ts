@@ -102,18 +102,18 @@ $$\\vec{F}_{\\text{net}} = m\\vec{a}$$
 
 A 3 kg block sits on a frictionless table. A string runs horizontally from the block, over a frictionless pulley at the table\'s edge, and down to a hanging 2 kg block.
 
-1) What is the acceleration of the system (in $m/s^{2}$)? Round to 3 significant figures. Use $g = 9.8$ $m/s^{2}$.
+1) What is the acceleration of the system (in $\\text{m/s}^{2}$)? Round to 3 significant figures. Use $g = 9.8$ $\\text{m/s}^{2}$.
 
 2) What is the tension in the string (in N)? Round to 3 significant figures.
 
 3) How far does the 2 kg block fall from rest in 2 seconds (in m)? Round to 3 significant figures.
       `,
       exercise: {
-        questions: [{ question: '1) Acceleration of the system ($m/s^{2}$)', answer: '3.92', acceptableAnswers: ['3.92', '3.9'] }, { question: '2) Tension in the string (N)', answer: '11.8', acceptableAnswers: ['11.8', '11.76'] }, { question: '3) Distance the 2 kg block falls in 2 s (m)', answer: '7.84', acceptableAnswers: ['7.84', '7.8'] }],
+        questions: [{ question: '1) Acceleration of the system ($\\text{m/s}^{2}$)', answer: '3.92', acceptableAnswers: ['3.92', '3.9'] }, { question: '2) Tension in the string (N)', answer: '11.8', acceptableAnswers: ['11.8', '11.76'] }, { question: '3) Distance the 2 kg block falls in 2 s (m)', answer: '7.84', acceptableAnswers: ['7.84', '7.8'] }],
         hint1: 'System: $F_{\\text{net}} = m_2 g$, total mass $= m_1 + m_2 = 5$ kg.',
         hint2: 'For the hanging block: $m_2 g - T = m_2 a$, so $T = m_2(g - a)$.',
         hint3: '$d = \\frac{1}{2}at^2 = \\frac{1}{2}(3.92)(4)$.',
-        explanation: '1) $a = m_2 g/(m_1 + m_2) = 2(9.8)/5 = 19.6/5 = 3.92$ $m/s^{2}$. 2) $T = m_2(g - a) = 2(9.8 - 3.92) = 2(5.88) = 11.8$ N. 3) $d = \\frac{1}{2}(3.92)(4) = 7.84$ m.'
+        explanation: '1) $a = m_2 g/(m_1 + m_2) = 2(9.8)/5 = 19.6/5 = 3.92$ $\\text{m/s}^{2}$. 2) $T = m_2(g - a) = 2(9.8 - 3.92) = 2(5.88) = 11.8$ N. 3) $d = \\frac{1}{2}(3.92)(4) = 7.84$ m.'
       }
     },
     {
@@ -165,15 +165,15 @@ A 3 kg block sits on a frictionless table. A string runs horizontally from the b
             explanation: 'The box is decelerating (slowing down), so the net force must be opposite to the direction of motion. This net force is friction.'
           },
           {
-            question: 'A force $F$ gives a 4 kg object an acceleration of 3 $m/s^{2}$. The same force acts on a 12 kg object. What is the acceleration of the 12 kg object?',
+            question: 'A force $F$ gives a 4 kg object an acceleration of 3 $\\text{m/s}^{2}$. The same force acts on a 12 kg object. What is the acceleration of the 12 kg object?',
             options: [
-              '1 $m/s^{2}$',
-              '3 $m/s^{2}$',
-              '9 $m/s^{2}$',
-              '36 $m/s^{2}$'
+              '1 $\\text{m/s}^{2}$',
+              '3 $\\text{m/s}^{2}$',
+              '9 $\\text{m/s}^{2}$',
+              '36 $\\text{m/s}^{2}$'
             ],
             correctAnswer: 0,
-            explanation: 'First find $F = ma = 4 \\times 3 = 12$ N. Then for the 12 kg object: $a = F/m = 12/12 = 1$ $m/s^{2}$.'
+            explanation: 'First find $F = ma = 4 \\times 3 = 12$ N. Then for the 12 kg object: $a = F/m = 12/12 = 1$ $\\text{m/s}^{2}$.'
           }
         ]
       }
@@ -182,12 +182,12 @@ A 3 kg block sits on a frictionless table. A string runs horizontally from the b
       id: 'nf7-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Final Exit Quiz — Newton\'s 1st & 2nd Laws** ✅
+**Part Check: Newton's 1st & 2nd Laws** ✅
       `,
       exercise: {
         questions: [
           {
-            question: 'An astronaut of mass 80 kg stands on a scale on a planet where $g = 5$ $m/s^{2}$. The elevator she\'s in accelerates upward at 3 $m/s^{2}$. What does the scale read?',
+            question: 'An astronaut of mass 80 kg stands on a scale on a planet where $g = 5$ $\\text{m/s}^{2}$. The elevator she\'s in accelerates upward at 3 $\\text{m/s}^{2}$. What does the scale read?',
             options: [
               '160 N',
               '400 N',
@@ -206,7 +206,7 @@ A 3 kg block sits on a frictionless table. A string runs horizontally from the b
               '19600 N'
             ],
             correctAnswer: 2,
-            explanation: '$a = \\Delta v/\\Delta t = (0 - 20)/5 = -4$ $m/s^{2}$. $F = ma = 2000 \\times 4 = 8000$ N. Using the average speed (10 m/s) instead of the change gives 4000 N, multiplying mass by speed gives 40000 N, and 19600 N is the car\'s weight.'
+            explanation: '$a = \\Delta v/\\Delta t = (0 - 20)/5 = -4$ $\\text{m/s}^{2}$. $F = ma = 2000 \\times 4 = 8000$ N. Using the average speed (10 m/s) instead of the change gives 4000 N, multiplying mass by speed gives 40000 N, and 19600 N is the car\'s weight.'
           }
         ]
       }

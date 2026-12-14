@@ -48,6 +48,28 @@ Unrhymed lines with a steady beat are not empty of form. The beat stays close to
 `
     },
     {
+      id: 'englitpo5-degrees-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In an open-form poem, a line ends "He told her he would never" and the next line begins "forgive himself." The line break most likely`,
+            options: [
+              `marks a completed thought with a firm and final grammatical pause`,
+              `creates a strong pause in the middle of the line before "never"`,
+              `holds "never" in suspense, letting a harsher meaning appear briefly`,
+              `establishes a predictable rhyme that ties the stanza into a unit`
+            ],
+            correctAnswer: 2,
+            explanation: `The sentence runs past the line end, which is enjambment, and the lesson says enjambment can hold a word in suspense at the line's end; for a moment it seems he will never forgive her. There is no grammatical pause, so the line is not end-stopped.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo5-ulysses',
       type: 'text' as const,
       content: `
@@ -68,7 +90,12 @@ In Homer, Ulysses (Odysseus) struggles for ten years to get home. Tennyson imagi
 > 'Tis not too late to seek a newer world.
 >
 > — Alfred, Lord Tennyson, "Ulysses," 1842
-
+`
+    },
+    {
+      id: 'englitpo5-ulysses-2',
+      type: 'text' as const,
+      content: `
 ### A Worked Reading of the Lines
 
 | Lines | Structural feature | Effect |
@@ -213,7 +240,12 @@ An open form replaces a steady beat and rhyme with other structural tools: **lin
 > The lone and level sands stretch far away.
 >
 > — Percy Bysshe Shelley, "Ozymandias," 1818
-
+`
+    },
+    {
+      id: 'englitpo5-ozymandias-2',
+      type: 'text' as const,
+      content: `
 ### The Form Does Not Behave
 
 Fourteen five-beat lines lead a reader to expect a sonnet and its patterns. But the rhymes follow neither of the usual groupings (8 + 6, or three quatrains and a couplet):
@@ -235,6 +267,28 @@ Note the irony the structure delivers. "Look on my works" is followed, after the
 `
     },
     {
+      id: 'englitpo5-quiz2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `The placement of "Nothing beside remains" immediately after the inscription chiefly creates`,
+            options: [
+              `irony, as the boast meets an empty desert`,
+              `suspense, as the reader waits for the king`,
+              `comedy, as the sculptor mocks his patron`,
+              `nostalgia, as the speaker mourns the kingdom`
+            ],
+            correctAnswer: 0,
+            explanation: `The king's command to "Look on my works" collides with the fact that nothing is left to look at. The king does not appear, the sculptor's mockery is not comic in tone, and the speaker records the ruin without mourning it.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo5-misconceptions',
       type: 'text' as const,
       content: `
@@ -251,7 +305,7 @@ Note the irony the structure delivers. "Look on my works" is followed, after the
 `
     },
     {
-      id: 'englitpo5-quiz2',
+      id: 'englitpo5-quiz2-2',
       type: 'multiple-choice' as const,
       content: `
 **AP-Style Practice** 🎯
@@ -279,17 +333,6 @@ Note the irony the structure delivers. "Look on my works" is followed, after the
             ],
             correctAnswer: 1,
             explanation: `The claim is about broken form, so the evidence must be the departure from expected sonnet patterns. Fourteen five-beat lines show only that the poem is sonnet-like, and the traveller's origin and the title do not concern structure.`
-          },
-          {
-            question: `The placement of "Nothing beside remains" immediately after the inscription chiefly creates`,
-            options: [
-              `irony, as the boast meets an empty desert`,
-              `suspense, as the reader waits for the king`,
-              `comedy, as the sculptor mocks his patron`,
-              `nostalgia, as the speaker mourns the kingdom`
-            ],
-            correctAnswer: 0,
-            explanation: `The king's command to "Look on my works" collides with the fact that nothing is left to look at. The king does not appear, the sculptor's mockery is not comic in tone, and the speaker records the ruin without mourning it.`
           }
         ]
       }

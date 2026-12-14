@@ -80,7 +80,7 @@ LCD = 12: $\\frac{10}{12} - \\frac{3}{12} = \\frac{7}{12}$ ✅
 **Concept Check** 🔍
     `,
       exercise: {
-        dropdowns: [{"label":"When multiplying fractions, you do NOT need","options":["A common denominator","Numerators","Denominators","To simplify"]},{"label":"The reciprocal of 5 is","options":["$\\frac{1}{5}$","5","$-5$","$\\frac{5}{1}$"]}],
+        dropdowns: [{"label":"When multiplying fractions, you do NOT need","options":["A common denominator","Numerators","Denominators","To simplify"]},{"label":"The reciprocal of 5 is","options":["$\\frac{1}{5}$","$5$","$-5$","$\\frac{5}{1}$"]}],
         correctAnswers: ["A common denominator","$\\frac{1}{5}$"],
         hint1: "Multiplication works differently from addition.",
         hint2: "5 = 5/1. Flip it.",

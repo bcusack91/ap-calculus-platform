@@ -178,7 +178,7 @@ Two terms are enough to pin down an arithmetic or geometric sequence.
       id: 'p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

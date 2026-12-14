@@ -185,7 +185,7 @@ That is the energy delivered by **one photon**. A typical 1-mW laser emits rough
       id: 'as1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Light & Photons** ✅
+**Part Check: Light & Photons** ✅
       `,
       exercise: {
         questions: [

@@ -36,27 +36,6 @@ All objects fall at the same rate regardless of mass (ignoring air resistance). 
 In one-dimensional motion, use relative velocity directly: $v_{A/B} = v_A - v_B$. This simplifies chase and meeting-time questions.`
     },
     {
-      id: 'pm1-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Horizontal Projectile off a Cliff
-
-A ball rolls off a $20\\;\\text{m}$ high table with a horizontal speed of $5\\;\\text{m/s}$. Using $g = 10\\;\\text{m/s}^2$, how long is it in the air and how far does it land from the base?
-
-**Step 1 — Treat the vertical motion separately.** The initial vertical velocity is zero, so
-
-$\\Delta y = \\tfrac{1}{2} g t^2 \\Rightarrow 20 = \\tfrac{1}{2}(10) t^2 = 5 t^2$
-
-**Step 2 — Solve for the time of flight.**
-
-$t^2 = \\frac{20}{5} = 4 \\Rightarrow t = 2\\;\\text{s}$
-
-**Step 3 — Use the horizontal motion (constant velocity).**
-
-$x = v_x t = (5)(2) = 10\\;\\text{m}$
-
-The ball lands $10\\;\\text{m}$ from the base after $2\\;\\text{s}$. Key MCAT insight: the horizontal speed has NO effect on the fall time — vertical and horizontal motions are independent.`
-    },
-    {
       id: 'pm1-quiz1',
       type: 'multiple-choice' as const,
       content: `**Kinematics** 🎯`,
@@ -82,10 +61,40 @@ The ball lands $10\\;\\text{m}$ from the base after $2\\;\\text{s}$. Key MCAT in
           },
           {
             question: `For horizontal projectile motion (ignoring air resistance), the horizontal acceleration is:`,
-            options: [`0`, `$g$`, `$g\\sin\\theta$`, `Depends on mass`],
+            options: [`$0$`, `$g$`, `$g\\sin\\theta$`, `Depends on mass`],
             correctAnswer: 0,
             explanation: `With no horizontal net force, $a_x = 0$, so the horizontal velocity stays constant.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'pm1-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Horizontal Projectile off a Cliff
+
+A ball rolls off a $20\\;\\text{m}$ high table with a horizontal speed of $5\\;\\text{m/s}$. Using $g = 10\\;\\text{m/s}^2$, how long is it in the air and how far does it land from the base?
+
+**Step 1 — Treat the vertical motion separately.** The initial vertical velocity is zero, so
+
+$\\Delta y = \\tfrac{1}{2} g t^2 \\Rightarrow 20 = \\tfrac{1}{2}(10) t^2 = 5 t^2$
+
+**Step 2 — Solve for the time of flight.**
+
+$t^2 = \\frac{20}{5} = 4 \\Rightarrow t = 2\\;\\text{s}$
+
+**Step 3 — Use the horizontal motion (constant velocity).**
+
+$x = v_x t = (5)(2) = 10\\;\\text{m}$
+
+The ball lands $10\\;\\text{m}$ from the base after $2\\;\\text{s}$. Key MCAT insight: the horizontal speed has NO effect on the fall time — vertical and horizontal motions are independent.`
+    },
+    {
+      id: 'pm1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Horizontal Projectile off a Cliff** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A car accelerates uniformly from rest at $3\\;\\text{m/s}^2$ for $4\\;\\text{s}$. The distance traveled is:`,
             options: [`24 m`, `12 m`, `48 m`, `6 m`],

@@ -14,9 +14,12 @@ export const mcatSociologyPart6Data = {
 - **Non-material culture:** ideas, beliefs, values, **norms**, language, symbols.
 - **Values** (abstract ideals) vs. **norms** (rules for behavior) vs. **symbols** (anything carrying shared meaning) vs. **language** (the carrier of culture).
 - **Cultural lag:** non-material culture (laws, ethics) trails changes in material culture (technology) — e.g., genetic testing outpacing privacy law.
-- **Subculture** (group within a culture, distinct but not opposed) vs. **counterculture** (group actively opposing dominant norms).
-
-### Ethnocentrism vs. Cultural Relativism
+- **Subculture** (group within a culture, distinct but not opposed) vs. **counterculture** (group actively opposing dominant norms).`
+    },
+    {
+      id: 'so6-intro-2',
+      type: 'text' as const,
+      content: `### Ethnocentrism vs. Cultural Relativism
 
 | Concept | Meaning |
 |---------|---------|

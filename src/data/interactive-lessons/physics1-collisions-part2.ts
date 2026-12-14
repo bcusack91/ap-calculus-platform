@@ -200,7 +200,7 @@ $$\\text{Lost} = 330{,}000 - 36{,}000 = 294{,}000 \\text{ J} \\approx 89\\% \\te
       id: 'co2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Perfectly Inelastic** ✅
+**Part Check: Perfectly Inelastic** ✅
       `,
       exercise: {
         questions: [

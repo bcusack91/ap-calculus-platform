@@ -515,7 +515,7 @@ Consider $a_n = 3 - \\dfrac{1}{n}$, whose terms are $2, 2.5, 2.\\overline{6}, 2.
         type: 'text' as const,
         content: `## Convergence and Divergence
 
-$$\\lim_{n\\to\\infty} a_n = L \\quad\\text{means the terms get and stay arbitrarily close to } L.$$
+$\\lim_{n\\to\\infty} a_n = L$ means the terms get and stay arbitrarily close to $L$.
 
 - If the limit is a finite number $L$, the sequence **converges to $L$**.
 - If the terms grow without bound, oscillate, or otherwise fail to settle, the sequence **diverges**.
@@ -758,7 +758,7 @@ Which technique is the natural first move for each limit?`,
         type: 'text' as const,
         content: `# 🔢 Introduction to Sequences
 
-**Part 7 of 7 — Mixed Practice & Exit Quiz**
+**Part 7 of 7 — Mixed Practice & Part Check**
 
 ---
 
@@ -822,7 +822,7 @@ You can now (1) read sequence notation, (2) move between explicit and recursive 
       {
         id: 'seq7-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

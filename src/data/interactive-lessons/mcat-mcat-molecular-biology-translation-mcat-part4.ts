@@ -23,9 +23,12 @@ Transcription sets the menu; translational control sets the serving speed: fast 
    - **Transferrin receptor** mRNA (iron import): IREs in the **3' UTR** — bound IRP protects the mRNA from degradation → MORE receptor when iron is low. High iron releases IRP → mRNA degraded.
    - Same protein, opposite outcomes, decided purely by WHERE the element sits: 5' UTR occupancy blocks initiation; 3' UTR occupancy controls stability.
 3. **miRNA/RNAi**: small RNAs guide silencing complexes to complementary mRNA 3' UTRs — translational repression or cleavage. (Exploited experimentally as knockdown — biotechnology lesson.)
-4. **mRNA half-life, poly-A tail length**: additional dials — regulation does not end at the promoter.
-
-<!-- yield:low -->
+4. **mRNA half-life, poly-A tail length**: additional dials — regulation does not end at the promoter.`
+    },
+    {
+      id: 'tln4-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - Short upstream open reading frames (uORFs) in the 5' UTR are another dial: they capture scanning ribosomes before the main start codon.
 <!-- /yield -->
 
@@ -58,6 +61,36 @@ Selectivity rule: antibiotics exploit the 70S vs 80S difference — but remember
 - **Pulse-chase**: label newly made protein briefly, chase, and follow — separates synthesis rate (pulse intensity) from degradation rate (chase decay).`
     },
     {
+      id: 'tln4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Translational Control & Integration** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `During viral infection, a cellular kinase phosphorylates eIF2, the initiation factor that delivers initiator tRNA. The consequence for the infected cell is:`,
+            options: [`Selective destruction of viral mRNAs`, `Enhanced translation of all cellular mRNAs`, `Global shutdown of translation initiation`, `Increased transcription of viral genes`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `Viruses are obligate parasites of host ribosomes, so the cell's scorched-earth defense (via a kinase activated by double-stranded RNA) is to disable its OWN initiation: phosphorylated eIF2 cannot be recycled to deliver initiator tRNA, and bulk protein synthesis stops — viral synthesis included. It is the same eIF2 lever cells pull during starvation and unfolded-protein stress: one global brake, many hands on it. Note the specificity trade-off: the cell sacrifices its own translation too.`
+          },
+          {
+            question: `Researchers insert an iron response element (IRE) into the 5' UTR of a luciferase reporter mRNA expressed from a constant promoter. In cells grown in LOW iron, compared with high-iron cells, the reporter shows:`,
+            options: [`Less protein, with mRNA level unchanged`, `More protein, as IRP shields the mRNA from decay`, `Less protein and less mRNA, as transcription drops`, `No change, since luciferase itself binds no iron`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `In low iron, IRP is free to bind IREs; parked in a 5' UTR it blocks scanning ribosomes, so less luciferase is made from an unchanged pool of mRNA — the ferritin pattern, transplanted onto a new gene. Shielding mRNA from decay is what IRP does at 3' UTR IREs (the TfR pattern), so predicting more protein assigns the wrong position. IRP acts on the mRNA, not the promoter, so transcription and mRNA level do not fall. The reporter's own chemistry is irrelevant: the element, not the encoded protein, confers iron control.`
+          },
+          {
+            question: `A patient on long-term aminoglycoside therapy develops hearing loss attributed to mitochondrial dysfunction in cochlear hair cells. Aminoglycosides can injure mitochondria because:`,
+            options: [`Mitochondria import the drug and convert it to a DNA crosslinker`, `Mitochondrial ribosomes resemble bacterial 70S ribosomes`, `The drug inhibits the 80S cytosolic ribosome`, `Aminoglycosides chelate iron needed by the electron transport chain`],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `The selective-toxicity wall between 70S and 80S ribosomes has a documented breach: mitochondrial ribosomes descend from bacterial ancestors and retain drug-sensitive features (certain mitochondrial rRNA variants heighten susceptibility — maternally inherited aminoglycoside deafness). High-energy tissues with limited regeneration — cochlear hair cells, renal tubules — show the damage first. One evolutionary fact, a predictable drug side effect.`
+          }
+        ]
+      }
+    },
+    {
       id: 'tln4-worked',
       type: 'text' as const,
       content: `### Worked Example — The Iron Passage, End to End
@@ -74,9 +107,12 @@ Researchers treat cultured cells with an iron chelator (desferrioxamine) or with
 
 **(b) Mechanism.** Low iron leaves IRP iron-free and able to clamp the IRE hairpin in ferritin's 5' UTR, physically blocking 40S scanning.
 
-**(c) Flat mRNA.** The transcript sits intact but unread, so the amount of ferritin mRNA does not change.
-
-**Problem 2.** With the chelator, TfR protein and TfR mRNA both go UP, yet the TfR gene's transcription rate is constant.
+**(c) Flat mRNA.** The transcript sits intact but unread, so the amount of ferritin mRNA does not change.`
+    },
+    {
+      id: 'tln4-worked-2',
+      type: 'text' as const,
+      content: `**Problem 2.** With the chelator, TfR protein and TfR mRNA both go UP, yet the TfR gene's transcription rate is constant.
 
 - **(a)** What sets an mRNA's steady-state level?
 - **(b)** With synthesis constant, what must have changed?
@@ -114,32 +150,11 @@ This exact class of mutation (in the related L-ferritin IRE) causes hereditary h
 **(c) The check.** Regulation questions resolve to teleology backed by mechanism: state the mechanism, then confirm the direction makes physiological sense. If your predicted direction serves no purpose, re-check which UTR you assigned.`
     },
     {
-      id: 'tln4-quiz1',
+      id: 'tln4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Translational Control & Integration** 🎯`,
+      content: `**Quick check: Problem 2** 🎯`,
       exercise: {
         questions: [
-          {
-            question: `During viral infection, a cellular kinase phosphorylates eIF2, the initiation factor that delivers initiator tRNA. The consequence for the infected cell is:`,
-            options: [`Selective destruction of viral mRNAs`, `Enhanced translation of all cellular mRNAs`, `Global shutdown of translation initiation`, `Increased transcription of viral genes`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `Viruses are obligate parasites of host ribosomes, so the cell's scorched-earth defense (via a kinase activated by double-stranded RNA) is to disable its OWN initiation: phosphorylated eIF2 cannot be recycled to deliver initiator tRNA, and bulk protein synthesis stops — viral synthesis included. It is the same eIF2 lever cells pull during starvation and unfolded-protein stress: one global brake, many hands on it. Note the specificity trade-off: the cell sacrifices its own translation too.`
-          },
-          {
-            question: `Researchers insert an iron response element (IRE) into the 5' UTR of a luciferase reporter mRNA expressed from a constant promoter. In cells grown in LOW iron, compared with high-iron cells, the reporter shows:`,
-            options: [`Less protein, with mRNA level unchanged`, `More protein, as IRP shields the mRNA from decay`, `Less protein and less mRNA, as transcription drops`, `No change, since luciferase itself binds no iron`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `In low iron, IRP is free to bind IREs; parked in a 5' UTR it blocks scanning ribosomes, so less luciferase is made from an unchanged pool of mRNA — the ferritin pattern, transplanted onto a new gene. Shielding mRNA from decay is what IRP does at 3' UTR IREs (the TfR pattern), so predicting more protein assigns the wrong position. IRP acts on the mRNA, not the promoter, so transcription and mRNA level do not fall. The reporter's own chemistry is irrelevant: the element, not the encoded protein, confers iron control.`
-          },
-          {
-            question: `A patient on long-term aminoglycoside therapy develops hearing loss attributed to mitochondrial dysfunction in cochlear hair cells. Aminoglycosides can injure mitochondria because:`,
-            options: [`Mitochondria import the drug and convert it to a DNA crosslinker`, `Mitochondrial ribosomes resemble bacterial 70S ribosomes`, `The drug inhibits the 80S cytosolic ribosome`, `Aminoglycosides chelate iron needed by the electron transport chain`],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `The selective-toxicity wall between 70S and 80S ribosomes has a documented breach: mitochondrial ribosomes descend from bacterial ancestors and retain drug-sensitive features (certain mitochondrial rRNA variants heighten susceptibility — maternally inherited aminoglycoside deafness). High-energy tissues with limited regeneration — cochlear hair cells, renal tubules — show the damage first. One evolutionary fact, a predictable drug side effect.`
-          },
           {
             question: `In a polysome-profiling experiment, insulin treatment shifts a specific mRNA from the light monosome fractions into heavy polysome fractions, while the total amount of that mRNA is unchanged. The correct conclusion is that insulin:`,
             options: [`Increased transcription of the gene's mRNA`, `Stabilized the existing mRNA against decay`, `Induced degradation of the encoded protein`, `Increased translational efficiency of the mRNA`],

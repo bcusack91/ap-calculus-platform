@@ -1,3 +1,5 @@
+import { forceTimeFig } from './physics1-figures'
+
 export const physics1MomentumAndImpulsePart4Data = {
   topicSlug: 'momentum-and-impulse',
   sections: [
@@ -43,6 +45,7 @@ For any $F$-vs-$t$ graph:
     {
       id: 'mi4-example-graphs',
       type: 'text' as const,
+      figure: forceTimeFig,
       content: `
 ## Example: Rectangular Force Pulse
 
@@ -191,7 +194,7 @@ This is why peak forces in collisions can be enormous even though the average fo
       id: 'mi4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Force-Time Graphs** ✅
+**Part Check: Force-Time Graphs** ✅
       `,
       exercise: {
         questions: [

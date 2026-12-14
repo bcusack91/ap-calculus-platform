@@ -193,7 +193,7 @@ Give exact values. Write $\\pi$ as \`pi\`, e.g. \`5pi/4\` or \`4pi\`.
       id: 'p1-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

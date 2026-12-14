@@ -1,3 +1,5 @@
+import { atomXLevelsFig } from './chem-figures'
+
 export const chemAtomicSpectraPart4Data = {
   topicSlug: 'atomic-spectra',
   sections: [
@@ -22,6 +24,7 @@ export const chemAtomicSpectraPart4Data = {
     },
     {
       id: 'as4-series',
+      figure: atomXLevelsFig,
       type: 'text' as const,
       content: `
 ## 📊 Reading an Energy-Level Diagram
@@ -197,7 +200,7 @@ Use the energy levels of atom X and $h = 6.626 \\times 10^{-34}$ J·s, $c = 3.00
     {
       id: 'as4-exit',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz — Diagrams & Regions** ✅`,
+      content: `**Part Check: Diagrams & Regions** ✅`,
       exercise: {
         questions: [
           {

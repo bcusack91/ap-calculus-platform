@@ -26,7 +26,7 @@ Exponents appear frequently on the ACT. Know these rules cold:
       content: `
 ## Square Roots & Simplifying
 
-$$\\sqrt{a} \\text{ is the non-negative number whose square is } a.$$
+$\\sqrt{a}$ is the non-negative number whose square is $a$.
 
 **Perfect squares to memorise:** $1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144$
 

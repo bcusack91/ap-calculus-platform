@@ -53,6 +53,28 @@ Notice that apostrophe here means a figure of speech, not the punctuation mark.
 `
     },
     {
+      id: 'englitpo3-toolkit-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `A speaker says, "Though the doctors came, and though the prayers were said, and though the neighbors brought their bread, he died." The sentence is best described as`,
+            options: [
+              `cumulative, setting the main clause first and then adding detail`,
+              `periodic, holding back the main clause to land on a hard ending`,
+              `an apostrophe, addressing someone absent or something not human`,
+              `a rhetorical question that challenges the listener to answer it`
+            ],
+            correctAnswer: 1,
+            explanation: `The main clause "he died" is held until the end after three "though" clauses, which is a periodic sentence; the delay builds suspense toward the blunt fact. A cumulative sentence would put the main clause first, the reverse of this order.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitpo3-milton',
       type: 'text' as const,
       content: `
@@ -76,7 +98,12 @@ John Milton was completely blind by about 1652. In this sonnet the speaker worri
 > They also serve who only stand and wait.
 >
 > — John Milton, "When I consider how my light is spent," written c. 1655, published 1673 (text from Palgrave's *Golden Treasury*, 1861)
-
+`
+    },
+    {
+      id: 'englitpo3-milton-2',
+      type: 'text' as const,
+      content: `
 ### A Worked Reading of the Syntax
 
 **Step 1: Find the main clause.** The poem opens with "When I consider ...," a subordinate clause. More clauses pile on: "how my light is spent," "that one talent ... Lodged with me useless," "though my soul more bent / To serve." The main clause, "I fondly ask," does not arrive until **line 8**. This is a periodic sentence stretched across seven and a half lines.
@@ -163,7 +190,12 @@ John Donne's Holy Sonnet is one long **apostrophe**. The speaker addresses Death
 > And death shall be no more; death, thou shalt die.
 >
 > — John Donne, Holy Sonnet X ("Death be not proud"), published 1633
-
+`
+    },
+    {
+      id: 'englitpo3-donne-2',
+      type: 'text' as const,
+      content: `
 ### A Worked Reading of the Syntax
 
 | Line(s) | Syntax | What it shows about the speaker |

@@ -626,7 +626,7 @@ The three questions below pull from all of it. Take your time, watch your signs,
       {
         id: 'pld5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

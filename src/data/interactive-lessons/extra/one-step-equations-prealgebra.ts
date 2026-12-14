@@ -735,7 +735,7 @@ Translate each sentence to a one-step equation and solve. Enter just the number.
       {
         id: 'ose5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

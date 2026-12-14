@@ -213,7 +213,7 @@ To find the reaction to any force:
       id: 'nt1-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Action-Reaction Pairs** ✅
+**Part Check: Action-Reaction Pairs** ✅
       `,
       exercise: {
         questions: [

@@ -1,3 +1,5 @@
+import { meiosisIFig } from './bio-figures'
+
 export const bioMeiosisPart2Data = {
   topicSlug: 'meiosis-genetic-diversity',
   sections: [
@@ -109,6 +111,7 @@ Chromosomes arrive at the poles, nuclear envelopes may re-form, and the cytoplas
     },
     {
       id: 'meio2-worked',
+      figure: meiosisIFig,
       type: 'text' as const,
       content: `
 ### Worked Example: Tracking the 2n = 4 Cell Through Meiosis I

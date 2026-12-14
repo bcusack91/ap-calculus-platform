@@ -18,9 +18,12 @@ Goffman analyzed everyday interaction with theater's vocabulary. People perform 
 - **Front stage**: where the performance runs and the audience watches; behavior conforms to the role's script (the server's cheerful table manner).
 - **Back stage**: audience excluded; the performer drops the script, rehearses, and repairs (the kitchen, where the server vents). Defined RELATIVE to an audience: the kitchen is front stage for the head chef.
 - Teams perform together and keep each other's secrets; a **performance disruption** (the doctor visibly panicking) threatens the shared definition, so audiences TACTFULLY help repair it.
-- **Face-work**: maintaining one's own and others' claimed social value; embarrassment marks a failed performance.
-
-### Emotion as Managed Labor
+- **Face-work**: maintaining one's own and others' claimed social value; embarrassment marks a failed performance.`
+    },
+    {
+      id: 'grp3-intro-2',
+      type: 'text' as const,
+      content: `### Emotion as Managed Labor
 
 **Feeling rules** specify what one SHOULD feel (grief at funerals, joy at weddings); **emotional labor** is managing feelings as part of paid work — flight attendants manufacturing warmth, medical staff manufacturing calm. Chronic mismatch between felt and required emotion predicts burnout — a favorite bridge to health passages.
 
@@ -34,9 +37,42 @@ A **network** is the web of ties linking actors; its structure carries consequen
 
 - **Strong ties** (close friends/family): dense, redundant — everyone knows everyone and the same information circulates.
 - **Weak ties** (acquaintances): sparse BRIDGES between clusters. Granovetter's "strength of weak ties": novel information — job leads especially — flows disproportionately through weak ties, because strong-tie clusters already share what they know.
-- Network position is capital: brokers who bridge otherwise separate clusters control information flow (this is social capital's plumbing, connecting to the stratification lesson).
-
-<!-- yield:low -->
+- Network position is capital: brokers who bridge otherwise separate clusters control information flow (this is social capital's plumbing, connecting to the stratification lesson).`
+    },
+    {
+      id: 'grp3-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Dramaturgy, Networks & Bureaucracy** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A funeral director maintains solemn composure with grieving families, then jokes casually with colleagues in the preparation room, where families never enter. Goffman would describe the preparation room as:`,
+            options: [`A total institution`, `The back stage`, `An out-group`, `A reference group`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Regions are defined by audience access: with families (the audience) present, the director performs the solemn front-stage role; the preparation room excludes that audience, permitting out-of-character behavior and performance maintenance. Note the relativity — if the boss visited the preparation room, it would become front stage for THAT audience. The other terms belong to different frameworks entirely.`
+          },
+          {
+            question: `A flight attendant reports that she no longer merely fakes warmth toward difficult passengers but actively conjures sympathetic thoughts until she genuinely feels warm — yet after years of this she feels estranged from her own emotions. Hochschild would classify her technique and her risk as:`,
+            options: [`Surface acting; self-estrangement and burnout`, `Impression management; role exit`, `Informational influence; deindividuation`, `Deep acting; self-estrangement and burnout`],
+            correctAnswer: 3,
+            yield: 'LOW',
+            explanation: `Inducing the required feeling itself — rather than just arranging the outward display — is deep acting, the more thorough form of emotional labor. Hochschild's central warning is exactly the reported outcome: chronically manufacturing feelings for an employer can estrange workers from their own emotional signals and feed burnout. Surface acting is the display-only strategy she moved beyond.`
+          },
+          {
+            question: `In job-search studies, new positions are disproportionately found through acquaintances rather than close friends. The structural explanation is that:`,
+            options: [`Weak ties bridge clusters, carrying non-redundant job information`, `Acquaintances feel more obligation to help than friends do`, `Close friends actively withhold job information as competition`, `Strong ties transmit information more slowly per interaction`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Granovetter's argument is structural, not motivational: strong-tie clusters are dense and redundant, so their information pool is shared and stale; weak ties are the bridges into other clusters where different information circulates. Friends are typically MORE willing to help — they simply know the same openings you do. Speed per interaction is not the operative variable; novelty of the reachable information is.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'grp3-intro-3',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - The gaps such brokers span are called **structural holes** (Burt).
 <!-- /yield -->
 
@@ -90,9 +126,35 @@ The two halves of this part are one story: bureaucracies script front-stage perf
 
 **(b) Working as designed.** Impersonal proceduralism, a written-records requirement, and hierarchy all function AS DESIGNED, yet produce an outcome everyone recognizes as irrational.
 
-**(c) Structural.** Staff AGREED the scan was needed and still could not act; the block lay in the rule system. This is the Weberian pathology answer, not "employee laziness" — the individuals follow the system faithfully.
-
-**Problem 3.** Another note: "Nurses say the official transfer protocol takes hours, so experienced nurses call friends on other floors to arrange transfers informally; new nurses without such contacts wait for the paperwork."
+**(c) Structural.** Staff AGREED the scan was needed and still could not act; the block lay in the rule system. This is the Weberian pathology answer, not "employee laziness" — the individuals follow the system faithfully.`
+    },
+    {
+      id: 'grp3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Reading a Hospital Through Both Lenses** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A benefits clerk denies an application because one signature sits in the wrong box, although the applicant is present, indisputably eligible, and could sign correctly on the spot. The clerk agrees it is absurd but says rules forbid on-site corrections. This scenario BEST illustrates:`,
+            options: [`Charismatic authority overriding written procedure`, `The iron law of oligarchy concentrating agency power`, `Goal displacement, with rules treated as ends`, `Social loafing, withholding effort behind the rules`],
+            correctAnswer: 2,
+            yield: 'MEDIUM',
+            explanation: `The rule (correct signatures ensure valid applications) exists to serve a goal (benefits to the eligible); enforcing it here defeats that goal while the clerk complies faithfully — the definition of goal displacement, a structural pathology of rule-governed impersonality. No elite capture (oligarchy), personal magnetism, or effort-withholding is involved; the clerk is working exactly as the system directs.`
+          },
+          {
+            question: `A grassroots organization founded on radical internal democracy grows to 200,000 members; a decade later, a small permanent staff sets the agenda, controls information, and runs uncontested elections. Michels would say this outcome:`,
+            options: [`Proves the founders secretly wanted power`, `Resulted from groupthink among ordinary members`, `Could have been avoided by stronger shared values`, `Illustrates the iron law of oligarchy`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Michels's claim is structural inevitability, not hidden motive: coordinating a mass organization requires full-time delegation, which concentrates expertise, information, and agenda control in the delegates — who then entrench. Because the mechanism is organizational scale itself, ideals and values do not immunize; that is what makes the "law" iron. Member psychology such as groupthink (a cohesive group suppressing dissent to keep unanimity) is not the engine.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'grp3-worked-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Another note: "Nurses say the official transfer protocol takes hours, so experienced nurses call friends on other floors to arrange transfers informally; new nurses without such contacts wait for the paperwork."
 
 - **(a)** What is doing the organization's real work here?
 - **(b)** What is the stratifying consequence?
@@ -115,50 +177,6 @@ The two halves of this part are one story: bureaucracies script front-stage perf
 **(b) Redundancy.** Family and close friends form one dense, redundant cluster: they hear what the patient hears, so they rarely hold news the patient lacks.
 
 **(c) Bridges.** Support-group acquaintances bridge to OTHER clusters (other patients, other clinics), where unseen trial news circulates. The explanation is structural, not a matter of who cares more.`
-    },
-    {
-      id: 'grp3-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Dramaturgy, Networks & Bureaucracy** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A funeral director maintains solemn composure with grieving families, then jokes casually with colleagues in the preparation room, where families never enter. Goffman would describe the preparation room as:`,
-            options: [`A total institution`, `The back stage`, `An out-group`, `A reference group`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Regions are defined by audience access: with families (the audience) present, the director performs the solemn front-stage role; the preparation room excludes that audience, permitting out-of-character behavior and performance maintenance. Note the relativity — if the boss visited the preparation room, it would become front stage for THAT audience. The other terms belong to different frameworks entirely.`
-          },
-          {
-            question: `A flight attendant reports that she no longer merely fakes warmth toward difficult passengers but actively conjures sympathetic thoughts until she genuinely feels warm — yet after years of this she feels estranged from her own emotions. Hochschild would classify her technique and her risk as:`,
-            options: [`Surface acting; self-estrangement and burnout`, `Impression management; role exit`, `Informational influence; deindividuation`, `Deep acting; self-estrangement and burnout`],
-            correctAnswer: 3,
-            yield: 'LOW',
-            explanation: `Inducing the required feeling itself — rather than just arranging the outward display — is deep acting, the more thorough form of emotional labor. Hochschild's central warning is exactly the reported outcome: chronically manufacturing feelings for an employer can estrange workers from their own emotional signals and feed burnout. Surface acting is the display-only strategy she moved beyond.`
-          },
-          {
-            question: `In job-search studies, new positions are disproportionately found through acquaintances rather than close friends. The structural explanation is that:`,
-            options: [`Weak ties bridge clusters, carrying non-redundant job information`, `Acquaintances feel more obligation to help than friends do`, `Close friends actively withhold job information as competition`, `Strong ties transmit information more slowly per interaction`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Granovetter's argument is structural, not motivational: strong-tie clusters are dense and redundant, so their information pool is shared and stale; weak ties are the bridges into other clusters where different information circulates. Friends are typically MORE willing to help — they simply know the same openings you do. Speed per interaction is not the operative variable; novelty of the reachable information is.`
-          },
-          {
-            question: `A benefits clerk denies an application because one signature sits in the wrong box, although the applicant is present, indisputably eligible, and could sign correctly on the spot. The clerk agrees it is absurd but says rules forbid on-site corrections. This scenario BEST illustrates:`,
-            options: [`Charismatic authority overriding written procedure`, `The iron law of oligarchy concentrating agency power`, `Goal displacement, with rules treated as ends`, `Social loafing, withholding effort behind the rules`],
-            correctAnswer: 2,
-            yield: 'MEDIUM',
-            explanation: `The rule (correct signatures ensure valid applications) exists to serve a goal (benefits to the eligible); enforcing it here defeats that goal while the clerk complies faithfully — the definition of goal displacement, a structural pathology of rule-governed impersonality. No elite capture (oligarchy), personal magnetism, or effort-withholding is involved; the clerk is working exactly as the system directs.`
-          },
-          {
-            question: `A grassroots organization founded on radical internal democracy grows to 200,000 members; a decade later, a small permanent staff sets the agenda, controls information, and runs uncontested elections. Michels would say this outcome:`,
-            options: [`Proves the founders secretly wanted power`, `Resulted from groupthink among ordinary members`, `Could have been avoided by stronger shared values`, `Illustrates the iron law of oligarchy`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Michels's claim is structural inevitability, not hidden motive: coordinating a mass organization requires full-time delegation, which concentrates expertise, information, and agenda control in the delegates — who then entrench. Because the mechanism is organizational scale itself, ideals and values do not immunize; that is what makes the "law" iron. Member psychology such as groupthink (a cohesive group suppressing dissent to keep unanimity) is not the engine.`
-          }
-        ]
-      }
     },
     {
       id: 'grp3-summary',

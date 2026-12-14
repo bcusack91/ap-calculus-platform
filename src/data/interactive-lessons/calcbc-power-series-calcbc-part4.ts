@@ -21,7 +21,7 @@ Memorize these — they're the building blocks:
 | $\\ln(1+x)$ | $\\sum_{n=1}^\\infty \\frac{(-1)^{n+1} x^n}{n}$ | $(-1, 1]$ |
 | $\\arctan x$ | $\\sum_{n=0}^\\infty \\frac{(-1)^n x^{2n+1}}{2n+1}$ | $[-1, 1]$ |
 
-$$\\boxed{\\text{Most AP power series problems reduce to manipulating these six.}}$$
+**Most AP power series problems reduce to manipulating these six.**
 
 > **AP Tip:** You'll often need to find a series by relating the function to one of these through substitution, differentiation, or integration.`
     },

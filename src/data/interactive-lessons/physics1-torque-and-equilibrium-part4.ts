@@ -1,3 +1,5 @@
+import { beamCableFig } from './physics1-figures'
+
 export const physics1TorqueAndEquilibriumPart4Data = {
   topicSlug: 'torque-and-equilibrium',
   sections: [
@@ -43,6 +45,7 @@ An object can satisfy one condition without the other:
     {
       id: 'te4-strategy',
       type: 'text' as const,
+      figure: beamCableFig,
       content: `
 ## Problem-Solving Strategy
 
@@ -162,7 +165,7 @@ $$2T = 200 \\Rightarrow T = 100 \\text{ N}$$
       id: 'te4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Static Equilibrium** ✅
+**Part Check: Static Equilibrium** ✅
       `,
       exercise: {
         questions: [

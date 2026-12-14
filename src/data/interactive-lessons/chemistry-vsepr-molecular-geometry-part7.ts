@@ -240,7 +240,7 @@ AP Chemistry FRQs often ask you to:
     {
       id: 'vg-7-8',
       type: 'multiple-choice',
-      title: 'Final Exit Quiz — AP Exam Ready',
+      title: 'Part Check: AP Exam Ready',
       content: 'Final comprehensive check. Get these right and you\'re AP exam ready!',
       exercise: {
         questions: [

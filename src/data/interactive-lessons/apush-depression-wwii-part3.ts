@@ -45,7 +45,12 @@ Hoover gave this campaign speech at Madison Square Garden in New York two weeks 
 | "centralization of government" | Warns that federal economic power threatens local self-government |
 
 **Sourcing point:** This speech came a year **before** the crash. It explains why Hoover later resisted direct federal relief: he was acting on long-held principles, not simply ignoring suffering.
-
+      `
+    },
+    {
+      id: 'apushdep3-hoover-2',
+      type: 'text' as const,
+      content: `
 ## Source 2: Huey Long, "Carry Out the Command of the Lord" (February 5, 1934)
 
 Long, a Louisiana senator who had backed Roosevelt in 1932, turned against him as too timid. He had this appeal printed in the *Congressional Record* to launch his Share Our Wealth societies.
@@ -125,7 +130,12 @@ Roosevelt closed his reelection campaign in the same arena where Hoover had prai
 | **Point of view** | A president who had moved left since 1933 and now cast himself as the enemy of concentrated wealth |
 
 Three days later Roosevelt won 46 of 48 states and about 61 percent of the popular vote.
-
+      `
+    },
+    {
+      id: 'apushdep3-fdr-2',
+      type: 'text' as const,
+      content: `
 ## Source 4: Roosevelt's Second Inaugural Address (January 20, 1937)
 
 > "I see one-third of a nation ill-housed, ill-clad, ill-nourished. It is not in despair that I paint you that picture. I paint it for you in hope—because the Nation, seeing and understanding the injustice in it, proposes to paint it out."
@@ -181,7 +191,12 @@ The CED calls the New Deal's political effect a "long-term political realignment
 | **African Americans** (outside the South, where most could vote) | Relief programs, Eleanor Roosevelt's support, and the "Black Cabinet." In 1932 most Black voters still backed the party of Lincoln; by 1936 a large majority voted for Roosevelt | Southern Democrats blocked anti-lynching bills, and Roosevelt would not risk their votes |
 | **White Southerners** | Traditional Democratic loyalty and farm programs | Opposed any challenge to segregation |
 | **Farmers** | AAA payments and rural electrification | AAA payments often went to landowners, while tenants and sharecroppers were pushed off the land |
-
+      `
+    },
+    {
+      id: 'apushdep3-coalition-2',
+      type: 'text' as const,
+      content: `
 ### Who Gained Least?
 
 - **African Americans:** Social Security initially excluded agricultural and domestic workers, the jobs most Black Southerners held; many relief programs were segregated or paid less in the South.

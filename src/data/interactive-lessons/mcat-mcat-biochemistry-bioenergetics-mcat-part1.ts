@@ -57,6 +57,36 @@ An endergonic step is driven by pairing it with an exergonic one sharing a commo
 Glutamate + NH$_3$ → glutamine has $\\Delta G^{\\circ\\prime} = +14$ kJ/mol. Coupled to ATP hydrolysis (−30.5): net $\\approx -16$ kJ/mol, spontaneous. The mechanism is a phosphorylated intermediate (glutamyl-phosphate), not "heat from ATP."`
     },
     {
+      id: 'be1-quiz1',
+      type: 'multiple-choice' as const,
+      content: `**Free Energy & ATP** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `Which compound can phosphorylate ADP to ATP directly in a substrate-level phosphorylation?`,
+            options: [`Glucose-6-phosphate`, `Phosphoenolpyruvate`, `AMP`, `Glycerol-3-phosphate`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `Only compounds with MORE negative phosphoryl-transfer free energy than ATP can donate a phosphate to ADP. PEP (~−62 kJ/mol) qualifies — pyruvate kinase uses it in glycolysis. Glucose-6-phosphate (~−14) sits below ATP on the ladder and cannot.`
+          },
+          {
+            question: `For a reaction at equilibrium inside a test tube, $\\Delta G$ equals:`,
+            options: [`$\\Delta G^{\\circ\\prime}$`, `Zero`, `$-RT\\ln K_{eq}$`, `$+RT\\ln Q$`],
+            correctAnswer: 1,
+            yield: 'HIGH',
+            explanation: `At equilibrium there is no net driving force in either direction: $\\Delta G = 0$ (and $Q = K_{eq}$). $\\Delta G^{\\circ\\prime}$ is generally nonzero — $-RT\\ln K_{eq}$ is the formula for $\\Delta G^{\\circ\\prime}$ (standard conditions), not for the actual $\\Delta G$ at equilibrium, which is zero.`
+          },
+          {
+            question: `During the first seconds of a sprint, muscle ATP levels barely drop even though ATP consumption spikes. The molecule most responsible is:`,
+            options: [`Creatine phosphate via creatine kinase`, `Glucose-6-phosphate via hexokinase`, `NADH via the electron transport chain`, `cAMP via protein kinase A`],
+            correctAnswer: 0,
+            yield: 'MEDIUM',
+            explanation: `Creatine phosphate's transfer potential (~−43 kJ/mol) exceeds ATP's, so creatine kinase rapidly transfers its phosphate to ADP, buffering ATP for the first several seconds until glycolysis and oxidative phosphorylation ramp up.`
+          }
+        ]
+      }
+    },
+    {
       id: 'be1-worked-examples',
       type: 'text' as const,
       content: `### Worked Examples — Free-Energy Reasoning
@@ -83,9 +113,35 @@ Glutamate + NH$_3$ → glutamine has $\\Delta G^{\\circ\\prime} = +14$ kJ/mol. C
 
 **(b) Actual free energy.** With $-12$ kJ/mol from (a): $\\Delta G = +7.5 + (-12) \\approx -4.5$ kJ/mol, so the step runs forward despite its positive $\\Delta G^{\\circ\\prime}$.
 
-**(c) The turning point.** $\\Delta G = 0$ when $Q = K_{eq}$. At about 6 kJ/mol per factor of 10 (Problem 1), $+7.5$ kJ/mol is about 1.25 factors of 10, so $K_{eq} \\approx 10^{-1.25} \\approx 0.06$. Above that ratio $\\Delta G > 0$ and the step runs in reverse.
-
-**Problem 3.** Hexokinase couples glucose + P$_i$ → glucose-6-phosphate ($\\Delta G^{\\circ\\prime} = +13.8$ kJ/mol) to ATP hydrolysis ($\\Delta G^{\\circ\\prime} = -30.5$ kJ/mol).
+**(c) The turning point.** $\\Delta G = 0$ when $Q = K_{eq}$. At about 6 kJ/mol per factor of 10 (Problem 1), $+7.5$ kJ/mol is about 1.25 factors of 10, so $K_{eq} \\approx 10^{-1.25} \\approx 0.06$. Above that ratio $\\Delta G > 0$ and the step runs in reverse.`
+    },
+    {
+      id: 'be1-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Free-Energy Reasoning** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A reaction has $\\Delta G^{\\circ\\prime} = +5$ kJ/mol yet proceeds forward continuously in cells. The best explanation is that:`,
+            options: [`An enzyme changes the reaction's equilibrium constant`, `The cell keeps the product-to-reactant ratio low`, `Heat absorbed from the surroundings offsets the positive $\\Delta G^{\\circ\\prime}$`, `$\\Delta G^{\\circ\\prime}$ was measured incorrectly`],
+            correctAnswer: 1,
+            yield: 'ULTRA_HIGH',
+            explanation: `$\\Delta G = \\Delta G^{\\circ\\prime} + RT\\ln Q$. If downstream enzymes constantly consume the product, $Q$ stays small, $RT\\ln Q$ is strongly negative, and actual $\\Delta G < 0$. Enzymes never alter $K_{eq}$, and absorbed heat cannot offset a positive $\\Delta G^{\\circ\\prime}$, which already accounts for enthalpy ($\\Delta H$).`
+          },
+          {
+            question: `ATP hydrolysis is strongly exergonic for all of the following reasons EXCEPT:`,
+            options: [`Relief of electrostatic repulsion between phosphate groups`, `Resonance stabilization of the released inorganic phosphate`, `Better solvation of the products than of ATP`, `Energy released as the phosphoanhydride bond breaks`],
+            correctAnswer: 3,
+            yield: 'MEDIUM',
+            explanation: `Breaking any bond always REQUIRES energy; the net energy release comes from forming more stable, better-solvated, resonance-stabilized products with less charge repulsion. The idea that energy is "stored in the bond" and released when it breaks is the classic misconception the MCAT tests.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'be1-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 3.** Hexokinase couples glucose + P$_i$ → glucose-6-phosphate ($\\Delta G^{\\circ\\prime} = +13.8$ kJ/mol) to ATP hydrolysis ($\\Delta G^{\\circ\\prime} = -30.5$ kJ/mol).
 
 - **(a)** What is the net $\\Delta G^{\\circ\\prime}$ of the coupled reaction?
 - **(b)** Do the two reactions actually happen separately in the cell?
@@ -108,50 +164,6 @@ Glutamate + NH$_3$ → glutamine has $\\Delta G^{\\circ\\prime} = +14$ kJ/mol. C
 **(b) Kinetics.** The reaction has an enormous activation barrier — glucose is kinetically stable. "Spontaneous" means thermodynamically downhill, timescale unspecified.
 
 **(c) Enzymes and small steps.** Cells lower the barrier with enzymes and release the energy in many small controlled steps, capturing portions as ATP and reduced carriers. Any answer choice inferring rate from $\\Delta G$ (or an equilibrium shift from an enzyme) is wrong.`
-    },
-    {
-      id: 'be1-quiz1',
-      type: 'multiple-choice' as const,
-      content: `**Free Energy & ATP** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: `A reaction has $\\Delta G^{\\circ\\prime} = +5$ kJ/mol yet proceeds forward continuously in cells. The best explanation is that:`,
-            options: [`An enzyme changes the reaction's equilibrium constant`, `The cell keeps the product-to-reactant ratio low`, `Heat absorbed from the surroundings offsets the positive $\\Delta G^{\\circ\\prime}$`, `$\\Delta G^{\\circ\\prime}$ was measured incorrectly`],
-            correctAnswer: 1,
-            yield: 'ULTRA_HIGH',
-            explanation: `$\\Delta G = \\Delta G^{\\circ\\prime} + RT\\ln Q$. If downstream enzymes constantly consume the product, $Q$ stays small, $RT\\ln Q$ is strongly negative, and actual $\\Delta G < 0$. Enzymes never alter $K_{eq}$, and absorbed heat cannot offset a positive $\\Delta G^{\\circ\\prime}$, which already accounts for enthalpy ($\\Delta H$).`
-          },
-          {
-            question: `Which compound can phosphorylate ADP to ATP directly in a substrate-level phosphorylation?`,
-            options: [`Glucose-6-phosphate`, `Phosphoenolpyruvate`, `AMP`, `Glycerol-3-phosphate`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `Only compounds with MORE negative phosphoryl-transfer free energy than ATP can donate a phosphate to ADP. PEP (~−62 kJ/mol) qualifies — pyruvate kinase uses it in glycolysis. Glucose-6-phosphate (~−14) sits below ATP on the ladder and cannot.`
-          },
-          {
-            question: `For a reaction at equilibrium inside a test tube, $\\Delta G$ equals:`,
-            options: [`$\\Delta G^{\\circ\\prime}$`, `Zero`, `$-RT\\ln K_{eq}$`, `$+RT\\ln Q$`],
-            correctAnswer: 1,
-            yield: 'HIGH',
-            explanation: `At equilibrium there is no net driving force in either direction: $\\Delta G = 0$ (and $Q = K_{eq}$). $\\Delta G^{\\circ\\prime}$ is generally nonzero — $-RT\\ln K_{eq}$ is the formula for $\\Delta G^{\\circ\\prime}$ (standard conditions), not for the actual $\\Delta G$ at equilibrium, which is zero.`
-          },
-          {
-            question: `ATP hydrolysis is strongly exergonic for all of the following reasons EXCEPT:`,
-            options: [`Relief of electrostatic repulsion between phosphate groups`, `Resonance stabilization of the released inorganic phosphate`, `Better solvation of the products than of ATP`, `Energy released as the phosphoanhydride bond breaks`],
-            correctAnswer: 3,
-            yield: 'MEDIUM',
-            explanation: `Breaking any bond always REQUIRES energy; the net energy release comes from forming more stable, better-solvated, resonance-stabilized products with less charge repulsion. The idea that energy is "stored in the bond" and released when it breaks is the classic misconception the MCAT tests.`
-          },
-          {
-            question: `During the first seconds of a sprint, muscle ATP levels barely drop even though ATP consumption spikes. The molecule most responsible is:`,
-            options: [`Creatine phosphate via creatine kinase`, `Glucose-6-phosphate via hexokinase`, `NADH via the electron transport chain`, `cAMP via protein kinase A`],
-            correctAnswer: 0,
-            yield: 'MEDIUM',
-            explanation: `Creatine phosphate's transfer potential (~−43 kJ/mol) exceeds ATP's, so creatine kinase rapidly transfers its phosphate to ADP, buffering ATP for the first several seconds until glycolysis and oxidative phosphorylation ramp up.`
-          }
-        ]
-      }
     },
     {
       id: 'be1-summary',

@@ -1,3 +1,5 @@
+import { amplificationFig } from './bio-figures'
+
 export const bioCellCommPart4Data = {
   topicSlug: 'cell-communication-signaling',
   sections: [
@@ -94,6 +96,7 @@ The ligand is the "first messenger." A **second messenger** is a small, non-prot
     },
     {
       id: 'cell4-epinephrine',
+      figure: amplificationFig,
       type: 'text' as const,
       content: `
 ### Worked example: the epinephrine pathway in a liver cell, step by step

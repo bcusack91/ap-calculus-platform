@@ -601,7 +601,7 @@ Rain (in): Mar = 4, Apr = 6, May = 3.
       {
         id: 'lg5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson. Use the temperature data: 8 AM = 60°F, 10 AM = 66°F, 12 PM = 72°F, 2 PM = 70°F, 4 PM = 64°F.`,
         exercise: {

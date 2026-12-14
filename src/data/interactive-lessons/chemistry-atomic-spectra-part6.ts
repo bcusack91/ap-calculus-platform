@@ -146,7 +146,7 @@ This matches the binding energy of hydrogen\'s 1s electron, 13.6 eV (that is, $2
     {
       id: 'as6-exit',
       type: 'multiple-choice' as const,
-      content: `**Exit Quiz — Workshop Wrap-Up** ✅`,
+      content: `**Part Check: Workshop Wrap-Up** ✅`,
       exercise: {
         questions: [
           {

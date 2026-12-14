@@ -599,7 +599,7 @@ You can now (1) read slope and intercept from $y = mx + b$, (2) write a line fro
       {
         id: 'wle5-exit-quiz',
         type: 'multiple-choice' as const,
-        content: `**Exit Quiz** ✅
+        content: `**Part Check** ✅
 
 Answer all three to finish the lesson.`,
         exercise: {

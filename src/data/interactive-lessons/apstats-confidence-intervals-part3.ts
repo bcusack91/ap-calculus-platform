@@ -1,8 +1,11 @@
+import { tVersusZFig } from './stats-figures'
+
 export const apStatsConfIntPart3Data = {
   topicSlug: 'confidence-intervals-apstats',
   sections: [
     {
       id: 'apstats-confidenceintervals-p3-intro',
+      figure: tVersusZFig,
       type: 'text' as const,
       content: `# 📊 One-Sample T-Interval for Means
 
@@ -203,7 +206,7 @@ A random sample of 25 test scores: $\\bar{x} = 82$, $s = 10$. Build a 95% CI. Us
       id: 'apstats-confidenceintervals-p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — One-Sample $t$-Interval** ✅
+**Part Check: One-Sample $t$-Interval** ✅
       `,
       exercise: {
         questions: [

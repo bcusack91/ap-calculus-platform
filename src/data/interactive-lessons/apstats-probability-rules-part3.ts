@@ -1,8 +1,11 @@
+import { marblesTreeFig } from './stats-figures'
+
 export const apStatsProbabilityPart3Data = {
   topicSlug: 'probability-rules-apstats',
   sections: [
     {
       id: 'apstats-probability-rules-p3-intro',
+      figure: marblesTreeFig,
       type: 'text' as const,
       content: `# 🔢 Multiplication Rule
 
@@ -176,7 +179,7 @@ $$P(\\text{at least one 6}) = 1 - P(\\text{no 6s}) = 1 - \\left(\\frac{5}{6}\\ri
       id: 'apstats-probability-rules-p3-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Multiplication Rule** ✅
+**Part Check: Multiplication Rule** ✅
       `,
       exercise: {
         questions: [

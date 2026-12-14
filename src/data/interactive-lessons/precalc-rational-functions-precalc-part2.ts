@@ -20,7 +20,7 @@ Asymptotes are invisible boundary lines that a rational function's graph approac
 
 Factor the numerator and denominator fully, then compare how many times $(x - c)$ appears in each.
 
-$$\\boxed{\\text{VA at } x = c \\iff (x - c) \\text{ remains in the denominator after all common factors are canceled}}$$
+**VA at $x = c \\iff (x - c)$ remains in the denominator after all common factors are canceled**
 
 In CED language: $x = c$ is a **vertical asymptote** when the multiplicity of $c$ as a zero of the denominator is **greater** than its multiplicity as a zero of the numerator. If the numerator's multiplicity is **at least as large**, the factor cancels completely and $x = c$ is a **hole** instead (Part 3).
 
@@ -198,7 +198,7 @@ Equivalently, $\\lim_{x \\to \\pm\\infty}\\left[f(x) - (x + 2)\\right] = 0$: the
       id: 'p2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Asymptotes** ✅
+**Part Check: Asymptotes** ✅
       `,
       exercise: {
         questions: [

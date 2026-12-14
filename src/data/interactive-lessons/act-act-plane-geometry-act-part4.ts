@@ -131,7 +131,7 @@ Triangle ABC is inscribed in a circle, and AB is a diameter of length 20. If AC 
           },
           {
             question: 'Segment PT is tangent to a circle with center O at point T. The radius of the circle is 8, and PO = 17. What is the length of PT?',
-            options: ['9', '15', '25', '$\\sqrt{353}$'],
+            options: ['$9$', '$15$', '$25$', '$\\sqrt{353}$'],
             correctAnswer: 1,
             explanation: `A tangent is perpendicular to the radius at the point of tangency, so triangle PTO has a right angle at T with hypotenuse PO: $PT = \\sqrt{289 - 64} = 15$ (8-15-17). The value $\\sqrt{353}$ adds the squares, treating PO as a leg. The values 9 and 25 subtract and add the lengths without the Pythagorean theorem.`
           }
@@ -185,13 +185,13 @@ Triangle ABC is inscribed in a circle, and AB is a diameter of length 20. If AC 
         questions: [
           {
             question: 'A square is inscribed in a circle of radius 4, so that all four vertices of the square lie on the circle. What is the area of the square?',
-            options: ['16', '32', '64', '$16\\pi$'],
+            options: ['$16$', '$32$', '$64$', '$16\\pi$'],
             correctAnswer: 1,
             explanation: `The square's diagonal is a diameter, 8, so the side is $\\frac{8}{\\sqrt{2}} = 4\\sqrt{2}$ and the area is 32 (or $\\frac{8^2}{2}$). Using the diameter 8 as the side gives 64, which is the square drawn around the circle instead. Using the radius 4 as the side gives 16, and $16\\pi$ is the area of the circle.`
           },
           {
             question: 'A circle is inscribed in a square with sides of length 12. What is the area of the region inside the square but outside the circle?',
-            options: ['$144 - 6\\pi$', '$144 - 36\\pi$', '$36\\pi$', '144'],
+            options: ['$144 - 6\\pi$', '$144 - 36\\pi$', '$36\\pi$', '$144$'],
             correctAnswer: 1,
             explanation: `The circle's diameter equals the side, so $r = 6$ and the circle's area is $36\\pi$; the leftover region is $144 - 36\\pi$. Using $\\pi r$ instead of $\\pi r^2$ for the circle gives $144 - 6\\pi$. The value $36\\pi$ is the circle itself, the unshaded part, and 144 is the whole square before the circle is removed.`
           },

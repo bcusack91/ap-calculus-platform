@@ -40,21 +40,6 @@ export const englangRhetoricalSituationWritingPart4Data = {
 - **Synthesis:** letting the sources argue for you. A paragraph that goes from Source A to Source B to Source C, summarizing each, has no line of reasoning of its own.
 - **Rhetorical analysis:** ignoring the context paragraph. That paragraph is the rhetorical situation, and the strongest essays use it in every body paragraph.
 - **Argument:** writing to no one. "Society today" is not an audience; a specific reader with a specific doubt is.
-
-## Mining a Rhetorical Analysis Prompt
-
-Here is a practice prompt written in the AP style (it is not a released exam question):
-
-> *On March 4, 1933, during the Great Depression, Franklin D. Roosevelt delivered his first inaugural address to a nation in which millions were unemployed and banks in many states had closed. The following passages are from that address. Read the passages carefully. Write an essay that analyzes the rhetorical choices Roosevelt makes to establish confidence in his leadership.*
-
-| Prompt words | What they tell you |
-|---|---|
-| "March 4, 1933... Great Depression... banks in many states had closed" | **Context and exigence**: a crisis that demands immediate words |
-| "first inaugural address" | **Occasion**: a new president speaking for the first time as president, so trust is not yet earned |
-| "to a nation" | **Audience**: the whole public, frightened and divided in its loyalties |
-| "to establish confidence in his leadership" | **Purpose**: the prompt names it, so every claim in your essay should connect back to it |
-
-> ⚠️ When the prompt names the writer's purpose, do not invent a different one. Your thesis can sharpen the purpose ("confidence that the government will finally act"), but it should not replace it.
 `
     },
     {
@@ -102,6 +87,48 @@ Here is a practice prompt written in the AP style (it is not a released exam que
       }
     },
     {
+      id: 'englangr4-essays-2',
+      type: 'text' as const,
+      content: `
+## Mining a Rhetorical Analysis Prompt
+
+Here is a practice prompt written in the AP style (it is not a released exam question):
+
+> *On March 4, 1933, during the Great Depression, Franklin D. Roosevelt delivered his first inaugural address to a nation in which millions were unemployed and banks in many states had closed. The following passages are from that address. Read the passages carefully. Write an essay that analyzes the rhetorical choices Roosevelt makes to establish confidence in his leadership.*
+
+| Prompt words | What they tell you |
+|---|---|
+| "March 4, 1933... Great Depression... banks in many states had closed" | **Context and exigence**: a crisis that demands immediate words |
+| "first inaugural address" | **Occasion**: a new president speaking for the first time as president, so trust is not yet earned |
+| "to a nation" | **Audience**: the whole public, frightened and divided in its loyalties |
+| "to establish confidence in his leadership" | **Purpose**: the prompt names it, so every claim in your essay should connect back to it |
+
+> ⚠️ When the prompt names the writer's purpose, do not invent a different one. Your thesis can sharpen the purpose ("confidence that the government will finally act"), but it should not replace it.
+`
+    },
+    {
+      id: 'englangr4-essays-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which thesis sharpens the Roosevelt prompt's stated purpose without replacing it, as the lesson advises?`,
+            options: [
+              `Roosevelt uses vivid language to persuade Americans that the bankers alone caused the crisis.`,
+              `Roosevelt builds confidence that his government will finally act on the crisis.`,
+              `Roosevelt makes many rhetorical choices in order to establish confidence in his leadership.`,
+              `Roosevelt delivered his first inaugural address on March 4, 1933, during the Great Depression.`
+            ],
+            correctAnswer: 1,
+            explanation: `This thesis keeps the prompt's purpose, confidence, and sharpens it into confidence that the government will act. The thesis about bankers invents a different purpose, which the lesson warns against, and the thesis about "many rhetorical choices" only restates the prompt.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englangr4-thesis',
       type: 'text' as const,
       content: `
@@ -116,7 +143,12 @@ Row A (thesis, 0–1 point) asks for a defensible thesis that analyzes the write
 | "To win the trust of a public worn down by years of failed reassurance, Roosevelt promises candor and recasts fear itself as the nation's real enemy, presenting himself as a leader who will act rather than console." | Yes | Names specific choices, ties them to the purpose, and **situates** them in the audience's condition |
 
 The third thesis does more than earn the point. Its opening clause ("To win the trust of a public worn down...") sets up a line of reasoning that every body paragraph can return to, which is what Row B rewards.
-
+`
+    },
+    {
+      id: 'englangr4-thesis-2',
+      type: 'text' as const,
+      content: `
 ### Student model: a rhetorical analysis introduction that names the situation
 
 > *(1) By March 1933, roughly one American worker in four had no job, and banks in many states had shut their doors. (2) Americans had heard years of assurances that recovery was near, so when Franklin D. Roosevelt rose to give his first inaugural address, his first task was not to announce a program but to be believed. (3) In that address, Roosevelt promises to speak "frankly and boldly," redefines the nation's enemy as "fear itself" rather than economic collapse, and closes by presenting his coming authority as the people's own mandate, choices that persuade a weary public that this government will finally act.*

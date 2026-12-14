@@ -1,3 +1,5 @@
+import { beersLawFig } from './chem-figures'
+
 export const chemMixturesSeparationsPart4Data = {
   topicSlug: 'mixtures-separations',
   sections: [
@@ -68,6 +70,7 @@ When white light passes through a colored solution:
     },
     {
       id: 'mx4-beers-law',
+      figure: beersLawFig,
       type: 'text' as const,
       content: `
 ## 📏 Beer\'s Law (Beer-Lambert Law)
@@ -254,7 +257,7 @@ AP questions often describe a lab mistake and ask whether the calculated concent
       id: 'mx4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Spectroscopy** ✅
+**Part Check: Spectroscopy** ✅
       `,
       exercise: {
         questions: [

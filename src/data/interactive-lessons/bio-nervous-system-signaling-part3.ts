@@ -1,8 +1,11 @@
+import { actionPotentialFig } from './bio-figures'
+
 export const bioNervousSystemSignalingPart3Data = {
   topicSlug: 'nervous-system-signaling',
   sections: [
     {
       id: 'ner3-intro',
+      figure: actionPotentialFig,
       type: 'text' as const,
       content: `# Action Potentials
 

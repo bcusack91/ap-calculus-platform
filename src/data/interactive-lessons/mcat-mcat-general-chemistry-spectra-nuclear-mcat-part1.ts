@@ -66,39 +66,7 @@ $$\\Delta E = 13.6\\left(\\frac{1}{1^2} - \\frac{1}{3^2}\\right) = 13.6 \\times 
 
 $$\\lambda = \\frac{hc}{E} = \\frac{(6.626 \\times 10^{-34})(3.0 \\times 10^8)}{1.94 \\times 10^{-18}} = 1.02 \\times 10^{-7}\\text{ m} = 102\\text{ nm}$$
 
-**(d) Series and region.** The electron ends at $n_f = 1$, so this is the Lyman series; at $102$ nm, shorter than any visible wavelength, it is ultraviolet.
-
-## The Photoelectric Effect
-
-- Light shining on a metal ejects electrons only if each photon carries at least the metal's **work function** $\\Phi$, the minimum energy needed to free an electron from the surface.
-- The **threshold frequency** is $f_0 = \\Phi / h$. Below it, no electrons leave, however bright the light.
-- Above it, the fastest electrons have $KE_{\\max} = hf - \\Phi$. Higher frequency gives faster electrons; brighter light (more photons) gives MORE electrons, not faster ones.
-- This one-photon, one-electron behavior is the evidence that light comes in quanta of energy $hf$.
-
-## Photoelectron Spectroscopy (PES)
-
-PES applies the same idea to every subshell of an atom: it bombards a sample with high-energy photons (UV or X-ray), electrons are ejected, and their **kinetic energy** is measured.
-
-$$KE = h\\nu - BE$$
-
-where $BE$ = binding energy (energy needed to remove the electron from that subshell), the subshell's version of the work function.
-
-**Configuration recap:** an $s$ subshell holds 2 electrons and a $p$ subshell 6; subshells fill in the order $1s, 2s, 2p, 3s, 3p, 4s$; and $[\\text{Ne}]\\, 3s^1$ means the 10 electrons of neon ($1s^2\\, 2s^2\\, 2p^6$) plus one $3s$ electron.
-
-### Interpreting a PES Spectrum
-
-- X-axis: **Binding energy** (increases left to right, or right to left depending on convention — read the axis label!)
-- Y-axis: **Relative number of electrons** (peak area/height)
-- Each peak corresponds to one **subshell**
-- **Core electrons** (inner subshells) have higher binding energy than valence electrons
-- **Peak relative height** ∝ number of electrons in that subshell
-
-**Example — Sodium (Na, $[\\text{Ne}]\\, 3s^1$):**
-- Peaks at high BE: $1s$ (2 electrons), $2s$ (2 electrons), $2p$ (6 electrons)
-- Peak at low BE: $3s$ (1 electron)
-- The $3s$ peak is half the height of $2s$ or $1s$ (only 1 electron vs. 2)
-- The $2p$ peak is 3× the height of $2s$ (6 electrons vs. 2)
-`
+**(d) Series and region.** The electron ends at $n_f = 1$, so this is the Lyman series; at $102$ nm, shorter than any visible wavelength, it is ultraviolet.`
     },
     {
       id: 'as3-quiz1',
@@ -130,6 +98,61 @@ where $BE$ = binding energy (energy needed to remove the electron from that subs
             yield: 'HIGH',
             explanation: `Energy emitted $\\propto |\\Delta E| = 13.6\\left|\\frac{1}{n_f^2} - \\frac{1}{n_i^2}\\right|$. The $n=3\\to 1$ transition: $|1/1 - 1/9| = |8/9|$. The $n=2\\to 1$: $|1/1 - 1/4| = |3/4|$. Since $8/9 > 3/4$, the $3\\to 1$ transition has higher energy. The $4 \\to 2$ line gives only $1/4 - 1/16 = 3/16$, and $5 \\to 4$ just $1/16 - 1/25 = 9/400$: transitions that end higher up release far less. (The ionization limit $n=\\infty \\to 1$ would be highest, but that's not listed.)` 
           },
+          {
+            question: `Hydrogen emits a photon of wavelength 656 nm (red, Balmer series). This corresponds to which transition?`,
+            options: [
+              `$n=2 \\to n=1$`,
+              `$n=3 \\to n=2$`,
+              `$n=4 \\to n=2$`,
+              `$n=4 \\to n=3$`
+            ],
+            correctAnswer: 1,
+            yield: 'MEDIUM',
+            explanation: `The 656 nm (red) line is the H-alpha line, the lowest-energy Balmer transition: $n=3 \\to n=2$. The Balmer series ($n_f = 2$) produces visible-light photons, with 656 nm being the lowest-energy (longest wavelength) visible Balmer line. $n=2 \\to n=1$ ends at $n_f = 1$ (Lyman, ultraviolet, 122 nm); $n=4 \\to n=2$ is a larger Balmer gap, giving the shorter blue-green 486 nm line; and $n=4 \\to n=3$ ends at $n_f = 3$ (Paschen, infrared).`
+          }
+        ]
+      }
+    },
+    {
+      id: 'as3-intro-2',
+      type: 'text' as const,
+      content: `## The Photoelectric Effect
+
+- Light shining on a metal ejects electrons only if each photon carries at least the metal's **work function** $\\Phi$, the minimum energy needed to free an electron from the surface.
+- The **threshold frequency** is $f_0 = \\Phi / h$. Below it, no electrons leave, however bright the light.
+- Above it, the fastest electrons have $KE_{\\max} = hf - \\Phi$. Higher frequency gives faster electrons; brighter light (more photons) gives MORE electrons, not faster ones.
+- This one-photon, one-electron behavior is the evidence that light comes in quanta of energy $hf$.
+
+## Photoelectron Spectroscopy (PES)
+
+PES applies the same idea to every subshell of an atom: it bombards a sample with high-energy photons (UV or X-ray), electrons are ejected, and their **kinetic energy** is measured.
+
+$$KE = h\\nu - BE$$
+
+where $BE$ = binding energy (energy needed to remove the electron from that subshell), the subshell's version of the work function.
+
+**Configuration recap:** an $s$ subshell holds 2 electrons and a $p$ subshell 6; subshells fill in the order $1s, 2s, 2p, 3s, 3p, 4s$; and $[\\text{Ne}]\\, 3s^1$ means the 10 electrons of neon ($1s^2\\, 2s^2\\, 2p^6$) plus one $3s$ electron.
+
+### Interpreting a PES Spectrum
+
+- X-axis: **Binding energy** (increases left to right, or right to left depending on convention — read the axis label!)
+- Y-axis: **Relative number of electrons** (peak area/height)
+- Each peak corresponds to one **subshell**
+- **Core electrons** (inner subshells) have higher binding energy than valence electrons
+- **Peak relative height** ∝ number of electrons in that subshell
+
+**Example — Sodium (Na, $[\\text{Ne}]\\, 3s^1$):**
+- Peaks at high BE: $1s$ (2 electrons), $2s$ (2 electrons), $2p$ (6 electrons)
+- Peak at low BE: $3s$ (1 electron)
+- The $3s$ peak is half the height of $2s$ or $1s$ (only 1 electron vs. 2)
+- The $2p$ peak is 3× the height of $2s$ (6 electrons vs. 2)`
+    },
+    {
+      id: 'as3-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: The Photoelectric Effect** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `In PES, the peak at the **highest binding energy** corresponds to which electrons?`,
             options: [
@@ -220,18 +243,6 @@ You cannot simultaneously know both position and momentum exactly. This is why q
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `$\\lambda = h/mv$. Smaller momentum $= $ longer wavelength. The electron has the smallest mass ($9.1 \\times 10^{-31}$ kg vs. proton's $1.67 \\times 10^{-27}$ kg), so at the same velocity it has ~1800× less momentum → longest wavelength. The proton at $1 \\times 10^7$ m/s has ten times the momentum of the slower proton, so an even shorter wavelength, and the baseball's momentum (about 6 kg·m/s) makes its wavelength immeasurably small.`
-          },
-          {
-            question: `Hydrogen emits a photon of wavelength 656 nm (red, Balmer series). This corresponds to which transition?`,
-            options: [
-              `$n=2 \\to n=1$`,
-              `$n=3 \\to n=2$`,
-              `$n=4 \\to n=2$`,
-              `$n=4 \\to n=3$`
-            ],
-            correctAnswer: 1,
-            yield: 'MEDIUM',
-            explanation: `The 656 nm (red) line is the H-alpha line, the lowest-energy Balmer transition: $n=3 \\to n=2$. The Balmer series ($n_f = 2$) produces visible-light photons, with 656 nm being the lowest-energy (longest wavelength) visible Balmer line. $n=2 \\to n=1$ ends at $n_f = 1$ (Lyman, ultraviolet, 122 nm); $n=4 \\to n=2$ is a larger Balmer gap, giving the shorter blue-green 486 nm line; and $n=4 \\to n=3$ ends at $n_f = 3$ (Paschen, infrared).`
           }
         ]
       }

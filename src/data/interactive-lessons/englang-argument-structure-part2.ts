@@ -111,7 +111,12 @@ Notice that the **audience changes** as the parts change. The proof is addressed
 Lincoln moves chronologically through the signers' votes: the Northwest Territory question in 1784 and 1787, the first Congress's enforcement act in 1789 (signed by President Washington), the Mississippi Territory in 1798, the Louisiana country in 1804, and the Missouri question in 1819–20. Then he totals the record.
 
 > Here, then, we have twenty-three out of our thirty-nine fathers "who framed the government under which we live," who have, upon their official responsibility and their corporal oaths, acted upon the very question which the text affirms they "understood just as well, and even better than we do now;" and twenty-one of them - a clear majority of the whole "thirty-nine" - so acting upon it as to make them guilty of gross political impropriety and willful perjury, if, in their understanding, any proper division between local and federal authority, or anything in the Constitution they had made themselves, and sworn to support, forbade the Federal Government to control as to slavery in the federal territories. Thus the twenty-one acted; and, as actions speak louder than words, so actions, under such responsibility, speak still louder.
-
+`
+    },
+    {
+      id: 'englanga2-confirmation-2',
+      type: 'text' as const,
+      content: `
 ### How the Proof Is Built
 
 | Move | Effect |
@@ -127,6 +132,28 @@ Lincoln reports that two of the twenty-three voted the other way and that sixtee
 
 > 🔑 **AP Connection:** When a Section I question asks about the "function" of a long paragraph of evidence, look at how it **ends**. Lincoln closes the record with a summary and a proverb; the summary is the claim the evidence proves.
 `
+    },
+    {
+      id: 'englanga2-confirmation-check-2',
+      type: 'multiple-choice' as const,
+      content: `
+**Check Your Reading** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `In the final sentence of the quoted passage, the extension "so actions, under such responsibility, speak still louder" builds on the proverb chiefly by`,
+            options: [
+              `implying that the sixteen framers who left no record must have agreed as well`,
+              `admitting that the framers' words and their votes sometimes pointed different ways`,
+              `suggesting that votes cast under oath prove belief better than other deeds`,
+              `shifting attention from the framers' votes to the conduct of Douglas and his allies`
+            ],
+            correctAnswer: 2,
+            explanation: `"Under such responsibility" recalls the "official responsibility" and "corporal oaths" under which the framers voted, so their votes count as even weightier proof than ordinary actions. The sixteen without a record are claimed only as "probably" agreeing, so the sentence does not enlist them.`
+          }
+        ]
+      }
     },
     {
       id: 'englanga2-refutation',

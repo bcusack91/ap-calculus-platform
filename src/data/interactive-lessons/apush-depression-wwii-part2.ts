@@ -41,7 +41,12 @@ The stock market crash of October 1929 (Black Thursday, October 24, and Black Tu
 | **6. Global spiral** | Europe depended on American loans to pay war debts and reparations. When U.S. lending stopped and the **Hawley-Smoot Tariff** (1930) raised rates, other nations retaliated and world trade collapsed |
 
 > 🔑 **AP Connection:** Distinguish the **trigger** (the crash) from the **underlying causes** (overproduction, unequal income, a fragile banking system, international debts). On the AP exam, a causation argument that ranks causes earns more credit than a list.
-
+      `
+    },
+    {
+      id: 'apushdep2-mechanism-2',
+      type: 'text' as const,
+      content: `
 ## The Depression in Numbers, 1929–1945
 
 ### Unemployment Rate (percent of the civilian labor force)
@@ -125,7 +130,12 @@ Herbert Hoover is often remembered as doing nothing. In fact he did more than an
 | **Emergency Relief and Construction Act** | 1932 | Lent states money for relief and public works | Small sums, slowly spent |
 
 Hoover believed that federal handouts would destroy individual initiative and that relief belonged to local governments and private charity. The **Bonus Army** episode of July 1932, when troops under General Douglas MacArthur drove unemployed World War I veterans out of Washington, sealed his defeat. Roosevelt won 42 of 48 states in November 1932.
-
+      `
+    },
+    {
+      id: 'apushdep2-hoover-2',
+      type: 'text' as const,
+      content: `
 ## The First New Deal: The Hundred Days (March 9–June 16, 1933)
 
 | Problem | Response | How It Worked |
@@ -192,19 +202,6 @@ By 1934 the First New Deal had stopped the collapse but not ended hard times. Cr
 | **Wagner Act (NLRA)** | Protected the right to unionize; created the National Labor Relations Board |
 | **Social Security Act** | Old-age insurance, unemployment insurance, aid to dependent children |
 | **Revenue Act ("Wealth Tax")** | Raised top income-tax rates |
-
-### Labor's Breakthrough
-
-The Wagner Act and the new **Congress of Industrial Organizations (CIO)** organized whole industries rather than individual crafts. The **sit-down strike** at General Motors in Flint, Michigan (December 1936–February 1937) won recognition for the United Auto Workers, and U.S. Steel recognized the steelworkers' union in March 1937. Union membership grew from under 3 million in 1933 to nearly 9 million by 1940.
-
-### The New Deal Stalls
-
-1. **Court-packing fight (1937):** Roosevelt's plan to add justices failed in Congress and split Democrats.
-2. **Roosevelt Recession (1937–1938):** Spending cuts and new payroll taxes drove unemployment back up.
-3. **Conservative coalition:** Southern Democrats and Republicans began voting together against new programs. Roosevelt's 1938 attempt to defeat conservative Democrats in primaries mostly failed.
-4. **Last major law:** The **Fair Labor Standards Act** (1938) set a national minimum wage and a 40-hour workweek and restricted child labor.
-
-> 🔑 **AP Connection:** The CED stresses that the New Deal "did not end the Depression" but left lasting **regulatory agencies** and a **political realignment** toward the Democrats among African Americans, union members and urban ethnic voters. Part 3 explores that realignment through sources.
       `
     },
     {
@@ -215,17 +212,6 @@ The Wagner Act and the new **Congress of Industrial Organizations (CIO)** organi
       `,
       exercise: {
         questions: [
-          {
-            question: 'Which of the following best explains why bank failures made the Depression worse after 1930?',
-            options: [
-              'Failed banks lowered interest rates so far that saving no longer paid',
-              'Lost deposits and a shrinking money supply cut spending and prices',
-              'Federal deposit insurance paid out more money than the Treasury could afford',
-              'The Federal Reserve printed money too quickly and caused rapid inflation'
-            ],
-            correctAnswer: 1,
-            explanation: 'As banks failed, savings vanished and the money supply contracted, so spending fell and deflation made debts harder to repay. Federal deposit insurance did not exist until 1933, and the problem was deflation rather than inflation.'
-          },
           {
             question: 'The Second New Deal (1935) differed from the First New Deal (1933) mainly in that it',
             options: [
@@ -247,6 +233,46 @@ The Wagner Act and the new **Congress of Industrial Organizations (CIO)** organi
             ],
             correctAnswer: 1,
             explanation: 'Long\'s Share Our Wealth clubs and the Townsend movement showed the political danger of doing too little, encouraging the wealth tax and Social Security. The Court struck down the NIRA, the conservative coalition opposed them, and work relief expanded under the WPA.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushdep2-pressure-2',
+      type: 'text' as const,
+      content: `
+### Labor's Breakthrough
+
+The Wagner Act and the new **Congress of Industrial Organizations (CIO)** organized whole industries rather than individual crafts. The **sit-down strike** at General Motors in Flint, Michigan (December 1936–February 1937) won recognition for the United Auto Workers, and U.S. Steel recognized the steelworkers' union in March 1937. Union membership grew from under 3 million in 1933 to nearly 9 million by 1940.
+
+### The New Deal Stalls
+
+1. **Court-packing fight (1937):** Roosevelt's plan to add justices failed in Congress and split Democrats.
+2. **Roosevelt Recession (1937–1938):** Spending cuts and new payroll taxes drove unemployment back up.
+3. **Conservative coalition:** Southern Democrats and Republicans began voting together against new programs. Roosevelt's 1938 attempt to defeat conservative Democrats in primaries mostly failed.
+4. **Last major law:** The **Fair Labor Standards Act** (1938) set a national minimum wage and a 40-hour workweek and restricted child labor.
+
+> 🔑 **AP Connection:** The CED stresses that the New Deal "did not end the Depression" but left lasting **regulatory agencies** and a **political realignment** toward the Democrats among African Americans, union members and urban ethnic voters. Part 3 explores that realignment through sources.
+      `
+    },
+    {
+      id: 'apushdep2-applied-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice: Causation and the New Deal** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which of the following best explains why bank failures made the Depression worse after 1930?',
+            options: [
+              'Failed banks lowered interest rates so far that saving no longer paid',
+              'Lost deposits and a shrinking money supply cut spending and prices',
+              'Federal deposit insurance paid out more money than the Treasury could afford',
+              'The Federal Reserve printed money too quickly and caused rapid inflation'
+            ],
+            correctAnswer: 1,
+            explanation: 'As banks failed, savings vanished and the money supply contracted, so spending fell and deflation made debts harder to repay. Federal deposit insurance did not exist until 1933, and the problem was deflation rather than inflation.'
           }
         ]
       }

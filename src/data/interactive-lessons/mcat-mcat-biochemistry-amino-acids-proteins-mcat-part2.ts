@@ -49,47 +49,6 @@ A titration curve for an amino acid shows one **buffering plateau per ionizable 
 - **Ion-exchange chromatography:** choose the column based on the protein's charge at the working pH (next-level detail in Part 4).`
     },
     {
-      id: 'aa2-worked-examples',
-      type: 'text' as const,
-      content: `### Worked Examples — Charge Calculations
-
-**Problem 1.** The tetrapeptide Glu-His-Lys-Ala is at pH 7.4. pKa values: N-terminus 9.0; C-terminus 3.1; Glu side chain 4.3; His side chain 6.0; Lys side chain 10.5.
-
-- **(a)** What charge does each terminus carry?
-- **(b)** What charge does each side chain carry?
-- **(c)** What is the net charge of the peptide?
-
-**(a) The termini.** N-terminus (pKa 9.0): pH < pKa, protonated, **+1**. C-terminus (pKa 3.1): pH > pKa, deprotonated, **−1**. Internal residues add no backbone charges; their carboxyls and amines are tied up in peptide bonds.
-
-**(b) The side chains.** Glu (4.3): pH > pKa, **−1**. His (6.0): pH > pKa, mostly deprotonated, **≈ 0**. Lys (10.5): pH < pKa, **+1**. Ala is nonpolar, **0**.
-
-**(c) Net charge.** Adding the termini from (a) and the side chains from (b): **+1 − 1 − 1 + 0 + 1 ≈ 0**. Only termini and ionizable side chains count.
-
-**Problem 2.** A titration curve of an unknown amino acid shows buffering plateaus at pH 1.8, 6.0, and 9.2.
-
-- **(a)** How many ionizable groups does it have?
-- **(b)** Which amino acid is it likely to be?
-- **(c)** What is its pI?
-
-**(a) Three plateaus.** One plateau per ionizable group means three groups, so the amino acid has an ionizable side chain.
-
-**(b) The middle plateau.** A side-chain pKa near 6.0 points to an imidazole: the unknown is **histidine**, whose tabulated pKa values are about 1.8, 6.0 and 9.2. A mid-range plateau narrows the identity fast: ~6 is His, ~8 is Cys.
-
-**(c) The pI.** His is basic, so average the two HIGHEST pKa values: $(6.0 + 9.2)/2 = 7.6$.
-
-**Problem 3.** Protein A has pI 5.0; protein B has pI 9.0. Electrophoresis is to send them in opposite directions.
-
-- **(a)** What pH range does that require?
-- **(b)** At pH 7, which way does each protein migrate?
-- **(c)** What happens at a pH equal to one protein's pI?
-
-**(a) Between the pIs.** Pick a pH **between** the two pI values, e.g., pH 7. "Between the pIs" is the universal answer for opposite-direction separation.
-
-**(b) At pH 7.** Protein A: pH 7 > pI 5.0, net negative, migrates to the anode. Protein B: pH 7 < pI 9.0, net positive, migrates to the cathode.
-
-**(c) At one pI.** That protein has no net charge and simply stays put while the other migrates.`
-    },
-    {
       id: 'aa2-quiz1',
       type: 'multiple-choice' as const,
       content: `**pKa, Buffers & pI** 🎯`,
@@ -115,7 +74,60 @@ A titration curve for an amino acid shows one **buffering plateau per ionizable 
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `For acidic amino acids, average the two LOWEST pKa values — the ones flanking the species with zero net charge. Averaging all three or the wrong pair is the classic trap.`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'aa2-worked-examples',
+      type: 'text' as const,
+      content: `### Worked Examples — Charge Calculations
+
+**Problem 1.** The tetrapeptide Glu-His-Lys-Ala is at pH 7.4. pKa values: N-terminus 9.0; C-terminus 3.1; Glu side chain 4.3; His side chain 6.0; Lys side chain 10.5.
+
+- **(a)** What charge does each terminus carry?
+- **(b)** What charge does each side chain carry?
+- **(c)** What is the net charge of the peptide?
+
+**(a) The termini.** N-terminus (pKa 9.0): pH < pKa, protonated, **+1**. C-terminus (pKa 3.1): pH > pKa, deprotonated, **−1**. Internal residues add no backbone charges; their carboxyls and amines are tied up in peptide bonds.
+
+**(b) The side chains.** Glu (4.3): pH > pKa, **−1**. His (6.0): pH > pKa, mostly deprotonated, **≈ 0**. Lys (10.5): pH < pKa, **+1**. Ala is nonpolar, **0**.
+
+**(c) Net charge.** Adding the termini from (a) and the side chains from (b): **+1 − 1 − 1 + 0 + 1 ≈ 0**. Only termini and ionizable side chains count.`
+    },
+    {
+      id: 'aa2-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** A titration curve of an unknown amino acid shows buffering plateaus at pH 1.8, 6.0, and 9.2.
+
+- **(a)** How many ionizable groups does it have?
+- **(b)** Which amino acid is it likely to be?
+- **(c)** What is its pI?
+
+**(a) Three plateaus.** One plateau per ionizable group means three groups, so the amino acid has an ionizable side chain.
+
+**(b) The middle plateau.** A side-chain pKa near 6.0 points to an imidazole: the unknown is **histidine**, whose tabulated pKa values are about 1.8, 6.0 and 9.2. A mid-range plateau narrows the identity fast: ~6 is His, ~8 is Cys.
+
+**(c) The pI.** His is basic, so average the two HIGHEST pKa values: $(6.0 + 9.2)/2 = 7.6$.
+
+**Problem 3.** Protein A has pI 5.0; protein B has pI 9.0. Electrophoresis is to send them in opposite directions.
+
+- **(a)** What pH range does that require?
+- **(b)** At pH 7, which way does each protein migrate?
+- **(c)** What happens at a pH equal to one protein's pI?
+
+**(a) Between the pIs.** Pick a pH **between** the two pI values, e.g., pH 7. "Between the pIs" is the universal answer for opposite-direction separation.
+
+**(b) At pH 7.** Protein A: pH 7 > pI 5.0, net negative, migrates to the anode. Protein B: pH 7 < pI 9.0, net positive, migrates to the cathode.
+
+**(c) At one pI.** That protein has no net charge and simply stays put while the other migrates.`
+    },
+    {
+      id: 'aa2-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Charge Calculations** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A protein with pI = 8.5 is placed in a buffer at pH 6.0 and subjected to electrophoresis. It will:`,
             options: [`Migrate toward the cathode, because it is net positive`, `Migrate toward the anode, because it is net negative`, `Not migrate, because pH is below pI`, `Precipitate immediately, because it is at its pI`],

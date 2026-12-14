@@ -1,3 +1,5 @@
+import { glucoseOvershootFig } from './bio-figures'
+
 export const bioFeedbackPart2Data = {
   topicSlug: 'feedback-mechanisms',
   sections: [
@@ -77,6 +79,7 @@ Reptiles, amphibians and most fish are **ectotherms**: their body temperature de
     },
     {
       id: 'bio-feedback-mechanisms-p2-s4-glucose',
+      figure: glucoseOvershootFig,
       type: 'text' as const,
       content: `
 ### System 2: Blood glucose — two hormones, one set point

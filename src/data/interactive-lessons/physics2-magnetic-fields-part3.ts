@@ -155,16 +155,16 @@ A proton ($m = 1.67 \\times 10^{-27}$ kg, $q = 1.6 \\times 10^{-19}$ C) moves at
       id: 'mf3-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Particles in Magnetic Fields** ✅
+**Part Check: Particles in Magnetic Fields** ✅
       `,
       exercise: {
         questions: [
           {
             question: 'A proton and a deuteron (twice the proton mass, same charge) enter the same magnetic field with the same speed. The ratio of their radii $r_d/r_p$ is:',
             options: [
-              '1/2',
-              '1',
-              '2',
+              '$1/2$',
+              '$1$',
+              '$2$',
               '$\\sqrt{2}$'
             ],
             correctAnswer: 2,

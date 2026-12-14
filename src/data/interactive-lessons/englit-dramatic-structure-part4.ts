@@ -107,7 +107,12 @@ All quotations below are from F. Storr's translation (Loeb Library, 1912).
 > The curse I laid on others fall on me.
 
 Every word turns against the speaker. He curses the murderer and then curses himself if the murderer shares his house. A few lines later he vows to avenge Laius "As though he were my sire." The audience knows the story; Oedipus does not.
-
+`
+    },
+    {
+      id: 'englitdr4-oedipus-2',
+      type: 'text' as const,
+      content: `
 ### 2. The warning he cannot hear
 
 The blind prophet Teiresias tells him the truth outright: "I say thou art the murderer of the man / Whose murderer thou pursuest." When Oedipus mocks his blindness, Teiresias answers: "thou hast eyes, / Yet see'st not in what misery thou art fallen." Sight and blindness become the play's central irony: the blind man sees; the king with eyes does not.
@@ -199,6 +204,28 @@ You do not have to choose one on the exam. But catharsis is never "a happy endin
 `
     },
     {
+      id: 'englitdr4-quiz2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Which statement about catharsis is most accurate?`,
+            options: [
+              `It is the hero's final victory over the villain of the play.`,
+              `It names the reversal in which a hero's fortune turns to ruin.`,
+              `It refers to the audience's release or clarifying of pity and fear.`,
+              `It is the opening scene in which the conflict is established.`
+            ],
+            correctAnswer: 2,
+            explanation: `Catharsis describes what happens in the audience: the purging, refining or clarifying of pity and fear. A reversal is peripeteia, the opening is the exposition, and tragedy does not end in the hero's victory.`
+          }
+        ]
+      }
+    },
+    {
       id: 'englitdr4-othello',
       type: 'text' as const,
       content: `
@@ -225,7 +252,34 @@ His last long speech is his attempt to shape how he will be remembered:
 > — William Shakespeare, *Othello*, Act 5, scene 2
 
 Is this full recognition? Readers disagree, and that disagreement is useful for an essay. He admits his error ("loved not wisely") but also claims he was "not easily jealous," which the play's middle acts may not support. An argument that he **half** recognizes himself, seeing his folly but not his own capacity for jealousy, accounts for the tension in the speech.
-
+`
+    },
+    {
+      id: 'englitdr4-quiz2-2',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Practice** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: `Othello's description of himself as "one not easily jealous, but being wrought, / Perplex'd in the extreme" can best be read as`,
+            options: [
+              `a half-recognition, owning folly yet excusing his nature`,
+              `a full confession that he planned Desdemona's death from the start`,
+              `proof that Iago forced him to act against his will by witchcraft`,
+              `an ironic joke that shows he never cared for Desdemona at all`
+            ],
+            correctAnswer: 0,
+            explanation: `He owns his folly but claims he was "not easily jealous," a self-description the play's middle acts call into question, so the recognition is partial. He did not plan her death from the start, witchcraft is not at issue, and the speech is grief-stricken, not joking.`
+          }
+        ]
+      }
+    },
+    {
+      id: 'englitdr4-othello-2',
+      type: 'text' as const,
+      content: `
 ### Common Misconceptions
 
 - **"The tragic hero must be a villain who deserves his fate."** Aristotle rules out the "utter villain"; the hero's misfortune must be partly unmerited.
@@ -236,7 +290,7 @@ Is this full recognition? Readers disagree, and that disagreement is useful for 
 `
     },
     {
-      id: 'englitdr4-quiz2',
+      id: 'englitdr4-quiz2-3',
       type: 'multiple-choice' as const,
       content: `
 **AP-Style Practice** 🎯
@@ -253,28 +307,6 @@ Is this full recognition? Readers disagree, and that disagreement is useful for 
             ],
             correctAnswer: 1,
             explanation: `Pity needs misfortune that is partly unmerited and fear needs a hero "like ourselves," so the hero must be good but fallible. Aristotle says a villain's fall would satisfy the moral sense rather than offend it, and a perfectly good man's fall would merely shock; his argument rests on the emotions tragedy should produce, not on audience taste.`
-          },
-          {
-            question: `Othello's description of himself as "one not easily jealous, but being wrought, / Perplex'd in the extreme" can best be read as`,
-            options: [
-              `a half-recognition, owning folly yet excusing his nature`,
-              `a full confession that he planned Desdemona's death from the start`,
-              `proof that Iago forced him to act against his will by witchcraft`,
-              `an ironic joke that shows he never cared for Desdemona at all`
-            ],
-            correctAnswer: 0,
-            explanation: `He owns his folly but claims he was "not easily jealous," a self-description the play's middle acts call into question, so the recognition is partial. He did not plan her death from the start, witchcraft is not at issue, and the speech is grief-stricken, not joking.`
-          },
-          {
-            question: `Which statement about catharsis is most accurate?`,
-            options: [
-              `It is the hero's final victory over the villain of the play.`,
-              `It names the reversal in which a hero's fortune turns to ruin.`,
-              `It refers to the audience's release or clarifying of pity and fear.`,
-              `It is the opening scene in which the conflict is established.`
-            ],
-            correctAnswer: 2,
-            explanation: `Catharsis describes what happens in the audience: the purging, refining or clarifying of pity and fear. A reversal is peripeteia, the opening is the exposition, and tragedy does not end in the hero's victory.`
           }
         ]
       }

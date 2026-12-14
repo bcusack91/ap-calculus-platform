@@ -136,7 +136,7 @@ const questions: EntranceQuizQuestion[] = [
   {
     id: 'pt-ent-6a',
     question: 'Which of these species has the largest radius?',
-    options: ['Cl', '$S^{2-}$', 'S', '$Cl^-$'],
+    options: ['Cl', '$S^{2-}$', '$S$', '$Cl^-$'],
     correctIndex: 1,
     explanation: 'Anions are larger than their parent atoms, so the two anions beat the two atoms. $S^{2-}$ and $Cl^-$ both have 18 electrons, and $S^{2-}$ has one fewer proton pulling on them, so it is the largest.',
     partNumber: 6,

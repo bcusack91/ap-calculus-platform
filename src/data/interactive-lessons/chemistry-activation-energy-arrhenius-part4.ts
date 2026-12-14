@@ -1,3 +1,5 @@
+import { mbCatalystVsTempFig } from './chem-figures'
+
 export const chemActivationEnergyArrheniusPart4Data = {
   topicSlug: 'activation-energy-arrhenius',
   sections: [
@@ -108,6 +110,7 @@ For the same sample at two temperatures, $T_1$ and $T_2$ with $T_2 > T_1$:
     },
     {
       id: 'ae4-temp-vs-catalyst',
+      figure: mbCatalystVsTempFig,
       type: 'text' as const,
       content: `
 ## 📌 Temperature vs. Catalyst on the Same Graph
@@ -221,7 +224,7 @@ AP free-response questions often ask you to "explain, in terms of collisions" wh
       id: 'ae4-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Maxwell-Boltzmann Distributions** ✅
+**Part Check: Maxwell-Boltzmann Distributions** ✅
       `,
       exercise: {
         questions: [

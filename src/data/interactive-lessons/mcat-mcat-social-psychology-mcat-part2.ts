@@ -57,34 +57,7 @@ We weigh three kinds of information to decide internal vs. external:
 
 **(c) Attribution.** Situational (external). High consistency, high consensus and high distinctiveness mean the gym is noisy, not that "Dev complains about everything."
 
-**(d) The contrast.** Dispositional (internal). High consistency with LOW consensus and LOW distinctiveness points to Dev himself.
-
-**Problem 2.** Tom trips on a sidewalk. An onlooker thinks, "He's clumsy." Tom thinks, "That sidewalk is uneven."
-
-- **(a)** Is the onlooker's explanation dispositional or situational, and which bias does it show?
-- **(b)** Is Tom's own explanation dispositional or situational?
-- **(c)** Which bias names the mismatch between the two explanations?
-- **(d)** Why do actor and observer explain the same trip differently?
-
-**(a) The onlooker.** Dispositional: the trip is blamed on a trait (clumsiness) while the sidewalk is ignored. That is the fundamental attribution error.
-
-**(b) Tom.** Situational: he blames the uneven sidewalk.
-
-**(c) The mismatch.** Actor–observer bias: the observer attributes the act to disposition, the actor attributes it to the situation.
-
-**(d) Why.** We have access to our own situational pressures but see others mainly as actors, so we over-attribute their behavior internally.
-
-**Problem 3.** Some people assume a patient with lung disease "must have smoked and brought it on themselves," even without evidence.
-
-- **(a)** Is this explanation of the illness dispositional or situational?
-- **(b)** Which attribution bias is at work?
-- **(c)** Why does this bias matter in medicine?
-
-**(a) Type of attribution.** Dispositional: the illness is blamed on the patient's own choices, with no evidence about the actual cause.
-
-**(b) The bias.** The just-world hypothesis: assuming people get the outcomes they deserve leads to victim blaming.
-
-**(c) Why it matters.** It fuels stigma (e.g., toward patients with addiction, obesity or HIV), worsening care and adherence. The MCAT links attribution biases to health disparities and the patient–provider relationship.`
+**(d) The contrast.** Dispositional (internal). High consistency with LOW consensus and LOW distinctiveness points to Dev himself.`
     },
     {
       id: 'sp2-quiz1',
@@ -115,6 +88,36 @@ We weigh three kinds of information to decide internal vs. external:
           }
         ]
       }
+    },
+    {
+      id: 'sp2-worked-examples-2',
+      type: 'text' as const,
+      content: `**Problem 2.** Tom trips on a sidewalk. An onlooker thinks, "He's clumsy." Tom thinks, "That sidewalk is uneven."
+
+- **(a)** Is the onlooker's explanation dispositional or situational, and which bias does it show?
+- **(b)** Is Tom's own explanation dispositional or situational?
+- **(c)** Which bias names the mismatch between the two explanations?
+- **(d)** Why do actor and observer explain the same trip differently?
+
+**(a) The onlooker.** Dispositional: the trip is blamed on a trait (clumsiness) while the sidewalk is ignored. That is the fundamental attribution error.
+
+**(b) Tom.** Situational: he blames the uneven sidewalk.
+
+**(c) The mismatch.** Actor–observer bias: the observer attributes the act to disposition, the actor attributes it to the situation.
+
+**(d) Why.** We have access to our own situational pressures but see others mainly as actors, so we over-attribute their behavior internally.
+
+**Problem 3.** Some people assume a patient with lung disease "must have smoked and brought it on themselves," even without evidence.
+
+- **(a)** Is this explanation of the illness dispositional or situational?
+- **(b)** Which attribution bias is at work?
+- **(c)** Why does this bias matter in medicine?
+
+**(a) Type of attribution.** Dispositional: the illness is blamed on the patient's own choices, with no evidence about the actual cause.
+
+**(b) The bias.** The just-world hypothesis: assuming people get the outcomes they deserve leads to victim blaming.
+
+**(c) Why it matters.** It fuels stigma (e.g., toward patients with addiction, obesity or HIV), worsening care and adherence. The MCAT links attribution biases to health disparities and the patient–provider relationship.`
     },
     {
       id: 'sp2-summary',

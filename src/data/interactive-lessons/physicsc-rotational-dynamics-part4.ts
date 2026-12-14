@@ -1,3 +1,5 @@
+import { clayRodFig } from './physicsc-mech-figures'
+
 export const physCRotationPart4Data = {
   topicSlug: "rotational-dynamics-physics-c",
   sections: [
@@ -36,6 +38,7 @@ A system that changes shape (a skater pulling in her arms) changes $I$, so $\\om
     {
       id: 'physicsc-rotational-dynamics-p4-worked',
       type: 'text' as const,
+      figure: clayRodFig,
       content: `
 ## Worked Example — Clay Ball Sticks to a Rod
 
@@ -45,11 +48,11 @@ A system that changes shape (a skater pulling in her arms) changes $I$, so $\\om
 
 **Step 2 — Angular momentum before.** Only the clay moves; it travels perpendicular to the rod at $r = 0.40$ m from the axle:
 
-$L_i = mvr = (0.10)(6.0)(0.40) = 0.24$ $kg\\cdot m^{2}/s$
+$L_i = mvr = (0.10)(6.0)(0.40) = 0.24$ $\\text{kg·m}^{2}/\\text{s}$
 
 **Step 3 — Rotational inertia after.**
 
-$I_f = \\frac{1}{12}ML^2 + mr^2 = \\frac{1}{12}(1.2)(0.80)^2 + (0.10)(0.40)^2 = 0.064 + 0.016 = 0.080$ $kg\\cdot m^{2}$
+$I_f = \\frac{1}{12}ML^2 + mr^2 = \\frac{1}{12}(1.2)(0.80)^2 + (0.10)(0.40)^2 = 0.064 + 0.016 = 0.080$ $\\text{kg·m}^{2}$
 
 **Step 4 — Solve.**
 
@@ -65,7 +68,7 @@ $\\omega_f = \\frac{L_i}{I_f} = \\frac{0.24}{0.080} = 3.0$ rad/s ✅
       exercise: {
         questions: [
           {
-            question: "A student on a frictionless rotating stool has $I = 3.0$ $kg\\cdot m^{2}$ and spins at $2.0$ rad/s. She pulls in her arms so that $I = 1.2$ $kg\\cdot m^{2}$. Her new angular speed is:",
+            question: "A student on a frictionless rotating stool has $I = 3.0$ $\\text{kg·m}^{2}$ and spins at $2.0$ rad/s. She pulls in her arms so that $I = 1.2$ $\\text{kg·m}^{2}$. Her new angular speed is:",
             options: ["$0.80$ rad/s", "$5.0$ rad/s", "$3.2$ rad/s", "$2.0$ rad/s"],
             correctAnswer: 1,
             explanation: "No external torque acts about the axis, so $I_i\\omega_i = I_f\\omega_f$: $\\omega_f = (3.0)(2.0)/1.2 = 5.0$ rad/s. Keeping kinetic energy constant instead gives the incorrect 3.2 rad/s."
@@ -81,7 +84,7 @@ $\\omega_f = \\frac{L_i}{I_f} = \\frac{0.24}{0.080} = 3.0$ rad/s ✅
 
 1) A 2.0 kg particle moves at 3.0 m/s along a straight line that passes 0.50 m from point O. What is its angular momentum about O $(kg\\cdot m^{2}/s)$?
 
-2) A disk with $I = 0.50$ $kg\\cdot m^{2}$ spins at 8.0 rad/s. What is its angular momentum $(kg\\cdot m^{2}/s)$?
+2) A disk with $I = 0.50$ $\\text{kg·m}^{2}$ spins at 8.0 rad/s. What is its angular momentum $(kg\\cdot m^{2}/s)$?
 
 3) A constant torque of 2.0 N·m acts on that disk for 3.0 s in the direction of its spin. What is its new angular momentum $(kg\\cdot m^{2}/s)$?
       `,
@@ -91,7 +94,7 @@ $\\omega_f = \\frac{L_i}{I_f} = \\frac{0.24}{0.080} = 3.0$ rad/s ✅
         hint1: "$L = mvr_{\\perp}$ with $r_{\\perp} = 0.50$ m.",
         hint2: "$L = I\\omega$.",
         hint3: "Angular impulse $\\tau\\,\\Delta t$ adds to the starting $L$.",
-        explanation: "1) $L = (2.0)(3.0)(0.50) = 3$ $kg\\cdot m^{2}/s$. 2) $L = (0.50)(8.0) = 4$ $kg\\cdot m^{2}/s$. 3) $\\Delta L = (2.0)(3.0) = 6$, so $L = 4 + 6 = 10$ $kg\\cdot m^{2}/s$."
+        explanation: "1) $L = (2.0)(3.0)(0.50) = 3$ $\\text{kg·m}^{2}/\\text{s}$. 2) $L = (0.50)(8.0) = 4$ $\\text{kg·m}^{2}/\\text{s}$. 3) $\\Delta L = (2.0)(3.0) = 6$, so $L = 4 + 6 = 10$ $\\text{kg·m}^{2}/\\text{s}$."
       }
     },
     {
@@ -143,7 +146,7 @@ $\\omega_f = \\frac{L_i}{I_f} = \\frac{0.24}{0.080} = 3.0$ rad/s ✅
             question: "Repeat the worked example, but the clay ball (0.10 kg, 6.0 m/s) now strikes and sticks $0.20$ m from the axle instead of at the end. The rod's angular speed just after impact is about:",
             options: ["$1.9$ rad/s", "$1.8$ rad/s", "$3.0$ rad/s", "$1.5$ rad/s"],
             correctAnswer: 1,
-            explanation: "$L_i = (0.10)(6.0)(0.20) = 0.12$ $kg\\cdot m^{2}/s$ and $I_f = 0.064 + (0.10)(0.20)^2 = 0.068$ $kg\\cdot m^{2}$, so $\\omega = 0.12/0.068 \\approx 1.8$ rad/s. Leaving the clay out of $I_f$ gives 1.9 rad/s; keeping the old $I_f = 0.080$ gives 1.5 rad/s."
+            explanation: "$L_i = (0.10)(6.0)(0.20) = 0.12$ $\\text{kg·m}^{2}/\\text{s}$ and $I_f = 0.064 + (0.10)(0.20)^2 = 0.068$ $\\text{kg·m}^{2}$, so $\\omega = 0.12/0.068 \\approx 1.8$ rad/s. Leaving the clay out of $I_f$ gives 1.9 rad/s; keeping the old $I_f = 0.080$ gives 1.5 rad/s."
           }
         ]
       }

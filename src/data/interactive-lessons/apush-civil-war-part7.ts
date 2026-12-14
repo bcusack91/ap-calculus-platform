@@ -43,7 +43,39 @@ export const apushCivilWarPart7Data = {
 | 1863 | Emancipation Proclamation (Jan 1); Gettysburg & Vicksburg (July); NYC Draft Riots; Gettysburg Address (Nov) | Strategic turning point; war aims redefined |
 | 1864 | Sherman's March to the Sea; Lincoln reelected | Confederate collapse begins |
 | 1865 | Lee surrenders at Appomattox (April 9); Lincoln assassinated (April 14); 13th Amendment ratified (Dec) | War ends; slavery abolished |
-
+      `
+    },
+    {
+      id: 'apushciv7-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz — name the year**`,
+      exercise: {
+        questions: [
+          {
+            question: 'Year of the Kansas-Nebraska Act AND the founding of the Republican Party.',
+            answer: '1854',
+            acceptableAnswers: ['1854'],
+            hint: 'Same year, two huge events.'
+          },
+          {
+            question: 'Year of *Dred Scott v. Sandford*.',
+            answer: '1857',
+            acceptableAnswers: ['1857'],
+            hint: 'A year before the Lincoln-Douglas debates.'
+          },
+          {
+            question: 'Year of Antietam AND the preliminary Emancipation Proclamation.',
+            answer: '1862',
+            acceptableAnswers: ['1862'],
+            hint: 'Antietam: September; preliminary Proclamation: 5 days later.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushciv7-content-2',
+      type: 'text' as const,
+      content: `
 ## Union vs. Confederate Comparison
 
 | Factor | Union | Confederacy |
@@ -57,7 +89,32 @@ export const apushCivilWarPart7Data = {
 | Diplomatic situation | Strong: Trent Affair 1861 resolved without war; Emancipation 1862 made recognition politically toxic | Weak after Antietam/Emancipation; cotton-diplomacy failed because Britain had Egyptian/Indian cotton |
 | Government | Two-party system (Republicans + War Democrats); Lincoln expanded executive power, suspended habeas corpus | One-party (no parties officially); Davis fought governors over conscription, taxation, supply |
 | Black soldiers | ~180,000 in U.S. Colored Troops by 1865 | Refused (until brief, ineffective March 1865 authorization) |
-
+      `
+    },
+    {
+      id: 'apushciv7-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Date & Comparison Recall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which of the following best explains why Confederate "King Cotton" diplomacy failed?',
+            options: [
+              'Britain drew on stored cotton and new supplies from Egypt and India',
+              'France joined the Union blockade of Southern ports in early 1862',
+              'The Confederacy refused to sell cotton to any European buyers at all',
+              'Congress banned all trade between Britain and the United States'
+            ],
+            correctAnswer: 0,
+            explanation: 'British mills had large stocks from the 1860 crop and turned to Egyptian and Indian cotton, and after the Emancipation Proclamation recognizing a slaveholding Confederacy became politically difficult. France never joined the blockade, and Congress did not cut off trade with Britain.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushciv7-content-3',
+      type: 'text' as const,
+      content: `
 ## Sprint Terms
 
 | Term | Definition |
@@ -90,7 +147,52 @@ export const apushCivilWarPart7Data = {
 | **Appomattox (April 9, 1865)** | Lee surrenders to Grant |
 | **Lincoln Assassinated (April 14, 1865)** | Booth at Ford's Theatre; Andrew Johnson succeeds |
 | **13th Amendment (Dec 1865)** | Abolishes slavery |
-
+      `
+    },
+    {
+      id: 'apushciv7-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check — Date & Comparison Recall** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which sequence correctly connects Antietam, emancipation and Black military service?',
+            options: [
+              'Black regiments won Antietam, which then led Congress to pass the 13th Amendment',
+              'Antietam allowed a proclamation that opened the Union army to Black enlistment',
+              'The Proclamation came first, and it led Lee to invade Maryland at Antietam',
+              'Black enlistment began in 1861, and Antietam ended it until the war was over'
+            ],
+            correctAnswer: 1,
+            explanation: 'Antietam (September 17, 1862) gave Lincoln the success he wanted, the preliminary Proclamation followed on September 22, and the final Proclamation of January 1, 1863 opened the army to Black men. Black regiments did not fight at Antietam, and the Proclamation came after the battle.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushciv7-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice — DBQ thesis & complexity**`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which example would best serve as outside evidence of opposition to the war within the Union?',
+            options: [
+              'The Richmond bread riot, in which women in the Confederate capital demanded food',
+              'The New York City draft riots, in which mobs attacked draft offices and Black residents',
+              'The Sand Creek Massacre, in which Colorado volunteers attacked a peaceful Cheyenne camp',
+              'The assault on Fort Wagner, in which the 54th Massachusetts lost nearly half its men'
+            ],
+            correctAnswer: 1,
+            explanation: 'The July 1863 draft riots in New York, fueled by anger at conscription and the \\$300 commutation fee, show class and racial opposition to the war in the North. The bread riot happened in the Confederacy, and Sand Creek and Fort Wagner are not examples of Northern opposition to the war.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushciv7-content-4',
+      type: 'text' as const,
+      content: `
 ## AP Free-Response Strategy for the Civil War
 
 > ⚡ Sample DBQ-style prompt:
@@ -108,64 +210,6 @@ export const apushCivilWarPart7Data = {
 
 > 🔑 Key takeaway: The Civil War destroyed slavery, preserved the Union, and reshaped federal-state relations. The Reconstruction Amendments (13, 14, 15) constitutionalized those gains — but their enforcement remained politically contested.
       `
-    },
-    {
-      id: 'apushciv7-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check — Date & Comparison Recall** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: 'Which of the following best explains why Confederate "King Cotton" diplomacy failed?',
-            options: [
-              'Britain drew on stored cotton and new supplies from Egypt and India',
-              'France joined the Union blockade of Southern ports in early 1862',
-              'The Confederacy refused to sell cotton to any European buyers at all',
-              'Congress banned all trade between Britain and the United States'
-            ],
-            correctAnswer: 0,
-            explanation: 'British mills had large stocks from the 1860 crop and turned to Egyptian and Indian cotton, and after the Emancipation Proclamation recognizing a slaveholding Confederacy became politically difficult. France never joined the blockade, and Congress did not cut off trade with Britain.'
-          },
-          {
-            question: 'Which sequence correctly connects Antietam, emancipation and Black military service?',
-            options: [
-              'Black regiments won Antietam, which then led Congress to pass the 13th Amendment',
-              'Antietam allowed a proclamation that opened the Union army to Black enlistment',
-              'The Proclamation came first, and it led Lee to invade Maryland at Antietam',
-              'Black enlistment began in 1861, and Antietam ended it until the war was over'
-            ],
-            correctAnswer: 1,
-            explanation: 'Antietam (September 17, 1862) gave Lincoln the success he wanted, the preliminary Proclamation followed on September 22, and the final Proclamation of January 1, 1863 opened the army to Black men. Black regiments did not fight at Antietam, and the Proclamation came after the battle.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'apushciv7-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
-      exercise: {
-        questions: [
-          {
-            question: 'Year of the Kansas-Nebraska Act AND the founding of the Republican Party.',
-            answer: '1854',
-            acceptableAnswers: ['1854'],
-            hint: 'Same year, two huge events.'
-          },
-          {
-            question: 'Year of *Dred Scott v. Sandford*.',
-            answer: '1857',
-            acceptableAnswers: ['1857'],
-            hint: 'A year before the Lincoln-Douglas debates.'
-          },
-          {
-            question: 'Year of Antietam AND the preliminary Emancipation Proclamation.',
-            answer: '1862',
-            acceptableAnswers: ['1862'],
-            hint: 'Antietam: September; preliminary Proclamation: 5 days later.'
-          }
-        ]
-      }
     },
     {
       id: 'apushciv7-dropdown',
@@ -194,7 +238,7 @@ export const apushCivilWarPart7Data = {
       }
     },
     {
-      id: 'apushciv7-applied',
+      id: 'apushciv7-applied-2',
       type: 'multiple-choice' as const,
       content: `**Applied AP Practice — DBQ thesis & complexity**`,
       exercise: {
@@ -209,17 +253,6 @@ export const apushCivilWarPart7Data = {
             ],
             correctAnswer: 0,
             explanation: 'A defensible thesis makes a claim and sets limits on it: the Proclamation changed the war\'s purpose and opened the army to Black soldiers, but it depended on military success and self-emancipation. The other options are either factually wrong or too absolute to defend.'
-          },
-          {
-            question: 'Which example would best serve as outside evidence of opposition to the war within the Union?',
-            options: [
-              'The Richmond bread riot, in which women in the Confederate capital demanded food',
-              'The New York City draft riots, in which mobs attacked draft offices and Black residents',
-              'The Sand Creek Massacre, in which Colorado volunteers attacked a peaceful Cheyenne camp',
-              'The assault on Fort Wagner, in which the 54th Massachusetts lost nearly half its men'
-            ],
-            correctAnswer: 1,
-            explanation: 'The July 1863 draft riots in New York, fueled by anger at conscription and the \\$300 commutation fee, show class and racial opposition to the war in the North. The bread riot happened in the Confederacy, and Sand Creek and Fort Wagner are not examples of Northern opposition to the war.'
           }
         ]
       }

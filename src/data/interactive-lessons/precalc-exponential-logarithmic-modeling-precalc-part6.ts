@@ -172,7 +172,7 @@ A data set is plotted as $\\log y$ versus $x$ and fits the line $\\log y = -0.25
       id: 'elm6-exit',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz** ✅
+**Part Check** ✅
       `,
       exercise: {
         questions: [

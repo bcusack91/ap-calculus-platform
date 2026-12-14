@@ -40,7 +40,7 @@ Solution: $(2, 3)$ ✅
       exercise: {
         questions: [
           {
-                    "question": "Solution to $y=x$ and $y=2x−3$?",
+                    "question": "Solution to $y=x$ and $y=2x-3$?",
                     "options": [
                               "(3,3)",
                               "(1,1)",

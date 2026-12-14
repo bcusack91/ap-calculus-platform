@@ -259,7 +259,7 @@ Identify each reaction type. Type **acid-base**, **redox**, or **precipitation**
       id: 'rt6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Problem-Solving Workshop** ✅
+**Part Check: Problem-Solving Workshop** ✅
       `,
       exercise: {
         questions: [

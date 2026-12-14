@@ -214,7 +214,34 @@ Use the standard term or year.
 |---|---|---|
 | Native labor (encomienda, repartimiento, mita) | Mexico, Peru, Caribbean early on | Silver, tribute crops, construction |
 | Enslaved African labor | Caribbean, Brazil, coastal plantations | Sugar; later mining as well |
-
+      `
+    },
+    {
+      id: 'apushnat3-applied',
+      type: 'multiple-choice' as const,
+      content: `
+**AP-Style Application** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which of the following best explains why Spanish colonists in the Caribbean increasingly turned to enslaved African labor in the early 1500s?',
+            options: [
+              'Native populations collapsed from disease and overwork under the encomienda',
+              'The New Laws had already freed all Native workers from colonial demands',
+              'African rulers had demanded that Spain buy captives as the price of peace',
+              'English competitors had seized the Caribbean islands with Native laborers'
+            ],
+            correctAnswer: 0,
+            explanation: 'The demographic collapse of Caribbean Native peoples left planters short of workers, and they turned to the Atlantic slave trade. The New Laws came later (1542) and did not free Native labor, and English colonization of the Caribbean began only in the 1600s.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'apushnat3-economy-2',
+      type: 'text' as const,
+      content: `
 ## The Casta System and the Northern Frontier
 
 ### A Hierarchy Defined by Ancestry
@@ -244,24 +271,13 @@ These frontier missions and garrisons were costly and lightly settled, which is 
       `
     },
     {
-      id: 'apushnat3-applied',
+      id: 'apushnat3-applied-2',
       type: 'multiple-choice' as const,
       content: `
 **AP-Style Application** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'Which of the following best explains why Spanish colonists in the Caribbean increasingly turned to enslaved African labor in the early 1500s?',
-            options: [
-              'Native populations collapsed from disease and overwork under the encomienda',
-              'The New Laws had already freed all Native workers from colonial demands',
-              'African rulers had demanded that Spain buy captives as the price of peace',
-              'English competitors had seized the Caribbean islands with Native laborers'
-            ],
-            correctAnswer: 0,
-            explanation: 'The demographic collapse of Caribbean Native peoples left planters short of workers, and they turned to the Atlantic slave trade. The New Laws came later (1542) and did not free Native labor, and English colonization of the Caribbean began only in the 1600s.'
-          },
           {
             question: 'The casta system in Spanish America is best understood as evidence of which development?',
             options: [

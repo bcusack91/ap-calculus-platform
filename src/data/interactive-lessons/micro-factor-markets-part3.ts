@@ -30,8 +30,8 @@ export const microFactorMarketsPart3Data = {
 A competitive labor market has many firms hiring the same kind of worker, and each firm is too small to move the wage. The picture mirrors the perfect-competition product graphs you have already drawn.
 
 ### The Labor Market Graph (Left)
-- Vertical axis: **Wage**. Horizontal axis: **Quantity of labor** for the whole market (capital **Q_L** or **L**).
-- Market demand for labor **D_L** slopes down (it adds up all firms' MRP curves). Market supply **S_L** slopes up.
+- Vertical axis: **Wage**. Horizontal axis: **Quantity of labor** for the whole market (capital **$Q_L$** or **L**).
+- Market demand for labor **$D_L$** slopes down (it adds up all firms' MRP curves). Market supply **$S_L$** slopes up.
 - They cross at the market wage **W₁** and market employment **Q₁**.
 
 ### The Firm Graph (Right)
@@ -151,7 +151,7 @@ The input exercise shows the two kinds of change. Keep them apart, because AP qu
 
 ### Tracing a Shock Through Both Graphs
 Suppose a new licensing rule reduces the number of qualified crew members in the region.
-1. **Market graph:** S_L shifts left. The market wage rises from \\$120 to, say, \\$150, and market employment falls.
+1. **Market graph:** $S_L$ shifts left. The market wage rises from \\$120 to, say, \\$150, and market employment falls.
 2. **Firm graph:** The S = MFC = W line moves up to \\$150. Greenleaf's MRP has not changed.
 3. **Result:** Greenleaf moves up along its MRP curve and cuts its crew from 5 to 4.
 

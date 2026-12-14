@@ -17,9 +17,9 @@ export const govCivilRightsPart5Data = {
 | Jim Crow Era (1877-1954) — Plessy + disenfranchisement + lynching |
 | CRM Era (1954-1968) — Brown + Montgomery + Birmingham + Selma + CRA + VRA + FHA |
 | Post-CRM Expansion (1968-2000s) — gender + ADA + LGBTQ+ rights |
-| Marriage Equality + Backlash Era (2003-present) — Lawrence + Obergefell + Bostock + Dobbs + SFFA |
+| Marriage Equality + Shifting Precedents Era (2003-present): Lawrence + Obergefell + Bostock + Dobbs + SFFA |
 
-> 🔑 Key idea: Civil rights doctrine evolved through FIVE ERAS: (1) RECONSTRUCTION 1865-1877 (13th + 14th + 15th Amendments + Civil Rights Acts 1866 + 1875; Civil Rights Cases 1883 state action); (2) JIM CROW 1877-1954 (Plessy 1896 separate-but-equal; lynching; comprehensive disenfranchisement); (3) CIVIL RIGHTS MOVEMENT 1954-1968 (Brown 1954; Montgomery 1955-1956; Little Rock 1957; sit-ins 1960; Freedom Rides 1961; Birmingham 1963; March on Washington 1963; CRA 1964; VRA 1965; FHA 1968; King assassinated 1968); (4) POST-CRM EXPANSION 1968-2000s (gender — Reed 1971 + Title IX 1972 + VMI 1996; ADA 1990; Shaw v. Reno 1993; Lawrence 2003); (5) MARRIAGE EQUALITY + BACKLASH 2003-present (Lawrence 2003 → Windsor 2013 → Obergefell 2015 → Bostock 2020; Dobbs 2022; SFFA 2023).
+> 🔑 Key idea: Civil rights in the United States did not expand in a straight line. This part follows five eras: Reconstruction, when the 13th, 14th and 15th Amendments promised freedom, citizenship and the vote; Jim Crow, when segregation and disenfranchisement restricted those rights and the Court allowed it in Plessy; the Civil Rights Movement, when litigation, protest and new federal laws dismantled legal segregation; an era of expansion to sex, disability and other groups; and the period since 2003, when the Court both extended rights (Obergefell) and overruled earlier precedents (Dobbs, SFFA). As you read, ask which branch or group drove each change.
       `
     },
     {
@@ -40,7 +40,42 @@ export const govCivilRightsPart5Data = {
 | **1875** | CIVIL RIGHTS ACT 1875 — prohibited private discrimination in public accommodations; struck Civil Rights Cases 1883 |
 | **1877** | HAYES-TILDEN COMPROMISE — disputed 1876 election resolved; Hayes presidency in exchange for federal troops withdrawing from South; END OF RECONSTRUCTION |
 | **1883** | CIVIL RIGHTS CASES — STRUCK CRA 1875 as exceeding 14th Am power; STATE ACTION REQUIREMENT confirmed |
-
+      `
+    },
+    {
+      id: 'govcivr5-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint quiz**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Year 14TH AMENDMENT was ratified (Equal Protection Clause foundation).",
+            answer: '1868',
+            acceptableAnswers: ['1868'],
+            hint: 'Reconstruction Amendment; followed 13th Am 1865; preceded 15th Am 1870.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivr5-dropdown',
+      type: 'dropdown-select' as const,
+      content: `**Match each event to its civil rights era.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "13th + 14th + 15th Amendments + Civil Rights Acts 1866 + 1875: ___",
+            options: ['Reconstruction Era (1865-1877)', 'Jim Crow Era (1877-1954)', 'CRM Era (1954-1968)', 'Post-CRM Expansion (1968-2000s)', 'Marriage Equality + Shifting Precedents Era (2003-present)']
+          }
+        ],
+        correctAnswers: ['Reconstruction Era (1865-1877)'],
+        hint1: 'Reconstruction 1865-1877 — federal occupation of South enforced 13th + 14th + 15th + CRA 1866 + CRA 1875; ended Hayes-Tilden Compromise 1877; Civil Rights Cases 1883 confirmed state action.'
+      }
+    },
+    {
+      id: 'govcivr5-content-2',
+      type: 'text' as const,
+      content: `
 ## Era 2 — Jim Crow (1877-1954)
 
 | Year | Event |
@@ -51,6 +86,7 @@ export const govCivilRightsPart5Data = {
 | **1909** | NAACP founded after Springfield 1908 race riot |
 | **1915** | Guinn v. US — struck Oklahoma grandfather clause (limited blow to disenfranchisement); D.W. Griffith "Birth of a Nation" film glorified KKK |
 | **1919** | RED SUMMER — racial violence in 25+ cities; Black veterans returning from WWI faced lynching + race riots (Chicago, Washington DC, Elaine AR) |
+| **1920** | 19TH AMENDMENT ratified: the vote cannot be denied "on account of sex"; came 72 years after the Seneca Falls Convention (1848) |
 | **1921** | TULSA RACE MASSACRE — Greenwood "Black Wall Street" destroyed; ~300 killed |
 | **1925** | Gitlow v. New York — incorporated 1st Am Speech against states (selective incorporation begins) |
 | **1930s-1940s** | NAACP LDF (founded 1940, Marshall) systematic litigation strategy challenging Jim Crow |
@@ -58,7 +94,32 @@ export const govCivilRightsPart5Data = {
 | **1948** | TRUMAN EO 9981 desegregated military; Shelley v. Kraemer — court enforcement of restrictive covenants = state action |
 | **1950** | SWEATT v. PAINTER + MCLAURIN v. OKLAHOMA — graduate school segregation cases; foundation for Brown |
 | **1954** | BROWN v. BOARD OF EDUCATION — OVERRULED Plessy in education |
-
+      `
+    },
+    {
+      id: 'govcivr5-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice**`,
+      exercise: {
+        questions: [
+          {
+            question: "Which pair best illustrates that the government has at times RESTRICTED and at other times PROTECTED the civil rights of minority groups?",
+            options: [
+              "State laws upheld under the \"separate but equal\" doctrine, followed by Brown v. Board's ruling that school segregation violates equal protection.",
+              "The 15th Amendment and the Voting Rights Act of 1965, which both expanded voting rights for African American citizens.",
+              "Engel v. Vitale and Tinker v. Des Moines, which both limited government power over public schools.",
+              "The 19th Amendment and Title IX of the Education Amendments of 1972, which both expanded protections against sex discrimination in politics and education.",
+            ],
+            correctAnswer: 0,
+            explanation: 'EK 3.12.A.1: decisions showing minority rights restricted at times and protected at other times include STATE LAWS AND COURT HOLDINGS BASED ON "SEPARATE BUT EQUAL" (restriction — Plessy 1896 and Jim Crow) and COURT DECISIONS DECLARING RACE-BASED SCHOOL SEGREGATION A VIOLATION OF EQUAL PROTECTION (protection — Brown 1954). The other pairs each show only protection or expansion (voting rights, sex discrimination) or concern civil liberties rather than minority rights (Engel, Tinker).'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivr5-content-3',
+      type: 'text' as const,
+      content: `
 ## Era 3 — Civil Rights Movement (1954-1968)
 
 | Year | Event |
@@ -69,15 +130,55 @@ export const govCivilRightsPart5Data = {
 | **1957** | SCLC founded (MLK president); Eisenhower sent 101st AIRBORNE to Little Rock to enforce Brown at Central High; Civil Rights Act 1957 (modest, voting protections) |
 | **1958** | COOPER v. AARON — state officials bound by SCOTUS interpretation of Constitution |
 | **1960** | GREENSBORO LUNCH COUNTER SIT-INS Feb 1; SNCC founded; Civil Rights Act 1960 |
-| **1961** | FREEDOM RIDES (CORE + SNCC) — integrated buses through South; brutal violence; Kennedy reluctantly used federal marshals |
-| **1962** | JAMES MEREDITH integrated Ole Miss with federal marshals + 31,000 federal troops (Kennedy ordered) |
+| **1961** | FREEDOM RIDES (CORE + SNCC) — integrated buses through South; riders were attacked by mobs; the Kennedy administration sent federal marshals |
+| **1962** | JAMES MEREDITH integrated Ole Miss with federal marshals + federal troops (Kennedy ordered); BAKER v. CARR (required case): federal courts can hear challenges to legislative apportionment |
 | **1963** | BIRMINGHAM CAMPAIGN (Apr-May) — Bull Connor fire hoses + dogs televised; LETTER FROM BIRMINGHAM JAIL (King); MEDGAR EVERS assassinated (June 12); MARCH ON WASHINGTON Aug 28 (250,000+, "I HAVE A DREAM"); 16TH STREET BAPTIST CHURCH BOMBING Sept 15 (4 girls killed); Kennedy assassinated Nov 22 |
 | **1964** | Mississippi Freedom Summer — Goodman, Chaney, Schwerner murdered by Klan; CRA 1964 signed July 2; 24th AMENDMENT (poll tax federal); MFDP DNC challenge; LBJ landslide |
 | **1965** | SELMA TO MONTGOMERY MARCH — "BLOODY SUNDAY" March 7; LBJ "We Shall Overcome" speech to Congress March 15; VRA signed Aug 6; MALCOLM X assassinated Feb 21; WATTS RIOTS Aug 11-16; Immigration Act 1965 (repealed national origin quotas) |
 | **1966** | Black Panther Party founded; Stokely Carmichael "Black Power" |
 | **1967** | LOVING v. VIRGINIA — interracial marriage; THURGOOD MARSHALL confirmed (1st Black Justice); Detroit + Newark riots |
 | **1968** | MLK ASSASSINATED April 4 in Memphis; King's death triggered urban uprisings in 100+ cities; FAIR HOUSING ACT signed April 11; Robert Kennedy assassinated June 6; Nixon elected on "law and order" platform |
-
+      `
+    },
+    {
+      id: 'govcivr5-quiz',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "How did the CIVIL RIGHTS MOVEMENT (1954-1968) sequence — Brown 1954 → Montgomery 1955 → Little Rock 1957 → sit-ins 1960 → Freedom Rides 1961 → Birmingham 1963 → MOW 1963 → CRA 1964 → Selma 1965 → VRA 1965 → MLK assassinated 1968 → FHA 1968 — combine litigation, direct action, and legislation to dismantle Jim Crow?",
+              options: [
+              "Brown won in court, Montgomery, the sit-ins, Birmingham and Selma built pressure, and Congress answered with the Civil Rights Act of 1964 and Voting Rights Act of 1965.",
+              "Brown ended segregation at once, so Montgomery, the sit-ins and Selma were symbolic and Congress passed the 1964 and 1965 acts before any protests began.",
+              "Congress passed the Civil Rights Act first in 1954, then Brown, Montgomery and Selma followed as states tested the law before the 1965 Voting Rights Act.",
+              "Brown was reversed in 1955, so the movement abandoned courts for Montgomery, Birmingham and Selma, and the 1964 and 1965 acts came from state legislatures.",
+            ],
+            correctAnswer: 0,
+            explanation: 'The three strategies built on each other. Brown v. Board (1954) won the legal argument that segregated schools violate equal protection, but enforcement was slow. Direct action (the Montgomery boycott, the 1960 sit-ins, the Birmingham campaign and the Selma march) drew national attention and pressured elected officials. Congress then passed the Civil Rights Act of 1964 and the Voting Rights Act of 1965. Brown did not end segregation at once and was never reversed, the 1964 act came after Brown and the protests rather than before them, and both statutes were passed by Congress, not state legislatures.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivr5-dropdown-2',
+      type: 'dropdown-select' as const,
+      content: `**Match each event to its civil rights era.**`,
+      exercise: {
+        dropdowns: [
+          {
+            label: "Brown 1954 + Montgomery 1955-1956 + Little Rock 1957 + sit-ins 1960 + Freedom Rides 1961 + Birmingham 1963 + MOW 1963 + CRA 1964 + Selma 1965 + VRA 1965 + FHA 1968: ___",
+            options: ['Reconstruction Era (1865-1877)', 'Jim Crow Era (1877-1954)', 'CRM Era (1954-1968)', 'Post-CRM Expansion (1968-2000s)', 'Marriage Equality + Shifting Precedents Era (2003-present)']
+          }
+        ],
+        correctAnswers: ['CRM Era (1954-1968)'],
+        hint1: 'CRM 1954-1968 — Brown overruled Plessy in education; led to direct action (Montgomery, Birmingham, Selma) + landmark legislation (CRA 1964, 24th Am 1964, VRA 1965, Immigration Act 1965, FHA 1968).'
+      }
+    },
+    {
+      id: 'govcivr5-content-4',
+      type: 'text' as const,
+      content: `
 ## Era 4 — Post-CRM Expansion (1968-2000s)
 
 | Year | Event |
@@ -100,61 +201,17 @@ export const govCivilRightsPart5Data = {
 | **2007** | Parents Involved v. Seattle — struck race-conscious K-12 student assignment |
 | **2008** | ADA Amendments Act — broadened "disability" definition; Heller — individual right to bear arms |
 
-## Era 5 — Marriage Equality + Backlash (2003-Present)
+### Voting and Representation Milestones
 
-| Year | Event |
-|---|---|
-| **2003** | LAWRENCE v. TEXAS; GRUTTER v. BOLLINGER; Massachusetts Goodridge first state SS marriage |
-| **2008** | Obama elected first Black president |
-| **2009** | LILLY LEDBETTER FAIR PAY ACT (1st bill Obama signed); Matthew Shepard Hate Crimes Act |
-| **2010** | DON'T ASK DON'T TELL REPEAL allowed openly LGBTQ+ military service |
-| **2012** | DACA (Obama EO) deferred deportation for ~700K childhood arrivals; Obama re-elected; Trayvon Martin killed by George Zimmerman (Feb 26) |
-| **2013** | US v. WINDSOR — struck DOMA §3; BLACK LIVES MATTER founded after Zimmerman acquittal |
-| **2014** | Burwell v. Hobby Lobby — RFRA exemption from contraceptive mandate; Michael Brown killed in Ferguson MO Aug 9 (DOJ investigation); Eric Garner killed in NYC ("I can't breathe") |
-| **2015** | OBERGEFELL v. HODGES — same-sex marriage right; Charleston AME church massacre June 17 (9 killed by white supremacist) |
-| **2016** | FISHER v. UT II — upheld UT Austin admissions; Obama opened all combat positions to women + transgender military service; Trump elected |
-| **2017** | UNITE THE RIGHT rally Charlottesville Aug 12 (Heather Heyer killed); Trump "very fine people on both sides"; #MeToo movement explodes (Tarana Burke 2006 + Weinstein revelations) |
-| **2020** | GEORGE FLOYD MURDERED May 25 by police officer Derek Chauvin; LARGEST PROTESTS IN US HISTORY (15-26M participants); BOSTOCK v. CLAYTON COUNTY — Title VII protects LGBTQ+ employment; DHS v. Regents UC — upheld DACA against Trump rescission; Ginsburg dies Sept 18; Amy Coney Barrett confirmed |
-| **2021** | Biden inaugurated; George Floyd Justice in Policing Act passed House (failed Senate); Derek Chauvin convicted of murder April 20 |
-| **2022** | DOBBS v. JACKSON — overruled Roe + Planned Parenthood v. Casey; Respect for Marriage Act signed Dec 13 (repealed DOMA, required state recognition of SS + interracial marriages performed legally); affirmative action argued |
-| **2023** | SFFA v. HARVARD/UNC — STRUCK race-conscious admissions; effectively OVERRULED Grutter |
-| **2024+** | Post-SFFA admissions cycles; abortion ballot initiatives in multiple states; ongoing voting rights litigation |
-
-> 🔑 Key takeaway: Civil rights doctrine evolved through 5 ERAS: (1) RECONSTRUCTION 1865-1877 — 13th + 14th + 15th + CRA 1866 + 1875 + Civil Rights Cases 1883; (2) JIM CROW 1877-1954 — Plessy 1896 + disenfranchisement + lynching + Korematsu 1944 + Smith v. Allwright 1944 + Truman EO 9981 1948 + Sweatt + McLaurin 1950; (3) CRM 1954-1968 — Brown 1954 + Montgomery 1955-1956 + Little Rock 1957 + sit-ins 1960 + Freedom Rides 1961 + Meredith Ole Miss 1962 + Birmingham 1963 + Letter from Birmingham Jail + MOW 1963 + Evers + 16th St Church + Mississippi Freedom Summer 1964 + CRA 1964 + 24th Am 1964 + Selma 1965 + VRA 1965 + Loving 1967 + MLK assassinated 1968 + FHA 1968; (4) POST-CRM EXPANSION 1968-2000s — Reed 1971 + Title IX 1972 + Roe 1973 + IDEA 1975 + Bakke 1978 + ADA 1990 + Casey 1992 + RFRA 1993 + Shaw v. Reno 1993 + DADT 1993 + VMI 1996 + DOMA 1996 + Olmstead 1999; (5) MARRIAGE EQUALITY + BACKLASH 2003-present — Lawrence 2003 + Goodridge 2003 + Lilly Ledbetter 2009 + DADT repeal 2010 + DACA 2012 + Windsor 2013 + BLM founded 2013 + Obergefell 2015 + George Floyd 2020 + Bostock 2020 + Dobbs 2022 + Respect for Marriage 2022 + SFFA 2023.
+Two earlier landmarks shaped who votes and how votes count. The **19th Amendment (1920)**, ratified 72 years after the Seneca Falls Convention of 1848, barred denying the vote on account of sex. In **Baker v. Carr (1962)**, a required case, the Court held that federal courts can hear challenges to unequal legislative districts. That opened the way to "one person, one vote" (*Reynolds v. Sims*, 1964) and later to limits on race-based districting (*Shaw v. Reno*, 1993).
       `
     },
     {
-      id: 'govcivr5-quiz',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "How did the CIVIL RIGHTS MOVEMENT (1954-1968) sequence — Brown 1954 → Montgomery 1955 → Little Rock 1957 → sit-ins 1960 → Freedom Rides 1961 → Birmingham 1963 → MOW 1963 → CRA 1964 → Selma 1965 → VRA 1965 → MLK assassinated 1968 → FHA 1968 — combine litigation, direct action, and legislation to dismantle Jim Crow?",
-              options: [
-              "Brown won in court, Montgomery, the sit-ins, Birmingham and Selma built pressure, and Congress answered with the Civil Rights Act of 1964 and Voting Rights Act of 1965.",
-              "Brown ended segregation at once, so Montgomery, the sit-ins and Selma were symbolic and Congress passed the 1964 and 1965 acts before any protests began.",
-              "Congress passed the Civil Rights Act first in 1954, then Brown, Montgomery and Selma followed as states tested the law before the 1965 Voting Rights Act.",
-              "Brown was reversed in 1955, so the movement abandoned courts for Montgomery, Birmingham and Selma, and the 1964 and 1965 acts came from state legislatures.",
-            ],
-            correctAnswer: 0,
-            explanation: 'CRM ERA 1954-1968: (1) BROWN 1954 — Warren overruled Plessy in education; NAACP LDF Marshall LITIGATION; (2) Brown II 1955 "all deliberate speed"; EMMETT TILL Aug 1955; PARKS Dec 1; MONTGOMERY BOYCOTT (MLK rises); DIRECT ACTION; (3) Browder v. Gayle 1956; SOUTHERN MANIFESTO 1956; (4) 1957 — SCLC; EISENHOWER 101st AIRBORNE Little Rock; CRA 1957; (5) 1958 COOPER v. AARON; (6) 1960 GREENSBORO Feb 1; SNCC; (7) 1961 FREEDOM RIDES (CORE + SNCC); Kennedy fed marshals; (8) 1962 MEREDITH Ole Miss + 31K troops; (9) 1963 BIRMINGHAM Apr-May (Connor); LETTER FROM BIRMINGHAM JAIL; EVERS June 12; MOW Aug 28 (250K+, "I Have a Dream"); 16TH ST CHURCH Sept 15 (4 girls); Kennedy Nov 22; (10) 1964 Mississippi Freedom Summer (Goodman/Chaney/Schwerner); CRA July 2; 24th Am; MFDP; LBJ landslide; (11) 1965 SELMA "Bloody Sunday" Mar 7; LBJ "We Shall Overcome" Mar 15; VRA Aug 6; MALCOLM X Feb 21; Watts Aug; Immigration Act; (12) 1966 BPP + "Black Power"; (13) 1967 LOVING + Marshall + Detroit/Newark; (14) 1968 MLK Apr 4 → 100+ city uprisings; FHA Apr 11; RFK June 6; Nixon "law and order"; (15) LITIGATION + DIRECT ACTION + ELECTORAL + LEGISLATIVE mutually reinforced.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govcivr5-input',
+      id: 'govcivr5-input-2',
       type: 'input-boxes' as const,
       content: `**Sprint quiz**`,
       exercise: {
         questions: [
-          {
-            prompt: "Year 14TH AMENDMENT was ratified (Equal Protection Clause foundation).",
-            answer: '1868',
-            acceptableAnswers: ['1868'],
-            hint: 'Reconstruction Amendment; followed 13th Am 1865; preceded 15th Am 1870.'
-          },
           {
             prompt: "Year the 19th Amendment granted women the right to vote.",
             answer: '1920',
@@ -171,49 +228,47 @@ export const govCivilRightsPart5Data = {
       }
     },
     {
-      id: 'govcivr5-dropdown',
+      id: 'govcivr5-content-5',
+      type: 'text' as const,
+      content: `
+## Era 5: Marriage Equality + Shifting Precedents (2003-Present)
+
+| Year | Event |
+|---|---|
+| **2003** | LAWRENCE v. TEXAS; GRUTTER v. BOLLINGER; Massachusetts *Goodridge* decision makes it the first state to allow same-sex marriage |
+| **2008** | Barack Obama elected the first Black president |
+| **2009** | LILLY LEDBETTER FAIR PAY ACT; Matthew Shepard and James Byrd Jr. Hate Crimes Prevention Act |
+| **2010** | DON'T ASK DON'T TELL REPEAL allowed openly gay, lesbian and bisexual people to serve in the military |
+| **2012** | DACA (executive action) deferred deportation for about 700,000 people brought to the U.S. as children |
+| **2013** | US v. WINDSOR struck DOMA §3; SHELBY COUNTY v. HOLDER struck the VRA's preclearance coverage formula; Black Lives Matter movement founded |
+| **2015** | OBERGEFELL v. HODGES: same-sex marriage is a constitutional right |
+| **2016** | FISHER v. UT II: upheld UT Austin's race-conscious admissions plan |
+| **2020** | George Floyd killed by a Minneapolis police officer (convicted of murder in 2021); protests among the largest in U.S. history; BOSTOCK v. CLAYTON COUNTY: Title VII protects gay and transgender employees; DHS v. Regents: Court blocked the DACA rescission on procedural grounds |
+| **2022** | DOBBS v. JACKSON: overruled Roe and Planned Parenthood v. Casey; RESPECT FOR MARRIAGE ACT repealed DOMA and required recognition of same-sex and interracial marriages performed legally elsewhere |
+| **2023** | SFFA v. HARVARD/UNC: struck race-conscious admissions, effectively overruling Grutter |
+      `
+    },
+    {
+      id: 'govcivr5-dropdown-3',
       type: 'dropdown-select' as const,
       content: `**Match each event to its civil rights era.**`,
       exercise: {
         dropdowns: [
           {
-            label: "13th + 14th + 15th Amendments + Civil Rights Acts 1866 + 1875: ___",
-            options: ['Reconstruction Era (1865-1877)', 'Jim Crow Era (1877-1954)', 'CRM Era (1954-1968)', 'Post-CRM Expansion (1968-2000s)', 'Marriage Equality + Backlash Era (2003-present)']
-          },
-          {
-            label: "Brown 1954 + Montgomery 1955-1956 + Little Rock 1957 + sit-ins 1960 + Freedom Rides 1961 + Birmingham 1963 + MOW 1963 + CRA 1964 + Selma 1965 + VRA 1965 + FHA 1968: ___",
-            options: ['Reconstruction Era (1865-1877)', 'Jim Crow Era (1877-1954)', 'CRM Era (1954-1968)', 'Post-CRM Expansion (1968-2000s)', 'Marriage Equality + Backlash Era (2003-present)']
-          },
-          {
             label: "Lawrence 2003 + Lilly Ledbetter 2009 + Windsor 2013 + Obergefell 2015 + Bostock 2020 + Dobbs 2022 + SFFA 2023: ___",
-            options: ['Reconstruction Era (1865-1877)', 'Jim Crow Era (1877-1954)', 'CRM Era (1954-1968)', 'Post-CRM Expansion (1968-2000s)', 'Marriage Equality + Backlash Era (2003-present)']
+            options: ['Reconstruction Era (1865-1877)', 'Jim Crow Era (1877-1954)', 'CRM Era (1954-1968)', 'Post-CRM Expansion (1968-2000s)', 'Marriage Equality + Shifting Precedents Era (2003-present)']
           }
         ],
-        correctAnswers: ['Reconstruction Era (1865-1877)', 'CRM Era (1954-1968)', 'Marriage Equality + Backlash Era (2003-present)'],
-        hint1: 'Reconstruction 1865-1877 — federal occupation of South enforced 13th + 14th + 15th + CRA 1866 + CRA 1875; ended Hayes-Tilden Compromise 1877; Civil Rights Cases 1883 confirmed state action.',
-        hint2: 'CRM 1954-1968 — Brown overruled Plessy in education; led to direct action (Montgomery, Birmingham, Selma) + landmark legislation (CRA 1964, 24th Am 1964, VRA 1965, Immigration Act 1965, FHA 1968).',
-        hint3: 'Marriage Equality + Backlash 2003-present — Lawrence overruled Bowers; expansion through Windsor + Obergefell + Bostock; counter-trends with Dobbs + SFFA.'
+        correctAnswers: ['Marriage Equality + Shifting Precedents Era (2003-present)'],
+        hint1: 'Since 2003: Lawrence overruled Bowers, rights expanded through Windsor, Obergefell and Bostock, and the Court overruled earlier precedents in Dobbs and SFFA.'
       }
     },
     {
-      id: 'govcivr5-applied',
-      type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
-      exercise: {
-        questions: [
-          {
-            question: "Which pair best illustrates that the government has at times RESTRICTED and at other times PROTECTED the civil rights of minority groups?",
-            options: [
-              "State laws upheld under the \"separate but equal\" doctrine, followed by Brown v. Board's ruling that school segregation violates equal protection.",
-              "The 15th Amendment and the Voting Rights Act of 1965, which both expanded voting rights for African American citizens.",
-              "Engel v. Vitale and Tinker v. Des Moines, which both limited government power over public schools.",
-              "The 19th Amendment and Title IX of the Education Amendments of 1972, which both expanded protections against sex discrimination in politics and education.",
-            ],
-            correctAnswer: 0,
-            explanation: 'EK 3.12.A.1: decisions showing minority rights restricted at times and protected at other times include STATE LAWS AND COURT HOLDINGS BASED ON "SEPARATE BUT EQUAL" (restriction — Plessy 1896 and Jim Crow) and COURT DECISIONS DECLARING RACE-BASED SCHOOL SEGREGATION A VIOLATION OF EQUAL PROTECTION (protection — Brown 1954). The other pairs each show only protection or expansion (voting rights, sex discrimination) or concern civil liberties rather than minority rights (Engel, Tinker).'
-          }
-        ]
-      }
+      id: 'govcivr5-content-6',
+      type: 'text' as const,
+      content: `
+> 🔑 Key takeaway: Minority rights have been restricted at some times and protected at others (EK 3.12.A.1). Constitutional promises after the Civil War were undercut for nearly a century by Jim Crow laws and Plessy. Protection came when courts (Brown), social movements (Montgomery, Birmingham, Selma) and Congress (the Civil Rights Act of 1964 and Voting Rights Act of 1965) acted together. Later decades extended equal protection arguments to sex, disability and sexual orientation. Recent decisions show that Supreme Court doctrine can still shift in either direction, which is why the composition of the Court and the confirmation process matter for civil rights.
+      `
     }
   ]
 }

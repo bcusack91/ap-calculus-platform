@@ -1,3 +1,5 @@
+import { headOnFig, stickFig } from './physics1-figures'
+
 export const physics1ConservationOfMomentumPart2Data = {
   topicSlug: 'conservation-of-momentum',
   sections: [
@@ -43,6 +45,7 @@ $$m_1 v_{1i} + m_2 v_{2i} = m_1 v_{1f} + m_2 v_{2f}$$
     {
       id: 'cm2-example1',
       type: 'text' as const,
+      figure: headOnFig,
       content: `
 ## Example 1: Head-On Collision
 
@@ -62,6 +65,7 @@ The 4 kg ball reverses and moves at $+3$ m/s (in the positive direction).
     {
       id: 'cm2-example2',
       type: 'text' as const,
+      figure: stickFig,
       content: `
 ## Example 2: Perfectly Inelastic Collision
 
@@ -181,7 +185,7 @@ In a perfectly inelastic collision, kinetic energy is **always** lost (converted
       id: 'cm2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — 1D Problems** ✅
+**Part Check: 1D Problems** ✅
       `,
       exercise: {
         questions: [

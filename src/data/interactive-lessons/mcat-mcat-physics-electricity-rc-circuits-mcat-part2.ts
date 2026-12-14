@@ -29,9 +29,12 @@ Consequences the MCAT tests:
 - **The resting potential is stored charge.** About $-70\\;\\text{mV}$ across the membrane means a thin layer of excess negative charge on the inner face and positive charge on the outer face. Because $C_m$ is small, $Q = C_mV$ is a tiny amount of charge: far fewer ions than the cell contains, so firing does not measurably change bulk ion concentrations.
 - **The membrane voltage cannot jump.** Like any capacitor, the membrane must charge or discharge through its resistance, with time constant $\\tau = R_mC_m$.
 - **More open channels = more parallel resistors = lower $R_m$ = shorter $\\tau$.** The membrane responds faster, but each input fades faster. Closing channels raises $R_m$ and lengthens $\\tau$.
-- **A longer $\\tau$ favors temporal summation:** each postsynaptic potential decays more slowly, so inputs arriving close together can add up to reach threshold.
-
-<!-- yield:low -->
+- **A longer $\\tau$ favors temporal summation:** each postsynaptic potential decays more slowly, so inputs arriving close together can add up to reach threshold.`
+    },
+    {
+      id: 'ec4-intro-2',
+      type: 'text' as const,
+      content: `<!-- yield:low -->
 - Biological membranes have a nearly universal specific capacitance of about $1\\;\\mu\\text{F/cm}^2$, so a cell's total $C_m$ scales with its surface area.
 - How far a passive voltage change spreads along an axon is described by the length constant $\\lambda$, which grows with membrane resistance and shrinks with internal (axial) resistance.
 <!-- /yield -->
@@ -59,13 +62,6 @@ The other speed lever is **axon diameter**: a wider axon has lower internal resi
             correctAnswer: 1,
             yield: 'MEDIUM',
             explanation: `$\\tau = R_mC_m = (4.0 \\times 10^{8})(5.0 \\times 10^{-11}) = 20 \\times 10^{-3}\\;\\text{s} = 20\\;\\text{ms}$. The other answers come from slipping a power of ten when combining the exponents ($8 - 11 = -3$, and $4.0 \\times 5.0 = 20$, not $2.0$).`
-          },
-          {
-            question: `A toxin opens many additional potassium leak channels in a neuron's membrane without changing the membrane itself. How do the membrane resistance and time constant change?`,
-            options: [`Resistance falls, so the time constant lengthens`, `Resistance rises, so the time constant shortens`, `Capacitance rises, so the time constant lengthens`, `Resistance falls, so the time constant shortens`],
-            correctAnswer: 3,
-            yield: 'HIGH',
-            explanation: `Each open channel is another resistor in parallel, and adding parallel paths LOWERS total resistance; with $C_m$ unchanged, $\\tau = R_mC_m$ shortens. Lower resistance with a longer time constant gets the direction of $\\tau = RC$ backward, and rising resistance gets the parallel-resistor rule backward; capacitance depends on the bilayer, which the toxin leaves alone.`
           },
           {
             question: `In multiple sclerosis, axons in the central nervous system lose their myelin. Compared with a healthy myelinated internode, a demyelinated internode has:`,
@@ -121,6 +117,29 @@ Capacitor passages reduce to one question: **what stays fixed?**
 **Translate the biology:** membrane = capacitor, channels = parallel resistors, myelin = series layers (lower $C$, higher $R$), firing threshold or pacing interval = RC timing, defibrillator = slow charge and fast discharge.`
     },
     {
+      id: 'ec4-quiz2',
+      type: 'multiple-choice' as const,
+      content: `**Defibrillators & Passage Reasoning** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: `A toxin opens many additional potassium leak channels in a neuron's membrane without changing the membrane itself. How do the membrane resistance and time constant change?`,
+            options: [`Resistance falls, so the time constant lengthens`, `Resistance rises, so the time constant shortens`, `Capacitance rises, so the time constant lengthens`, `Resistance falls, so the time constant shortens`],
+            correctAnswer: 3,
+            yield: 'HIGH',
+            explanation: `Each open channel is another resistor in parallel, and adding parallel paths LOWERS total resistance; with $C_m$ unchanged, $\\tau = R_mC_m$ shortens. Lower resistance with a longer time constant gets the direction of $\\tau = RC$ backward, and rising resistance gets the parallel-resistor rule backward; capacitance depends on the bilayer, which the toxin leaves alone.`
+          },
+          {
+            question: `Two defibrillator designs each store $200\\;\\text{J}$. Design X uses a $100\\;\\mu\\text{F}$ capacitor; design Y uses a $400\\;\\mu\\text{F}$ capacitor. What is the ratio of Y's charging voltage to X's?`,
+            options: [`$\\frac{1}{4}$`, `$2$`, `$\\frac{1}{2}$`, `$4$`],
+            correctAnswer: 2,
+            yield: 'HIGH',
+            explanation: `Energy is held constant: $\\frac{1}{2}CV^2 = \\text{constant}$, so $V \\propto 1/\\sqrt{C}$. Four times the capacitance needs half the voltage: $V_Y/V_X = \\frac{1}{2}$. The ratio $\\frac{1}{4}$ treats $V$ as inversely proportional to $C$, which is the rule for fixed CHARGE, not fixed energy.`
+          }
+        ]
+      }
+    },
+    {
       id: 'ec4-worked',
       type: 'text' as const,
       content: `### Worked Example — Defibrillator Energy and Power
@@ -166,9 +185,9 @@ $$P_{\\text{deliver}} \\approx \\frac{200\\;\\text{J}}{1.0 \\times 10^{-2}\\;\\t
 **(e) The ratio.** $P_{\\text{deliver}}/P_{\\text{charge}} = (2.0 \\times 10^{4})/40 = 500$, exactly the ratio of the times ($5.0\\;\\text{s}$ versus $10\\;\\text{ms}$). Same energy, five hundred times the power. To double the energy setting, the device would raise the voltage by $\\sqrt{2}$, not by 2.`
     },
     {
-      id: 'ec4-quiz2',
+      id: 'ec4-quiz2-2',
       type: 'multiple-choice' as const,
-      content: `**Defibrillators & Passage Reasoning** 🎯`,
+      content: `**Quick check: Defibrillator Energy and Power** 🎯`,
       exercise: {
         questions: [
           {
@@ -177,13 +196,6 @@ $$P_{\\text{deliver}} \\approx \\frac{200\\;\\text{J}}{1.0 \\times 10^{-2}\\;\\t
             correctAnswer: 0,
             yield: 'HIGH',
             explanation: `With $C$ fixed, $U = \\frac{1}{2}CV^2 \\propto V^2$. Four times the energy needs $\\sqrt{4} = 2$ times the voltage. Quadrupling the voltage would give sixteen times the energy, and the capacitance of a built-in capacitor is not what an energy setting adjusts.`
-          },
-          {
-            question: `Two defibrillator designs each store $200\\;\\text{J}$. Design X uses a $100\\;\\mu\\text{F}$ capacitor; design Y uses a $400\\;\\mu\\text{F}$ capacitor. What is the ratio of Y's charging voltage to X's?`,
-            options: [`$\\frac{1}{4}$`, `$2$`, `$\\frac{1}{2}$`, `$4$`],
-            correctAnswer: 2,
-            yield: 'HIGH',
-            explanation: `Energy is held constant: $\\frac{1}{2}CV^2 = \\text{constant}$, so $V \\propto 1/\\sqrt{C}$. Four times the capacitance needs half the voltage: $V_Y/V_X = \\frac{1}{2}$. The ratio $\\frac{1}{4}$ treats $V$ as inversely proportional to $C$, which is the rule for fixed CHARGE, not fixed energy.`
           },
           {
             question: `A portable defibrillator charges its capacitor over $6.0\\;\\text{s}$ and delivers the same stored energy to the patient in about $6.0\\;\\text{ms}$. Ignoring losses, the average power during delivery is how many times the average power during charging?`,

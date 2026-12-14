@@ -53,6 +53,28 @@ Before 1815, it often cost more to haul goods 30 miles inland by wagon than to s
       `
     },
     {
+      id: 'apushdem4-quiz1',
+      type: 'multiple-choice' as const,
+      content: `
+**Concept Check** 🎯
+      `,
+      exercise: {
+        questions: [
+          {
+            question: 'Which of the following was a direct economic effect of the Erie Canal after 1825?',
+            options: [
+              'Western farmers began growing more of their crops for sale in distant markets.',
+              'Southern planters shifted from cotton to wheat for the European trade.',
+              'New Orleans replaced New York City as the busiest port in the nation.',
+              'Congress took over the building of most canals and turnpikes in the North.'
+            ],
+            correctAnswer: 0,
+            explanation: 'Cheap shipping made it profitable for farmers in the Great Lakes region to sell grain in eastern and European markets. New York City, not New Orleans, gained the most, and New York State, not Congress, built the canal.'
+          }
+        ]
+      }
+    },
+    {
       id: 'apushdem4-north',
       type: 'text' as const,
       content: `
@@ -86,24 +108,13 @@ John Deere's steel plow (1837) broke tough prairie soil, and Cyrus McCormick's m
       `
     },
     {
-      id: 'apushdem4-quiz1',
+      id: 'apushdem4-quiz1-2',
       type: 'multiple-choice' as const,
       content: `
 **Concept Check** 🎯
       `,
       exercise: {
         questions: [
-          {
-            question: 'Which of the following was a direct economic effect of the Erie Canal after 1825?',
-            options: [
-              'Western farmers began growing more of their crops for sale in distant markets.',
-              'Southern planters shifted from cotton to wheat for the European trade.',
-              'New Orleans replaced New York City as the busiest port in the nation.',
-              'Congress took over the building of most canals and turnpikes in the North.'
-            ],
-            correctAnswer: 0,
-            explanation: 'Cheap shipping made it profitable for farmers in the Great Lakes region to sell grain in eastern and European markets. New York City, not New Orleans, gained the most, and New York State, not Congress, built the canal.'
-          },
           {
             question: 'The experience of the Lowell mill workers in the 1830s and 1840s best illustrates',
             options: [
@@ -175,11 +186,13 @@ Use the exact historical name.
 ## Mass Politics: Reading the Turnout Data
 
 ### How Democracy Expanded for White Men
+
 - Most states dropped **property requirements** for white male voters between about 1810 and 1840; new western states entered with few or no restrictions. A few lagged: Rhode Island kept its requirement until the Dorr Rebellion (1841–42) forced change.
 - More offices became **elected** rather than appointed, and by 1832 every state but South Carolina chose presidential electors by **popular vote**.
 - Parties replaced the congressional caucus with **national nominating conventions** (first held by the Anti-Masonic Party in 1831).
 
 ### How It Contracted for Others
+
 | Group | Change |
 |---|---|
 | Free Black men | New Jersey (1807), New York (1821, a \\$250 property requirement for Black voters only) and Pennsylvania (1838) restricted or ended their voting |
@@ -199,17 +212,6 @@ Use the exact historical name.
 1. **Change:** Turnout roughly **tripled** from 1824 to 1840.
 2. **Causes:** wider suffrage, popular choice of electors, and above all **competitive parties** that organized rallies, newspapers and conventions to get voters out.
 3. **Evidence that parties mattered:** the biggest jump came in 1840, when the Whigs copied Democratic campaign methods and both parties competed in nearly every state.
-
-### The Second Party System (about 1834–1854)
-
-| | **Democrats** (Jackson, Van Buren) | **Whigs** (Clay, Webster) |
-|---|---|---|
-| View of federal power | Limited; suspicious of banks, corporations and special privilege | Active; government should promote economic growth |
-| Economic program | Opposed the national bank and federally funded internal improvements; favored lower tariffs | Clay's American System: national bank, protective tariff, internal improvements |
-| Typical supporters | Southern and western farmers, urban workers, Irish Catholic immigrants | Merchants and manufacturers, commercial farmers, evangelical Protestants, many southern planters |
-| Key moments | Bank veto (1832), removal of federal deposits to state "pet banks" (1833), Specie Circular (1836) | Formed in 1833–34 against "King Andrew"; won the presidency in 1840 |
-
-The **Panic of 1837**, which followed the Specie Circular, a tightening of British credit and falling cotton prices, brought a long depression. It helped the Whigs win in 1840 and led Van Buren to create an **Independent Treasury** (1840) to hold federal funds outside private banks.
       `
     },
     {
@@ -251,6 +253,22 @@ The **Panic of 1837**, which followed the Specie Circular, a tightening of Briti
           }
         ]
       }
+    },
+    {
+      id: 'apushdem4-politics-2',
+      type: 'text' as const,
+      content: `
+### The Second Party System (about 1834–1854)
+
+| | **Democrats** (Jackson, Van Buren) | **Whigs** (Clay, Webster) |
+|---|---|---|
+| View of federal power | Limited; suspicious of banks, corporations and special privilege | Active; government should promote economic growth |
+| Economic program | Opposed the national bank and federally funded internal improvements; favored lower tariffs | Clay's American System: national bank, protective tariff, internal improvements |
+| Typical supporters | Southern and western farmers, urban workers, Irish Catholic immigrants | Merchants and manufacturers, commercial farmers, evangelical Protestants, many southern planters |
+| Key moments | Bank veto (1832), removal of federal deposits to state "pet banks" (1833), Specie Circular (1836) | Formed in 1833–34 against "King Andrew"; won the presidency in 1840 |
+
+The **Panic of 1837**, which followed the Specie Circular, a tightening of British credit and falling cotton prices, brought a long depression. It helped the Whigs win in 1840 and led Van Buren to create an **Independent Treasury** (1840) to hold federal funds outside private banks.
+      `
     }
   ]
 }

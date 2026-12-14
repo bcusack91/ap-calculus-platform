@@ -152,7 +152,7 @@ A complete lab answer states the claim ($f = 10$ cm), the evidence (the intercep
       id: 'ln6-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz**
+**Part Check**
       `,
       exercise: {
         questions: [

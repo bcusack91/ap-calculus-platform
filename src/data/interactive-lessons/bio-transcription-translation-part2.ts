@@ -1,3 +1,5 @@
+import { transcriptionFig } from './bio-figures'
+
 export const bioTranscriptionPart2Data = {
   topicSlug: 'transcription-translation',
   sections: [
@@ -27,6 +29,7 @@ export const bioTranscriptionPart2Data = {
     },
     {
       id: 'tran2-mechanism',
+      figure: transcriptionFig,
       type: 'text' as const,
       content: `
 ### How RNA polymerase works

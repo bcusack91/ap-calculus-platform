@@ -45,30 +45,6 @@ $\\chi^2 = \\sum \\frac{(O - E)^2}{E}$, where $O$ = observed count and $E$ = exp
 4. **Sex-split the data.** Any male/female difference points to the X chromosome.`
     },
     {
-      id: 'men4-worked',
-      type: 'text' as const,
-      content: `### Worked Example — Diagnosing a Modified Ratio
-
-**Problem.** (Passage-style.) Researchers cross two true-breeding white-flowered plant lines (Line 1 $\\times$ Line 2). All F1 are purple. Selfing the F1 yields an F2 of 178 purple : 142 white — approximately $9:7$.
-
-- **(a)** What does purple F1 from two white lines tell you?
-- **(b)** Why does the F2 come out $9:7$?
-- **(c)** What does this model predict for a test cross of the F1?
-- **(d)** How would recessive epistasis ($9:3:4$) look different, and what F2 counts out of 320 would it predict?
-
-**(a) Complementation.** Each line must be blocked at a *different* step of the pigment pathway (Line 1 = $ccPP$, Line 2 = $CCpp$). The F1 ($CcPp$) has one functional allele of each gene, restoring the pathway. This is **complementation** — the classic evidence for TWO genes.
-
-**(b) Explaining 9:7.** In the F2 of $CcPp \\times CcPp$:
-- $C\\_P\\_$ (functional at both steps) $= \\tfrac{9}{16}$ → purple
-- $C\\_pp$, $ccP\\_$, and $ccpp$ $= \\tfrac{3+3+1}{16} = \\tfrac{7}{16}$ → white (pathway broken at either step)
-
-So the $9:3:3:1$ collapses to $9:7$: **duplicate recessive epistasis** in a two-step biosynthetic pathway.
-
-**(c) Test-cross prediction.** $CcPp \\times ccpp$ → $\\tfrac{1}{4} CcPp$ purple : $\\tfrac{3}{4}$ white ($1:3$). Making a confirmable prediction from your model is exactly what an MCAT experimental follow-up question asks for.
-
-**(d) Versus recessive epistasis.** In a $9:3:4$ F2, one gene's recessive genotype masks the second gene (e.g., albino masking coat color), leaving three phenotype classes, not two: out of 320 offspring, $180 : 60 : 80$.`
-    },
-    {
       id: 'men4-quiz1',
       type: 'multiple-choice' as const,
       content: `**MCAT Integration — Modified Ratios** 🎯`,
@@ -94,7 +70,40 @@ So the $9:3:3:1$ collapses to $9:7$: **duplicate recessive epistasis** in a two-
             correctAnswer: 0,
             yield: 'ULTRA_HIGH',
             explanation: `Dad is $I^AI^B$, mom is $ii$. Each child gets $I^A$ or $I^B$ from dad and $i$ from mom: $I^Ai$ (type A) or $I^Bi$ (type B). AB is impossible (mom cannot give $I^A$ or $I^B$) and O is impossible (dad cannot give $i$).`
-          },
+          }
+        ]
+      }
+    },
+    {
+      id: 'men4-worked',
+      type: 'text' as const,
+      content: `### Worked Example — Diagnosing a Modified Ratio
+
+**Problem.** (Passage-style.) Researchers cross two true-breeding white-flowered plant lines (Line 1 $\\times$ Line 2). All F1 are purple. Selfing the F1 yields an F2 of 178 purple : 142 white — approximately $9:7$.
+
+- **(a)** What does purple F1 from two white lines tell you?
+- **(b)** Why does the F2 come out $9:7$?
+- **(c)** What does this model predict for a test cross of the F1?
+- **(d)** How would recessive epistasis ($9:3:4$) look different, and what F2 counts out of 320 would it predict?
+
+**(a) Complementation.** Each line must be blocked at a *different* step of the pigment pathway (Line 1 = $ccPP$, Line 2 = $CCpp$). The F1 ($CcPp$) has one functional allele of each gene, restoring the pathway. This is **complementation** — the classic evidence for TWO genes.
+
+**(b) Explaining 9:7.** In the F2 of $CcPp \\times CcPp$:
+- $C\\_P\\_$ (functional at both steps) $= \\tfrac{9}{16}$ → purple
+- $C\\_pp$, $ccP\\_$, and $ccpp$ $= \\tfrac{3+3+1}{16} = \\tfrac{7}{16}$ → white (pathway broken at either step)
+
+So the $9:3:3:1$ collapses to $9:7$: **duplicate recessive epistasis** in a two-step biosynthetic pathway.
+
+**(c) Test-cross prediction.** $CcPp \\times ccpp$ → $\\tfrac{1}{4} CcPp$ purple : $\\tfrac{3}{4}$ white ($1:3$). Making a confirmable prediction from your model is exactly what an MCAT experimental follow-up question asks for.
+
+**(d) Versus recessive epistasis.** In a $9:3:4$ F2, one gene's recessive genotype masks the second gene (e.g., albino masking coat color), leaving three phenotype classes, not two: out of 320 offspring, $180 : 60 : 80$.`
+    },
+    {
+      id: 'men4-quiz1-2',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Worked Example: Diagnosing a Modified Ratio** 🎯`,
+      exercise: {
+        questions: [
           {
             question: `A dihybrid F2 shows 9 agouti : 3 black : 4 albino mice. The albino class combines what would have been the "3" and "1" categories. This pattern indicates:`,
             options: [`Recessive epistasis`, `Homozygous lethality`, `Codominance at the albino locus`, `Complementary gene action`],

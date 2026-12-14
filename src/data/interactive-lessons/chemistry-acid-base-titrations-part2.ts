@@ -1,3 +1,5 @@
+import { strongStrongTitrationFig } from './chem-figures'
+
 export const chemAcidBaseTitrationsPart2Data = {
   topicSlug: 'acid-base-titrations',
   sections: [
@@ -30,6 +32,7 @@ export const chemAcidBaseTitrationsPart2Data = {
     },
     {
       id: 'at2-regions',
+      figure: strongStrongTitrationFig,
       type: 'text' as const,
       content: `
 ## 📌 Regions of the Curve
@@ -226,7 +229,7 @@ Higher concentrations → steeper jump at equivalence, but equivalence point is 
       id: 'at2-exit-quiz',
       type: 'multiple-choice' as const,
       content: `
-**Exit Quiz — Strong-Strong Curves** ✅
+**Part Check: Strong-Strong Curves** ✅
       `,
       exercise: {
         questions: [
