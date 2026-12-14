@@ -11,8 +11,8 @@
  *     place instead of duplicated, so students keep its review history;
  *   - other cards on the topic are left alone.
  *
- * The cards unlock like any topic's cards (src/lib/flashcard-unlock.ts): when
- * a student has done the topic's lesson and submitted its exit quiz. Students
+ * The word cards reach students through the vocabulary trickle
+ * (src/lib/sat-vocab-release.ts), not all at once with the topic. Students
  * who unlocked the topic BEFORE this seed only get the new cards on their next
  * unlock event; pass --enroll to re-run the unlock rule now for every student
  * who already has progress on the topic's cards (it re-checks the rule, so it

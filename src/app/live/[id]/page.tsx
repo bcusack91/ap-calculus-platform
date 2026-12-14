@@ -10,6 +10,7 @@ import { useLivePopoutHost } from '@/lib/live-popout'
 import LessonRecorderControls from '@/components/LessonRecorderControls'
 import ClassMatchLive from '@/components/competitive/ClassMatchLive'
 import { LiveRelayProvider } from '@/components/live/LiveRelayProvider'
+import VocabReleasePanel from '@/components/teacher/VocabReleasePanel'
 
 // Whiteboards pull in Excalidraw (~a MB) — load only when a session page opens.
 const BoardSection = nextDynamic(() => import('@/components/LiveBoards'), {
@@ -134,6 +135,12 @@ export default function LiveSessionPage() {
           <p className="mb-4 text-sm text-gray-500 dark:text-gray-400">{session.classroomName}</p>
           <Link href="/dashboard" className="font-medium text-accent hover:underline">← Back to dashboard</Link>
         </div>
+        {/* Teacher of an SAT class: release vocabulary words to the students who attended. */}
+        {session.youAreTeacher && (
+          <div className="mx-auto mt-6 max-w-lg">
+            <VocabReleasePanel classroomId={session.classroomId} sessionId={session.id} />
+          </div>
+        )}
       </Shell>
     )
   }

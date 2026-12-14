@@ -7,6 +7,7 @@ import { getInteractiveTopicConfig } from '@/data/interactive-lessons/registry'
 import { effectiveDailyLimits } from '@/lib/flashcard-daily-limits'
 import { mcatCreditSlugs } from '@/lib/mcat-topic-split'
 import { satCreditSlugs } from '@/lib/sat-topic-split'
+import { SAT_COURSE_SLUG, isVocabTopicSlug, isVocabWordFront, trickleVocabForSelfStudy } from '@/lib/sat-vocab-release'
 
 /** `slug` plus any retired topic whose passes and attendance count toward it (MCAT and SAT splits). */
 const creditSlugs = (slug: string) => [...new Set([...mcatCreditSlugs(slug), ...satCreditSlugs(slug)])]
@@ -73,6 +74,8 @@ export interface FlashcardUnlockResult {
   totalActive: number
   totalCards: number
   topicTitle: string
+  /** SAT vocabulary words released by this unlock (src/lib/sat-vocab-release.ts). */
+  newVocabWords?: number
 }
 
 const LOCKED: FlashcardUnlockResult = {
@@ -113,7 +116,7 @@ export async function maybeUnlockFlashcards(
       textContent: true,
       // Video lesson review cards join a deck module by module instead
       // (src/lib/video-lesson-cards.ts), never through this unlock.
-      flashcards: { where: { videoDeck: null }, select: { id: true, examYield: true, createdAt: true } },
+      flashcards: { where: { videoDeck: null }, select: { id: true, front: true, examYield: true, createdAt: true } },
       exampleProblems: { select: { question: true, solution: true } },
       category: { select: { course: { select: { slug: true } } } },
     },
@@ -183,10 +186,14 @@ export async function maybeUnlockFlashcards(
       })
       cards = await prisma.flashcard.findMany({
         where: { topicId: topic.id, videoDeck: null },
-        select: { id: true, examYield: true, createdAt: true },
+        select: { id: true, front: true, examYield: true, createdAt: true },
       })
     }
   }
+  // Words in Context: only the strategy cards unlock with the topic. The word
+  // cards trickle in (src/lib/sat-vocab-release.ts), so 300 words never land
+  // at once.
+  if (isVocabTopicSlug(topicSlug)) cards = cards.filter((c) => !isVocabWordFront(c.front))
   if (cards.length === 0) return LOCKED
   // The drip below schedules by array index, and this query has no ORDER BY,
   // so the order used to be whatever Postgres returned. Now: high-yield cards
@@ -249,8 +256,11 @@ export async function maybeUnlockFlashcards(
     if (ctx === reportContext) newInActive = res.count
   }
   const totalActive = await prisma.flashcardProgress.count({
-    where: { userId, context: reportContext, flashcard: { topicId: topic.id } },
+    // The cards this unlock covers (not video cards or trickled vocabulary words).
+    where: { userId, context: reportContext, flashcardId: { in: cardIds } },
   })
+  // Any SAT topic earns vocabulary words for a student studying on their own.
+  const newVocabWords = courseSlug === SAT_COURSE_SLUG ? await trickleVocabForSelfStudy(userId) : 0
 
   return {
     unlocked: true,
@@ -259,5 +269,6 @@ export async function maybeUnlockFlashcards(
     // What the student will actually find: low-yield cards are hidden by default.
     totalCards: servedCount,
     topicTitle: topic.title,
+    ...(newVocabWords > 0 ? { newVocabWords } : {}),
   }
 }

@@ -347,7 +347,7 @@ export async function POST(request: Request) {
     // Flashcard unlock rule: lesson done (self-paced or in-class) + exit quiz
     // submitted. Submitting the quiz may complete the pair, so check here.
     // Best-effort — an unlock failure must never fail the submission.
-    let flashcards: { newCards: number; totalActive: number; topicTitle: string } | undefined
+    let flashcards: { newCards: number; totalActive: number; topicTitle: string; newVocabWords?: number } | undefined
     try {
       const unlock = await maybeUnlockFlashcards(userId, topicSlug)
       if (unlock.unlocked && unlock.newCards > 0) {
@@ -355,6 +355,7 @@ export async function POST(request: Request) {
           newCards: unlock.newCards,
           totalActive: unlock.totalActive,
           topicTitle: unlock.topicTitle,
+          ...(unlock.newVocabWords ? { newVocabWords: unlock.newVocabWords } : {}),
         }
       }
     } catch (unlockError) {

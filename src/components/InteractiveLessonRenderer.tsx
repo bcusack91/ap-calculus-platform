@@ -462,6 +462,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     newCards: number
     totalActive: number
     topicTitle: string
+    newVocabWords?: number
   } | null>(null)
 
   // Exit quiz state
@@ -664,7 +665,8 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
         setFlashcardNotificationData({
           newCards: result.flashcards.newCards || 0,
           totalActive: result.flashcards.totalActive || 0,
-          topicTitle: result.flashcards.topicTitle
+          topicTitle: result.flashcards.topicTitle,
+          newVocabWords: result.flashcards.newVocabWords || 0,
         })
         setShowFlashcardNotification(true)
       }
@@ -1885,6 +1887,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
         newCards={flashcardNotificationData.newCards}
         totalActive={flashcardNotificationData.totalActive}
         topicTitle={flashcardNotificationData.topicTitle}
+        newVocabWords={flashcardNotificationData.newVocabWords}
         topicSlug={topicSlug}
         onDismiss={() => {
           setShowFlashcardNotification(false)

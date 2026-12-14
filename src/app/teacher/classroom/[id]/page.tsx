@@ -14,6 +14,7 @@ import LiveSessionTeacherCard from '@/components/LiveSessionTeacherCard'
 import ClassPlan from '@/components/ClassPlan'
 import ClassEngagement from '@/components/ClassEngagement'
 import ClassDiagnosticsPanel from '@/components/ClassDiagnosticsPanel'
+import VocabReleasePanel from '@/components/teacher/VocabReleasePanel'
 import StudentReportModal from '@/components/StudentReportModal'
 import ConfirmDialog, { type ConfirmRequest } from '@/components/teacher/ConfirmDialog'
 import GroupsPanel from '@/components/teacher/GroupsPanel'
@@ -1597,6 +1598,8 @@ export default function ClassroomDetailPage() {
             openSignal={diagnosticSignal}
             onAssigned={() => void refreshClassroom()}
           />
+          {/* SAT classes: the teacher releases vocabulary words (renders nothing otherwise). */}
+          <VocabReleasePanel classroomId={classroomId} />
           </div>
         )}
 

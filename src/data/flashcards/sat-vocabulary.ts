@@ -14,9 +14,11 @@
  * is most likely to pick.
  *
  * Seeded as Flashcard rows on the 'sat-words-in-context-blanks' topic
- * ("Words in Context: Completing the Text") by scripts/seed-sat-vocabulary.ts,
- * so the cards unlock with that topic's lesson + exit quiz like any topic's
- * cards (src/lib/flashcard-unlock.ts). Until 2026-12-07 the deck sat on
+ * ("Words in Context: Completing the Text") by scripts/seed-sat-vocabulary.ts.
+ * The topic's strategy cards unlock with its lesson + exit quiz like any
+ * topic's cards; the WORD cards trickle in instead, in this list's order
+ * (src/lib/sat-vocab-release.ts: 30 for Words in Context, 15 per other SAT
+ * topic, or released by the teacher of an SAT class). Until 2026-12-07 the deck sat on
  * 'sat-vocabulary-context', which was cut into two one-hour lessons
  * (src/lib/sat-topic-split.ts); prisma/split-sat-rw.ts moves the existing rows,
  * and a pass on the old topic still unlocks them (satCreditSlugs).

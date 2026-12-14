@@ -128,6 +128,7 @@ export function flashcardUnlockPayload(unlock: Awaited<ReturnType<typeof maybeUn
         totalActive: unlock.totalActive,
         totalPossible: unlock.totalCards,
         topicTitle: unlock.topicTitle,
+        ...(unlock.newVocabWords ? { newVocabWords: unlock.newVocabWords } : {}),
       }
     : undefined
 }

@@ -196,6 +196,7 @@ const ALLOWED_COURSE_QUERIES: Record<string, string> = {
   'src/app/api/teacher/slide-library/route.ts': '`courses` is coursesIn(courseSlug)',
   'src/app/api/act-score-predictor/route.ts': 'ACT only',
   'src/lib/sat-prediction-server.ts': 'SAT only',
+  'src/lib/sat-vocab-release.ts': 'SAT vocabulary trickle; SAT only',
   'src/lib/static-topic-params.ts': 'build-time SEO prerender list; a topic page belongs to its owning course',
 }
 /** Files that load a calculus course's own Categories directly, on purpose. */
