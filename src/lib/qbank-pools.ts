@@ -39,6 +39,7 @@ import { generateExitQuiz, listExitQuizSlugs, type ExitQuizQuestion } from '@/da
 import { SAT_FORM_V4_EXCLUDED } from '@/data/sat-practice/form-v4-exclusions'
 import { SAT_V3_CONVENTIONS } from '@/data/sat-practice/v3-bank/conventions'
 import { LESSON_BUILT_EXIT_TOPICS, type LessonExitItem } from '@/data/exit-quizzes/lesson-built'
+import { ACT_REBUILD_LIVE, isActRebuildTopic } from '@/lib/act-rebuild-topics'
 import { CARS_PASSAGES, SECTION_PASSAGES } from '@/data/mcat/passages'
 import type { MCATPassage } from '@/data/mcat/types'
 import { toTestPassage, topicSlugForPassage } from '@/data/mcat-practice/test-generator'
@@ -485,7 +486,9 @@ const ACT_SECTION_LABEL: Record<'english' | 'math' | 'reading' | 'science', stri
 }
 
 export async function buildActPool(): Promise<QbankPool> {
-  const slugs = LESSON_BUILT_EXIT_TOPICS.filter((s) => actTopicSection(s) !== null)
+  // Until the rebuilt course goes live, the bank stays on the old pools (the new
+  // pools reuse some of their items, which would otherwise appear twice).
+  const slugs = LESSON_BUILT_EXIT_TOPICS.filter((s) => actTopicSection(s) !== null && (ACT_REBUILD_LIVE ? isActRebuildTopic(s) : !isActRebuildTopic(s)))
   const pools = await Promise.all(slugs.map(mcatTopicPool))
   pools.sort((a, b) => a.items.length - b.items.length || a.slug.localeCompare(b.slug))
   const seen = new Set<string>()

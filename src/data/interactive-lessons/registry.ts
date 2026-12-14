@@ -34,6 +34,7 @@ import { registryExtra } from './registry-extra'
 import { registrySatAdvanced } from './registry-sat-advanced'
 import { registrySatCoreSkills } from './registry-sat-core-skills'
 import { registrySatSplit } from './registry-sat-split'
+import { registryActRebuild } from './registry-act-rebuild'
 
 const interactiveLessonRegistry: Record<string, InteractiveTopicConfig> = {
   ...registryChunk0,
@@ -51,6 +52,8 @@ const interactiveLessonRegistry: Record<string, InteractiveTopicConfig> = {
   ...registrySatCoreSkills,
   // SAT math and Reading & Writing, one topic per one-hour lesson (src/lib/sat-topic-split.ts).
   ...registrySatSplit,
+  // Rebuilt ACT course: one-hour topics (scripts/act-rebuild/register.ts).
+  ...registryActRebuild,
 }
 
 // ---------------------------------------------------------------------------
