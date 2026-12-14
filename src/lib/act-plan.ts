@@ -8,6 +8,8 @@ import { classPlanCourse } from '@/lib/class-plan-config'
 import { AP_CANONICAL_TOPIC_NAMES, canonicalApTopicSlug } from '@/lib/ap-topic-canonical'
 import { apTrackPlacement, isApTrackCourse, orderTopicsForTrack, type ApTrackPlacement } from '@/lib/ap-track'
 import { apTrackOverrideFor } from '@/lib/ap-track-server'
+import { ACT_REBUILD_LIVE } from '@/lib/act-rebuild-topics'
+import { actLanes, actPlanCreditSlugs, expandActRecommendations, parseActLane, type ActLane } from '@/lib/act-plan-rebuild'
 
 type RecommendedTopic = {
   slug: string
@@ -49,6 +51,21 @@ export interface GenericPlanStatus {
   summary?: { totalRecommended: number; completed: number; pending: number }
   /** AP track courses only (src/lib/ap-track.ts): the student's track, which also ordered the topics. */
   apTrack?: ApTrackPlacement
+  /** Rebuilt ACT only (src/lib/act-plan-rebuild.ts): each section's track and whether a teacher set it. */
+  actLanes?: { english: ActLane; math: ActLane; reading: ActLane; science: ActLane; teacherOverride: boolean }
+}
+
+/** A teacher's ACT track override (ApTrackOverride row for 'act-prep'), or null. */
+async function actLaneOverride(userId: string): Promise<ActLane | null> {
+  try {
+    const row = await prisma.apTrackOverride.findUnique({
+      where: { userId_courseSlug: { userId, courseSlug: 'act-prep' } },
+      select: { track: true },
+    })
+    return parseActLane(row?.track)
+  } catch {
+    return null
+  }
 }
 
 export type ActPlanStatus = GenericPlanStatus
@@ -109,11 +126,21 @@ export async function buildGenericPlanStatus(userId: string, courseKey: string):
   const apTrack = isApTrackCourse(course.courseSlug)
     ? apTrackPlacement(latestDiagnostic.results, await apTrackOverrideFor(userId, course.courseSlug))
     : undefined
-  const recommendedTopics = orderTopicsForTrack(
+  let recommendedTopics = orderTopicsForTrack(
     course.courseSlug,
     Array.from(dedupedMap.values()).sort((a, b) => priorityValue(a.priority) - priorityValue(b.priority)),
     apTrack?.track ?? 'regular',
   )
+  // Rebuilt ACT: the diagnostic's old topics are listed as the one-hour topics
+  // that replaced them, each on the student's track for its section.
+  let actLaneInfo: GenericPlanStatus['actLanes']
+  if (course.key === 'act' && ACT_REBUILD_LIVE) {
+    const override = await actLaneOverride(userId)
+    const lanes = actLanes(latestDiagnostic.results, override)
+    actLaneInfo = { ...lanes, teacherOverride: override !== null }
+    recommendedTopics = expandActRecommendations(recommendedTopics, lanes)
+  }
+  const creditOf = (slug: string) => (course.key === 'act' && ACT_REBUILD_LIVE ? actPlanCreditSlugs(slug) : [slug])
 
   if (recommendedTopics.length === 0) {
     return {
@@ -126,6 +153,7 @@ export async function buildGenericPlanStatus(userId: string, courseKey: string):
       pendingTopics: [],
       unitTest: null,
       ...(apTrack ? { apTrack } : {}),
+      ...(actLaneInfo ? { actLanes: actLaneInfo } : {}),
     }
   }
 
@@ -144,7 +172,7 @@ export async function buildGenericPlanStatus(userId: string, courseKey: string):
       select: { topicId: true, masteryLevel: true, masteredParts: true },
     }),
     prisma.exitQuizAttempt.findMany({
-      where: { userId: userId, topicSlug: { in: topicSlugs } },
+      where: { userId: userId, topicSlug: { in: [...new Set(topicSlugs.flatMap(creditOf))] } },
       orderBy: { completedAt: 'desc' },
       select: { topicSlug: true, score: true, totalQuestions: true, completedAt: true },
     }),
@@ -171,7 +199,11 @@ export async function buildGenericPlanStatus(userId: string, courseKey: string):
   const recommendedWithStatus = recommendedTopics.map((topic) => {
     const progress = progressBySlug.get(topic.slug)
     const masteryLevel = progress?.masteryLevel ?? 0
-    const bestExit = bestExitBySlug.get(topic.slug)
+    // Best pass on the topic or on any slug that counts for it (rebuilt ACT).
+    const bestExit = creditOf(topic.slug)
+      .map((s) => bestExitBySlug.get(s))
+      .filter((x): x is NonNullable<typeof x> => !!x)
+      .sort((a, b) => b.scorePercent - a.scorePercent)[0]
     // An entrance-quiz test-out clears a topic without its exit quiz;
     // finishing the lesson does NOT (it also reaches masteryLevel 1, which
     // is the hole that let students skip the quiz entirely).
@@ -221,5 +253,6 @@ export async function buildGenericPlanStatus(userId: string, courseKey: string):
       pending: pendingTopics.length,
     },
     ...(apTrack ? { apTrack } : {}),
+    ...(actLaneInfo ? { actLanes: actLaneInfo } : {}),
   }
 }

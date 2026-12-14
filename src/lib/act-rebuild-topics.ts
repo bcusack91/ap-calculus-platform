@@ -53,6 +53,52 @@ export const ACT_REBUILD_TOPICS: { slug: string; title: string; section: ActSect
   { slug: 'act-science-pacing-strategy-act', title: 'Science Strategy & Pacing', section: 'science' },
 ]
 
+/** Foundations and 30+ twins with a lesson on disk (src/lib/act-topic-split.ts actTwinSlug). */
+export const ACT_TWIN_SLUGS: ReadonlySet<string> = new Set([
+  'act-numbers-fractions-percents-foundations-act',
+  'act-numbers-fractions-percents-thirty-plus-act',
+  'act-ratios-rates-proportions-foundations-act',
+  'act-ratios-rates-proportions-thirty-plus-act',
+  'act-exponents-roots-foundations-act',
+  'act-exponents-roots-thirty-plus-act',
+  'act-linear-equations-inequalities-foundations-act',
+  'act-linear-equations-inequalities-thirty-plus-act',
+  'act-systems-word-problems-foundations-act',
+  'act-systems-word-problems-thirty-plus-act',
+  'act-lines-coordinate-plane-foundations-act',
+  'act-lines-coordinate-plane-thirty-plus-act',
+  'act-quadratics-polynomials-foundations-act',
+  'act-quadratics-polynomials-thirty-plus-act',
+  'act-functions-foundations-act',
+  'act-functions-thirty-plus-act',
+  'act-rational-radical-expressions-foundations-act',
+  'act-rational-radical-expressions-thirty-plus-act',
+  'act-exponentials-logarithms-foundations-act',
+  'act-exponentials-logarithms-thirty-plus-act',
+  'act-sequences-matrices-complex-foundations-act',
+  'act-sequences-matrices-complex-thirty-plus-act',
+  'act-angles-triangles-polygons-foundations-act',
+  'act-angles-triangles-polygons-thirty-plus-act',
+  'act-circles-area-volume-foundations-act',
+  'act-circles-area-volume-thirty-plus-act',
+  'act-right-triangle-trig-foundations-act',
+  'act-right-triangle-trig-thirty-plus-act',
+  'act-unit-circle-trig-graphs-foundations-act',
+  'act-unit-circle-trig-graphs-thirty-plus-act',
+  'act-statistics-data-foundations-act',
+  'act-statistics-data-thirty-plus-act',
+  'act-counting-probability-foundations-act',
+  'act-counting-probability-thirty-plus-act',
+  'act-english-sentence-structure-foundations-act',
+  'act-english-sentence-structure-thirty-plus-act',
+  'act-english-commas-foundations-act',
+  'act-english-commas-thirty-plus-act',
+  'act-english-punctuation-marks-foundations-act',
+  'act-english-punctuation-marks-thirty-plus-act',
+  'act-english-word-choice-concision-foundations-act',
+  'act-english-word-choice-concision-thirty-plus-act',
+])
+
 const SLUGS = new Set(ACT_REBUILD_TOPICS.map((t) => t.slug))
 
 /** Is this one of the rebuilt one-hour ACT topics? */

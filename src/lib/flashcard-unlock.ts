@@ -7,10 +7,11 @@ import { getInteractiveTopicConfig } from '@/data/interactive-lessons/registry'
 import { effectiveDailyLimits } from '@/lib/flashcard-daily-limits'
 import { mcatCreditSlugs } from '@/lib/mcat-topic-split'
 import { satCreditSlugs } from '@/lib/sat-topic-split'
+import { actCreditSlugs, actTrackOf } from '@/lib/act-topic-split'
 import { SAT_COURSE_SLUG, isVocabTopicSlug, isVocabWordFront, trickleVocabForSelfStudy } from '@/lib/sat-vocab-release'
 
 /** `slug` plus any retired topic whose passes and attendance count toward it (MCAT and SAT splits). */
-const creditSlugs = (slug: string) => [...new Set([...mcatCreditSlugs(slug), ...satCreditSlugs(slug)])]
+const creditSlugs = (slug: string) => [...new Set([...mcatCreditSlugs(slug), ...satCreditSlugs(slug), ...actCreditSlugs(slug)])]
 
 /** A topic at or above this masteryLevel is "mastered" (progress/save sets MASTERED here too). */
 export const MASTERY_THRESHOLD = 0.9
@@ -122,6 +123,16 @@ export async function maybeUnlockFlashcards(
     },
   })
   if (!topic) return LOCKED
+  // An ACT Foundations or 30+ topic teaches its base topic's material at another
+  // level: finishing it earns the base topic's cards (it has none of its own).
+  const twin = actTrackOf(topicSlug)
+  if (twin) {
+    const base = await prisma.topic.findUnique({
+      where: { slug: twin.base },
+      select: { flashcards: { where: { videoDeck: null }, select: { id: true, front: true, examYield: true, createdAt: true } } },
+    })
+    topic.flashcards = base?.flashcards ?? []
+  }
 
   // (b) exit quiz submitted? Topics with no quiz mapped at all are exempt —
   // requiring an ExitQuizAttempt a student can never produce would lock their
@@ -167,7 +178,7 @@ export async function maybeUnlockFlashcards(
   // Ensure the topic has cards (legacy topics without authored cards get
   // auto-generated ones, same generation the old paths used).
   let cards = topic.flashcards
-  if (cards.length === 0) {
+  if (cards.length === 0 && !twin) {
     const candidates = generateFlashcardsFromContent(topic.textContent)
     const problemText = topic.exampleProblems
       .map((p) => `${p.question}\n${p.solution}`)

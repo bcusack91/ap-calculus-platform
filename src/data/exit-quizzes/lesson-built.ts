@@ -242,3 +242,18 @@ export function makeLessonExitQuiz(pool: readonly LessonExitItem[], topicSlug: s
     }))
   }
 }
+
+/**
+ * The exit quiz of an ACT Foundations or 30+ twin (src/lib/act-topic-split.ts):
+ * its base topic's pool, EASY items only for Foundations and HARD items only
+ * for 30+ (every rebuilt pool holds at least 10 of each). Part numbers are
+ * dropped: they point into the base lesson's parts, not the twin's.
+ */
+export function lessonTierQuizModule(pool: readonly LessonExitItem[], tier: 'easy' | 'hard', twinSlug: string) {
+  return {
+    EXIT_POOL: pool.filter((q) => q.difficulty === tier).map((q) => ({ ...q, part: 0 })),
+    generateExitQuiz: (count = 10, topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard', opts?: { includeLowYield?: boolean }) =>
+      makeLessonExitQuiz(pool.filter((q) => q.difficulty === tier), twinSlug)(count, topicSlug, difficulty, opts).map((q) => ({ ...q, partNumber: undefined })),
+  }
+}
+

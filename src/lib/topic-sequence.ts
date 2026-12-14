@@ -23,6 +23,7 @@
  * the database.
  */
 import { prisma } from '@/lib/prisma'
+import { isHiddenTopicSlug } from '@/lib/legacy-topic-redirects'
 import { courseLayoutTopics, courseTopicWhere } from '@/lib/course-includes'
 
 export interface SequenceRow {
@@ -117,8 +118,12 @@ export async function getTopicNeighbors(topicSlug: string): Promise<TopicNeighbo
       category: { select: { order: true, name: true } },
     },
   })
+  // ACT: skip topics hidden from the course page (the retired topics once the
+  // rebuilt course is live, the rebuilt ones until then), so "next" never
+  // lands on a page that redirects or is not listed.
+  const listed = course.slug === 'act-prep' ? rows.filter((r) => !isHiddenTopicSlug(r.slug)) : rows
   const sequence = orderCourseTopics(
-    rows.map((r) => ({ ...r, categoryOrder: r.category.order, categoryName: r.category.name })),
+    listed.map((r) => ({ ...r, categoryOrder: r.category.order, categoryName: r.category.name })),
     courseLayoutTopics(course.slug),
   )
   return { course, ...neighborsIn(sequence, topicSlug) }

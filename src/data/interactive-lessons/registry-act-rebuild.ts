@@ -327,4 +327,277 @@ export const registryActRebuild: Record<string, InteractiveTopicConfig> = {
       { title: 'Pace, Eliminate, Guess', loader: () => import('./act-act-science-pacing-strategy-act-part3').then(m => m.actSciPacingPart3Data) },
     ],
   },
+  'act-numbers-fractions-percents-foundations-act': {
+    parts: [
+      { title: 'Number Rules and Adding Fractions', loader: () => import('./act-act-numbers-fractions-percents-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Fractions, Decimals and Percents', loader: () => import('./act-act-numbers-fractions-percents-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-numbers-fractions-percents-thirty-plus-act': {
+    parts: [
+      { title: 'Factors, Multiples and Primes', loader: () => import('./act-act-numbers-fractions-percents-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Fraction Chains and Repeating Decimals', loader: () => import('./act-act-numbers-fractions-percents-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Percent Chains and Shifting Bases', loader: () => import('./act-act-numbers-fractions-percents-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-ratios-rates-proportions-foundations-act': {
+    parts: [
+      { title: 'Ratios, Proportions and Unit Rates', loader: () => import('./act-act-ratios-rates-proportions-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Speed, Units, Work and Variation', loader: () => import('./act-act-ratios-rates-proportions-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-ratios-rates-proportions-thirty-plus-act': {
+    parts: [
+      { title: 'Ratio Twists', loader: () => import('./act-act-ratios-rates-proportions-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Rate Chains', loader: () => import('./act-act-ratios-rates-proportions-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Work and Variation Twists', loader: () => import('./act-act-ratios-rates-proportions-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-exponents-roots-foundations-act': {
+    parts: [
+      { title: 'Exponent Rules and Powers of Ten', loader: () => import('./act-act-exponents-roots-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Square Roots, Cube Roots and Estimating', loader: () => import('./act-act-exponents-roots-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-exponents-roots-thirty-plus-act': {
+    parts: [
+      { title: 'Hidden Exponents and Mismatched Bases', loader: () => import('./act-act-exponents-roots-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Fractional Exponents in Reverse', loader: () => import('./act-act-exponents-roots-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Scientific Notation With Letters and Leftovers', loader: () => import('./act-act-exponents-roots-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-linear-equations-inequalities-foundations-act': {
+    parts: [
+      { title: 'Equations, Formulas and Inequality Words', loader: () => import('./act-act-linear-equations-inequalities-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Flipping the Sign, Number Lines and Absolute Value', loader: () => import('./act-act-linear-equations-inequalities-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-linear-equations-inequalities-thirty-plus-act': {
+    parts: [
+      { title: 'Parameters and Fraction Equations', loader: () => import('./act-act-linear-equations-inequalities-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Hard Formulas and Inequality Reasoning', loader: () => import('./act-act-linear-equations-inequalities-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Absolute Value at the Hard End', loader: () => import('./act-act-linear-equations-inequalities-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-systems-word-problems-foundations-act': {
+    parts: [
+      { title: 'Words into Equations', loader: () => import('./act-act-systems-word-problems-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Two Equations at Once', loader: () => import('./act-act-systems-word-problems-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-systems-word-problems-thirty-plus-act': {
+    parts: [
+      { title: 'One-Unknown Twists', loader: () => import('./act-act-systems-word-problems-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Shortcuts and Unknown Coefficients', loader: () => import('./act-act-systems-word-problems-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Hard Two-Unknown Stories', loader: () => import('./act-act-systems-word-problems-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-lines-coordinate-plane-foundations-act': {
+    parts: [
+      { title: 'Points, Distance, Midpoint and Slope', loader: () => import('./act-act-lines-coordinate-plane-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Equations, Intercepts, Inequalities and Meaning', loader: () => import('./act-act-lines-coordinate-plane-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-lines-coordinate-plane-thirty-plus-act': {
+    parts: [
+      { title: 'Sign Logic, Missing Coordinates and Midpoint Chains', loader: () => import('./act-act-lines-coordinate-plane-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Slope Conditions with Unknowns', loader: () => import('./act-act-lines-coordinate-plane-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Built Lines, Inequality Graphs and Models from Data', loader: () => import('./act-act-lines-coordinate-plane-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-quadratics-polynomials-foundations-act': {
+    parts: [
+      { title: 'Combining, Multiplying and Factoring', loader: () => import('./act-act-quadratics-polynomials-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Solving Quadratics and Reading Parabolas', loader: () => import('./act-act-quadratics-polynomials-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-quadratics-polynomials-thirty-plus-act': {
+    parts: [
+      { title: 'Identities and Matching Coefficients', loader: () => import('./act-act-quadratics-polynomials-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Solving Twists and Root Relationships', loader: () => import('./act-act-quadratics-polynomials-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Parabola Structure and Polynomial Zeros', loader: () => import('./act-act-quadratics-polynomials-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-functions-foundations-act': {
+    parts: [
+      { title: 'Inputs, Outputs and Graphs', loader: () => import('./act-act-functions-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Domain, Range and New Functions', loader: () => import('./act-act-functions-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-functions-thirty-plus-act': {
+    parts: [
+      { title: 'Expression Inputs and Domain Counting', loader: () => import('./act-act-functions-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Composition, Inverses and Piecewise Equations', loader: () => import('./act-act-functions-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Transformations and Reading Graphs', loader: () => import('./act-act-functions-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-rational-radical-expressions-foundations-act': {
+    parts: [
+      { title: 'Fractions with Variables', loader: () => import('./act-act-rational-radical-expressions-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Equations, Roots and Graphs', loader: () => import('./act-act-rational-radical-expressions-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-rational-radical-expressions-thirty-plus-act': {
+    parts: [
+      { title: 'Hidden Factors and Structure', loader: () => import('./act-act-rational-radical-expressions-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Complex Fractions and Rational Equations', loader: () => import('./act-act-rational-radical-expressions-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Radical Equations, Conjugates and Asymptotes', loader: () => import('./act-act-rational-radical-expressions-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-exponentials-logarithms-foundations-act': {
+    parts: [
+      { title: 'Growth and Decay Models', loader: () => import('./act-act-exponentials-logarithms-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'What a Logarithm Is and the Three Log Rules', loader: () => import('./act-act-exponentials-logarithms-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-exponentials-logarithms-thirty-plus-act': {
+    parts: [
+      { title: 'Rescaled Periods, Thresholds and Crossovers', loader: () => import('./act-act-exponentials-logarithms-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Disguised Common Bases and Fractional Logs', loader: () => import('./act-act-exponentials-logarithms-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Log Rules in Disguise and Log Equations', loader: () => import('./act-act-exponentials-logarithms-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-sequences-matrices-complex-foundations-act': {
+    parts: [
+      { title: 'Sequences and Matrix Basics', loader: () => import('./act-act-sequences-matrices-complex-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Determinants, Complex Numbers and Vectors', loader: () => import('./act-act-sequences-matrices-complex-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-sequences-matrices-complex-thirty-plus-act': {
+    parts: [
+      { title: 'Hidden Terms in Sequences', loader: () => import('./act-act-sequences-matrices-complex-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Matrix Products and Determinants', loader: () => import('./act-act-sequences-matrices-complex-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Complex Roots, Quotients and Vector Chains', loader: () => import('./act-act-sequences-matrices-complex-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-angles-triangles-polygons-foundations-act': {
+    parts: [
+      { title: 'Angles', loader: () => import('./act-act-angles-triangles-polygons-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Side Lengths', loader: () => import('./act-act-angles-triangles-polygons-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-angles-triangles-polygons-thirty-plus-act': {
+    parts: [
+      { title: 'Angle Chasing with Parallels and Isosceles Triangles', loader: () => import('./act-act-angles-triangles-polygons-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Right-Triangle Chains', loader: () => import('./act-act-angles-triangles-polygons-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Similar Triangles and Polygon Angles', loader: () => import('./act-act-angles-triangles-polygons-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-circles-area-volume-foundations-act': {
+    parts: [
+      { title: 'Perimeter and Area of Flat Shapes', loader: () => import('./act-act-circles-area-volume-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Circle Angles, Circle Equations and Solids', loader: () => import('./act-act-circles-area-volume-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-circles-area-volume-thirty-plus-act': {
+    parts: [
+      { title: 'Composite Figures and Polygons in Circles', loader: () => import('./act-act-circles-area-volume-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Tangents, Segments and Circle Equations', loader: () => import('./act-act-circles-area-volume-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Scaling Solids and Matching Volumes', loader: () => import('./act-act-circles-area-volume-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-right-triangle-trig-foundations-act': {
+    parts: [
+      { title: 'Naming the Sides and Finding a Side', loader: () => import('./act-act-right-triangle-trig-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Finding Angles and Using the Given Formulas', loader: () => import('./act-act-right-triangle-trig-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-right-triangle-trig-thirty-plus-act': {
+    parts: [
+      { title: 'Scaling a Ratio and Hidden Right Triangles', loader: () => import('./act-act-right-triangle-trig-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Angle Equations and Offset Triangles', loader: () => import('./act-act-right-triangle-trig-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'The Laws Under Pressure', loader: () => import('./act-act-right-triangle-trig-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-unit-circle-trig-graphs-foundations-act': {
+    parts: [
+      { title: 'Angles, Radians and the Unit Circle', loader: () => import('./act-act-unit-circle-trig-graphs-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Trig Values, Identities and Wave Graphs', loader: () => import('./act-act-unit-circle-trig-graphs-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-unit-circle-trig-graphs-thirty-plus-act': {
+    parts: [
+      { title: 'Solving on an Interval and Quadrant Logic', loader: () => import('./act-act-unit-circle-trig-graphs-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'One Value from Another, and Identity Algebra', loader: () => import('./act-act-unit-circle-trig-graphs-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Building and Reading Sinusoidal Models', loader: () => import('./act-act-unit-circle-trig-graphs-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-statistics-data-foundations-act': {
+    parts: [
+      { title: 'Mean, Median, Mode and Range', loader: () => import('./act-act-statistics-data-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Graphs, Box Plots and Scatterplots', loader: () => import('./act-act-statistics-data-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-statistics-data-thirty-plus-act': {
+    parts: [
+      { title: 'Totals, Chains and Missing Values', loader: () => import('./act-act-statistics-data-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Medians, Histograms and Circle Graphs', loader: () => import('./act-act-statistics-data-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Spread, Box Plots and Lines of Fit', loader: () => import('./act-act-statistics-data-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-counting-probability-foundations-act': {
+    parts: [
+      { title: 'Probability Is a Fraction', loader: () => import('./act-act-counting-probability-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Counting Choices and "And"', loader: () => import('./act-act-counting-probability-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-counting-probability-thirty-plus-act': {
+    parts: [
+      { title: 'Counting Under Restrictions', loader: () => import('./act-act-counting-probability-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Overlaps, Cases, and Complements', loader: () => import('./act-act-counting-probability-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Reversed Conditions, Expected Value Backward, Geometric Twists', loader: () => import('./act-act-counting-probability-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-sentence-structure-foundations-act': {
+    parts: [
+      { title: 'What Makes a Complete Sentence', loader: () => import('./act-act-english-sentence-structure-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Joining Two Sentences', loader: () => import('./act-act-english-sentence-structure-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-sentence-structure-thirty-plus-act': {
+    parts: [
+      { title: 'Buried Subjects and Phrases That Fake a Clause', loader: () => import('./act-act-english-sentence-structure-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Finding Where One Clause Ends', loader: () => import('./act-act-english-sentence-structure-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Choosing the Connector by Logic', loader: () => import('./act-act-english-sentence-structure-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-commas-foundations-act': {
+    parts: [
+      { title: 'Openers, Lists and Pairs', loader: () => import('./act-act-english-commas-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Extra Information and Splitting Commas', loader: () => import('./act-act-english-commas-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-commas-thirty-plus-act': {
+    parts: [
+      { title: 'Adjective Stacks, Lists and Long Openers', loader: () => import('./act-act-english-commas-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Names, Titles and Long Asides', loader: () => import('./act-act-english-commas-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Hidden Subjects and Legal Comma Pairs', loader: () => import('./act-act-english-commas-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-punctuation-marks-foundations-act': {
+    parts: [
+      { title: 'Apostrophes, End Marks and Quotation Marks', loader: () => import('./act-act-english-punctuation-marks-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Semicolons, Colons and Dashes', loader: () => import('./act-act-english-punctuation-marks-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-punctuation-marks-thirty-plus-act': {
+    parts: [
+      { title: 'Semicolons and Colons Under Pressure', loader: () => import('./act-act-english-punctuation-marks-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Apostrophes With Hidden Clues', loader: () => import('./act-act-english-punctuation-marks-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Dash Pairs, Parentheses and Hard End Marks', loader: () => import('./act-act-english-punctuation-marks-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-word-choice-concision-foundations-act': {
+    parts: [
+      { title: 'Saying It Once', loader: () => import('./act-act-english-word-choice-concision-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'The Right Word and the Right Tone', loader: () => import('./act-act-english-word-choice-concision-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-word-choice-concision-thirty-plus-act': {
+    parts: [
+      { title: 'Redundancy You Have to Hunt For', loader: () => import('./act-act-english-word-choice-concision-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Double Errors, Idioms and Near-Synonyms', loader: () => import('./act-act-english-word-choice-concision-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Tone, Connotation and Hard Combinations', loader: () => import('./act-act-english-word-choice-concision-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
 }

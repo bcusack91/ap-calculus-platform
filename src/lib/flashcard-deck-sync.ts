@@ -1,6 +1,7 @@
 import { prisma } from '@/lib/prisma'
 import { mcatCreditSlugs } from '@/lib/mcat-topic-split'
 import { satCreditSlugs } from '@/lib/sat-topic-split'
+import { actCreditSlugs } from '@/lib/act-topic-split'
 import { classDecksForTopic, getActiveStudyContext, studentClassDecks, unlockTargetContexts } from '@/lib/study-context'
 
 /**
@@ -36,7 +37,7 @@ export async function syncStudentDecks(userId: string, opts: { dryRun?: boolean 
     const courseSlug = topic.category?.course?.slug ?? null
     let targets = targetsOfTopic.get(topic.slug)
     if (!targets) {
-      const slugs = [...new Set([...mcatCreditSlugs(topic.slug), ...satCreditSlugs(topic.slug)])]
+      const slugs = [...new Set([...mcatCreditSlugs(topic.slug), ...satCreditSlugs(topic.slug), ...actCreditSlugs(topic.slug)])]
       // The active deck is not a reason here: it is a reason for cards earned
       // while it is active, not for every card the student has ever earned.
       targets = unlockTargetContexts({ activeContext: 'personal', topicCourseSlug: courseSlug, classContexts: classDecksForTopic(classes, courseSlug, slugs) })

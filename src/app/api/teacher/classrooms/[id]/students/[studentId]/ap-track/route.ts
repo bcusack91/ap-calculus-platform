@@ -3,6 +3,7 @@ import { prisma } from '@/lib/prisma'
 import { requireStudentInClassroom } from '@/lib/teacher-auth'
 import { AP_TRACK_COURSES, AP_TRACK_LABEL, isApTrackCourse, parseApTrack } from '@/lib/ap-track'
 import { apTrackForUser } from '@/lib/ap-track-server'
+import { parseActLane } from '@/lib/act-plan-rebuild'
 
 export const dynamic = 'force-dynamic'
 
@@ -12,6 +13,8 @@ interface Ctx { params: Promise<{ id: string; studentId: string }> }
  * PATCH /api/teacher/classrooms/[id]/students/[studentId]/ap-track
  * Body: { courseSlug: one of AP_TRACK_COURSES (src/lib/ap-track.ts),
  *         track: 'foundation' | 'regular' | 'five' | null }
+ *    or { courseSlug: 'act-prep', track: 'foundations' | 'regular' | 'thirty-plus' | null }
+ *         (the rebuilt ACT's tracks, src/lib/act-plan-rebuild.ts).
  *
  * Pins (or, with null, un-pins) the student's AP difficulty track in one
  * course (ApTrackOverride, src/lib/ap-track.ts). An override beats the
@@ -34,6 +37,21 @@ export async function PATCH(request: NextRequest, { params }: Ctx) {
   }
   const courseSlug = typeof body.courseSlug === 'string' ? body.courseSlug : null
   const track = body.track
+  // ACT (src/lib/act-plan-rebuild.ts): Foundations / Regular / 30+ for every section.
+  if (courseSlug === 'act-prep') {
+    const lane = parseActLane(track)
+    if (track !== null && !lane) return NextResponse.json({ error: 'track must be foundations, regular, thirty-plus, or null' }, { status: 400 })
+    if (lane) {
+      await prisma.apTrackOverride.upsert({
+        where: { userId_courseSlug: { userId: studentId, courseSlug } },
+        update: { track: lane, setById: access.user.id },
+        create: { userId: studentId, courseSlug, track: lane, setById: access.user.id },
+      })
+    } else {
+      await prisma.apTrackOverride.deleteMany({ where: { userId: studentId, courseSlug } })
+    }
+    return NextResponse.json({ ok: true, override: lane })
+  }
   if (!isApTrackCourse(courseSlug)) {
     return NextResponse.json({ error: `courseSlug must be one of: ${AP_TRACK_COURSES.join(', ')}` }, { status: 400 })
   }

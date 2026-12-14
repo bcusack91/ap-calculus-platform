@@ -3,6 +3,11 @@ import { actMathQuestionBank } from '@/data/competitive-questions/act-math-bank'
 import { actScienceQuestionBank } from '@/data/competitive-questions/act-science-bank'
 import { ACT_SUPPLEMENT } from '@/data/unit-tests/act-supplement'
 import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit-tests/engine'
+import { ACT_REBUILD_LIVE, ACT_REBUILD_TOPICS, type ActSection } from '@/lib/act-rebuild-topics'
+
+/** A unit's topics: the rebuilt one-hour topics once that course is live, else the old lessons. */
+const unitTopics = (section: ActSection, old: string[]) =>
+  ACT_REBUILD_LIVE ? ACT_REBUILD_TOPICS.filter((t) => t.section === section).map((t) => t.slug) : old
 
 /**
  * ACT unit tests — one "unit" per scored ACT section (English, Math, Reading,
@@ -19,10 +24,10 @@ import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit
  */
 
 export const ACT_UNITS: UnitDef[] = [
-  { id: 'english', unitNumber: 1, name: 'ACT English', shortName: 'English', description: 'Punctuation, grammar and usage, sentence structure, and rhetorical skills.', topicSlugs: ['act-english-punctuation-act', 'act-english-grammar-act', 'act-english-rhetorical-act', 'act-english-strategy-act'], exam_weight: '50 questions · 35 min', color: 'from-rose-500 to-pink-500', icon: '✍️' },
-  { id: 'math', unitNumber: 2, name: 'ACT Math', shortName: 'Math', description: 'Pre-algebra, elementary and intermediate algebra, coordinate and plane geometry, trigonometry.', topicSlugs: ['act-pre-algebra-basics-act', 'act-algebra-equations-act', 'act-intermediate-algebra-act', 'act-coordinate-geometry-act', 'act-plane-geometry-act', 'act-trigonometry-act', 'act-statistics-probability-act'], exam_weight: '45 questions · 50 min', color: 'from-blue-500 to-indigo-500', icon: '🔢' },
-  { id: 'reading', unitNumber: 3, name: 'ACT Reading', shortName: 'Reading', description: 'Main ideas, passage types, reading strategy, and science-style passages.', topicSlugs: ['act-reading-main-ideas-act', 'act-reading-passage-types-act', 'act-reading-strategy-act', 'act-reading-science-tips-act'], exam_weight: '36 questions · 40 min', color: 'from-amber-500 to-orange-500', icon: '📖' },
-  { id: 'science', unitNumber: 4, name: 'ACT Science', shortName: 'Science', description: 'Data representation, research summaries, and conflicting viewpoints.', topicSlugs: ['act-science-data-act', 'act-science-experiments-act', 'act-science-reasoning-act'], exam_weight: '40 questions · 40 min (optional)', color: 'from-emerald-500 to-teal-500', icon: '🔬' },
+  { id: 'english', unitNumber: 1, name: 'ACT English', shortName: 'English', description: 'Punctuation, grammar and usage, sentence structure, and rhetorical skills.', topicSlugs: unitTopics('english', ['act-english-punctuation-act', 'act-english-grammar-act', 'act-english-rhetorical-act', 'act-english-strategy-act']), exam_weight: '50 questions · 35 min', color: 'from-rose-500 to-pink-500', icon: '✍️' },
+  { id: 'math', unitNumber: 2, name: 'ACT Math', shortName: 'Math', description: 'Pre-algebra, elementary and intermediate algebra, coordinate and plane geometry, trigonometry.', topicSlugs: unitTopics('math', ['act-pre-algebra-basics-act', 'act-algebra-equations-act', 'act-intermediate-algebra-act', 'act-coordinate-geometry-act', 'act-plane-geometry-act', 'act-trigonometry-act', 'act-statistics-probability-act']), exam_weight: '45 questions · 50 min', color: 'from-blue-500 to-indigo-500', icon: '🔢' },
+  { id: 'reading', unitNumber: 3, name: 'ACT Reading', shortName: 'Reading', description: 'Main ideas, passage types, reading strategy, and science-style passages.', topicSlugs: unitTopics('reading', ['act-reading-main-ideas-act', 'act-reading-passage-types-act', 'act-reading-strategy-act', 'act-reading-science-tips-act']), exam_weight: '36 questions · 40 min', color: 'from-amber-500 to-orange-500', icon: '📖' },
+  { id: 'science', unitNumber: 4, name: 'ACT Science', shortName: 'Science', description: 'Data representation, research summaries, and conflicting viewpoints.', topicSlugs: unitTopics('science', ['act-science-data-act', 'act-science-experiments-act', 'act-science-reasoning-act']), exam_weight: '40 questions · 40 min (optional)', color: 'from-emerald-500 to-teal-500', icon: '🔬' },
 ]
 
 const fromExitPool: UnitPoolQuestion[] = actQuestionPool.map((q) => ({

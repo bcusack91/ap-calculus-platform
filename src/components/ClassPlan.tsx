@@ -55,7 +55,13 @@ interface StudentRow {
    * 'teacher'`, `override` = the pinned track), else the diagnostic's placement.
    */
   apTrack?: { track: ApTrackValue; label: string; source: 'teacher' | 'diagnostic' | 'default'; override: ApTrackValue | null }
+  /** Rebuilt ACT only: the teacher's pin and each section's effective track (src/lib/act-plan-rebuild.ts). */
+  actOverride?: ActLaneValue | null
+  actLanes?: Record<'english' | 'math' | 'reading' | 'science', ActLaneValue>
 }
+
+type ActLaneValue = 'foundations' | 'regular' | 'thirty-plus'
+const ACT_LANE_SHORT: Record<ActLaneValue, string> = { foundations: 'F', regular: 'R', 'thirty-plus': '30+' }
 
 type ApTrackValue = 'foundation' | 'regular' | 'five'
 const AP_TRACK_OPTION_LABEL: Record<ApTrackValue, string> = { foundation: 'Foundation', regular: 'Regular', five: '5-track' }
@@ -160,6 +166,29 @@ export default function ClassPlan({ classroomId }: { classroomId: string }) {
     }
   }
 
+  // ACT track override (rebuilt course): one pin for every section; Auto places each section from the diagnostic.
+  const setActTrack = async (studentId: string, value: string) => {
+    setTrackSaving(studentId)
+    setTrackError(null)
+    try {
+      const r = await fetch(`/api/teacher/classrooms/${classroomId}/students/${studentId}/ap-track`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ courseSlug: 'act-prep', track: value === 'auto' ? null : value }),
+      })
+      if (!r.ok) {
+        const d = await r.json().catch(() => ({}))
+        setTrackError(d.error || 'Could not change the track')
+        return
+      }
+      loadPlan()
+    } catch {
+      setTrackError('Could not change the track')
+    } finally {
+      setTrackSaving(null)
+    }
+  }
+
   useEffect(() => { loadPlan() }, [loadPlan])
 
   const assignPractice = async (topic: ClassTopic) => {
@@ -219,6 +248,8 @@ export default function ClassPlan({ classroomId }: { classroomId: string }) {
   const gated = data.course.gated
   // The API sends apTrack only for the AP track courses.
   const hasApTrack = data.students.some(s => !!s.apTrack)
+  // ...and actLanes only for ACT once the rebuilt course is live.
+  const hasActTrack = data.students.some(s => !!s.actLanes)
 
   return (
     <div className="space-y-6">
@@ -330,6 +361,8 @@ export default function ClassPlan({ classroomId }: { classroomId: string }) {
           {gated && ' For the MCAT, clearing all of them and then passing a 25-question unit test on those topics unlocks their next weekly diagnostic.'}
           {data.course.key === 'sat' &&
             ' Each SAT student studies in a track: Core Skills (short lessons, easy items), Standard, or 700-800. Automatic places them from their diagnostics; pick a track to pin it.'}
+          {hasActTrack &&
+            ' Each ACT student studies each section on a track: Foundations (short lessons, easy items) below a section score of 18, Regular, or 30+ (the hardest items) from 28. Auto places them by section from their latest diagnostic; pick a track to pin it for every section.'}
           {hasApTrack &&
             ' Each student is placed in a track by their latest diagnostic: Foundation (estimated 1–2: exit quizzes lean easy/medium, earliest units first), Regular (estimated 3), or 5-track (estimated 4–5: quizzes lean medium/hard, heaviest-weighted units first). Auto follows the diagnostic; pick a track to pin it. The pass mark is 80% on every track.'}
         </p>
@@ -342,7 +375,7 @@ export default function ClassPlan({ classroomId }: { classroomId: string }) {
                 <th className="py-2 pr-4">Last diagnostic</th>
                 <th className="py-2 pr-4">Score</th>
                 <th className="py-2 pr-4">Homework</th>
-                {(data.course.key === 'sat' || hasApTrack) && <th className="py-2 pr-4">Track</th>}
+                {(data.course.key === 'sat' || hasApTrack || hasActTrack) && <th className="py-2 pr-4">Track</th>}
                 {gated && <th className="py-2">Next test</th>}
               </tr>
             </thead>
@@ -381,6 +414,28 @@ export default function ClassPlan({ classroomId }: { classroomId: string }) {
                             <option value="foundation">Foundation</option>
                             <option value="regular">Regular</option>
                             <option value="five">5-track</option>
+                          </select>
+                        </>
+                      ) : '—'}
+                    </td>
+                  )}
+                  {hasActTrack && (
+                    <td className="py-2 pr-4">
+                      {s.actLanes ? (
+                        <>
+                          <label className="sr-only" htmlFor={`act-track-${s.userId}`}>ACT track for {s.name}</label>
+                          <select
+                            id={`act-track-${s.userId}`}
+                            value={s.actOverride ?? 'auto'}
+                            disabled={trackSaving === s.userId}
+                            onChange={e => void setActTrack(s.userId, e.target.value)}
+                            title={`English ${ACT_LANE_SHORT[s.actLanes.english]}, Math ${ACT_LANE_SHORT[s.actLanes.math]}, Reading ${ACT_LANE_SHORT[s.actLanes.reading]}, Science ${ACT_LANE_SHORT[s.actLanes.science]}`}
+                            className="max-w-[10rem] rounded-lg border border-gray-300 bg-white px-2 py-1 text-xs dark:border-gray-600 dark:bg-gray-700 dark:text-white"
+                          >
+                            <option value="auto">Auto{s.actOverride ? '' : ` (E ${ACT_LANE_SHORT[s.actLanes.english]} · M ${ACT_LANE_SHORT[s.actLanes.math]} · R ${ACT_LANE_SHORT[s.actLanes.reading]} · S ${ACT_LANE_SHORT[s.actLanes.science]})`}</option>
+                            <option value="foundations">Foundations</option>
+                            <option value="regular">Regular</option>
+                            <option value="thirty-plus">30+</option>
                           </select>
                         </>
                       ) : '—'}

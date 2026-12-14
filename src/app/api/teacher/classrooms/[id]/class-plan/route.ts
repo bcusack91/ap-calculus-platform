@@ -10,6 +10,8 @@ import { passedUnitTestCycles } from '@/lib/mcat-unit-test-server'
 import { buildSatPlan, satPlacementsFor, type SatPlacement, type SatPlan } from '@/lib/sat-plan'
 import { apTrackPlacement, isApTrackCourse } from '@/lib/ap-track'
 import { apTrackOverridesFor } from '@/lib/ap-track-server'
+import { ACT_REBUILD_LIVE } from '@/lib/act-rebuild-topics'
+import { actLanes, parseActLane } from '@/lib/act-plan-rebuild'
 
 interface Ctx { params: Promise<{ id: string }> }
 
@@ -237,6 +239,13 @@ export async function GET(req: NextRequest, { params }: Ctx) {
   // AP track courses: teacher overrides for the roster (one query; empty elsewhere).
   const apOverrides = isApTrackCourse(course.courseSlug) ? await apTrackOverridesFor(userIds, course.courseSlug) : new Map<string, never>()
 
+  // Rebuilt ACT: each student's teacher override (ApTrackOverride for 'act-prep').
+  const actOverrides = new Map<string, ReturnType<typeof parseActLane>>()
+  if (course.key === 'act' && ACT_REBUILD_LIVE) {
+    const rows = await prisma.apTrackOverride.findMany({ where: { userId: { in: userIds }, courseSlug: 'act-prep' }, select: { userId: true, track: true } })
+    for (const r of rows) actOverrides.set(r.userId, parseActLane(r.track))
+  }
+
   // ---- Per-student roster status ----
   const students = members.map(m => {
     const attempt = byUser.get(m.userId)
@@ -253,6 +262,9 @@ export async function GET(req: NextRequest, { params }: Ctx) {
     return {
       ...(placement ? { satLane: placement.lane, satOverride: placement.override } : {}),
       ...(apTrack ? { apTrack: { track: apTrack.track, label: apTrack.label, source: apTrack.source, override: apTrack.override } } : {}),
+      ...(course.key === 'act' && ACT_REBUILD_LIVE
+        ? { actOverride: actOverrides.get(m.userId) ?? null, actLanes: actLanes(attempt?.results ?? null, actOverrides.get(m.userId) ?? null) }
+        : {}),
       userId: m.userId,
       name: nameOf.get(m.userId) ?? 'Student',
       takenAt: attempt?.createdAt ?? null,

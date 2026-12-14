@@ -8,6 +8,8 @@
  * Search Console's "Page with redirect" bucket.
  */
 import { RETIRED_AP_TOPICS } from '../data/retired-ap-topics'
+import { ACT_REBUILD_LIVE, isActRebuildTopic } from './act-rebuild-topics'
+import { ACT_SPLIT_TOPICS, actTrackOf } from './act-topic-split'
 
 export const LEGACY_TOPIC_REDIRECTS: Record<string, string> = {
       // AB: Limits & Continuity
@@ -205,6 +207,12 @@ export const LEGACY_TOPIC_REDIRECTS: Record<string, string> = {
       'sat-grammar-conventions': 'sat-boundaries-clauses',
 }
 
+// The rebuilt ACT course (src/lib/act-topic-split.ts): once it is live, each
+// retired ACT topic redirects to the first one-hour topic that replaced it.
+if (ACT_REBUILD_LIVE) {
+  for (const [old, successors] of Object.entries(ACT_SPLIT_TOPICS)) LEGACY_TOPIC_REDIRECTS[old] = successors[0]
+}
+
 export function isLegacyTopicSlug(slug: string): boolean {
   return Object.prototype.hasOwnProperty.call(LEGACY_TOPIC_REDIRECTS, slug)
 }
@@ -217,5 +225,10 @@ export function isLegacyTopicSlug(slug: string): boolean {
  * bounces when clicked.
  */
 export function isHiddenTopicSlug(slug: string): boolean {
-  return isLegacyTopicSlug(slug) || Object.prototype.hasOwnProperty.call(RETIRED_AP_TOPICS, slug)
+  return (
+    isLegacyTopicSlug(slug) ||
+    Object.prototype.hasOwnProperty.call(RETIRED_AP_TOPICS, slug) ||
+    // Rebuilt ACT topics and their track twins stay off every listing until the course goes live.
+    (!ACT_REBUILD_LIVE && (isActRebuildTopic(slug) || actTrackOf(slug) !== null))
+  )
 }
