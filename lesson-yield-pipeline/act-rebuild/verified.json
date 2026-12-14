@@ -76,11 +76,13 @@
   1,
   2,
   3,
-  6
+  4,
+  5,
+  6,
+  7,
+  8
  ],
- "tracks-reading": [],
- "tracks-science": [],
- "cards-english": [
+ "tracks-reading": [
   1,
   2,
   3,
@@ -90,7 +92,36 @@
   7,
   8
  ],
+ "tracks-science": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "cards-english": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
  "cards-math": [
-  4
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
  ]
 }

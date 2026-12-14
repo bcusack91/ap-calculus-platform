@@ -587,6 +587,32 @@ export const registryActRebuild: Record<string, InteractiveTopicConfig> = {
       { title: 'Dash Pairs, Parentheses and Hard End Marks', loader: () => import('./act-act-english-punctuation-marks-thirty-plus-act-part3').then(m => m.lessonData) },
     ],
   },
+  'act-english-agreement-foundations-act': {
+    parts: [
+      { title: 'Matching the Verb to Its Subject', loader: () => import('./act-act-english-agreement-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Matching Pronouns', loader: () => import('./act-act-english-agreement-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-agreement-thirty-plus-act': {
+    parts: [
+      { title: 'Long Subjects and Far Verbs', loader: () => import('./act-act-english-agreement-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Indefinite Pronouns and Distant Antecedents', loader: () => import('./act-act-english-agreement-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Hard Who/Whom, Unclear Pronouns and Consistent Person', loader: () => import('./act-act-english-agreement-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-verbs-modifiers-foundations-act': {
+    parts: [
+      { title: 'Verbs and -ly Words', loader: () => import('./act-act-english-verbs-modifiers-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Comparing Words and Matching Lists', loader: () => import('./act-act-english-verbs-modifiers-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-verbs-modifiers-thirty-plus-act': {
+    parts: [
+      { title: 'Hidden Helpers and Time Clues', loader: () => import('./act-act-english-verbs-modifiers-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Modifiers That Fool Strong Readers', loader: () => import('./act-act-english-verbs-modifiers-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Logical Comparisons and Parallel Clauses', loader: () => import('./act-act-english-verbs-modifiers-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
   'act-english-word-choice-concision-foundations-act': {
     parts: [
       { title: 'Saying It Once', loader: () => import('./act-act-english-word-choice-concision-foundations-act-part1').then(m => m.lessonData) },
@@ -598,6 +624,253 @@ export const registryActRebuild: Record<string, InteractiveTopicConfig> = {
       { title: 'Redundancy You Have to Hunt For', loader: () => import('./act-act-english-word-choice-concision-thirty-plus-act-part1').then(m => m.lessonData) },
       { title: 'Double Errors, Idioms and Near-Synonyms', loader: () => import('./act-act-english-word-choice-concision-thirty-plus-act-part2').then(m => m.lessonData) },
       { title: 'Tone, Connotation and Hard Combinations', loader: () => import('./act-act-english-word-choice-concision-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-transitions-organization-foundations-act': {
+    parts: [
+      { title: 'Transition Words', loader: () => import('./act-act-english-transitions-organization-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Opening, Closing and Order', loader: () => import('./act-act-english-transitions-organization-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-transitions-organization-thirty-plus-act': {
+    parts: [
+      { title: 'Transitions That Fool Strong Readers', loader: () => import('./act-act-english-transitions-organization-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Opening Sentences That Do Two Jobs', loader: () => import('./act-act-english-transitions-organization-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Placement and Sequence with Two Links', loader: () => import('./act-act-english-transitions-organization-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-adding-deleting-purpose-foundations-act': {
+    parts: [
+      { title: 'Should the Writer Add or Delete It?', loader: () => import('./act-act-english-adding-deleting-purpose-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'What a Sentence Does and Meeting a Goal', loader: () => import('./act-act-english-adding-deleting-purpose-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-english-adding-deleting-purpose-thirty-plus-act': {
+    parts: [
+      { title: 'Add or Delete: Hidden Jobs and Blurred Focus', loader: () => import('./act-act-english-adding-deleting-purpose-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Function and the Relevant Detail', loader: () => import('./act-act-english-adding-deleting-purpose-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Meeting a Stated Goal', loader: () => import('./act-act-english-adding-deleting-purpose-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-main-idea-summary-foundations-act': {
+    parts: [
+      { title: 'Finding the Main Idea', loader: () => import('./act-act-reading-main-idea-summary-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Summaries and Stories', loader: () => import('./act-act-reading-main-idea-summary-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-main-idea-summary-thirty-plus-act': {
+    parts: [
+      { title: 'Turns and Qualified Claims', loader: () => import('./act-act-reading-main-idea-summary-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Hard Paragraphs and Summaries', loader: () => import('./act-act-reading-main-idea-summary-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Hard Narratives: Focus and Theme', loader: () => import('./act-act-reading-main-idea-summary-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-details-relationships-foundations-act': {
+    parts: [
+      { title: 'Finding What the Passage Says', loader: () => import('./act-act-reading-details-relationships-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Order, Causes and Comparisons', loader: () => import('./act-act-reading-details-relationships-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-details-relationships-thirty-plus-act': {
+    parts: [
+      { title: 'Exact Details in Dense Passages', loader: () => import('./act-act-reading-details-relationships-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Disputed Causes and Tangled Timelines', loader: () => import('./act-act-reading-details-relationships-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Comparisons of Degree and Exact Paraphrase', loader: () => import('./act-act-reading-details-relationships-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-inferences-foundations-act': {
+    parts: [
+      { title: 'Reading the Clues', loader: () => import('./act-act-reading-inferences-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Motives, Patterns and Assumptions', loader: () => import('./act-act-reading-inferences-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-inferences-thirty-plus-act': {
+    parts: [
+      { title: 'Hard Supported Inferences', loader: () => import('./act-act-reading-inferences-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Beneath the Surface of a Narrative', loader: () => import('./act-act-reading-inferences-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Assumptions and Patterns', loader: () => import('./act-act-reading-inferences-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-words-in-context-foundations-act': {
+    parts: [
+      { title: 'Common Words, New Meanings', loader: () => import('./act-act-reading-words-in-context-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Phrases, Comparisons and Word Choice', loader: () => import('./act-act-reading-words-in-context-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-words-in-context-thirty-plus-act': {
+    parts: [
+      { title: 'Rare Senses and Close Calls', loader: () => import('./act-act-reading-words-in-context-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Figures and Extended Comparisons', loader: () => import('./act-act-reading-words-in-context-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Word Choice, Labels and Tone', loader: () => import('./act-act-reading-words-in-context-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-purpose-tone-view-foundations-act': {
+    parts: [
+      { title: 'Why the Author Wrote It', loader: () => import('./act-act-reading-purpose-tone-view-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Tone and Whose View It Is', loader: () => import('./act-act-reading-purpose-tone-view-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-purpose-tone-view-thirty-plus-act': {
+    parts: [
+      { title: 'Purpose When the Passage Pushes Back', loader: () => import('./act-act-reading-purpose-tone-view-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Tone With a Turn', loader: () => import('./act-act-reading-purpose-tone-view-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Whose View, Exactly', loader: () => import('./act-act-reading-purpose-tone-view-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-structure-function-foundations-act': {
+    parts: [
+      { title: 'How a Passage Is Built', loader: () => import('./act-act-reading-structure-function-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'What a Part Does and Where a Passage Turns', loader: () => import('./act-act-reading-structure-function-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-structure-function-thirty-plus-act': {
+    parts: [
+      { title: 'Mapping Argument Passages', loader: () => import('./act-act-reading-structure-function-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'The Function of Key Sentences', loader: () => import('./act-act-reading-structure-function-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Shifts in Focus and Time', loader: () => import('./act-act-reading-structure-function-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-paired-arguments-foundations-act': {
+    parts: [
+      { title: 'Two Passages on One Topic', loader: () => import('./act-act-reading-paired-arguments-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Arguments, Facts and Tables', loader: () => import('./act-act-reading-paired-arguments-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-paired-arguments-thirty-plus-act': {
+    parts: [
+      { title: 'Hidden Agreement and Exact Relationships', loader: () => import('./act-act-reading-paired-arguments-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'How One Author Answers the Other', loader: () => import('./act-act-reading-paired-arguments-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Testing Arguments and Figures', loader: () => import('./act-act-reading-paired-arguments-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-passage-genres-foundations-act': {
+    parts: [
+      { title: 'The Four Types and Finding Facts', loader: () => import('./act-act-reading-passage-genres-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Claims, Hypotheses and Tone', loader: () => import('./act-act-reading-passage-genres-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-reading-passage-genres-thirty-plus-act': {
+    parts: [
+      { title: 'Literary Narrative: Gestures and Endings', loader: () => import('./act-act-reading-passage-genres-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Social and Natural Science: Concessions and Predictions', loader: () => import('./act-act-reading-passage-genres-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Humanities and Mixed Passages: Judgments and Purpose', loader: () => import('./act-act-reading-passage-genres-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-tables-graphs-foundations-act': {
+    parts: [
+      { title: 'Reading a Table and a Scale', loader: () => import('./act-act-science-tables-graphs-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Dots, Keys and Unusual Figures', loader: () => import('./act-act-science-tables-graphs-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-tables-graphs-thirty-plus-act': {
+    parts: [
+      { title: 'Tables with Conditions, Totals and Symbols', loader: () => import('./act-act-science-tables-graphs-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Axes, Thresholds and Reference Lines', loader: () => import('./act-act-science-tables-graphs-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Regions, Ranges, Log Scales and Stacks', loader: () => import('./act-act-science-tables-graphs-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-trends-predictions-foundations-act': {
+    parts: [
+      { title: 'Which Way the Data Go', loader: () => import('./act-act-science-trends-predictions-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Estimating Values Nobody Measured', loader: () => import('./act-act-science-trends-predictions-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-trends-predictions-thirty-plus-act': {
+    parts: [
+      { title: 'Multi-Column Trends and Rates', loader: () => import('./act-act-science-trends-predictions-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Hard Interpolation and Extrapolation', loader: () => import('./act-act-science-trends-predictions-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Hard New Trials and Graph Matching', loader: () => import('./act-act-science-trends-predictions-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-combining-figures-foundations-act': {
+    parts: [
+      { title: 'Comparing Two Data Sets', loader: () => import('./act-act-science-combining-figures-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Two Figures and the Passage Text', loader: () => import('./act-act-science-combining-figures-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-combining-figures-thirty-plus-act': {
+    parts: [
+      { title: 'Hard Bridge Chains', loader: () => import('./act-act-science-combining-figures-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Computed Comparisons', loader: () => import('./act-act-science-combining-figures-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'The Passage Text as a Third Figure', loader: () => import('./act-act-science-combining-figures-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-experimental-design-foundations-act': {
+    parts: [
+      { title: 'Variables, Controls and Purpose', loader: () => import('./act-act-science-experimental-design-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Procedures, Error and Engineering', loader: () => import('./act-act-science-experimental-design-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-experimental-design-thirty-plus-act': {
+    parts: [
+      { title: 'Variables, Claims and Controls', loader: () => import('./act-act-science-experimental-design-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Isolating One Variable', loader: () => import('./act-act-science-experimental-design-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Error, Bias and Engineering', loader: () => import('./act-act-science-experimental-design-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-research-summaries-foundations-act': {
+    parts: [
+      { title: 'What Each Experiment Changed', loader: () => import('./act-act-science-research-summaries-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Comparing Trials and Predicting New Ones', loader: () => import('./act-act-science-research-summaries-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-research-summaries-thirty-plus-act': {
+    parts: [
+      { title: 'What the Experiments Can Prove', loader: () => import('./act-act-science-research-summaries-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Chaining Two Experiments', loader: () => import('./act-act-science-research-summaries-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Predictions Without a Matching Trial', loader: () => import('./act-act-science-research-summaries-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-conflicting-viewpoints-foundations-act': {
+    parts: [
+      { title: 'What Each View Says', loader: () => import('./act-act-science-conflicting-viewpoints-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'New Findings and Predictions', loader: () => import('./act-act-science-conflicting-viewpoints-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-conflicting-viewpoints-thirty-plus-act': {
+    parts: [
+      { title: 'Predictions That Split the Views', loader: () => import('./act-act-science-conflicting-viewpoints-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Evidence That Separates Views', loader: () => import('./act-act-science-conflicting-viewpoints-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Tests and Assumptions', loader: () => import('./act-act-science-conflicting-viewpoints-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-evaluating-hypotheses-foundations-act': {
+    parts: [
+      { title: 'Does the Result Fit the Prediction?', loader: () => import('./act-act-science-evaluating-hypotheses-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'What the Results Can and Cannot Say', loader: () => import('./act-act-science-evaluating-hypotheses-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-evaluating-hypotheses-thirty-plus-act': {
+    parts: [
+      { title: 'Hidden Conditions in the Hypothesis', loader: () => import('./act-act-science-evaluating-hypotheses-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Conclusions That Claim Too Much', loader: () => import('./act-act-science-evaluating-hypotheses-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'New Findings, Rules and Multi-Part Claims', loader: () => import('./act-act-science-evaluating-hypotheses-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-background-knowledge-foundations-act': {
+    parts: [
+      { title: 'Living Things and Water', loader: () => import('./act-act-science-background-knowledge-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Matter, Motion and Rock Layers', loader: () => import('./act-act-science-background-knowledge-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-background-knowledge-thirty-plus-act': {
+    parts: [
+      { title: 'Life Science: Hidden Steps and Hidden Genes', loader: () => import('./act-act-science-background-knowledge-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Chemistry: Particles, Density and Hidden Mass', loader: () => import('./act-act-science-background-knowledge-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Physics: Balanced Forces, Weight and Circuits', loader: () => import('./act-act-science-background-knowledge-thirty-plus-act-part3').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-math-units-foundations-act': {
+    parts: [
+      { title: 'Units, Powers of Ten and Easy Estimates', loader: () => import('./act-act-science-math-units-foundations-act-part1').then(m => m.lessonData) },
+      { title: 'Percents, Rates and Formulas', loader: () => import('./act-act-science-math-units-foundations-act-part2').then(m => m.lessonData) },
+    ],
+  },
+  'act-science-math-units-thirty-plus-act': {
+    parts: [
+      { title: 'Powers of Ten and Chained Conversions', loader: () => import('./act-act-science-math-units-thirty-plus-act-part1').then(m => m.lessonData) },
+      { title: 'Percents and Rates with a Twist', loader: () => import('./act-act-science-math-units-thirty-plus-act-part2').then(m => m.lessonData) },
+      { title: 'Slopes and Formulas Under Pressure', loader: () => import('./act-act-science-math-units-thirty-plus-act-part3').then(m => m.lessonData) },
     ],
   },
 }
