@@ -1,16 +1,17 @@
 import type { Prisma } from '@prisma/client'
 import { prisma } from '@/lib/prisma'
-import { maybeUnlockFlashcards } from '@/lib/flashcard-unlock'
+import { isEntranceMastery, maybeUnlockFlashcards } from '@/lib/flashcard-unlock'
 import { invalidateCache, dashboardCacheKey } from '@/lib/redis'
 import { touchDailyStreak } from '@/lib/streak'
-import { recordAssignmentStarted } from '@/lib/assignment-autocomplete'
+import { recordAssignmentCompletion, recordAssignmentStarted } from '@/lib/assignment-autocomplete'
 
 /**
  * Lesson progress shared by every way of learning a topic: the interactive
  * text lesson (/api/progress/save) and the video lesson
  * (/api/video-lessons/[id]/progress). Status follows mastery (>= 0.9
- * MASTERED, >= 0.6 COMPLETED) and never downgrades; the exit quiz alone
- * awards credit (src/app/api/exit-quiz/submit).
+ * MASTERED, >= 0.6 COMPLETED) and never downgrades. Credit for an assignment
+ * comes from the exit quiz (src/app/api/exit-quiz/submit) or a perfect
+ * entrance quiz, never from reading to the end.
  */
 
 export type LessonStatus = 'NOT_STARTED' | 'IN_PROGRESS' | 'COMPLETED' | 'MASTERED'
@@ -111,10 +112,16 @@ export async function applyLessonProgress(input: ApplyLessonProgressInput) {
   // Progress changed — drop the cached dashboard so the next load reflects it.
   await invalidateCache(dashboardCacheKey(userId))
 
-  // Mark matching classroom assignments IN_PROGRESS (never COMPLETED: the
-  // client-reported mastery is untrusted; completion + score come from the
-  // exit-quiz submit). Best-effort.
-  await recordAssignmentStarted({ userId, topicSlug: topic.slug, types: ['INTERACTIVE_LESSON', 'QUIZ'] })
+  // Matching classroom assignments, best-effort. A perfect entrance quiz (this
+  // save carries the full list of tested-out parts) finishes them at 100%:
+  // owner, Dec 2026. Anything else only marks them IN_PROGRESS; finishing the
+  // lesson is not a pass, and the exit-quiz submit completes those.
+  const types: ('INTERACTIVE_LESSON' | 'QUIZ')[] = ['INTERACTIVE_LESSON', 'QUIZ']
+  if (masteredParts !== undefined && isEntranceMastery({ topicSlug: topic.slug, masteryLevel, masteredParts })) {
+    await recordAssignmentCompletion({ userId, topicSlug: topic.slug, types, score: 1 })
+  } else {
+    await recordAssignmentStarted({ userId, topicSlug: topic.slug, types })
+  }
 
   return { progress, unlock }
 }

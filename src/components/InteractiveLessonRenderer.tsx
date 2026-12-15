@@ -1361,6 +1361,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
           completedSections: [],
           masteryLevel: 1.0,
           isPartCompletion: true,
+          masteredParts: Array.from(masteredParts),
         })
           .then(() => {
             // Trigger competitive mode unlock check so the profile is created/updated

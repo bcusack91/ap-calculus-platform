@@ -93,7 +93,7 @@ interface AssignmentCreateBody {
 }
 
 export const ASSIGNMENT_TYPES: { value: string; label: string; description: string }[] = [
-  { value: 'INTERACTIVE_LESSON', label: 'Interactive Lesson', description: 'Students work through the guided lesson and pass the exit quiz for each topic.' },
+  { value: 'INTERACTIVE_LESSON', label: 'Interactive Lesson', description: 'Students work through the guided lesson and pass the exit quiz for each topic. A perfect entrance quiz also counts.' },
   { value: 'FLASHCARD_REVIEW', label: 'Flashcard Review', description: 'Students study one of your flashcard sets until they know the cards.' },
   { value: 'QUIZ', label: 'Quiz', description: 'A scored practice quiz on each chosen topic.' },
   // Same name the Class games area uses (src/lib/teacher-labels.ts CLASS_GAME_KINDS.homework).

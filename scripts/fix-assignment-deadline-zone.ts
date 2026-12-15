@@ -40,7 +40,7 @@ async function main() {
   if (!!process.env.PROD !== host.endsWith('neon.tech')) throw new Error('unexpected database host')
   const log: Record<string, string> = existsSync(LOG) ? JSON.parse(readFileSync(LOG, 'utf8')) : {}
   const rows = await prisma.assignment.findMany({
-    where: { isActive: true, dueDate: { gt: new Date() }, ...(process.env.BEFORE ? { updatedAt: { lt: new Date(process.env.BEFORE) } } : {}) },
+    where: { isActive: true, dueDate: { gt: new Date(Date.now() - 86_400_000) }, ...(process.env.BEFORE ? { updatedAt: { lt: new Date(process.env.BEFORE) } } : {}) },
     select: { id: true, title: true, dueDate: true, createdBy: { select: { name: true } }, classroom: { select: { name: true } } },
     orderBy: { dueDate: 'asc' },
   })
@@ -53,6 +53,8 @@ async function main() {
     const picked = new Date(a.dueDate!)
     if (TIME) picked.setUTCHours(Number(TIME.slice(0, 2)), Number(TIME.slice(3)), 0, 0)
     const to = reread(picked)
+    // A deadline that "passed" hours early is still worth moving; one whose real time is over is not.
+    if (to.getTime() <= Date.now()) continue
     console.log(`${show(a.dueDate!)}  ->  ${show(to)}   "${a.title}"  (${a.classroom.name}, teacher ${(a.createdBy.name ?? '?').split(' ')[0]})`)
     if (process.env.APPLY === '1') {
       await prisma.assignment.update({ where: { id: a.id }, data: { dueDate: to } })

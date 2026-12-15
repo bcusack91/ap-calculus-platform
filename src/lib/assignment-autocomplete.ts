@@ -4,6 +4,8 @@ import type { AssignmentType } from '@prisma/client'
 import { SAT_BANK_SLUGS, satBankSlugsForCourseTopic, canonicalSatBankSlug, skillPlayCoversCourseTopic, skillSlugsForCourseTopic, satChallengeCurriculumSlug } from '@/lib/sat-topic-map'
 import { isMultiSlug, parseMultiSlug } from '@/lib/competitive-utils'
 import { isMcatTopicSlug, bankPlayCoversCurriculumTopic } from '@/lib/mcat-topic-map'
+import { isEntranceMastery } from '@/lib/flashcard-unlock'
+import { hasExitQuiz } from '@/data/exit-quizzes'
 
 /**
  * Server-side assignment auto-completion.
@@ -16,6 +18,9 @@ import { isMcatTopicSlug, bankPlayCoversCurriculumTopic } from '@/lib/mcat-topic
  *   - exit-quiz submit  → QUIZ + INTERACTIVE_LESSON (score recomputed from the
  *     attempt's answer records — client-asserted booleans, the same trust level
  *     the platform already uses for MASTERED status and competitive unlocks)
+ *   - perfect entrance quiz → QUIZ + INTERACTIVE_LESSON at 100% (owner, Dec
+ *     2026): testing out clears the topic everywhere else on the site, so it
+ *     finishes the assignment too (src/lib/lesson-progress.ts)
  *   - competitive final → COMPETITIVE_PRACTICE (accuracy over the match's full
  *     question set from server-written answer history; practice-vs-AI matches
  *     are EXCLUDED — their payloads ship answer keys to drive the bot)
@@ -153,8 +158,10 @@ const DEFAULT_CLEAR_FRACTION = 0.8
 
 /**
  * Which of these topics the student has already cleared, by the same rule the
- * class plan and retake gates use: entrance-quiz mastery, or a best exit-quiz
- * score at or above the bar.
+ * class plan and retake gates use: an entrance-quiz test-out, or a best
+ * exit-quiz score at or above the bar. Reading to the end of a lesson also
+ * stores masteryLevel 1, so mastery alone counts only where there is no exit
+ * quiz to take.
  */
 export async function clearedTopics(
   userId: string,
@@ -172,12 +179,14 @@ export async function clearedTopics(
   const slugById = new Map(topics.map((t) => [t.id, t.slug]))
   const progress = topics.length === 0 ? [] : await prisma.topicProgress.findMany({
     where: { userId, topicId: { in: topics.map((t) => t.id) } },
-    select: { topicId: true, masteryLevel: true },
+    select: { topicId: true, masteryLevel: true, masteredParts: true },
   })
   const cleared = new Set<string>()
   for (const p of progress) {
     const slug = slugById.get(p.topicId)
-    if (slug && p.masteryLevel >= 1) cleared.add(slug)
+    if (!slug) continue
+    const testedOut = isEntranceMastery({ topicSlug: slug, masteryLevel: p.masteryLevel, masteredParts: p.masteredParts })
+    if (testedOut || (p.masteryLevel >= 1 && !hasExitQuiz(slug))) cleared.add(slug)
   }
   for (const e of exits) {
     if (e.totalQuestions > 0 && e.score / e.totalQuestions >= requiredFraction) cleared.add(e.topicSlug)
