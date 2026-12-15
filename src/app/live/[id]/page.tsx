@@ -219,6 +219,7 @@ export default function LiveSessionPage() {
               displayName={session.displayName}
               mini={videoMini}
               skipPrejoin={popout.hasPoppedOut}
+              allowTabAudio={session.youAreTeacher}
               onApi={setJitsiApi}
             />
           </div>

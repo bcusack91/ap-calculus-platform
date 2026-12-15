@@ -91,7 +91,7 @@ export default function LivePopoutPage() {
       ) : session.mode === 'CONFERENCE' && session.conference?.embed ? (
         <div className="min-h-0 flex-1">
           {/* Already joined on the class page: skip the pre-join screen. */}
-          <JitsiEmbed conference={session.conference} displayName={session.displayName} fill skipPrejoin onApi={setJitsiApi} />
+          <JitsiEmbed conference={session.conference} displayName={session.displayName} fill skipPrejoin allowTabAudio={session.youAreTeacher} onApi={setJitsiApi} />
         </div>
       ) : (
         <div className="grid min-h-0 flex-1 gap-3 p-3 lg:grid-cols-[2fr_1fr]">

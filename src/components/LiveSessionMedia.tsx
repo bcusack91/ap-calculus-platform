@@ -103,6 +103,29 @@ function loadJitsiScript(appId: string): Promise<void> {
   return load
 }
 
+/**
+ * Meeting settings sent to the 8x8 embed.
+ *
+ * Sharing a tab with its audio can kill the sharer's microphone: Jitsi mixes
+ * the two sounds into one track, and the next time the computer's list of audio
+ * devices changes it mistakes that track for an unplugged mic and drops it, until
+ * the person leaves and rejoins. Fixed upstream in lib-jitsi-meet #3164 (Nov
+ * 2026), but 8x8 was still serving a build from before it on 2026-12-15.
+ *
+ * The embed has no "no tab audio" setting. `testing.testMode` is the one switch
+ * 8x8 accepts that makes it ask the browser for the picture only (checked against
+ * their live build in Chrome 159). Once 8x8 ships the fix, drop this so students
+ * can share sound again.
+ */
+export function meetingConfig({ skipPrejoin, allowTabAudio }: { skipPrejoin: boolean; allowTabAudio: boolean }) {
+  return {
+    prejoinConfig: { enabled: !skipPrejoin },
+    prejoinPageEnabled: !skipPrejoin,
+    disableDeepLinking: true,
+    ...(allowTabAudio ? {} : { testing: { testMode: true } }),
+  }
+}
+
 /** Embedded JaaS conference. The JWT already encodes moderator vs participant. */
 export function JitsiEmbed({
   conference,
@@ -110,6 +133,7 @@ export function JitsiEmbed({
   mini = false,
   fill = false,
   skipPrejoin = false,
+  allowTabAudio,
   onApi,
 }: {
   conference: { domain: string; appId: string; room: string; jwt: string }
@@ -119,6 +143,8 @@ export function JitsiEmbed({
   fill?: boolean
   /** Join straight in (the user already joined once — popping out or bringing the video back). */
   skipPrejoin?: boolean
+  /** Let this person share a tab's sound (teachers only; see meetingConfig). */
+  allowTabAudio: boolean
   /** Receives the API once the room is created (null on unmount), e.g. to hang up first. */
   onApi?: (api: JitsiApi | null) => void
 }) {
@@ -132,6 +158,7 @@ export function JitsiEmbed({
   const jwtRef = useRef(conference.jwt)
   const nameRef = useRef(displayName)
   const skipPrejoinRef = useRef(skipPrejoin)
+  const allowTabAudioRef = useRef(allowTabAudio)
   const onApiRef = useRef(onApi)
   useEffect(() => {
     jwtRef.current = conference.jwt
@@ -155,11 +182,10 @@ export function JitsiEmbed({
           jwt: jwtRef.current,
           parentNode: node,
           userInfo: { displayName: nameRef.current },
-          configOverwrite: {
-            prejoinConfig: { enabled: !skipPrejoinRef.current },
-            prejoinPageEnabled: !skipPrejoinRef.current,
-            disableDeepLinking: true,
-          },
+          configOverwrite: meetingConfig({
+            skipPrejoin: skipPrejoinRef.current,
+            allowTabAudio: allowTabAudioRef.current,
+          }),
         })
         onApiRef.current?.(api)
       })
