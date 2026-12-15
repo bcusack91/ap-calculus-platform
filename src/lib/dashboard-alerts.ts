@@ -7,7 +7,7 @@
  * Pure: the strip component fetches, this file orders and filters.
  */
 
-export type DashboardAlertKind = 'live' | 'card-check' | 'announcement' | 'verify-email'
+export type DashboardAlertKind = 'live' | 'session' | 'card-check' | 'announcement' | 'verify-email'
 
 export interface DashboardAlert {
   kind: DashboardAlertKind
@@ -23,9 +23,10 @@ export interface DashboardAlert {
 /** Order of urgency: a class that is live right now outranks everything. */
 const KIND_ORDER: Record<DashboardAlertKind, number> = {
   live: 0,
-  'card-check': 1,
-  announcement: 2,
-  'verify-email': 3,
+  session: 1,
+  'card-check': 2,
+  announcement: 3,
+  'verify-email': 4,
 }
 
 /** Local calendar day, YYYY-MM-DD (dismissals of daily alerts last one day). */

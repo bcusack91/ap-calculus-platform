@@ -10,6 +10,8 @@ type EmailMessage = {
   html: string
   bcc?: EmailRecipient
   headers?: Record<string, string>
+  replyTo?: string
+  attachments?: { filename: string; content: string; contentType: string }[]
 }
 
 function asArray(value: EmailRecipient | undefined): string[] | undefined {
@@ -43,6 +45,12 @@ export async function sendEmail(message: EmailMessage) {
         text: message.text,
         html: message.html,
         headers: message.headers,
+        reply_to: message.replyTo,
+        attachments: message.attachments?.map((a) => ({
+          filename: a.filename,
+          content: Buffer.from(a.content, 'utf8').toString('base64'),
+          content_type: a.contentType,
+        })),
       }),
     })
   } catch (err) {

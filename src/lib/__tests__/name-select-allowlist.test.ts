@@ -29,6 +29,11 @@ const ALLOWLIST: Record<string, { reason: Reason; why: string }> = {
   // ── admin ──
   'src/app/api/admin/instructors/shared.ts': { reason: 'admin-only', why: 'Instructor applications, admin review screens.' },
   'src/app/api/admin/users/route.ts': { reason: 'admin-only', why: 'Admin user search.' },
+  'src/lib/scheduled-sessions/server.ts': {
+    reason: 'teacher-own-class',
+    why: "Scheduled sessions (requireAdmin): the host sees their own classes' students. Each student's email holds only their own first name; students' session page uses studentPublicName for the teacher.",
+  },
+  'src/app/api/teacher/sessions/test/route.ts': { reason: 'own-account', why: "The admin's own name, for a test invite sent to themselves." },
   'src/app/squads/reports/page.tsx': { reason: 'admin-only', why: 'Squad abuse reports; 404 unless role ADMIN (W4).' },
 
   // ── cron emails to the user / guardian ──

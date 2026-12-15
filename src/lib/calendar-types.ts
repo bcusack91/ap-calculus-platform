@@ -1,6 +1,6 @@
 import type { FullLengthCourse } from '@/lib/full-length-progress'
 
-export type CalendarEventKind = 'lesson' | 'unit-test' | 'diagnostic' | 'task' | 'class-diagnostic' | 'assignment'
+export type CalendarEventKind = 'lesson' | 'unit-test' | 'diagnostic' | 'task' | 'class-diagnostic' | 'assignment' | 'session'
 
 export interface CalendarEvent {
   id: string
@@ -8,7 +8,7 @@ export interface CalendarEvent {
   title: string
   /** Day for date-only items (tasks), as YYYY-MM-DD. */
   date: string | null
-  /** Instant for deadlines (class diagnostics, assignments); the client shows its local day. */
+  /** Instant for deadlines and sessions (class diagnostics, assignments); the client shows its local day. */
   at: string | null
   href: string | null
   completed: boolean

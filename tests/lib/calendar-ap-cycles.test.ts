@@ -13,6 +13,7 @@ const h = vi.hoisted(() => ({
   classDiagFindMany: vi.fn(),
   taskCount: vi.fn(),
   taskFindMany: vi.fn(),
+  sessionFindMany: vi.fn(),
   sync: vi.fn(),
   due: vi.fn(),
 }))
@@ -27,6 +28,7 @@ vi.mock('@/lib/prisma', () => ({
     classroomMember: { findMany: vi.fn().mockResolvedValue([]) },
     assignment: { findMany: vi.fn().mockResolvedValue([]) },
     topic: { findMany: vi.fn().mockResolvedValue([]) },
+    scheduledSession: { findMany: (...a: unknown[]) => h.sessionFindMany(...a) },
   },
 }))
 vi.mock('@/lib/cycle-scheduler-server', () => ({
@@ -47,6 +49,7 @@ beforeEach(() => {
   h.taskFindMany.mockResolvedValue([])
   h.sync.mockResolvedValue(null)
   h.due.mockResolvedValue({ dueDate: null, source: null })
+  h.sessionFindMany.mockResolvedValue([])
 })
 
 describe('calendar cycles', () => {
@@ -81,5 +84,19 @@ describe('calendar cycles', () => {
     const body = await (await call()).json()
     expect(body.cycles).toEqual([])
     expect(h.due).not.toHaveBeenCalled()
+  })
+
+  it('lists scheduled sessions at their time, and still loads if they fail', async () => {
+    h.sessionFindMany.mockResolvedValue([
+      { id: 's1', title: 'Fluids review', startsAt: new Date('2099-01-06T00:00:00Z'), durationMin: 60, classroom: { name: 'MCAT' } },
+    ])
+    const body = await (await call()).json()
+    expect(body.events).toEqual([
+      expect.objectContaining({ id: 'ss-s1', kind: 'session', at: '2099-01-06T00:00:00.000Z', href: '/sessions/s1', planTitle: 'MCAT', completed: false }),
+    ])
+    h.sessionFindMany.mockRejectedValue(new Error('no table'))
+    const res = await call()
+    expect(res.status).toBe(200)
+    expect((await res.json()).events).toEqual([])
   })
 })

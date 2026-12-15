@@ -31,6 +31,7 @@ import type {
 } from '@/components/teacher/classroom/types'
 import { topicLabel } from '@/lib/teacher-labels'
 import {
+  CalendarPlus,
   Activity,
   AlertTriangle,
   BarChart3,
@@ -376,6 +377,13 @@ export default function ClassroomDetailPage() {
 
         {/* Live class sessions: conference or webcast (LiveSessionTeacherCard) */}
         {!isDemo && <LiveSessionTeacherCard classroomId={classroomId} />}
+        {!isDemo && isOwner && session?.user?.role === 'ADMIN' && (
+          <p className="-mt-3 mb-6 text-sm">
+            <Link href={`/teacher/sessions?new=1&class=${classroomId}`} className="inline-flex items-center gap-1.5 font-semibold text-accent-hover hover:underline dark:text-accent-muted">
+              <CalendarPlus className="h-4 w-4" aria-hidden="true" /> Schedule a session and send calendar invites
+            </Link>
+          </p>
+        )}
 
         {/* Primary tabs, with Settings as a link to its own page */}
         <div className="grid grid-cols-4 gap-1 mb-2 bg-white dark:bg-gray-800 rounded-xl p-1 shadow">

@@ -8,7 +8,7 @@ import FocusTrapDialog from '@/components/FocusTrapDialog'
 import {
   ClipboardList, FileText, AlertTriangle, AlertCircle, RefreshCw, CheckCircle2,
   School, Users, Swords, Wrench, PenLine, Layers, BookOpen, Presentation, Check,
-  Circle, UserPlus, X, Film, Send, Trash2, Trophy, Mail
+  Circle, UserPlus, X, Film, Send, Trash2, Trophy, Mail, CalendarPlus
 } from 'lucide-react'
 import QuickAssign from '@/components/teacher/QuickAssign'
 import { DemoClassOffer, SampleDataBadge, createDemoClassRequest } from '@/components/teacher/DemoClass'
@@ -489,6 +489,14 @@ export default function TeacherDashboard() {
             >
               <Send className="w-4 h-4" aria-hidden /> Assign
             </button>
+            {session?.user?.role === 'ADMIN' && (
+              <Link
+                href="/teacher/sessions?new=1"
+                className="inline-flex items-center gap-2 px-5 py-3 bg-white dark:bg-gray-800 border-2 border-accent text-accent dark:text-accent-muted font-semibold rounded-xl hover:bg-accent-subtle dark:hover:bg-accent-light/10 transition-all"
+              >
+                <CalendarPlus className="w-4 h-4" aria-hidden /> Schedule a session
+              </Link>
+            )}
             <button
               onClick={() => { setCreateError(null); setShowCreateModal(true) }}
               className="px-5 py-3 bg-white dark:bg-gray-800 border-2 border-accent text-accent dark:text-accent-muted font-semibold rounded-xl hover:bg-accent-subtle dark:hover:bg-accent-light/10 transition-all"
@@ -913,6 +921,7 @@ export default function TeacherDashboard() {
               { icon: BookOpen, label: 'Content Library', href: '/teacher/content' },
               { icon: Presentation, label: 'Slide Library', href: '/teacher/slides' },
               { icon: Film, label: 'Video lessons', href: '/teacher/videos' },
+              ...(session?.user?.role === 'ADMIN' ? [{ icon: CalendarPlus, label: 'Sessions', href: '/teacher/sessions' }] : []),
             ].map((tool) => (
               <Link
                 key={tool.label}

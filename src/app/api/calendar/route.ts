@@ -7,6 +7,7 @@ import { UNIT_TEST_COURSES } from '@/lib/unit-test-courses'
 import { FULL_LENGTH_COURSES, FULL_LENGTH_COURSE_KEYS, isFullLengthCourse, type FullLengthCourse } from '@/lib/full-length-progress'
 import { CYCLE_KEY_PREFIX, CYCLE_PLAN_GOAL } from '@/lib/cycle-scheduler'
 import { effectiveDueDate, syncCycleSchedule } from '@/lib/cycle-scheduler-server'
+import { endOf, studentSessionWhere } from '@/lib/scheduled-sessions/server'
 
 export const dynamic = 'force-dynamic'
 
@@ -167,6 +168,40 @@ export async function GET(req: NextRequest) {
         auto: false,
         autoDate: null,
         overdue: !done && a.dueDate!.getTime() < now.getTime(),
+      })
+    }
+
+    // Sessions with a teacher (and the ones this account teaches). The range is
+    // widened a day each way: the client places them on their local day.
+    const sessions = await prisma.scheduledSession
+      .findMany({
+        where: {
+          status: 'SCHEDULED',
+          startsAt: { gte: new Date(from.getTime() - 86_400_000), lte: new Date(toEnd.getTime() + 86_400_000) },
+          OR: [{ teacherId: userId }, studentSessionWhere(userId)],
+        },
+        orderBy: { startsAt: 'asc' },
+        select: { id: true, title: true, startsAt: true, durationMin: true, classroom: { select: { name: true } } },
+      })
+      .catch((err) => {
+        console.error('[calendar] sessions failed (ignored):', err)
+        return []
+      })
+    for (const s of sessions) {
+      events.push({
+        id: `ss-${s.id}`,
+        kind: 'session',
+        title: s.title,
+        date: null,
+        at: s.startsAt.toISOString(),
+        href: `/sessions/${s.id}`,
+        completed: endOf(s) <= now,
+        course: null,
+        planTitle: s.classroom.name,
+        taskId: null,
+        auto: false,
+        autoDate: null,
+        overdue: false,
       })
     }
 

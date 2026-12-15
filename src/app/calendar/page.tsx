@@ -17,6 +17,7 @@ import {
   Plus,
   RotateCcw,
   Trash2,
+  Video,
   X,
 } from 'lucide-react'
 import type { CalendarCycle, CalendarEvent, CalendarEventKind } from '@/lib/calendar-types'
@@ -35,6 +36,7 @@ const fromYmd = (s: string) => {
 const dayOf = (e: CalendarEvent): string => e.date ?? (e.at ? localYmd(new Date(e.at)) : '')
 const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 const fmtLong = (s: string) => fromYmd(s).toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })
+const fmtTime = (iso: string) => new Date(iso).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })
 const fmtShort = (s: string) => fromYmd(s).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
 
 /** The visible grid for a month: whole weeks, Sunday first. */
@@ -56,6 +58,7 @@ const KIND: Record<CalendarEventKind, { label: string; chip: string; dot: string
   diagnostic: { label: 'Diagnostic', chip: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-300', dot: 'bg-emerald-500', Icon: NotebookPen },
   'class-diagnostic': { label: 'Class diagnostic', chip: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-300', dot: 'bg-emerald-500', Icon: NotebookPen },
   assignment: { label: 'Assignment', chip: 'bg-rose-100 text-rose-800 dark:bg-rose-900/30 dark:text-rose-300', dot: 'bg-rose-500', Icon: ClipboardList },
+  session: { label: 'Session', chip: 'bg-violet-100 text-violet-800 dark:bg-violet-900/30 dark:text-violet-300', dot: 'bg-violet-500', Icon: Video },
   task: { label: 'Your task', chip: 'bg-gray-100 text-gray-700 dark:bg-gray-700 dark:text-gray-200', dot: 'bg-gray-400', Icon: ListChecks },
 }
 
@@ -204,7 +207,7 @@ export default function CalendarPage() {
             Study calendar
           </h1>
           <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
-            Your lessons, unit tests and diagnostics, spaced out to your next due date. Move anything to another day.
+            Your lessons, unit tests and diagnostics, spaced out to your next due date, plus sessions with your teacher. Move any of your study work to another day.
             <HelpLink article={HELP_ARTICLES.studyCalendar} label="How the calendar schedules your work" className="ml-1" />
           </p>
         </div>
@@ -357,7 +360,7 @@ function Chip({ e, onClick }: { e: CalendarEvent; onClick: () => void }) {
       className={`flex w-full items-center gap-1 truncate rounded px-1.5 py-0.5 text-left text-[11px] font-medium leading-4 ${k.chip} ${e.completed ? 'line-through opacity-60' : ''} ${e.overdue ? 'ring-1 ring-red-400' : ''} hover:brightness-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-ring`}
     >
       <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${k.dot}`} aria-hidden />
-      <span className="truncate">{e.title}</span>
+      <span className="truncate">{e.kind === 'session' && e.at ? `${fmtTime(e.at)} ` : ''}{e.title}</span>
     </button>
   )
 }
@@ -443,7 +446,7 @@ function ListView({ days, today, byDay, onEvent }: { days: string[]; today: stri
                   >
                     <span className={`h-2 w-2 shrink-0 rounded-full ${k.dot}`} aria-hidden />
                     <span className={`min-w-0 flex-1 truncate ${e.completed ? 'text-gray-400 line-through' : 'text-gray-900 dark:text-white'}`}>{e.title}</span>
-                    <span className="shrink-0 text-xs text-gray-500 dark:text-gray-400">{k.label}</span>
+                    <span className="shrink-0 text-xs text-gray-500 dark:text-gray-400">{e.kind === 'session' && e.at ? `${fmtTime(e.at)} · ` : ''}{k.label}</span>
                     {e.completed && <Check className="h-4 w-4 shrink-0 text-green-600" aria-label="done" />}
                     {e.overdue && <span className="shrink-0 text-xs font-semibold text-red-600 dark:text-red-400">overdue</span>}
                   </button>
@@ -517,10 +520,10 @@ function EventPanel({ event: e, today, onClose, onToggleDone, onMove, onRemove }
       <p className="flex flex-wrap items-center gap-2 text-sm text-gray-600 dark:text-gray-400">
         <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium ${k.chip}`}><k.Icon className="h-3.5 w-3.5" aria-hidden />{k.label}</span>
         {e.course && <span className="uppercase">{e.course}</span>}
-        {e.planTitle && e.kind === 'task' && <span>· {e.planTitle}</span>}
+        {e.planTitle && (e.kind === 'task' || e.kind === 'session') && <span>· {e.planTitle}</span>}
       </p>
       <p className="mt-2 text-sm text-gray-900 dark:text-white">
-        {deadline ? 'Due end of day ' : ''}{fmtLong(day)}
+        {deadline ? 'Due end of day ' : ''}{fmtLong(day)}{e.kind === 'session' && e.at ? ` at ${fmtTime(e.at)}` : ''}
         {e.completed && <span className="ml-2 text-green-700 dark:text-green-400">· done</span>}
         {e.overdue && <span className="ml-2 font-semibold text-red-600 dark:text-red-400">· overdue</span>}
       </p>
@@ -530,7 +533,7 @@ function EventPanel({ event: e, today, onClose, onToggleDone, onMove, onRemove }
       <div className="mt-3 flex flex-wrap gap-2">
         {e.href && (
           <Link href={e.href} className={BTN_PRIMARY}>
-            {e.kind === 'lesson' ? 'Open lesson' : e.kind === 'unit-test' ? 'Open unit test' : e.kind === 'diagnostic' || e.kind === 'class-diagnostic' ? 'Open diagnostic' : e.kind === 'assignment' ? 'See assignments' : 'Open'}
+            {e.kind === 'lesson' ? 'Open lesson' : e.kind === 'unit-test' ? 'Open unit test' : e.kind === 'diagnostic' || e.kind === 'class-diagnostic' ? 'Open diagnostic' : e.kind === 'assignment' ? 'See assignments' : e.kind === 'session' ? 'Open session' : 'Open'}
             <ArrowUpRight className="h-4 w-4" aria-hidden />
           </Link>
         )}

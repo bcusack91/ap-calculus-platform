@@ -27,8 +27,10 @@ vi.mock('@/lib/prisma', () => {
     user: { findUnique: (...a: unknown[]) => mockUserFindUnique(...a) },
     classDiagnostic: { findUnique: (...a: unknown[]) => mockClassDiagnosticFind(...a) },
     classroomMember: { findUnique: (...a: unknown[]) => mockMemberFind(...a) },
-    diagnosticTest: { create: (...a: unknown[]) => mockDiagnosticCreate(...a) },
+    diagnosticTest: { create: (...a: unknown[]) => mockDiagnosticCreate(...a), findMany: async () => [] },
+    topicProgress: { findMany: async () => [] },
     exitQuizAttempt: {
+      findMany: async () => [],
       findFirst: (...a: unknown[]) => mockExitFindFirst(...a),
       create: (...a: unknown[]) => mockExitCreate(...a),
     },

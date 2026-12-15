@@ -167,6 +167,8 @@ model User {
   // W19 squad challenges
   squadChallengesPosted      SquadChallenge[]           @relation("SquadChallengePoster")
   squadChallengePlays        SquadChallengePlay[]       @relation("SquadChallengePlayer")
+  scheduledSessionsHosted    ScheduledSession[]         @relation("ScheduledSessionHost")
+  scheduledSessionInvites    ScheduledSessionInvite[]
 
   @@index([hideFromRankings, isBot])
 }
@@ -1476,6 +1478,7 @@ model Classroom {
   recordings        ClassRecording[]
   teacherLobbies    TeacherLobby[]         @relation("TeacherLobbyClassroom")
   liveSessions      LiveSession[]
+  scheduledSessions ScheduledSession[]
   classDiagnostics  ClassDiagnostic[]
   classMatchPools   ClassMatchPool[]
 
@@ -2425,9 +2428,9 @@ model Squad {
   goalTarget  Int           @default(300)
   archived    Boolean       @default(false)
 
-  members   SquadMember[]
-  reactions SquadReaction[]
-  reports   SquadReport[]
+  members    SquadMember[]
+  reactions  SquadReaction[]
+  reports    SquadReport[]
   // W19 squad challenges
   challenges SquadChallenge[]
 }
@@ -3052,5 +3055,56 @@ model SquadChallengePlay {
   user      User           @relation("SquadChallengePlayer", fields: [userId], references: [id], onDelete: Cascade)
 
   @@unique([challengeId, userId])
+  @@index([userId])
+}
+
+/// A tutoring/class session with a date and time, set by the admin account at
+/// /teacher/sessions. A weekly repeat is one row per occurrence sharing a
+/// seriesId; students get ONE recurring calendar invite for the series
+/// (src/lib/scheduled-sessions). Rows are never deleted: the invite's
+/// recurrence rule is derived from them, so a cancelled one stays as CANCELLED.
+model ScheduledSession {
+  id               String   @id @default(cuid())
+  seriesId         String // shared by every occurrence; also the calendar UID
+  classroomId      String
+  teacherId        String
+  title            String
+  note             String?
+  startsAt         DateTime
+  /// Where the occurrence sat when the series was created (RECURRENCE-ID).
+  originalStartsAt DateTime
+  durationMin      Int
+  timeZone         String // IANA zone the time was chosen in
+  meetingUrl       String? // Zoom/Meet link; NULL = the class's live room
+  status           String   @default("SCHEDULED") // 'SCHEDULED' | 'CANCELLED'
+  /// iCalendar SEQUENCE, kept equal across a series; +1 on every change.
+  sequence         Int      @default(0)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  classroom Classroom                @relation(fields: [classroomId], references: [id], onDelete: Cascade)
+  teacher   User                     @relation("ScheduledSessionHost", fields: [teacherId], references: [id], onDelete: Cascade)
+  invites   ScheduledSessionInvite[]
+
+  @@index([teacherId, startsAt])
+  @@index([classroomId, startsAt])
+  @@index([seriesId, originalStartsAt])
+}
+
+model ScheduledSessionInvite {
+  id          String    @id @default(cuid())
+  sessionId   String
+  userId      String
+  reply       String? // 'YES' | 'NO' (given on the session page)
+  repliedAt   DateTime?
+  removedAt   DateTime? // taken off this session by the teacher
+  emailStatus String    @default("PENDING") // 'PENDING' | 'SENT' | 'FAILED' | 'SKIPPED'
+  emailedAt   DateTime? // the last invite or update that went out
+  createdAt   DateTime  @default(now())
+
+  session ScheduledSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  user    User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([sessionId, userId])
   @@index([userId])
 }

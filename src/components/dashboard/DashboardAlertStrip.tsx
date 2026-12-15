@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
 import { useSession } from 'next-auth/react'
-import { ClipboardCheck, Mail, Megaphone, Radio, X } from 'lucide-react'
+import { CalendarClock, ClipboardCheck, Mail, Megaphone, Radio, X } from 'lucide-react'
 import { groupUnread } from '@/components/ClassAnnouncementsBanner'
 import {
   dismissKey,
@@ -18,6 +18,7 @@ const STORAGE_KEY = 'dashboard-alerts-dismissed'
 
 const ICONS: Record<DashboardAlertKind, typeof Mail> = {
   live: Radio,
+  session: CalendarClock,
   'card-check': ClipboardCheck,
   announcement: Megaphone,
   'verify-email': Mail,
@@ -61,6 +62,7 @@ export default function DashboardAlertStrip({ refreshKey }: { refreshKey?: unkno
   const [day] = useState(() => localDay())
   const [dismissed, setDismissed] = useState<Set<string>>(() => new Set())
   const [live, setLive] = useState<DashboardAlert[]>([])
+  const [nextSession, setNextSession] = useState<DashboardAlert | null>(null)
   const [cardCheck, setCardCheck] = useState<DashboardAlert | null>(null)
   const [announcements, setAnnouncements] = useState<(DashboardAlert & { upTo: string })[]>([])
   const [verification, setVerification] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
@@ -92,6 +94,28 @@ export default function DashboardAlertStrip({ refreshKey }: { refreshKey?: unkno
     check()
     const t = setInterval(check, 60_000)
     return () => { active = false; clearInterval(t) }
+  }, [status])
+
+  // The next scheduled session with a teacher, up to a week ahead.
+  useEffect(() => {
+    if (status !== 'authenticated') return
+    let active = true
+    fetch('/api/sessions/upcoming', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: { session?: { id: string; title: string; startsAt: string; needsReply: boolean } | null } | null) => {
+        if (!active) return
+        const s = d?.session
+        setNextSession(s ? {
+          kind: 'session',
+          id: s.id,
+          text: s.title,
+          detail: new Date(s.startsAt).toLocaleString(undefined, { weekday: 'long', hour: 'numeric', minute: '2-digit' }),
+          href: `/sessions/${s.id}`,
+          cta: s.needsReply ? 'Reply' : 'Open',
+        } : null)
+      })
+      .catch(() => {})
+    return () => { active = false }
   }, [status])
 
   // The daily card check, only once it can be taken.
@@ -147,11 +171,12 @@ export default function DashboardAlertStrip({ refreshKey }: { refreshKey?: unkno
 
   const alerts = useMemo(() => {
     const all: DashboardAlert[] = [...live]
+    if (nextSession) all.push(nextSession)
     if (cardCheck) all.push(cardCheck)
     all.push(...announcements)
     if (needsVerify) all.push({ kind: 'verify-email', id: 'account', text: `Verify ${email} to secure your account` })
     return visibleAlerts(all, dismissed, day)
-  }, [live, cardCheck, announcements, needsVerify, email, dismissed, day])
+  }, [live, nextSession, cardCheck, announcements, needsVerify, email, dismissed, day])
 
   const dismiss = useCallback((alert: DashboardAlert) => {
     setDismissed((prev) => {
