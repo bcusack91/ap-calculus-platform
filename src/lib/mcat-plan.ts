@@ -11,6 +11,14 @@ import {
   selectPlanTopics,
   type PlanDomainResult,
 } from '@/data/mcat-practice/diagnostic-generator'
+import {
+  isShownCompetent,
+  storedCooldownSlugs,
+  topicRecords,
+  usesPlanRulesV2,
+  weakTopicSlugs,
+  type TopicRecord,
+} from '@/lib/mcat-plan-evidence'
 
 type RecommendedTopic = {
   slug: string
@@ -166,11 +174,31 @@ export async function buildMcatPlanStatus(userId: string): Promise<McatPlanStatu
   // Candidate universe: this cycle's stored recommendations PLUS replacement
   // topics for any of them the student already cleared in an earlier cycle.
   const domainResults = parseDomainResults(latestDiagnostic.results)
+
+  // Plan rules v2 (src/lib/mcat-plan-evidence.ts): only for diagnostics saved
+  // with planRules 2, so plans from earlier diagnostics stay exactly as shown.
+  // Swapped-out slots go first to topics the student keeps missing on their
+  // diagnostics; topics they always got right and CARS lessons on cooldown are
+  // never used as substitutes.
+  let records = new Map<string, TopicRecord>()
+  let weakSlugs: string[] = []
+  let cooldown = new Set<string>()
+  if (usesPlanRulesV2(latestDiagnostic.results)) {
+    const history = await prisma.diagnosticTest.findMany({
+      where: { userId, category: { startsWith: 'mcat-full-diagnostic' }, createdAt: { lte: latestDiagnostic.createdAt } },
+      select: { createdAt: true, results: true },
+    })
+    records = topicRecords(history)
+    weakSlugs = weakTopicSlugs(records)
+    cooldown = new Set(storedCooldownSlugs(latestDiagnostic.results))
+  }
+
   // Must cover every slug selectPlanTopics could return, so a substituted
   // topic is looked up properly instead of tripping the missing-Topic valve.
   const candidateSlugs = planCandidateUniverse({
     recommended: storedRecommendations,
     domains: domainResults,
+    weak: weakSlugs,
   })
 
   const topics = await prisma.topic.findMany({
@@ -180,6 +208,7 @@ export async function buildMcatPlanStatus(userId: string): Promise<McatPlanStatu
     select: {
       id: true,
       slug: true,
+      title: true,
       _count: { select: { flashcards: true } },
     },
   })
@@ -293,6 +322,14 @@ export async function buildMcatPlanStatus(userId: string): Promise<McatPlanStatu
     // Keep the cycle's plan the size the scorer chose (it caps at 5) — swap
     // pre-cleared slots for real work rather than padding a small plan out.
     limit: Math.min(5, storedRecommendations.length),
+    // v2 only (both empty otherwise). Weak topics without a Topic row are
+    // skipped so a substitute can never trip the missing-Topic valve.
+    weak: weakSlugs.flatMap((slug) => {
+      const topic = topics.find((t) => t.slug === slug)
+      const r = records.get(slug)!
+      return topic ? [{ slug, name: topic.title, priority: r.missed - r.correct >= 2 ? 'high' as const : 'medium' as const }] : []
+    }),
+    avoid: (slug) => cooldown.has(slug) || isShownCompetent(records.get(slug)),
   }) as RecommendedTopic[]
 
   const recommendedWithStatus = recommendedTopics.map((topic) => {

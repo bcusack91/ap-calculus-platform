@@ -1045,12 +1045,16 @@ function subtopicSiblings(slug: string, priority: PlanTopicCandidate['priority']
 export function planCandidateUniverse({
   recommended,
   domains,
+  weak = [],
 }: {
   recommended: PlanTopicCandidate[]
   domains: PlanDomainResult[]
+  /** Plan rules v2: the student's weak topics (see selectPlanTopics). */
+  weak?: string[]
 }): string[] {
   return Array.from(
     new Set([
+      ...weak,
       ...recommended.map(topic => topic.slug),
       ...recommended.flatMap(topic => subtopicSiblings(topic.slug, topic.priority).map(s => s.slug)),
       ...planCandidatePool(domains).map(candidate => candidate.slug),
@@ -1077,17 +1081,27 @@ export function planCandidateUniverse({
  * (already-cleared recommendations are appended last rather than dropped), and
  * never empties the plan when a student has mastered everything — an all-stale
  * plan is simply satisfied, which keeps the retake gate from deadlocking.
+ *
+ * Plan rules v2 (src/lib/mcat-plan-evidence.ts) pass two extras. `weak` holds
+ * the student's own weak topics, filled before any sibling or domain
+ * substitute. `avoid` lists slugs never used as a substitute: topics the
+ * student answered correctly every time, and CARS lessons on cooldown. Without
+ * them (v1 diagnostics) the behaviour is unchanged.
  */
 export function selectPlanTopics({
   recommended,
   domains,
   isStale,
   limit = 5,
+  weak = [],
+  avoid = () => false,
 }: {
   recommended: PlanTopicCandidate[]
   domains: PlanDomainResult[]
   isStale: (slug: string) => boolean
   limit?: number
+  weak?: PlanTopicCandidate[]
+  avoid?: (slug: string) => boolean
 }): PlanTopicCandidate[] {
   const seen = new Set<string>()
   const fresh: PlanTopicCandidate[] = []
@@ -1102,10 +1116,12 @@ export function selectPlanTopics({
   const selected = [...fresh]
   const consider = (candidate: PlanTopicCandidate) => {
     if (selected.length >= limit) return
-    if (seen.has(candidate.slug) || isStale(candidate.slug)) return
+    if (seen.has(candidate.slug) || isStale(candidate.slug) || avoid(candidate.slug)) return
     seen.add(candidate.slug)
     selected.push(candidate)
   }
+  // v2: the student's own weak topics before any guess from the domain.
+  for (const candidate of weak) consider(candidate)
   // Nearest substitute first: a SIBLING subtopic of the cleared recommendation
   // (same domain, new material). This is the only backfill available when the
   // student missed a question in a domain they otherwise scored strong in —
@@ -1132,6 +1148,8 @@ export function selectPlanTopics({
  */
 export type MissAttribution = {
   topicOf?: (q: MCATDiagnosticQuestion) => { slug: string; name: string } | null | undefined
+  /** Topics never recommended (plan rules v2: CARS lessons on cooldown). The next-best topic takes the slot. */
+  exclude?: (slug: string) => boolean
 }
 
 export function scoreMCATDiagnostic(
@@ -1301,6 +1319,6 @@ export function scoreMCATDiagnostic(
     moderateAreas,
     strengths,
     // Cap recommendations at 5 to maximize student engagement on the next diagnostic cycle.
-    recommendedTopics: recommendedTopics.slice(0, 5),
+    recommendedTopics: recommendedTopics.filter(t => !attribution.exclude?.(t.slug)).slice(0, 5),
   }
 }

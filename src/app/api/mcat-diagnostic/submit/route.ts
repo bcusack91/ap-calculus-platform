@@ -8,6 +8,7 @@ import { touchDailyStreak } from '@/lib/streak'
 import { studiedSplitFor } from '@/lib/mcat-studied-split-server'
 import { isMcatDiagnosticCategory, reviewOf } from '@/lib/mcat-studied-split'
 import { recommendedTopicsFromTags } from '@/lib/mcat-recommendations'
+import { MCAT_PLAN_RULES_VERSION } from '@/lib/mcat-plan-evidence'
 import type { MCATDiagnosticQuestion } from '@/data/mcat-practice/diagnostic-generator'
 
 function parseMaybeJsonArray(value: unknown): string | number | boolean | object | undefined {
@@ -64,13 +65,21 @@ export async function POST(req: Request) {
     const review = isMcatDiagnosticCategory(category) ? reviewOf(parsedResults) : null
     if (review && parsedResults && typeof parsedResults === 'object' && !Array.isArray(parsedResults)) {
       try {
-        recommendedTopics = await recommendedTopicsFromTags(
+        const scored = await recommendedTopicsFromTags(
           session.user.id,
           review.questions as unknown as MCATDiagnosticQuestion[],
           review.answers,
           new Date(),
         )
-        parsedResults = { ...(parsedResults as Prisma.InputJsonObject), recommendedTopics: recommendedTopics as Prisma.InputJsonValue }
+        recommendedTopics = scored.recommendedTopics
+        // planRules 2: this diagnostic's plan backfills from the student's own
+        // weak topics and keeps CARS lessons on cooldown (src/lib/mcat-plan-evidence.ts).
+        parsedResults = {
+          ...(parsedResults as Prisma.InputJsonObject),
+          recommendedTopics: recommendedTopics as Prisma.InputJsonValue,
+          planRules: MCAT_PLAN_RULES_VERSION,
+          carsCooldown: scored.carsCooldown,
+        }
       } catch (e) {
         console.error('MCAT tag recommendations failed (browser list kept):', e)
         recommendedTopics = undefined
