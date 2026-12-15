@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { ArrowRight, CheckCircle2, Layers, RotateCcw } from 'lucide-react'
+import { ArrowRight, CheckCircle2, Layers, RotateCcw, Undo2 } from 'lucide-react'
 import { MathText } from '@/components/MathText'
 import type { ReviewCard } from '@/lib/video-lesson-core'
 
@@ -13,6 +13,8 @@ import type { ReviewCard } from '@/lib/video-lesson-core'
  * Studying shows one card at a time: the front, then the answer, then "Still
  * learning" (the card comes back at the end of the pile) or "Got it" (it
  * leaves the pile). The run is finished when the pile is empty (`onComplete`).
+ * "Flip back" hides the answer again, as often as the student likes; the
+ * spaced-repetition review (/flashcards/review) deliberately has no such button.
  *
  * Before a recap the run is REQUIRED (owner, 2026-11-13): there is no skip,
  * and the recap opens once every card is marked "Got it". Reopened later, or
@@ -130,7 +132,19 @@ export default function ReviewFlashcards({ cards, videoTitle, continueTo, startS
         <MathText text={current.front} className="text-base font-medium text-gray-900 dark:text-gray-100 sm:text-lg" />
         {flipped ? (
           <div className="mt-4 border-t border-gray-200 pt-4 dark:border-gray-700" aria-live="polite">
-            <p className="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">Answer</p>
+            <div className="flex items-center justify-between gap-2">
+              <p className="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">Answer</p>
+              {/* In-lesson cards may be flipped back and forth freely (owner,
+                  2026-12-15). The spaced-repetition review never offers this:
+                  there the answer stays up until the card is rated. */}
+              <button
+                type="button"
+                onClick={() => setFlipped(false)}
+                className="inline-flex items-center gap-1 rounded-lg px-2 py-1 text-xs font-semibold text-accent hover:bg-accent-subtle hover:text-accent-hover dark:text-accent-muted dark:hover:bg-gray-700"
+              >
+                <Undo2 className="h-3.5 w-3.5" aria-hidden /> Flip back
+              </button>
+            </div>
             <MathText text={current.back} className="mt-1 text-base text-gray-800 dark:text-gray-200 sm:text-lg" />
           </div>
         ) : (
