@@ -3,11 +3,14 @@ import { prisma } from '@/lib/prisma'
 import { courseCategoryLayout, coursesIn, excludedTopicsOf } from '@/lib/course-includes'
 import { groupByLayout, visibleTopics } from '@/lib/course-hub-sections'
 import { requireTeacher } from '@/lib/teacher-auth'
+import { deckFolderPath, type FolderDeck } from '@/lib/slide-deck-folders'
 
 /**
  * GET /api/teacher/slide-library — the pre-generated slide deck catalog.
  *   (no params)        → courses that have decks, with counts
- *   ?course=<slug>     → that course's decks grouped by curriculum category
+ *   ?course=<slug>     → that course's decks grouped by curriculum category,
+ *                        and the same decks flat with their folder paths
+ *                        (`decks`; SAT section → domain → track, and so on)
  *   ?topic=<slug>      → one full deck (slides included — teacher-only route,
  *                        so poll answer keys are fine here)
  */
@@ -45,23 +48,34 @@ export async function GET(req: NextRequest) {
     const excluded = excludedTopicsOf(courseSlug)
     const withDeck = (t: { slug: string }) => deckBySlug.has(t.slug) && !excluded.includes(t.slug)
     const layout = courseCategoryLayout(courseSlug)
-    const groups = layout
+    const groups: { slug: string; name: string; topics: { slug: string; title: string }[] }[] = layout
       ? groupByLayout(
           layout,
           included.flatMap(c => c.topics.filter(withDeck).map(t => ({ ...t, categorySlug: c.slug }))),
           t => t.categorySlug,
-        ).map(({ section, rows }) => ({ name: section.name, topics: rows }))
+        ).map(({ section, rows }) => ({ slug: '', name: section.name, topics: rows }))
       : included
           .filter(c => c.course.slug === courseSlug)
-          .map(c => ({ name: c.name, topics: visibleTopics(c.topics).filter(withDeck) }))
+          .map(c => ({ slug: c.slug, name: c.name, topics: visibleTopics(c.topics).filter(withDeck) }))
+    const categories = groups
+      .map(c => ({
+        slug: c.slug,
+        name: c.name,
+        topics: c.topics.map(t => ({ slug: t.slug, title: t.title, ...deckBySlug.get(t.slug)! })),
+      }))
+      .filter(c => c.topics.length > 0)
+    // The same decks, flat, each with its folder path (src/lib/slide-deck-folders.ts).
+    const folderDecks: FolderDeck[] = categories.flatMap(c => c.topics.map(t => ({
+      slug: t.slug,
+      title: t.title,
+      slideCount: t.slideCount,
+      pollCount: t.pollCount,
+      path: deckFolderPath(courseSlug, c.slug, c.name, t.slug),
+    })))
     return NextResponse.json({
       courseName: course.name,
-      categories: groups
-        .map(c => ({
-          name: c.name,
-          topics: c.topics.map(t => ({ slug: t.slug, title: t.title, ...deckBySlug.get(t.slug)! })),
-        }))
-        .filter(c => c.topics.length > 0),
+      categories: categories.map(({ name, topics }) => ({ name, topics })),
+      decks: folderDecks,
     }, { headers: { 'Cache-Control': 'private, no-store' } })
   }
 

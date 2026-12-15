@@ -11,6 +11,9 @@ import { lockStageView, needsAnswerStrip, stageView, toLogicalScene } from '@/li
 import type { SlideFigure } from '@/lib/slide-deck'
 import { hasNoteSheets } from '@/data/note-sheets'
 import { classCourseCount, orderLauncherCourses, type LauncherCourse } from '@/lib/deck-launcher-courses'
+import type { FolderDeck } from '@/lib/slide-deck-folders'
+import DeckBrowser from '@/components/slides/DeckBrowser'
+import { ChevronDown, Play, Presentation, Star } from 'lucide-react'
 import { useRelay, useRelayMessages } from '@/components/live/LiveRelayProvider'
 import { changedElements, LASER_MIN_INTERVAL_MS, LASER_STALE_MS, STROKE_FLUSH_MS, type RelayMessage } from '@/lib/live-relay-messages'
 
@@ -596,19 +599,24 @@ export default function SlideDeckSection({
 
 
 /**
- * Teacher-only launcher shown while nothing is being presented: pick a course
- * (the class's own courses first, then any course with slides) and one of its
- * topics — this week's class-plan topics float to the top — and start the deck.
+ * Teacher-only launcher shown while nothing is being presented. Pick a course
+ * (the class's own courses first, then any course with slides), then a deck:
+ * this week's class-plan topics sit on top as one-click picks, and "Browse
+ * all decks" opens the folder browser (SAT: section → domain → track, and so
+ * on; src/lib/slide-deck-folders.ts). Start presenting puts the deck on every
+ * student's screen.
  */
 function DeckLauncher({ sessionId, classroomId }: { sessionId: string; classroomId: string }) {
   const [courses, setCourses] = useState<LauncherCourse[]>([])
   const [ownCount, setOwnCount] = useState(0)
   const [course, setCourse] = useState('')
+  const [courseName, setCourseName] = useState('')
   /** class-plan course key per course slug, for this week's recommendations. */
   const [planKeys, setPlanKeys] = useState<Map<string, string>>(new Map())
   const [recommended, setRecommended] = useState<{ slug: string; name: string }[]>([])
-  const [catalog, setCatalog] = useState<{ name: string; topics: { slug: string; title: string; slideCount: number; pollCount: number }[] }[]>([])
+  const [decks, setDecks] = useState<FolderDeck[] | null>(null)
   const [pick, setPick] = useState('')
+  const [browsing, setBrowsing] = useState(false)
   const [starting, setStarting] = useState(false)
   const [error, setError] = useState<string | null>(null)
 
@@ -639,7 +647,7 @@ function DeckLauncher({ sessionId, classroomId }: { sessionId: string; classroom
     return () => { active = false }
   }, [classroomId])
 
-  // The chosen course's catalog, with this week's class-plan topics on top.
+  // The chosen course's decks, with this week's class-plan topics as quick picks.
   useEffect(() => {
     if (!course) return
     let active = true
@@ -655,13 +663,17 @@ function DeckLauncher({ sessionId, classroomId }: { sessionId: string; classroom
         const pd = planRes?.ok ? await planRes.json() : null
         const ld = libRes.ok ? await libRes.json() : null
         if (!active) return
-        const list: { slug: string; name: string }[] = (pd?.classTopics ?? [])
-          .filter((t: { lessonPath: string | null }) => t.lessonPath)
+        const list: FolderDeck[] = ld?.decks ?? []
+        const has = new Set(list.map(d => d.slug))
+        // Only recommend topics that have a deck to present.
+        const recs: { slug: string; name: string }[] = (pd?.classTopics ?? [])
+          .filter((t: { slug: string; lessonPath: string | null }) => t.lessonPath && has.has(t.slug))
           .map((t: { slug: string; name: string }) => ({ slug: t.slug, name: t.name }))
-        const cats = ld?.categories ?? []
-        setRecommended(list)
-        setCatalog(cats)
-        setPick(list[0]?.slug || cats[0]?.topics?.[0]?.slug || '')
+        setRecommended(recs)
+        setDecks(list)
+        setCourseName(ld?.courseName ?? '')
+        setPick(recs[0]?.slug ?? '')
+        setBrowsing(recs.length === 0)
       } catch { /* keep the previous course's picker */ }
     }
     void load()
@@ -670,7 +682,10 @@ function DeckLauncher({ sessionId, classroomId }: { sessionId: string; classroom
 
   if (courses.length === 0) return null
 
+  const chosen = decks?.find(d => d.slug === pick) ?? null
+
   const start = async () => {
+    if (!pick) return
     setStarting(true)
     setError(null)
     try {
@@ -687,55 +702,129 @@ function DeckLauncher({ sessionId, classroomId }: { sessionId: string; classroom
     }
   }
 
+  const ownCourses = courses.slice(0, ownCount)
+  const otherCourses = courses.slice(ownCount)
+  const pill = (active: boolean) =>
+    `rounded-full border px-3 py-1.5 text-sm font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-ring ${
+      active
+        ? 'border-accent bg-accent text-white shadow-sm'
+        : 'border-gray-300 bg-white text-gray-700 hover:border-accent hover:text-accent dark:border-gray-600 dark:bg-gray-800 dark:text-gray-200'
+    }`
+
   return (
-    <div className="mb-4 flex flex-wrap items-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-3 dark:border-indigo-800 dark:bg-indigo-900/20">
-      <span className="text-sm font-semibold text-indigo-800 dark:text-indigo-300">🖥️ Present slides:</span>
-      {courses.length > 1 && (
-        <select
-          aria-label="Course"
-          value={course}
-          onChange={e => setCourse(e.target.value)}
-          className="max-w-[14rem] rounded-lg border border-gray-300 bg-white px-3 py-1.5 text-sm dark:border-gray-600 dark:bg-gray-700 dark:text-white"
-        >
-          {ownCount > 0 && (
-            <optgroup label="This class">
-              {courses.slice(0, ownCount).map(c => <option key={c.slug} value={c.slug}>{c.name}</option>)}
-            </optgroup>
-          )}
-          <optgroup label={ownCount > 0 ? 'Other courses' : 'Courses'}>
-            {courses.slice(ownCount).map(c => <option key={c.slug} value={c.slug}>{c.name}</option>)}
-          </optgroup>
-        </select>
-      )}
-      <select
-        aria-label="Topic"
-        value={pick}
-        onChange={e => setPick(e.target.value)}
-        className="max-w-xs rounded-lg border border-gray-300 bg-white px-3 py-1.5 text-sm dark:border-gray-600 dark:bg-gray-700 dark:text-white"
-      >
-        {recommended.length > 0 && (
-          <optgroup label="⭐ Recommended this week">
-            {recommended.map(t => <option key={`rec-${t.slug}`} value={t.slug}>{t.name}</option>)}
-          </optgroup>
+    <section aria-labelledby="present-slides-heading" className="mb-4 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm dark:border-gray-700 dark:bg-gray-900">
+      {/* Header: what this is + course choice */}
+      <div className="flex flex-wrap items-center gap-4 border-b border-gray-100 bg-gradient-to-r from-accent to-accent-secondary px-5 py-4 text-white dark:border-gray-800">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/20">
+          <Presentation className="h-6 w-6" aria-hidden />
+        </span>
+        <div className="min-w-0 flex-1">
+          <h2 id="present-slides-heading" className="text-lg font-bold leading-tight">Present slides</h2>
+          <p className="text-sm text-white/85">Students&apos; screens follow yours, with live polls between sections.</p>
+        </div>
+      </div>
+
+      <div className="space-y-5 px-5 py-4">
+        {courses.length > 1 && (
+          <div>
+            <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">Course</p>
+            <div className="flex flex-wrap items-center gap-2">
+              {ownCourses.map(c => (
+                <button key={c.slug} type="button" onClick={() => setCourse(c.slug)} aria-pressed={course === c.slug} className={pill(course === c.slug)}>
+                  {c.name}
+                </button>
+              ))}
+              {otherCourses.length > 0 && (
+                <select
+                  aria-label={ownCourses.length > 0 ? 'Another course' : 'Course'}
+                  value={otherCourses.some(c => c.slug === course) ? course : ''}
+                  onChange={e => { if (e.target.value) setCourse(e.target.value) }}
+                  className={`${pill(otherCourses.some(c => c.slug === course))} pr-8`}
+                >
+                  <option value="">{ownCourses.length > 0 ? 'Another course…' : 'Choose a course…'}</option>
+                  {otherCourses.map(c => <option key={c.slug} value={c.slug}>{c.name} ({c.deckCount})</option>)}
+                </select>
+              )}
+            </div>
+          </div>
         )}
-        {catalog.map(cat => (
-          <optgroup key={cat.name} label={cat.name}>
-            {cat.topics.map(t => <option key={t.slug} value={t.slug}>{t.title} ({t.slideCount} slides)</option>)}
-          </optgroup>
-        ))}
-      </select>
-      <button
-        onClick={() => void start()}
-        disabled={starting || !pick}
-        className="rounded-lg bg-indigo-600 px-4 py-1.5 text-sm font-semibold text-white transition hover:bg-indigo-700 disabled:opacity-50"
-      >
-        {starting ? 'Building deck…' : 'Start presenting'}
-      </button>
-      <span className="text-xs text-indigo-600/70 dark:text-indigo-400/70">
-        Slides from the lesson with live polls between sections — students&apos; screens follow yours.
-      </span>
-      {error && <span className="text-xs text-red-600 dark:text-red-400">{error}</span>}
-    </div>
+
+        {recommended.length > 0 && (
+          <div>
+            <p className="mb-2 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
+              <Star className="h-3.5 w-3.5 text-amber-500" aria-hidden /> This week&apos;s class plan
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {recommended.map(t => (
+                <button key={t.slug} type="button" onClick={() => setPick(t.slug)} aria-pressed={pick === t.slug} className={pill(pick === t.slug)}>
+                  {t.name}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <div>
+          <button
+            type="button"
+            onClick={() => setBrowsing(b => !b)}
+            aria-expanded={browsing}
+            className="flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-accent-hover dark:text-accent-muted"
+          >
+            <ChevronDown className={`h-4 w-4 transition-transform ${browsing ? 'rotate-180' : ''}`} aria-hidden />
+            {browsing ? 'Hide the deck folders' : `Browse all ${decks ? `${decks.length} ` : ''}${courseName || ''} decks`}
+          </button>
+          {browsing && decks && (
+            <div className="mt-3 max-h-[32rem] overflow-y-auto rounded-xl border border-gray-200 bg-gray-50 p-4 dark:border-gray-700 dark:bg-gray-950/40">
+              <DeckBrowser
+                decks={decks}
+                courseName={courseName || 'All decks'}
+                selectedSlug={pick}
+                focusSlug={pick || null}
+                onSelect={d => setPick(d.slug)}
+                columns={3}
+              />
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* Footer: the chosen deck and the one action */}
+      <div className="flex flex-wrap items-center gap-3 border-t border-gray-100 bg-gray-50 px-5 py-3 dark:border-gray-800 dark:bg-gray-950/40">
+        <div className="min-w-0 flex-1">
+          {chosen ? (
+            <>
+              <p className="truncate font-semibold text-gray-900 dark:text-white">{chosen.title}</p>
+              <p className="truncate text-xs text-gray-600 dark:text-gray-400">
+                {chosen.path.length > 0 && <>{chosen.path.join(' › ')} · </>}
+                {chosen.slideCount} slides · {chosen.pollCount} polls
+              </p>
+            </>
+          ) : (
+            <p className="text-sm text-gray-600 dark:text-gray-400">Pick a deck to present.</p>
+          )}
+          {error && <p className="mt-1 text-xs text-red-600 dark:text-red-400">{error}</p>}
+        </div>
+        {chosen && (
+          <Link
+            href={`/teacher/slides?topic=${encodeURIComponent(chosen.slug)}`}
+            target="_blank"
+            className="text-sm font-medium text-accent hover:text-accent-hover dark:text-accent-muted"
+          >
+            Preview
+          </Link>
+        )}
+        <button
+          type="button"
+          onClick={() => void start()}
+          disabled={starting || !pick}
+          className="inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-accent-hover disabled:opacity-50"
+        >
+          <Play className="h-4 w-4" aria-hidden />
+          {starting ? 'Building deck…' : 'Start presenting'}
+        </button>
+      </div>
+    </section>
   )
 }
 
