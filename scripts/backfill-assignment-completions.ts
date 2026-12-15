@@ -14,6 +14,7 @@
  *   PROD=1 npx tsx scripts/backfill-assignment-completions.ts       # prod, dry run
  *   PROD=1 APPLY=1 npx tsx scripts/backfill-assignment-completions.ts
  *   UNTIL=<ISO time> ignores quizzes taken after it
+ *   TITLE=<assignment title> limits it to that assignment
  */
 import { config } from 'dotenv'
 config({ path: process.env.PROD ? '.env' : '.env.local', override: true })
@@ -29,7 +30,7 @@ async function main() {
   const apply = process.env.APPLY === '1'
   const until = process.env.UNTIL ? new Date(process.env.UNTIL) : null
   const rows = await prisma.assignmentSubmission.findMany({
-    where: { status: { not: 'COMPLETED' }, gradedManually: false, assignment: { isActive: true, type: { in: ['INTERACTIVE_LESSON', 'QUIZ'] } } },
+    where: { status: { not: 'COMPLETED' }, gradedManually: false, assignment: { isActive: true, type: { in: ['INTERACTIVE_LESSON', 'QUIZ'] }, ...(process.env.TITLE ? { title: process.env.TITLE } : {}) } },
     include: { assignment: true, student: { select: { name: true } } },
     orderBy: { createdAt: 'asc' },
   })

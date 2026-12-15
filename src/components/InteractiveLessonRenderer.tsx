@@ -33,7 +33,7 @@ import type { ExitQuizQuestion } from '@/data/exit-quizzes'
 import LessonProgressBar from '@/components/LessonProgressBar'
 import { postQuestionActivity } from '@/lib/question-activity-client'
 import { filterSectionsForYield, lessonHasLowYield, splitYieldBlocks, stripLowYield, hasLowYieldBlock } from '@/lib/lesson-yield'
-import { calculatePartMastery, partFromMastery } from '@/lib/lesson-place'
+import { calculatePartMastery, nextPartToStudy, partFromMastery } from '@/lib/lesson-place'
 import { estimatePartMinutes, isFromDiagnostic, type FirstSessionChoice } from '@/lib/first-session'
 import { useFirstSession } from '@/hooks/useFirstSession'
 import { FirstSessionChoice as FirstSessionChoiceScreen, FirstSessionProgressLine, FirstSessionCheckpoint } from '@/components/lesson/FirstSession'
@@ -618,6 +618,10 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
   const totalVariants = totalVariantsProp ?? 1
   // Parts the student must redo after exit quiz failure (null = all parts)
   const [failedExitParts, setFailedExitParts] = useState<number[] | null>(null)
+  // Parts of that list finished in this review. The server keeps only what is
+  // left, so a student who leaves comes back to the parts still to review.
+  const [reviewedParts, setReviewedParts] = useState<ReadonlySet<number>>(new Set())
+  const nextPart = nextPartToStudy(lessonPart, { totalParts, review: failedExitParts, reviewed: reviewedParts, testedOut: entranceQuizMasteredParts }) as LessonPart | null
 
   // Select the correct preloaded parts based on current variant
   const activePreloadedParts = variant <= 1 || !variantParts?.[variant]
@@ -697,6 +701,11 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
         masteryLevel,
         isPartCompletion, // Flag to indicate this is a part completion, not just progress save
         variant,
+        // Finishing a reviewed part takes it off the saved list. The last one
+        // stays: the student returns there, one click from the quiz.
+        ...(isPartCompletion && failedExitParts?.length
+          ? { failedExitParts: nextPart === null ? [lessonPart] : failedExitParts.filter((p) => p !== lessonPart && !reviewedParts.has(p)) }
+          : {}),
       })
       
       // Check if flashcards were created (only show notification on part completion)
@@ -713,7 +722,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     } catch (error) {
       console.error('Failed to save progress:', error)
     }
-  }, [session?.user, cachedTopicId, topicSlug, lessonPart, completedSections, totalParts, sections.length, variant, sendProgress])
+  }, [session?.user, cachedTopicId, topicSlug, lessonPart, completedSections, totalParts, sections.length, variant, sendProgress, failedExitParts, reviewedParts, nextPart])
 
   // Load progress from database on mount
   useEffect(() => {
@@ -744,21 +753,21 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
           // Restore variant and failedExitParts from DB
           const restoredVariant = data.progress.variant && data.progress.variant > 1 ? data.progress.variant : 1
           const restoredFailedParts = data.progress.failedExitParts && Array.isArray(data.progress.failedExitParts)
-            ? (data.progress.failedExitParts as number[])
-            : null
+            ? (data.progress.failedExitParts as number[]).filter((p) => p >= 1 && p <= totalParts)
+            : []
 
           if (restoredVariant > 1) {
             setVariant(restoredVariant)
           }
-          if (restoredFailedParts) {
-            setFailedExitParts(restoredFailedParts)
-          }
 
-          // Variant retry: skip entrance quiz, only unlock failed parts
-          if (restoredVariant > 1 && restoredFailedParts && restoredFailedParts.length > 0) {
+          // Mid-review after a failed exit quiz: open on the first part still
+          // to review, not where the (finished) lesson left off. An address
+          // left over from before the quiz names a part that isn't on the list.
+          if (restoredFailedParts.length > 0) {
+            setFailedExitParts(restoredFailedParts)
             const unlocked = new Set<LessonPart>(restoredFailedParts.map(p => p as LessonPart))
             setUnlockedParts(unlocked)
-            if (!urlPart) {
+            if (!urlPart || !restoredFailedParts.includes(initialPart)) {
               setLessonPart(restoredFailedParts[0] as LessonPart)
             }
             setProgressLoaded(true)
@@ -853,7 +862,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     }
     
     loadProgress()
-  }, [sessionKey, topicSlug, progressLoaded, urlPart, totalParts, topicHasEntranceQuiz, fromDiagnostic])
+  }, [sessionKey, topicSlug, progressLoaded, urlPart, initialPart, totalParts, topicHasEntranceQuiz, fromDiagnostic])
   
 
   // Smart batched saves: Save every 3 sections for progress tracking
@@ -1047,28 +1056,10 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
       if (lessonPart === 2 && topicSlug === 'the-unit-circle') {
         // Unit circle: Part 2 → Practice Mode
         setShowPracticeMode(true)
-      } else if (lessonPart < totalParts) {
-        // Find the next part to work on
-        let nextPart: LessonPart | null = null
-
-        if (failedExitParts && failedExitParts.length > 0) {
-          // Variant retry: only navigate through failed parts
-          const currentIdx = failedExitParts.indexOf(lessonPart)
-          if (currentIdx >= 0 && currentIdx < failedExitParts.length - 1) {
-            nextPart = failedExitParts[currentIdx + 1] as LessonPart
-          }
-        } else {
-          // Normal flow: find the next unmastered part (skip entrance-quiz-mastered parts)
-          for (let i = lessonPart + 1; i <= totalParts; i++) {
-            if (!entranceQuizMasteredParts.has(i)) {
-              nextPart = i as LessonPart
-              break
-            }
-          }
-        }
-
+      } else if (nextPart !== null || lessonPart < totalParts) {
         if (nextPart) {
-          setUnlockedParts(prev => new Set([...prev, nextPart!]))
+          if (failedExitParts?.length) setReviewedParts((prev) => new Set([...prev, lessonPart]))
+          setUnlockedParts(prev => new Set([...prev, nextPart]))
           updateLessonPart(nextPart)
           setCurrentSectionIndex(0)
           setCompletedSections(new Set())
@@ -1183,6 +1174,26 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     if (!reopened) setShowExitQuiz(false) // pool gone — fall back to the lesson
   }
 
+  /** What a failed quiz sends the student back to, saved as soon as it is known. */
+  const saveReviewList = (partsToRedo: number[]) => {
+    // Lessons with content variants move to the next variant for the review.
+    const nextVariant = totalVariants > 1 && variant < totalVariants ? variant + 1 : variant
+    // The review starts each part from its first section.
+    clearSectionProgress(topicSlug)
+    if (session?.user) {
+      sendProgress({
+        topicId: cachedTopicId,
+        topicSlug: !cachedTopicId ? topicSlug : undefined,
+        lessonPart: partsToRedo[0],
+        completedSections: [],
+        masteryLevel: 0,
+        variant: nextVariant,
+        failedExitParts: partsToRedo,
+      }).catch(err => console.error('Failed to save the review list:', err))
+    }
+    return nextVariant
+  }
+
   const handleExitQuizComplete = (score: number, total: number, passed: boolean, mustRedoUnit: boolean, _wrongTopicSlugs?: string[], wrongPartNumbers?: number[]) => {
     setShowExitQuiz(false)
     setExitQuizStatus(prev => ({
@@ -1206,17 +1217,17 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
       // Lessons with content variants move to the next variant for that
       // review; single-variant lessons re-read the same parts. (Owner, Oct
       // 2026: a plain "retry" after a presented lesson taught nothing.)
-      const nextVariant = totalVariants > 1 && variant < totalVariants ? variant + 1 : variant
       const placed = (wrongPartNumbers ?? []).filter((p) => p >= 1 && p <= totalParts)
       const partsToRedo = placed.length > 0 ? placed : Array.from({ length: totalParts }, (_, i) => i + 1)
 
-      // The review starts each part from its first section.
-      clearSectionProgress(topicSlug)
-      setVariant(nextVariant)
+      setVariant(saveReviewList(partsToRedo))
       setFailedExitParts(partsToRedo)
-      setLessonPart(partsToRedo[0] as LessonPart)
-      setCurrentSectionIndex(0)
-      setCompletedSections(new Set())
+      setReviewedParts(new Set())
+      updateLessonPart(partsToRedo[0] as LessonPart)
+      // A refresh now should land in the review, not reopen the quiz.
+      const url = new URL(window.location.href)
+      url.searchParams.delete('exitQuiz')
+      window.history.replaceState({}, '', url.toString())
       // A student who came straight from a presentation has no progress row,
       // so the entrance-quiz choice screen may still be queued — the review
       // starts on the first part to study, not there.
@@ -1225,19 +1236,6 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
       // Unlock only the failed parts for this review
       const newUnlocked = new Set<LessonPart>(partsToRedo.map(p => p as LessonPart))
       setUnlockedParts(newUnlocked)
-
-      // Save variant + failedExitParts to DB
-      if (session?.user) {
-        sendProgress({
-          topicId: cachedTopicId,
-          topicSlug: !cachedTopicId ? topicSlug : undefined,
-          lessonPart: partsToRedo[0],
-          completedSections: [],
-          masteryLevel: 0,
-          variant: nextVariant,
-          failedExitParts: partsToRedo,
-        }).catch(err => console.error('Failed to save variant progress:', err))
-      }
 
       window.scrollTo({ top: 0, behavior: 'smooth' })
     }
@@ -1492,12 +1490,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
   // study step first, Competitive Mode secondary) — including for lessons
   // configured with completionDestination 'competitive', which no longer
   // auto-redirect.
-  const hasLaterUnmasteredPart = (() => {
-    for (let i = lessonPart + 1; i <= totalParts; i++) {
-      if (!entranceQuizMasteredParts.has(i)) return true
-    }
-    return false
-  })()
+  const hasLaterUnmasteredPart = nextPart !== null
   const lessonFinished =
     !hasLaterUnmasteredPart &&
     sections.length > 0 &&
@@ -1559,6 +1552,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
         onPracticeAtDifficulty={startExitQuizPractice}
         onRetake={handleExitQuizRetake}
         onTrackMixRejected={handleTrackMixRejected}
+        onNeedsReview={saveReviewList}
         reviewParts={preloadedParts.length > 1 ? preloadedParts.map((p, i) => ({ partNumber: i + 1, title: p.title })) : undefined}
         onComplete={handleExitQuizComplete}
         onCancel={() => setShowExitQuiz(false)}
@@ -1782,15 +1776,17 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
       {/* Part Navigation Menu - Show for multi-part lessons (hide if only 1 unmastered part remains) */}
       {preloadedParts.length > 1 && (preloadedParts.length - entranceQuizMasteredParts.size) > 1 && (
         <div className="bg-gradient-to-r from-indigo-100/80 via-accent-light/80 to-pink-100/80 dark:from-indigo-900/40 dark:via-accent-light/40 dark:to-pink-900/40 backdrop-blur-sm rounded-2xl p-5 border-2 border-indigo-200/70 dark:border-indigo-700/50 shadow-lg">
+          {failedExitParts && failedExitParts.length > 0 && !exitQuizStatus.hasPassed && (
+            <p className="mb-3 text-sm text-gray-700 dark:text-gray-300">
+              Reviewing the part{failedExitParts.length === 1 ? '' : 's'} your last exit quiz missed. The quiz comes back with new questions when you finish {failedExitParts.length === 1 ? 'it' : 'them'}.
+            </p>
+          )}
           {/* Variant indicator */}
           {variant > 1 && totalVariants > 1 && (
             <div className="mb-3 flex items-center gap-2 text-xs font-semibold text-accent-hover dark:text-accent-muted">
               <span className="bg-accent-light dark:bg-accent-light px-2 py-0.5 rounded-full">
                 Attempt {variant} of {totalVariants}
               </span>
-              {failedExitParts && failedExitParts.length < totalParts && (
-                <span className="text-gray-500 dark:text-gray-400">• Reviewing {failedExitParts.length} section{failedExitParts.length === 1 ? '' : 's'}</span>
-              )}
             </div>
           )}
           <div className="flex items-center justify-between flex-wrap gap-4">
@@ -1987,11 +1983,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
             ? (<><span className="sm:hidden">🎯 Practice →</span><span className="hidden sm:inline">🎯 Practice Independently →</span></>)
             : (() => {
                 // Check if there are remaining unmastered parts after this one
-                let hasMoreUnmastered = false
-                for (let i = lessonPart + 1; i <= totalParts; i++) {
-                  if (!entranceQuizMasteredParts.has(i)) { hasMoreUnmastered = true; break }
-                }
-                if (hasMoreUnmastered) {
+                if (nextPart !== null) {
                   if (lessonPart === 1 && topicSlug === 'the-unit-circle') {
                     return (<><span className="sm:hidden">Part 2 →</span><span className="hidden sm:inline">On to Part 2 →</span></>)
                   }

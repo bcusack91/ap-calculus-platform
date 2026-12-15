@@ -55,6 +55,8 @@ interface ExitQuizProps {
    * lesson" instead of promising a retake it cannot deliver.
    */
   onRetake?: (score: number, totalQuestions: number) => void | Promise<void>
+  /** The quiz was failed: the parts to review, as soon as the result is recorded (the student may close the page here). */
+  onNeedsReview?: (parts: number[]) => void
   /**
    * The lesson's parts (lesson surface only). With these, a failed quiz works
    * like the entrance quiz: the parts whose questions were missed are listed
@@ -96,6 +98,7 @@ export default function ExitQuiz({
   includeLowYield,
   onPracticeAtDifficulty,
   onRetake,
+  onNeedsReview,
   reviewParts,
   onTrackMixRejected,
   alreadyCleared,
@@ -263,6 +266,7 @@ export default function ExitQuiz({
   const submitResults = useCallback(async () => {
     if (hasSubmittedRef.current) return
     hasSubmittedRef.current = true
+    let needsReview = !passed && !alreadyCleared
     try {
       const timeSpent = Math.round((Date.now() - startTime) / 1000)
       const res = await fetch('/api/exit-quiz/submit', {
@@ -284,6 +288,7 @@ export default function ExitQuiz({
       })
       if (res.ok) {
         const data = await res.json().catch(() => null)
+        if (data?.passed === true) needsReview = false
         const id = data?.attemptId ?? data?.attempt?.id
         if (typeof id === 'string') setSavedAttemptId(id)
         // Key events: a recorded exit quiz (never a course-level entrance or
@@ -303,6 +308,7 @@ export default function ExitQuiz({
       } else if (res.status === 409) {
         const data = await res.json().catch(() => null)
         if (data?.code === 'TRACK_MIX_MISMATCH' && onTrackMixRejected) {
+          needsReview = false
           setTrackMixRejected(true)
           await onTrackMixRejected()
         }
@@ -312,7 +318,8 @@ export default function ExitQuiz({
     } finally {
       setSubmitSettled(true)
     }
-  }, [startTime, topicSlug, score, totalQuestions, passed, quizMustRedoUnit, answers, variant, seed, difficulty, includeLowYield, onTrackMixRejected, isCourseLevelQuiz, resolvedCourseSlug, alreadyCleared])
+    if (needsReview && reviewParts?.length) onNeedsReview?.(partsToReview)
+  }, [startTime, topicSlug, score, totalQuestions, passed, quizMustRedoUnit, answers, variant, seed, difficulty, includeLowYield, onTrackMixRejected, isCourseLevelQuiz, resolvedCourseSlug, alreadyCleared, reviewParts, partsToReview, onNeedsReview])
 
   useEffect(() => {
     if (quizComplete) {

@@ -62,6 +62,12 @@ export async function GET(request: Request) {
       })
     }
 
+    // A review list only matters until the quiz is passed. A practice run after
+    // a pass can leave one behind; it must not pull the student into a review.
+    const reviewDone =
+      progress.failedExitParts != null &&
+      (await prisma.exitQuizAttempt.findFirst({ where: { userId: session.user.id, topicSlug, passed: true }, select: { id: true } })) !== null
+
     return NextResponse.json({
       exists: true,
       topicId: topic.id,
@@ -72,7 +78,7 @@ export async function GET(request: Request) {
         lastAccessed: progress.lastAccessed,
         completedAt: progress.completedAt,
         variant: progress.variant ?? 1,
-        failedExitParts: progress.failedExitParts ?? null,
+        failedExitParts: reviewDone ? null : progress.failedExitParts ?? null,
         masteredParts: progress.masteredParts ?? null,
       }
     })

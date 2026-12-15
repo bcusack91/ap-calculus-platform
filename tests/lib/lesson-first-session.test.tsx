@@ -180,7 +180,7 @@ describe('saved place: a finished part reopens at the next part', () => {
   it('the renderer saves a part completion as the WHOLE part (not one section short)', () => {
     const src = read('src/components/InteractiveLessonRenderer.tsx')
     expect(src).toContain('const doneCount = isPartCompletion ? sectionCount : completedSections.size')
-    expect(src).toContain("import { calculatePartMastery, partFromMastery } from '@/lib/lesson-place'")
+    expect(src).toContain("import { calculatePartMastery, nextPartToStudy, partFromMastery } from '@/lib/lesson-place'")
     expect(src).toContain('partFromMastery(Number(data.progress.masteryLevel ?? 0), totalParts)')
   })
 })

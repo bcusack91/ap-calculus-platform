@@ -23,3 +23,18 @@ export function partFromMastery(mastery: number, totalParts: number): number {
   const steps = Math.floor(bounded / partWeight + 1e-9)
   return Math.min(safeParts, Math.max(1, steps + 1))
 }
+
+/**
+ * The part that follows `from`, or null when only the exit quiz is left.
+ * Reviewing after a failed quiz: the first part on the review list not yet
+ * reviewed, whichever one the student opened first. Otherwise: the next part
+ * the entrance quiz did not test out.
+ */
+export function nextPartToStudy(
+  from: number,
+  o: { totalParts: number; review: readonly number[] | null; reviewed: ReadonlySet<number>; testedOut: ReadonlySet<number> },
+): number | null {
+  if (o.review?.length) return o.review.find((p) => p !== from && !o.reviewed.has(p)) ?? null
+  for (let p = from + 1; p <= o.totalParts; p++) if (!o.testedOut.has(p)) return p
+  return null
+}
