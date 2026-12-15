@@ -114,105 +114,131 @@ import { variants as v111 } from './sat-center-spread.p1'
 import { variants as v112 } from './sat-central-ideas.p1'
 import { variants as v113 } from './sat-central-ideas-details-advanced.p1'
 import { variants as v114 } from './sat-central-ideas-details-advanced.p2'
-import { variants as v115 } from './sat-circles-advanced.p1'
-import { variants as v116 } from './sat-circles-advanced.p2'
-import { variants as v117 } from './sat-circles-coordinate-geometry.p1'
-import { variants as v118 } from './sat-circles-coordinate-geometry.p2'
-import { variants as v119 } from './sat-command-evidence-advanced.p1'
-import { variants as v120 } from './sat-command-evidence-advanced.p2'
-import { variants as v121 } from './sat-cross-text-agreement.p1'
-import { variants as v122 } from './sat-cross-text-positions.p1'
-import { variants as v123 } from './sat-data-statistics-advanced.p1'
-import { variants as v124 } from './sat-data-statistics-advanced.p2'
-import { variants as v125 } from './sat-effective-language-use-advanced.p1'
-import { variants as v126 } from './sat-effective-language-use-advanced.p2'
-import { variants as v127 } from './sat-evidence-quantitative.p1'
-import { variants as v128 } from './sat-evidence-textual.p1'
-import { variants as v129 } from './sat-exponent-rules-scientific-notation.p1'
-import { variants as v130 } from './sat-exponential-functions-advanced.p1'
-import { variants as v131 } from './sat-exponential-functions-advanced.p2'
-import { variants as v132 } from './sat-exponential-graphs-models.p1'
-import { variants as v133 } from './sat-exponential-growth-decay.p1'
-import { variants as v134 } from './sat-exponential-growth-decay.p2'
-import { variants as v135 } from './sat-exponential-radical-equations.p1'
-import { variants as v136 } from './sat-exponential-radical-equations.p2'
-import { variants as v137 } from './sat-exponents-radicals-advanced.p1'
-import { variants as v138 } from './sat-exponents-radicals-advanced.p2'
-import { variants as v139 } from './sat-function-transformations-graphs.p1'
-import { variants as v140 } from './sat-functions-advanced.p1'
-import { variants as v141 } from './sat-functions-advanced.p2'
-import { variants as v142 } from './sat-functions-notation-composition.p1'
-import { variants as v143 } from './sat-geometry-basics-advanced.p1'
-import { variants as v144 } from './sat-geometry-basics-advanced.p2'
-import { variants as v145 } from './sat-geometry-trigonometry-advanced.p1'
-import { variants as v146 } from './sat-geometry-trigonometry-advanced.p2'
-import { variants as v147 } from './sat-inferences.p1'
-import { variants as v148 } from './sat-linear-equations-inequalities-advanced.p1'
-import { variants as v149 } from './sat-linear-equations-inequalities-advanced.p2'
-import { variants as v150 } from './sat-linear-equations-solving.p1'
-import { variants as v151 } from './sat-linear-inequalities.p1'
-import { variants as v152 } from './sat-linear-inequalities-graphs-advanced.p1'
-import { variants as v153 } from './sat-linear-inequalities-graphs-advanced.p2'
-import { variants as v154 } from './sat-linear-models-word-problems.p1'
-import { variants as v155 } from './sat-lines-slope-forms.p1'
-import { variants as v156 } from './sat-nonlinear-equations-functions-advanced.p1'
-import { variants as v157 } from './sat-nonlinear-equations-functions-advanced.p2'
-import { variants as v158 } from './sat-percents-variation-mixtures.p1'
-import { variants as v159 } from './sat-polynomial-division-zeros-graphs.p1'
-import { variants as v160 } from './sat-polynomial-operations-factoring.p1'
-import { variants as v161 } from './sat-polynomial-operations-factoring.p2'
-import { variants as v162 } from './sat-polynomial-rational-expressions.p1'
-import { variants as v163 } from './sat-polynomial-rational-expressions.p2'
-import { variants as v164 } from './sat-polynomial-rational-expressions.p3'
-import { variants as v165 } from './sat-polynomial-rational-expressions-advanced.p1'
-import { variants as v166 } from './sat-polynomial-rational-expressions-advanced.p2'
-import { variants as v167 } from './sat-polynomials-factoring-advanced.p1'
-import { variants as v168 } from './sat-polynomials-factoring-advanced.p2'
-import { variants as v169 } from './sat-probability-two-way-tables-advanced.p1'
-import { variants as v170 } from './sat-probability-two-way-tables-advanced.p2'
-import { variants as v171 } from './sat-punctuation-advanced.p1'
-import { variants as v172 } from './sat-punctuation-advanced.p2'
-import { variants as v173 } from './sat-quadratic-equations-advanced.p1'
-import { variants as v174 } from './sat-quadratic-equations-advanced.p2'
-import { variants as v175 } from './sat-quadratics-graphs.p1'
-import { variants as v176 } from './sat-quadratics-graphs.p2'
-import { variants as v177 } from './sat-quadratics-solving.p1'
-import { variants as v178 } from './sat-quadratics-solving.p2'
-import { variants as v179 } from './sat-quadratics-word-problems.p1'
-import { variants as v180 } from './sat-radicals-rational-exponents.p1'
-import { variants as v181 } from './sat-ratios-proportions-percents-advanced.p1'
-import { variants as v182 } from './sat-ratios-proportions-percents-advanced.p2'
-import { variants as v183 } from './sat-ratios-rates-conversions.p1'
-import { variants as v184 } from './sat-reading-comprehension-advanced.p1'
-import { variants as v185 } from './sat-reading-comprehension-advanced.p2'
-import { variants as v186 } from './sat-rhetorical-synthesis.p1'
-import { variants as v187 } from './sat-sampling-study-design.p1'
-import { variants as v188 } from './sat-scatterplots-best-fit.p1'
-import { variants as v189 } from './sat-scatterplots-line-fit-advanced.p1'
-import { variants as v190 } from './sat-scatterplots-line-fit-advanced.p2'
-import { variants as v191 } from './sat-sentence-structure-advanced.p1'
-import { variants as v192 } from './sat-sentence-structure-advanced.p2'
-import { variants as v193 } from './sat-statistics-data-interpretation-advanced.p1'
-import { variants as v194 } from './sat-statistics-data-interpretation-advanced.p2'
-import { variants as v195 } from './sat-systems-linear-equations-advanced.p1'
-import { variants as v196 } from './sat-systems-linear-equations-advanced.p2'
-import { variants as v197 } from './sat-systems-of-equations.p1'
-import { variants as v198 } from './sat-tables-probability.p1'
-import { variants as v199 } from './sat-text-purpose.p1'
-import { variants as v200 } from './sat-text-structure-function.p1'
-import { variants as v201 } from './sat-transitions.p1'
-import { variants as v202 } from './sat-transitions-organization-advanced.p1'
-import { variants as v203 } from './sat-transitions-organization-advanced.p2'
-import { variants as v204 } from './sat-trigonometry.p1'
-import { variants as v205 } from './sat-verbs-modifiers-parallelism.p1'
-import { variants as v206 } from './sat-vocabulary-context-advanced.p1'
-import { variants as v207 } from './sat-vocabulary-context-advanced.p2'
-import { variants as v208 } from './sat-words-in-context-blanks.p1'
-import { variants as v209 } from './sat-words-in-context-meaning.p1'
-import { variants as v210 } from './sequences-series-precalc.p1'
-import { variants as v211 } from './solubility-equilibrium.p1'
-import { variants as v212 } from './solubility-ksp.p1'
-import { variants as v213 } from './weak-acids-bases-ka-kb.p1'
+import { variants as v115 } from './sat-central-ideas-details-core-skills.p1'
+import { variants as v116 } from './sat-circles-advanced.p1'
+import { variants as v117 } from './sat-circles-advanced.p2'
+import { variants as v118 } from './sat-circles-coordinate-geometry.p1'
+import { variants as v119 } from './sat-circles-coordinate-geometry.p2'
+import { variants as v120 } from './sat-circles-core-skills.p1'
+import { variants as v121 } from './sat-command-evidence-advanced.p1'
+import { variants as v122 } from './sat-command-evidence-advanced.p2'
+import { variants as v123 } from './sat-command-evidence-core-skills.p1'
+import { variants as v124 } from './sat-cross-text-agreement.p1'
+import { variants as v125 } from './sat-cross-text-positions.p1'
+import { variants as v126 } from './sat-data-statistics-advanced.p1'
+import { variants as v127 } from './sat-data-statistics-advanced.p2'
+import { variants as v128 } from './sat-data-statistics-core-skills.p1'
+import { variants as v129 } from './sat-effective-language-use-advanced.p1'
+import { variants as v130 } from './sat-effective-language-use-advanced.p2'
+import { variants as v131 } from './sat-effective-language-use-core-skills.p1'
+import { variants as v132 } from './sat-evidence-quantitative.p1'
+import { variants as v133 } from './sat-evidence-textual.p1'
+import { variants as v134 } from './sat-exponent-rules-scientific-notation.p1'
+import { variants as v135 } from './sat-exponential-functions-advanced.p1'
+import { variants as v136 } from './sat-exponential-functions-advanced.p2'
+import { variants as v137 } from './sat-exponential-functions-core-skills.p1'
+import { variants as v138 } from './sat-exponential-graphs-models.p1'
+import { variants as v139 } from './sat-exponential-growth-decay.p1'
+import { variants as v140 } from './sat-exponential-growth-decay.p2'
+import { variants as v141 } from './sat-exponential-radical-equations.p1'
+import { variants as v142 } from './sat-exponential-radical-equations.p2'
+import { variants as v143 } from './sat-exponents-radicals-advanced.p1'
+import { variants as v144 } from './sat-exponents-radicals-advanced.p2'
+import { variants as v145 } from './sat-exponents-radicals-core-skills.p1'
+import { variants as v146 } from './sat-function-transformations-graphs.p1'
+import { variants as v147 } from './sat-functions-advanced.p1'
+import { variants as v148 } from './sat-functions-advanced.p2'
+import { variants as v149 } from './sat-functions-core-skills.p1'
+import { variants as v150 } from './sat-functions-notation-composition.p1'
+import { variants as v151 } from './sat-geometry-basics-advanced.p1'
+import { variants as v152 } from './sat-geometry-basics-advanced.p2'
+import { variants as v153 } from './sat-geometry-basics-core-skills.p1'
+import { variants as v154 } from './sat-geometry-trigonometry-advanced.p1'
+import { variants as v155 } from './sat-geometry-trigonometry-advanced.p2'
+import { variants as v156 } from './sat-geometry-trigonometry-core-skills.p1'
+import { variants as v157 } from './sat-inferences.p1'
+import { variants as v158 } from './sat-linear-equations-inequalities-advanced.p1'
+import { variants as v159 } from './sat-linear-equations-inequalities-advanced.p2'
+import { variants as v160 } from './sat-linear-equations-inequalities-core-skills.p1'
+import { variants as v161 } from './sat-linear-equations-solving.p1'
+import { variants as v162 } from './sat-linear-inequalities.p1'
+import { variants as v163 } from './sat-linear-inequalities-graphs-advanced.p1'
+import { variants as v164 } from './sat-linear-inequalities-graphs-advanced.p2'
+import { variants as v165 } from './sat-linear-inequalities-graphs-core-skills.p1'
+import { variants as v166 } from './sat-linear-models-word-problems.p1'
+import { variants as v167 } from './sat-lines-slope-forms.p1'
+import { variants as v168 } from './sat-nonlinear-equations-functions-advanced.p1'
+import { variants as v169 } from './sat-nonlinear-equations-functions-advanced.p2'
+import { variants as v170 } from './sat-nonlinear-equations-functions-core-skills.p1'
+import { variants as v171 } from './sat-percents-variation-mixtures.p1'
+import { variants as v172 } from './sat-polynomial-division-zeros-graphs.p1'
+import { variants as v173 } from './sat-polynomial-operations-factoring.p1'
+import { variants as v174 } from './sat-polynomial-operations-factoring.p2'
+import { variants as v175 } from './sat-polynomial-rational-expressions.p1'
+import { variants as v176 } from './sat-polynomial-rational-expressions.p2'
+import { variants as v177 } from './sat-polynomial-rational-expressions.p3'
+import { variants as v178 } from './sat-polynomial-rational-expressions-advanced.p1'
+import { variants as v179 } from './sat-polynomial-rational-expressions-advanced.p2'
+import { variants as v180 } from './sat-polynomial-rational-expressions-core-skills.p1'
+import { variants as v181 } from './sat-polynomials-factoring-advanced.p1'
+import { variants as v182 } from './sat-polynomials-factoring-advanced.p2'
+import { variants as v183 } from './sat-polynomials-factoring-core-skills.p1'
+import { variants as v184 } from './sat-probability-two-way-tables-advanced.p1'
+import { variants as v185 } from './sat-probability-two-way-tables-advanced.p2'
+import { variants as v186 } from './sat-probability-two-way-tables-core-skills.p1'
+import { variants as v187 } from './sat-punctuation-advanced.p1'
+import { variants as v188 } from './sat-punctuation-advanced.p2'
+import { variants as v189 } from './sat-punctuation-core-skills.p1'
+import { variants as v190 } from './sat-quadratic-equations-advanced.p1'
+import { variants as v191 } from './sat-quadratic-equations-advanced.p2'
+import { variants as v192 } from './sat-quadratic-equations-core-skills.p1'
+import { variants as v193 } from './sat-quadratics-graphs.p1'
+import { variants as v194 } from './sat-quadratics-graphs.p2'
+import { variants as v195 } from './sat-quadratics-solving.p1'
+import { variants as v196 } from './sat-quadratics-solving.p2'
+import { variants as v197 } from './sat-quadratics-word-problems.p1'
+import { variants as v198 } from './sat-radicals-rational-exponents.p1'
+import { variants as v199 } from './sat-ratios-proportions-percents-advanced.p1'
+import { variants as v200 } from './sat-ratios-proportions-percents-advanced.p2'
+import { variants as v201 } from './sat-ratios-proportions-percents-core-skills.p1'
+import { variants as v202 } from './sat-ratios-rates-conversions.p1'
+import { variants as v203 } from './sat-reading-comprehension-advanced.p1'
+import { variants as v204 } from './sat-reading-comprehension-advanced.p2'
+import { variants as v205 } from './sat-reading-comprehension-core-skills.p1'
+import { variants as v206 } from './sat-rhetorical-synthesis.p1'
+import { variants as v207 } from './sat-sampling-study-design.p1'
+import { variants as v208 } from './sat-scatterplots-best-fit.p1'
+import { variants as v209 } from './sat-scatterplots-line-fit-advanced.p1'
+import { variants as v210 } from './sat-scatterplots-line-fit-advanced.p2'
+import { variants as v211 } from './sat-scatterplots-line-fit-core-skills.p1'
+import { variants as v212 } from './sat-sentence-structure-advanced.p1'
+import { variants as v213 } from './sat-sentence-structure-advanced.p2'
+import { variants as v214 } from './sat-sentence-structure-core-skills.p1'
+import { variants as v215 } from './sat-statistics-data-interpretation-advanced.p1'
+import { variants as v216 } from './sat-statistics-data-interpretation-advanced.p2'
+import { variants as v217 } from './sat-statistics-data-interpretation-core-skills.p1'
+import { variants as v218 } from './sat-systems-linear-equations-advanced.p1'
+import { variants as v219 } from './sat-systems-linear-equations-advanced.p2'
+import { variants as v220 } from './sat-systems-linear-equations-core-skills.p1'
+import { variants as v221 } from './sat-systems-of-equations.p1'
+import { variants as v222 } from './sat-tables-probability.p1'
+import { variants as v223 } from './sat-text-purpose.p1'
+import { variants as v224 } from './sat-text-structure-function.p1'
+import { variants as v225 } from './sat-transitions.p1'
+import { variants as v226 } from './sat-transitions-organization-advanced.p1'
+import { variants as v227 } from './sat-transitions-organization-advanced.p2'
+import { variants as v228 } from './sat-transitions-organization-core-skills.p1'
+import { variants as v229 } from './sat-trigonometry.p1'
+import { variants as v230 } from './sat-verbs-modifiers-parallelism.p1'
+import { variants as v231 } from './sat-vocabulary-context-advanced.p1'
+import { variants as v232 } from './sat-vocabulary-context-advanced.p2'
+import { variants as v233 } from './sat-vocabulary-context-core-skills.p1'
+import { variants as v234 } from './sat-words-in-context-blanks.p1'
+import { variants as v235 } from './sat-words-in-context-meaning.p1'
+import { variants as v236 } from './sequences-series-precalc.p1'
+import { variants as v237 } from './solubility-equilibrium.p1'
+import { variants as v238 } from './solubility-ksp.p1'
+import { variants as v239 } from './weak-acids-bases-ka-kb.p1'
 
 /**
  * Further check questions per card, by set (a topic slug or a video deck key).
@@ -300,70 +326,96 @@ export const VARIANTS: Record<string, Record<string, CardCheckVariants>> = {
   'sat-center-spread': { ...v111 },
   'sat-central-ideas': { ...v112 },
   'sat-central-ideas-details-advanced': { ...v113, ...v114 },
-  'sat-circles-advanced': { ...v115, ...v116 },
-  'sat-circles-coordinate-geometry': { ...v117, ...v118 },
-  'sat-command-evidence-advanced': { ...v119, ...v120 },
-  'sat-cross-text-agreement': { ...v121 },
-  'sat-cross-text-positions': { ...v122 },
-  'sat-data-statistics-advanced': { ...v123, ...v124 },
-  'sat-effective-language-use-advanced': { ...v125, ...v126 },
-  'sat-evidence-quantitative': { ...v127 },
-  'sat-evidence-textual': { ...v128 },
-  'sat-exponent-rules-scientific-notation': { ...v129 },
-  'sat-exponential-functions-advanced': { ...v130, ...v131 },
-  'sat-exponential-graphs-models': { ...v132 },
-  'sat-exponential-growth-decay': { ...v133, ...v134 },
-  'sat-exponential-radical-equations': { ...v135, ...v136 },
-  'sat-exponents-radicals-advanced': { ...v137, ...v138 },
-  'sat-function-transformations-graphs': { ...v139 },
-  'sat-functions-advanced': { ...v140, ...v141 },
-  'sat-functions-notation-composition': { ...v142 },
-  'sat-geometry-basics-advanced': { ...v143, ...v144 },
-  'sat-geometry-trigonometry-advanced': { ...v145, ...v146 },
-  'sat-inferences': { ...v147 },
-  'sat-linear-equations-inequalities-advanced': { ...v148, ...v149 },
-  'sat-linear-equations-solving': { ...v150 },
-  'sat-linear-inequalities': { ...v151 },
-  'sat-linear-inequalities-graphs-advanced': { ...v152, ...v153 },
-  'sat-linear-models-word-problems': { ...v154 },
-  'sat-lines-slope-forms': { ...v155 },
-  'sat-nonlinear-equations-functions-advanced': { ...v156, ...v157 },
-  'sat-percents-variation-mixtures': { ...v158 },
-  'sat-polynomial-division-zeros-graphs': { ...v159 },
-  'sat-polynomial-operations-factoring': { ...v160, ...v161 },
-  'sat-polynomial-rational-expressions': { ...v162, ...v163, ...v164 },
-  'sat-polynomial-rational-expressions-advanced': { ...v165, ...v166 },
-  'sat-polynomials-factoring-advanced': { ...v167, ...v168 },
-  'sat-probability-two-way-tables-advanced': { ...v169, ...v170 },
-  'sat-punctuation-advanced': { ...v171, ...v172 },
-  'sat-quadratic-equations-advanced': { ...v173, ...v174 },
-  'sat-quadratics-graphs': { ...v175, ...v176 },
-  'sat-quadratics-solving': { ...v177, ...v178 },
-  'sat-quadratics-word-problems': { ...v179 },
-  'sat-radicals-rational-exponents': { ...v180 },
-  'sat-ratios-proportions-percents-advanced': { ...v181, ...v182 },
-  'sat-ratios-rates-conversions': { ...v183 },
-  'sat-reading-comprehension-advanced': { ...v184, ...v185 },
-  'sat-rhetorical-synthesis': { ...v186 },
-  'sat-sampling-study-design': { ...v187 },
-  'sat-scatterplots-best-fit': { ...v188 },
-  'sat-scatterplots-line-fit-advanced': { ...v189, ...v190 },
-  'sat-sentence-structure-advanced': { ...v191, ...v192 },
-  'sat-statistics-data-interpretation-advanced': { ...v193, ...v194 },
-  'sat-systems-linear-equations-advanced': { ...v195, ...v196 },
-  'sat-systems-of-equations': { ...v197 },
-  'sat-tables-probability': { ...v198 },
-  'sat-text-purpose': { ...v199 },
-  'sat-text-structure-function': { ...v200 },
-  'sat-transitions': { ...v201 },
-  'sat-transitions-organization-advanced': { ...v202, ...v203 },
-  'sat-trigonometry': { ...v204 },
-  'sat-verbs-modifiers-parallelism': { ...v205 },
-  'sat-vocabulary-context-advanced': { ...v206, ...v207 },
-  'sat-words-in-context-blanks': { ...v208 },
-  'sat-words-in-context-meaning': { ...v209 },
-  'sequences-series-precalc': { ...v210 },
-  'solubility-equilibrium': { ...v211 },
-  'solubility-ksp': { ...v212 },
-  'weak-acids-bases-ka-kb': { ...v213 },
+  'sat-central-ideas-details-core-skills': { ...v115 },
+  'sat-circles-advanced': { ...v116, ...v117 },
+  'sat-circles-coordinate-geometry': { ...v118, ...v119 },
+  'sat-circles-core-skills': { ...v120 },
+  'sat-command-evidence-advanced': { ...v121, ...v122 },
+  'sat-command-evidence-core-skills': { ...v123 },
+  'sat-cross-text-agreement': { ...v124 },
+  'sat-cross-text-positions': { ...v125 },
+  'sat-data-statistics-advanced': { ...v126, ...v127 },
+  'sat-data-statistics-core-skills': { ...v128 },
+  'sat-effective-language-use-advanced': { ...v129, ...v130 },
+  'sat-effective-language-use-core-skills': { ...v131 },
+  'sat-evidence-quantitative': { ...v132 },
+  'sat-evidence-textual': { ...v133 },
+  'sat-exponent-rules-scientific-notation': { ...v134 },
+  'sat-exponential-functions-advanced': { ...v135, ...v136 },
+  'sat-exponential-functions-core-skills': { ...v137 },
+  'sat-exponential-graphs-models': { ...v138 },
+  'sat-exponential-growth-decay': { ...v139, ...v140 },
+  'sat-exponential-radical-equations': { ...v141, ...v142 },
+  'sat-exponents-radicals-advanced': { ...v143, ...v144 },
+  'sat-exponents-radicals-core-skills': { ...v145 },
+  'sat-function-transformations-graphs': { ...v146 },
+  'sat-functions-advanced': { ...v147, ...v148 },
+  'sat-functions-core-skills': { ...v149 },
+  'sat-functions-notation-composition': { ...v150 },
+  'sat-geometry-basics-advanced': { ...v151, ...v152 },
+  'sat-geometry-basics-core-skills': { ...v153 },
+  'sat-geometry-trigonometry-advanced': { ...v154, ...v155 },
+  'sat-geometry-trigonometry-core-skills': { ...v156 },
+  'sat-inferences': { ...v157 },
+  'sat-linear-equations-inequalities-advanced': { ...v158, ...v159 },
+  'sat-linear-equations-inequalities-core-skills': { ...v160 },
+  'sat-linear-equations-solving': { ...v161 },
+  'sat-linear-inequalities': { ...v162 },
+  'sat-linear-inequalities-graphs-advanced': { ...v163, ...v164 },
+  'sat-linear-inequalities-graphs-core-skills': { ...v165 },
+  'sat-linear-models-word-problems': { ...v166 },
+  'sat-lines-slope-forms': { ...v167 },
+  'sat-nonlinear-equations-functions-advanced': { ...v168, ...v169 },
+  'sat-nonlinear-equations-functions-core-skills': { ...v170 },
+  'sat-percents-variation-mixtures': { ...v171 },
+  'sat-polynomial-division-zeros-graphs': { ...v172 },
+  'sat-polynomial-operations-factoring': { ...v173, ...v174 },
+  'sat-polynomial-rational-expressions': { ...v175, ...v176, ...v177 },
+  'sat-polynomial-rational-expressions-advanced': { ...v178, ...v179 },
+  'sat-polynomial-rational-expressions-core-skills': { ...v180 },
+  'sat-polynomials-factoring-advanced': { ...v181, ...v182 },
+  'sat-polynomials-factoring-core-skills': { ...v183 },
+  'sat-probability-two-way-tables-advanced': { ...v184, ...v185 },
+  'sat-probability-two-way-tables-core-skills': { ...v186 },
+  'sat-punctuation-advanced': { ...v187, ...v188 },
+  'sat-punctuation-core-skills': { ...v189 },
+  'sat-quadratic-equations-advanced': { ...v190, ...v191 },
+  'sat-quadratic-equations-core-skills': { ...v192 },
+  'sat-quadratics-graphs': { ...v193, ...v194 },
+  'sat-quadratics-solving': { ...v195, ...v196 },
+  'sat-quadratics-word-problems': { ...v197 },
+  'sat-radicals-rational-exponents': { ...v198 },
+  'sat-ratios-proportions-percents-advanced': { ...v199, ...v200 },
+  'sat-ratios-proportions-percents-core-skills': { ...v201 },
+  'sat-ratios-rates-conversions': { ...v202 },
+  'sat-reading-comprehension-advanced': { ...v203, ...v204 },
+  'sat-reading-comprehension-core-skills': { ...v205 },
+  'sat-rhetorical-synthesis': { ...v206 },
+  'sat-sampling-study-design': { ...v207 },
+  'sat-scatterplots-best-fit': { ...v208 },
+  'sat-scatterplots-line-fit-advanced': { ...v209, ...v210 },
+  'sat-scatterplots-line-fit-core-skills': { ...v211 },
+  'sat-sentence-structure-advanced': { ...v212, ...v213 },
+  'sat-sentence-structure-core-skills': { ...v214 },
+  'sat-statistics-data-interpretation-advanced': { ...v215, ...v216 },
+  'sat-statistics-data-interpretation-core-skills': { ...v217 },
+  'sat-systems-linear-equations-advanced': { ...v218, ...v219 },
+  'sat-systems-linear-equations-core-skills': { ...v220 },
+  'sat-systems-of-equations': { ...v221 },
+  'sat-tables-probability': { ...v222 },
+  'sat-text-purpose': { ...v223 },
+  'sat-text-structure-function': { ...v224 },
+  'sat-transitions': { ...v225 },
+  'sat-transitions-organization-advanced': { ...v226, ...v227 },
+  'sat-transitions-organization-core-skills': { ...v228 },
+  'sat-trigonometry': { ...v229 },
+  'sat-verbs-modifiers-parallelism': { ...v230 },
+  'sat-vocabulary-context-advanced': { ...v231, ...v232 },
+  'sat-vocabulary-context-core-skills': { ...v233 },
+  'sat-words-in-context-blanks': { ...v234 },
+  'sat-words-in-context-meaning': { ...v235 },
+  'sequences-series-precalc': { ...v236 },
+  'solubility-equilibrium': { ...v237 },
+  'solubility-ksp': { ...v238 },
+  'weak-acids-bases-ka-kb': { ...v239 },
 }

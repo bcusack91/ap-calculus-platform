@@ -756,7 +756,8 @@ function FlashcardReviewSession() {
               </div>
             )}
 
-            {!topicSlug && !ownOnly && <CardCheckBanner refreshKey={moreToday} className="mb-6" />}
+            {/* After a topic's cards too: that is where a lesson sends students. */}
+            {!ownOnly && <CardCheckBanner refreshKey={moreToday} className="mb-6" />}
 
             {moreToday === 0 && nextDueLabel && (
               <p className="mb-6 text-gray-700 dark:text-gray-300">
