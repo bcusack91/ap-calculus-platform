@@ -16,6 +16,9 @@
  *    often than answered correctly across their diagnostics, and never uses a
  *    topic they answered correctly every time (2+ questions) as a substitute.
  *
+ * 3. A cleared topic the student did poorly on again becomes an optional
+ *    review item, never required work (see pickReviewTopic).
+ *
  * v2 applies only to diagnostics saved with `planRules: 2` (the submit route
  * stamps it). Plans from earlier diagnostics are left exactly as they were.
  */
@@ -42,12 +45,69 @@ export function storedRecommendationSlugs(results: unknown): string[] {
 
 /**
  * CARS lessons the next diagnostic must not recommend: every CARS slug
- * recommended by the student's last two diagnostics. `previous` is newest
- * first (extra entries are ignored).
+ * recommended by the student's last two diagnostics, as a plan topic or as
+ * the optional review topic. `previous` is newest first (extra entries are
+ * ignored).
  */
 export function carsCooldownSlugs(previous: unknown[]): string[] {
-  const slugs = previous.slice(0, CARS_COOLDOWN_DIAGNOSTICS).flatMap(storedRecommendationSlugs).filter(isCarsTopicSlug)
+  const slugs = previous
+    .slice(0, CARS_COOLDOWN_DIAGNOSTICS)
+    .flatMap((r) => [...storedRecommendationSlugs(r), storedReviewTopic(r)?.slug ?? ''])
+    .filter(isCarsTopicSlug)
   return [...new Set(slugs)]
+}
+
+/**
+ * 3. Optional review topic (owner ruling 2026-12-15). A topic the student had
+ *    already cleared but did poorly on in this diagnostic is NOT required work
+ *    again. It is offered as an optional sixth item, labelled Review, that
+ *    never blocks the unit test or the next diagnostic.
+ */
+export type ReviewTopic = { slug: string; name: string; correct: number; total: number }
+
+/**
+ * The cleared topic the student did worst on in this diagnostic: more misses
+ * than right answers, most misses first, then lowest accuracy, then first
+ * seen. `items` gives each question's lesson (null = not tied to one).
+ */
+export function pickReviewTopic(
+  items: { slug: string | null; correct: boolean }[],
+  cleared: Set<string>,
+  blocked: (slug: string) => boolean = () => false,
+): { slug: string; correct: number; total: number } | null {
+  const tally = new Map<string, { correct: number; total: number }>()
+  for (const it of items) {
+    if (!it.slug || !cleared.has(it.slug) || blocked(it.slug)) continue
+    const t = tally.get(it.slug) ?? { correct: 0, total: 0 }
+    t.total++
+    if (it.correct) t.correct++
+    tally.set(it.slug, t)
+  }
+  let best: { slug: string; correct: number; total: number } | null = null
+  for (const [slug, t] of tally) {
+    const missed = t.total - t.correct
+    if (missed <= t.correct) continue
+    if (
+      !best ||
+      missed > best.total - best.correct ||
+      (missed === best.total - best.correct && t.correct / t.total < best.correct / best.total)
+    ) best = { slug, ...t }
+  }
+  return best
+}
+
+/** The review topic stored on a v2 diagnostic, if any. */
+export function storedReviewTopic(results: unknown): ReviewTopic | null {
+  const raw = results && typeof results === 'object' ? (results as { reviewTopic?: unknown }).reviewTopic : null
+  if (!raw || typeof raw !== 'object') return null
+  const r = raw as Partial<ReviewTopic>
+  if (typeof r.slug !== 'string' || !r.slug) return null
+  return {
+    slug: r.slug,
+    name: typeof r.name === 'string' && r.name ? r.name : r.slug,
+    correct: typeof r.correct === 'number' ? r.correct : 0,
+    total: typeof r.total === 'number' ? r.total : 0,
+  }
 }
 
 /** True when the diagnostic was saved under plan rules v2 or later. */

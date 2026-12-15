@@ -79,6 +79,8 @@ export async function POST(req: Request) {
           recommendedTopics: recommendedTopics as Prisma.InputJsonValue,
           planRules: MCAT_PLAN_RULES_VERSION,
           carsCooldown: scored.carsCooldown,
+          // Optional review item: a cleared topic done poorly on again. Never blocks the gate.
+          reviewTopic: scored.reviewTopic as Prisma.InputJsonValue | null,
         }
       } catch (e) {
         console.error('MCAT tag recommendations failed (browser list kept):', e)

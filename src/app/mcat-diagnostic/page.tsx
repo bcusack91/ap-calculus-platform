@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback, useRef } from 'react'
 import { useSession } from 'next-auth/react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import Link from 'next/link'
+import ReviewTopicRow, { type ReviewTopicView } from '@/components/mcat/ReviewTopicRow'
 import {
   generateMCATDiagnosticTest,
   scoreMCATDiagnostic,
@@ -124,6 +125,8 @@ type PlanStatus = {
     completed: number
     pending: number
   }
+  /** Optional review item (plan rules v2); never blocks the gate. */
+  reviewTopic?: ReviewTopicView | null
 }
 
 /**
@@ -923,6 +926,11 @@ export default function MCATDiagnosticPage() {
                     </Link>
                   ))}
                 </div>
+                {planStatus?.reviewTopic && (
+                  <div className="mt-3">
+                    <ReviewTopicRow topic={planStatus.reviewTopic} />
+                  </div>
+                )}
               </div>
             ) : null}
 
@@ -1113,6 +1121,9 @@ export default function MCATDiagnosticPage() {
                     </span>
                   </Link>
                 ))}
+                {planStatus.reviewTopic && (
+                  <ReviewTopicRow topic={planStatus.reviewTopic} number={planStatus.recommendedTopics.length + 1} />
+                )}
               </div>
               {planStatus.unitTest && !planStatus.unitTest.passed && !planStatus.canRetakeDiagnostic && (
                 <UnitTestCallout unitTest={planStatus.unitTest} />

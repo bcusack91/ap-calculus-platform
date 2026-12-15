@@ -16,7 +16,9 @@ import {
 import {
   carsCooldownSlugs,
   isShownCompetent,
+  pickReviewTopic,
   storedCooldownSlugs,
+  storedReviewTopic,
   topicRecords,
   usesPlanRulesV2,
   weakTopicSlugs,
@@ -167,5 +169,48 @@ describe('version gate', () => {
     expect(usesPlanRulesV2({ recommendedTopics: [] })).toBe(false)
     expect(usesPlanRulesV2(null)).toBe(false)
     expect(storedCooldownSlugs({ carsCooldown: [CARS_R, 3] })).toEqual([CARS_R])
+  })
+})
+
+describe('optional review topic', () => {
+  const cleared = new Set([CARBONYLS, CARS_R, 'mcat-organ-systems-renal-mcat'])
+  const item = (slug: string | null, correct: boolean) => ({ slug, correct })
+
+  it('picks the cleared topic the student did worst on', () => {
+    const picked = pickReviewTopic([
+      item(CARBONYLS, false), item(CARBONYLS, false), item(CARBONYLS, true),
+      item('mcat-organ-systems-renal-mcat', false),
+      item(IMMUNO, false), item(IMMUNO, false), item(IMMUNO, false), // not cleared: plan work, not review
+    ], cleared)
+    expect(picked).toEqual({ slug: CARBONYLS, correct: 1, total: 3 })
+  })
+
+  it('needs more misses than right answers', () => {
+    expect(pickReviewTopic([item(CARBONYLS, false), item(CARBONYLS, true)], cleared)).toBeNull()
+  })
+
+  it('breaks a tie on misses by lower accuracy', () => {
+    const picked = pickReviewTopic([
+      item(CARBONYLS, false), item(CARBONYLS, false), item(CARBONYLS, true),
+      item(CARS_R, false), item(CARS_R, false),
+    ], cleared)
+    expect(picked?.slug).toBe(CARS_R)
+  })
+
+  it('skips CARS lessons on cooldown', () => {
+    const picked = pickReviewTopic([item(CARS_R, false), item(CARS_R, false)], cleared, (s) => s === CARS_R)
+    expect(picked).toBeNull()
+  })
+
+  it('a CARS review topic starts the cooldown like a recommendation does', () => {
+    const previous = [{ recommendedTopics: [], reviewTopic: { slug: CARS_R, name: 'CARS', correct: 1, total: 4 } }]
+    expect(carsCooldownSlugs(previous)).toEqual([CARS_R])
+  })
+
+  it('reads the stored review topic defensively', () => {
+    expect(storedReviewTopic({ reviewTopic: { slug: CARBONYLS, name: 'Carbonyls', correct: 1, total: 3 } }))
+      .toEqual({ slug: CARBONYLS, name: 'Carbonyls', correct: 1, total: 3 })
+    expect(storedReviewTopic({ reviewTopic: null })).toBeNull()
+    expect(storedReviewTopic({})).toBeNull()
   })
 })

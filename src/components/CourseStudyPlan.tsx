@@ -13,6 +13,7 @@ import type { PlanTopic } from '@/components/StudyPlanNextUp'
 import HelpLink, { HELP_ARTICLES } from '@/components/HelpLink'
 import FullLengthProgress from '@/components/FullLengthProgress'
 import ExamGoalCard from '@/components/ExamGoalCard'
+import ReviewTopicRow, { type ReviewTopicView } from '@/components/mcat/ReviewTopicRow'
 import { isFullLengthCourse } from '@/lib/full-length-progress'
 import { mistakesHref, qbankHref, toolCourseFor, type ToolCourse } from '@/lib/question-tool-courses'
 import { apExamCountdownLabel, apExamWeekLinks, apNextStepModeForDays } from '@/lib/ap-next-step'
@@ -45,6 +46,8 @@ export type PlanStatus = {
   estimatedScore?: number | null
   scoreRange?: { low: number; high: number } | null
   examDaysLeft?: number | null
+  /** MCAT plan rules v2: optional review item after the topics; never blocks the gate. */
+  reviewTopic?: ReviewTopicView | null
 }
 
 type FlashcardStats = {
@@ -504,6 +507,11 @@ export default function CourseStudyPlan({
                   </Link>
                 </li>
               ))}
+              {plan!.reviewTopic && (
+                <li>
+                  <ReviewTopicRow topic={plan!.reviewTopic} />
+                </li>
+              )}
               {/* After the topics: the unit test, then the next diagnostic, so the whole loop is on the page. */}
               {plan!.unitTest && (
                 <PlanStepRow

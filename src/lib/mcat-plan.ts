@@ -14,9 +14,11 @@ import {
 import {
   isShownCompetent,
   storedCooldownSlugs,
+  storedReviewTopic,
   topicRecords,
   usesPlanRulesV2,
   weakTopicSlugs,
+  type ReviewTopic,
   type TopicRecord,
 } from '@/lib/mcat-plan-evidence'
 
@@ -103,6 +105,26 @@ export interface McatPlanStatus {
   pendingTopics: (RecommendedTopic & { isSatisfied: boolean; [key: string]: unknown })[]
   unitTest: McatUnitTestStatus | null
   summary?: { totalRecommended: number; completed: number; pending: number }
+  /**
+   * Plan rules v2: an optional sixth item, a topic cleared before this
+   * diagnostic that the student did poorly on again. Never in
+   * recommendedTopics/pendingTopics/summary, so it never blocks the unit
+   * test or the next diagnostic. Done once its exit quiz is passed again
+   * after the diagnostic.
+   */
+  reviewTopic?: McatReviewTopicStatus | null
+}
+
+export type McatReviewTopicStatus = ReviewTopic & {
+  optional: true
+  topicPath: string
+  lessonPath: string | null
+  flashcardCount: number
+  flashcardsPath: string
+  exitQuizPath: string | null
+  /** Best exit-quiz score since this diagnostic, if any. */
+  bestExitSincePercent: number | null
+  isSatisfied: boolean
 }
 
 /**
@@ -183,7 +205,9 @@ export async function buildMcatPlanStatus(userId: string): Promise<McatPlanStatu
   let records = new Map<string, TopicRecord>()
   let weakSlugs: string[] = []
   let cooldown = new Set<string>()
+  let review: ReviewTopic | null = null
   if (usesPlanRulesV2(latestDiagnostic.results)) {
+    review = storedReviewTopic(latestDiagnostic.results)
     const history = await prisma.diagnosticTest.findMany({
       where: { userId, category: { startsWith: 'mcat-full-diagnostic' }, createdAt: { lte: latestDiagnostic.createdAt } },
       select: { createdAt: true, results: true },
@@ -195,11 +219,14 @@ export async function buildMcatPlanStatus(userId: string): Promise<McatPlanStatu
 
   // Must cover every slug selectPlanTopics could return, so a substituted
   // topic is looked up properly instead of tripping the missing-Topic valve.
-  const candidateSlugs = planCandidateUniverse({
-    recommended: storedRecommendations,
-    domains: domainResults,
-    weak: weakSlugs,
-  })
+  const candidateSlugs = [
+    ...planCandidateUniverse({
+      recommended: storedRecommendations,
+      domains: domainResults,
+      weak: weakSlugs,
+    }),
+    ...(review ? [review.slug] : []),
+  ]
 
   const topics = await prisma.topic.findMany({
     where: {
@@ -259,6 +286,8 @@ export async function buildMcatPlanStatus(userId: string): Promise<McatPlanStatu
   // save and can only ever drift later, which errs toward keeping a topic in
   // the plan rather than swapping it out).
   const firstPassAtBySlug = new Map<string, Date>()
+  // Review topic: best exit-quiz score taken AFTER this diagnostic.
+  const bestSinceDiagnosticBySlug = new Map<string, number>()
   const requiredScorePercent = TOPIC_CLEAR_PERCENT
   exitAttempts.forEach((attempt) => {
     if (!attempt.totalQuestions || attempt.totalQuestions <= 0) return
@@ -276,6 +305,9 @@ export async function buildMcatPlanStatus(userId: string): Promise<McatPlanStatu
           totalQuestions: attempt.totalQuestions,
           completedAt: attempt.completedAt,
         })
+      }
+      if (attempt.completedAt.getTime() > latestDiagnostic.createdAt.getTime()) {
+        bestSinceDiagnosticBySlug.set(slug, Math.max(bestSinceDiagnosticBySlug.get(slug) ?? 0, scorePercent))
       }
       if (scorePercent >= requiredScorePercent) {
         const firstPass = firstPassAtBySlug.get(slug)
@@ -405,10 +437,30 @@ export async function buildMcatPlanStatus(userId: string): Promise<McatPlanStatu
   const topicsCleared = pendingTopics.length === 0
   const unitTest = await unitTestStatusFor(userId, latestDiagnostic.id, topicsCleared)
 
+  // Optional review item (v2). Skipped when its Topic row is missing or it is
+  // somehow also a plan topic; it never feeds the gate.
+  let reviewTopic: McatReviewTopicStatus | null = null
+  if (review && slugToTopicId.has(review.slug) && !recommendedTopics.some((t) => t.slug === review.slug)) {
+    const hasLesson = hasInteractiveLesson(review.slug)
+    const bestSince = bestSinceDiagnosticBySlug.get(review.slug) ?? null
+    reviewTopic = {
+      ...review,
+      optional: true,
+      topicPath: `/topics/${review.slug}`,
+      lessonPath: hasLesson ? `/topics/${review.slug}/interactive` : null,
+      flashcardCount: flashcardCountBySlug.get(review.slug) ?? 0,
+      flashcardsPath: topicFlashcardReviewHref(review.slug),
+      exitQuizPath: hasExitQuiz(review.slug) ? `/topics/${review.slug}/interactive?exitQuiz=1` : null,
+      bestExitSincePercent: bestSince,
+      isSatisfied: (bestSince ?? 0) >= requiredScorePercent,
+    }
+  }
+
   return {
     hasDiagnostic: true,
     diagnosticId: latestDiagnostic.id,
     diagnosticCreatedAt: latestDiagnostic.createdAt,
+    reviewTopic,
     canRetakeDiagnostic: (topicsCleared && unitTest.passed) || gateWaived,
     gateWaived,
     requiredScorePercent,
