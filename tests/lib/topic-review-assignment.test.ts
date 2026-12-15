@@ -29,7 +29,8 @@ describe('topicReviewAssignment', () => {
     expect(body.requiredScore).toBe(EXIT_QUIZ_PASS_FRACTION)
     expect(body.description).toContain(`${TOPIC_CLEAR_PERCENT}% or higher on its exit quiz`)
     expect(body.description).toContain('your exit-quiz results')
-    expect(body.dueDate).toBe('2026-10-05T12:00:00.000Z')
+    // A week out, at the end of that day on the teacher's clock.
+    expect(body.dueDate).toBe(new Date(2026, 9, 5, 23, 59).toISOString())
   })
 
   it('stays within what the assignments route accepts (0-1 requiredScore)', () => {

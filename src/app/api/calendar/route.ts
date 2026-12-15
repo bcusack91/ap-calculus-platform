@@ -42,6 +42,10 @@ export async function GET(req: NextRequest) {
   const from = parseDay(sp.get('from'), new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)))
   const to = parseDay(sp.get('to'), new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 0)))
   const toEnd = new Date(to.getTime() + 86_400_000 - 1)
+  // Deadlines are exact instants that the client places on their local day, so
+  // the range is widened a day each way: 11:59 PM Eastern is already the next
+  // day in UTC.
+  const dueRange = { gte: new Date(from.getTime() - 86_400_000), lte: new Date(toEnd.getTime() + 86_400_000) }
 
   try {
     const cycles: CalendarCycle[] = []
@@ -84,7 +88,7 @@ export async function GET(req: NextRequest) {
       }),
       prisma.classroomMember.findMany({ where: { userId, isActive: true }, select: { classroomId: true } }),
       prisma.assignment.findMany({
-        where: { classroom: { members: { some: { userId, isActive: true } } }, dueDate: { gte: from, lte: toEnd } },
+        where: { classroom: { members: { some: { userId, isActive: true } } }, dueDate: dueRange },
         select: { id: true, title: true, dueDate: true, submissions: { where: { studentId: userId }, select: { status: true }, take: 1 } },
       }),
     ])
@@ -123,7 +127,7 @@ export async function GET(req: NextRequest) {
 
     if (memberships.length) {
       const diagnostics = await prisma.classDiagnostic.findMany({
-        where: { classroomId: { in: memberships.map((m) => m.classroomId) }, dueDate: { gte: from, lte: toEnd } },
+        where: { classroomId: { in: memberships.map((m) => m.classroomId) }, dueDate: dueRange },
         select: {
           id: true, courseKey: true, title: true, dueDate: true, createdAt: true, testData: true,
           classroom: { select: { name: true } },

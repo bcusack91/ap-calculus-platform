@@ -1,3 +1,4 @@
+import { DEFAULT_DUE_TIME } from '@/lib/due-date'
 import { EXIT_QUIZ_PASS_FRACTION, TOPIC_CLEAR_PERCENT } from '@/lib/mastery'
 
 /**
@@ -24,6 +25,9 @@ export function topicReviewAssignment(opts: {
 }) {
   const due = new Date(opts.now ?? Date.now())
   due.setDate(due.getDate() + (opts.dueInDays ?? 7))
+  // End of that day on the teacher's clock (this runs in their browser), like the assignment form.
+  const [h, m] = DEFAULT_DUE_TIME.split(':').map(Number)
+  due.setHours(h, m, 0, 0)
   return {
     title: `Review: ${opts.topicTitle}`,
     description: `From ${opts.source}. Work through the lesson, then score ${TOPIC_CLEAR_PERCENT}% or higher on its exit quiz to clear this topic.`,

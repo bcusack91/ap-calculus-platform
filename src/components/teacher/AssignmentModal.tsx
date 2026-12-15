@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from 'react'
 import FocusTrapDialog from '@/components/FocusTrapDialog'
 import { AlertTriangle, Eye, Layers } from 'lucide-react'
 import { frqRouteFor } from '@/lib/course-activity-routes'
+import { DEFAULT_DUE_TIME, dueInputs, dueInstant } from '@/lib/due-date'
 
 export interface TopicOption {
   slug: string
@@ -80,7 +81,8 @@ interface AssignmentCreateBody {
   type: string
   requiredScore?: number
   maxAttempts?: number
-  dueDate?: string
+  /** null = no deadline (clears an existing one on edit). */
+  dueDate: string | null
   topicSlugs?: string[]
   topicSlug?: string
   courseSlug?: string
@@ -106,13 +108,6 @@ const TOPIC_SCOPED = new Set(['INTERACTIVE_LESSON', 'QUIZ', 'COMPETITIVE_PRACTIC
 const inputCls =
   'w-full px-4 py-3 border-2 border-gray-200 dark:border-gray-600 rounded-xl focus:border-accent focus:outline-none dark:bg-gray-700 dark:text-white'
 
-// ISO timestamp -> value for a <input type="datetime-local"> (local wall clock).
-const toLocalDatetimeInput = (iso: string | null) => {
-  if (!iso) return ''
-  const d = new Date(iso)
-  return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16)
-}
-
 const emptyForm = {
   title: '',
   type: 'INTERACTIVE_LESSON',
@@ -126,7 +121,8 @@ const emptyForm = {
   // submit time (never on selection, so an abandoned modal creates nothing).
   platformTopicSlug: '',
   groupId: '', // '' = whole class
-  dueDate: '',
+  dueDay: '',
+  dueTime: DEFAULT_DUE_TIME,
   maxAttempts: '',
   requiredScore: '80',
 }
@@ -202,6 +198,7 @@ export default function AssignmentModal({
     setAssignCourse('')
     setUnitOptions([])
     if (editing) {
+      const due = dueInputs(editing.dueDate)
       setForm({
         title: editing.title,
         type: editing.type,
@@ -219,7 +216,8 @@ export default function AssignmentModal({
         // picked earlier was materialized at create time), so this starts empty.
         platformTopicSlug: '',
         groupId: editing.groupId || '',
-        dueDate: toLocalDatetimeInput(editing.dueDate),
+        dueDay: due.date,
+        dueTime: due.time,
         maxAttempts:
           editing.maxAttempts && editing.maxAttempts < 9999 ? String(editing.maxAttempts) : '',
         requiredScore:
@@ -415,7 +413,7 @@ export default function AssignmentModal({
         type: form.type,
         requiredScore: form.requiredScore ? parseInt(form.requiredScore) / 100 : undefined,
         maxAttempts: form.maxAttempts ? parseInt(form.maxAttempts) : undefined,
-        dueDate: form.dueDate || undefined,
+        dueDate: dueInstant(form.dueDay, form.dueTime),
       }
       // Only send a target when the control was actually shown: on edit,
       // changing it makes the server reconcile submission rows (newly-covered
@@ -884,10 +882,23 @@ export default function AssignmentModal({
               </label>
               <input
                 id="assignment-due-date"
-                type="datetime-local"
-                value={form.dueDate}
-                onChange={(e) => setForm({ ...form, dueDate: e.target.value })}
+                type="date"
+                value={form.dueDay}
+                onChange={(e) => setForm({ ...form, dueDay: e.target.value })}
                 className={inputCls}
+              />
+            </div>
+            <div>
+              <label htmlFor="assignment-due-time" className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1">
+                Due Time
+              </label>
+              <input
+                id="assignment-due-time"
+                type="time"
+                value={form.dueTime}
+                onChange={(e) => setForm({ ...form, dueTime: e.target.value })}
+                disabled={!form.dueDay}
+                className={`${inputCls} disabled:opacity-50`}
               />
             </div>
             <div>
@@ -907,21 +918,21 @@ export default function AssignmentModal({
                 Students below this score are prompted to retry.
               </p>
             </div>
-          </div>
-          <div>
-            <label htmlFor="assignment-max-attempts" className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1">
-              Max Attempts
-            </label>
-            <input
-              id="assignment-max-attempts"
-              type="number"
-              value={form.maxAttempts}
-              onChange={(e) => setForm({ ...form, maxAttempts: e.target.value })}
-              min="1"
-              placeholder="Unlimited"
-              className={inputCls}
-            />
-            <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">Leave blank for unlimited attempts.</p>
+            <div>
+              <label htmlFor="assignment-max-attempts" className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1">
+                Max Attempts
+              </label>
+              <input
+                id="assignment-max-attempts"
+                type="number"
+                value={form.maxAttempts}
+                onChange={(e) => setForm({ ...form, maxAttempts: e.target.value })}
+                min="1"
+                placeholder="Unlimited"
+                className={inputCls}
+              />
+              <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">Leave blank for unlimited attempts.</p>
+            </div>
           </div>
 
           {/* Preview: what students will get */}

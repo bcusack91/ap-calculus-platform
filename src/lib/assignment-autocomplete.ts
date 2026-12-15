@@ -193,7 +193,10 @@ export async function clearedTopics(
  * downgraded, and rows a teacher has manually graded are left untouched.
  *
  * Completion is decided by the CALLER and passed in, never recomputed from the
- * score here. Recomputing was wrong twice over for multi-topic assignments:
+ * score here. (Raw SQL skips Prisma's @updatedAt, and that column has no
+ * database default: leaving it out made every one of these writes fail, so no
+ * assignment completed on its own from Jul to Dec 2026. Guard:
+ * tests/lib/raw-insert-columns.test.ts.) Recomputing was wrong twice over for multi-topic assignments:
  * with no requiredScore set it completed on the first topic, and once the score
  * became coverage a 4-of-5 student (0.8) would satisfy a 0.8 bar and be marked
  * done.
@@ -207,11 +210,11 @@ async function upsertSubmission(
   const id = randomUUID()
   await prisma.$executeRaw`
     INSERT INTO "AssignmentSubmission"
-      ("id", "assignmentId", "studentId", "status", "score", "attempts", "timeSpent", "startedAt", "completedAt")
+      ("id", "assignmentId", "studentId", "status", "score", "attempts", "timeSpent", "startedAt", "completedAt", "updatedAt")
     VALUES
       (${id}, ${assignmentId}, ${userId},
        ${completesNow ? 'COMPLETED' : 'IN_PROGRESS'}::"AssignmentStatus",
-       ${recordedScore}, 1, 0, now(), ${completesNow ? new Date() : null})
+       ${recordedScore}, 1, 0, now(), ${completesNow ? new Date() : null}, now())
     ON CONFLICT ("assignmentId", "studentId") DO UPDATE SET
       "score" = GREATEST(COALESCE("AssignmentSubmission"."score", 0), EXCLUDED."score"),
       "attempts" = "AssignmentSubmission"."attempts" + 1,
@@ -225,7 +228,8 @@ async function upsertSubmission(
         WHEN "AssignmentSubmission"."completedAt" IS NOT NULL THEN "AssignmentSubmission"."completedAt"
         WHEN ${completesNow} THEN now()
         ELSE NULL
-      END
+      END,
+      "updatedAt" = now()
     WHERE "AssignmentSubmission"."gradedManually" = false
   `
 }

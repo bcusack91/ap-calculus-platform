@@ -9,6 +9,7 @@ import ClassRecordings from '@/components/ClassRecordings'
 import LiveNowBanner from '@/components/LiveNowBanner'
 import ClassDiagnosticBanner from '@/components/ClassDiagnosticBanner'
 import { unitTestRouteFor, frqRouteFor } from '@/lib/course-activity-routes'
+import { formatDue } from '@/lib/due-date'
 import { toBankSlugs } from '@/lib/mcat-topic-map'
 import { topicFlashcardReviewHref } from '@/lib/flashcard-links'
 
@@ -140,19 +141,6 @@ function getActionLabel(a: AssignmentItem): string {
   if (a.submission.status === 'COMPLETED') return 'Review'
   if (a.submission.status === 'IN_PROGRESS') return 'Continue'
   return 'Start'
-}
-
-function formatDue(dateStr: string | null): string {
-  if (!dateStr) return 'No due date'
-  const d = new Date(dateStr)
-  const now = new Date()
-  const diff = d.getTime() - now.getTime()
-  const days = Math.ceil(diff / (1000 * 60 * 60 * 24))
-  if (days < 0) return `Overdue by ${Math.abs(days)} day${Math.abs(days) !== 1 ? 's' : ''}`
-  if (days === 0) return 'Due today'
-  if (days === 1) return 'Due tomorrow'
-  if (days <= 7) return `Due in ${days} days`
-  return `Due ${d.toLocaleDateString()}`
 }
 
 export default function StudentAssignmentsPage() {

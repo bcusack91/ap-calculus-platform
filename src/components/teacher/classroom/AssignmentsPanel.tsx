@@ -125,7 +125,7 @@ export default function AssignmentsPanel({
           </div>
           {a.dueDate && (
             <p className={`text-xs shrink-0 ${late ? 'font-semibold text-amber-700 dark:text-amber-400' : 'text-gray-600 dark:text-gray-400'}`}>
-              {late ? 'Was due' : 'Due'}: {new Date(a.dueDate).toLocaleDateString()}
+              {late ? 'Was due' : 'Due'}: {new Date(a.dueDate).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}
             </p>
           )}
         </div>
