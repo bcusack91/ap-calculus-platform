@@ -7,53 +7,52 @@ export const govFederalismPart2Data = {
       content: `
 # 🏛️ Federalism
 
-**Part 2 of 7 — Key Processes**
+**Part 2 of 7: Key Processes**
 
 ---
 
 | Section |
 |---|
-| Fiscal federalism: grants-in-aid mechanics |
-| Mandates and preemption |
-| Federal-state cooperation in policy delivery |
-| Who prefers which funding tool (EK 1.7.A.5) |
+| Grants: how federal money reaches the states |
+| Strings attached: conditions, mandates and preemption |
+| Who prefers which funding tool |
 
-> 🔑 Key idea: The most important modern federalism mechanisms are NOT direct constitutional structure: they are FISCAL: federal money flowing to states with conditions attached. Roughly 30% of state and local government revenue comes from federal grants, making federalism in practice a constant negotiation over money.
+> 🔑 Key idea: Much of modern federalism is about money. Federal funds made up about a third of all state government revenue in fiscal year 2024. The rules attached to that money let Congress shape policies it could not order the states to adopt.
       `
     },
     {
       id: 'govfed2-content',
       type: 'text' as const,
       content: `
-## Fiscal Federalism — Grants-in-Aid
+## Grants: How Federal Money Reaches the States
 
-The federal government distributes hundreds of billions of dollars annually to state and local governments through grants-in-aid:
+Schools, highways and health care are run mostly by the states, but the national government helps pay for them. The main question about any grant is how much freedom the state gets.
 
-| Type | Description | Federal control | State autonomy | Examples |
-|---|---|---|---|---|
-| **Categorical grant** | Federal funds for a SPECIFIC, narrowly-defined purpose with extensive federal regulations on how funds may be spent | High | Low | Title I education funding (low-income schools); Head Start; specific Medicaid components; highway construction with federal specifications |
-| **Block grant** | Federal funds for a BROAD purpose with significant state discretion over specific allocation | Medium | Medium-high | Community Development Block Grant (CDBG); Temporary Assistance for Needy Families (TANF, since 1996); Workforce Investment Act |
-| **Project grant (competitive)** | Federal funds awarded competitively to states/localities/non-profits submitting specific project proposals | High in selection, medium in execution | Variable | Race to the Top education grants; National Science Foundation research grants; Department of Energy research grants |
-| **Formula grant** | Federal funds distributed by statutory formula (population, poverty, road miles, etc.) | Medium | Medium | Federal highway funds; most Medicaid; Title I |
-| **Revenue sharing** | General federal funds distributed to states/localities with no specific purpose restriction (largely abolished after 1986; some COVID-era ARPA funds were similar) | Low | Very high | State and Local Fiscal Assistance Act 1972-86; ARPA 2021 (\\$350B) |
+**Categorical grants** are for a specific purpose, and the national government sets detailed rules for spending the money. Head Start, for example, pays for preschool programs for children from low-income families. Head Start money may not be spent on anything else. Categorical grants are the most common form of federal aid, and the national government prefers them because it keeps control.
+
+**Block grants** are for a broad area, with few rules. Temporary Assistance for Needy Families (TANF), created by the 1996 welfare reform law, gives each state a fixed sum, and the state designs much of its own welfare program. The Community Development Block Grant works the same way for housing and neighborhood projects. States prefer block grants because they keep more control.
+
+**Revenue sharing** gives states money with almost no rules. Congress ran a general revenue sharing program from 1972 to 1986. It is the least used form of funding today.
+
+A way to remember the order: from categorical grants to block grants to revenue sharing, federal control falls and state freedom rises.
       `
     },
     {
       id: 'govfed2-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Fiscal Federalism & Preemption** 🎯`,
+      content: `**Concept Check: Types of Grants** 🎯`,
       exercise: {
         questions: [
           {
-            question: 'Which best contrasts categorical grants and block grants?',
+            question: "Congress combines twelve separate health programs, each with its own rules, into one fund that states may spend on any public health need. Which change does this describe?",
             options: [
-              "Categorical grants fund narrow purposes under detailed federal rules, while block grants fund broad areas such as community development and let states decide how to spend",
-              "Categorical grants let states spend on any purpose they choose, while block grants come with detailed federal rules for each program",
-              "Categorical grants go only to cities and counties, while block grants go only to states and must be repaid with interest",
-              "Categorical grants are awarded by Congress each year, while block grants are permanent and cannot be changed by statute"
+              "Categorical grants are replaced by a block grant, which gives states more control over spending",
+              "A block grant is replaced by categorical grants, which give states more control over spending",
+              "Revenue sharing is replaced by mandates, which give Congress less control over spending",
+              "Block grants are replaced by revenue sharing, which gives Congress more control over spending"
             ],
             correctAnswer: 0,
-            explanation: 'Categorical vs block grants: CATEGORICAL = specific purpose + extensive federal regulations (high federal control / low state autonomy) — Title I, Head Start, Medicaid components, federal highway construction. BLOCK = broad purpose + state discretion (medium control / medium-high autonomy) — CDBG, TANF (since 1996), WIA. Trend: partial shift to block as devolution.'
+            explanation: "Twelve narrow programs with their own rules are categorical grants. One fund for a broad area with few rules is a block grant, so states gain control. It is not revenue sharing, because the money must still go to public health."
           }
         ]
       }
@@ -62,37 +61,30 @@ The federal government distributes hundreds of billions of dollars annually to s
       id: 'govfed2-content-2',
       type: 'text' as const,
       content: `
-## How Federal Money Shapes State Behavior
+## Strings Attached
 
-| Mechanism | How it works | Example |
-|---|---|---|
-| **Conditions of aid** | Federal money is conditioned on state compliance with federal policy ("strings attached") | Federal highway funds conditioned on 21-year-old drinking age (*South Dakota v. Dole* 1987 upheld the condition); federal education funds conditioned on Title IX gender equity; ACA Medicaid expansion conditioned on coverage of new categories of beneficiaries |
-| **Crossover sanctions** | Failure to comply with federal regulations in ONE policy area triggers loss of funding in a DIFFERENT area | Failure to enforce drinking-age law → loss of federal HIGHWAY funds (not education funds) — *South Dakota v. Dole* 1987 |
-| **Crosscutting requirements** | Federal regulations applying across all federal-grant programs | Civil Rights Act § 601 (no race discrimination by recipients); Title IX (no sex discrimination); ADA (no disability discrimination); environmental impact statements |
-| **Mandates (funded)** | Federal requirements that states implement specific federal policies, with federal funds provided | Medicaid; SNAP; Voting Rights Act compliance |
-| **Mandates (UNFUNDED)** | Federal requirements that states implement specific federal policies WITHOUT federal funds | No Child Left Behind testing requirements (partially funded); ADA accessibility for state buildings; Real ID Act state driver\'s license requirements; the Unfunded Mandates Reform Act of 1995 partially limited new federal unfunded mandates above \\$50M |
+**Conditions of aid.** Congress can offer money and require something in return. In 1984 it wanted every state to set a drinking age of 21, but drinking ages are a reserved power. So the **National Minimum Drinking Age Act** held back part of the highway money of any state that allowed drinking under 21. Every state had raised its age by 1988. South Dakota sued, and in 1987 the Supreme Court upheld the condition, reasoning that a small penalty was encouragement and not force.
 
-## Preemption — Federal Law Displacing State Law
+**Mandates.** A mandate is a requirement the national government places on the states. Some come with money. An **unfunded mandate** does not. The Americans with Disabilities Act (1990), for example, requires state and local governments to make their buildings and services accessible, and they pay most of the cost. After complaints from governors and mayors, Congress passed the Unfunded Mandates Reform Act of 1995, which makes it harder, though not impossible, to impose costly new mandates without paying for them.
 
-| Type | How it works | Example |
-|---|---|---|
-| **Express preemption** | Federal statute explicitly states that it preempts conflicting state law | Federal Cigarette Labeling Act 1965 (preempted state warning-label requirements); Airline Deregulation Act 1978 (preempted state airline regulation) |
-| **Field preemption** | Federal regulation is so comprehensive that no room remains for state regulation | Federal immigration law (most aspects); federal nuclear-safety regulation; federal patent law |
-| **Conflict preemption** | Compliance with both federal and state law is impossible OR state law frustrates federal regulatory purpose | Federal labor law preempting state laws that interfere with collective bargaining; federal drug-approval requirements vs. state liability claims |
-| **Anti-preemption** | State law is NOT preempted because Congress has not legislated in the field, has expressly preserved state authority, or has enacted only minimum federal standards (states may exceed) | California vehicle-emissions standards stricter than federal; state minimum-wage laws above federal floor |
+## Preemption: When Federal Law Displaces State Law
+
+Because of the Supremacy Clause, a valid federal law can push aside state law on the same subject. This is called **preemption**. Sometimes Congress says so directly. Sometimes a court finds that a state law conflicts with a federal one.
+
+Congress can also choose to leave room for the states. The federal minimum wage, for example, is only a floor, so a state may set a higher one. The Clean Air Act generally stops states from writing their own pollution rules for new cars, but it lets California ask the Environmental Protection Agency for permission, called a **waiver**, to set stricter rules. Other states may then adopt California's rules. What Congress allows, it can also fight over: in 2025 Congress and the President canceled several of California's waivers, and California and other states went to court to challenge that decision.
       `
     },
     {
       id: 'govfed2-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — fiscal federalism mechanisms**`,
+      content: `**Sprint Quiz: Strings Attached**`,
       exercise: {
         questions: [
           {
-            prompt: "The general term for federal requirements that states implement federal policies WITHOUT federal funding (partially limited by the 1995 Reform Act): ___ mandates.",
-            answer: 'unfunded',
-            acceptableAnswers: ['unfunded'],
-            hint: 'Major examples: No Child Left Behind testing, ADA accessibility for state buildings, Real ID Act.'
+            prompt: "A federal law orders every city to install new equipment at polling places and provides no money to do it. This is an ___ mandate.",
+            answer: "unfunded",
+            acceptableAnswers: ["unfunded"],
+            hint: "A 1995 reform act tried to limit this kind of requirement."
           }
         ]
       }
@@ -100,19 +92,19 @@ The federal government distributes hundreds of billions of dollars annually to s
     {
       id: 'govfed2-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Federalism in Action**`,
+      content: `**Applied AP Practice: Federalism in Action**`,
       exercise: {
         questions: [
           {
-            question: "AP scenario: A state legislature adopts California\'s motor-vehicle emissions standard, which is stricter than the federal Clean Air Act standard and which EPA has approved under a Clean Air Act waiver, citing a state goal of reducing air pollution. A national auto manufacturers\' association argues the state law is preempted. What is the most likely outcome under federalism doctrine?",
+            question: "The federal minimum wage is \\$7.25 an hour. A state sets its own minimum wage at \\$15. An employer argues that the state law is void under the Supremacy Clause. Why is the employer most likely wrong?",
             options: [
-              "The state law is likely valid, since the Clean Air Act lets California set stricter standards with a federal waiver that other states may then adopt",
-              "The state law is likely invalid, since the Clean Air Act occupies the field and preempts any state rule stricter than the federal one",
-              "The state law is likely valid, since the Tenth Amendment reserves all environmental regulation to the states and bars Congress from setting emissions standards for vehicles",
-              "The state law is likely invalid, since the dormant Commerce Clause forbids states from regulating cars that are made in other states"
+              "Congress set a floor and left states free to go higher, so there is no conflict between the two laws",
+              "Wages are a reserved power, so Congress has no authority to set any minimum wage",
+              "The Supremacy Clause applies only to treaties, so state laws always prevail over federal statutes",
+              "The state law was passed later, and the more recent of two conflicting laws always controls"
             ],
             correctAnswer: 0,
-            explanation: 'State law VALID = anti-preemption through congressional preservation: the Clean Air Act generally bars states from setting their own new-vehicle emissions standards, but it expressly lets California set stricter standards under an EPA waiver and lets other states adopt California\'s waived standards (~14 states have). Because Congress itself preserved this state role, the law is not preempted. A state writing its own, different vehicle standard WOULD be expressly preempted; the Tenth Amendment does not bar federal emissions rules, and the dormant Commerce Clause does not forbid regulating cars made in other states.'
+            explanation: "A state law falls to federal law only when the two conflict or Congress has taken over the subject. An employer who pays \\$15 obeys both laws, and Congress chose to set only a minimum. Congress can regulate wages under its commerce power, so the claim that it has no authority is wrong. The Supremacy Clause covers the Constitution and federal statutes as well as treaties, and the date of a state law does not let it override a federal one."
           }
         ]
       }
@@ -121,26 +113,24 @@ The federal government distributes hundreds of billions of dollars annually to s
       id: 'govfed2-content-3',
       type: 'text' as const,
       content: `
-## Who Prefers Which Funding Tool — EK 1.7.A.5
+## Who Prefers Which Funding Tool
 
-The CED ranks the four tools that distribute power between national and state governments by how much control each side keeps:
-
-| Tool | Restrictions on states | Who prefers it | How often used |
+| Tool | Rules on the states | Who prefers it | How common |
 |---|---|---|---|
-| **Revenue sharing** | Almost none | States (most freedom) | LEAST used form of funding today |
-| **Block grants** | Minimal — broad purpose | PREFERRED BY THE STATES | Common (TANF, CDBG) |
-| **Categorical grants** | Restricted to specific categories of spending | PREFERRED BY THE NATIONAL GOVERNMENT | MOST COMMONLY USED form of funding |
-| **Mandates** | Requirements the states must follow, funded or not | National government | Frequent (ADA, Real ID, Clean Air Act standards) |
+| **Revenue sharing** | Almost none | States | Least used |
+| **Block grants** | Few | States | Used for some broad programs |
+| **Categorical grants** | Detailed | National government | Most common |
+| **Mandates** | A requirement, with or without money | National government | Common |
 
-**How this plays out (EK 1.9.A.1-2):** because power is shared, national policy depends on state cooperation. The National Minimum Drinking Age Act (1984) — a CED illustrative example — did not set a national drinking age directly; it withheld a share of federal highway money from states with a drinking age under 21, and every state complied. Each level is also an ACCESS POINT: groups that lose in Congress can lobby state legislatures, and vice versa.
+Notice what the drinking-age law shows about the balance of power. Congress could not order the states to change a reserved power, yet it got the result it wanted by using money. National policy still depended on each state legislature passing its own law, so the states kept a real role.
 
-> 🔑 The federal government's strongest tools for shaping state policy are money (categorical grants and conditions of aid), mandates, and preemption under the Supremacy Clause. States push back by preferring block grants and by using their reserved powers.
+States push back in three ways. They ask for block grants with fewer strings. They sue when they think a condition goes too far. And they can refuse the money, which is legal but expensive.
       `
     },
     {
       id: 'govfed2-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Fiscal Federalism & Preemption** 🎯`,
+      content: `**Concept Check: Who Prefers Which Tool?** 🎯`,
       exercise: {
         questions: [
           {
@@ -152,7 +142,7 @@ The CED ranks the four tools that distribute power between national and state go
               "Block grants are the most commonly used form of federal aid, while categorical grants are rarely used by Congress today"
             ],
             correctAnswer: 0,
-            explanation: 'EK 1.7.A.5: BLOCK GRANTS carry minimal restrictions and are preferred by the states; CATEGORICAL GRANTS are restricted to specific categories of expenditure, are preferred by the national government, and are the MOST commonly used form of funding. Neither is a loan, and the distractors reverse which grant carries more rules and which is used more.'
+            explanation: "The difference is control. A block grant has few rules, so state officials set priorities. A categorical grant spells out how the money is used, so the national government keeps control. Neither one is a loan. Categorical grants carry more rules and are the more common form of aid, so the statements that reverse those facts are wrong."
           }
         ]
       }
@@ -160,20 +150,20 @@ The CED ranks the four tools that distribute power between national and state go
     {
       id: 'govfed2-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — fiscal federalism mechanisms**`,
+      content: `**Sprint Quiz: Funding Tools**`,
       exercise: {
         questions: [
           {
-            prompt: "The 1984 federal law that withheld highway funds from states with a drinking age below 21 (a CED illustrative example): the National Minimum ___ Age Act.",
-            answer: 'Drinking',
-            acceptableAnswers: ['Drinking', 'drinking'],
-            hint: 'Congress used money, not a direct order, to change state alcohol laws.'
+            prompt: "Federal highway money is cut for any state that refuses to adopt a certain law. The state requirement attached to the money is called a ___ of aid.",
+            answer: "condition",
+            acceptableAnswers: ["condition", "Condition", "conditions"],
+            hint: "It is also described as a \"string attached\" to the grant."
           },
           {
-            prompt: "The type of federal grant that the national government prefers and that is the most commonly used form of funding: ___ grant.",
-            answer: 'categorical',
-            acceptableAnswers: ['categorical', 'Categorical', 'categorical grant', 'categorical grants'],
-            hint: 'EK 1.7.A.5.iii — restricted to specific categories of expenditures.'
+            prompt: "A federal program pays states only to test drinking water for lead, under detailed federal rules. This is a ___ grant.",
+            answer: "categorical",
+            acceptableAnswers: ["categorical", "Categorical", "categorical grant", "categorical grants"],
+            hint: "The purpose is narrow and the national government keeps control."
           }
         ]
       }
@@ -181,45 +171,45 @@ The CED ranks the four tools that distribute power between national and state go
     {
       id: 'govfed2-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each grant or mandate type to its definition.**`,
+      content: `**Match each description to the funding tool.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Federal funds for a specific, narrowly-defined purpose with extensive federal regulations: ___ grant.",
-            options: ['categorical', 'block', 'project', 'formula']
+            label: "Money for one specific purpose, with detailed federal rules: ___.",
+            options: ["categorical grant", "block grant", "revenue sharing", "unfunded mandate"]
           },
           {
-            label: "Federal funds for a broad purpose with significant state discretion over allocation: ___ grant.",
-            options: ['categorical', 'block', 'project', 'formula']
+            label: "Money for a broad area such as community development, with few rules: ___.",
+            options: ["categorical grant", "block grant", "revenue sharing", "unfunded mandate"]
           },
           {
-            label: "Federal funds with almost no restrictions on their use — the least-used form of funding today: ___.",
-            options: ['categorical', 'block', 'revenue sharing', 'formula']
+            label: "Money with almost no rules on its use, the least used form of funding: ___.",
+            options: ["categorical grant", "block grant", "revenue sharing", "unfunded mandate"]
           }
         ],
-        correctAnswers: ['categorical', 'block', 'revenue sharing'],
-        hint1: 'Specific purpose + extensive regulations = highest federal control.',
-        hint2: 'Broad purpose + state discretion = medium control = TANF, CDBG.',
-        hint3: 'No strings at all = revenue sharing (1972-86).',
-        explanation: 'Grant types: Categorical = specific + regulated (Title I, Head Start, federal highway). Block = broad + state discretion (CDBG, TANF post-1996, WIA). Revenue sharing = almost no restrictions; least used (EK 1.7.A.5.i). Project = competitive (Race to the Top, NSF, DOE). Formula = statutory distribution (highway, Medicaid, Title I).'
+        correctAnswers: ["categorical grant", "block grant", "revenue sharing"],
+        hint1: "This tool leaves the national government with the most control over spending.",
+        hint2: "TANF is an example.",
+        hint3: "Congress ran a general program of this kind from 1972 to 1986.",
+        explanation: "Categorical grants are narrow and closely regulated. Block grants cover a broad area and leave many choices to the states. Revenue sharing has almost no restrictions. An unfunded mandate is a requirement that comes without money, so it is not a way of sending funds to states."
       }
     },
     {
       id: 'govfed2-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Federalism in Action**`,
+      content: `**Applied AP Practice: Money and the Balance of Power**`,
       exercise: {
         questions: [
           {
-            question: "AP scenario: In 1984 Congress wanted every state to raise its drinking age to 21, but setting a minimum drinking age is a power reserved to the states. Which approach did Congress use in the National Minimum Drinking Age Act?",
+            question: "Congress threatens to withhold 5 percent of highway funds from any state that does not ban texting while driving. Traffic law is a reserved power. Which statement best explains how this affects the balance of power?",
             options: [
-              "It withheld part of the federal highway money from any state that kept a drinking age under 21",
-              "It proposed a constitutional amendment setting a national drinking age",
-              "It ordered state police to enforce a new federal criminal statute against underage drinkers",
-              "It used the Supremacy Clause to void every state law that allowed people under 21 to drink alcohol"
+              "It moves influence toward the national government, because states that depend on the money have a strong reason to comply",
+              "It moves influence toward the states, because only state legislatures may decide how highway funds are raised",
+              "It has no effect on the balance, because Congress may already write traffic laws under the Tenth Amendment",
+              "It ends the states' role, because the Supremacy Clause turns any condition of aid into a direct order to the states"
             ],
             correctAnswer: 0,
-            explanation: 'The National Minimum Drinking Age Act (1984) is a CED illustrative example for EK 1.7.A: Congress attached a CONDITION to federal highway money instead of commanding the states, and the Supreme Court upheld the condition in 1987. It shows how national funding (EK 1.7.A.5) shifts the balance of power even over reserved powers. No amendment was proposed, Congress did not create a federal crime for underage drinking, and the Supremacy Clause applies only when a valid federal law conflicts with state law.'
+            explanation: "This works like the National Minimum Drinking Age Act. Congress cannot easily command the states on a reserved power, but it can attach a condition to money, and states that rely on the money usually go along. The Tenth Amendment reserves traffic law to the states, so it does not give Congress that power. A condition is an offer, not an order, so a state may still refuse the money."
           }
         ]
       }

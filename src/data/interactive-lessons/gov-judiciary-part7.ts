@@ -7,79 +7,49 @@ export const govJudiciaryPart7Data = {
       content: `
 # ⚖️ The Federal Judiciary
 
-**Part 7 of 7 — AP Review**
+**Part 7 of 7: AP Review**
 
 ---
 
 | Section |
 |---|
-| High-yield dates 1789-2023 |
-| Required AP Gov SCOTUS cases on the Judiciary |
-| Sprint terms |
-| AP free-response strategy |
+| The Court in six ideas |
+| Checks in both directions |
+| Two documents that disagree |
+| Free-response strategy |
 
-> 🔑 Key idea: Hamilton called the judiciary the "least dangerous" branch in Federalist No. 78 because it has neither the purse nor the sword, yet *Marbury v. Madison* (1803) gave it the power of judicial review. This review connects Article III, Federalist No. 78 and Brutus No. 1, the required cases, and the debates over judicial activism, restraint and precedent.
+> 🔑 Key idea: The big question of this unit is whether nine unelected people have the right amount of power. Hamilton and Brutus disagreed about that before the Court even existed.
       `
     },
     {
       id: 'govjudic7-content',
       type: 'text' as const,
       content: `
-## High-Yield Dates 1789-2023
+## The Court in Six Ideas
 
-| Year | Event | Judicial significance |
-|---|---|---|
-| 1789 | Judiciary Act | Created lower federal courts + 6-justice SCOTUS |
-| 1803 | *Marbury v. Madison* | Established judicial review |
-| 1819 | *McCulloch v. Maryland* | National supremacy + broad implied powers |
-| 1865-70 | 13th + 14th + 15th Amendments | Civil War Amendments — abolished slavery, defined citizenship + equal protection, barred racial denial of the vote (EK 3.12.A.1, 5.1.A.1) |
-| 1869 | Judiciary Act | Set SCOTUS at 9 justices (held since) |
-| 1896 | *Plessy v. Ferguson* | 'Separate but equal'; Harlan dissent |
-| 1919 | *Schenck v. United States* | Clear and present danger (REQUIRED) |
-| 1925 | *Gitlow v. New York* | First major incorporation (1A speech) |
-| 1937 | FDR court-packing plan + 'Switch in time' | Hughes Court abandoned Lochner |
-| 1937 | *West Coast Hotel v. Parrish* + *NLRB v. Jones & Laughlin* | New Deal upheld |
-| 1954 | *Brown v. Board of Education* | Overruled *Plessy*; ended de jure school segregation |
-| 1957 | Eisenhower deploys 101st Airborne to Little Rock | Enforce *Brown* against Faubus's resistance |
-| 1961 | *Mapp v. Ohio* | Exclusionary rule incorporated |
-| 1962 | *Engel v. Vitale* + *Baker v. Carr* | School prayer + reapportionment |
-| 1963 | *Gideon v. Wainwright* | Right to counsel incorporated |
-| 1964 | *Reynolds v. Sims* | One-person-one-vote (follows *Baker*) |
-| 1965 | *Griswold v. Connecticut* | Right to privacy (named in EK 3.9.A.2) |
-| 1966 | *Miranda v. Arizona* | Miranda warnings |
-| 1969 | *Tinker v. Des Moines* + Burger CJ | Student speech + Burger Court begins |
-| 1971 | *New York Times v. United States* | Prior restraint (REQUIRED) |
-| 1972 | *Wisconsin v. Yoder* | Free exercise (REQUIRED) |
-| 1973 | *Roe v. Wade* | Abortion right (overruled 2022) |
-| 1974 | *US v. Nixon* | Executive privilege qualified |
-| 1976 | *Buckley v. Valeo* | Campaign finance framework |
-| 1978 | *Regents of UC v. Bakke* | Affirmative action mixed |
-| 1986 | Rehnquist becomes CJ | Conservative shift begins |
-| 1987 | Bork rejected 42-58 | Modern partisan judicial nomination era begins |
-| 1991 | Thomas confirmed 52-48 (Anita Hill) | Contentious confirmations |
-| 1993 | *Shaw v. Reno* | Racial gerrymandering (REQUIRED) |
-| 1995 | *US v. Lopez* | First Commerce Clause limit since 1937 |
-| 2005 | Roberts becomes CJ | Roberts Court begins |
-| 2010 | *Citizens United v. FEC* + *McDonald v. Chicago* | Corporate political expenditures + 2A incorporated (both REQUIRED) |
-| 2015 | *Obergefell v. Hodges* | Same-sex marriage |
-| 2016 | Garland blockade | McConnell refused hearing for 11 months |
-| 2018 | Kavanaugh confirmed 50-48 (Ford) | Narrowest margin since 1881 |
-| 2020 | Barrett confirmed 8 days before election | 6-3 conservative majority cemented |
-| 2022 | *Dobbs v. Jackson Women's Health* | Overruled Roe; no constitutional right to abortion (named in EK 3.9.A.2) |
-| 2023 | *SFFA v. Harvard* | Race-based affirmative action in college admissions struck |
+1. **Judicial review.** Courts can strike down laws and executive actions that violate the Constitution. *Marbury v. Madison* (1803) established this power.
+2. **Life tenure.** Judges serve during "good Behaviour," so they can make unpopular decisions.
+3. **Stare decisis.** Courts usually follow precedent. *Brown* and *Dobbs* show that they sometimes do not.
+4. **Appointments.** Presidents choose and the Senate confirms. New justices can change how the Court sees old cases.
+5. **Activism and restraint.** These are two views of how freely courts should overturn laws and precedent. Either one can serve liberals or conservatives.
+6. **Limited power.** Courts cannot enforce their own rulings.
+
+**How cases arrive.** Most come through a petition for a **writ of certiorari**, which takes four votes to grant. A few, such as lawsuits between states, begin in the Supreme Court under its **original jurisdiction**.
+
+**Choosing lower-court judges.** For district court seats, presidents usually consult the senators from the state where the judge will serve. If a home-state senator objects, the nomination may stall. This custom is called **senatorial courtesy**.
       `
     },
     {
       id: 'govjudic7-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Sprint Quiz: Key Ideas**`,
       exercise: {
         questions: [
           {
-            prompt: "Year *Brown v. Board of Education* overruled *Plessy* and ended de jure school segregation.",
-            answer: '1954',
-            acceptableAnswers: ['1954'],
-            hint: 'Decided unanimously 9-0 by Warren Court.'
+            prompt: "A president checks with a state's two senators before naming a district judge there. This custom is called senatorial ___.",
+            answer: "courtesy",
+            acceptableAnswers: ["courtesy", "Courtesy", "senatorial courtesy"],
+            hint: "It is another word for politeness."
           }
         ]
       }
@@ -87,34 +57,45 @@ export const govJudiciaryPart7Data = {
     {
       id: 'govjudic7-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each historic SCOTUS case to its constitutional principle.**`,
+      content: `**Match each situation to the idea.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Overruled *Plessy v. Ferguson*; ended de jure school segregation (1954): ___",
-            options: ['*Marbury v. Madison*', '*McCulloch v. Maryland*', '*Brown v. Board*', '*Gideon v. Wainwright*']
+            label: "A justice with no reelection to worry about votes for an unpopular result: ___.",
+            options: ["life tenure", "stare decisis", "judicial review", "original jurisdiction"]
+          },
+          {
+            label: "A judge follows a 40-year-old ruling because the facts are similar: ___.",
+            options: ["life tenure", "stare decisis", "judicial review", "original jurisdiction"]
+          },
+          {
+            label: "The Court declares part of an act of Congress unconstitutional: ___.",
+            options: ["life tenure", "stare decisis", "judicial review", "original jurisdiction"]
           }
         ],
-        correctAnswers: ['*Brown v. Board*'],
-        hint1: 'Brown 1954 = unanimous 9-0; overruled Plessy 1896; ended de jure school segregation.'
+        correctAnswers: ["life tenure", "stare decisis", "judicial review"],
+        hint1: "The judge cannot be voted out.",
+        hint2: "The judge is respecting precedent.",
+        hint3: "This power was established in 1803.",
+        explanation: "Life tenure protects independence. Stare decisis means following precedent. Judicial review is the power to strike down acts that violate the Constitution. Original jurisdiction is about where a case starts, and none of the situations describes that."
       }
     },
     {
       id: 'govjudic7-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Comprehensive Synthesis**`,
+      content: `**Applied AP Practice: Defending the Court**`,
       exercise: {
         questions: [
           {
-            question: "AP comprehensive prompt: 'Develop an argument that explains whether the modern Supreme Court has been good or bad for American constitutional democracy.' What is the strongest argument that it has been GOOD?",
+            question: "An essay argues that the modern Supreme Court has been good for democracy. Which evidence supports this best?",
             options: [
-              "Rulings like Brown and Gideon protected minority rights that majorities ignored, fulfilling Hamilton's vision in Federalist 78",
-              "Rulings like Plessy and Korematsu deferred to elected majorities, showing the Court's proper restraint",
-              "Rulings like Lochner and Dred Scott protected property rights against Congress, which Brutus 1 praised as essential to liberty",
-              "The Court has avoided controversial rulings, letting Congress settle every rights question"
+              "Brown and Gideon protected people whom elected majorities had ignored, as Hamilton hoped independent judges would",
+              "Plessy and Dred Scott followed the wishes of many voters, as Hamilton hoped independent judges would",
+              "The Court has avoided every controversial issue, which leaves all questions about rights to Congress",
+              "Justices are elected to fixed terms, which keeps their decisions close to public opinion"
             ],
             correctAnswer: 0,
-            explanation: 'Pro-modern-Court: (1) RIGHTS REVOLUTION — Warren Court expanded civil rights (Brown 1954, Loving 1967), criminal procedure (Mapp 1961, Gideon 1963, Miranda 1966), reapportionment (Baker 1962, Reynolds 1964 "one person, one vote"). (2) MINORITY-RIGHTS PROTECTION (Federalist 78) — Court protected unpopular minorities (racial minorities Brown; criminal defendants Gideon + Miranda; religious dissenters Engel; same-sex couples Obergefell 2015) when democratic process wouldn\'t. (3) EXECUTIVE OVERREACH CHECK — rulings against presidents, from Truman\'s 1952 steel-mill seizure to Nixon\'s Watergate tapes in 1974. (4) FEDERALISM BALANCE — expansion (Wickard 1942, Heart of Atlanta 1964) + limitation (Lopez 1995, Morrison 2000, NFIB v. Sebelius 2012). (5) INSTITUTIONAL LEGITIMACY — generally trusted; provides constitutional certainty + dispute resolution.'
+            explanation: "Hamilton defended independent judges because they could protect individuals from a majority. Brown helped Black students, and Gideon helped poor defendants. Plessy and Dred Scott are examples of the Court failing to protect people. The Court often decides controversial cases, and justices are not elected."
           }
         ]
       }
@@ -123,62 +104,38 @@ export const govJudiciaryPart7Data = {
       id: 'govjudic7-content-2',
       type: 'text' as const,
       content: `
-## Required AP Gov SCOTUS Cases on the Judiciary
+## Checks in Both Directions
 
-| Case | Year | Holding | Significance |
-|---|---|---|---|
-| *Marbury v. Madison* | 1803 | Established judicial review | Founded judicial review of executive + legislative actions |
-| *McCulloch v. Maryland* | 1819 | National supremacy + broad implied powers | Foundational case on federal-state relations + necessary and proper |
+**The Court checks others.** It strikes down laws, as in *Lopez*, and executive actions, as in *United States v. Nixon*.
 
-## Other Cases You Will Meet — Required or Not?
+**Others check the Court** in five ways:
 
-The CED requires 14 cases. Know each required case's facts, holding, and reasoning; for every other case, the exam supplies the facts and holding if it uses it.
-
-| Case | Year | Holding | Status |
-|---|---|---|---|
-| *Plessy v. Ferguson* | 1896 | Separate but equal | Doctrine named in EK 3.12.A.1 |
-| *Schenck v. United States* | 1919 | Clear and present danger | REQUIRED |
-| *Gitlow v. New York* | 1925 | First major incorporation (1A speech) | Context for selective incorporation |
-| *NLRB v. Jones & Laughlin* | 1937 | Federal labor regulation upheld | Context (New Deal conflict) |
-| *Brown v. Board* | 1954 | Overruled Plessy | REQUIRED |
-| *Mapp v. Ohio* | 1961 | Exclusionary rule incorporated | Rule named in EK 3.8.A.4 |
-| *Engel v. Vitale* | 1962 | Public school prayer struck | REQUIRED |
-| *Baker v. Carr* | 1962 | Reapportionment justiciable | REQUIRED |
-| *Gideon v. Wainwright* | 1963 | Right to counsel incorporated | REQUIRED |
-| *Griswold v. Connecticut* | 1965 | Right to privacy | Named in EK 3.9.A.2 |
-| *Miranda v. Arizona* | 1966 | Miranda warnings | Rule named in EK 3.8.A.2 |
-| *Tinker v. Des Moines* | 1969 | Student speech protected | REQUIRED |
-| *New York Times v. United States* | 1971 | No prior restraint of the Pentagon Papers | REQUIRED |
-| *Wisconsin v. Yoder* | 1972 | Amish free exercise outweighs compulsory schooling | REQUIRED |
-| *Roe v. Wade* | 1973 | Abortion right (overruled by Dobbs 2022) | Named in EK 3.9.A.2 |
-| *US v. Nixon* | 1974 | Executive privilege qualified | Illustrative |
-| *Buckley v. Valeo* | 1976 | Campaign-finance framework | Context for EK 5.11 |
-| *Shaw v. Reno* | 1993 | Race-based districts face equal protection challenge | REQUIRED |
-| *US v. Lopez* | 1995 | First Commerce Clause limit since 1937 | REQUIRED |
-| *Citizens United v. FEC* | 2010 | Corporate political expenditures | REQUIRED |
-| *McDonald v. Chicago* | 2010 | 2A incorporated | REQUIRED |
-| *Obergefell v. Hodges* | 2015 | Same-sex marriage | Illustrative |
-| *Dobbs v. Jackson Women's Health* | 2022 | Overruled Roe; left abortion to legislatures | Named in EK 3.9.A.2 |
-| *Students for Fair Admissions v. Harvard* | 2023 | Race-based affirmative action struck | Context for EK 3.13.A.1 |
+| Check | Example |
+|---|---|
+| Congress passes a law that changes the effect of a decision | Congress rewrote a pay discrimination law in 2009 after a 2007 ruling |
+| The Constitution is amended | The Sixteenth Amendment allowed an income tax after the Court had struck one down |
+| New justices are appointed and confirmed | Three appointments from 2017 to 2020 led to *Dobbs* |
+| Presidents or states delay the **implementation** of a ruling, meaning they are slow to carry it out | Southern states resisted *Brown* for years |
+| Congress removes jurisdiction | The Exceptions Clause of Article III allows it |
       `
     },
     {
       id: 'govjudic7-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Sprint Quiz: Checks**`,
       exercise: {
         questions: [
           {
-            prompt: "Year *Marbury v. Madison* established judicial review.",
-            answer: '1803',
-            acceptableAnswers: ['1803'],
-            hint: 'Marshall on Court since 1801; 2 years into Jefferson presidency.'
+            prompt: "States resisted school desegregation for years after Brown. They were delaying ___ of the Court's decision.",
+            answer: "implementation",
+            acceptableAnswers: ["implementation", "Implementation", "enforcement", "implementing"],
+            hint: "It means putting something into effect."
           },
           {
-            prompt: "Year *McCulloch v. Maryland* established national supremacy + broad implied powers.",
-            answer: '1819',
-            acceptableAnswers: ['1819'],
-            hint: 'Same year as Adams-Onís Treaty; Marshall Court at peak.'
+            prompt: "The Court rules that the Constitution forbids a federal tax. To reverse the ruling, supporters of the tax would need a constitutional ___.",
+            answer: "amendment",
+            acceptableAnswers: ["amendment", "Amendment"],
+            hint: "This is how the country got a national income tax in 1913."
           }
         ]
       }
@@ -186,63 +143,80 @@ The CED requires 14 cases. Know each required case's facts, holding, and reasoni
     {
       id: 'govjudic7-dropdown-2',
       type: 'dropdown-select' as const,
-      content: `**Match each historic SCOTUS case to its constitutional principle.**`,
+      content: `**Match each thesis to the best required case.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Established national supremacy + broad implied powers via 'necessary and proper' (1819): ___",
-            options: ['*Marbury v. Madison*', '*McCulloch v. Maryland*', '*Gibbons v. Ogden*', '*Citizens United*']
+            label: "\"Courts can stop Congress when it goes beyond its powers over commerce.\": ___.",
+            options: ["United States v. Lopez", "Brown v. Board of Education", "Gideon v. Wainwright", "McCulloch v. Maryland"]
+          },
+          {
+            label: "\"Congress has powers that the Constitution does not list by name.\": ___.",
+            options: ["United States v. Lopez", "Brown v. Board of Education", "Gideon v. Wainwright", "McCulloch v. Maryland"]
+          },
+          {
+            label: "\"Independent judges can protect a minority from the majority.\": ___.",
+            options: ["United States v. Lopez", "Brown v. Board of Education", "Gideon v. Wainwright", "McCulloch v. Maryland"]
           }
         ],
-        correctAnswers: ['*McCulloch v. Maryland*'],
-        hint1: 'McCulloch 1819 = national supremacy + broad implied powers; "the power to tax involves the power to destroy."'
+        correctAnswers: ["United States v. Lopez", "McCulloch v. Maryland", "Brown v. Board of Education"],
+        hint1: "The case struck down a federal law on guns near schools.",
+        hint2: "The case was about a national bank.",
+        hint3: "The case was about segregated schools.",
+        explanation: "Lopez limited the commerce power. McCulloch approved implied powers. Brown protected Black students against segregation laws that elected officials had passed. Gideon is about the right to a lawyer."
       }
     },
     {
       id: 'govjudic7-content-3',
       type: 'text' as const,
       content: `
-## Sprint Terms
+## Two Documents That Disagree
 
-| Term | Definition |
-|---|---|
-| **Article III** | Judicial branch; vested in 'one supreme Court' + 'inferior Courts' Congress establishes |
-| **Judicial Review** | Power of federal courts to declare acts of Congress + executive unconstitutional; Marbury 1803 |
-| **Original Jurisdiction** | SCOTUS first hears case (ambassadors + states cases per Art III § 2 cl. 2) |
-| **Appellate Jurisdiction** | SCOTUS reviews lower court decisions; ~99% of SCOTUS cases |
-| **Stare Decisis** | 'Stand by what is decided' — respect for precedent |
-| **Judicial Activism** | Court actively interprets Constitution; may strike statutes; may overturn precedent |
-| **Judicial Restraint** | Court defers to elected branches; presumes statutes constitutional |
-| **Majority Opinion** | Opinion of 5+ justices; binding precedent |
-| **Concurring Opinion** | Justice agrees w/ result, different reasoning |
-| **Dissenting Opinion** | Justice disagrees w/ majority; not binding |
-| **Plurality Opinion** | When no single opinion gets 5 votes; the opinion with the most votes announces the judgment |
-| **Per Curiam** | Unsigned opinion of the Court |
-| **Federalist 78** | Hamilton — judiciary 'least dangerous branch'; defends judicial review + life tenure |
-| **Brutus 1** | Anti-Federalist — warned of expansive federal authority + unaccountable judiciary |
-| **Court-Packing** | Adding justices to alter ideological balance; FDR 1937 plan failed |
-| **Life Tenure** | Justices serve 'during good Behaviour' — lets the Court issue unpopular rulings independent of the political climate (EK 2.10.A.1) |
-| **Amicus Curiae** | 'Friend of the court' brief filed by an interest group to inform the justices (EK 5.6.A.1) |
-| **Limits on the Court** | Statutes modifying a decision, constitutional amendments, appointments, delayed implementation, removing appellate jurisdiction (EK 2.11.B.1) |
-| **Incorporation Doctrine** | 14th Am Due Process incorporates Bill of Rights against states |
+| | Federalist No. 78 (Hamilton) | Brutus No. 1 (an Anti-Federalist) |
+|---|---|---|
+| **View of federal courts** | The "least dangerous" branch, with "merely judgment" | They will "swallow up" the powers of the state courts |
+| **Main worry** | Judges who are weak and depend on politics | A distant national government that absorbs the states |
+| **Use it to argue** | Judges need independence | National power, including judicial power, needs limits |
+
+When modern critics say that unelected justices have too much power, they sound like Brutus. When defenders say that only independent judges will stand up to a majority, they sound like Hamilton.
       `
+    },
+    {
+      id: 'govjudic7-quiz-2',
+      type: 'multiple-choice' as const,
+      content: `**Concept Check: Hamilton and Brutus** 🎯`,
+      exercise: {
+        questions: [
+          {
+            question: "A columnist writes, \"Nine judges whom nobody elected are taking over decisions that belong to our state.\" Which document does this echo, and what would the other author reply?",
+            options: [
+              "Brutus No. 1; Hamilton would reply that courts have only judgment, not force or will",
+              "Federalist No. 78; Brutus would reply that courts need more independence from voters",
+              "Brutus No. 1; Hamilton would reply that judges should be elected by the people in each state",
+              "Federalist No. 78; Brutus would reply that a large republic is the best cure for faction"
+            ],
+            correctAnswer: 0,
+            explanation: "Brutus feared that the federal courts would absorb the power of state courts. Hamilton answered fears like these by calling the judiciary the least dangerous branch, since it depends on others to act on its decisions. Hamilton opposed electing judges, and the argument about a large republic and faction is Madison's in Federalist No. 10."
+          }
+        ]
+      }
     },
     {
       id: 'govjudic7-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Required Cases & Documents** 🎯`,
+      content: `**Concept Check: Two Required Cases** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the role of *Marbury v. Madison* (1803) and *McCulloch v. Maryland* (1819) as REQUIRED AP Gov SCOTUS cases on the Judiciary?",
+            question: "How did *Marbury v. Madison* and *McCulloch v. Maryland* strengthen the national government in different ways?",
             options: [
-              "Marbury established judicial review and McCulloch upheld implied powers and national supremacy, defining federal judicial power",
-              "Marbury upheld implied powers and McCulloch established judicial review, together limiting the reach of federal courts",
-              "Marbury recognized a state right to nullify federal laws and McCulloch let states tax the national bank",
-              "Marbury created the Rule of Four and McCulloch set the Court's size at nine justices"
+              "Marbury gave courts power over acts of Congress, and McCulloch protected national power from the states",
+              "Marbury protected national power from the states, and McCulloch gave courts power over acts of Congress",
+              "Marbury let states ignore federal laws, and McCulloch let states tax federal institutions",
+              "Marbury set the number of justices, and McCulloch set the rules for choosing cases"
             ],
             correctAnswer: 0,
-            explanation: 'Marbury + McCulloch = TWO of the 14 REQUIRED AP Gov SCOTUS cases; FOUNDATIONAL to Judiciary unit. (1) MARBURY (1803) → JUDICIAL REVIEW; Marshall: "the province and duty of the Judicial Department to say what the law is"; struck Judiciary Act 1789 § 13 as expanding original jurisdiction beyond Art III § 2 cl 2. (2) McCULLOCH (1819) → NATIONAL SUPREMACY + BROAD IMPLIED POWERS; upheld Bank of US via "necessary and proper"; struck MD tax — "the power to tax involves the power to destroy." JOINT: federal judicial power over federal political branches (Marbury) + over states (McCulloch); both by JOHN MARSHALL → Marshall Court nationalist FEDERALIST jurisprudence = foundation of modern American constitutional law.'
+            explanation: "Marbury is about the branches: courts can strike down laws made by Congress. McCulloch is about the levels of government: Congress has implied powers, and states may not tax a national bank. Congress sets the number of justices by law, and neither case gave states power over federal laws."
           }
         ]
       }
@@ -251,71 +225,37 @@ The CED requires 14 cases. Know each required case's facts, holding, and reasoni
       id: 'govjudic7-content-4',
       type: 'text' as const,
       content: `
-## AP Free-Response Strategy
+## Free-Response Strategy
 
-> ⚡ Sample concept-application prompt:
-> *"In 2022, the Supreme Court held in Dobbs v. Jackson Women's Health Organization that the Constitution does not protect a right to abortion, overruling the Court's earlier abortion precedents. (A) Identify the constitutional clause that the Court analyzed in Dobbs. (B) Explain how the majority justified overruling those precedents. (C) Explain how this ruling could affect the relationship between federal and state governments."*
+**Practice prompt (concept application).** *In 2015 the Supreme Court ruled that states must allow same-sex couples to marry. A county clerk in Kentucky refused to issue the licenses, saying that the ruling conflicted with her religious beliefs. A federal judge ordered her to issue them and briefly jailed her when she refused.*
 
-| Part | Approach |
-|---|---|
-| **(A) Constitutional clause** | The 14TH AMENDMENT DUE PROCESS CLAUSE — which provides 'nor shall any State deprive any person of life, liberty, or property, without due process of law' — was the clause analyzed in Dobbs; the question was whether 'liberty' protected by the clause includes a right to abortion under SUBSTANTIVE DUE PROCESS doctrine |
-| **(B) Majority justification** | The MAJORITY (Alito + 4 conservatives) justified overruling the earlier precedents through several arguments: (1) HISTORY AND TRADITION — an abortion right is NOT 'deeply rooted in this Nation's history and tradition' because abortion was criminalized in most states from the founding through 1973; (2) TEXT — the Constitution does not mention abortion; (3) SUBSTANTIVE DUE PROCESS should be used cautiously when recognizing rights the text does not name; (4) DEMOCRATIC LEGITIMACY — abortion involves a moral question on which the people may decide through their elected representatives; (5) STARE DECISIS does not require keeping a precedent the majority considered 'egregiously wrong' from the start |
-| **(C) Effect on federal-state relationship** | Dobbs SHIFTED ABORTION REGULATION FROM FEDERAL CONSTITUTIONAL RIGHT to STATE LEGISLATIVE PREROGATIVE — a major federalism realignment: (1) MORE THAN A DOZEN STATES ENFORCED NEAR-TOTAL ABORTION BANS, while many others kept or expanded access; (2) RESULT — SIGNIFICANT INTERSTATE VARIATION, much like the state-by-state patterns before 1973; (3) NEW FEDERAL-STATE TENSIONS — for example, over federal rules for medication approved by a federal agency and over travel between states; (4) STATE ACCESS POINTS — advocates on both sides shifted to state legislatures, state courts and ballot measures (EK 1.9.A.1) |
+*(A) Describe the limit on judicial power shown by the clerk's action. (B) Explain how the judge's response relates to that limit. (C) Explain one way that people who disagreed with the 2015 ruling could try to change it.*
 
-> 🔑 Key takeaway: Life tenure and judicial review let federal courts check the elected branches, which is why Federalist No. 78 defended judicial independence and Brutus No. 1 feared unaccountable judges. The Court's power is still limited: it depends on the other branches to enforce its rulings, Congress can change its jurisdiction and propose amendments, and presidents and senators shape it through appointments. Shifts in membership explain why precedents are sometimes overturned.
+**(A)** Courts depend on other officials to carry out their rulings. The clerk showed this by refusing to act.
+
+**(B)** The judge used a court order and jail to push a state official to comply, which shows that courts have some tools. But those tools worked because federal marshals carried out the order.
+
+**(C)** Opponents could work for a constitutional amendment, since the ruling was based on the Constitution. They could also support presidents and senators who would appoint justices with a different view.
+
+Each answer names a concept *and* uses a detail from the scenario.
       `
-    },
-    {
-      id: 'govjudic7-quiz-2',
-      type: 'multiple-choice' as const,
-      content: `**Concept Check — Required Cases & Documents** 🎯`,
-      exercise: {
-        questions: [
-          {
-            question: "How does the relationship between Federalist 78 and Brutus 1 frame modern debates about judicial power?",
-            options: [
-              "Hamilton called the courts the least dangerous branch, while Brutus feared federal courts would eclipse state courts",
-              "Hamilton warned the federal courts would become too powerful, while Brutus defended life tenure as a guard for liberty",
-              "Hamilton and Brutus both called for elected judges, disagreeing only about the length of judicial terms in the new system",
-              "Hamilton proposed abolishing judicial review, while Brutus argued the Supreme Court should answer to the state legislatures"
-            ],
-            correctAnswer: 0,
-            explanation: 'Federalist 78 + Brutus 1 = OPPOSITE foundational arguments framing modern judicial power debates. (1) HAMILTON F78 — judiciary "LEAST DANGEROUS" branch; "neither force nor will, but merely judgment"; defended JUDICIAL REVIEW because Constitution as "fundamental law" prevails; defended LIFE TENURE for independence; protects MINORITY RIGHTS against tyranny of majority. (2) BRUTUS 1 (Anti-Federalist Robert Yates) — federal judicial power DANGEROUSLY UNCHECKED; life-tenured judges with no accountability would "feel themselves independent of Heaven itself" + expand federal authority over states + interpret Constitution to favor expansive federal power. (3) MODERN — defenders of SCOTUS expansion cite Hamilton; critics of unaccountable life-tenured judges (esp. modern overruling like Dobbs) cite Brutus 1. Both = REQUIRED AP Gov foundational documents.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govjudic7-dropdown-3',
-      type: 'dropdown-select' as const,
-      content: `**Match each historic SCOTUS case to its constitutional principle.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "Established judicial review (1803): ___",
-            options: ['*Marbury v. Madison*', '*McCulloch v. Maryland*', '*Brown v. Board*', '*Dobbs v. Jackson*']
-          }
-        ],
-        correctAnswers: ['*Marbury v. Madison*'],
-        hint1: 'Marbury 1803 = judicial review; Marshall: "It is emphatically the province and duty of the Judicial Department to say what the law is."'
-      }
     },
     {
       id: 'govjudic7-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Comprehensive Synthesis**`,
+      content: `**Applied AP Practice: Criticizing the Court**`,
       exercise: {
         questions: [
           {
-            question: "What is the strongest argument that the modern Supreme Court has been BAD for American constitutional democracy?",
+            question: "An essay argues that the Supreme Court has too much power. Which evidence supports this best?",
             options: [
-              "Unelected and life-tenured judges have overridden democratic choices, realizing Brutus's warning about unaccountable federal courts",
-              "The Court has deferred too often to democratic majorities in Congress, leaving judicial review unused since Marbury",
-              "Judges face reelection every six years, so rulings shift with partisan campaigns rather than with the Constitution's text and history",
-              "The Court has shrunk federal power so far that Brutus's fears of national dominance were proved wrong"
+              "Justices are unelected and serve for life, yet they can overturn laws passed by the people's representatives",
+              "Justices are elected every six years, so their rulings follow the interests of campaign donors",
+              "Justices can order the Army to enforce a decision whenever a governor refuses to obey it",
+              "Justices can write new laws for Congress when the House and Senate fail to agree on a bill"
             ],
             correctAnswer: 0,
-            explanation: 'The strongest argument uses a required document: Brutus No. 1 warned that life-tenured federal judges, answerable to no one, would expand their own power, and justices are in fact unelected and serve for life (EK 2.10.A.1). Critics from different sides cite rulings they see as overriding democratic choices: some point to Roe v. Wade (1973) taking abortion policy away from legislatures, others to Citizens United (2010) striking down spending limits or Dobbs (2022) overruling a long-standing precedent. A full essay would also answer the opposing view that judicial review protects minority rights. The other options fail: the Court uses judicial review often, federal judges never face reelection, and the Court has not shrunk federal power enough to disprove Brutus.'
+            explanation: "The critics' strongest point joins two true facts: no one elects the justices, and they can strike down laws made by elected officials. Justices do not face elections, do not command the Army and do not write statutes. A complete essay would answer that other branches still check the Court through appointments, amendments and jurisdiction."
           }
         ]
       }

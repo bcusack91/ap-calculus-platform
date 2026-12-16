@@ -7,84 +7,59 @@ export const govFederalismPart7Data = {
       content: `
 # 🏛️ Federalism
 
-**Part 7 of 7 — AP Review**
+**Part 7 of 7: AP Review**
 
 ---
 
 | Section |
 |---|
-| High-yield dates 1781-2022 |
-| Required AP Gov SCOTUS cases on federalism |
-| Sprint terms |
-| AP free-response strategy |
+| The story in eight events |
+| Two required cases side by side |
+| Terms to know |
+| Free-response strategy |
 
-> 🔑 Key idea: Federalism divides power between the national government and the states. This review ties together the constitutional sources of that division, the required documents (Federalist No. 10, Brutus No. 1 and Federalist No. 39), the required cases *McCulloch v. Maryland* and *United States v. Lopez*, and the tools Washington uses to influence states, such as grants and mandates.
+> 🔑 Key idea: Federalism divides power between the national government and the states. You need the clauses that draw the line, the documents that argue about it (Federalist No. 39, Federalist No. 51 and Brutus No. 1), the cases that moved it (*McCulloch v. Maryland* and *United States v. Lopez*), and the grants and mandates Washington uses to influence states.
       `
     },
     {
       id: 'govfed7-content',
       type: 'text' as const,
       content: `
-## High-Yield Dates 1781-2022
+## The Story in Eight Events
 
-| Year | Event | Federalism significance |
+You will not be asked for dates alone. Learn which way each event moved the balance.
+
+| Event | What changed | Who gained |
 |---|---|---|
-| 1781 | Articles of Confederation ratified | Confederal failure → Constitutional Convention |
-| 1786-87 | Shays\' Rebellion | Demonstrated Articles\' weakness |
-| 1787 | Philadelphia Convention; Constitution drafted | Federal republic design |
-| 1789 | Constitution effective | Federalism begins |
-| 1791 | Bill of Rights + 10th Amendment | Reserved-powers principle codified |
-| 1798-99 | Virginia and Kentucky Resolutions | First major states\'-rights doctrine |
-| 1803 | *Marbury v. Madison* | Judicial review of federal law |
-| 1819 | *McCulloch v. Maryland* | Implied federal powers + supremacy |
-| 1824 | *Gibbons v. Ogden* | Broad Commerce Clause federal authority |
-| 1828-33 | South Carolina Nullification Crisis | Calhoun states\'-rights doctrine; Force Bill ended |
-| 1861-65 | Civil War | Permanent end of nullification/secession |
-| 1865 | 13th Amendment | Federal abolition |
-| 1868 | 14th Amendment | CONSTITUTIONAL REVOLUTION — states bound by federal individual-rights guarantees |
-| 1870 | 15th Amendment | Federal voting rights |
-| 1896 | *Plessy v. Ferguson* | "Separate but equal" — federal acquiescence to state segregation |
-| 1918 | *Hammer v. Dagenhart* | Federal child-labor exceeds commerce power |
-| 1933-37 | New Deal + Court resistance | Schechter Poultry 1935; Carter v. Carter Coal 1936 |
-| 1937 | "Switch in time" | END of dual federalism era |
-| 1942 | *Wickard v. Filburn* | Maximum Commerce Clause expansion |
-| 1954 | *Brown v. Board of Education* | Equal Protection ends school segregation |
-| 1964 | Civil Rights Act + *Heart of Atlanta Motel v. United States* | CRA valid under commerce clause |
-| 1965 | Voting Rights Act + Medicare/Medicaid + ESEA | 15th Amendment enforced; cooperative federalism peak |
-| 1972 | General Revenue Sharing | Nixon "New Federalism" begins |
-| 1981 | Omnibus Budget Reconciliation Act | Reagan: 77 categorical → 9 block grants ("devolution revolution" — CED illustrative) |
-| 1984 | National Minimum Drinking Age Act | Highway funds tied to a 21 drinking age — CED illustrative example |
-| 1987 | *South Dakota v. Dole* | Federal spending conditions on state action upheld |
-| 1995 | Unfunded Mandates Reform Act + *United States v. Lopez* | First Commerce Clause limit since 1937 |
-| 1996 | Personal Responsibility and Work Opportunity Reconciliation Act (TANF) + Defense of Marriage Act | AFDC entitlement → TANF block grant; DOMA vs state marriage laws (CED illustrative) |
-| 2000 | *United States v. Morrison* | VAWA civil-suit provision exceeds commerce |
-| 2001 | No Child Left Behind | Federal mandate-and-condition era |
-| 2005 | *Gonzales v. Raich* | CSA applies to home-grown medical marijuana |
-| 2010 | Affordable Care Act + *McDonald v. City of Chicago* | Major federal expansion + 2nd Amendment incorporation |
-| 2012 | Colorado + Washington legalize recreational marijuana | State policy in conflict with federal law — CED illustrative example |
-| 2012 | *NFIB v. Sebelius* | ACA mandate as tax + Medicaid expansion coercive |
-| 2015 | Every Student Succeeds Act + *Obergefell v. Hodges* | NCLB partial rollback + same-sex marriage federal rule |
-| 2020-22 | COVID-19 pandemic + ARPA | State variation in pandemic response; \\$350B ARPA federal aid |
-| 2022 | *Dobbs v. Jackson Women\'s Health* | Abortion regulation returned to states |
+| Articles of Confederation (1781) | Congress could not tax or enforce laws | States |
+| Constitution (takes effect 1789) | Congress can tax, regulate interstate commerce and make supreme law | Nation |
+| *McCulloch v. Maryland* (1819) | Implied powers approved, and states may not tax the national bank | Nation |
+| Fourteenth Amendment (1868) | States must respect due process and equal protection | Nation |
+| The Court's shift in 1937 | Broad use of the commerce power upheld | Nation |
+| Devolution (1980s and 1990s) | Block grants give states more control | States |
+| *United States v. Lopez* (1995) | The commerce power has limits | States |
+| *Dobbs* (2022) | Abortion policy returns to elected officials, mostly in the states | States |
+
+The pattern: national power grew most after a crisis (the failure of the Articles, the Civil War, the Great Depression). Since the 1980s the movement has gone in both directions.
       `
     },
     {
       id: 'govfed7-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Sprint Quiz: Cause and Effect**`,
       exercise: {
         questions: [
           {
-            prompt: "Year of *McCulloch v. Maryland* — Marshall Court established implied federal powers + Supremacy Clause supremacy over state taxation of federal instrumentalities.",
-            answer: '1819',
-            acceptableAnswers: ['1819'],
-            hint: 'Same Marshall Court era as Marbury (1803) and Gibbons v. Ogden (1824).'
+            prompt: "McCulloch v. Maryland and the Fourteenth Amendment both moved the balance in the same direction. Which level of government gained power, national or state?",
+            answer: "national",
+            acceptableAnswers: ["national", "National", "the national government", "national government", "federal", "the federal government"],
+            hint: "One let Congress create a bank, and the other lets courts protect people against their own states."
           },
           {
-            prompt: "Year the 14th Amendment was ratified — subjected states to federal individual-rights guarantees through Citizenship + Due Process + Equal Protection + § 5 enforcement.",
-            answer: '1868',
-            acceptableAnswers: ['1868'],
-            hint: 'Reconstruction Amendments: 13th (1865), 14th (1868), 15th (1870).'
+            prompt: "The amendment that lets national courts stop a state from denying equal protection is the ___ Amendment.",
+            answer: "14th",
+            acceptableAnswers: ["14th", "fourteenth", "14", "Fourteenth", "XIV", "14th amendment", "fourteenth amendment"],
+            hint: "It was ratified in 1868, after the Civil War."
           }
         ]
       }
@@ -93,39 +68,38 @@ export const govFederalismPart7Data = {
       id: 'govfed7-content-2',
       type: 'text' as const,
       content: `
-## Required AP Gov SCOTUS Cases on Federalism
+## Two Required Cases Side by Side
 
-| Case | Year | Holding | Federalism direction |
-|---|---|---|---|
-| ***McCulloch v. Maryland*** | 1819 | Implied federal powers + supremacy over states | Federal ↑ |
-| ***United States v. Lopez*** | 1995 | First Commerce Clause limit since 1937 (Gun-Free School Zones Act unconstitutional) | States ↑ |
-
-## Other Federalism Cases (Not Required — Context)
-
-If the exam uses one of these, the question supplies the facts and holding.
-
-| Case | Year | Holding |
+| | *McCulloch v. Maryland* (1819) | *United States v. Lopez* (1995) |
 |---|---|---|
-| *Gibbons v. Ogden* | 1824 | Broad Commerce Clause federal authority |
-| *Wickard v. Filburn* | 1942 | Maximum Commerce Clause expansion |
-| *Heart of Atlanta Motel v. United States* | 1964 | CRA 1964 valid under commerce |
-| *South Dakota v. Dole* | 1987 | Spending conditions valid |
-| *United States v. Morrison* | 2000 | VAWA civil-suit provision exceeds commerce |
-| *Gonzales v. Raich* | 2005 | CSA applies to home-grown medical marijuana |
-| *NFIB v. Sebelius* | 2012 | ACA mandate as tax + Medicaid expansion coercive |
+| **Facts** | Congress created a bank, and Maryland taxed it | A student brought a gun to school and was charged under a federal law |
+| **Clause** | Necessary and Proper, and Supremacy | Commerce |
+| **Holding** | Congress may create a bank, and a state may not tax it | Congress went beyond the commerce power |
+| **Reasoning** | A bank is a useful means to listed powers, and "the power to tax involves the power to destroy" | Having a gun near a school is not economic activity |
+| **Effect** | National power grows | State power is protected |
+
+Both cases ask the same question: is this law connected closely enough to a power the Constitution lists? In *McCulloch* the answer was yes. In *Lopez* it was no.
+
+If the SCOTUS Comparison question pairs one of these with a case you have never seen, such as *Gonzales v. Raich* (2005), the exam will summarize the new case for you. Your job is to explain how the reasoning is similar or different.
       `
     },
     {
       id: 'govfed7-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Sprint Quiz: Comparing the Cases**`,
       exercise: {
         questions: [
           {
-            prompt: "Year of *United States v. Lopez* — Rehnquist Court 5-4 struck Gun-Free School Zones Act as first Commerce Clause limit since 1937.",
-            answer: '1995',
-            acceptableAnswers: ['1995'],
-            hint: 'Same year as the Unfunded Mandates Reform Act and the Republican Contract with America Congress.'
+            prompt: "In McCulloch, the Court approved a power that the Constitution does not list but that helps carry out listed ones. This is an ___ power.",
+            answer: "implied",
+            acceptableAnswers: ["implied", "Implied", "implied power"],
+            hint: "It comes from the Necessary and Proper Clause."
+          },
+          {
+            prompt: "In Lopez, the Court said the activity Congress tried to regulate was not ___ in nature.",
+            answer: "economic",
+            acceptableAnswers: ["economic", "Economic", "commercial", "commerce"],
+            hint: "Think about what the Commerce Clause covers."
           }
         ]
       }
@@ -134,46 +108,39 @@ If the exam uses one of these, the question supplies the facts and holding.
       id: 'govfed7-content-3',
       type: 'text' as const,
       content: `
-## Sprint Terms
+## Terms to Know
 
-| Term | Definition |
-|---|---|
-| **Federalism** | Constitutional division of sovereignty between national and sub-national governments |
-| **Unitary system** | All sovereign authority in national government (France, UK, Japan) |
-| **Confederal system** | All sovereign authority in sub-national units (Articles 1781-89) |
-| **Enumerated powers** | Powers explicitly granted to federal government (Article I, § 8) |
-| **Implied powers** | Powers derived from Necessary and Proper Clause (McCulloch 1819) |
-| **Reserved powers** | Powers reserved to states by 10th Amendment |
-| **Concurrent powers** | Powers shared by federal and state governments (taxing, spending, courts) |
-| **Necessary and Proper Clause** | Article I, § 8, cl. 18 — "Elastic Clause" |
-| **Supremacy Clause** | Article VI, cl. 2 — federal law supreme over conflicting state law |
-| **10th Amendment** | Reserved-powers principle (1791) |
-| **14th Amendment** | Subjects states to federal individual-rights guarantees (1868) |
-| **Selective incorporation** | Bill of Rights → states via 14th Amendment Due Process |
-| **Commerce Clause** | Article I, § 8, cl. 3 — federal regulation of interstate/foreign commerce |
-| **Police power** | State authority to regulate health, safety, welfare, morals |
-| **Dual federalism** | "Layer cake" — distinct federal and state spheres (1789-1937) |
-| **Cooperative federalism** | "Marble cake" — intermingled federal and state authority (1937-69) |
-| **New federalism / devolution** | Conscious return of authority from federal to state (1969-present) |
-| **Coercive federalism** | Federal preemption + spending-clause coercion (modern overlay) |
-| **Categorical grant** | Federal \\$ for specific narrow purpose with extensive regulations |
-| **Block grant** | Federal \\$ for broad purpose with state discretion |
-| **Revenue sharing** | General federal \\$ with almost no restrictions — the least-used form of funding (EK 1.7.A.5.i) |
-| **Mandate (funded)** | Federal requirement on states with federal funds (Medicaid, SNAP, VRA) |
-| **Mandate (unfunded)** | Federal requirement on states without federal funds (NCLB testing, ADA, Real ID) |
-| **Preemption** | Federal statute displaces conflicting state statute |
-| **Devolution** | Transfer of authority from federal to state |
-| **Multiple access points** | Divided power gives stakeholders many places to influence policy (EK 1.9.A.1) |
-| **Federalist No. 39** | Madison: the Constitution is partly national, partly federal — required document (EK 1.7.A.1) |
-| **Conditions of aid** | Federal \\$ conditioned on state compliance (Dole 1987 — drinking age + highway \\$) |
-| **Crossover sanctions** | Failure to comply in one area triggers loss of funding in different area |
-| **Crosscutting requirements** | Federal regulations across all federal-grant programs (Title VI, Title IX, ADA) |
+**The kinds of power**
+
+- **Enumerated:** listed in the Constitution
+- **Implied:** inferred from the Necessary and Proper Clause
+- **Reserved:** left to the states by the Tenth Amendment
+- **Concurrent:** held by both levels
+
+**The history**
+
+- **Dual federalism:** separate jobs, the layer cake, until the 1930s
+- **Cooperative federalism:** shared programs, the marble cake, from the New Deal on
+- **Devolution:** returning power to the states
+
+**The tools**
+
+- **Categorical grant:** money for a narrow purpose with detailed rules
+- **Block grant:** money for a broad area with few rules
+- **Revenue sharing:** money with almost no rules
+- **Mandate:** a federal requirement on the states, called unfunded when no money comes with it
+- **Condition of aid:** something a state must do to keep its federal money
+- **Preemption:** valid federal law displacing state law
+
+**The effect**
+
+- **Multiple access points:** divided power gives people more places to influence policy
       `
     },
     {
       id: 'govfed7-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Required Cases & Doctrines** 🎯`,
+      content: `**Concept Check: The Fourteenth Amendment** 🎯`,
       exercise: {
         questions: [
           {
@@ -185,7 +152,7 @@ If the exam uses one of these, the question supplies the facts and holding.
               "Its enforcement clause let states veto federal civil rights laws, which the Court confirmed in Marbury v. Madison and McCulloch v. Maryland"
             ],
             correctAnswer: 0,
-            explanation: '14th Amendment (1868) most consequential federalism provision since original Constitution: § 1 = Citizenship (overruled Dred Scott 1857) + Due Process (basis for selective incorporation of most Bill of Rights to states throughout 20thC) + Equal Protection (Brown 1954, Loving 1967, Obergefell 2015). § 5 enforcement (CRA 1875, CRA 1964, VRA 1965, ADA 1990). Subjected states to federal individual-rights guarantees framers never imposed → modern "federalism BOUNDED by federal individual-rights protections."'
+            explanation: "The Fourteenth Amendment limits the states directly. Brown used the Equal Protection Clause to end school segregation, and McDonald used the Due Process Clause to apply the Second Amendment to the states. The Citizenship Clause reversed Dred Scott by making people born in the country citizens. The enforcement clause gives power to Congress, not a veto to the states."
           }
         ]
       }
@@ -193,65 +160,64 @@ If the exam uses one of these, the question supplies the facts and holding.
     {
       id: 'govfed7-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each required AP Gov SCOTUS case.**`,
+      content: `**Match each description to the case.**`,
       exercise: {
         dropdowns: [
           {
-            label: "The 1819 Marshall Court case establishing implied federal powers and federal supremacy over conflicting state action involving federal instrumentalities: ___",
-            options: ['McCulloch v. Maryland', 'United States v. Lopez', 'Gibbons v. Ogden', 'McDonald v. Chicago']
+            label: "A state may not tax a bank that Congress had the power to create: ___.",
+            options: ["McCulloch v. Maryland", "United States v. Lopez", "Brown v. Board of Education", "McDonald v. Chicago"]
           },
           {
-            label: "The 1995 Rehnquist Court case marking the first Commerce Clause limit on Congress since 1937 (Gun-Free School Zones Act unconstitutional): ___",
-            options: ['McCulloch v. Maryland', 'United States v. Lopez', 'Gibbons v. Ogden', 'McDonald v. Chicago']
+            label: "Congress may not use the commerce power to ban guns near schools: ___.",
+            options: ["McCulloch v. Maryland", "United States v. Lopez", "Brown v. Board of Education", "McDonald v. Chicago"]
           },
           {
-            label: "The 2010 case that incorporated the Second Amendment against the states through the 14th Amendment: ___",
-            options: ['McCulloch v. Maryland', 'United States v. Lopez', 'Gibbons v. Ogden', 'McDonald v. Chicago']
+            label: "The right to keep and bear arms applies to the states through the Fourteenth Amendment: ___.",
+            options: ["McCulloch v. Maryland", "United States v. Lopez", "Brown v. Board of Education", "McDonald v. Chicago"]
           }
         ],
-        correctAnswers: ['McCulloch v. Maryland', 'United States v. Lopez', 'McDonald v. Chicago'],
-        hint1: 'Marshall, 1819 — implied powers + supremacy.',
-        hint2: 'Rehnquist 5-4, 1995 — Gun-Free School Zones Act struck.',
-        hint3: 'Chicago handgun ban — selective incorporation of the 2nd Amendment.',
-        explanation: 'Required AP Gov federalism cases: McCulloch v. Maryland (1819, Marshall — implied powers + supremacy). United States v. Lopez (1995, Rehnquist 5-4 — first Commerce Clause limit since 1937). McDonald v. Chicago (2010 — Second Amendment incorporated against the states; the 14th Amendment binds states to national rights standards). Gibbons v. Ogden is a non-required commerce case.'
+        correctAnswers: ["McCulloch v. Maryland", "United States v. Lopez", "McDonald v. Chicago"],
+        hint1: "The dispute was over a national bank.",
+        hint2: "A high school student was charged under a federal law.",
+        hint3: "The case challenged a city handgun ban.",
+        explanation: "McCulloch rests on implied powers and the Supremacy Clause. Lopez limited the Commerce Clause. McDonald incorporated the Second Amendment against the states. Brown is about equal protection and school segregation. All four are required cases."
       }
     },
     {
       id: 'govfed7-content-4',
       type: 'text' as const,
       content: `
-## AP Free-Response Strategy
+## Free-Response Strategy
 
-> ⚡ Sample concept-application prompt structure:
-> *"In 1984 Congress passed the National Minimum Drinking Age Act, which withheld part of each state's federal highway funds unless the state raised its minimum drinking age to 21. Within a few years every state had complied. (A) Describe the power Congress used to influence state drinking-age laws. (B) Explain how this law illustrates the distribution of power between the national and state governments. (C) Explain how a state that opposed the law could respond."*
+**Practice prompt (concept application).** *In 1984 Congress passed the National Minimum Drinking Age Act. It withheld part of a state's highway funds unless the state set its drinking age at 21. Within a few years every state had complied.*
 
-**Approach:**
+*(A) Describe the power Congress used. (B) Explain how the law shows the relationship between the national government and the states. (C) Explain what a state that opposed the law could do.*
 
-| Part | What to do |
-|---|---|
-| **(A) Describe the power** | Congress used its SPENDING power — a CONDITION attached to federal grant money — rather than a direct command, because setting a drinking age is a power reserved to the states (10th Amendment, EK 1.7.A.3). This is national funding used to steer state policy (EK 1.7.A.5) |
-| **(B) Explain the distribution of power** | Federalism shares power between levels (EK 1.7.A.1), but federal money lets the national government shape policy in areas it cannot regulate directly; because states depend on that money, the balance shifts toward the national government even over reserved powers. States still had to ACT — national policy depended on state cooperation (EK 1.9.A.2) |
-| **(C) Explain a state response** | A state could refuse the funds and keep its own drinking age; sue (South Dakota did, and the Court upheld the condition in 1987); or use other ACCESS POINTS (EK 1.9.A.1) — lobbying its congressional delegation, joining with other governors to push for fewer strings or block-grant flexibility |
+**(A)** Congress used its spending power. It attached a condition to grant money because it could not simply set a drinking age, which is a reserved power.
 
-> 🔑 Key takeaway: The balance between national and state power has shifted over time. The weak Articles of Confederation led to a stronger Constitution; *McCulloch* (1819) read national power broadly through the Necessary and Proper Clause; the New Deal and cooperative federalism expanded the national role; and *Lopez* (1995) set limits on the Commerce Clause. Grants and mandates let Congress shape state policy without direct commands, and the debate over the right balance continues.
+**(B)** Power is shared. Congress influenced state policy through money, but each state legislature still had to change its own law. Because states rely on highway funds, the balance tilted toward the national government.
+
+**(C)** A state could refuse the money and keep its own drinking age. It could sue, as South Dakota did, although the Court upheld the condition in 1987. Or it could lobby Congress for a grant with fewer strings.
+
+Each answer names a concept and then ties it to a fact in the scenario. Naming the concept alone does not earn the *explain* points.
       `
     },
     {
       id: 'govfed7-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Required Cases & Doctrines** 🎯`,
+      content: `**Concept Check: McCulloch and Lopez** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Which best contrasts the AP Gov required federalism cases *McCulloch v. Maryland* (1819) and *United States v. Lopez* (1995)?",
+            question: "Which statement correctly compares *McCulloch v. Maryland* and *United States v. Lopez*?",
             options: [
-              "McCulloch read implied federal powers broadly and barred state taxation of the bank, while Lopez held that gun possession near schools fell outside the commerce power",
-              "McCulloch limited Congress to its enumerated powers, while Lopez expanded the commerce power to cover gun possession near schools",
-              "McCulloch let Maryland tax the national bank, while Lopez barred states from regulating firearms near schools",
-              "McCulloch and Lopez both upheld federal statutes, treating the Necessary and Proper Clause as a limit on state power"
+              "McCulloch approved a use of implied power, while Lopez found a law outside the commerce power",
+              "McCulloch limited Congress to listed powers, while Lopez widened the commerce power",
+              "McCulloch let Maryland tax the national bank, while Lopez barred states from regulating guns",
+              "McCulloch and Lopez both upheld federal laws against claims of state authority"
             ],
             correctAnswer: 0,
-            explanation: 'McCulloch (1819, Marshall) = foundational pro-federal-authority: Necessary and Proper authorized Bank ("all means appropriate, plainly adapted") + Supremacy prevented MD tax ("power to tax is power to destroy"). Lopez (1995, Rehnquist 5-4) = modern revival anchor: struck Gun-Free School Zones Act 1990 as exceeding Commerce Clause — possession in school zone NOT commerce + no substantial effect + state police-power domain. FIRST Commerce Clause limit since 1937. Together frame federal authority arc — expansion 1819-1995 + partial limit 1995-present.'
+            explanation: "McCulloch allowed Congress to create a bank as a means to its listed powers, so national power grew. Lopez struck down the Gun-Free School Zones Act because having a gun near a school is not economic activity, so state authority was protected. The Court did not let Maryland tax the bank, and only McCulloch upheld a federal law."
           }
         ]
       }
@@ -259,22 +225,22 @@ If the exam uses one of these, the question supplies the facts and holding.
     {
       id: 'govfed7-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Free-Response Excellence**`,
+      content: `**Applied AP Practice: Free Response**`,
       exercise: {
         questions: [
           {
-            question: "AP concept-application prompt: \"In 2012, the Supreme Court decided NFIB v. Sebelius, upholding the ACA individual mandate as a tax but holding that the ACA Medicaid expansion was unconstitutionally coercive. (A) Identify the constitutional principle at issue regarding the Medicaid expansion. (B) Explain how the decision limits Congress\'s spending power. (C) Explain how state governments might respond.\" Which response best demonstrates the AP standard?",
-              options: [
-                "Spending conditions may not be coercive, so Congress could not pull all existing Medicaid funds and states were free to decline the expansion",
-                "The commerce power covers health care, so no condition is coercive and Congress could require states to expand Medicaid and penalize state officials who refused",
-                "Conditions on federal spending are never reviewable by courts, so states must accept every condition attached to federal money and cannot decline the expansion",
-                "The Tenth Amendment bars all federal health spending, so states must now fund Medicaid on their own"
-              ],
-              correctAnswer: 0,
-              explanation: 'The Medicaid ruling rests on the Spending Clause and the Tenth Amendment: conditions on federal money must not be so coercive that states have no real choice, the test that grew out of South Dakota v. Dole (1987). Threatening every existing Medicaid dollar was coercive, so Congress could offer the expansion but not punish refusal, and many states initially opted out before others later joined.'
+            question: "In *NFIB v. Sebelius* (2012), the Supreme Court considered a law that would have taken away all of a state's existing Medicaid money if the state refused to expand the program. The Court held that this part of the law was unconstitutional. Which statement best explains the effect of the decision on federalism?",
+            options: [
+              "Spending conditions may not be coercive, so Congress could not pull all existing Medicaid funds and states were free to decline the expansion",
+              "The commerce power covers health care, so no condition is coercive and Congress could require states to expand Medicaid and penalize state officials who refused",
+              "Conditions on federal spending are never reviewable by courts, so states must accept every condition attached to federal money and cannot decline the expansion",
+              "The Tenth Amendment bars all federal health spending, so states must now fund Medicaid on their own"
+            ],
+            correctAnswer: 0,
+            explanation: "Congress may attach conditions to money, but the states must have a real choice. Losing every Medicaid dollar left them none, so the Court treated the threat as force. Expansion became optional, and some states declined. The decision did not free Congress from limits, did not stop courts from reviewing conditions and did not end federal health spending."
           },
           {
-            question: "AP argumentative essay: Construct an alternative-perspective response to the prompt \"Develop an argument that explains whether modern federalism does or does not adequately balance federal and state authority.\" What is the strongest counter to a thesis that modern federalism INADEQUATELY balances federal and state authority?",
+            question: "Argument essay prompt: \"Develop an argument about whether modern federalism balances national and state power well.\" A student argues that it does not. Which opposing view should the student be ready to answer?",
             options: [
               "Modern federalism is adequately balanced, since cases like Lopez and Morrison limit federal power while incorporation protects rights nationwide",
               "Modern federalism is adequately balanced, since the states now hold most powers they had under the Articles of Confederation",
@@ -282,7 +248,7 @@ If the exam uses one of these, the question supplies the facts and holding.
               "Modern federalism is adequately balanced, since the Supreme Court has stopped deciding federalism cases and left every dispute to negotiation between governors and Congress"
             ],
             correctAnswer: 0,
-            explanation: 'Strongest alternative: modern federalism ADEQUATELY balances: (1) modern revival doctrinal limits (Lopez 1995 + Morrison 2000 + NFIB 2012) = most significant since 1937; (2) Dobbs 2022 returned abortion to states; (3) 14th Amendment properly bounds state authority where threatens liberty (federalism without bounds = state-level rights violations); (4) federal grants ~30% state/local revenue VOLUNTARY (some declined ACA Medicaid); (5) dual sovereignty operates vigorously (both tax/regulate/adjudicate). Workable federalism even if imperfect.'
+            explanation: "The best opposing view is accurate and directly challenges the thesis. Lopez limited the commerce power, and incorporation protects rights in every state, so a reader could say the balance works. The states do not have the powers they held under the Articles, Congress may not simply command state legislatures, and the Court continues to decide federalism cases."
           }
         ]
       }

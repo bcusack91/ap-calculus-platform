@@ -7,116 +7,62 @@ export const govPartiesInterestGroupsPart1Data = {
       content: `
 # 🤝 Political Parties & Interest Groups
 
-**Part 1 of 7 — Core Concepts**
+**Part 1 of 7: Core Concepts**
 
 ---
 
 | Section |
 |---|
-| Political parties — definition (organized groups seeking POWER through ELECTIONS); 5 functions (recruitment + nomination + platform + organization + GOTV); contrast with INTEREST GROUPS (seek INFLUENCE not power) |
-| TWO-PARTY SYSTEM in US — Duverger's Law (1951; single-member plurality favors 2 parties); Republican (1854-) + Democratic (1828-); third parties usually FAIL but can SHIFT major party policies (Perot 1992; Wallace 1968; Anderson 1980; Nader 2000) |
-| Major party HISTORY: 1st Federalists vs Democratic-Republicans (1790s) → 2nd Democrats vs Whigs (1828-1850s) → 3rd Republicans vs Democrats (1854-) → MAJOR REALIGNMENTS (1860 + 1896 + 1932 + the post-1960s South; debate over 2016-2024) |
-| Interest groups — categories (ECONOMIC: business + labor + professional + agriculture; PUBLIC INTEREST: environmental + civil rights + good government; SINGLE-ISSUE: NRA + AARP + Sierra Club; IDEOLOGICAL: liberal/conservative; FOREIGN POLICY: AIPAC) |
-| FREE RIDER PROBLEM (Mancur Olson 1965 The Logic of Collective Action) — large groups struggle because individuals benefit without contributing; PIG explanation; SELECTIVE BENEFITS solve free rider problem |
+| Parties and interest groups compared |
+| Why there are only two major parties |
+| What third parties accomplish |
+| Types of interest groups and the free-rider problem |
 
-> 🔑 Key idea: Political parties and interest groups both link citizens to government, but they want different things. A party is an organized group that tries to win elections so it can gain power and control government; to do that it recruits candidates, nominates them, writes a platform, builds an organization and mobilizes voters. An interest group seeks influence over policy without running its own candidates. The United States has a two-party system largely because of its election rules: single-member, winner-take-all districts reward only the top finisher, so minor parties rarely win seats (Duverger's Law), although they can push a major party to adopt their issues. The two major parties have changed through several party systems and realignments. Interest groups come in several types (economic, public interest, single-issue, ideological, foreign policy), and large groups must overcome the free-rider problem.
+> 🔑 Key idea: Both parties and interest groups connect people to government. A party tries to *win* elections and run the government. An interest group tries to *influence* whoever wins.
       `
-    },
-    {
-      id: 'govparti1-check-1',
-      type: 'multiple-choice' as const,
-      content: `**Quick check: parties and interest groups**`,
-      exercise: {
-        questions: [
-          {
-            question: "According to the overview, what is the key difference between political parties and interest groups?",
-            options: [
-                "Interest groups nominate candidates, while parties lobby officials between elections",
-                "Only parties may legally spend money to support candidates for federal office",
-                "Parties operate only nationally, and interest groups operate only in the states",
-                "Parties seek power by winning elections; interest groups seek to influence policy"
-            ],
-            correctAnswer: 3,
-            explanation: "The overview defines parties as organized groups seeking POWER through ELECTIONS, while interest groups seek INFLUENCE on policy without seeking power directly. Parties, not interest groups, nominate candidates; both work at national and state levels; and interest groups also spend money in elections, for example through PACs."
-          }
-        ]
-      }
     },
     {
       id: 'govparti1-content',
       type: 'text' as const,
       content: `
-## What Is a Political Party?
+## Parties and Interest Groups Compared
 
-A **POLITICAL PARTY** is an ORGANIZED GROUP seeking POWER through ELECTIONS by:
+Parties and interest groups are both **linkage institutions**, channels that carry people's preferences to policymakers. They do it in different ways.
 
-1. **RECRUITMENT** — finding + recruiting candidates for office
-2. **NOMINATION** — choosing nominees via primaries + caucuses + conventions
-3. **PLATFORM** — creating policy positions + party platform
-4. **ORGANIZATION** — state parties + DNC/RNC + national committees + party infrastructure
-5. **GOTV** — getting out the vote on Election Day; voter mobilization + turnout operations
-
-### Parties vs Interest Groups
-
-| Feature | Parties | Interest Groups |
+| | Political party | Interest group |
 |---|---|---|
-| **GOAL** | Win ELECTIONS to gain POWER | Influence POLICY |
-| **APPROACH** | Run candidates under party label | Lobby + endorse + rate + GOTV |
-| **SCOPE** | Broad coalition + multiple issues | Often narrow + specific issues |
-| **STRUCTURE** | National + state + local + DNC/RNC | Organizational membership-based |
-| **ACCOUNTABILITY** | Voters can punish in elections | Members can leave; donors withdraw |
+| **Goal** | Win office and control government | Influence policy |
+| **Candidates** | Nominates them under its own name | Supports candidates but does not nominate them |
+| **Issues** | Takes positions on nearly everything | Usually focuses on one area |
 
-## Two-Party System
+## What Parties Do
 
-### Duverger's Law
+- **Recruit candidates** and help them run.
+- **Nominate** one candidate for each office.
+- **Write a platform**, the official statement of what the party stands for.
+- **Educate and mobilize voters**, for example by registering people and getting them to the polls.
+- **Manage campaigns**, including raising money and planning media strategy.
+- **Organize government.** In Congress, the majority party chooses the leaders and committee chairs.
 
-**Maurice Duverger (1951)** — French political scientist; theorized that ELECTORAL SYSTEM SHAPES PARTY SYSTEM:
-- **SINGLE-MEMBER PLURALITY** + **WINNER-TAKE-ALL** → favors TWO PARTIES (US, UK pre-2010)
-- **PROPORTIONAL REPRESENTATION** → favors MULTI-PARTY systems (Germany, Israel, Netherlands)
-- **MIXED SYSTEMS** → produce intermediate results (Mexico, NZ, Japan)
-
-### Why US Has Two Parties
-
-- **CONSTITUTIONAL DESIGN** — single-member House districts + Electoral College winner-take-all
-- **STATE LAWS** — ballot access requirements favor major parties
-- **CAMPAIGN FINANCE** — major parties have institutional advantages
-- **HISTORICAL PRECEDENT** — Republican + Democratic since 1854; voters habituated to choice
-- **WASTED VOTE** dynamic — voters reluctant to vote for third parties
-
-### Third Parties + Influence
-
-Despite two-party dominance, third parties have INFLUENCED American politics:
-
-| Year | Third Party | Vote % | Outcome |
-|---|---|---|---|
-| **1912** | Theodore Roosevelt's Bull Moose | 27.4% | Split GOP; Wilson won |
-| **1948** | Strom Thurmond Dixiecrats | 2.4% | Won 4 Deep South states |
-| **1968** | George Wallace American Independent | 13.5% | Won 5 Deep South states |
-| **1980** | John Anderson Independent | 6.6% | Showed center-right discontent |
-| **1992** | Ross Perot Reform | 18.9% | Influenced Clinton balanced budget |
-| **2000** | Ralph Nader Green | 2.7% | May have cost Gore Florida |
-| **2024** | RFK Jr. Independent (suspended) | <1% | Endorsed Trump |
-
-**THIRD PARTY ROLES** — (1) "SAFETY VALVE" for discontent; (2) ISSUE INTRODUCTION (Perot debt; Greens environment); (3) SPOILER potential (Nader 2000); (4) MAJOR PARTY ABSORPTION (Bull Moose Progressives mostly absorbed back into GOP)
+The last job is easy to forget. Parties matter after the election as well as before it.
       `
     },
     {
-      id: 'govparti1-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      id: 'govparti1-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: Parties and Interest Groups**`,
       exercise: {
         questions: [
           {
-            prompt: "Electoral system, used in many democracies, that gives parties seats in proportion to their share of the vote, unlike U.S. winner-take-all districts (EK 5.5.A.1).",
-            answer: 'proportional representation',
-            acceptableAnswers: ['proportional representation', 'Proportional representation', 'proportional', 'PR', 'proportional system'],
-            hint: 'Under it, a party winning 15% of the vote gets about 15% of the seats, so third parties survive.'
-          },
-          {
-            prompt: "1992 INDEPENDENT CANDIDATE (later Reform Party founder) won 18.9% popular vote highlighting BALANCED BUDGET concerns; influenced Clinton's deficit focus.",
-            answer: 'Ross Perot',
-            acceptableAnswers: ['Ross Perot', 'Perot', 'ross perot', 'PEROT', 'H. Ross Perot', 'Henry Ross Perot'],
-            hint: 'ROSS PEROT (1930-2019) — Texas billionaire (EDS founder); ran 1992 as INDEPENDENT (then Reform Party 1996); 1992 won 18.9% of popular vote (highest 3rd party since TR 1912 27.4%); zero electoral votes (uniformly spread); influenced Clinton balanced budget focus + deficit reduction; ran again 1996 as Reform Party (8.4%); famous for "giant sucking sound" criticism of NAFTA; demonstrated that 3rd parties can shift major party policies even without winning electoral votes.'
+            question: "What is the key difference between political parties and interest groups?",
+            options: [
+              "Interest groups nominate candidates, while parties lobby officials between elections",
+              "Only parties may legally spend money to support candidates for federal office",
+              "Parties operate only nationally, and interest groups operate only in the states",
+              "Parties seek power by winning elections; interest groups seek to influence policy"
+            ],
+            correctAnswer: 3,
+            explanation: "A party puts its own candidates on the ballot and tries to run the government. An interest group tries to affect policy no matter who wins. Interest groups also spend money in elections, and both kinds of organization work at the national and state levels."
           }
         ]
       }
@@ -124,19 +70,19 @@ Despite two-party dominance, third parties have INFLUENCED American politics:
     {
       id: 'govparti1-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**Applied AP Practice: Party Functions**`,
       exercise: {
         questions: [
           {
-            question: "An AP FRQ asks students to ANALYZE the FUNCTIONS of POLITICAL PARTIES in American democracy. Which response BEST CAPTURES the 5 KEY FUNCTIONS + EVIDENCE from MODERN American politics?",
+            question: "In March a party chairwoman persuades a popular mayor to run for Congress. In October the party sends volunteers to drive supporters to the polls. Which two party functions does this show?",
             options: [
-              "It explains recruitment, nomination, platform building, organizing and mobilizing voters, with examples like the Hill committees, primaries and party GOTV drives.",
-              "It lists lobbying, judicial review, rulemaking, treaty negotiation and law enforcement as party functions, citing a DNC power to veto bills in Congress.",
-              "It explains that parties only raise money for candidates, since primaries, platforms and voter outreach are now run entirely by the FEC.",
-              "It describes party history from Jefferson to Jackson in detail, with names and dates, but never identifies functions or modern evidence.",
+              "Candidate recruitment and voter mobilization",
+              "Platform writing and committee leadership",
+              "Candidate nomination and amicus briefs",
+              "Voter education and judicial appointments"
             ],
             correctAnswer: 0,
-            explanation: "A strong response names the five functions and ties each to modern evidence. Parties recruit candidates (the Hill committees such as the DCCC and NRCC look for strong challengers), nominate them through primaries, caucuses and conventions, write a platform at the national convention, organize at the national, state and local levels, and mobilize voters with get-out-the-vote drives built on voter files. The response listing lobbying, judicial review and rulemaking confuses parties with interest groups and the branches, and the DNC has no veto over bills. Parties do far more than raise money, and the FEC enforces campaign finance law rather than running primaries. A history of names and dates with no functions or modern evidence misses the prompt."
+            explanation: "Persuading the mayor to run is recruitment. Driving supporters to the polls is mobilization. The scenario does not mention a platform or leadership in Congress. The mayor still has to win the nomination, and amicus briefs and court appointments are not party functions."
           }
         ]
       }
@@ -145,50 +91,63 @@ Despite two-party dominance, third parties have INFLUENCED American politics:
       id: 'govparti1-content-2',
       type: 'text' as const,
       content: `
-## Major Party History
+## Why Only Two Major Parties?
 
-### 1st Party System (1790s-1820s)
+Imagine an election for a legislature with 100 seats. The Green Party wins 15 percent of the vote in every district.
 
-- **FEDERALISTS** (Hamilton + Adams) — strong central government + pro-British + commercial elite + New England base
-- **DEMOCRATIC-REPUBLICANS** (Jefferson + Madison) — states' rights + pro-French + agrarian + South/West base
-- **CRITICAL ELECTIONS** — 1796 Adams win + 1800 Jefferson win
-- **ERA OF GOOD FEELINGS** (1817-1825) — Federalists collapsed after War of 1812 + Hartford Convention (treason associations)
-- **CRITICAL DECISION** — 1824 Adams won via House (corrupt bargain claim by Jackson)
+- Under **proportional representation**, used in many democracies, a party gets seats in proportion to its votes. The Greens would win about 15 seats.
+- The United States mostly uses **single-member districts** with **winner-take-all** rules. Each district elects one person, and the candidate with the most votes wins. The Greens came first nowhere, so they would win zero seats.
 
-### 2nd Party System (1828-1850s)
+Voters learn from this. Many who like a small party vote for a major one, because they do not want to "waste" their vote. The Electoral College has the same effect, since nearly every state gives all of its electors to one winner.
 
-- **DEMOCRATS** (Jackson + Van Buren) — Jacksonian Democracy + populist + spoils system + states' rights + South/frontier base
-- **WHIGS** (Clay + Webster + later Lincoln) — pro-Bank + tariffs + internal improvements + Northern + commercial
-- **CRITICAL ELECTIONS** — 1828 Jackson + 1840 Harrison (only Whig win) + 1844 Polk + 1848 Taylor
-- **WHIG COLLAPSE** — over slavery (1850s); Republicans replaced
+Other barriers add to the problem. States require many signatures to get on the ballot, and small parties have trouble raising money and getting into debates.
 
-### 3rd Party System (1854-1896) and Later Realignments (Democrats vs Republicans to the present)
+## What Third Parties Accomplish
 
-- **REPUBLICANS** founded 1854 (anti-slavery; absorbed Whigs + Free Soilers + Liberty Party)
-- **DEMOCRATS** continued (split into Northern + Southern wings 1860 over slavery)
-- **1860 LINCOLN** — Republicans won; Civil War coalition
-- **1896 MCKINLEY** — GOP industrial era ascendancy
-- **1932 FDR** — New Deal Democratic coalition (urban workers + Catholics + Jews + Black Americans + Southern whites + farmers + intellectuals + labor)
-- **1968 NIXON** — Sun Belt + Southern Strategy realignment; GOP coalition shift
-- **2016-2024** — Republicans gained among non-college voters of all races; scholars debate whether this is a realignment in V.O. Key's sense (1955) or a gradual shift of the kind David Mayhew (2002) argues is more typical
+Third parties rarely win, but they can matter in two ways.
+
+**They raise issues.** In 1992 Ross Perot, a Texas businessman running as an independent, won almost 19 percent of the popular vote by talking about the federal deficit. He won no electoral votes. Both major parties then paid more attention to balancing the budget. This is also a barrier to third parties: once a major party adopts the idea, voters have less reason to support the small party.
+
+**They can change who wins.** In 1912 former President Theodore Roosevelt ran as a Progressive and split the Republican vote, which helped Democrat Woodrow Wilson win.
       `
+    },
+    {
+      id: 'govparti1-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint Quiz: Electoral Rules**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "In Country X, a party that wins 20 percent of the vote receives about 20 percent of the seats in the legislature. Country X uses ___ representation.",
+            answer: "proportional",
+            acceptableAnswers: ["proportional", "Proportional", "proportional representation", "Proportional representation"],
+            hint: "The seats are in proportion to the votes."
+          },
+          {
+            prompt: "In 1992 an independent candidate won almost 19 percent of the vote by focusing on the deficit. Who was he?",
+            answer: "Ross Perot",
+            acceptableAnswers: ["Ross Perot", "Perot", "ross perot", "H. Ross Perot"],
+            hint: "He was a businessman from Texas."
+          }
+        ]
+      }
     },
     {
       id: 'govparti1-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept Check: Third Parties** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Why do winner-take-all, single-member districts make it hard for third parties to win seats in the United States?",
+            question: "A third party wins 18 percent of the vote in every House district and wins no seats. Which feature of U.S. elections explains this?",
             options: [
-              "A party must finish first to win anything, so minor-party votes earn no seats",
-              "Third parties are barred by the Constitution from holding seats in Congress or the Electoral College",
-              "Proportional representation gives seats only to parties that win at least half the vote nationwide",
-              "Federal law requires every candidate to be nominated by either the Democratic or Republican Party",
+              "Single-member districts with winner-take-all rules, because only first place earns a seat",
+              "Proportional representation, because seats are given out according to each party's votes",
+              "Federal law, because only the two major parties may have candidates on House ballots",
+              "The Constitution, because it requires a party to win half of the national vote for a seat"
             ],
             correctAnswer: 0,
-            explanation: 'EK 5.5.A.1: in comparison to proportional systems, WINNER-TAKE-ALL voting districts serve as a structural barrier to third-party and independent candidates — only the top finisher wins, so a party with 15% everywhere can win nothing, and voters avoid "wasting" votes. (Political scientists call this pattern Duverger\'s Law.) The Constitution does not bar third parties, proportional representation awards seats in proportion to vote share, and no law limits nominations to the two major parties.'
+            explanation: "In a winner-take-all district, second place earns nothing, so a party with steady but limited support can win no seats at all. Under proportional representation, 18 percent of the vote would earn about 18 percent of the seats. No federal law limits the ballot to two parties, and the Constitution does not mention parties."
           }
         ]
       }
@@ -197,84 +156,56 @@ Despite two-party dominance, third parties have INFLUENCED American politics:
       id: 'govparti1-content-3',
       type: 'text' as const,
       content: `
-## Interest Group Categories
+## Types of Interest Groups
 
-### Economic Interest Groups
+| Type | What it wants | Examples |
+|---|---|---|
+| **Economic** | Benefits for an industry, a profession or workers | U.S. Chamber of Commerce, AFL-CIO, American Medical Association, National Association of Wheat Growers |
+| **Public interest** | A benefit for people in general | Sierra Club, League of Women Voters |
+| **Single-issue** | One cause | National Rifle Association, National Right to Life |
 
-| Category | Major Examples |
-|---|---|
-| **BUSINESS** | US Chamber of Commerce, NFIB, NAM, Business Roundtable, AHIP, PhRMA, API |
-| **LABOR** | AFL-CIO (union of unions), SEIU, UAW, Teamsters, NEA + AFT (teachers) |
-| **PROFESSIONAL** | AMA (doctors), ABA (lawyers), AICPA (accountants), engineers |
-| **AGRICULTURE** | Farm Bureau, National Farmers Union, commodity groups (NCBA cattle; AFBF wheat) |
+Some groups cross these lines. AARP works for Americans over 50 and also sells services to its members.
 
-### Public Interest Groups
+## The Free-Rider Problem
 
-| Category | Major Examples |
-|---|---|
-| **ENVIRONMENTAL** | Sierra Club, NRDC, EDF, LCV, Greenpeace, Audubon |
-| **CIVIL RIGHTS** | NAACP, ACLU, La Raza/UnidosUS, Asian Americans Advancing Justice |
-| **GOOD GOVERNMENT** | Common Cause, League of Women Voters, Public Citizen |
-| **CONSUMER** | Consumer Federation, Consumer Reports |
+Suppose an environmental group wins a law that cleans up the air. Everyone breathes it, including people who never gave the group a dollar. So why join?
 
-### Single-Issue Groups
+Someone who enjoys the benefit without helping to pay for it is a **free rider**. The problem is worst for large groups that seek benefits for everyone.
 
-| Issue | Major Examples |
-|---|---|
-| **GUN RIGHTS/CONTROL** | NRA + Gun Owners of America vs Brady Campaign + Everytown |
-| **ABORTION** | NRLC + SBA Pro-Life vs Planned Parenthood + NARAL + EMILY's List |
-| **SENIORS** | AARP (~38M members; one of largest interest groups) |
-| **VETERANS** | American Legion, VFW, IAVA |
-
-### Ideological Groups
-
-| Ideology | Major Examples |
-|---|---|
-| **LIBERAL/PROGRESSIVE** | ADA (Americans for Democratic Action), MoveOn, Indivisible, Working Families |
-| **CONSERVATIVE** | Heritage Foundation, AFP (Americans for Prosperity, Koch), Club for Growth, FRC (Family Research Council) |
-| **LIBERTARIAN** | Cato Institute, Reason Foundation |
-
-### Foreign Policy Groups
-
-| Focus | Major Examples |
-|---|---|
-| **ISRAEL** | AIPAC + JINSA + ZOA |
-| **CUBA** | Cuban American National Foundation |
-| **CHINA** | US-China Business Council vs human rights groups |
-| **EU** | European-American Business Council |
-
-## Free Rider Problem + Mancur Olson
-
-**MANCUR OLSON (1965) — The Logic of Collective Action** — landmark text on collective action problem:
-
-- **CENTRAL INSIGHT** — large groups struggle to organize because individuals can BENEFIT FROM PUBLIC GOODS WITHOUT CONTRIBUTING
-- **EXAMPLE** — environmental policy benefits everyone; why pay Sierra Club dues when you'll benefit anyway?
-- **SMALL GROUPS** organize more easily — each member's contribution makes more difference; shirking more visible
-
-### Solutions to Free Rider Problem
-
-- **SELECTIVE BENEFITS** — exclusive benefits only members get
-  - **AARP magazine + travel discounts + insurance**
-  - **AAA roadside service + maps + insurance**
-  - **Farm Bureau insurance + market services**
-  - **Sierra Club outings + magazine + recreation**
-  - **NRA insurance + magazine + range access**
-- **SOCIAL SOLIDARITY** — friendships + community + sense of belonging
-- **PURPOSIVE BENEFITS** — ideological satisfaction; "doing the right thing"
-- **COERCION** — closed shops + union dues (now limited by Janus v. AFSCME 2018)
+Groups fight back with **selective benefits**, which are available only to members. AARP offers travel discounts, insurance plans and a magazine. A professional association may offer training or a journal. People may join for the discount, and the group gains members, money and influence.
       `
+    },
+    {
+      id: 'govparti1-check-freerider',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: Free Riders**`,
+      exercise: {
+        questions: [
+          {
+            question: "Which person is a free rider?",
+            options: [
+              "A worker who gets a raise won by a union but does not pay to support the union",
+              "A donor who gives money to a group but does not attend any of its meetings",
+              "A member who joins a group only to receive its magazine and travel discounts",
+              "A voter who supports a group's goals and pays dues to it every single month"
+            ],
+            correctAnswer: 0,
+            explanation: "The worker receives the benefit without helping to pay for it. The donor and the monthly member both contribute. The person who joins for discounts is responding to selective benefits, and by paying dues that person is helping the group."
+          }
+        ]
+      }
     },
     {
       id: 'govparti1-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz: Why People Join**`,
       exercise: {
         questions: [
           {
-            prompt: "POLITICAL ECONOMIST whose 1965 book THE LOGIC OF COLLECTIVE ACTION explains FREE RIDER PROBLEM in INTEREST GROUPS.",
-            answer: 'Mancur Olson',
-            acceptableAnswers: ['Mancur Olson', 'Olson', 'mancur olson', 'M. Olson', 'OLSON', 'Mancur Olson Jr.'],
-            hint: 'MANCUR OLSON (1932-1998) — American political economist; THE LOGIC OF COLLECTIVE ACTION (1965) explains FREE RIDER PROBLEM; central insight: large groups struggle to organize because individuals can BENEFIT FROM PUBLIC GOODS WITHOUT CONTRIBUTING; small groups organize more easily; SOLUTIONS — SELECTIVE BENEFITS (AARP magazine + travel discounts; AAA roadside service; Farm Bureau insurance; Sierra Club outings; NRA insurance) + SOCIAL SOLIDARITY + PURPOSIVE BENEFITS + COERCION (limited by Janus v. AFSCME 2018); foundational text for political science.'
+            prompt: "A group gives insurance discounts only to people who pay dues. The group is using ___ benefits to attract members.",
+            answer: "selective",
+            acceptableAnswers: ["selective", "Selective", "selective benefits"],
+            hint: "Only selected people, the members, can get them."
           }
         ]
       }
@@ -282,43 +213,62 @@ Despite two-party dominance, third parties have INFLUENCED American politics:
     {
       id: 'govparti1-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each INTEREST GROUP CATEGORY to its EXAMPLES.**`,
+      content: `**Match each group to its type.**`,
       exercise: {
         dropdowns: [
           {
-            label: "ECONOMIC — BUSINESS interest groups: _______:",
-            options: ['US Chamber of Commerce + NFIB + NAM + Business Roundtable + AHIP + PhRMA + API', 'AFL-CIO + SEIU + UAW + Teamsters + NEA + AFT (teachers)', 'Sierra Club + NRDC + EDF + LCV + Greenpeace + Audubon', 'NAACP + ACLU + La Raza/UnidosUS + Asian Americans Advancing Justice', 'AARP (~38M members) + American Legion + VFW + IAVA']
+            label: "A national organization of car makers asks for lower taxes on factories: ___.",
+            options: ["economic", "public interest", "single-issue"]
           },
           {
-            label: "MEMBERSHIP — SENIOR + VETERANS groups: _______:",
-            options: ['US Chamber of Commerce + NFIB + NAM + Business Roundtable + AHIP + PhRMA + API', 'AFL-CIO + SEIU + UAW + Teamsters + NEA + AFT (teachers)', 'Sierra Club + NRDC + EDF + LCV + Greenpeace + Audubon', 'NAACP + ACLU + La Raza/UnidosUS + Asian Americans Advancing Justice', 'AARP (~38M members) + American Legion + VFW + IAVA']
+            label: "An organization works for cleaner rivers that anyone may use: ___.",
+            options: ["economic", "public interest", "single-issue"]
+          },
+          {
+            label: "An organization works only on one question, gun rights: ___.",
+            options: ["economic", "public interest", "single-issue"]
           }
         ],
-        correctAnswers: ['US Chamber of Commerce + NFIB + NAM + Business Roundtable + AHIP + PhRMA + API', 'AARP (~38M members) + American Legion + VFW + IAVA'],
-        hint1: 'BUSINESS INTEREST GROUPS — US Chamber of Commerce (largest business federation; ~3M businesses); NFIB (National Federation of Independent Business; small business focus); NAM (National Association of Manufacturers); Business Roundtable (CEOs of major corporations); AHIP (insurance); PhRMA (pharmaceutical); API (American Petroleum Institute oil + gas); central to lobbying + campaign finance; Republican-leaning historically though split on some issues.',
-        hint2: 'AARP (formerly American Association of Retired Persons; ~38M members; one of LARGEST interest groups; powerful voice on Social Security + Medicare); American Legion (founded 1919; one of the largest veterans groups); VFW (Veterans of Foreign Wars; ~1.5M members); IAVA (Iraq + Afghanistan Veterans of America); single-issue/membership groups; AARP especially powerful in retirement policy debates.'
+        correctAnswers: ["economic", "public interest", "single-issue"],
+        hint1: "The benefit goes to one industry.",
+        hint2: "The benefit goes to people in general.",
+        hint3: "The group cares about one cause.",
+        explanation: "A group that seeks gains for an industry is economic. A group whose goal would benefit everyone is a public interest group. A group that puts all of its effort into one cause is a single-issue group."
       }
     },
     {
       id: 'govparti1-content-4',
       type: 'text' as const,
       content: `
-> 🔑 Key takeaway: Parties seek power by winning elections; interest groups seek influence over policy. Winner-take-all, single-member districts make it hard for third parties to win seats, so their main effect is to pressure the major parties, as Ross Perot's 1992 campaign did on the deficit. Democrats and Republicans have competed since the 1850s, but each party's coalition has shifted in realignments such as 1860, 1896, 1932 and the gradual move of the South after the 1960s. Interest groups differ in whom they represent, and the hardest to organize are large groups seeking public goods, because people can enjoy the benefits without paying. Mancur Olson showed that groups overcome this free-rider problem with selective benefits (such as AARP discounts), along with social and purposive rewards.
+## Putting It Together
+
+| Question | Party | Interest group |
+|---|---|---|
+| How does it succeed? | Its candidates win | Its policy passes |
+| What is its biggest structural problem? | Holding together a broad coalition | Free riders |
+| How do election rules affect it? | Winner-take-all rules favor two big parties | It can work with either party |
+
+Be ready for questions that describe an organization and ask which it is. The quickest test is whether it puts its own name on the ballot.
       `
     },
     {
-      id: 'govparti1-dropdown-2',
-      type: 'dropdown-select' as const,
-      content: `**Match each INTEREST GROUP CATEGORY to its EXAMPLES.**`,
+      id: 'govparti1-check-last',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: Party or Group?**`,
       exercise: {
-        dropdowns: [
+        questions: [
           {
-            label: "PUBLIC INTEREST — ENVIRONMENTAL groups: _______:",
-            options: ['US Chamber of Commerce + NFIB + NAM + Business Roundtable + AHIP + PhRMA + API', 'AFL-CIO + SEIU + UAW + Teamsters + NEA + AFT (teachers)', 'Sierra Club + NRDC + EDF + LCV + Greenpeace + Audubon', 'NAACP + ACLU + La Raza/UnidosUS + Asian Americans Advancing Justice', 'AARP (~38M members) + American Legion + VFW + IAVA']
+            question: "An organization runs ads, endorses candidates from both parties and asks members to call senators. It never has candidates of its own. What is it?",
+            options: [
+              "An interest group, because it tries to influence officials and does not nominate anyone",
+              "A third party, because it supports candidates from both of the two major parties",
+              "A major party, because it runs ads and tries to affect the result of elections",
+              "A linkage institution only, because it is not a party or an interest group"
+            ],
+            correctAnswer: 0,
+            explanation: "The organization influences elections and policy, but no one runs under its name, so it is an interest group. Third parties nominate their own candidates. Interest groups are one kind of linkage institution, so the last choice leaves out the correct label."
           }
-        ],
-        correctAnswers: ['Sierra Club + NRDC + EDF + LCV + Greenpeace + Audubon'],
-        hint1: 'ENVIRONMENTAL GROUPS — Sierra Club (founded 1892 by John Muir; ~3.5M members); NRDC (Natural Resources Defense Council; legal advocacy); EDF (Environmental Defense Fund); LCV (League of Conservation Voters; tracks votes + endorses); Greenpeace (international direct action); Audubon (bird + habitat focus); central to climate change lobbying + endorsements + GOTV; Democratic-leaning.'
+        ]
       }
     }
   ]

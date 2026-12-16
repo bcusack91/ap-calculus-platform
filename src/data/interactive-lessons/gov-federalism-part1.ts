@@ -7,19 +7,18 @@ export const govFederalismPart1Data = {
       content: `
 # 🏛️ Federalism
 
-**Part 1 of 7 — Core Concepts**
+**Part 1 of 7: Core Concepts**
 
 ---
 
 | Section |
 |---|
 | What is federalism? |
+| Where federalism lives in the Constitution |
+| Enumerated, implied, reserved and concurrent powers |
 | Federalist No. 39 (required document) |
-| Constitutional foundations of federalism |
-| Enumerated, reserved, and concurrent powers |
-| Why federalism matters in AP Gov |
 
-> 🔑 Key idea: Federalism is the constitutional division of sovereign authority between a national government and sub-national (state) governments: neither can abolish the other, both derive authority from the same constitutional source ('We the People'), and both act directly on individual citizens within their respective spheres.
+> 🔑 Key idea: Federalism divides power between a national government and state governments. Neither level can abolish the other, and both govern people directly. You pay federal and state taxes, and you must obey federal and state laws.
       `
     },
     {
@@ -28,43 +27,43 @@ export const govFederalismPart1Data = {
       content: `
 ## What Is Federalism?
 
-Federalism is one of three principal forms of constitutional organization for distributing political authority across territory:
+Every country has to decide how much power its regions get. There are three basic answers.
 
-| System | Description | Examples |
+| System | Who holds final authority | Examples |
 |---|---|---|
-| **Unitary** | All sovereign authority resides in the national government; sub-national units (provinces/departments) exist only by national delegation and can be abolished by the national legislature | France, UK, Japan, China |
-| **Confederal** | All sovereign authority resides in the sub-national units; the central government exists only by sub-national delegation and has no direct relationship with citizens | Articles of Confederation (1781-89), EU (partial), Switzerland 1291-1848 |
-| **Federal** | Sovereign authority is constitutionally divided between national and sub-national governments; both derive authority from the people; both act directly on individual citizens | United States, Germany, Canada, Australia, India, Brazil, Mexico |
+| **Unitary** | The national government. Regions have only the powers it gives them, and it can take those powers back. | France, Japan, United Kingdom |
+| **Confederal** | The member states. They lend limited powers to a weak center, which usually cannot tax or police individuals. | United States under the Articles of Confederation (1781 to 1789) |
+| **Federal** | Both. A constitution divides power between the two levels. | United States since 1789, Germany, Canada, India |
 
-## Constitutional Foundations of U.S. Federalism
+The United States tried a confederation first. Under the Articles, Congress could ask the states for money but could not tax anyone, so it could not pay its debts or raise an army to put down Shays' Rebellion. The framers wanted a stronger center without erasing the states. Federalism was the compromise.
 
-| Provision | Effect |
-|---|---|
-| **Article I, § 8** | Enumerated powers of Congress (taxing, borrowing, commerce, declare war, coin money, post offices, copyrights, naturalization, naval forces, militia, etc.) |
-| **Article I, § 8, cl. 18 (Necessary and Proper Clause)** | Implied powers — Congress may use any constitutional means "necessary and proper" to its enumerated ends |
-| **Article I, § 10** | Specific prohibitions on states (no treaties, no coining money, no impairing contracts, no taxing imports/exports without congressional consent, etc.) |
-| **Article IV** | Interstate relations — Full Faith and Credit Clause (§ 1), Privileges and Immunities Clause (§ 2), extradition, admission of new states (§ 3), Republican Form of Government Guarantee (§ 4) |
-| **Article VI cl. 2 (Supremacy Clause)** | Constitution + federal law + treaties = "supreme law of the land"; state judges bound notwithstanding state law to the contrary |
-| **10th Amendment (1791)** | "The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people" |
-| **14th Amendment (1868)** | Selective incorporation of Bill of Rights against states; Equal Protection Clause; § 5 enforcement power |
+## Where Federalism Lives in the Constitution
+
+The word "federalism" never appears in the Constitution. Instead, several clauses draw the line between the two levels.
+
+- **Article I, Section 8** lists the powers of Congress, such as taxing, coining money and declaring war.
+- **The Necessary and Proper Clause** (the last item in Section 8) lets Congress make laws needed to carry out its listed powers.
+- **The Supremacy Clause** (Article VI) makes the Constitution, and the federal laws and treaties made under it, the "supreme Law of the Land." A valid federal law beats a conflicting state law.
+- **The Tenth Amendment** says powers not given to the national government, and not denied to the states, "are reserved to the States respectively, or to the people."
+- **The Fourteenth Amendment** (1868) forbids states to deny any person due process or equal protection. It lets the national government protect people's rights against their own states.
       `
     },
     {
       id: 'govfed1-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — What Is Federalism?** 🎯`,
+      content: `**Concept Check: What Is Federalism?** 🎯`,
       exercise: {
         questions: [
           {
-            question: 'Which best contrasts federal, confederal, and unitary systems?',
+            question: "Which best contrasts federal, confederal, and unitary systems?",
             options: [
               "Federal systems divide power between levels that both govern citizens directly, confederal systems leave sovereignty with member states, and unitary systems concentrate it nationally",
-              'Federal systems concentrate sovereignty in the national government, confederal systems divide it between levels, and unitary systems leave it with the member states',
-              'Federal systems let member states leave at will, confederal systems forbid secession, and unitary systems let regional governments veto national laws',
+              "Federal systems concentrate sovereignty in the national government, confederal systems divide it between levels, and unitary systems leave it with the member states",
+              "Federal systems let member states leave at will, confederal systems forbid secession, and unitary systems let regional governments veto national laws",
               "Federal systems exist only in presidential democracies, confederal systems only in monarchies, and unitary systems only in parliamentary democracies"
             ],
             correctAnswer: 0,
-            explanation: 'Three systems: Federal = constitutional division of sovereignty + both act directly on citizens (US, Germany, Canada, Australia, India). Confederal = sovereignty in sub-national units; central exists by their delegation; no direct citizen relation (Articles 1781-89, partial EU). Unitary = sovereignty in national; sub-national exists by national delegation, can be abolished (France, UK, Japan, China).'
+            explanation: "In a federal system, a constitution splits power and both levels govern people directly. In a confederal system, such as the one under the Articles, the member states keep final authority. In a unitary system, the national government holds it and can change or remove regional powers. The label has nothing to do with whether a country has a president, a parliament or a monarch."
           }
         ]
       }
@@ -73,45 +72,42 @@ Federalism is one of three principal forms of constitutional organization for di
       id: 'govfed1-content-2',
       type: 'text' as const,
       content: `
-## Three Categories of Power
+## Sorting the Powers
 
-| Category | Definition | Examples |
+| Kind of power | What it means | Examples |
 |---|---|---|
-| **Enumerated (delegated)** | Powers explicitly granted to the federal government by the Constitution | Coin money; declare war; regulate interstate and foreign commerce; establish post offices; raise armies/navy; naturalization; copyrights/patents; admiralty; treaties |
-| **Implied** | Powers not enumerated but plainly adapted to enumerated ends, derived from the Necessary and Proper Clause (per *McCulloch v. Maryland* 1819) | Charter a national bank; create the FBI; minimum wage; environmental regulation; ACA mandate |
-| **Reserved** | Powers reserved to the states (or people) by the 10th Amendment — not delegated to the federal government and not prohibited to states | Police power (general regulation for health, safety, welfare, morals); criminal law (most); family law (marriage, divorce, custody); local government; education; intrastate commerce; election administration |
-| **Concurrent** | Powers shared by federal and state governments | Taxing; borrowing; spending; making and enforcing laws; establishing courts; eminent domain; chartering banks |
-| **Denied to federal government** | Express prohibitions in Article I § 9 + Bill of Rights | Bills of attainder; ex post facto laws; suspending habeas corpus (except rebellion/invasion); religious tests; titles of nobility; direct taxes without apportionment (overruled by 16th Amendment) |
-| **Denied to states** | Article I § 10 prohibitions | Treaties with foreign powers; coining money; emit bills of credit; impair contracts; titles of nobility; tax imports/exports (without consent); maintain troops in peacetime |
+| **Enumerated** | Written in the Constitution for the national government | Declare war, coin money, regulate interstate commerce |
+| **Implied** | Not written, but inferred from the Necessary and Proper Clause | Create a national bank |
+| **Reserved** | Not given to the national government, so left to the states | Run schools, license drivers, set marriage rules, write most criminal law |
+| **Concurrent** | Held by both levels | Tax, borrow, build roads, make and enforce laws, set up courts |
 
-> 🔑 The Necessary and Proper Clause (Art I § 8 cl 18) and the 10th Amendment are in constant tension: the central tension of all federalism jurisprudence from 1819 (*McCulloch*) to 2012 (*NFIB v. Sebelius*).
+Enumerated and implied powers are **exclusive** when only the national government holds them. No state may declare war or print its own currency.
 
-## Why Federalism Matters in AP Gov
+The Constitution also denies some powers. Neither level may pass a bill of attainder (a law that punishes a person without a trial) or an ex post facto law (one that makes an act a crime after it was done). States may not make treaties or coin money.
 
-> ⚡ Federalism is one of three foundational constitutional structures (along with separation of powers and the Bill of Rights) that organize the entire AP Gov curriculum:
-> - **Unit 1** (Foundations): federalism as constitutional architecture
-> - **Unit 2** (Branches): federal-state interaction in policymaking
-> - **Unit 3** (Civil Liberties/Rights): selective incorporation through 14th Amendment Due Process
-> - **Unit 4** (Ideologies): ideology shapes views on the federal-state balance, and those positions have shifted with the issue (for example, federal authority was used to enforce school desegregation in the 1950s, while states have led on other policies)
-> - **Unit 5** (Political Participation): election administration is overwhelmingly state authority
+## Where the Arguments Start
+
+Implied powers are the hard part. In ***McCulloch v. Maryland*** (1819), a required case, Maryland taxed a branch of the national bank. The Constitution does not mention a bank. The Supreme Court still held that Congress could create one, because a bank was a useful means of carrying out its listed powers to tax, borrow and regulate commerce. It also held that Maryland could not tax the bank, because the Supremacy Clause puts valid federal law above state law.
+
+That ruling set up a debate that has never ended. A broad reading of "necessary and proper" gives Congress more room to act. A strong reading of the Tenth Amendment leaves more to the states. Most federalism questions on the AP Exam are really asking which way an event pushed that balance.
       `
     },
     {
       id: 'govfed1-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — What Is Federalism?** 🎯`,
+      content: `**Concept Check: Which Clause Applies?** 🎯`,
       exercise: {
         questions: [
           {
-            question: 'Which best describes the constitutional foundations of U.S. federalism?',
+            question: "Congress creates a national bank to help it collect taxes and borrow money. A critic objects that the Constitution never mentions a bank. Which part of the Constitution gives Congress its best reply?",
             options: [
-              "Enumerated and implied powers in Article I, the Supremacy Clause in Article VI, and the powers the Tenth Amendment reserves to the states",
-              "The reserved powers of the Articles of Confederation, the Bill of Rights' limits on states, and a Supremacy Clause that makes state law prevail in conflicts",
-              "Article II's grant of state powers, the Commerce Clause's ban on federal taxes, and an Eleventh Amendment that lets Congress dissolve state governments",
-              "The Full Faith and Credit Clause, the Necessary and Proper Clause's limits on Congress, and a Tenth Amendment that gives all unlisted powers to Congress"
+              "The Necessary and Proper Clause, because a bank is a means of carrying out powers that are listed",
+              "The Tenth Amendment, because powers that are not listed belong to the national government",
+              "The Supremacy Clause, because Congress may exercise any power it chooses over the states",
+              "The Fourteenth Amendment, because a bank guarantees every person equal protection"
             ],
             correctAnswer: 0,
-            explanation: 'U.S. federalism foundations: Art I § 8 (enumerated); Art I § 8 cl 18 (Necessary and Proper → implied powers); Art I § 10 (prohibitions on states); Art IV (interstate relations); Art VI cl 2 (Supremacy); 10th Amendment 1791 (reserved powers); 14th Amendment 1868 (selective incorporation + Equal Protection).'
+            explanation: "The Necessary and Proper Clause lets Congress choose useful means for carrying out its enumerated powers, here taxing and borrowing. That was the reasoning in McCulloch v. Maryland. The Tenth Amendment works the other way: it leaves unlisted powers to the states or the people. The Supremacy Clause makes valid federal laws supreme, but it does not create new powers. The Fourteenth Amendment limits what states may do to people."
           }
         ]
       }
@@ -119,26 +115,26 @@ Federalism is one of three principal forms of constitutional organization for di
     {
       id: 'govfed1-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the doctrine or article**`,
+      content: `**Sprint Quiz: Name the Clause or Amendment**`,
       exercise: {
         questions: [
           {
-            prompt: "The constitutional clause that makes federal law 'supreme' over conflicting state law (Article VI, clause 2): the ___ Clause.",
-            answer: 'Supremacy',
-            acceptableAnswers: ['supremacy', 'Supremacy', 'supremacy clause'],
-            hint: 'Used in McCulloch v. Maryland (1819) to bar state taxation of the federal Bank.'
+            prompt: "A state law conflicts with a valid federal law, and a judge must follow the federal one. The clause that requires this is the ___ Clause.",
+            answer: "Supremacy",
+            acceptableAnswers: ["supremacy", "Supremacy", "supremacy clause"],
+            hint: "It is in Article VI and calls federal law the \"supreme Law of the Land.\""
           },
           {
-            prompt: "The amendment that reserves to the states all powers not delegated to the federal government: the ___ Amendment.",
-            answer: '10th',
-            acceptableAnswers: ['10th', 'tenth', '10', 'X', 'tenth amendment'],
-            hint: 'Part of the Bill of Rights (ratified 1791); centerpiece of the modern federalism revival (Lopez 1995).'
+            prompt: "A governor argues that running public schools belongs to the states because the Constitution never gives that power to Congress. The governor is relying on the ___ Amendment.",
+            answer: "10th",
+            acceptableAnswers: ["10th", "tenth", "10", "X", "tenth amendment"],
+            hint: "It is the last amendment in the Bill of Rights."
           },
           {
-            prompt: "The constitutional clause that authorizes Congress to make all laws needed to carry out its enumerated powers (Article I, § 8, clause 18): the ___ Clause (also called the Elastic Clause).",
-            answer: 'Necessary and Proper',
-            acceptableAnswers: ['Necessary and Proper', 'necessary and proper', 'necessary and proper clause', 'elastic'],
-            hint: 'The constitutional basis for IMPLIED federal powers — established in McCulloch v. Maryland (1819).'
+            prompt: "Congress may act in ways the Constitution does not list if the action helps carry out a listed power. The clause behind these implied powers is the ___ Clause.",
+            answer: "Necessary and Proper",
+            acceptableAnswers: ["Necessary and Proper", "necessary and proper", "necessary and proper clause", "elastic"],
+            hint: "It is also called the Elastic Clause. The Court relied on it in McCulloch v. Maryland."
           }
         ]
       }
@@ -150,24 +146,24 @@ Federalism is one of three principal forms of constitutional organization for di
       exercise: {
         dropdowns: [
           {
-            label: "The power to declare war and to coin money — these are ___ powers.",
-            options: ['enumerated (delegated)', 'reserved', 'concurrent', 'denied to both governments']
+            label: "Congress declares war, and the U.S. Mint coins money. These are ___ powers.",
+            options: ["enumerated", "reserved", "concurrent", "denied to both governments"]
           },
           {
-            label: "The general police power to regulate health, safety, welfare, and morals (criminal law, family law, intrastate commerce, education) — these are ___ powers.",
-            options: ['enumerated (delegated)', 'reserved', 'concurrent', 'denied to both governments']
+            label: "A state sets its own rules for marriage and for a driver's license. These are ___ powers.",
+            options: ["enumerated", "reserved", "concurrent", "denied to both governments"]
           },
           {
-            label: "The power to tax, to borrow, to spend, and to establish courts — these are ___ powers.",
-            options: ['enumerated (delegated)', 'reserved', 'concurrent', 'denied to both governments']
+            label: "You pay income tax to the national government and, in most states, to your state as well. Taxing is a ___ power.",
+            options: ["enumerated", "reserved", "concurrent", "denied to both governments"]
           }
         ],
-        correctAnswers: ['enumerated (delegated)', 'reserved', 'concurrent'],
-        hint1: "Declare war and coin money = explicitly listed in Article I, § 8.",
-        hint2: "Police power = the constitutional residue of state sovereignty under the 10th Amendment.",
-        hint3: "Taxing/borrowing/spending = exercised by BOTH levels.",
-        explanation: 'Power categories: Enumerated = explicitly granted to federal (war, coin money, regulate interstate commerce, post offices). Reserved = states under 10th Amendment (police power, criminal law, family law, education, intrastate commerce). Concurrent = shared (taxing, borrowing, spending, courts). Denied to both = bills of attainder, ex post facto laws, religious tests.'
-          }
+        correctAnswers: ["enumerated", "reserved", "concurrent"],
+        hint1: "Look for powers written in Article I, Section 8.",
+        hint2: "The Constitution does not give these subjects to the national government, so the Tenth Amendment leaves them to the states.",
+        hint3: "Both levels use this power at the same time.",
+        explanation: "War and coinage are written in Article I, Section 8, so they are enumerated. Marriage rules and driver's licenses are not given to the national government, so they are reserved to the states. Taxing is concurrent because both levels do it. Powers denied to both include passing bills of attainder and ex post facto laws."
+      }
     },
     {
       id: 'govfed1-fed39',
@@ -175,15 +171,20 @@ Federalism is one of three principal forms of constitutional organization for di
       content: `
 ## A Required Document: Federalist No. 39 (1788)
 
-In *Federalist No. 39*, James Madison answered critics who said the Constitution would swallow the states. He argued that the new system is "neither a national nor a federal Constitution, but a composition of both." It is ratified by the people acting as separate states (federal); the House represents the people of the whole nation while the Senate represents the states (partly national, partly federal); and national laws act directly on individuals (national). Because the national government's powers cover "certain enumerated objects only," the states keep "a residuary and inviolable sovereignty over all other objects."
+Critics of the Constitution said it would swallow the states. In *Federalist No. 39*, James Madison answered that the new system is "neither a national nor a federal Constitution, but a composition of both." By "federal" he meant a league of states, and by "national" a government of the whole people. He found some of each:
 
-The CED (EK 1.7.A.1) draws two lessons from this mixed design: dividing authority between levels limits the concentration of power in any one part of government, and it gives citizens **multiple access points** (national, state and local) for political participation.
+- **Ratification is federal.** The people approve the Constitution state by state, not as one national crowd.
+- **Congress is mixed.** The House represents the people. The Senate represents the states as equals.
+- **The way laws operate is national.** Federal laws act directly on individuals, not only on state governments.
+- **The reach of power is federal.** National power covers "certain enumerated objects only," and the states keep "a residuary and inviolable sovereignty over all other objects."
+
+For the exam, connect Madison's mixed design to two effects. It keeps too much power from collecting in one part of government, and it gives citizens **multiple access points**: if you lose at one level, you can try another.
       `
     },
     {
       id: 'govfed1-check-fed39',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Federalist No. 39**`,
+      content: `**Quick Check: Federalist No. 39**`,
       exercise: {
         questions: [
           {
@@ -195,7 +196,7 @@ The CED (EK 1.7.A.1) draws two lessons from this mixed design: dividing authorit
               "Madison argued that ambition must counteract ambition among the three branches, so the states play no part in limiting power"
             ],
             correctAnswer: 0,
-            explanation: 'Federalist No. 39 describes the Constitution as "a composition of both" national and federal features: national powers reach only enumerated objects, and the states keep "a residuary and inviolable sovereignty" over the rest. That directly answers the claim. The large-republic argument about faction is Federalist No. 10, and ambition counteracting ambition is Federalist No. 51; neither says state authority disappears. Madison never said the states surrendered all sovereignty.'
+            explanation: "Madison wrote that the Constitution is \"a composition of both\" national and federal features. National power reaches only enumerated objects, and the states keep \"a residuary and inviolable sovereignty\" over the rest. The argument that a large republic controls faction comes from Federalist No. 10, and \"ambition must be made to counteract ambition\" comes from Federalist No. 51. Neither paper says the states gave up all their authority."
           }
         ]
       }
@@ -203,30 +204,30 @@ The CED (EK 1.7.A.1) draws two lessons from this mixed design: dividing authorit
     {
       id: 'govfed1-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Federalism Foundations**`,
+      content: `**Applied AP Practice: Federalism Foundations**`,
       exercise: {
         questions: [
           {
-            question: 'AP scenario: A state legislature enacts a law setting the minimum age for marriage at 14 with parental consent. A federal advocacy organization argues the law should be invalidated by federal action. What is the most accurate constitutional analysis?',
+            question: "A state sets its minimum marriage age at 16 with a parent's permission. A national advocacy group asks Congress to set one marriage age for the whole country. Which statement best describes the main obstacle?",
             options: [
-              "The law is likely valid, since family law is reserved to the states and no specific federal constitutional right is clearly violated by a neutral age rule",
-              "The law is likely invalid, since the Commerce Clause gives Congress general constitutional authority over marriage and family relations",
-              "The law is likely invalid, since the Supremacy Clause lets any federal agency override a state statute that a national organization opposes",
-              "The law is likely valid, since the Tenth Amendment bars federal courts from ever reviewing state laws on any subject, including marriage, divorce, and custody"
+              "Marriage rules are a reserved power, so the group may have better luck lobbying state legislatures one by one",
+              "Marriage rules are an enumerated power, so Congress must act before any state may set an age",
+              "The Supremacy Clause makes a state law void whenever a national organization objects to it",
+              "The Tenth Amendment bars federal courts from reviewing any state law on marriage, divorce or custody"
             ],
             correctAnswer: 0,
-            explanation: 'Family law (marriage age + divorce + custody + adoption) = paradigmatic state RESERVED authority under 10th Amendment. Federal authority requires specific constitutional hook (14th Equal Protection: Loving v. Virginia 1967 interracial; Obergefell 2015 same-sex). Generally-applicable, facially-neutral age law does not trigger that scrutiny — federal advocacy must work through state legislatures.'
+            explanation: "The Constitution does not give Congress power over marriage, so the Tenth Amendment leaves it to the states, and the state legislature is the natural access point. The Supremacy Clause applies only when a valid federal law conflicts with state law, not when a group objects. State marriage laws can still be reviewed under the Fourteenth Amendment, so it is wrong to say federal courts may never look at them."
           },
           {
-            question: 'AP scenario: Congress enacts a federal statute requiring all manufacturers of a specific consumer product (sold in interstate commerce) to use a specific safety design. A state passes a conflicting law setting a different safety standard for the same product. Which federalism doctrine resolves the conflict?',
+            question: "Using its commerce power, Congress requires one safety design for a product sold across the country. A state then requires a different design, and no company can follow both rules. Which principle settles the conflict?",
             options: [
-              "The Supremacy Clause, through preemption, because a valid federal law adopted under the commerce power displaces a conflicting state standard",
-              "The Tenth Amendment, through reserved powers, because product safety is a police power that states hold exclusively even for goods sold in interstate commerce",
-              "The Full Faith and Credit Clause, because a federal standard and each state's standard must both be honored for goods sold across state lines",
-              "Concurrent powers, because both conflicting standards stay in force and makers may choose which one to follow"
+              "The Supremacy Clause, because a valid federal law takes precedence over a conflicting state law",
+              "The Tenth Amendment, because safety is a reserved power even for goods sold in many states",
+              "The principle of concurrent powers, because a company may choose which of the two rules to follow",
+              "Federalist No. 39, because Madison argued that states may suspend federal laws they oppose"
             ],
             correctAnswer: 0,
-            explanation: 'Supremacy Clause (Art VI cl 2) → preemption: when Congress legislates within constitutional authority (Commerce Clause re: products in interstate commerce) AND (a) express preemption, (b) field preemption (occupies entire field), or (c) conflict preemption (impossible simultaneous compliance OR frustrates federal purpose) → federal supplants conflicting state law. State retains police power in non-preempted respects.'
+            explanation: "Products sold nationwide are part of interstate commerce, so the federal rule is a valid use of an enumerated power. When a valid federal law and a state law conflict, the Supremacy Clause gives the federal law precedence. Concurrent power lets both levels act, but it does not let a state rule override a federal one. Madison said the states keep authority over matters outside national power; he did not say they may suspend federal laws."
           }
         ]
       }

@@ -7,78 +7,63 @@ export const govJudiciaryPart4Data = {
       content: `
 # ⚖️ The Federal Judiciary
 
-**Part 4 of 7 — Connections & Interactions**
+**Part 4 of 7: Connections & Interactions**
 
 ---
 
 | Section |
 |---|
-| Judiciary × Congress |
-| Judiciary × President |
-| Judiciary × bureaucracy |
-| Judiciary × federalism |
-| Judiciary × public + media |
+| How Congress can limit the Court |
+| The President and the Court |
+| The Court, agencies and the states |
+| The Court and the public |
 
-> 🔑 Key idea: The judiciary INTERACTS with all other branches and levels of government: Congress can alter its jurisdiction + size + budget; the president nominates justices and the executive branch must enforce rulings, since the Court has no enforcement power of its own; the states are bound by Supremacy Clause; and the public + media constrain the Court through perceived legitimacy.
+> 🔑 Key idea: The Court can strike down what the other branches do, but it needs them to carry out its rulings. Congress, presidents and states all have ways to push back.
       `
     },
     {
       id: 'govjudic4-content',
       type: 'text' as const,
       content: `
-## Judiciary × Congress
+## How Congress Can Limit the Court
 
-| Tool | Direction | Detail |
-|---|---|---|
-| **Court size** | Congress → SCOTUS | Constitution silent on # justices; Congress sets via statute (9 since 1869); FDR's 1937 court-packing failed but threat may have prompted 'switch in time' |
-| **Lower-court creation** | Congress → SCOTUS | Constitution leaves 'inferior Courts' to Congress (Art III § 1); Judiciary Act 1789 + 1801 + 1869 + 1925 + 1980 + 2002 created modern structure |
-| **Jurisdiction stripping** | Congress → SCOTUS | Art III § 2 cl. 2 'with such Exceptions...as the Congress shall make'; *Ex parte McCardle* 1869 upheld Congress stripping SCOTUS jurisdiction over particular case |
-| **Budget** | Congress → SCOTUS | Congress controls federal court budgets (though salaries protected — Art III § 1) |
-| **Confirmation** | Senate → SCOTUS | Senate 'advice and consent' (Art II § 2 cl. 2) — simple majority confirms; appointments can shift the Court's ideological balance (EK 2.11.B.1.iii) |
-| **Impeachment** | Congress → judges | House majority impeaches; Senate 2/3 convicts; only 1 SCOTUS justice ever impeached (Samuel Chase 1804, acquitted); 8 lower-court judges removed |
-| **Statutory override** | Congress → SCOTUS | Congress can override SCOTUS interpretation of statute by amending statute (e.g., Lilly Ledbetter Fair Pay Act 2009 overrode *Ledbetter v. Goodyear* 2007) |
-| **Constitutional amendment** | Congress + states → SCOTUS | Can override SCOTUS constitutional interpretation (11th Am overrode *Chisholm v. Georgia* 1793; 16th overrode *Pollock v. Farmers' Loan* 1895; 26th overrode *Oregon v. Mitchell* 1970) |
+Suppose most members of Congress hate a Supreme Court ruling. What can they do?
 
-## Judiciary × President
+- **Pass a new law.** If the Court interpreted a *statute*, Congress can rewrite it. In 2007 the Court read a pay discrimination law narrowly and ruled against Lilly Ledbetter. In 2009 Congress changed the law.
+- **Propose an amendment.** If the Court interpreted the *Constitution*, an ordinary law will not be enough. In 1895 the Court struck down a national income tax. The Sixteenth Amendment, ratified in 1913, allowed one.
+- **Take away jurisdiction.** Article III gives the Court appellate jurisdiction "with such Exceptions" as Congress makes. Under this **Exceptions Clause**, Congress can remove some types of cases from the Court's appeals. It has seldom used this power.
+- **Change the Court's size or membership.** The Constitution does not say how many justices there should be. Congress has kept the number at nine since 1869. The Senate also confirms nominees, and each new justice can shift the balance.
 
-| Tool | Direction | Detail |
-|---|---|---|
-| **Nomination** | President → SCOTUS | Article II § 2 cl. 2; president nominates, Senate confirms |
-| **Long-term impact** | President → SCOTUS | SCOTUS justices serve average ~16 years; presidents shape constitutional law for decades after leaving office |
-| **Solicitor General** | President → SCOTUS | 'Tenth Justice' represents US in SCOTUS; SG positions reflect administration views |
-| **DOJ litigation** | President → SCOTUS | DOJ brings federal cases; can decline to defend statutes (e.g., Obama declined to defend DOMA 2011) |
-| **Pardon power** | President → courts | Art II § 2 cl. 1 absolute pardon power except impeachment; can negate criminal judgments |
-| **Enforcement** | President → SCOTUS | Executive enforces SCOTUS rulings; Andrew Jackson allegedly said of *Worcester v. Georgia* (1832) 'John Marshall has made his decision; now let him enforce it' (apocryphal but illustrative); Eisenhower deployed 101st Airborne to enforce *Brown* in Little Rock 1957 |
-| **Judicial review** | SCOTUS → President | *US v. Nixon* 1974 (CED illustrative example) limited executive privilege and forced release of the Watergate tapes; *Youngstown* 1952 limited executive seizure of steel mills |
+In 1937 President Franklin Roosevelt asked Congress to add up to six justices because the Court kept striking down New Deal laws. This **court-packing plan** failed. But around the same time the Court began to uphold those laws, so many historians think that the pressure mattered.
       `
     },
     {
       id: 'govjudic4-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Judiciary × Other Branches** 🎯`,
+      content: `**Concept Check: Choosing the Right Tool** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the relationship between SCOTUS and Congress regarding court size?",
+            question: "The Supreme Court rules that the First Amendment bars a federal law limiting certain political ads. A majority in Congress wants to restore the limits. Which step could reverse the ruling itself?",
             options: [
-              "The Constitution leaves the Court's size to Congress, and Congress has set it by statute at nine justices since 1869",
-              "Article III fixes the Court at nine justices, so changing its size would need an amendment Congress cannot pass alone",
-              "The President sets the Court's size by executive order, and FDR raised it to fifteen justices in 1937",
-              "The Court sets its own size by majority vote, and it has kept nine justices since the founding in 1789"
+              "Ratifying a constitutional amendment, because the Court was interpreting the Constitution",
+              "Passing the same law again, because a newer statute always replaces an older court ruling",
+              "Passing a joint resolution, because Congress may overrule constitutional decisions by vote",
+              "Cutting the pay of the justices, because the Court must respond to pressure from Congress"
             ],
             correctAnswer: 0,
-            explanation: 'Constitution SILENT on # SCOTUS justices — Art III says "one supreme Court" without size. Congress sets via statute; changed multiple times: 6 (Judiciary Act 1789) → 7 (1807) → 9 (1837) → 10 (1863) → 7 (1866 to deny Andrew Johnson appointments) → 9 (Judiciary Act 1869, ever since). FDR COURT-PACKING 1937 — proposed to add up to 6 (one per justice over 70); Senate Judiciary rejected as "a measure which should be so emphatically rejected..."; despite plan\'s FAILURE, Owen Roberts SWITCHED ("switch in time that saved nine"). Modern progressive expansion proposals post-2020 — no traction.'
+            explanation: "A ruling based on the Constitution can be reversed only by an amendment or by the Court itself. A new statute works when the Court was only interpreting a statute. Congress cannot vote to overrule a constitutional decision, and Article III forbids cutting judges' pay."
           },
           {
-            question: "How does the executive branch interact with judicial decisions through enforcement and litigation?",
+            question: "Why has the Supreme Court had nine justices since 1869?",
             options: [
-              "The executive enforces court rulings and litigates through the Justice Department, as when Eisenhower sent troops to Little Rock",
-              "The executive reviews court rulings before they take effect, as when Jackson vetoed Worcester v. Georgia in 1832",
-              "The executive may overrule court rulings it litigated and lost, as when Truman reversed the Youngstown decision in 1952",
-              "The executive has no role after a ruling, as when Eisenhower refused to enforce Brown in Little Rock in 1957"
+              "Congress set the number by law and has not changed it since then",
+              "Article III sets the number, so a change would require an amendment",
+              "The Court votes on its own size at the start of each annual term",
+              "The President sets the number by executive order after an election"
             ],
             correctAnswer: 0,
-            explanation: 'EXECUTIVE × JUDICIAL: (1) ENFORCEMENT — executive must enforce SCOTUS rulings; Jackson Worcester quote (apocryphal) + Eisenhower 101st Airborne to Little Rock 1957 to enforce Brown vs. Faubus; modern enforcement of immigration + sanctuary cities; (2) SOLICITOR GENERAL ("TENTH JUSTICE") represents US in SCOTUS; ~70-80% cert grant rate; (3) DOJ LITIGATION — declines to defend statutes (Obama-DOMA 2011, Trump-ACA 2018); (4) AMICUS BRIEFS routinely filed; (5) PARDON POWER (Art II § 2 cl 1) absolute except impeachment — Ford pardoned Nixon 1974, Trump pardoned ~1,500 J6 defendants 2025.'
+            explanation: "The Constitution creates \"one supreme Court\" and leaves its size to Congress, which has changed the number several times, most recently in 1869. That is why Franklin Roosevelt asked Congress to approve his plan in 1937. Neither the Court nor the President can set the number alone."
           }
         ]
       }
@@ -86,26 +71,20 @@ export const govJudiciaryPart4Data = {
     {
       id: 'govjudic4-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — fill in the blank**`,
+      content: `**Sprint Quiz: Checks on the Court**`,
       exercise: {
         questions: [
           {
-            prompt: "Year of FDR's failed court-packing plan that may have prompted the 'switch in time'.",
-            answer: '1937',
-            acceptableAnswers: ['1937'],
-            hint: 'After his 1936 landslide reelection.'
+            prompt: "Franklin Roosevelt's 1937 proposal to add up to six justices is known as the court-___ plan.",
+            answer: "packing",
+            acceptableAnswers: ["packing", "Packing", "court-packing"],
+            hint: "Think of filling a suitcase."
           },
           {
-            prompt: "Number of Supreme Court justices set by the Judiciary Act of 1869 (and held ever since).",
-            answer: '9',
-            acceptableAnswers: ['9', 'nine'],
-            hint: 'Unchanged since 1869.'
-          },
-          {
-            prompt: "Year Eisenhower deployed the 101st Airborne to Little Rock to enforce *Brown v. Board*.",
-            answer: '1957',
-            acceptableAnswers: ['1957'],
-            hint: '3 years after Brown decision; Sputnik year.'
+            prompt: "Congress passes a law saying that the Supreme Court may no longer hear appeals in one type of case. Congress is limiting the Court's appellate ___.",
+            answer: "jurisdiction",
+            acceptableAnswers: ["jurisdiction", "Jurisdiction"],
+            hint: "It means the authority to hear a case."
           }
         ]
       }
@@ -113,85 +92,78 @@ export const govJudiciaryPart4Data = {
     {
       id: 'govjudic4-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each tool/doctrine to its function in judiciary-other branch interactions.**`,
+      content: `**Match each situation to the check on the Court.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Allows Congress to override SCOTUS interpretation of a statute by amending the statute (e.g., Lilly Ledbetter Fair Pay Act 2009): ___",
-            options: ['Statutory override', 'Constitutional amendment', 'Jurisdiction stripping', 'Court-packing']
+            label: "The Court reads a job-safety statute narrowly, and Congress rewrites the statute: ___.",
+            options: ["new legislation", "constitutional amendment", "judicial appointments", "delayed implementation"]
           },
           {
-            label: "Allows Congress + states to override SCOTUS constitutional interpretations (e.g., 11th, 16th, 26th Amendments): ___",
-            options: ['Statutory override', 'Constitutional amendment', 'Jurisdiction stripping', 'Senate filibuster']
+            label: "The Court strikes down the income tax, and the states approve a change to the Constitution: ___.",
+            options: ["new legislation", "constitutional amendment", "judicial appointments", "delayed implementation"]
           },
           {
-            label: "Empowers SCOTUS to review acts of Congress and executive (Marbury 1803): ___",
-            options: ['Statutory override', 'Constitutional amendment', 'Judicial review', 'Solicitor General']
+            label: "The President and Senate fill three seats with judges who share their views: ___.",
+            options: ["new legislation", "constitutional amendment", "judicial appointments", "delayed implementation"]
           }
         ],
-        correctAnswers: ['Statutory override', 'Constitutional amendment', 'Judicial review'],
-        hint1: 'Statutory override = e.g., Ledbetter Fair Pay Act 2009 overrode SCOTUS Ledbetter 2007.',
-        hint2: 'Constitutional amendment = 11th overrode Chisholm 1793; 16th overrode Pollock 1895; 26th overrode Oregon v. Mitchell 1970.',
-        hint3: 'Judicial review = Marbury 1803 — SCOTUS may declare acts of Congress + executive unconstitutional.'
-      }
-    },
-    {
-      id: 'govjudic4-applied',
-      type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Long-term Presidential Impact + Checks on the Court**`,
-      exercise: {
-        questions: [
-          {
-            question: "How does presidential SCOTUS appointment power create long-term influence beyond a presidency?",
-            options: [
-              "Life tenure lets justices serve for decades, so a President's few appointments can shape the law long after leaving office",
-              "Justices serve ten-year terms, so each President usually replaces most of the Court",
-              "Justices must retire when the appointing President leaves, so influence ends with that administration",
-              "The Senate chooses which vacancies a President may fill, so appointments rarely reflect presidential ideology over the long term"
-            ],
-            correctAnswer: 0,
-            explanation: 'Presidential SCOTUS appointment power → LONG-TERM IDEOLOGICAL INFLUENCE far beyond presidency. (1) AVERAGE TENURE ~16-25 years (Scalia 30, Stevens 35, Thomas 33+, Ginsburg 27); (2) NUMERICAL VARIANCE by chance — Carter 0, Trump term 1 = 3 (Gorsuch 2017 + Kavanaugh 2018 + Barrett 2020), Washington 11, FDR 9; (3) CEMENTED 6-3 conservative majority → Dobbs 2022 and SFFA 2023 were DECIDED AFTER TRUMP LEFT OFFICE (EK 2.5.A.2, 2.9.A.2); (4) GENERATIONAL IMPACT — Reagan-era (Scalia 1986, Kennedy 1988, Thomas 1991) shaped law into 2010s; (5) STRATEGIC YOUTH — Barrett 48, Kavanaugh 53, Gorsuch 49 → decades of influence.'
-          }
-        ]
+        correctAnswers: ["new legislation", "constitutional amendment", "judicial appointments"],
+        hint1: "The dispute is about the meaning of a statute.",
+        hint2: "The dispute is about the meaning of the Constitution.",
+        hint3: "The membership of the Court changes.",
+        explanation: "Congress can answer a reading of a statute by changing the statute. A reading of the Constitution can be reversed by amendment. New appointments can change the balance of the Court. Delayed implementation happens when presidents or states are slow to carry out a ruling."
       }
     },
     {
       id: 'govjudic4-content-2',
       type: 'text' as const,
       content: `
-## Judiciary × Bureaucracy
+## The President and the Court
 
-| Mechanism | Detail |
-|---|---|
-| **Lawsuits against agencies** | Individuals, businesses, states, and interest groups sue claiming an agency rule goes beyond its statute or violates the Constitution; courts can set the rule aside (EK 2.15.A.1) |
-| **Implementing rulings** | Agencies carry out court decisions — federal officials enforced school desegregation after *Brown* — and slow implementation limits the Court's power (EK 2.11.B.1.iv) |
-| **Multiple access points** | Groups that lose in Congress or at an agency can go to court; groups that lose in court can lobby Congress to change the statute (EK 2.15.B.1, 2.11.B.1.i) |
+**Appointments** are the President's strongest influence. Justices serve for life, so a president's choices can shape the law for decades after that president leaves office.
 
-## Judiciary × Federalism
+**Arguing cases.** The **Solicitor General**, a Justice Department official, represents the national government before the Supreme Court.
 
-| Doctrine | Function |
-|---|---|
-| **Supremacy Clause** | Art VI cl. 2 — federal law preempts conflicting state law; *Cooper v. Aaron* 1958 confirmed states bound by SCOTUS interpretations |
-| **Incorporation Doctrine** | 14th Amendment Due Process Clause incorporates Bill of Rights against states; nearly fully complete via *Gitlow* 1925 (1A speech), *Mapp* 1961 (4A), *Gideon* 1963 (6A counsel), *McDonald* 2010 (2A) |
-| **Implied powers** | *McCulloch v. Maryland* 1819 (REQUIRED) — Necessary and Proper Clause supports broad federal power; states cannot tax federal institutions (EK 1.8.A.3) |
-| **Limits on the commerce power** | *United States v. Lopez* 1995 (REQUIRED) — Congress exceeded the Commerce Clause; the Court can shift the federal-state balance toward the states (EK 1.8.A.2) |
-| **State court systems** | Each state has own court system; state high courts are final on state law; SCOTUS reviews state cases only on federal questions |
+**Enforcement.** The Court relies on the executive branch to carry out its rulings. In 1957 the governor of Arkansas used the National Guard to keep nine Black students out of Little Rock's Central High School. President Eisenhower sent in the Army to enforce the court order. Other presidents have been less willing. In 1832, after a ruling that protected the Cherokee Nation from Georgia's laws, Andrew Jackson did nothing to support it. A famous line is attributed to him, "John Marshall has made his decision; now let him enforce it," but there is no reliable evidence that he said it.
 
-## Judiciary × Public + Media
+**Being checked.** The Court also limits presidents. In *United States v. Nixon* (1974), it ordered President Nixon to hand over tape recordings that he wanted to keep secret. He resigned about two weeks later. In 2026 the Court ruled that an emergency powers law did not allow President Trump to impose broad tariffs.
 
-| Mechanism | Effect |
-|---|---|
-| **Court legitimacy** | Court depends on perceived LEGITIMACY for compliance with rulings; controversial decisions (Bush v. Gore, Citizens United, Dobbs) have eroded public trust per polling |
-| **Polling data** | Gallup: Court approval at ~58% in 2000s, dropped to ~40-45% post-2020 — historic lows |
-| **Cameras in courtroom** | SCOTUS still bans cameras (only audio of oral arguments — released same-day since COVID) |
-| **Cert media coverage** | Major rulings receive saturation media coverage; reporters specialize (Linda Greenhouse, Adam Liptak, Joan Biskupic) |
-| **Public opinion + Court** | Court generally tracks public opinion within 5-10 years (Robert Dahl thesis); but recent decisions (e.g., Dobbs) have moved counter-public opinion in some areas |
+## Agencies and the States
+
+People who lose in Congress or at a federal agency can take the fight to court. They may argue that an agency rule goes beyond what Congress authorized.
+
+The Court also settles disputes between the nation and the states. It sided with national power in *McCulloch* and with the states in *Lopez*.
+
+## The Court and the Public
+
+Justices do not run for office, so the Court's power rests on **legitimacy**, the public's belief that its decisions deserve to be obeyed. When rulings look political to many people, trust falls, and calls to change the Court grow louder.
       `
+    },
+    {
+      id: 'govjudic4-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice: Presidents and the Court**`,
+      exercise: {
+        questions: [
+          {
+            question: "A president serves one four-year term and appoints two justices, ages 49 and 51. Which statement best explains the long-term effect?",
+            options: [
+              "The justices may shape the law for decades, long after the president has left office",
+              "The justices must step down when the next president is sworn in and names new ones",
+              "The justices must vote as that president directs for as long as they serve on the Court",
+              "The justices will serve ten-year terms, so their influence will end soon after hers does"
+            ],
+            correctAnswer: 0,
+            explanation: "Life tenure means an appointment can outlast a presidency by thirty years. Justices do not leave when a president does and have no fixed terms. Nor can a president direct their votes, which is why presidents are sometimes disappointed by the justices they chose."
+          }
+        ]
+      }
     },
     {
       id: 'govjudic4-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Long-term Presidential Impact + Checks on the Court**`,
+      content: `**Applied AP Practice: Checks on the Court**`,
       exercise: {
         questions: [
           {
@@ -203,7 +175,27 @@ export const govJudiciaryPart4Data = {
               "Impeaching and then removing the justices who joined the majority opinions"
             ],
             correctAnswer: 0,
-            explanation: 'EK 2.11.B.1.v: Congress can limit the Court by enacting legislation that removes the Court\'s jurisdiction to hear a type of case on appeal (Article III lets Congress make "Exceptions" to the Court\'s appellate jurisdiction). The school-prayer rulings (Engel v. Vitale is a required case) were constitutional interpretations, so amending a statute would not reverse them; an amendment and impeachment are different checks that the bill does not use.'
+            explanation: "The bill uses the Exceptions Clause of Article III to remove one type of case from the Court's appellate jurisdiction. The school prayer rulings, including the required case Engel v. Vitale, interpreted the Constitution, so changing a statute would not reverse them. The bill does not propose an amendment, and it does not try to remove any justice."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic4-check-enforce',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: Who Carries Out a Ruling?**`,
+      exercise: {
+        questions: [
+          {
+            question: "A court orders a state to stop separating students by race, and the governor refuses. Based on the Little Rock example, what does the court most need?",
+            options: [
+              "Support from the executive branch, because courts have no force of their own",
+              "Support from a majority of the state's voters, because rulings need public approval",
+              "A second ruling from the same court, because the first is only a recommendation",
+              "A new law from the state legislature, because courts may not give orders to states"
+            ],
+            correctAnswer: 0,
+            explanation: "Federalist No. 78 says that the courts have neither force nor will. In Little Rock, the President supplied the force. A court order is binding without a vote of the public or the state legislature, and it is not a recommendation."
           }
         ]
       }

@@ -7,58 +7,55 @@ export const govJudiciaryPart5Data = {
       content: `
 # ⚖️ The Federal Judiciary
 
-**Part 5 of 7 — Change Over Time**
+**Part 5 of 7: Change Over Time**
 
 ---
 
 | Section |
 |---|
-| Founding through Marshall Court (1789-1835) |
-| Taney through Reconstruction (1836-1897) |
-| Lochner Era through New Deal (1897-1937) |
-| Warren Court through Burger Court (1953-1986) |
-| Rehnquist + Roberts Courts (1986-present) |
+| Building the Court's power |
+| From *Dred Scott* to 1937 |
+| The rights revolution |
+| The Court today |
 
-> 🔑 Key idea: The Supreme Court's approach has changed across eras: the Marshall Court established federal judicial power; the Taney Court's *Dred Scott* decision protected slavery; the Lochner era protected property and contract rights against regulation; the Warren Court expanded individual rights; and the Rehnquist and Roberts Courts have moved in a more conservative direction, including revisiting some Warren-era and later precedents.
+> 🔑 Key idea: Over two centuries the Court's main subject has changed from national power, to property and business, to individual rights.
       `
     },
     {
       id: 'govjudic5-content',
       type: 'text' as const,
       content: `
-## Founding Through Marshall Court (1789-1835)
+## Building the Court's Power (1789 to 1835)
 
-| Period | Key developments |
-|---|---|
-| **Founding (1789-1801)** | Judiciary Act 1789 created lower federal courts + 6-justice SCOTUS; first decade of relative obscurity; *Chisholm v. Georgia* (1793) — citizens can sue states (overruled by 11th Amendment 1795) |
-| **Marshall Court 1801-35** | John Marshall (Federalist appointee of John Adams in 1801) transformed SCOTUS into co-equal branch through landmark decisions: *Marbury* 1803 (judicial review), *Fletcher v. Peck* 1810 (contract clause), *McCulloch v. Maryland* 1819 (national supremacy + implied powers), *Gibbons v. Ogden* 1824 (broad commerce power), *Worcester v. Georgia* 1832 (federal authority over Indian tribes — Jackson allegedly defied) |
-| **Marshall's significance** | Built the foundation of federal judicial power + nationalist constitutional interpretation that defines modern American constitutional law |
+At first the Supreme Court had little to do and little prestige. Its first chief justice, John Jay, later turned down a chance to return because he thought the Court lacked weight.
 
-## Taney Through Reconstruction (1836-1897)
+John Marshall, chief justice from 1801 to 1835, changed that. *Marbury v. Madison* (1803) gave the Court the power of judicial review. *McCulloch v. Maryland* (1819) read the powers of Congress broadly and told the states that they could not tax a national bank.
 
-| Period | Key developments |
-|---|---|
-| **Taney Court 1836-64** | Roger Taney (Jackson appointee) reversed Marshall's nationalism toward states' rights; *Dred Scott v. Sandford* (1857) — held African Americans not citizens, voided Missouri Compromise — widely condemned decision that deepened the sectional crisis before the Civil War |
-| **Reconstruction 1864-77** | Civil War Amendments (13th 1865, 14th 1868, 15th 1870) effectively repudiated Dred Scott; SCOTUS initially supported Reconstruction (*Texas v. White* 1869); but began narrowing protections (*Slaughter-House Cases* 1873) |
-| **Gilded Age 1877-97** | Court systematically narrowed Reconstruction protections: *Civil Rights Cases* (1883) struck Civil Rights Act of 1875 as exceeding 14th Am state-action limit; *Plessy v. Ferguson* (1896) established 'separate but equal'; *Wabash v. Illinois* (1886) limited state regulation of interstate commerce |
+## Slavery and Reconstruction (1836 to 1896)
+
+In *Dred Scott v. Sandford* (1857), the Court held that Black Americans could not be citizens and that Congress could not ban slavery in the territories. The ruling deepened the crisis that led to the Civil War.
+
+After the war, three amendments answered it. The Thirteenth ended slavery. The **Fourteenth Amendment's Citizenship Clause** made everyone born in the country and subject to its laws a citizen, which directly rejected *Dred Scott*. The Fifteenth barred denying the vote because of race.
+
+The Court then weakened those gains. In *Plessy v. Ferguson* (1896), it accepted segregation under the phrase "separate but equal."
       `
     },
     {
       id: 'govjudic5-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Court Eras Across Time** 🎯`,
+      content: `**Concept Check: The Marshall Court** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Which best describes how the Marshall Court (1801-35) transformed federal judicial power?",
+            question: "In 1801 the Supreme Court was the weakest of the three branches. How had John Marshall's Court changed that by 1835?",
             options: [
-              "Through Marbury, McCulloch and Gibbons, it made the Court a co-equal branch and strengthened national power over the states",
-              "Through Dred Scott, Plessy and Lochner, it limited federal power and deferred to the states on economic regulation",
-              "It avoided conflict with Jefferson by declining to review any federal law, keeping the Court a minor body",
-              "It mainly decided admiralty and land disputes, leaving constitutional questions to Congress and the President"
+              "It had claimed the power to strike down laws and had backed national power against the states",
+              "It had won the power to enforce its own rulings without any help from the executive branch",
+              "It had persuaded Congress to let the voters elect each new justice to a ten-year term",
+              "It had avoided every conflict with the other branches by refusing to review federal laws"
             ],
             correctAnswer: 0,
-            explanation: 'MARSHALL COURT (1801-35) under JOHN MARSHALL transformed SCOTUS from weak institution → CO-EQUAL branch via NATIONALIST DECISIONS: (1) MARBURY v. MADISON 1803 → JUDICIAL REVIEW; (2) FLETCHER v. PECK 1810 → Contract Clause to strike state law for first time; (3) McCULLOCH v. MARYLAND 1819 → NATIONAL SUPREMACY + BROAD IMPLIED POWERS via "necessary + proper" (upheld Bank of US; struck Maryland tax); (4) GIBBONS v. OGDEN 1824 → broad federal commerce power preempting state monopolies; (5) WORCESTER v. GEORGIA 1832 → states cannot regulate Indian territory (Jackson allegedly defied). Marshall\'s nationalist FEDERALIST jurisprudence = foundation of modern American constitutional law.'
+            explanation: "Marbury gave courts the power of judicial review, and McCulloch strengthened the national government against the states. The Court still depends on the executive branch to enforce its rulings, justices are still appointed, and Marshall's Court did review a federal law in Marbury."
           }
         ]
       }
@@ -66,20 +63,20 @@ export const govJudiciaryPart5Data = {
     {
       id: 'govjudic5-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Sprint Quiz: Ruling and Response**`,
       exercise: {
         questions: [
           {
-            prompt: "Year *McCulloch v. Maryland* established national supremacy and broad implied powers under 'necessary and proper'.",
-            answer: '1819',
-            acceptableAnswers: ['1819'],
-            hint: 'Marshall Court at peak; same year as Adams-Onís Treaty.'
+            prompt: "Dred Scott said Black Americans could not be citizens. Which amendment reversed that holding?",
+            answer: "14th",
+            acceptableAnswers: ["14th", "Fourteenth", "fourteenth", "14", "Fourteenth Amendment", "14th Amendment", "XIV"],
+            hint: "It was ratified in 1868 and begins with citizenship."
           },
           {
-            prompt: "Year *Plessy v. Ferguson* established 'separate but equal' segregation doctrine.",
-            answer: '1896',
-            acceptableAnswers: ['1896'],
-            hint: 'Same year as McKinley elected; Justice Harlan dissented.'
+            prompt: "In 1896 the Court accepted segregation under the phrase \"separate but ___.\"",
+            answer: "equal",
+            acceptableAnswers: ["equal", "Equal"],
+            hint: "Brown v. Board of Education later rejected this idea for schools."
           }
         ]
       }
@@ -87,49 +84,58 @@ export const govJudiciaryPart5Data = {
     {
       id: 'govjudic5-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each Court era to its defining characteristic.**`,
+      content: `**Match each ruling to its effect.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Established judicial review (Marbury) and national supremacy (McCulloch) (1801-35): ___",
-            options: ['Marshall Court', 'Taney Court', 'Lochner Era', 'Warren Court']
+            label: "*Marbury v. Madison*: ___.",
+            options: ["gave courts the power to strike down laws", "denied citizenship to Black Americans", "allowed segregation by law"]
+          },
+          {
+            label: "*Dred Scott v. Sandford*: ___.",
+            options: ["gave courts the power to strike down laws", "denied citizenship to Black Americans", "allowed segregation by law"]
+          },
+          {
+            label: "*Plessy v. Ferguson*: ___.",
+            options: ["gave courts the power to strike down laws", "denied citizenship to Black Americans", "allowed segregation by law"]
           }
         ],
-        correctAnswers: ['Marshall Court'],
-        hint1: 'Marshall Court (1801-35) = Marbury 1803 + McCulloch 1819; nation-building federalism.'
+        correctAnswers: ["gave courts the power to strike down laws", "denied citizenship to Black Americans", "allowed segregation by law"],
+        hint1: "This case began with an undelivered commission.",
+        hint2: "The Fourteenth Amendment reversed this one.",
+        hint3: "\"Separate but equal\" comes from this case.",
+        explanation: "Marbury established judicial review. Dred Scott said that Black Americans could not be citizens, and the Fourteenth Amendment reversed it. Plessy accepted \"separate but equal\" until Brown rejected it in 1954."
       }
     },
     {
       id: 'govjudic5-content-2',
       type: 'text' as const,
       content: `
-## Lochner Era Through New Deal (1897-1937)
+## Business and the New Deal (1897 to 1937)
 
-| Period | Key developments |
-|---|---|
-| **Lochner Era 1897-1937** | Court used economic substantive due process to strike progressive labor + economic regulations: *Allgeyer v. Louisiana* (1897), *Lochner v. New York* (1905), *Adair v. US* (1908), *Coppage v. Kansas* (1915), *Adkins v. Children's Hospital* (1923) |
-| **New Deal resistance 1933-37** | Hughes Court initially struck New Deal: *Schechter Poultry v. US* (1935) struck NIRA, *US v. Butler* (1936) struck AAA, *Carter v. Carter Coal* (1936) struck Bituminous Coal Act |
-| **FDR court-packing 1937** | FDR proposed adding up to 6 justices; Senate Judiciary Committee rejected as 'a measure which should be so emphatically rejected'; despite plan's failure, threat may have prompted Justice Owen Roberts to switch ('switch in time that saved nine') |
-| **Switch in time 1937** | *West Coast Hotel v. Parrish* (1937) upheld minimum wage (overruled *Adkins*); *NLRB v. Jones & Laughlin* (1937) upheld federal labor regulation |
-| **New Deal consolidation** | *US v. Darby* (1941) overruled *Hammer v. Dagenhart* (1918); *Wickard v. Filburn* (1942) cemented broad federal commerce power → enabled modern administrative + regulatory state |
+For about forty years the Court protected the "freedom of contract" of employers and workers. It threw out many laws on wages, hours and child labor.
+
+This became a national crisis during the Great Depression. The Court struck down several New Deal programs in 1935 and 1936. President Roosevelt, who had just won reelection by a landslide, proposed adding up to six justices in 1937.
+
+Congress rejected the idea, but the Court was already changing course. That spring it upheld a state minimum wage and a national labor law. A joke of the time called it "the switch in time that saved nine." From then on, Congress had wide power to regulate the economy.
       `
     },
     {
       id: 'govjudic5-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Court Eras Across Time** 🎯`,
+      content: `**Concept Check: The Change of 1937** 🎯`,
       exercise: {
         questions: [
           {
-            question: "How did the Hughes Court's 'switch in time that saved nine' (1937) transform constitutional law?",
+            question: "What was the lasting effect of the Supreme Court's change in direction in 1937?",
             options: [
-              "The Court began upholding New Deal and labor laws, ending the Lochner era and enabling the modern administrative state",
-              "The Court began striking down New Deal laws, which led FDR to abandon court packing and accept the Court's limits on regulation",
-              "The Court expanded liberty of contract, so states lost the power to set minimum wages for women and children for decades",
-              "The Court added six new justices under FDR's plan, which gave the New Deal a permanent majority on the bench for decades"
+              "The Court let Congress regulate wages, unions and other parts of the economy",
+              "The Court struck down the rest of the New Deal and ended national labor laws",
+              "The Court gained six new justices and kept that larger size in later decades",
+              "The Court gave states the sole power to regulate business and working hours"
             ],
             correctAnswer: 0,
-            explanation: 'SWITCH IN TIME 1937 = ENDED LOCHNER ERA + ENABLED MODERN ADMINISTRATIVE STATE. (1) BACKGROUND — Hughes Court striking New Deal (Schechter 1935 NIRA, Carter Coal 1936 BCA); FDR Feb 1937 court-packing plan to add up to 6 justices; (2) OWEN ROBERTS SHIFTED — West Coast Hotel v. Parrish March 1937 upheld minimum wage overruling Adkins 1923; NLRB v. Jones & Laughlin April 1937 upheld federal labor regulation; (3) CONSOLIDATION — Darby 1941 overruled Hammer v. Dagenhart 1918; Wickard v. Filburn 1942 cemented broad federal commerce. (4) Abandoned ECONOMIC SUBSTANTIVE DUE PROCESS + LIBERTY OF CONTRACT (1897+) → enabled federal regulation of labor + agriculture + banking + securities + modern administrative + regulatory state.'
+            explanation: "After 1937 the Court stopped using freedom of contract to strike down economic laws, so Congress could regulate wages, unions and business. Roosevelt's plan to add justices was never approved. National power grew; it did not pass to the states."
           }
         ]
       }
@@ -138,35 +144,36 @@ export const govJudiciaryPart5Data = {
       id: 'govjudic5-content-3',
       type: 'text' as const,
       content: `
-## Warren Court Through Burger Court (1953-1986)
+## The Rights Revolution (1953 to 1969)
 
-| Period | Key developments |
-|---|---|
-| **Warren Court 1953-69** | Earl Warren led RIGHTS REVOLUTION across multiple domains: civil rights (*Brown* 1954, *Loving* 1967), criminal procedure (*Mapp* 1961, *Gideon* 1963, *Miranda* 1966, *Terry* 1968), reapportionment (*Baker* 1962, *Reynolds* 1964 — one-person-one-vote), free speech (*NYT v. Sullivan* 1964, *Tinker* 1969, *Brandenburg* 1969), school prayer (*Engel* 1962, *Schempp* 1963), incorporation (most Bill of Rights protections incorporated against states) |
-| **Warren's significance** | Most ACTIVIST LIBERAL court in U.S. history; fundamentally transformed American constitutional law toward individual rights protection |
-| **Burger Court 1969-86** | Mixed; Nixon-appointed CJ but generally upheld Warren-era precedents while pulling back: *Roe v. Wade* (1973) — abortion right; *US v. Nixon* (1974) — limited executive privilege; *Buckley v. Valeo* (1976) — campaign finance; *Regents of UC v. Bakke* (1978) — affirmative action quotas struck but race as factor permitted; *Chadha* (1983) — legislative veto unconstitutional |
+The Warren Court turned to individual rights.
 
-## Rehnquist + Roberts Courts (1986-Present)
+- *Brown v. Board of Education* (1954) ended legal school segregation.
+- *Gideon v. Wainwright* (1963) gave poor defendants facing felony charges the right to a lawyer in state courts.
+- *Tinker v. Des Moines* (1969) protected students' speech.
 
-| Period | Key developments |
-|---|---|
-| **Rehnquist Court 1986-2005** | William Rehnquist (Reagan appointee CJ) led conservative shift; FEDERALISM REVIVAL (*US v. Lopez* 1995 first commerce-clause limit since 1937; *US v. Morrison* 2000 struck VAWA civil remedy — a CED illustrative example); *Bush v. Gore* (2000) |
-| **Roberts Court 2005-present** | John Roberts (Bush 43 appointee CJ) — conservative consolidation across multiple areas: |
-| **Pre-Trump Roberts Court 2005-17** | *DC v. Heller* (2008) individual right to bear arms; *Citizens United* (2010) corporate political expenditures; *McDonald v. Chicago* (2010) incorporated the Second Amendment; *NFIB v. Sebelius* (2012) ACA upheld as tax; *Obergefell v. Hodges* (2015) same-sex marriage (Kennedy w/ liberals) |
-| **Post-Trump Roberts Court 2018-present** | Trump's 3 appointments (Gorsuch 2017, Kavanaugh 2018, Barrett 2020) cemented 6-3 conservative majority; major decisions: *Dobbs* (2022) overruled *Roe*; *SFFA v. Harvard* (2023) ended race-conscious college admissions — appointments reshaping precedent (EK 2.9.A.2) |
+Many of these cases used **selective incorporation**. The Bill of Rights originally limited only the national government. Through the Fourteenth Amendment's Due Process Clause, the Court applied its protections to the states, one right at a time. *Gideon* applied part of the Sixth Amendment, and in 2010 *McDonald v. Chicago* applied the Second.
+
+## The Court Today (1986 on)
+
+Since the 1980s, most new justices have been appointed by Republican presidents, and the Court has moved to the right.
+
+*United States v. Lopez* (1995) limited the commerce power. *Citizens United v. FEC* (2010) protected independent political spending by corporations and unions. With three more conservative justices by 2020, the Court overruled *Roe v. Wade* in *Dobbs* (2022) and ended race-conscious college admissions in 2023.
+
+Not every ruling fits the pattern. In *Obergefell v. Hodges* (2015), the Court held that states must allow same-sex marriage.
       `
     },
     {
       id: 'govjudic5-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Sprint Quiz: Rights and the States**`,
       exercise: {
         questions: [
           {
-            prompt: "Year *United States v. Lopez* ruled that Congress exceeded its commerce power for the first time in nearly 60 years.",
-            answer: '1995',
-            acceptableAnswers: ['1995'],
-            hint: 'Rehnquist Court; Gun-Free School Zones Act.'
+            prompt: "The Court applied the Bill of Rights to the states one protection at a time. This process is called selective ___.",
+            answer: "incorporation",
+            acceptableAnswers: ["incorporation", "Incorporation", "selective incorporation"],
+            hint: "The rights are made part of, or incorporated into, the Fourteenth Amendment."
           }
         ]
       }
@@ -174,27 +181,33 @@ export const govJudiciaryPart5Data = {
     {
       id: 'govjudic5-dropdown-2',
       type: 'dropdown-select' as const,
-      content: `**Match each Court era to its defining characteristic.**`,
+      content: `**Match each case to the period.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Expanded civil rights and the rights of the accused in Brown, Gideon, and Tinker (1953-69): ___",
-            options: ['Marshall Court', 'Taney Court', 'Lochner Era', 'Warren Court']
+            label: "*Gideon v. Wainwright*, which requires lawyers for poor defendants: ___.",
+            options: ["Marshall Court", "Lochner era", "Warren Court", "Roberts Court"]
           },
           {
-            label: "Conservative consolidation including Citizens United, McDonald, and Dobbs (2005-present): ___",
-            options: ['Burger Court', 'Rehnquist Court', 'Roberts Court', 'Warren Court']
+            label: "*Citizens United v. FEC*, which protects political spending: ___.",
+            options: ["Marshall Court", "Lochner era", "Warren Court", "Roberts Court"]
+          },
+          {
+            label: "A ruling that strikes down a limit on bakers' working hours: ___.",
+            options: ["Marshall Court", "Lochner era", "Warren Court", "Roberts Court"]
           }
         ],
-        correctAnswers: ['Warren Court', 'Roberts Court'],
-        hint1: 'Warren Court (1953-69) = rights revolution; Brown, Engel, Baker, Gideon, Tinker are all required cases.',
-        hint2: 'Roberts Court (2005-present) = conservative consolidation; cemented 6-3 majority after Trump appointees.'
+        correctAnswers: ["Warren Court", "Roberts Court", "Lochner era"],
+        hint1: "This period is known for expanding individual rights.",
+        hint2: "This case was decided in 2010.",
+        hint3: "This period protected freedom of contract.",
+        explanation: "Gideon was part of the rights revolution of the 1950s and 1960s. Citizens United belongs to the current Court under Chief Justice Roberts. Lochner v. New York gave its name to the years when the Court struck down many labor laws."
       }
     },
     {
       id: 'govjudic5-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Stare Decisis + Modern Overrulings**`,
+      content: `**Applied AP Practice: Precedent and Incorporation**`,
       exercise: {
         questions: [
           {
@@ -206,7 +219,7 @@ export const govJudiciaryPart5Data = {
               "Both expanded federal power by requiring every state to adopt one uniform national policy"
             ],
             correctAnswer: 0,
-            explanation: 'Both decisions rejected long-standing precedent (Plessy stood 58 years, the abortion precedent 49 years) — the EK 2.9.A.2 pattern of a changed Court establishing new or rejecting existing precedents. DIFFERENCE: Brown (required case) extended equal protection to strike down school segregation, while Dobbs held that the Constitution does not confer a right to abortion and returned the issue to legislatures (EK 3.9.A.2). Brown was 9-0, but Dobbs split the Court along ideological lines; neither imposed one uniform national policy in the way described.'
+            explanation: "Both cases rejected old precedents. \"Separate but equal\" had stood for 58 years and Roe for 49. Brown expanded equal protection, while Dobbs held that the Constitution does not give a right to abortion and left the question to elected officials. Brown was unanimous, but the decision to overrule Roe was 5 to 4. Dobbs did not set one national policy."
           },
           {
             question: "Which best explains the historical development of the incorporation doctrine through the 14th Amendment?",
@@ -217,7 +230,7 @@ export const govJudiciaryPart5Data = {
               "The Court applied only the First Amendment to the states, leaving criminal procedure rights to state constitutions"
             ],
             correctAnswer: 0,
-            explanation: 'INCORPORATION DOCTRINE = applies Bill of Rights provisions against states via 14th Am Due Process. SELECTIVE INCORPORATION developed gradually: Gitlow 1925 (1A speech first), Near 1931 (press), Powell 1932 (counsel capital), DeJonge 1937 (assembly), Cantwell 1940 (free exercise), Everson 1947 (Establishment), Mapp 1961 (4A exclusionary), Gideon 1963 (6A counsel non-capital), Malloy 1964 (5A self-incrimination), Pointer 1965 (6A confrontation), Klopfer 1967 (6A speedy trial), Duncan 1968 (6A jury), Benton 1969 (5A double jeopardy), McDonald 2010 (2A bear arms), Timbs 2019 (8A excessive fines). Unincorporated: 3A (quartering), 5A grand jury, 7A civil jury.'
+            explanation: "The Court moved case by case through the Fourteenth Amendment's Due Process Clause, which is why the process is called selective. It did not happen all at once in 1868. Barron v. Baltimore (1833) said that the Bill of Rights did not apply to the states. Gideon and McDonald show that incorporation goes beyond the First Amendment."
           }
         ]
       }

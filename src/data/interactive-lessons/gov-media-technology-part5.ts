@@ -7,166 +7,150 @@ export const govMediaTechnologyPart5Data = {
       content: `
 # 📱 Media, Technology & Politics
 
-**Part 5 of 7 — Change Over Time**
+**Part 5 of 7: Change Over Time**
 
 ---
 
 | Section |
 |---|
-| Era of partisan press (1790s-1850s) — Hamilton's Gazette + Jefferson's National Gazette |
-| Penny press + commercial newspapers (1830s-1890s) — Sun + Herald + Pulitzer + Hearst |
-| Yellow journalism + muckraking (1890s-1910s) — Spanish-American War + Sinclair + Tarbell |
-| Broadcast era (1920s-1980s) — radio + TV networks + Fairness Doctrine 1949-87 |
-| Cable + 24-hour news (1980-2000s) — CNN 1980 + Fox 1996 + MSNBC 1996 |
-| Digital + social media era (2000s-present) — internet + Facebook + Twitter + smartphones + AI |
+| The partisan press and the penny press |
+| Muckrakers |
+| The broadcast age |
+| Cable, the internet and today |
 
-> 🔑 Key idea: American media developed through six eras, and each changed how politics works. In the PARTISAN PRESS era (1790s-1850s), papers such as Hamilton's Gazette of the United States and Jefferson's National Gazette were party organs, and the Sedition Act of 1798 punished opposition editors. The PENNY PRESS (from the New York Sun, 1833) made cheap, advertising-funded papers for mass audiences. In the YELLOW JOURNALISM and MUCKRAKING era (1890s-1910s), sensational coverage fed the push for the Spanish-American War, while muckrakers such as Upton Sinclair (The Jungle, 1906) and Ida Tarbell spurred Progressive reforms. The BROADCAST era brought FDR's fireside chats, televised debates from 1960 and the Fairness Doctrine (1949-1987). CABLE brought 24-hour news (CNN, 1980) and partisan outlets after 1987. The DIGITAL era, shaped by Section 230 (1996), social media and smartphones, fragmented the audience.
+> 🔑 Key idea: American news began as openly partisan, became more neutral in the twentieth century, and has become partisan again. New technology drove each change.
       `
-    },
-    {
-      id: 'govmedia5-check-1',
-      type: 'multiple-choice' as const,
-      content: `**Quick check: eras of American media**`,
-      exercise: {
-        questions: [
-          {
-            question: "Upton Sinclair's The Jungle exposed conditions in meatpacking and led to the Pure Food and Drug Act. Which era of American media does this example illustrate?",
-            options: [
-                "The partisan press era",
-                "The penny press era",
-                "The muckraking era",
-                "The broadcast era"
-            ],
-            correctAnswer: 2,
-            explanation: "The overview places Upton Sinclair's The Jungle (1906) in the YELLOW JOURNALISM + MUCKRAKING era (1890s-1910s) of progressive investigative journalism. The partisan press era featured party-funded papers, the penny press era introduced cheap advertising-supported papers, and the broadcast era centered on radio and television."
-          }
-        ]
-      }
     },
     {
       id: 'govmedia5-content',
       type: 'text' as const,
       content: `
-## Era 1: Partisan Press (1790s-1850s)
+## The Partisan Press (1790s to about 1850)
 
-| Element | Details |
-|---|---|
-| **HAMILTON's GAZETTE** | Gazette of the United States (1789-1804); John Fenno editor; Federalist organ |
-| **JEFFERSON's NATIONAL GAZETTE** | (1791-93); Philip Freneau editor; Republican response |
-| **GOVERNMENT PRINTING** | Federal printing contracts subsidized partisan papers; Niles' Weekly Register; Daily National Intelligencer |
-| **TOM PAINE** | Common Sense (1776; tens of thousands of copies or more); Crisis (1776-83 boost morale at Valley Forge) |
-| **SEDITION ACT 1798** | Adams + Federalists prosecuted opposition Republican press; ~25 indicted + 10 convicted; expired 1801 under Jefferson |
-| **PENNY PRESS** | Benjamin Day NY Sun (1833 first penny paper at 1¢) + James Gordon Bennett NY Herald (1835); REVOLUTIONIZED journalism |
+Early newspapers did not pretend to be neutral. Political parties supported them with money and printing jobs. Alexander Hamilton's allies backed one national paper, and Thomas Jefferson's allies backed another. Each attacked the other side without apology.
 
-## Era 2: Penny Press + Commercial Newspapers (1830s-1890s)
+The government even tried to punish critics. The **Sedition Act of 1798** made it a crime to publish "false, scandalous and malicious" statements about the government. Several newspaper editors who supported Jefferson were convicted. The law expired in 1801.
 
-| Element | Details |
-|---|---|
-| **NY SUN (1833)** | Benjamin Day; first penny paper (1¢ vs traditional 6¢); CHEAP MASS-PRODUCED + ADVERTISING-SUPPORTED model |
-| **NY HERALD (1835)** | James Gordon Bennett; sensational + objective reporting; technological innovation (telegraph + speed) |
-| **NY TRIBUNE (1841)** | Horace Greeley; Whig + later Republican leanings; "Go West, young man"; published Marx + Engels 1851-62 |
-| **NY TIMES (1851)** | Henry Raymond; rapidly grew to major paper |
-| **JOSEPH PULITZER NY WORLD (1883)** | Sensational + investigative + working-class appeal; circulation wars |
-| **WILLIAM RANDOLPH HEARST NY JOURNAL (1895)** | Acquired by Hearst; competition with Pulitzer drove yellow journalism |
-| **TELEGRAPH** | Samuel Morse 1844; AP (Associated Press) 1846 cooperative news service |
-| **CIVIL WAR COVERAGE** | First major war with extensive press coverage + photography (Mathew Brady) |
+## The Penny Press (from 1833)
+
+In 1833 the *New York Sun* began to sell for one cent, when most papers cost six. It could do that because it earned money from advertising and from selling a huge number of copies. A paper that wants every reader in the city has a reason not to insult half of them. Over time, large newspapers moved toward reporting that claimed to be **objective**, meaning neutral and based on facts.
+
+## The Muckrakers (about 1890 to 1915)
+
+In the 1890s some papers chased readers with wild and exaggerated stories, a style called **yellow journalism**. Other writers used the new mass audience to push for reform. President Theodore Roosevelt called them **muckrakers**. Upton Sinclair's *The Jungle* (1906) described filthy conditions in Chicago's meatpacking plants. Within months Congress passed the Pure Food and Drug Act and the Meat Inspection Act. This was the watchdog role in action.
       `
+    },
+    {
+      id: 'govmedia5-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: Naming the Era**`,
+      exercise: {
+        questions: [
+          {
+            question: "Upton Sinclair's *The Jungle* exposed filthy conditions in meatpacking plants and helped lead to new food safety laws. Which era does this illustrate?",
+            options: [
+              "The partisan press era",
+              "The penny press era",
+              "The muckraking era",
+              "The broadcast era"
+            ],
+            correctAnswer: 2,
+            explanation: "Muckrakers investigated business and government and pushed for reform in the early 1900s. The partisan press was supported by parties, the penny press was known for low prices and advertising, and the broadcast era began with radio in the 1920s."
+          }
+        ]
+      }
     },
     {
       id: 'govmedia5-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each MEDIA EVOLUTION ERA to its KEY DEVELOPMENTS.**`,
+      content: `**Match each description to the era.**`,
       exercise: {
         dropdowns: [
           {
-            label: "PARTISAN PRESS ERA (1790s-1850s) — _______:",
-            options: ['Party-funded papers such as Hamilton\'s and Jefferson\'s gazettes; Sedition Act prosecutions of editors', 'Cheap, advertising-funded papers such as the New York Sun; the telegraph and the Associated Press', 'Sensational circulation wars and muckrakers such as Upton Sinclair, Ida Tarbell and Ida B. Wells', 'Radio and network TV, FDR\'s fireside chats, the Fairness Doctrine and the 1960 televised debate', 'CNN\'s 24-hour news, repeal of the Fairness Doctrine, national talk radio, Fox News and MSNBC', 'Section 230, social media platforms, smartphones and algorithm-driven news feeds']
+            label: "A newspaper is supported by a political party and openly attacks its opponents: ___.",
+            options: ["partisan press", "penny press", "muckrakers"]
+          },
+          {
+            label: "A newspaper sells for one cent and makes its money from advertising: ___.",
+            options: ["partisan press", "penny press", "muckrakers"]
+          },
+          {
+            label: "A magazine writer exposes corruption and pushes for new laws: ___.",
+            options: ["partisan press", "penny press", "muckrakers"]
           }
         ],
-        correctAnswers: ['Party-funded papers such as Hamilton\'s and Jefferson\'s gazettes; Sedition Act prosecutions of editors'],
-        hint1: "Before the 1830s newspapers were openly partisan: Hamilton's allies backed the Gazette of the United States, Jefferson's backed the National Gazette, and the Sedition Act of 1798 was used to prosecute Republican editors."
+        correctAnswers: ["partisan press", "penny press", "muckrakers"],
+        hint1: "Parties paid the bills.",
+        hint2: "The name refers to the price.",
+        hint3: "Theodore Roosevelt gave these reporters their name.",
+        explanation: "Parties supported early newspapers. The penny press replaced party money with advertising and mass sales. Muckrakers investigated business and government in the early 1900s."
       }
     },
     {
       id: 'govmedia5-content-2',
       type: 'text' as const,
       content: `
-## Era 3: Yellow Journalism + Muckraking (1890s-1910s)
+## The Broadcast Age (1920s to 1980s)
 
-### Yellow Journalism
+Radio let a president speak to people in their living rooms. Franklin Roosevelt used his **fireside chats** during the Depression and World War II to explain his plans in plain language.
 
-**HEARST + PULITZER CIRCULATION WAR** drove SENSATIONALIST + EXAGGERATED coverage; "yellow journalism" named after Yellow Kid comic; **SPANISH-AMERICAN WAR 1898** — Hearst alleged "remember the Maine"; "you furnish the pictures, I'll furnish the war" (likely apocryphal but captures dynamic).
+Television added pictures. In 1960 John F. Kennedy and Richard Nixon held the first televised presidential debate. Kennedy looked calm and healthy, and Nixon, who had been ill, looked tired. Appearance had become part of politics.
 
-### Muckraking
+Broadcasting was also regulated in a way that print was not. There were only so many radio and TV frequencies, so stations needed a license from the **Federal Communications Commission (FCC)**. From 1949 the FCC enforced the **Fairness Doctrine**, which required stations to present contrasting views on public issues.
 
-**MUCKRAKING** — Theodore Roosevelt's term (1906) for progressive investigative journalism; named after Pilgrim's Progress muckraker:
-
-| Journalist | Work + Year | Reform |
-|---|---|---|
-| **UPTON SINCLAIR** | The Jungle (1906); Chicago meatpacking | Pure Food + Drug Act 1906 + Meat Inspection Act 1906 |
-| **IDA TARBELL** | History of the Standard Oil Company (1904) | Standard Oil antitrust breakup 1911 |
-| **LINCOLN STEFFENS** | The Shame of the Cities (1904); urban corruption | Municipal reform |
-| **JACOB RIIS** | How the Other Half Lives (1890); tenement photographs | Housing reform |
-| **IDA B. WELLS** | A Red Record (1895); lynching investigations | Anti-lynching advocacy |
-| **DAVID GRAHAM PHILLIPS** | The Treason of the Senate (1906) | 17th Amendment 1913 (direct election senators) |
-
-### Era of Reform
-- **MUCKRAKING JOURNALISM** drove PROGRESSIVE ERA reforms (~1890-1920)
-- **MAGAZINE ERA** — McClure's + Cosmopolitan + Hampton's + American Magazine
-- **HUDDLED MASSES** + IMMIGRATION COVERAGE
-- **WORLD WAR I** (1917-18) — Committee on Public Information (George Creel) propaganda
+With only three major networks and a rule that favored balance, national news stayed close to the middle. Most Americans trusted it.
       `
+    },
+    {
+      id: 'govmedia5-check-broadcast',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: Why the Middle?**`,
+      exercise: {
+        questions: [
+          {
+            question: "Which combination best explains why network news avoided taking sides in the 1960s?",
+            options: [
+              "Networks needed a broad national audience, and a federal rule required contrasting views",
+              "Networks were owned by the two political parties, and each party checked the other",
+              "Networks were covered by the Sedition Act, and critics of government could be jailed",
+              "Networks had no advertisers, and viewers paid a monthly fee for neutral reporting"
+            ],
+            correctAnswer: 0,
+            explanation: "With three networks sharing the whole country, each wanted to please as many people as possible, and the Fairness Doctrine required contrasting views on public issues. Parties did not own the networks. The Sedition Act expired in 1801. The networks did depend on advertising."
+          }
+        ]
+      }
     },
     {
       id: 'govmedia5-content-3',
       type: 'text' as const,
       content: `
-## Era 4: Broadcast Era (1920s-1980s)
+## Cable and Talk Radio (1980s and 1990s)
 
-| Element | Details |
-|---|---|
-| **RADIO** | KDKA Pittsburgh first commercial 1920 + RCA + NBC 1926 + CBS 1927 + ABC 1943 |
-| **FDR FIRESIDE CHATS** | 1933-44; ~30 radio addresses; reassured during Depression + WWII |
-| **TV EMERGES** | Demonstrations 1939 + post-WWII expansion + 1948 Truman-Dewey first TV election + 1948-50 ~9% household TV → 1955 ~65% → 1960 ~88% |
-| **MAJOR NETWORKS** | NBC + CBS + ABC dominated; "Big Three" oligopoly until cable |
-| **FAIRNESS DOCTRINE 1949-1987** | FCC required broadcasters present BALANCED views on controversial issues; INTRODUCED 1949 + REPEALED 1987 (Reagan FCC) |
-| **KENNEDY-NIXON DEBATE 1960** | First televised presidential debate Sept 26 1960; TV viewers said Kennedy won (look + tan) + radio listeners said Nixon; transformed campaigning |
-| **WALTER CRONKITE** | "Most trusted man in America" CBS Evening News 1962-81; "We are mired in stalemate" Vietnam 1968 reportedly turned LBJ |
-| **TET OFFENSIVE 1968** | Viet Cong/NVA surprise attacks; turned US public opinion against Vietnam war via TV coverage |
-| **WATERGATE 1972-74** | Bob Woodward + Carl Bernstein WaPo + Deep Throat Mark Felt FBI; brought down Nixon (resigned Aug 1974) |
-| **NETWORK NEWS PEAK** | Network evening news ~50M viewers 1970s; declined to ~20M by 2024 |
+Two changes ended the age of the middle.
 
-## Era 5: Cable + 24-Hour News (1980-2000s)
+- **Regulation changed.** In 1987 the FCC repealed the Fairness Doctrine. Radio stations could now fill the day with hosts from one side. Conservative talk radio, led by Rush Limbaugh, grew quickly.
+- **Technology changed.** Cable offered dozens of channels. CNN began 24-hour news in 1980. Fox News and MSNBC, both launched in 1996, came to serve audiences with different political views.
 
-| Year | Event |
-|---|---|
-| **1980** | CNN founded (Ted Turner); first 24-HOUR NEWS network |
-| **1987** | FAIRNESS DOCTRINE REPEALED (Reagan FCC); ENABLED partisan broadcasting |
-| **1988** | RUSH LIMBAUGH SHOW national syndication; talk radio explosion |
-| **1991** | CNN GULF WAR coverage; 24/7 live war coverage cemented cable news |
-| **1995** | DRUDGE REPORT (Matt Drudge) launched; broke Lewinsky scandal Jan 17 1998 |
-| **1996** | TELECOMMUNICATIONS ACT — deregulated broadcasting + telecom + enabled cross-ownership; FOX NEWS founded (Murdoch + Roger Ailes); MSNBC founded (NBC + Microsoft) |
-| **2000** | BUSH v. GORE — extensive cable coverage of Florida recount + decision |
-| **2001** | 9/11 — wall-to-wall cable news coverage cemented dominance |
-| **2003** | IRAQ WAR coverage; embedded journalists |
+The Fairness Doctrine had never applied to cable or to newspapers. Even so, its end marked a new attitude: balance was now a choice and not a rule.
       `
     },
     {
       id: 'govmedia5-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept Check: The End of a Rule** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Which 1987 FCC ACTION enabled the EXPLOSION of CONSERVATIVE TALK RADIO (Rush Limbaugh 1988+) by ELIMINATING the requirement that broadcasters present BALANCED views on controversial issues?",
+            question: "Why did one-sided political talk radio grow so quickly after 1987?",
             options: [
-              "The FCC's repeal of the Fairness Doctrine",
-              "The FCC's repeal of the equal-time rule for candidates",
-              "Congress's passage of the Telecommunications Act",
-              "The FCC's adoption of the Section 315 debate exemption",
+              "The FCC had repealed the rule that stations must present contrasting views",
+              "The FCC had started to require that each station support one political party",
+              "Congress had passed a law that stopped newspapers from covering elections",
+              "Congress had ended the license system, so anyone could start a radio station"
             ],
             correctAnswer: 0,
-            explanation: 'The FCC repealed the Fairness Doctrine in August 1987. Since 1949 it had required broadcast licensees to cover controversial issues and present contrasting views, justified by the scarcity of broadcast frequencies (upheld in Red Lion Broadcasting v. FCC, 1969). Once it ended, stations could air one-sided programming, and nationally syndicated conservative talk radio, led by Rush Limbaugh from 1988, grew rapidly. The equal-time rule is a separate rule giving candidates equal airtime, and it was not repealed. The Telecommunications Act came in 1996 and dealt with ownership and competition, and the Section 315 debate exemption concerns candidate debates, not balanced coverage of issues. The doctrine never applied to cable or the internet.'
+            explanation: "The Fairness Doctrine had required contrasting views on public issues. Once the FCC repealed it, stations could fill the day with hosts from one side. No rule made stations support a party, newspapers were not restricted, and stations still need licenses."
           }
         ]
       }
@@ -174,87 +158,78 @@ export const govMediaTechnologyPart5Data = {
     {
       id: 'govmedia5-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Independent regulatory commission that licenses broadcasters and enforced the Fairness Doctrine until 1987 (an illustrative example in Topic 2.12).",
-            answer: 'FCC',
-            acceptableAnswers: ['FCC', 'fcc', 'Federal Communications Commission'],
-            hint: 'Abbreviation of the Federal Communications Commission.'
+            prompt: "Which federal agency licenses radio and TV stations and once enforced the Fairness Doctrine? (An abbreviation is fine.)",
+            answer: "FCC",
+            acceptableAnswers: ["FCC", "fcc", "Federal Communications Commission"],
+            hint: "The first word is Federal, and the last is Commission."
           },
           {
-            prompt: "YEAR FOX NEWS + MSNBC were both FOUNDED (cable news partisan revolution):",
-            answer: '1996',
-            acceptableAnswers: ['1996', "Oct 1996", "October 1996", "Jul 1996", "July 1996"],
-            hint: '1996. Fox News launched in October 1996 (Rupert Murdoch and Roger Ailes) and MSNBC in July 1996 (a venture of NBC and Microsoft). The same year Congress passed the Telecommunications Act, including Section 230, so 1996 marks the start of the modern cable and internet news landscape.'
+            prompt: "Franklin Roosevelt explained his plans to the country in \"fireside chats.\" Which technology did he use?",
+            answer: "radio",
+            acceptableAnswers: ["radio", "Radio", "the radio"],
+            hint: "People listened but could not see him."
           }
         ]
-      }
-    },
-    {
-      id: 'govmedia5-dropdown-2',
-      type: 'dropdown-select' as const,
-      content: `**Match each MEDIA EVOLUTION ERA to its KEY DEVELOPMENTS.**`,
-      exercise: {
-        dropdowns: [
-          {
-            label: "BROADCAST ERA (1920s-1980s) — _______:",
-            options: ['Party-funded papers such as Hamilton\'s and Jefferson\'s gazettes; Sedition Act prosecutions of editors', 'Cheap, advertising-funded papers such as the New York Sun; the telegraph and the Associated Press', 'Sensational circulation wars and muckrakers such as Upton Sinclair, Ida Tarbell and Ida B. Wells', 'Radio and network TV, FDR\'s fireside chats, the Fairness Doctrine and the 1960 televised debate', 'CNN\'s 24-hour news, repeal of the Fairness Doctrine, national talk radio, Fox News and MSNBC', 'Section 230, social media platforms, smartphones and algorithm-driven news feeds']
-          }
-        ],
-        correctAnswers: ['Radio and network TV, FDR\'s fireside chats, the Fairness Doctrine and the 1960 televised debate'],
-        hint1: 'The broadcast era runs from the first commercial radio station (KDKA, 1920) through the peak of network TV. FDR\'s fireside chats, the Fairness Doctrine (1949-1987) and the first televised presidential debate (1960) all belong here.'
       }
     },
     {
       id: 'govmedia5-content-4',
       type: 'text' as const,
       content: `
-## Era 6: Digital + Social Media Era (2000s-present)
+## The Digital Age (2000s to Today)
 
-| Year | Event |
-|---|---|
-| **1996** | SECTION 230 of CDA — "26 words that created the internet" (Kosseff 2019); platform immunity |
-| **2004** | FACEBOOK founded (Zuckerberg + Harvard); BLOG explosion |
-| **2005** | YOUTUBE founded; most watch time now comes from algorithmic recommendations |
-| **2006** | TWITTER founded (renamed X in 2023); used by about 22% of U.S. adults in 2024 |
-| **2007** | iPHONE launched June 29 (Steve Jobs); MOBILE INTERNET REVOLUTION; Politico founded |
-| **2008** | OBAMA campaign first major SOCIAL MEDIA campaign; Android launches |
-| **2010** | INSTAGRAM founded (Kevin Systrom + Mike Krieger; acquired by Facebook 2012 \\$1B) |
-| **2011** | SNAPCHAT founded (Evan Spiegel) |
-| **2013** | EDWARD SNOWDEN NSA leaks (Glenn Greenwald + Laura Poitras + Barton Gellman; Pulitzer 2014) |
-| **2016** | TIKTOK launched (owned by China-based ByteDance); RUSSIAN influence operation in the election (Internet Research Agency; Mueller Report 2019); Trump's Twitter use drives news coverage |
-| **2017** | NETFLIX surpassed cable subscribers; cord-cutting accelerated; Axios founded; Substack founded |
-| **2020** | COVID-19 pandemic + virtual campaigning + platforms label health and election misinformation, and their choices are disputed |
-| **2021** | After JANUARY 6, major platforms suspend Trump's accounts (restored 2022-23) |
-| **2022** | DOBBS DRAFT LEAK May 2 (Politico); ELON MUSK buys Twitter Oct 27 (\\$44B) and loosens moderation; SUBSTACK growing |
-| **2023** | DOMINION v. FOX NEWS defamation suit settled for \\$787.5M (April 18); generative AI boom (ChatGPT) |
-| **2024** | Podcasts and influencers central to both presidential campaigns; TikTok divest-or-ban law (April 2024; upheld in TikTok v. Garland, January 2025); Moody v. NetChoice + NetChoice v. Paxton recognize platforms' editorial discretion while sending Florida and Texas laws back to lower courts; AI-generated content spreads |
+The internet removed the last gatekeeper. Anyone with a phone can publish. Facebook (2004), YouTube (2005) and Twitter (2006, now X) turned readers into sharers. The first iPhone, in 2007, put all of it in people's pockets.
 
-## Patterns Across Eras
+Local newspapers suffered most. Advertisers moved online, thousands of papers closed or shrank, and many towns now have no reporter at a city council meeting. That means less watchdog journalism close to home.
 
-| Pattern | Manifestation |
-|---|---|
-| **TECHNOLOGY-DRIVEN TRANSFORMATION** | Each new technology (printing press → telegraph → radio → TV → cable → internet → smartphone → AI) reshaped media-politics |
-| **CONSOLIDATION + FRAGMENTATION** | Cycles between media consolidation (Big Three networks) + fragmentation (cable + internet); current era HIGHLY FRAGMENTED |
-| **PARTISAN ↔ OBJECTIVE** | Partisan press (1790s-1850s) → objective journalism (1890s-1990s) → partisan again (post-1987 Fairness Doctrine repeal + cable + internet) |
-| **REGULATION CHANGES** | Sedition Act 1798 + Espionage + Sedition 1917-18 + Fairness Doctrine 1949-87 + Section 230 1996 + ongoing reform debates |
-| **DECLINING TRUST** | 1976 ~72% Gallup → 2024 ~31%, with a wide partisan gap |
-| **WATCHDOG → ADVOCATE** | Earlier watchdog ideal → modern advocacy + alternative media + influencer politics |
+Online outlets and shows compete for loyal audiences, just as the party papers did 200 years ago. Viewers choose outlets they agree with, and those outlets reinforce what they already believe.
+
+## The Long Pattern
+
+| Period | Who paid for it | Typical tone |
+|---|---|---|
+| Partisan press | Parties | Openly partisan |
+| Penny press to the networks | Advertisers who wanted everyone | More and more neutral |
+| Cable and internet | Advertisers and subscribers who want a loyal group | Partisan again |
+
+When the way to make money changes, the tone of the news changes.
       `
+    },
+    {
+      id: 'govmedia5-check-pattern',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: The Long Pattern**`,
+      exercise: {
+        questions: [
+          {
+            question: "Which modern outlet is most like a newspaper of the 1790s?",
+            options: [
+              "A website that relies on supporters of one party and openly argues for its side",
+              "A network newscast that aims at the whole country and avoids taking sides",
+              "A wire service that sells the same factual reports to hundreds of outlets",
+              "A weather channel that depends on advertising and covers no political news"
+            ],
+            correctAnswer: 0,
+            explanation: "Papers in the 1790s were supported by a party and spoke for it. The website does the same for a modern audience. The newscast and the wire service aim for neutral reporting because they serve customers of every view, and the weather channel is not political."
+          }
+        ]
+      }
     },
     {
       id: 'govmedia5-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Factor in the CED describing people's expanding ability to choose among cable, online and social outlets (EK 5.13.A.3.i): increased media ___.",
-            answer: 'choices',
-            acceptableAnswers: ['choices', 'choice', 'Choices'],
-            hint: 'More options let audiences pick ideologically congenial sources.'
+            prompt: "In the 1960s a viewer could pick from three national newscasts. Today the number of sources is almost unlimited. This change is an increase in media ___.",
+            answer: "choices",
+            acceptableAnswers: ["choices", "choice", "Choices", "options"],
+            hint: "It is what people have when there are many options."
           }
         ]
       }
@@ -262,41 +237,45 @@ export const govMediaTechnologyPart5Data = {
     {
       id: 'govmedia5-dropdown-3',
       type: 'dropdown-select' as const,
-      content: `**Match each MEDIA EVOLUTION ERA to its KEY DEVELOPMENTS.**`,
+      content: `**Match each development to its effect.**`,
       exercise: {
         dropdowns: [
           {
-            label: "DIGITAL + SOCIAL MEDIA ERA (2000s-present) — _______:",
-            options: ['Party-funded papers such as Hamilton\'s and Jefferson\'s gazettes; Sedition Act prosecutions of editors', 'Cheap, advertising-funded papers such as the New York Sun; the telegraph and the Associated Press', 'Sensational circulation wars and muckrakers such as Upton Sinclair, Ida Tarbell and Ida B. Wells', 'Radio and network TV, FDR\'s fireside chats, the Fairness Doctrine and the 1960 televised debate', 'CNN\'s 24-hour news, repeal of the Fairness Doctrine, national talk radio, Fox News and MSNBC', 'Section 230, social media platforms, smartphones and algorithm-driven news feeds']
+            label: "The FCC repeals the Fairness Doctrine: ___.",
+            options: ["more one-sided political radio", "fewer local reporters", "a president speaks directly to families at home"]
+          },
+          {
+            label: "Advertisers leave newspapers for the internet: ___.",
+            options: ["more one-sided political radio", "fewer local reporters", "a president speaks directly to families at home"]
+          },
+          {
+            label: "Radio spreads to most homes in the 1930s: ___.",
+            options: ["more one-sided political radio", "fewer local reporters", "a president speaks directly to families at home"]
           }
         ],
-        correctAnswers: ['Section 230, social media platforms, smartphones and algorithm-driven news feeds'],
-        hint1: 'The digital era begins with the internet and Section 230 (1996) and includes Facebook (2004), YouTube (2005), Twitter (2006), the iPhone (2007) and TikTok (2016), along with algorithmic feeds and AI-generated content.'
+        correctAnswers: ["more one-sided political radio", "fewer local reporters", "a president speaks directly to families at home"],
+        hint1: "Stations no longer had to present contrasting views.",
+        hint2: "Newspapers lost their main source of money.",
+        hint3: "Think of the fireside chats.",
+        explanation: "Ending the Fairness Doctrine allowed one-sided programming. The loss of advertising forced many local papers to close or cut staff. Radio made Roosevelt's fireside chats possible."
       }
-    },
-    {
-      id: 'govmedia5-content-5',
-      type: 'text' as const,
-      content: `
-> 🔑 Key takeaway: Each new technology reshaped political communication: the printing press served parties, cheap mass papers and the telegraph created a national news business, radio and television let leaders speak directly to the public, cable created 24-hour news, and the internet put publishing in everyone's hands. Three patterns repeat. Audiences swing between consolidation (the Big Three networks) and fragmentation (cable and online). Journalism swings between partisan and objective norms, with partisanship returning after the Fairness Doctrine ended in 1987. And regulation shifts with the medium, from the Sedition Act to the Fairness Doctrine to Section 230. Trust in the mass media has fallen from about 72% (1976) to about 31% (2024), which helps explain the growth of alternative and partisan sources.
-      `
     },
     {
       id: 'govmedia5-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**Applied AP Practice: Explaining Change**`,
       exercise: {
         questions: [
           {
-            question: "An AP FRQ asks students to TRACE the EVOLUTION of AMERICAN MEDIA from PARTISAN PRESS (1790s-1850s) → PENNY PRESS (1830s-1890s) → MUCKRAKING (1890s-1910s) → BROADCAST (1920s-1980s) → CABLE (1980-2000s) → DIGITAL/SOCIAL MEDIA (2000s-present) and ANALYZE PATTERNS (technology-driven transformation + consolidation/fragmentation cycles + partisan↔objective oscillation + regulation changes + declining trust + watchdog → advocate). Which response BEST CAPTURES the COMPREHENSIVE HISTORICAL ANALYSIS?",
+            question: "Which thesis about American news media is the most defensible?",
             options: [
-              "It traces party-funded papers, the penny press, muckrakers, broadcast consensus, partisan cable and social media, showing technology-driven swings between partisan and objective norms.",
-              "It traces broadcast television first, then the penny press and party papers, showing that media became steadily more partisan with each new technology.",
-              "It claims American media have always been objective and unregulated, since the First Amendment barred party-driven newspapers until cable.",
-              "It lists famous muckrakers, publishers and social media founders from each era but never identifies patterns in technology, regulation or trust.",
+              "News moved from partisan to more neutral and back to partisan as technology and business models changed",
+              "News has become steadily more partisan with every new technology since the founding of the country",
+              "News was always neutral until the 1990s, when the First Amendment first allowed partisan reporting",
+              "News has not changed in any important way, because Americans have always had the same few sources"
             ],
             correctAnswer: 0,
-            explanation: 'The strongest response traces the eras in order and names the patterns behind them: party-funded papers, the advertising-funded penny press, muckraking, broadcast-era consensus under the Fairness Doctrine, partisan cable after its 1987 repeal, and fragmented social media, with new technology driving each shift and journalism swinging between partisan and objective norms. The other responses fail. Starting with broadcast television reverses the chronology, and media did not grow steadily more partisan, since the broadcast era was less partisan than the party press. The First Amendment never barred partisan papers; the early press was openly partisan. A list of names without patterns in technology, regulation or trust does not analyze.'
+            explanation: "The party papers of the 1790s, the neutral networks of the 1960s and today's partisan outlets show a swing, not a straight line. The First Amendment has protected partisan papers since 1791, and the number of sources has changed enormously."
           }
         ]
       }

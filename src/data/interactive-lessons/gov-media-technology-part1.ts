@@ -7,95 +7,70 @@ export const govMediaTechnologyPart1Data = {
       content: `
 # 📱 Media, Technology & Politics
 
-**Part 1 of 7 — Core Concepts**
+**Part 1 of 7: Core Concepts**
 
 ---
 
 | Section |
 |---|
-| Functions of mass media (Lasswell 1948 surveillance + correlation + transmission + entertainment + Wright 1959 mobilization) |
-| Types of media (print + broadcast + cable + digital + social media + podcasts) |
-| Media as 4th estate (Burke 1787 + Carlyle 1841) + watchdog function |
-| Media bias frameworks (gatekeeping White 1950 + framing Entman 1993 + agenda-setting McCombs + Shaw 1972 + priming Iyengar + Kinder 1987) |
-| 1st Amendment press freedoms (NYT v. Sullivan 1964 actual malice + Pentagon Papers 1971 + Branzburg v. Hayes 1972) |
-| Section 230 of CDA 1996 + platform immunity + ongoing reform debates |
+| The media as a linkage institution |
+| Three jobs: gatekeeper, watchdog, agenda setter |
+| Who owns the news |
+| Freedom of the press and its limits |
 
-> 🔑 Key idea: The media are a LINKAGE INSTITUTION: they connect citizens to government by informing, interpreting and mobilizing. Lasswell (1948) named three functions of mass communication (surveillance, correlation and transmission of culture), and later scholars added entertainment and mobilization. Americans now get news from print, broadcast, cable, digital sites, social media and podcasts. As the FOURTH ESTATE, the press acts as a WATCHDOG: investigative journalism (as in Watergate) exposes wrongdoing. Four ideas explain media influence: GATEKEEPING (White, 1950: editors decide what becomes news), AGENDA-SETTING (coverage shapes which issues people think about), FRAMING (how a story is presented shapes how it is understood) and PRIMING (coverage activates the considerations people use to judge leaders). The First Amendment protects the press: public officials must prove actual malice to win libel suits, and prior restraint faces a heavy presumption against it. Section 230 shows how new technology raises new regulation questions.
+> 🔑 Key idea: Most people never meet the President or read a bill. What they know about government comes through the media. That gives the media real influence over which issues people care about.
       `
-    },
-    {
-      id: 'govmedia1-check-1',
-      type: 'multiple-choice' as const,
-      content: `**Quick check: media bias frameworks**`,
-      exercise: {
-        questions: [
-          {
-            question: "A newspaper editor decides which of the day's many stories will run and which will be dropped. Which concept from the overview describes this power?",
-            options: [
-                "Framing",
-                "Priming",
-                "Gatekeeping",
-                "Prior restraint"
-            ],
-            correctAnswer: 2,
-            explanation: "In the overview, GATEKEEPING (David Manning White 1950) means editors decide what becomes news. Framing concerns how a story is presented, priming activates the considerations people use to judge leaders, and prior restraint is government blocking publication in advance, not an editor's choice."
-          }
-        ]
-      }
     },
     {
       id: 'govmedia1-content',
       type: 'text' as const,
       content: `
-## Functions of Mass Media
+## The Media as a Linkage Institution
 
-Harold **LASSWELL** (1948) identified **3 functions**; **WRIGHT** (1959) added entertainment, and later scholars added mobilization:
+A **linkage institution** is a channel that connects people to their government. There are four: political parties, interest groups, elections and the media.
 
-| Function | Description |
-|---|---|
-| **SURVEILLANCE** | News about world; "watchman of horizon" |
-| **CORRELATION** | Interpretation + commentary linking events |
-| **TRANSMISSION** | Cultural socialization across generations |
-| **ENTERTAINMENT** | (Wright 1959) escapism + leisure |
-| **MOBILIZATION** | Promoting collective action (campaigns + movements) |
+The media link in both directions. They tell citizens what officials are doing, and they show officials what citizens think. Today "the media" includes newspapers, television, radio, websites, podcasts and social media.
 
-## Types of Media
+## Three Jobs
 
-| Type | Examples + Reach |
-|---|---|
-| **PRINT** | Newspapers (NYT + WaPo + WSJ + USA Today) + magazines (Time + Newsweek + Atlantic + New Yorker + National Review) — DECLINING by roughly half since 2010 (~21M weekday circulation 2022, Pew) |
-| **BROADCAST TV** | ABC + CBS + NBC + PBS — DECLINING evening news ~20M (down from ~50M 1970s) |
-| **CABLE TV** | Fox News (1996) + MSNBC (1996) + CNN (1980) — Fox ~2.4M primetime + MSNBC ~1.2M + CNN ~700K (2024) |
-| **TALK RADIO** | ~1,500 stations; hosts such as Rush Limbaugh (1988-2021) and Sean Hannity; mostly conservative |
-| **DIGITAL NEWS** | Politico (2007) + Axios (2017) + The Hill + Bloomberg + Reuters + AP + Substack newsletters |
-| **SOCIAL MEDIA** | Facebook (2004) + Twitter, now X (2006; bought by Elon Musk in 2022) + YouTube (2005) + Instagram (2010) + TikTok (2016; owned by ByteDance); Facebook and YouTube each had well over 2 billion users worldwide as of 2024 |
-| **PODCASTS** | The Joe Rogan Experience (2009) + Pod Save America + The Daily; in 2024 both major presidential candidates courted podcast audiences |
+**Gatekeeper.** Thousands of things happen every day, and only a few become news. Editors decide which stories run. If a city budget fight leads the broadcast and a new election law is never mentioned, a gatekeeper made that choice. On social media, computer programs called algorithms now do some of the choosing.
 
-## Media as 4th Estate + Watchdog
+**Watchdog.** Reporters dig up what officials want to hide. This is **investigative journalism**. From 1972 to 1974, *Washington Post* reporters Bob Woodward and Carl Bernstein helped reveal that President Nixon's aides had covered up their connection to a burglary at the Watergate building. Nixon resigned in August 1974.
 
-Term **4TH ESTATE** attributed to **Edmund Burke** (1787) referring to PRESS as 4th branch beyond clergy + nobility + commons; **Thomas Carlyle** (1841) popularized:
-
-> "Burke said there were Three Estates in Parliament; but, in the Reporters' Gallery yonder, there sat a Fourth Estate more important far than they all."
-
-**WATCHDOG function** — press as crucial check on government:
-- **WATERGATE** (1972-1974) — Bob Woodward + Carl Bernstein Washington Post + "Deep Throat" Mark Felt FBI + brought down Nixon
-- **PENTAGON PAPERS** (1971) — Daniel Ellsberg leaked + NYT + WaPo published + SCOTUS upheld
-- **SPOTLIGHT** (2002) — Boston Globe Catholic Church abuse exposé + 2015 Oscar-winning film
-- **NSA REVELATIONS** (2013) — Edward Snowden + Glenn Greenwald + Laura Poitras + Barton Gellman + Pulitzer 2014
-- **PANAMA PAPERS** (2016) — ICIJ international investigation tax havens
+**Agenda setter.** **Agenda setting** means influencing which issues people think are important. A week of constant stories about a bridge collapse will move bridges up the public's list of concerns. Notice what this does *not* say. The coverage does not tell people which solution to support. It tells them what to think *about*.
       `
+    },
+    {
+      id: 'govmedia1-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: Which Job?**`,
+      exercise: {
+        questions: [
+          {
+            question: "The evening news can fit ten stories, and forty are ready. An editor picks the ten. Which role is the editor playing?",
+            options: [
+              "Watchdog, because she is holding officials responsible",
+              "Agenda setter, because she is telling viewers how to vote",
+              "Gatekeeper, because she is deciding which stories get through",
+              "Lobbyist, because she is pressing officials to change a policy"
+            ],
+            correctAnswer: 2,
+            explanation: "Choosing which stories run is gatekeeping. Her choices may later affect which issues viewers think about, which is agenda setting, but agenda setting does not mean telling people how to vote. A watchdog exposes wrongdoing, and a lobbyist works for an interest group."
+          }
+        ]
+      }
     },
     {
       id: 'govmedia1-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Reporting that digs out hidden government wrongdoing, as the Washington Post did with Watergate (EK 5.12.A.1): ___ journalism.",
-            answer: 'investigative',
-            acceptableAnswers: ['investigative', 'Investigative', 'investigative journalism', 'investigative reporting'],
-            hint: 'It is one way the media act as a watchdog on government.'
+            prompt: "A reporter spends six months studying records and finds that a mayor gave city contracts to relatives. This is ___ journalism.",
+            answer: "investigative",
+            acceptableAnswers: ["investigative", "Investigative", "investigative journalism", "investigative reporting"],
+            hint: "The reporter acted like a detective."
           }
         ]
       }
@@ -104,45 +79,41 @@ Term **4TH ESTATE** attributed to **Edmund Burke** (1787) referring to PRESS as 
       id: 'govmedia1-content-2',
       type: 'text' as const,
       content: `
-## Media Bias Frameworks
+## Framing: How the Story Is Told
 
-| Framework | Theorist + Key Insight |
-|---|---|
-| **GATEKEEPING** | David Manning White (1950) — editors decide what becomes news; case study Mr. Gates wire editor accepting/rejecting stories |
-| **AGENDA-SETTING** | Maxwell McCombs + Donald Shaw (1972) Chapel Hill study — media tells people what to THINK ABOUT (issue salience), not necessarily WHAT to think |
-| **FRAMING** | Robert Entman (1993) — how stories presented; framing means selecting some parts of a story and giving them more prominence |
-| **PRIMING** | Iyengar + Kinder (1987) News That Matters — media coverage activates certain considerations when evaluating leaders/issues |
-| **HORSE RACE COVERAGE** | Patterson 1993 Out of Order — campaign coverage focuses on polls + strategy not policy; ~70% of campaign coverage |
-| **HOSTILE MEDIA EFFECT** | Vallone + Ross + Lepper 1985 — partisans on both sides perceive same coverage as biased against their side |
+Two outlets can cover the same event and leave different impressions. **Framing** is the way a story is presented. Calling a crowd "protesters" suggests one thing, and calling it "a mob" suggests another. Framing is a common reason people accuse the media of **bias**, a slant toward one side.
 
-## 1st Amendment Press Freedoms
+## Who Owns the News?
 
-| Case | Year | Holding |
-|---|---|---|
-| **NEAR v. MINNESOTA** | 1931 | Prior restraint unconstitutional except in extreme cases (military secrets + obscenity + incitement) |
-| **NYT v. SULLIVAN** | 1964 | "ACTUAL MALICE" standard for public officials (knowledge of falsity or reckless disregard for truth); revolutionized libel law; landmark 1st Amendment victory |
-| **NYT v. US (PENTAGON PAPERS)** | 1971 | Heavy presumption against prior restraint; government failed to meet burden; upheld publication |
-| **BRANZBURG v. HAYES** | 1972 | NO constitutional reporter privilege to refuse grand jury testimony; states can create privilege by statute (most have) |
-| **HAZELWOOD v. KUHLMEIER** | 1988 | School-sponsored student press has limited 1st Amendment protection; school can censor school-sponsored speech for legitimate pedagogical purposes |
-| **CITIZENS UNITED v. FEC** | 2010 | Corporate (including media corporation) 1st Amendment speech rights for independent political expenditures |
+Most news outlets are private businesses, so owners matter. In recent decades a small number of companies have bought many local television stations. In 2026 federal regulators approved a merger that would give one company more than 250 stations. Several states sued, and a federal judge put the merger on hold while the case went forward.
+
+Supporters say that larger companies can afford better equipment and reporting. Critics fear that fewer owners will mean **fewer viewpoints**, with the same stories and opinions running in city after city.
+
+## Freedom of the Press and Its Limits
+
+The First Amendment protects the press, and the protection is strong but not complete.
+
+**Government can almost never stop a story in advance.** Blocking publication ahead of time is called **prior restraint**. In the required case ***New York Times Co. v. United States*** (1971), the Nixon administration tried to stop newspapers from printing the Pentagon Papers, a secret history of the Vietnam War. The Court said there is a "heavy presumption" against prior restraint, even when the government claims national security. The newspapers could publish.
+
+**The press can be held responsible afterward.** False statements that harm someone's reputation are **defamation**. Written defamation is **libel**, and spoken defamation is **slander**. To protect debate, the Court has made it harder for public officials to win these cases. They must show that the speaker knew the statement was false or did not care whether it was true.
       `
     },
     {
       id: 'govmedia1-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept Check: Media Influence** 🎯`,
       exercise: {
         questions: [
           {
-            question: "A week of nonstop coverage of a border crisis leads many voters to tell pollsters that immigration is the nation's most important problem, though their views on immigration policy do not change. This illustrates:",
+            question: "After nightly coverage of rising rents, the share of voters who call housing the nation's top problem triples. Polls show no change in which housing policies they support. What does this show?",
             options: [
-              "Agenda setting, shaping the issues people think about",
-              "Horse-race coverage, turning the campaign into a popularity contest",
-              "Prior restraint, blocking stories before they are published",
-              "Political socialization, forming lifelong values in childhood",
+              "Agenda setting, because coverage changed what people think about",
+              "Framing, because coverage changed which policies people support",
+              "Prior restraint, because coverage was stopped before it was published",
+              "Gatekeeping, because voters decided which stories the news would run"
             ],
             correctAnswer: 0,
-            explanation: 'EK 5.12.A.1: AGENDA SETTING occurs when the media influence which issues citizens consider important — the media tell people what to think ABOUT rather than what to think, so salience rises while opinions stay the same. Horse-race coverage (EK 5.12.A.2) focuses on who is ahead in polls; prior restraint is government blocking publication (EK 3.4.A.1); political socialization is the lifelong development of political values (EK 4.2.A.1).'
+            explanation: "The issue became more important to people while their opinions on policy stayed the same, which is the definition of agenda setting. Framing is about how a story is told and may affect opinions, but opinions did not change here. No one blocked publication, and editors, not voters, act as gatekeepers."
           }
         ]
       }
@@ -150,20 +121,20 @@ Term **4TH ESTATE** attributed to **Edmund Burke** (1787) referring to PRESS as 
     {
       id: 'govmedia1-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Written defamation, which the First Amendment does not protect (EK 3.3.A.2.iii).",
-            answer: 'libel',
-            acceptableAnswers: ['libel', 'Libel'],
-            hint: 'Spoken defamation is slander; public officials must show actual malice to win such suits.'
+            prompt: "A blogger posts a false claim that a shop owner was convicted of fraud, and the shop loses customers. Because the false statement is written, it may be ___.",
+            answer: "libel",
+            acceptableAnswers: ["libel", "Libel", "defamation", "libelous"],
+            hint: "The spoken version is called slander."
           },
           {
-            prompt: "Government action blocking publication in advance, against which New York Times Co. v. United States (1971) set a heavy presumption: prior ___.",
-            answer: 'restraint',
-            acceptableAnswers: ['restraint', 'Restraint', 'prior restraint'],
-            hint: 'EK 3.4.A.1 — even national-security claims did not justify stopping the Pentagon Papers.'
+            prompt: "The government asks a judge to stop a newspaper from printing a story tomorrow. The government is asking for prior ___.",
+            answer: "restraint",
+            acceptableAnswers: ["restraint", "Restraint", "prior restraint"],
+            hint: "The word means holding something back."
           }
         ]
       }
@@ -171,44 +142,45 @@ Term **4TH ESTATE** attributed to **Edmund Burke** (1787) referring to PRESS as 
     {
       id: 'govmedia1-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each MEDIA THEORY to its INSIGHT.**`,
+      content: `**Match each example to the concept.**`,
       exercise: {
         dropdowns: [
           {
-            label: "GATEKEEPING (David Manning White 1950) — _______:",
-            options: ['Editors decide which stories become news and which are dropped', 'Coverage shapes which issues people think about, not what they think', 'The way a story is presented shapes how audiences interpret it', 'Coverage activates the considerations people use to judge leaders', 'Coverage focuses on polls and strategy rather than on policy', 'Partisans on both sides see the same coverage as biased against them']
+            label: "One channel calls a bill \"tax relief,\" and another calls it \"a giveaway to the rich\": ___.",
+            options: ["framing", "gatekeeping", "agenda setting", "watchdog role"]
           },
           {
-            label: "AGENDA-SETTING (McCombs + Shaw 1972) — _______:",
-            options: ['Editors decide which stories become news and which are dropped', 'Coverage shapes which issues people think about, not what they think', 'The way a story is presented shapes how audiences interpret it', 'Coverage activates the considerations people use to judge leaders', 'Coverage focuses on polls and strategy rather than on policy', 'Partisans on both sides see the same coverage as biased against them']
+            label: "A newspaper reveals that an agency hid the results of safety tests: ___.",
+            options: ["framing", "gatekeeping", "agenda setting", "watchdog role"]
           },
           {
-            label: "FRAMING (Entman 1993) — _______:",
-            options: ['Editors decide which stories become news and which are dropped', 'Coverage shapes which issues people think about, not what they think', 'The way a story is presented shapes how audiences interpret it', 'Coverage activates the considerations people use to judge leaders', 'Coverage focuses on polls and strategy rather than on policy', 'Partisans on both sides see the same coverage as biased against them']
+            label: "Weeks of crime stories lead voters to rank crime as their top concern: ___.",
+            options: ["framing", "gatekeeping", "agenda setting", "watchdog role"]
           }
         ],
-        correctAnswers: ['Editors decide which stories become news and which are dropped', 'Coverage shapes which issues people think about, not what they think', 'The way a story is presented shapes how audiences interpret it'],
-        hint1: 'Gatekeeping: in White\'s 1950 \'Mr. Gates\' study, a wire editor chose which stories ran and which were dropped. Today editors share that gatekeeping role with platform algorithms.',
-        hint2: 'Agenda-setting: McCombs and Shaw compared the issues the media emphasized in the 1968 campaign with the issues voters called important and found a close match. The media tell people what to think about, not what to think.',
-        hint3: 'Framing: Entman (1993) described framing as selecting and highlighting some parts of a story so the audience sees the problem, its cause and its solution a certain way, as in \'protesters\' versus \'rioters\'.'
+        correctAnswers: ["framing", "watchdog role", "agenda setting"],
+        hint1: "The facts are the same, but the presentation is different.",
+        hint2: "The press is exposing wrongdoing.",
+        hint3: "The public's list of important issues has changed.",
+        explanation: "Framing is how a story is presented. The watchdog role is exposing misconduct. Agenda setting changes which issues seem important. Gatekeeping is choosing which stories appear at all."
       }
     },
     {
       id: 'govmedia1-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**Applied AP Practice: A Required Case**`,
       exercise: {
         questions: [
           {
-            question: "An AP FRQ asks how *New York Times Co. v. United States* (1971) supports the media's role as a watchdog on government. Which response is strongest?",
+            question: "How does *New York Times Co. v. United States* (1971) support the media's watchdog role?",
             options: [
-              "The Court refused to stop publication of the Pentagon Papers, so the heavy presumption against prior restraint lets the press expose government secrets even when national security is claimed.",
-              "The Court let the government block the Pentagon Papers, showing that national security claims always override the press's role as a watchdog on government officials.",
-              "The Court held newspapers liable for any error about public officials, making reporters cautious about criticizing the government.",
-              "The Court ruled that broadcasters must present balanced views, which turned the press into a neutral recorder rather than a watchdog.",
+              "It makes it very hard for government to block a story before it is published",
+              "It lets government block any story that officials say is about national security",
+              "It protects newspapers from every lawsuit over false statements about people",
+              "It requires broadcasters to give equal time to officials whom they criticize"
             ],
             correctAnswer: 0,
-            explanation: 'NYT v. US (1971) is a required case: the Nixon administration sought to stop the New York Times and Washington Post from publishing the classified Pentagon Papers, and the Court refused because the government had not overcome the HEAVY PRESUMPTION AGAINST PRIOR RESTRAINT, even in a national-security case (EK 3.4.A.1). That protection is what lets investigative journalism expose government wrongdoing (EK 5.12.A.1). The Court did not side with the government, did not impose liability for any error (public officials must show actual malice in libel suits), and the case had nothing to do with broadcast balance rules.'
+            explanation: "The Court put a heavy burden on government when it tries to stop publication, even in a national security case. That lets reporters reveal what officials would prefer to hide. The case was not about defamation lawsuits, which are still possible, and it did not create any duty to give officials equal time."
           }
         ]
       }
@@ -217,11 +189,11 @@ Term **4TH ESTATE** attributed to **Edmund Burke** (1787) referring to PRESS as 
       id: 'govmedia1-content-3',
       type: 'text' as const,
       content: `
-## Regulating Online Platforms: Section 230 (brief example)
+## New Technology, Old Questions
 
-**Section 230** of the Communications Decency Act (1996) generally shields online platforms from liability for content their users post and lets them moderate content without losing that protection. Debates over changing it illustrate a CED theme: emerging technologies raise new questions about media regulation, credibility and free expression (EK 5.13.A.3). Know the idea, not the bill or case names.
+Newspapers are responsible for what they print. What about a website where millions of users post their own material? A 1996 law, usually called **Section 230**, generally protects online platforms from being sued over what their users post.
 
-> 🔑 Key takeaway: The media shape politics less by telling people what to think than by deciding what they see and how it is presented. Gatekeeping, agenda-setting, framing and priming are the tools to name on the exam, and horse-race coverage shows how reporting on polls can crowd out policy. The audience has shifted from print and network news toward cable, social media and podcasts, which gives citizens more choice but fewer shared sources. The press's watchdog role depends on strong First Amendment protection: NYT v. Sullivan (1964) set the actual-malice standard for libel of public officials, and NYT v. United States (1971), a required case, made prior restraint very hard to justify. Section 230 is a brief example of the debate over regulating online platforms.
+Supporters say that the internet could not work without it. Critics say it lets companies avoid responsibility for harmful content. You do not need the details of the law for the exam. You do need the larger point: each new technology raises fresh questions about free expression and who can be trusted.
       `
     }
   ]

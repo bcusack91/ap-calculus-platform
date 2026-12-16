@@ -7,52 +7,54 @@ export const govFederalismPart4Data = {
       content: `
 # 🏛️ Federalism
 
-**Part 4 of 7 — Connections & Interactions**
+**Part 4 of 7: Connections & Interactions**
 
 ---
 
 | Section |
 |---|
-| Federalism × Civil Rights & Civil Liberties |
-| Federalism × Branches (Congress, President, Court) |
-| Federalism × Political Ideology |
-| Federalism × policymaking (access points) |
+| Federalism and civil rights |
+| How each branch shapes the balance |
+| Federalism and ideology |
+| Federalism and policymaking: access points |
 
-> 🔑 Key idea: Federalism interacts with every other constitutional structure. Claims of state authority under the 10th Amendment have been made by different sides at different times: by Southern officials resisting federal civil rights enforcement in the 1950s and 1960s, and more recently by states and cities that limit cooperation with federal immigration enforcement. Which side invokes states' rights usually depends on which level of government holds the policy it opposes.
+> 🔑 Key idea: Federalism touches every other unit of the course. It helps decide whose rights are protected, where interest groups take their arguments, and why laws on the same subject differ from state to state.
       `
     },
     {
       id: 'govfed4-content',
       type: 'text' as const,
       content: `
-## Federalism × Civil Rights and Civil Liberties
+## Federalism and Civil Rights
 
-| Era | Federalism direction | Civil rights/liberties effect |
-|---|---|---|
-| **1791-1868** | States dominant; Bill of Rights restricts only federal action (*Barron v. Baltimore* 1833) | States free to violate individual rights against state action; slavery; Black Codes |
-| **1868-1925** | 14th Amendment ratified but largely unenforced; *Slaughter-House Cases* 1873 gutted Privileges or Immunities Clause; *Plessy v. Ferguson* 1896 ratified "separate but equal" | Reconstruction failure; Jim Crow consolidation; segregation |
-| **1925-1968** | Selective incorporation begins (*Gitlow v. New York* 1925); *Brown v. Board* 1954; Civil Rights Act 1964 (commerce clause); Voting Rights Act 1965 (15th Amendment § 2) | Federal power deployed to overcome state resistance to civil rights — federal authority = pro-civil-rights |
-| **1968-present** | Most Bill of Rights protections incorporated against states; civil rights statutes enforced; modern federalism revival (*Lopez* 1995) | Selective incorporation now near-complete; modern federalism revival has had MIXED effects on civil rights and liberties |
+When the Bill of Rights was ratified in 1791, it limited only the national government. A state could restrict speech or religion without violating the First Amendment. States also decided whether slavery was legal.
 
-> 🔑 The 14th Amendment (1868) was a constitutional revolution that fundamentally reshaped federalism: states are now constrained by the Bill of Rights (selective incorporation), the Equal Protection Clause, and the Due Process Clause: federalism since 1868 has been federalism BOUNDED by individual-rights protections enforced by federal courts.
+The **Fourteenth Amendment** (1868) changed the structure. It told the states that they may not deny any person due process of law or the equal protection of the laws, and it gave Congress power to enforce those promises. On paper, the national government could now protect people from their own states.
+
+For decades it rarely did. In 1896 the Supreme Court allowed "separate but equal" segregation, and Southern states kept most Black citizens from voting. Two developments finally gave the amendment force:
+
+- **Selective incorporation.** Case by case, starting in the 1920s, the Court used the Due Process Clause to apply most of the Bill of Rights to the states. *Gideon v. Wainwright* (1963) and *McDonald v. Chicago* (2010) are required examples.
+- **National action against segregation.** ***Brown v. Board of Education*** (1954) held that school segregation violates the Equal Protection Clause. Congress then passed the Civil Rights Act of 1964 and the Voting Rights Act of 1965.
+
+Many Southern officials opposed these steps by claiming **states' rights**, the argument that the national government had no business interfering in matters reserved to the states. The result is a lesson worth remembering for essays: state power can protect liberty from a distant government, and it can also be used to deny liberty at home.
       `
     },
     {
       id: 'govfed4-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Federalism Connections** 🎯`,
+      content: `**Concept Check: Rights and the States** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the relationship between federalism and civil rights in U.S. history?",
+            question: "In 1850 a state punishes a newspaper for criticizing slavery. In 2020 a state punishes a newspaper for criticizing the governor. Why could the second newspaper, but not the first, win a First Amendment case against its state?",
             options: [
-              "Before 1868 the Bill of Rights did not bind the states, but the 14th Amendment, incorporation, and civil rights laws of the 1960s let federal power override state discrimination",
-              "States led the fight for civil rights from the start, while Congress, the President, and the Court resisted change until the 1990s",
-              "The Bill of Rights bound the states from 1791 on, so the 14th Amendment only confirmed rules that states already followed",
-              "Federal power over civil rights shrank after Brown v. Board, since the Court left desegregation and voting rules to the states"
+              "The Fourteenth Amendment later allowed courts to apply most of the Bill of Rights to the states",
+              "The Supremacy Clause was added after the Civil War, so state laws became subject to review",
+              "The Tenth Amendment was repealed, so states lost their power to pass criminal laws",
+              "The First Amendment was rewritten so that it names state legislatures as well as Congress"
             ],
             correctAnswer: 0,
-            explanation: 'Federalism × civil rights shifts: 1791-1868: Bill of Rights only federal (Barron 1833) → states free to violate (slavery, Black Codes). 1868: 14th Amendment constitutional revolution — but largely unenforced (Slaughter-House 1873 → Plessy 1896 → Brown 1954). 1925-1965: selective incorporation begins (Gitlow) + CRA + VRA → federal power overcomes state resistance. Modern revival = MIXED effects.'
+            explanation: "In 1850 the Bill of Rights limited only the national government. The Fourteenth Amendment was ratified in 1868, and the Court later used its Due Process Clause to apply First Amendment freedoms to the states. The Supremacy Clause has been in the Constitution from the start, the Tenth Amendment is still in force, and the First Amendment has never been reworded."
           }
         ]
       }
@@ -61,91 +63,119 @@ export const govFederalismPart4Data = {
       id: 'govfed4-content-2',
       type: 'text' as const,
       content: `
-## Federalism × Branches
+## How Each Branch Shapes the Balance
 
-| Branch | Federalism role |
-|---|---|
-| **Congress** | (1) Defines federal authority through statutes (Civil Rights Act 1964 commerce clause; ACA 2010 spending clause); (2) provides federal funding to states (grants-in-aid totaling hundreds of billions annually); (3) preempts state law via federal statutes (Cigarette Labeling Act 1965; Airline Deregulation Act 1978); (4) imposes federal mandates on states (No Child Left Behind 2001; Real ID Act 2005); (5) enforces 14th Amendment via § 5 enforcement power (CRA 1964; VRA 1965; ADA 1990) |
-| **President** | (1) Appoints federal judges who decide federalism cases; (2) executes federal grants programs; (3) issues executive orders directing federal agencies to act in cooperation with or in opposition to state policies (immigration enforcement, marijuana enforcement, sanctuary cities); (4) negotiates federal-state cooperation in disasters (FEMA, COVID response) |
-| **Court** | (1) Interprets the constitutional limits of federal authority (Commerce Clause, Spending Clause, Necessary and Proper Clause, 10th Amendment, Supremacy Clause); (2) interprets selective incorporation (which Bill of Rights provisions apply to states); (3) interprets Equal Protection and Due Process limits on state action |
-| **Federal bureaucracy** | (1) Administers federal grants and regulations affecting states (HHS administers Medicaid; DOT administers federal highway funds; EPA administers environmental regulations); (2) federal agencies vs. state agencies in dual sovereignty (FBI vs. state police; SEC vs. state securities regulators; FDA vs. state pharmacy boards) |
+- **Congress** decides how much money to send, what conditions to attach and when a national law should displace state law. It can also enforce the Fourteenth Amendment, as it did with the Civil Rights Act.
+- **The President and the bureaucracy** carry the laws out. The Department of Health and Human Services runs Medicaid with the states, and the Federal Emergency Management Agency (FEMA) works with governors after disasters. Presidents also choose priorities, such as how hard to enforce federal marijuana or immigration law.
+- **The courts** draw the line when the two levels disagree. *McCulloch v. Maryland* widened national power, and *United States v. Lopez* limited it.
       `
     },
     {
       id: 'govfed4-content-3',
       type: 'text' as const,
       content: `
-## Federalism × Political Ideology
+## Federalism and Ideology
 
-| Position | Historical pattern |
-|---|---|
-| **Conservatives generally favor states\' rights** — but with major exceptions | (1) 1830s: Calhoun nullification (pro-slavery, pro-states\'-rights); (2) 1860s-1960s: Southern resistance to Reconstruction and civil rights = pro-states\'-rights; (3) 1980s-present: Reagan revolution and modern federalism revival = pro-states\'-rights; (4) BUT: conservatives favor federal authority on immigration enforcement, federal preemption of state liability law, federal preemption of state environmental regulation that conflicts with industry interests |
-| **Liberals generally favor federal authority** — but with major exceptions | (1) 1860s: Republican Reconstruction = pro-federal; (2) 1930s: New Deal = pro-federal; (3) 1960s: Great Society + civil rights = pro-federal; (4) BUT: liberals favor states\' rights when states pursue progressive policies (CA emissions standards stricter than federal; sanctuary cities; state minimum wages above federal floor; recreational marijuana; abortion access post-Dobbs) |
+In general, conservatives favor leaving more to the states on issues such as education and health care, and liberals favor a larger national role. On the exam, that general pattern is the one to use.
 
-> 🔑 Shifting sides: in the 1950s and 1960s, states' rights arguments were associated with Southern resistance to civil rights; in the 21st century, state authority has been invoked on many sides, from "sanctuary" policies to state laws that differ from federal policy on guns, marijuana or health care. Arguments about federalism often depend on which level of government holds power and which direction policy is moving.
+Real politics is messier, because people also care about results. When a party loses the national government, its state leaders often discover the Tenth Amendment.
+
+One example is the **anti-commandeering** rule. The Supreme Court has held that Congress may not order state officials to carry out a federal program. In 1997 that rule helped conservative local sheriffs who did not want to run background checks under a federal gun law. Today, liberal "sanctuary" cities use the same rule when they decline to help federal agents enforce immigration law.
+
+> 🔑 Key idea: Arguments about federalism often depend on which level of government holds the policy a group opposes.
       `
     },
     {
       id: 'govfed4-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each constitutional provision to its federalism function.**`,
+      content: `**Match each amendment or case to its effect on federalism.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Restricts federal action only (until selective incorporation begins 1925) and was added as a concession to Anti-Federalist demands: the ___.",
-            options: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)', 'Necessary and Proper Clause']
+            label: "Forbids states to deny due process or equal protection, which lets national courts protect people against their own states: ___.",
+            options: ["Fourteenth Amendment", "Tenth Amendment", "McCulloch v. Maryland", "Bill of Rights in 1791"]
           },
           {
-            label: "Subjects states to federal individual-rights guarantees through Due Process selective incorporation, Equal Protection, and § 5 congressional enforcement power: the ___.",
-            options: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)', 'Necessary and Proper Clause']
+            label: "Reserves powers that are not given to the national government: ___.",
+            options: ["Fourteenth Amendment", "Tenth Amendment", "McCulloch v. Maryland", "Bill of Rights in 1791"]
           },
           {
-            label: "Reserves to states all powers not delegated to federal government and not prohibited to states; invoked in the modern federalism revival (Printz v. US 1997): the ___.",
-            options: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)', 'Necessary and Proper Clause']
+            label: "Limited only the national government when it was first adopted: ___.",
+            options: ["Fourteenth Amendment", "Tenth Amendment", "McCulloch v. Maryland", "Bill of Rights in 1791"]
           }
         ],
-        correctAnswers: ['Bill of Rights (1791)', '14th Amendment (1868)', '10th Amendment (1791)'],
-        hint1: 'First 10 amendments — Anti-Federalist concession; pre-incorporation only restricted federal action.',
-        hint2: 'Reconstruction Amendment that revolutionized federalism by subjecting states to federal individual-rights guarantees.',
-        hint3: 'Reserved powers — EK 1.7.A.3.',
-        explanation: 'Federalism × constitutional provisions: Bill of Rights 1791 = restricts only federal action until 1925 incorporation begins. 14th Amendment 1868 = subjects states to federal individual-rights guarantees (Due Process selective incorporation + Equal Protection + § 5 enforcement). 10th Amendment 1791 = reserved powers + centerpiece of modern revival (Lopez).'
+        correctAnswers: ["Fourteenth Amendment", "Tenth Amendment", "Bill of Rights in 1791"],
+        hint1: "It was ratified in 1868, after the Civil War.",
+        hint2: "States that resist a national policy usually cite this one.",
+        hint3: "The Court did not begin applying it to the states until the twentieth century.",
+        explanation: "The Fourteenth Amendment binds the states directly. The Tenth Amendment protects state authority over powers not given to the national government. The Bill of Rights originally restrained only the national government and was later applied to the states through the Fourteenth. McCulloch is the 1819 case about the national bank."
       }
     },
     {
       id: 'govfed4-content-4',
       type: 'text' as const,
       content: `
-## Federalism × Policymaking — Access Points and Constraints
+## Federalism and Policymaking
 
-EK 1.9.A.1-2: dividing power between national and state governments creates MULTIPLE ACCESS POINTS for stakeholders, and it CONSTRAINS national policymaking because concurrent powers are shared. The CED's illustrative examples show both effects:
+Dividing power does two things to policymaking.
 
-| Example | What happened | Federalism lesson |
-|---|---|---|
-| **Hurricanes Katrina (2005) and Sandy (2012)** | Federal (FEMA), state, and local agencies shared responsibility for evacuation and relief; confusion over who was in charge slowed the Katrina response | Shared powers can complicate and slow national action (EK 1.9.A.2) |
-| **No Child Left Behind Act (2001)** | National testing and accountability requirements attached to federal education money; states pushed back on cost and control, and Congress loosened the rules in 2015 | Conditions of aid and mandates shift power toward Washington; states use their role in education to resist (EK 1.7.A.5) |
-| **Defense of Marriage Act (1996) and state marriage laws** | Congress defined marriage for federal purposes while states set their own marriage rules; the Court later struck down DOMA and, in 2015, required states to license same-sex marriages | Supreme Court interpretations shift the balance between levels (EK 1.8.A) |
-| **State marijuana legalization (Colorado, Washington 2012)** | States legalized recreational use while federal law still bans it | Groups that cannot change federal law win at the state level — multiple access points (EK 1.9.A.1) |
-| **Abortion after *Dobbs* (2022)** | Regulation returned to state legislatures; laws now range from near-total bans to broad protections | Returning an issue to the states produces policy variation (EK 3.9.A.2) |
+**It creates access points.** A group that loses in Congress can try a state legislature, a governor, a court or a ballot measure. Supporters of legal marijuana could not change federal law, so they went to voters in Colorado and Washington in 2012 and won. Other states followed.
 
-> 🔑 Federalism gives activists more than one arena: an interest group that loses in Congress can lobby a state legislature, sue in state or federal court, or push a state ballot measure: and the result is often different policy in different states.
+**It slows and complicates national policy.** Many powers are **concurrent**, meaning both levels hold them, so Washington often needs the states to cooperate. After Hurricane Katrina in 2005, federal, state and local officials disagreed about who was in charge, and help arrived late. The No Child Left Behind Act of 2001 required states that took federal school money to test students every year. States objected to the cost and the control, and in 2015 Congress replaced the law with one that gave much of the decision-making back to them.
       `
     },
     {
       id: 'govfed4-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Federalism Connections** 🎯`,
+      content: `**Concept Check: Access Points** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Which best explains how federalism creates multiple access points for interest groups?",
+            question: "A group wants longer prison terms for drunk driving. Congress refuses to act, so the group persuades nine state legislatures to change their own laws. Which feature of federalism does this show?",
             options: [
-              "Groups that lose at one level of government can pursue the same goal at another level",
-              "Interest groups may lobby only Congress, since state governments cannot make policy on any national issue",
-              "Federalism requires every policy to be approved by both the national and state governments before it takes effect",
-              "The Supremacy Clause bars interest groups from lobbying state legislatures on any issue Congress has addressed"
+              "Dividing power between levels gives groups more than one place to seek a policy",
+              "Dividing power between levels means both must approve a policy before it takes effect",
+              "The Supremacy Clause lets private groups write state laws when Congress refuses to act",
+              "Devolution requires Congress to send each failed bill to the states for a vote"
             ],
             correctAnswer: 0,
-            explanation: 'EK 1.9.A.1: the allocation of powers between national and state governments creates MULTIPLE ACCESS POINTS — a group that loses in Congress can lobby a state legislature, sue in state court, or push a ballot measure (e.g., state marijuana legalization in Colorado and Washington, 2012). States make policy on many national issues, most policies do not need approval at both levels, and the Supremacy Clause does not restrict lobbying.'
+            explanation: "Federalism creates multiple access points. Losing in Congress did not end the group's campaign, because criminal law is mostly a state power. Most policies need approval at only one level, the Supremacy Clause is about conflicts between federal and state law, and Congress has no duty to refer failed bills to the states."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govfed4-content-5',
+      type: 'text' as const,
+      content: `
+## Different States, Different Policies
+
+Federalism also means that laws on the same subject can differ across a state line.
+
+Before 2015, each state decided whether same-sex couples could marry, and the federal Defense of Marriage Act (1996) refused to recognize those marriages. *Obergefell v. Hodges* (2015) then required every state to license them. Abortion moved the other way. In *Dobbs v. Jackson Women's Health Organization* (2022), the Court held that the Constitution does not give a right to abortion and returned the issue to elected officials. State laws now range from near-total bans to strong protections.
+
+Because states differ, Article IV sets rules for how they treat one another:
+
+- The **Full Faith and Credit Clause** requires each state to honor the court rulings and public records of the others. A couple divorced in one state is divorced in all of them.
+- The **Privileges and Immunities Clause** stops a state from unfairly discriminating against people from other states. It may not, for example, shut visitors out of earning a living there. Some differences are allowed, such as higher tuition for out-of-state students at public colleges.
+      `
+    },
+    {
+      id: 'govfed4-check-article4',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: States and One Another**`,
+      exercise: {
+        questions: [
+          {
+            question: "A court in Oregon orders a man to pay child support. He moves to Georgia and says the order no longer counts. Which clause defeats his argument?",
+            options: [
+              "The Full Faith and Credit Clause, because Georgia must honor Oregon's court rulings",
+              "The Privileges and Immunities Clause, because new residents may not be charged higher fees",
+              "The Supremacy Clause, because an Oregon court order ranks above any Georgia state law",
+              "The Necessary and Proper Clause, because child support is an enumerated power of Congress"
+            ],
+            correctAnswer: 0,
+            explanation: "Full faith and credit covers court judgments, so the Oregon order follows him to Georgia. Privileges and immunities is about unfair treatment of people from other states. The Supremacy Clause ranks federal law above state law; it does not rank one state above another. Child support is not an enumerated power."
           }
         ]
       }
@@ -153,26 +183,26 @@ EK 1.9.A.1-2: dividing power between national and state governments creates MULT
     {
       id: 'govfed4-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — federalism interactions**`,
+      content: `**Sprint Quiz: Federalism and Policymaking**`,
       exercise: {
         questions: [
           {
-            prompt: "Because power is divided between national and state governments, stakeholders have many places to influence policy — multiple ___ points.",
-            answer: 'access',
-            acceptableAnswers: ['access', 'Access', 'access points'],
-            hint: 'EK 1.9.A.1.'
+            prompt: "A group that loses in Congress turns to a state legislature. Each place where a group can influence policy is called an ___ point.",
+            answer: "access",
+            acceptableAnswers: ["access", "Access", "access points"],
+            hint: "Think of a door that lets people in."
           },
           {
-            prompt: "Powers held by both the national and state governments, such as collecting taxes and building roads: ___ powers.",
-            answer: 'concurrent',
-            acceptableAnswers: ['concurrent', 'Concurrent', 'concurrent powers'],
-            hint: 'EK 1.7.A.4 — shared, not exclusive.'
+            prompt: "Both levels of government can tax people and build roads. Shared powers like these are called ___ powers.",
+            answer: "concurrent",
+            acceptableAnswers: ["concurrent", "Concurrent", "concurrent powers"],
+            hint: "The word means \"happening at the same time.\""
           },
           {
-            prompt: "The 1996 federal law, a CED illustrative example, that defined marriage for federal purposes: the Defense of ___ Act.",
-            answer: 'Marriage',
-            acceptableAnswers: ['Marriage', 'marriage'],
-            hint: 'DOMA — later struck down by the Supreme Court.'
+            prompt: "Before 2015, a federal law refused to recognize same-sex marriages that some states allowed. It was the Defense of ___ Act.",
+            answer: "Marriage",
+            acceptableAnswers: ["Marriage", "marriage"],
+            hint: "It was passed in 1996. The Court struck down its key section in 2013."
           }
         ]
       }
@@ -180,7 +210,7 @@ EK 1.9.A.1-2: dividing power between national and state governments creates MULT
     {
       id: 'govfed4-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Federalism Interactions**`,
+      content: `**Applied AP Practice: Federalism Interactions**`,
       exercise: {
         questions: [
           {
@@ -192,10 +222,10 @@ EK 1.9.A.1-2: dividing power between national and state governments creates MULT
               "Block grants require states to return any unused disaster relief money to the federal Treasury"
             ],
             correctAnswer: 0,
-            explanation: 'EK 1.9.A.2: national policymaking is constrained by the sharing of powers with state governments. The federal response to Hurricanes Katrina and Sandy is a CED illustrative example — FEMA, governors, and mayors all had roles, and unclear lines of responsibility slowed the response. The national government does have a large disaster-relief role, but it does not take over state governments, and nothing about block grants explains the delay.'
+            explanation: "The national, state and local governments all have disaster duties, so no single official was clearly in charge. That is the cost of shared power: national policy depends on cooperation. FEMA does not take over state governments, the national government does have a role in disasters, and block grant rules have nothing to do with the delay."
           },
           {
-            question: "AP scenario: After the Supreme Court held in *Dobbs v. Jackson Women\'s Health Organization* (2022) that the Constitution does not confer a right to abortion, some states adopted near-total abortion bans while others passed laws protecting access. Which concept does this variation best illustrate?",
+            question: "AP scenario: After the Supreme Court held in *Dobbs v. Jackson Women's Health Organization* (2022) that the Constitution does not confer a right to abortion, some states adopted near-total abortion bans while others passed laws protecting access. Which concept does this variation best illustrate?",
             options: [
               "Returning an issue to state legislatures lets policy differ from state to state under federalism",
               "The Supremacy Clause requires every state to adopt the same policy once the Supreme Court has ruled",
@@ -203,7 +233,7 @@ EK 1.9.A.1-2: dividing power between national and state governments creates MULT
               "Categorical grants force the states to adopt identical health policies in exchange for federal money"
             ],
             correctAnswer: 0,
-            explanation: 'Dobbs held that the Constitution does not confer a right to abortion and left its regulation to legislatures (EK 3.9.A.2). Under federalism, returning an issue to the states produces DIFFERENT POLICIES in different states — and gives advocates on both sides state-level access points (EK 1.9.A.1). The Supremacy Clause makes valid FEDERAL law supreme; it does not force states to adopt identical laws, and no national standard was incorporated.'
+            explanation: "Dobbs held that the Constitution does not give a right to abortion, so elected officials decide. When 50 legislatures decide, policies differ. The Supremacy Clause makes valid federal law supreme, but it does not force states to pass matching laws. Incorporation would set one national standard, which is the opposite of what happened here."
           }
         ]
       }

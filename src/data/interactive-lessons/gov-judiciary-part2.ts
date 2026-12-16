@@ -7,75 +7,71 @@ export const govJudiciaryPart2Data = {
       content: `
 # ⚖️ The Federal Judiciary
 
-**Part 2 of 7 — Key Processes**
+**Part 2 of 7: Key Processes**
 
 ---
 
 | Section |
 |---|
-| How cases reach SCOTUS |
-| Oral argument + conference + opinion drafting |
-| Types of opinions (majority, concurring, dissenting, plurality) |
-| Stare decisis + overturning precedent |
-| Judicial nominations + confirmations |
+| How the Court chooses and decides cases |
+| The types of opinions |
+| When precedent changes |
+| How justices are chosen |
 
-> 🔑 Key idea: The Supreme Court hears a small number of appeals each year, decides them through MAJORITY opinions that set PRECEDENT (with CONCURRING and DISSENTING opinions alongside), relies on STARE DECISIS while sometimes overturning precedent as its membership changes, and is shaped over decades by PRESIDENTIAL APPOINTMENTS and SENATE CONFIRMATION.
+> 🔑 Key idea: The Supreme Court picks its own cases, explains its decisions in written opinions, and usually follows its earlier rulings. Who sits on the Court depends on presidents and senators.
       `
     },
     {
       id: 'govjudic2-content',
       type: 'text' as const,
       content: `
-## How Cases Reach SCOTUS
+## How the Court Chooses Cases
 
-Almost every Supreme Court case arrives on APPEAL from a federal court of appeals or a state supreme court. The losing party asks the Court to hear the case, and the justices choose only about 70-80 of the ~7,000-8,000 requests each year (the formal request is called a petition for a writ of certiorari). When the Court declines, the lower-court ruling stands. The mechanics of choosing cases are not tested; what matters for the exam is what the Court does with the cases it decides.
+Thousands of people ask the Supreme Court for review each year, and it hears only about 60 to 70 cases. The request is called a **petition for a writ of certiorari**, or "cert." Nine justices consider the petitions. If at least four vote to hear a case, the Court takes it. This custom is the **Rule of Four**.
 
-## Briefing + Oral Argument + Conference + Opinion
+If the Court turns a case down, the lower court's decision stands. That does *not* mean the justices agreed with the lower court. They only declined to decide.
 
-| Step | Detail |
-|---|---|
-| **Briefing** | Petitioner brief (50 pages) + respondent brief + reply brief + AMICUS CURIAE ('friend of the court') briefs from interest groups (EK 5.6.A.1) — often dozens |
-| **Oral argument** | Typically 30 min/side; justices interrupt frequently; recorded + transcripts released same day |
-| **Conference** | Friday after argument; only justices present; CJ speaks first then by seniority; tentative vote |
-| **Opinion assignment** | If CJ in majority, CJ assigns; if not, most senior justice in majority assigns |
-| **Drafting + circulation** | Drafts circulated; justices may join, write concurring/dissenting opinion, or change votes; can take months |
-| **Announcement** | Decisions announced from bench; full opinions published |
+## How the Court Decides
 
-## Types of Opinions
+1. **Written arguments.** Each side files a brief. Interest groups and others who are not part of the case may file an ***amicus curiae*** ("friend of the court") brief to add information or urge a result.
+2. **Oral argument.** Lawyers for each side usually get about 30 minutes and answer the justices' questions.
+3. **Conference.** The justices meet privately and vote.
+4. **Opinions.** A justice in the majority writes an explanation of the ruling.
 
-| Opinion type | Definition |
-|---|---|
-| **Majority** | Opinion of 5+ justices establishing binding precedent |
-| **Concurring** | Justice agrees w/ result but writes separately to explain different reasoning |
-| **Dissenting** | Justice disagrees w/ majority; not binding but may influence future cases (e.g., Harlan's *Plessy* dissent vindicated by *Brown*) |
-| **Plurality** | When no single opinion gets 5 votes, the opinion with the most votes announces the judgment |
-| **Per curiam** | Unsigned opinion of the Court |
-| **In chambers** | Single-justice opinion (e.g., emergency stay) |
+## The Types of Opinions
+
+| Opinion | Who writes it | Effect |
+|---|---|---|
+| **Majority** | A justice speaking for more than half of the Court | Sets precedent that lower courts must follow |
+| **Concurring** | A justice who agrees with the result but has different or additional reasons | No binding effect |
+| **Dissenting** | A justice who disagrees with the result | No binding effect, but it may persuade a later Court |
+
+In *Plessy v. Ferguson* (1896), Justice John Marshall Harlan dissented from "separate but equal." Fifty-eight years later, in *Brown v. Board of Education*, the Court rejected that doctrine.
       `
     },
     {
       id: 'govjudic2-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz: The Process**`,
       exercise: {
         questions: [
           {
-            prompt: "Latin term for the 'friend of the court' brief an interest group files to give justices more information about a case.",
-            answer: 'amicus curiae',
-            acceptableAnswers: ['amicus curiae', 'amicus', 'amicus brief', 'amicus curiae brief'],
-            hint: 'EK 5.6.A.1.'
+            prompt: "A civil rights group that is not a party to a case files a brief to share its research with the justices. This is an ___ brief.",
+            answer: "amicus curiae",
+            acceptableAnswers: ["amicus curiae", "amicus", "amicus brief", "amicus curiae brief"],
+            hint: "The Latin means \"friend of the court.\""
           },
           {
-            prompt: "Number of justices on the Supreme Court (since 1869).",
-            answer: '9',
-            acceptableAnswers: ['9', 'nine'],
-            hint: 'Set by statute, not Constitution; Judiciary Act 1869.'
+            prompt: "At least how many of the nine justices must vote to hear a case?",
+            answer: "4",
+            acceptableAnswers: ["4", "four", "Four"],
+            hint: "It is fewer than a majority."
           },
           {
-            prompt: "Type of opinion written by a justice who disagrees with the Court's decision (one word).",
-            answer: 'dissenting',
-            acceptableAnswers: ['dissenting', 'dissent', 'dissenting opinion', 'a dissent'],
-            hint: 'Not binding, but can shape future cases — Harlan in Plessy.'
+            prompt: "A justice believes the Court reached the wrong result and explains why. She writes a ___ opinion.",
+            answer: "dissenting",
+            acceptableAnswers: ["dissenting", "dissent", "dissenting opinion", "a dissent"],
+            hint: "It comes from the verb meaning \"to disagree.\""
           }
         ]
       }
@@ -83,79 +79,80 @@ Almost every Supreme Court case arrives on APPEAL from a federal court of appeal
     {
       id: 'govjudic2-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each opinion type to its definition.**`,
+      content: `**Match each justice to the type of opinion.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Justice agrees with the result but writes separately to explain DIFFERENT REASONING: ___",
-            options: ['Majority opinion', 'Concurring opinion', 'Dissenting opinion', 'Per curiam opinion']
+            label: "Justice A agrees that the law is unconstitutional but would rely on a different amendment: ___.",
+            options: ["majority", "concurring", "dissenting"]
           },
           {
-            label: "Justice DISAGREES with majority; not binding but may influence future cases: ___",
-            options: ['Majority opinion', 'Concurring opinion', 'Dissenting opinion', 'Plurality opinion']
+            label: "Justice B thinks the law is valid, but the Court strikes it down: ___.",
+            options: ["majority", "concurring", "dissenting"]
           },
           {
-            label: "Opinion joined by at least five justices that states the Court's holding and sets BINDING PRECEDENT: ___",
-            options: ['Majority opinion', 'Concurring opinion', 'Dissenting opinion', 'Plurality opinion']
+            label: "Justice C writes for six justices and explains the Court's ruling: ___.",
+            options: ["majority", "concurring", "dissenting"]
           }
         ],
-        correctAnswers: ['Concurring opinion', 'Dissenting opinion', 'Majority opinion'],
-        hint1: 'Concurring = agrees with result, different reasoning.',
-        hint2: 'Dissenting = disagrees with majority; e.g., Harlan in Plessy vindicated by Brown.',
-        hint3: 'Majority = the opinion of the Court; lower courts must follow it.'
+        correctAnswers: ["concurring", "dissenting", "majority"],
+        hint1: "The justice likes the result but not the reasoning.",
+        hint2: "The justice is on the losing side.",
+        hint3: "This opinion becomes precedent.",
+        explanation: "A concurring justice agrees with the result for different or additional reasons. A dissenting justice disagrees with the result. The majority opinion speaks for more than half of the Court and is the one that lower courts must follow."
       }
     },
     {
       id: 'govjudic2-content-2',
       type: 'text' as const,
       content: `
-## Stare Decisis + Overturning Precedent
+## When Precedent Changes
 
-| Element | Detail |
-|---|---|
-| **Stare decisis defined** | 'Stand by what is decided' — respect for prior judicial decisions; provides PREDICTABILITY + STABILITY |
-| **Major overrulings** | *Brown v. Board* (1954) overruled the 'separate but equal' doctrine of *Plessy v. Ferguson* (1896); *Dobbs v. Jackson Women's Health* (2022) overruled *Roe v. Wade* (1973) + *Casey* (1992) |
-| **Why precedent changes** | EK 2.9.A.2: ideological changes in the Court's composition due to PRESIDENTIAL APPOINTMENTS have led the Court to establish new precedents or reject existing ones — e.g., the 6-3 majority formed by 2017-2020 appointments decided *Dobbs* |
-| **The debate** | Overturning precedent fuels the activism vs restraint debate (EK 2.11.A.1): critics call it activism; supporters say a wrongly decided precedent should not stand |
+The Court usually follows **stare decisis**, because people need to know what the law is. But precedent is not permanent.
 
-## Judicial Nominations + Confirmations
+The membership of the Court changes as presidents make appointments. A new majority may see an old case differently. Between 2017 and 2020, President Trump appointed three justices, creating a 6 to 3 conservative majority. In 2022, in ***Dobbs v. Jackson Women's Health Organization***, the Court overruled *Roe v. Wade* (1973) and held that the Constitution does not give a right to abortion.
 
-| Step | Detail |
-|---|---|
-| **Vacancy** | Vacancy occurs (death, retirement, resignation); president nominates |
-| **Vetting** | White House counsel + ABA review nominee (Trump dropped ABA pre-nomination role) |
-| **Senate Judiciary Committee** | Committee hearings (sometimes contentious — Bork 1987, Thomas 1991, Kavanaugh 2018); committee vote |
-| **Floor vote** | Simple majority confirms; tie broken by VP |
-| **Modern partisan tilt** | Trump's 3 SCOTUS appointments (Gorsuch 2017, Kavanaugh 2018, Barrett 2020) cemented 6-3 conservative majority — the president's longest-lasting influence comes from life-tenured judicial appointments (EK 2.5.A.2) |
+People disagree about such moments. Critics call the overturning of a long-standing precedent judicial activism. Supporters say that a wrong decision should not stand just because it is old.
+
+## How Justices Are Chosen
+
+1. A seat opens because a justice dies or retires.
+2. The President **nominates** a replacement, usually someone with a similar outlook.
+3. The Senate Judiciary Committee holds hearings.
+4. The full Senate votes. A simple majority **confirms**.
+
+That last step has grown more partisan. Senators once used the filibuster, which takes 60 votes to end, as a threat against nominees. The Senate ended the filibuster for Supreme Court nominees in 2017. A president whose party controls the Senate can now fill a seat without any votes from the other party.
+
+Because justices serve for life, they can decide cases independently of current public opinion. That is also why each appointment matters so much.
       `
     },
     {
       id: 'govjudic2-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Precedent & Opinions** 🎯`,
+      content: `**Concept Check: Precedent and Review** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Three new justices joined the Supreme Court between 2017 and 2020, and in 2022, in *Dobbs v. Jackson Women's Health Organization*, the Court overruled its 1973 precedent recognizing a constitutional right to abortion. Which concept does this sequence best illustrate?",
+            question: "The Supreme Court declines to hear an appeal from a court of appeals in California. A newspaper reports, \"Supreme Court agrees with California ruling.\" What is wrong with the headline?",
             options: [
-              "Ideological changes in the Court's membership through presidential appointments can lead it to reject existing precedents",
-              "Congress can pass legislation that modifies the impact of a prior Supreme Court decision",
-              "Judicial restraint requires the Court to keep its earlier precedents in place in every case",
-              "Life tenure keeps the Court's ideological balance the same from one decade to the next"
+              "The Court only declined review, so the ruling stands but the justices did not approve it",
+              "The Court must hear every appeal, so the newspaper has reported something impossible",
+              "The Court reversed the ruling by declining it, so the newspaper has the result backward",
+              "The Court sent the case to Congress, so lawmakers will now decide whether the ruling stands"
             ],
             correctAnswer: 0,
-            explanation: 'EK 2.9.A.2: ideological changes in the composition of the Court due to presidential appointments have led it to establish new precedents or reject existing ones. Dobbs (2022) overruled a 1973 precedent after appointments created a 6-3 majority. Congress did not pass a law here; restraint favors keeping precedent but does not require it; and life tenure is exactly why each new appointment can shift the Court for decades (EK 2.5.A.2).'
+            explanation: "Denying certiorari leaves the lower court's decision in place and says nothing about whether it is right. The Court chooses its own cases and turns down nearly all of them. Declining a case does not reverse it or send it to Congress."
           },
           {
-            question: "Which best describes the doctrine of stare decisis and recent SCOTUS practice?",
+            question: "In 2022, *Dobbs* overruled a precedent that had stood for almost 50 years. Which explanation best connects the change to the political system?",
             options: [
-              "Courts follow precedent for stability, yet the Court has overruled long-standing decisions as in Dobbs",
-              "Courts must follow every precedent forever, so the Roberts Court has never overruled a prior constitutional decision",
-              "Precedents bind only when set by unanimous votes, so the Roberts Court has overruled every split decision since 2020",
-              "Stare decisis binds Congress to its past statutes, so the Roberts Court has struck down laws that conflict with older acts"
+              "New appointments changed the Court's ideological balance, and the new majority rejected the precedent",
+              "Congress passed a law that ordered the Court to overrule the precedent by a certain date",
+              "The doctrine of stare decisis requires the Court to reject any precedent after 50 years",
+              "The Senate removed the justices who supported the precedent and chose their replacements"
             ],
             correctAnswer: 0,
-            explanation: 'STARE DECISIS = "stand by what is decided" → PREDICTABILITY + STABILITY. Courts usually follow precedent (EK 2.9.A.1), but appointments that change the Court\'s ideology can lead it to reject precedent (EK 2.9.A.2): Dobbs (2022) overruled nearly 50 years of abortion precedent; Brown (1954) rejected Plessy\'s separate-but-equal doctrine. Significant debate whether stare decisis remains a meaningful constraint.'
+            explanation: "Three appointments between 2017 and 2020 produced a 6 to 3 conservative majority that viewed the earlier case as wrongly decided. Congress cannot order the Court to change its reading of the Constitution. Stare decisis favors keeping precedent and sets no time limit. Presidents, not senators, choose nominees, and no justice was removed."
           }
         ]
       }
@@ -163,30 +160,30 @@ Almost every Supreme Court case arrives on APPEAL from a federal court of appeal
     {
       id: 'govjudic2-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Judicial Nominations & Process**`,
+      content: `**Applied AP Practice: Judges and Politics**`,
       exercise: {
         questions: [
           {
-            question: "How has the modern judicial nomination process become more partisan and contentious?",
+            question: "The same party controls the White House and has 51 Senate seats. A Supreme Court seat opens. Which outcome is most likely under current Senate rules?",
             options: [
-              "From the Bork fight in 1987 to the 2017 end of the filibuster, confirmations have turned into party-line battles",
-              "Since the 1980s, nominees have needed 67 Senate votes, so presidents now choose only consensus moderates",
-              "Since the 1990s, the House has shared confirmation duties, so nominees face two hostile chambers",
-              "The Senate stopped holding hearings after 1987, so nominees are confirmed quickly on voice votes without any debate at all"
+              "The nominee can be confirmed even if every senator from the other party votes no",
+              "The nominee needs 60 votes, so the President must win over several opposing senators",
+              "The nominee needs two-thirds of the Senate, because justices are appointed for life",
+              "The nominee must be approved by both houses, so the President also needs the House"
             ],
             correctAnswer: 0,
-            explanation: 'Modern judicial nominations INCREASINGLY PARTISAN: (1) BORK 1987 — rejected 42-58 ("to bork"); (2) THOMAS 1991 — Hill testimony, 52-48; (3) FILIBUSTER USE 2003-05 + Gang of 14; (4) NUCLEAR OPTION 1.0 — Reid 2013 (lower courts + executive); (5) GARLAND BLOCKADE 2016 — McConnell 11-month refusal; (6) NUCLEAR OPTION 2.0 — McConnell 2017 (SCOTUS) → Gorsuch 54-45; (7) KAVANAUGH 2018 — Ford testimony, 50-48 (narrowest since Stanley Matthews 1881); (8) BARRETT 2020 — 8 days before election (vs. Garland refused 8 months before).'
+            explanation: "A simple majority confirms, and since 2017 a minority of senators can no longer block a Supreme Court nominee with a filibuster. Two-thirds is needed for treaties and for removing an impeached official, not for confirming judges. The House plays no part in confirmations."
           },
           {
-            question: "In 1954 the Supreme Court unanimously ordered an end to racial segregation in public schools, a ruling that was deeply unpopular in much of the country. Which feature of the federal judiciary most directly allowed the justices to issue it?",
+            question: "In 1954 the Supreme Court ruled unanimously that school segregation was unconstitutional, a decision many voters and officials hated. Which feature of the judiciary best explains why the justices could make it?",
             options: [
-              "Life tenure, which frees justices from having to win reelection or reappointment",
-              "Senate confirmation, which requires justices to follow the views of the Senate majority",
-              "Original jurisdiction, which lets the Court decide any case before lower courts hear it",
-              "Judicial restraint, which requires justices to defer to the decisions of elected officials"
+              "Life tenure, because justices do not have to win reelection or reappointment",
+              "Senate confirmation, because justices must follow the wishes of the Senate majority",
+              "Original jurisdiction, because the Court heard the case before any lower court did",
+              "Judicial restraint, because justices must defer to the choices of state officials"
             ],
             correctAnswer: 0,
-            explanation: 'EK 2.10.A.1: LIFE TENURE allows the Court to function independent of the current political climate, so it can deliver controversial or unpopular decisions — which in turn fuels debate about the Court\'s power. Brown v. Board (1954) is a required case. Senate confirmation happens once and does not bind later votes; the Court hears Brown-type cases on appeal, not under original jurisdiction; and restraint would have pointed toward deferring to the segregation laws, not striking them.'
+            explanation: "Life tenure lets justices make unpopular decisions. Confirmation happens once and does not control later votes. Brown reached the Court on appeal. Restraint would have pointed toward leaving the segregation laws in place."
           }
         ]
       }

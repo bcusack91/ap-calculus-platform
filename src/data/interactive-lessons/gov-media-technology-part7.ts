@@ -7,58 +7,57 @@ export const govMediaTechnologyPart7Data = {
       content: `
 # 📱 Media, Technology & Politics
 
-**Part 7 of 7 — AP Review**
+**Part 7 of 7: AP Review**
 
 ---
 
 | Section |
 |---|
-| High-yield concepts table (functions + types + bias frameworks + 1st Am cases + Section 230) |
-| Foundational documents table (Federalist 10 + 51 + 78 + Brutus 1) |
-| Key SCOTUS cases (AP-required: Pentagon Papers 1971 = NYT v. US + Citizens United 2010; enrichment: Sullivan 1964 + Branzburg 1972 + Reno 1997 + Moody 2024) |
-| SCAR template for FRQ writing |
-| Sprint terms — 50+ vocabulary |
+| The terms that matter most |
+| Required cases for this topic |
+| How the pieces connect |
+| Free-response strategy |
 
-> 🔑 Key idea: This review pulls the unit together. Know the core concepts: the media's functions, the watchdog role, gatekeeping, agenda-setting, framing, priming, horse-race coverage, filter bubbles and echo chambers, and the CED's factors that affect democratic debate (more choices, ideologically oriented programming, belief-reinforcing technology and uncertain credibility). Know the foundational documents that apply (Federalist 10, 51 and 78 and Brutus 1) and the two required cases most tied to the media: NYT v. United States (1971), which set a heavy presumption against prior restraint, and Citizens United v. FEC (2010), which protected independent political spending by corporations and unions. Other cases here, such as NYT v. Sullivan, are enrichment. Practice writing with SCAR: State a claim, Cite evidence, Apply it, and Respond to an opposing view. The sprint terms give quick vocabulary review.
+> 🔑 Key idea: You do not need the names of researchers or companies for the exam. You need to recognize a media concept in a new situation and explain its effect.
       `
     },
     {
       id: 'govmedia7-content',
       type: 'text' as const,
       content: `
-## High-Yield Concepts Table
+## The Terms That Matter Most
 
-| Concept | Definition + Example |
+| Term | Meaning |
 |---|---|
-| **MEDIA FUNCTIONS** | Lasswell 1948: SURVEILLANCE (information) + CORRELATION (interpretation) + TRANSMISSION (culture); Wright 1959 added ENTERTAINMENT; later scholars added MOBILIZATION |
-| **TYPES** | PRINT (newspapers + magazines) + BROADCAST (TV + radio) + CABLE (Fox + CNN + MSNBC) + DIGITAL (websites + apps) + SOCIAL (Facebook + X + Instagram + TikTok) + PODCASTS (Rogan + Pod Save America) |
-| **4TH ESTATE** | Phrase Carlyle (1841, On Heroes and Hero-Worship) credited to Burke; the press as a fourth power beside the three estates of the realm (clergy, nobility, commons), and today an informal check on the three branches |
-| **WATCHDOG** | Watergate 1972-74 + Pentagon Papers 1971 + Spotlight 2002 (Boston Globe Catholic Church abuse Pulitzer 2003) + NSA 2013 (Snowden) + Panama Papers 2016 (ICIJ) |
-| **GATEKEEPING** | David Manning White 1950 "Mr. Gates" study; editors decide what news reaches public |
-| **AGENDA-SETTING** | McCombs + Shaw 1972 Chapel Hill; media tells people what to THINK ABOUT (issue salience) |
-| **FRAMING** | Entman 1993; how stories presented affects interpretation ("rioters" vs "protesters") |
-| **PRIMING** | Iyengar + Kinder 1987 News That Matters; activates considerations when evaluating leaders |
-| **HORSE RACE** | Patterson 1993 Out of Order; ~70% campaign coverage focuses on polls + strategy not policy |
-| **HOSTILE MEDIA EFFECT** | Vallone + Ross + Lepper 1985; partisans see same coverage as biased against their side |
-| **SCARCITY DOCTRINE** | Limited broadcast spectrum justifies content regulation (Red Lion Broadcasting v. FCC 1969) |
-| **SECTION 230 of CDA 1996** | Kosseff 2019 "26 WORDS THAT CREATED THE INTERNET"; platform immunity for user content |
-| **FAIRNESS DOCTRINE** | 1949-1987 (FCC required balanced views; REPEALED Aug 4 1987 Reagan FCC Mark Fowler enabled partisan media) |
-| **FCC** | Federal Communications Commission (1934 Communications Act); regulates broadcasting + cable + telecom |
-| **FILTER BUBBLES + ECHO CHAMBERS** | Pariser 2011 Filter Bubble + Sunstein 2001 Republic.com / 2017 #Republic; algorithmic curation creates information silos |
-| **AFFECTIVE POLARIZATION** | Iyengar + Sood + Lelkes 2012; out-party feeling thermometers ~50° 1980 → ~20° 2024 |
+| **Linkage institution** | A channel that connects people to government |
+| **Gatekeeping** | Deciding which stories get through |
+| **Agenda setting** | Influencing which issues people think about |
+| **Framing** | How a story is presented |
+| **Watchdog role** | Exposing misconduct and holding officials responsible |
+| **Horse-race coverage** | Focusing on who is ahead more than on policy |
+| **Selective exposure** | Choosing news you already agree with |
+| **Echo chamber** | A group of like-minded sources that people choose |
+| **Filter bubble** | A narrow feed that an algorithm chooses |
+
+In 1963 the political scientist Bernard Cohen made a famous observation. The press, he wrote, may not be successful much of the time in telling people what to think, but it is very good at telling them what to think *about*. That is agenda setting in one sentence.
+
+**Pairs that students mix up**
+
+- *Gatekeeping* decides whether a story appears. *Agenda setting* is the effect on the public's priorities.
+- *Agenda setting* is about which issue matters. *Framing* is about how the issue looks.
       `
     },
     {
       id: 'govmedia7-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Term for coverage that uses polls to treat elections as popularity contests rather than contests over qualifications and platforms (EK 5.12.A.2): ___ race.",
-            answer: 'horse',
-            acceptableAnswers: ['horse', 'Horse', 'horse race', 'horse-race'],
-            hint: 'Named after a sport in which the only question is who is ahead.'
+            prompt: "On election eve, every story is about polls and strategy, and none explains the candidates' tax plans. This is ___-race coverage.",
+            answer: "horse",
+            acceptableAnswers: ["horse", "Horse", "horse race", "horse-race"],
+            hint: "The name comes from a sport in which the only question is who is ahead."
           }
         ]
       }
@@ -67,39 +66,25 @@ export const govMediaTechnologyPart7Data = {
       id: 'govmedia7-content-2',
       type: 'text' as const,
       content: `
-## Foundational Documents
+## Required Cases for This Topic
 
-| Document | Application to Media + Technology |
-|---|---|
-| **FEDERALIST 10 (Madison)** | Faction control through extended republic + structural mechanisms; modern: fragmented media + filter bubbles undermine extended republic logic by allowing factions to never encounter opposing views |
-| **FEDERALIST 51 (Madison)** | Separation of powers + checks + balances; modern: congressional + executive (FCC + FTC + DOJ) + judicial roles in media regulation |
-| **FEDERALIST 78 (Hamilton)** | Judicial review as "least dangerous branch"; modern: SCOTUS protection of 1st Am from regulatory overreach (Moody/Paxton 2024) + enforcement of compelling interests (PAFACAA upheld Jan 17 2025) |
-| **BRUTUS 1 (Anti-Federalist)** | Skepticism of federal power; modern: concerns about federal regulation of media + platforms + national security overreach + state vs federal preemption |
+**New York Times Co. v. United States (1971).** The government may not block publication in advance except in extreme circumstances. Use it for censorship and prior restraint.
 
-## Key SCOTUS Cases — Media + 1st Amendment (AP-required: NYT v. US 1971 + Citizens United 2010; the rest are enrichment)
+**Citizens United v. FEC (2010).** Corporations, associations and unions may spend unlimited amounts on political messages as long as they act independently of candidates. Use it for political advertising.
 
-| Case | Year | Holding | Significance |
-|---|---|---|---|
-| **NYT v. Sullivan** | **1964** | UNANIMOUS — public officials must prove ACTUAL MALICE (knowing falsity or reckless disregard) for defamation | Foundation of MODERN PRESS FREEDOM; protects criticism of government |
-| **NYT v. United States (Pentagon Papers)** | **1971** | 6-3 — government failed to meet HEAVY BURDEN for PRIOR RESTRAINT; press could publish | LIMITS PRIOR RESTRAINT in national security |
-| **Hazelwood v. Kuhlmeier** | **1988** | 5-3 — schools may regulate STUDENT JOURNALISM with legitimate pedagogical concern | LIMITED student press freedom |
-| **Citizens United v. FEC** | **2010** | 5-4 — corporations + unions have 1st Am right to INDEPENDENT POLITICAL EXPENDITURES | Reshaped campaign finance + Super PAC era |
-| **Snyder v. Phelps** | **2011** | 8-1 — Westboro Baptist church protests at military funerals PROTECTED 1st Amendment | Even highly offensive speech protected |
+**Schenck v. United States (1919).** Speech that creates a "clear and present danger" may be limited. Schenck had mailed leaflets urging men to resist the draft in World War I. Later cases protect far more speech than this one did.
 
-## SCAR Template for FRQ Writing
+**Tinker v. Des Moines (1969).** Students may express political views at school unless they substantially disrupt it.
 
-| Step | What to do (example: the TikTok divestment law) |
-|---|---|
-| **S: STATE a claim** | Write a defensible claim that answers the prompt (e.g., "The TikTok law is constitutional because it regulates foreign ownership, not what users say") |
-| **C: CITE evidence** | Use a required document or case plus course concepts (First Amendment; NYT v. United States; Citizens United; Federalist 10, 51 or 78; Brutus 1) |
-| **A: APPLY the evidence** | Explain how and why the evidence supports the claim (e.g., content-neutral rules get more leeway than rules aimed at content, and foreign participation in U.S. politics has long been limited) |
-| **R: RESPOND to another view** | Address an opposing or alternative perspective and refute, concede or rebut it (e.g., users' speech interests and less restrictive options such as data-security rules) |
+## Limits on the Press
+
+The First Amendment does not protect **defamation**, a false statement that harms a person's reputation. **Libel** is written and **slander** is spoken. A public official who sues must show that the speaker knew the statement was false or recklessly ignored the truth.
       `
     },
     {
       id: 'govmedia7-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept Check: Defamation** 🎯`,
       exercise: {
         questions: [
           {
@@ -108,10 +93,10 @@ export const govMediaTechnologyPart7Data = {
               "Libel is written defamation; slander is spoken",
               "Slander is written defamation; libel is spoken",
               "Libel harms public officials only; slander harms private citizens",
-              "Both are fully protected political speech",
+              "Both are fully protected political speech"
             ],
             correctAnswer: 0,
-            explanation: 'EK 3.3.A.2.iii: interpretations of the First Amendment include protections against DEFAMATION (language that harms another\'s reputation), including LIBEL (written communication) and SLANDER (oral communication). Defamation is not protected speech, and the written/spoken distinction — not the victim\'s status — separates the two. (For public officials, NYT v. Sullivan (1964) requires proof of actual malice.)'
+            explanation: "The difference is the form of the statement. Libel is written, and slander is spoken. Both are kinds of defamation, which the First Amendment does not protect. Either one can harm a public official or a private person, although officials have to prove more to win in court."
           }
         ]
       }
@@ -119,128 +104,102 @@ export const govMediaTechnologyPart7Data = {
     {
       id: 'govmedia7-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each REQUIRED speech/press case to its HOLDING.**`,
+      content: `**Match each situation to the required case that fits best.**`,
       exercise: {
         dropdowns: [
           {
-            label: "NYT v. UNITED STATES 1971 — _______:",
-            options: ['Heavy presumption against prior restraint; newspapers could publish the Pentagon Papers', 'Speech creating a clear and present danger, such as anti-draft leaflets in wartime, can be punished', 'Corporate and union independent political spending is protected speech', 'Public officials must prove actual malice to win libel suits', 'Students keep free-speech rights at school unless their speech substantially disrupts']
+            label: "A court is asked to stop a website from publishing leaked government files: ___.",
+            options: ["New York Times Co. v. United States", "Citizens United v. FEC", "Schenck v. United States", "Tinker v. Des Moines"]
+          },
+          {
+            label: "A labor union wants to run ads supporting a candidate without coordinating with the campaign: ___.",
+            options: ["New York Times Co. v. United States", "Citizens United v. FEC", "Schenck v. United States", "Tinker v. Des Moines"]
+          },
+          {
+            label: "A student is suspended for wearing a button with a political slogan: ___.",
+            options: ["New York Times Co. v. United States", "Citizens United v. FEC", "Schenck v. United States", "Tinker v. Des Moines"]
           }
         ],
-        correctAnswers: ['Heavy presumption against prior restraint; newspapers could publish the Pentagon Papers'],
-        hint1: 'NYT v. US (1971) — EK 3.4.A.1.'
+        correctAnswers: ["New York Times Co. v. United States", "Citizens United v. FEC", "Tinker v. Des Moines"],
+        hint1: "The issue is prior restraint.",
+        hint2: "The issue is independent political spending.",
+        hint3: "The issue is student speech.",
+        explanation: "Blocking publication in advance is the issue in the Pentagon Papers case. Independent spending by unions and corporations is protected under Citizens United. Student political expression is protected under Tinker unless it substantially disrupts school. Schenck is about speech that creates a clear and present danger."
       }
     },
     {
       id: 'govmedia7-content-3',
       type: 'text' as const,
       content: `
-## Sprint Terms — 50+ Vocabulary
+## How the Pieces Connect
 
-| Term | Definition |
-|---|---|
-| **MEDIA FUNCTIONS** | Lasswell 1948 surveillance/correlation/transmission + Wright 1959 entertainment; later, mobilization |
-| **GATEKEEPING** | White 1950 Mr. Gates; editorial decisions |
-| **AGENDA-SETTING** | McCombs + Shaw 1972 Chapel Hill |
-| **FRAMING** | Entman 1993 |
-| **PRIMING** | Iyengar + Kinder 1987 News That Matters |
-| **HORSE RACE** | Patterson 1993 Out of Order ~70% |
-| **HOSTILE MEDIA** | Vallone + Ross + Lepper 1985 |
-| **FILTER BUBBLES** | Pariser 2011 |
-| **ECHO CHAMBERS** | Sunstein 2001/2017 |
-| **AFFECTIVE POLARIZATION** | Iyengar 2012 |
-| **MEGA-IDENTITY** | Mason 2018 Uncivil Agreement |
-| **SELECTIVE EXPOSURE** | Stroud 2011 Niche News |
-| **PARTISAN MEDIA** | Levendusky 2013 |
-| **4TH ESTATE** | Burke 1787 + Carlyle 1841 |
-| **WATCHDOG** | Press accountability function |
-| **MUCKRAKING** | Theodore Roosevelt term 1906; Sinclair Jungle 1906 + Tarbell 1904 + Steffens 1904 + Riis 1890 |
-| **YELLOW JOURNALISM** | Hearst + Pulitzer 1890s; Spanish-American War 1898 |
-| **PENNY PRESS** | NY Sun 1833 Day; cheap mass-produced + advertising |
-| **PARTISAN PRESS** | 1790s-1850s; Hamilton's Gazette + Jefferson's National Gazette |
-| **SECTION 230 of CDA** | 1996; Kosseff "26 words"; platform immunity |
-| **FAIRNESS DOCTRINE** | 1949-1987; FCC balance requirement |
-| **EQUAL TIME RULE** | 1934 Communications Act §315; broadcasters give equal opportunities to candidates |
-| **TELECOMMUNICATIONS ACT 1996** | Deregulated broadcasting + telecom + cross-ownership |
-| **DMCA 1998** | Digital Millennium Copyright Act; safe harbor for ISPs |
-| **PAFACAA** | Protecting Americans from Foreign Adversary Controlled Applications Act April 24 2024; TikTok divest-or-ban |
-| **EARN IT/PACT/KOSA** | Section 230 reform proposals |
-| **EU DSA 2022** | Digital Services Act; content moderation transparency |
-| **EU AI ACT 2024** | Comprehensive AI regulation |
-| **CITIZENS UNITED v. FEC** | 2010; corporate independent expenditures |
-| **MCCUTCHEON v. FEC** | 2014; aggregate contribution limits unconstitutional |
-| **BUCKLEY v. VALEO** | 1976; money = speech |
-| **NYT v. SULLIVAN** | 1964; actual malice for public officials |
+**Media and participation.** Social media makes it easy to organize a protest or give ten dollars. It also makes it easy to feel informed without voting.
+
+**Media and polarization.** Viewers choose sources they like, and those sources **reinforce**, or strengthen, the beliefs they already have. Each side then sees the other as more extreme.
+
+**Media and bias.** In surveys, Republicans and Democrats often name *different* networks as biased, even when the networks cover the same story. The viewer's own ideology shapes the judgment.
+
+**Media and technology.** From party newspapers to radio, cable and apps, each new technology has changed who can speak and who is heard.
+
+**Media and government.** Presidents use the bully pulpit. Agencies face FOIA requests. Congress holds hearings after news reports. Courts decide how far government can go in limiting speech.
       `
     },
     {
-      id: 'govmedia7-dropdown-2',
-      type: 'dropdown-select' as const,
-      content: `**Match each REQUIRED speech/press case to its HOLDING.**`,
+      id: 'govmedia7-input-2',
+      type: 'input-boxes' as const,
+      content: `**Sprint Quiz**`,
       exercise: {
-        dropdowns: [
+        questions: [
           {
-            label: "CITIZENS UNITED v. FEC 2010 — _______:",
-            options: ['Heavy presumption against prior restraint; newspapers could publish the Pentagon Papers', 'Speech creating a clear and present danger, such as anti-draft leaflets in wartime, can be punished', 'Corporate and union independent political spending is protected speech', 'Public officials must prove actual malice to win libel suits', 'Students keep free-speech rights at school unless their speech substantially disrupts']
+            prompt: "A voter reads only sites that share her politics, and she becomes more certain that the other party is wrong. The sites are ___ her existing beliefs.",
+            answer: "reinforcing",
+            acceptableAnswers: ["reinforcing", "reinforce", "strengthening", "confirming", "Reinforcing"],
+            hint: "The word means \"making stronger.\""
+          },
+          {
+            prompt: "A viewer calls every report from one network unfair, while his neighbor with opposite views thinks the same network is fair. Their judgments depend on their own ___.",
+            answer: "ideology",
+            acceptableAnswers: ["ideology", "Ideology", "ideologies", "views", "political views", "beliefs"],
+            hint: "It is a connected set of political beliefs."
           }
-        ],
-        correctAnswers: ['Corporate and union independent political spending is protected speech'],
-        hint1: 'Citizens United (2010) — EK 5.11.A.1.ii.'
+        ]
       }
     },
     {
       id: 'govmedia7-content-4',
       type: 'text' as const,
       content: `
-| Term | Definition |
-|---|---|
-| **PENTAGON PAPERS 1971** | Prior restraint extraordinary |
-| **BRANZBURG v. HAYES** | 1972; no constitutional reporter's privilege |
-| **MIAMI HERALD v. TORNILLO** | 1974; newspaper editorial discretion |
-| **HAZELWOOD v. KUHLMEIER** | 1988; school newspaper limits |
-| **RENO v. ACLU** | 1997; internet full 1st Am protection |
-| **BARTNICKI v. VOPPER** | 2001; media may publish illegally obtained recordings if not involved |
-| **SNYDER v. PHELPS** | 2011; offensive speech protected |
-| **BLUMAN v. FEC** | 2012; foreign nationals lack 1st Am electoral rights |
-| **HALLECK** | Manhattan Community Access v. Halleck 2019; private platforms not state actors |
-| **GONZALEZ v. GOOGLE** | 2023; Court declined to decide the Section 230 question about algorithmic recommendations |
-| **MOODY v. NETCHOICE** | 2024; platform editorial 1st Am protected |
-| **NETCHOICE v. PAXTON** | 2024; companion case |
-| **TIKTOK v. GARLAND** | 2025; PAFACAA upheld unanimously Jan 17 |
-| **DOMINION v. FOX NEWS** | \\$787.5M settlement April 18 2023 |
-| **DOBBS DRAFT LEAK** | May 2 2022 Politico; unprecedented SCOTUS draft leak |
-| **PROPUBLICA ETHICS REPORTING** | 2023 reporting on gifts to justices; the Court adopted a formal code of conduct (Nov 2023) |
-| **PANAMA PAPERS** | 2016 ICIJ leak |
-| **PENTAGON PAPERS** | 1971 Daniel Ellsberg |
-| **WATERGATE** | 1972-74 Woodward + Bernstein WaPo |
-| **SPOTLIGHT** | 2002 Boston Globe Catholic abuse Pulitzer 2003 |
-| **NSA SNOWDEN** | 2013 leaks |
-| **WHISTLEBLOWER PROTECTION ACT** | 1989 + 2012 amendments |
-| **INSPECTORS GENERAL ACT** | 1978 |
-| **FOIA** | 1966 + 1974 amendments; ~800,000 requests/year |
-| **SUNSHINE WEEK** | March; ASNE-sponsored open government week |
-| **2024 PODCAST CAMPAIGNING** | Both campaigns courted podcast audiences (Trump on The Joe Rogan Experience; Harris on Call Her Daddy) |
-| **MUSK X ACQUISITION** | Oct 27 2022, \\$44B; renamed X (2023); loosened moderation |
-| **NH BIDEN ROBOCALLS** | Jan 2024 AI deepfake; Steve Kramer \\$6M FCC fine 2024 |
+## Free-Response Strategy
+
+**Practice prompt (concept application).** *A cable network decides to lead every hour with the latest poll on the governor's race. A researcher finds that the network's viewers can name the leading candidate but cannot describe either candidate's plans.*
+
+*(A) Describe the type of coverage in the scenario. (B) Explain how this coverage could affect the election. (C) Explain how the media's role as a linkage institution is weakened or strengthened by this coverage.*
+
+**(A)** This is horse-race coverage, which focuses on who is ahead and not on policy.
+
+**(B)** Voters may choose a candidate because she looks like a winner. Donors may stop giving to the one who trails. Either effect could change the result even though nothing about the candidates' plans has changed.
+
+**(C)** A linkage institution connects people to government. If viewers do not know what the candidates would do, they cannot use their votes to send a clear message about policy, so the link is weaker.
+
+Each part names a concept and explains *how* or *why*, using a detail from the scenario.
       `
     },
     {
-      id: 'govmedia7-input-2',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      id: 'govmedia7-check-frq',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: Scoring a Response**`,
       exercise: {
         questions: [
           {
-            prompt: "1971 SCOTUS CASE allowing PUBLICATION of CLASSIFIED VIETNAM WAR documents (also known as PENTAGON PAPERS):",
-            answer: "New York Times Co. v. United States",
-            acceptableAnswers: ["New York Times Co. v. United States", "NYT v. United States", "NYT v. US", "Pentagon Papers", "Pentagon Papers case", "New York Times v. United States", "New York Times v. US"],
-            hint: "New York Times Co. v. United States (1971), the Pentagon Papers case. The Nixon administration asked courts to stop the Times and the Washington Post from publishing a classified history of the Vietnam War leaked by Daniel Ellsberg. In a 6-3 per curiam decision, the Court held that the government had not met the heavy burden needed to justify prior restraint, so the papers could publish."
-          },
-          {
-            prompt: "Required case (1969) protecting students' black armbands protesting the Vietnam War as symbolic speech.",
-            answer: 'Tinker v. Des Moines',
-            acceptableAnswers: ['Tinker v. Des Moines', 'Tinker', 'tinker v. des moines', 'Tinker v Des Moines'],
-            hint: 'Students do not shed their rights at the schoolhouse gate (EK 3.3.A.1).'
+            question: "For part (B), a student writes, \"Horse-race coverage is when the media focus on polls.\" Why would this earn no credit?",
+            options: [
+              "It defines the term but does not explain an effect on the election",
+              "It uses the wrong term, because the scenario is about agenda setting",
+              "It is too short, because each answer must be at least five sentences",
+              "It leaves out the name of the scholar who first described the idea"
+            ],
+            correctAnswer: 0,
+            explanation: "Part (B) asks for an effect. A definition alone does not explain how coverage could change donations, votes or turnout. The term is correct for this scenario, there is no rule about length, and the exam does not ask for names of scholars."
           }
         ]
       }
@@ -249,40 +208,57 @@ export const govMediaTechnologyPart7Data = {
       id: 'govmedia7-content-5',
       type: 'text' as const,
       content: `
-> 🔑 Key takeaway: The exam tests whether you can apply media concepts, not recite researchers' names. Be ready to explain how agenda-setting and horse-race coverage shape elections, how increased choice and algorithms reinforce beliefs and fragment audiences, and how uncertain credibility affects democratic debate (EK 5.12-5.13). Tie press freedom to the required cases: NYT v. United States protects publication against prior restraint, Schenck shows the wartime limits on speech, and Citizens United protects the independent spending that funds much political advertising. Use the foundational documents to frame regulation debates, such as Federalist 10 on faction or Brutus 1 on federal power. Build every argument with SCAR: State a claim, Cite evidence, Apply it, Respond to an opposing view.
+## Last Look
+
+Three sentences worth remembering:
+
+1. The media are strongest at telling people what to think *about*.
+2. More choice means more freedom, smaller audiences and fewer shared facts.
+3. Government may almost never block a story in advance, but false statements that harm someone can lead to a lawsuit afterward.
       `
     },
     {
       id: 'govmedia7-dropdown-3',
       type: 'dropdown-select' as const,
-      content: `**Match each REQUIRED speech/press case to its HOLDING.**`,
+      content: `**Match each claim to the concept that supports it.**`,
       exercise: {
         dropdowns: [
           {
-            label: "SCHENCK v. UNITED STATES 1919 — _______:",
-            options: ['Heavy presumption against prior restraint; newspapers could publish the Pentagon Papers', 'Speech creating a clear and present danger, such as anti-draft leaflets in wartime, can be punished', 'Corporate and union independent political spending is protected speech', 'Public officials must prove actual malice to win libel suits', 'Students keep free-speech rights at school unless their speech substantially disrupts']
+            label: "\"Citizens know what issue is big this week but not what to do about it.\": ___.",
+            options: ["agenda setting", "horse-race coverage", "selective exposure", "watchdog role"]
+          },
+          {
+            label: "\"Both parties are sure that they are right, because neither hears the other.\": ___.",
+            options: ["agenda setting", "horse-race coverage", "selective exposure", "watchdog role"]
+          },
+          {
+            label: "\"Without reporters, we would never have learned about the cover-up.\": ___.",
+            options: ["agenda setting", "horse-race coverage", "selective exposure", "watchdog role"]
           }
         ],
-        correctAnswers: ['Speech creating a clear and present danger, such as anti-draft leaflets in wartime, can be punished'],
-        hint1: 'Schenck (1919) — EK 3.3.A.2.iv; later refined by Brandenburg (1969).'
+        correctAnswers: ["agenda setting", "selective exposure", "watchdog role"],
+        hint1: "What are the media best at influencing?",
+        hint2: "People pick news that they agree with.",
+        hint3: "The press exposed misconduct.",
+        explanation: "Agenda setting affects which issues seem important. Selective exposure means choosing sources that match your views. The watchdog role is exposing misconduct. Horse-race coverage would fit a claim about polls."
       }
     },
     {
       id: 'govmedia7-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**Applied AP Practice: Argument Essay**`,
       exercise: {
         questions: [
           {
-            question: "An AP FRQ asks students to DEMONSTRATE COMPREHENSIVE MASTERY of MEDIA + TECHNOLOGY by INTEGRATING (1) high-yield concepts (functions Lasswell 1948 + bias frameworks + Section 230) + (2) foundational documents (Federalist 10/51/78 + Brutus 1) + (3) SCOTUS cases (AP-required: Pentagon Papers 1971 + Citizens United 2010; plus Sullivan 1964 + Reno 1997 + Moody v. NetChoice 2024 + TikTok v. Garland 2025) + (4) SCAR template + (5) sprint terms. Which response BEST DEMONSTRATES integrated AP-level analysis?",
+            question: "An essay argues that social media has weakened democracy. Which plan is strongest?",
             options: [
-              "It links media functions and Section 230 to Federalist 10 and 51, applies NYT v. US and Citizens United, and explains how courts, Congress and platforms share the work.",
-              "It treats Brutus 1 and Federalist 78 as required cases, applies Sullivan as a ruling on prior restraint, and concludes that platforms should be run directly by the FCC instead.",
-              "It summarizes media functions and history from Lasswell to TikTok in detail but never connects concepts, documents and cases to one another.",
-              "It argues only the Supreme Court shapes media policy, since Citizens United bars Congress and platforms from acting under Section 230.",
+              "Use Federalist No. 10 on factions, explain how filter bubbles separate them, then answer the view that more people can now speak",
+              "Use Federalist No. 10 on factions, quote two sentences from it, and then move on to the next paragraph without any comment",
+              "List six social media companies with the year each was founded, then state that all of them have changed American politics",
+              "State that social media has good and bad effects, describe both kinds in detail, and leave the final judgment to the reader"
             ],
             correctAnswer: 0,
-            explanation: 'The strongest response integrates the pieces: it connects media functions and the Section 230 debate to Federalist 10 (faction) and Federalist 51 (checks), applies the two required cases correctly (NYT v. United States on prior restraint, Citizens United on independent spending), and shows that Congress, courts and private platforms all shape media policy. The other responses fail. Brutus 1 and Federalist 78 are documents, not cases; Sullivan concerns libel and actual malice, not prior restraint; and nothing in the evidence supports direct FCC control of platforms. A detailed summary without connections does not integrate. Citizens United concerns campaign spending and does not bar Congress or platforms from acting.'
+            explanation: "The first plan has a document, reasoning that connects it to the claim, and a response to another view. A quotation without explanation earns evidence at most. A list of companies is not an argument. A plan that never takes a side has no defensible thesis."
           }
         ]
       }

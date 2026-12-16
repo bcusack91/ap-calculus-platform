@@ -7,53 +7,47 @@ export const govJudiciaryPart3Data = {
       content: `
 # ⚖️ The Federal Judiciary
 
-**Part 3 of 7 — Patterns & Examples**
+**Part 3 of 7: Patterns & Examples**
 
 ---
 
 | Section |
 |---|
-| Major Court eras (Marshall, Taney, Lochner, Hughes, Warren, Burger, Rehnquist, Roberts) |
-| Landmark cases beyond *Marbury* |
-| Activism vs restraint across eras |
+| How the Court's direction has shifted |
+| The 14 required cases |
+| Activism on both sides |
 
-> 🔑 Key idea: The Court's role and direction have shifted across eras: Marshall's nation-building decisions (1801-35), the Taney Court's protection of slavery (1836-64), the Lochner era's protection of property rights (1897-1937), the Warren Court's expansion of individual rights (1953-69), and the Roberts Court (2005-present), whose majority has narrowed or overturned several major precedents. Membership changes explain many of these shifts.
+> 🔑 Key idea: The Constitution's words rarely change, but the Court's direction does. Most shifts follow changes in who sits on the Court.
       `
     },
     {
       id: 'govjudic3-content',
       type: 'text' as const,
       content: `
-## Major Court Eras
+## How the Court's Direction Has Shifted
 
-| Era | CJ | Years | Key character |
-|---|---|---|---|
-| **Marshall Court** | John Marshall | 1801-35 | Nation-building federalism; established judicial review (*Marbury* 1803), national supremacy (*McCulloch* 1819), broad commerce power (*Gibbons* 1824) |
-| **Taney Court** | Roger Taney | 1836-64 | Pro-states' rights; expanded slavery (*Dred Scott* 1857 — held African Americans were not citizens, voided Missouri Compromise; one of worst SCOTUS decisions ever) |
-| **Reconstruction/Gilded Age** | Multiple | 1864-97 | Mixed; gradually narrowed Reconstruction protections (*Slaughter-House* 1873, *Civil Rights Cases* 1883, *Plessy v. Ferguson* 1896 — separate but equal) |
-| **Lochner Era** | Multiple | 1897-1937 | Property rights + economic substantive due process; struck progressive labor regulations (*Lochner v. New York* 1905 — struck NY 60-hour bakery law); culminated in resistance to New Deal until 1937 'switch in time' |
-| **Hughes Court / New Deal** | Charles Evans Hughes | 1930-41 | 'Switch in time that saved nine' (1937) — abandoned Lochner; *NLRB v. Jones & Laughlin* 1937 + *West Coast Hotel v. Parrish* 1937 upheld federal regulation; *Wickard v. Filburn* 1942 broad commerce power |
-| **Warren Court** | Earl Warren | 1953-69 | RIGHTS REVOLUTION — civil rights (*Brown* 1954, *Loving* 1967), criminal procedure (*Mapp* 1961, *Gideon* 1963, *Miranda* 1966), reapportionment (*Baker* 1962, *Reynolds* 1964), free speech (*Tinker* 1969), school prayer (*Engel* 1962); the most ACTIVIST liberal Court in history |
-| **Burger Court** | Warren Burger | 1969-86 | Mixed; expanded individual rights (*Roe v. Wade* 1973) but began pulling back on Warren-era criminal procedure; school busing decisions; *US v. Nixon* 1974 |
-| **Rehnquist Court** | William Rehnquist | 1986-2005 | Conservative shift; FEDERALISM REVIVAL (*US v. Lopez* 1995, *US v. Morrison* 2000); state sovereign immunity (*Seminole Tribe* 1996); *Bush v. Gore* 2000 |
-| **Roberts Court** | John Roberts | 2005-present | Conservative consolidation; *Citizens United* 2010, *McDonald* 2010, *Obergefell* 2015 (Kennedy); since Trump appointees: *Dobbs* 2022, *Students for Fair Admissions* 2023 |
+Historians often name a period after its chief justice. You do not need every era. These four show the pattern.
 
-## Landmark Cases Beyond Marbury
+**The Marshall Court (1801 to 1835)** built up national power. *Marbury v. Madison* established judicial review, and *McCulloch v. Maryland* upheld implied powers and federal supremacy.
 
-The CED requires exactly 14 Supreme Court cases. The table marks them, along with the decisions whose holdings the CED names in its essential knowledge (EK) and a few illustrative examples.
+**The *Lochner* era (about 1897 to 1937)** protected business from regulation. The Court struck down many state and federal economic laws. In *Lochner v. New York* (1905), for example, it threw out a limit on bakers' working hours, saying it interfered with the freedom to make contracts. It also struck down parts of the early New Deal. In 1937 the Court reversed direction and began to uphold economic regulation.
+
+**The Warren Court (1953 to 1969)** expanded individual rights. It ended legal school segregation, barred school-sponsored prayer, protected student speech and gave poor defendants the right to a lawyer.
+
+**The Roberts Court (2005 to today)** has moved in a conservative direction. It has protected gun rights and political spending. After three appointments by President Trump, it overruled the national right to abortion in 2022.
       `
     },
     {
       id: 'govjudic3-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Sprint Quiz: Direction of the Court**`,
       exercise: {
         questions: [
           {
-            prompt: "Year of the 'switch in time that saved nine' as Hughes Court abandoned Lochner-era jurisprudence.",
-            answer: '1937',
-            acceptableAnswers: ['1937'],
-            hint: 'Same year FDR\'s court-packing plan failed but Court still shifted.'
+            prompt: "For about forty years before 1937, the Court struck down many laws on wages and working hours. In 1937 it began to ___ laws like these.",
+            answer: "uphold",
+            acceptableAnswers: ["uphold", "Uphold", "support", "approve", "allow", "upholding"],
+            hint: "It is the opposite of \"strike down.\""
           }
         ]
       }
@@ -61,44 +55,45 @@ The CED requires exactly 14 Supreme Court cases. The table marks them, along wit
     {
       id: 'govjudic3-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each Chief Justice to their characteristic Court era.**`,
+      content: `**Match each description to the Court.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Established judicial review and national supremacy (1801-35): ___",
-            options: ['John Marshall', 'Roger Taney', 'Earl Warren', 'John Roberts']
+            label: "Its rulings gave the national government room to grow and gave courts the power of judicial review: ___.",
+            options: ["Marshall Court", "Warren Court", "Roberts Court"]
           },
           {
-            label: "Presided over the Rights Revolution (1953-69): ___",
-            options: ['John Marshall', 'Roger Taney', 'Earl Warren', 'William Rehnquist']
+            label: "It ended legal school segregation and expanded the rights of people accused of crimes: ___.",
+            options: ["Marshall Court", "Warren Court", "Roberts Court"]
           },
           {
-            label: "Presides over the modern conservative majority (2005-present): ___",
-            options: ['Warren Burger', 'William Rehnquist', 'John Roberts', 'Earl Warren']
+            label: "It protected corporate political spending and held that there is no constitutional right to abortion: ___.",
+            options: ["Marshall Court", "Warren Court", "Roberts Court"]
           }
         ],
-        correctAnswers: ['John Marshall', 'Earl Warren', 'John Roberts'],
-        hint1: 'Marshall (1801-35) = Marbury, McCulloch, Gibbons; nation-building federalism.',
-        hint2: 'Warren (1953-69) = Brown, Mapp, Gideon, Miranda, Baker, Reynolds, Engel.',
-        hint3: 'Roberts (2005-present) = Citizens United, McDonald, Obergefell, Dobbs.'
+        correctAnswers: ["Marshall Court", "Warren Court", "Roberts Court"],
+        hint1: "Marbury and McCulloch were decided in this period.",
+        hint2: "Brown and Gideon were decided in this period.",
+        hint3: "Citizens United and Dobbs were decided in this period.",
+        explanation: "John Marshall's Court strengthened the national government and the judiciary. Earl Warren's Court is known for civil rights and the rights of the accused. John Roberts's Court has generally moved in a conservative direction."
       }
     },
     {
       id: 'govjudic3-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Court Eras + Limits on the Court**`,
+      content: `**Applied AP Practice: The Lochner Era**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the Lochner Era and the 1937 'switch in time'?",
+            question: "From 1897 to 1937 the Court struck down many laws that regulated business. Why do scholars describe this period as judicial activism, even though its results pleased conservatives?",
             options: [
-              "The Court struck down economic regulations as violating liberty of contract until 1937, when it began upholding them",
-              "The Court upheld every New Deal law from the start, so the 1937 switch referred to FDR dropping his plan",
-              "The Court struck down civil rights laws under the 14th Amendment until 1937, when Brown v. Board reversed that course",
-              "The Court used the Commerce Clause to expand federal power until 1937, when it began striking down labor laws"
+              "Activism describes a willingness to strike down laws, whichever side benefits",
+              "Activism describes rulings that expand civil rights, which these cases did",
+              "Activism describes deference to Congress, which these cases showed",
+              "Activism describes any decision that was made before the New Deal"
             ],
             correctAnswer: 0,
-            explanation: 'LOCHNER ERA (1897-1937) = economic substantive due process under 14th Am to STRIKE progressive labor regulations as violations of LIBERTY OF CONTRACT. (1) Lochner 1905 struck NY 60-hour bakery as "unreasonable" interference; (2) Adkins 1923 struck minimum wage for women; (3) Schechter 1935 + Carter Coal 1936 struck major New Deal. SWITCH IN TIME 1937: facing FDR court-packing threat → Justice OWEN ROBERTS shifted → West Coast Hotel v. Parrish 1937 upheld minimum wage; NLRB v. Jones & Laughlin 1937 upheld federal labor regulation; Darby 1941 + Wickard v. Filburn 1942 cemented broad federal regulatory power. → enabled modern administrative + regulatory state.'
+            explanation: "Activism is about how courts use their power, not about which side wins. The Court repeatedly overruled the choices of elected lawmakers. Deferring to Congress would be restraint, and these cases concerned business regulation, not the expansion of civil rights."
           }
         ]
       }
@@ -107,48 +102,41 @@ The CED requires exactly 14 Supreme Court cases. The table marks them, along wit
       id: 'govjudic3-content-2',
       type: 'text' as const,
       content: `
-| Case | Year | Holding | Significance | Status |
-|---|---|---|---|---|
-| *McCulloch v. Maryland* | 1819 | Necessary + proper clause supports Bank of US; states cannot tax federal entities | NATIONAL SUPREMACY; broad implied powers | REQUIRED |
-| *Plessy v. Ferguson* | 1896 | 'Separate but equal' constitutional | Established Jim Crow until *Brown* | Doctrine named in EK 3.12.A.1 |
-| *Schenck v. United States* | 1919 | 'Clear and present danger' test for speech restrictions | Holmes's famous 'fire in crowded theater' analogy | REQUIRED |
-| *Brown v. Board* | 1954 | Segregated schools unconstitutional | Overruled *Plessy*; ignited civil rights movement | REQUIRED |
-| *Mapp v. Ohio* | 1961 | Exclusionary rule applies to states | Expanded 4th Amendment protections | Rule named in EK 3.8.A.4 (case not required) |
-| *Engel v. Vitale* | 1962 | Public-school prayer unconstitutional | Establishment Clause expansion | REQUIRED |
-| *Baker v. Carr* | 1962 | Reapportionment is justiciable | One person, one vote era | REQUIRED |
-| *Gideon v. Wainwright* | 1963 | Right to counsel for indigent defendants | 6th Amendment incorporation | REQUIRED |
-| *Griswold v. Connecticut* | 1965 | Right to privacy protected by due process | Foundation for substantive due process privacy cases | Named in EK 3.9.A.2 |
-| *Miranda v. Arizona* | 1966 | Miranda warnings required | 5th Amendment protections | Rule named in EK 3.8.A.2 (case not required) |
-| *Tinker v. Des Moines* | 1969 | Student speech protected | 'Schoolhouse gate' standard | REQUIRED |
-| *New York Times v. United States* | 1971 | Government cannot block publication of the Pentagon Papers | Heavy presumption against prior restraint | REQUIRED |
-| *Wisconsin v. Yoder* | 1972 | Amish parents may stop schooling after 8th grade | Free exercise outweighs compulsory-attendance law | REQUIRED |
-| *Roe v. Wade* | 1973 | Abortion right constitutional | Overruled by *Dobbs* 2022 | Named in EK 3.9.A.2 |
-| *Planned Parenthood v. Casey* | 1992 | 'Undue burden' abortion standard | Overruled by *Dobbs* 2022 | Illustrative |
-| *Shaw v. Reno* | 1993 | Race-based district lines face equal protection challenge | Limits majority-minority districting | REQUIRED |
-| *United States v. Lopez* | 1995 | Gun-Free School Zones Act exceeded the commerce power | First limit on the Commerce Clause in decades | REQUIRED |
-| *McDonald v. Chicago* | 2010 | Second Amendment right incorporated against states (building on *DC v. Heller* 2008) | Selective incorporation of 2A | REQUIRED |
-| *Citizens United v. FEC* | 2010 | Corporate independent political expenditures protected | Massive campaign-finance impact | REQUIRED |
-| *Obergefell v. Hodges* | 2015 | Same-sex marriage right | 14th Amendment due process + equal protection | Illustrative |
-| *Dobbs v. Jackson Women's Health* | 2022 | Overruled *Roe* + *Casey* | Abortion returned to states | Named in EK 3.9.A.2 |
-| *Students for Fair Admissions v. Harvard* | 2023 | Race-based affirmative action in college admissions unconstitutional | Latest turn in the affirmative action debate (EK 3.13.A.1) | Context only |
+## The 14 Required Cases
+
+You need the facts, issue, holding and reasoning of each one. Here they are by topic.
+
+| Topic | Cases |
+|---|---|
+| **Power of the courts** | *Marbury v. Madison* (1803): judicial review |
+| **Nation and states** | *McCulloch v. Maryland* (1819): implied powers and supremacy. *United States v. Lopez* (1995): a limit on the commerce power |
+| **Speech and press** | *Schenck v. United States* (1919): speech creating a "clear and present danger" may be limited. *Tinker v. Des Moines* (1969): students keep free speech rights at school. *New York Times Co. v. United States* (1971): a heavy presumption against government censorship before publication |
+| **Religion** | *Engel v. Vitale* (1962): no school-sponsored prayer. *Wisconsin v. Yoder* (1972): Amish families may end formal schooling after eighth grade |
+| **Rights applied to the states** | *Gideon v. Wainwright* (1963): a lawyer for poor defendants facing felony charges. *McDonald v. Chicago* (2010): the right to bear arms |
+| **Equal protection and elections** | *Brown v. Board of Education* (1954): no school segregation. *Baker v. Carr* (1962): federal courts may hear challenges to redistricting. *Shaw v. Reno* (1993): voters may challenge districts drawn only on the basis of race |
+| **Campaign finance** | *Citizens United v. FEC* (2010): independent political spending by corporations and unions is protected speech |
+
+Five of the fourteen, from *Brown* to *Tinker*, came from the Warren Court.
+
+Any other case on the exam, such as *Roe* or *Dobbs*, comes with a summary. You will be asked to compare it with a required case, so spend your study time on these fourteen.
       `
     },
     {
       id: 'govjudic3-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Court Eras** 🎯`,
+      content: `**Concept Check: Choosing a Required Case** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the Warren Court (1953-69)?",
+            question: "A question describes a new case: a public school suspended a student for wearing a T-shirt with a political slogan. Which required case is the best comparison?",
             options: [
-              "It expanded civil rights and the rights of the accused in cases like Brown, Gideon and Miranda, launching a rights revolution",
-              "It narrowed civil liberties in cases like Plessy, Korematsu and Dennis, deferring broadly to government power",
-              "It struck down New Deal economic laws to protect liberty of contract, dismantling the federal regulatory state",
-              "It returned abortion and gun rules to the states, adopting history and tradition as its method"
+              "Tinker v. Des Moines, because it also concerned peaceful political expression by a student",
+              "Engel v. Vitale, because it also concerned the actions of officials at a public school",
+              "Schenck v. United States, because it also concerned a person who criticized the government",
+              "New York Times Co. v. United States, because it also concerned a message in print"
             ],
             correctAnswer: 0,
-            explanation: 'WARREN COURT (1953-69, CJ Earl Warren) = most ACTIVIST LIBERAL court in U.S. history. RIGHTS REVOLUTION: (1) CIVIL RIGHTS — Brown 1954 overruled Plessy, Loving 1967; (2) CRIMINAL PROCEDURE — Mapp 1961 exclusionary, Gideon 1963 counsel, Miranda 1966 warnings, Terry 1968 stop-and-frisk; (3) REAPPORTIONMENT — Baker 1962, Reynolds 1964 one-person-one-vote; (4) FREE SPEECH — NYT v. Sullivan 1964, Tinker 1969; (5) SCHOOL PRAYER — Engel 1962, Abington 1963. Fundamentally transformed American constitutional law toward individual rights protection.'
+            explanation: "Tinker protected students who wore black armbands to protest a war, so the facts and the clause match closely. Engel happened in a school but is about the Establishment Clause. Schenck is about speech during wartime and danger to the country. The New York Times case is about stopping publication before it happens."
           }
         ]
       }
@@ -156,20 +144,20 @@ The CED requires exactly 14 Supreme Court cases. The table marks them, along wit
     {
       id: 'govjudic3-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Sprint Quiz: Required Cases**`,
       exercise: {
         questions: [
           {
-            prompt: "Year *Brown v. Board of Education* declared school segregation unconstitutional, overruling *Plessy*.",
-            answer: '1954',
-            acceptableAnswers: ['1954'],
-            hint: 'Same year Vietnam War began (Dien Bien Phu); Eisenhower 2nd year.'
+            prompt: "A man charged with a felony cannot afford a lawyer, so the state must provide one. The required case is ___ v. Wainwright.",
+            answer: "Gideon",
+            acceptableAnswers: ["Gideon", "gideon", "Gideon v. Wainwright"],
+            hint: "It was decided in 1963."
           },
           {
-            prompt: "Year *Dobbs v. Jackson Women's Health Organization* overruled *Roe v. Wade* and *Casey*.",
-            answer: '2022',
-            acceptableAnswers: ['2022'],
-            hint: 'Same year as Russia\'s invasion of Ukraine; Biden 2nd year.'
+            prompt: "A group sues because its state has not redrawn legislative districts for 60 years. The case holding that federal courts may hear this kind of suit is ___ v. Carr.",
+            answer: "Baker",
+            acceptableAnswers: ["Baker", "baker", "Baker v. Carr"],
+            hint: "It was decided in 1962."
           }
         ]
       }
@@ -177,7 +165,7 @@ The CED requires exactly 14 Supreme Court cases. The table marks them, along wit
     {
       id: 'govjudic3-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Court Eras + Limits on the Court**`,
+      content: `**Applied AP Practice: Limits on the Court**`,
       exercise: {
         questions: [
           {
@@ -189,7 +177,7 @@ The CED requires exactly 14 Supreme Court cases. The table marks them, along wit
               "New appointments can shift the ideological balance of the Court over time"
             ],
             correctAnswer: 0,
-            explanation: 'EK 2.11.B.1.iv: the president and states can DELAY IMPLEMENTATION of a Supreme Court decision. The Court has no enforcement power of its own (Federalist 78: "neither force nor will"), so resistance by state officials slowed school desegregation after Brown for more than a decade. Jurisdiction-stripping, constitutional amendments, and new appointments are also real limits, but none of them describes officials simply not carrying out a ruling.'
+            explanation: "The Court cannot enforce its own rulings. After Brown, officials in several states delayed for years, and the ruling had little effect in those places until Congress and the President acted. Removing jurisdiction, amending the Constitution and making new appointments are also real limits on the Court, but none of them describes officials failing to carry out a decision."
           }
         ]
       }
@@ -198,35 +186,37 @@ The CED requires exactly 14 Supreme Court cases. The table marks them, along wit
       id: 'govjudic3-content-3',
       type: 'text' as const,
       content: `
-## Activism + Restraint Across Eras
+## Activism on Both Sides
 
-EK 2.9.A.2 and EK 2.11.A.1 explain WHY the Court's direction changes: presidents appoint justices with different ideologies, and each new majority decides how far to follow or overturn precedent.
+It is easy to assume that "activist" means "liberal." The record says otherwise.
 
-| Era | Pattern | Why it matters for the exam |
+| Period | What the Court did | Which side was pleased |
 |---|---|---|
-| **Lochner Era (1897-1937)** | Conservative ACTIVISM — struck down state and federal economic regulations | Shows activism is not tied to one ideology |
-| **After 1937** | RESTRAINT on economic regulation — the Court deferred to Congress on the New Deal after FDR's court-packing threat | Court-packing = an attempted check on the Court through appointments (EK 2.11.B.1) |
-| **Warren Court (1953-69)** | Liberal ACTIVISM — overturned precedent (*Plessy*) and expanded rights of the accused | Required cases *Brown*, *Engel*, *Baker*, *Gideon*, *Tinker* |
-| **Rehnquist Court (1986-2005)** | Revived limits on federal power (*Lopez*) | Federalism case required for Unit 1 |
-| **Roberts Court (2005-present)** | 6-3 conservative majority after 2017-2020 appointments; overturned *Roe* in *Dobbs* (2022) | Appointments reshaping precedent (EK 2.9.A.2); critics call it activism, supporters call it correcting error |
+| *Lochner* era | Struck down laws regulating business | Conservatives |
+| Warren Court | Rejected the "separate but equal" precedent and expanded rights of the accused | Liberals |
+| Roberts Court | Struck down campaign spending limits and overruled *Roe v. Wade* | Conservatives |
+
+In each period, critics complained that unelected judges were replacing the people's choices with their own. In each period, supporters answered that the Constitution required the result.
+
+The other side of the story is restraint. After 1937, for example, the Court usually left economic policy to Congress.
       `
     },
     {
       id: 'govjudic3-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Court Eras** 🎯`,
+      content: `**Concept Check: Comparing Brown and Dobbs** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the modern Roberts Court since the Trump appointees solidified the 6-3 conservative majority?",
+            question: "What do *Brown v. Board of Education* (1954) and *Dobbs v. Jackson Women's Health Organization* (2022) have in common?",
             options: [
-              "Its conservative majority held in Dobbs that the Constitution confers no abortion right, returning the issue to the states",
-              "Its six conservatives reaffirmed a national right to abortion, keeping the 1973 rule in place for every state",
-              "Its liberal majority expanded abortion rights in Dobbs and upheld strict state limits on handguns",
-              "Its moderate majority avoided major rulings, declining to hear any abortion or gun cases at all"
+              "In each, the Court rejected a precedent that had stood for decades",
+              "In each, the Court expanded a right protected by the Fourteenth Amendment",
+              "In each, the Court was unanimous in its reading of the Constitution",
+              "In each, the Court returned an issue to the state legislatures to decide"
             ],
             correctAnswer: 0,
-            explanation: 'MODERN ROBERTS COURT — Trump\'s three appointments (2017-2020) produced a 6-3 conservative majority, and in Dobbs (2022) the Court overruled its 1973 abortion precedent, holding that the Constitution does not confer a right to abortion and leaving regulation to legislatures (EK 3.9.A.2). This is the EK 2.9.A.2 pattern: ideological change through appointments leads the Court to reject existing precedent. The Court did not reaffirm a national abortion right, does not have a liberal majority, and has taken major abortion and gun cases.'
+            explanation: "Brown rejected \"separate but equal,\" which dated from 1896, and Dobbs overruled Roe, which dated from 1973. Brown expanded a right, while Dobbs held that a claimed right does not exist. Brown was unanimous, and Dobbs was not. Only Dobbs returned an issue to legislatures."
           }
         ]
       }

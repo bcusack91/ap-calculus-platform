@@ -7,194 +7,146 @@ export const govMediaTechnologyPart4Data = {
       content: `
 # 📱 Media, Technology & Politics
 
-**Part 4 of 7 — Connections & Interactions**
+**Part 4 of 7: Connections & Interactions**
 
 ---
 
 | Section |
 |---|
-| Media × elections (campaign coverage + advertising + debates + endorsements + alternative media outreach) |
-| Media × public opinion (agenda-setting + framing + priming + polarization amplification) |
-| Media × political parties (party media ecosystem + candidate selection + Hill committees) |
-| Media × interest groups (PR campaigns + advocacy advertising + grassroots mobilization) |
-| Media × bureaucracy (regulatory coverage + agency oversight + leaks + whistleblowers) |
-| Media × judiciary (SCOTUS coverage + confirmation battles + landmark case coverage) |
+| Media and elections |
+| Media and the presidency |
+| Media, agencies and the courts |
+| Media ownership and bias |
 
-> 🔑 Key idea: The media connect to almost every other part of the course. In ELECTIONS, coverage stresses the horse race, and debates, advertising, endorsements and podcast interviews shape campaigns. In PUBLIC OPINION, agenda-setting, framing and priming affect which issues people care about and how they judge leaders. For PARTIES, partisan outlets and early coverage of candidates (the invisible primary) shape nominations. INTEREST GROUPS use advertising, ratings and grassroots mobilization to reach the public. For the BUREAUCRACY, investigative reporting checks agencies, as when reporters exposed the FAA's weak oversight of the Boeing 737 MAX, and leaks and whistleblowers bring hidden actions to light. For the JUDICIARY, coverage of confirmation fights and major rulings, such as the leaked draft opinion in Dobbs (2022), shapes how the public sees the Court.
+> 🔑 Key idea: Every institution in this course has to deal with the media. Presidents and candidates use them, agencies are investigated by them, and the Court is judged partly through them.
       `
-    },
-    {
-      id: 'govmedia4-check-1',
-      type: 'multiple-choice' as const,
-      content: `**Quick check: media connections**`,
-      exercise: {
-        questions: [
-          {
-            question: "Which example from the overview shows the media connecting to the BUREAUCRACY rather than to elections or the courts?",
-            options: [
-                "Coverage of the June 2024 presidential debate between Trump and Biden",
-                "Investigative reporting on the FAA's oversight of the Boeing 737 MAX",
-                "Coverage of the leaked draft opinion in Dobbs in May of 2022",
-                "Coverage of celebrity endorsements in the final days of the 2024 race"
-            ],
-            correctAnswer: 1,
-            explanation: "Under the BUREAUCRACY, the overview lists investigative reporting that exposed the FAA's weak oversight of the Boeing 737 MAX. Debate coverage and celebrity endorsements fall under media and elections, and the leaked Dobbs draft falls under media and the judiciary."
-          }
-        ]
-      }
     },
     {
       id: 'govmedia4-content',
       type: 'text' as const,
       content: `
-## Media × Elections
+## Media and Elections
 
-| Connection | Examples |
-|---|---|
-| **CAMPAIGN COVERAGE** | HORSE-RACE emphasis (Patterson 1993 Out of Order): polls + strategy over policy; debates + gaffes amplified |
-| **ADVERTISING** | ~\\$11B in the 2024 cycle (AdImpact); broadcast TV's share fell below half for the first time as digital ads grew |
-| **DEBATES** | Huge audiences; after the June 27 2024 debate, Biden withdrew (July 21); Trump-Harris Sept 10 2024; vice-presidential debate Oct 1 2024 |
-| **ENDORSEMENTS** | Newspaper endorsements matter less than before (in 2024 the Washington Post and Los Angeles Times declined to endorse a presidential candidate); celebrity endorsements draw coverage |
-| **ALTERNATIVE MEDIA** | Both 2024 campaigns courted podcast and influencer audiences (Trump: Joe Rogan, Theo Von; Harris: Call Her Daddy, Howard Stern) |
-| **MEDIA EFFECTS** | Limited but real (DellaVigna + Kaplan 2007 Fox News effect + Allcott + Gentzkow 2017 fake news) |
+Long before anyone votes, candidates compete for attention, money and the support of party leaders. This stage is called the **invisible primary**. For years many scholars believed that party insiders effectively chose the nominee at this stage.
 
-## Media × Public Opinion
+The 2016 Republican race challenged that view. Donald Trump had little support from party leaders. But his rallies and posts drew constant coverage, worth several billion dollars by one estimate, and he won. Media attention had done much of the work that party support usually does.
 
-| Connection | Examples |
-|---|---|
-| **AGENDA-SETTING** | McCombs + Shaw 1972 Chapel Hill; media tells people what to THINK ABOUT (issue salience) |
-| **FRAMING** | Entman 1993; how stories presented affects interpretation; "rioters" vs "protesters"; "tax cut" vs "tax giveaway"; "border crisis" vs "humanitarian crisis" |
-| **PRIMING** | Iyengar + Kinder 1987 News That Matters; activates certain considerations when evaluating leaders/issues |
-| **AFFECTIVE POLARIZATION** | Iyengar + Sood + Lelkes 2012; out-party feeling thermometers ~50° 1980 → ~20° 2024 |
-| **PARTISAN MEDIA** | Stroud 2011 Niche News + Levendusky 2013 partisan media accelerates polarization |
-| **HOSTILE MEDIA EFFECT** | Vallone + Ross + Lepper 1985; partisans see same coverage as biased against their side |
+Interest groups use the media too. They buy ads, publish scorecards on how members of Congress voted and ask their members to call their representatives.
 
-## Media × Presidency
+## Media and the Presidency
 
-Presidents use the **bully pulpit** (Theodore Roosevelt's term) to go directly to the public through national coverage. The televised State of the Union address and other national addresses tell the public which policies the president thinks matter most (EK 2.7.A.1.ii).
+A senator is one of 100 voices. A president speaks alone, and cameras follow. Theodore Roosevelt called the office a **bully pulpit**, meaning an excellent platform for reaching the public. (In his day "bully" meant "wonderful.")
+
+Presidents use it to set the agenda. The yearly **State of the Union** address, carried live in the evening, tells Congress and the country what the president wants to do. Social media now lets presidents speak to millions of people at any hour without a reporter in between.
       `
+    },
+    {
+      id: 'govmedia4-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: Attention and Nominations**`,
+      exercise: {
+        questions: [
+          {
+            question: "Why did the 2016 Republican primary surprise scholars who believed that party insiders choose the nominee?",
+            options: [
+              "A candidate with little insider support won with the help of heavy free coverage",
+              "A candidate with the most insider support won because reporters ignored the others",
+              "A candidate won the nomination without taking part in any primaries or debates",
+              "A candidate was chosen by a vote of reporters in place of a vote by the people"
+            ],
+            correctAnswer: 0,
+            explanation: "Trump had few endorsements from party leaders, but he dominated news coverage. That suggests that attention can make up for a lack of insider support. He did compete in primaries and debates, and voters, not reporters, chose the nominee."
+          }
+        ]
+      }
     },
     {
       id: 'govmedia4-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each MEDIA CONNECTION to its CASE/EXAMPLE.**`,
+      content: `**Match each example to the concept.**`,
       exercise: {
         dropdowns: [
           {
-            label: "MEDIA × PUBLIC OPINION — Heavy news coverage leads voters to rank an issue as more important _______:",
-            options: ['Podcast circuit: candidates sit for long interviews on popular podcasts and online shows', 'Agenda setting: heavy coverage tells people which issues to think about', 'Invisible primary: early coverage and elite support shape who becomes the frontrunner', 'Investigative journalism: reporters expose weak oversight by a federal agency', 'Bully pulpit: presidents use national addresses to focus attention on their priorities']
+            label: "The President gives an evening address to build support for a budget plan: ___.",
+            options: ["bully pulpit", "invisible primary", "agenda setting by the press"]
           },
           {
-            label: "MEDIA × PRESIDENCY — Presidents speak directly to the nation to rally support for their policy priorities _______:",
-            options: ['Podcast circuit: candidates sit for long interviews on popular podcasts and online shows', 'Agenda setting: heavy coverage tells people which issues to think about', 'Invisible primary: early coverage and elite support shape who becomes the frontrunner', 'Investigative journalism: reporters expose weak oversight by a federal agency', 'Bully pulpit: presidents use national addresses to focus attention on their priorities']
+            label: "A year before any votes are cast, candidates court donors, leaders and reporters: ___.",
+            options: ["bully pulpit", "invisible primary", "agenda setting by the press"]
+          },
+          {
+            label: "Daily stories about water safety make it a top public concern: ___.",
+            options: ["bully pulpit", "invisible primary", "agenda setting by the press"]
           }
         ],
-        correctAnswers: ['Agenda setting: heavy coverage tells people which issues to think about', 'Bully pulpit: presidents use national addresses to focus attention on their priorities'],
-        hint1: 'Agenda-setting (McCombs and Shaw, 1972): in their Chapel Hill study, voters ranked issues as important in line with how much coverage those issues received. The media tell people what to think about, not what to think.',
-        hint2: 'Media and the presidency: the State of the Union and the bully pulpit let presidents use national coverage to tell the public which policies matter most (EK 2.7.A.1.ii).'
+        correctAnswers: ["bully pulpit", "invisible primary", "agenda setting by the press"],
+        hint1: "The President is using the office as a platform.",
+        hint2: "No one has voted yet.",
+        hint3: "Coverage changed what people think about.",
+        explanation: "A presidential address uses the bully pulpit. The early competition for money, support and attention is the invisible primary. When coverage raises the importance of an issue, the press is setting the agenda."
       }
     },
     {
       id: 'govmedia4-content-2',
       type: 'text' as const,
       content: `
-## Media × Political Parties
+## Media and the Bureaucracy
 
-### Partisan Media Ecosystems
+Federal agencies make thousands of decisions that the public never sees. Reporters act as a **watchdog** by finding out what went wrong and telling people.
 
-| Outlets with mostly right-leaning audiences | Outlets with mostly left-leaning audiences |
-|---|---|
-| Fox News | MSNBC |
-| Conservative talk radio (~1,500 stations) | Progressive podcasts (e.g., Pod Save America) |
-| Sites such as the Daily Wire and Breitbart | Sites such as Vox and The New Republic |
+One important tool is the **Freedom of Information Act** (FOIA) of 1966. It lets anyone, including reporters, request records from federal agencies. Agencies must hand them over unless an exception applies, such as national security or personal privacy. Suppose an agency skipped required safety inspections. A FOIA request can produce the records that prove it.
 
-Audiences lean toward one side, though most outlets are independent of the party organizations.
-
-### Candidate Selection
-- **INVISIBLE PRIMARY**: early media coverage and elite endorsements shape who becomes a frontrunner (Cohen + Karol + Noel + Zaller 2008 The Party Decides)
-- **CHALLENGE TO "THE PARTY DECIDES"**: Trump won the 2016 nomination with little early support from party leaders, helped by heavy earned (free) media coverage
-- **MEDIA AS GATEKEEPER**: weaker now that candidates can reach voters directly online
-
-### Hill Committees + Party Press
-- **DCCC** (Democratic Congressional Campaign Committee) press operations
-- **DSCC** (Democratic Senatorial)
-- **NRCC** (National Republican Congressional)
-- **NRSC** (National Republican Senatorial)
-- All maintain extensive press operations + opposition research + rapid response
-
-## Media × Interest Groups
-
-| Tactic | Examples |
-|---|---|
-| **PR CAMPAIGNS** | Groups and corporations hire public relations firms for messaging and crisis management |
-| **ADVOCACY ADVERTISING** | Issue ads by groups such as the NRA, AARP, Sierra Club, Chamber of Commerce and AFL-CIO |
-| **GRASSROOTS MOBILIZATION** | Groups on the left (MoveOn, Indivisible) and right (Tea Party groups, Heritage Action) use media to mobilize members; mass marches such as the Women's March (2017) and March for Our Lives (2018) |
-| **RATINGS** | NRA grades + ACU + ADA + LCV + NEA scorecards communicated to members + voters |
-| **EXPERT TESTIMONY** | Think tanks (Heritage Foundation, Brookings, AEI) and groups testify before Congress and amplify it through the media |
+Coverage then sets off other checks. Voters complain, Congress holds hearings, and the agency may change its rules.
       `
     },
     {
-      id: 'govmedia4-dropdown-2',
-      type: 'dropdown-select' as const,
-      content: `**Match each MEDIA CONNECTION to its CASE/EXAMPLE.**`,
+      id: 'govmedia4-check-foia',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: The Watchdog at Work**`,
       exercise: {
-        dropdowns: [
+        questions: [
           {
-            label: "MEDIA × ELECTIONS: in 2024, candidates reached audiences who skip network news through long interviews with popular hosts _______:",
-            options: ['Podcast circuit: candidates sit for long interviews on popular podcasts and online shows', 'Agenda setting: heavy coverage tells people which issues to think about', 'Invisible primary: early coverage and elite support shape who becomes the frontrunner', 'Investigative journalism: reporters expose weak oversight by a federal agency', 'Bully pulpit: presidents use national addresses to focus attention on their priorities']
+            question: "A reporter suspects that an agency ignored complaints about a dangerous drug. Which step best uses the tools described above?",
+            options: [
+              "File a FOIA request for the agency's records and report what they show",
+              "Ask a court for prior restraint so that the agency cannot publish reports",
+              "Use the bully pulpit to order the agency to take the drug off the market",
+              "Enter the invisible primary so that party leaders will look into the issue"
+            ],
+            correctAnswer: 0,
+            explanation: "FOIA gives the public a right to request agency records, and reporting on them is the watchdog role. Prior restraint means government blocking publication. The bully pulpit belongs to the president, and the invisible primary is about nominations."
           }
-        ],
-        correctAnswers: ['Podcast circuit: candidates sit for long interviews on popular podcasts and online shows'],
-        hint1: 'In 2024 Trump gave long interviews to podcast hosts such as Joe Rogan and Theo Von, and Harris appeared on shows such as Call Her Daddy, to reach younger audiences who rarely watch network news.'
+        ]
       }
     },
     {
       id: 'govmedia4-content-3',
       type: 'text' as const,
       content: `
-## Media × Bureaucracy
+## Media and the Courts
 
-| Connection | Examples |
-|---|---|
-| **REGULATORY COVERAGE** | Specialized reporters cover agencies such as the SEC, EPA, FDA and FAA |
-| **AGENCY OVERSIGHT** | Investigative reporting after the 2018-19 Boeing 737 MAX crashes (Seattle Times and others) exposed the FAA's weak oversight and possible regulatory capture |
-| **LEAKS** | Pentagon Papers 1971 (Daniel Ellsberg) + NSA surveillance programs 2013 (Edward Snowden) |
-| **WHISTLEBLOWERS** | Whistleblower Protection Act 1989 + 2012 amendments + Inspector General Act 1978; protections remain imperfect |
-| **FOIA REQUESTS** | FOIA 1966 + 1974 amendments; a routine reporting tool; hundreds of thousands of requests a year |
-| **REGULATORY CAPTURE** | Stigler 1971: agencies can come to serve the industries they regulate (revolving door + industry expertise + information asymmetry) |
+The Supreme Court does not allow cameras in its courtroom, so most people learn about a ruling from a short news summary. That gives the media a large role in how the public sees the Court. Coverage of confirmation hearings matters as well. When hearings look like party battles, more people see the justices as politicians.
 
-## Media × Judiciary
+## Media Ownership and Bias
 
-| Connection | Examples |
-|---|---|
-| **SCOTUS COVERAGE** | No cameras in the courtroom; live audio of oral arguments since 2020; specialist reporters and SCOTUSblog explain rulings |
-| **CONFIRMATION BATTLES** | Bork 1987 (rejected 58-42; spawned "to bork") + Thomas 1991 (Anita Hill testimony) + Kavanaugh 2018 (Christine Blasey Ford testimony) + Barrett 2020 (confirmed eight days before a presidential election) + Jackson 2022 (first Black woman on the Court) |
-| **LANDMARK CASE COVERAGE** | Brown 1954 + Roe 1973 + Citizens United 2010 + Obergefell 2015 + Bostock 2020 + Dobbs 2022 (draft leaked May 2022) + Trump v. United States 2024 (presidential immunity) |
-| **LEGITIMACY DEBATES** | Public approval of the Court fell in the 2020s; 2023 reporting on gifts to justices preceded the Court's first formal code of conduct (Nov 2023); proposals for term limits or a larger Court are debated |
+Two debates run through this whole unit.
 
-## Modern Cross-Cutting Examples
+**Ownership.** A few large companies now own many of the country's local TV stations. One owner can send the same segment to stations in dozens of cities. Critics worry that this narrows the range of viewpoints and that local stories get less attention.
 
-### January 6, 2021
-- **MEDIA × ELECTIONS**: claims of widespread fraud in the 2020 election, rejected by courts and election officials, spread widely online
-- **MEDIA × PUBLIC OPINION**: partisan outlets covered and interpreted the events very differently
-- **MEDIA × CONGRESS + BUREAUCRACY**: televised House committee hearings + DOJ investigations
-- **MEDIA × JUDICIARY**: later prosecutions + Trump v. United States (2024)
-
-### Platform Ownership
-- After Elon Musk bought Twitter (Oct 2022, \\$44B; renamed X), it loosened moderation rules, and Musk became a major 2024 campaign donor, raising questions about private control of a major forum for political debate
+**Bias.** People across the political spectrum complain about slanted news. Studies show that partisans on opposite sides can watch the *same* report and each think it favors the other side. So a claim of bias tells you something about the viewer as well as the news.
       `
     },
     {
       id: 'govmedia4-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Media role of holding officials accountable by monitoring government and exposing misconduct: the ___ role.",
-            answer: 'watchdog',
-            acceptableAnswers: ['watchdog', 'Watchdog', 'watch dog', 'watchdog role'],
-            hint: 'Investigative journalism such as Watergate reporting is the classic example (EK 5.12.A.1).'
+            prompt: "A newspaper reveals that a federal agency wasted millions of dollars. By holding officials responsible, the press is playing its ___ role.",
+            answer: "watchdog",
+            acceptableAnswers: ["watchdog", "Watchdog", "watch dog", "watchdog role"],
+            hint: "Think of an animal that guards a house."
           }
         ]
       }
@@ -203,25 +155,36 @@ Audiences lean toward one side, though most outlets are independent of the party
       id: 'govmedia4-content-4',
       type: 'text' as const,
       content: `
-> 🔑 Key takeaway: The media act as a link among institutions, not a separate topic. They set the campaign agenda and reward horse-race storylines; they shape public opinion through agenda-setting, framing and priming, and partisan outlets add to affective polarization; they help parties and interest groups mobilize supporters; they serve as a watchdog on agencies through investigative reporting, leaks and FOIA requests; and they shape the Court's public image through coverage of confirmations and landmark rulings. Presidents also use the media directly: the bully pulpit and the State of the Union let them focus national attention on their priorities (EK 2.7.A.1). On an FRQ, connect a media concept to a specific institution and explain the effect.
+## Connecting the Pieces
+
+| Institution | How the media affect it |
+|---|---|
+| **Voters** | Agenda setting and framing shape which issues matter and how they look |
+| **Parties and candidates** | Attention can make a candidate, with or without party support |
+| **Interest groups** | Ads and scorecards put pressure on lawmakers |
+| **Presidents** | The bully pulpit focuses the country on their priorities |
+| **Agencies** | Investigations and FOIA requests expose mistakes |
+| **Courts** | Coverage shapes public trust in the justices |
+
+In a free-response answer, pick *one* row and explain it fully. Naming three without explaining any earns less.
       `
     },
     {
       id: 'govmedia4-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept Check: Media Ownership** 🎯`,
       exercise: {
         questions: [
           {
-            question: "Critics worry that a few corporations owning many local TV stations could:",
+            question: "One company owns television stations in 80 cities and requires all of them to air the same commentary. What is the strongest concern about this kind of ownership?",
             options: [
-              "narrow the range of viewpoints viewers hear",
-              "end the First Amendment's protection of the press",
-              "require stations to air equal time for all candidates",
-              "force a ban on talk radio",
+              "It may narrow the range of viewpoints that viewers hear",
+              "It may end the First Amendment's protection of the press",
+              "It may force the stations to give all candidates equal time",
+              "It may cause the government to ban political talk radio"
             ],
             correctAnswer: 0,
-            explanation: 'EK 5.13.A.2: rising demand for media from an ideologically diverse audience has produced debates over MEDIA BIAS and the impact of MEDIA OWNERSHIP — consolidation can push uniform content and viewpoints across many local stations. Ownership changes cannot repeal the First Amendment, do not create equal-time duties, and would not ban talk radio.'
+            explanation: "When one owner supplies the same content to many cities, viewers may hear fewer points of view. Ownership does not cancel the First Amendment, create a rule about equal time or lead to a ban on talk radio."
           }
         ]
       }
@@ -229,20 +192,20 @@ Audiences lean toward one side, though most outlets are independent of the party
     {
       id: 'govmedia4-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Theodore Roosevelt's term for the president's platform for using the media to set the public agenda (EK 2.7.A.1.ii): the bully ___.",
-            answer: 'pulpit',
-            acceptableAnswers: ['pulpit', 'Pulpit', 'bully pulpit'],
-            hint: 'Presidents use speeches and national addresses to focus attention on their priorities.'
+            prompt: "Theodore Roosevelt thought that the presidency was an excellent platform for reaching the public. He called it a bully ___.",
+            answer: "pulpit",
+            acceptableAnswers: ["pulpit", "Pulpit", "bully pulpit"],
+            hint: "It is the raised stand from which a minister speaks."
           },
           {
-            prompt: "Annual nationally broadcast presidential address to Congress used for agenda setting (EK 2.7.A.1.ii): the State of the ___.",
-            answer: 'Union',
-            acceptableAnswers: ['Union', 'union', 'State of the Union'],
-            hint: 'Required by Article II; now a prime-time media event.'
+            prompt: "Each year the President lays out goals in a televised speech to Congress, the State of the ___ address.",
+            answer: "Union",
+            acceptableAnswers: ["Union", "union", "State of the Union"],
+            hint: "The word is another name for the nation as a group of states."
           }
         ]
       }
@@ -250,19 +213,19 @@ Audiences lean toward one side, though most outlets are independent of the party
     {
       id: 'govmedia4-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**Applied AP Practice: Media as a Check**`,
       exercise: {
         questions: [
           {
-            question: "An AP FRQ asks students to ANALYZE how MEDIA + TECHNOLOGY have TRANSFORMED American politics by CONNECTING to (1) ELECTIONS (Trump 2024 podcast circuit), (2) PUBLIC OPINION (affective polarization), (3) PARTIES (party media ecosystems), (4) INTEREST GROUPS (PR + advocacy advertising), (5) BUREAUCRACY (regulatory coverage + leaks), and (6) JUDICIARY (Dobbs leak + confirmation battles + reporting on justices' ethics). Which response BEST CAPTURES the COMPREHENSIVE CONNECTIONS?",
+            question: "A prompt asks how the media can act as a check on the federal bureaucracy. Which response is strongest?",
             options: [
-              "It ties podcasts to elections, partisan feeds to affective polarization, party media to parties, and leaks and coverage to courts and agencies, each with an example.",
-              "It ties media only to elections, arguing that public opinion, parties, interest groups, bureaucracy and courts are untouched by technology or press coverage of any kind.",
-              "It claims technology has made institutions more insulated, since podcasts and social media reduce leaks, polarization and partisan media.",
-              "It lists the six institutions, from party ecosystems to affective polarization, but never shows how media changed any of them.",
+              "Reporters can obtain agency records through FOIA and publicize failures, which leads Congress to investigate",
+              "Reporters can vote to remove the head of an agency when the agency's work is poor or wasteful",
+              "The media are the fourth branch of government under Article IV, so agencies must follow their advice",
+              "The media cover agencies, elections, the courts, the presidency, Congress and interest groups each day"
             ],
             correctAnswer: 0,
-            explanation: 'The strongest response names a media link for each institution and gives an example: podcasts and debates for elections, partisan feeds for affective polarization, party-aligned media for parties, advocacy advertising for interest groups, leaks and investigative reporting for agencies, and coverage of confirmations and rulings for the courts. The other responses fail the prompt. Limiting media to elections ignores the watchdog and agenda-setting roles in every other institution. Claiming technology insulated institutions gets the evidence backward, since social media spread leaks and partisan content faster. Listing the six institutions without showing how media changed each one describes but does not analyze.'
+            explanation: "The strongest response names a tool, describes what reporters do with it and explains the effect on the agency. Reporters cannot remove officials. \"Fourth branch\" is only a nickname, and the Constitution gives the media no power to direct agencies. A list of topics the media cover does not explain how a check works."
           }
         ]
       }

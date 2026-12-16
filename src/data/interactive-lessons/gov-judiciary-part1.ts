@@ -7,59 +7,100 @@ export const govJudiciaryPart1Data = {
       content: `
 # ⚖️ The Federal Judiciary
 
-**Part 1 of 7 — Core Concepts**
+**Part 1 of 7: Core Concepts**
 
 ---
 
 | Section |
 |---|
-| Article III foundations |
-| Federal court structure |
-| Judicial review (*Marbury v. Madison*) |
-| Judicial philosophies |
-| Federalist 78 — the "least dangerous branch" |
+| What Article III says |
+| The three levels of federal courts |
+| *Marbury v. Madison* and judicial review |
+| Federalist No. 78 |
+| How judges read the Constitution |
 
-> 🔑 Key idea: The federal judiciary derives its authority from ARTICLE III, exercises the power of JUDICIAL REVIEW (established in *Marbury v. Madison* 1803), and operates as the LEAST DANGEROUS BRANCH (Hamilton, *Federalist 78*): possessing 'neither force nor will' but only JUDGMENT.
+> 🔑 Key idea: Federal courts have no army and no budget of their own. Their power is **judicial review**, the authority to declare that a law or an action violates the Constitution.
       `
     },
     {
       id: 'govjudic1-content',
       type: 'text' as const,
       content: `
-## Article III Foundations
+## What Article III Says
 
-| Provision | Text | Significance |
-|---|---|---|
-| **Art III § 1** | 'The judicial Power of the United States, shall be vested in one supreme Court, and in such inferior Courts as the Congress may from time to time ordain and establish' | Creates SCOTUS directly; lower federal courts created by Congress (Judiciary Act 1789 created district + circuit courts) |
-| **Art III § 1** | 'The Judges...shall hold their Offices during good Behaviour' | LIFE TENURE for federal judges absent impeachment — protects judicial independence |
-| **Art III § 1** | 'shall, at stated Times, receive for their Services, a Compensation, which shall not be diminished during their Continuance in Office' | SALARY PROTECTION — Congress cannot reduce judicial salaries |
-| **Art III § 2 cl. 1** | 'The judicial Power shall extend to all Cases, in Law and Equity, arising under this Constitution, the Laws of the United States, and Treaties' | FEDERAL QUESTION JURISDICTION |
-| **Art III § 2 cl. 2** | SCOTUS has ORIGINAL jurisdiction over cases involving ambassadors + states; APPELLATE jurisdiction in all other cases | Most SCOTUS cases reach the Court via APPEAL |
-| **Art III § 3** | Defines TREASON narrowly | Only crime defined in Constitution |
+Article III, which creates the judicial branch, is short. It does three important things.
 
-## Federal Court Structure
+- **It creates one Supreme Court** and lets Congress create the lower federal courts.
+- **It protects judges.** They serve "during good Behaviour," which in practice means for life, and Congress may not cut their pay. A judge can rule against powerful people without losing the job.
+- **It divides the Court's work.** In a few kinds of cases, such as a lawsuit between two states, the Supreme Court hears the case first. This is **original jurisdiction**. In all other cases it has **appellate jurisdiction**, which means that it reviews what a lower court decided. Nearly all of its cases are appeals.
 
-| Level | Courts | Function |
-|---|---|---|
-| **District Courts** | 94 trial courts (~677 judges) | Original jurisdiction; trial-level fact-finding |
-| **Courts of Appeals** | 13 circuits (12 regional + Federal Circuit) (~179 judges) | Appellate review of district decisions; 3-judge panels; en banc review for major cases |
-| **Supreme Court** | 1 (9 justices) | Final appellate court; selects ~70-80 cases/year from ~7,000-8,000 petitions |
+## Three Levels of Federal Courts
 
-## Judicial Review — Marbury v. Madison (1803)
-
-| Element | Detail |
+| Level | What it does |
 |---|---|
-| Background | Outgoing John Adams' 'midnight appointments' of Federalist judges; new Jefferson Sec. of State Madison refused to deliver commission to William Marbury |
-| Question | Could SCOTUS order delivery of the commission via writ of mandamus under Judiciary Act 1789 § 13? |
-| Holding | Marshall: Marbury entitled to commission BUT Judiciary Act 1789 § 13 was UNCONSTITUTIONAL because it expanded SCOTUS's original jurisdiction beyond Art III § 2 cl. 2 — therefore SCOTUS could not issue the writ |
-| Significance | Established JUDICIAL REVIEW — the power of federal courts to declare acts of Congress (and executive) unconstitutional |
-| Famous quote | 'It is emphatically the province and duty of the Judicial Department to say what the law is' |
+| **District courts** (94) | Hold trials, hear witnesses and decide the facts |
+| **Courts of appeals** (13) | Review district court decisions for legal errors |
+| **Supreme Court** (1) | Has the last word on the meaning of the Constitution and federal law |
+      `
+    },
+    {
+      id: 'govjudic1-input',
+      type: 'input-boxes' as const,
+      content: `**Sprint Quiz: Which Jurisdiction?**`,
+      exercise: {
+        questions: [
+          {
+            prompt: "Two states sue each other over a shared river, and the case begins in the Supreme Court. The Court is using its ___ jurisdiction.",
+            answer: "original",
+            acceptableAnswers: ["original", "Original", "original jurisdiction"],
+            hint: "The case originates there."
+          },
+          {
+            prompt: "A company loses in a court of appeals and asks the Supreme Court to review the ruling. The Court would be using its ___ jurisdiction.",
+            answer: "appellate",
+            acceptableAnswers: ["appellate", "Appellate", "appellate jurisdiction"],
+            hint: "It comes from the same word as \"appeal.\""
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic1-applied',
+      type: 'multiple-choice' as const,
+      content: `**Applied AP Practice: The Federal Courts**`,
+      exercise: {
+        questions: [
+          {
+            question: "Members of Congress want more federal judges to handle a growing number of trials in Texas. What must they do?",
+            options: [
+              "Pass a law, because Article III lets Congress create and expand the lower federal courts",
+              "Propose an amendment, because Article III fixes the number of district courts",
+              "Ask the Supreme Court, because it creates the lower courts that report to it",
+              "Ask the President, because executive orders set the number of federal judges"
+            ],
+            correctAnswer: 0,
+            explanation: "Article III creates only the Supreme Court and leaves \"inferior Courts\" to Congress. Congress sets their number and organization by law. No amendment is needed, and neither the Court nor the President can create judgeships alone."
+          }
+        ]
+      }
+    },
+    {
+      id: 'govjudic1-content-marbury',
+      type: 'text' as const,
+      content: `
+## A Required Case: *Marbury v. Madison* (1803)
+
+**Facts.** Just before leaving office, President John Adams appointed William Marbury as a judge, but Marbury's official commission was never delivered. The new secretary of state, James Madison, would not hand it over. Marbury asked the Supreme Court to order him to do so, using a power that Congress had given the Court in the Judiciary Act of 1789.
+
+**Holding.** Chief Justice John Marshall said Marbury had a right to his commission. But the Court could not help him. The law he relied on had added to the Court's original jurisdiction, and Article III does not let Congress do that. So that part of the law was unconstitutional.
+
+**Why it matters.** The Court gave up a small power and claimed an enormous one. For the first time it struck down an act of Congress. "It is emphatically the province and duty of the Judicial Department to say what the law is," Marshall wrote.
       `
     },
     {
       id: 'govjudic1-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Article III & Judicial Review** 🎯`,
+      content: `**Concept Check: Judicial Review** 🎯`,
       exercise: {
         questions: [
           {
@@ -71,42 +112,7 @@ export const govJudiciaryPart1Data = {
               "It established that states may nullify federal laws they judge to conflict with the Constitution"
             ],
             correctAnswer: 0,
-            explanation: 'Marbury v. Madison (1803) established JUDICIAL REVIEW. Marshall: Marbury entitled to commission BUT Judiciary Act 1789 § 13 UNCONSTITUTIONAL because it expanded SCOTUS\'s ORIGINAL jurisdiction beyond Art III § 2 cl. 2. Famous: "It is emphatically the province and duty of the Judicial Department to say what the law is." Made federal judiciary CO-EQUAL — without judicial review Constitution merely advisory.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govjudic1-input',
-      type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
-      exercise: {
-        questions: [
-          {
-            prompt: "Year *Marbury v. Madison* established judicial review.",
-            answer: '1803',
-            acceptableAnswers: ['1803'],
-            hint: 'Two years after Adams left office; Marshall on the Court since 1801.'
-          }
-        ]
-      }
-    },
-    {
-      id: 'govjudic1-applied',
-      type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Article III + Federal Court Structure**`,
-      exercise: {
-        questions: [
-          {
-            question: "Which best describes the federal court structure created by Article III + the Judiciary Act of 1789?",
-            options: [
-              "Article III creates one Supreme Court and leaves lower courts to Congress, now 94 district courts and 13 courts of appeals",
-              "Article III creates the Supreme Court and all 50 state supreme courts, now joined by 13 federal circuit courts",
-              "Article III fixes the Court at nine justices and creates 94 district courts directly, leaving Congress no role in their design",
-              "The Judiciary Act of 1789 created the Supreme Court, and Article III lets the President add 13 appeals courts by order"
-            ],
-            correctAnswer: 0,
-            explanation: 'FEDERAL COURT STRUCTURE: (1) Art III creates "one supreme Court" + leaves inferior courts to Congress; (2) Judiciary Act 1789: 13 district courts + 3 circuit courts. (3) Modern: 94 DISTRICT COURTS (~677 judges) trial; 13 COURTS OF APPEALS (12 regional + Federal Circuit, ~179 judges) — 3-judge panels + en banc; SCOTUS 9 justices ~70-80 cases/yr from ~7,000-8,000 petitions. (4) Art III judges = LIFE TENURE during "good Behaviour" + SALARY PROTECTION (vs Art I judges — bankruptcy/tax court — fixed terms).'
+            explanation: "Marbury established judicial review, the power to strike down laws that conflict with the Constitution. National supremacy and the bank come from McCulloch v. Maryland. Marshall said the Court could not order delivery of the commission, and nothing in the case lets states nullify federal laws."
           }
         ]
       }
@@ -115,33 +121,33 @@ export const govJudiciaryPart1Data = {
       id: 'govjudic1-content-2',
       type: 'text' as const,
       content: `
-## Judicial Philosophies
+## A Required Document: Federalist No. 78
 
-| Philosophy | Core principle | Modern proponents |
-|---|---|---|
-| **Judicial Activism** | Court should actively interpret Constitution to address contemporary needs; may strike statutes; may overturn precedent | Warren Court (1953-69) — civil rights expansion; modern progressive justices |
-| **Judicial Restraint** | Court should defer to elected branches; uphold statutes unless clearly unconstitutional; respect precedent | Frankfurter, Bickel, modern moderate justices |
-| **Originalism** | Constitution should be interpreted according to ORIGINAL PUBLIC MEANING at time of ratification | Scalia, Thomas, Alito, Gorsuch, Barrett |
-| **Living Constitution** | Constitution should be interpreted to evolve with contemporary values + circumstances | Brennan, Marshall, modern progressive justices |
-| **Textualism** | Statutes interpreted according to ordinary meaning of text; little reliance on legislative history | Scalia, Gorsuch, Kavanaugh |
-| **Stare Decisis** | Respect for prior judicial decisions; precedent should generally not be overturned | All justices in varying degrees; *Casey* 1992 plurality articulated 4-factor test |
+Alexander Hamilton wrote *Federalist No. 78* in 1788 to answer people who were afraid of judges appointed for life. He made three points.
 
-## Federalist 78 — The 'Least Dangerous Branch'
+1. **Courts are the weakest branch.** The President holds the sword, and Congress holds the purse. The judiciary has "neither FORCE nor WILL, but merely judgment." Hamilton called it the "least dangerous" branch.
+2. **Judges need independence.** Life tenure lets them apply the Constitution even when a ruling is unpopular, and it helps protect minority groups from an angry majority.
+3. **The Constitution comes first.** When an ordinary law conflicts with the Constitution, judges must follow the Constitution. This is the logic of judicial review, fifteen years before *Marbury*.
 
-> Hamilton, *Federalist 78* (1788) — REQUIRED AP Gov foundational document — argued the judiciary is the 'LEAST DANGEROUS' branch because:
+## How Judges Approach Their Work
 
-| Argument | Detail |
-|---|---|
-| 'Neither force nor will, but merely judgment' | Court has no army (force) and no will (the legislature's power to choose policy and make law) — only judgment; depends on executive for enforcement |
-| LIFE TENURE necessary for independence | Judges must be insulated from political pressure to faithfully apply Constitution |
-| JUDICIAL REVIEW implicit in Constitution | When statute conflicts w/ Constitution, Constitution must prevail because it is the SUPREME LAW |
-| Court protects MINORITY rights | Independent judiciary essential to prevent 'tyranny of the majority' |
+Judges disagree about *when* to use their power.
+
+- **Judicial activism** holds that courts may overturn precedent or strike down acts of the other branches when the Constitution calls for it.
+- **Judicial restraint** holds that courts should stay close to precedent and leave most questions to elected officials.
+
+They also disagree about *how* to read the Constitution.
+
+- **Originalism** looks for what the words meant to the public when they were adopted.
+- The **living Constitution** approach applies the Constitution's principles to changing conditions.
+
+Nearly all judges give weight to **stare decisis**, a Latin phrase for following precedent. A **precedent** is an earlier decision on similar facts. Following it makes the law predictable.
       `
     },
     {
       id: 'govjudic1-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Article III & Judicial Review** 🎯`,
+      content: `**Concept Check: Federalist No. 78** 🎯`,
       exercise: {
         questions: [
           {
@@ -153,7 +159,7 @@ export const govJudiciaryPart1Data = {
               "Judges should serve fixed terms set by Congress, so that the legislature can remove those who strike down its laws"
             ],
             correctAnswer: 0,
-            explanation: 'Federalist 78 (Hamilton 1788) = REQUIRED AP Gov foundational document. Judiciary = "LEAST DANGEROUS" branch — "neither FORCE nor WILL, but merely JUDGMENT" (executive=force, legislature=will). Arguments: (1) LIFE TENURE for independence; (2) JUDICIAL REVIEW implicit — Constitution as SUPREME LAW prevails over conflicting statutes; (3) protects MINORITY RIGHTS against tyranny of majority. Anticipates Marbury by 15 years.'
+            explanation: "Hamilton argued that courts have only judgment, not force or will, so judges with life tenure are not a threat. Their independence lets them hold laws up against the Constitution. He opposed elections and short terms for judges because they would make judges depend on politics."
           }
         ]
       }
@@ -161,20 +167,20 @@ export const govJudiciaryPart1Data = {
     {
       id: 'govjudic1-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz: Reading Like a Judge**`,
       exercise: {
         questions: [
           {
-            prompt: "Year *Federalist 78* was published as part of the ratification debate.",
-            answer: '1788',
-            acceptableAnswers: ['1788'],
-            hint: 'Same year Constitution ratified by 9th state (NH).'
+            prompt: "A justice says the Eighth Amendment should mean today exactly what the public understood it to mean in 1791. This approach is called ___.",
+            answer: "originalism",
+            acceptableAnswers: ["originalism", "Originalism", "originalist"],
+            hint: "It looks to the original meaning."
           },
           {
-            prompt: "Latin term for the legal doctrine under which courts follow precedent when deciding cases with similar facts.",
-            answer: 'stare decisis',
-            acceptableAnswers: ['stare decisis', 'Stare Decisis', 'stare-decisis'],
-            hint: "EK 2.9.A.1 — 'let the decision stand.'"
+            prompt: "A court follows its own earlier decision because the facts are similar. The Latin name for this practice is ___.",
+            answer: "stare decisis",
+            acceptableAnswers: ["stare decisis", "Stare Decisis", "stare-decisis", "Stare decisis"],
+            hint: "The two words mean \"to stand by things decided.\""
           }
         ]
       }
@@ -182,44 +188,45 @@ export const govJudiciaryPart1Data = {
     {
       id: 'govjudic1-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each judicial approach to its core principle.**`,
+      content: `**Match each statement to the approach.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Courts readily use judicial review to OVERTURN precedent or INVALIDATE legislative and executive acts: ___",
-            options: ['Originalism', 'Living Constitution', 'Judicial Activism', 'Stare Decisis']
+            label: "\"Elected lawmakers made this choice. The law is clearly allowed by past cases, so I will leave it alone.\": ___.",
+            options: ["judicial restraint", "judicial activism", "living Constitution"]
           },
           {
-            label: "Court should DEFER to elected branches; uphold statutes unless clearly unconstitutional: ___",
-            options: ['Judicial Activism', 'Judicial Restraint', 'Living Constitution', 'Originalism']
+            label: "\"Our past ruling was wrong, and the Constitution requires us to overturn it.\": ___.",
+            options: ["judicial restraint", "judicial activism", "living Constitution"]
           },
           {
-            label: "Courts FOLLOW legal precedents when deciding cases with similar facts: ___",
-            options: ['Originalism', 'Textualism', 'Living Constitution', 'Stare Decisis']
+            label: "\"The framers never imagined cell phones, so we must apply their principle to new facts.\": ___.",
+            options: ["judicial restraint", "judicial activism", "living Constitution"]
           }
         ],
-        correctAnswers: ['Judicial Activism', 'Judicial Restraint', 'Stare Decisis'],
-        hint1: 'Judicial Activism (EK 2.11.A.1.i) = courts may overturn precedent or strike down acts of other branches.',
-        hint2: 'Judicial Restraint (Frankfurter, Bickel) = DEFER to elected branches; presume statutes constitutional.',
-        hint3: 'Stare Decisis (EK 2.9.A.1) = "let the decision stand" — follow precedent.'
+        correctAnswers: ["judicial restraint", "judicial activism", "living Constitution"],
+        hint1: "The judge is holding back.",
+        hint2: "The judge is willing to reject precedent.",
+        hint3: "The judge is applying an old principle to a changing world.",
+        explanation: "Restraint means deferring to elected branches and to precedent. Activism means a willingness to overturn laws or precedent. The living Constitution approach reads constitutional principles in light of modern conditions. A judge may combine these in different ways."
       }
     },
     {
       id: 'govjudic1-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Article III + Federal Court Structure**`,
+      content: `**Applied AP Practice: Connecting a Case and a Document**`,
       exercise: {
         questions: [
           {
-            question: "How does *Marbury v. Madison* establish the foundational logic of judicial review under Federalist 78?",
+            question: "Which statement best explains how *Marbury v. Madison* put the argument of *Federalist No. 78* into practice?",
             options: [
-              "The Constitution is supreme law, so courts deciding a case must refuse to apply a statute that conflicts with it",
-              "Congress is the final judge of its own powers, so courts must apply every statute Congress passes",
-              "The President may veto unconstitutional laws under Article II, so courts must defer whenever the President signs a bill into law",
-              "Courts may strike laws only when the states ask them to, so judicial review mainly protects state sovereignty"
+              "The Court treated the Constitution as higher law and refused to apply a statute that conflicted with it",
+              "The Court treated Congress as the final judge of its own powers and applied the statute as written",
+              "The Court used the power of the sword to force James Madison to hand over the commission",
+              "The Court decided that justices should stand for election so that the people could control them"
             ],
             correctAnswer: 0,
-            explanation: 'Marshall\'s Marbury logic mirrors Federalist 78 4-step: (1) Constitution = SUPREME LAW (Art VI + Federalist 78 "fundamental law"); (2) Statutes inconsistent w/ Constitution = VOID (Federalist 78 "no legislative act...contrary to the Constitution, can be valid"); (3) Courts must DECIDE WHAT THE LAW IS in cases ("very essence of judicial duty"); (4) Courts must APPLY Constitution over conflicting statutes = judicial review. Marshall built on Federalist 78 + colonial-era + state-court precedents → made judicial review FEDERAL DOCTRINE.'
+            explanation: "Hamilton said that judges must prefer the Constitution to a conflicting law. Marshall did exactly that when he refused to use part of the Judiciary Act. The Court did not defer to Congress, did not order delivery and said nothing about electing judges. Its lack of force is one of Hamilton's main points."
           }
         ]
       }

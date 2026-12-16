@@ -7,62 +7,58 @@ export const govIdeologiesPart1Data = {
       content: `
 # 🧭 Political Ideologies
 
-**Part 1 of 7 — Core Concepts**
+**Part 1 of 7: Core Concepts**
 
 ---
 
 | Section |
 |---|
-| Political ideology defined (coherent set of beliefs about government's proper role) |
-| LEFT-RIGHT spectrum (radical → liberal → moderate → conservative → reactionary) |
-| Core American ideologies (LIBERAL, CONSERVATIVE, LIBERTARIAN, PROGRESSIVE, POPULIST) |
-| Two-dimensional models (economic vs social; Nolan chart) |
-| Sources of ideology (political socialization — family, education, religion, peers, media, generational events) |
+| What an ideology is, and the left-right spectrum |
+| Liberal, conservative and libertarian views |
+| A two-dimensional map: the Nolan chart |
+| Core American values and *The Wealth of Nations* |
+| Where ideology comes from: political socialization |
 
-> 🔑 Key idea: A political ideology is a coherent set of beliefs about the proper role of government, human nature and how society's resources should be distributed. Americans are usually placed on a left-right spectrum running from radical through liberal, moderate and conservative to reactionary. Modern liberals favor active government in the economy and less government in personal life; modern conservatives favor free markets and more support for traditional social values. A two-dimensional model, the Nolan chart, separates economic freedom from personal freedom, which places libertarians and populists that a single line cannot. This part also covers the core values Americans share and how socialization passes ideology from one generation to the next.
+> 🔑 Key idea: A political ideology is a connected set of beliefs about what government should do. Americans share many basic values. They disagree about how to apply them.
       `
     },
     {
       id: 'govideol1-content',
       type: 'text' as const,
       content: `
-## Political Ideology Defined
+## What Is an Ideology?
 
-A **POLITICAL IDEOLOGY** is a coherent set of beliefs about:
-1. **PROPER ROLE OF GOVERNMENT** — size, scope, intervention in economy + society
-2. **HUMAN NATURE** — perfectible (Rousseau, progressives) vs. flawed (Hobbes, Madison Federalist 51); rational vs. emotional
-3. **PROPER DISTRIBUTION OF RESOURCES** — equality vs liberty; redistribution vs free market
-4. **PRIORITY VALUES** — liberty, equality, order, justice, community, tradition
+Suppose you learn that a voter wants higher taxes on the wealthy and stronger environmental rules. You could probably guess her view on the minimum wage. That is because political beliefs tend to travel in groups. An **ideology** is a connected set of beliefs about the role of government.
 
-Ideologies provide **MENTAL SHORTCUTS** (heuristics) for evaluating political issues — voters with strong ideologies use them as cognitive economy to navigate complex policy.
+The most common way to sort ideologies is a line from left to right.
 
-## Left-Right Spectrum (One-Dimensional)
-
-| Position | Beliefs |
+| Position | Typical view of change and government |
 |---|---|
-| **RADICAL (far left)** | Fundamental, immediate change to existing order; e.g., democratic socialism, revolutionary socialism |
-| **LIBERAL (left)** | Active government to remedy economic inequality + protect civil rights/liberties; supports regulation, social safety net, cultural pluralism |
-| **MODERATE / CENTRIST** | Pragmatic mix; rejects ideological extremes; "common sense" approach |
-| **CONSERVATIVE (right)** | Limited government in economy; traditional values + institutions; free markets; gradual change; strong national defense |
-| **REACTIONARY (far right)** | Return to earlier social/political order; opposes most contemporary developments |
+| **Radical** (far left) | Wants fast, fundamental change to the existing system |
+| **Liberal** (left) | Wants reform, with government working to reduce inequality |
+| **Moderate** (center) | Mixes positions and avoids the extremes |
+| **Conservative** (right) | Values tradition, free markets and a limited government role in the economy |
+| **Reactionary** (far right) | Wants to return to an earlier social or political order |
+
+Most Americans are near the middle, and many hold a liberal view on one issue and a conservative view on another.
       `
     },
     {
       id: 'govideol1-check-1',
       type: 'multiple-choice' as const,
-      content: `**Quick check: the left-right spectrum**`,
+      content: `**Quick Check: The Left-Right Spectrum**`,
       exercise: {
         questions: [
           {
-            question: "A candidate wants active government to reduce economic inequality and strong protection of civil rights and liberties, pursued through reform of the existing order rather than its overthrow. Where does this candidate fall on the one-dimensional left-right spectrum?",
+            question: "A candidate says, \"The system basically works, but government must do more to close the gap between rich and poor.\" Where does she belong on the left-right line?",
             options: [
-                "Radical, at the far left end of the spectrum",
-                "Liberal, toward the left of the spectrum",
-                "Moderate, near the center of the spectrum",
-                "Conservative, toward the right of the spectrum"
+              "Radical, because she wants to change how the economy works",
+              "Liberal, because she wants government-led reform within the system",
+              "Moderate, because she says that the system basically works",
+              "Reactionary, because she is unhappy with the present order"
             ],
             correctAnswer: 1,
-            explanation: "The spectrum table defines LIBERAL (left) as favoring active government to remedy economic inequality and protect civil rights and liberties. A radical wants fundamental, immediate change to the existing order, a moderate takes a pragmatic mix and rejects ideological extremes, and a conservative favors limited government in the economy."
+            explanation: "She wants reform, not a new system, and she wants government to reduce inequality. That fits liberal. A radical would want to replace the system. A moderate would not call for government to do more on one side of the issue. A reactionary wants to go back to an earlier order."
           }
         ]
       }
@@ -71,34 +67,37 @@ Ideologies provide **MENTAL SHORTCUTS** (heuristics) for evaluating political is
       id: 'govideol1-content-2',
       type: 'text' as const,
       content: `
-## Core American Ideologies
+## Three Ideologies the Exam Uses
 
-| Ideology | Government Role | Key Issues | Examples |
-|---|---|---|---|
-| **MODERN LIBERALISM** | ACTIVE government in ECONOMY (regulation, redistribution, social safety net); LIMITED government in PERSONAL/SOCIAL life (civil liberties + civil rights expansion) | Universal healthcare; minimum wage increase; progressive taxation; abortion rights; LGBTQ+ rights; voting rights expansion; climate action | Democratic Party mainstream (e.g., Obama, Biden, Pelosi); Bernie Sanders + Elizabeth Warren (more progressive variant) |
-| **MODERN CONSERVATISM** | LIMITED government in ECONOMY (low taxes, minimal regulation, free markets); MORE government in some PERSONAL/SOCIAL areas (traditional values, abortion restrictions) | Tax cuts; deregulation; school choice; abortion restrictions; gun rights; strong national defense; restrictive immigration | Republican Party mainstream (e.g., Reagan, GW Bush, Mitch McConnell); Trump movement (populist-nationalist variant) |
-| **LIBERTARIANISM** | MINIMAL government in BOTH economy AND personal life; non-interventionist foreign policy | Drug legalization; opposition to surveillance state; abolish income tax; non-interventionism abroad; private property absolutism | Libertarian Party; Rand Paul; Justin Amash; Cato Institute; Reason magazine |
-| **PROGRESSIVISM** | ACTIVE government addressing structural inequality (race, gender, class); democratic reform; trust-busting | Wealth tax; Medicare for All; Green New Deal; student debt cancellation; D.C. + PR statehood; campaign finance reform | Bernie Sanders; AOC + Squad; Elizabeth Warren; Justice Democrats; Working Families Party |
-| **POPULISM** | Government should serve "ordinary people" against "corrupt elites"; suspicious of established institutions; can be LEFT (anti-corporate) or RIGHT (anti-immigrant + anti-globalist) | Anti-trade-deals; anti-immigration (right); anti-Wall Street (left); economic nationalism; immigration restrictions (right variant) | Right populist: Trump, Marjorie Taylor Greene, Josh Hawley; Left populist: Bernie Sanders (overlap with progressivism) |
-| **SOCIALISM** | Public ownership/control of means of production OR robust welfare state with strong unions + labor protections; democratic socialists work within liberal democracy | Single-payer healthcare; free college; large-scale wealth redistribution; expanded labor rights; some industries publicly owned | Bernie Sanders (democratic socialist); DSA (Democratic Socialists of America); Nordic model often cited (though Nordic countries are mixed market economies with strong welfare states) |
+The exam focuses on how three groups view the role of government.
+
+| | Economy | Social and personal issues |
+|---|---|---|
+| **Liberals** | Want more regulation and a stronger safety net, such as public health programs and a higher minimum wage | Generally want government to protect personal choices, such as access to abortion, and to protect civil rights |
+| **Conservatives** | Want lower taxes, fewer regulations and more left to the market | More willing to use law to support traditional values, such as limits on abortion |
+| **Libertarians** | Want little or no regulation beyond protecting property and voluntary trade | Want little government involvement in private life |
+
+A quick way to remember libertarians: they tend to agree with conservatives on taxes and with liberals on personal freedom.
+
+You will also meet two other labels. **Progressives** are on the left and want government to act more quickly and broadly against inequality than most liberals do. **Populism** is a style more than a fixed set of policies. A populist claims to speak for ordinary people against a corrupt elite. There are populists on the left, who usually attack big corporations, and on the right, who usually attack political and cultural elites.
       `
     },
     {
       id: 'govideol1-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept Check: Applying the Labels** 🎯`,
       exercise: {
         questions: [
           {
-            question: "What distinguishes MODERN LIBERALISM from MODERN CONSERVATISM in their views about the proper role of government in the ECONOMY versus PERSONAL/SOCIAL life?",
+            question: "Three senators discuss a bill to legalize and lightly tax marijuana. Senator A supports it because adults should run their own lives and taxes should be low. Senator B opposes it because it weakens traditional values. Senator C supports it but wants strict health rules and a higher tax to fund schools. How are they best labeled?",
             options: [
-              "Liberals favor active government in the economy and less in personal life, and conservatives favor free markets and more government support for traditional social values.",
-              "Liberals favor free markets and less regulation of business, and conservatives favor active government in the economy and fewer limits on personal life.",
-              "Liberals favor limited government in both the economy and personal life, and conservatives favor active government in the economy and social life.",
-              "Liberals and conservatives agree about the economy and personal life, and they differ only over foreign policy and the size of the military.",
+              "A is libertarian, B is conservative and C is liberal",
+              "A is liberal, B is libertarian and C is conservative",
+              "A is conservative, B is liberal and C is libertarian",
+              "A is libertarian, B is liberal and C is conservative"
             ],
             correctAnswer: 0,
-            explanation: 'MODERN LIBERALISM (Democratic) — ACTIVE gov in ECONOMY (progressive taxes, regulation, safety net, Medicare/Medicaid, minimum wage); LIMITED in PERSONAL life (civil liberties, abortion rights, LGBTQ+ rights). Roots: FDR New Deal + LBJ Great Society + Obama ACA. MODERN CONSERVATISM (Republican) — LIMITED gov in ECONOMY (low taxes, deregulation, free markets); MORE in some SOCIAL areas (traditional values, abortion restrictions, religious liberty, immigration enforcement). Roots: Goldwater 1964, Reagan 1980, Trump 2016 (populist-nationalist variant adds tariffs + immigration restrictions). Both coalitions: liberals split centrist/progressive; conservatives split traditional/populist/libertarian.'
+            explanation: "Senator A wants little government in private life and low taxes, which is libertarian. Senator B would use law to support traditional values, which is a conservative position on a social issue. Senator C accepts the personal freedom but wants regulation and public spending, which is liberal."
           }
         ]
       }
@@ -106,14 +105,14 @@ Ideologies provide **MENTAL SHORTCUTS** (heuristics) for evaluating political is
     {
       id: 'govideol1-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Ideology favoring MINIMAL government in BOTH economic AND personal life, plus non-interventionist foreign policy — exemplified by the Libertarian Party + Rand Paul + Cato Institute.",
-            answer: 'libertarianism',
-            acceptableAnswers: ['libertarianism', 'Libertarianism', 'libertarian', 'Libertarian'],
-            hint: 'Top-right quadrant of Nolan chart (high economic + high social freedom); Drug legalization + opposition to surveillance + low taxes; Friedrich Hayek + Milton Friedman influences.'
+            prompt: "A voter wants fewer business regulations, lower taxes and no laws about what adults do in private. The ideology that fits best is ___.",
+            answer: "libertarianism",
+            acceptableAnswers: ["libertarianism", "Libertarianism", "libertarian", "Libertarian"],
+            hint: "It favors little government in both the economy and personal life."
           }
         ]
       }
@@ -122,55 +121,54 @@ Ideologies provide **MENTAL SHORTCUTS** (heuristics) for evaluating political is
       id: 'govideol1-content-3',
       type: 'text' as const,
       content: `
-## 2-Dimensional Models (Nolan Chart)
+## A Second Dimension: The Nolan Chart
 
-The **NOLAN CHART** (David Nolan) separates two dimensions:
-- **ECONOMIC FREEDOM** (high = low taxes, deregulation, free markets; low = high taxes, regulation, redistribution)
-- **SOCIAL/PERSONAL FREEDOM** (high = no government interference in private life; low = government enforcement of moral/social order)
+A single line has trouble with that last voter. Is she on the right because of taxes, or on the left because of personal freedom? The **Nolan chart** solves the problem by asking two questions. How much economic freedom do you want? How much personal freedom do you want?
 
-| Quadrant | Economic Freedom | Social Freedom | Examples |
-|---|---|---|---|
-| **LIBERAL** | LOW (more redistribution + regulation) | HIGH (personal autonomy) | Modern Democratic Party |
-| **CONSERVATIVE** | HIGH (free markets, low taxes) | LOW (traditional values via law) | Modern Republican Party |
-| **LIBERTARIAN** | HIGH | HIGH | Libertarian Party |
-| **POPULIST / STATIST / AUTHORITARIAN** | LOW | LOW | Some forms of populism + authoritarianism |
+| | Low economic freedom (more regulation) | High economic freedom (less regulation) |
+|---|---|---|
+| **High personal freedom** | Liberal | Libertarian |
+| **Low personal freedom** | Populist or authoritarian | Conservative |
 
-The Nolan chart helps explain why the LEFT-RIGHT spectrum oversimplifies — a libertarian and a progressive both favor LGBTQ+ rights but disagree sharply on taxation; a populist and a conservative both favor immigration restrictions but disagree on free trade.
+Read the chart by row and column. A liberal accepts more regulation of business but wants few limits on personal choices. A conservative is the reverse. A libertarian wants freedom on both. The last box fits people who want government to be active in both areas.
       `
     },
     {
       id: 'govideol1-core-values',
       type: 'text' as const,
       content: `
-## Core American Values (EK 4.1.A.1)
+## Core American Values
 
-Americans broadly share a set of core values, but they interpret them differently, and those interpretations shape their views on the proper role of government:
-- **INDIVIDUALISM**: each person can shape their own life and destiny through the choices they make
-- **EQUALITY OF OPPORTUNITY**: all people are given an equal chance to compete (not a promise of equal results)
-- **FREE ENTERPRISE**: the pursuit of self-interest, competition, efficient allocation of resources and limited government regulation of the market
-- **RULE OF LAW**: every person, even those in power, must follow and is accountable to the same laws
+Americans argue about policy, but most share four basic values:
 
-### The Wealth of Nations (required document)
+- **Individualism:** people can shape their own lives through the choices they make.
+- **Equality of opportunity:** everyone gets an equal chance to compete. This is not a promise of equal results.
+- **Free enterprise:** people pursue their own interests, businesses compete, and government regulates the market only lightly.
+- **Rule of law:** everyone, including those in power, must follow the same laws.
 
-Adam Smith's *The Wealth of Nations* (1776) sets out the core principles of free enterprise. Smith argued that self-interest, disciplined by competition, serves society as a whole: "It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest" (Book I, Chapter 2). A person seeking only their own gain is "led by an invisible hand to promote an end which was no part of his intention" (Book IV, Chapter 2). These ideas underlie the case for limiting government regulation of markets.
+Two people can hold the same value and reach opposite conclusions. A liberal may say that equality of opportunity requires public spending on poor schools. A conservative may say it requires letting parents choose their child's school.
+
+### A Required Document: *The Wealth of Nations* (1776)
+
+Adam Smith, a Scottish economist, gave free enterprise its classic defense. Sellers serve us because it pays them to: "It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest." A person seeking only his own gain is "led by an invisible hand to promote an end which was no part of his intention." In other words, self-interest plus competition can benefit everyone, so government should regulate markets only lightly. Conservatives and libertarians often build on this idea.
       `
     },
     {
       id: 'govideol1-check-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: core values**`,
+      content: `**Quick Check: Core Values**`,
       exercise: {
         questions: [
           {
             question: "A senator opposes a bill that would let the government set prices for prescription drugs. She argues that drug makers competing for profit will lower costs and develop new medicines more effectively than government control would. Which core value, as Adam Smith described it, does her argument rely on?",
             options: [
-                "Rule of law: every official and every company must obey the same laws as everyone else",
-                "Equality of opportunity: every drug maker deserves the same fair chance to compete for buyers",
-                "Free enterprise: self-interest and competition allocate resources better than government control",
-                "Individualism: each patient can shape their own life and health through the choices they make"
+              "Rule of law: every official and every company must obey the same laws as everyone else",
+              "Equality of opportunity: every drug maker deserves the same fair chance to compete for buyers",
+              "Free enterprise: self-interest and competition allocate resources better than government control",
+              "Individualism: each patient can shape their own life and health through the choices they make"
             ],
             correctAnswer: 2,
-            explanation: "The senator argues that companies pursuing profit, disciplined by competition, will serve patients better than government price-setting. That is free enterprise as Smith described it in The Wealth of Nations: self-interest channeled through competition produces results that benefit society, so government should regulate markets lightly. Rule of law concerns everyone obeying the same laws, equality of opportunity concerns a fair chance to compete rather than the benefits competition produces, and individualism concerns personal choices about one's own life. None of these is the senator's point."
+            explanation: "The senator says that companies seeking profit will serve patients better than government price-setting. That is free enterprise as Adam Smith described it. Rule of law is about everyone obeying the same laws. Equality of opportunity is about a fair chance to compete, not the good results of competition. Individualism is about personal choices."
           }
         ]
       }
@@ -178,14 +176,14 @@ Adam Smith's *The Wealth of Nations* (1776) sets out the core principles of free
     {
       id: 'govideol1-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Core American value holding that each person can shape their own life and destiny through the choices they make (EK 4.1.A.1).",
-            answer: 'individualism',
-            acceptableAnswers: ['individualism', 'Individualism'],
-            hint: 'One of four core values in the CED, alongside equality of opportunity, free enterprise and rule of law.'
+            prompt: "\"My success depends on my own choices and effort, not on the group I was born into.\" Which core value does this speaker express?",
+            answer: "individualism",
+            acceptableAnswers: ["individualism", "Individualism"],
+            hint: "The root of the word refers to one person."
           }
         ]
       }
@@ -194,34 +192,30 @@ Adam Smith's *The Wealth of Nations* (1776) sets out the core principles of free
       id: 'govideol1-content-4',
       type: 'text' as const,
       content: `
-## Political Socialization (Sources of Ideology)
+## Where Ideology Comes From
 
-Americans acquire political ideology through **POLITICAL SOCIALIZATION** — the lifelong process by which individuals develop political values, beliefs, and behaviors:
+No one is born a liberal or a conservative. **Political socialization** is the lifelong process of developing political beliefs and values. The main influences, called agents, are:
 
-| Agent | Influence |
-|---|---|
-| **FAMILY** | STRONGEST predictor of party identification + ideology — children inherit parents' partisan attachments at high rates (~60% retain parents' party); strongest when both parents share ideology + politically active |
-| **EDUCATION** | Higher education correlates with greater liberalism on social issues + greater political tolerance + higher turnout; civic education affects political knowledge + efficacy |
-| **RELIGION** | Strong predictor — White evangelical Protestants → Republican; Black Protestants → Democrat; Catholics SPLIT (more Republican than 1960s Kennedy era); Jewish Americans → Democrat; "NONES" (religiously unaffiliated, growing rapidly) → Democrat |
-| **PEERS** | Reinforce or modify family socialization, especially in young adulthood + college |
-| **MEDIA** | Selective exposure — Americans increasingly consume news matching ideology (FOX News conservatives; MSNBC liberals); social media algorithms amplify; generational differences in source (TV → cable → social media → TikTok) |
-| **GENERATIONAL EVENTS** | Shared formative events imprint cohort attitudes lasting decades — GREATEST GENERATION (1901-1927; Great Depression + WWII → New Deal Democrats); SILENT (1928-1945); BABY BOOMERS (1946-1964; Vietnam, civil rights, Watergate, Reagan); GEN X (1965-1980; Cold War end, AIDS); MILLENNIALS (1981-1996; 9/11, Iraq, Great Recession 2008, Obama); GEN Z (1997-2012; COVID-19, climate, school shootings, BLM 2020, Trump era) |
-| **GEOGRAPHY / REGION** | URBAN areas trend Democrat; RURAL areas trend Republican; SUBURBS competitive (shifted Democratic 2018-2020); REGIONAL — Northeast + Pacific Coast → Democrat; South + Plains + Mountain West → Republican; SUNBELT (TX, FL, NC, GA, AZ) increasingly competitive |
-| **RACE / ETHNICITY** | Black Americans ~85-90% Democratic; Hispanic Americans ~60% Democratic (declining slightly); Asian Americans ~60-65% Democratic; White Americans ~55% Republican (with sharp education divide — White college graduates increasingly Democratic; White non-college increasingly Republican) |
-| **GENDER** | GENDER GAP since 1980 — women more Democratic than men (~10-point gap); largest among young + unmarried + college-educated women |
+- **Family.** The strongest early influence. Many children grow up to share their parents' party.
+- **Schools.** They teach civic knowledge and shared values. College graduates are also more likely to vote.
+- **Peers.** Friends and coworkers can reinforce what you learned at home or pull you away from it.
+- **Media.** News and social media shape which issues seem important. People often choose sources they already agree with.
+- **Religious and civic groups.** Churches, scouts and volunteer groups pass on values and habits of participation.
+
+Big events matter too. People who were young adults during the Great Depression or after the attacks of September 11, 2001, were shaped by them for years afterward. Part 2 looks at why.
       `
     },
     {
       id: 'govideol1-input-3',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Lifelong process by which individuals acquire political values, beliefs, and behaviors — strongest agent is FAMILY.",
-            answer: 'political socialization',
-            acceptableAnswers: ['political socialization', 'Political socialization', 'Political Socialization', 'socialization'],
-            hint: 'Process; agents include family (strongest), education, religion, peers, media, generational events, geography, race, gender.'
+            prompt: "A girl learns party loyalty from her parents, civic habits from her school and opinions from her friends. The whole process is called political ___.",
+            answer: "political socialization",
+            acceptableAnswers: ["political socialization", "Political socialization", "Political Socialization", "socialization"],
+            hint: "It has the word \"social\" in it."
           }
         ]
       }
@@ -229,47 +223,44 @@ Americans acquire political ideology through **POLITICAL SOCIALIZATION** — the
     {
       id: 'govideol1-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each agent of political socialization to its primary effect.**`,
+      content: `**Match each story to the agent of socialization.**`,
       exercise: {
         dropdowns: [
           {
-            label: "STRONGEST early influence on party identification — many children grow up to share their parents' party: ___",
-            options: ['Family', 'Education', 'Religion', 'Peers', 'Media', 'Generational events']
+            label: "Maya calls herself a Republican at age 10 because both of her parents do: ___.",
+            options: ["family", "school", "peers", "media"]
           },
           {
-            label: "Higher levels correlate with greater liberalism on social issues + greater political tolerance + higher turnout: ___",
-            options: ['Family', 'Education', 'Religion', 'Peers', 'Media', 'Generational events']
+            label: "Luis changes his view on gun laws after months of talking with his college roommates: ___.",
+            options: ["family", "school", "peers", "media"]
           },
           {
-            label: "Shared formative experiences (Great Depression, Vietnam, 9/11, Great Recession 2008, COVID-19) imprint cohort attitudes lasting decades: ___",
-            options: ['Family', 'Education', 'Religion', 'Peers', 'Media', 'Generational events']
+            label: "Jada starts to care about immigration after seeing it in her news feed every day: ___.",
+            options: ["family", "school", "peers", "media"]
           }
         ],
-        correctAnswers: ['Family', 'Education', 'Generational events'],
-        hint1: 'FAMILY is strongest — children inherit parents\' partisan attachments at high rates; effect strongest when both parents share ideology + politically active.',
-        hint2: 'EDUCATION — higher levels correlate with social liberalism, political tolerance, civic engagement; college experience + civic education key.',
-        hint3: 'GENERATIONAL EVENTS — Greatest Generation (Depression + WWII → New Deal Democrats); Boomers (Vietnam, civil rights, Watergate); Millennials (9/11, Iraq, Great Recession 2008, Obama); Gen Z (COVID, BLM 2020, climate).'
+        correctAnswers: ["family", "peers", "media"],
+        hint1: "This is the strongest early influence.",
+        hint2: "The influence comes from people close to his own age.",
+        hint3: "What she sees affects which issues seem important.",
+        explanation: "Family is usually the first and strongest influence on party loyalty. Friends and roommates are peers. News feeds are media, which affect the issues people think about. School is also an agent, but none of these stories is about lessons learned in class."
       }
     },
     {
       id: 'govideol1-content-5',
       type: 'text' as const,
       content: `
-## How Ideology Translates to Issue Positions
+## From Ideology to Issues
 
-| Issue | Liberal | Conservative | Libertarian | Progressive |
-|---|---|---|---|---|
-| **TAXES** | Higher on wealthy + corporations | Lower across the board | Eliminate or minimize | Wealth tax + much higher on top earners |
-| **HEALTHCARE** | Public option / regulated private | Market-based | Eliminate Medicare/Medicaid | Medicare for All single-payer |
-| **MINIMUM WAGE** | Raise federally | State decision / oppose increase | Eliminate | \\$15+ federal minimum |
-| **REGULATION** | More EPA, SEC, CFPB | Deregulate | Eliminate most | Aggressive antitrust + climate regulation |
-| **ABORTION** | Codify Roe protections | Restrict (post-Dobbs) | State decision (varies) | Codify + expand access |
-| **GUNS** | Universal background checks + assault weapon restrictions | Protect 2nd Am robustly | Oppose all federal regulation | Comprehensive gun control |
-| **IMMIGRATION** | Path to citizenship + DACA | Restrict + border enforcement | Open immigration | Path to citizenship + abolish ICE/CBP |
-| **CLIMATE** | Paris Accord + EPA regulation | Deregulate fossil fuels | Market solutions only | Green New Deal + fossil fuel ban |
-| **CRIMINAL JUSTICE** | Reform sentencing + community policing | Tough on crime + back police | Decriminalize drugs + reform | Defund/reform police + mass decarceration |
+| Issue | Liberal | Conservative | Libertarian |
+|---|---|---|---|
+| **Taxes** | Higher on top earners to fund programs | Lower for everyone | As low as possible |
+| **Minimum wage** | Raise it | Leave it to the market or the states | Abolish it |
+| **Health care** | Larger government role | More private competition | Little or no government role |
+| **Guns** | More regulation | Protect gun rights | Protect gun rights |
+| **Abortion** | Protect access | Restrict it | Divided |
 
-> 🔑 Key takeaway: Ideology links beliefs about government's role to positions on specific issues. Liberals and conservatives split mainly over how much government should do in the economy and in personal life; libertarians want little government in both, and populists cast politics as ordinary people against elites. Because many Americans mix economic and social views, the Nolan chart describes them better than a single left-right line. Americans broadly share core values (individualism, equality of opportunity, free enterprise and rule of law) but interpret them differently, and Adam Smith's Wealth of Nations supplies the classic case for free enterprise. Ideology is learned through socialization, with the family strongest and generational events leaving lasting marks.
+These are tendencies, not rules. The exam asks about what each ideology *generally* favors, so use words such as "generally" and "tend to" in your answers.
       `
     },
     {
@@ -279,15 +270,15 @@ Americans acquire political ideology through **POLITICAL SOCIALIZATION** — the
       exercise: {
         questions: [
           {
-            question: "Why does the LEFT-RIGHT one-dimensional ideological spectrum often OVERSIMPLIFY American political views, and how does the NOLAN CHART (2-D) reveal coalition complexity that single-dimension analysis misses?",
+            question: "A pollster places every voter on one left-right line. Why might a two-dimensional chart describe some of them better?",
             options: [
               "Many Americans mix economic and social views, so a 2-D chart separates libertarians and populists whom a single left-right line cannot place.",
               "Nearly all Americans hold consistent liberal or conservative views, so the Nolan Chart only confirms that a single left-right line already places every voter.",
               "The Nolan Chart measures party registration rather than ideology, so it shows how many voters joined the Libertarian or Green Party in each state.",
-              "The Nolan Chart ranks voters by income and education, so it reveals class divisions that a left-right spectrum of social views cannot capture.",
+              "The Nolan Chart ranks voters by income and education, so it reveals class divisions that a left-right spectrum of social views cannot capture."
             ],
             correctAnswer: 0,
-            explanation: 'LEFT-RIGHT OVERSIMPLIFIES + NOLAN CHART REVEALS: (1) LIBERTARIAN QUADRANT (high econ + high social) — overlaps with conservatives on taxes + regulation + with liberals on drug legalization + abortion + surveillance; (2) POPULIST/STATIST QUADRANT (low econ + low social) — right populists (Trump, Hawley, MTG) — gov intervention in economy (tariffs, welfare) + traditional social values (immigration restrictions, anti-globalism); left populists (Sanders) — economic activism + cosmopolitan culture; (3) CROSS-PRESSURED voters hold mix (e.g., pro-choice + anti-immigration; pro-gun + pro-Medicare); (4) COALITION COMPLEXITY — Rep: traditional + populist + libertarian + religious right; Dem: centrist + progressive + Black + Latino + suburban; (5) PARTISAN SORTING up but only ~20% hold consistently liberal/conservative positions across all issues (Pew).'
+            explanation: "A voter can be conservative on taxes and liberal on personal freedom, or the reverse. One line forces that person toward a misleading middle. Two questions, one about the economy and one about personal life, show the difference. The chart measures beliefs. It does not measure party registration, income or education, and many Americans do not hold consistent views across issues."
           }
         ]
       }

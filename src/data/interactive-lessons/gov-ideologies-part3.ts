@@ -7,65 +7,60 @@ export const govIdeologiesPart3Data = {
       content: `
 # 🧭 Political Ideologies
 
-**Part 3 of 7 — Patterns & Examples**
+**Part 3 of 7: Patterns & Examples**
 
 ---
 
 | Section |
 |---|
-| Demographic patterns (gender gap, racial gap, education gap, religion gap, urban/rural divide, generational divide) |
-| Realignments (1932 New Deal, 1968 Southern shift, 1980 Reagan, 2016 educational realignment) |
-| Polarization (elite vs mass; partisan sorting; affective polarization; Pew typology) |
-| Issue ownership (Dem-owned: healthcare, education, environment, civil rights; Rep-owned: defense, taxes, crime, immigration) |
+| Which groups lean which way |
+| How coalitions change: realignment |
+| Polarization and sorting |
+| Issue ownership |
 
-> 🔑 Key idea: Ideology and party loyalty follow clear demographic lines: gender, race and ethnicity, education, religion, place and generation. Those patterns were built by realignments, lasting shifts in party coalitions: the New Deal coalition of 1932, the move of white Southerners to the Republican Party after the civil rights era, and the education divide that sharpened after 2016. This part also explains polarization: elites polarized before ordinary voters, the parties have sorted ideologically, and Americans increasingly dislike the other party, not just its policies. It ends with issue ownership, the issues on which each party is more trusted.
+> 🔑 Key idea: Group patterns help predict how people vote, but they are averages and not rules about any one person. The patterns also change. When large groups move from one party to the other and stay there, the parties themselves change.
       `
     },
     {
       id: 'govideol3-content',
       type: 'text' as const,
       content: `
-## Demographic Patterns in American Ideology
+## Which Groups Lean Which Way
 
-### Gender Gap
+Campaigns study voting by group. The table uses a Pew Research Center study of people confirmed to have voted in the 2024 presidential election.
 
-The **GENDER GAP** = consistent difference in voting behavior + ideology between men + women, especially since 1980 Reagan election:
-- Women lean **MORE DEMOCRATIC** by ~10 percentage points consistently
-- Largest among **YOUNG**, **UNMARRIED**, **COLLEGE-EDUCATED** women
-- **MARRIED WOMEN** trend more Republican; **UNMARRIED WOMEN** much more Democratic ("MARRIAGE GAP")
-- Drivers: women more supportive of social safety net + healthcare + education spending; less supportive of military intervention + gun rights + tax cuts; abortion + reproductive rights especially salient post-Dobbs 2022
-- 2024: Harris won women +8 pts; Trump won men +13 pts
+| Group | Result in 2024 |
+|---|---|
+| Women | Harris by 7 points |
+| Men | Trump by 12 |
+| College graduates | Harris by 16 |
+| Voters without a college degree | Trump by 14 |
+| City voters | Harris by 32 |
+| Rural voters | Trump by 40 |
+| Black voters | Harris by 68 |
+| Hispanic voters | Harris by 3 |
 
-### Racial / Ethnic Gap
+Some of these patterns have names.
 
-| Group | Democratic % | Notes |
-|---|---|---|
-| **Black Americans** | ~85-90% | Most consistently Democratic group since FDR; reinforced by CRA 1964 + VRA 1965 and the parties' positions on civil rights since the 1960s; some shift among Black men toward Trump 2024 (~20% Trump support) |
-| **Hispanic Americans** | ~60% (declining) | Diverse — Cuban Americans (FL) lean Republican; Mexican + Puerto Rican lean Democratic; Trump made gains 2016-2024 (~46% Hispanic vote 2024) especially among working-class + religious + male; immigration NOT always top issue |
-| **Asian Americans** | ~60-65% | Fastest-growing voter group; lean Democratic but more variable; 2024 Trump gains; education + small business + religion (varies by sub-group: Indian + Chinese strongly Dem; Vietnamese more Rep) |
-| **White Americans** | ~55% Republican | Sharp internal split — White COLLEGE GRADUATES increasingly Democratic (especially women); White NON-COLLEGE increasingly Republican (DIPLOMA DIVIDE accelerated 2016+); regional variation — Northeast + Pacific Coast more Dem; South + Plains + Mountain West more Rep |
-| **Native Americans** | ~60% Democratic | Vary by tribe + geography; AZ + NM + AK Native vote pivotal in close elections |
+- **The gender gap.** Women have voted more Democratic than men in every presidential election since 1980.
+- **The education gap.** Voters with college degrees now lean Democratic, and voters without them lean Republican. A generation ago the pattern was weaker and often ran the other way.
 
-### Education Gap (Diploma Divide)
+Religion matters too. White evangelical Protestants have been among the most Republican groups, and voters with no religious affiliation lean strongly Democratic.
 
-Until 2000s, college-educated voters were MORE Republican (associated with higher income + business). 2016 + 2020 + 2024 cemented REVERSAL — DIPLOMA DIVIDE:
-- **WHITE COLLEGE GRADUATES** — increasingly Democratic (Biden won 51-48 2020; Harris won 56-42 2024)
-- **WHITE NON-COLLEGE** — increasingly Republican (Trump won 67-32 2024); largest single demographic group
-- **DRIVERS** — cultural sorting, social media news consumption, cosmopolitanism vs nationalism, college-educated more socially liberal; non-college more economically populist + culturally conservative
-- **HISTORICAL SHIFT** — represents one of largest realignments in American electoral history; reshapes party coalitions
+Patterns can move quickly. Hispanic voters favored the Democrat by a wide margin in 2020 and by only 3 points in 2024, and polls suggested that many moved back toward Democrats in the 2026 midterms. Be careful about calling any one election permanent.
       `
     },
     {
       id: 'govideol3-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Term for the persistent pattern since 1980 in which WOMEN vote more Democratic than men — linked to views on the safety net, health care and abortion rights.",
-            answer: 'gender gap',
-            acceptableAnswers: ['gender gap', 'Gender gap', 'Gender Gap', 'the gender gap'],
-            hint: 'Largest among young, unmarried, college-educated women; "marriage gap" component — married women trend more Republican than unmarried women.'
+            prompt: "In the 2024 table, women and men voted differently. The persistent difference between them since 1980 is called the ___.",
+            answer: "gender gap",
+            acceptableAnswers: ["gender gap", "Gender gap", "Gender Gap", "the gender gap"],
+            hint: "Two words. The first names the characteristic that is being compared."
           }
         ]
       }
@@ -74,111 +69,74 @@ Until 2000s, college-educated voters were MORE Republican (associated with highe
       id: 'govideol3-content-2',
       type: 'text' as const,
       content: `
-### Religion Gap
+## How Coalitions Change: Realignment
 
-| Group | Democratic % | Republican % |
-|---|---|---|
-| **WHITE EVANGELICAL PROTESTANTS** | ~15-20% | ~80% (most consistently Republican; abortion + traditional family values + religious liberty + Israel + Trump 80%+ in 2016, 2020, 2024) |
-| **BLACK PROTESTANTS** | ~85-90% | ~10% |
-| **WHITE MAINLINE PROTESTANTS** | ~45% | ~50% (split, slight Republican lean; declining as share of population) |
-| **CATHOLICS** | ~50% | ~50% (split; Hispanic Catholics → Dem; White Catholics → Rep; Latino Catholics shifting somewhat) |
-| **JEWISH AMERICANS** | ~70% | ~25% (most consistently Dem after Black Americans; ~3% of electorate but concentrated in NY, FL, NJ, CA) |
-| **MUSLIMS** | ~65% | ~25% (shifted Dem after 9/11 and the Iraq War; some moved away from Democrats in 2024 over the war in Gaza) |
-| **NONES** (religiously unaffiliated) | ~65% | ~25% (FASTEST-GROWING religious group ~28-30% of US adults; younger; lean Dem; secular outlook on social issues) |
-| **MORMONS / LDS** | ~25% | ~70% (consistently Republican; UT, ID; some Trump-skeptical wing — Mitt Romney) |
+A **realignment** is a lasting shift in which groups support which party. The election that reveals it is often called a **critical election**. Two examples matter most.
 
-### Urban / Rural Divide
+**The New Deal coalition (1932).** After the Great Depression began, Franklin Roosevelt brought together union members, city Catholics and Jews, Black voters in the North and white Southerners. Democrats won most national elections for the next thirty years.
 
-| Setting | Lean | Notes |
-|---|---|---|
-| **URBAN** (cities + dense neighborhoods) | DEMOCRATIC | Larger metros 70%+ Dem; younger, more diverse, more college-educated, more secular; higher density correlates with Dem vote |
-| **SUBURBAN** | COMPETITIVE / SHIFTED DEMOCRATIC 2018-2024 | Suburban voters (especially college-educated women + minorities) shifted Dem during Trump era; key swing group |
-| **RURAL** | REPUBLICAN | 70%+ Rep; older, Whiter, less college-educated, more religious; cultural + economic resentment toward urban/coastal elites; gun ownership; agricultural concerns |
+**The South shifts (1960s to the 1990s).** When a Democratic president signed the Civil Rights Act of 1964 and the Voting Rights Act of 1965, the coalition began to split. Over the next few decades, most white Southerners moved to the Republican Party. Black voters became the most loyal Democratic group.
 
-This URBAN/RURAL DIVIDE is now LARGER than racial or class divides in many elections + drives state-level polarization (deep red rural states like WY, ID, ND, SD, OK; deep blue urban + coastal states like CA, NY, IL, MA).
-
-### Generational Divide
-
-| Generation | Birth Years | Lean | Formative Events |
-|---|---|---|---|
-| **GREATEST + SILENT** | 1901-1945 | Mostly deceased; surviving slightly Republican | Great Depression + WWII + Cold War start |
-| **BABY BOOMERS** | 1946-1964 | Split (slightly Republican) | Vietnam + Civil Rights Movement + Watergate + Reagan Revolution |
-| **GEN X** | 1965-1980 | Split (slightly Republican) | Cold War end + AIDS + Reagan/Bush + Clinton |
-| **MILLENNIALS** | 1981-1996 | DEMOCRATIC (~55-60%) | 9/11 + Iraq + Great Recession 2008 + Obama + same-sex marriage |
-| **GEN Z** | 1997-2012 | DEMOCRATIC (~60%+) | COVID-19 + climate + school shootings + BLM 2020 + Trump era + economic anxiety |
-
-Younger generations are MORE LIBERAL on social issues (LGBTQ+ rights, climate, racial justice, immigration), MORE ECONOMICALLY PROGRESSIVE (favor expanded government role, Medicare for All, student debt relief), and MORE SECULAR. As they replace older generations, electorate shifts left — but offset by minority shift right + suburban-rural sorting.
+Many political scientists see a third shift under way. Since about 2016, the education gap has widened sharply, which some call the **diploma divide**. Whether it lasts will decide whether it counts as a realignment.
       `
     },
     {
       id: 'govideol3-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each demographic group to its approximate Democratic vote share in recent elections.**`,
+      content: `**Read the table. Match each group to the description.**`,
       exercise: {
         dropdowns: [
           {
-            label: "BLACK Americans — most consistently Democratic group since FDR; reinforced by CRA 1964 + VRA 1965: ~___",
-            options: ['25% Democratic', '50% Democratic', '60% Democratic', '70% Democratic', '85-90% Democratic']
+            label: "The group in the table with the largest margin for Trump: ___.",
+            options: ["rural voters", "city voters", "Hispanic voters", "men"]
           },
           {
-            label: "WHITE EVANGELICAL PROTESTANTS — most consistently Republican group; abortion + traditional values + roughly three-quarters or more for Trump in 2016, 2020 and 2024 exit polls: ~___",
-            options: ['25% Democratic', '50% Democratic', '60% Democratic', '70% Democratic', '85-90% Democratic']
+            label: "The group in the table that was closest to evenly split: ___.",
+            options: ["rural voters", "city voters", "Hispanic voters", "men"]
           },
           {
-            label: "JEWISH AMERICANS — second most consistently Democratic religious group after Black Protestants; concentrated in NY, FL, NJ, CA: ~___",
-            options: ['25% Democratic', '50% Democratic', '60% Democratic', '70% Democratic', '85-90% Democratic']
+            label: "The group that voted strongly for Harris and is defined by where people live: ___.",
+            options: ["rural voters", "city voters", "Hispanic voters", "men"]
           }
         ],
-        correctAnswers: ['85-90% Democratic', '25% Democratic', '70% Democratic'],
-        hint1: 'BLACK ~85-90% Dem (Trump gained some ground with Black men in 2024, roughly one in five); the most loyal Democratic bloc; concentrated in major cities + the South.',
-        hint2: 'WHITE EVANGELICALS roughly 75-80% or more Rep in exit polls (about a fifth to a quarter Dem); abortion + religious liberty + judicial appointments; Southern Baptist Convention + non-denominational megachurches.',
-        hint3: 'JEWISH AMERICANS roughly 70% Dem; a small share of the electorate but concentrated in NY, FL, NJ, CA; Orthodox Jews lean more Republican.'
+        correctAnswers: ["rural voters", "Hispanic voters", "city voters"],
+        hint1: "Compare the margins of 12, 14 and 40.",
+        hint2: "Look for the smallest number.",
+        hint3: "Two groups are defined by place.",
+        explanation: "Rural voters favored Trump by 40 points, the largest margin for him in the table. Hispanic voters were closest to even, at 3 points. City voters favored Harris by 32. Men favored Trump, but by a smaller margin than rural voters did."
       }
     },
     {
       id: 'govideol3-content-3',
       type: 'text' as const,
       content: `
-## Major Realignments
+## Polarization and Sorting
 
-| Realignment | Year | Cause | Coalition Shift |
-|---|---|---|---|
-| **NEW DEAL REALIGNMENT** | 1932 | Great Depression + FDR's response | Built Democratic coalition: Black + ethnic White urban + Southern Whites + organized labor + Catholics + Jews + farmers |
-| **CIVIL RIGHTS / SOUTHERN SHIFT** | 1964-1968-1980 | LBJ signing CRA 1964 + VRA 1965 ("we have lost the South for a generation"); Nixon Southern Strategy 1968 + 1972; Reagan coalition 1980 | White Southern Democrats migrated to Republican Party over civil rights, social issues; Black voters fully consolidated in Democratic Party; began LONG REALIGNMENT |
-| **REAGAN REALIGNMENT** | 1980 | Reagan's appeal to religious right + Reagan Democrats (working-class Whites attracted by anti-tax, anti-Carter, hawkish foreign policy, traditional values) | Added religious right (Moral Majority 1979 - Falwell) to GOP; began GOP dominance South + Mountain West |
-| **CLINTON / NEW DEMOCRAT** | 1992 | Clinton "Third Way" centrist (welfare reform, NAFTA, balanced budget) | Recovered some suburban + younger voters; sustained Democratic plurality but lost rural |
-| **2016 EDUCATIONAL REALIGNMENT** | 2016+ | Trump's populist-nationalist appeal drew White non-college voters; college-educated suburban voters moved toward Democrats | DIPLOMA DIVIDE accelerated — White college voters + suburbs shifted Dem; White non-college voters fully consolidated Rep; Hispanic + Asian shifted somewhat toward GOP especially 2024 |
+**Polarization** means the two sides move farther apart. Several things are happening at once, and it helps to keep them separate.
 
-## Polarization
+- **Partisan sorting.** Conservatives have gathered in the Republican Party and liberals in the Democratic Party. Fifty years ago each party had many of both.
+- **Elite polarization.** Members of Congress vote with their own party far more often than they used to. Politicians moved apart earlier and farther than most voters.
+- **Affective polarization.** This is about feelings. People increasingly dislike and distrust the other party. In 1960 about 5 percent of Americans said they would be upset if their child married someone from the other party. In recent surveys the share is several times larger.
 
-**ELITE vs MASS POLARIZATION:**
-- ELITE polarization (Congress + activists + party officials) preceded mass polarization; began in 1980s + accelerated in 1990s
-- MASS polarization (ordinary voters) follows but lags — most Americans hold moderate or mixed positions
-- **PARTISAN SORTING**: voters increasingly align ideology with party (liberals → Dem; conservatives → Rep; few "Conservative Democrats" or "Liberal Republicans" remain, though a handful of moderates such as Sen. Susan Collins do)
-- **AFFECTIVE POLARIZATION**: Americans increasingly DISLIKE the OPPOSING PARTY beyond policy disagreement; would be UPSET if child married someone from other party (1960: about 5%; a far larger share in recent surveys); many see opposing partisans as immoral or dishonest; scholars worry it weakens democratic norms
-
-**PEW POLITICAL TYPOLOGY (2021)** identifies 9 clusters:
-- **DEMOCRATIC ALIGNED**: Progressive Left (~6%), Establishment Liberals (~13%), Democratic Mainstays (~16%), Outsider Left (~10%)
-- **INDEPENDENT/MIXED**: Stressed Sideliners (~15%) — disengaged
-- **REPUBLICAN ALIGNED**: Ambivalent Right (~12%), Populist Right (~11%), Committed Conservatives (~7%), Faith and Flag Conservatives (~10%)
+The third kind can grow even when people do not disagree much more about policy.
       `
     },
     {
       id: 'govideol3-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept Check: Realignment** 🎯`,
       exercise: {
         questions: [
           {
-            question: "How did the 1932 NEW DEAL realignment, the 1964-1980 SOUTHERN SHIFT realignment, and the 2016 EDUCATIONAL REALIGNMENT each reshape American party coalitions?",
+            question: "Which sequence correctly describes three shifts in the parties' coalitions since 1932?",
             options: [
-              "The New Deal built a Democratic coalition of labor, urban ethnics, Black voters and Southern whites, the South later shifted Republican, and college graduates moved Democratic after 2016.",
-              "FDR's New Deal built a Republican coalition of business and farmers, the South shifted Democratic after 1964, and college graduates moved Republican after 2016.",
-              "The 1932 election kept the Lincoln-era Republican coalition intact, the South stayed Democratic through 1980, and the 2016 shift split voters by region alone.",
-              "Each realignment reshaped only Congress, and presidential coalitions of labor, farmers and Southern whites stayed fixed from 1932 through 2016.",
+              "Labor and Black voters join the Democrats, white Southerners become Republicans, college graduates move toward Democrats",
+              "Labor and Black voters join the Republicans, white Southerners become Democrats, college graduates move toward Republicans",
+              "Farmers and business owners join the Democrats, Black voters become Republicans, voters without degrees move toward Democrats",
+              "White Southerners join the Republicans in 1932, return to the Democrats in 1964, and leave both of the parties after 2016"
             ],
             correctAnswer: 0,
-            explanation: 'Each realignment rebuilt the parties\' coalitions. In 1932 Franklin Roosevelt\'s response to the Depression assembled a Democratic coalition of organized labor, urban Catholic and Jewish voters, Black voters (who left their Lincoln-era Republican loyalty) and white Southerners. After Democrats passed the Civil Rights Act of 1964 and the Voting Rights Act of 1965, white Southerners moved toward the Republican Party over the following decades, while Black voters became strongly Democratic. After 2016 education became a central divide, with college-educated white voters moving Democratic and white voters without a degree moving Republican. The New Deal coalition was Democratic, not Republican, and these shifts reshaped presidential as well as congressional voting.'
+            explanation: "Roosevelt's New Deal coalition was Democratic and included labor, city voters and Black voters. After the civil rights laws of 1964 and 1965, white Southerners gradually became Republican. Since about 2016, college graduates have moved toward Democrats and voters without degrees toward Republicans. The other choices reverse one or more of these shifts."
           }
         ]
       }
@@ -186,20 +144,20 @@ Younger generations are MORE LIBERAL on social issues (LGBTQ+ rights, climate, r
     {
       id: 'govideol3-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Sprint Quiz**`,
       exercise: {
         questions: [
           {
-            prompt: "Year of the New Deal Realignment when FDR built the Democratic coalition (Black + ethnic White urban + Southern White + labor + farmers) in response to the Great Depression.",
-            answer: '1932',
-            acceptableAnswers: ['1932'],
-            hint: 'FDR election; built coalition through Social Security, NLRA, FDIC, SEC, AAA, CCC, WPA programs; coalition lasted 1932-1968.'
+            prompt: "In 1932, groups such as union members and city voters joined the Democratic Party and stayed for decades. A lasting shift like this is called a ___.",
+            answer: "realignment",
+            acceptableAnswers: ["realignment", "Realignment", "party realignment", "critical election"],
+            hint: "The party \"lines\" are redrawn."
           },
           {
-            prompt: "Type of polarization measuring Americans' growing emotional DISLIKE of opposing party (e.g., would be upset if a child married someone from the other party — about 5% in 1960, a far larger share in recent surveys).",
-            answer: 'affective polarization',
-            acceptableAnswers: ['affective polarization', 'Affective polarization', 'Affective Polarization', 'affective'],
-            hint: 'Beyond mere policy disagreement; sees opposing partisans as immoral, dangerous, ignorant; drives democratic backsliding concerns; distinct from issue + ideological polarization.'
+            prompt: "A survey finds that members of each party see the other side as dishonest, even though their policy views have barely moved. This is ___ polarization.",
+            answer: "affective",
+            acceptableAnswers: ["affective", "Affective", "affective polarization"],
+            hint: "The word has to do with feelings."
           }
         ]
       }
@@ -211,15 +169,15 @@ Younger generations are MORE LIBERAL on social issues (LGBTQ+ rights, climate, r
       exercise: {
         questions: [
           {
-            question: "How does AFFECTIVE POLARIZATION (dislike of opposing party) differ from ISSUE/IDEOLOGICAL POLARIZATION (policy disagreement), and what are its democratic backsliding implications?",
+            question: "In 1970, Congress included many liberal Republicans and conservative Democrats. Today it has very few of either. Which term best describes this change?",
             options: [
-              "Affective polarization is dislike and distrust of the other party beyond policy disputes, and it raises tolerance for norm-breaking by one's own side.",
-              "Affective polarization is disagreement over specific policies like taxes and abortion, and it strengthens democracy by giving voters clearer party choices at election time.",
-              "Affective polarization measures how far apart each party's members of Congress vote on bills, and it has fallen since 1960 as feeling thermometer scores rose.",
-              "Issue polarization is emotional dislike of opposing partisans, and affective polarization is policy disagreement that rarely affects democratic norms or elections.",
+              "Partisan sorting, because ideology and party now line up more closely",
+              "Dealignment, because members of Congress no longer belong to a party",
+              "Socialization, because members of Congress learned politics from their parents",
+              "A gender gap, because men and women in Congress now vote differently"
             ],
             correctAnswer: 0,
-            explanation: 'Affective polarization is emotional: partisans dislike and distrust the other party, not just its policies. In 1960 about 5 percent of Americans said they would be upset if their child married someone from the other party; recent surveys find a far larger share, and ratings of the opposing party have fallen sharply. Issue polarization is disagreement over policy, and policy views have moved apart less than feelings have. Scholars worry about its effects: people who see the other side as a threat become more willing to excuse norm-breaking by their own side and less willing to compromise or accept defeat. It does not strengthen democracy, and it has risen, not fallen, since 1960.'
+            explanation: "Sorting means that liberals end up in one party and conservatives in the other. Dealignment is a weakening of party ties, and party ties in Congress have grown stronger. Socialization explains how individuals form beliefs, not how the two parties became more uniform. Nothing in the question compares men and women."
           }
         ]
       }
@@ -230,23 +188,30 @@ Younger generations are MORE LIBERAL on social issues (LGBTQ+ rights, climate, r
       content: `
 ## Issue Ownership
 
-**ISSUE OWNERSHIP** = consistent voter perception that one party handles a particular issue better:
+Voters trust each party more on certain issues. Political scientists call this **issue ownership**. Democrats have usually been trusted more on health care, education and the environment. Republicans have usually been trusted more on national defense, crime and taxes.
 
-| Democratic-Owned | Republican-Owned |
-|---|---|
-| Healthcare | National defense / military |
-| Education | Taxes |
-| Environment / climate | Crime + law enforcement |
-| Civil rights | Immigration |
-| Social Security + Medicare | Border security |
-| Income inequality + workers' rights | Religious liberty |
-| Voting rights | Gun rights |
-| Abortion rights post-Dobbs (Dems gained) | Inflation + economy (varies — Reps usually trusted; Trump gained 2024 on inflation + immigration) |
-
-Voters tend to elect parties when their OWNED issues become salient — Republicans benefit from crime/immigration/national security focus; Democrats benefit from healthcare/social safety net/civil rights focus. CAMPAIGNS attempt to set the agenda toward their owned issues.
-
-> 🔑 Key takeaway: Demographics predict ideology: women, Black voters, secular voters, city dwellers and younger voters lean Democratic, while white evangelicals, rural residents and white voters without a degree lean Republican. Realignments explain how those coalitions formed: the New Deal Democratic coalition, the shift of the white South to the Republicans after the civil rights laws of 1964 and 1965, and the education divide that widened after 2016. Polarization began among elites and spread to voters through partisan sorting, and affective polarization, a dislike of the other party, now runs deeper than disagreement over policy. Each party is trusted more on certain issues, and campaigns try to make elections about the issues they own.
+This affects strategy. A Democratic candidate wants the campaign to be about health care, and a Republican wants it to be about crime. Each side is trying to change the subject as much as to win the argument.
       `
+    },
+    {
+      id: 'govideol3-check-owner',
+      type: 'multiple-choice' as const,
+      content: `**Quick Check: Issue Ownership**`,
+      exercise: {
+        questions: [
+          {
+            question: "A week before an election, voters trust Party A on schools and Party B on border security. A crisis at the border fills the news. Why does this help Party B?",
+            options: [
+              "Voters are now focused on an issue on which they already trust Party B more",
+              "Voters now believe that Party A caused the border crisis on purpose",
+              "Voters now change their party registration to match the top news story",
+              "Voters now care about every issue equally, which favors the smaller party"
+            ],
+            correctAnswer: 0,
+            explanation: "Issue ownership matters most when the issue is on people's minds. The crisis does not change which party is trusted. It changes which issue seems most important. Nothing suggests that voters blame Party A, switch registration or weigh all issues equally."
+          }
+        ]
+      }
     }
   ]
 }
