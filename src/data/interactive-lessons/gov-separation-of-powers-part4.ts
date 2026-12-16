@@ -7,62 +7,49 @@ export const govSeparationOfPowersPart4Data = {
       content: `
 # ⚖️ Separation of Powers
 
-**Part 4 of 7 — Connections & Interactions**
+**Part 4 of 7: Connections and Interactions**
 
 ---
 
-| Section |
-|---|
-| Separation of powers × federalism |
-| Separation of powers × civil rights & liberties |
-| Separation of powers × political parties |
-| The administrative state and the "fourth branch" |
+In this part you will connect separation of powers to:
 
-> 🔑 Key idea: Separation of powers does not operate in isolation: it interacts with federalism, civil rights, parties, and the administrative state to shape how government actually functions.
+- life tenure and unpopular court decisions
+- political parties and divided government
+- federal agencies
+
+> 🔑 Key idea: Madison expected officials to be loyal to their *branch*. Today many are more loyal to their *party*. That one change explains a great deal about how checks and balances work now.
       `
     },
     {
       id: 'govsep4-content',
       type: 'text' as const,
       content: `
-## Separation of Powers × Federalism
+## Courts and Majority Rule
 
-| Dimension | Federal level | State level |
-|---|---|---|
-| Horizontal separation | 3 federal branches | 3 state branches (mostly) |
-| Vertical separation | Federal vs. state authority | Federal preemption + 14th Amendment limits |
-| Combined | "Double security" (Federalist 51) | State sovereignty + federal supremacy |
+Members of Congress and the president answer to voters. Federal judges do not. They are appointed, and they serve for life. So when judges strike down a law, unelected officials are overruling elected ones. Scholars call this the **counter-majoritarian** problem.
 
-**Examples of intersection:**
+Hamilton defended life tenure in ***Federalist No. 78***, a required document. He called the judiciary the "least dangerous" branch, because it controls neither the army nor the money. It has "neither FORCE nor WILL, but merely judgment." Judges need permanent jobs, he argued, so that they can protect the Constitution even when the public and the other branches are angry.
 
-| Scenario | Branches involved | Federalism dimension |
-|---|---|---|
-| ACA Medicaid expansion | Congress (statute) → President (signed) → Court (NFIB 2012) | Court limited federal coercion of states |
-| Gun-Free School Zones Act | Congress (statute) → President (signed) → Court (*Lopez* 1995, required case) | Court limited the commerce power, protecting state police power |
-| No Child Left Behind | Congress (statute) → President (signed) → states implement → Congress loosens rules (2015) | Conditions of aid on education money; state pushback (CED illustrative) |
+Two required cases show why this matters. In *Brown v. Board of Education* (1954), the Court struck down school segregation, although many white voters and officials in the South supported it. In *Engel v. Vitale* (1962), the Court ended official prayers in public schools, a decision that many Americans disliked. Independence let the Court protect a minority's rights. Critics answer that the same independence lets judges put their own views in place of the voters' choices.
 
-## Separation of Powers × Civil Rights & Liberties
+The other branches can still influence the Court over time. Presidents nominate new justices, and the Senate confirms them. Congress can pass new laws or propose amendments.
 
-| Era | Pattern | Example |
-|---|---|---|
-| Pre-1937 | Court protects state authority + property rights | *Lochner* 1905, *Hammer v. Dagenhart* 1918, *Schechter* 1935 |
-| 1937-2000 | Court protects civil rights/liberties; counter-majoritarian | *Brown* 1954, *Gideon* 1963, *Miranda* 1966, *Roe* 1973 |
-| 2000-present | Mixed — Court active on both expansive and restrictive sides | *Citizens United* 2010 (corporate speech ↑), *Obergefell* 2015 (same-sex marriage), *Dobbs* 2022 (abortion to states) |
+## Two Kinds of Division
 
-**Counter-majoritarian dilemma:** Federal courts (especially Supreme Court) are LEAST democratically accountable (life tenure, no election); but they often protect minority rights AGAINST majority preferences — a tension the framers viewed as a feature, not a bug. The political branches respond through (a) confirmation politics (controlling who sits on the court), (b) Court size (Art III § 1) — though no successful change since 1869, (c) jurisdiction stripping (rare), (d) constitutional amendment (rare).
+Power in the United States is divided twice. **Separation of powers** divides it among branches. **Federalism** divides it between the nation and the states. One event can involve both. In *United States v. Lopez* (1995), another required case, the Supreme Court struck down a federal law that banned guns near schools. That was a judicial check on Congress (separation of powers), and it left the matter to the states (federalism).
       `
     },
     {
       id: 'govsep4-input',
       type: 'input-boxes' as const,
-      content: `**Quick recall — connections**`,
+      content: `**Check: the courts and the voters**`,
       exercise: {
         questions: [
           {
-            prompt: "The Federalist Paper in which Madison described federalism as providing a 'double security' alongside separation of powers.",
-            answer: 'Federalist 51',
-            acceptableAnswers: ['Federalist 51', 'Federalist No. 51', 'Federalist No 51', 'No. 51', 'no 51', 'federalist 51'],
-            hint: 'Same paper that contains "ambition must be made to counteract ambition."'
+            prompt: "Hamilton argued that judges need life tenure to stay independent. Which Federalist Paper makes this argument? Give its number.",
+            answer: "78",
+            acceptableAnswers: ["78", "No. 78", "Federalist 78", "Federalist No. 78"],
+            hint: "It calls the judiciary the \"least dangerous\" branch."
           }
         ]
       }
@@ -70,19 +57,19 @@ export const govSeparationOfPowersPart4Data = {
     {
       id: 'govsep4-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — System Interactions**`,
+      content: `**Apply it: an unpopular ruling**`,
       exercise: {
         questions: [
           {
-            question: "How does the counter-majoritarian dilemma illustrate the tension between separation of powers and democratic accountability?",
+            question: "The Supreme Court strikes down a popular state law because it violates the rights of a small religious group. Why might critics call the decision counter-majoritarian?",
             options: [
-              "Life tenure frees judges to protect minority rights, yet it also lets unelected judges overturn laws passed by elected majorities",
-              "Judges are elected to fixed terms, so their rulings always reflect the preferences of the current majority",
-              "Lifetime appointment makes judges accountable to Congress, which can reverse any decision by majority vote, so no real tension with democracy exists",
-              "Judges may strike down only state laws, so the federal branches never face rulings that override elected majorities"
+              "Elected judges changed their votes after learning what the majority of voters wanted",
+              "Unelected judges let a popular law stand, even though it harmed a small religious group",
+              "Elected lawmakers overturned a ruling that most judges and lawyers had supported",
+              "Unelected judges overturned a law that most voters and their representatives supported"
             ],
-            correctAnswer: 0,
-            explanation: 'Counter-majoritarian dilemma (Bickel 1962): federal judges life tenure (Art III § 1) + not elected → LEAST accountable branch by design. Insulation enables minority-rights protection against majority (Federalist 78: judiciary has "neither force nor will, but merely judgment"). Tension when courts strike majority-passed laws / executive actions. Political-branch tools: (a) confirmation politics (Garland 2016, ACB 2020); (b) Court size (no change since 1869; FDR packing failed 1937); (c) jurisdiction stripping (rare); (d) constitutional amendment (only 4 successful: 11th, 14th, 16th, 26th). Maintain ULTIMATE democratic control with short-term judicial independence.'
+            correctAnswer: 3,
+            explanation: "Counter-majoritarian means going against the majority. Federal judges are appointed for life, so they can rule against popular opinion. Supporters see this as protection for minority rights."
           }
         ]
       }
@@ -91,60 +78,53 @@ export const govSeparationOfPowersPart4Data = {
       id: 'govsep4-content-2',
       type: 'text' as const,
       content: `
-## Separation of Powers × Political Parties
+## Parties Change the System
 
-| Phenomenon | Effect on separation of powers |
-|---|---|
-| **Unified government** (same party controls White House + both chambers) | Inter-branch checking weaker; major legislation more likely (Obama 2009-10 → ACA; Trump 2017 → tax reform; Biden 2021-22 → ARPA, IRA) |
-| **Divided government** (different parties) | Inter-branch checking stronger; legislative gridlock; budget standoffs (Obama 2011 + 2013 + Trump 2018-19 shutdowns) |
-| **Polarization** | Even unified government can struggle (filibuster, factional conflict); divided government → near-paralysis |
-| **Senate filibuster** | Effective 60-vote threshold for most legislation; concentrates power in pivotal senators (1995-2024 nuclear-option exceptions: nominations) |
-| **Judicial confirmation politics** | Increasingly partisan — Senate majority declined to consider Garland in 2016, then confirmed Barrett weeks before the 2020 election |
+The Constitution does not mention political parties, but they now shape how the branches treat one another.
 
-> 🔑 Key takeaway: The framers did not anticipate political parties. Strong parties + divided government create inter-branch dysfunction the framers' design did not anticipate; strong parties + unified government weaken the inter-branch checking the framers built in.
+- **Unified government:** one party holds the presidency, the House and the Senate. Major laws are more likely to pass, and oversight of the president is often gentler. The Affordable Care Act (2010) and the Tax Cuts and Jobs Act (2017) both passed this way.
+- **Divided government:** one party holds the presidency, and the other controls at least one chamber. Expect more investigations, vetoes and blocked nominees. Democrats won both chambers in the November 2026 elections while a Republican was president, so divided government returns in January 2027.
 
-## The Administrative State and the "Fourth Branch"
+**Polarization** means that political attitudes move toward the ideological extremes. It makes both situations sharper. When neither side will compromise, the result is **gridlock**: no action on legislation because there is no consensus. Senate rules add to it, since most bills need 60 votes to end debate.
 
-| Feature | Description |
-|---|---|
-| **Size** | ~2 million federal civilian employees + ~430 federal agencies |
-| **Constitutional status** | Formally within executive branch (Art II Take Care Clause) |
-| **Practical authority** | Issues thousands of binding regulations annually (Federal Register) |
-| **Independent agencies** | E.g., Federal Reserve, FCC, NLRB, FTC, SEC — multi-member commissions with fixed terms that the President cannot freely remove |
-| **Inter-branch tensions** | Congress delegates broadly + oversees + appropriates; President directs + controls personnel; Court reviews regulations + statutory interpretation |
+## Agencies: All Three Powers in One Place?
 
-**Holding agencies accountable (EK 2.15.A.1):** Congress uses oversight hearings and the power of the purse, the President uses appointments and executive orders, and the courts hear suits claiming an agency exceeded its statute. Each check is also an access point for interest groups (EK 2.15.B.1).
+Congress writes broad laws, such as "keep the air safe," and leaves the details to agencies. This is **delegated discretionary authority**. An agency can then *make* rules, *enforce* them, and hold hearings to *judge* who broke them. Madison warned in *Federalist No. 47* that the accumulation of all three powers in the same hands is "the very definition of tyranny," so critics see a danger here. Defenders reply that Congress lacks the time and expertise to write every rule, and that all three branches can hold agencies accountable:
 
-> 🔑 Key idea: The "fourth branch" of administrative agencies is not a constitutional category but a practical reality. Its growth has shifted real authority away from elected officials (Congress) and toward unelected experts (agencies): a tension at the heart of modern separation-of-powers debates.
+- **Congress** holds oversight hearings and controls agency budgets.
+- **The president** appoints agency leaders and issues executive orders.
+- **Courts** can cancel a rule that goes beyond the law.
+
+Recent rulings have changed the balance. *Loper Bright v. Raimondo* (2024) told judges to decide for themselves what an unclear law means, instead of deferring to the agency. *Trump v. Slaughter* (2026) struck down a law that let commissioners of the Federal Trade Commission be fired only for cause, so presidents have more control over such agencies.
       `
     },
     {
       id: 'govsep4-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Inter-System Connections** 🎯`,
+      content: `**Check: parties and agencies**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the impact of political parties on the framers' separation-of-powers design?",
+            question: "A president's party wins both chambers of Congress. Which change is most likely?",
             options: [
-              "Parties tie officials across branches together, so unified government can weaken checks while divided government can produce gridlock the framers did not foresee",
-              "Parties were written into the Constitution by the framers, so each branch must include members of both major parties to keep the checks working",
-              "Parties have strengthened checks in every era, since a President's own party always opposes his legislative agenda",
-              "Parties affect elections only, since separation of powers prevents party loyalty from influencing how officials govern"
+              "More vetoes by the president, and more of the president's nominees rejected",
+              "Fewer hostile investigations of the president, and more of the president's bills passed",
+              "Fewer laws passed, because the Constitution requires both parties to agree",
+              "More overrides, because members defend their branch against their own party"
             ],
-            correctAnswer: 0,
-            explanation: 'Parties × separation of powers: framers did NOT anticipate parties (Washington Farewell 1796 warned; Federalist 10 treated factions inevitable but undesirable). Modern two-party system altered design: (1) UNIFIED government weakens inter-branch checking (party loyalty cuts across institutions; major legislation more likely — ACA 2009-10, Trump tax 2017, ARPA + IRA 2021-22); (2) DIVIDED government strengthens checking but produces gridlock + shutdowns (Obama 2011/2013, Trump 2018-19); (3) high polarization 2010-present makes both dysfunctional. Framers\' "institutional self-interest" assumption overtaken by partisan loyalty.'
+            correctAnswer: 1,
+            explanation: "In unified government, party loyalty usually outweighs loyalty to the branch, so checks weaken and more of the president's agenda passes. Vetoes, rejected nominees and overrides are more common when power is divided."
           },
           {
-            question: "Which best describes the constitutional status and practical authority of the administrative state?",
+            question: "Congress passes a law telling an agency to \"protect workers from unsafe heat,\" and the agency writes detailed rules. What is the agency using?",
             options: [
-              "Agencies sit in the executive branch but make rules, enforce them, and decide disputes, blending powers the Constitution separates",
-              "Agencies form a fourth branch created by Article IV of the Constitution, with their own powers to pass laws, set taxes, and appoint judges without review",
-              "Agencies belong to the legislative branch, since Congress creates them, staffs them, and must approve each rule they issue before it takes effect",
-              "Agencies belong to the judicial branch, since they settle disputes, interpret statutes, and issue rulings that cannot be challenged in federal court"
+              "Judicial review, which the Court established in 1803",
+              "An implied power that belongs only to the president",
+              "Discretionary authority that Congress delegated to it",
+              "A power reserved to the states by the Tenth Amendment"
             ],
-            correctAnswer: 0,
-            explanation: 'Administrative state: ~2M federal civilian employees + ~430 agencies. Formally within EXECUTIVE branch (Art II Take Care Clause). Practical authority crosses lines: quasi-legislative (Federal Register regulations), quasi-judicial (admin-law judges), enforcement. INDEPENDENT agencies (Fed, FCC, NLRB, FTC, SEC) are insulated by fixed terms. Article IV does not create agencies; Congress creates them but does not approve each rule; agency rulings can be challenged in court.'
+            correctAnswer: 2,
+            explanation: "Congress set the goal and left the details to experts. That is delegated discretionary authority. The agency's rules can still be challenged in court or changed by Congress."
           }
         ]
       }
@@ -152,20 +132,20 @@ export const govSeparationOfPowersPart4Data = {
     {
       id: 'govsep4-input-2',
       type: 'input-boxes' as const,
-      content: `**Quick recall — connections**`,
+      content: `**Check: name the situation**`,
       exercise: {
         questions: [
           {
-            prompt: "Term for the situation in which one party controls the presidency and the other party controls at least one chamber of Congress (two words).",
-            answer: 'divided government',
-            acceptableAnswers: ['divided government', 'Divided government', 'divided'],
-            hint: 'EK 2.3.A.3 — often leads to more intense partisanship.'
+            prompt: "A Democratic president faces a Republican Senate and a Democratic House. What is this called? ___ government.",
+            answer: "divided",
+            acceptableAnswers: ["divided", "Divided", "divided government"],
+            hint: "It takes only one chamber held by the other party."
           },
           {
-            prompt: "Term for a situation in which no congressional action on legislation can be taken because of a lack of consensus.",
-            answer: 'gridlock',
-            acceptableAnswers: ['gridlock', 'Gridlock', 'legislative gridlock'],
-            hint: 'EK 2.3.A.1 — partisan voting + polarization can produce it.'
+            prompt: "Neither party will compromise on immigration, so Congress passes nothing for years. What is the word for this?",
+            answer: "gridlock",
+            acceptableAnswers: ["gridlock", "Gridlock", "legislative gridlock"],
+            hint: "It also describes traffic that cannot move in any direction."
           }
         ]
       }
@@ -173,45 +153,45 @@ export const govSeparationOfPowersPart4Data = {
     {
       id: 'govsep4-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each scenario to its inter-branch dynamic.**`,
+      content: `**Which branch is holding the agency accountable?**`,
       exercise: {
         dropdowns: [
           {
-            label: "When the same political party controls the White House and both chambers of Congress, inter-branch checking is generally: ___",
-            options: ['Substantially weaker (party loyalty cuts across institutions)', 'Substantially stronger (institutional rivalry intensified)', 'Completely eliminated (no checks at all)', 'Reversed (Congress checks itself instead of executive)']
+            label: "A committee cuts an agency's budget after a wasteful project is revealed: ___",
+            options: ["Congress", "The president", "The courts"]
           },
           {
-            label: "When different parties control the White House and at least one chamber of Congress, inter-branch checking is generally: ___",
-            options: ['Substantially weaker (party loyalty cuts across institutions)', 'Substantially stronger (institutional rivalry intensified)', 'Completely eliminated (no checks at all)', 'Reversed (Congress checks itself instead of executive)']
+            label: "A judge cancels a rule because the law never gave the agency that power: ___",
+            options: ["Congress", "The president", "The courts"]
           },
           {
-            label: "When Congress passes broad statutes that delegate rulemaking discretion to agencies, practical policymaking authority generally shifts: ___",
-            options: ['From Congress to the executive branch', 'From the executive branch to Congress', 'From the federal courts to the states', 'From the states to the federal courts']
+            label: "An agency head is replaced by someone who supports the administration's goals: ___",
+            options: ["Congress", "The president", "The courts"]
           }
         ],
-        correctAnswers: ['Substantially weaker (party loyalty cuts across institutions)', 'Substantially stronger (institutional rivalry intensified)', 'From Congress to the executive branch'],
-        hint1: 'Unified government → fewer checks.',
-        hint2: 'Divided government → more checks (also more gridlock).',
-        hint3: 'EK 2.13.A.1 — agencies use discretion delegated by Congress.',
-        explanation: 'Inter-branch dynamics: UNIFIED government → checking WEAKER (party loyalty cuts across institutions; framers\' "institutional self-interest" overtaken). DIVIDED government → checking STRONGER but more gridlock (shutdowns, debt-ceiling crises). BROAD DELEGATION → agencies (executive branch) exercise discretion Congress delegated (EK 2.13.A.1) → authority shifts FROM Congress TO the executive.'
+        correctAnswers: ["Congress", "The courts", "The president"],
+        hint1: "This uses the power of the purse.",
+        hint2: "Judges compare the rule with the law.",
+        hint3: "This uses the appointment power.",
+        explanation: "Each branch has its own tool, and each is also a place where interest groups can seek influence."
       }
     },
     {
       id: 'govsep4-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — System Interactions**`,
+      content: `**Apply it: too much power in one place?**`,
       exercise: {
         questions: [
           {
-            question: "How does the rise of the administrative state challenge the framers' separation-of-powers design?",
+            question: "A critic says federal agencies violate the spirit of the Constitution. Which argument best uses a Federalist Paper to support this view?",
             options: [
-              "It places rulemaking, enforcement, and adjudication in the same agencies, the kind of concentration Madison warned leads toward tyranny",
-              "It transfers all federal authority to the states, and so it removes Congress, the President, and the courts from policymaking",
-              "It makes the President subordinate to agency heads, who can veto executive orders and remove the President for cause",
-              "It shifts power from the executive to the judiciary, because only judges may write federal regulations under the Administrative Procedure Act of 1946"
+              "Agencies act too slowly, which is the lack of energy that Federalist No. 70 warns about in executives",
+              "Agencies are too small, which is the danger for republics that Federalist No. 10 describes",
+              "Agencies are led by judges who serve for life, which Federalist No. 78 says must be avoided",
+              "Agencies make, enforce and judge their own rules, the mix of powers that Federalist No. 47 calls tyranny"
             ],
-            correctAnswer: 0,
-            explanation: 'Administrative state challenges to framers\' design: (1) CONCENTRATES quasi-legislative + quasi-judicial + quasi-executive in single agencies → exactly what Federalist 47 warned ("accumulation of all powers... in the same hands... very definition of tyranny"); (2) SHIFTS authority from elected (Congress) to UNELECTED experts (agencies) → reduces democratic accountability; (3) inter-branch checking is harder, so Congress (oversight, purse), the President (appointments, executive orders), and courts (lawsuits) all work to keep agencies accountable (EK 2.15.A.1).'
+            correctAnswer: 3,
+            explanation: "Madison called the union of legislative, executive and judicial power the definition of tyranny. The other choices misuse the documents: No. 70 is about a single president, No. 10 favors a *large* republic, and No. 78 *supports* life tenure for judges."
           }
         ]
       }

@@ -7,81 +7,56 @@ export const govPresidencyPart6Data = {
       content: `
 # 🏛️ The Presidency
 
-**Part 6 of 7 — Problem-Solving Workshop**
+**Part 6 of 7: Problem-Solving Workshop**
 
 ---
 
-| Section |
-|---|
-| Five-step framework for analyzing presidential power claims |
-| Worked example — the 2011 Libya intervention |
-| Required documents linkage (Federalist 70, Article II) |
-| AP argument essay structure |
+In this part you will practice:
 
-> 🔑 Key idea: Mastery of presidential power requires SYSTEMATIC analysis combining (1) constitutional authority, (2) Congress's position, (3) the formal and informal powers used, (4) the checks available, (5) the debate over how expansive presidential power should be.
+- four questions that work on any question about presidential power
+- a full example: the 2011 airstrikes in Libya
+- planning an argument essay with required documents
+
+> 🔑 Key idea: When the exam describes something a president did, do not start with whether you approve. Start with *where the power came from* and *who could stop it*.
       `
     },
     {
       id: 'govpres6-content',
       type: 'text' as const,
       content: `
-## Five-Step Framework for Analyzing Presidential Power
+## Four Questions to Ask
 
-### Step 1 — Identify Constitutional Authority
+**1. What is the source of the power?** Look for words in Article II, such as commander in chief or the Take Care Clause. If there are none, ask whether Congress passed a law that delegates the power. Executive orders need one or the other.
 
-| Question | Tool |
-|---|---|
-| Is there express Article II text? | Vesting Clause, Take Care Clause, Commander-in-Chief, Treaty, Appointment, Pardon, Veto |
-| Is there implied Article II authority? | Vesting Clause + Take Care Clause as sources for executive orders (EK 2.4.A.2.iv) |
-| What does Article I give Congress on the same subject? | Declare war, raise and fund armies, power of the purse, Senate advice and consent |
+**2. What has Congress done?** This tells you how strong the president's position is.
 
-### Step 2 — Identify Congress's Position
+- If Congress *authorized* the action, the president is on the strongest ground.
+- If Congress has *said nothing*, the outcome is uncertain, and conflict is likely.
+- If Congress has *forbidden* the action, the president is on the weakest ground.
 
-| Question | Tool |
-|---|---|
-| Did Congress authorize the action? | Statutes and authorizations for the use of military force — the President's footing is strongest |
-| Did Congress forbid or refuse to fund it? | Statutory prohibitions and funding limits — the President's footing is weakest |
-| Is Congress silent? | Presidents rely on their own Article II authority and past practice; conflict is likely (EK 2.5.A.3) |
+**3. Is the power formal or informal?** Formal powers are in the Constitution: the veto, treaties, appointments, pardons and command of the military. Informal powers include executive orders, executive agreements, signing statements and persuasion.
 
-### Step 3 — Classify the Powers Used (EK 2.4.A.2)
+**4. Who can check it?** Congress can use the power of the purse, oversight, an override or impeachment. Courts can strike the action down. The Senate can reject treaties and nominees. Voters can choose someone else.
 
-| Formal powers | Informal powers |
-|---|---|
-| Veto and pocket veto; commander in chief; treaties (with Senate approval); appointments | Executive orders; executive agreements; signing statements; bargaining and persuasion; the bully pulpit |
-
-### Step 4 — Identify the Checks Available
-
-| Check | Tool |
-|---|---|
-| Congress | Power of the purse; override (2/3); Senate confirmation and treaty ratification; oversight hearings; impeachment and removal |
-| Courts | Judicial review of executive actions (e.g., the 1952 steel-seizure ruling; *United States v. Nixon* 1974) |
-| Public | Approval ratings, elections, media coverage |
-
-### Step 5 — Place It in the Debate Over Presidential Power (EK 2.6.A)
-
-| Question | Tool |
-|---|---|
-| Does it fit Hamilton's "energetic executive"? | Federalist No. 70 — unity, energy, protection against foreign attacks |
-| Is it a limited or an expansive view of the office? | Taft's limited view vs Theodore Roosevelt's stewardship view (CED illustrative examples) |
-| Does it raise the concern behind term limits? | 22nd Amendment — worry about expanding presidential power (EK 2.6.A.2) |
+Try the questions on the steel mills case. In 1952, during the Korean War, President Truman seized the nation's steel mills to prevent a strike. *Source:* he claimed executive and commander-in-chief power. *Congress:* no law authorized the seizure, and Congress had earlier rejected giving presidents that power. *Check:* the Supreme Court ruled against him, and he returned the mills.
       `
     },
     {
       id: 'govpres6-check-1',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Congress's position**`,
+      content: `**Check: how strong is the president's position?**`,
       exercise: {
         questions: [
           {
-            question: "According to Step 2 of the framework, when is a president's footing WEAKEST?",
+            question: "Congress passes a law, over the president's veto, banning the sale of fighter jets to a certain country. The president orders the sale anyway and cites his foreign policy powers. How strong is his legal position?",
             options: [
-                "When Congress has passed a statute authorizing the action",
-                "When Congress is silent and the president relies on past practice",
-                "When the action rests on express Article II text, such as the veto",
-                "When Congress has forbidden the action or refused to fund it"
+              "Very strong, because foreign policy belongs to the president alone",
+              "Very weak, because Congress has forbidden the exact action he took",
+              "Uncertain, because Congress has not said anything about the sale",
+              "Very strong, because a veto cancels a law even after it is overridden"
             ],
-            correctAnswer: 3,
-            explanation: "Step 2 says the President's footing is strongest when Congress has authorized the action and weakest when Congress has forbidden it or refused to fund it. When Congress is silent, presidents rely on their own Article II authority and past practice, and express Article II powers such as the veto are a strong source of authority, not a weak one."
+            correctAnswer: 1,
+            explanation: "A president is on the weakest ground when acting against a law. Once two-thirds of each chamber overrides a veto, the bill is law. Congress also has powers over foreign trade, so foreign policy is shared."
           }
         ]
       }
@@ -90,64 +65,37 @@ export const govPresidencyPart6Data = {
       id: 'govpres6-content-2',
       type: 'text' as const,
       content: `
-## Worked Example — The 2011 Libya Intervention
+## Worked Example: Libya, 2011
 
-The CED lists U.S. military conflicts including Libya as illustrative examples of tension between the President and Congress (Topic 2.5).
+In March 2011, President Obama ordered airstrikes in Libya as part of a NATO operation to protect civilians. The United Nations Security Council had approved it. Congress had not. The War Powers Resolution limits unauthorized hostilities to 60 days, plus up to 30 more to withdraw. The operation lasted longer. The administration argued that the limit did not apply, because American forces were not in ground combat and faced little risk.
 
-### The Facts
-In March 2011, President Obama ordered U.S. airstrikes in Libya as part of a NATO operation authorized by a UN Security Council resolution. He did not ask Congress for authorization. When the campaign passed 60 days, the administration argued that the War Powers Resolution's time limit did not apply because U.S. forces were not engaged in full "hostilities."
+**1. Source of the power.** The president relied on his role as commander in chief. A UN vote does not replace a vote by Congress under the Constitution.
 
-### Step 1 — Constitutional Authority
-| Element | Analysis |
-|---|---|
-| Article II | Commander in chief of the armed forces |
-| Article I | Congress declares war and funds the military |
-| Tension | The Constitution splits war powers, inviting conflict (EK 2.5.A) |
+**2. What did Congress do?** It sent a mixed message. In June 2011 the House passed a resolution criticizing the president for not seeking approval. Later that month it voted down a measure to authorize the operation, and it also voted down a bill to limit the money for it.
 
-### Step 2 — Congress's Position
-| Element | Analysis |
-|---|---|
-| Authorization | None — Congress never voted to approve the mission |
-| Prohibition | None — on June 24, 2011 the House rejected a resolution to authorize the operation and also rejected a bill to limit its funding to support roles |
-| Result | Congressional silence and division let the President continue |
+**3. Formal or informal?** Ordering the strikes was a use of a formal power. Persuading allies, Congress and the public was informal.
 
-### Step 3 — Powers Used
-| Element | Analysis |
-|---|---|
-| Formal | Commander-in-chief power to order the strikes |
-| Informal | Coordination with NATO allies and the UN; persuasion of Congress and the public |
+**4. Who could check it?** Congress could have cut off funds but chose not to. Some House members sued, and a federal judge dismissed the case. Courts usually avoid disputes over war powers.
 
-### Step 4 — Checks
-| Element | Analysis |
-|---|---|
-| Congress | The House passed a resolution rebuking the President for not seeking authorization; it could have used the power of the purse but did not |
-| Courts | Lawsuits by members of Congress were dismissed; courts usually avoid war-powers disputes |
-| Public | Limited public attention; no U.S. ground troops |
-
-### Step 5 — The Debate
-| Element | Analysis |
-|---|---|
-| Expansive view | Federalist No. 70's "energy" — quick action to protect civilians and allies |
-| Limited view | Article I gives the decision to go to war to Congress; unilateral action concentrates that power in one person |
-| Significance | Shows why presidents' war actions keep generating "tension and frequent confrontations with Congress" (LO 2.5.A) |
+**What it shows:** The Constitution splits war powers. Congress declares war and pays for it, and the president commands. When Congress cannot agree on a response, the president usually gets to decide.
       `
     },
     {
       id: 'govpres6-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Five-Step Framework Application** 🎯`,
+      content: `**Check: checks on the Libya operation**`,
       exercise: {
         questions: [
           {
-            question: "During the 2011 U.S. air campaign in Libya, launched without congressional authorization, which action was an example of Congress checking the President?",
+            question: "Which step would have been the strongest check Congress could use to end the Libya operation?",
             options: [
-              "The House voted to rebuke the President for not asking Congress to approve the mission beforehand",
-              "The President ordered airstrikes as commander in chief under a UN Security Council resolution",
-              "NATO allies agreed to take command of the air campaign without any vote by Congress",
-              "The Supreme Court ruled the campaign unconstitutional and ordered the planes home"
+              "Asking the United Nations to withdraw its approval of the operation",
+              "Passing a law that cut off money for it, even if the president vetoed the law",
+              "Voting in one chamber to criticize the president for not asking",
+              "Ordering the generals directly to bring the aircraft home"
             ],
-            correctAnswer: 0,
-            explanation: 'LO 2.5.A: the President\'s agenda can create tension and confrontations with Congress. The House rebuke was a legislative check (EK 1.6.A.1); the airstrikes were the presidential action being checked; NATO command is an alliance decision, not a check by Congress; and no court ruled on the campaign (lawsuits by members of Congress were dismissed).'
+            correctAnswer: 1,
+            explanation: "The power of the purse is Congress's strongest tool, because operations cannot continue without money. A veto could be overridden by two-thirds of each chamber. A resolution of criticism has no legal force, and Congress does not command the troops."
           }
         ]
       }
@@ -155,94 +103,65 @@ In March 2011, President Obama ordered U.S. airstrikes in Libya as part of a NAT
     {
       id: 'govpres6-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each presidential action to the type of power it uses.**`,
+      content: `**Classify each action.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Ordering airstrikes in Libya as head of the armed forces (2011): ___",
-            options: ['Formal — commander in chief', 'Formal — treaty power', 'Informal — executive agreement', 'Informal — bargaining and persuasion']
+            label: "Ordering Navy ships to the coast of an ally under attack: ___",
+            options: ["Formal power: commander in chief", "Formal power: appointment", "Informal power: executive agreement", "Informal power: persuasion"]
           },
           {
-            label: "Phoning wavering members of Congress to win their votes for a bill: ___",
-            options: ['Formal — commander in chief', 'Formal — treaty power', 'Informal — executive agreement', 'Informal — bargaining and persuasion']
+            label: "Calling undecided senators to win their votes for a bill: ___",
+            options: ["Formal power: commander in chief", "Formal power: appointment", "Informal power: executive agreement", "Informal power: persuasion"]
           }
         ],
-        correctAnswers: ['Formal — commander in chief', 'Informal — bargaining and persuasion'],
-        hint1: 'Article II § 2 — the formal foreign-policy power over the military (EK 2.4.A.2.ii).',
-        hint2: 'EK 2.4.A.2.iii — informal powers that secure congressional action.'
+        correctAnswers: ["Formal power: commander in chief", "Informal power: persuasion"],
+        hint1: "This uses the president's role as head of the armed forces.",
+        hint2: "Nothing in the Constitution grants this power, but every president relies on it."
       }
     },
     {
       id: 'govpres6-content-3',
       type: 'text' as const,
       content: `
-## Required Documents Linkage
+## Planning an Argument Essay
 
-### *Federalist 70* (Hamilton — REQUIRED foundational document)
+Here is a practice prompt: *"Develop an argument about whether presidents should be able to use military force without approval from Congress. Use at least one piece of evidence from a required document."*
 
-| Hamilton's argument | Modern application |
-|---|---|
-| "Energy in the Executive is a leading character in the definition of good government" | Modern presidents need authority to act decisively in war + crisis |
-| Unity, duration, support, competent powers | Modern unitary executive theory derives from this |
-| Anti-Federalist concern about monarchy | Critics of unilateral war-making and executive orders raise the same concern |
+First match the documents to the sides.
 
-### Article II of the Constitution
+| Document | Side it helps | Why |
+|---|---|---|
+| Federalist No. 70 | Presidents should act | Energy in the executive is "essential to the protection of the community against foreign attacks" |
+| Constitution, Article II | Presidents should act | The president is commander in chief |
+| Constitution, Article I | Congress should decide | Congress has the power to declare war |
+| Federalist No. 51 | Congress should decide | "Ambition must be made to counteract ambition" |
+| Brutus No. 1 | Congress should decide | Warns that those given power tend to expand it |
 
-| Article II provision | Modern application |
-|---|---|
-| § 1 — Vesting Clause | Source of unitary executive authority and of executive orders |
-| § 2 cl. 1 — Commander-in-Chief | Source of war powers + military decisions |
-| § 2 cl. 1 — Pardon | Used by Ford-Nixon, Trump-J6, Biden-Hunter |
-| § 2 cl. 2 — Treaty + Appointment | Senate confirmation politics |
-| § 3 — Take Care Clause | Source of bureaucratic supervision authority |
+Then write the pieces that earn points:
 
-### *Brutus 1* (Anti-Federalist — REQUIRED foundational document)
-
-| Brutus's argument | Modern application |
-|---|---|
-| Strong central government will tend toward tyranny | Critics of expansive presidential power echo this fear |
-| Necessary and Proper Clause will expand federal power | Growth of national power, including the executive branch |
-
-## AP Argument Essay Structure
-
-### Sample prompt
-*"Develop an argument that explains whether presidents' use of military force without a declaration of war is consistent with Federalist No. 70 or a dangerous expansion of presidential power."*
-
-### Argument 1 — Consistent with Federalist 70
-
-| Element | Argument |
-|---|---|
-| Hamilton's "energetic executive" | Hamilton argued that energy in the executive is "essential to the protection of the community against foreign attacks" — crises require speed Congress cannot provide |
-| Unitary structure | One commander in chief can act with secrecy and dispatch; accountability comes through elections, oversight, and impeachment |
-| Evidence | Libya 2011 — the President acted within days to protect civilians, with NATO and UN support |
-
-### Argument 2 — Dangerous Expansion
-
-| Element | Argument |
-|---|---|
-| Article I | The Constitution gives Congress, not the President, the power to declare war |
-| Brutus 1's concern | Concentrated power tends toward tyranny; unilateral war-making places a grave decision in one person's hands |
-| Evidence | No formal declaration of war since World War II, despite conflicts in Vietnam, Iraq, Kosovo, Libya, and Syria (CED illustrative examples) |
-
-> 🔑 Key takeaway: Use the 5-step framework (constitutional authority + Congress's position + formal/informal powers + checks + the debate over presidential power) for ALL presidential power questions. Connect to required documents (Federalist 70, Article II, Brutus 1). Modern questions about war power and unilateral action turn on the same constitutional principles the framers debated.
+- **Claim:** take one side and say why. *"Presidents should need approval from Congress, because the framers divided war powers to keep one person from starting a war alone."*
+- **Evidence:** use two pieces. At least one must come from a document listed in the prompt. The other can be another document or an example such as Libya.
+- **Reasoning:** explain *how* each piece supports the claim. Do not just quote it.
+- **Response to the other side:** name the best opposing argument and answer it. *"Hamilton was right that a crisis needs speed. But the War Powers Resolution already gives presidents 60 days."*
       `
     },
     {
       id: 'govpres6-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Five-Step Framework Application** 🎯`,
+      content: `**Check: match the document to the claim**`,
       exercise: {
         questions: [
           {
-            question: "Which argument from Federalist No. 70 best supports a president's decision to act quickly in a foreign crisis?",
+            question: "A student argues that only one person can respond quickly enough to a sudden attack. Which quotation best supports the claim?",
             options: [
-              "A single executive acts with the energy needed to protect the nation from external threats",
-              "Ambition must counteract ambition, so Congress should approve every deployment before any troops move",
-              "A large republic controls factions, so foreign crises should be left to the state governments to resolve",
-              "The judiciary is the least dangerous branch, so courts should direct the military during emergencies"
+              "\"Ambition must be made to counteract ambition. The interest of the man must be connected with the constitutional rights of the place\"",
+              "\"Energy in the Executive is a leading character in the definition of good government\"",
+              "\"The Congress shall have Power . . . To declare War\"",
+              "\"The judiciary . . . has neither FORCE nor WILL, but merely judgment\""
             ],
-            correctAnswer: 0,
-            explanation: 'EK 2.6.A.1: Federalist No. 70 justifies a single executive, arguing a strong executive is "essential to the protection of the community against foreign attacks." Ambition counteracting ambition is Federalist No. 51, controlling factions is Federalist No. 10, and the "least dangerous" branch is Federalist No. 78 — none of them argues that courts or states should run foreign crises.'
+            correctAnswer: 1,
+            explanation: "Hamilton's line from Federalist No. 70 supports quick action by a single executive. The line about ambition (Federalist No. 51) supports checks, Article I supports Congress, and the line about the judiciary comes from Federalist No. 78."
           }
         ]
       }
@@ -250,26 +169,26 @@ In March 2011, President Obama ordered U.S. airstrikes in Libya as part of a NAT
     {
       id: 'govpres6-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — Framework + cases**`,
+      content: `**Check: the tools you need**`,
       exercise: {
         questions: [
           {
-            prompt: "The President's constitutional role as head of the armed forces: commander in ___.",
-            answer: 'chief',
-            acceptableAnswers: ['chief', 'Chief', 'commander in chief', 'commander-in-chief'],
-            hint: 'Article II § 2 cl. 1 — a formal foreign-policy power (EK 2.4.A.2.ii).'
+            prompt: "A president joins a climate accord without asking the Senate to vote. What kind of deal is this? An executive ___.",
+            answer: "agreement",
+            acceptableAnswers: ["agreement", "executive agreement", "agreements"],
+            hint: "It is informal, unlike a treaty."
           },
           {
-            prompt: "An international agreement a President makes without Senate ratification: an executive ___.",
-            answer: 'agreement',
-            acceptableAnswers: ['agreement', 'agreements', 'executive agreement'],
-            hint: 'An informal foreign-policy power (EK 2.4.A.2.ii).'
+            prompt: "A student needs a document that defends a single, energetic executive. Which Federalist Paper should she cite? Give its number.",
+            answer: "70",
+            acceptableAnswers: ["70", "No. 70", "Federalist 70", "Federalist No. 70"],
+            hint: "Alexander Hamilton wrote it."
           },
           {
-            prompt: "The Federalist paper in which Hamilton defends a single, energetic executive: Federalist No. ___.",
-            answer: '70',
-            acceptableAnswers: ['70', 'No. 70', 'Federalist 70', 'Federalist No. 70'],
-            hint: 'EK 2.6.A.1.'
+            prompt: "Congress opposes a president's plan and refuses to provide money for it. This check is called the power of the ___.",
+            answer: "purse",
+            acceptableAnswers: ["purse", "power of the purse"],
+            hint: "It is something that holds money."
           }
         ]
       }
@@ -277,45 +196,45 @@ In March 2011, President Obama ordered U.S. airstrikes in Libya as part of a NAT
     {
       id: 'govpres6-dropdown-2',
       type: 'dropdown-select' as const,
-      content: `**Match each presidential action to the type of power it uses.**`,
+      content: `**Classify one more action.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Joining the 2015 Paris climate accord without a Senate vote: ___",
-            options: ['Formal — commander in chief', 'Formal — treaty power', 'Informal — executive agreement', 'Informal — bargaining and persuasion']
+            label: "Choosing a new secretary of state and sending the name to the Senate: ___",
+            options: ["Formal power: commander in chief", "Formal power: appointment", "Informal power: executive agreement", "Informal power: persuasion"]
           }
         ],
-        correctAnswers: ['Informal — executive agreement'],
-        hint1: 'No Senate ratification means it is not a treaty (EK 2.4.A.2.ii).'
+        correctAnswers: ["Formal power: appointment"],
+        hint1: "Article II, Section 2 describes both the choice and the Senate's role."
       }
     },
     {
       id: 'govpres6-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Argument Essay**`,
+      content: `**Apply it: build the essay**`,
       exercise: {
         questions: [
           {
-            question: "AP argument essay prompt: 'Develop an argument that explains whether presidents' use of military force without a declaration of war is consistent with Federalist No. 70 or a dangerous expansion of presidential power.' What is the strongest argument for CONSISTENCY with Federalist 70?",
+            question: "A student's thesis is: \"Presidents should be free to use force without Congress, because crises demand speed.\" Which sentence adds reasoning to the evidence from Federalist No. 70?",
             options: [
-              "Hamilton held that energy in one executive is essential against foreign attacks, and sudden crises demand speed Congress lacks",
-              "Hamilton opposed any presidential role in war, so modern practice matches his call for congressional control",
-              "Federalist 70 calls for a plural executive council, which modern national security councils now provide",
-              "Hamilton wanted presidents chosen by Congress and kept dependent on it, so deploying troops without any congressional vote honors that design"
+              "Federalist No. 70 was written by Alexander Hamilton in 1788 and first printed in a New York newspaper for voters",
+              "Because one leader can decide in hours what 535 members would debate for weeks, Hamilton's energy protects the nation",
+              "Hamilton uses the word \"energy\" several times and lists four ingredients that an executive ought to have",
+              "Many presidents have used military force, including in Korea, Vietnam, Iraq, Kosovo, Libya and Syria since 1950"
             ],
-            correctAnswer: 0,
-            explanation: 'Pro-consistency: Federalist No. 70 (EK 2.6.A.1) argues energy in a single executive is "essential to the protection of the community against foreign attacks"; unity allows "decision, activity, secrecy, and dispatch." Hamilton did not oppose a presidential war role, rejected a plural executive, and did not want Congress to choose presidents.'
+            correctAnswer: 1,
+            explanation: "Reasoning explains how evidence proves the claim. The correct sentence connects Hamilton's idea of energy to the need for speed. The others give background, a summary or a list, but no link to the thesis."
           },
           {
-            question: "What is the strongest argument that presidents' use of force without a declaration of war is a DANGEROUS EXPANSION of presidential power?",
+            question: "Which sentence best responds to an opposing view in that essay?",
             options: [
-              "Article I assigns Congress the choice to begin hostilities, and unilateral deployments shift that grave decision to one person",
-              "It lets Congress command troops directly, weakening the energetic executive",
-              "It requires the Senate to ratify every deployment as a treaty, giving senators too much power",
-              "It strips presidents of the commander-in-chief role, making the office weaker than the framers intended"
+              "Some people agree with this view and some people disagree, so the question remains a matter of personal opinion for each voter",
+              "Critics say Article I lets only Congress declare war, but a president must be able to repel an attack before Congress can meet",
+              "In addition, Article II makes the president commander in chief, which is another reason that presidents should be free to act",
+              "In conclusion, presidents should be free to use military force without Congress, because crises demand speed"
             ],
-            correctAnswer: 0,
-            explanation: 'The Constitution splits war powers: Congress declares war and funds the military (EK 2.1.A.4.ii), while the President commands the forces. Repeated unilateral deployments (Vietnam, Kosovo, Libya, Syria — CED illustrative conflicts) move the decision to go to war toward the President, the concern Brutus No. 1 raised about concentrated power. The other options describe things these deployments do not do.'
+            correctAnswer: 1,
+            explanation: "A strong response states the other side's best point and then answers it. Saying that opinions differ answers nothing, more support for your own side is not a response, and repeating the thesis adds nothing."
           }
         ]
       }

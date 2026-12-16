@@ -7,67 +7,52 @@ export const govSeparationOfPowersPart5Data = {
       content: `
 # ⚖️ Separation of Powers
 
-**Part 5 of 7 — Change Over Time**
+**Part 5 of 7: Change Over Time**
 
 ---
 
-| Section |
-|---|
-| Founding era (1789-1829) |
-| Jacksonian + Civil War + Reconstruction (1829-1877) |
-| Industrial era + Progressive era (1877-1933) |
-| New Deal + WWII + Cold War (1933-1973) |
-| Watergate restoration → present (1973-present) |
+In this part you will follow the balance of power through four periods:
 
-> 🔑 Key idea: Separation of powers has not been static: the practical balance among the branches has shifted dramatically over 230+ years in response to crisis, party realignment, and constitutional amendment.
+- the early republic
+- the Civil War and Reconstruction
+- the New Deal through the Cold War
+- Watergate to today
+
+> 🔑 Key idea: The words of Articles I, II and III have hardly changed. What has changed is how the branches use them. Crises usually help the president, and public anger at an abuse of power usually helps Congress and the courts.
       `
     },
     {
       id: 'govsep5-content',
       type: 'text' as const,
       content: `
-## Founding Era (1789-1829)
+## The Early Republic
 
-| Period | Dominant branch | Key developments |
-|---|---|---|
-| 1789-1801 (Federalist) | Legislative + Executive cooperative | Hamilton's financial system; Jay Treaty 1794; Alien and Sedition Acts 1798 |
-| 1801-1829 (Marshall Court) | Judicial ascending | *Marbury v. Madison* 1803; *McCulloch v. Maryland* 1819; *Gibbons v. Ogden* 1824 |
+Congress was the leading branch in most early years, but two developments strengthened the others.
 
-**Key innovation:** Marshall Court establishes judicial review (1803) and the doctrine of implied federal powers (1819) — the foundational separation-of-powers and federalism doctrines.
+**The courts gained a voice.** Under Chief Justice John Marshall, the Supreme Court established judicial review in *Marbury v. Madison* (1803). In *McCulloch v. Maryland* (1819), it upheld Congress's implied powers and ruled that states cannot tax the national government.
 
-## Jacksonian Era + Civil War + Reconstruction (1829-1877)
+**The veto gained force.** Andrew Jackson, president from 1829 to 1837, vetoed more bills than all six presidents before him combined. He vetoed bills because he disagreed with the policy, not only because he thought they were unconstitutional. After Jackson, Congress had to consider the president's wishes while it wrote laws.
 
-| Period | Dominant branch | Key developments |
-|---|---|---|
-| 1829-1850 (Jackson) | Executive | Veto used aggressively (12 vetoes vs. 9 by all prior presidents combined); Bank War; Worcester v. Georgia ignored |
-| 1850s | Mixed (sectional crisis) | Compromise of 1850; *Dred Scott* 1857 (Court fails); Buchanan paralysis |
-| 1861-1865 (Civil War) | Executive (Lincoln) | Suspended habeas corpus; Emancipation Proclamation 1863; Lincoln expansive war powers |
-| 1865-1877 (Reconstruction) | Legislative (Radical Republicans) | 13th, 14th, 15th Amendments; Reconstruction Acts 1867; Tenure of Office Act 1867; Andrew Johnson impeachment 1868 (acquitted by 1 vote) |
+## The Civil War and Reconstruction
 
-**Key tension:** Reconstruction Congress vs. President Andrew Johnson over civil rights enforcement and Confederate-state readmission.
+Abraham Lincoln expanded presidential power more than anyone before him. He blockaded Southern ports and suspended *habeas corpus* before Congress had acted. Later he issued the Emancipation Proclamation as a war measure.
 
-## Industrial Era + Progressive Era (1877-1933)
+After Lincoln's death, the balance swung to Congress. The Republican majority wanted strong protection for formerly enslaved people, and President Andrew Johnson did not. Congress overrode his vetoes, sent the 14th Amendment to the states, and passed a law limiting his power to fire officials. When he fired his secretary of war anyway, the House impeached him in 1868. The Senate fell one vote short of removing him.
 
-| Period | Dominant branch | Key developments |
-|---|---|---|
-| 1877-1900 (Gilded Age) | Mixed; Court protects business | *Lochner v. New York* 1905 (substantive due process strikes labor regulation) |
-| 1900-1920 (Progressive Era) | Executive resurgence (T. Roosevelt, Wilson) | Trust-busting; 16th Amendment 1913 (income tax); 17th Amendment 1913 (direct Senate election); 18th + 19th Amendments 1919-20 |
-| 1920s | Mixed (Republican normalcy) | Limited federal action; conservative Court |
-
-**Key amendments:** 16th (income tax → modern federal revenue base); 17th (direct Senate election → Senate more democratically accountable); 19th (women's suffrage).
+Notice the pattern: a president gained power in a crisis, and then Congress took some of it back.
       `
     },
     {
       id: 'govsep5-input',
       type: 'input-boxes' as const,
-      content: `**Quick recall — presidential power over time**`,
+      content: `**Check: early changes**`,
       exercise: {
         questions: [
           {
-            prompt: "The Federalist paper in which Hamilton argues that a single, energetic executive is essential to good government: Federalist No. ___.",
-            answer: '70',
-            acceptableAnswers: ['70', 'No. 70', 'Federalist 70', 'Federalist No. 70'],
-            hint: 'EK 2.6.A.1 — "energy in the executive."'
+            prompt: "Congress learned to ask what the president wanted *before* passing a bill, because Andrew Jackson used one power so often. What was it?",
+            answer: "veto",
+            acceptableAnswers: ["veto", "the veto", "vetoes", "veto power"],
+            hint: "He used it 12 times."
           }
         ]
       }
@@ -76,59 +61,52 @@ export const govSeparationOfPowersPart5Data = {
       id: 'govsep5-content-2',
       type: 'text' as const,
       content: `
-## New Deal + WWII + Cold War (1933-1973)
+## The New Deal Through the Cold War
 
-| Period | Dominant branch | Key developments |
-|---|---|---|
-| 1933-1937 (New Deal phase 1) | Executive ascending; Court resistant | NIRA, AAA struck (Schechter 1935, Carter Coal 1936); FDR Court-packing plan February 1937 (failed) |
-| 1937 | "Switch in time" | Court abandons Lochner-era jurisprudence; *NLRB v. Jones & Laughlin Steel* upholds Wagner Act |
-| 1937-1969 (cooperative federalism + Great Society) | Executive dominant | New Deal + Great Society programs (Medicare 1965, Medicaid 1965, ESEA 1965); WWII (1941-45); Cold War centralized executive (NSC 1947, CIA 1947) |
-| 1969-1973 (early Nixon) | Executive (Imperial Presidency) | Schlesinger 1973 *The Imperial Presidency*; Vietnam-era escalation without congressional declaration |
+During the Great Depression, Congress passed sweeping laws to regulate business, labor and farming, and it gave new agencies the job of carrying them out. The Supreme Court resisted at first and struck down several programs. In 1937 President Franklin Roosevelt proposed adding up to six justices. The plan failed. But that same spring, one justice who had often voted against such laws began voting to uphold them. People called it "the switch in time that saved nine." From then on, the Court allowed much broader federal regulation of the economy.
 
-**Key transformation:** New Deal "constitutional revolution" of 1937 ended dual federalism, expanded Commerce Clause + Spending Clause, and shifted real authority decisively to the executive branch and the administrative state for the next 35+ years.
+Roosevelt also won four presidential elections. In response, the **22nd Amendment** (1951) limited presidents to two.
 
-## Watergate Restoration → Present (1973-present)
+World War II and the Cold War pushed more power to the White House. Presidents commanded a large permanent military and new intelligence agencies, and they fought in Korea and Vietnam without declarations of war.
 
-| Period | Dominant branch | Key developments |
-|---|---|---|
-| 1973-1980 (Watergate aftermath) | Legislative resurgence | War Powers Resolution 1973; Budget Act 1974; FECA 1974; FISA 1978; Ethics in Government Act 1978; Nixon resigns August 1974 |
-| 1980-2000 (Reagan-Clinton) | Executive resurgence | Reagan unitary-executive theory; Iran-Contra; Clinton impeachment 1998-99 (CED illustrative) |
-| 2001-2009 (post-9/11 Bush) | Executive expansion | AUMF 2001; PATRIOT Act 2001; warrantless surveillance; Guantánamo; signing statements |
-| 2009-2017 (Obama) | Mixed; legislative gridlock + executive action | ACA 2010 (unified government); 2010-16 unified opposition Congress; DACA 2012; executive action on climate |
-| 2017-2021 (Trump 1) | Executive contested | Travel ban litigation; two impeachments (acquitted); January 6 |
-| 2021-2025 (Biden) | Mixed | ARPA 2021; IIJA 2021; CHIPS 2022; IRA 2022 (unified govt); 2022-24 divided govt |
-| 2017-present (Trump appointees) | Judicial reshaping | Three appointments create a 6-3 majority; *Dobbs* 2022 overrules *Roe* — appointments reshaping precedent (EK 2.9.A.2) |
+## Watergate to Today
 
-> 🔑 Key takeaway: The separation of powers is dynamic. Crisis (Civil War, Depression, WWII, Cold War, 9/11) tilts toward executive; constitutional moments (Reconstruction, Watergate) restore congressional authority; and the modern Court, reshaped by appointments, has been increasingly willing to revisit precedent and check the other branches.
+In 1973 and 1974, anger over Vietnam and the Watergate scandal led Congress to act. The **War Powers Resolution (1973)**, passed over Nixon's veto, says a president must notify Congress within 48 hours of sending forces into hostilities and must withdraw them within 60 to 90 days without approval. The **Budget and Impoundment Control Act (1974)** limits a president's ability to withhold money.
+
+Presidential power grew again after September 11, 2001, when Congress approved broad authority to fight terrorism. Since then, gridlock in Congress has pushed presidents of both parties toward executive orders.
+
+The courts remain active referees. In 2023 the Supreme Court struck down President Biden's plan to cancel student loans. In 2026 it ruled that President Trump could not use an emergency powers law to impose tariffs. In both cases the question was the one from the steel mills in 1952: did Congress authorize this?
+
+> 🔑 Key takeaway: Expect a pendulum. Crisis pushes power toward the president, and backlash pulls part of it back.
       `
     },
     {
       id: 'govsep5-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Long-Term Patterns** 🎯`,
+      content: `**Check: turning points**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the constitutional significance of the 1937 'switch in time'?",
+            question: "What changed in 1937 after President Roosevelt proposed adding justices?",
             options: [
-              "After FDR's Court-packing threat, the Court began upholding New Deal economic laws, ending strict limits on the commerce power and on economic regulation",
-              "Once FDR's Court-packing plan passed, the Court grew to fifteen justices, who struck down the remaining New Deal laws",
-              "The Court began striking down New Deal laws in 1937, reversing its earlier deference to Congress on economic matters",
-              "The Court adopted dual federalism in 1937, returning the regulation of labor, wages, and farming to the states"
+              "The Court grew to 15 justices, and the new members upheld the New Deal laws",
+              "The Court struck down the New Deal completely, and Congress repealed its programs",
+              "The Court lost the power of judicial review, and Congress took over that role",
+              "The Court began upholding New Deal laws, although Congress rejected his plan"
             ],
-            correctAnswer: 0,
-            explanation: '1937 "switch in time": 1933-37 Hughes Court struck New Deal — Schechter Poultry 1935 (NIRA), Butler 1936 (AAA), Carter Coal 1936 (BCC). FDR Court-packing Feb 1937 (Judicial Procedures Reform Bill — up to 6 new justices for those >70) failed politically. Justice Owen Roberts changed vote: NLRB v. Jones & Laughlin Steel April 1937 (upheld Wagner Act) + West Coast Hotel March 1937 (upheld state min wage). Ended Lochner-era substantive due process + dual federalism → 60+ years expansive Commerce/Spending + cooperative federalism = most consequential separation-of-powers shift since founding.'
+            correctAnswer: 3,
+            explanation: "The plan failed, and the Court stayed at nine. But a shift in votes meant that economic regulation was now upheld. The Court kept judicial review."
           },
           {
-            question: "Which best describes the trajectory of executive power in the post-WWII era?",
+            question: "Which sequence shows the \"pendulum\" between the branches?",
             options: [
-              "Expansion through the Cold War, partial rollback after Watergate, then renewed growth through executive orders and national-security power",
-              "Steady decline since 1945, as Congress, the courts, and the states each reclaimed the executive powers the President had held during the Second World War",
-              "Little change since 1945, since the War Powers Resolution, the Budget Act, and the Ethics Act fixed presidential power at its wartime level",
-              "Continuous growth since 1945, with no rollback, because Watergate-era reforms were all struck down by the Supreme Court before taking effect"
+              "Presidents expand war powers in Vietnam, and Congress passes the War Powers Resolution",
+              "Jackson vetoes the bank bill, and Lincoln later issues the Emancipation Proclamation",
+              "Marshall establishes judicial review, and the Court later upholds implied powers",
+              "Congress passes New Deal laws, and Congress later passes the Civil Rights Act"
             ],
             correctAnswer: 0,
-            explanation: 'Post-WWII executive trajectory: (1) MASSIVE EXPANSION 1945-73 (Cold War + NSC + CIA 1947 + Korea + Vietnam without declaration; Schlesinger 1973 Imperial Presidency); (2) PARTIAL ROLLBACK 1973-80 (War Powers 1973, Budget 1974, FECA 1974, FISA 1978, Ethics 1978, Nixon resigns 1974); (3) RENEWED EXPANSION 1981-2000 (Reagan unitary-executive theory; Iran-Contra showed oversight limits); (4) DRAMATIC EXPANSION 2001-08 post-9/11 (AUMF 2001, PATRIOT 2001, warrantless surveillance, Guantánamo, signing statements); (5) MIXED 2009-present (continued executive orders under both parties BUT renewed judicial and congressional checks).'
+            explanation: "A pendulum swings one way and then back. Presidents gained power in Vietnam, and Congress tried to take some back. The other pairs show power moving in the same direction or involve only one branch."
           }
         ]
       }
@@ -136,20 +114,20 @@ export const govSeparationOfPowersPart5Data = {
     {
       id: 'govsep5-input-2',
       type: 'input-boxes' as const,
-      content: `**Quick recall — presidential power over time**`,
+      content: `**Check: the War Powers Resolution**`,
       exercise: {
         questions: [
           {
-            prompt: "The 1973 statute requiring presidents to notify Congress within 48 hours of committing forces to hostilities and to withdraw within 60-90 days absent congressional authorization.",
-            answer: 'War Powers Resolution',
-            acceptableAnswers: ['War Powers Resolution', 'War Powers Act', 'War Powers Resolution of 1973', 'WPR', 'war powers resolution'],
-            hint: 'Passed over Nixon\'s veto in November 1973; presidents have often disputed its limits, but it has never been repealed.'
+            prompt: "A president sends troops into combat on Monday morning. Within how many hours must he notify Congress?",
+            answer: "48",
+            acceptableAnswers: ["48", "48 hours", "forty-eight"],
+            hint: "It is two days."
           },
           {
-            prompt: "The amendment, ratified in 1951 after FDR's four elections, that limits presidents to two terms: the ___ Amendment.",
-            answer: '22nd',
-            acceptableAnswers: ['22nd', '22', 'Twenty-Second', 'Twenty-second', 'twenty-second', '22nd Amendment'],
-            hint: 'EK 2.6.A.2 — concern about the expansion of presidential power.'
+            prompt: "Which amendment, ratified in 1951, shows concern about presidents holding power too long? Give its number.",
+            answer: "22nd",
+            acceptableAnswers: ["22nd", "22", "Twenty-Second", "twenty second", "22nd Amendment"],
+            hint: "It followed Franklin Roosevelt's four election victories and limits presidents to two."
           }
         ]
       }
@@ -157,56 +135,56 @@ export const govSeparationOfPowersPart5Data = {
     {
       id: 'govsep5-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each era to its dominant separation-of-powers pattern.**`,
+      content: `**Which branch gained power in each period?**`,
       exercise: {
         dropdowns: [
           {
-            label: "1801-1829 (Marshall Court): ___",
-            options: ['Judicial branch ascending (Marbury, McCulloch, Gibbons)', 'Executive branch dominant (Cold War, post-9/11)', 'Legislative branch dominant (Reconstruction Congress)', 'Mixed/balanced (Watergate restoration)']
+            label: "The Marshall Court establishes judicial review (1803): ___",
+            options: ["The courts", "Congress", "The president"]
           },
           {
-            label: "1865-1877 (Reconstruction): ___",
-            options: ['Judicial branch ascending (Marbury, McCulloch, Gibbons)', 'Executive branch dominant (Cold War, post-9/11)', 'Legislative branch dominant (Reconstruction Congress)', 'Mixed/balanced (Watergate restoration)']
+            label: "The House impeaches Andrew Johnson, and his vetoes are overridden (1866 to 1868): ___",
+            options: ["The courts", "Congress", "The president"]
           },
           {
-            label: "1973-1980 (Watergate aftermath): ___",
-            options: ['Judicial branch ascending (Marbury, McCulloch, Gibbons)', 'Executive branch dominant (Cold War, post-9/11)', 'Legislative branch dominant (Reconstruction Congress)', 'Mixed/balanced (Watergate restoration)']
+            label: "After the attacks of September 11, broad authority to fight terrorism is approved (2001): ___",
+            options: ["The courts", "Congress", "The president"]
           }
         ],
-        correctAnswers: ['Judicial branch ascending (Marbury, McCulloch, Gibbons)', 'Legislative branch dominant (Reconstruction Congress)', 'Mixed/balanced (Watergate restoration)'],
-        hint1: 'Marshall Court establishes judicial review and broad federal powers.',
-        hint2: '13th, 14th, 15th Amendments + Andrew Johnson impeachment.',
-        hint3: 'War Powers Resolution + Budget Act + FECA + FISA + Ethics in Government Act.',
-        explanation: 'Eras: 1801-29 = JUDICIAL ascending (Marshall: Marbury 1803, McCulloch 1819, Gibbons 1824). 1865-77 = LEGISLATIVE dominant (Reconstruction Congress + 13/14/15 Amendments + Tenure of Office Act + Johnson impeachment). 1973-80 = MIXED/balanced (Watergate-era restoration: WPR 1973, Budget Act 1974, FECA 1974, FISA 1978, Ethics 1978).'
+        correctAnswers: ["The courts", "Congress", "The president"],
+        hint1: "Think about who may now strike down laws.",
+        hint2: "The legislature was setting Reconstruction policy.",
+        hint3: "Congress handed authority to the commander in chief.",
+        explanation: "Marshall strengthened the courts, Reconstruction strengthened Congress, and the response to September 11 strengthened the president."
       }
     },
     {
       id: 'govsep5-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Patterns of Constitutional Change**`,
+      content: `**Apply it: causes of change**`,
       exercise: {
         questions: [
           {
-            question: "Why has the Supreme Court's role in inter-branch disputes generally INCREASED over the long run from 1789 to present?",
+            question: "Why does the Supreme Court decide more disputes over government power today than it did in 1800?",
             options: [
-              "Judicial review, incorporation, and the growth of federal regulation have drawn the Court into more disputes over the powers of each branch",
-              "Congress has transferred its oversight duties to the Court by statute, making the justices the official referees of all disputes, appointments, and budgets",
-              "A 1937 constitutional amendment gave the Court the final word over disputes between the branches",
-              "The Court's role has grown because justices now serve fixed terms and claim a direct popular mandate"
+              "National laws and agencies now affect far more of daily life, so more people challenge them",
+              "The justices now face reelection, so they accept more cases to please the voters",
+              "An amendment in 1937 gave the Court the power to settle disputes between branches",
+              "Congress now refers every major bill to the Court before it takes a final vote"
             ],
             correctAnswer: 0,
-            explanation: 'SCOTUS role expansion factors: (1) Marbury 1803 established judicial review; (2) 14th Amendment 1868 + selective incorporation → new authority over state action affecting rights; (3) New Deal federal regulation expansion → more federal cases; (4) post-WWII civil/individual-rights revolutions (Brown 1954, Gideon 1963, Miranda 1966, Roe 1973); (5) admin state → lawsuits over agency rules; (6) congressional polarization + gridlock since ~1990 → policy authority to courts (default + deliberate punt); (7) modern federalism revival (Lopez 1995+) → reinvigorated commerce/spending review. → Court more central than framers anticipated.'
+            explanation: "As government grew, so did the number of rules that someone might challenge. Justices are not elected, no such amendment exists, and the Court decides real cases instead of advising Congress."
           },
           {
-            question: "How has the rise of polarization since ~1990 altered the framers' separation-of-powers design?",
+            question: "How can polarization lead presidents to rely more on executive orders?",
             options: [
-              "Polarization turns unified government into party rule with weak checks and divided government into gridlock, pushing presidents toward unilateral action",
-              "Polarization has made Congress more willing to override vetoes, since members now vote across party lines on most major bills",
-              "Polarization has ended unified government, since voters have split control of Congress and the presidency in every election since 1990, leaving no single party in charge",
-              "Polarization has little effect on the branches, since separation of powers prevents party conflict from shaping how officials govern"
+              "When Congress is gridlocked, the Constitution transfers lawmaking to the president",
+              "When Congress is gridlocked, presidents act alone because new laws are unlikely to pass",
+              "When voters are polarized, courts stop reviewing the president's executive orders",
+              "When voters are polarized, Congress passes more laws and needs help enforcing them"
             ],
-            correctAnswer: 0,
-            explanation: 'Polarization since ~1990 alterations: (1) UNIFIED government → concentrated party power weakens checking (R 2017 tax, D 2009-10 ACA, D 2021-22 ARPA + IIJA + CHIPS + IRA); (2) DIVIDED → frequent gridlock (debt-ceiling 2011, 2013, 2023; shutdowns Clinton-Gingrich 1995-96, Obama 2013, Trump 2018-19; CR standard); (3) JUDICIAL CONFIRMATION partisan (Garland 2016 McConnell refusal; Barrett confirmed Oct 2020, eight days before the election; party-line lower courts); (4) FILIBUSTER → 60-vote for legislation; cloture-lowered 51 for nominations (2013 + 2017 nuclear options); (5) executive orders + agency rules substitute for legislation under both parties → dramatic transitions. Shifted toward winner-take-all model.'
+            correctAnswer: 1,
+            explanation: "Gridlock makes legislation hard to pass, so presidents turn to tools that need no vote. The Constitution does not transfer lawmaking power, and courts still review orders."
           }
         ]
       }

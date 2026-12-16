@@ -7,59 +7,56 @@ export const govSeparationOfPowersPart1Data = {
       content: `
 # ⚖️ Separation of Powers & Checks and Balances
 
-**Part 1 of 7 — Core Concepts**
+**Part 1 of 7: Core Concepts**
 
 ---
 
-| Section |
-|---|
-| Theoretical foundations: Montesquieu, Locke, Madison |
-| Three branches: legislative, executive, judicial |
-| Vesting clauses & enumerated powers |
-| Anti-tyranny logic |
+In this part you will learn:
 
-> 🔑 Key idea: The separation of powers divides government authority among three branches (legislative, executive, judicial); checks and balances permits each branch to limit the others. Together they prevent any single branch from becoming tyrannical.
+- where the idea of separated powers came from
+- what each branch does
+- why Madison wanted the branches to *overlap*
+
+> 🔑 Key idea: **Separation of powers** gives each branch its own job. **Checks and balances** give each branch ways to limit the others. The exam treats them as two ideas that work together, so be ready to tell them apart.
       `
     },
     {
       id: 'govsep1-content',
       type: 'text' as const,
       content: `
-## Theoretical Foundations
+## Where the Idea Came From
 
-| Thinker | Work | Contribution |
-|---|---|---|
-| **John Locke** | *Second Treatise of Government* (1689) | Distinguished legislative from executive power; "federative" power for foreign affairs |
-| **Baron de Montesquieu** | *The Spirit of the Laws* (1748) | Three-branch theory (legislative, executive, judicial); "When the legislative and executive powers are united in the same person... there can be no liberty" |
-| **James Madison** | *Federalist No. 47, 48, 51* (1788) | Synthesized Montesquieu for U.S. context; "Ambition must be made to counteract ambition"; partial separation with overlapping checks |
+The framers had lived under a king, and they had read political philosophers who warned about concentrated power. The most important on this topic was the French writer **Baron de Montesquieu**. In *The Spirit of the Laws* (1748) he divided government into three powers: making laws, carrying them out, and judging disputes. If one person holds both of the first two, he argued, "there can be no liberty." A ruler who writes the laws *and* enforces them can write any rule he likes and use it against his enemies.
 
-## Three Branches & Vesting Clauses
+## Three Branches, Three Jobs
 
-| Branch | Vesting clause | Core enumerated powers |
-|---|---|---|
-| **Legislative** (Article I) | "All legislative Powers herein granted shall be vested in a Congress" | Tax/spend; commerce; declare war; raise armies; borrow; coin money; impeach; advice and consent (Senate); originate revenue (House) |
-| **Executive** (Article II) | "The executive Power shall be vested in a President" | Commander-in-chief; treaties (Senate consent); appointments (Senate consent); pardons; State of the Union; veto; "take care that the Laws be faithfully executed" |
-| **Judicial** (Article III) | "The judicial Power of the United States, shall be vested in one supreme Court, and in such inferior Courts as the Congress may from time to time ordain and establish" | Cases arising under Constitution + federal law + treaties; controversies between states; cases affecting ambassadors |
+The first three articles of the Constitution each open by placing one kind of power in one branch. These openings are called **vesting clauses**.
 
-> 🔑 Key takeaway: The vesting clauses establish the formal structural separation. Each branch has DISTINCT institutional character (Congress = deliberative legislature; President = unitary executive; Court = independent judiciary).
+| Article | Branch | Main job | Examples of its powers |
+|---|---|---|---|
+| I | Legislative (Congress) | Makes laws | Taxes, spends, declares war, regulates interstate commerce |
+| II | Executive (president) | Carries out laws | Commands the military, makes treaties, appoints officials |
+| III | Judicial (federal courts) | Interprets laws | Decides cases about the Constitution and federal law |
+
+Federal agencies, such as the Environmental Protection Agency, are not a fourth branch in the Constitution. Congress creates them by law, and they operate within the executive branch.
       `
     },
     {
       id: 'govsep1-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Foundations** 🎯`,
+      content: `**Check: why divide power?**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the relationship between Montesquieu's theory and the U.S. Constitution?",
+            question: "A proposed state constitution would let the governor write criminal laws and also command the police who enforce them. What would Montesquieu say?",
             options: [
-              "The framers drew on Montesquieu's claim that liberty is lost when lawmaking and enforcing power rest in the same hands",
-              "The framers rejected Montesquieu's separation of powers in favor of the British model, in which Parliament holds legislative and executive power",
-              "Montesquieu's theory inspired the Articles of Confederation, but the framers abandoned it in 1787 because it had produced a weak national government",
-              "The framers took from Montesquieu the idea of popular sovereignty, which he grounded in the general will of a small and homogeneous republic"
+              "Liberty is in danger, because one person would both make the law and carry it out",
+              "Liberty is safe, because one person can act more quickly than a legislature can",
+              "Liberty is in danger, because only judges should be allowed to write criminal laws",
+              "Liberty is safe, because the governor would be elected by the people of the state"
             ],
             correctAnswer: 0,
-            explanation: 'Montesquieu (Spirit of the Laws 1748): three-branch theory from British observation; "when legislative and executive united... no liberty." Madison + framers explicitly drew on Montesquieu (cited frequently in Federalist) but ADAPTED — adopted PARTIAL (not pure) separation: shares powers (veto, advice and consent, judicial review, impeachment) to create inter-branch checking. Madison: pure separation would leave branches defenseless against encroachment.'
+            explanation: "Montesquieu warned against uniting legislative and executive power in the same hands. Speed and elections do not solve the problem, because the governor could still write rules to suit himself. He did not think judges should make laws."
           }
         ]
       }
@@ -67,20 +64,20 @@ export const govSeparationOfPowersPart1Data = {
     {
       id: 'govsep1-input',
       type: 'input-boxes' as const,
-      content: `**Quick recall — name the constitutional provision**`,
+      content: `**Check: sources and structure**`,
       exercise: {
         questions: [
           {
-            prompt: "The article and section number of the Constitution that vests 'All legislative Powers herein granted' in Congress.",
-            answer: 'Article I, Section 1',
-            acceptableAnswers: ['Article I, Section 1', 'Article I Section 1', 'Article I, § 1', 'Article I § 1', 'I § 1', 'Art. I, Sec. 1', 'Art I Sec 1', 'Article 1, Section 1', 'Article 1 Section 1', 'Article I', 'Article 1', 'Art I', 'Art 1'],
-            hint: 'The very first article of the Constitution.'
+            prompt: "Which article of the Constitution describes the powers of Congress? Give the Roman numeral.",
+            answer: "I",
+            acceptableAnswers: ["I", "Article I", "1", "Article 1"],
+            hint: "Lawmaking came first in the framers' minds."
           },
           {
-            prompt: "The author whose 1748 work *The Spirit of the Laws* developed the three-branch theory adopted by the framers.",
-            answer: 'Montesquieu',
-            acceptableAnswers: ['Montesquieu', 'montesquieu', 'Baron de Montesquieu', 'Charles de Montesquieu'],
-            hint: 'French Enlightenment political philosopher.'
+            prompt: "Name the French philosopher who argued that liberty depends on dividing government into three powers.",
+            answer: "Montesquieu",
+            acceptableAnswers: ["Montesquieu", "Baron de Montesquieu", "montesquieu"],
+            hint: "He wrote The Spirit of the Laws."
           }
         ]
       }
@@ -88,71 +85,70 @@ export const govSeparationOfPowersPart1Data = {
     {
       id: 'govsep1-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each branch to its vesting clause article.**`,
+      content: `**Which branch does each job belong to?**`,
       exercise: {
         dropdowns: [
           {
-            label: "The branch whose powers are vested by Article I of the Constitution: ___",
-            options: ['Legislative (Congress)', 'Executive (President)', 'Judicial (Supreme Court + lower federal courts)', 'Administrative (federal agencies)']
+            label: "Setting the federal income tax rate: ___",
+            options: ["Legislative", "Executive", "Judicial"]
           },
           {
-            label: "The branch whose powers are vested by Article II of the Constitution: ___",
-            options: ['Legislative (Congress)', 'Executive (President)', 'Judicial (Supreme Court + lower federal courts)', 'Administrative (federal agencies)']
+            label: "Directing the armed forces during a war: ___",
+            options: ["Legislative", "Executive", "Judicial"]
           },
           {
-            label: "The branch whose powers are vested by Article III of the Constitution: ___",
-            options: ['Legislative (Congress)', 'Executive (President)', 'Judicial (Supreme Court + lower federal courts)', 'Administrative (federal agencies)']
+            label: "Deciding whether a federal law violates the First Amendment: ___",
+            options: ["Legislative", "Executive", "Judicial"]
           }
         ],
-        correctAnswers: ['Legislative (Congress)', 'Executive (President)', 'Judicial (Supreme Court + lower federal courts)'],
-        hint1: 'The first article — Congress.',
-        hint2: 'The second article — President.',
-        hint3: 'The third article — Supreme Court and lower federal courts.',
-        explanation: 'Vesting clauses: Article I = Legislative (Congress); Article II = Executive (President); Article III = Judicial (Supreme Court + lower federal courts). The administrative state (federal agencies) is not a separate constitutional branch — agencies operate within the executive branch (and sometimes as "independent" agencies with greater insulation from presidential control).'
+        correctAnswers: ["Legislative", "Executive", "Judicial"],
+        hint1: "Article I gives the power to tax.",
+        hint2: "Article II names the commander in chief.",
+        hint3: "Article III covers cases that arise under the Constitution.",
+        explanation: "Congress makes law, the president carries it out, and the courts interpret it."
       }
     },
     {
       id: 'govsep1-content-2',
       type: 'text' as const,
       content: `
-## Anti-Tyranny Logic — Federalist 51
+## Madison's Problem
 
-| Madison's argument | Mechanism |
-|---|---|
-| Human nature is self-interested ("If men were angels, no government would be necessary") | Government must be designed for fallible humans |
-| Concentrated power tends toward tyranny | Divide power across branches AND across federal/state (federalism) |
-| Each branch must have "the necessary constitutional means and personal motives to resist encroachments" | Vesting clauses + checks + institutional self-interest |
-| "Ambition must be made to counteract ambition" | Each branch's officeholders motivated to defend their institutional prerogatives |
-| Partial separation, not pure separation | Overlapping powers create incentives for inter-branch checking |
+Writing rules on paper was not enough for James Madison. In *Federalist No. 48* he said that "parchment barriers" would not stop one branch from grabbing power. He worried most about the legislature, because it controls the money and can claim to speak for the people.
 
-## Partial Separation, Not Pure Separation
+His solution appears in ***Federalist No. 51***, a required document. He started with human nature: "If men were angels, no government would be necessary." People are not angels, so the system should use their ambition instead of hoping for their virtue. Give each branch the tools to defend itself, and officials who want to protect their own power will resist the others. In his words, "Ambition must be made to counteract ambition."
 
-| Branch | Action | Other-branch role |
-|---|---|---|
-| Legislative passes bill | Executive signs/vetoes; Judicial reviews constitutionality |
-| Executive negotiates treaty | Senate consents (2/3); Court reviews if treaty conflicts with Constitution |
-| Executive nominates judges | Senate consents (majority); judges then independent |
-| Judicial decides case | Congress can overturn statutory interpretation by passing new law; can override constitutional decision only by amendment |
+## Shared Powers
 
-> 🔑 Key idea: U.S. system is NOT a "pure" separation (where each branch acts only within its sphere); it is a system of SHARED POWERS where each branch's exercise of authority is checked by the others.
+That is why the Constitution does *not* completely separate the branches. Each one has a small share in the work of the others.
+
+- The president has a role in lawmaking, through the **veto**.
+- The Senate has a role in executive choices, through **confirmation** and treaty approval.
+- The courts have a role in both, through **judicial review**.
+
+## A Double Security
+
+Madison pointed to a second division of power, between the national government and the states. Power is first split between two levels of government, and then split again among branches at each level. He called the result "a double security" for "the rights of the people." A group that wants to abuse power would have to capture many separate institutions at once.
+
+> 🔑 Key takeaway: Separation of powers hands out the jobs. Checks and balances make the branches share just enough power to stop one another.
       `
     },
     {
       id: 'govsep1-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Foundations** 🎯`,
+      content: `**Check: Madison's reasoning**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes Madison's argument in Federalist 51?",
+            question: "Why did Madison want officials in each branch to have \"ambition\"?",
             options: [
-              "Because people are not angels, government should be structured so that ambition counteracts ambition, giving each branch the means and motive to resist the others",
-              "Because the people are virtuous, government needs few internal checks, and frequent elections alone will keep officials from abusing power",
-              "A large republic will contain so many factions that no majority can form, which makes checks between the branches unnecessary",
-              "The judiciary should be the weakest branch since it has neither force nor will, only judgment"
+              "Officials who want higher office will cooperate with the other branches to pass more laws",
+              "Officials with strong goals will be virtuous enough to make checks on power unnecessary",
+              "Officials protecting their own branch's power will resist overreach by the other branches",
+              "Officials seeking fame will move the government toward a single powerful leader"
             ],
-            correctAnswer: 0,
-            explanation: 'Federalist 51 (Madison): human nature self-interested ("If men were angels..."), concentrated power → tyranny, structure must make "ambition counteract ambition" — each branch given constitutional means (vesting + enumerated) AND personal motives (institutional self-interest) to resist encroachment. PARTIAL separation with overlapping powers (veto, advice and consent, judicial review, impeachment) creates inter-branch checking; supplemented by federalism = "double security" for people\'s rights.'
+            correctAnswer: 2,
+            explanation: "Madison did not expect officials to be angels. He designed a system in which self-interest does useful work: each branch defends its own turf, which keeps the others in their place."
           }
         ]
       }
@@ -160,14 +156,14 @@ export const govSeparationOfPowersPart1Data = {
     {
       id: 'govsep1-input-2',
       type: 'input-boxes' as const,
-      content: `**Quick recall — name the constitutional provision**`,
+      content: `**Check: name the document**`,
       exercise: {
         questions: [
           {
-            prompt: "The Federalist Paper in which Madison wrote 'Ambition must be made to counteract ambition' and 'If men were angels, no government would be necessary.'",
-            answer: 'Federalist 51',
-            acceptableAnswers: ['Federalist 51', 'Federalist No. 51', 'Federalist No 51', 'Federalist Paper 51', 'No. 51', 'no 51', 'federalist 51'],
-            hint: 'The most-cited Federalist Paper on separation of powers; published February 6, 1788.'
+            prompt: "An essay says the Constitution works because it sets one official's ambition against another's. Which Federalist Paper makes this argument? Give its number.",
+            answer: "51",
+            acceptableAnswers: ["51", "No. 51", "Federalist 51", "Federalist No. 51"],
+            hint: "It is the same paper that says government would be unnecessary \"if men were angels.\""
           }
         ]
       }
@@ -175,30 +171,30 @@ export const govSeparationOfPowersPart1Data = {
     {
       id: 'govsep1-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Anti-Tyranny Logic**`,
+      content: `**Apply it: shared powers**`,
       exercise: {
         questions: [
           {
-            question: "Why did the framers adopt PARTIAL separation of powers (with checks and balances) rather than PURE separation?",
+            question: "Which feature of the Constitution best shows *shared* powers, not complete separation?",
             options: [
-              "Parchment barriers alone could not stop the legislature from absorbing the other branches, so each branch needed a share in the others' powers to defend itself",
-              "Pure separation would have required a parliamentary system, which the framers rejected because it fuses the executive and the legislature",
-              "The framers wanted the branches to cooperate rather than compete, so they gave each branch a share of the others' powers to encourage compromise and shared governing",
-              "Pure separation was impossible because the Articles of Confederation required that any new design keep the executive inside Congress"
+              "Congress is the only branch that can write a tax law",
+              "The president can veto a bill that Congress has passed",
+              "The Supreme Court decides its cases without the president",
+              "Members of Congress may not serve in the president's Cabinet"
             ],
-            correctAnswer: 0,
-            explanation: 'Federalist 48 (Madison): pure separation "on parchment" would NOT prevent tyranny — each branch defenseless against encroachment. Legislative draws all power into its "impetuous vortex" (direct democratic legitimacy + power of purse). Partial separation + overlapping checks (veto, judicial review, advice and consent, impeachment) creates institutional self-interest defending prerogatives → "ambition counteracts ambition" (Federalist 51) → real limits.'
+            correctAnswer: 1,
+            explanation: "The veto gives the executive a role in lawmaking, which is mainly a legislative job. The other choices keep the branches apart: each describes something one branch does alone or a rule that keeps people from serving in two branches."
           },
           {
-            question: "How does federalism complement the separation of powers in the framers' anti-tyranny design?",
+            question: "A political movement wins control of the presidency and wants to silence its critics. Which situation shows Madison's \"double security\" at work?",
             options: [
-              "Power is divided between nation and states and then among separate branches, creating a double security for the rights of the people",
-              "States appoint the members of all three national branches, so federalism makes a separate system of checks among those branches unnecessary at the national level",
-              "Federalism gives each state a veto over national laws, replacing the need for checks between branches",
-              "Federalism places all three branches and their powers under state supervision, creating a single security for the rights of the states"
+              "The president's party also wins both chambers of Congress and the states adopt its plans",
+              "The president replaces the Cabinet, and the new secretaries carry out the orders faster",
+              "Voters reelect the president, and Congress votes to expand the powers of the office",
+              "Federal courts block one of its orders, and several states refuse to help carry out others"
             ],
-            correctAnswer: 0,
-            explanation: 'Federalist 51 (Madison): "double security" = HORIZONTAL separation (3 federal branches checking each other) + VERTICAL separation (federal/state checking through federalism). Mutually reinforcing — tyranny requires capture of multiple branches AND multiple levels = dramatically more difficult than unitary capture. Combined with Bill of Rights (1791) + 14th Amendment selective incorporation (1868) → multi-layered structural defense of liberty.'
+            correctAnswer: 3,
+            explanation: "The double security combines checks among the branches with the division of power between the nation and the states. Here a federal court is one barrier and the states are another. The other choices describe power coming together."
           }
         ]
       }

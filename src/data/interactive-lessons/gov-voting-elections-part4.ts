@@ -7,81 +7,53 @@ export const govVotingElectionsPart4Data = {
       content: `
 # 🗳️ Voting & Elections
 
-**Part 4 of 7 — Connections & Interactions**
+**Part 4 of 7: Connections and Interactions**
 
 ---
 
-| Section |
-|---|
-| Elections × Parties (party recruitment + nomination + platforms; party sorting + polarization make general elections more partisan) |
-| Elections × Interest groups (PACs + Super PACs + 501(c)(4)s + ratings + endorsements + GOTV) |
-| Elections × Media (free media + paid ads + debates + partisan media; podcasts and social media) |
-| Elections × Public opinion (polling + retrospective voting + economy + presidential approval + congressional approval; "It's the economy stupid") |
-| Elections × Policy (mandate claims + electoral cycles affecting policy; lame duck periods + presidential transitions + first 100 days + midterm losses) |
+In this part you will connect elections to:
 
-> 🔑 Key idea: Elections are linked to almost every other part of the political system. Parties recruit and nominate candidates, and because voters are now sorted by ideology, most partisans vote for their own party and few swing voters remain. Interest groups give through PACs, spend independently through super PACs and 501(c)(4) groups, rate candidates and mobilize members. The media decide which issues and candidates get attention (agenda-setting) and how they are presented (framing), while podcasts and social media let candidates reach voters directly. Public opinion feeds back through polling and retrospective voting: voters reward or punish the party in power for the economy, and presidential approval predicts midterm losses. Finally, elections shape policy: winners claim a mandate, unified party control (a trifecta) makes major laws easier to pass, and lame-duck periods and the first 100 days affect what gets done.
+- political parties
+- interest groups
+- the media and public opinion
+- what government does after the votes are counted
+
+> 🔑 Key idea: Elections are one of four **linkage institutions**, the channels that carry people's wishes to the government. The other three are political parties, interest groups and the media. All of them meet during a campaign.
       `
-    },
-    {
-      id: 'govvotin4-check-1',
-      type: 'multiple-choice' as const,
-      content: `**Quick check: elections and policy**`,
-      exercise: {
-        questions: [
-          {
-            question: "After winning the presidency, a candidate argues that voters endorsed the full campaign agenda. According to the overview, what is the candidate doing?",
-            options: [
-                "Engaging in retrospective voting",
-                "Using a lame-duck period",
-                "Claiming an electoral mandate",
-                "Practicing ticket-splitting"
-            ],
-            correctAnswer: 2,
-            explanation: "The overview says election winners claim MANDATES, arguing that voters endorsed their agenda. Retrospective voting is what voters do when they judge incumbents on past performance, a lame-duck period is the stretch before an outgoing official leaves office, and ticket-splitting is voting for candidates of different parties."
-          }
-        ]
-      }
     },
     {
       id: 'govvotin4-content',
       type: 'text' as const,
       content: `
-## Elections × Parties
+## Parties and Elections
 
-### Party Functions in Elections
+Parties recruit candidates, write platforms, raise money, and register and mobilize voters.
 
-POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
+Voters have become more loyal to parties over the past 50 years. One reason is **partisan sorting**: liberals have moved into the Democratic Party and conservatives into the Republican Party. In the 1960s both parties had liberal and conservative wings, so many voters were pulled in two directions. Fewer are now.
 
-| Function | Description |
-|---|---|
-| **CANDIDATE RECRUITMENT** | Parties identify + recruit candidates; party leaders work behind scenes to encourage strong candidates + discourage weak; especially important for OPEN SEATS + CHALLENGING incumbents |
-| **NOMINATIONS** | Primaries + caucuses select party nominees; modern primary system (post-1972 McGovern-Fraser reforms) gives voters more direct say than party bosses |
-| **PARTY PLATFORMS** | Adopted at NATIONAL CONVENTIONS; symbolic statements of party priorities; not binding on candidates but signal party direction |
-| **CAMPAIGN ORGANIZATION** | National + state + local committees provide infrastructure + technology + databases + voter files |
-| **VOTER MOBILIZATION** | Parties run massive GOTV operations; identify supporters; ensure they vote |
-| **FUNDRAISING** | Party committees (DNC + RNC + DCCC + DSCC + NRCC + NRSC) raise hundreds of millions |
-| **CANDIDATE TRAINING** | Parties run candidate schools + training programs for first-time candidates |
+Two results follow:
 
-### Modern Party Sorting + Polarization Effects on Elections
+- **Ticket-splitting has declined.** Fewer people vote for one party's presidential candidate and the other party's Senate candidate. Most states now choose the same party in both races.
+- **Campaigns stress mobilization.** With fewer undecided voters, it often makes sense to get your own supporters to the polls.
 
-- **PARTY SORTING** (Levendusky 2009; Mason 2018) — voters increasingly aligned ideologically with their party (liberals = Dems; conservatives = Reps); LESS CROSS-PRESSURED VOTERS
-- **STRAIGHT-TICKET VOTING** — increased dramatically; ~90%+ of partisans vote for their party in presidential elections (vs ~75% in 1960s); ticket-splitting (vote D for president + R for Senate) RARE
-- **DECLINE OF SWING VOTERS** — fewer true independents/persuadables; campaigns focus on MOBILIZATION over PERSUASION
-- **NATIONALIZATION** — local + state elections increasingly determined by NATIONAL PARTY BRAND; candidates rise/fall with presidential ticket
-- **NEGATIVE PARTISANSHIP** (Abramowitz): voters motivated more by dislike of the opposing party than by support for their own
+Some voters are driven mostly by dislike of the other side. Political scientists call this **negative partisanship**.
+
+## The Incumbency Advantage
+
+Sorting helps explain why most House seats are safe for one party. The **incumbency advantage** adds to it. Officeholders are better known, raise money more easily, and can point to the constituents they have helped. That is why voters often say they dislike Congress but reelect their own member.
       `
     },
     {
       id: 'govvotin4-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Check: sorting and safe seats**`,
       exercise: {
         questions: [
           {
-            prompt: "Theory by Levendusky (2009) + Mason (2018) that voters increasingly aligned ideologically with their party, creating fewer cross-pressured voters.",
-            answer: 'party sorting',
-            acceptableAnswers: ['party sorting', 'partisan sorting', 'Party Sorting', 'Party sorting', 'sorting', 'Sorting'],
-            hint: 'PARTY/PARTISAN SORTING (Levendusky THE PARTISAN SORT 2009; Mason UNCIVIL AGREEMENT 2018) — voters increasingly aligned ideologically with their party (liberals = Dems; conservatives = Reps); LESS CROSS-PRESSURED VOTERS; explains modern partisan polarization without requiring people to change their actual views — they just SORTED into matching parties; effect — more straight-ticket voting (~90%+ party loyalty in pres elections vs ~75% in 1960s) + fewer swing voters + nationalized politics + negative partisanship (Abramowitz).'
+            prompt: "Over 50 years, conservatives leave one party and liberals leave the other until each party is more alike inside. What is this process called? Partisan ___.",
+            answer: "sorting",
+            acceptableAnswers: ["sorting", "Sorting", "partisan sorting", "party sorting"],
+            hint: "It is like arranging cards by suit."
           }
         ]
       }
@@ -90,193 +62,133 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
       id: 'govvotin4-content-2',
       type: 'text' as const,
       content: `
-## Elections × Interest Groups
+## Interest Groups and Elections
 
-### How Interest Groups Influence Elections
+An **interest group** tries to influence policy but does not run its own candidates. During elections, groups use several tools.
 
-| Method | Description |
+| Tool | How it works |
 |---|---|
-| **PACs** (Political Action Committees) | Regulated direct contributions to candidates (\\$5,000 to candidate per election); ~7,000+ PACs registered with FEC |
-| **SUPER PACs** | Unlimited contributions to independent expenditure-only PACs (post-SpeechNow 2010); cannot coordinate with candidates; mega-donor vehicle |
-| **501(c)(4)s** | "Social welfare" organizations; can spend on politics with UNDISCLOSED donors ("dark money"); limited to <50% political spending; for example Crossroads GPS (right) and Majority Forward (left) |
-| **RATINGS + SCORECARDS** | NRA grades (A+ to F); ACU + ADA + ACLU + AFL-CIO COPE + League of Conservation Voters scores; help voters identify ideologically aligned candidates |
-| **ENDORSEMENTS** | Public statements of support; cue voters who trust group; especially impactful for low-information voters |
-| **GOTV (Get Out The Vote)** | Mobilization operations — phone banks + door-knocking + mailers + transportation to polls |
-| **ISSUE ADS** | Run by groups during campaigns; not coordinated with campaigns |
-| **CANDIDATE TRAINING** | Recruit + train candidates aligned with group's positions |
+| Endorsements and ratings | A group tells voters which candidates agree with it. Some publish letter grades |
+| PAC donations | A group gives limited amounts directly to candidates |
+| Independent spending | A super PAC spends unlimited amounts but cannot coordinate with a candidate |
+| Mobilization | Members knock on doors, make calls and drive people to the polls |
 
-### Major Interest Groups in Elections (examples)
+Resources differ, and so does influence. AARP has tens of millions of older members, who vote at high rates. A business association may have few members but a great deal of money. A **single-issue group**, such as the National Rifle Association, can have influence far beyond its size, because its members may choose a candidate on that issue alone.
 
-| Group | Sector | Activity |
-|---|---|---|
-| **NRA** | Gun rights | Long a major election spender; its spending fell in the 2020s amid internal disputes and a leadership change |
-| **AIPAC** | Israel | American Israel Public Affairs Committee; bipartisan; Super PAC United Democracy Project + AIPAC PAC |
-| **AARP** | Seniors | Lobbying focus; Medicare + Social Security |
-| **AFL-CIO + SEIU + UAW** | Labor | Dem-aligned; ground game + endorsements |
-| **CHAMBER OF COMMERCE** | Business | Bipartisan but trends Republican; tax + regulatory issues |
-| **NATIONAL FEDERATION OF INDEPENDENT BUSINESS** | Small business | Republican-leaning |
-| **SIERRA CLUB + LCV + NRDC** | Environment | Dem-aligned; climate + EPA issues |
-| **NEA + AFT** | Teachers | Dem-aligned; education + public schools |
-| **ACLU** | Civil liberties | Bipartisan; civil rights + voting rights litigation |
-| **AFP (AMERICANS FOR PROSPERITY)** | Libertarian-conservative | Koch network; its political arm endorsed Nikki Haley in the 2024 Republican primaries |
-| **HERITAGE ACTION + HERITAGE FOUNDATION** | Conservative | Think tank plus advocacy arm; produced the Project 2025 policy plan |
-| **PHARMACEUTICAL + INSURANCE** | Healthcare | PhRMA + AHIP; significant lobbying + campaign giving |
-| **OIL + GAS** | Energy | API + ExxonMobil + Chevron; Republican-aligned |
-| **TECH GIANTS** | Technology | Google + Meta + Amazon + Microsoft; X owner Elon Musk backed Trump in 2024 |
-| **EVANGELICAL** | Religious | Family Research Council + American Family Association + Concerned Women for America; Republican-aligned |
-| **PRO-CHOICE** | Reproductive | Planned Parenthood + NARAL + EMILY's List; Dem-aligned |
+Groups also face the **free rider** problem. If a union wins higher pay for every worker, some people will enjoy the raise without joining. Groups respond with benefits for members only, such as discounts or insurance.
       `
     },
     {
       id: 'govvotin4-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each INTEREST GROUP to its SECTOR/IDEOLOGICAL ALIGNMENT.**`,
+      content: `**Which tool is the group using?**`,
       exercise: {
         dropdowns: [
           {
-            label: "NEA + AFT — _______:",
-            options: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC', 'Republican-aligned; small business; tax + regulatory issues', 'Dem-aligned; teachers union; education + public schools focus', 'Republican-aligned; gun rights; grades candidates and endorses them', 'Conservative think tank and advocacy arm; produced the Project 2025 plan']
+            label: "A teachers' union offers rides to the polls on Election Day: ___",
+            options: ["Endorsements and ratings", "PAC donations", "Independent spending", "Mobilization"]
           },
           {
-            label: "HERITAGE FOUNDATION + HERITAGE ACTION — _______:",
-            options: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC', 'Republican-aligned; small business; tax + regulatory issues', 'Dem-aligned; teachers union; education + public schools focus', 'Republican-aligned; gun rights; grades candidates and endorses them', 'Conservative think tank and advocacy arm; produced the Project 2025 plan']
+            label: "A gun rights group gives every senator a grade from A to F: ___",
+            options: ["Endorsements and ratings", "PAC donations", "Independent spending", "Mobilization"]
           }
         ],
-        correctAnswers: ['Dem-aligned; teachers union; education + public schools focus', 'Conservative think tank and advocacy arm; produced the Project 2025 plan'],
-        hint1: 'NEA (National Education Association) + AFT (American Federation of Teachers) = teachers unions; combined ~5M members; Dem-aligned; powerful in education policy + state-level politics; Randi Weingarten AFT President since 2008; strong endorsements + GOTV; opposed by school choice advocates.',
-        hint2: 'The Heritage Foundation is a conservative think tank founded in 1973; Heritage Action is its advocacy arm. It led Project 2025, a policy and personnel plan for a Republican administration.'
+        correctAnswers: ["Mobilization", "Endorsements and ratings"],
+        hint1: "The goal is to raise turnout among supporters.",
+        hint2: "Voters can use it as a shortcut."
       }
     },
     {
       id: 'govvotin4-content-3',
       type: 'text' as const,
       content: `
-## Elections × Media
+## The Media and Elections
 
-### Media Functions in Elections
+The media influence elections less by telling people *what* to think than by telling them what to think *about*. This is **agenda setting**. If the news covers immigration every night, more voters will call it a top issue.
 
-| Function | Description |
-|---|---|
-| **AGENDA-SETTING** | Determines what issues voters consider important (McCombs + Shaw 1972) |
-| **FRAMING** | Shapes how voters think about issues (Tversky + Kahneman 1981) |
-| **GATEKEEPING** | Decides which candidates + issues get coverage |
-| **CANDIDATE COVERAGE** | Reports on candidate statements + actions + scandals + biographies |
-| **DEBATE HOSTING** | Commission on Presidential Debates + state/local groups |
-| **AD PLATFORMS** | Sells advertising slots (TV + cable + digital + radio) |
-| **POLLING + ANALYSIS** | News organizations conduct polls + provide analysis |
+Coverage often treats elections as a **horse race**. Reports focus on who is ahead in the polls and who is gaining, not on qualifications and policies.
 
-### Media Ecosystem Evolution
-
-- **TRADITIONAL MEDIA DECLINE** — broadcast network news (ABC + NBC + CBS) audiences shrunk dramatically since 1980s; newspapers laid off ~half of journalists since 2008
-- **CABLE NEWS**: Fox News (founded 1996; mostly Republican audience; about 2.4M primetime viewers in 2024), MSNBC (mostly Democratic audience; about 1.2M) and CNN (audience leans Democratic; about 700K), per Pew audience studies and Nielsen
-- **DIGITAL NEWS**: national outlets (NYT, Washington Post, Politico, Axios) plus openly ideological sites on the left and right
-- **PODCASTS** — Joe Rogan Experience #1 podcast; The Daily (NYT); Pod Save America (left); The Ben Shapiro Show + Megyn Kelly Show (right)
-- **PODCAST INTERVIEWS** (2024): both campaigns used long-form podcasts to reach voters who avoid traditional news; Trump appeared on shows with large young male audiences (for example The Joe Rogan Experience), and Harris appeared on Call Her Daddy and The Howard Stern Show
-- **SOCIAL MEDIA**: TikTok, Instagram, YouTube and X; Facebook less central than a decade ago; TikTok especially important for young voters
-- **AI + DEEPFAKES**: an emerging concern; an AI robocall imitating President Biden's voice urged New Hampshire Democrats to skip the January 2024 primary, and the FCC fined the consultant behind it \\$6 million
+Today's media are divided. Many people choose outlets that match their views, which can strengthen the beliefs they already hold. Candidates can also skip reporters entirely. In 2024 both campaigns put their candidates on long podcasts to reach people who rarely watch the news.
       `
     },
     {
       id: 'govvotin4-dropdown-2',
       type: 'dropdown-select' as const,
-      content: `**Match each INTEREST GROUP to its SECTOR/IDEOLOGICAL ALIGNMENT.**`,
+      content: `**Which media effect is this?**`,
       exercise: {
         dropdowns: [
           {
-            label: "AIPAC (American Israel Public Affairs Committee) — _______:",
-            options: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC', 'Republican-aligned; small business; tax + regulatory issues', 'Dem-aligned; teachers union; education + public schools focus', 'Republican-aligned; gun rights; grades candidates and endorses them', 'Conservative think tank and advocacy arm; produced the Project 2025 plan']
+            label: "A network spends an hour on poll numbers and never mentions the candidates' health plans: ___",
+            options: ["Agenda setting", "Horse race coverage"]
           }
         ],
-        correctAnswers: ['Bipartisan; pro-Israel lobby; Super PAC United Democracy Project + AIPAC PAC'],
-        hint1: 'AIPAC (American Israel Public Affairs Committee), founded in 1963, lobbies both parties for pro-Israel US policy; its PAC and affiliated super PAC (United Democracy Project) spend in races in both parties.'
+        correctAnswers: ["Horse race coverage"],
+        hint1: "The focus is on who is winning."
       }
     },
     {
       id: 'govvotin4-content-4',
       type: 'text' as const,
       content: `
-## Elections × Public Opinion
+## Public Opinion and Elections
 
-### Polling
+**Retrospective voting** connects opinion to results. Voters reward the party in power when times are good and punish it when times are bad. The 1992 Clinton campaign kept its staff focused with a sign that included the line "The economy, stupid."
 
-- **CAMPAIGNS POLL CONSTANTLY** — internal polls + tracking polls + focus groups
-- **FOCUS PRECIOUS RESOURCES** — campaigns + Super PACs spend in states + with voter groups based on polling
-- **AD MESSAGING** — tested in focus groups before deployment
-
-### Retrospective Voting (V.O. Key 1966; Fiorina 1981)
-
-- VOTERS reward/punish INCUMBENTS based on PERFORMANCE (especially ECONOMY)
-- "It's the economy, stupid" — Carville 1992 Clinton campaign
-- INFLATION + UNEMPLOYMENT + GDP + STOCK MARKET + GAS PRICES all matter
-- PRESIDENTIAL APPROVAL strongly predicts midterm losses + reelection chances
-- 2024: many voters cited inflation and immigration, and the incumbent party lost even though unemployment was low
-
-### Presidential Approval Effects
-
-- HIGH APPROVAL (60%+) → Bush 2002 GOP gained midterms; LBJ 1964 landslide
-- LOW APPROVAL (~40%) → midterm wave losses; reelection difficult
-- 2024 — Biden ~40% approval = his party lost (Carter ~37% lost 1980; Trump mid-40s lost 2020)
-- MIDTERMS: the president's approval rating is one of the best predictors of how the president's party does
-
-### Congressional Approval
-
-- HISTORICALLY LOW — 15-25% typically
-- VOTERS DISAPPROVE OF CONGRESS but usually approve of THEIR OWN REPRESENTATIVE, which helps explain 90%+ House reelection
-- Fenno's PARADOX (1978) — voters distinguish between Congress (institution) + their member (individual)
-
+**Presidential approval** matters even when the president is not on the ballot. Since World War II, the president's party has lost House seats in almost every midterm. The exceptions were 1998 and 2002, when the president was unusually popular. The pattern returned in 2026, when President Trump's party lost control of the House and the Senate.
       `
     },
     {
       id: 'govvotin4-content-policy',
       type: 'text' as const,
       content: `
-## Elections × Policy
+## After the Election
 
-### Mandate Claims
+Winners often claim a **mandate**, meaning that voters approved their whole program. The claim is strongest after a landslide. It is weak after a close race, when many people voted *against* the other side.
 
-- WINNERS often claim MANDATE for policy agenda
-- NARROW WINS (for example Kennedy 1960, Bush 2000, Trump 2024 by about 1.5 points) make mandate claims weaker
-- LANDSLIDE WINS (FDR 1932 17 pts; LBJ 1964 23 pts; Reagan 1984 18 pts) provide stronger mandates
-- ELECTORAL COLLEGE WIN with POPULAR LOSS (2000 Bush; 2016 Trump) creates legitimacy + mandate questions
+Policy also depends on who controls what:
 
-### Electoral Cycles Affect Policy
+- **Unified government:** one party holds the presidency, the House and the Senate. Major laws are more likely. Republicans used this position in 2025 to pass a large tax and spending law without Democratic votes.
+- **Divided government:** control is split. Expect more vetoes, investigations and gridlock.
 
-- **FIRST 100 DAYS** — presidents push popular initiatives during honeymoon (FDR 1933; LBJ 1965; Obama 2009; Trump 2017+2025; Biden 2021)
-- **MIDTERM LOSSES** — typically 25-30 House seats for president's party; limit ambitious agenda
-- **PRE-ELECTION CONGRESSIONAL TIMING** — delay controversial policies (vote on tough issues just after midterms)
-- **LAME DUCK PERIODS** — after election but before transition; can act on controversial policies (Trump 2020-21; Biden 2024-25)
-- **PRESIDENTIAL TRANSITIONS** — old administration finishes business; new administration prepares (~75 days)
-
-### Trifecta Government
-
-- **TRIFECTA** = same party controls White House + House + Senate
-- **EFFECT** — much easier to pass major legislation
-- **RECENT TRIFECTAS**: Bush 43 (2003-07), Obama (2009-11), Trump (2017-19), Biden (2021-23), Trump (2025-27 Congress)
-- **2025-27 REPUBLICAN TRIFECTA**: a narrow House majority; used budget reconciliation, which cannot be filibustered, to pass a major tax-and-spending law in July 2025
-
-### Congressional Member Voting
-
-- **NATIONALIZATION**: members of Congress vote with their party on about 90% or more of party-line votes (vs about 70% in the 1960s)
-- **SAFE DISTRICTS** — gerrymandering creates few competitive districts; primary challenges from a party's ideological wing are a bigger threat than general elections
-- **REPRESENTATION MODELS** (delegate vs trustee vs politico) still apply, but party loyalty now drives most roll-call votes
+An official who has lost or cannot run again is a **lame duck** and has less influence, because others are already planning for the next person.
       `
+    },
+    {
+      id: 'govvotin4-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Check: a claim of victory**`,
+      exercise: {
+        questions: [
+          {
+            question: "A president wins with 49 percent of the vote and says that Americans have approved every item in his plan. What is he claiming, and why is the claim weak?",
+            options: [
+              "A realignment, but one election does not prove that change will last",
+              "A mandate, but a narrow win does not show support for every policy",
+              "An endorsement, but only interest groups may endorse a candidate",
+              "A filibuster, but only senators can use one to block a bill"
+            ],
+            correctAnswer: 1,
+            explanation: "Claiming that voters approved an agenda is claiming a mandate. More than half of voters chose someone else here, and some of his supporters may have cared about only one issue or disliked his opponent."
+          }
+        ]
+      }
     },
     {
       id: 'govvotin4-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Check: midterm patterns**`,
       exercise: {
         questions: [
           {
-            question: "Which CARVILLE PHRASE captures RETROSPECTIVE VOTING — that VOTERS reward/punish INCUMBENTS based on ECONOMIC PERFORMANCE?",
+            question: "The president's party loses 30 House seats in a midterm election. Which explanation fits the usual pattern?",
             options: [
-              "'It's the economy, stupid,' from Clinton's 1992 campaign",
-              "'Yes, we can,' from Obama's 2008 presidential primary campaign",
-              "'Read my lips: no new taxes,' from Bush's 1988 convention speech",
-              "'It's morning again in America,' from Reagan's 1984 economic recovery ad",
+              "Voters may not vote for the president's party in a midterm election",
+              "Midterms attract more voters than presidential elections always do",
+              "Voters treat the midterm as a judgment on the sitting president",
+              "The Constitution reduces the president's party in each midterm"
             ],
-            correctAnswer: 0,
-            explanation: "James Carville, strategist for Bill Clinton's 1992 campaign, made \"It's the economy, stupid\" the campaign's core message, capturing retrospective voting: voters judge the party in power by recent performance, especially the economy, as they did against Carter in 1980 and Bush in 1992. \"Yes, we can\" was an Obama slogan of hope, not a judgment on an incumbent's record. \"Read my lips: no new taxes\" was a Bush promise about the future. \"Morning again in America\" was a Reagan ad, not a Carville phrase."
+            correctAnswer: 2,
+            explanation: "Midterms often act as a referendum on the president, which is a form of retrospective voting. Unhappy voters are more motivated to turn out. Turnout is lower in midterms, and no rule takes away seats."
           }
         ]
       }
@@ -284,20 +196,20 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
     {
       id: 'govvotin4-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Check: key terms**`,
       exercise: {
         questions: [
           {
-            prompt: "Term for SAME PARTY CONTROLLING WHITE HOUSE + HOUSE + SENATE simultaneously, enabling much easier major legislation passage.",
-            answer: 'trifecta',
-            acceptableAnswers: ['trifecta', 'Trifecta', 'TRIFECTA', 'government trifecta', 'party trifecta', 'unified government', 'Unified government', 'unified'],
-            hint: 'One party holds the White House, House and Senate at once. Recent examples: Obama 2009-11 (Affordable Care Act), Trump 2017-19 (2017 tax law), Biden 2021-23 (Inflation Reduction Act), Trump in the 2025-27 Congress.',
+            prompt: "One party wins the presidency, the House and the Senate. What is this situation called? ___ government.",
+            answer: "unified",
+            acceptableAnswers: ["unified", "Unified", "unified government"],
+            hint: "It is the opposite of divided government."
           },
           {
-            prompt: "Term for the benefits current officeholders possess over challengers — name recognition, casework, fundraising and media access (EK 5.9.A.1).",
-            answer: 'incumbency advantage',
-            acceptableAnswers: ['incumbency advantage', 'Incumbency advantage', 'incumbency', 'incumbent advantage', 'incumbency advantage phenomenon'],
-            hint: 'It helps explain why voters dislike Congress yet reelect their own representative more than 90% of the time.'
+            prompt: "A voter says Congress is terrible but reelects her own representative, who once helped her mother get veterans' benefits. Name the effect: the ___ advantage.",
+            answer: "incumbency",
+            acceptableAnswers: ["incumbency", "Incumbency", "incumbent", "incumbency advantage"],
+            hint: "It belongs to the person already in office."
           }
         ]
       }
@@ -306,25 +218,25 @@ POLITICAL PARTIES perform CRITICAL FUNCTIONS in American elections:
       id: 'govvotin4-content-5',
       type: 'text' as const,
       content: `
-> 🔑 Key takeaway: Elections are the hub that connects parties, groups, media, opinion and policy. Party sorting has made general elections more predictable and nationalized: about 90% or more of partisans back their party's presidential nominee, and members of Congress usually vote with their party. Interest groups and the media shape what voters hear, though money and coverage tend to work at the margins rather than decide most races. Retrospective voting means the economy and presidential approval heavily influence results, especially in midterms, when the president's party usually loses House seats. Mandate claims are strongest after landslides and weakest after narrow wins. Unified government speeds up lawmaking and divided government slows it, so each election sets the limits of what the winners can actually do.
+> 🔑 Key takeaway: Parties organize, groups mobilize, the media set the agenda, and voters judge the party in power. Elections then decide whether government will be unified or divided.
       `
     },
     {
       id: 'govvotin4-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**Apply it: connect two linkage institutions**`,
       exercise: {
         questions: [
           {
-            question: "An AP FRQ asks students to EXPLAIN how MEDIA + INTEREST GROUPS interact with ELECTIONS in MODERN AMERICAN POLITICS. Which response BEST DEMONSTRATES the COMPLEXITIES of these connections?",
+            question: "Which answer best explains how the media and interest groups *interact* during an election?",
             options: [
-              "It explains how agenda-setting and framing shape races, how super PACs and endorsements fund and mobilize, and how fragmented media and groups reinforce polarization.",
-              "It argues media coverage has no effect on voters, and interest groups influence elections only by lobbying Congress after the votes are counted.",
-              "It lists major networks and interest groups by name, describes their founding dates and budgets, and never links them to how campaigns or voters behave at election time.",
-              "It explains that interest groups control all media outlets directly, so agenda-setting and framing come only from lobbyists, and voters follow their orders.",
+              "A group has a large membership, and news programs have large audiences that include many of those members",
+              "A group donates money to a candidate, and the candidate uses the money to pay campaign workers",
+              "A group runs ads about crime, news programs cover the ads, and voters start to rank crime as a top issue",
+              "News programs report on the polls every day, and voters learn which candidate is leading in their state"
             ],
-            correctAnswer: 0,
-            explanation: "The best response connects specific mechanisms to elections. Media coverage sets the agenda and frames candidates; partisan outlets, podcasts and social media let voters choose news that fits their views, which reinforces polarization. Interest groups give through PACs, spend unlimited sums through super PACs and undisclosed 501(c)(4) groups, endorse and rate candidates, and run get-out-the-vote drives. The other options deny that coverage affects voters, list names without explaining effects, or claim interest groups control the media, none of which the evidence supports."
+            correctAnswer: 2,
+            explanation: "A good answer shows one institution affecting the other. Here the group's ads shape coverage, and coverage sets the agenda. The other answers describe a single institution or list two facts that are not connected."
           }
         ]
       }

@@ -7,86 +7,63 @@ export const govSeparationOfPowersPart3Data = {
       content: `
 # ⚖️ Separation of Powers
 
-**Part 3 of 7 — Patterns & Examples: Landmark Conflicts**
+**Part 3 of 7: Patterns and Examples**
 
 ---
 
-| Section |
-|---|
-| Major inter-branch conflicts in U.S. history |
-| Required AP Gov SCOTUS cases |
-| Landmark "constitutional moments" |
-| Patterns of branch supremacy over time |
+In this part you will learn:
 
-> 🔑 Key idea: Inter-branch conflicts are not exceptional: they are the NORMAL operation of separation of powers. Studying landmark conflicts reveals patterns of when and how each branch dominates.
+- what famous conflicts between the branches teach
+- how impeachment works in practice
+- why dividing power gives citizens many ways to influence policy
+
+> 🔑 Key idea: Conflict between the branches is not a sign that the system has broken. It is how the system was designed to work.
       `
     },
     {
       id: 'govsep3-content',
       type: 'text' as const,
       content: `
-## Major Inter-Branch Conflicts
+## Five Conflicts and What They Show
 
-| Era | Conflict | Resolution |
-|---|---|---|
-| 1803 | Marbury v. Madison | Court establishes judicial review; refuses to issue writ |
-| 1832 | Worcester v. Georgia | Andrew Jackson reportedly: "John Marshall has made his decision; now let him enforce it"; federal Court ignored |
-| 1865-69 | Reconstruction Congress vs. Andrew Johnson | Tenure of Office Act 1867; Johnson impeached 1868 (acquitted by 1 vote) |
-| 1936-37 | New Deal vs. Court | "Switch in time" 1937; FDR Court-packing plan failed |
-| 1952 | Truman steel seizure | Youngstown Sheet & Tube Co. v. Sawyer — President's seizure unconstitutional |
-| 1973-74 | Watergate | United States v. Nixon — executive privilege not absolute; Nixon resigns 1974 |
-| 1987 | Bork nomination | Senate rejects Robert Bork for the Supreme Court, 42-58 — confirmation as a check (CED illustrative) |
-| 1995-96 | Government shutdown | Clinton vs. Gingrich Congress over budget |
-| 1998-99 | Clinton impeachment | House impeaches; Senate acquits (CED illustrative) |
-| 2018-19 | Mueller investigation | Special counsel investigation of Russian interference |
-| 2019 + 2021 | Trump impeachments | Both acquitted by Senate |
+**1. Jackson and the Cherokee (1832).** In *Worcester v. Georgia*, the Supreme Court ruled that Georgia's laws had no force on Cherokee land. Georgia ignored the ruling, and President Andrew Jackson did nothing to make it obey. A famous line is often attributed to Jackson: "John Marshall has made his decision; now let him enforce it." Historians doubt that he said it, but it captures the point. *Lesson: courts depend on others to carry out their rulings.*
 
-## Required AP Gov SCOTUS Cases on Separation of Powers
+**2. FDR and the Court (1937).** The Supreme Court struck down several New Deal laws. President Roosevelt asked Congress to let him add up to six justices. Congress refused. Meanwhile the Court began upholding New Deal laws. *Lesson: pressure can influence the Court, but Congress can also protect it.*
 
-| Case | Year | Branch action | Holding |
-|---|---|---|---|
-| ***Marbury v. Madison*** | 1803 | Judicial → Executive (Madison) | Court establishes judicial review; can declare federal acts unconstitutional |
+**3. Truman and the steel mills (1952).** To prevent a strike during the Korean War, President Truman seized the nation's steel mills. The Court ruled that he had no authority to do so, because neither the Constitution nor Congress had given it to him. *Lesson: even in wartime, a president needs a legal source of power.*
 
-## Other Cases on Inter-Branch and Federal-State Power
+**4. Nixon and the tapes (1974).** President Nixon claimed that **executive privilege** let him keep White House recordings secret. The Court unanimously ordered him to hand them over to the Watergate prosecutor. *Lesson: the president is not above the law.*
 
-*McCulloch* and *Baker* are also required cases; *United States v. Nixon* is a CED illustrative example; the rest are context, and the exam supplies the facts if it uses them.
-
-| Case | Year | Branch action | Holding |
-|---|---|---|---|
-| *McCulloch v. Maryland* (REQUIRED) | 1819 | Judicial → Federalism | Implied federal powers; Necessary and Proper |
-| *Youngstown Sheet & Tube Co. v. Sawyer* | 1952 | Judicial → Executive | Truman steel seizure unconstitutional — no law authorized it |
-| *Cooper v. Aaron* | 1958 | Judicial → State | Court establishes judicial supremacy over constitutional interpretation |
-| *Baker v. Carr* (REQUIRED) | 1962 | Judicial → State | "One person, one vote" — judicial review of legislative apportionment |
-| *United States v. Nixon* | 1974 | Judicial → Executive | Executive privilege not absolute; Nixon must turn over tapes |
+**5. The Senate and Robert Bork (1987).** President Reagan nominated Bork to the Supreme Court. After televised hearings about his views, the Senate rejected him, 42 to 58. *Lesson: "advice and consent" is a real check.*
       `
     },
     {
       id: 'govsep3-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Landmark Cases** 🎯`,
+      content: `**Check: what each conflict shows**`,
       exercise: {
         questions: [
           {
-            question: "In 1952 the Supreme Court ruled that President Truman could not seize the nation's steel mills during the Korean War, because neither the Constitution nor any law passed by Congress authorized the seizure. Which principle does this ruling best illustrate?",
+            question: "During a war, a president takes control of all the nation's railroads to keep workers from striking. Congress has passed no law allowing it. Which earlier conflict gives the best precedent for challenging him?",
             options: [
-              "Separation of powers confines the President to the authority actually granted to the office, even during a wartime emergency",
-              "Federalism reserves the regulation of private industry to the states during wartime",
-              "Judicial restraint requires courts to defer to the President on wartime decisions",
-              "The commander-in-chief power gives the President unlimited authority over the economy in war"
+              "The 1974 tapes ruling, because that case was also about keeping secrets",
+              "The 1952 steel mills ruling, because that seizure also had no law behind it",
+              "The 1832 Cherokee ruling, because that case was also about state power",
+              "The 1937 court-packing plan, because that plan also took place in wartime"
             ],
-            correctAnswer: 0,
-            explanation: 'SEPARATION OF POWERS (EK 1.6.A.1): each branch has specific, separate powers, and the President\'s power comes from the Constitution or from laws passed by Congress. Because Congress had not authorized the seizure (it had even declined to grant that power), the Court held the President lacked authority — a judicial check on the executive. Industry regulation is not reserved to the states in this situation, the Court did not defer, and the commander-in-chief power is not unlimited.'
+            correctAnswer: 1,
+            explanation: "Truman argued that a wartime strike justified seizing the mills, and the Court said he needed authority from the Constitution or from Congress. The other conflicts involved different questions, and the 1937 plan came before the war."
           },
           {
-            question: "In United States v. Nixon (1974), the Supreme Court unanimously ordered President Nixon to turn over subpoenaed White House tapes, rejecting his claim that executive privilege is absolute. Which principle does this ruling best illustrate?",
+            question: "Georgia ignored the Supreme Court in 1832, and the president did not step in. Which limit on the judicial branch does this show?",
             options: [
-              "Checks and balances allow legal action against officials who abuse power",
-              "Federalism lets state courts overrule federal officials who withhold evidence in criminal trials",
-              "Popular sovereignty requires the President to release every record whenever voters ask for it",
-              "Judicial restraint requires courts to accept the President's own view of his constitutional powers"
+              "Courts may hear only the cases that Congress or the president refers to them",
+              "Courts may review laws passed by Congress but not by a state",
+              "Courts rely on the executive branch and others to enforce their rulings",
+              "Courts must ask the president before they announce a ruling"
             ],
-            correctAnswer: 0,
-            explanation: 'EK 1.6.B.2: checks and balances and separation of powers allow LEGAL ACTIONS to be taken against public officials deemed to have abused their power. United States v. Nixon (a CED illustrative example) required the President to comply with a judicial subpoena; Nixon released the tapes and resigned in August 1974 as the House moved toward impeachment. State courts do not overrule federal officials, voters cannot demand all records, and the Court rejected — not accepted — the President\'s view.'
+            correctAnswer: 2,
+            explanation: "Courts have neither an army nor a budget of their own, so a ruling works only if other officials carry it out. Courts can review state laws, and they do not need permission from Congress or the president to rule."
           }
         ]
       }
@@ -94,20 +71,20 @@ export const govSeparationOfPowersPart3Data = {
     {
       id: 'govsep3-input',
       type: 'input-boxes' as const,
-      content: `**Quick recall — cases and checks**`,
+      content: `**Check: key terms**`,
       exercise: {
         questions: [
           {
-            prompt: "The 1803 case establishing judicial review of federal statutes.",
-            answer: 'Marbury v. Madison',
-            acceptableAnswers: ['Marbury v. Madison', 'Marbury v Madison', 'Marbury vs. Madison', 'marbury v madison', 'Marbury'],
-            hint: 'Chief Justice John Marshall opinion involving William Marbury\'s undelivered judicial commission.'
+            prompt: "A president says some conversations with advisers may be kept from courts and Congress. Name this claim: executive ___.",
+            answer: "privilege",
+            acceptableAnswers: ["privilege", "executive privilege"],
+            hint: "The Court said in 1974 that it is not absolute."
           },
           {
-            prompt: "The House's power to formally charge an official with abuse of power or misconduct, the first step toward removal: ___.",
-            answer: 'impeachment',
-            acceptableAnswers: ['impeachment', 'Impeachment', 'impeach'],
-            hint: 'EK 1.6.B.2 — the Senate then holds the trial.'
+            prompt: "The Senate must give \"Advice and ___\" before a nominee can take office.",
+            answer: "Consent",
+            acceptableAnswers: ["Consent", "consent", "advice and consent"],
+            hint: "It means approval."
           }
         ]
       }
@@ -115,72 +92,68 @@ export const govSeparationOfPowersPart3Data = {
     {
       id: 'govsep3-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each example to the check it illustrates.**`,
+      content: `**Which check does each example show?**`,
       exercise: {
         dropdowns: [
           {
-            label: "The Supreme Court declares part of an act of Congress unconstitutional (Marbury v. Madison, 1803): ___",
-            options: ['Judicial review', 'Impeachment', 'Senate confirmation', 'Presidential veto']
+            label: "A court blocks a president from taking over private businesses: ___",
+            options: ["Judicial review", "Senate confirmation", "Power of the purse", "Veto"]
           },
           {
-            label: "The House formally charges President Andrew Johnson (1868) and President Bill Clinton (1998) with misconduct: ___",
-            options: ['Judicial review', 'Impeachment', 'Senate confirmation', 'Presidential veto']
+            label: "Senators question a nominee and then vote no: ___",
+            options: ["Judicial review", "Senate confirmation", "Power of the purse", "Veto"]
           },
           {
-            label: "The Senate votes 42-58 against Robert Bork's 1987 Supreme Court nomination: ___",
-            options: ['Judicial review', 'Impeachment', 'Senate confirmation', 'Presidential veto']
+            label: "Congress refuses to fund a new immigration program: ___",
+            options: ["Judicial review", "Senate confirmation", "Power of the purse", "Veto"]
           }
         ],
-        correctAnswers: ['Judicial review', 'Impeachment', 'Senate confirmation'],
-        hint1: 'Marbury v. Madison (1803) — the judiciary checks Congress.',
-        hint2: 'EK 1.6.B.2 — the House charges, the Senate tries.',
-        hint3: 'EK 2.5.A.1 — the Senate checks the appointment power; Bork is a CED illustrative failed appointment.',
-        explanation: 'Each example is a different check (EK 1.6.A.1, 1.6.B.2, 2.5.A.1): judicial review (Marbury) lets courts strike laws; impeachment (Johnson, Clinton — CED illustrative examples) lets Congress charge and try officials; Senate confirmation lets the Senate reject nominees (Bork). A presidential veto is the President\'s check on Congress.'
+        correctAnswers: ["Judicial review", "Senate confirmation", "Power of the purse"],
+        hint1: "A court is deciding whether an action fits the Constitution.",
+        hint2: "This is what happened to Robert Bork.",
+        hint3: "No money means no program.",
+        explanation: "Courts review actions, the Senate confirms nominees, and Congress controls spending."
       }
     },
     {
       id: 'govsep3-content-2',
       type: 'text' as const,
       content: `
-## Landmark "Constitutional Moments"
+## Impeachment and Removal
 
-| Constitutional moment | Year(s) | Significance |
-|---|---|---|
-| **Federalist Era** | 1789-1800 | Establishment of federal government; Bill of Rights; Marbury foundation |
-| **Reconstruction** | 1865-77 | 13th, 14th, 15th Amendments; Andrew Johnson impeachment; federal authority over states |
-| **Progressive Era** | 1890s-1920s | 16th, 17th, 18th, 19th Amendments; growth of federal regulation |
-| **New Deal Constitutional Revolution** | 1933-37 | Massive expansion of federal commerce + spending power; cooperative federalism |
-| **Civil Rights Era** | 1954-65 | Brown v. Board, CRA, VRA; federal supremacy over state segregation |
-| **Watergate Era** | 1973-74 | Limits on executive power; restoration of congressional authority |
-| **Modern Federalism Revival** | 1995-present | Lopez (required), Morrison, NFIB |
+Impeachment is the Constitution's answer to an official who abuses power. It has two steps:
 
-## Patterns of Branch Supremacy
+1. **The House impeaches.** A majority vote formally charges the official, much like an indictment.
+2. **The Senate holds a trial.** It takes two-thirds to convict and remove.
 
-| Era | Dominant branch | Why |
-|---|---|---|
-| 1789-1800 | Legislative (Federalist Era) | Constitutional novelty; presidential restraint |
-| 1801-29 | Judicial (Marshall Court) | Marbury 1803, McCulloch 1819, Gibbons 1824 |
-| 1829-50 | Executive (Jackson era) | Strong populist presidency; veto used aggressively |
-| 1865-77 | Legislative (Radical Reconstruction) | Civil War aftermath; Andrew Johnson impeachment |
-| 1877-1933 | Mixed | Gilded Age + Progressive Era; Court limits federal regulation |
-| 1933-69 | Executive (New Deal/Cold War/Great Society) | Crisis-driven expansion; "Imperial Presidency" (Schlesinger 1973) |
-| 1973-2000 | Mixed/Legislative resurgence | Watergate; War Powers Resolution 1973; Budget Act 1974 |
-| 2001-present | Executive resurgence | Post-9/11 expansion; unitary-executive theory; gridlocked Congress |
+Three presidents have been impeached: Andrew Johnson (1868), Bill Clinton (1998) and Donald Trump (2019 and 2021). All were acquitted by the Senate. Johnson survived by a single vote. Richard Nixon was never impeached. He resigned in 1974 after a House committee approved charges against him.
 
-> 🔑 Key takeaway: The framers designed checks and balances to PREVENT permanent dominance by any one branch: but historical patterns show that crisis (Civil War, New Deal, 9/11) typically tilts power toward the executive. Restoration of inter-branch balance has historically required either constitutional amendment (post-Civil War) or major scandal (Watergate).
+The high bar for conviction is deliberate. A simple majority could remove a president just for belonging to the other party.
+
+## Who Gains Power, and When?
+
+Look at the long run and a pattern appears. **Crises move power toward the president:** the Civil War, the Great Depression, World War II and the attacks of September 11, 2001. **Scandals and unpopular wars move some of it back:** after Vietnam and Watergate, Congress passed the War Powers Resolution (1973) and the Budget and Impoundment Control Act (1974).
+
+## Multiple Access Points
+
+Dividing power has another effect that the exam asks about often. It gives people many places to influence policy, called **multiple access points**. Imagine an environmental group that loses a vote in Congress. It can still ask an agency for a stronger rule, sue in federal court, or work with state governments.
+
+The same feature makes change slow. Opponents have many places to block a policy too.
+
+> 🔑 Key takeaway: Use conflicts as evidence. Name the check, say which branch used it, and explain the result.
       `
     },
     {
       id: 'govsep3-input-2',
       type: 'input-boxes' as const,
-      content: `**Quick recall — cases and checks**`,
+      content: `**Check: the first step**`,
       exercise: {
         questions: [
           {
-            prompt: "The Federalist paper in which Madison explains how separation of powers and checks and balances control abuses by majorities: Federalist No. ___.",
-            answer: '51',
-            acceptableAnswers: ['51', 'No. 51', 'Federalist 51', 'Federalist No. 51'],
-            hint: '"Ambition must be made to counteract ambition."'
+            prompt: "The House votes 220 to 210 to charge a federal judge with taking bribes. The judge has not been removed, but he has been ___.",
+            answer: "impeached",
+            acceptableAnswers: ["impeached", "Impeached", "impeach"],
+            hint: "This is the first of two steps. A Senate trial comes next."
           }
         ]
       }
@@ -188,30 +161,30 @@ export const govSeparationOfPowersPart3Data = {
     {
       id: 'govsep3-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Patterns of Branch Power**`,
+      content: `**Apply it: patterns of power**`,
       exercise: {
         questions: [
           {
-            question: "Why did the post-1933 era produce extended periods of executive dominance over the legislative branch?",
+            question: "A teachers' group cannot get Congress to pass an education bill. It then persuades the Department of Education to change a rule and files a lawsuit against a related state policy. What does this show?",
             options: [
-              "The Depression, World War II, and the Cold War demanded fast national action, so Congress delegated broad authority to the President and agencies",
-              "The New Deal, World War II, and the Korean War weakened the courts, so Congress gave the President lasting power to appoint federal judges without any Senate approval",
-              "A constitutional amendment adopted in 1933 moved most lawmaking power from Congress to the President",
-              "Voters stopped electing members of Congress directly after 1933, which reduced the legislature's legitimacy"
+              "Divided power lets interest groups vote inside each branch of government",
+              "Divided power creates several access points where groups can influence policy",
+              "Divided power keeps interest groups from influencing any branch but Congress",
+              "Divided power requires every branch to approve a policy before it takes effect"
             ],
-            correctAnswer: 0,
-            explanation: 'Post-1933 executive dominance factors: (1) Great Depression + New Deal required rapid administrative response → broad delegations to agencies (NIRA, Securities Act, NLRA, Social Security 1933-35); (2) WWII + Cold War 1939-1991 required centralized fast foreign-policy/military → expanded commander-in-chief → "Imperial Presidency" (Schlesinger 1973); (3) administrative state ~2M civilian employees by 1980 vs ~600K in 1933, all in exec; (4) congressional polarization + gridlock (esp post-1995) → executive orders, agreements, rules attractive; (5) 1960s-70s mass TV → presidential communication advantage.'
+            correctAnswer: 1,
+            explanation: "The group lost in one place and moved to others: an agency and the courts. Groups have influence, not votes. And policies do not need approval from every branch."
           },
           {
-            question: "How does the Watergate-era restoration of legislative authority illustrate the framers' design?",
+            question: "Which development would most likely shift power from the president *back* to Congress?",
             options: [
-              "When Nixon abused power, the Court forced release of the tapes, the House moved to impeach, and Congress then passed reforms to rein in the presidency",
-              "When Nixon abused power, the Court refused to intervene, the Senate convicted and removed him, and Congress then expanded presidential power to restore stability",
-              "Watergate shows the design failing, since no branch acted until voters removed Nixon at the next election",
-              "When Nixon abused power, the states, the press, and the parties forced him out, with no role for Congress or the courts"
+              "A foreign enemy launches a surprise attack on the United States",
+              "A banking collapse leaves millions of people without jobs",
+              "A scandal reveals that the president secretly broke the law",
+              "A pandemic requires quick decisions about public health"
             ],
-            correctAnswer: 0,
-            explanation: 'Watergate (1972-74) shows separation-of-powers functioning as intended: executive overreach (Nixon DNC cover-up) → JUDICIAL check (US v. Nixon 1974, 8-0 ordered tapes) + LEGISLATIVE check (House Judiciary articles July 1974). Nixon resigned Aug 9, 1974 (only U.S. president to resign). Congress enacted: War Powers Resolution 1973, Budget Act 1974, FECA amendments 1974, FISA 1978, Ethics in Government Act 1978 → substantial inter-branch balance restoration.'
+            correctAnswer: 2,
+            explanation: "Crises that need quick action tend to strengthen the president, as in 1861, 1933 and 2001. Scandals have the opposite effect. Watergate led Congress to pass laws limiting presidential power."
           }
         ]
       }

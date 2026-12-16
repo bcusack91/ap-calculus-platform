@@ -7,73 +7,61 @@ export const govSeparationOfPowersPart7Data = {
       content: `
 # ⚖️ Separation of Powers
 
-**Part 7 of 7 — AP Review**
+**Part 7 of 7: AP Review**
 
 ---
 
-| Section |
-|---|
-| High-yield dates 1787-2022 |
-| Required AP Gov SCOTUS cases on separation of powers |
-| Sprint terms |
-| AP free-response strategy |
+In this part you will review:
 
-> 🔑 Key idea: Separation of powers gives each branch its own job, and checks and balances give each branch ways to limit the others. This review connects Federalist No. 51 ("ambition must be made to counteract ambition"), Federalist No. 70 and No. 78 on the executive and judiciary, *Marbury v. Madison*, impeachment and removal, and the multiple access points the design creates.
+- the checks, in one table
+- the documents and the case that matter most
+- how to answer a free-response question about branches in conflict
+
+> 🔑 Key idea: Every question on this topic comes down to one sentence: *This branch used this power to limit that branch.* Practice filling in the blanks.
       `
     },
     {
       id: 'govsep7-content',
       type: 'text' as const,
       content: `
-## High-Yield Dates 1787-2022
+## The Checks in One Table
 
-| Year | Event | Separation-of-powers significance |
-|---|---|---|
-| 1787 | Constitutional Convention | Three-branch design adopted |
-| 1788 | Federalist Papers (No. 10, 47, 48, 51, 70, 78) | Theoretical foundation |
-| 1789 | Constitution effective + Judiciary Act 1789 | Federal courts established |
-| 1791 | Bill of Rights | Restrains federal action |
-| 1798 | Alien and Sedition Acts | Federalist crackdown on Republican press |
-| 1803 | *Marbury v. Madison* | Judicial review established |
-| 1819 | *McCulloch v. Maryland* | Implied federal powers |
-| 1832 | Worcester v. Georgia | Jackson reportedly defied Court ruling |
-| 1867 | Tenure of Office Act | Congress restricts presidential removal |
-| 1868 | Andrew Johnson impeachment | Acquitted by 1 vote (Senate) |
-| 1937 | Court-packing plan + "switch in time" | New Deal constitutional revolution |
-| 1951 | 22nd Amendment | Two-term limit — concern about expanding presidential power (EK 2.6.A.2) |
-| 1952 | *Youngstown Sheet & Tube Co. v. Sawyer* | Truman steel seizure unconstitutional — no law authorized it |
-| 1958 | *Cooper v. Aaron* | Judicial supremacy over constitutional interpretation |
-| 1962 | *Baker v. Carr* | One person, one vote — judicial review of apportionment |
-| 1973 | War Powers Resolution | Watergate-era restoration |
-| 1974 | *United States v. Nixon* + Budget Act + FECA | Executive privilege not absolute; Nixon resigns |
-| 1978 | FISA + Ethics in Government Act | Watergate-era reform |
-| 1987 | Senate rejects Robert Bork | Confirmation as a check (CED illustrative) |
-| 1993 | Religious Freedom Restoration Act | Congress modifies the impact of a Court ruling (CED illustrative) |
-| 1998-99 | Clinton impeachment | House impeaches; Senate acquits (CED illustrative) |
-| 2001 | AUMF + PATRIOT Act | Post-9/11 executive expansion |
-| 2010 | *Citizens United v. FEC* | Corporate political spending = speech |
-| 2012 | *NFIB v. Sebelius* | ACA mandate as tax; Medicaid expansion coercive |
-| 2014-16 | Obama immigration executive actions (DAPA) | House defunding vote + court injunction (CED illustrative) |
-| 2022 | *Dobbs v. Jackson Women's Health* | Abortion returned to legislatures; appointments reshape precedent (EK 2.9.A.2) |
-
-## Required AP Gov SCOTUS Cases on Separation of Powers
-
-| Case | Year | Holding | Branch direction |
+| Branch | Can check Congress by... | Can check the president by... | Can check the courts by... |
 |---|---|---|---|
-| ***Marbury v. Madison*** | 1803 | Establishes judicial review of federal acts | Judicial ↑ |
+| **Congress** | | overriding vetoes, controlling money, rejecting nominees and treaties, investigating, impeaching | rejecting or impeaching judges, passing new laws, proposing amendments |
+| **President** | vetoing bills, or using a pocket veto | | nominating judges, granting pardons, delaying enforcement |
+| **Courts** | striking down laws | striking down executive actions | |
+
+## Details Students Mix Up
+
+- **Simple majority:** impeaching in the House, and confirming nominees in the Senate.
+- **Two-thirds:** overriding a veto (both chambers), convicting an impeached official (Senate), and approving a treaty (Senate).
+- **Three-fourths of the states:** ratifying an amendment.
+- **No signature for 10 days (Sundays excepted):** the bill becomes law if Congress is in session. It dies by pocket veto if Congress has adjourned.
+
+## Evidence Worth Remembering
+
+- 1803: *Marbury v. Madison* establishes judicial review.
+- 1868, 1998, 2019 and 2021: the House impeaches a president. The Senate never convicts.
+- 1937: Congress rejects Roosevelt's plan to add justices.
+- 1952: the Court ends the steel mill seizure.
+- 1973: Congress passes the War Powers Resolution.
+- 1974: *United States v. Nixon* limits executive privilege.
+- 1987: the Senate rejects Robert Bork.
+- 1993: Congress passes the Religious Freedom Restoration Act in response to a Court ruling.
       `
     },
     {
       id: 'govsep7-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Check: the numbers**`,
       exercise: {
         questions: [
           {
-            prompt: "Year of *United States v. Nixon* — Court orders Nixon to turn over Oval Office tapes; Nixon resigns 16 days later.",
-            answer: '1974',
-            acceptableAnswers: ['1974'],
-            hint: 'Same year as Budget Act and Federal Election Campaign Act amendments; Nixon resigned August 9, 1974.'
+            prompt: "All 100 senators vote on a treaty, and 60 vote yes. How many *more* yes votes did the treaty need?",
+            answer: "7",
+            acceptableAnswers: ["7", "seven", "7 votes"],
+            hint: "Approval takes two-thirds, which is 67 of 100."
           }
         ]
       }
@@ -82,64 +70,42 @@ export const govSeparationOfPowersPart7Data = {
       id: 'govsep7-content-2',
       type: 'text' as const,
       content: `
-## Other Cases (Not Required Unless Marked)
+## Required Documents, One Idea Each
 
-If the exam uses a non-required case, it supplies the facts and holding.
+- **Federalist No. 10** (Madison): a large republic, with many competing groups, keeps a majority faction from taking over.
+- **Federalist No. 51** (Madison): separated branches with checks control abuse of power, and federalism adds "a double security."
+- **Federalist No. 70** (Hamilton): good government needs a single, energetic executive.
+- **Federalist No. 78** (Hamilton): independent judges with life tenure protect the Constitution. The judiciary is the "least dangerous" branch.
+- **Brutus No. 1** (Anti-Federalist): a large national government will take over the states and lose touch with the people.
 
-| Case | Year | Holding |
-|---|---|---|
-| *Youngstown Sheet & Tube Co. v. Sawyer* | 1952 | Limits on executive emergency authority |
-| *Cooper v. Aaron* | 1958 | Judicial supremacy over constitutional interpretation |
-| *Baker v. Carr* (REQUIRED) | 1962 | One person, one vote |
-| *United States v. Nixon* (CED illustrative) | 1974 | Executive privilege not absolute |
+## Key Terms
 
-## Sprint Terms
-
-| Term | Definition |
-|---|---|
-| **Separation of powers** | Constitutional division of authority among legislative, executive, judicial branches |
-| **Checks and balances** | Each branch holds tools to limit the others |
-| **Vesting clauses** | Art I § 1 (legislative), Art II § 1 (executive), Art III § 1 (judicial) |
-| **Enumerated powers** | Specifically listed in Constitution (Art I § 8 for Congress) |
-| **Implied powers** | Derived from Necessary and Proper Clause (McCulloch 1819) |
-| **Judicial review** | Court authority to declare acts unconstitutional (Marbury 1803) |
-| **Executive privilege** | President can withhold communications; not absolute (Nixon 1974) |
-| **Executive order** | Presidential directive with force of law within executive branch |
-| **Signing statement** | President's interpretation/objection at bill-signing |
-| **Veto** | Presidential rejection of legislation (Art I § 7); 2/3 override required |
-| **Pocket veto** | Bill dies if Congress adjourns within 10 days of presentment without president signing |
-| **Impeachment** | House majority charges + Senate 2/3 conviction (Art II § 4; Art I §§ 2, 3) |
-| **Advice and consent** | Senate confirms presidential appointments (Art II § 2) |
-| **Power of the purse** | Congress's appropriations authority (Art I § 8 + § 9 cl 7) |
-| **War Powers Resolution** | 1973 statute; 48-hour notification, 60-90 day withdrawal absent congressional authorization |
-| **Unitary executive theory** | All executive authority belongs to president alone |
-| **Independent agency** | Multi-member commission whose members have fixed terms and for-cause removal protection |
-| **Multiple access points** | Separation of powers gives stakeholders many places to influence policy (EK 1.6.B.1) |
-| **22nd Amendment** | Two-term presidential limit (1951) — concern about expanding presidential power (EK 2.6.A.2) |
-| **Counter-majoritarian dilemma** | Tension between unelected courts and majoritarian legislatures (Bickel 1962) |
-| **Federalist 10** | Madison on faction; large republic check |
-| **Federalist 51** | Madison on separation of powers; "ambition counteract ambition"; "double security" |
-| **Federalist 70** | Hamilton on energetic unitary executive |
-| **Federalist 78** | Hamilton on judicial independence; "least dangerous branch" |
-| **Brutus No. 1** | Anti-Federalist warning against expansive federal authority |
+- **Separation of powers:** each branch has its own job.
+- **Checks and balances:** each branch can limit the others.
+- **Judicial review:** courts can strike down laws and executive actions that violate the Constitution.
+- **Executive privilege:** a president's limited right to keep communications private.
+- **Oversight:** Congress reviewing how the executive branch carries out laws.
+- **Multiple access points:** divided power gives people many places to influence policy.
+- **Divided government:** one party holds the presidency, and the other holds at least one chamber of Congress.
+- **Gridlock:** Congress cannot act because there is no consensus.
       `
     },
     {
       id: 'govsep7-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Required Documents & Cases** 🎯`,
+      content: `**Check: what the documents share**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the relationship among Federalist 10, 51, 70, and 78 as foundational AP Gov documents?",
+            question: "Which idea do Federalist No. 51 and Federalist No. 78 share?",
             options: [
-              "Together they justify a large republic, separated and checked powers, an energetic single executive, and an independent judiciary",
-              "Together they argue for a small republic, a plural executive council, a supreme legislature, and judges who are elected by the states for short terms",
-              "They are four Anti-Federalist essays warning that a large republic, a single executive, and life-tenured judges would destroy liberty",
-              "Together they defend the Articles of Confederation, arguing that a weak Congress, sovereign states, and no national courts best protect liberty"
+              "The national government should stay small and close to the people",
+              "The president should have the power to remove federal judges",
+              "Each branch needs enough independence to resist the others",
+              "Elections alone are enough to prevent abuses of power"
             ],
-            correctAnswer: 0,
-            explanation: 'Foundational Federalist Papers: (1) FEDERALIST 10 (Madison): large republic + representation = check on majority faction tyranny. (2) FEDERALIST 51 (Madison): separation of powers + checks + federalism = "double security"; "ambition must be made to counteract ambition." (3) FEDERALIST 70 (Hamilton): defends energetic UNITARY executive (vs. plural council); energy in executive = leading character in good government. (4) FEDERALIST 78 (Hamilton): defends judicial independence (life tenure + salary protection) + judicial review (anticipating Marbury); judiciary as "least dangerous branch" — "neither force nor will, but merely judgment."'
+            correctAnswer: 2,
+            explanation: "Madison wanted each branch to have the means to defend itself. Hamilton applied that idea to judges, who need life tenure to stay independent. Brutus favored small republics, and neither author trusted elections alone."
           }
         ]
       }
@@ -147,20 +113,20 @@ If the exam uses a non-required case, it supplies the facts and holding.
     {
       id: 'govsep7-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Check: key terms**`,
       exercise: {
         questions: [
           {
-            prompt: "Year of *Marbury v. Madison* — Marshall Court establishes judicial review of federal acts.",
-            answer: '1803',
-            acceptableAnswers: ['1803'],
-            hint: 'First major Marshall Court decision; same year as Louisiana Purchase.'
+            prompt: "A group loses in Congress, then succeeds in federal court. Divided power gave it multiple access ___.",
+            answer: "points",
+            acceptableAnswers: ["points", "access points", "point"],
+            hint: "They are places where people can influence policy."
           },
           {
-            prompt: "Year the 22nd Amendment, limiting presidents to two terms, was ratified.",
-            answer: '1951',
-            acceptableAnswers: ['1951'],
-            hint: 'EK 2.6.A.2 — six years after FDR\'s death in his fourth term.'
+            prompt: "A House committee questions agency leaders about a failed computer project. What is this power of Congress called?",
+            answer: "oversight",
+            acceptableAnswers: ["oversight", "Oversight", "congressional oversight"],
+            hint: "Congress is reviewing how laws are carried out."
           }
         ]
       }
@@ -168,56 +134,56 @@ If the exam uses a non-required case, it supplies the facts and holding.
     {
       id: 'govsep7-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each foundational document to its central argument.**`,
+      content: `**Match each argument to its document.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Defends large republic + representation as check on tyranny of majority faction: ___",
-            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Federalist 78 (Hamilton)']
+            label: "A country with many interests makes it hard for one group to dominate: ___",
+            options: ["Federalist No. 10", "Federalist No. 51", "Federalist No. 70", "Federalist No. 78"]
           },
           {
-            label: "Defends separation of powers + checks and balances + federalism as 'double security': ___",
-            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Federalist 78 (Hamilton)']
+            label: "Officials will defend their own branch, and that keeps power in balance: ___",
+            options: ["Federalist No. 10", "Federalist No. 51", "Federalist No. 70", "Federalist No. 78"]
           },
           {
-            label: "Defends judicial independence + judicial review; describes judiciary as 'least dangerous branch': ___",
-            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Federalist 78 (Hamilton)']
+            label: "Judges who cannot be fired for unpopular rulings will protect the Constitution: ___",
+            options: ["Federalist No. 10", "Federalist No. 51", "Federalist No. 70", "Federalist No. 78"]
           }
         ],
-        correctAnswers: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 78 (Hamilton)'],
-        hint1: 'Madison on faction: "remedy that is worthy of being sought."',
-        hint2: 'Madison: "ambition must be made to counteract ambition."',
-        hint3: 'Hamilton: judiciary has "neither force nor will, but merely judgment."',
-        explanation: 'Foundational documents: Federalist 10 (Madison) = large republic + representation check on majority faction. Federalist 51 (Madison) = separation of powers + checks + federalism = "double security"; "ambition counteract ambition." Federalist 78 (Hamilton) = judicial independence + judicial review (anticipating Marbury); judiciary as "least dangerous branch" with "neither force nor will, but merely judgment." (Federalist 70 = unitary executive defense.)'
+        correctAnswers: ["Federalist No. 10", "Federalist No. 51", "Federalist No. 78"],
+        hint1: "Madison is writing about factions.",
+        hint2: "Madison is writing about ambition.",
+        hint3: "Hamilton is writing about the courts.",
+        explanation: "No. 10 is about factions, No. 51 about checks, No. 70 about the executive, and No. 78 about the courts."
       }
     },
     {
       id: 'govsep7-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Comprehensive Synthesis**`,
+      content: `**Apply it: both sides**`,
       exercise: {
         questions: [
           {
-            question: "AP comprehensive prompt: 'Develop an argument that explains whether the modern presidency exceeds the framers' design for the executive branch.' What is the strongest argument that the modern presidency DOES exceed the framers' design?",
+            question: "Which evidence best supports the claim that the modern presidency goes *beyond* what the framers intended?",
             options: [
-              "Agency rulemaking, national-security power, and unilateral tools like executive orders give presidents far more power than the limited executive the framers designed",
-              "Presidents now appoint members of Congress, judges, and governors, which gives them more power than the framers' design allowed for any single officer",
-              "Presidents now serve unlimited terms, since the Twenty-second Amendment was repealed in 1951",
-              "Presidents can now amend the Constitution by executive order, bypassing Article V, the states, and Congress entirely, which the framers never permitted or anticipated at the founding"
+              "Presidents must give Congress information on the state of the union",
+              "Presidents need the Senate's consent to appoint Supreme Court justices",
+              "Presidents may veto bills that they believe are bad policy",
+              "Presidents have fought major wars without a declaration from Congress"
             ],
-            correctAnswer: 0,
-            explanation: 'Modern presidency exceeds framers\' design: (1) admin state ~2M civilians + ~430 agencies → regulatory authority over virtually all American life beyond limited federal scope framers envisioned; (2) post-1945 national-security executive (NSC + CIA + DoD) → unilateral war-making (presidents have often disputed the limits set by the War Powers Resolution); (3) executive orders substitute for legislation under both parties (DACA 2012, travel ban 2017, student-loan 2022) → bypasses deliberative legislative process; (4) unitary-executive theory gained ground in the White House and among judges; (5) congressional polarization weakened legislative check. Framers (who rejected monarchy) would not recognize.'
+            correctAnswer: 3,
+            explanation: "Article I gives the power to declare war to Congress, so undeclared wars are evidence that presidents now use a power the framers placed elsewhere. The other choices describe powers and limits written into the Constitution."
           },
           {
-            question: "What is the strongest counter-argument that the modern presidency does NOT exceed the framers' design?",
+            question: "Which evidence best supports the *opposite* claim?",
             options: [
-              "The framers deliberately created an energetic executive, and much modern presidential power rests on authority Congress delegated and can take back",
-              "The framers expected Congress to be weak, so a dominant presidency matches their plan for a branch that controls lawmaking",
-              "The modern presidency is weaker than in 1789, since presidents no longer command the military or make treaties",
-              "The framers created an energetic executive, and since Federalist 70 promised presidents could legislate by decree, modern executive orders simply fulfill that original plan"
+              "Much presidential power comes from laws that Congress passed and can change",
+              "Congress has not formally declared war since World War II ended in 1945",
+              "Presidents now issue orders that reverse the policies of earlier presidents",
+              "The White House staff is far larger than it was when Washington was president"
             ],
             correctAnswer: 0,
-            explanation: 'Counter (modern presidency NOT exceeding framers\' design): (1) framers DELIBERATELY created energetic unitary executive (Federalist 70 Hamilton: "energy in the executive = leading character in good government"); presidency expected to grow with country. (2) admin state operates per CONGRESSIONAL DELEGATION — Congress retains ultimate authority through statutes/appropriations/oversight. (3) modern war-making via AUMF 2001 + 2002 — Congress acquiesced, not bypassed. (4) executive orders struck when exceeding (DACA partial, Trump travel ban v1/v2, Biden student-loan). (5) courts actively check executive action (e.g., blocking DAPA 2015-16). (6) impeachment available (Trump 2x impeached, not convicted). Framers\' design adapting while preserving balance.'
+            explanation: "If Congress delegated the power and can take it back, the framers' balance still exists. The other choices are evidence that the presidency has expanded."
           }
         ]
       }
@@ -226,36 +192,37 @@ If the exam uses a non-required case, it supplies the facts and holding.
       id: 'govsep7-content-3',
       type: 'text' as const,
       content: `
-## AP Free-Response Strategy
+## Answering a Free-Response Question
 
-> ⚡ Sample concept-application prompt:
-> *"In 1990 the Supreme Court ruled that a neutral, generally applicable law does not violate the free exercise clause even if it burdens a religious practice. In 1993 Congress passed the Religious Freedom Restoration Act (RFRA), requiring government to meet a much higher standard before substantially burdening religious exercise. In 1997 the Court ruled that RFRA could not be applied to state governments. (A) Describe the power Congress used when it passed RFRA. (B) Explain how this sequence illustrates checks and balances. (C) Explain one other way Congress could respond to the 1997 ruling."*
+> *In 1990 the Supreme Court ruled that a general law does not violate the Free Exercise Clause just because it burdens a religious practice. In 1993 Congress passed the Religious Freedom Restoration Act (RFRA), which requires a much stronger reason for such burdens. In 1997 the Court ruled that RFRA could not be applied to the states.*
+>
+> *(A) Describe the power Congress used in 1993. (B) Explain how the events show checks and balances. (C) Explain another way Congress could respond to the 1997 ruling.*
 
-| Part | Approach |
-|---|---|
-| **(A) Describe the power** | Congress passed LEGISLATION TO MODIFY THE IMPACT OF A PRIOR SUPREME COURT DECISION (EK 2.11.B.1.i). RFRA is a CED illustrative example for Topic 1.6 |
-| **(B) Explain checks and balances** | Each branch used its own tool: the Court interpreted the Constitution; Congress answered with a statute; the Court then used JUDICIAL REVIEW to limit that statute. No branch had the final word alone — separation of powers channels conflict rather than ending it (EK 1.6.A.1) |
-| **(C) Another response** | Congress could propose a CONSTITUTIONAL AMENDMENT (2/3 of both houses, then 3/4 of the states — EK 1.5.A.2, 2.11.B.1.ii); the Senate could weigh nominees' views on religious liberty in CONFIRMATIONS (EK 2.11.B.1.iii); or advocates could use other ACCESS POINTS — many states passed their own RFRAs (EK 1.6.B.1) |
+**(A)** Congress used its power to legislate. It passed a law to reduce the effect of a Supreme Court decision.
 
-> 🔑 Key takeaway: The framers expected officials to defend their own branch's powers, so ambition in one branch would check ambition in another. The result is a system that protects liberty and creates many access points for citizens and groups, but also makes quick action difficult. When one branch expands its power, such as through executive orders, the others respond through legislation, funding decisions, lawsuits or, in extreme cases, impeachment.
+**(B)** "Each branch limited the other. Congress used a law to answer the 1990 ruling, and the Court used judicial review in 1997 to limit that law." Notice that the answer names *both* branches and *both* tools.
+
+**(C)** "Congress could propose a constitutional amendment protecting religious practices. If three-fourths of the states ratified it, the Court would have to follow it." The explanation says *how* the step would work.
+
+> 🔑 Key takeaway: Name the branch, the tool and the target. Then add one sentence on why it worked or failed.
       `
     },
     {
       id: 'govsep7-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Required Documents & Cases** 🎯`,
+      content: `**Check: finish the answer**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the role of Marbury v. Madison (1803) in the AP Gov separation-of-powers framework?",
+            question: "A student answers part (B) with one sentence: \"This shows checks and balances because the branches disagreed.\" Why would the answer probably *not* earn the point?",
             options: [
-              "It established judicial review, letting the Court void acts of the other branches that violate the Constitution and making the judiciary a coequal check",
-              "It established executive privilege, letting the President withhold documents from the courts during criminal investigations",
-              "It established the Court's power to appoint federal judges, removing the Senate from the confirmation process",
-              "It established that Congress may expand the Court's original jurisdiction by ordinary statute"
+              "It never gives the year in which each of the events took place",
+              "It should have argued that the Supreme Court was right",
+              "It should have quoted a passage from a Federalist Paper",
+              "It never says which branch used which power to limit the other"
             ],
-            correctAnswer: 0,
-            explanation: 'Marbury v. Madison (1803) = SINGLE required AP Gov SCOTUS case on separation of powers + foundational decision establishing judicial review. Marshall: Court has constitutional authority to review acts of Congress (+ executive) for conformity with Constitution + declare void if conflict. Grounded in: (1) Art III judicial power over "cases arising under this Constitution"; (2) Supremacy Clause "supreme Law of the Land"; (3) written-constitution structure ("constitution set aside by ordinary legislation = no constitution"). Implicit but universally accepted since 1803 — foundational mechanism for ALL subsequent constitutional litigation.'
+            correctAnswer: 3,
+            explanation: "A good explanation names the tools: Congress passed a law, and the Court used judicial review. Dates are already in the prompt, and this type of question does not ask for an opinion or a document."
           }
         ]
       }

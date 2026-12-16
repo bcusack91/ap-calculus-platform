@@ -7,77 +7,93 @@ export const govSeparationOfPowersPart6Data = {
       content: `
 # ⚖️ Separation of Powers
 
-**Part 6 of 7 — Problem-Solving Workshop**
+**Part 6 of 7: Problem-Solving Workshop**
 
 ---
 
-| Section |
-|---|
-| 5-step framework for analyzing inter-branch conflicts |
-| Worked example: Obama's immigration executive actions (2014-2016) |
-| Required AP Gov foundational documents |
-| AP argumentative essay structure |
+In this part you will practice:
 
-> 🔑 Key idea: AP Gov rewards students who can apply established constitutional doctrines to novel scenarios. The 5-step framework below is the standard analytical approach.
+- a four-step method for conflicts between branches
+- a full example: President Obama's immigration actions
+- building an argument from required documents
+
+> 🔑 Key idea: The exam gives you a conflict you may never have seen. You are not expected to know the story. You are expected to find the check in it.
       `
     },
     {
       id: 'govsep6-content',
       type: 'text' as const,
       content: `
-## 5-Step Framework for Analyzing Inter-Branch Conflicts
+## Four Steps for Any Conflict
 
-| Step | Question | Examples |
-|---|---|---|
-| **1. Identify the branches in conflict** | Which two (or more) branches are exercising authority? | Truman seizure: Executive vs. Congress (Taft-Hartley) |
-| **2. Identify the constitutional sources** | What article, section, clause, or amendment authorizes each branch's action? | Truman: Art II Take Care Clause vs. Art I § 8 (commerce/property) |
-| **3. Apply the relevant constitutional principle** | Separation of powers, checks and balances, judicial review (Marbury), federalism (EK 1.6.A, 1.7.A) | Truman: no statute authorized the seizure and Congress had declined to grant that power, so the President exceeded his authority |
-| **4. Identify the practical political response** | What can the OTHER branches actually do? | Truman: Court ordered return of mills; Congress could appropriate response; impeachment unlikely |
-| **5. Predict the outcome and significance** | What does this case tell us about the balance of branches in this era? | Truman: Established judicial limit on executive emergency authority |
+1. **Who is in conflict?** Name the branches. Do not settle for "the government."
+2. **What power is each side using?** Name the tool: veto, order, appropriation, confirmation, lawsuit.
+3. **Where does that power come from?** Point to an article of the Constitution or to a law.
+4. **What happened, and why does it matter?** Say who was limited and how.
+
+Here is a short example. Congress passed the **Religious Freedom Restoration Act** in 1993 because it disliked a 1990 Supreme Court ruling that had made it easier for general laws to burden religious practices.
+
+- *Who?* Congress and the Supreme Court.
+- *What power?* The Court used judicial review. Congress used legislation.
+- *Where from?* Article III and Article I.
+- *Why does it matter?* Congress can pass a law that reduces the effect of a ruling, so the Court does not always have the last word.
       `
+    },
+    {
+      id: 'govsep6-check-1',
+      type: 'multiple-choice' as const,
+      content: `**Check: find the branches**`,
+      exercise: {
+        questions: [
+          {
+            question: "The Senate refuses to confirm any of the president's nominees to a federal commission until he releases certain documents. Which statement describes the conflict best?",
+            options: [
+              "The legislative branch is using judicial review to put pressure on the commission",
+              "The legislative branch is using its confirmation power to put pressure on the executive",
+              "The executive branch is using the power of the purse to put pressure on the Senate",
+              "The judicial branch is using its confirmation power to put pressure on the president"
+            ],
+            correctAnswer: 1,
+            explanation: "The Senate belongs to the legislative branch, and confirmation is its tool. The president is the target. Judicial review belongs to the courts, and the power of the purse belongs to Congress."
+          }
+        ]
+      }
     },
     {
       id: 'govsep6-content-2',
       type: 'text' as const,
       content: `
-## Worked Example — Obama's Immigration Executive Actions (2014-2016)
+## Worked Example: Immigration, 2014 to 2016
 
-The CED lists "Congressional response to the Obama administration's executive actions on immigration" as an illustrative example for Topic 1.6.
+After Congress failed to pass an immigration bill, President Obama announced a program in November 2014. The Department of Homeland Security would delay deportation for millions of undocumented parents of citizens and permanent residents.
 
-**Facts:** After Congress failed to pass immigration reform, President Obama announced in November 2014 an executive program (DAPA) deferring deportation for millions of parents of citizens and permanent residents, expanding the 2012 DACA program. The House voted to block funding for the program, and Texas led 26 states in a lawsuit. A federal district court blocked the program in February 2015, an appeals court agreed, and in 2016 an evenly divided (4-4) Supreme Court left the block in place. The program never took effect and was rescinded in 2017.
+The House voted to block money for the program, but the Senate did not go along. Texas and 25 other states sued. A federal judge stopped the program before it began, and an appeals court agreed. In 2016 the Supreme Court split 4 to 4, because one seat was empty. A tie leaves the lower court's decision in place, so the program never took effect.
 
-**Step 1 — Branches in conflict:** Executive (President acting through a directive to the Department of Homeland Security rather than through legislation) vs. Legislative (Congress, which writes immigration law and controls funding) — with the Judiciary as referee and the states as plaintiffs.
+**Step 1: Who?** The president against Congress, and then the president against the states in court.
 
-**Step 2 — Constitutional sources:**
+**Step 2: What powers?** The president used a directive to an agency. The House tried the power of the purse. The courts used judicial review of executive action.
 
-| Argument | Constitutional source |
-|---|---|
-| President for the program | Article II vesting + "take Care that the Laws be faithfully executed" — executive discretion over enforcement priorities (EK 2.4.A.2.iv) |
-| Opponents against the program | Article I gives Congress power over naturalization and lawmaking; a program this large rewrote the law rather than enforcing it; the power of the purse |
+**Step 3: Where from?** The president cited his duty to carry out the law and his discretion to set priorities. Opponents said that Article I gives Congress the power to make immigration law, and that the program went beyond enforcing it.
 
-**Step 3 — Principle applied:** SEPARATION OF POWERS and CHECKS AND BALANCES (EK 1.6.A.1): the President used directives to the bureaucracy when his agenda stalled in Congress (EK 2.5.A.3); Congress answered with its funding power; the courts reviewed whether the executive exceeded its authority.
-
-**Step 4 — Practical political response:** The House defunding vote failed in the Senate, so the decisive check came from the courts — showing how MULTIPLE ACCESS POINTS let opponents who lose in one branch win in another (EK 1.6.B.1). States used federalism as a second avenue.
-
-**Step 5 — Significance:** Executive action can move faster than Congress, but it is fragile: courts can block it, and the next president can reverse it. The episode illustrates the CED's point that separation of powers constrains national policymaking (EK 2.15.B.2).
+**Step 4: What happened, and why does it matter?** Opponents lost in Congress but won in court. That shows **multiple access points**. It also shows that acting alone is risky: a court can block an order, and the next president can cancel it.
       `
     },
     {
       id: 'govsep6-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Doctrinal Application** 🎯`,
+      content: `**Check: which check was it?**`,
       exercise: {
         questions: [
           {
-            question: "In the 2014-2016 dispute over President Obama's immigration executive actions, which event was a JUDICIAL check on the executive branch?",
+            question: "In this dispute, which event was a *judicial* check on the executive?",
             options: [
-              "A federal district court blocked the program from taking effect, and an evenly divided Supreme Court left that order in place in 2016",
-              "The House of Representatives voted to deny funding for carrying out the President's immigration program",
-              "President Obama announced the program through executive action after immigration reform stalled in Congress",
-              "The Senate held confirmation hearings for the President's nominee to lead Homeland Security"
+              "The House voted to block money for the program",
+              "Texas and 25 other states filed a lawsuit",
+              "The president directed an agency to delay deportations",
+              "A federal judge stopped the program before it began"
             ],
-            correctAnswer: 0,
-            explanation: 'Judicial check (EK 1.6.A.1, 1.6.B.1): after Texas and 25 other states sued, federal courts blocked the program, and the 4-4 Supreme Court split left the block in place — the courts limited the executive. The House defunding vote was a LEGISLATIVE check; the announcement was the executive action being checked; confirmation hearings are a Senate check on appointments, not on this program.'
+            correctAnswer: 3,
+            explanation: "The judge's order limited the executive branch. The House vote was an attempted legislative check, and filing a lawsuit asks a court to act but does not limit anyone by itself. The directive was the action being checked."
           }
         ]
       }
@@ -85,20 +101,20 @@ The CED lists "Congressional response to the Obama administration's executive ac
     {
       id: 'govsep6-input',
       type: 'input-boxes' as const,
-      content: `**Quick recall — apply the framework**`,
+      content: `**Check: apply the method**`,
       exercise: {
         questions: [
           {
-            prompt: "A presidential directive that manages the federal government, implied by the President's vested executive power — the tool Truman used in 1948 to desegregate the armed forces: an executive ___.",
-            answer: 'order',
-            acceptableAnswers: ['order', 'orders', 'executive order', 'executive action'],
-            hint: 'EK 2.4.A.2.iv.'
+            prompt: "The House tried to stop the program by denying it money. That check is the power of the ___.",
+            answer: "purse",
+            acceptableAnswers: ["purse", "power of the purse"],
+            hint: "It is sometimes called Congress's strongest tool."
           },
           {
-            prompt: "The 1993 law Congress passed to modify the impact of a Supreme Court free-exercise ruling (a CED illustrative example for checks and balances): the Religious Freedom ___ Act.",
-            answer: 'Restoration',
-            acceptableAnswers: ['Restoration', 'restoration'],
-            hint: 'RFRA — Congress checking the Court by statute (EK 2.11.B.1.i).'
+            prompt: "After a court ruling on religion in 1990, Congress passed a new law in 1993 to reduce its effect: the Religious Freedom ___ Act.",
+            answer: "Restoration",
+            acceptableAnswers: ["Restoration", "restoration"],
+            hint: "Congress wanted to restore an earlier, stricter standard."
           }
         ]
       }
@@ -106,19 +122,19 @@ The CED lists "Congressional response to the Obama administration's executive ac
     {
       id: 'govsep6-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Argumentative Essay**`,
+      content: `**Apply it: losing and winning**`,
       exercise: {
         questions: [
           {
-            question: "AP scenario: After failing to stop a presidential immigration program in Congress, a coalition of states and interest groups won a court order blocking it. Which concept does this sequence best illustrate?",
+            question: "A group of business owners loses a fight in Congress over a new labor law. Later it wins a court order blocking an agency rule based on that law. Which concept does this show?",
             options: [
-              "Separation of powers creates multiple access points for stakeholders seeking to influence policy, so those who lose in one branch can try another",
-              "Federalism requires the states to approve every federal executive action before it can take effect",
-              "Judicial restraint bars federal courts from reviewing any action that the President takes under Article II, even when states sue",
-              "The Supremacy Clause lets states nullify any federal policy their legislatures oppose"
+              "Federalism requires states to approve each rule before it takes effect",
+              "Separation of powers gives groups more than one place to influence policy",
+              "Judicial restraint keeps courts from reviewing the actions of agencies",
+              "Unified government makes it easier for groups to pass the laws they want"
             ],
-            correctAnswer: 0,
-            explanation: 'EK 1.6.B.1: separation of powers and checks and balances create MULTIPLE ACCESS POINTS for stakeholders and institutions to influence public policy. Opponents who lost in Congress turned to the courts and won. States do not approve federal executive actions, courts do review executive actions, and the Supremacy Clause makes valid federal law supreme over state law, not the reverse.'
+            correctAnswer: 1,
+            explanation: "The group failed in the legislative branch and succeeded in the judicial branch. States do not approve federal rules, and the court clearly did review the agency's action."
           }
         ]
       }
@@ -127,52 +143,46 @@ The CED lists "Congressional response to the Obama administration's executive ac
       id: 'govsep6-content-3',
       type: 'text' as const,
       content: `
-## Required AP Gov Foundational Documents (9 of the 13)
+## Choosing a Required Document
 
-The other four required documents — Federalist No. 39, the Emancipation Proclamation, the Gettysburg Address, and the core principles of Adam Smith's *Wealth of Nations* — bear less directly on separation of powers.
-
-| Document | Year | Separation-of-powers relevance |
-|---|---|---|
-| **Declaration of Independence** | 1776 | Inalienable rights; consent of the governed; complaints against George III's executive abuses |
-| **Articles of Confederation** | 1781 | Confederal failure → Constitution; no executive or judicial branch |
-| **U.S. Constitution** | 1787/1789 | Articles I, II, III + Bill of Rights establish three branches + checks |
-| **Federalist No. 10** | 1787 | Madison on faction; large republic + representation as check on tyranny of majority |
-| **Federalist No. 51** | 1788 | Madison on separation of powers + checks + federalism + "double security" |
-| **Federalist No. 70** | 1788 | Hamilton on energetic unitary executive |
-| **Federalist No. 78** | 1788 | Hamilton on judicial independence + judicial review + "least dangerous branch" |
-| **Brutus No. 1** | 1787 | Anti-Federalist warning against expansive federal authority |
-| **Letter from Birmingham Jail** | 1963 | MLK on civil disobedience and unjust laws |
-
-## AP Argumentative Essay Structure
-
-| Component | What to include |
+| Document | Use it to argue that... |
 |---|---|
-| **THESIS** | Clear claim with reasoning (e.g., "Increased presidential use of executive orders has weakened the framers' separation-of-powers design because...") |
-| **EVIDENCE 1** | Primary source from required documents (e.g., Federalist 51 quote) |
-| **EVIDENCE 2** | Specific historical example (e.g., Obama DACA 2012 and DAPA 2014, Trump travel ban 2017) |
-| **REASONING** | Connect evidence to thesis explicitly |
-| **ALTERNATIVE PERSPECTIVE** | Acknowledge opposing view (e.g., "Some argue executive orders are necessary because Congress is dysfunctional...") |
-| **REBUTTAL** | Refute the alternative perspective |
+| Federalist No. 51 | each branch must be able to check the others |
+| Federalist No. 70 | the country needs one energetic executive |
+| Federalist No. 78 | judges must be independent of politics |
+| Federalist No. 10 | a large republic keeps one faction from taking over |
+| Brutus No. 1 | a powerful national government will swallow the states |
+| The Constitution | a particular branch does or does not have a power |
 
-> 🔑 Key takeaway: AP rewards analytical specificity. Thesis + 2 specific evidence + explicit reasoning + alternative perspective + rebuttal = full credit.
+## Writing the Essay
+
+*Prompt: Develop an argument about whether executive orders undermine the framers' separation of powers.*
+
+- **Claim with a reason:** "Executive orders undermine the design, because they let presidents make major policy without the approval of Congress."
+- **Evidence 1 (a listed document):** Madison wrote in *Federalist No. 51* that "ambition must be made to counteract ambition."
+- **Reasoning:** "If a president can act without Congress, the ambition of Congress never gets a chance to counteract the president's."
+- **Evidence 2:** the 2014 immigration program, announced after Congress refused to pass a bill.
+- **Response to the other side:** "Supporters say orders are needed when Congress is gridlocked. But the framers made lawmaking slow on purpose, and orders that skip Congress can be erased by the next president."
+
+> 🔑 Key takeaway: Evidence earns credit when you explain how it proves your claim. Always add a sentence that says "this shows."
       `
     },
     {
       id: 'govsep6-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Doctrinal Application** 🎯`,
+      content: `**Check: pick the document**`,
       exercise: {
         questions: [
           {
-            question: "A student argues that presidents need broad authority to act quickly through executive orders when Congress is gridlocked. Which required foundational document best supports this argument?",
+            question: "A student claims that judges should not have to worry about elections. Which document is the best evidence?",
             options: [
-              "Federalist No. 70, which argues that energy in one unified office of chief magistrate is essential to good government",
-              "Federalist No. 51, which argues that each branch must be given the means to resist encroachment by the others",
-              "Brutus No. 1, which warns that a distant and powerful national government will threaten the liberty of the people",
-              "Federalist No. 10, which argues that a large republic will control the effects of faction by multiplying competing interests"
+              "Federalist No. 70, which defends a single energetic executive",
+              "Federalist No. 10, which defends a large and diverse republic",
+              "Brutus No. 1, which defends small republics and state power",
+              "Federalist No. 78, which defends permanent terms for judges"
             ],
-            correctAnswer: 0,
-            explanation: 'EK 2.6.A.1: Federalist No. 70 justifies a single executive, arguing a strong executive is "essential to the protection of the community against foreign attacks… [and] to the steady administration of the laws." Federalist No. 51 stresses checks on every branch (better for the opposing argument), Brutus No. 1 warns against concentrated national power, and Federalist No. 10 concerns factions, not executive power.'
+            correctAnswer: 3,
+            explanation: "Hamilton argued in No. 78 that life tenure protects judicial independence. The other documents address the executive, factions and the size of a republic."
           }
         ]
       }
@@ -180,14 +190,14 @@ The other four required documents — Federalist No. 39, the Emancipation Procla
     {
       id: 'govsep6-input-2',
       type: 'input-boxes' as const,
-      content: `**Quick recall — apply the framework**`,
+      content: `**Check: one more document**`,
       exercise: {
         questions: [
           {
-            prompt: "The Federalist Paper in which Hamilton defended judicial review and described the judiciary as the 'least dangerous branch.'",
-            answer: 'Federalist 78',
-            acceptableAnswers: ['Federalist 78', 'Federalist No. 78', 'Federalist No 78', 'No. 78', 'no 78', 'federalist 78'],
-            hint: 'Hamilton\'s argument: courts have neither force nor will, only judgment.'
+            prompt: "\"If men were angels, no government would be necessary.\" A student quotes this line to argue for checks and balances. Which Federalist Paper is it from? Give its number.",
+            answer: "51",
+            acceptableAnswers: ["51", "No. 51", "Federalist 51", "Federalist No. 51"],
+            hint: "The same paper says that ambition must counteract ambition."
           }
         ]
       }
@@ -195,45 +205,45 @@ The other four required documents — Federalist No. 39, the Emancipation Procla
     {
       id: 'govsep6-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Identify the check in the immigration dispute.**`,
+      content: `**Identify the check.**`,
       exercise: {
         dropdowns: [
           {
-            label: "The House votes to deny funds for carrying out the President's immigration program: ___",
-            options: ['Legislative check on the executive', 'Judicial check on the executive', 'Executive check on the legislature', 'Judicial check on the legislature']
+            label: "Congress passes a law to reduce the effect of a Supreme Court ruling: ___",
+            options: ["Legislative check on the executive", "Judicial check on the executive", "Executive check on the legislature", "Legislative check on the judiciary"]
           },
           {
-            label: "A federal court orders that the program may not take effect while the lawsuit continues: ___",
-            options: ['Legislative check on the executive', 'Judicial check on the executive', 'Executive check on the legislature', 'Judicial check on the legislature']
+            label: "A court rules that a president cannot use a law to impose tariffs: ___",
+            options: ["Legislative check on the executive", "Judicial check on the executive", "Executive check on the legislature", "Legislative check on the judiciary"]
           },
           {
-            label: "The President threatens to veto any bill that would overturn the program: ___",
-            options: ['Legislative check on the executive', 'Judicial check on the executive', 'Executive check on the legislature', 'Judicial check on the legislature']
+            label: "The president threatens to veto a bill that would end a program: ___",
+            options: ["Legislative check on the executive", "Judicial check on the executive", "Executive check on the legislature", "Legislative check on the judiciary"]
           }
         ],
-        correctAnswers: ['Legislative check on the executive', 'Judicial check on the executive', 'Executive check on the legislature'],
-        hint1: 'The power of the purse belongs to Congress.',
-        hint2: 'Courts reviewing executive action.',
-        hint3: 'The veto is the President\'s check on Congress.',
-        explanation: 'EK 1.6.A.1: each branch checks the others. Defunding = Congress checking the President; a court injunction = the judiciary checking the President; a veto threat = the President checking Congress. No court ruled on an act of Congress here.'
+        correctAnswers: ["Legislative check on the judiciary", "Judicial check on the executive", "Executive check on the legislature"],
+        hint1: "The target is a court decision.",
+        hint2: "Judges are limiting the president.",
+        hint3: "The threat is aimed at Congress.",
+        explanation: "First name the branch that acts, and then name the branch that is limited."
       }
     },
     {
       id: 'govsep6-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Argumentative Essay**`,
+      content: `**Apply it: judge the response**`,
       exercise: {
         questions: [
           {
-            question: "AP argumentative essay prompt: 'Develop an argument that explains whether or not the increased use of executive orders by modern presidents undermines the framers' separation-of-powers design.' Which response best demonstrates the AP standard?",
+            question: "Which response to an opposing view would earn credit in an essay arguing that executive orders undermine the framers' design?",
             options: [
-              "A thesis that executive orders undermine the design, supported by Federalist 51 and examples like DACA, with reasoning and a response to the opposing view",
-              "A thesis that executive orders are common, followed by a list of orders, dates, and presidents, with no document cited and no response to an opposing view",
-              "A summary of Federalist 51 and Federalist 70 that never states a claim about whether executive orders undermine the framers' design or explains why it matters",
-              "A thesis that both sides have good points, supported mainly by personal opinion and a single news story"
+              "Some say orders are needed in a crisis, and this is an important opinion that everyone should respect",
+              "Executive orders also undermine the design because they let presidents avoid the Senate",
+              "Executive orders are directions to federal agencies, and every president has issued them",
+              "Some say orders are needed in a crisis, but most cover routine policy that Congress has time to debate"
             ],
-            correctAnswer: 0,
-            explanation: 'Full-credit AP essay: THESIS = clear claim + reasoning. EVIDENCE 1 = primary source (Federalist 51 "ambition counteract ambition"). EVIDENCE 2 = specific examples (DACA 2012, travel ban 2017, student-loan forgiveness 2022) + statistical trend (~50 EOs/year on substantive policy) + judicial response (courts blocking DAPA 2015-16). ALTERNATIVE PERSPECTIVE: gridlock necessitates EOs. REBUTTAL: polarization partly product of EO bypass (parties expect to govern from White House regardless of Congress). Framers tolerated inefficiency to force inter-branch deliberation.'
+            correctAnswer: 3,
+            explanation: "Credit goes to a response that states the opposing view and then answers it. Calling a view important does not answer it. More support for the claim and a definition are not responses."
           }
         ]
       }

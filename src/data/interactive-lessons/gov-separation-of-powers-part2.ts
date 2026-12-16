@@ -7,83 +7,62 @@ export const govSeparationOfPowersPart2Data = {
       content: `
 # ⚖️ Separation of Powers
 
-**Part 2 of 7 — Key Processes: The Checks**
+**Part 2 of 7: Key Processes**
 
 ---
 
-| Section |
-|---|
-| Legislative checks on executive and judicial |
-| Executive checks on legislative and judicial |
-| Judicial checks on legislative and executive |
-| The "iron triangles" of accountability |
+In this part you will learn the main checks each branch holds over the others.
 
-> 🔑 Key idea: Each branch holds specific tools to limit the others. Mastering the matrix of checks is essential for AP Gov.
+> 🔑 Key idea: For any check, be able to say three things: *who* uses it, *on whom*, and *what it stops*. "The Senate can reject a nominee, which keeps the president from filling the courts alone" earns a point. "Checks and balances" by itself does not.
       `
     },
     {
       id: 'govsep2-content',
       type: 'text' as const,
       content: `
-## Legislative Checks (Congress) on the Executive
+## Checks Held by Congress
 
-| Tool | Constitutional source | Notes |
-|---|---|---|
-| **Override veto** | Art I § 7 (2/3 each chamber) | Rare; ~7% of vetoes overridden historically |
-| **Power of the purse** | Art I § 8 cl. 1, § 9 cl. 7 | All federal spending requires appropriation |
-| **Senate confirmation** | Art II § 2 cl. 2 | Cabinet, judges, ambassadors, ~1,200 PAS positions |
-| **Senate ratification of treaties** | Art II § 2 cl. 2 (2/3) | Workaround: executive agreements |
-| **Declare war** | Art I § 8 cl. 11 | Last formal declaration: WWII; War Powers Resolution 1973 |
-| **Impeachment** | Art I §§ 2, 3 (House majority + Senate 2/3) | Trump (2x), Clinton, A. Johnson; none convicted |
-| **Investigation/oversight** | Implied + congressional rules | Hearings, subpoenas, GAO audits |
-| **Repeal/amend statutes** | Implied | Override executive interpretation |
+**On the president**
 
-## Legislative Checks on the Judiciary
+- **Override** a veto with two-thirds of each chamber.
+- Use the **power of the purse**. No money leaves the Treasury unless Congress appropriates it, so Congress can fund a program, starve it, or attach conditions.
+- **Confirm or reject** nominees (a Senate majority) and treaties (two-thirds of the Senate).
+- **Declare war**, or decline to.
+- **Investigate** through hearings and demands for documents.
+- **Impeach and remove.** The House charges by majority vote, and the Senate convicts by two-thirds.
 
-| Tool | Source |
-|---|---|
-| Senate confirmation of judges | Art II § 2 |
-| Impeach federal judges | Art II § 4; Art I §§ 2, 3 |
-| Set Supreme Court size + lower-court structure | Art III § 1 |
-| Strip jurisdiction (limited) | Art III § 2 cl. 2 |
-| Override statutory interpretation by passing new statute | Implied |
-| Constitutional amendment (override constitutional rulings) | Art V |
+**On the courts**
 
-## Executive Checks (President) on Congress
+- Confirm or reject judges, and impeach and remove them for serious misconduct.
+- **Pass a new law** when the Court has interpreted a *law* in a way Congress dislikes.
+- **Propose a constitutional amendment** when the Court has interpreted the *Constitution*.
+- Decide how many justices there are and which appeals the Supreme Court may hear.
 
-| Tool | Constitutional source |
-|---|---|
-| **Veto** | Art I § 7 (full bill; no line-item veto since *Clinton v. New York* 1998) |
-| **Pocket veto** | Art I § 7 (Congress adjourns within 10 days) |
-| **Signing statements** | Implied (interpretation in execution) |
-| **Recommend legislation** | Art II § 3 (State of the Union) |
-| **Convene/adjourn Congress (extraordinary)** | Art II § 3 |
+Look closely at the second and third items. Suppose the Court says a law about job discrimination sets a short filing deadline. Congress can rewrite the deadline in an ordinary law. But if the Court says the Constitution forbids something, an ordinary law cannot change that. An amendment can, but it needs two-thirds of both chambers and three-fourths of the states. Only 27 have ever been ratified.
 
-## Executive Checks on Judiciary
+## Checks Held by the President
 
-| Tool | Source |
-|---|---|
-| Nominate federal judges | Art II § 2 |
-| Pardon power | Art II § 2 cl. 1 (can effectively nullify federal criminal convictions) |
-| Enforcement of court rulings | Implied (Andrew Jackson reportedly: "John Marshall has made his decision; now let him enforce it") |
+**On Congress:** the veto, the pocket veto, the threat of a veto, and calling Congress into special session.
+
+**On the courts:** nominating judges and granting pardons. Presidents can also be slow to enforce a ruling. Courts have no army, so they depend on the executive branch to carry out their decisions.
       `
     },
     {
       id: 'govsep2-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — The Checks Matrix** 🎯`,
+      content: `**Check: the power of the purse**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes Congress's power of the purse as a check on the executive?",
+            question: "Congress dislikes a new military program that the president supports. Which step uses the power of the purse?",
             options: [
-              "No money may be drawn from the Treasury without appropriations made by law, so Congress can fund, defund, or attach conditions to executive programs",
-              "The President sets the federal budget by executive order, so Congress may only approve or reject the total, without changing particular programs",
-              "The Treasury Secretary controls spending, and Congress may review expenses only after the money has been spent",
-              "Congress may tax but not spend, since spending decisions belong to the executive branch under Article II"
+              "Passing a spending bill that provides no money for the program",
+              "Holding a hearing at which generals must answer questions",
+              "Refusing to confirm the president's next secretary of defense",
+              "Asking a federal court to declare the program unconstitutional"
             ],
             correctAnswer: 0,
-            explanation: 'Power of the purse: Art I § 8 cl 1 (tax + spend) + Art I § 9 cl 7 ("No money drawn from Treasury but in Consequence of Appropriations made by Law"). ALL federal spending requires appropriation. Uses: (1) condition funding (Hyde Amendment 1976+ Medicaid abortion); (2) defund programs; (3) policy riders on must-pass bills; (4) refuse military funding (Boland Amendments 1982-86 Contra). Executive options: veto (risks shutdown) OR court challenge (usually unsuccessful).'
+            explanation: "The power of the purse is the power to provide or withhold money. Hearings are oversight, rejecting a nominee is the confirmation power, and a lawsuit asks another branch to act."
           }
         ]
       }
@@ -91,20 +70,20 @@ export const govSeparationOfPowersPart2Data = {
     {
       id: 'govsep2-input',
       type: 'input-boxes' as const,
-      content: `**Quick recall — name the check**`,
+      content: `**Check: the numbers**`,
       exercise: {
         questions: [
           {
-            prompt: "The vote required in EACH chamber of Congress to override a presidential veto.",
-            answer: 'two-thirds',
-            acceptableAnswers: ['two-thirds', '2/3', 'two thirds', 'Two-thirds', 'two-thirds majority', '67%', '66.7%'],
-            hint: 'A supermajority — same as required for treaty ratification in the Senate.'
+            prompt: "If all 435 members vote, how many House votes does it take to override a veto?",
+            answer: "290",
+            acceptableAnswers: ["290", "290 votes", "two hundred ninety"],
+            hint: "Find two-thirds of 435."
           },
           {
-            prompt: "The vote required in the Senate to convict and remove an impeached federal officer.",
-            answer: 'two-thirds',
-            acceptableAnswers: ['two-thirds', '2/3', 'two thirds', 'Two-thirds', 'two-thirds majority', '67 senators'],
-            hint: 'Same supermajority as veto override; reason no U.S. president has ever been removed.'
+            prompt: "If all 100 senators vote, how many votes does it take to convict an impeached president?",
+            answer: "67",
+            acceptableAnswers: ["67", "67 votes", "67 senators", "sixty-seven"],
+            hint: "A 57 to 43 vote in 2021 was not enough."
           }
         ]
       }
@@ -112,30 +91,30 @@ export const govSeparationOfPowersPart2Data = {
     {
       id: 'govsep2-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Inter-Branch Conflict**`,
+      content: `**Apply it: answering the Supreme Court**`,
       exercise: {
         questions: [
           {
-            question: "Why do constitutional amendments to address Supreme Court decisions almost never succeed despite Article V's amendment authority?",
+            question: "The Supreme Court interprets a federal pay law so narrowly that a worker loses her case. Most members of Congress think the Court misread the law. What is their simplest response?",
             options: [
-              "Article V demands two-thirds of both chambers and ratification by three-fourths of the states, so only a broad national consensus can override the Court",
-              "Article V forbids amendments that respond to specific court cases, so Congress must instead pass ordinary statutes to reverse the Court's constitutional rulings",
-              "Article V lets the Supreme Court veto any proposed amendment that would overturn one of its own decisions",
-              "Article V requires unanimous approval by the states, so a single state can block any amendment"
+              "Propose a constitutional amendment to the states",
+              "Impeach the justices who were in the majority",
+              "Order the lower courts to ignore the ruling",
+              "Pass a new law that states clearly what Congress meant"
             ],
-            correctAnswer: 0,
-            explanation: 'Article V: 2/3 each chamber (or convention by 2/3 states) + 3/4 state legislatures (or conventions) = extraordinarily high threshold. Only 27 amendments in 230+ years (Bill of Rights = first 10). Amendments overruling SCOTUS: 11th (1795, Chisholm 1793 sovereign immunity); 14th (1868, Dred Scott 1857 Black citizenship); 16th (1913, Pollock 1895 federal income tax); 26th (1971, Oregon v. Mitchell 1970, 18-year-old voting). Practical alternatives: (a) statutory change (for statutory rulings); (b) Court personnel change.'
+            correctAnswer: 3,
+            explanation: "The Court interpreted a statute, so Congress can change the statute. Amendments are needed only for constitutional rulings. Judges are impeached for misconduct, not for disagreements, and Congress cannot order courts to ignore a decision."
           },
           {
-            question: "How does the Senate confirmation process function as a check on both executive and judicial branches?",
+            question: "The Supreme Court strikes down a law because it violates the First Amendment. Congress passes the same law again. What is most likely to happen?",
             options: [
-              "Senate advice and consent lets senators shape both the President's team and the long-term makeup of the courts through lifetime judicial appointments",
-              "Senate advice and consent lets senators remove judges whose rulings they oppose and replace them with judges chosen by Senate leaders",
-              "Senate advice and consent applies only to Cabinet secretaries and ambassadors, so federal judicial nominees take office as soon as the President signs their commissions",
-              "Senate advice and consent lets the House veto any nominee that the Senate has already confirmed"
+              "Courts will uphold it, because Congress has now voted for the same law twice",
+              "Courts will strike it down again, because a law cannot override the Constitution",
+              "It will stand, because only the president can enforce the First Amendment",
+              "It will stand unless three-fourths of the states vote to reject the new law"
             ],
-            correctAnswer: 0,
-            explanation: 'Senate confirmation (Art II § 2 cl 2): Advice and Consent for ~1,200 PAS positions including all federal judges (lifetime), Cabinet, ambassadors, senior agency officials. Influence: (1) executive policy team (confirmation delays leave many posts filled by acting officials); (2) federal judiciary ideology (Garland 2016 + McConnell 2017-20 judicial prioritization); (3) executive policy via departing-official replacement by less-authoritative actings. Nuclear option 2013/2017: cloture lowered 60→51 for executive then judicial nominations.'
+            correctAnswer: 1,
+            explanation: "An ordinary law ranks below the Constitution, no matter how many times it passes. To change a constitutional ruling, Congress and the states would need an amendment, or the Court would have to change its mind."
           }
         ]
       }
@@ -144,51 +123,45 @@ export const govSeparationOfPowersPart2Data = {
       id: 'govsep2-content-2',
       type: 'text' as const,
       content: `
-## Judicial Checks on Legislative & Executive
+## Checks Held by the Courts
 
-| Tool | Source |
-|---|---|
-| **Judicial review** | *Marbury v. Madison* (1803) — implicit from Art III + Supremacy Clause |
-| Constitutional review of statutes | Strikes laws conflicting with Constitution |
-| Constitutional review of executive action | E.g., *Youngstown Sheet & Tube Co. v. Sawyer* (1952) — Truman steel seizure unconstitutional |
-| Statutory interpretation | Determines meaning of ambiguous statutes |
-| Life tenure (Art III § 1) | Insulates judges from political retaliation |
+The Constitution never says in so many words that courts may strike down laws. The Supreme Court claimed that power in ***Marbury v. Madison* (1803)**, a required case.
 
-## Worked Example — Inter-Branch Conflict Cycle
+William Marbury had been promised a job as a justice of the peace, but the new administration would not deliver his papers. He asked the Supreme Court to order delivery, relying on part of the Judiciary Act of 1789. Chief Justice John Marshall wrote that Marbury deserved the job. But the Court could not help him, because the section of the law he relied on conflicted with Article III. Since the Constitution is the supreme law, the conflicting section was void.
 
-> ⚡ Hypothetical: Congress passes a statute requiring all federal agencies to obtain congressional approval before issuing any major rule. President vetoes citing executive prerogative. Congress overrides 2/3-2/3. President directs agencies not to comply, citing the "take care" clause. Congress sues; case reaches Supreme Court.
+That reasoning created **judicial review**: the power to decide whether laws and executive actions fit the Constitution. Marbury lost, but the Court gained its most important check on the other two branches.
 
-**Walk through the checks:**
+Article III adds a protection. Federal judges serve during "good Behaviour," which usually means for life, so they can rule against powerful people without fear of losing their jobs.
 
-| Stage | Action | Branch checking which |
-|---|---|---|
-| 1 | Congress passes bill | Legislative acts |
-| 2 | President vetoes | Executive checks legislative |
-| 3 | Congress overrides | Legislative checks back |
-| 4 | President directs non-compliance | Executive resists (constitutional crisis) |
-| 5 | Court hears case | Judicial reviews under Art III |
-| 6 | Court rules on whether the statute and the President's refusal are constitutional (judicial review, *Marbury* 1803) | Judicial checks both |
-| 7 | Court ruling enforced | Executive enforces (or constitutional crisis if defied) |
+## Watch a Conflict Unfold
 
-> 🔑 Key takeaway: The Constitution's checks and balances don't ELIMINATE inter-branch conflict: they CHANNEL it. The Supreme Court is often the ultimate arbiter, but only because the other branches accept its rulings (the "norm of judicial supremacy" since *Cooper v. Aaron* 1958).
+Follow one dispute through the system:
+
+1. Congress passes a bill limiting the president's use of emergency powers.
+2. The president vetoes it. *(Executive check on Congress)*
+3. Two-thirds of each chamber overrides. *(Congress checks back)*
+4. The president uses the emergency power anyway, and someone harmed by it sues.
+5. The Supreme Court rules that the law is constitutional and the president must obey it. *(Judicial check on the executive)*
+
+No branch gets the last word for long. The president could still ask Congress to change the law, and a future Court could see things differently.
       `
     },
     {
       id: 'govsep2-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — The Checks Matrix** 🎯`,
+      content: `**Check: what *Marbury* decided**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes judicial review as established in Marbury v. Madison (1803)?",
+            question: "What did the Supreme Court do in *Marbury v. Madison*?",
             options: [
-              "The Court can void acts of Congress that conflict with the Constitution, making the judiciary a check on the other branches",
-              "The Court can issue writs ordering the President to appoint officials, making the judiciary the supervisor of all executive appointments",
-              "The Court can review state laws only, since acts of Congress are presumed constitutional once the President has signed them into law",
-              "The Court can advise Congress on whether pending bills are constitutional, making the judiciary a partner in the legislative process"
+              "It ordered the new administration to give Marbury the job he had been promised",
+              "It refused to apply part of a federal law because that part conflicted with the Constitution",
+              "It ruled that presidents may remove any official who was named by an earlier president",
+              "It gave Congress the power to decide whether the Court's rulings are constitutional"
             ],
-            correctAnswer: 0,
-            explanation: 'Marbury v. Madison (1803, Marshall): Court has authority to review acts of Congress (and executive) for conformity with Constitution and declare void if conflict. Grounded in: (1) Art III judicial power over "cases arising under this Constitution"; (2) Supremacy Clause ("supreme Law of the Land"); (3) written-constitution structure (constitution that could be set aside by ordinary legislation = "no constitution at all"). Judicial review IMPLICIT but universally accepted since 1803 — foundational mechanism for judicial checking.'
+            correctAnswer: 1,
+            explanation: "Marshall said Marbury had a right to the job, but the law he used to reach the Court violated Article III. By setting that law aside, the Court established judicial review."
           }
         ]
       }
@@ -196,14 +169,14 @@ export const govSeparationOfPowersPart2Data = {
     {
       id: 'govsep2-input-2',
       type: 'input-boxes' as const,
-      content: `**Quick recall — name the check**`,
+      content: `**Check: name the power**`,
       exercise: {
         questions: [
           {
-            prompt: "The 1803 Supreme Court case that established judicial review.",
-            answer: 'Marbury v. Madison',
-            acceptableAnswers: ['Marbury v. Madison', 'Marbury v Madison', 'Marbury vs. Madison', 'marbury v madison', 'Marbury'],
-            hint: 'John Marshall opinion involving William Marbury\'s undelivered judicial commission.'
+            prompt: "A federal court cancels an executive order because it violates the Constitution. What is this power called? Judicial ___.",
+            answer: "review",
+            acceptableAnswers: ["review", "judicial review"],
+            hint: "It was established in Marbury v. Madison."
           }
         ]
       }
@@ -211,27 +184,27 @@ export const govSeparationOfPowersPart2Data = {
     {
       id: 'govsep2-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each tool to the branch that wields it.**`,
+      content: `**Which branch holds each tool?**`,
       exercise: {
         dropdowns: [
           {
-            label: "Veto and pocket veto over legislation: ___",
-            options: ['Legislative branch (Congress)', 'Executive branch (President)', 'Judicial branch (federal courts)', 'Federal bureaucracy (agencies)']
+            label: "Refusing to sign a bill after Congress has adjourned: ___",
+            options: ["Congress", "The president", "The courts"]
           },
           {
-            label: "Judicial review of statutes and executive actions: ___",
-            options: ['Legislative branch (Congress)', 'Executive branch (President)', 'Judicial branch (federal courts)', 'Federal bureaucracy (agencies)']
+            label: "Striking down part of a law: ___",
+            options: ["Congress", "The president", "The courts"]
           },
           {
-            label: "Power of the purse and impeachment authority: ___",
-            options: ['Legislative branch (Congress)', 'Executive branch (President)', 'Judicial branch (federal courts)', 'Federal bureaucracy (agencies)']
+            label: "Demanding that agency leaders testify about how they spent money: ___",
+            options: ["Congress", "The president", "The courts"]
           }
         ],
-        correctAnswers: ['Executive branch (President)', 'Judicial branch (federal courts)', 'Legislative branch (Congress)'],
-        hint1: 'Article I § 7 — the "presentment clause" check.',
-        hint2: 'Established by Marbury v. Madison 1803.',
-        hint3: 'Article I §§ 2, 3 (impeachment) + Art I § 8 + § 9 cl 7 (purse).',
-        explanation: 'Tools matrix: VETO/pocket veto = Executive (Art I § 7). JUDICIAL REVIEW = Judicial (Marbury 1803, implicit from Art III). POWER OF PURSE + IMPEACHMENT = Legislative (Art I § 7-8 + Art I §§ 2-3). The federal bureaucracy executes — it does not have these constitutional checks.'
+        correctAnswers: ["The president", "The courts", "Congress"],
+        hint1: "This is how a pocket veto works.",
+        hint2: "This is judicial review.",
+        hint3: "This is oversight.",
+        explanation: "The president checks Congress with vetoes, the courts check both other branches with judicial review, and Congress checks the executive through oversight and funding."
       }
     }
   ]
