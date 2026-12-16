@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
-import { assignmentTopics, clearedTopics } from '@/lib/assignment-autocomplete'
+import { assignmentTopics, assignmentTopicStatus, clearedTopics, settleClearedAssignments } from '@/lib/assignment-autocomplete'
 
 export const dynamic = 'force-dynamic'
 
@@ -63,6 +63,10 @@ export async function GET() {
       if (code !== 'P2021' && code !== 'P2022') throw e
     }
 
+    // Anything whose topics were all cleared already is done: settle it before
+    // reading, so this list, the ticks and the teacher's page agree.
+    await settleClearedAssignments({ classroomIds, studentId: userId })
+
     // Get all active assignments for those classrooms, with this student's submission
     const allAssignments = await prisma.assignment.findMany({
       where: {
@@ -86,22 +90,23 @@ export async function GET() {
     // members — a classmate outside the group must not see it at all.
     const assignments = allAssignments.filter((a) => !a.groupId || myGroupIds.has(a.groupId))
 
-    // Per-topic progress for MULTI-TOPIC assignments, so the student can see
-    // which of the assigned subtopics are done and jump to the next one. A
-    // single link to assignment.topicSlug stranded them on the first topic.
-    const multiSlugs = [
-      ...new Set(
-        assignments.flatMap((a) => (assignmentTopics(a).length > 1 ? assignmentTopics(a) : [])),
-      ),
-    ]
-    const [clearedSet, topicTitles] = await Promise.all([
-      multiSlugs.length > 0
-        ? clearedTopics(session.user.id, multiSlugs, 0.8)
-        : Promise.resolve(new Set<string>()),
-      multiSlugs.length > 0
-        ? prisma.topic.findMany({ where: { slug: { in: multiSlugs } }, select: { slug: true, title: true } })
-        : Promise.resolve([] as { slug: string; title: string }[]),
-    ])
+    // Per-topic progress for assignments that ask for several topics, so the
+    // student can see which are done and jump to the next one. A retired topic
+    // is listed as the lessons that replaced it. (Competitive practice keeps
+    // its own topics: those slugs also name question banks.)
+    const isLessonWork = (a: { type: string }) => a.type === 'INTERACTIVE_LESSON' || a.type === 'QUIZ'
+    const topicStatus = await assignmentTopicStatus(userId, assignments.filter(isLessonWork))
+    const others = assignments.filter((a) => !isLessonWork(a) && assignmentTopics(a).length > 1)
+    const otherCleared = await clearedTopics(userId, [...new Set(others.flatMap(assignmentTopics))], 0.8)
+    for (const a of others) topicStatus.set(a.id, assignmentTopics(a).map((slug) => ({ slug, done: otherCleared.has(slug) })))
+    const severalTopics = (id: string) => {
+      const list = topicStatus.get(id) ?? []
+      return list.length > 1 ? list : null
+    }
+    const shownSlugs = [...new Set(assignments.flatMap((a) => (severalTopics(a.id) ?? []).map((t) => t.slug)))]
+    const topicTitles = shownSlugs.length > 0
+      ? await prisma.topic.findMany({ where: { slug: { in: shownSlugs } }, select: { slug: true, title: true } })
+      : []
     const titleOf = new Map(topicTitles.map((t) => [t.slug, t.title]))
 
     // Shape the response
@@ -114,15 +119,14 @@ export async function GET() {
         title: a.title,
         description: a.description,
         type: a.type,
-        topicSlug: a.topicSlug,
+        // The live topic to open, when the assigned one was retired.
+        topicSlug: topicStatus.get(a.id)?.[0]?.slug ?? a.topicSlug,
         topicSlugs: a.topicSlugs,
-        topics: assignmentTopics(a).length > 1
-          ? assignmentTopics(a).map((slug) => ({
-              slug,
-              title: titleOf.get(slug) ?? slug.replace(/-/g, ' '),
-              done: clearedSet.has(slug),
-            }))
-          : null,
+        topics: severalTopics(a.id)?.map((t) => ({
+          slug: t.slug,
+          title: titleOf.get(t.slug) ?? t.slug.replace(/-/g, ' '),
+          done: t.done,
+        })) ?? null,
         flashcardSetId: a.flashcardSetId,
         // UNIT_TEST / FRQ_PRACTICE are course-scoped, so the student page needs
         // these to route to the right unit-tests or free-response page.

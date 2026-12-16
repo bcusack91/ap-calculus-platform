@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { requireClassroomAccess } from '@/lib/teacher-auth'
 import { coveredUserIds } from '@/lib/classroom-groups'
+import { settleClearedAssignments } from '@/lib/assignment-autocomplete'
+import { liveTopicSlugs } from '@/lib/topic-credit'
 
 /**
  * PUT    /api/teacher/classrooms/[id]/assignments/[assignmentId] — edit an assignment
@@ -29,8 +31,10 @@ export async function PUT(
     const owned = await getOwnedAssignment(id, assignmentId)
     if ('error' in owned && owned.error) return owned.error
 
-    const { title, description, type, topicSlug, topicSlugs, courseSlug, unitId, flashcardSetId, dueDate, maxAttempts, requiredScore, groupId } =
+    const { title, description, type, topicSlug: rawTopicSlug, topicSlugs: rawTopicSlugs, courseSlug, unitId, flashcardSetId, dueDate, maxAttempts, requiredScore, groupId } =
       await req.json()
+    let topicSlug = rawTopicSlug
+    let topicSlugs = rawTopicSlugs
 
     if (title !== undefined && (!title || typeof title !== 'string')) {
       return NextResponse.json({ error: 'Title is required' }, { status: 400 })
@@ -60,6 +64,13 @@ export async function PUT(
       const requested = [
         ...new Set(rawList.filter((s): s is string => typeof s === 'string' && s.trim().length > 0).map((s) => s.trim())),
       ]
+      // Retired topics become the ones that replaced them (mirrors POST).
+      const live = liveTopicSlugs(requested)
+      if (live.join() !== requested.join()) {
+        topicSlugs = live.length > 1 ? live : null
+        topicSlug = live[0]
+        requested.splice(0, requested.length, ...live)
+      }
       if (requested.length > 0) {
         const found = await prisma.topic.findMany({ where: { slug: { in: requested } }, select: { slug: true } })
         const foundSet = new Set(found.map((t) => t.slug))
@@ -157,6 +168,10 @@ export async function PUT(
           : []),
       ])
     }
+
+    // The edit may have left a student with nothing to do (fewer topics, a
+    // lower bar, a new group).
+    await settleClearedAssignments({ classroomIds: [id], assignmentIds: [assignmentId] })
 
     return NextResponse.json({ assignment: updated })
   } catch (error) {

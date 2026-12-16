@@ -273,6 +273,13 @@ describe('pickContinueTopic — "Continue where you left off"', () => {
   it('shows nothing when every recent topic is cleared', () => {
     expect(pickContinueTopic(activity.slice(0, 2), new Set(['plan-cleared']))).toBeNull()
   })
+
+  it('never points at a retired topic (its page opens a different lesson)', () => {
+    const at = (topicSlug: string) => ({ topicTitle: topicSlug, topicSlug, courseName: 'C', status: 'IN_PROGRESS', masteryLevel: 0.4 })
+    const retired = ['act-algebra-equations-act', 'sat-quadratic-equations', 'mcat-physics-electricity-circuits-mcat', 'power-rule'].map(at)
+    expect(pickContinueTopic(retired, new Set())).toBeNull()
+    expect(pickContinueTopic([...retired, at('act-functions-act')], new Set())?.topicSlug).toBe('act-functions-act')
+  })
 })
 
 describe('isFirstVisit — "Welcome" vs "Welcome back"', () => {

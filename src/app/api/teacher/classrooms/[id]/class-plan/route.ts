@@ -12,6 +12,8 @@ import { apTrackPlacement, isApTrackCourse } from '@/lib/ap-track'
 import { apTrackOverridesFor } from '@/lib/ap-track-server'
 import { ACT_REBUILD_LIVE } from '@/lib/act-rebuild-topics'
 import { actLanes, parseActLane } from '@/lib/act-plan-rebuild'
+import { actTrackOf } from '@/lib/act-topic-split'
+import { buildActPlanStatus, type ActPlanStatus } from '@/lib/act-plan'
 
 interface Ctx { params: Promise<{ id: string }> }
 
@@ -39,10 +41,15 @@ interface Ctx { params: Promise<{ id: string }> }
  * SAT students each study in a lane (Core Skills / standard / 700-800), so
  * their homework comes from the same builder as their own plan (sat-plan.ts),
  * and the class ranking groups a lane lesson under the skill it teaches.
+ *
+ * ACT works the same way (act-plan.ts): the diagnostic still recommends its old
+ * broad topics, and the plan lists the one-hour topics that replaced them on
+ * each student's track.
  */
 
 /** Track-lesson slug → the base skill slug a teacher teaches to the class. */
 const baseSatSlug = (slug: string) => slug.replace(/-(core-skills|advanced)$/, '')
+const basePlanSlug = (slug: string) => actTrackOf(slug)?.base ?? baseSatSlug(slug)
 
 interface RecommendedTopic { slug: string; name: string; priority: 'high' | 'medium' | 'low' }
 
@@ -193,23 +200,34 @@ export async function GET(req: NextRequest, { params }: Ctx) {
     }
   }
   const satPlacementBy = new Map(satPlacements.map(p => [p.userId, p]))
-  const satTitle = new Map<string, string>()
-  if (course.key === 'sat') {
-    const bases = [...new Set([...satPlans.values()].flatMap(pl => pl.recommendedTopics.map(t => baseSatSlug(t.slug))))]
+  const actPlans = new Map<string, ActPlanStatus>()
+  if (course.key === 'act') {
+    const withAttempts = attempts.map(a => a.userId)
+    for (let i = 0; i < withAttempts.length; i += 5) {
+      const chunk = withAttempts.slice(i, i + 5)
+      const built = await Promise.all(chunk.map(u => buildActPlanStatus(u)))
+      chunk.forEach((u, j) => actPlans.set(u, built[j]))
+    }
+  }
+  // The courses whose students' own plans are the source here.
+  const ownPlans: Map<string, SatPlan | ActPlanStatus> | null = course.key === 'sat' ? satPlans : course.key === 'act' ? actPlans : null
+  const baseTitle = new Map<string, string>()
+  if (ownPlans) {
+    const bases = [...new Set([...ownPlans.values()].flatMap(pl => pl.recommendedTopics.map(t => basePlanSlug(t.slug))))]
     if (bases.length > 0) {
       for (const t of await prisma.topic.findMany({ where: { slug: { in: bases } }, select: { slug: true, title: true } })) {
-        satTitle.set(t.slug, t.title)
+        baseTitle.set(t.slug, t.title)
       }
     }
   }
 
   // ---- Class aggregation ----
   const agg = new Map<string, { slug: string; name: string; weighted: number; students: { name: string; priority: string; cleared: boolean }[] }>()
-  if (course.key === 'sat') {
-    for (const [userId, plan] of satPlans) {
+  if (ownPlans) {
+    for (const [userId, plan] of ownPlans) {
       for (const t of plan.recommendedTopics) {
-        const base = baseSatSlug(t.slug)
-        const entry = agg.get(base) ?? { slug: base, name: satTitle.get(base) ?? t.name, weighted: 0, students: [] }
+        const base = basePlanSlug(t.slug)
+        const entry = agg.get(base) ?? { slug: base, name: baseTitle.get(base) ?? t.name, weighted: 0, students: [] }
         entry.weighted += t.priority === 'high' ? 2 : 1
         entry.students.push({ name: nameOf.get(userId) ?? 'Student', priority: t.priority, cleared: t.isSatisfied })
         agg.set(base, entry)
@@ -225,7 +243,7 @@ export async function GET(req: NextRequest, { params }: Ctx) {
       }
     }
   }
-  const topicFound = new Set([...topics.map(t => t.slug), ...satTitle.keys()])
+  const topicFound = new Set([...topics.map(t => t.slug), ...baseTitle.keys()])
   const classTopics = [...agg.values()]
     .sort((a, b) => b.weighted - a.weighted || b.students.length - a.students.length || a.name.localeCompare(b.name))
     .slice(0, 8)
@@ -249,11 +267,11 @@ export async function GET(req: NextRequest, { params }: Ctx) {
   // ---- Per-student roster status ----
   const students = members.map(m => {
     const attempt = byUser.get(m.userId)
-    const satPlan = satPlans.get(m.userId)
+    const ownPlan = ownPlans?.get(m.userId)
     const placement = satPlacementBy.get(m.userId)
-    const recs = satPlan ? satPlan.recommendedTopics : recsByUser.get(m.userId) ?? []
-    const pending = satPlan
-      ? satPlan.recommendedTopics.filter(t => !t.isSatisfied).length
+    const recs = ownPlan ? ownPlan.recommendedTopics : recsByUser.get(m.userId) ?? []
+    const pending = ownPlan
+      ? ownPlan.recommendedTopics.filter(t => !t.isSatisfied).length
       : recs.filter(t => !moduleCleared(m.userId, t.slug)).length
     // AP track courses: the difficulty track this student is on — the
     // teacher's override when set, else where the latest diagnostic places

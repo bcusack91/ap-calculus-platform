@@ -31,6 +31,7 @@ import { pickNextPendingTopic, studyPlanTopicHref, type PlanTopic } from '@/comp
 // imports keep working.
 export { studyPlanTopicHref }
 import { TOPIC_CLEAR_PERCENT } from '@/lib/mastery'
+import { isHiddenTopicSlug } from '@/lib/legacy-topic-redirects'
 import { unitTestIsNextStep, unitTestName } from '@/lib/unit-test-courses'
 import { aOrAn } from '@/lib/full-length-progress'
 import { apExamCountdownLabel, apExamWeekLinks, apNextStepModeForDays, type ApExamWeekLinks } from '@/lib/ap-next-step'
@@ -78,7 +79,7 @@ export interface NextStepInput {
   pendingAssignments: number
   classDiagnostics: NextStepClassDiagnostic[]
   dueFlashcards: number
-  /** Diagnostic study plans (plan-status); null while still loading. */
+  /** Diagnostic study plans (plan-status); null while loading, and when they couldn't be loaded. */
   plans: NextStepPlan[] | null
   /** The student's chosen / most-studied course, if known. */
   preferredCourse: NextStepCourse | null
@@ -315,7 +316,9 @@ export interface ContinueActivity {
 /**
  * "Continue where you left off": the most recent topic that is NOT already
  * cleared (MASTERED, or satisfied in a study plan) and is not the topic the
- * next-step card already points at. Always opens the interactive lesson.
+ * next-step card already points at. Always opens the interactive lesson, so a
+ * retired topic is skipped: its page redirects to a different lesson, and it
+ * could never be finished.
  */
 export function pickContinueTopic(
   recentActivity: ContinueActivity[],
@@ -323,7 +326,7 @@ export function pickContinueTopic(
   excludeSlug?: string | null,
 ): (ContinueActivity & { href: string }) | null {
   const topic = recentActivity.find(
-    (a) => a.status !== 'MASTERED' && !clearedSlugs.has(a.topicSlug) && a.topicSlug !== excludeSlug,
+    (a) => a.status !== 'MASTERED' && !clearedSlugs.has(a.topicSlug) && a.topicSlug !== excludeSlug && !isHiddenTopicSlug(a.topicSlug),
   )
   return topic ? { ...topic, href: `/topics/${topic.topicSlug}/interactive` } : null
 }

@@ -170,6 +170,8 @@ async function getRetentionData() {
   const users = await prisma.user.findMany({
     where: {
       createdAt: { gte: cohortStart },
+      // Sample students of a teacher's demo class (backdated, with made-up activity).
+      isDemo: false,
       OR: [
         { email: null },
         {
@@ -207,7 +209,7 @@ async function getRetentionData() {
       // lastReviewed timestamp from creation, which would otherwise register as
       // a study session the student never had.
       prisma.flashcardProgress.findMany({
-        where: { userId: { in: userIds }, repetitions: { gt: 0 } },
+        where: { userId: { in: userIds }, reviewCount: { gt: 0 } },
         select: { userId: true, lastReviewed: true },
       }),
       // QuizAttempt is a dead table (never written); ExitQuizAttempt is the only
@@ -228,8 +230,10 @@ async function getRetentionData() {
         where: { userId: { in: userIds } },
         select: { userId: true, startedAt: true, completedAt: true },
       }),
+      // attempts 0: completed from work done earlier (settleClearedAssignments),
+      // so its completedAt is not a day the student studied.
       prisma.assignmentSubmission.findMany({
-        where: { studentId: { in: userIds } },
+        where: { studentId: { in: userIds }, attempts: { gt: 0 } },
         select: { studentId: true, startedAt: true, completedAt: true },
       }),
       prisma.dailyStreak.findMany({

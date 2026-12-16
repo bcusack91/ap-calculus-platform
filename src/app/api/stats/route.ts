@@ -20,8 +20,11 @@ const getCachedStats = unstable_cache(
       // Real students only: no practice bots, hidden (owner/test) or demo
       // accounts, and no teacher/admin accounts in a "students" figure.
       prisma.user.count({ where: { ...REAL_USER, role: { in: ['FREE', 'PREMIUM'] } } }),
-      prisma.topicProgress.count(),
-      prisma.flashcardProgress.count(),
+      prisma.topicProgress.count({ where: { user: REAL_USER } }),
+      // Ratings actually given (kept since Sept 2026). FlashcardProgress rows
+      // are not reviews: an unlocked card has one before it is ever seen, and
+      // the same card has one per deck.
+      prisma.flashcardReviewLog.count({ where: { user: REAL_USER } }),
       // Human-vs-human matches only: practice-bot games never count.
       prisma.competitiveMatch.count({ where: { player1: REAL_USER, player2: REAL_USER } }),
       // Async challenges only count once both players have finished (status = COMPLETED)

@@ -10,11 +10,12 @@
  *     the 30+ twin, otherwise the regular lesson. A teacher's override (the
  *     ApTrackOverride row for course 'act-prep') wins for every section.
  *   - A topic is cleared by a pass on itself, on any old topic it replaced,
- *     or (for a twin) on its regular lesson.
+ *     on its 30+ twin, or (for a twin) on its regular lesson. Foundations
+ *     passes never count for a harder version.
  *
  * Pure: no database access.
  */
-import { ACT_REBUILD_TOPICS, ACT_TWIN_SLUGS } from '@/lib/act-rebuild-topics'
+import { ACT_REBUILD_LIVE, ACT_REBUILD_TOPICS, ACT_TWIN_SLUGS } from '@/lib/act-rebuild-topics'
 import { actCreditSlugs, actSuccessors, actTrackOf, actTwinSlug, type ActTrack } from '@/lib/act-topic-split'
 import { actTopicSection } from '@/lib/act-topic-sections'
 
@@ -78,8 +79,44 @@ export function expandActRecommendations(recommended: PlanTopic[], lanes: Record
   return [...out.values()]
 }
 
-/** Every exit-quiz slug whose pass clears this plan topic. */
+/**
+ * Every slug whose exit-quiz pass or entrance test-out clears this plan topic:
+ * the topic, its regular version, the old topics that one replaced, and the
+ * 30+ version (the hardest items), so moving a student to an easier track never
+ * asks for work they already passed. Foundations counts only for itself.
+ */
 export function actPlanCreditSlugs(slug: string): string[] {
-  const twin = actTrackOf(slug)
-  return [...new Set([slug, ...actCreditSlugs(slug), ...(twin ? [twin.base, ...actCreditSlugs(twin.base)] : [])])]
+  const base = actTrackOf(slug)?.base ?? slug
+  const harder = actTwinSlug(base, 'thirty-plus')
+  return [...new Set([slug, base, ...actCreditSlugs(base), ...(ACT_TWIN_SLUGS.has(harder) ? [harder] : [])])]
+}
+
+const isTopicObject = (t: unknown): t is Record<string, unknown> => !!t && typeof t === 'object'
+
+/** A diagnostic's stored recommendations: one row per topic at its best priority, high first. */
+export function storedActRecommendations(results: unknown): PlanTopic[] {
+  const raw = isTopicObject(results) ? results.recommendedTopics : null
+  const out = new Map<string, PlanTopic>()
+  for (const t of Array.isArray(raw) ? raw.filter(isTopicObject) : []) {
+    if (typeof t.slug !== 'string' || !t.slug) continue
+    const priority = t.priority === 'high' ? 'high' : 'medium'
+    const prev = out.get(t.slug)
+    if (prev && (prev.priority === 'high' || priority === 'medium')) continue
+    out.set(t.slug, {
+      slug: t.slug,
+      name: typeof t.name === 'string' ? t.name : t.slug,
+      priority,
+      domainId: typeof t.domainId === 'string' ? t.domainId : undefined,
+    })
+  }
+  return [...out.values()].sort((a, b) => Number(b.priority === 'high') - Number(a.priority === 'high'))
+}
+
+/**
+ * The topics a diagnostic's study plan lists: what buildActPlanStatus shows,
+ * without the done marks. The results screen uses it until the plan loads.
+ */
+export function actPlanTopicsFor(results: unknown, override: ActLane | null = null): PlanTopic[] {
+  const stored = storedActRecommendations(results)
+  return ACT_REBUILD_LIVE ? expandActRecommendations(stored, actLanes(results, override)) : stored
 }

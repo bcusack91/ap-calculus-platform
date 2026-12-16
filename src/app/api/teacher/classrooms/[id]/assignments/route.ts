@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { requireClassroomAccess } from '@/lib/teacher-auth'
 import { coveredUserIds } from '@/lib/classroom-groups'
+import { settleClearedAssignments } from '@/lib/assignment-autocomplete'
+import { liveTopicSlugs } from '@/lib/topic-credit'
 
 /**
  * GET  /api/teacher/classrooms/[id]/assignments — list assignments with real
@@ -21,6 +23,10 @@ export async function GET(
     const { id } = await params
     const result = await requireClassroomAccess(id)
     if ('error' in result && result.error) return result.error
+
+    // Work a student finished before it was assigned shows as done here too,
+    // not only once they open their own list.
+    await settleClearedAssignments({ classroomIds: [id] })
 
     const assignments = await prisma.assignment.findMany({
       where: { classroomId: id, isActive: true },
@@ -136,8 +142,10 @@ export async function POST(
     const result = await requireClassroomAccess(id)
     if ('error' in result && result.error) return result.error
 
-  const { title, description, type, topicSlug, topicSlugs, flashcardSetId, courseSlug, unitId, dueDate, maxAttempts, requiredScore, groupId } =
+  const { title, description, type, topicSlug: rawTopicSlug, topicSlugs: rawTopicSlugs, flashcardSetId, courseSlug, unitId, dueDate, maxAttempts, requiredScore, groupId } =
     await req.json()
+  let topicSlug = rawTopicSlug
+  let topicSlugs = rawTopicSlugs
 
   if (!title || typeof title !== 'string') {
     return NextResponse.json({ error: 'Title is required' }, { status: 400 })
@@ -169,6 +177,14 @@ export async function POST(
         ...(typeof topicSlug === 'string' && topicSlug.trim() ? [topicSlug.trim()] : []),
       ]),
     ].filter((s): s is string => typeof s === 'string' && s.length > 0)
+    // A retired topic's page redirects, so its quiz can't be taken: assign the
+    // topics that replaced it instead.
+    const live = liveTopicSlugs(requested)
+    if (live.join() !== requested.join()) {
+      topicSlugs = live.length > 1 ? live : null
+      topicSlug = live[0]
+      requested.splice(0, requested.length, ...live)
+    }
     if (requested.length > 0) {
       const found = await prisma.topic.findMany({ where: { slug: { in: requested } }, select: { slug: true } })
       const foundSet = new Set(found.map((t) => t.slug))
@@ -251,6 +267,8 @@ export async function POST(
         status: 'NOT_STARTED' as const,
       })),
     })
+    // Students who already cleared every topic are done from the start.
+    await settleClearedAssignments({ classroomIds: [id], assignmentIds: [assignment.id] })
   }
 
   return NextResponse.json({ assignment }, { status: 201 })

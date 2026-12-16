@@ -6,6 +6,9 @@ import { isMultiSlug, parseMultiSlug } from '@/lib/competitive-utils'
 import { isMcatTopicSlug, bankPlayCoversCurriculumTopic } from '@/lib/mcat-topic-map'
 import { isEntranceMastery } from '@/lib/flashcard-unlock'
 import { hasExitQuiz } from '@/data/exit-quizzes'
+import { captureServerError } from '@/lib/observability'
+import { EXIT_QUIZ_PASS_FRACTION } from '@/lib/mastery'
+import { topicUnits, type TopicUnit } from '@/lib/topic-credit'
 
 /**
  * Server-side assignment auto-completion.
@@ -30,9 +33,20 @@ import { hasExitQuiz } from '@/data/exit-quizzes'
  * Semantics: best-score-wins, idempotent, never *rejects* a real completion —
  * maxAttempts only caps the attempts counter, it does not block recording
  * (a student who legitimately did the work should never 409 out of a grade).
- * All failures are swallowed after logging: grading bookkeeping must never
- * break the student-facing flow that triggered it.
+ * No failure is thrown: grading bookkeeping must never break the student-facing
+ * flow that triggered it. Every one is reported through captureServerError
+ * (a swallowed write error hid broken completion from Jul to Dec 2026).
+ *
+ * Retired topics: an assignment can name a topic that was since cut into
+ * several lessons. It is judged by those lessons (src/lib/topic-credit.ts).
+ *
+ * On a list of several topics, work done before it was assigned counts too
+ * (settleClearedAssignments).
  */
+
+/** The types finished on a topic page (lesson, then exit quiz). */
+const LESSON_TYPES: AssignmentType[] = ['INTERACTIVE_LESSON', 'QUIZ']
+const isLessonWork = (types: AssignmentType[]) => types.some((t) => LESSON_TYPES.includes(t))
 
 function slugMatches(assignment: { topicSlug: string | null; topicSlugs: unknown }, topicSlug: string): boolean {
   if (assignment.topicSlug === topicSlug) return true
@@ -130,6 +144,9 @@ async function coveredByTarget<T extends { groupId: string | null }>(
 
 /** Find active assignments of the given types matching this topic in the student's active classrooms. */
 async function matchingAssignments(userId: string, topicSlug: string, types: AssignmentType[]) {
+  // A pass also counts for the retired and easier versions of the same topic.
+  const matches = (a: { topicSlug: string | null; topicSlugs: unknown }) =>
+    slugMatches(a, topicSlug) || (isLessonWork(types) && topicUnits(assignmentTopics(a)).some((u) => u.exit.includes(topicSlug)))
   const memberships = await prisma.classroomMember.findMany({
     where: { userId, isActive: true },
     select: { id: true, classroomId: true },
@@ -144,7 +161,7 @@ async function matchingAssignments(userId: string, topicSlug: string, types: Ass
     select: { id: true, topicSlug: true, topicSlugs: true, maxAttempts: true, requiredScore: true, groupId: true },
   })
   const covered = await coveredByTarget(memberships.map((m) => m.id), assignments)
-  return covered.filter((a) => slugMatches(a, topicSlug))
+  return covered.filter(matches)
 }
 
 /** Every topic an assignment covers (single + multi), deduped. */
@@ -154,14 +171,74 @@ export function assignmentTopics(a: { topicSlug: string | null; topicSlugs: unkn
   return [...new Set(all)]
 }
 
-const DEFAULT_CLEAR_FRACTION = 0.8
+/** The score that clears each topic of this assignment: its own bar, else the site pass mark. */
+export function assignmentClearBar(a: { requiredScore: number | null }): number {
+  return typeof a.requiredScore === 'number' ? a.requiredScore : EXIT_QUIZ_PASS_FRACTION
+}
+
+interface TopicWork {
+  exits: { topicSlug: string; fraction: number; at: Date }[]
+  /** Topics tested out of with the entrance quiz. */
+  testedOut: Map<string, Date | null>
+  /** Topics with no exit quiz whose lesson is finished. */
+  lessonDone: Map<string, Date | null>
+}
+
+/** Everything these students have done that could clear one of these topics. */
+async function loadTopicWork(userIds: string[], units: TopicUnit[]): Promise<Map<string, TopicWork>> {
+  const work = new Map<string, TopicWork>(userIds.map((id) => [id, { exits: [], testedOut: new Map(), lessonDone: new Map() }]))
+  const slugs = [...new Set(units.flatMap((u) => [...u.exit, ...u.entrance]))]
+  if (slugs.length === 0 || userIds.length === 0) return work
+  const [topics, exits] = await Promise.all([
+    prisma.topic.findMany({ where: { slug: { in: slugs } }, select: { id: true, slug: true } }),
+    prisma.exitQuizAttempt.findMany({
+      where: { userId: { in: userIds }, topicSlug: { in: slugs } },
+      select: { userId: true, topicSlug: true, score: true, totalQuestions: true, completedAt: true },
+    }),
+  ])
+  const slugById = new Map(topics.map((t) => [t.id, t.slug]))
+  const progress = topics.length === 0 ? [] : await prisma.topicProgress.findMany({
+    where: { userId: { in: userIds }, topicId: { in: topics.map((t) => t.id) } },
+    select: { userId: true, topicId: true, masteryLevel: true, masteredParts: true, completedAt: true, lastAccessed: true },
+  })
+  for (const p of progress) {
+    const slug = slugById.get(p.topicId)
+    const mine = work.get(p.userId)
+    if (!slug || !mine) continue
+    const at = p.completedAt ?? p.lastAccessed ?? null
+    if (isEntranceMastery({ topicSlug: slug, masteryLevel: p.masteryLevel, masteredParts: p.masteredParts })) mine.testedOut.set(slug, at)
+    // Reading to the end of a lesson also stores masteryLevel 1, so mastery
+    // alone counts only where there is no exit quiz to take.
+    if (p.masteryLevel >= 1 && !hasExitQuiz(slug)) mine.lessonDone.set(slug, at)
+  }
+  for (const e of exits) {
+    if (e.totalQuestions > 0) work.get(e.userId)?.exits.push({ topicSlug: e.topicSlug, fraction: e.score / e.totalQuestions, at: e.completedAt })
+  }
+  return work
+}
+
+/**
+ * Whether a unit is cleared at this bar: the best score, and when it was first
+ * cleared (null if unknown). `since` counts only work dated from then on.
+ */
+function unitClearance(unit: TopicUnit, work: TopicWork, bar: number, since?: Date): { score: number; at: Date | null } | null {
+  const passes = work.exits.filter((e) => unit.exit.includes(e.topicSlug) && e.fraction >= bar && (!since || e.at >= since))
+  const outs = unit.entrance.filter((s) => work.testedOut.has(s)).map((s) => work.testedOut.get(s) ?? null)
+  if (work.lessonDone.has(unit.slug)) outs.push(work.lessonDone.get(unit.slug) ?? null)
+  if (since) outs.splice(0, outs.length, ...outs.filter((d) => d !== null && d >= since))
+  if (passes.length === 0 && outs.length === 0) return null
+  const times = [...passes.map((e) => e.at), ...outs].filter((d): d is Date => !!d).map((d) => d.getTime())
+  return {
+    score: outs.length > 0 ? 1 : Math.max(...passes.map((e) => e.fraction)),
+    at: times.length > 0 ? new Date(Math.min(...times)) : null,
+  }
+}
 
 /**
  * Which of these topics the student has already cleared, by the same rule the
  * class plan and retake gates use: an entrance-quiz test-out, or a best
- * exit-quiz score at or above the bar. Reading to the end of a lesson also
- * stores masteryLevel 1, so mastery alone counts only where there is no exit
- * quiz to take.
+ * exit-quiz score at or above the bar. A retired topic is cleared when the
+ * topics that replaced it are (topicUnits).
  */
 export async function clearedTopics(
   userId: string,
@@ -169,29 +246,123 @@ export async function clearedTopics(
   requiredFraction: number,
 ): Promise<Set<string>> {
   if (slugs.length === 0) return new Set()
-  const [topics, exits] = await Promise.all([
-    prisma.topic.findMany({ where: { slug: { in: slugs } }, select: { id: true, slug: true } }),
-    prisma.exitQuizAttempt.findMany({
-      where: { userId, topicSlug: { in: slugs } },
-      select: { topicSlug: true, score: true, totalQuestions: true },
-    }),
-  ])
-  const slugById = new Map(topics.map((t) => [t.id, t.slug]))
-  const progress = topics.length === 0 ? [] : await prisma.topicProgress.findMany({
-    where: { userId, topicId: { in: topics.map((t) => t.id) } },
-    select: { topicId: true, masteryLevel: true, masteredParts: true },
-  })
-  const cleared = new Set<string>()
-  for (const p of progress) {
-    const slug = slugById.get(p.topicId)
-    if (!slug) continue
-    const testedOut = isEntranceMastery({ topicSlug: slug, masteryLevel: p.masteryLevel, masteredParts: p.masteredParts })
-    if (testedOut || (p.masteryLevel >= 1 && !hasExitQuiz(slug))) cleared.add(slug)
+  const unitsOf = new Map(slugs.map((s) => [s, topicUnits([s])]))
+  const work = (await loadTopicWork([userId], [...unitsOf.values()].flat())).get(userId)!
+  return new Set(slugs.filter((s) => unitsOf.get(s)!.every((u) => unitClearance(u, work, requiredFraction) !== null)))
+}
+
+/**
+ * For the student's own list: the topics each lesson or quiz assignment asks
+ * for (a retired topic as the lessons that replaced it), ticked at that
+ * assignment's own bar, so "all done" here and COMPLETED are the same thing.
+ */
+export async function assignmentTopicStatus(
+  userId: string,
+  assignments: { id: string; topicSlug: string | null; topicSlugs: unknown; requiredScore: number | null }[],
+): Promise<Map<string, { slug: string; done: boolean }[]>> {
+  const unitsOf = new Map(assignments.map((a) => [a.id, topicUnits(assignmentTopics(a))]))
+  const work = (await loadTopicWork([userId], [...unitsOf.values()].flat())).get(userId)!
+  return new Map(assignments.map((a) => [
+    a.id,
+    unitsOf.get(a.id)!.map((u) => ({ slug: u.slug, done: unitClearance(u, work, assignmentClearBar(a)) !== null })),
+  ]))
+}
+
+/**
+ * Complete every open lesson or quiz assignment whose topics the student has
+ * ALL cleared already. Quiz submits complete assignments as they happen; this
+ * covers work finished before the assignment was created or edited, and passes
+ * on the lessons that replaced a retired topic. Runs when an assignment is
+ * created or edited, and when a teacher or student loads the list.
+ *
+ * One topic assigned again to a student who passed it before means "do it
+ * again": it completes only on work dated after it was assigned. A list of
+ * several topics asks for coverage, so earlier passes count.
+ *
+ * Writes only to rows that are neither COMPLETED nor graded by a teacher, and
+ * only for students the assignment covers now. completedAt is when the last
+ * topic was cleared, but never before the assignment existed, so old work is
+ * not shown as late. attempts and startedAt stay as they are: nothing was
+ * attempted for this assignment. Demo classes keep their sample data.
+ */
+export async function settleClearedAssignments(scope: {
+  classroomIds: string[]
+  studentId?: string
+  assignmentIds?: string[]
+}): Promise<{ assignmentId: string; studentId: string }[]> {
+  const settled: { assignmentId: string; studentId: string }[] = []
+  if (scope.classroomIds.length === 0 || scope.assignmentIds?.length === 0) return settled
+  try {
+    const [assignments, members] = await Promise.all([
+      prisma.assignment.findMany({
+        where: {
+          classroomId: { in: scope.classroomIds },
+          classroom: { isDemo: false },
+          isActive: true,
+          type: { in: LESSON_TYPES },
+          ...(scope.assignmentIds ? { id: { in: scope.assignmentIds } } : {}),
+        },
+        select: { id: true, classroomId: true, groupId: true, topicSlug: true, topicSlugs: true, requiredScore: true, createdAt: true },
+      }),
+      prisma.classroomMember.findMany({
+        where: { classroomId: { in: scope.classroomIds }, isActive: true, ...(scope.studentId ? { userId: scope.studentId } : {}) },
+        select: { id: true, userId: true, classroomId: true },
+      }),
+    ])
+    const withUnits = assignments
+      .map((a) => ({ ...a, units: topicUnits(assignmentTopics(a)) }))
+      .filter((a) => a.units.length > 0)
+    if (withUnits.length === 0 || members.length === 0) return settled
+
+    const groupIds = [...new Set(withUnits.map((a) => a.groupId).filter((g): g is string => !!g))]
+    const [inGroup, rows] = await Promise.all([
+      groupIds.length === 0 ? [] : prisma.classroomGroupMember.findMany({
+        where: { groupId: { in: groupIds }, memberId: { in: members.map((m) => m.id) } },
+        select: { groupId: true, memberId: true },
+      }),
+      prisma.assignmentSubmission.findMany({
+        where: { assignmentId: { in: withUnits.map((a) => a.id) }, studentId: { in: [...new Set(members.map((m) => m.userId))] } },
+        select: { assignmentId: true, studentId: true, status: true, score: true, gradedManually: true },
+      }),
+    ])
+    const groupPairs = new Set(inGroup.map((g) => `${g.groupId}|${g.memberId}`))
+    const rowOf = new Map(rows.map((r) => [`${r.assignmentId}|${r.studentId}`, r]))
+    const open = withUnits.flatMap((a) =>
+      members
+        .filter((m) => m.classroomId === a.classroomId && (!a.groupId || groupPairs.has(`${a.groupId}|${m.id}`)))
+        .map((m) => ({ a, studentId: m.userId, row: rowOf.get(`${a.id}|${m.userId}`) }))
+        .filter(({ row }) => !row || (row.status !== 'COMPLETED' && !row.gradedManually)),
+    )
+    if (open.length === 0) return settled
+
+    const work = await loadTopicWork([...new Set(open.map((o) => o.studentId))], open.flatMap((o) => o.a.units))
+    for (const { a, studentId, row } of open) {
+      const cleared = a.units.map((u) => unitClearance(u, work.get(studentId)!, assignmentClearBar(a), a.units.length === 1 ? a.createdAt : undefined))
+      if (cleared.some((c) => c === null)) continue
+      const times = cleared.map((c) => c!.at?.getTime() ?? 0)
+      const done = {
+        status: 'COMPLETED' as const,
+        // One topic records its score; several record coverage, all of them.
+        score: Math.max(row?.score ?? 0, a.units.length > 1 ? 1 : cleared[0]!.score),
+        completedAt: new Date(Math.max(a.createdAt.getTime(), ...times)),
+      }
+      if (row) {
+        // Re-checked in the write: a teacher may grade it, or a quiz finish it, meanwhile.
+        const { count } = await prisma.assignmentSubmission.updateMany({
+          where: { assignmentId: a.id, studentId, status: { not: 'COMPLETED' }, gradedManually: false },
+          data: done,
+        })
+        if (count === 0) continue
+      } else {
+        // Joined after the assignment was made: no row yet.
+        await prisma.assignmentSubmission.createMany({ data: [{ assignmentId: a.id, studentId, ...done }], skipDuplicates: true })
+      }
+      settled.push({ assignmentId: a.id, studentId })
+    }
+  } catch (error) {
+    await captureServerError(error, { area: 'assignment-autocomplete', step: 'settle already-cleared assignments' })
   }
-  for (const e of exits) {
-    if (e.totalQuestions > 0 && e.score / e.totalQuestions >= requiredFraction) cleared.add(e.topicSlug)
-  }
-  return cleared
+  return settled
 }
 
 /**
@@ -287,7 +458,7 @@ export async function recordCourseWorkCompletion(params: {
       await upsertSubmission(a.id, userId, score, required === null || score >= required)
     }
   } catch (error) {
-    console.error('[assignment-autocomplete] course-work completion failed:', error)
+    await captureServerError(error, { area: 'assignment-autocomplete', step: 'course-work completion' })
   }
 }
 
@@ -304,6 +475,7 @@ export async function recordAssignmentCompletion(params: {
 }): Promise<void> {
   const { userId, topicSlug, types } = params
   const score = Math.min(1, Math.max(0, params.score))
+  const lessonWork = isLessonWork(types)
   try {
     const assignments = await matchingAssignments(userId, topicSlug, types)
     for (const a of assignments) {
@@ -323,21 +495,26 @@ export async function recordAssignmentCompletion(params: {
       // percent and knows the student is 3 of 5 through the set rather than
       // seeing a single topic's quiz score that says nothing about coverage.
       // Coverage only ever rises, so the GREATEST() upsert below stays correct.
+      //
+      // A retired topic counts as each lesson that replaced it.
       const topics = assignmentTopics(a)
-      if (topics.length > 1) {
-        const bar = required ?? DEFAULT_CLEAR_FRACTION
-        const cleared = await clearedTopics(userId, topics, bar)
+      const units: TopicUnit[] = lessonWork
+        ? topicUnits(topics)
+        : topics.map((slug) => ({ slug, exit: [slug], entrance: [slug] }))
+      if (units.length > 1) {
+        const bar = assignmentClearBar(a)
+        const work = (await loadTopicWork([userId], units)).get(userId)!
         // The topic that triggered this call counts even if its progress row
         // has not settled yet.
-        if (score >= bar) cleared.add(topicSlug)
-        const clearedCount = topics.filter((t) => cleared.has(t)).length
-        recordedScore = clearedCount / topics.length
-        completesNow = clearedCount === topics.length
+        if (score >= bar) work.exits.push({ topicSlug, fraction: score, at: new Date() })
+        const clearedCount = units.filter((u) => unitClearance(u, work, bar) !== null).length
+        recordedScore = clearedCount / units.length
+        completesNow = clearedCount === units.length
       }
       await upsertSubmission(a.id, userId, recordedScore, completesNow)
     }
   } catch (error) {
-    console.error('[assignment-autocomplete] completion recording failed:', error)
+    await captureServerError(error, { area: 'assignment-autocomplete', step: 'completion recording' })
   }
 }
 
@@ -375,7 +552,7 @@ export async function recordAssignmentStarted(params: {
       }
     }
   } catch (error) {
-    console.error('[assignment-autocomplete] start recording failed:', error)
+    await captureServerError(error, { area: 'assignment-autocomplete', step: 'start recording' })
   }
 }
 
@@ -421,6 +598,6 @@ export async function recordCompetitiveAssignment(matchId: string): Promise<void
       await recordAssignmentCompletion({ userId: match.player2Id, topicSlug: match.topicSlug, types: ['COMPETITIVE_PRACTICE'], score: p2 })
     }
   } catch (error) {
-    console.error('[assignment-autocomplete] competitive recording failed:', error)
+    await captureServerError(error, { area: 'assignment-autocomplete', step: 'competitive recording' })
   }
 }

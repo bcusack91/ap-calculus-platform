@@ -105,6 +105,8 @@ function DashboardContent() {
   const [streakAtRisk, setStreakAtRisk] = useState(false)
   const [plansLoaded, setPlansLoaded] = useState(false)
   const [studyPlans, setStudyPlans] = useState<StudyPlan[]>([])
+  // The plan request failed: say so, never guess "take a diagnostic".
+  const [plansFailed, setPlansFailed] = useState(false)
   // A dated study cycle exists (self target or teacher due date): the
   // next-step card links the calendar.
   const [hasSchedule, setHasSchedule] = useState(false)
@@ -125,6 +127,22 @@ function DashboardContent() {
     }
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [status])
+
+  /** Load the study plans. Null (and an error state) when they couldn't be read. */
+  const loadPlans = async (): Promise<StudyPlan[] | null> => {
+    setPlansFailed(false)
+    try {
+      const res = await fetch('/api/study-plan/plan-status')
+      const d = res.ok ? await res.json() : null
+      if (Array.isArray(d?.plans)) {
+        setStudyPlans(d.plans)
+        setPlansLoaded(true)
+        return d.plans
+      }
+    } catch { /* reported below */ }
+    setPlansFailed(true)
+    return null
+  }
 
   const fetchAll = async () => {
     const [dashRes, avatarRes, assignRes, onboardRes, classDiagRes] = await Promise.allSettled([
@@ -185,19 +203,11 @@ function DashboardContent() {
     setLoading(false)
 
     const [planRes, deckRes, streakRes] = await Promise.allSettled([
-      fetch('/api/study-plan/plan-status'),
+      loadPlans(),
       fetch('/api/study-context', { cache: 'no-store' }),
       fetch('/api/streak/status'),
     ])
-    let loadedPlans: { courseKey: string }[] = []
-    try {
-      if (planRes.status === 'fulfilled' && planRes.value.ok) {
-        const d = await planRes.value.json()
-        loadedPlans = Array.isArray(d.plans) ? d.plans : []
-        setStudyPlans(Array.isArray(d.plans) ? d.plans : [])
-      }
-    } catch { /* silent */ }
-    setPlansLoaded(true)
+    const loadedPlans = (planRes.status === 'fulfilled' && planRes.value) || []
     try {
       if (deckRes.status === 'fulfilled' && deckRes.value.ok) {
         const d = await deckRes.value.json()
@@ -281,7 +291,8 @@ function DashboardContent() {
     topicsStarted: overview?.topicsStarted ?? 0,
     totalFlashcards,
     longestStreak: streak?.longest ?? 0,
-    hasPlans: studyPlans.length > 0,
+    // Unknown plans: not a reason to treat them as new.
+    hasPlans: studyPlans.length > 0 || plansFailed,
   })
   const deckName = activeDeck ? deckDisplayName(activeDeck) : null
   const currentStreak = streak?.current ?? 0
@@ -340,7 +351,17 @@ function DashboardContent() {
             failed stats payload never hides class work or due cards. */}
         {/* Only while the student's class has a match open. */}
         <ClassMatchBanner />
-        <NextStepCard step={nextStep} hasSchedule={hasSchedule} />
+        {nextStep.kind === 'loading' && plansFailed ? (
+          <div role="alert" className="mb-6 flex flex-wrap items-center gap-3 rounded-2xl border border-red-200 bg-white p-6 text-sm dark:border-red-800 dark:bg-gray-800">
+            <AlertTriangle className="h-4 w-4 shrink-0 text-red-600 dark:text-red-400" aria-hidden />
+            <span className="flex-1 text-gray-800 dark:text-gray-200">Couldn&apos;t load your study plan. Your progress is saved. Please try again.</span>
+            <button onClick={() => void loadPlans()} className="font-semibold text-accent-hover hover:underline dark:text-accent-muted">
+              Retry
+            </button>
+          </div>
+        ) : (
+          <NextStepCard step={nextStep} hasSchedule={hasSchedule} />
+        )}
 
         {/* 2. One compact strip: live class, card check, announcements, verify email */}
         <DashboardAlertStrip refreshKey={dueFlashcards} />

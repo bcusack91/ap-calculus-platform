@@ -22,12 +22,17 @@ import StartStudyPlanButton from '@/components/StartStudyPlanButton'
 import { MathText } from '@/components/MathText'
 import { signUpUrl } from '@/lib/auth-redirect'
 import { attemptScoreLine, summarizeAttemptScores } from '@/lib/diagnostic-attempt-scores'
+import { actPlanTopicsFor, type PlanTopic } from '@/lib/act-plan-rebuild'
 
 function formatTime(seconds: number): string {
   const mins = Math.floor(seconds / 60)
   const secs = seconds % 60
   return `${mins}:${secs.toString().padStart(2, '0')}`
 }
+
+/** A study-plan topic; isSatisfied comes from the saved plan. */
+type ListedTopic = PlanTopic & { isSatisfied?: boolean }
+const clearedCount = (topics: ListedTopic[]) => topics.filter(t => t.isSatisfied).length
 
 interface HistoryEntry {
   id: string
@@ -61,6 +66,18 @@ export default function ACTDiagnosticPage() {
   const [challengeSubmitted, setChallengeSubmitted] = useState(false)
   // The cycle's unit test (recommended last step; null while switched off).
   const [unitTest, setUnitTest] = useState<{ available: boolean; passed: boolean; attempts: number; bestPercent: number | null; passPercent: number; questionCount: number; path: string; inProgressId: string | null } | null>(null)
+  // The saved study plan, exactly what the dashboard lists. Null until it loads
+  // (and right after a new attempt, until that attempt's plan is built).
+  const [planTopics, setPlanTopics] = useState<ListedTopic[] | null>(null)
+  const loadPlan = useCallback(async () => {
+    try {
+      const r = await fetch('/api/act-diagnostic/plan-status', { cache: 'no-store' })
+      const data = r.ok ? await r.json() : null
+      if (!data) return
+      setUnitTest(data.unitTest ?? null)
+      if (Array.isArray(data.recommendedTopics)) setPlanTopics(data.recommendedTopics)
+    } catch { /* the list built from the results stays */ }
+  }, [])
 
   useEffect(() => {
     if (status === 'unauthenticated') router.push(signUpUrl({ callbackUrl: '/act-diagnostic', reason: 'diagnostic', label: 'ACT' }))
@@ -72,12 +89,9 @@ export default function ACTDiagnosticPage() {
         .then(r => (r.ok ? r.json() : { attempts: [] }))
         .then(data => setHistory(data.attempts ?? []))
         .catch(() => {})
-      fetch('/api/act-diagnostic/plan-status')
-        .then(r => (r.ok ? r.json() : null))
-        .then(data => { if (data?.unitTest) setUnitTest(data.unitTest) })
-        .catch(() => {})
+      void loadPlan()
     }
-  }, [status])
+  }, [status, loadPlan])
 
   useEffect(() => {
     if (phase !== 'testing') return
@@ -116,13 +130,14 @@ export default function ACTDiagnosticPage() {
     const answersRecord: Record<number, number> = {}
     answers.forEach((a, i) => { if (a !== null) answersRecord[i] = a })
     const diagnosticResults = scoreACTDiagnostic(testData.form, testData.questions, answersRecord)
-    setResults(diagnosticResults); setPhase('results')
+    setResults(diagnosticResults); setPlanTopics(null); setPhase('results')
     try {
       const submitRes = await fetch('/api/act-diagnostic/submit', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ category: `act-diagnostic-${testData.form}`, results: { review: { questions: testData.questions, answers, domainNames: Object.fromEntries(testData.domains.map(d => [d.id, d.name])) }, form: diagnosticResults.form, totalCorrect: diagnosticResults.totalCorrect, totalQuestions: diagnosticResults.totalQuestions, percentage: diagnosticResults.percentage, estimatedComposite: diagnosticResults.estimatedComposite, compositeRange: diagnosticResults.compositeRange, englishScore: diagnosticResults.englishScore, mathScore: diagnosticResults.mathScore, readingScore: diagnosticResults.readingScore, scienceScore: diagnosticResults.scienceScore, domains: diagnosticResults.domains, recommendedTopics: diagnosticResults.recommendedTopics }, weakAreas: diagnosticResults.weakAreas, strengths: diagnosticResults.strengths.join(', ') }),
       })
       void reportDiagnosticSubmit(submitRes, { courseSlug: 'act', scoreLabel: diagnosticResults.compositeRange ? `${diagnosticResults.compositeRange.low}–${diagnosticResults.compositeRange.high}` : String(diagnosticResults.estimatedComposite), scorePercent: diagnosticResults.percentage })
+      if (submitRes.ok) void loadPlan()
       const histRes = await fetch('/api/act-diagnostic/history')
       if (histRes.ok) { const histData = await histRes.json(); setHistory(histData.attempts ?? []) }
 
@@ -146,7 +161,7 @@ export default function ACTDiagnosticPage() {
       }
 
     } catch { /* silent */ }
-  }, [testData, answers, challengeToken])
+  }, [testData, answers, challengeToken, loadPlan])
 
   if (status === 'loading') {
     return (
@@ -283,6 +298,9 @@ export default function ACTDiagnosticPage() {
   if (phase === 'results' && results) {
     const scoreEmoji = results.estimatedComposite >= 30 ? '🎉' : results.estimatedComposite >= 24 ? '👍' : '📚'
     const completedModules = history.length
+    // The same list the dashboard shows; until it loads, the same rules applied here.
+    const listed: ListedTopic[] = planTopics ?? actPlanTopicsFor(results)
+    const alreadyCleared = clearedCount(listed)
     return (
       <div className="min-h-screen bg-gradient-to-br from-red-50 via-white to-orange-50 py-8 dark:from-gray-900 dark:via-gray-950 dark:to-gray-900">
         <div className="container"><div className="mx-auto max-w-3xl">
@@ -358,19 +376,19 @@ export default function ACTDiagnosticPage() {
             />
           )}
 
-          {results.recommendedTopics.length > 0 && !planAccess.loading && !planAccess.canAccess && <DiagnosticPlanPaywall />}
-            {results.recommendedTopics.length > 0 && planAccess.canAccess && (
+          {listed.length > 0 && !planAccess.loading && !planAccess.canAccess && <DiagnosticPlanPaywall />}
+            {listed.length > 0 && planAccess.canAccess && (
             <div className="mb-8 rounded-2xl border-2 border-red-300 bg-red-50 p-6 dark:border-red-700 dark:bg-red-900/20">
               <h3 className="mb-1 text-lg font-bold text-red-800 dark:text-red-300">🎯 Your Personalized Study Plan</h3>
-              <p className="mb-4 text-sm text-red-600 dark:text-red-400">Based on your results, review these {results.recommendedTopics.length} module{results.recommendedTopics.length > 1 ? 's' : ''}.</p>
+              <p className="mb-4 text-sm text-red-600 dark:text-red-400">Based on your results, study {listed.length === 1 ? 'this topic' : `these ${listed.length} topics`}.{alreadyCleared > 0 ? ` You have already cleared ${alreadyCleared}.` : ''}</p>
               <div className="space-y-2">
-                {results.recommendedTopics.map((topic, i) => (
+                {listed.map((topic, i) => (
                   <Link key={topic.slug} href={`/topics/${topic.slug}/interactive`} className="flex items-center justify-between rounded-xl border border-red-200 bg-white px-4 py-3 transition hover:border-red-400 hover:shadow-sm dark:border-red-700 dark:bg-gray-800 dark:hover:border-red-500 group">
                     <div className="flex items-center gap-3">
                       <span className="flex h-7 w-7 items-center justify-center rounded-full bg-red-100 text-xs font-bold text-red-700 dark:bg-red-900/50 dark:text-red-300">{i + 1}</span>
                       <div>
                         <span className="text-sm font-semibold text-gray-800 dark:text-gray-200 group-hover:text-red-700 dark:group-hover:text-red-400">{topic.name}</span>
-                        <span className={`ml-2 text-xs px-2 py-0.5 rounded-full ${topic.priority === 'high' ? 'bg-red-100 text-red-600 dark:bg-red-900/30 dark:text-red-400' : 'bg-amber-100 text-amber-600 dark:bg-amber-900/30 dark:text-amber-400'}`}>{topic.priority === 'high' ? 'High Priority' : 'Medium Priority'}</span>
+                        <span className={`ml-2 text-xs px-2 py-0.5 rounded-full ${topic.isSatisfied ? 'bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400' : topic.priority === 'high' ? 'bg-red-100 text-red-600 dark:bg-red-900/30 dark:text-red-400' : 'bg-amber-100 text-amber-600 dark:bg-amber-900/30 dark:text-amber-400'}`}>{topic.isSatisfied ? 'Cleared' : topic.priority === 'high' ? 'High Priority' : 'Medium Priority'}</span>
                       </div>
                     </div>
                     <span className="text-red-500 group-hover:translate-x-1 transition-transform">→</span>
@@ -385,7 +403,7 @@ export default function ACTDiagnosticPage() {
           <div className="mb-8 rounded-2xl border border-red-200 bg-red-50 p-5 dark:border-red-800 dark:bg-red-900/20">
             <h4 className="mb-2 font-semibold text-red-800 dark:text-red-300">🔄 How This Cycle Works</h4>
             <ol className="space-y-2 text-sm text-red-700 dark:text-red-400 list-decimal list-inside">
-              <li>Click a recommended module above to start studying</li>
+              <li>Click a recommended topic above to start studying</li>
               <li>Take the <strong>entrance quiz</strong> to pinpoint which lesson parts you need</li>
               <li>Work through the <strong>interactive lessons</strong> at your own pace</li>
               <li>Pass the <strong>exit quiz</strong> to confirm you&apos;ve mastered the topic</li>
@@ -408,7 +426,7 @@ export default function ACTDiagnosticPage() {
 
   /* MENU PHASE */
   const lastResult = history.length > 0 ? (history[0].results as Record<string, unknown> ?? {}) : null
-  const lastRecommendedTopics = lastResult?.recommendedTopics as { slug: string; name: string; priority: string }[] | undefined
+  const lastRecommendedTopics: ListedTopic[] = planTopics ?? actPlanTopicsFor(lastResult)
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-red-50 via-white to-orange-50 dark:from-gray-900 dark:via-gray-950 dark:to-gray-900">
@@ -419,17 +437,17 @@ export default function ACTDiagnosticPage() {
         <h1 className="mb-2 text-3xl font-bold text-gray-900 sm:text-4xl dark:text-white">📝 ACT Diagnostic Test</h1>
         <p className="mb-8 text-lg text-gray-600 dark:text-gray-400">Identify your strengths and weaknesses across all 4 ACT sections — English, Math, Reading, and Science.</p>
 
-        {lastRecommendedTopics && lastRecommendedTopics.length > 0 && (
+        {lastRecommendedTopics.length > 0 && (
           <div className="mb-6 rounded-2xl border-2 border-red-300 bg-red-50 p-6 dark:border-red-700 dark:bg-red-900/20">
             <h3 className="mb-1 text-base font-bold text-red-800 dark:text-red-300">🎯 Your Current Study Plan</h3>
-            <p className="mb-3 text-sm text-red-600 dark:text-red-400">From your last diagnostic — review these modules, then retake the test:</p>
+            <p className="mb-3 text-sm text-red-600 dark:text-red-400">From your last diagnostic. Study {lastRecommendedTopics.length === 1 ? 'this topic' : `these ${lastRecommendedTopics.length} topics`}, then retake the test:</p>
             <div className="space-y-2">
               {lastRecommendedTopics.map((topic, i) => (
                 <Link key={topic.slug} href={`/topics/${topic.slug}/interactive`} className="flex items-center justify-between rounded-xl border border-red-200 bg-white px-4 py-3 transition hover:border-red-400 hover:shadow-sm dark:border-red-700 dark:bg-gray-800 group">
                   <div className="flex items-center gap-3">
                     <span className="flex h-6 w-6 items-center justify-center rounded-full bg-red-100 text-xs font-bold text-red-700 dark:bg-red-900/50 dark:text-red-300">{i + 1}</span>
                     <span className="text-sm font-medium text-gray-800 dark:text-gray-200 group-hover:text-red-700 dark:group-hover:text-red-400">{topic.name}</span>
-                    <span className={`text-xs px-2 py-0.5 rounded-full ${topic.priority === 'high' ? 'bg-red-100 text-red-600 dark:bg-red-900/30 dark:text-red-400' : 'bg-amber-100 text-amber-600 dark:bg-amber-900/30 dark:text-amber-400'}`}>{topic.priority === 'high' ? 'High' : 'Medium'}</span>
+                    <span className={`text-xs px-2 py-0.5 rounded-full ${topic.isSatisfied ? 'bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400' : topic.priority === 'high' ? 'bg-red-100 text-red-600 dark:bg-red-900/30 dark:text-red-400' : 'bg-amber-100 text-amber-600 dark:bg-amber-900/30 dark:text-amber-400'}`}>{topic.isSatisfied ? 'Cleared' : topic.priority === 'high' ? 'High' : 'Medium'}</span>
                   </div>
                   <span className="text-red-500 group-hover:translate-x-1 transition-transform">→</span>
                 </Link>
@@ -438,9 +456,9 @@ export default function ACTDiagnosticPage() {
             {unitTest && !unitTest.passed && (
               unitTest.available ? (
                 <div className="mt-4 rounded-xl border border-red-300 bg-white p-4 dark:border-red-700 dark:bg-gray-800">
-                  <p className="text-sm font-semibold text-red-900 dark:text-red-200">📝 Every module cleared — finish the cycle with your unit test</p>
+                  <p className="text-sm font-semibold text-red-900 dark:text-red-200">📝 Every topic cleared. Finish the cycle with your unit test</p>
                   <p className="mt-1 text-xs text-gray-600 dark:text-gray-300">
-                    {unitTest.questionCount} questions on these modules ({unitTest.passPercent}% to pass). It shows what stuck before you retake the diagnostic.
+                    {unitTest.questionCount} questions on these topics ({unitTest.passPercent}% to pass). It shows what stuck before you retake the diagnostic.
                     {unitTest.attempts > 0 && unitTest.bestPercent !== null ? ` Best so far: ${unitTest.bestPercent}%. Retakes use new questions.` : ''}
                   </p>
                   <Link href={unitTest.path} className="mt-3 inline-block rounded-lg bg-red-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-700">

@@ -158,8 +158,9 @@ export async function buildGenericPlanStatus(userId: string, courseKey: string):
   }
 
   const topicSlugs = recommendedTopics.map((t) => t.slug)
+  const creditSlugs = [...new Set(topicSlugs.flatMap(creditOf))]
   const topics = await prisma.topic.findMany({
-    where: { slug: { in: topicSlugs } },
+    where: { slug: { in: creditSlugs } },
     select: { id: true, slug: true },
   })
 
@@ -172,7 +173,7 @@ export async function buildGenericPlanStatus(userId: string, courseKey: string):
       select: { topicId: true, masteryLevel: true, masteredParts: true },
     }),
     prisma.exitQuizAttempt.findMany({
-      where: { userId: userId, topicSlug: { in: [...new Set(topicSlugs.flatMap(creditOf))] } },
+      where: { userId: userId, topicSlug: { in: creditSlugs } },
       orderBy: { completedAt: 'desc' },
       select: { topicSlug: true, score: true, totalQuestions: true, completedAt: true },
     }),
@@ -206,11 +207,11 @@ export async function buildGenericPlanStatus(userId: string, courseKey: string):
       .sort((a, b) => b.scorePercent - a.scorePercent)[0]
     // An entrance-quiz test-out clears a topic without its exit quiz;
     // finishing the lesson does NOT (it also reaches masteryLevel 1, which
-    // is the hole that let students skip the quiz entirely).
-    const entranceSatisfied = isEntranceMastery({
-      topicSlug: topic.slug,
-      masteryLevel,
-      masteredParts: progress?.masteredParts,
+    // is the hole that let students skip the quiz entirely). Test-outs carry
+    // over from the same slugs as exit-quiz passes.
+    const entranceSatisfied = creditOf(topic.slug).some((slug) => {
+      const p = progressBySlug.get(slug)
+      return !!p && isEntranceMastery({ topicSlug: slug, masteryLevel: p.masteryLevel, masteredParts: p.masteredParts })
     })
     const exitSatisfied = (bestExit?.scorePercent ?? 0) >= requiredScorePercent
     // Topics with no exit quiz mapped can never produce an attempt, so the

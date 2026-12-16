@@ -49,11 +49,15 @@ const m = {
   classDiagCount: vi.fn(),
   lobbyCount: vi.fn(),
   liveCount: vi.fn(),
+  groupMembers: vi.fn(),
+  settle: vi.fn(),
 }
 
 vi.mock('@/lib/teacher-auth', () => ({ requireTeacher: () => m.requireTeacher() }))
+vi.mock('@/lib/assignment-autocomplete', () => ({ settleClearedAssignments: (...a: unknown[]) => m.settle(...a) }))
 vi.mock('@/lib/prisma', () => ({
   prisma: {
+    classroomGroupMember: { findMany: (...a: unknown[]) => m.groupMembers(...a) },
     classroom: { findMany: (...a: unknown[]) => m.classrooms(...a) },
     classroomMember: { findMany: (...a: unknown[]) => m.members(...a) },
     assignmentSubmission: { findMany: (...a: unknown[]) => m.submissionsFindMany(...a) },
@@ -99,6 +103,8 @@ beforeEach(() => {
   m.classDiagCount.mockResolvedValue(0)
   m.lobbyCount.mockResolvedValue(0)
   m.liveCount.mockResolvedValue(0)
+  m.groupMembers.mockResolvedValue([])
+  m.settle.mockResolvedValue([])
 })
 
 const getDashboard = async () => {
@@ -240,6 +246,43 @@ describe('Needs Attention', () => {
     )
     const body = await getDashboard()
     expect(body.needsAttention[0].reasons).toEqual(['scored below target on "Limits"'])
+  })
+})
+
+describe('past-due assignments in Needs Attention', () => {
+  const overdue = (over: object = {}) => ({ id: 'a', title: 'Limits', classroomId: 'c1', groupId: null, dueDate: daysAgo(3), submissions: [], ...over })
+  const missing = async (rows: object[]) => {
+    m.classrooms.mockResolvedValue([classroom('c1')])
+    m.members.mockResolvedValue([
+      { userId: 'in', classroomId: 'c1', joinedAt: daysAgo(30) },
+      { userId: 'out', classroomId: 'c1', joinedAt: daysAgo(30) },
+      { userId: 'late', classroomId: 'c1', joinedAt: daysAgo(1) },
+    ])
+    // Everyone studied today, so only the assignment can flag them.
+    m.topicGroup.mockResolvedValue(['in', 'out', 'late'].map((userId) => ({ userId, _max: { lastAccessed: NOW } })))
+    m.assignmentFindMany.mockImplementation((args: { where: { dueDate: { lt?: Date } } }) => Promise.resolve(args.where.dueDate.lt ? rows : []))
+    const body = await getDashboard()
+    return body.needsAttention.map((n: { studentId: string }) => n.studentId).sort()
+  }
+
+  it('leaves out students who joined after it was due', async () => {
+    expect(await missing([overdue()])).toEqual(['in', 'out'])
+  })
+
+  it('names only the group it was assigned to', async () => {
+    m.groupMembers.mockResolvedValue([{ groupId: 'g', member: { userId: 'in' } }])
+    expect(await missing([overdue({ groupId: 'g' })])).toEqual(['in'])
+  })
+
+  it('leaves out a student whose topics were already cleared', async () => {
+    m.settle.mockResolvedValue([{ assignmentId: 'a', studentId: 'out' }])
+    expect(await missing([overdue()])).toEqual(['in'])
+  })
+
+  it('reads the most recently due first, so the limit never hides them', async () => {
+    await missing([])
+    const call = m.assignmentFindMany.mock.calls.find(([a]) => a.where.dueDate.lt)!
+    expect(call[0].orderBy).toEqual({ dueDate: 'desc' })
   })
 })
 

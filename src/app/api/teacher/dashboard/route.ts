@@ -5,6 +5,7 @@ import { applyDismissals, membershipAttention, scoredBelowTarget, type Attention
 import { studentActivity } from '@/lib/student-activity'
 import { gettingStartedStatus } from '@/lib/teacher-getting-started'
 import { topicLabel } from '@/lib/teacher-labels'
+import { settleClearedAssignments } from '@/lib/assignment-autocomplete'
 
 /**
  * GET /api/teacher/dashboard — teacher dashboard overview
@@ -126,7 +127,9 @@ export async function GET() {
    * Signals, deliberately conservative so the list stays short enough to
    * actually be worked through:
    *   failing      — a graded submission below the assignment's required score
-   *   overdue      — an assignment past due with nothing submitted
+   *   overdue      — an assignment past due with nothing submitted, for the
+   *                  students it was assigned to (its group, or the class) who
+   *                  had joined by the due date. The 50 most recently due.
    *   account      — never signed in, signed in but never started, or no
    *                  study activity in 14 days (membershipAttention). The first
    *                  two wait a few days after the student was added, so a
@@ -153,8 +156,11 @@ export async function GET() {
         id: true,
         title: true,
         classroomId: true,
+        groupId: true,
+        dueDate: true,
         submissions: { select: { studentId: true, status: true } },
       },
+      orderBy: { dueDate: 'desc' },
       take: 50,
     }),
     studentActivity(uniqueStudentIds),
@@ -181,10 +187,10 @@ export async function GET() {
     }
   }
 
-  const membersByClassroom = new Map<string, string[]>()
+  const membersByClassroom = new Map<string, { userId: string; joinedAt: Date }[]>()
   for (const m of allMembers) {
     const list = membersByClassroom.get(m.classroomId) ?? []
-    list.push(m.userId)
+    list.push(m)
     membersByClassroom.set(m.classroomId, list)
   }
   const studentNameById = new Map(
@@ -194,10 +200,25 @@ export async function GET() {
     })).map((u) => [u.id, u.name || u.email || 'Student'])
   )
 
+  // Group assignments are owed only by that group's members.
+  const overdueGroupIds = [...new Set(overdueAssignments.map((a) => a.groupId).filter((g): g is string => !!g))]
+  const [groupRows, settled] = await Promise.all([
+    overdueGroupIds.length === 0 ? [] : prisma.classroomGroupMember.findMany({
+      where: { groupId: { in: overdueGroupIds } },
+      select: { groupId: true, member: { select: { userId: true } } },
+    }),
+    // Topics cleared before they were assigned are done, not overdue.
+    settleClearedAssignments({ classroomIds: realClassroomIds, assignmentIds: overdueAssignments.map((a) => a.id) }),
+  ])
+  const inGroup = new Set(groupRows.map((r) => `${r.groupId}|${r.member.userId}`))
+  const justSettled = new Set(settled.map((s) => `${s.assignmentId}|${s.studentId}`))
+
   for (const a of overdueAssignments) {
     const submitted = new Set(a.submissions.filter((s) => s.status === 'COMPLETED').map((s) => s.studentId))
-    for (const studentId of membersByClassroom.get(a.classroomId) ?? []) {
-      if (!submitted.has(studentId)) {
+    for (const { userId: studentId, joinedAt } of membersByClassroom.get(a.classroomId) ?? []) {
+      if (a.groupId && !inGroup.has(`${a.groupId}|${studentId}`)) continue
+      if (a.dueDate && joinedAt > a.dueDate) continue
+      if (!submitted.has(studentId) && !justSettled.has(`${a.id}|${studentId}`)) {
         noteAttention(studentId, studentNameById.get(studentId) ?? 'Student', a.classroomId, `has not submitted "${a.title}"`, 2)
       }
     }

@@ -64,11 +64,11 @@ describe('saving lesson progress', () => {
 describe('topics cleared within a several-topic assignment', () => {
   const cleared = async (progress: object, exits: object[] = []) => {
     prisma.topic.findMany.mockResolvedValueOnce([topic])
-    prisma.topicProgress.findMany.mockResolvedValueOnce([{ topicId: 't1', masteredParts: null, ...progress }])
+    prisma.topicProgress.findMany.mockResolvedValueOnce([{ userId: 'u', topicId: 't1', masteredParts: null, ...progress }])
     prisma.exitQuizAttempt.findMany.mockResolvedValueOnce(exits)
     return (await clearedTopics('u', [SLUG], 0.8)).has(SLUG)
   }
   it('counts a perfect entrance quiz', async () => expect(await cleared({ masteryLevel: 1, masteredParts: PARTS })).toBe(true))
-  it('counts a passed exit quiz', async () => expect(await cleared({ masteryLevel: 1 }, [{ topicSlug: SLUG, score: 8, totalQuestions: 10 }])).toBe(true))
+  it('counts a passed exit quiz', async () => expect(await cleared({ masteryLevel: 1 }, [{ userId: 'u', topicSlug: SLUG, score: 8, totalQuestions: 10 }])).toBe(true))
   it('does not count a lesson read without its exit quiz', async () => expect(await cleared({ masteryLevel: 1 })).toBe(false))
 })
