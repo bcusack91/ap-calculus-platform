@@ -7,63 +7,62 @@ export const govCongressPart6Data = {
       content: `
 # 🏛️ Congress
 
-**Part 6 of 7 — Problem-Solving Workshop**
+**Part 6 of 7: Problem-Solving Workshop**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| 5-step framework for analyzing congressional behavior |
-| Worked example: Civil Rights Act of 1964 (cloture) |
-| Required AP documents linkage |
-| AP argument-essay structure |
+| Five questions to ask about any action by Congress |
+| Worked example: the Civil Rights Act of 1964 |
+| Using documents in an essay about Congress |
 
-> 🔑 Key idea: Strong AP analysis links specific congressional behavior to (a) constitutional structure, (b) political conditions, (c) procedural rules, (d) institutional incentives, (e) historical pattern.
+> 🔑 Key idea: Exam questions describe a situation and ask you to explain it. Five questions will get you to an answer: What power? Who is in control? Which rule? What do members want? What has happened before?
       `
     },
     {
       id: 'govcong6-content',
       type: 'text' as const,
       content: `
-## 5-Step Framework for Analyzing Congressional Behavior
+## Five Questions
 
-| Step | Question | What to consider |
-|---|---|---|
-| 1. CONSTITUTIONAL | What constitutional provision authorizes/constrains this? | Article I powers (enumerated + implied + Necessary and Proper); bicameralism + presentment; specific clauses (Origination, Spending, Commerce, War) |
-| 2. POLITICAL | What political conditions shape this? | Unified vs divided government; party majorities; presidential election cycle; public opinion |
-| 3. PROCEDURAL | What congressional rules + procedures apply? | Committee referral; filibuster + cloture (60 votes); holds + unanimous consent; Rules Committee terms; discharge petitions; conference committee |
-| 4. INSTITUTIONAL | What institutional incentives drive members? | Reelection (Mayhew); committee assignments; party loyalty; constituency interests; donor concerns |
-| 5. HISTORICAL | What historical pattern fits? | New Deal coalition; Conservative Coalition; Reagan revolution; Gingrich revolution; modern polarization |
-
-## Worked Example: Civil Rights Act of 1964 (Cloture)
-
-> ⚡ Question: Apply the 5-step framework to explain how the Civil Rights Act of 1964 — which the CED names as a government response to the civil rights movement (EK 3.11.A.1.ii) — passed Congress despite a determined Southern filibuster.
-
-| Step | Application |
+| Ask | Look for |
 |---|---|
-| 1. **CONSTITUTIONAL** | Congress relied on its Commerce Clause power (Art I § 8 cl. 3) to ban discrimination in public accommodations and on the 14th Amendment's enforcement power; bicameralism + presentment satisfied (House 290-130; Senate 73-27; signed by Johnson July 2, 1964) |
-| 2. **POLITICAL** | Large Democratic majorities, but Southern Democrats opposed; momentum from the civil rights movement (Birmingham, March on Washington 1963) and from Kennedy's assassination; President Johnson used bargaining and persuasion (EK 2.4.A.2.iii) |
-| 3. **PROCEDURAL** | House Rules Committee chair Howard Smith (D-VA) bottled up the bill; Judiciary chair Emanuel Celler filed a DISCHARGE PETITION (EK 2.2.A.3.i), and although it fell short of a majority, mounting support pushed Smith to hold hearings and release the bill; in the Senate, Southern senators FILIBUSTERED for about 60 working days until the Senate voted CLOTURE 71-29 on June 10, 1964 (then 67 votes were required) — the first successful cloture vote on a civil rights bill |
-| 4. **INSTITUTIONAL** | Minority Leader Everett Dirksen (R-IL) delivered Republican votes in exchange for amendments; members weighed constituency pressure (delegate role) against their own judgment (trustee role) (EK 2.3.A.4) |
-| 5. **HISTORICAL** | Broke the Conservative Coalition's hold on civil rights; followed by the Voting Rights Act of 1965 (EK 3.11.A.1.iv); shows that the filibuster can be overcome when a broad, bipartisan coalition exists |
+| 1. **What power** is Congress using? | A listed power, an implied power, oversight, or the purse |
+| 2. **Who is in control?** | Unified or divided government, and how large the majority is |
+| 3. **Which rule** matters? | Committee, Rules Committee, hold, filibuster, cloture, discharge petition |
+| 4. **What do members want?** | Reelection, party goals, or their own view of good policy |
+| 5. **What has happened before?** | A similar law, case or conflict |
+
+## Worked Example: The Civil Rights Act of 1964
+
+*How did this law pass, when Southern senators had blocked civil rights bills for decades?*
+
+1. **Power.** Congress used the **Commerce Clause** to ban discrimination in hotels and restaurants, because those businesses serve people and buy goods from other states.
+2. **Control.** Democrats held the presidency and both chambers, but they were divided. Southern Democrats were the strongest opponents, so supporters needed Republican votes.
+3. **Rules.** In the House, the chair of the Rules Committee tried to bury the bill. Supporters began a **discharge petition**, and as signatures grew he let the bill go. In the Senate, opponents used a **filibuster** that lasted about 60 working days. It ended when the Senate voted 71 to 29 for **cloture**, at a time when 67 votes were needed.
+4. **Goals.** The Republican leader, Everett Dirksen, brought over votes in exchange for changes to the bill. Many members acted as trustees, voting for what they believed was right.
+5. **History.** It was the first time cloture had succeeded on a civil rights bill. The movement's protests in Birmingham and Washington had changed public opinion.
+
+**The lesson:** a filibuster can be beaten, but it takes a broad coalition that crosses party lines.
       `
     },
     {
       id: 'govcong6-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Argument Application** 🎯`,
+      content: `**Concept check: arguing against the filibuster**`,
       exercise: {
         questions: [
           {
-            question: "AP analysis prompt: 'Develop an argument that explains whether the Senate filibuster undermines the framers' design for Congress.' What is the strongest argument that the filibuster DOES undermine the framers' design?",
+            question: 'Prompt: "Develop an argument that explains whether the Senate filibuster weakens the framers\' design for Congress." Which is the strongest argument that it does?',
             options: [
-              "The Constitution lists the few actions that need supermajorities, so letting 41 senators block ordinary bills departs from the framers' majority rule",
-              "The filibuster lets the President write laws alone, which removes Congress from the process the framers designed",
-              "The filibuster violates the Origination Clause, since every filibustered bill starts in the Senate",
-              "Article I forbids each chamber from setting its own rules, so any filibuster is unconstitutional"
+              'The Constitution names the few actions that need supermajorities, and passing ordinary bills is not one of them',
+              'The filibuster lets the President write laws alone, which removes Congress from the process that the framers designed',
+              'The filibuster violates the Origination Clause, since every bill that is filibustered must have started in the Senate',
+              'Article I forbids each chamber from setting its own rules, so any filibuster in the Senate is unconstitutional'
             ],
             correctAnswer: 0,
-            explanation: 'Strongest DOES-undermine argument: the Constitution spells out the few actions that need supermajorities (veto override, treaties, impeachment conviction, amendments); ordinary lawmaking was meant to need simple majorities in each chamber. A filibuster (EK 2.2.A.3.ii) that only CLOTURE can end lets a minority of 41 senators block bills, contributing to GRIDLOCK in polarized times (EK 2.3.A.1). The President does not write laws, filibusters have nothing to do with the Origination Clause, and Article I § 5 lets each chamber set its own rules.'
+            explanation: 'The Constitution names specific actions that need more than a majority: overriding a veto, approving treaties, removing an official, expelling a member and proposing amendments. Ordinary bills are not on the list. When 41 senators can stop a bill, a minority decides. The President does not write laws, revenue bills are the only ones that must start in the House, and Article I, Section 5 lets each chamber set its own rules.'
           }
         ]
       }
@@ -71,26 +70,26 @@ export const govCongressPart6Data = {
     {
       id: 'govcong6-input',
       type: 'input-boxes' as const,
-      content: `**Identification — Apply the framework to historical examples**`,
+      content: `**Name the term**`,
       exercise: {
         questions: [
           {
-            prompt: "The Senate tactic of prolonging debate to delay or prevent a vote on a bill, used against the Civil Rights Act of 1964. One word.",
+            prompt: 'A group of senators holds the floor for days so that a bill they oppose cannot come to a vote. What is this tactic called? (one word)',
             answer: 'filibuster',
             acceptableAnswers: ['filibuster', 'Filibuster'],
-            hint: 'EK 2.2.A.3.ii.'
+            hint: 'It is a tactic of delay used in the Senate, not the House.'
           },
           {
-            prompt: "The representation model in which a member votes based on his or her own knowledge and judgment rather than constituents' wishes. One word.",
+            prompt: 'A member votes for a bill that most of his district opposes, because his own study of the issue convinced him it was right. Which role is he playing? (one word)',
             answer: 'trustee',
             acceptableAnswers: ['trustee', 'Trustee', 'trustee model'],
-            hint: 'EK 2.3.A.4 — contrast with delegate and politico.'
+            hint: 'The other roles are delegate and politico.'
           },
           {
-            prompt: "The Senate procedure that requires 60 votes to overcome unlimited debate. One word.",
+            prompt: 'The Senate votes 62 to 38 to end debate on a bill. What is this procedure called? (one word)',
             answer: 'cloture',
             acceptableAnswers: ['cloture', 'Cloture'],
-            hint: 'Rule 22 adopted 1917 (then 2/3); changed to 3/5 (60 votes) in 1975.'
+            hint: 'It takes 60 votes for most bills.'
           }
         ]
       }
@@ -98,30 +97,30 @@ export const govCongressPart6Data = {
     {
       id: 'govcong6-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Comprehensive Application**`,
+      content: `**AP practice: using the five questions**`,
       exercise: {
         questions: [
           {
-            question: "AP comprehensive prompt: 'Apply the 5-step framework to explain why Congress has been unable to pass major immigration reform despite ~30 years of bipartisan attempts (1990s-present).'",
+            question: 'Members of both parties have tried several times since 2000 to pass a comprehensive immigration reform, and those attempts have failed. Which explanation uses the five questions best?',
             options: [
-              "Congress has clear authority, but divisions within and between the parties, the filibuster, and primary pressures keep any deal from passing",
-              "Congress lacks constitutional authority over immigration, which belongs to the states, so only state legislatures can pass reform",
-              "The Supreme Court has barred Congress from changing immigration law until the states ratify an amendment granting Congress that power, so no bill can pass",
-              "Both parties agree on reform, but the President has vetoed every immigration bill passed since the 1990s"
+              'Congress has the power, but divisions inside both parties and the 60-vote rule block a deal',
+              'Congress lacks the power, because the Constitution leaves immigration to the states',
+              'Congress has the power, but the President must approve each bill before it is debated',
+              'Congress lacks the power, because the Court has ruled that only treaties can change immigration'
             ],
             correctAnswer: 0,
-            explanation: 'Immigration gridlock 5-step: (1) CONSTITUTIONAL — Art I § 8 cl 4 clear authority. (2) POLITICAL — deep partisan division; both parties internally divided (Republicans business-pro vs. nativist; Democrats labor-restriction vs. civil-rights legalization). (3) PROCEDURAL — Senate filibuster needs 60 for cloture; committee gatekeeping. (4) INSTITUTIONAL — Republican primary voters punish "amnesty" (Eric Cantor 2014 primary loss); swing-district Democrats vulnerable on enforcement. (5) HISTORICAL — 1986 Simpson-Mazzoli last comprehensive; Gang of Eight 2013 (68-32 Senate) died in House; Trump 2018, Biden 2021 USCA failed. Cross-cutting cleavages within both parties → broad coalition extremely difficult.'
+            explanation: 'The Constitution gives Congress power over naturalization, so power is not the problem. Both parties contain groups that disagree, primaries punish compromise, and a Senate bill usually needs 60 votes. A 2013 bill passed the Senate with 68 votes, but the House never voted on it. The President does not approve bills before debate.'
           },
           {
-            question: "Which best illustrates the relationship between the Mayhew 'reelection imperative' and modern congressional behavior?",
+            question: 'A member of Congress sends a weekly video to voters, holds a press conference about a new bridge in the district and gives a speech on a bill that has no chance of passing. What goal best explains all three actions?',
             options: [
-              "Members act as single-minded seekers of reelection, so they focus on advertising, credit claiming, and position taking for voters back home",
-              "Members act mainly as trustees for the nation, so they ignore district opinion, avoid publicity, and rarely seek credit for local projects",
-              "Members act as agents of their party leaders, voting as instructed because reelection is guaranteed for incumbents in nearly every district in the country",
-              "Members usually serve a single term by custom, so reelection plays little role in how they vote"
+              'Reelection, since all three build name recognition and credit with voters',
+              'Oversight, since all three check how agencies carry out the law',
+              'Lawmaking, since all three are formal steps that a bill must go through',
+              'Logrolling, since all three trade support with other members of Congress'
             ],
             correctAnswer: 0,
-            explanation: 'Mayhew reelection imperative: Congress: The Electoral Connection 1974 — members "single-minded seekers of reelection." Modern evidence: (1) advertising (franked mail, social media); credit-claiming (district projects); position-taking (high-visibility roll calls); (2) GERRYMANDERED safe districts → primaries the threat → party orthodoxy; (3) FUNDRAISING ~30% time; (4) PARTY HOMOGENEITY → voting with leadership = voting for reelection (cross-party = primary challenge); (5) NEGATIVE PARTISANSHIP punishes cooperation; (6) modern members vote with party ~95%; bipartisan deal-making electorally risky; institutional norms weaken. Mayhew remains dominant explanation.'
+            explanation: 'Reaching voters, claiming credit for projects and taking positions all help a member win the next election. Political scientists describe reelection as the goal that explains much of what members do. None of the three checks an agency, moves a bill forward or trades votes.'
           }
         ]
       }
@@ -130,46 +129,43 @@ export const govCongressPart6Data = {
       id: 'govcong6-content-2',
       type: 'text' as const,
       content: `
-## Required AP Documents Linkage
+## Documents for Essays About Congress
 
-| Document | Connection to Congress |
+| Document | Argument you can use |
 |---|---|
-| **Federalist 10** (Madison) | Large republic + representation as check on majority faction; legislative outcomes reflect coalition-building |
-| **Federalist 51** (Madison) | Bicameralism + checks; "ambition counteract ambition" |
-| **Federalist 70** (Hamilton) | Energetic unitary executive necessary because Congress is slow + deliberative |
-| **Federalist 78** (Hamilton) | Judicial review checks congressional excess |
-| **Brutus 1** (Anti-Federalist) | Warning that Necessary and Proper Clause + Supremacy Clause will allow Congress to swallow state authority |
-| **Constitution Art I** | All congressional powers + procedures |
+| ***Federalist No. 10*** | Many factions must bargain, so laws reflect broad coalitions |
+| ***Federalist No. 51*** | Two chambers and separate branches check each other, so lawmaking is slow on purpose |
+| ***Federalist No. 70*** | A single executive can act with energy. Use it to explain why presidents step in when Congress is slow |
+| ***Brutus No. 1*** | Broad clauses will let Congress take power from the states, and distant members cannot represent everyone |
+| **Constitution, Article I** | The specific powers and procedures of Congress |
 
-## AP Argument Essay Structure (Recommended Approach)
+## A Short Model
 
-| Paragraph | Content |
-|---|---|
-| **Thesis** | Take a clear, defensible position on the prompt's claim about Congress; preview your reasoning |
-| **Supporting evidence 1** | Use one piece of evidence from the foundational documents (Federalist 10/51/70/78, Brutus 1, Constitution) to support your thesis |
-| **Supporting evidence 2** | Use one piece of evidence from a SECOND DIFFERENT source (e.g., a required SCOTUS case like McCulloch or Lopez; or a specific historical example like the New Deal, the Civil Rights Act of 1964, or a recent shutdown) |
-| **Reasoning** | Explain how your evidence proves your thesis; do not merely quote evidence — make explicit the logical link |
-| **Counter-argument + rebuttal** | Acknowledge a strong counter-claim (e.g., "Some argue that Congress's modern dysfunction shows the framers' design has failed"); rebut with reasoning + evidence (e.g., "But the framers explicitly anticipated faction in Federalist 10 and built procedural checks to slow rapid action") |
+**Claim.** "Gridlock mostly shows that the framers' design is working."
 
-> 🔑 The strongest AP responses link multiple analytical levels (constitutional, political, procedural, institutional and historical) and use specific named evidence rather than generalizations.
+**Evidence.** *Federalist No. 51* explains that power was divided so each part could resist the others. The Civil Rights Act of 1964 passed only after it won support from both parties.
+
+**Reasoning.** "Because a bill needs wide agreement to survive every step, the laws that do pass are more likely to last."
+
+**Opposing view and rebuttal.** "Critics say that gridlock keeps Congress from solving real problems. Delay does have costs, but the framers feared a temporary majority more than they feared delay."
       `
     },
     {
       id: 'govcong6-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Argument Application** 🎯`,
+      content: `**Concept check: defending the filibuster**`,
       exercise: {
         questions: [
           {
-            question: "What is the strongest counter-argument that the filibuster does NOT undermine the framers' design?",
+            question: "Which is the strongest argument that the filibuster fits the framers' design?",
             options: [
-              "The framers built the Senate to slow hasty majorities, and a rule demanding broad support fits that design",
-              "Article I itself creates the filibuster, so using it simply follows the procedure the framers spelled out in the original Constitution",
-              "The filibuster requires two-thirds of the House to end debate, so it protects the people's chamber from the more aristocratic Senate",
-              "The Supreme Court has ordered the Senate to keep the filibuster, which means it cannot conflict with the framers' design in any way"
+              'The framers built the Senate to slow down hasty majorities, and a rule that demands broad support does the same',
+              'The framers wrote the filibuster into Article I, so using it follows a procedure that they planned for the Senate',
+              'The framers gave the House a filibuster too, so both chambers were meant to protect the views of the minority',
+              "The framers let the Supreme Court set the Senate's rules, and the Court has ordered it to keep the filibuster"
             ],
             correctAnswer: 0,
-            explanation: 'Strongest counter: the framers deliberately designed the Senate — six-year terms, equal state representation, smaller size — to cool popular passions and slow hasty majorities (Federalist 51\'s internal checks). Article I § 5 lets each chamber make its own rules, and a rule that forces broader coalitions fits that deliberative purpose. The filibuster is a Senate rule, not part of Article I; it has nothing to do with the House; and no court has ordered it.'
+            explanation: 'Six-year terms, staggered elections and equal votes for each state were all meant to make the Senate more deliberate. A rule that forces wider agreement serves the same purpose. The filibuster is a Senate rule that grew up later, though. It is not in Article I, the House has no such rule today, and the Senate controls its own rules.'
           }
         ]
       }
@@ -177,26 +173,27 @@ export const govCongressPart6Data = {
     {
       id: 'govcong6-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each foundational document to its connection to Congress.**`,
+      content: `**Which document would you use?**`,
       exercise: {
         dropdowns: [
           {
-            label: "Defends bicameralism + checks; 'ambition must be made to counteract ambition': ___",
-            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Brutus 1 (Anti-Federalist)']
+            label: 'You argue that Congress passes fair laws because so many groups have to compromise: ___',
+            options: ['Federalist No. 10', 'Federalist No. 51', 'Federalist No. 70', 'Brutus No. 1']
           },
           {
-            label: "Argues that a large republic with many factions checks tyranny of any single majority faction: ___",
-            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Brutus 1 (Anti-Federalist)']
+            label: 'You argue that having two chambers protects people from a rushed or unfair law: ___',
+            options: ['Federalist No. 10', 'Federalist No. 51', 'Federalist No. 70', 'Brutus No. 1']
           },
           {
-            label: "Warns that the Necessary and Proper Clause will allow Congress to swallow state authority: ___",
-            options: ['Federalist 10 (Madison)', 'Federalist 51 (Madison)', 'Federalist 70 (Hamilton)', 'Brutus 1 (Anti-Federalist)']
+            label: 'You argue that Congress has used broad clauses to take over decisions that belong to the states: ___',
+            options: ['Federalist No. 10', 'Federalist No. 51', 'Federalist No. 70', 'Brutus No. 1']
           }
         ],
-        correctAnswers: ['Federalist 51 (Madison)', 'Federalist 10 (Madison)', 'Brutus 1 (Anti-Federalist)'],
-        hint1: 'Federalist 51 = double security via separation of powers + federalism.',
-        hint2: 'Federalist 10 = anti-faction; large republic refines + enlarges public views.',
-        hint3: 'Brutus 1 = leading Anti-Federalist warning against expansive federal authority.'
+        correctAnswers: ['Federalist No. 10', 'Federalist No. 51', 'Brutus No. 1'],
+        hint1: 'It is the document about factions.',
+        hint2: 'It explains why the legislature was divided.',
+        hint3: 'It is the Anti-Federalist document.',
+        explanation: 'Federalist No. 10 explains bargaining among factions, Federalist No. 51 explains divided power, and Brutus No. 1 warns about federal power. Federalist No. 70 defends a strong single executive.'
       }
     }
   ]

@@ -7,85 +7,76 @@ export const govBureaucracyPart1Data = {
       content: `
 # 🏛️ The Federal Bureaucracy
 
-**Part 1 of 7 — Core Concepts**
+**Part 1 of 7: Core Concepts**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| What is the federal bureaucracy? |
-| Constitutional foundations + congressional creation |
-| Four major types of federal agencies |
-| Civil service vs. political appointees |
-| Iron triangles + issue networks |
+| What the bureaucracy is and where it comes from |
+| Four kinds of agencies |
+| Who works in the bureaucracy, and how they are hired |
+| Iron triangles and issue networks |
 
-> 🔑 Key idea: The federal bureaucracy is the network of departments, agencies, commissions and government corporations that carry out federal law. The Constitution does not create most agencies; Congress does, by statute. The workforce combines a small number of political appointees chosen by the president with roughly two million merit-hired civil servants (a system that began with the Pendleton Act of 1883). Because laws leave room for interpretation, agencies' discretion gives them real policymaking power.
+> 🔑 Key idea: Congress writes laws in broad terms, and the bureaucracy turns them into action. The people who inspect airplanes, mail benefit checks and set pollution limits are not elected, but their decisions shape daily life. That is why the exam keeps asking who controls them.
       `
     },
     {
       id: 'govburea1-content',
       type: 'text' as const,
       content: `
-## What Is the Federal Bureaucracy?
+## What Is the Bureaucracy?
 
-The federal bureaucracy = the entire EXECUTIVE BRANCH workforce that IMPLEMENTS federal laws. Unlike Congress (legislates) or courts (adjudicates), the bureaucracy EXECUTES — through rulemaking, enforcement, service delivery, and adjudication.
+The **federal bureaucracy** is the set of departments, agencies, commissions and government corporations in the executive branch that carry out federal law. It employs about two million civilians.
 
-| Feature | Detail |
-|---|---|
-| **Size** | ~2.1 million civilian federal employees + ~1.3 million active-duty military |
-| **Spending** | Federal civilian discretionary spending ~\\$1.7 trillion/year |
-| **Constitutional basis** | Art II § 2 cl. 1 ('principal Officer in each of the executive Departments'); Art II § 2 cl. 2 ('Officers of the United States') |
-| **Statutory basis** | Each department + agency created by ACT OF CONGRESS |
+**Where does it come from?** The Constitution barely mentions it. Article II refers to "executive Departments" and says the President appoints top officers with Senate approval. It does not list any departments. **Congress creates agencies by passing laws**, and each law says what the agency may do.
 
-## Constitutional Foundations + Congressional Creation
+**What does it do?** Agencies carry out, or **implement**, policy in several ways:
 
-The Constitution mentions executive departments only briefly:
-- **Art II § 2 cl. 1** — president may require the Opinion of the principal Officer in each of the executive Departments
-- **Art II § 2 cl. 2** — Appointments Clause: president nominates, Senate confirms 'Officers of the United States'; Congress may vest appointment of inferior officers in president alone, courts, or department heads
+- They write and enforce **regulations**, detailed rules that have the force of law.
+- They issue **fines** to those who break the rules.
+- They **testify** before Congress about their work.
+- They work with interest groups and committees on policy.
 
-CONGRESS CREATES AGENCIES via statute, specifying:
-1. AUTHORITY (jurisdiction, powers)
-2. STRUCTURE (single administrator vs. multi-member commission)
-3. FUNDING (annual appropriations + sometimes user fees)
-4. PROCEDURES (Administrative Procedure Act 1946 sets baseline)
+## Four Kinds of Agencies
 
-## Four Major Types of Federal Agencies
-
-| Type | Description | Examples |
+| Type | How it is led | Examples |
 |---|---|---|
-| **CABINET DEPARTMENTS** (15) | Major executive departments headed by SECRETARIES who serve in president's Cabinet; broad jurisdiction | State, Treasury, Defense, Justice, Interior, Agriculture, Commerce, Labor, HHS, HUD, Transportation, Energy, Education, Veterans Affairs, Homeland Security |
-| **INDEPENDENT EXECUTIVE AGENCIES** | Single-administrator agencies OUTSIDE Cabinet but still under presidential control; head serves at president's pleasure | EPA (1970), NASA (1958), CIA (1947), GSA, OPM, SSA |
-| **INDEPENDENT REGULATORY COMMISSIONS** | MULTI-MEMBER (usually 5-7) bipartisan boards with FIXED TERMS; presidents can only remove for CAUSE — relative independence from president | Federal Reserve (1913), SEC (1934), FCC (1934), NLRB (1935), FTC (1914), NRC (1974), CPSC (1972) |
-| **GOVERNMENT CORPORATIONS** | Operate like businesses; charge for services; financial autonomy | USPS (1971), Amtrak (1971), TVA (1933), FDIC (1933) |
+| **Cabinet departments** (15) | A secretary (the Attorney General at Justice) who serves at the President's pleasure | State, Defense, Education, Homeland Security, Transportation, Veterans Affairs |
+| **Independent executive agencies** | Usually one administrator, outside the Cabinet, who answers to the President | EPA, NASA |
+| **Independent regulatory commissions** | A board of several members from both parties, with fixed terms that end in different years | SEC, FEC, FCC, Federal Reserve |
+| **Government corporations** | Run more like a business, charging for a service | Postal Service, Amtrak |
+
+**How independent are the commissions?** For about 90 years, a president could fire most commissioners only for a good cause such as neglect of duty. In ***Trump v. Slaughter* (June 2026)** the Supreme Court ruled that this protection was unconstitutional at the Federal Trade Commission, because officials who use executive power must be removable by the President. The ruling weakens the independence of similar commissions. The Court said the Federal Reserve may be a special case.
       `
     },
     {
       id: 'govburea1-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Bureaucracy Foundations** 🎯`,
+      content: `**Concept check: the structure of the bureaucracy**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the constitutional foundation of the federal bureaucracy?",
+            question: 'A new president wants to create a Department of Technology with its own secretary and budget. What has to happen?',
             options: [
-              "Article II only briefly mentions executive departments and appointments, leaving Congress to create agencies by statute",
-              "Article I lists each Cabinet department by name, so Congress cannot add or abolish agencies without an amendment",
-              "Article III places agencies under the courts, so judges appoint the heads of the executive departments",
-              "The Constitution never mentions departments, so agencies rest solely on the President's inherent power"
+              'Congress must pass a law, because departments are created by statute',
+              'The President must sign an executive order, because Article II lists the departments',
+              'The Supreme Court must approve, because departments are created under Article III',
+              'The states must ratify an amendment, because the Constitution sets the number of departments'
             ],
             correctAnswer: 0,
-            explanation: 'Constitution mentions executive departments BRIEFLY: Art II § 2 cl. 1 ("principal Officer in each of the executive Departments") + § 2 cl. 2 Appointments Clause (president nominates + Senate confirms "Officers of the United States"; Congress may vest inferior officer appointment elsewhere). Constitution does NOT specify which departments exist or their powers. CONGRESS CREATES AGENCIES VIA STATUTE — authority, structure, funding, procedures (APA 1946 baseline). HYBRID — constitutional supervision (appointment + confirmation) + statutory creation (congressional design).'
+            explanation: 'The Constitution mentions executive departments but does not create or list them. Congress sets them up by statute, decides their powers and funds them. An executive order can reorganize some work, but it cannot create a new department with its own legal authority and money. Neither the Court nor the states take part.'
           },
           {
-            question: "What distinguishes INDEPENDENT REGULATORY COMMISSIONS from other federal agency types?",
+            question: 'Congress wants to regulate a new industry but does not want one person, or one party, to make all the decisions. Which kind of agency fits best?',
             options: [
-              "They are bipartisan boards with fixed staggered terms whose members can be removed only for cause",
-              "They are Cabinet departments led by one secretary who serves at the President's pleasure and can be fired at will",
-              "They are government corporations that sell services like mail delivery and cover most of their costs through fees",
-              "They are White House offices inside the Executive Office of the President whose staff need no Senate confirmation"
+              'An independent regulatory commission, led by a board drawn from both parties',
+              "A Cabinet department, led by a secretary chosen from the President's own party",
+              'An independent executive agency, led by one administrator who reports to the President',
+              'A government corporation, led by managers who sell a service to the public'
             ],
             correctAnswer: 0,
-            explanation: 'INDEPENDENT REGULATORY COMMISSIONS (Fed 1913, SEC 1934, FCC 1934, NLRB 1935, FTC 1914, NRC 1974, CPSC 1972): (1) MULTI-MEMBER 5-7 commissioners; (2) BIPARTISAN — bare majority limit; (3) FIXED STAGGERED TERMS (Fed 14yr, most 5-7yr); (4) FOR-CAUSE REMOVAL — the president generally cannot fire commissioners over policy disagreements; (5) INSULATION from political pressure for technical regulation.'
+            explanation: 'Commissions such as the SEC and FEC have several members, limits on how many may come from one party, and fixed terms. The other three types are run by a single leader or a management team. Keep in mind that Trump v. Slaughter (2026) gave presidents more power to remove commissioners, so these bodies are less independent than they used to be.'
           }
         ]
       }
@@ -93,44 +84,45 @@ CONGRESS CREATES AGENCIES via statute, specifying:
     {
       id: 'govburea1-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each agency type to its description.**`,
+      content: `**What type of agency is it?**`,
       exercise: {
         dropdowns: [
           {
-            label: "Multi-member 5-7 bipartisan boards with fixed terms; for-cause removal protection: ___",
-            options: ['Independent Regulatory Commissions', 'Cabinet Departments', 'Government Corporations', 'Independent Executive Agencies']
+            label: 'A five-member board with limits on how many may come from one party writes rules for stock trading: ___',
+            options: ['Cabinet department', 'Independent executive agency', 'Independent regulatory commission', 'Government corporation']
           },
           {
-            label: "15 major executive departments headed by Cabinet Secretaries: ___",
-            options: ['Independent Regulatory Commissions', 'Cabinet Departments', 'Government Corporations', 'Independent Executive Agencies']
+            label: "The Secretary of Veterans Affairs, who sits with the President's top advisers, runs hospitals for former service members: ___",
+            options: ['Cabinet department', 'Independent executive agency', 'Independent regulatory commission', 'Government corporation']
           },
           {
-            label: "Operate like businesses; charge fees for services (USPS, Amtrak, TVA): ___",
-            options: ['Independent Regulatory Commissions', 'Cabinet Departments', 'Government Corporations', 'Independent Executive Agencies']
+            label: 'Amtrak charges passengers for train tickets: ___',
+            options: ['Cabinet department', 'Independent executive agency', 'Independent regulatory commission', 'Government corporation']
           }
         ],
-        correctAnswers: ['Independent Regulatory Commissions', 'Cabinet Departments', 'Government Corporations'],
-        hint1: 'IRCs (Fed, SEC, FCC, NLRB, FTC, NRC, CPSC) — multi-member, fixed terms, for-cause removal protection.',
-        hint2: 'Cabinet = State, Treasury, Defense, Justice, Interior, Ag, Commerce, Labor, HHS, HUD, DOT, Energy, Ed, VA, DHS.',
-        hint3: 'Gov\'t corporations = USPS, Amtrak, TVA, FDIC.'
+        correctAnswers: ['Independent regulatory commission', 'Cabinet department', 'Government corporation'],
+        hint1: 'Look for a board instead of a single leader.',
+        hint2: 'There are 15 of these, and most are led by a secretary.',
+        hint3: 'It sells a service, as a business does.',
+        explanation: 'Commissions are led by boards, Cabinet departments by secretaries, and government corporations charge for services. An independent executive agency such as the EPA has a single administrator and sits outside the Cabinet.'
       }
     },
     {
       id: 'govburea1-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: why agencies make policy**`,
       exercise: {
         questions: [
           {
-            question: "Why does the federal bureaucracy exercise SIGNIFICANT POLICY-MAKING POWER even though Article I vests legislative power in Congress?",
+            question: 'Article I gives lawmaking power to Congress. Why, then, do businesses have to obey thousands of detailed rules written by agencies?',
             options: [
-              "Congress passes broad statutes and delegates the details to agencies that write binding rules and use enforcement discretion",
-              "Article II grants agencies their own lawmaking power, separate from any statute Congress passes",
-              "Agencies can veto bills that affect their programs, giving them a formal role in Congress's lawmaking and a say over their budgets",
-              "The Supreme Court assigns policy areas to agencies when Congress fails to act within a set deadline"
+              'Congress sets broad goals in its laws and gives agencies the authority to write the details',
+              'Article II gives agencies a lawmaking power of their own that is separate from any statute',
+              'The President may turn any agency proposal into a law by signing an executive order',
+              'The Supreme Court assigns policy areas to agencies whenever Congress fails to pass a law'
             ],
             correctAnswer: 0,
-            explanation: 'Bureaucracy = significant POLICY-MAKING POWER despite Art I vesting legislative power in Congress. (1) RULEMAKING — Congress passes broad statutes (Clean Air Act → EPA "requisite to protect public health"); DELEGATES detail via APA 1946; ~3,000-4,000 final rules/year; (2) ENFORCEMENT DISCRETION — finite resources; what to investigate; (3) ADJUDICATION — ~1,800 ALJs; ~750,000 cases/yr (SSA, immigration, labor); (4) GUIDANCE — informal interpretive memos. This delegated DISCRETIONARY AUTHORITY is the core of EK 2.13.A.1.'
+            explanation: 'A law may say "protect public health" and leave the exact limits to experts. This is delegated discretionary authority. An agency\'s rules are valid only because a statute allows them. Agencies have no lawmaking power of their own, executive orders cannot replace statutes, and courts review rules but do not assign them.'
           }
         ]
       }
@@ -139,56 +131,52 @@ CONGRESS CREATES AGENCIES via statute, specifying:
       id: 'govburea1-content-2',
       type: 'text' as const,
       content: `
-## Civil Service vs. Political Appointees
+## Who Works There?
 
-| Category | Description | Approximate # | Hiring/firing |
-|---|---|---|---|
-| **POLITICAL APPOINTEES** | Cabinet secretaries, deputy secretaries, agency heads, ambassadors, U.S. attorneys | ~4,000 (~1,200 require Senate confirmation) | President nominates + Senate confirms (PAS); president can fire at will |
-| **SCHEDULE C** | Confidential or policy-determining positions | ~1,400 | Excepted from competitive service; serve at pleasure |
-| **SENIOR EXECUTIVE SERVICE (SES)** | Top career managers + some political | ~7,000 | Civil Service Reform Act 1978; merit-based |
-| **CIVIL SERVICE (COMPETITIVE)** | Career federal workers | ~2.1 million | Merit-based via OPM; protected from political dismissal |
+**Political appointees.** About 4,000 people at the top, including department secretaries and agency heads, are chosen by the President. More than 1,000 of these posts need Senate confirmation. Appointees usually leave when the President does.
 
-**HISTORICAL EVOLUTION**:
-- **SPOILS SYSTEM (Andrew Jackson 1829-1883)** — winning party gives jobs to supporters
-- **GARFIELD ASSASSINATION 1881** — disgruntled office-seeker Charles Guiteau shot Garfield
-- **PENDLETON ACT 1883** — created MERIT-BASED civil service; ~10% initially, expanded to ~90% today
-- **HATCH ACT 1939** — limits political activities of federal workers
-- **CIVIL SERVICE REFORM ACT 1978** — created OPM (Office of Personnel Management) + MSPB (Merit Systems Protection Board) + SES; replaced 1883-era Civil Service Commission
+**Civil servants.** Almost everyone else is hired through the **merit system**, which is based on professionalism, specialization and neutrality. A food inspector keeps her job no matter who wins the election.
 
-## Iron Triangles + Issue Networks
+It was not always this way. In the 1800s presidents filled jobs with supporters. This was called **patronage**, or the spoils system. In 1881 a man who believed he was owed a government job shot President James Garfield. Two years later Congress passed the **Pendleton Act** (1883), which began hiring by competitive exam.
 
-| Concept | Description |
-|---|---|
-| **IRON TRIANGLE** | Stable 3-way alliance of (1) congressional committee/subcommittee, (2) executive agency, (3) interest group — coordinated to mutual benefit; classic example: defense contractors + Armed Services Committee + DoD |
-| **ISSUE NETWORK** | Looser, more fluid web of multiple actors (think tanks, experts, media, agencies, committees, interest groups) competing on a policy area; modern characterization (Hugh Heclo 1978) supplanting iron triangle as more accurate model |
-| **REVOLVING DOOR** | Movement of personnel between agencies, congressional staffs, lobbying firms, and regulated industries — concern about regulatory capture |
+## Who Influences Agencies?
 
-> 🔑 Key takeaway: Congress creates agencies by statute and gives them discretion to carry out the law. Agencies come in four types: cabinet departments, independent executive agencies, independent regulatory commissions (run by multi-member boards with fixed terms) and government corporations. Civil service laws such as the Pendleton Act (1883) and the Hatch Act (1939) protect merit hiring and limit partisan activity, while iron triangles and issue networks show how agencies, committees and interest groups shape policy together.
+**Iron triangle.** Three groups form a long-lasting alliance in one policy area:
+
+- a **congressional committee**, which gives the agency money and authority
+- the **agency**, which runs the program
+- an **interest group**, which gives the committee information and campaign support
+
+For example, a farm group, the agriculture committees and the Department of Agriculture all benefit when farm programs grow.
+
+**Issue network.** This is a looser and more temporary group that forms around one issue. It can include experts, journalists, advocates and officials, and its members may disagree with each other.
+
+> 🔑 Key takeaway: Congress creates agencies and gives them discretion. Most employees are hired on merit, a small number of appointees carry the President's agenda, and interest groups work to influence both.
       `
     },
     {
       id: 'govburea1-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — civil service + bureaucracy terms**`,
+      content: `**Name the term**`,
       exercise: {
         questions: [
           {
-            prompt: "Year the PENDLETON ACT created the merit-based civil service.",
+            prompt: "A president's supporter expects a government job as a reward and is furious when he does not get one. After a man like this shot President Garfield, Congress passed the Pendleton Act. In what year?",
             answer: '1883',
             acceptableAnswers: ['1883'],
-            hint: 'Two years after Garfield assassination by disgruntled office-seeker.'
+            hint: 'It was two years after the assassination in 1881.'
           },
           {
-            prompt: "Term for the civil-service hiring system based on professionalism, specialization, and neutrality rather than political patronage.",
+            prompt: 'An agency hires the applicant with the best qualifications and exam score, without asking about her politics. What is this system called? (two words)',
             answer: 'merit system',
             acceptableAnswers: ['merit system', 'the merit system', 'merit', 'merit-based system', 'merit based system'],
-            hint: 'The Pendleton Act replaced the spoils system with this.'
+            hint: 'It replaced patronage.'
           },
           {
-            prompt: "Term for the stable alliance of a congressional committee, a bureaucratic agency, and an interest group in one policy area.",
+            prompt: "Weapons makers, the Armed Services committees and the Defense Department support one another's goals year after year. What is this three-sided relationship called? (two words)",
             answer: 'iron triangle',
             acceptableAnswers: ['iron triangle', 'an iron triangle', 'iron triangles'],
-            hint: 'Three sides: committee, agency, interest group.'
+            hint: 'It is named for a shape and a strong metal.'
           }
         ]
       }
@@ -196,19 +184,19 @@ CONGRESS CREATES AGENCIES via statute, specifying:
     {
       id: 'govburea1-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: appointees and civil servants**`,
       exercise: {
         questions: [
           {
-            question: "AP concept-application: A newly elected president wants to reward campaign volunteers with mid-level jobs at a federal agency, but finds that almost none of those jobs can be filled that way. Which best explains why?",
+            question: 'A newly elected president wants to reward campaign volunteers with mid-level jobs at an agency but finds that almost none of those jobs can be filled that way. Which best explains why?',
             options: [
-              "Since the Pendleton Act, most civil service positions are awarded through competitive merit hiring rather than patronage",
-              "Article II requires the Senate to confirm every federal employee, including clerks and inspectors",
-              "Federal judges appoint career civil servants so that agency staff stay independent of the president and of Congress",
-              "Each chamber of Congress elects agency staff by majority vote at the start of every new term"
+              'Most civil service jobs are filled by competitive, merit-based hiring instead of patronage',
+              'Article II requires the Senate to confirm every federal employee, including clerks',
+              'Federal judges choose career employees so that agencies stay independent of politics',
+              'Congress elects agency staff by majority vote at the beginning of every new term'
             ],
             correctAnswer: 0,
-            explanation: 'EK 2.12.A.2: the civil service primarily uses a MERIT SYSTEM that hires and promotes on professionalism, specialization, and neutrality, as opposed to POLITICAL PATRONAGE. The Pendleton Act (1883) began replacing the spoils system; today the large majority of federal civilian jobs are merit-based, and only a few thousand top positions are political appointments. The Senate confirms only senior officials (Cabinet secretaries, ambassadors, judges), not ordinary employees; judges and Congress do not hire agency staff.'
+            explanation: 'Most federal jobs are filled through the merit system, which the Pendleton Act (1883) began. Only a few thousand top positions are political appointments. The Senate confirms senior officials, not every employee, and neither judges nor members of Congress hire agency staff.'
           }
         ]
       }

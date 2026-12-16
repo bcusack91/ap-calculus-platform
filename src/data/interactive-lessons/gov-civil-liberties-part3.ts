@@ -7,55 +7,55 @@ export const govCivilLibertiesPart3Data = {
       content: `
 # 🗽 Civil Liberties
 
-**Part 3 of 7 — Patterns & Examples**
+**Part 3 of 7: Patterns and Examples**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Required AP Gov SCOTUS cases on civil liberties (7 cases) + the privacy cases named in the CED |
-| Speech doctrine examples — symbolic, prior restraint, time-place-manner, campaign finance |
-| Religion clause examples — Establishment + Free Exercise patterns |
-| Criminal procedure examples — 4th + 5th + 6th + 8th Amendments |
+| The seven required cases in one table |
+| Speech: the different kinds of limits |
+| Religion in public schools |
+| Rights of people accused of crimes |
 
-> 🔑 Key idea: Of the 14 AP Gov required SCOTUS cases, 7 deal with civil liberties: ENGEL v. VITALE (1962), WISCONSIN v. YODER (1972), TINKER v. DES MOINES (1969), NYT v. UNITED STATES (1971), SCHENCK v. UNITED STATES (1919), GIDEON v. WAINWRIGHT (1963), and MCDONALD v. CHICAGO (2010). GRISWOLD v. CONNECTICUT (1965), ROE v. WADE (1973) and DOBBS v. JACKSON (2022) are NOT required cases, but the CED names them in EK 3.9.A.2, so know their holdings. Master facts + holding + reasoning + significance for each required case.
+> 🔑 Key idea: The exam will give you a case you have never seen and ask you to compare it with a required case. To do that, you need three things for each required case: the facts, the holding and the reasoning.
       `
     },
     {
       id: 'govcivil3-content',
       type: 'text' as const,
       content: `
-## Required AP Gov SCOTUS Cases — Civil Liberties (plus the CED's privacy cases)
+## The Seven Required Civil Liberties Cases
 
-| Case | Year | Constitutional issue | Holding |
-|---|---|---|---|
-| **Engel v. Vitale** | 1962 | 1st Am Establishment Clause | Black majority struck NY Regents prayer in public schools; government cannot compose official prayer for school recitation; major incorporation of Establishment Clause to states |
-| **Wisconsin v. Yoder** | 1972 | 1st Am Free Exercise | Burger UNANIMOUS — Amish children exempt from compulsory school attendance after 8th grade (age 14-16); applied compelling interest + least restrictive means; Amish religious life + 300 years of community outweighed state's interest in 2 additional years |
-| **Tinker v. Des Moines** | 1969 | 1st Am Symbolic Speech | Fortas majority — Iowa students suspended for wearing black armbands protesting Vietnam War; 'students do not shed their constitutional rights at the schoolhouse gate'; symbolic speech protected unless 'material and substantial disruption' |
-| **NYT v. United States** | 1971 | 1st Am Prior Restraint | Per curiam (6-3) — government cannot prevent NYT + Washington Post from publishing Pentagon Papers (classified Vietnam War history); 'heavy presumption against prior restraint'; government failed to meet burden |
-| **Schenck v. United States** | 1919 | 1st Am Speech | Holmes UNANIMOUS — upheld Espionage Act conviction of socialist Charles Schenck for distributing anti-draft leaflets during WWI; 'clear-and-present-danger' standard; 'falsely shouting fire in a theatre' analogy; later effectively overturned by Brandenburg v. Ohio 1969 imminent-lawless-action test |
-| **Gideon v. Wainwright** | 1963 | 6th Am Right to Counsel | Black UNANIMOUS — Florida defendant Clarence Gideon convicted of breaking-and-entering without counsel; Court held 6th Am right to counsel applies to STATE FELONY trials via 14th Am Due Process; OVERRULED Betts v. Brady 1942; states must provide counsel for indigent felony defendants |
-| **McDonald v. Chicago** | 2010 | 2nd Am Incorporation | Alito majority (5-4) — INCORPORATED 2nd Am right to keep and bear arms (established as individual right in DC v. Heller 2008) to STATES via 14th Am Due Process Clause; struck Chicago handgun ban |
-| **Roe v. Wade** (named in EK 3.9.A.2 — NOT a required case) | 1973 | 14th Am Substantive Due Process / Privacy | Blackmun majority (7-2) — established right to abortion; trimester framework — overruled Dobbs 2022 |
-| **Griswold v. Connecticut** (named in EK 3.9.A.2 — NOT a required case) | 1965 | 14th Am Substantive Due Process / Privacy | Douglas majority — struck Connecticut law banning marital contraception use; established right to PRIVACY based on 'PENUMBRAS + EMANATIONS' from 1st + 3rd + 4th + 5th + 9th Amendments |
+| Case | Facts | Holding and reasoning |
+|---|---|---|
+| ***Schenck v. United States*** (1919) | Mailed leaflets against the draft during World War I | Conviction upheld. Speech that creates a clear and present danger is not protected |
+| ***Engel v. Vitale*** (1962) | New York wrote a voluntary prayer for public schools | Struck down. Government may not sponsor prayer |
+| ***Gideon v. Wainwright*** (1963) | Clarence Gideon had to defend himself in a Florida felony trial because he could not pay a lawyer | States must provide one. A fair trial requires a lawyer |
+| ***Tinker v. Des Moines*** (1969) | Students were suspended for black armbands | Protected symbolic speech, because school was not seriously disrupted |
+| ***New York Times v. United States*** (1971) | The Nixon administration tried to stop newspapers from publishing the Pentagon Papers, a secret history of the Vietnam War | The papers could publish. There is a heavy presumption against **prior restraint**, which means blocking publication in advance |
+| ***Wisconsin v. Yoder*** (1972) | Amish parents were fined for keeping children home after eighth grade | Free exercise outweighed the state's interest |
+| ***McDonald v. Chicago*** (2010) | Chicago banned handguns | Struck down. The 2nd Amendment applies to the states |
+
+*Citizens United v. FEC* (2010) is also a 1st Amendment case. It is usually studied with campaign finance.
       `
     },
     {
       id: 'govcivil3-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: comparing student speech cases**`,
       exercise: {
         questions: [
           {
-            question: "In *Morse v. Frederick* (2007), the Court upheld a school's punishment of a student who displayed a banner promoting illegal drug use at a school-supervised event. How does this ruling relate to *Tinker v. Des Moines* (1969)?",
+            question: 'In Morse v. Frederick (2007), the Court let a school punish a student who displayed a banner that seemed to promote illegal drug use at a school event. How does this ruling affect Tinker v. Des Moines?',
             options: [
-              "It narrows Tinker, letting schools limit some student expression even when that expression causes no substantial disruption",
-              "It overrules Tinker, so students have no free-speech rights at all while they are on school grounds",
-              "It extends Tinker, so all student speech at school is now protected regardless of its content",
-              "It applies Tinker unchanged, finding that the banner caused a riot that disrupted classes"
+              'It narrows Tinker by letting schools limit drug messages even without a disruption',
+              'It overrules Tinker, so students have no free speech rights while they are at school',
+              'It extends Tinker, so schools may no longer punish any message that students display',
+              'It follows Tinker exactly, since the banner had caused a serious disruption of classes'
             ],
             correctAnswer: 0,
-            explanation: 'TINKER (1969, a required case) protects student symbolic speech unless it causes a material and substantial disruption — students do not shed their rights at the schoolhouse gate. MORSE (2007, an illustrative case for Topic 3.3; the stem gives its holding) carved out a narrower rule: a school may restrict student speech it reasonably sees as promoting illegal drug use, even without disruption. That NARROWS Tinker\'s protection rather than overruling or extending it — an example of the Court balancing social order and individual freedom (EK 3.3.A.2).'
+            explanation: 'Tinker protects student expression unless it would seriously disrupt school. Morse allowed punishment without any sign of disruption, because the school could act against speech it reasonably saw as promoting illegal drugs. Tinker was not overruled, so students still have speech rights at school, and those rights have limits.'
           }
         ]
       }
@@ -63,14 +63,14 @@ export const govCivilLibertiesPart3Data = {
     {
       id: 'govcivil3-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Name the year**`,
       exercise: {
         questions: [
           {
-            prompt: "Year *GIDEON v. WAINWRIGHT* required states to provide counsel for indigent felony defendants under 6th Am.",
+            prompt: 'Clarence Gideon wrote to the Supreme Court by hand from a Florida prison. One year after Engel v. Vitale (1962), the Court ruled for him. In what year?',
             answer: '1963',
             acceptableAnswers: ['1963'],
-            hint: 'Warren Court; Black majority opinion; Florida defendant.'
+            hint: 'Add one to 1962.'
           }
         ]
       }
@@ -78,69 +78,72 @@ export const govCivilLibertiesPart3Data = {
     {
       id: 'govcivil3-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each AP Gov required SCOTUS case to its constitutional issue.**`,
+      content: `**Which required case would you compare it to?**`,
       exercise: {
         dropdowns: [
           {
-            label: "Amish exemption from compulsory school attendance after 8th grade — Free Exercise Clause: ___",
+            label: 'Parents ask a court to excuse their children from a class because it conflicts with their religious beliefs: ___',
             options: ['*Wisconsin v. Yoder*', '*Schenck v. US*', '*McDonald v. Chicago*', '*Engel v. Vitale*']
           },
           {
-            label: "Espionage Act conviction for anti-draft leaflets — clear-and-present-danger speech standard: ___",
+            label: 'A blogger is prosecuted for urging people to block military trains during a war: ___',
             options: ['*Wisconsin v. Yoder*', '*Schenck v. US*', '*McDonald v. Chicago*', '*Engel v. Vitale*']
           },
           {
-            label: "Incorporated 2nd Am right to bear arms to states via 14th Am Due Process Clause: ___",
+            label: 'A state limits which guns a person may keep at home, and an owner sues: ___',
             options: ['*Wisconsin v. Yoder*', '*Schenck v. US*', '*McDonald v. Chicago*', '*Engel v. Vitale*']
           }
         ],
         correctAnswers: ['*Wisconsin v. Yoder*', '*Schenck v. US*', '*McDonald v. Chicago*'],
-        hint1: 'Yoder 1972 — Amish parents challenged Wisconsin compulsory schooling through age 16; SCOTUS unanimously exempt under Free Exercise.',
-        hint2: 'Schenck 1919 — Holmes; Espionage Act anti-draft leaflets; "falsely shouting fire in a theatre"; clear-and-present-danger; later replaced by Brandenburg 1969.',
-        hint3: 'McDonald 2010 — Alito; incorporated 2nd Am to states via 14th Am Due Process; struck Chicago handgun ban; followed DC v. Heller 2008 individual right.'
+        hint1: 'Look for free exercise and schooling.',
+        hint2: 'Look for speech, war and danger.',
+        hint3: 'Look for the 2nd Amendment and the states.',
+        explanation: 'Yoder fits religious objections to schooling, Schenck fits speech that may be dangerous in wartime, and McDonald fits gun limits set by states and cities. Engel would fit a case about school-sponsored prayer.'
       }
     },
     {
       id: 'govcivil3-content-2',
       type: 'text' as const,
       content: `
-## Speech Doctrine Examples
+## Limits on Speech
 
-| Doctrine | Example case | Application |
-|---|---|---|
-| **SYMBOLIC SPEECH** | Tinker v. Des Moines 1969 (black armbands); Texas v. Johnson 1989 (flag burning); Snyder v. Phelps 2011 (Westboro funeral protests) | Conduct intended to convey message + reasonably understood; protected unless meets specific exception |
-| **PRIOR RESTRAINT** | Near v. Minnesota 1931; NYT v. US 1971 (Pentagon Papers); rare exceptions: troop movements, obscenity, national security |
-| **TIME-PLACE-MANNER** | Hill v. Colorado 2000 (abortion clinic buffer zones); McCullen v. Coakley 2014 (struck broader buffer) | Content-neutral, narrowly tailored, leave alternative channels |
-| **CAMPAIGN FINANCE** | Buckley v. Valeo 1976 (spending = speech); Citizens United v. FEC 2010 (corporate independent expenditures); McCutcheon v. FEC 2014 (aggregate limits) | Spending = expressive activity; SCOTUS skeptical of broad campaign finance restrictions |
-| **STUDENT SPEECH** | Tinker 1969 (substantial disruption); Bethel v. Fraser 1986 (lewd school assembly speech); Hazelwood v. Kuhlmeier 1988 (school newspaper); Mahanoy v. B.L. 2021 (off-campus social media) |
-| **OBSCENITY** | Miller v. California 1973 — three-part test: (1) prurient interest by community standards; (2) patently offensive; (3) lacks serious literary/artistic/political/scientific value |
-| **HATE SPEECH** | NOT a categorical exception; protected unless meets fighting words (Chaplinsky), true threats (Virginia v. Black 2003), or incitement (Brandenburg) |
+Speech is strongly protected, but not all limits are unconstitutional. Ask **what** the government is limiting.
 
-## Religion Clause Examples
+| Kind of limit | Allowed? |
+|---|---|
+| **Time, place and manner** (how loud, where, when) | Yes, if the rule applies to every message. A city may ban loudspeakers at midnight |
+| **Dangerous speech** | Only if it is meant to cause immediate lawless action and is likely to |
+| **Defamation** (a false statement that harms a reputation: **libel** if written, **slander** if spoken) | Yes. A public official must also show that the speaker knew the statement was false or recklessly ignored the truth |
+| **Obscenity** | Yes, under a strict definition |
+| **Offensive or hateful opinions** | Generally protected |
+| **Prior restraint** | Almost never allowed |
 
-| Clause | Pattern | Examples |
-|---|---|---|
-| **ESTABLISHMENT — schools** | Government cannot endorse, promote, or compel religion in public schools | Engel v. Vitale 1962 (Regents prayer struck); Abington v. Schempp 1963 (Bible reading struck); Wallace v. Jaffree 1985 (moment of silence with religious purpose struck); Lee v. Weisman 1992 (graduation prayer struck); Santa Fe v. Doe 2000 (football game prayer struck) |
-| **ESTABLISHMENT — funding** | Aid to religious institutions tested for neutrality | Everson v. Board 1947 (school bus reimbursement allowed); Zelman v. Simmons-Harris 2002 (school vouchers allowed); Trinity Lutheran v. Comer 2017 + Espinoza v. Montana 2020 + Carson v. Makin 2022 (cannot exclude religious schools from neutral funding programs) |
-| **FREE EXERCISE — exemption** | Government cannot prohibit religious practice; balance with neutral generally-applicable laws | Reynolds v. US 1879 (no polygamy exemption); Wisconsin v. Yoder 1972 (Amish school exemption); Employment Division v. Smith 1990 (no peyote exemption from neutral law); Burwell v. Hobby Lobby 2014 (RFRA contraceptive exemption); 303 Creative v. Elenis 2023 (web designer not required to design same-sex wedding sites) |
+## Religion in Public Schools
+
+Put the two clauses side by side.
+
+- **The school speaks:** usually not allowed. Schools may not write, lead or sponsor prayer (*Engel*).
+- **The student or family acts:** often protected. A student may pray quietly, and some families have won exemptions (*Yoder*).
+
+Newer cases test this line. In *Kennedy v. Bremerton* (2022) the Court protected a football coach who prayed by himself on the field after games, because it saw his prayer as private and not the school's. In December 2026 the Court declined to hear challenges to laws in Texas and Louisiana that put the Ten Commandments in classrooms. It did not explain why, and turning a case away does not decide who is right.
       `
     },
     {
       id: 'govcivil3-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: prior restraint**`,
       exercise: {
         questions: [
           {
-            question: "How does the AP Gov required case *NYT v. United States* (1971 — Pentagon Papers) establish the 'heavy presumption against prior restraint'?",
+            question: 'A president learns that a news site is about to publish leaked documents that would embarrass the administration. He asks a court to block the story before it appears. What does New York Times v. United States suggest?',
             options: [
-              "The Court refused to block publication, since the government could not overcome the heavy presumption against prior restraint",
-              "The Court approved an injunction against publication, since national security claims automatically justify any prior restraint",
-              "The Court let the newspapers publish but then upheld their editors' criminal convictions for printing the classified documents",
-              "The Court held the heavy presumption against prior restraint does not apply when a President certifies that a leak harms a war"
+              'The court will probably refuse, because the government must overcome a heavy presumption',
+              'The court will probably agree, because national security outweighs freedom of the press',
+              'The court will probably agree, because leaked documents are never protected speech',
+              'The court will probably refuse, because the press can never be sued for what it prints'
             ],
             correctAnswer: 0,
-            explanation: 'NYT v. US (1971 — Pentagon Papers) — HEAVY PRESUMPTION AGAINST PRIOR RESTRAINT: (1) FACTS — Ellsberg leaked PENTAGON PAPERS (classified Vietnam War history 1945-68) to NYT + WaPo; Nixon sought INJUNCTION; (2) HOLDING — 6-3 PER CURIAM — government failed HEAVY BURDEN; newspapers continued; (3) DOCTRINE — HEAVY PRESUMPTION AGAINST PRIOR RESTRAINT; government must show DIRECT, IMMEDIATE, IRREPARABLE HARM (troop movements, covert operative IDs); (4) PRECEDENT — Near v. Minnesota 1931 struck "malicious, scandalous, defamatory" newspaper injunction law; (5) MODERN — courts reject injunctions (US v. Progressive 1979 H-bomb withdrew); Wikileaks generally not subject to prior restraint; deep commitment to free press as check on government secrecy.'
+            explanation: 'Blocking publication in advance is prior restraint, and the government bears a very heavy burden to justify it, even when it claims national security. Embarrassment is not enough. The press does not have total immunity, however. A publisher can be sued for defamation after a story appears.'
           }
         ]
       }
@@ -148,14 +151,14 @@ export const govCivilLibertiesPart3Data = {
     {
       id: 'govcivil3-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Name the year**`,
       exercise: {
         questions: [
           {
-            prompt: "Year *ENGEL v. VITALE* struck NY Regents school prayer under 1st Am Establishment Clause.",
+            prompt: "New York's official school prayer was voluntary and named no religion, yet the Court struck it down the year before it decided Gideon (1963). In what year was Engel v. Vitale decided?",
             answer: '1962',
             acceptableAnswers: ['1962'],
-            hint: 'Warren Court; one year before Abington v. Schempp struck Bible reading.'
+            hint: 'Subtract one from 1963.'
           }
         ]
       }
@@ -163,19 +166,19 @@ export const govCivilLibertiesPart3Data = {
     {
       id: 'govcivil3-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: applying Engel**`,
       exercise: {
         questions: [
           {
-            question: "How did *Engel v. Vitale* (1962) interpret the Establishment Clause and what was its political and educational impact?",
+            question: 'A public school lets students vote on whether to open football games with a prayer over the loudspeaker. Using Engel v. Vitale, what is the strongest argument against the practice?',
             options: [
-              "School-sponsored prayer violates the Establishment Clause even if voluntary and nondenominational, a ruling that sparked backlash",
-              "Voluntary school prayer is permitted under the Free Exercise Clause, so New York's Regents' prayer was upheld",
-              "Only prayers that establish one denomination are banned, so the ruling had little effect on schools",
-              "School prayer violates the Free Exercise Clause because it forces students to pray, and Congress passed an amendment overturning it"
+              'The school is still sponsoring prayer, and making it voluntary does not remove the problem',
+              'The prayer is offensive to some people, and schools must avoid offending any student',
+              'The students voted for the prayer, and only the state legislature may call an election',
+              'The prayer disrupts the game, and Tinker bans all expression that disrupts a school'
             ],
             correctAnswer: 0,
-            explanation: 'ENGEL v. VITALE (1962) — GOVERNMENT-SPONSORED PRAYER in PUBLIC SCHOOLS violates 1st Am ESTABLISHMENT CLAUSE. (1) FACTS — NY Regents composed NONDENOMINATIONAL daily prayer; technically voluntary; Engel + parents sued; (2) HOLDING — Black 6-1 struck; ESTABLISHMENT CLAUSE prohibits COMPOSING official prayer regardless of denominational neutrality or voluntary nature; (3) REASONING — Establishment Clause prevents government from ENDORSING/PROMOTING RELIGION; even nondenominational crosses line; voluntary doesn\'t cure due to COERCION ON YOUNG STUDENTS; (4) Controversial at the time; proposed constitutional amendments to overturn failed; Abington v. Schempp 1963 (Bible reading); (5) Affirmed in Lee v. Weisman 1992 (graduation) + Santa Fe v. Doe 2000 (football); Engel\'s core holding banning government-sponsored school prayer still stands.'
+            explanation: "In Engel the prayer was voluntary and nondenominational, and the Court still found a violation because the government was behind it. Here the school provides the event, the microphone and the vote. Offense alone is not the test, the vote itself is not the problem, and disruption is the test for students' own speech. The Court struck down a similar practice in 2000."
           }
         ]
       }
@@ -184,32 +187,37 @@ export const govCivilLibertiesPart3Data = {
       id: 'govcivil3-content-3',
       type: 'text' as const,
       content: `
-## Criminal Procedure Examples (4th + 5th + 6th + 8th)
+## People Accused of Crimes
 
-| Amendment | Doctrine | Key cases |
+These protections follow a case from start to finish.
+
+| Stage | Protection | Where it comes from |
 |---|---|---|
-| **4th — searches** | Warrant + probable cause; exclusionary rule with exceptions | Mapp v. Ohio 1961 (incorporated exclusionary rule); Terry v. Ohio 1968 (stop-and-frisk); Katz v. US 1967 (reasonable expectation of privacy); Riley v. California 2014 (cell phone warrant); Carpenter v. US 2018 (CSLI warrant) |
-| **5th — self-incrimination** | Miranda warnings before custodial interrogation | Miranda v. Arizona 1966 (Warren majority); Dickerson v. US 2000 (reaffirmed Miranda) |
-| **5th — double jeopardy** | Cannot be tried twice for same offense | Benton v. Maryland 1969 (incorporated); separate sovereigns doctrine (Gamble v. US 2019) |
-| **6th — counsel** | Right to counsel in criminal cases | Gideon v. Wainwright 1963 (felonies); Argersinger v. Hamlin 1972 (any imprisonment); Padilla v. Kentucky 2010 (immigration consequences) |
-| **6th — jury** | Speedy + public + jury trial | Duncan v. Louisiana 1968 (incorporated); Apprendi v. NJ 2000 (jury must find facts increasing sentence); Ramos v. Louisiana 2020 (unanimous jury required for state criminal conviction) |
-| **8th — death penalty** | Cruel and unusual punishment limits | Furman v. Georgia 1972 (struck arbitrary application); Gregg v. Georgia 1976 (allowed with bifurcated trials + guidelines); Atkins v. Virginia 2002 (no execution of intellectually disabled); Roper v. Simmons 2005 (no execution for crimes by minors); Glossip v. Gross 2015 (lethal injection protocols) |
-| **8th — excessive fines** | Limits on fines | Timbs v. Indiana 2019 (incorporated excessive fines clause; civil asset forfeiture limited) |
+| **Search** | Police usually need a warrant. Illegally seized evidence is excluded from trial | 4th Amendment; *Mapp v. Ohio* (1961) |
+| **Questioning** | Before questioning a person in custody, police must explain the right to stay silent and to have a lawyer | 5th and 6th Amendments; *Miranda v. Arizona* (1966) |
+| **Trial** | A lawyer, a speedy and public trial, and an impartial jury | 6th Amendment; ***Gideon v. Wainwright*** (1963) |
+| **Punishment** | No cruel and unusual punishment | 8th Amendment |
 
-> 🔑 Key takeaway: Seven of the 14 required cases are civil liberties cases: Engel v. Vitale, Wisconsin v. Yoder, Tinker v. Des Moines, New York Times v. United States, Schenck v. United States, Gideon v. Wainwright and McDonald v. Chicago. For each, know the facts, the constitutional question, the holding and the reasoning well enough to compare it with an unfamiliar case. Know the holdings of Griswold, Roe and Dobbs too, because the CED names them even though they are not required. Then sort doctrines by clause: speech (symbolic speech, prior restraint, time, place and manner), religion (establishment and free exercise) and criminal procedure (4th, 5th, 6th and 8th Amendments).
+Together these rules are called **procedural due process**: before government takes away life, liberty or property, it must use fair and non-arbitrary methods.
+
+**The protections have limits.** Under the **public safety exception** to the Miranda rule, police may ask a question first if there is an immediate danger, such as "Where is the gun?" The answer can be used in court even though no warning was given.
+
+**Technology raises new questions.** Police need a warrant to search a phone (*Riley*, 2014) and usually to get records of where a phone has been (*Carpenter*, 2018). In *Chatrie v. United States* (2026) the Court ruled that getting cell phone location data from Google also counts as a search.
+
+> 🔑 Key takeaway: Match the stage to the amendment: searches to the 4th, silence to the 5th, lawyers and trials to the 6th, and punishments to the 8th.
       `
     },
     {
       id: 'govcivil3-input-3',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Name the exception**`,
       exercise: {
         questions: [
           {
-            prompt: "Name the exception the Court has allowed to the Miranda rule, which lets an unwarned statement be used as evidence when officers face an immediate threat: the ___ exception.",
+            prompt: 'Police chase a suspect into a supermarket, see an empty holster and ask, "Where is the gun?" before reading him his rights. The answer may be used in court. Name this exception to the Miranda rule: the ___ exception. (two words)',
             answer: 'public safety',
             acceptableAnswers: ['public safety', 'public-safety', 'public safety exception'],
-            hint: 'EK 3.8.A.2 — Miranda protections are not absolute; danger to the public can justify questioning first.'
+            hint: 'It exists because shoppers could be hurt if the gun were not found.'
           }
         ]
       }
@@ -217,19 +225,19 @@ export const govCivilLibertiesPart3Data = {
     {
       id: 'govcivil3-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: applying Gideon**`,
       exercise: {
         questions: [
           {
-            question: "How did *Gideon v. Wainwright* (1963) change criminal procedure across the United States?",
+            question: 'A state says it will provide free lawyers only in death penalty cases, to save money. A man facing ten years in prison for robbery asks for one and is refused. Which argument does Gideon v. Wainwright support?',
             options: [
-              "States must provide lawyers to defendants who cannot afford one in felony cases, leading to public defender systems",
-              "Lawyers are required only in death penalty cases, as Betts v. Brady had held for state trials",
-              "Federal courts must appoint lawyers for every state defendant, so states no longer run any public defender offices of their own",
-              "Defendants may waive counsel only with a judge's approval, ending self-representation in state courts"
+              'The state must provide a lawyer, because a fair felony trial requires one',
+              'The state may refuse, because the 6th Amendment limits only federal courts',
+              'The state may refuse, because defendants have a right to speak for themselves',
+              'The state must provide a lawyer, because police failed to read him his rights'
             ],
             correctAnswer: 0,
-            explanation: 'GIDEON (1963) — STATES must provide COUNSEL for indigent felony defendants. (1) FACTS — Clarence Gideon FL B&E; could not afford lawyer; FL law provided only in capital; convicted; HANDWRITTEN PETITION from prison; (2) HOLDING — Black UNANIMOUS — 6th Am via 14th Am Due Process; OVERRULED Betts v. Brady 1942 (special circumstances); counsel FUNDAMENTAL TO FAIR TRIAL; (3) IMPACT — states created PUBLIC DEFENDER systems; ~5,000 FL prisoners + thousands nationwide; Gideon retried + acquitted; (4) EXTENSIONS — Argersinger 1972 (misdemeanors with imprisonment); Strickland 1984 (ineffective assistance test); Padilla 2010 (immigration consequences); (5) Warren Court CRIMINAL PROCEDURE REVOLUTION (with Mapp 1961 + Miranda 1966); ongoing concerns about underfunded systems.'
+            explanation: 'Before Gideon, many states provided lawyers only in capital cases or special circumstances. The Court held that the right to a lawyer is fundamental and applied it to state felony trials through the 14th Amendment. Defendants may choose to represent themselves, but a state cannot force them to. Warnings before questioning come from Miranda.'
           }
         ]
       }

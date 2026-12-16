@@ -7,79 +7,75 @@ export const govCongressPart1Data = {
       content: `
 # 🏛️ Congress
 
-**Part 1 of 7 — Core Concepts**
+**Part 1 of 7: Core Concepts**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Bicameral structure: House vs. Senate |
-| Article I powers: enumerated + implied + Necessary and Proper |
-| Representation: trustee, delegate, politico models |
-| Required foundational documents: Federalist 10, 51; Brutus 1 (plus Federalist 53, not required) |
+| Why there are two chambers and how they differ |
+| What Article I lets Congress do |
+| Three ways members decide how to vote |
+| What the required documents say about Congress |
 
-> 🔑 Key idea: Congress is the FIRST branch of government in the Constitution (Article I): the framers intended it to be the most powerful branch, with broad enumerated powers + the Necessary and Proper Clause + the power of the purse.
+> 🔑 Key idea: Congress is two very different bodies. The House is built to respond quickly to voters, and the Senate is built to slow things down. A bill has to please both, and that is the main reason most bills fail.
       `
     },
     {
       id: 'govcong1-content',
       type: 'text' as const,
       content: `
-## Bicameral Structure: House vs. Senate
+## House and Senate
 
-The framers designed the bicameral Congress as a Great Compromise (Connecticut Compromise) at the 1787 Constitutional Convention to reconcile large-state (Virginia Plan: representation by population) and small-state (New Jersey Plan: equal representation) demands.
+At the Constitutional Convention, large states wanted seats based on population and small states wanted equal votes. The **Great (Connecticut) Compromise** gave each side one chamber. A two-chamber legislature is called **bicameral**.
 
 | Feature | House of Representatives | Senate |
 |---|---|---|
-| Constitutional basis | Art I § 2 | Art I § 3 |
-| Size | 435 members (capped 1929) | 100 (2 per state) |
-| Term | 2 years | 6 years (1/3 elected every 2 years) |
-| Constituency | District (~760,000 people) | Entire state |
-| Minimum age | 25 | 30 |
-| Citizenship | 7 years | 9 years |
-| Originally elected by | Direct popular vote | State legislatures (until 17th Amendment 1913) |
-| Speaker / presiding officer | Speaker of the House | Vice President (President of Senate) + President pro tempore |
-| Distinctive powers | Originate revenue bills (Art I § 7); impeach federal officials (Art I § 2); elect President if no Electoral College majority | Confirm presidential nominations + treaties (Art II § 2); try impeachments (Art I § 3); elect VP if no Electoral College majority |
-| Rules | Restrictive; Rules Committee controls floor; majoritarian | Permissive; unlimited debate (filibuster); supermajority for cloture (60 votes since 1975) |
+| Represents | People in districts (about 760,000 each) | Whole states, two senators each |
+| Size | 435 | 100 |
+| Term | Two years, with every seat up at once | Six years, with one-third of seats up every two years |
+| Chosen by | Voters, since 1789 | State legislatures at first; voters since the **17th Amendment** (1913) |
+| Debate | Formal, with strict time limits | Looser, with few limits |
+| Powers only it has | Starts revenue (tax) bills; brings impeachment charges | Confirms presidential appointees; approves treaties (two-thirds); holds impeachment trials |
 
-## Article I Powers
+**Why the differences matter.** House members face voters every two years, so they stay close to current opinion. Senators have more time before the next election and represent more varied populations, so they can afford to take a longer view. With only a third of the Senate elected at a time, the Senate never turns over all at once.
 
-| Category | Examples | Constitutional basis |
-|---|---|---|
-| **Enumerated** | Tax, borrow, regulate interstate + foreign commerce, coin money, establish post offices, declare war, raise armies, regulate naturalization | Art I § 8 cls. 1-17 |
-| **Implied** | Bank of the United States, federal income tax (16th Amendment), federal minimum wage, federal civil rights statutes | Art I § 8 cl. 18 (Necessary and Proper) |
-| **Power of the purse** | All federal spending requires congressional appropriation | Art I § 8 cl. 1 + Art I § 9 cl. 7 |
-| **War powers** | Declare war (5x: 1812, 1846, 1898, 1917, 1941); fund military; regulate armed forces | Art I § 8 cls. 11-14 |
-| **Oversight** | Investigate executive branch; subpoena witnesses; impeachment | Implied from legislative function (McGrain v. Daugherty 1927) |
+## What Congress Can Do
+
+**Enumerated powers** are listed in Article I, Section 8. Congress may tax, borrow and spend money, coin money, regulate interstate commerce, declare war and fund the armed forces, set the rules for becoming a citizen, and create federal courts.
+
+**Implied powers** come from the **Necessary and Proper Clause**, which lets Congress pass laws needed to carry out its listed powers. In *McCulloch v. Maryland* (1819) the Court read this clause broadly and allowed a national bank.
+
+Congress also conducts **oversight**: it checks how the executive branch carries out the laws.
       `
     },
     {
       id: 'govcong1-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Bicameral Design** 🎯`,
+      content: `**Concept check: two chambers**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the constitutional design of bicameralism in Article I?",
+            question: 'A wave of public anger leads voters to replace dozens of House members in one election, but control of the Senate barely changes. Which feature of the Constitution best explains the difference?',
             options: [
-              "The Great Compromise created a House apportioned by population with two-year terms and a Senate with two members per state serving six-year terms",
-              "The Virginia Plan created a House with equal state representation and a Senate apportioned by population, both serving four-year terms",
-              "The New Jersey Plan created a single chamber, and the Senate was added later by the Seventeenth Amendment in 1913",
-              "The Connecticut Compromise gave each state two House members and apportioned the Senate by free population"
+              'All House seats are up every two years, while only one-third of Senate seats are',
+              'House seats are based on population, while Senate seats are assigned to the political parties',
+              'House members are chosen by voters, while senators are still chosen by state legislatures',
+              'House members may serve only two terms, while senators may serve for as long as they win'
             ],
             correctAnswer: 0,
-            explanation: 'Bicameralism: Great Compromise reconciled Virginia Plan (population) + New Jersey Plan (equal). HOUSE: apportioned by population (435 since 1929), 2-yr terms, direct election from ~760K districts → democratic majoritarian. SENATE: equal (2/state = 100), 6-yr staggered, originally state legislatures (17th Amendment 1913 → direct) → deliberative counter-majoritarian. Senate unique powers: treaty ratification + confirmation + try impeachments.'
+            explanation: 'Staggered six-year terms protect the Senate from sudden swings, because two-thirds of senators are not on the ballot in any election. Senators have been chosen by voters since the 17th Amendment (1913), seats are not assigned to parties, and neither chamber has term limits.'
           },
           {
-            question: "Which best describes the Necessary and Proper Clause (Art I § 8 cl. 18) and its role in expanding congressional authority?",
+            question: 'Congress wants to create a national weather service. The Constitution does not mention weather, but members say the service helps regulate interstate shipping and air travel. Which part of the Constitution supports them?',
             options: [
-              "It lets Congress pass laws needed to carry out its listed powers, a grant McCulloch v. Maryland read broadly as implied powers",
-              "It limits Congress to the powers expressly listed in Article I, as the Court held in McCulloch v. Maryland when it struck down the national bank",
-              "It lets the President issue any order needed to execute federal law, a power the Court later extended to Congress in Marbury v. Madison",
-              "It reserves to the states all powers not necessary to the national government, as the Tenth Amendment was later written to confirm"
+              'The Necessary and Proper Clause, which supports laws that help carry out listed powers',
+              'The Supremacy Clause, which lets Congress use any power the states have not claimed',
+              'The 10th Amendment, which gives unlisted powers to the national government',
+              'The Origination Clause, which lets the House start new federal programs'
             ],
             correctAnswer: 0,
-            explanation: 'Necessary and Proper Clause (Art I § 8 cl 18): "To make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers..." McCulloch v. Maryland (1819, Marshall): "Let the end be legitimate, let it be within the scope of the constitution, and all means which are appropriate...are constitutional." → IMPLIED POWERS doctrine. Foundation for: Bank of US, 16th Amendment income tax, federal minimum wage, federal civil rights statutes, modern federal regulatory authority.'
+            explanation: 'Regulating interstate commerce is a listed power, and a weather service is a reasonable way to carry it out. This is the reasoning of McCulloch v. Maryland. The Supremacy Clause settles conflicts between federal and state law, the 10th Amendment reserves unlisted powers to the states and the people, and the Origination Clause is only about revenue bills.'
           }
         ]
       }
@@ -87,26 +83,26 @@ The framers designed the bicameral Congress as a Great Compromise (Connecticut C
     {
       id: 'govcong1-input',
       type: 'input-boxes' as const,
-      content: `**Identification — name the constitutional provision**`,
+      content: `**Name the provision**`,
       exercise: {
         questions: [
           {
-            prompt: "The clause granting Congress power 'To make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers' (Article I § 8 cl. 18).",
+            prompt: 'Congress has power to raise an army. It passes a law setting up military hospitals, which the Constitution does not mention. Which clause allows this?',
             answer: 'Necessary and Proper Clause',
             acceptableAnswers: ['Necessary and Proper Clause', 'necessary and proper clause', 'Necessary and Proper', 'Elastic Clause', 'elastic clause'],
-            hint: 'Foundation of implied powers; also called the Elastic Clause; basis of McCulloch v. Maryland 1819.'
+            hint: 'It is nicknamed the Elastic Clause.'
           },
           {
-            prompt: "The 1787 Convention compromise that established bicameralism with population-based House + equal-state Senate. Two words.",
+            prompt: 'Delegates from Virginia wanted seats based on population. Delegates from New Jersey wanted equal votes. Name the deal that gave each side one chamber (two words).',
             answer: 'Great Compromise',
             acceptableAnswers: ['Great Compromise', 'great compromise', 'Connecticut Compromise', 'connecticut compromise'],
-            hint: 'Also called the Connecticut Compromise; reconciled Virginia Plan + New Jersey Plan.'
+            hint: 'It is also named for Connecticut, the home state of the delegates who proposed it.'
           },
           {
-            prompt: "The constitutional amendment establishing direct popular election of senators (replacing election by state legislatures). Two words.",
+            prompt: 'A senator who used to spend her time pleasing state legislators now has to campaign among ordinary voters. Which amendment made the change?',
             answer: '17th Amendment',
             acceptableAnswers: ['17th Amendment', 'Seventeenth Amendment', 'seventeenth amendment', '17th amendment'],
-            hint: 'Ratified 1913; Progressive-era reform; replaced Article I § 3.'
+            hint: 'It was ratified in 1913.'
           }
         ]
       }
@@ -114,44 +110,45 @@ The framers designed the bicameral Congress as a Great Compromise (Connecticut C
     {
       id: 'govcong1-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each chamber feature to its description.**`,
+      content: `**Which chamber, or which number?**`,
       exercise: {
         dropdowns: [
           {
-            label: "House of Representatives constituency: ___",
-            options: ['Congressional district (~760,000 people)', 'Entire state', 'Region of multiple states', 'Federal territory only']
+            label: 'A president nominates a judge. Which body votes on the nomination? ___',
+            options: ['House only', 'Senate only', 'Both chambers', 'Supreme Court']
           },
           {
-            label: "Senate term length: ___",
-            options: ['2 years', '4 years', '6 years', '8 years']
+            label: 'A member of Congress wants to propose a new income tax. Where must the bill begin? ___',
+            options: ['House of Representatives', 'Senate', 'Either chamber', 'The White House']
           },
           {
-            label: "Body that confirms presidential nominations and ratifies treaties: ___",
-            options: ['House of Representatives only', 'Senate only', 'Both chambers jointly', 'Supreme Court']
+            label: 'A senator is elected in 2026. In what year will that seat next be up in a regular election? ___',
+            options: ['2028', '2030', '2032', '2034']
           }
         ],
-        correctAnswers: ['Congressional district (~760,000 people)', '6 years', 'Senate only'],
-        hint1: 'House districts equally populated under Wesberry v. Sanders (1964) "one person, one vote."',
-        hint2: 'Senators elected for 6 years with 1/3 of the body up for election every 2 years.',
-        hint3: 'Article II § 2 — "advice and consent" of the Senate.'
+        correctAnswers: ['Senate only', 'House of Representatives', '2032'],
+        hint1: 'Article II calls this "Advice and Consent."',
+        hint2: 'Article I, Section 7 says all bills for raising revenue start here.',
+        hint3: 'A Senate term lasts six years.',
+        explanation: 'The Senate confirms nominees, revenue bills begin in the House, and a senator elected in 2026 serves a six-year term that ends with the election of 2032.'
       }
     },
     {
       id: 'govcong1-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: rules shape results**`,
       exercise: {
         questions: [
           {
-            question: "Which best explains the practical significance of the differences between House and Senate rules?",
+            question: 'A bill with strong majority support passes the House in two days and then sits in the Senate for months. Which difference between the chambers best explains this?',
             options: [
-              "House rules let a disciplined majority move bills quickly, while Senate rules such as the filibuster give individual senators and the minority far more leverage",
-              "House rules let any member delay a bill indefinitely, while Senate rules let the majority leader pass bills by simple majority without debate",
-              "House rules and Senate rules are set by the Constitution, so neither chamber can change how it debates or amends legislation without an amendment approved by the states",
-              "Senate rules let the Speaker control all committee assignments, while House rules require sixty votes to end debate"
+              'House rules limit debate, while Senate rules let a minority delay a vote',
+              'House rules require sixty votes for a bill, while Senate rules require only a majority',
+              'House rules let any member block a bill, while the Senate leader controls all debate',
+              'House rules are set by the Constitution, while Senate rules are set by the President'
             ],
             correctAnswer: 0,
-            explanation: 'House RESTRICTIVE: Rules Committee controls floor (time limits + amendment rules — closed prohibits, open permits); Speaker agenda control; majority party controls → MAJORITARIAN simple majority. Senate PERMISSIVE: filibuster (Thurmond 1957 24h 18m); unlimited debate absent cloture (60 votes since 1975); free amendments (riders); weaker Majority Leader → COUNTER-MAJORITARIAN effectively 60 votes giving minority power.'
+            explanation: 'In the House, a majority can set time limits and move straight to a vote. In the Senate, members can extend debate with a filibuster, and ending it usually takes 60 votes. Each chamber writes its own rules under Article I, Section 5. They do not come from the Constitution or the President.'
           }
         ]
       }
@@ -160,44 +157,41 @@ The framers designed the bicameral Congress as a Great Compromise (Connecticut C
       id: 'govcong1-content-2',
       type: 'text' as const,
       content: `
-## Models of Representation
+## How Members Decide to Vote
 
-| Model | Description | Used when |
+| Role | The member asks... | Example |
 |---|---|---|
-| **Trustee** | Member exercises independent judgment based on what is best for the constituency or nation | Complex technical issues (e.g., monetary policy, foreign affairs) |
-| **Delegate** | Member directly reflects the expressed preferences of constituents | Highly salient constituency issues (e.g., gun rights in rural districts) |
-| **Politico** | Hybrid — trustee on low-salience issues, delegate on high-salience issues | Most members in practice |
-| **Partisan** | Member follows party leadership and party platform | Polarized issues; modern era (~2010-present) |
+| **Trustee** | "What do I think is best, using my own knowledge and judgment?" | Votes for an unpopular bank rescue because she believes it will prevent a collapse |
+| **Delegate** | "What do the people who elected me want?" | Votes against a trade deal because most of his district opposes it |
+| **Politico** | "It depends on the issue." | Follows voters on issues they watch closely, and uses her own judgment on technical ones |
 
-## Foundational Documents
+Members also feel pressure from their party, especially when the parties are far apart.
 
-> ⚡ Federalist 10 (Madison): a large republic with many factions checks the tyranny of any single majority faction; representation 'refines and enlarges the public views'.
+## What the Documents Say About Congress
 
-> ⚡ Federalist 51 (Madison): bicameralism is one of the structural checks that 'ambition must be made to counteract ambition'; the Senate's longer term + smaller size + state-based equal representation creates a counterweight to the more democratic House.
+- ***Federalist No. 10*:** elected representatives can "refine and enlarge the public views" and resist sudden passions. That is close to the trustee idea.
+- ***Federalist No. 51*:** the lawmaking branch is naturally the strongest in a republic, so it should be split into two chambers that check each other.
+- ***Brutus No. 1*:** the Necessary and Proper Clause and the Supremacy Clause will let Congress swallow the states, and a few representatives cannot speak for a huge country. Brutus wanted representatives who think and live like their voters, which is close to the delegate idea.
 
-> ⚡ Federalist 53 (Madison — context only, NOT one of the 13 required documents): defends the 2-year House term as long enough for members to gain expertise but short enough to maintain accountability to constituents.
-
-> ⚡ Brutus 1 (Anti-Federalist): warns that the Necessary and Proper Clause + Supremacy Clause + broad federal powers will allow Congress to swallow state authority and produce a consolidated government incompatible with republican liberty.
-
-> 🔑 Key takeaway: The framers designed Congress as the most powerful branch (Article I) but with internal bicameral checks (House vs. Senate) and external checks (presidential veto, judicial review, federalism) to prevent legislative tyranny.
+> 🔑 Key takeaway: Structure shapes behavior. Short House terms push members toward the delegate role, and six-year Senate terms give senators more room to act as trustees.
       `
     },
     {
       id: 'govcong1-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: representation**`,
       exercise: {
         questions: [
           {
-            question: "AP applied prompt: 'Explain how bicameralism reflects both the framers' anti-tyranny goals and their compromise between large and small states.' Best answer:",
+            question: 'A senator votes for a climate treaty that polls show most of her state opposes. She says, "I have studied the evidence, and my voters elected me to use my judgment." Which role is she playing, and which document fits her view best?',
             options: [
-              "Two differently chosen chambers make it harder for one faction to control lawmaking, and pairing a population-based House with an equal Senate settled the state-size dispute",
-              "A second chamber lets the President choose one house of Congress, and giving large states more senators settled the state-size dispute",
-              "Two chambers were needed because the Articles of Confederation already required them, and small states agreed only after large states received control of the Senate as well as the House",
-              "Bicameralism speeds lawmaking against tyranny, since either chamber may pass a bill alone when the other is in recess"
+              'Trustee, and Federalist No. 10, which says representatives should refine public views',
+              'Delegate, and Brutus No. 1, which says representatives should mirror their voters',
+              'Politico, and Federalist No. 51, which says ambition must counteract ambition',
+              'Delegate, and Federalist No. 10, which says representatives should follow public opinion'
             ],
             correctAnswer: 0,
-            explanation: 'Bicameralism = anti-tyranny + large/small state compromise. ANTI-TYRANNY: two separately constituted chambers reduce single-faction control (Federalist 51 "ambition counteract ambition"); different terms (2 vs 6), constituencies (district vs state), selection modes (popular vs legislative) → broad deliberative support. COMPROMISE: 1787 Convention Virginia Plan (population) vs. NJ Plan (equal); Connecticut Compromise gave House to population + Senate to equal — without which Constitution would not have ratified.'
+            explanation: "She relies on her own knowledge instead of her voters' wishes, which is the trustee role. Madison argued in Federalist No. 10 that representatives would refine public opinion. A delegate would have voted with the state's majority. A politico switches between roles, and nothing here shows her doing that."
           }
         ]
       }

@@ -7,116 +7,120 @@ export const govConstitutionalFoundationsPart4Data = {
       content: `
 # 🏛️ Constitutional Foundations
 
-**Part 4 of 7 — Connections & Interactions**
+**Part 4 of 7: Connections and Interactions**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Federalism: layered sovereignty |
-| Bill of Rights ↔ 14th Amendment ↔ incorporation |
-| Implied powers (McCulloch) |
-| Judicial review (Marbury) and its limits |
+| Who holds which powers: federalism |
+| How the 14th Amendment applied the Bill of Rights to the states |
+| Implied powers and *McCulloch v. Maryland* |
+| Judicial review, *Marbury v. Madison*, and the limits on the courts |
 
-> 🔑 Key idea: The Constitution operates not as a set of isolated rules but as a network of interacting doctrines: federalism, incorporation, implied powers, and judicial review continuously redistribute authority among branches and levels of government.
+> 🔑 Key idea: The text of the Constitution has changed only 27 times, but the balance of power has moved much more than that. Supreme Court interpretation of a few key clauses explains most of the movement.
       `
     },
     {
       id: 'govconst4-content',
       type: 'text' as const,
       content: `
-## Federalism: Layered Sovereignty
+## Federalism: Who Holds Which Powers?
 
-| Power Type | Definition | Examples |
+**Federalism** means that power is shared between the national and state governments. Sort any power into one of these groups.
+
+| Type | Meaning | Examples |
 |---|---|---|
-| **Enumerated (delegated) federal** | Article I, § 8 explicitly granted | Tax, borrow, regulate interstate commerce, coin money, declare war, raise armies, post offices, copyrights/patents, federal courts |
-| **Implied federal** | Necessary and Proper Clause (Art. I, § 8, cl. 18) | Bank of the United States (*McCulloch v. Maryland*, 1819); federal minimum wage; federal civil-rights statutes (Civil Rights Act 1964 commerce-clause basis) |
-| **Inherent federal** | Sovereignty doctrines | Recognize foreign nations; acquire territory; control immigration |
-| **Reserved state** (10th Amendment) | "Powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people" | Police power (health, safety, morals, welfare); education; family law; intrastate commerce; most criminal law; election administration |
-| **Concurrent** | Held by both | Tax; build roads; charter banks; establish courts |
-| **Prohibited (state)** | Article I, § 10 | Coin money; enter treaties; impair contracts; tax imports/exports without congressional consent |
-| **Prohibited (federal)** | Bill of Rights + Art. I, § 9 | Suspend habeas corpus (except in cases of rebellion or invasion); pass bills of attainder or ex post facto laws; grant titles of nobility; tax exports |
+| **Enumerated** (national) | Written in the Constitution, mostly in Article I, Section 8 | Coin money, declare war, regulate interstate commerce, run post offices |
+| **Implied** (national) | Not written, but needed to carry out an enumerated power. Comes from the **Necessary and Proper Clause** | Creating a national bank |
+| **Reserved** (state) | Not given to the national government, so kept by the states under the **10th Amendment** | Public schools, family law, most criminal law, running elections |
+| **Concurrent** (shared) | Held by both levels | Collect taxes, make and enforce laws, build roads |
+
+Enumerated and implied powers are **exclusive** when only one level of government may use them. The Constitution also forbids some actions. Article I, Section 10 bars states from coining money or making treaties, for example.
+
+**When state and federal law conflict,** the **Supremacy Clause** (Article VI) says that valid federal law wins. The word *valid* matters. If Congress acts outside its powers, there is no valid federal law to obey.
       `
     },
     {
       id: 'govconst4-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each power to the correct federalism category.**`,
+      content: `**Sort each group of powers.**`,
       exercise: {
         dropdowns: [
           {
-            label: 'The power to coin money, declare war, regulate interstate commerce, and operate post offices: ___',
+            label: 'Coining money, declaring war and running post offices: ___',
             options: ['Enumerated federal', 'Reserved state', 'Concurrent', 'Prohibited to states']
           },
           {
-            label: 'The police power (health, safety, morals, welfare), education, family law, and most criminal law: ___',
+            label: 'Issuing marriage licenses, running public schools and punishing most crimes: ___',
             options: ['Enumerated federal', 'Reserved state', 'Concurrent', 'Prohibited to states']
           },
           {
-            label: 'The power to tax, build roads, charter banks, and establish courts: ___',
+            label: 'Collecting taxes, building roads and setting up courts: ___',
             options: ['Enumerated federal', 'Reserved state', 'Concurrent', 'Prohibited to states']
           }
         ],
         correctAnswers: ['Enumerated federal', 'Reserved state', 'Concurrent'],
-        hint1: 'Coin money + declare war + interstate commerce + post offices are explicit Article I § 8 grants.',
-        hint2: 'Police power + education + family + criminal law fall under the 10th Amendment\'s reserved-powers clause.',
-        hint3: 'Tax + build roads + charter banks + establish courts are exercised by both levels.',
-        explanation: 'Federalism categories: enumerated federal (Art. I § 8), implied federal (Necessary and Proper), inherent federal (sovereignty), reserved state (10th Amendment), concurrent (both), prohibited state (Art. I § 10), prohibited federal (Art. I § 9 + Bill of Rights).'
+        hint1: 'These are listed in Article I, Section 8.',
+        hint2: 'The 10th Amendment leaves these to the states.',
+        hint3: 'You pay taxes to both levels of government, and both build roads.',
+        explanation: 'Enumerated powers are written in the Constitution, reserved powers are left to the states by the 10th Amendment, and concurrent powers are used by both levels.'
       }
     },
     {
       id: 'govconst4-content-2',
       type: 'text' as const,
       content: `
-## Bill of Rights ↔ 14th Amendment ↔ Incorporation Doctrine
+## The 14th Amendment and Selective Incorporation
 
-| Stage | Doctrine | Cases |
-|---|---|---|
-| Pre-14th | Bill of Rights restricts only federal action | *Barron v. Baltimore* (1833) — 5th Amendment Takings Clause does not apply to states |
-| 14th Amendment ratified (1868) | "No State shall... deprive any person of life, liberty, or property, without due process of law" | New constitutional basis for applying federal protections to states |
-| Selective incorporation begins | Court applies Bill of Rights provisions to states one at a time through 14th Amendment Due Process Clause | *Gitlow v. New York* (1925) — 1st Amendment free speech; *Mapp v. Ohio* (1961) — 4th Amendment exclusionary rule; *Gideon v. Wainwright* (1963) — 6th Amendment right to counsel; *Miranda v. Arizona* (1966) — 5th Amendment self-incrimination warnings; *McDonald v. City of Chicago* (2010) — 2nd Amendment; *Timbs v. Indiana* (2019) — 8th Amendment Excessive Fines Clause |
-| Not yet fully incorporated | A handful of Bill of Rights provisions still don\'t apply to states | 3rd Amendment quartering; 5th Amendment grand-jury indictment; 7th Amendment civil-jury right |
+At first the Bill of Rights limited only the national government. The Supreme Court said so in *Barron v. Baltimore* (1833). A state could, in theory, limit speech without violating the First Amendment.
 
-## Implied Powers — *McCulloch v. Maryland* (1819)
+The **14th Amendment** (1868) changed that. It says that no *state* may "deprive any person of life, liberty, or property, without due process of law." Starting in the 1920s, the Court used this **Due Process Clause** to apply protections in the Bill of Rights to the states, one at a time. This is **selective incorporation**.
 
-| Question Presented | Court\'s Holding |
-|---|---|
-| Did Congress have constitutional authority to charter the Second Bank of the United States, even though the Constitution does not enumerate a power to create a bank? | YES — under the Necessary and Proper Clause, Congress may employ "all means which are appropriate, which are plainly adapted" to its enumerated powers (taxing, borrowing, currency); the bank is a constitutional means to those constitutional ends |
-| Could Maryland tax the Bank? | NO — under the Supremacy Clause (Art. VI), states cannot tax federal instrumentalities; "the power to tax is the power to destroy" (Marshall) |
+- *Gitlow v. New York* (1925): freedom of speech
+- *Gideon v. Wainwright* (1963, required): the right to a lawyer in felony cases
+- *McDonald v. Chicago* (2010, required): the right to keep and bear arms
 
-**Long-term consequences:**
-- Established the doctrine of implied federal powers — the constitutional foundation for the modern administrative state
-- Established federal supremacy over conflicting state action involving federal authority
-- Provided the doctrinal basis for the New Deal, the Civil Rights Act of 1964, the Affordable Care Act\'s individual mandate (under taxing power per *NFIB v. Sebelius*, 2012), and most modern federal regulatory activity
+A few protections still do not bind the states, such as the 5th Amendment right to a grand jury.
+
+## Implied Powers: *McCulloch v. Maryland* (1819, required)
+
+**Facts.** Congress created the Second Bank of the United States. Maryland taxed the bank's Baltimore branch, and the cashier, James McCulloch, refused to pay.
+
+**Could Congress create a bank?** Yes. The Constitution lists powers to tax, borrow and spend, and a bank is a reasonable way to carry them out. Under the Necessary and Proper Clause, Congress may choose means that are "plainly adapted" to a legitimate end.
+
+**Could Maryland tax it?** No. Under the Supremacy Clause, states may not interfere with valid federal action.
+
+**Why it matters.** The case is the foundation for broad national power, but later cases set limits. In *United States v. Lopez* (1995, required), the Court struck down a federal ban on guns near schools because carrying a gun there is not commercial activity among the states.
       `
     },
     {
       id: 'govconst4-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Federalism and Incorporation** 🎯`,
+      content: `**Concept check: incorporation and implied powers**`,
       exercise: {
         questions: [
           {
-            question: 'Which best describes the doctrine of selective incorporation?',
+            question: 'In 1963 the Supreme Court required Florida to provide a lawyer to a man charged with a felony, even though the 6th Amendment was written to limit only the national government. What made this possible?',
             options: [
-              "The Court has applied most Bill of Rights protections to the states one at a time through the 14th Amendment's Due Process Clause, as in Gideon v. Wainwright",
-              'The 14th Amendment applied every Bill of Rights protection to the states at once in 1868, as the Court confirmed in Barron v. Baltimore',
-              'Congress decides which rights bind the states by passing incorporation statutes under the Necessary and Proper Clause',
-              "States choose which federal rights to adopt in their own constitutions, as the Tenth Amendment reserves those choices to them"
+              'The Court applied the right to the states through the Due Process Clause of the 14th Amendment',
+              'The 14th Amendment applied every right in the Bill of Rights to the states as soon as it was ratified',
+              'Congress passed a statute applying the 6th Amendment to the states under the Commerce Clause',
+              'Florida chose to adopt the 6th Amendment under its powers reserved by the 10th Amendment'
             ],
             correctAnswer: 0,
-            explanation: 'Selective incorporation: most Bill of Rights → states via 14th Amendment Due Process (one at a time, 20th-21stC). Examples: Gitlow 1925 (1st speech), Mapp 1961 (4th exclusionary rule), Gideon 1963 (6th counsel), Miranda 1966 (5th self-incrim warnings), McDonald 2010 (2nd), Timbs 2019 (8th excessive fines). Unincorporated: 3rd quartering, 5th grand jury, 7th civil jury.'
+            explanation: "This is selective incorporation, and the case is Gideon v. Wainwright. The Court used the 14th Amendment's Due Process Clause to apply one right, the right to counsel, to the states. The amendment did not apply the whole Bill of Rights at once, Congress did not do it by statute, and Florida did not volunteer."
           },
           {
-            question: 'Which best describes the holding and significance of *McCulloch v. Maryland* (1819)?',
+            question: 'Congress passes a law creating a federal program that the Constitution never mentions. Supporters say the program helps Congress carry out its power to regulate interstate commerce. Which argument from McCulloch v. Maryland would they use?',
             options: [
-              "Congress could charter a national bank under the Necessary and Proper Clause, and Maryland could not tax it under the Supremacy Clause",
-              'Congress lacked power to charter a national bank because banking is not an enumerated power, so the Second Bank was declared unconstitutional',
-              "Maryland could tax the national bank under the Tenth Amendment, since the power to tax is reserved to the states and shared concurrently",
-              'The Court established judicial review over state laws and held that Congress may regulate any activity that affects interstate commerce'
+              'Congress may choose reasonable means to carry out its listed powers, even if those means are not listed',
+              'Congress may pass any law it considers wise, as long as both chambers approve it by a majority vote',
+              'Congress may use any power that the Constitution does not clearly deny to the national government',
+              'Congress may act whenever the states have failed to solve a problem that crosses state lines'
             ],
             correctAnswer: 0,
-            explanation: 'McCulloch v. Maryland (1819, Marshall): (1) Congress had implied power to charter Bank under Necessary and Proper Clause ("all means which are appropriate, which are plainly adapted"); (2) Maryland cannot tax federal instrumentalities under Supremacy Clause ("power to tax is power to destroy"). Foundation for implied federal powers + administrative state + New Deal + CRA 1964 + ACA.'
+            explanation: 'McCulloch held that the Necessary and Proper Clause lets Congress choose means that are plainly adapted to its enumerated powers. The case did not give Congress unlimited power. A law must still be connected to a listed power, so good policy, silence in the Constitution, or failure by the states is not enough.'
           }
         ]
       }
@@ -124,26 +128,26 @@ export const govConstitutionalFoundationsPart4Data = {
     {
       id: 'govconst4-input',
       type: 'input-boxes' as const,
-      content: `**Term Sprint — name the constitutional doctrine**`,
+      content: `**Name the clause**`,
       exercise: {
         questions: [
           {
-            prompt: 'The Article I, § 8, clause 18 grant of authority for Congress to make laws "necessary and proper" to its enumerated powers — the constitutional basis for implied federal powers.',
+            prompt: 'Congress has the listed power to raise armies. It creates a military academy, which the Constitution never mentions. Which clause in Article I, Section 8 lets Congress do this?',
             answer: 'Necessary and Proper Clause',
             acceptableAnswers: ['Necessary and Proper Clause', 'Elastic Clause', 'Necessary and Proper'],
-            hint: 'Sometimes called the Elastic Clause; central to McCulloch v. Maryland (1819).'
+            hint: 'Its nickname is the Elastic Clause, because it stretches the listed powers.'
           },
           {
-            prompt: 'The Article VI clause that makes federal law "the supreme Law of the Land" overriding conflicting state law.',
+            prompt: 'A state law allows something that a valid federal law forbids. Which clause in Article VI settles which law controls?',
             answer: 'Supremacy Clause',
             acceptableAnswers: ['Supremacy Clause'],
-            hint: 'Article VI, clause 2; central to McCulloch (1819) and federal preemption doctrine.'
+            hint: 'It calls the Constitution and federal laws "the supreme Law of the Land."'
           },
           {
-            prompt: 'The 14th Amendment clause through which most Bill of Rights provisions have been applied to state governments via selective incorporation.',
+            prompt: 'A city bans handguns, and the Supreme Court rules that the 2nd Amendment applies to cities and states. Which clause of the 14th Amendment carried the 2nd Amendment to the states?',
             answer: 'Due Process Clause',
             acceptableAnswers: ['Due Process Clause', '14th Amendment Due Process Clause', 'Fourteenth Amendment Due Process Clause'],
-            hint: '"No State shall deprive any person of life, liberty, or property, without due process of law."'
+            hint: 'It protects "life, liberty, or property."'
           }
         ]
       }
@@ -151,30 +155,30 @@ export const govConstitutionalFoundationsPart4Data = {
     {
       id: 'govconst4-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — SCOTUS Comparison**`,
+      content: `**AP practice: comparing cases on federal power**`,
       exercise: {
         questions: [
           {
-            question: 'AP SCOTUS comparison: In United States v. Lopez (1995), the Court held that the Gun-Free School Zones Act of 1990 exceeded congressional commerce-clause authority. Which other AP-required case provides the most useful comparison?',
+            question: 'In NFIB v. Sebelius (2012), a majority of justices concluded that the Commerce Clause does not let Congress require people to buy health insurance, because choosing not to buy something is not commercial activity. Which required case offers the most useful comparison?',
             options: [
-              "McCulloch v. Maryland, which read implied powers broadly under the Necessary and Proper Clause in a way the later ruling narrowed for commerce",
-              "McDonald v. Chicago, which incorporated the Second Amendment through the Due Process Clause and so settled whether Congress may ban guns near schools",
-              "Tinker v. Des Moines, which held that public schools are federal enclaves where Congress may regulate student conduct under its commerce power",
-              "Marbury v. Madison, which held that Congress may not regulate local activities that states have traditionally controlled"
+              'United States v. Lopez, which also found that a federal law reached beyond commercial activity',
+              'McDonald v. Chicago, which also decided whether Congress may regulate a product sold across state lines',
+              'Baker v. Carr, which also decided whether Congress may regulate a matter left to the states',
+              'Schenck v. United States, which also limited the reach of Congress in a time of crisis'
             ],
             correctAnswer: 0,
-            explanation: 'AP SCOTUS comparison: McCulloch v. Maryland (1819) — implied powers under Necessary and Proper Clause; foundational to broad commerce-clause reading → Lopez (1995) is first since 1937 to strike federal statute as exceeding commerce power (gun possession near schools ≠ commercial activity substantially affecting interstate commerce) → partial revival of pre-New Deal limits.'
+            explanation: 'Lopez (1995) struck down a federal ban on guns near schools because possessing a gun there was not economic activity. Both cases place limits on the Commerce Clause. McDonald applied the 2nd Amendment to the states, Baker was about redistricting and equal protection, and Schenck upheld a conviction for speech.'
           },
           {
-            question: 'Which AP "complexity" claim best illuminates the dynamic relationship between federalism and incorporation?',
+            question: 'Which statement best describes how Supreme Court decisions have changed the balance between the national and state governments?',
             options: [
-              "Incorporation and a broad reading of the commerce power have shifted authority toward the national government, though rulings like United States v. Lopez show the shift has limits",
-              'Incorporation has strengthened the states, since the Bill of Rights now limits only the federal government and leaves state policy untouched',
-              'Federalism has stayed fixed since 1789, because the Tenth Amendment prevents the Court from changing the balance of state and national power',
-              "Incorporation applies only to criminal procedure, so state power over speech, religion, and guns remains as it was at the founding"
+              'Incorporation and broad readings of federal power have strengthened the national government, although cases like Lopez set limits',
+              'Incorporation has strengthened the states, since the Bill of Rights now limits only the national government and leaves state laws alone',
+              'The 10th Amendment has kept the balance the same since 1791, since the Court may not change how power is divided',
+              'Every major ruling since McCulloch has moved power back to the states, although Congress has tried to resist them'
             ],
             correctAnswer: 0,
-            explanation: 'AP complexity: federalism transformed by 3 doctrines expanding federal authority — (1) 14th Amendment + selective incorporation (Gideon, Mapp, Obergefell); (2) post-New Deal commerce-clause (Wickard 1942); (3) post-1965 civil-rights + grant conditions → modern "cooperative federalism" vs. founding "dual federalism" + counter-movements (Lopez 1995, NFIB 2012).'
+            explanation: 'Incorporation limits what states may do, and broad readings of the Necessary and Proper Clause and Commerce Clause expand what Congress may do. Lopez shows that the Court sometimes pushes back. Incorporation added limits on the states, and the balance has changed a great deal since 1791.'
           }
         ]
       }
@@ -183,24 +187,57 @@ export const govConstitutionalFoundationsPart4Data = {
       id: 'govconst4-content-3',
       type: 'text' as const,
       content: `
-## Judicial Review and Its Limits — *Marbury v. Madison* (1803)
+## Judicial Review: *Marbury v. Madison* (1803, required)
 
-| Element | Detail |
-|---|---|
-| Background | After Federalist defeat in 1800 election, lame-duck President John Adams appointed William Marbury and other "midnight judges"; new Secretary of State James Madison refused to deliver the commissions; Marbury sued for a writ of mandamus directly in the Supreme Court under § 13 of the Judiciary Act of 1789 |
-| Holding | Marbury had a legal right to his commission, AND mandamus would be the proper remedy, BUT § 13 of the Judiciary Act of 1789 unconstitutionally expanded the Court\'s original jurisdiction beyond what Article III permits, so the Court could not grant the writ |
-| Doctrine | "It is emphatically the province and duty of the judicial department to say what the law is. Those who apply the rule to particular cases, must of necessity expound and interpret that rule." |
-| Why politically brilliant | Marshall avoided a confrontation with Jefferson (who would have ignored a mandamus order) while establishing the larger judicial-review power against Congress |
+**Facts.** In his last days in office, President John Adams appointed several judges. William Marbury's paperwork was never delivered, and the new Secretary of State, James Madison, refused to hand it over. Marbury asked the Supreme Court to order him to do so, using a section of the Judiciary Act of 1789.
 
-**Limits on judicial review (EK 2.11.B.1)** — the other branches can restrict the Court through:
-- Congressional legislation that modifies the impact of a prior Supreme Court decision (e.g., rewriting a statute the Court interpreted)
-- Ratification of a constitutional amendment — the people can override the Court (e.g., 11th, 14th § 1, 16th, 26th Amendments)
-- Judicial appointments and confirmations that shift the Court's ideological balance
-- The president and states delaying implementation of a decision (the Court has "neither force nor will" — Federalist 78)
-- Legislation removing the Court's appellate jurisdiction over a category of cases (Article III, § 2: "with such Exceptions")
+**Holding.** Chief Justice Marshall agreed that Marbury had a right to the job. But the law that let him start his case in the Supreme Court conflicted with Article III, so that part of the law was void.
 
-> 🔑 Key takeaway: Constitutional law is a network of interacting doctrines: federalism allocates power between levels, incorporation extends federal protections to states via the 14th Amendment, implied powers expand federal authority beyond explicit text, and judicial review enforces constitutional limits while remaining checked by Congress, the president, the states, and the amendment process.
+**Why it matters.** The Court gave up a small power and claimed a much larger one: "It is emphatically the province and duty of the judicial department to say what the law is."
+
+## Limits on the Court
+
+The Court cannot enforce its own rulings. In *Federalist No. 78*, Hamilton wrote that the judiciary has "neither FORCE nor WILL, but merely judgment." The other branches can push back in five ways:
+
+1. Congress can **pass a new law** that changes the effect of a ruling.
+2. Congress and the states can **amend the Constitution**.
+3. The President and Senate can **appoint new justices** who see issues differently.
+4. The President or the states can **delay carrying out** a decision.
+5. Congress can **limit the appeals** the Court may hear.
+
+> 🔑 Key takeaway: Clauses do the work in this unit. The Necessary and Proper Clause expands national power, the Supremacy Clause protects it, the 10th Amendment limits it, and the 14th Amendment lets courts enforce rights against the states.
       `
+    },
+    {
+      id: 'govconst4-check-limits',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: limits on the Court**`,
+      exercise: {
+        questions: [
+          {
+            question: 'In 2007 the Supreme Court read a federal law to mean that a worker had sued too late over unequal pay. In 2009 Congress passed a new statute giving workers more time to sue. Which limit on the Court does this show?',
+            options: [
+              'Congress can pass legislation that changes the effect of an earlier decision',
+              'Congress can overturn any decision by a two-thirds vote of both chambers',
+              'Congress can ask the President to veto a decision that it opposes',
+              'Congress can order the Court to hear the same case a second time'
+            ],
+            correctAnswer: 0,
+            explanation: 'The Court had interpreted a statute, so Congress could simply rewrite the statute. It did so in the Lilly Ledbetter Fair Pay Act of 2009. There is no vote to overturn a decision, presidents cannot veto rulings, and Congress cannot order a case to be reheard. If the Court had ruled on the Constitution itself, an amendment or a later change by the Court would be needed.'
+          },
+          {
+            question: 'In Marbury v. Madison, why did Marbury lose even though the Court said he had a right to his job?',
+            options: [
+              'The law he used to bring his case straight to the Supreme Court conflicted with Article III',
+              'The Court ruled that presidents may cancel any appointment made by an earlier president',
+              'The Court ruled that only Congress has the power to say what the Constitution means',
+              'The Senate had refused to confirm him, so he never had a right to the position'
+            ],
+            correctAnswer: 0,
+            explanation: 'Marshall found that Congress had tried to give the Supreme Court a kind of case Article III does not allow, so that section of the law was void. This is what established judicial review. The Court claimed the power to interpret the Constitution rather than leaving it to Congress, and the Senate had in fact confirmed Marbury.'
+          }
+        ]
+      }
     }
   ]
 }

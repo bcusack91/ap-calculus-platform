@@ -7,84 +7,60 @@ export const govConstitutionalFoundationsPart7Data = {
       content: `
 # 🏛️ Constitutional Foundations
 
-**Part 7 of 7 — AP Review**
+**Part 7 of 7: AP Review**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| High-yield dates 1776–1992 |
-| Required Supreme Court cases (14) |
-| Sprint terms |
-| AP free-response strategy |
+| The story of Unit 1 in order |
+| The 14 required cases |
+| Key terms |
+| A sample argument essay |
 
-> 🔑 Key idea: The Constitution (drafted in 1787, in effect since 1789) and its 27 amendments set the rules for every later political conflict. This review gathers the principles behind it (natural rights, popular sovereignty, limited government), the compromises that produced it, and the required documents and cases you will cite on the exam.
+> 🔑 Key idea: Unit 1 is 15 to 22 percent of the multiple-choice section, and its documents can appear in any argument essay. Review it as a chain of causes: weak Articles led to a stronger Constitution, which led to a demand for rights, which led to centuries of argument about national power.
       `
     },
     {
       id: 'govconst7-content',
       type: 'text' as const,
       content: `
-## High-Yield Dates 1776–1992
+## The Story of Unit 1
 
-| Year | Event | AP Significance |
+| Years | What happened | What it led to |
 |---|---|---|
-| 1776 | Declaration of Independence (Jul 4, Jefferson) | Natural rights + consent + revolution |
-| 1781 | Articles of Confederation ratified | First U.S. national constitution |
-| 1786–87 | Shays\' Rebellion | Demonstrated Articles\' weakness |
-| 1787 | Philadelphia Convention (May–Sept); Constitution drafted | Federal republic design |
-| 1787–88 | Federalist Papers (Hamilton, Madison, Jay) | Canonical interpretive source |
-| 1788 | Constitution ratified (NH 9th state, June 21) | Federal republic effective |
-| 1789 | Constitution effective (March 4); 1st Congress; Judiciary Act | Federal government begins |
-| 1791 | Bill of Rights ratified (Dec 15) | Anti-Federalist concession |
-| 1803 | *Marbury v. Madison* | Judicial review established |
-| 1819 | *McCulloch v. Maryland* | Implied federal powers + supremacy |
-| 1833 | *Barron v. Baltimore* | Bill of Rights restricts only federal action |
-| 1865 | 13th Amendment (abolition) | Reconstruction begins |
-| 1868 | 14th Amendment (citizenship + due process + equal protection) | Constitutional revolution |
-| 1870 | 15th Amendment (Black male suffrage) | Reconstruction Amendments complete |
-| 1896 | *Plessy v. Ferguson* | "Separate but equal" |
-| 1913 | 16th + 17th Amendments | Income tax + direct election senators |
-| 1919–20 | 18th + 19th Amendments | Prohibition + women\'s suffrage |
-| 1925 | *Gitlow v. New York* | 1st Amendment incorporation begins |
-| 1933 | 20th + 21st Amendments | Lame duck reform + Prohibition repeal |
-| 1937 | "Switch in time that saved nine" (*West Coast Hotel v. Parrish*) | New Deal commerce-clause acceptance |
-| 1951 | 22nd Amendment | Presidential 2-term limit |
-| 1954 | *Brown v. Board of Education* | Equal Protection ends school segregation |
-| 1961 | *Mapp v. Ohio* | 4th Amendment exclusionary rule incorporated |
-| 1963 | *Gideon v. Wainwright* | 6th Amendment right to counsel incorporated |
-| 1964 | 24th Amendment + Civil Rights Act | Poll-tax abolition + comprehensive civil rights |
-| 1965 | Voting Rights Act | 15th Amendment enforced |
-| 1966 | *Miranda v. Arizona* | 5th Amendment self-incrimination warnings |
-| 1967 | 25th Amendment | Presidential succession + disability |
-| 1971 | 26th Amendment | 18-year-old vote |
-| 1973 | *Roe v. Wade* | Substantive due process privacy (overruled 2022) |
-| 1974 | *United States v. Nixon* | No absolute executive privilege |
-| 1992 | 27th Amendment | Congressional pay raises (proposed 1789) |
-| 1995 | *United States v. Lopez* | First commerce-clause limit since 1937 |
-| 2010 | *McDonald v. City of Chicago* | 2nd Amendment incorporated |
-| 2010 | *Citizens United v. FEC* | Corporate political spending = protected speech |
-| 2015 | *Obergefell v. Hodges* | Same-sex marriage as fundamental right |
-| 2022 | *Dobbs v. Jackson Women\'s Health* | *Roe* overruled |
+| 1776 | Declaration of Independence | The ideals: natural rights and consent |
+| 1781 to 1787 | Articles of Confederation, then Shays' Rebellion | Proof that the national government was too weak |
+| 1787 to 1788 | Constitution written, debated and ratified | The Great Compromise, the Electoral College, *Federalist* and *Brutus* |
+| 1789 | The new government begins | Washington becomes the first president |
+| 1791 | Bill of Rights ratified | The promise to Anti-Federalists kept |
+| 1803 | *Marbury v. Madison* | Judicial review |
+| 1819 | *McCulloch v. Maryland* | Implied powers and federal supremacy |
+| 1863 | Emancipation Proclamation and Gettysburg Address | Freedom in the rebelling states, and a new emphasis on equality |
+| 1865, 1868, 1870 | 13th, 14th and 15th Amendments, in that order | Limits on what *states* may do |
+| 1925 onward | Selective incorporation | Most of the Bill of Rights applied to the states |
+| 1995 | *United States v. Lopez* | A limit on the Commerce Clause |
+
+The AP exam rarely asks for an exact date. It asks what caused something or what followed from it. Use the dates to keep the order straight.
       `
     },
     {
       id: 'govconst7-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Put it in order**`,
       exercise: {
         questions: [
           {
-            prompt: 'Year the U.S. Constitution became effective and the first federal government began under it.',
+            prompt: 'The Constitution was written in 1787 and ratified in 1788. In what year did the new government, with George Washington as president, begin work?',
             answer: '1789',
             acceptableAnswers: ['1789'],
-            hint: 'March 4 — also Washington\'s first inauguration (April 30 in NYC).'
+            hint: 'It is the year after ratification and two years before the Bill of Rights was ratified.'
           },
           {
-            prompt: 'Year the 14th Amendment was ratified (citizenship, due process, equal protection).',
+            prompt: 'Selective incorporation depends on an amendment that says "No State shall ... deprive any person of life, liberty, or property, without due process of law." In what year was it ratified?',
             answer: '1868',
             acceptableAnswers: ['1868'],
-            hint: 'Reconstruction Amendments: 13th (1865), 14th (1868), 15th (1870).'
+            hint: 'The three Reconstruction Amendments were ratified in 1865, this year, and 1870.'
           }
         ]
       }
@@ -93,44 +69,58 @@ export const govConstitutionalFoundationsPart7Data = {
       id: 'govconst7-content-2',
       type: 'text' as const,
       content: `
-## Required Supreme Court Cases (AP Gov 14)
+## The 14 Required Cases
 
-| Case | Year | Holding | Constitutional Hook |
-|---|---|---|---|
-| ***Marbury v. Madison*** | 1803 | Judicial review established | Article III + § 13 of Judiciary Act of 1789 |
-| ***McCulloch v. Maryland*** | 1819 | Implied federal powers + supremacy over states | Necessary and Proper Clause + Supremacy Clause |
-| ***Schenck v. United States*** | 1919 | "Clear and present danger" speech limit | 1st Amendment |
-| ***Brown v. Board of Education*** | 1954 | School segregation unconstitutional | 14th Amendment Equal Protection |
-| ***Engel v. Vitale*** | 1962 | School-sponsored prayer unconstitutional | 1st Amendment Establishment Clause |
-| ***Gideon v. Wainwright*** | 1963 | Right to counsel for indigent felony defendants | 6th Amendment (incorporated via 14th) |
-| ***Tinker v. Des Moines*** | 1969 | Student speech protection | 1st Amendment |
-| ***New York Times v. United States*** | 1971 | Prior restraint disfavored (Pentagon Papers) | 1st Amendment |
-| ***Wisconsin v. Yoder*** | 1972 | Free Exercise Clause exemption from compulsory schooling | 1st Amendment |
-| ***Shaw v. Reno*** | 1993 | Districts drawn mainly by race can be challenged under the Equal Protection Clause | 14th Amendment Equal Protection |
-| ***United States v. Lopez*** | 1995 | First commerce-clause limit since 1937 | Article I, § 8 commerce clause |
-| ***McDonald v. City of Chicago*** | 2010 | 2nd Amendment incorporated against states | 14th Amendment Due Process |
-| ***Citizens United v. FEC*** | 2010 | Corporate independent political expenditures protected | 1st Amendment |
-| ***Baker v. Carr*** | 1962 | "One person, one vote" — apportionment justiciable | 14th Amendment Equal Protection |
+You must know the facts, holding and reasoning of these cases. Grouping them helps.
 
-*Roe v. Wade* (1973) is NOT on the 2026 required list. The CED names its holding in EK 3.9.A.2, together with *Griswold v. Connecticut* (1965) and *Dobbs v. Jackson Women's Health Organization* (2022), which overruled it — know those holdings, but they are not required cases.
+**Power of the national government**
+
+| Case | What the Court decided |
+|---|---|
+| *Marbury v. Madison* (1803) | Courts may strike down unconstitutional laws |
+| *McCulloch v. Maryland* (1819) | Congress has implied powers, and states may not tax federal institutions |
+| *United States v. Lopez* (1995) | Congress went too far under the Commerce Clause when it banned guns near schools |
+
+**First Amendment**
+
+| Case | What the Court decided |
+|---|---|
+| *Schenck v. United States* (1919) | Speech that creates a "clear and present danger" may be limited |
+| *Engel v. Vitale* (1962) | Public schools may not sponsor prayer |
+| *Tinker v. Des Moines* (1969) | Students' armbands were protected speech |
+| *New York Times v. United States* (1971) | Heavy presumption against stopping publication in advance |
+| *Wisconsin v. Yoder* (1972) | Amish families could not be forced to send children to school past eighth grade |
+| *Citizens United v. FEC* (2010) | Political spending by corporations and unions is protected speech |
+
+**The 14th Amendment and the states**
+
+| Case | What the Court decided |
+|---|---|
+| *Brown v. Board of Education* (1954) | Segregated public schools violate equal protection |
+| *Baker v. Carr* (1962) | Federal courts may hear challenges to unequal legislative districts |
+| *Gideon v. Wainwright* (1963) | States must provide lawyers to felony defendants who cannot afford one |
+| *Shaw v. Reno* (1993) | Districts drawn mainly by race can be challenged under equal protection |
+| *McDonald v. Chicago* (2010) | The 2nd Amendment applies to the states |
+
+*Griswold*, *Roe* and *Dobbs*, the privacy cases, are named in the course but are not on the required list.
       `
     },
     {
       id: 'govconst7-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Required Cases & Documents** 🎯`,
+      content: `**Concept check: the 14th Amendment in the required cases**`,
       exercise: {
         questions: [
           {
-            question: 'Which best describes the relationship between the 14th Amendment (1868) and the required AP cases that depend on it?',
+            question: 'Which statement correctly sorts required cases by the part of the 14th Amendment they rely on?',
             options: [
-              "Its Equal Protection Clause underlies Brown v. Board and Shaw v. Reno, and its Due Process Clause carries Gideon v. Wainwright and McDonald v. Chicago",
-              "Its Equal Protection Clause underlies Gideon v. Wainwright and McDonald v. Chicago, and its Due Process Clause carries Brown v. Board and Shaw v. Reno",
-              "Its Equal Protection Clause underlies Marbury v. Madison and McCulloch v. Maryland, and its Due Process Clause carries Schenck",
-              "Its Citizenship Clause underlies Engel v. Vitale and Wisconsin v. Yoder, which apply the 14th Amendment directly to religious practice in public life and in schools"
+              'Its Equal Protection Clause underlies Brown v. Board and Shaw v. Reno, and its Due Process Clause carries Gideon v. Wainwright and McDonald v. Chicago',
+              'Its Equal Protection Clause underlies Gideon v. Wainwright and McDonald v. Chicago, and its Due Process Clause carries Brown v. Board and Shaw v. Reno',
+              'Its Equal Protection Clause underlies Marbury v. Madison and McCulloch v. Maryland, and its Due Process Clause carries Schenck',
+              'Its Citizenship Clause underlies Engel v. Vitale and Wisconsin v. Yoder, which apply the 14th Amendment directly to religious practice in public life and in schools'
             ],
             correctAnswer: 0,
-            explanation: '14th Amendment hook for required AP cases: Equal Protection → Brown 1954 + Shaw v. Reno 1993 + Baker v. Carr 1962. Due Process (selective incorporation) → Gideon 1963 (6th counsel) + McDonald 2010 (2nd). Largest single source of required cases. (Roe v. Wade, a due process case overruled by Dobbs in 2022, is named in the EK but is not a required case.)'
+            explanation: 'Equal protection asks whether a state treats groups of people unequally, which fits school segregation in Brown and race-based districts in Shaw. Due process is the route for applying the Bill of Rights to the states, which fits the right to a lawyer in Gideon and the right to bear arms in McDonald. Marbury and McCulloch were decided long before the 14th Amendment existed.'
           }
         ]
       }
@@ -138,14 +128,14 @@ export const govConstitutionalFoundationsPart7Data = {
     {
       id: 'govconst7-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz — name the year**`,
+      content: `**Put it in order**`,
       exercise: {
         questions: [
           {
-            prompt: 'Year of *Marbury v. Madison* (the case that established judicial review).',
+            prompt: "John Marshall's Court first struck down part of an act of Congress sixteen years before it decided McCulloch v. Maryland (1819). In what year was that earlier case, Marbury v. Madison, decided?",
             answer: '1803',
             acceptableAnswers: ['1803'],
-            hint: 'Chief Justice John Marshall\'s most consequential opinion.'
+            hint: 'Thomas Jefferson was president.'
           }
         ]
       }
@@ -153,81 +143,71 @@ export const govConstitutionalFoundationsPart7Data = {
     {
       id: 'govconst7-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each required AP case to its constitutional doctrine.**`,
+      content: `**Match each description to the required case.**`,
       exercise: {
         dropdowns: [
           {
-            label: 'The 1803 case establishing judicial review of acts of Congress: ___',
+            label: 'A man never receives his appointment as a judge, and the Court uses his case to claim a new power: ___',
             options: ['Marbury v. Madison', 'McCulloch v. Maryland', 'Brown v. Board of Education', 'United States v. Lopez']
           },
           {
-            label: 'The 1819 case establishing implied federal powers and supremacy over conflicting state action: ___',
+            label: 'A state taxes a bank that Congress created, and the Court sides with the bank: ___',
             options: ['Marbury v. Madison', 'McCulloch v. Maryland', 'Brown v. Board of Education', 'United States v. Lopez']
           },
           {
-            label: 'The 1995 case marking the first commerce-clause limit on Congress since 1937: ___',
+            label: 'A student carries a gun to school and is charged under a federal law, which the Court strikes down: ___',
             options: ['Marbury v. Madison', 'McCulloch v. Maryland', 'Brown v. Board of Education', 'United States v. Lopez']
           }
         ],
         correctAnswers: ['Marbury v. Madison', 'McCulloch v. Maryland', 'United States v. Lopez'],
-        hint1: 'Judicial review = Marshall, 1803.',
-        hint2: 'Implied powers + supremacy = Marshall, 1819.',
-        hint3: 'First commerce-clause limit since New Deal = Rehnquist, 1995 — gun-free school zones.',
-        explanation: 'Marshall Court foundational cases: Marbury (1803, judicial review), McCulloch (1819, implied powers + supremacy). Modern federalism revival: Lopez (1995, first commerce-clause limit since 1937).'
+        hint1: 'The case established judicial review.',
+        hint2: 'The case is about implied powers and the Supremacy Clause.',
+        hint3: 'The case set a limit on the Commerce Clause.',
+        explanation: 'Marbury (1803) established judicial review, McCulloch (1819) established implied powers and federal supremacy, and Lopez (1995) limited the commerce power. Brown (1954) is about school segregation.'
       }
     },
     {
       id: 'govconst7-content-3',
       type: 'text' as const,
       content: `
-## Sprint Terms
+## Key Terms
 
-| Term | Definition |
+Cover the right column and test yourself.
+
+| Term | Meaning |
 |---|---|
-| **Natural rights** | Locke: life, liberty, property — pre-political rights |
-| **Social contract** | Consent of governed grounds legitimate political authority |
-| **Popular sovereignty** | "We the People" — political authority comes from the people |
-| **Separation of powers** | Legislative + executive + judicial branches (Montesquieu) |
-| **Checks and balances** | Each branch can constrain the others |
-| **Federalism** | Layered sovereignty between national and state governments |
-| **Faction** | Madison: a group adverse to others\' rights or the common good |
-| **Republic** | Indirect representation rather than direct democracy |
-| **Necessary and Proper Clause** | Art. I § 8 cl. 18 — implied powers (Elastic Clause) |
-| **Supremacy Clause** | Art. VI cl. 2 — federal law overrides conflicting state law |
-| **Commerce Clause** | Art. I § 8 cl. 3 — Congress regulates interstate commerce |
-| **Bill of Rights** | First 10 amendments (1791) |
-| **Selective incorporation** | Bill of Rights → states via 14th Amendment Due Process |
-| **Judicial review** | Court power to declare statutes unconstitutional (Marbury) |
-| **Implied powers** | Federal authority not enumerated but plainly adapted to enumerated ends (McCulloch) |
-| **10th Amendment** | Powers not delegated reserved to states or people |
-| **Article V** | Amendment process: 2/3 propose + 3/4 ratify |
-| **Bicameralism** | Two-house legislature (House + Senate) |
-| **Connecticut Compromise** | Bicameralism resolution (proportional House + equal Senate) |
-| **Three-Fifths Compromise** | Enslaved persons = 3/5 for representation/taxation |
-| **Electoral College** | Indirect presidential election by state-allocated electors |
-| **Federalists** | Pro-Constitution; Hamilton + Madison + Jay |
-| **Anti-Federalists** | Constitution skeptics; demanded Bill of Rights |
-| **Federalist No. 10** | Madison: extended-republic cures faction |
-| **Federalist No. 51** | Madison: ambition counteracts ambition |
-| **Brutus No. 1** | Anti-Federalist: large republic + consolidation threaten liberty |
+| **Popular sovereignty** | Government power comes from the people |
+| **Republicanism** | People govern through elected representatives |
+| **Participatory, pluralist and elite democracy** | Broad direct participation; competition among groups; decisions made mostly by a small number of educated or powerful people |
+| **Faction** | A group pursuing its own interest against the rights of others or the common good |
+| **Separation of powers** | Different branches hold different powers |
+| **Checks and balances** | Each branch can limit the others |
+| **Federalism** | National and state governments share power |
+| **Enumerated, implied, reserved, concurrent** | Written; inferred from the Necessary and Proper Clause; kept by the states; shared |
+| **Commerce Clause** | Congress may regulate trade among the states |
+| **Supremacy Clause** | Valid federal law overrides conflicting state law |
+| **Selective incorporation** | Applying the Bill of Rights to the states through the 14th Amendment |
+| **Categorical grant** | Federal money for a specific purpose, with strict conditions |
+| **Block grant** | Federal money for a broad purpose, with few conditions |
+| **Mandate** | A requirement the national government places on the states |
       `
     },
     {
       id: 'govconst7-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Required Cases & Documents** 🎯`,
+      content: `**Concept check: comparing the Marshall Court cases**`,
       exercise: {
         questions: [
           {
-            question: 'Which best contrasts *Marbury v. Madison* (1803) and *McCulloch v. Maryland* (1819)?',
+            question: 'Both Marbury v. Madison (1803) and McCulloch v. Maryland (1819) asked whether an act of Congress was constitutional. How did the outcomes differ?',
             options: [
-              "Marbury established judicial review by voiding part of a federal law, while McCulloch upheld broad implied federal power and barred state taxation of the bank",
-              "Marbury upheld broad implied federal power to charter a bank, while McCulloch established judicial review by voiding part of the Judiciary Act",
-              "Marbury struck down a state law under the Supremacy Clause, while McCulloch struck down a federal law for exceeding the commerce power and the enumerated powers of Congress",
-              "Both cases limited federal power, with Marbury restricting the President and McCulloch restricting Congress"
+              'In Marbury the Court struck down part of a federal law, and in McCulloch it upheld one',
+              'In Marbury the Court upheld a federal law, and in McCulloch it struck down the national bank',
+              'In Marbury the Court struck down a state tax, and in McCulloch it struck down a state bank',
+              'In Marbury the Court refused to rule, and in McCulloch it claimed judicial review for the first time'
             ],
             correctAnswer: 0,
-            explanation: 'Marbury vs. McCulloch contrast: BOTH = Marshall Court foundational. Marbury (1803) established judicial review against Congress (§ 13 Judiciary Act 1789 unconstitutional). McCulloch (1819) USED judicial review to UPHOLD federal power vs. states (Necessary and Proper → Bank; Supremacy → no state tax — "power to tax is power to destroy").'
+            explanation: "Marbury voided a section of the Judiciary Act of 1789, which established judicial review. McCulloch used the same power of review but upheld Congress's creation of the bank and struck down Maryland's tax on it. The two cases together strengthened both the Court and the national government."
           }
         ]
       }
@@ -236,53 +216,50 @@ export const govConstitutionalFoundationsPart7Data = {
       id: 'govconst7-content-4',
       type: 'text' as const,
       content: `
-## AP Free-Response Strategy
+## A Sample Argument Essay
 
-> ⚡ Sample argumentative-essay prompt:
-> *"Develop an argument that explains whether constitutional design or partisan polarization is the more significant cause of contemporary congressional gridlock."*
+**Prompt.** Develop an argument that explains whether the structure of government or political parties are more to blame when Congress fails to pass major laws. Use at least one piece of evidence from one of these documents: the Constitution, *Federalist No. 10*, *Federalist No. 51*.
 
-**Approach:**
+**Thesis.** "The structure of government is more to blame, because the framers built a system in which a bill can be stopped at several separate points even when a majority supports it."
 
-1. **Defensible thesis:** Take a clear position. E.g., "Constitutional design is the more significant cause of congressional gridlock because the structural features of bicameralism, the filibuster (a non-constitutional Senate rule but constitutionally tolerated), the Senate\'s equal-state representation, and the separation-of-powers veto-override threshold create supermajority requirements that have produced gridlock under unified party government as well as divided government — though contemporary polarization has dramatically intensified the structural problem."
+**Evidence 1 (from the list).** *Federalist No. 51* says "ambition must be made to counteract ambition." Madison wanted each chamber and branch to be able to resist the others.
 
-2. **Evidence — required document:** Use Federalist No. 51 (Madison\'s ambition-counteracts-ambition argument; the bicameralism defense; the dual-security architecture) — and explain how Madison\'s design predicted exactly this kind of structural friction.
+**Evidence 2 (course knowledge).** A bill must pass both the House and Senate and survive a possible veto. In the Senate a filibuster can require 60 votes to move forward.
 
-3. **Evidence — additional:** Cite specific examples (failed Affordable Care Act repeal 2017 even with Republican unified government; failed immigration reform 2007/2013/2018; debt-ceiling crises 2011/2023) AND a second document (Federalist No. 10\'s factional dilution).
+**Reasoning.** "Because the House, the Senate and the President are chosen by different voters at different times, they often disagree. A bill must win in all three places, so delay is a normal result of the design."
 
-4. **Reasoning:** Connect Madison\'s design to specific procedural friction points (60-vote cloture; conference committee bottlenecks; appropriations-rider standoffs).
+**Opposing view and rebuttal.** "Some argue that polarized parties are the real cause. Parties do make compromise harder. However, the same parties could not block a bill so easily if the structure did not give them so many places to block it."
 
-5. **Alternative perspective:** Acknowledge that polarization has intensified the structural problem (DW-NOMINATE polarization measures show the highest congressional polarization since Reconstruction) — but argue that the structure produced gridlock even under less polarized historical periods (e.g., Truman\'s "Do-Nothing 80th Congress" 1947–48), so the structural cause is more fundamental.
-
-> 🔑 Key takeaway: The founding debate set the terms that the rest of the course uses. Federalists wanted a stronger national government with internal checks (Federalist No. 10 and No. 51); Anti-Federalists feared distant power and won the Bill of Rights (Brutus No. 1). Eight of the 13 required documents belong to Unit 1, including Federalist No. 39 and the Gettysburg Address, which were added for the May 2027 exam. Every later unit applies these principles.
+> 🔑 Key takeaway: Notice that each part of the essay does one job from the rubric. Build your own essays the same way.
       `
     },
     {
       id: 'govconst7-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Free-Response Excellence**`,
+      content: `**AP practice: Article V essay**`,
       exercise: {
         questions: [
           {
-            question: 'AP argumentative essay prompt: "Develop an argument that explains whether the constitutional amendment process (Article V) is too difficult, too easy, or appropriately balanced for a 21st-century democracy." Which thesis is most defensible?',
+            question: 'Prompt: "Develop an argument that explains whether Article V makes the Constitution too hard to amend." Which thesis is defensible and accurate?',
             options: [
-              "Article V is too difficult, because its supermajority thresholds have produced only 27 amendments and pushed major constitutional change onto unelected judges",
-              "Article V is too easy, because 27 amendments in about 235 years shows that small factions can change the Constitution whenever they wish",
-              "Article V is appropriately balanced, because the Constitution has never been amended since the Bill of Rights was ratified in 1791",
-              "Article V is too difficult, because the President can veto any proposed amendment that passes both houses of Congress"
+              'Article V is too demanding, because two supermajority stages have left courts to make changes that voters should make',
+              'Article V is too easy, because 27 amendments since 1789 show that small groups can change the Constitution when they wish',
+              'Article V is well balanced, because the Constitution has not been amended since the Bill of Rights was ratified in 1791',
+              'Article V is too demanding, because the President can veto any amendment that Congress has proposed by a two-thirds vote'
             ],
             correctAnswer: 0,
-            explanation: 'Defensible thesis: Article V too difficult — 2/3 propose + 3/4 ratify → only 27 amendments in 230+ years; only 1 since 1971 → harmful consequences: (1) shift to judicial reinterpretation (Warren incorporation; the 1973 abortion ruling; Citizens United 2010; Dobbs 2022) → 9 unelected justices vs. people; (2) failed widely-supported reforms (ERA 1972-82; Balanced Budget; Electoral College reform; campaign finance) — structurally resistant to democratic updating; founders coordinating 13 states vs. 50 today.'
+            explanation: 'This thesis takes a position and gives an accurate reason. Getting an amendment past two-thirds of Congress and three-fourths of the states requires broad support, so small groups cannot do it alone. Seventeen amendments have been added since 1791, and the President has no veto over amendments.'
           },
           {
-            question: 'Which response best demonstrates the AP "alternative perspective" point for the same prompt?',
+            question: 'The essay argues that Article V is too demanding. Which sentence both states an opposing view and answers it?',
             options: [
-              "Supermajorities guard against rash changes and ensure that amendments reflect a broad, lasting national consensus",
-              "Some people may disagree with this view, which shows that the question of amending the Constitution remains controversial today",
-              "Judges should stop interpreting the Constitution, which would force Congress to propose more amendments under the Article V process",
-              "The Article V process was copied from the Articles of Confederation, which required only a majority of states to approve amendments"
+              'Supporters say high barriers prevent rash changes, yet barriers this high also block changes that most Americans want',
+              'Supporters say high barriers prevent rash changes, and they point to Prohibition, which had to be repealed in 1933',
+              'Some people disagree, and the question of how to amend the Constitution remains controversial in American politics',
+              'Article V is too demanding, and anyone who believes that it works well has not looked at the evidence closely'
             ],
             correctAnswer: 0,
-            explanation: 'AP alternative perspective: contrary case for Article V difficulty: (a) protects against transient majorities (18th Prohibition regretted, required 21st repeal); (b) preserves federalism (small-state veto consistent with Connecticut Compromise); (c) channels conflict into normal politics → constitutional stability; (d) ensures genuine national consensus; (e) protects Bill of Rights + Reconstruction Amendments from hostile majorities. Levinson critiques; Amar defends. Strongest: too difficult ON BALANCE but some difficulty constitutionally necessary.'
+            explanation: 'The opposing-view point needs two things: a fair statement of the other side and a rebuttal. The first half gives the other side\'s reason, and the second half, after "yet," answers it. The sentence about Prohibition only supports the other side. Saying that people disagree, or dismissing them, gives no reason at all.'
           }
         ]
       }

@@ -7,54 +7,59 @@ export const govCongressPart3Data = {
       content: `
 # 🏛️ Congress
 
-**Part 3 of 7 — Patterns & Examples**
+**Part 3 of 7: Patterns and Examples**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Major legislation by era: New Deal, Great Society, Reagan, Obama, Trump, Biden |
-| Landmark Congressional powers cases |
-| Apportionment + redistricting + gerrymandering |
-| Incumbency advantage |
+| When Congress passes major laws |
+| Two cases on how far congressional power reaches |
+| Redistricting and gerrymandering |
+| Why incumbents usually win |
 
-> 🔑 Key idea: Congressional output reflects the political coalitions of each era: major legislation usually requires unified government + presidential leadership + broad coalitions able to get past the Senate filibuster.
+> 🔑 Key idea: Two questions explain a lot about Congress. Does one party control the House, the Senate and the presidency? And how were the members' districts drawn?
       `
     },
     {
       id: 'govcong3-content',
       type: 'text' as const,
       content: `
-## Major Legislation by Era
+## When Congress Passes Major Laws
 
-| Era | Key statutes | Political conditions |
+Look for a pattern in these examples. You do not need to memorize the list.
+
+| Period | Major laws | Who was in control |
 |---|---|---|
-| **New Deal (1933-38)** | Emergency Banking Act, AAA, NIRA, Glass-Steagall, NLRA (Wagner Act 1935), Social Security Act 1935, Fair Labor Standards Act 1938 | Democratic supermajority + FDR; "Hundred Days" |
-| **Great Society (1964-66)** | Civil Rights Act 1964, Voting Rights Act 1965, Medicare + Medicaid 1965, Elementary + Secondary Education Act 1965, Immigration and Nationality Act 1965, Higher Education Act 1965 | Democratic supermajority + LBJ; post-JFK assassination momentum |
-| **Reagan revolution (1981-86)** | Economic Recovery Tax Act 1981 (largest tax cut), Tax Reform Act 1986, defense buildup, Social Security reform 1983 | Republican Senate + Democratic House (divided); bipartisan compromise |
-| **Newt Gingrich era (1995-99)** | Welfare Reform 1996 (PRWORA), Telecommunications Act 1996, Balanced Budget Act 1997, Defense of Marriage Act 1996 | Republican Congress + Clinton; Contract with America |
-| **Bush 43 era (2001-08)** | Bush tax cuts 2001/2003, No Child Left Behind 2001, USA PATRIOT Act 2001, Medicare Modernization Act 2003 (Part D), Iraq AUMF 2002 | Mixed — Republican unified 2003-06 |
-| **Obama era (2009-10)** | American Recovery and Reinvestment Act 2009, Affordable Care Act 2010 (passed the Senate with exactly 60 votes), Dodd-Frank 2010 | Democratic supermajority Jan 2009-Feb 2010 (briefly 60 senators) |
-| **Trump era (2017-19)** | Tax Cuts and Jobs Act 2017 (party-line), USMCA 2020, First Step Act 2018, CARES Act 2020 (bipartisan COVID) | Republican Congress 2017-19 + Trump |
-| **Biden era (2021-22)** | American Rescue Plan 2021 (party-line), Infrastructure Investment and Jobs Act 2021 (bipartisan), CHIPS and Science Act 2022, Inflation Reduction Act 2022 (party-line) | Democratic narrow majority (50-50 Senate + Harris VP tie-breaker) |
+| **1933 to 1938** | Social Security Act and other New Deal laws | Democrats held the presidency and very large majorities in Congress |
+| **1964 to 1965** | Civil Rights Act, Voting Rights Act, Medicare and Medicaid | Democrats held the presidency and large majorities, with Republican help on civil rights |
+| **2010** | Affordable Care Act | Democrats held the presidency and both chambers. The bill needed all 60 of their Senate votes to end debate |
+| **2017** | Tax Cuts and Jobs Act | Republicans held the presidency and both chambers |
+| **2021 to 2022** | Infrastructure law (with votes from both parties) and Inflation Reduction Act (with votes from one) | Democrats held the presidency and very narrow majorities |
+
+**What the pattern shows**
+
+- **Unified government**, when one party controls the presidency and both chambers, makes major laws more likely.
+- **Divided government** makes them harder, though not impossible. A divided government passed a major tax reform in 1986.
+- Even unified government can fail. The Senate filibuster means a party often needs some votes from the other side. One exception is **reconciliation**, a process for budget bills that needs only a majority. Both the 2017 tax law and the Inflation Reduction Act used it.
       `
     },
     {
       id: 'govcong3-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Major Legislation Patterns** 🎯`,
+      content: `**Concept check: conditions for major laws**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the political conditions enabling the Great Society legislation of 1964-66?",
+            question: 'In 1965 Congress passed Medicare, Medicaid and the Voting Rights Act within a few months. Which condition did most to make this possible?',
             options: [
-              "Huge Democratic majorities after the 1964 landslide, momentum from Kennedy's assassination, and Johnson's legislative skill let major programs pass quickly",
-              "Divided government after 1964 forced Republicans and Democrats to compromise on Medicare, civil rights, and education programs",
-              "A Republican Congress elected in 1964 passed the Great Society legislation to block more radical proposals from President Johnson",
-              "The Supreme Court ordered Congress to create Medicare and Medicaid after ruling that health care is a constitutional right"
+              "President Johnson's party held large majorities in both chambers after the 1964 election",
+              'The two parties split control of Congress, which forced them to compromise on every bill',
+              'The Supreme Court ordered Congress to create health programs for older and poorer people',
+              'The Senate had ended the filibuster, so every bill could pass with a simple majority'
             ],
             correctAnswer: 0,
-            explanation: 'Great Society 1964-66: (1) MASSIVE Democratic majorities (1964 election: 295 House + 68 Senate); (2) JFK assassination Nov 1963 momentum; (3) LBJ legislative mastery (Senate Majority Leader experience — "the treatment"); (4) Civil rights movement pressure (March on Washington 1963, Birmingham 1963, Selma 1965); (5) postwar economic growth. Result: Civil Rights Act 1964, VRA 1965, Medicare + Medicaid 1965, ESEA 1965, Immigration Act 1965, Higher Education Act 1965 — most significant since New Deal.'
+            explanation: 'The 1964 election gave Democrats a landslide and very large majorities, so Johnson had the votes to overcome opposition. Government was unified, not divided. The Court ordered no such programs, and the filibuster still existed. Southern senators had used it against the Civil Rights Act just a year earlier.'
           }
         ]
       }
@@ -63,37 +68,33 @@ export const govCongressPart3Data = {
       id: 'govcong3-content-2',
       type: 'text' as const,
       content: `
-## Landmark Congressional Powers Cases
+## How Far Does Congressional Power Reach?
 
-*McCulloch*, *Lopez*, and *Shaw* are required cases; the others are context, and the exam supplies the facts if it uses them.
+Two required cases mark the two ends of the argument.
 
-| Case | Year | Holding | Significance |
-|---|---|---|---|
-| *McCulloch v. Maryland* (REQUIRED) | 1819 | Necessary and Proper Clause supports broad implied powers (Bank of US) | Foundation of expansive Article I authority |
-| *Gibbons v. Ogden* | 1824 | Commerce Clause includes navigation; broad federal authority over interstate commerce | Foundation of modern commerce-clause federalism |
-| *NLRB v. Jones & Laughlin Steel* | 1937 | Commerce Clause authorizes regulation of labor relations affecting interstate commerce | Ended Lochner-era; foundation of modern labor law |
-| *United States v. Lopez* (REQUIRED) | 1995 | Gun-Free School Zones Act exceeded Commerce Clause; first such case in 60 years | Beginning of modern federalism revival |
-| *NFIB v. Sebelius* | 2012 | ACA individual mandate exceeded Commerce Clause but valid as tax; Medicaid expansion coercive | Major modern test of federal regulatory + spending power |
-| *Wesberry v. Sanders* | 1964 | "One person, one vote" applies to congressional districts | Equal-population House districts |
-| *Shaw v. Reno* (REQUIRED) | 1993 | Race-based congressional redistricting violates Equal Protection if race is predominant factor | Limits racial gerrymandering |
+***McCulloch v. Maryland* (1819)** reads Congress's power broadly. Congress could create a bank because a bank helped carry out its listed powers.
+
+***United States v. Lopez* (1995)** shows the limit. Congress had made it a federal crime to carry a gun near a school. The government argued that guns lead to crime, crime hurts education, and poor education hurts the economy. The Court, voting 5 to 4, rejected that chain of reasoning. Carrying a gun near a school is not commercial activity, so the Commerce Clause did not cover it. It was the first time since the 1930s that the Court had struck down a federal law for going beyond the commerce power.
+
+**Why it matters.** If Congress could regulate anything with a distant link to the economy, nothing would be left for the states. *Lopez* protects **federalism** and the powers reserved by the 10th Amendment.
       `
     },
     {
       id: 'govcong3-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Major Legislation Patterns** 🎯`,
+      content: `**Concept check: United States v. Lopez**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the constitutional significance of United States v. Lopez (1995)?",
+            question: 'Congress passes a law making it a federal crime to skip high school classes, arguing that poor attendance weakens the national economy. A student challenges the law. What would the reasoning in United States v. Lopez suggest?',
             options: [
-              "It was the first ruling since 1937 to strike down a federal law as exceeding the commerce power, signaling limits on federal authority",
-              "It was the first ruling to incorporate the Second Amendment against the states, striking down a state ban on carrying guns near schools",
-              "It upheld the Gun-Free School Zones Act, which confirmed that the commerce power covers any activity with an indirect link to interstate trade",
-              "It held that Congress may regulate guns only through its taxing power, striking down the federal ban on firearms possession near schools"
+              'The law goes too far, because skipping class is not commercial activity',
+              'The law is valid, because anything that affects the economy is interstate commerce',
+              'The law is valid, because the Necessary and Proper Clause has no limits',
+              'The law goes too far, because only the Supreme Court may make rules for schools'
             ],
             correctAnswer: 0,
-            explanation: 'US v. Lopez (1995, Rehnquist 5-4): struck Gun-Free School Zones Act 1990 as exceeding Commerce Clause. Gun possession near schools NOT economic activity; refused chain (guns → poor education → productivity → commerce). FIRST Commerce Clause case since 1937 "switch in time" to strike federal statute → modern federalism revival. Followed by Morrison 2000 (VAWA partly struck) + NFIB 2012 (ACA mandate exceeded Commerce, valid as tax). Signaled modification of post-1937 unlimited federal commerce.'
+            explanation: 'This is the same kind of argument the Court rejected in Lopez: a chain of effects that starts with something noncommercial and ends with the economy. If it worked, Congress could regulate almost anything. The Necessary and Proper Clause still requires a link to a listed power, and schools are mainly run by states, not by the Court.'
           }
         ]
       }
@@ -101,86 +102,73 @@ export const govCongressPart3Data = {
     {
       id: 'govcong3-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each landmark case to its holding.**`,
+      content: `**Match each argument to the required case it fits. The arguments are paraphrased.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Necessary and Proper Clause supports broad implied powers (Bank of the United States): ___",
-            options: ['McCulloch v. Maryland (1819)', 'Gibbons v. Ogden (1824)', 'United States v. Lopez (1995)', 'NFIB v. Sebelius (2012)']
+            label: '"Congress may choose a useful means even if the Constitution does not list it": ___',
+            options: ['McCulloch v. Maryland (1819)', 'United States v. Lopez (1995)', 'Baker v. Carr (1962)', 'Shaw v. Reno (1993)']
           },
           {
-            label: "Gun-Free School Zones Act exceeded Commerce Clause; first Commerce Clause case since 1937: ___",
-            options: ['McCulloch v. Maryland (1819)', 'NLRB v. Jones & Laughlin Steel (1937)', 'United States v. Lopez (1995)', 'NFIB v. Sebelius (2012)']
+            label: '"The link between this activity and interstate trade is too weak for a federal law": ___',
+            options: ['McCulloch v. Maryland (1819)', 'United States v. Lopez (1995)', 'Baker v. Carr (1962)', 'Shaw v. Reno (1993)']
           }
         ],
         correctAnswers: ['McCulloch v. Maryland (1819)', 'United States v. Lopez (1995)'],
-        hint1: 'Marshall: "Let the end be legitimate...all means which are appropriate...are constitutional."',
-        hint2: 'Rehnquist 5-4: gun possession near schools is not economic activity.'
+        hint1: 'The case was about a national bank.',
+        hint2: 'The case was about a gun at a school.',
+        explanation: 'McCulloch supports broad implied powers. Lopez sets a limit on the Commerce Clause. Baker and Shaw are about legislative districts.'
       }
     },
     {
       id: 'govcong3-content-3',
       type: 'text' as const,
       content: `
-## Apportionment + Redistricting + Gerrymandering
+## Drawing the Districts
 
-| Concept | Definition | Significance |
+Every ten years, after the census, two things happen.
+
+- **Reapportionment:** the 435 House seats are divided again among the states. Growing states gain seats, and others may lose them.
+- **Redistricting:** each state redraws its district lines. In most states the legislature does this. Some use an independent commission.
+
+**Gerrymandering** means drawing lines to help one side. It relies on two tactics.
+
+| Tactic | How it works | Result |
 |---|---|---|
-| **Apportionment** | Distributing 435 House seats among the 50 states based on decennial Census | Article I § 2; reapportioned every 10 years |
-| **Redistricting** | State legislatures (or commissions) draw congressional district lines after apportionment | State authority; politically charged |
-| **Gerrymandering** | Drawing district lines for political advantage; named for Elbridge Gerry's 1812 salamander-shaped Massachusetts district | Two main types: partisan + racial |
-| **Cracking** | Splitting an opposing party's voters across multiple districts to dilute their influence | Common partisan gerrymandering tactic |
-| **Packing** | Concentrating an opposing party's voters into a few districts to waste their votes | Common partisan gerrymandering tactic |
-| **Majority-minority districts** | Districts drawn so a racial minority is the majority of voters; can be required (VRA § 2) or struck (Shaw v. Reno) | Tension between VRA + Equal Protection |
+| **Cracking** | Spread the other side's voters across many districts | They lose almost everywhere |
+| **Packing** | Squeeze the other side's voters into a few districts | They win those easily and waste extra votes |
 
-## Key Cases on Districting
+## What the Courts Have Said
 
-EK 2.3.A.2: gerrymandering and unequal representation have been partially addressed by Supreme Court cases that opened the door to equal protection challenges. *Baker* and *Shaw* are required; *Wesberry* and *Rucho* are context.
-
-| Case | Year | Holding |
-|---|---|---|
-| *Baker v. Carr* (REQUIRED) | 1962 | Apportionment is justiciable (one person, one vote) |
-| *Wesberry v. Sanders* | 1964 | Congressional districts must be roughly equal in population |
-| *Shaw v. Reno* (REQUIRED) | 1993 | District lines drawn mainly by race face equal protection challenge |
-| *Rucho v. Common Cause* | 2019 | Partisan gerrymandering claims are non-justiciable political questions in federal court (state courts may decide) |
-
-## Incumbency Advantage
-
-| Factor | Effect | Magnitude |
-|---|---|---|
-| Name recognition | Voters more familiar with incumbent | Substantial |
-| Casework | Helping constituents with federal agencies | High constituent loyalty |
-| Pork-barrel projects | Steering federal funding to district | Builds local support |
-| Franking privilege | Free postage for official mail | Builds visibility |
-| Fundraising | Incumbents attract more PAC + interest-group money | ~10:1 advantage |
-| Gerrymandering | Districts often drawn to favor incumbents | Reduces competitive elections |
-
-> 🔑 Modern incumbency reelection rates: House ~95%; Senate ~85%. Despite low Congressional approval (~20%), most incumbents are reelected.
+- ***Baker v. Carr* (1962, required).** Tennessee had not redrawn its legislative districts in about 60 years, so city voters were badly underrepresented. The Court ruled that federal courts may hear such cases. Later rulings required districts of nearly equal population: **one person, one vote**.
+- ***Shaw v. Reno* (1993, required).** North Carolina drew a long, thin, majority-Black district. The Court ruled that a district that can be explained only by race may be challenged under the Equal Protection Clause.
+- ***Rucho v. Common Cause* (2019, not required).** Federal courts may not decide claims that a map is too *partisan*. State courts and state laws still can.
+- ***Louisiana v. Callais* (2026, not required).** The Court struck down a second majority-Black district in Louisiana as a racial gerrymander. It also made it harder to win a vote-dilution claim under Section 2 of the Voting Rights Act.
       `
     },
     {
       id: 'govcong3-input',
       type: 'input-boxes' as const,
-      content: `**Identification — practices and concepts**`,
+      content: `**Name the practice or case**`,
       exercise: {
         questions: [
           {
-            prompt: "The practice of drawing congressional district lines for political advantage. One word.",
+            prompt: 'A party in power redraws a map so that it wins 10 of 13 seats with barely half of the statewide vote. What is this practice called? (one word)',
             answer: 'gerrymandering',
             acceptableAnswers: ['gerrymandering', 'Gerrymandering'],
-            hint: 'Named for Elbridge Gerry\'s 1812 salamander-shaped Massachusetts district.'
+            hint: 'It is named after Elbridge Gerry, a governor of Massachusetts whose 1812 map had a district shaped like a salamander.'
           },
           {
-            prompt: "The gerrymandering technique of splitting an opposing party's voters across multiple districts to dilute their influence. One word.",
+            prompt: 'A city of 1 million leans heavily toward one party. The other party splits the city into five pieces and joins each piece to a large rural area. Which tactic is this? (one word)',
             answer: 'cracking',
             acceptableAnswers: ['cracking', 'Cracking'],
-            hint: 'Opposite of "packing" (which concentrates opposing voters into few districts).'
+            hint: 'The other tactic is packing.'
           },
           {
-            prompt: "The 1962 required case holding that federal courts may hear challenges to unequally populated legislative districts, opening the door to \"one person, one vote.\"",
+            prompt: 'Voters sue because one district has ten times as many people as another. Which required case from 1962 lets a federal court hear the lawsuit?',
             answer: 'Baker v. Carr',
             acceptableAnswers: ['Baker v. Carr', 'Baker v Carr', 'Baker', 'baker v carr', 'Baker vs Carr'],
-            hint: 'Tennessee had not redrawn its legislative districts since 1901.'
+            hint: 'The state in the case was Tennessee.'
           }
         ]
       }
@@ -188,45 +176,64 @@ EK 2.3.A.2: gerrymandering and unequal representation have been partially addres
     {
       id: 'govcong3-dropdown-2',
       type: 'dropdown-select' as const,
-      content: `**Match each landmark case to its holding.**`,
+      content: `**Match the situation to a required case.**`,
       exercise: {
         dropdowns: [
           {
-            label: "District lines drawn mainly on the basis of race can violate the Equal Protection Clause: ___",
+            label: 'A state draws a twisting district whose shape can be explained only by the race of the voters inside it, and other voters sue: ___',
             options: ['McCulloch v. Maryland (1819)', 'NLRB v. Jones & Laughlin Steel (1937)', 'United States v. Lopez (1995)', 'Shaw v. Reno (1993)']
           }
         ],
         correctAnswers: ['Shaw v. Reno (1993)'],
-        hint1: 'North Carolina\'s oddly shaped majority-minority district (required case).'
+        hint1: 'The state in this case was North Carolina.'
       }
+    },
+    {
+      id: 'govcong3-content-4',
+      type: 'text' as const,
+      content: `
+## The Incumbency Advantage
+
+An **incumbent** is the person who already holds the office. In most elections, more than 90 percent of House incumbents who run again win. Senate incumbents win most of the time too, although their races tend to be closer.
+
+Several advantages add up:
+
+- **Name recognition.** Voters know the incumbent from news and official mail.
+- **Casework.** Members help people with problems such as a late Social Security check, and those people remember it.
+- **Money.** Donors prefer likely winners, so incumbents usually raise far more than challengers.
+- **Credit for local projects.** Members can point to a new bridge or clinic.
+- **Safe districts.** Many districts lean strongly toward one party, so the general election is not close.
+
+**One important effect.** In a safe district, the real contest is the primary. Members may worry more about a challenger from their own party than about the other party, and that pushes them away from compromise.
+      `
     },
     {
       id: 'govcong3-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: elections and districts**`,
       exercise: {
         questions: [
           {
-            question: "How does the modern incumbency advantage interact with gerrymandering to shape congressional elections?",
+            question: 'A House member comes from a district where her party always wins by 30 points. How is this most likely to affect her votes in Congress?',
             options: [
-              "Incumbents' name recognition and fundraising edge combine with safe districts drawn by gerrymandering to make most House seats uncompetitive",
-              "Gerrymandering mainly helps challengers, since redrawn districts remove incumbents' supporters and erase their fundraising advantages",
-              "Incumbency advantages and gerrymandering cancel each other out, so most House races are decided by a few points and seats change hands frequently every two years",
-              "Gerrymandering shapes only Senate races, while House incumbents usually lose their seats after one or two terms"
+              "She will avoid compromise, because her main threat is a challenger in her own party's primary",
+              'She will seek compromise, because she needs votes from the other party to win in November',
+              'She will ignore her party, because safe seats are controlled by independent commissions',
+              'She will act as a delegate for the whole nation, because her own district cannot remove her'
             ],
             correctAnswer: 0,
-            explanation: 'Incumbency + gerrymandering reinforce: INCUMBENCY = name recognition + casework + pork + franking + ~10:1 fundraising. GERRYMANDERING uses cracking (split opposing) + packing (concentrate); modern computerized → precise gerrymanders → safe districts (primary = de facto election). Result: House ~95%, Senate ~85% reelection; only ~30-50/435 competitive. Insulates Congress from majority opinion (~20% approval) + contributes to polarization (primaries reward extreme partisans).'
+            explanation: 'When one party always wins the general election, the primary decides who holds the seat. Primary voters tend to be strong partisans, so compromise can be risky. She does not need votes from the other party, commissions do not control members, and a delegate follows her own constituents, not the whole nation.'
           },
           {
-            question: "In 2019 the Supreme Court ruled that federal courts cannot decide claims that a district map is an unfair PARTISAN gerrymander. Which response by reformers is most consistent with that ruling?",
+            question: 'In 2019 the Supreme Court ruled that federal courts cannot decide whether a district map is unfairly partisan. Which step could reformers still take after that ruling?',
             options: [
-              "Reformers turn to state courts and to ballot measures that create independent redistricting commissions",
-              "Reformers ask federal courts to redraw every state's map under the Equal Protection Clause instead",
-              "Reformers stop challenging racial gerrymanders too, since the ruling also overruled Shaw v. Reno",
-              "Reformers ask the President to issue an executive order assigning district lines to the Census Bureau"
+              'Ask voters to approve a state ballot measure that creates an independent redistricting commission',
+              'Ask a federal court to strike down the partisan map under the same ruling but for a new reason',
+              'Ask the President to redraw the districts by executive order before the next federal election',
+              'Ask the Census Bureau to assign each party the seats that match its share of the statewide vote'
             ],
             correctAnswer: 0,
-            explanation: 'The 2019 ruling (Rucho v. Common Cause, supplied here) closed federal courts to partisan-gerrymandering claims, so reformers moved to other access points: state courts applying state constitutions and ballot initiatives creating independent commissions. EK 2.3.A.2: racial gerrymandering challenges under Shaw v. Reno (a required case) remain available. Presidents have no power to draw congressional districts.'
+            explanation: 'Rucho v. Common Cause closed federal courts to claims of partisan gerrymandering, but states control their own redistricting process. Reformers can use state courts, state laws and ballot measures. Presidents cannot draw districts, and the Census Bureau counts people. It does not assign seats to parties.'
           }
         ]
       }

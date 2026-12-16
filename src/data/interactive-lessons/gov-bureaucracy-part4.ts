@@ -7,79 +7,72 @@ export const govBureaucracyPart4Data = {
       content: `
 # 🏛️ The Federal Bureaucracy
 
-**Part 4 of 7 — Connections & Interactions**
+**Part 4 of 7: Connections and Interactions**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Bureaucracy × Congress |
-| Bureaucracy × President |
-| Bureaucracy × Courts |
-| Bureaucracy × Interest groups + media |
-| Bureaucracy × Federalism |
+| How Congress controls agencies |
+| How the President controls agencies |
+| How courts control agencies |
+| Interest groups, the media and the states |
 
-> 🔑 Key idea: The bureaucracy sits where every other part of the political system meets. Congress creates, funds and oversees agencies; the president appoints their leaders and directs them through the Office of Management and Budget and executive orders; courts review agency actions when affected parties sue; interest groups and the media try to shape agency decisions; and state and local governments carry out many federal programs with federal grants.
+> 🔑 Key idea: The bureaucracy has many bosses. Congress, the President and the courts each control part of it, and they often want different things. An agency's behavior is usually the result of that tug of war.
       `
     },
     {
       id: 'govburea4-content',
       type: 'text' as const,
       content: `
-## Bureaucracy × Congress
+## How Congress Controls Agencies
 
-Congress's relationships with agencies:
-
-| Tool | Description |
+| Tool | Example |
 |---|---|
-| **CREATION + STATUTORY DESIGN** | Congress creates agencies via statute, specifies authority, structure, procedures (APA 1946 baseline) |
-| **APPROPRIATIONS** | Annual + supplemental funding; 'POWER OF THE PURSE'; can DEFUND or CUT specific programs; CONTINUING RESOLUTIONS when deadlines missed |
-| **AUTHORIZATION** | Some programs require periodic reauthorization (e.g., FAA Reauthorization Act every ~5 yrs; PEPFAR every ~5 yrs; FISA Section 702 surveillance authority) |
-| **OVERSIGHT HEARINGS** | Committees hold hearings to investigate agency conduct; ~3,000+ congressional hearings/year |
-| **GAO INVESTIGATIONS** | Government Accountability Office investigates spending + program effectiveness for Congress |
-| **CASEWORK** | Members + staff intervene with agencies for individual constituents (e.g., immigration cases, VA benefits, Social Security disability) |
-| **CONFIRMATION** | Senate confirms ~1,200 PAS (Presidential Appointed/Senate Confirmed) positions |
-| **SUBPOENAS + CONTEMPT** | Congress can subpoena agency officials + documents; contempt for non-compliance |
-| **STATUTORY OVERRIDE** | Pass new law to overrule agency action or court interpretation (e.g., Lilly Ledbetter Fair Pay Act 2009 overruled *Ledbetter v. Goodyear*) |
+| **Pass or change laws** | Narrow what an agency may regulate |
+| **Power of the purse** | Cut a program's budget, or forbid spending on one rule |
+| **Hearings and investigations** | Make an agency head testify about a failure |
+| **Confirmation** (Senate) | Reject a nominee to lead an agency |
 
-## Bureaucracy × President
+Reviewing and supervising agencies in these ways is called **oversight**.
 
-| Tool | Description |
+## How the President Controls Agencies
+
+| Tool | Example |
 |---|---|
-| **APPOINTMENT + REMOVAL** | President nominates ~1,200 PAS positions; appoints another ~3,000-4,000 political officials; can remove most political appointees AT WILL |
-| **EXECUTIVE ORDERS + MEMORANDA** | Direct agencies on policy (within statutory limits); president can REVERSE prior EOs (both Biden in 2021 and Trump in 2025 used first-day executive actions to reverse many of their predecessor's policies) |
-| **OMB CONTROL** | Office of Management and Budget (part of the Executive Office of the President) reviews agency budget requests + major regulations so they match the president's agenda |
-| **AGENDA SETTING** | President prioritizes administration goals + signals to agencies through speeches, memoranda, executive actions |
-| **REORGANIZATION** | Limited authority to reorganize (Reorganization Act expired 1984); presidents can propose restructuring, but most major reorganizations now need an act of Congress |
-| **PARDON POWER** | Can pardon people convicted of federal crimes, including cases that began as agency criminal referrals |
-| **EXECUTIVE PRIVILEGE** | Can shield communications + advice from disclosure (US v. Nixon 1974 qualified) |
+| **Appoint and remove leaders** | Choose a secretary who shares the administration's goals |
+| **Executive orders** | Tell agencies what to put first |
+| **Budget proposals** (through OMB) | Ask Congress for more or less money |
 
-## Bureaucracy × Courts
+Executive orders are fast but not permanent. On their first days in office, both President Biden in 2021 and President Trump in 2025 canceled many of the orders of the president before them. An order also cannot go against a statute or the Constitution.
 
-| Tool | Description |
-|---|---|
-| **LAWSUITS OVER STATUTORY AUTHORITY** | Affected parties may sue, arguing an agency rule goes beyond what Congress authorized; courts can set the rule aside |
-| **CONSTITUTIONAL CHALLENGES** | Suits challenge agency action under 1st Am, 4th Am, 5th Am, due process, etc.; e.g., suits against Trump immigration orders |
-| **VACATUR + REMAND** | Court can VACATE agency action (set aside) + REMAND to agency for further proceedings |
-| **NATIONWIDE INJUNCTIONS** | Single district court can enjoin agency action nationwide (debated; used against administrations of both parties since 2017; *Trump v. CASA* (2025) limited universal injunctions) |
+## How Courts Control Agencies
+
+Courts act only when someone sues. A judge may strike down an agency action because
+
+- it goes beyond what the statute allows,
+- the agency skipped required steps, such as public comment, or
+- it violates the Constitution.
+
+Since 2024 courts no longer have to defer to an agency's reading of an unclear law. In *Loper Bright v. Raimondo*, the Supreme Court said judges must decide for themselves what a statute means. That makes agency rules easier to challenge.
       `
     },
     {
       id: 'govburea4-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: congressional oversight**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes how Congress oversees the federal bureaucracy?",
+            question: 'Reports say that a federal agency mishandled disaster aid. Which set of actions could Congress itself take?',
             options: [
-              "Congress uses appropriations, reauthorizations, oversight hearings and Senate confirmation to monitor and shape agencies",
-              "Congress uses executive orders, pardons, signing statements and recess appointments to monitor and shape agencies",
-              "Congress uses judicial review, injunctions, and advisory opinions to strike down agency rules it dislikes",
-              "Congress relies on the President to oversee agencies, holding hearings only during impeachment proceedings"
+              "Hold hearings, cut the agency's budget, or rewrite the law that governs it",
+              'Fire the agency head, issue an executive order, or pardon the employees involved',
+              "Strike down the agency's rules, issue an injunction, or award damages to the victims",
+              'Order a new public comment period, issue fines, or write new regulations for the agency'
             ],
             correctAnswer: 0,
-            explanation: 'Congressional oversight tools: (1) APPROPRIATIONS — annual + supplemental funding via 12 bills; "power of the purse"; (2) AUTHORIZATION — periodic reauthorization (FAA ~5yr); (3) OVERSIGHT HEARINGS — ~3,000+/yr; (4) GAO investigations; (5) CASEWORK; (6) CONFIRMATION — ~1,200 PAS; (7) SUBPOENAS + CONTEMPT; (8) STATUTORY OVERRIDE. Executive orders, pardons and signing statements are presidential tools; judicial review belongs to the courts.'
+            explanation: 'Hearings, funding and legislation are tools of congressional oversight. Firing officials, issuing executive orders and granting pardons are presidential powers. Striking down rules, issuing injunctions and awarding damages are for courts. Comment periods, fines and regulations are the work of agencies.'
           }
         ]
       }
@@ -87,14 +80,14 @@ Congress's relationships with agencies:
     {
       id: 'govburea4-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Name the power**`,
       exercise: {
         questions: [
           {
-            prompt: "Congress's ability to check the bureaucracy by appropriating or withholding funds is called the power of the ___.",
+            prompt: 'A House committee cannot persuade an agency to change a rule, so it writes a bill that gives the agency no money to enforce it. Congress is using the power of the ___.',
             answer: 'purse',
             acceptableAnswers: ['purse', 'power of the purse', 'the purse'],
-            hint: 'EK 2.14.A.1 — the money tool.'
+            hint: 'It is an old word for a bag that holds money.'
           }
         ]
       }
@@ -102,72 +95,71 @@ Congress's relationships with agencies:
     {
       id: 'govburea4-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each oversight mechanism to the branch of government that exercises it.**`,
+      content: `**Who is using the power?**`,
       exercise: {
         dropdowns: [
           {
-            label: "Annual appropriations + oversight hearings + GAO investigations + Senate confirmation of agency heads: ___",
+            label: 'An agency head is ordered to testify and then loses part of her budget: ___',
             options: ['Congress', 'President', 'Courts', 'Interest groups']
           },
           {
-            label: "Rulings that an agency rule exceeds its statute or violates the Constitution: ___",
+            label: 'A rule is thrown out because it goes beyond what the statute allows: ___',
             options: ['Congress', 'President', 'Courts', 'Interest groups']
           }
         ],
         correctAnswers: ['Congress', 'Courts'],
-        hint1: 'Congress = create + fund + oversee; appropriations + GAO + hearings + subpoenas + statutory override.',
-        hint2: 'Courts = review + interpret; they act only when someone sues over an agency action.'
+        hint1: 'Think of hearings and the power of the purse.',
+        hint2: 'This happens only after someone sues.'
       }
     },
     {
       id: 'govburea4-content-2',
       type: 'text' as const,
       content: `
-## Bureaucracy × Interest Groups + Media
+## Interest Groups and the Media
 
-| Channel | Description |
+Groups do not have to win an election to shape policy. They can
+
+- send **comments** on proposed rules,
+- sue an agency,
+- press a congressional committee to act, or
+- build a lasting **iron triangle** with a committee and an agency.
+
+An **issue network** is wider and looser. Think of the mix of scientists, companies, parents, reporters and officials who argue about rules for social media. They come together around the issue, they disagree, and the group breaks up or changes when attention moves on.
+
+Journalists matter too. In 2014 news reports about long waits at veterans' hospitals led to hearings, the resignation of the Secretary of Veterans Affairs, and a new law.
+
+## The States
+
+Many federal programs are carried out by state governments.
+
+| Tool | How it works |
 |---|---|
-| **NOTICE-AND-COMMENT** | Interest groups + regulated parties submit comments on proposed rules; major rules generate hundreds of thousands of comments |
-| **REVOLVING DOOR** | Movement of personnel between agencies, congressional staff, lobbying firms, regulated industries; concerns about regulatory capture |
-| **IRON TRIANGLES** | Stable 3-way alliances: congressional committee + executive agency + interest group (e.g., defense contractors + Armed Services + DoD) |
-| **ISSUE NETWORKS** | Looser webs of think tanks, experts, media, agencies, committees, interest groups (Hugh Heclo 1978) |
-| **REGULATORY CAPTURE** | Phenomenon where regulated industry effectively controls regulatory agency; Stigler (1971) classic theory |
-| **MEDIA SCRUTINY** | Investigative journalism on agency misconduct (e.g., VA wait times scandal 2014 Phoenix VA, EPA Pruitt scandals 2018) |
+| **Categorical grant** | Money for a specific purpose, with strict conditions, such as Medicaid |
+| **Block grant** | Money for a broad purpose, with more state choice, such as TANF (cash assistance) |
+| **Mandate** | A requirement. If no money comes with it, it is an **unfunded mandate** |
 
-## Bureaucracy × Federalism
+A federal agency checks that states follow the conditions. This is **compliance monitoring**. It protects public money, but it adds paperwork and can cause conflict between states and Washington.
 
-The federal bureaucracy implements MANY federal programs through state + local government:
-
-| Mechanism | Description |
-|---|---|
-| **CATEGORICAL GRANTS** | Federal funds for specific purposes with strict requirements (e.g., Medicaid, federal-aid highways, Title I education) |
-| **BLOCK GRANTS** | Broader purposes with state flexibility (e.g., TANF welfare 1996, Community Development Block Grants) |
-| **MANDATES** | Required state action, often UNFUNDED (e.g., REAL ID Act 2005 ID-card standards; Americans with Disabilities Act accessibility requirements); the minimum drinking age is NOT a mandate but a grant condition (see crossover sanctions) |
-| **CROSSOVER SANCTIONS** | Withhold funds in one program to enforce compliance in another (e.g., highway funds tied to drinking age via *South Dakota v. Dole* 1987) |
-| **PREEMPTION** | Federal statutes/regulations override state law under Supremacy Clause (e.g., FAA airline regulation, federal immigration enforcement, federal banking regulation) |
-| **COOPERATIVE FEDERALISM** | Federal-state collaboration in many policy areas (Medicaid, environmental SIPs under Clean Air Act, Workforce Investment Boards, etc.) |
-| **STATE IMPLEMENTATION OF FEDERAL LAW** | Many federal programs administered by state agencies (e.g., state OSHA-equivalents, state environmental agencies for Clean Water Act permits) |
-| **INTERGOVERNMENTAL LOBBYING** | National Governors Association, US Conference of Mayors, NACo (National Association of Counties) lobby federal agencies |
-
-> 🔑 Key takeaway: No single branch controls the bureaucracy. Congress holds the purse, writes the statutes that limit agency discretion, and holds oversight hearings; the president controls appointments and sets priorities; courts decide whether agencies stayed within their legal authority. Outside government, interest groups work through iron triangles and issue networks, and states administer much federal policy through grants and mandates. This web of checks is why an agency's actual behavior often reflects compromise among several principals.
+> 🔑 Key takeaway: For any agency decision, ask who could reverse it. Congress can change the law or the money, the President can change the leaders or the orders, and a court can strike the decision down.
       `
     },
     {
       id: 'govburea4-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: iron triangles and issue networks**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the IRON TRIANGLE concept and its modern variant ISSUE NETWORKS?",
+            question: 'For 30 years, the sugar industry, the House Agriculture Committee and the Department of Agriculture have worked together to keep sugar price supports. Why is this an iron triangle and not an issue network?',
             options: [
-              "An iron triangle ties a committee to an agency and an interest group, while issue networks are looser and wider",
-              "An iron triangle ties the President to Congress and the courts, while issue networks are formal treaties among the states",
-              "An iron triangle ties three Cabinet departments together, while issue networks are the websites agencies use to post rules",
-              "An iron triangle ties voters to parties and candidates, while issue networks are cable news shows covering policy debates"
+              'It is a stable alliance of a committee, an agency and an interest group',
+              'It is a temporary coalition of experts, reporters and officials on one issue',
+              'It is a formal agreement among the President, Congress and the courts',
+              'It is a public debate in which groups on all sides regularly disagree'
             ],
             correctAnswer: 0,
-            explanation: 'IRON TRIANGLE = stable 3-WAY ALLIANCE: (1) congressional committee/subcommittee; (2) executive agency; (3) interest group. Classic: DEFENSE CONTRACTORS + ARMED SERVICES + DOD — contractors lobby for spending, committee approves, DoD distributes contracts; revolving door. ISSUE NETWORK (Hugh Heclo 1978) = LOOSER, MORE FLUID web — think tanks, experts, media, agencies, committees, interest groups; supplanting iron triangle as more accurate model. ENVIRONMENT example — AEI vs. Brookings vs. CAP; Sierra Club vs. API; EPA + DOI + USDA + FERC + NRC; multiple committees; experts. Iron triangles entrench status quo; issue networks introduce new ideas/actors.'
+            explanation: 'An iron triangle has three partners who benefit from one another over a long time: a congressional committee, an agency and an interest group. An issue network is wider, temporary and often divided. The President and the courts are not part of an iron triangle.'
           }
         ]
       }
@@ -175,20 +167,20 @@ The federal bureaucracy implements MANY federal programs through state + local g
     {
       id: 'govburea4-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Name the term**`,
       exercise: {
         questions: [
           {
-            prompt: "Term for a temporary coalition of groups, experts, and officials that forms to promote a common issue or agenda.",
+            prompt: 'Doctors, app developers, parents and senators come together to argue over rules for health apps, and then go their separate ways. What is this loose group called? (two words)',
             answer: 'issue network',
             acceptableAnswers: ['issue network', 'issue networks', 'an issue network'],
-            hint: 'Looser and more fluid than an iron triangle.'
+            hint: 'It is the looser cousin of an iron triangle.'
           },
           {
-            prompt: "Term for checking that agencies use funds properly and follow regulations, which can complicate policy implementation (two words).",
+            prompt: 'The Department of Housing audits a city to make sure its grant was spent only on approved projects. What is this activity called? (two words)',
             answer: 'compliance monitoring',
             acceptableAnswers: ['compliance monitoring', 'compliance-monitoring', 'monitoring compliance'],
-            hint: 'EK 2.14.B.2.'
+            hint: 'The first word means "following the rules."'
           }
         ]
       }
@@ -196,45 +188,45 @@ The federal bureaucracy implements MANY federal programs through state + local g
     {
       id: 'govburea4-dropdown-2',
       type: 'dropdown-select' as const,
-      content: `**Match each oversight mechanism to the branch of government that exercises it.**`,
+      content: `**Who is using the power?**`,
       exercise: {
         dropdowns: [
           {
-            label: "Appointments + executive orders + OMB budget review + reorganization authority: ___",
+            label: 'A new administrator is chosen, and an order tells agencies to review every climate rule: ___',
             options: ['Congress', 'President', 'Courts', 'Interest groups']
           }
         ],
         correctAnswers: ['President'],
-        hint1: 'President = appoint + direct + restructure; nominations + EOs + OMB + reorganization.'
+        hint1: 'Look for appointments and executive orders.'
       }
     },
     {
       id: 'govburea4-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: the "fourth branch"**`,
       exercise: {
         questions: [
           {
-            question: "AP comprehensive prompt: Why has the federal bureaucracy been described as creating a 'FOURTH BRANCH' of government, and what makes this characterization controversial?",
+            question: 'Some writers call the bureaucracy a "fourth branch" of government. Which fact about agencies best supports that label?',
             options: [
-              "Agencies combine legislative, executive and judicial functions that the Constitution assigns to separate branches",
-              "Agencies are named as a fourth branch in Article IV, which gives them powers equal to Congress",
-              "Agencies elect their own leaders and answer to no branch, so critics say they operate entirely outside the constitutional system",
-              "Agencies have only advisory powers, so the label is controversial because they never make binding rules"
+              'A single agency may write rules, enforce them and judge disputes about them',
+              'Agencies are listed in Article IV, which gives them the same standing as Congress',
+              'Agency heads are chosen by voters, so they do not answer to the other branches',
+              'Agencies can only give advice, so they stand apart from the three real branches'
             ],
             correctAnswer: 0,
-            explanation: 'FOURTH BRANCH = bureaucracy combines LEGISLATIVE-LIKE (rulemaking via APA), EXECUTIVE-LIKE (enforcement), JUDICIAL-LIKE (adjudication via ALJs) — combining formally separated powers (Articles I + II + III). CONCERNS: (1) SEPARATION OF POWERS — one agency writes, enforces, and judges its own rules; (2) DEMOCRATIC LEGITIMACY — unelected, long-tenured officials make policy; (3) ACCOUNTABILITY — which is why Congress (oversight, purse), the president (appointments, EOs), and courts (lawsuits) all check agencies (EK 2.15.A.1). Article IV does not mention agencies.'
+            explanation: 'The Constitution separates lawmaking, enforcement and judging, yet one agency may do something like all three. That worries people who value separation of powers. Article IV does not mention agencies, voters do not choose agency heads, and agency rules are binding.'
           },
           {
-            question: "How does the COOPERATIVE FEDERALISM model describe the relationship between the federal bureaucracy and state governments?",
+            question: 'The federal government sets standards for Medicaid and pays much of the cost, and each state runs its own program. How does this affect policymaking?',
             options: [
-              "Federal agencies set standards and provide money, while state agencies run programs like Medicaid and highway building",
-              "State agencies set national standards and fund federal programs, while federal agencies just collect the data",
-              "Federal and state agencies operate in fully separate spheres, with no shared programs or funding, as in dual federalism",
-              "Washington takes over state programs entirely, while states lose all control of Medicaid and highway building"
+              'States can shape the program, but they must meet federal conditions to receive the money',
+              'States have no influence, because federal employees run every Medicaid office directly',
+              'States can ignore the standards, because the 10th Amendment protects their share of funds',
+              'States control all of the money, because block grants come without any federal conditions'
             ],
             correctAnswer: 0,
-            explanation: 'COOPERATIVE FEDERALISM (dominant since New Deal) = EXTENSIVE FEDERAL-STATE COLLABORATION; federal agencies set standards + provide funds; states administer programs. EXAMPLES: (1) MEDICAID — federal CMS sets standards; states administer + share costs (~50-78% federal match); (2) CLEAN AIR ACT — EPA sets NAAQS; states submit SIPs + issue permits; (3) EDUCATION — Title I + IDEA; states + districts deliver; (4) HIGHWAYS — Federal Highway Trust Fund (gas tax); states design + build + maintain; (5) WORKFORCE INVESTMENT BOARDS; (6) UI — federal-state partnership. Enables uniformity + local implementation; LEVERAGE via grant-in-aid (South Dakota v. Dole 1987 — drinking age).'
+            explanation: 'Medicaid is funded through categorical grants, which come with conditions. States make many choices inside those limits, so both levels shape the result. States run the offices themselves, and a state that breaks the conditions can lose money.'
           }
         ]
       }

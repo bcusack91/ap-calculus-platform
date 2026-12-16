@@ -7,87 +7,72 @@ export const govBureaucracyPart3Data = {
       content: `
 # 🏛️ The Federal Bureaucracy
 
-**Part 3 of 7 — Patterns & Examples**
+**Part 3 of 7: Patterns and Examples**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Major Cabinet departments + functions |
-| Major independent agencies + commissions |
-| Major government corporations |
-| Sample regulatory programs in action |
-| Modern debates about controlling the bureaucracy |
+| How an agency's structure affects the President's control |
+| Three agencies up close |
+| Debates about controlling the bureaucracy |
 
-> 🔑 Key idea: The federal bureaucracy includes 15 CABINET DEPARTMENTS organized around major policy domains, prominent INDEPENDENT EXECUTIVE AGENCIES (EPA, NASA, CIA, SSA), powerful INDEPENDENT REGULATORY COMMISSIONS (Fed, SEC, FCC, NLRB, FTC, NRC, CPSC), and GOVERNMENT CORPORATIONS (USPS, Amtrak, TVA, FDIC). Each has distinct creation history, statutory authority, structure, and operational patterns.
+> 🔑 Key idea: When Congress creates an agency, it decides how close that agency will be to the President. That choice affects who gets blamed, who can be fired, and how quickly policy changes after an election.
       `
     },
     {
       id: 'govburea3-content',
       type: 'text' as const,
       content: `
-## Major Cabinet Departments + Functions
+## Structure and Control
 
-| Department | Created | Key functions |
+Compare the four types on one question: **how much control does the President have?**
+
+| Type | President's control | Why |
 |---|---|---|
-| **STATE** | 1789 | Foreign relations, diplomacy, ~270 embassies/consulates |
-| **TREASURY** | 1789 | Tax collection (IRS), debt management, monetary policy oversight, sanctions (OFAC) |
-| **WAR/DEFENSE** | 1789/1947 | Military forces; National Security Act 1947 created DoD + Air Force + CIA + NSC |
-| **JUSTICE** | 1870 | FBI, DEA, US Attorneys, federal prisons; AG = chief federal law enforcement officer |
-| **INTERIOR** | 1849 | Public lands (BLM ~245M acres), national parks (NPS), Indian Affairs (BIA), USGS |
-| **AGRICULTURE** | 1862 | Farm programs, food stamps (SNAP), forest service, rural development, food safety (FSIS) |
-| **COMMERCE** | 1903 | Census Bureau, NOAA, Patent and Trademark Office, BIS export controls |
-| **LABOR** | 1913 | OSHA, BLS statistics, MSHA mine safety, Wage and Hour Division |
-| **HHS** | 1953/1980 | CDC, FDA, NIH, Medicare/Medicaid (CMS), surgeon general |
-| **HUD** | 1965 | Housing programs, Section 8, FHA, fair housing |
-| **TRANSPORTATION** | 1966 | FAA, FHWA, NHTSA, Coast Guard (peacetime — moved to DHS 2003) |
-| **ENERGY** | 1977 | Nuclear weapons (NNSA), national labs, energy R&D |
-| **EDUCATION** | 1979 | Federal student aid, civil rights enforcement (OCR), Title I/IDEA |
-| **VETERANS AFFAIRS** | 1989 | VA medical centers, VA benefits, GI Bill |
-| **HOMELAND SECURITY** | 2003 | TSA, ICE, USCIS, FEMA, Coast Guard, Secret Service; created post-9/11 |
+| **Cabinet department** | Strong | The President picks the secretary and can fire that person at any time |
+| **Independent executive agency** | Strong | One administrator, chosen and removable by the President |
+| **Independent regulatory commission** | Weaker, but growing | Several members with fixed, staggered terms and limits on party balance. A new president cannot replace everyone at once by waiting for terms to end |
+| **Government corporation** | Weaker | Often led by a board. Much of its money comes from customers |
 
-## Major Independent Executive Agencies
+**Why give up control on purpose?** Congress sometimes wants decisions made by experts who are not thinking about the next election. Setting interest rates is the classic example. A president might like low rates before an election, even if they cause inflation later.
 
-| Agency | Created | Function |
-|---|---|---|
-| **CIA** | 1947 | Foreign intelligence; National Security Act 1947 |
-| **NASA** | 1958 | Civilian space program; created in response to Sputnik 1957 |
-| **EPA** | 1970 | Environmental protection; created by Nixon executive reorganization |
-| **GSA** | 1949 | Federal property + procurement |
-| **OPM** | 1979 | Federal personnel management; replaced Civil Service Commission |
-| **SSA** | 1995 | Social Security administration; spun off from HHS as independent agency |
+**What the Supreme Court changed.** In 1935 the Court had allowed Congress to protect commissioners from being fired without cause. *Trump v. Slaughter* (2026) overruled that decision. The majority relied on Article II and cited Hamilton: an executive branch needs unity, and officials who carry out the law must answer to the President. The dissenters argued that Congress may decide that some jobs need protection from politics.
 
-## Major Independent Regulatory Commissions
-
-| Commission | Created | Members | Term | Function |
-|---|---|---|---|---|
-| **FEDERAL RESERVE** | 1913 | 7 governors | 14 years | Monetary policy; bank regulation |
-| **FTC** | 1914 | 5 commissioners | 7 years | Antitrust + consumer protection |
-| **FCC** | 1934 | 5 commissioners | 5 years | Communications regulation |
-| **SEC** | 1934 | 5 commissioners | 5 years | Securities markets |
-| **NLRB** | 1935 | 5 board members | 5 years | Labor relations |
-| **NRC** | 1974 | 5 commissioners | 5 years | Nuclear safety |
-| **CPSC** | 1972 | 5 commissioners | 7 years | Consumer product safety |
-| **CFTC** | 1974 | 5 commissioners | 5 years | Commodity futures |
-| **FERC** | 1977 | 5 commissioners | 5 years | Electric + gas pipelines |
-
-**KEY FEATURES**:
-- Multi-member; bipartisan limit (no more than bare majority from one party)
-- Fixed staggered terms — insulates from president
-- For-cause removal — the president generally cannot fire commissioners over policy disagreements, which limits presidential control (EK 2.14.B.1)
+Commissions still have several members, party limits and fixed terms. What has changed is how easily the President can remove the members.
       `
+    },
+    {
+      id: 'govburea3-check-slaughter',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: independence**`,
+      exercise: {
+        questions: [
+          {
+            question: 'A president wants a regulatory commission to drop an investigation. The chair refuses, and the President fires her. Before 2026, the law usually blocked this. What did Trump v. Slaughter (2026) change?',
+            options: [
+              'It let presidents remove commissioners who use executive power without showing a cause',
+              'It let presidents remove federal judges who rule against their policies without a trial',
+              'It abolished regulatory commissions and moved their work into Cabinet departments',
+              "It required the Senate to approve a commissioner's removal as well as the appointment"
+            ],
+            correctAnswer: 0,
+            explanation: 'The Court held that officials who exercise executive power must be removable by the President, and it overruled a 1935 decision that had protected commissioners. Federal judges still serve for life and can be removed only by impeachment. The commissions still exist, and the Senate has no vote on removals.'
+          }
+        ]
+      }
     },
     {
       id: 'govburea3-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Name the type**`,
       exercise: {
         questions: [
           {
-            prompt: "Year the DEPARTMENT OF HOMELAND SECURITY was created post-9/11.",
-            answer: '2003',
-            acceptableAnswers: ['2003'],
-            hint: 'Bush 43 administration; consolidated 22 agencies.'
+            prompt: 'NASA has one administrator, sits outside the Cabinet and answers to the President. Is it an independent regulatory commission or an independent ___ agency? Fill in the one missing word.',
+            answer: 'executive',
+            acceptableAnswers: ['executive', 'Executive', 'independent executive', 'executive agency'],
+            hint: 'It names the branch of government that the agency belongs to.'
           }
         ]
       }
@@ -95,45 +80,46 @@ export const govBureaucracyPart3Data = {
     {
       id: 'govburea3-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each agency to its founding year + president.**`,
+      content: `**Match the situation to the agency.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Created 1958 (Eisenhower) in response to Sputnik for civilian space program: ___",
-            options: ['Federal Reserve', 'EPA', 'NASA', 'DHS']
+            label: 'It sets interest rates, and its governors serve 14-year terms so that elections do not drive its decisions: ___',
+            options: ['Federal Reserve', 'EPA', 'NASA', 'Department of Homeland Security']
           }
         ],
-        correctAnswers: ['NASA'],
-        hint1: 'NASA created 1958 (Eisenhower); Sputnik launched October 1957.'
+        correctAnswers: ['Federal Reserve'],
+        hint1: "It is the nation's central bank.",
+        explanation: 'The Federal Reserve was designed to keep decisions about interest rates away from election pressure.'
       }
     },
     {
       id: 'govburea3-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: structure and control**`,
       exercise: {
         questions: [
           {
-            question: "AP comprehensive prompt: Compare INDEPENDENT EXECUTIVE AGENCIES with INDEPENDENT REGULATORY COMMISSIONS — what are the key structural differences and what consequences do they have for presidential control?",
+            question: 'On the day she takes office, a new president wants to change the direction of both the EPA and the Securities and Exchange Commission (SEC). Why will the EPA probably change faster?',
             options: [
-              "Executive agencies have one head the President can fire at will, while commissions have bipartisan boards removable only for cause",
-              "Executive agencies have bipartisan boards that cannot be removed, while commissions have one head the President can fire",
-              "Both types are led by single administrators, but only commissions require Senate confirmation",
-              "Executive agencies are created by executive order and commissions by constitutional amendment, so presidents control neither type directly"
+              'The EPA has one administrator she can replace at once, while the SEC has a board with several members',
+              'The EPA is a commission whose members all resign together, while the SEC has one permanent director',
+              'The EPA was created by the Constitution, while the SEC was created by an executive order',
+              'The EPA has no civil servants, while the SEC is staffed almost completely by career employees'
             ],
             correctAnswer: 0,
-            explanation: 'IEAs vs. IRCs: (1) STRUCTURE — IEAs (EPA, NASA, CIA, GSA, OPM, SSA) = SINGLE ADMINISTRATOR, presidentially appointed + Senate confirmed; IRCs (Fed, SEC, FCC, NLRB, FTC, NRC, CPSC) = MULTI-MEMBER BOARD (5-7) bipartisan; (2) TERMS — single = president\'s pleasure; commissioners = FIXED STAGGERED (5-14 yrs); (3) REMOVAL — single head AT WILL; commissioners FOR CAUSE only; (4) PRESIDENTIAL CONTROL — IEAs substantially under presidential control; IRCs relatively independent (insulation from political pressure); (5) RATIONALE — multi-member for technical/expert regulation; CONTINUITY + INSULATION.'
+            explanation: 'A single administrator can be replaced with one decision and one Senate vote. A board has several members from both parties with staggered terms. Trump v. Slaughter (2026) makes it easier to remove commissioners, but filling several seats still takes time. Congress created the SEC by law, President Nixon created the EPA through a reorganization plan, and both agencies have career staff.'
           },
           {
-            question: "Why is the post-9/11 creation of the DEPARTMENT OF HOMELAND SECURITY (2003) constitutionally + bureaucratically significant?",
+            question: 'After the attacks of September 11, 2001, Congress moved 22 separate agencies into the new Department of Homeland Security. What problem was this meant to solve?',
             options: [
-              "It merged 22 agencies into one Cabinet department, the largest federal reorganization since the 1947 creation of Defense",
-              "It created the first new department since 1947 and placed the FBI and CIA under one secretary",
-              "It shrank the federal workforce by abolishing the Coast Guard and Customs Service, the biggest cut in federal staff since the New Deal",
-              "It was created by executive order without Congress, so courts later struck down its structure"
+              'Agencies that handled security did not share information or coordinate well',
+              'Agencies that handled security had been controlled by the state governments',
+              'Agencies that handled security had been struck down by the Supreme Court',
+              'Agencies that handled security had refused to accept money from Congress'
             ],
             correctAnswer: 0,
-            explanation: 'DHS (2003) significance: (1) LARGEST FEDERAL REORGANIZATION SINCE 1947 (National Security Act → DoD); consolidated 22 agencies (~180,000 employees) — TSA (newly created 2001), Coast Guard (from DOT), Customs (from Treasury), Secret Service (from Treasury), INS broken into ICE + USCIS + CBP (from DOJ), FEMA (from independent); (2) RESPONSE TO 9/11 COMMISSION intelligence-sharing failures; (3) PRESIDENTIAL POWER EXPANSION — domestic security + immigration + border + cybersecurity; (4) ~90 congressional committees oversight (GAO criticized fragmentation); (5) ~\\$60-70B/yr budget; (6) CONTROVERSIES — TSA, ICE, FEMA (Katrina 2005, Maria 2017), border policies.'
+            explanation: 'Investigators found that warning signs had been missed partly because agencies worked separately. Bringing border, airport, disaster and other security work under one secretary was meant to improve coordination. These were federal agencies, the Court had not struck them down, and they relied on federal money.'
           }
         ]
       }
@@ -142,89 +128,76 @@ export const govBureaucracyPart3Data = {
       id: 'govburea3-content-2',
       type: 'text' as const,
       content: `
-## Major Government Corporations
+## Three Agencies Up Close
 
-| Corporation | Created | Function |
-|---|---|---|
-| **TVA** | 1933 | Electricity in Tennessee Valley; New Deal program |
-| **FDIC** | 1933 | Bank deposit insurance; New Deal response to Great Depression |
-| **USPS** | 1971 (reorganized) | Mail service; Postal Reorganization Act |
-| **AMTRAK** | 1971 | Intercity passenger rail |
-| **FANNIE MAE** | 1968 (privatized) / **FREDDIE MAC** | Mortgage-backed securities; conservatorship since 2008 |
+**Environmental Protection Agency (1970).** Pollution rules used to be scattered across many departments. President Nixon combined them in one agency, led by one administrator. Congress then passed laws such as the Clean Air Act, which tell the EPA to protect public health and let it work out the details. The EPA's priorities often shift sharply when a new party wins the presidency.
 
-## Sample Regulatory Programs in Action
+**Federal Reserve (1913).** The "Fed" is the central bank. Its seven governors are appointed by the President, confirmed by the Senate and serve 14-year terms. It pays for itself instead of depending on Congress for yearly funding. Both features protect it from political pressure. In *Trump v. Cook* (2026), the Supreme Court let a governor the President had tried to fire keep her job while her lawsuit continued.
 
-| Agency | Program | Description |
-|---|---|---|
-| **EPA** | NAAQS | Sets National Ambient Air Quality Standards for 6 'criteria pollutants' (ozone, particulates, CO, $SO_{2}$, $NO_{2}$, lead); states submit SIPs (state implementation plans) |
-| **OSHA** | PELs | Permissible exposure limits for workplace chemicals; roughly 35,000 federal inspections/year, with state-plan OSH agencies conducting more |
-| **FDA** | Drug approval | NDAs (new drug applications) require ~10-12 years + ~\\$2B average to develop + approve; clinical trials Phase 1-2-3 |
-| **SEC** | Disclosure | Public companies file 10-K (annual), 10-Q (quarterly), 8-K (material events), proxy statements |
-| **FCC** | Spectrum auctions | Auctions wireless spectrum to telecom carriers; >\\$200B raised since 1994 |
-| **NRC** | Reactor licensing | ~94 commercial nuclear reactors at ~54 plants; 40-year licenses + 20-year renewals |
-| **FAA** | Aviation safety | Certifies aircraft + pilots + airlines; FAR Part 121 (commercial), Part 135 (charter), Part 91 (private) |
+**Department of Homeland Security (created by a 2002 law, opened in 2003).** It includes airport screening, border and immigration agencies, the Coast Guard and disaster relief. It is the clearest modern example of Congress reorganizing the bureaucracy after a crisis.
 
-## Modern Debates About Controlling the Bureaucracy
+## Debates About Control
 
-| Debate | Description |
-|---|---|
-| **REGULATORY REFORM** | Trump 2017 executive order 'two for one' rule (rescind 2 rules for every 1 issued); rescinded by Biden Jan 2021 — presidential ideology shapes how agencies regulate (EK 2.14.B.1) |
-| **DOGE (Department of Government Efficiency)** | Initiative created by President Trump in January 2025 to cut and restructure agencies; workforce reductions drew legal challenges (as of 2025). An example of a president using authority and influence to redirect agencies (EK 2.14.B.1) |
-| **SUNSET CLAUSES** | Some statutes include automatic expiration unless Congress reauthorizes them (e.g., FISA Section 702 surveillance authority) — forces periodic congressional review |
-| **OVERSIGHT HEARINGS + FUNDING LIMITS** | Congress answers agency controversies with investigations, committee hearings, and appropriations limits (EK 2.14.A.1) |
-| **EXECUTIVE DIRECTION** | Recent presidents increasingly use executive orders + memoranda to direct agencies when Congress does not act on their agenda (EK 2.5.A.3) |
-
-> 🔑 Key takeaway: The four agency types differ in how independent they are from the president. Cabinet departments (15, from State in 1789 to Homeland Security in 2003) and independent executive agencies such as the EPA and NASA answer directly to the president. Independent regulatory commissions such as the SEC and FCC are run by multi-member boards with fixed, staggered terms. Government corporations such as the U.S. Postal Service charge for services. Debates over presidential control of agencies turn on these differences.
+- **How far can a president go in reshaping agencies?** In January 2025 President Trump created the Department of Government Efficiency (DOGE) to cut spending and staff. Despite its name, it was not a Cabinet department. Federal employment fell by roughly a tenth in a year, and many of the cuts were challenged in court. The group had largely broken up by the end of 2025.
+- **How should Congress respond?** It can hold hearings, change funding or write stricter laws.
+- **Who should have the last word, experts or elected officials?** Experts bring knowledge, and elected officials bring accountability. Most arguments about the bureaucracy come down to this trade-off.
       `
     },
     {
       id: 'govburea3-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: two agencies**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the EPA and its founding context?",
+            question: "One president has the EPA write strict limits on power plants. The next president's EPA replaces them with looser limits, under the same Clean Air Act. How is this possible?",
             options: [
-              "Nixon created it in 1970 by reorganization plan, uniting scattered programs in a single-administrator independent agency",
-              "Congress created it in 1970 as a multi-member commission whose members can be removed only for cause",
-              "FDR created it in 1935 as part of the New Deal to manage soil conservation and rural electrification",
-              "Carter created it in 1977 as a Cabinet department, merging the Interior and Energy departments"
+              'The law leaves the agency discretion, and each president appoints leaders who share his goals',
+              'The law expires after every election, and each president has to ask Congress to pass it again',
+              'The Constitution lets each president cancel any statute that an earlier president has signed',
+              'The Supreme Court assigns the EPA new limits each time the White House changes hands'
             ],
             correctAnswer: 0,
-            explanation: 'EPA established 1970 by NIXON via EXECUTIVE REORGANIZATION (Reorganization Plan No. 3) — consolidated scattered environmental functions. INDEPENDENT EXECUTIVE AGENCY (single-administrator, NOT multi-member). FOUNDING CONTEXT: environmental movement (Earth Day 1970; Rachel Carson Silent Spring 1962). MAJOR STATUTES: Clean Air Act (1970, amendments 1977 + 1990), Clean Water Act (1972), SDWA (1974), RCRA (1976), CERCLA/Superfund (1980), TSCA (1976). PROGRAMS: NAAQS for 6 criteria pollutants; SIPs; pesticide registration; Superfund; GHG.'
+            explanation: 'The statute stayed the same. What changed was how appointees used the discretion it gives them. Laws do not expire with elections unless they say so, presidents cannot cancel statutes, and courts do not assign limits.'
           },
           {
-            question: "Which best describes the FEDERAL RESERVE SYSTEM and its independence from the President?",
+            question: 'Why does the Federal Reserve have governors with 14-year terms and its own source of money?',
             options: [
-              "Its governors serve staggered 14-year terms and the Fed funds itself, shielding monetary policy from the President",
-              "Its chair serves at the President's pleasure, and Congress sets interest rates through the annual appropriations process",
-              "Fed governors are elected by member banks to life terms, and the President may overrule any Fed rate decision by order",
-              "It is a Cabinet department under the Treasury Secretary, so monetary policy follows the President's economic agenda closely"
+              'To let it make unpopular decisions about the economy without fear of political punishment',
+              "To let it carry out the President's economic plan without needing approval from the Senate",
+              'To let Congress set interest rates each year when it passes the annual spending bills',
+              "To let member banks choose the governors and overrule the President's appointments"
             ],
             correctAnswer: 0,
-            explanation: 'FEDERAL RESERVE SYSTEM (Federal Reserve Act 1913) = U.S. central bank; INDEPENDENT REGULATORY COMMISSION. (1) STRUCTURE — 7 BOARD OF GOVERNORS + 12 REGIONAL FED BANKS + FOMC (12 voting: 7 Governors + NY Fed President + 4 rotating regional Fed Presidents); (2) GOVERNOR TERMS — 14 YRS (longest); chair + vice chair 4-yr designations; (3) FOR-CAUSE REMOVAL; presidents have publicly pressed Fed chairs on interest rates (e.g., Trump and Powell, 2018-2020 and 2025); (4) FUNDING — interest income, NOT appropriations → budgetary independence; (5) DUAL MANDATE — max employment + price stability (~2% target since 2012); (6) BANK SUPERVISION + LENDER OF LAST RESORT (2008 Bernanke; COVID 2020 Powell).'
+            explanation: "Raising interest rates can slow the economy and anger voters, yet it may be needed to control inflation. Long terms and independent funding protect the Fed from pressure. The Fed does not simply carry out the President's plan, Congress does not set interest rates, and the President appoints the governors with Senate approval."
           }
         ]
       }
     },
     {
+      id: 'govburea3-takeaway',
+      type: 'text' as const,
+      content: `
+> 🔑 Key takeaway: An agency with one leader follows the President closely. A board with fixed terms was designed to keep some distance, though the Court has reduced that distance. When you explain an agency's behavior, start with who can hire, fire and fund it.
+      `
+    },
+    {
       id: 'govburea3-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Name the agency**`,
       exercise: {
         questions: [
           {
-            prompt: "Year the FEDERAL RESERVE SYSTEM was created by the Federal Reserve Act.",
-            answer: '1913',
-            acceptableAnswers: ['1913'],
-            hint: 'Wilson era; same year as 16th + 17th Amendments.'
+            prompt: 'President Nixon wanted one agency, with one administrator, to handle air and water pollution. Name the agency by its three letters.',
+            answer: 'EPA',
+            acceptableAnswers: ['EPA', 'Environmental Protection Agency', 'the EPA'],
+            hint: 'The E stands for "Environmental."'
           },
           {
-            prompt: "Year the EPA was established by Nixon executive reorganization.",
-            answer: '1970',
-            acceptableAnswers: ['1970'],
-            hint: 'Same year as first Earth Day (April 22).'
+            prompt: "A governor of the nation's central bank votes to raise interest rates just before an election, and the President is furious but cannot easily punish her. Name the institution.",
+            answer: 'Federal Reserve',
+            acceptableAnswers: ['Federal Reserve', 'the Federal Reserve', 'the Fed', 'Fed', 'Federal Reserve System', 'Federal Reserve Board'],
+            hint: 'It was created in 1913, and people often use a three-letter nickname for it.'
           }
         ]
       }
@@ -232,21 +205,22 @@ export const govBureaucracyPart3Data = {
     {
       id: 'govburea3-dropdown-2',
       type: 'dropdown-select' as const,
-      content: `**Match each agency to its founding year + president.**`,
+      content: `**Match the situation to the agency.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Created 1913 (Wilson) as the U.S. central bank: ___",
-            options: ['Federal Reserve', 'EPA', 'NASA', 'DHS']
+            label: 'Congress combined 22 agencies after a terrorist attack so they would work together: ___',
+            options: ['Federal Reserve', 'EPA', 'NASA', 'Department of Homeland Security']
           },
           {
-            label: "Created 2003 (G.W. Bush) post-9/11 consolidating 22 agencies: ___",
-            options: ['Federal Reserve', 'EPA', 'NASA', 'DHS']
+            label: 'A state asks this agency to approve its plan for meeting federal air-quality limits: ___',
+            options: ['Federal Reserve', 'EPA', 'NASA', 'Department of Homeland Security']
           }
         ],
-        correctAnswers: ['Federal Reserve', 'DHS'],
-        hint1: 'Federal Reserve Act 1913 — Wilson era; same year as 16th + 17th Amendments.',
-        hint2: 'DHS created November 2002 (took effect Jan 2003); largest fed reorganization since DoD 1947; consolidated 22 agencies post-9/11.'
+        correctAnswers: ['Department of Homeland Security', 'EPA'],
+        hint1: 'Airport screening and disaster relief are both part of it.',
+        hint2: 'It carries out the Clean Air Act.',
+        explanation: 'Homeland Security was built by combining existing agencies after September 11. The EPA sets air-quality limits and works with states to meet them.'
       }
     }
   ]

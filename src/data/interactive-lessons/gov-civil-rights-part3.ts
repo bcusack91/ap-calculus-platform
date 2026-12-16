@@ -7,72 +7,66 @@ export const govCivilRightsPart3Data = {
       content: `
 # ✊ Civil Rights
 
-**Part 3 of 7 — Patterns & Examples**
+**Part 3 of 7: Patterns and Examples**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Race & ethnicity (Brown, Loving, Bakke, Grutter, SFFA) |
-| Gender equality (Reed → VMI → Bostock) |
-| LGBTQ+ rights (Lawrence → Windsor → Obergefell → Bostock) |
-| Disability + voting rights + women's suffrage + Native Americans |
+| Race and sex: Brown, Reed and Title IX |
+| LGBTQ rights |
+| Voting and districts: Baker and Shaw |
+| Who won the vote, and when |
 
-> 🔑 Key idea: Civil rights protections spread from one group to many, usually by applying the logic of earlier cases to new claims. Race cases from Brown (1954) to SFFA (2023) set the pattern. Sex discrimination doctrine grew through Reed v. Reed and the VMI case, plus Title IX. Gay and lesbian rights expanded from Lawrence to Obergefell and Bostock, and disability rights came mainly through the ADA. Voting rights grew through Baker v. Carr, one person, one vote, the Voting Rights Act and Shaw v. Reno. Look for the pattern each time: a group organizes, litigates, and pushes Congress or the courts to act.
+> 🔑 Key idea: Movements learn from each other. Lawyers for women's rights, LGBTQ rights and disability rights used arguments and tactics from the Black civil rights movement. Watch for the pattern: organize, protest, sue, lobby.
       `
     },
     {
       id: 'govcivr3-content',
       type: 'text' as const,
       content: `
-## Race & Ethnicity
+## Race
 
-| Case | Year | Holding |
-|---|---|---|
-| **PLESSY v. FERGUSON** | 1896 | Upheld separate but equal; Harlan dissent |
-| **BROWN v. BOARD OF EDUCATION** | 1954 | OVERRULED Plessy in education; Warren unanimous; "separate educational facilities are inherently unequal" |
-| **LOVING v. VIRGINIA** | 1967 | Struck Virginia anti-miscegenation law (interracial marriage); Equal Protection + Due Process; unanimous Warren |
-| **REGENTS v. BAKKE** | 1978 | Powell controlling — struck UC Davis quota but allowed race as one factor (Harvard Plan) |
-| **GRUTTER v. BOLLINGER** | 2003 | Upheld Michigan Law School holistic race-conscious admissions; diversity = compelling interest |
-| **PARENTS INVOLVED v. SEATTLE** | 2007 | Struck K-12 race-conscious student assignment plans |
-| **FISHER v. UT II** | 2016 | Upheld UT Austin Top 10% + holistic |
-| **STUDENTS FOR FAIR ADMISSIONS v. HARVARD/UNC** | 2023 | STRUCK Harvard + UNC race-conscious admissions; effectively OVERRULED Grutter; race as negative against Asian Americans + race as stereotype + no logical endpoint |
+***Brown v. Board of Education* (1954, required)** is the starting point.
 
-## Gender Equality
+- **Facts:** Black families in Topeka, Kansas, and several other places sued because their children had to attend segregated schools.
+- **Issue:** Does segregation in public schools violate equal protection, even if the buildings are equal?
+- **Holding:** Yes, 9 to 0.
+- **Reasoning:** Separating children by race creates a feeling of inferiority that harms their education.
 
-| Case | Year | Holding |
-|---|---|---|
-| **REED v. REED** | 1971 | First case striking law as sex-discriminatory; Idaho preference for males as estate administrators violated EP |
-| **US v. VIRGINIA (VMI)** | 1996 | Ginsburg majority — struck Virginia Military Institute's all-male admissions as sex discrimination violating equal protection |
-| **BOSTOCK v. CLAYTON COUNTY** | 2020 | Title VII of CRA 1964 protects LGBTQ+ employment discrimination (sex includes sexual orientation + gender identity); Gorsuch majority; STATUTORY not constitutional |
+## Sex
 
-## LGBTQ+ Rights
+Women's rights advocates asked courts to apply the same clause to sex discrimination.
 
-| Case | Year | Holding |
-|---|---|---|
-| **LAWRENCE v. TEXAS** | 2003 | OVERRULED Bowers; struck Texas sodomy law; Kennedy majority — substantive due process liberty interest in private consensual adult intimate conduct; O'Connor concurrence on equal protection grounds |
-| **US v. WINDSOR** | 2013 | Struck Defense of Marriage Act (DOMA) Section 3 (federal definition of marriage as man-woman); Kennedy 5-4 — equal protection + federalism mix; required federal recognition of state-recognized same-sex marriages |
-| **OBERGEFELL v. HODGES** | 2015 | Established constitutional right to same-sex marriage under 14th Am Due Process + Equal Protection; Kennedy 5-4; Roberts + Scalia + Thomas + Alito dissents |
-| **BOSTOCK v. CLAYTON COUNTY** | 2020 | Title VII protects LGBTQ+ employment discrimination; Gorsuch majority — sex discrimination "necessarily" includes sexual orientation + gender identity; STATUTORY |
-| **RESPECT FOR MARRIAGE ACT** | 2022 | Statute — repealed DOMA; required federal + state recognition of same-sex + interracial marriages performed legally elsewhere; bipartisan response to Dobbs 2022 + Thomas concurrence |
+- *Reed v. Reed* (1971): Idaho preferred men over women to manage the property of someone who had died. The Court struck down the law.
+- *United States v. Virginia* (1996): a state military college could not shut out all women.
+- **Title IX** (1972) was a victory in Congress, not in court.
+
+Not every effort succeeded. The **Equal Rights Amendment** passed Congress in 1972, but too few states ratified it by the deadline. Supporters and opponents still argue about whether later ratifications count, and it has not been added to the Constitution.
+
+## LGBTQ Rights
+
+- *Lawrence v. Texas* (2003) struck down laws that made same-sex relationships a crime.
+- *Obergefell v. Hodges* (2015) required states to license same-sex marriages.
+- *Bostock v. Clayton County* (2020) ruled that Title VII protects gay and transgender employees. The Court was reading a *statute* there, not the Constitution.
       `
     },
     {
       id: 'govcivr3-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: using equal protection**`,
       exercise: {
         questions: [
           {
-            question: "The CED cites advocacy for LGBTQ rights as evidence of how the equal protection clause can support and motivate social movements. Which development best illustrates this?",
+            question: 'Same-sex couples sued states that would not let them marry. Which strategy did they share with the families in Brown v. Board of Education?',
             options: [
-              "Same-sex couples suing under the 14th Amendment in cases that led to Obergefell v. Hodges (2015) and its requirement that states license same-sex marriages.",
-              "Gun-rights groups pressing for concealed-carry laws, relying on the Second Amendment right to keep and bear arms that was recognized in McDonald v. Chicago (2010).",
-              "Anti-Federalists demanding a Bill of Rights, relying on Brutus No. 1's warnings about a large central government.",
-              "Campaign finance reformers pushing for the Bipartisan Campaign Reform Act, relying on Congress's power to regulate interstate commerce.",
+              'Arguing in court that a state law denied them equal protection',
+              'Asking Congress to propose an amendment about their rights',
+              'Persuading the President to issue an order that changed state law',
+              'Asking state voters to approve their rights in a ballot measure'
             ],
             correctAnswer: 0,
-            explanation: 'EK 3.10.A.2: the civil rights movement, the women\'s rights movement and ADVOCACY FOR LGBTQ RIGHTS show how the EQUAL PROTECTION CLAUSE can support and motivate social movements. Same-sex couples challenged state marriage bans under the 14th Amendment\'s equal protection and due process clauses, and in Obergefell v. Hodges (2015, an illustrative case in Topic 4.10) the Court required states to license and recognize same-sex marriages. The gun-rights, Anti-Federalist and campaign-finance examples rest on other provisions.'
+            explanation: 'Both groups used litigation based on the 14th Amendment, and both won at the Supreme Court. This shows how the Equal Protection Clause can support a social movement. Amendments, executive orders and ballot measures are other tools, but they did not produce these two rulings. An executive order also cannot rewrite state law.'
           }
         ]
       }
@@ -80,78 +74,75 @@ export const govCivilRightsPart3Data = {
     {
       id: 'govcivr3-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each required case to its holding.**`,
+      content: `**Match the argument to the case. The arguments are paraphrased.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Race-based segregation of public schools violates the 14th Amendment's Equal Protection Clause: ___",
-            options: ['Brown v. Board of Education (1954)', 'Baker v. Carr (1962)', 'Shaw v. Reno (1993)', 'Plessy v. Ferguson (1896)', 'Obergefell v. Hodges (2015)']
+            label: '"Even if the two schools were exactly alike, keeping the children apart would still be unequal": ___',
+            options: ['Brown v. Board of Education (1954)', 'Baker v. Carr (1962)', 'Shaw v. Reno (1993)', 'Plessy v. Ferguson (1896)']
           }
         ],
         correctAnswers: ['Brown v. Board of Education (1954)'],
-        hint1: 'Brown 1954 — Warren unanimous; "separate educational facilities are inherently unequal"; overruled Plessy in education.'
+        hint1: 'It overturned the "separate but equal" idea for public schools.',
+        explanation: 'Brown said that separation itself is the harm. Plessy had taken the opposite view in 1896. Baker and Shaw are about legislative districts.'
       }
     },
     {
       id: 'govcivr3-content-2',
       type: 'text' as const,
       content: `
-## Disability Rights
+## Districts and Equal Protection
 
-| Case/Statute | Year | Holding |
-|---|---|---|
-| **AMERICANS WITH DISABILITIES ACT (ADA)** | 1990 | Comprehensive disability rights statute; signed by GHW Bush; Title I employment + Title II state/local govt + Title III public accommodations + Title IV telecommunications; "REASONABLE ACCOMMODATIONS" required |
-| **OLMSTEAD v. LC** | 1999 | Held unjustified institutionalization of persons with disabilities is discrimination under ADA; required community-based services where appropriate |
+Two required cases apply equal protection to voting districts.
 
-## Voting Rights
+**_Baker v. Carr_ (1962).** Tennessee had not redrawn its legislative districts since 1901. Cities had grown, so a rural vote counted for much more than a city vote. The state said that this was a political question courts should avoid. The Court disagreed and said that federal courts **may hear** these cases. Later decisions required districts of roughly equal population: **one person, one vote**.
 
-| Case/Statute | Year | Holding |
-|---|---|---|
-| **SMITH v. ALLWRIGHT** | 1944 | Struck Texas all-white primary; primaries are state action even if conducted by political parties |
-| **BAKER v. CARR** (required case) | 1962 | Held legislative apportionment is JUSTICIABLE (not political question); opened federal courts to one-person-one-vote claims |
-| **REYNOLDS v. SIMS** | 1964 | "ONE PERSON ONE VOTE" — required state legislative districts of equal population under EP |
-| **WESBERRY v. SANDERS** | 1964 | One-person-one-vote for US House districts |
-| **HARPER v. VIRGINIA BOARD OF ELECTIONS** | 1966 | Struck poll tax in state elections under EP (24th Am banned in federal elections 1964) |
-| **VOTING RIGHTS ACT** | 1965 | Section 2 + Section 5 preclearance; reauthorized 1970, 1975, 1982, 2006 |
-| **SHAW v. RENO** (required case) | 1993 | A congressional district drawn so irregularly that it can be explained only by race is subject to an EQUAL PROTECTION challenge — an example of the Court limiting majority-minority districting (EK 3.12.A.1.iv) |
+**_Shaw v. Reno_ (1993).** After the 1990 census, North Carolina drew a second majority-Black district. It ran about 160 miles along a highway and in places was hardly wider than the road. White voters sued. The Court said that a district so strange that only race can explain it may be challenged under **equal protection**.
+
+**The tension.** Majority-minority districts can help minority voters elect candidates they support. Drawing lines by race also treats voters as members of a group and not as individuals. *Shaw* and *Louisiana v. Callais* (2026) both limited the use of race in drawing districts. The AP course describes such cases as the Court protecting the rights of the majority.
+
+## Disability
+
+The **Americans with Disabilities Act** (1990) came after years of protest. In 1977 activists occupied federal offices, in one case for nearly a month, to demand that an earlier law be enforced.
       `
     },
     {
       id: 'govcivr3-dropdown-2',
       type: 'dropdown-select' as const,
-      content: `**Match each required case to its holding.**`,
+      content: `**Match the argument to the case. The arguments are paraphrased.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Redistricting challenges are justiciable, opening federal courts to 'one person, one vote' claims: ___",
-            options: ['Brown v. Board of Education (1954)', 'Baker v. Carr (1962)', 'Shaw v. Reno (1993)', 'Plessy v. Ferguson (1896)', 'Obergefell v. Hodges (2015)']
+            label: '"A vote in a district of 10,000 people should not count ten times as much as a vote in a district of 100,000, and courts can hear this claim": ___',
+            options: ['Brown v. Board of Education (1954)', 'Baker v. Carr (1962)', 'Shaw v. Reno (1993)', 'Plessy v. Ferguson (1896)']
           },
           {
-            label: "A congressional district drawn so oddly that only race can explain it may be challenged under equal protection: ___",
-            options: ['Brown v. Board of Education (1954)', 'Baker v. Carr (1962)', 'Shaw v. Reno (1993)', 'Plessy v. Ferguson (1896)', 'Obergefell v. Hodges (2015)']
+            label: '"This district makes no sense except as a way to group voters by race": ___',
+            options: ['Brown v. Board of Education (1954)', 'Baker v. Carr (1962)', 'Shaw v. Reno (1993)', 'Plessy v. Ferguson (1896)']
           }
         ],
         correctAnswers: ['Baker v. Carr (1962)', 'Shaw v. Reno (1993)'],
-        hint1: 'Baker 1962 — Tennessee had not redrawn legislative districts in 60 years; the Court said such claims are not "political questions."',
-        hint2: 'Shaw 1993 — North Carolina\'s snake-like 12th District; limits majority-minority districting (EK 3.12.A.1.iv).'
+        hint1: 'It is about how many people live in each district.',
+        hint2: 'It is about why the lines were drawn.',
+        explanation: 'Baker opened federal courts to cases about unequal population. Shaw allowed equal protection challenges to districts explained only by race.'
       }
     },
     {
       id: 'govcivr3-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: Baker and Shaw**`,
       exercise: {
         questions: [
           {
-            question: "How do *Baker v. Carr* (1962) and *Shaw v. Reno* (1993) affect the drawing of legislative districts?",
+            question: "A state's districts all have equal populations, but one was drawn with race as the only factor. Which statement is correct?",
             options: [
-              "Baker let federal courts hear apportionment challenges, and Shaw allowed equal protection challenges to districts drawn mainly by race.",
-              "Baker made redistricting a political question that courts may not review, and Shaw required every state to draw majority-minority districts.",
-              "Baker gave Congress sole power to draw state legislative districts, and Shaw ended the use of single-member districts for the House of Representatives.",
-              "Baker and Shaw both rested on the 15th Amendment, and together they banned states from considering population when drawing any district lines.",
+              'The map satisfies one person, one vote, but Shaw lets voters challenge the race-based district',
+              'The map satisfies equal protection, because Baker says equal population is the only requirement',
+              'The map cannot be challenged, because Baker held that redistricting is a political question',
+              'The map cannot be challenged, because Shaw requires states to group voters by their race'
             ],
             correctAnswer: 0,
-            explanation: 'Both are REQUIRED cases tied to EK 2.3.A.2 (Supreme Court cases opened the door to equal protection challenges to redistricting). BAKER v. CARR (1962) held that malapportionment claims are JUSTICIABLE, not political questions, leading to "one person, one vote" (Reynolds v. Sims 1964). SHAW v. RENO (1993) held that a district drawn so irregularly that it can be explained only by race is subject to an EQUAL PROTECTION challenge — the Court limiting majority-minority districting (EK 3.12.A.1.iv). Neither case gave Congress control of state districts or rested on the 15th Amendment.'
+            explanation: 'The two cases set separate rules. Equal population follows from Baker and later cases, and Shaw limits drawing lines by race alone. Passing one test does not excuse failing the other. Baker rejected the political question argument, and Shaw does not require race-based districts.'
           }
         ]
       }
@@ -160,39 +151,41 @@ export const govCivilRightsPart3Data = {
       id: 'govcivr3-content-3',
       type: 'text' as const,
       content: `
-## Women's Suffrage + Native Americans
+## Citizenship and the Vote
 
-| Event/Statute | Year | Significance |
+| Year | Change | Who gained |
 |---|---|---|
-| **SENECA FALLS CONVENTION** | 1848 | First women's rights convention; Declaration of Sentiments |
-| **15TH AMENDMENT** | 1870 | Voting rights "shall not be denied or abridged ... on account of race, color, or previous condition of servitude" — DID NOT include sex; split women's suffrage movement from racial equality movement |
-| **MINOR v. HAPPERSETT** | 1875 | Held 14th Am did not give women right to vote |
-| **19TH AMENDMENT** | 1920 | Granted women's suffrage; 72-year struggle from Seneca Falls 1848; Susan B. Anthony, Elizabeth Cady Stanton, Alice Paul |
-| **EQUAL RIGHTS AMENDMENT (ERA)** | 1923-2020+ | Proposed Alice Paul 1923; passed Congress 1972; ratified by 38 states (last 3 after deadline contested); never formally added to Constitution |
-| **TITLE IX** | 1972 | Sex discrimination in federally funded education; transformed women's athletics; later applied to sexual harassment |
-| **INDIAN CITIZENSHIP ACT** | 1924 | Granted US citizenship to all Native Americans born in US (most previously excluded under Elk v. Wilkins 1884) |
-| **AMERICAN INDIAN MOVEMENT (AIM)** | 1968-present | Activist organization; occupation of Alcatraz 1969-1971; Wounded Knee occupation 1973; raised awareness of Native American civil rights issues |
-| **INDIAN SELF-DETERMINATION ACT** | 1975 | Allowed tribes to administer federal programs; restored measure of tribal sovereignty |
+| 1868 | 14th Amendment | Made nearly everyone born in the United States a citizen, including formerly enslaved people |
+| 1870 | 15th Amendment | Black men, on paper |
+| 1920 | 19th Amendment | Women |
+| 1924 | Indian Citizenship Act | Native Americans became citizens, though some states kept them from voting for decades |
+| 1964 | 24th Amendment | Voters who could not pay a poll tax in federal elections |
+| 1965 | Voting Rights Act | Black voters in the South, in practice |
+| 1971 | 26th Amendment | Citizens aged 18 to 20 |
 
-> 🔑 Key takeaway: The same tools have been used for group after group. Litigation under the Equal Protection Clause (Brown, Reed, United States v. Virginia, Obergefell) and federal statutes (the Civil Rights Act, Title IX, the ADA, the Voting Rights Act) did most of the work, while constitutional amendments widened the vote (the 19th Amendment in 1920, after decades of organizing since Seneca Falls). Progress is not one-directional: affirmative action was allowed in Bakke and Grutter and then ended in SFFA. When you meet a new civil rights scenario, ask which category it fits and which earlier case or statute it most resembles.
+**Women's suffrage** took 72 years. Reformers met at Seneca Falls, New York, in 1848. When the 15th Amendment covered race but not sex, the movement split. Western states let women vote first, and that helped build support for a national amendment.
+
+**Rights on paper and in practice.** Look at 1870 and 1965 again. The 15th Amendment promised the vote to Black men, but most Southern Black citizens could not vote for almost a century. A constitutional right needs enforcement.
+
+> 🔑 Key takeaway: Amendments and laws widen rights, and enforcement makes them real. When you see a new scenario, ask which required case or law it most resembles.
       `
     },
     {
       id: 'govcivr3-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: sex discrimination**`,
       exercise: {
         questions: [
           {
-            question: "In *Reed v. Reed* (1971), the Court struck down an Idaho law that automatically preferred men over women as administrators of estates. What constitutional basis did the ruling rest on, and what does the case show?",
+            question: 'A state law says that when two people are equally qualified to manage an estate, the man must be chosen. Which case and clause would a challenger use?',
             options: [
-              "The 14th Amendment's equal protection clause, showing how it was used to challenge sex discrimination as the women's rights movement grew.",
-              "The 19th Amendment, showing that women's suffrage also guaranteed women equal treatment in property and inheritance law.",
-              "The commerce clause, showing Congress's power to regulate estates whose property crosses state lines.",
-              "The establishment clause, showing that religious beliefs about gender cannot shape state inheritance laws.",
+              'Reed v. Reed and the Equal Protection Clause of the 14th Amendment',
+              "Reed v. Reed and the 19th Amendment's protection of voting rights",
+              'Baker v. Carr and the principle of one person, one vote',
+              'Roe v. Wade and the right to privacy under the Due Process Clause'
             ],
             correctAnswer: 0,
-            explanation: 'REED v. REED (1971) is an illustrative case for Topic 3.10 (holding given in the stem): the Court held that Idaho\'s automatic preference for men violated the 14th Amendment\'s EQUAL PROTECTION CLAUSE — the first time it struck down a law for discriminating on the basis of sex. It shows how the equal protection clause supported the women\'s rights movement (EK 3.10.A.2.ii; NOW, founded 1966). The 19th Amendment protects only the right to vote, and the commerce and establishment clauses were not at issue.'
+            explanation: 'These are the facts of Reed (1971), the first case in which the Court struck down a law for discriminating against women under equal protection. The 19th Amendment covers voting only. Baker is about districts, and Roe was about abortion and has been overruled.'
           }
         ]
       }
@@ -200,26 +193,26 @@ export const govCivilRightsPart3Data = {
     {
       id: 'govcivr3-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Which amendment, by number?**`,
       exercise: {
         questions: [
           {
-            prompt: "Number of the amendment that granted women the right to vote.",
+            prompt: 'In 1916 a woman in one state could vote for president, and a woman in the next state could not. Which amendment ended that difference?',
             answer: '19',
             acceptableAnswers: ['19', '19th', 'nineteenth', 'nineteen'],
-            hint: 'Ratified 1920, 72 years after the Seneca Falls Convention (EK 5.1.A.1.iv).'
+            hint: 'It was ratified in 1920.'
           },
           {
-            prompt: "Number of the amendment that eliminated poll taxes in federal elections.",
+            prompt: 'A sharecropper in 1960 could not afford the fee to vote in a congressional election. Which amendment later banned that fee?',
             answer: '24',
             acceptableAnswers: ['24', '24th', 'twenty-fourth', 'twenty fourth', 'twenty-four'],
-            hint: 'Ratified 1964; poll taxes were a structural barrier to voting (EK 5.1.A.1.v).'
+            hint: 'It was ratified in 1964.'
           },
           {
-            prompt: "Number of the amendment that granted citizenship to all persons born or naturalized in the United States, including the formerly enslaved.",
+            prompt: 'In 2026 the Supreme Court struck down an executive order that would have denied citizenship to some children born in the United States. Which amendment makes nearly everyone born here a citizen?',
             answer: '14',
             acceptableAnswers: ['14', '14th', 'fourteenth', 'fourteen'],
-            hint: 'Ratified 1868; the same amendment contains the Equal Protection Clause (EK 5.1.A.1.i).'
+            hint: 'It was ratified in 1868 and also contains the Equal Protection Clause.'
           }
         ]
       }
@@ -227,19 +220,19 @@ export const govCivilRightsPart3Data = {
     {
       id: 'govcivr3-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: movements and responses**`,
       exercise: {
         questions: [
           {
-            question: "Disability rights activists staged sit-ins in federal buildings in 1977 and lobbied for years before Congress passed the Americans with Disabilities Act (1990). This sequence is best described as an example of:",
+            question: 'Disability rights activists occupied federal buildings in 1977 and lobbied for years before Congress passed the Americans with Disabilities Act in 1990. What is this an example of?',
             options: [
-              "A social movement prompting a government response through legislation enacted by Congress.",
-              "Judicial activism, in which a Supreme Court ruling replaced the movement's demands with a court-made rule.",
-              "A constitutional amendment proposed by Congress and ratified by three-fourths of the states to protect disability rights.",
-              "An executive order issued by the president without any action from Congress.",
+              'A social movement leading to a government response in the form of a law',
+              "Judicial activism, in which judges replace a movement's demands with a rule",
+              'A constitutional amendment proposed by Congress and ratified by the states',
+              'An executive order issued by the President without any action from Congress'
             ],
             correctAnswer: 0,
-            explanation: 'EK 3.11.A.1: the government can respond to social movements through court rulings and/or POLICIES. The ADA was a statute — Congress passed it and President George H. W. Bush signed it — after years of protest and lobbying by disability rights activists, so it is a LEGISLATIVE response. It was not a court ruling, a constitutional amendment or an executive order.'
+            explanation: 'Government can respond to a movement with a court ruling or with a policy. Here Congress passed a law and the President signed it. No court created the rule, the Constitution was not amended, and Congress did act.'
           }
         ]
       }

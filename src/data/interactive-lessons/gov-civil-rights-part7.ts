@@ -7,117 +7,97 @@ export const govCivilRightsPart7Data = {
       content: `
 # ✊ Civil Rights
 
-**Part 7 of 7 — AP Review**
+**Part 7 of 7: AP Review**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| High-yield dates 1865 → 2023 |
-| Required AP Gov SCOTUS cases (Brown v. Board 1954 + Shaw v. Reno 1993) |
-| Sprint terms (separate-but-equal, equal protection, state action, Title VI/VII/IX, ADA, VRA, affirmative action, etc.) |
-| AP FRQ strategy (argument essay + SCOTUS comparison) |
+| The timeline in three stages |
+| Brown and Shaw side by side |
+| Key terms |
+| How to write about civil rights |
 
-> 🔑 Key idea: This review pulls the unit together around a few anchors. Know the sequence of major turning points: the Reconstruction Amendments (1865-1870), Plessy (1896), Brown (1954), the Civil Rights Act (1964) and Voting Rights Act (1965), and recent rulings such as Obergefell (2015) and SFFA (2023). Know the two required cases for this topic, Brown v. Board of Education and Shaw v. Reno, plus Baker v. Carr for redistricting. Then practice the sprint terms and the two FRQ types most likely to use civil rights: the argument essay and the Supreme Court comparison.
+> 🔑 Key idea: Know two required cases very well, *Brown v. Board of Education* and *Shaw v. Reno*. Know two required documents, "Letter from a Birmingham Jail" and the Emancipation Proclamation. Most civil rights questions can be answered with those four and the Equal Protection Clause.
       `
     },
     {
       id: 'govcivr7-content',
       type: 'text' as const,
       content: `
-## High-Yield Civil Rights Dates
+## Stage 1: Promise and Betrayal (1863 to 1953)
+
+| Year | Event | Direction |
+|---|---|---|
+| 1863 | Emancipation Proclamation | Protects |
+| 1865 to 1870 | 13th, 14th and 15th Amendments | Protects |
+| 1883 | *Civil Rights Cases*: the 14th Amendment covers only state action | Restricts |
+| 1896 | *Plessy v. Ferguson*: separate but equal | Restricts |
+| 1920 | 19th Amendment | Protects |
+| 1948 | Armed forces ordered to desegregate | Protects |
+
+## Stage 2: The Movement (1954 to 1968)
 
 | Year | Event |
 |---|---|
-| 1865 | 13TH AMENDMENT abolished slavery |
-| 1866 | Civil Rights Act 1866 (citizenship + contracts; Jones v. Mayer 1968 enforced via 13th Am) |
-| 1868 | 14TH AMENDMENT — Equal Protection Clause foundation |
-| 1870 | 15TH AMENDMENT — voting on basis of race |
-| 1875 | Civil Rights Act 1875 (struck Civil Rights Cases 1883 — state action) |
-| 1877 | Hayes-Tilden Compromise ended Reconstruction |
-| 1883 | CIVIL RIGHTS CASES — STATE ACTION REQUIREMENT |
-| 1896 | PLESSY v. FERGUSON — separate but equal |
-| 1909 | NAACP founded |
-| 1920 | 19TH AMENDMENT — women's suffrage |
-| 1924 | INDIAN CITIZENSHIP ACT |
-| 1944 | KOREMATSU v. US (Japanese American internment upheld; later widely condemned); Smith v. Allwright (white primary) |
-| 1948 | TRUMAN EO 9981 desegregated military; Shelley v. Kraemer |
-| 1950 | Sweatt v. Painter + McLaurin v. Oklahoma |
-| 1954 | BROWN v. BOARD I — overruled Plessy in education |
-| 1955 | Brown II "all deliberate speed"; Emmett Till lynched; Rosa Parks + MONTGOMERY BUS BOYCOTT |
-| 1956 | Browder v. Gayle ended Montgomery bus segregation; Southern Manifesto |
-| 1957 | SCLC founded; Eisenhower 101st Airborne to LITTLE ROCK; Civil Rights Act 1957 |
-| 1960 | GREENSBORO LUNCH COUNTER SIT-INS Feb 1; SNCC founded |
-| 1961 | FREEDOM RIDES (CORE + SNCC) |
-| 1962 | Baker v. Carr (justiciability); James Meredith Ole Miss |
-| 1963 | BIRMINGHAM CAMPAIGN (Bull Connor); LETTER FROM BIRMINGHAM JAIL (King); Medgar Evers assassinated; MARCH ON WASHINGTON Aug 28 ("I Have a Dream"); 16th Street Baptist Church bombing; Kennedy assassinated |
-| 1964 | CIVIL RIGHTS ACT (Title II + VI + VII); 24TH AMENDMENT (poll tax federal); Reynolds v. Sims (one person one vote); Heart of Atlanta + Katzenbach v. McClung; Mississippi Freedom Summer |
-| 1965 | SELMA "Bloody Sunday"; VOTING RIGHTS ACT; Immigration Act; Malcolm X assassinated; Watts Riots |
-| 1966 | Black Panther Party; Stokely Carmichael "Black Power"; NOW founded; Harper v. Virginia Board (poll tax state) |
-| 1967 | LOVING v. VIRGINIA — interracial marriage; THURGOOD MARSHALL confirmed (1st Black Justice) |
+| **1954** | ***Brown v. Board of Education*** strikes down segregated public schools |
+| 1955 to 1956 | Montgomery bus boycott |
+| 1962 | ***Baker v. Carr*** opens federal courts to districting cases |
+| **1963** | **"Letter from a Birmingham Jail"** and the March on Washington |
+| 1964 | Civil Rights Act and 24th Amendment |
+| 1965 | Voting Rights Act |
+| 1968 | Fair Housing Act |
       `
     },
     {
       id: 'govcivr7-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each civil rights case or law to its year.**`,
+      content: `**Which year?**`,
       exercise: {
         dropdowns: [
           {
-            label: "BROWN v. BOARD OF EDUCATION — race-based school segregation violates the Equal Protection Clause: ___",
+            label: 'A unanimous Court says that separate schools for Black and white children can never be equal: ___',
             options: ['1954', '1964', '1965', '1972', '1993', '2015', '2023']
           }
         ],
         correctAnswers: ['1954'],
-        hint1: 'Brown 1954 — Warren unanimous; overruled Plessy in public education.'
+        hint1: 'It came ten years before the Civil Rights Act.'
       }
     },
     {
       id: 'govcivr7-content-2',
       type: 'text' as const,
       content: `
+## Stage 3: Wider Claims, New Limits (1971 to Now)
+
 | Year | Event |
 |---|---|
-| 1968 | MLK ASSASSINATED Apr 4; FAIR HOUSING ACT Apr 11; RFK assassinated June 6; AIM founded; Jones v. Mayer (CRA 1866 reaches private under 13th Am) |
-| 1971 | REED v. REED — first sex discrimination strike; Swann v. Charlotte-Mecklenburg (busing); 26th Amendment (18-year-old vote) |
-| 1972 | TITLE IX; ERA passed Congress (never ratified) |
-| 1973 | Roe v. Wade; Frontiero v. Richardson; Rehabilitation Act §504; Lambda Legal founded |
-| 1974 | Milliken v. Bradley limited cross-district busing |
-| 1975 | IDEA — special education |
-| 1978 | REGENTS v. BAKKE — race as one factor |
-| 1990 | AMERICANS WITH DISABILITIES ACT (GHW Bush) |
-| 1991 | CRA 1991 — jury trials + damages; Anita Hill testimony |
-| 1993 | RFRA — Religious Freedom Restoration Act; Don't Ask Don't Tell (Clinton compromise) |
-| 1993 | SHAW v. RENO (required case) — race-based district subject to equal protection challenge |
-| 1996 | US v. VIRGINIA (VMI) — struck all-male admissions as sex discrimination; DOMA enacted |
-| 1999 | Olmstead v. LC — community-based services for disabled |
-| 2003 | LAWRENCE v. TEXAS — overruled Bowers; GRUTTER v. BOLLINGER — upheld Michigan Law holistic; Goodridge first state SS marriage |
-| 2007 | Parents Involved v. Seattle — struck K-12 race-conscious assignment |
-| 2008 | ADA Amendments Act — broadened "disability" |
-| 2009 | LILLY LEDBETTER FAIR PAY ACT (1st Obama bill); Matthew Shepard Hate Crimes Act |
-| 2010 | DON'T ASK DON'T TELL REPEAL |
-| 2012 | DACA (Obama EO) — deferred deportation childhood arrivals |
-| 2013 | US v. WINDSOR — struck DOMA §3; BLM founded |
-| 2014 | Burwell v. Hobby Lobby — RFRA contraceptive exemption |
-| 2015 | OBERGEFELL v. HODGES — same-sex marriage |
-| 2016 | Fisher v. UT II — upheld UT Austin admissions |
-| 2020 | George Floyd killed by a Minneapolis police officer (convicted of murder in 2021); protests among the largest in U.S. history; BOSTOCK v. CLAYTON COUNTY: Title VII protects gay and transgender employees; DHS v. Regents blocked the DACA rescission on procedural grounds |
-| 2021 | George Floyd Justice in Policing Act passed House (failed Senate) |
-| 2022 | DOBBS v. JACKSON — overruled Roe; RESPECT FOR MARRIAGE ACT — repealed DOMA |
-| 2023 | SFFA v. HARVARD/UNC — STRUCK race-conscious admissions |
+| 1971 | *Reed v. Reed*: equal protection covers sex discrimination |
+| 1972 | Title IX |
+| 1978 | *Bakke*: no racial quotas in admissions |
+| 1990 | Americans with Disabilities Act |
+| **1993** | ***Shaw v. Reno***: districts explained only by race can be challenged |
+| 2013 | *Shelby County v. Holder* ends preclearance in practice |
+| 2015 | *Obergefell v. Hodges*: same-sex marriage |
+| 2022 | *Dobbs* overrules *Roe* and returns abortion policy to the states |
+| 2023 | *Students for Fair Admissions v. Harvard* ends race-conscious admissions |
+| 2025 | Executive Order 11246, on affirmative action by federal contractors, is revoked |
+| 2026 | *Louisiana v. Callais* narrows Section 2 of the Voting Rights Act |
+
+**What to take from it.** After the 1960s, two arguments run side by side. One says equal protection should reach more groups. The other says government should stop using race at all, even to help. You can see both in the cases above.
       `
     },
     {
       id: 'govcivr7-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Put it in order**`,
       exercise: {
         questions: [
           {
-            prompt: "Year *DOBBS v. JACKSON* overruled Roe v. Wade.",
+            prompt: 'Roe v. Wade lasted 49 years after it was decided in 1973. In what year did Dobbs overrule it?',
             answer: '2022',
             acceptableAnswers: ['2022'],
-            hint: 'Alito 6-3; Thomas concurrence suggested reconsidering Lawrence + Obergefell + Griswold; Respect for Marriage Act passed Dec 2022 in response.'
+            hint: 'Add 49 to 1973.'
           }
         ]
       }
@@ -126,42 +106,40 @@ export const govCivilRightsPart7Data = {
       id: 'govcivr7-content-3',
       type: 'text' as const,
       content: `
-## Required AP Gov SCOTUS Cases
+## The Two Required Cases Side by Side
 
-**BROWN v. BOARD OF EDUCATION (1954)** — required AP Gov case
-- Warren UNANIMOUS — overruled PLESSY v. FERGUSON 1896 in education context
-- Held: "separate educational facilities are inherently UNEQUAL" — segregation in PUBLIC EDUCATION violates 14th Am EQUAL PROTECTION CLAUSE
-- Relied on social science evidence (KENNETH CLARK doll studies showing psychological harm to Black children)
-- BROWN II 1955 — implementation order — desegregate "WITH ALL DELIBERATE SPEED" (vague timeline allowed massive resistance)
-- LITIGATION TRIUMPH for NAACP LDF (Thurgood Marshall — argued Brown; later 1st Black Justice 1967)
-- COMPARISON to PLESSY 1896 — Plessy upheld separate-but-equal in transportation; Brown 1954 OVERRULED in education
-- COMPARISON to LOVING v. VIRGINIA 1967 — applied Brown's anti-segregation principle to interracial marriage
-- COMPARISON to BAKKE 1978 + GRUTTER 2003 + SFFA 2023 — Brown's color-blind principle invoked by both supporters + opponents of race-conscious admissions
-- IMPACT — moral + legal foundation for entire Civil Rights Movement; required federal enforcement (Eisenhower 101st Airborne Little Rock 1957; Cooper v. Aaron 1958); MASSIVE RESISTANCE delayed implementation; Green v. County School Board 1968 + Swann v. Charlotte-Mecklenburg 1971 + Milliken v. Bradley 1974 implementation cases
+| | *Brown v. Board of Education* (1954) | *Shaw v. Reno* (1993) |
+|---|---|---|
+| **Facts** | Black children had to attend separate schools | A state drew a long, narrow majority-Black district |
+| **Clause** | Equal Protection | Equal Protection |
+| **Holding** | Segregated public schools are unconstitutional | A district explained only by race can be challenged |
+| **Vote** | 9 to 0 | 5 to 4 |
+| **Reasoning** | Separation by race is harmful in itself | Sorting voters by race is suspicious, even if the goal is to help |
+| **Effect** | Reversed *Plessy* for public schools, though enforcement took years | Limited the use of race in redistricting |
 
-**SHAW v. RENO (1993)** — required AP Gov case
-- North Carolina's second majority-Black congressional district (the 12th) snaked about 160 miles along Interstate 85
-- Held: a district so irregular that it can be explained only by race is subject to a 14th Am EQUAL PROTECTION challenge (O'Connor, 5-4)
-- Shows the Court UPHOLDING THE RIGHTS OF THE MAJORITY by limiting majority-minority districting (EK 3.12.A.1.iv)
-- Builds on BAKER v. CARR 1962 (required case — redistricting is justiciable); connects to gerrymandering and redistricting in Congress (EK 2.3.A.2)
+**Pair them with documents**
+
+- *Brown* fits "Letter from a Birmingham Jail." King wrote nine years later, when many of the promises of *Brown* had not been kept.
+- *Brown* also fits *Federalist No. 78*, since independent judges ruled against powerful majorities in many states.
+- *Shaw* fits questions about representation, along with *Baker v. Carr*.
       `
     },
     {
       id: 'govcivr7-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: what Brown changed**`,
       exercise: {
         questions: [
           {
-            question: "How is BROWN v. BOARD OF EDUCATION (1954) the FOUNDATIONAL required AP Government SCOTUS case for civil rights, and how does it connect to other landmark civil rights doctrine including Plessy 1896, Loving 1967, and SFFA 2023?",
+            question: "A state opens two new public schools, one for each of two ethnic groups, with the same budget, buildings and teachers' pay. The state says that this is equal. How does Brown v. Board of Education apply?",
             options: [
-              "Brown is the required case that overruled Plessy in public education, establishing the anti-segregation principle applied in Loving and contested in SFFA.",
-              "Brown is the required case that upheld Plessy for public education, grounding the separate but equal rule that Loving and SFFA later rejected for marriage and colleges.",
-              "Brown is the required case that struck interracial marriage bans, grounding the color-blind rule that Plessy and SFFA later applied to university and college admissions.",
-              "Brown is the required case that limited Congress's commerce power, grounding the state action rule that Loving narrowed and SFFA expanded to private universities.",
+              'The plan fails, because Brown said that separation by race is unequal in itself',
+              'The plan passes, because Brown required only that the schools get equal funding',
+              'The plan passes, because Brown applied to railroad cars and not to public schools',
+              'The plan fails, because Brown said that only Congress may open public schools'
             ],
             correctAnswer: 0,
-            explanation: 'Brown v. Board of Education (1954), a required case, unanimously held that segregated public schools violate the Equal Protection Clause, overruling Plessy v. Ferguson\'s "separate but equal" doctrine in education. Its anti-segregation principle was extended in Loving v. Virginia (1967) to strike bans on interracial marriage. In SFFA (2023) both sides invoked Brown: the majority read it as forbidding racial classifications, while the dissents read it as a commitment to ending racial hierarchy. Brown did not uphold Plessy, did not decide a marriage case, and did not involve the commerce power or private universities.'
+            explanation: 'Brown rejected "separate but equal" in public education. Equal buildings and budgets do not save the plan, because separation itself causes the harm. Railroad cars were the issue in Plessy, and states and local governments run public schools.'
           }
         ]
       }
@@ -169,20 +147,20 @@ export const govCivilRightsPart7Data = {
     {
       id: 'govcivr7-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Name the case or year**`,
       exercise: {
         questions: [
           {
-            prompt: "Required AP Gov SCOTUS case for civil rights (1954 desegregation case).",
+            prompt: 'Thurgood Marshall argued this case before the Supreme Court and later joined the Court himself. It ended "separate but equal" in public schools. Name the required case.',
             answer: 'Brown v. Board of Education',
             acceptableAnswers: ['Brown v. Board of Education', 'Brown v. Board', 'Brown v Board of Education', 'Brown v Board', 'brown v. board of education', 'brown v. board', 'Brown'],
-            hint: 'Warren unanimous; overruled Plessy 1896 in education; "separate educational facilities are inherently unequal"; 14th Am Equal Protection.'
+            hint: 'The other party was the Board of Education of Topeka, Kansas.'
           },
           {
-            prompt: "Year *SHAW v. RENO* held that a district drawn so irregularly that only race can explain it is subject to an equal protection challenge.",
+            prompt: 'After the 1990 census North Carolina drew a district that followed a highway. Three years later the Court ruled on it. In what year was Shaw v. Reno decided?',
             answer: '1993',
             acceptableAnswers: ['1993'],
-            hint: 'Required case; North Carolina\'s 12th District, drawn after the 1990 census.'
+            hint: 'Add three to 1990.'
           }
         ]
       }
@@ -190,101 +168,89 @@ export const govCivilRightsPart7Data = {
     {
       id: 'govcivr7-dropdown-2',
       type: 'dropdown-select' as const,
-      content: `**Match each civil rights case or law to its year.**`,
+      content: `**Which year?**`,
       exercise: {
         dropdowns: [
           {
-            label: "SHAW v. RENO — a district drawn only on the basis of race can be challenged under equal protection: ___",
+            label: 'The Court says that voters may challenge a district whose strange shape can be explained only by race: ___',
             options: ['1954', '1964', '1965', '1972', '1993', '2015', '2023']
           }
         ],
         correctAnswers: ['1993'],
-        hint1: 'Shaw v. Reno 1993 — North Carolina\'s 12th District after the 1990 census.'
+        hint1: 'It was two years before United States v. Lopez (1995).'
       }
     },
     {
       id: 'govcivr7-content-4',
       type: 'text' as const,
       content: `
-## Sprint Terms
+## Key Terms
 
-| Term | Definition |
+Cover the right column and test yourself.
+
+| Term | Meaning |
 |---|---|
-| **SEPARATE BUT EQUAL** | Plessy 1896 doctrine permitting racial segregation if facilities equal; OVERRULED Brown 1954 in education |
-| **EQUAL PROTECTION** | 14th Am 1868 prohibition on state denial of equal protection of laws; foundation of civil rights doctrine |
-| **STATE ACTION** | 14th Am only restricts state government action, not private (Civil Rights Cases 1883); reach private via Commerce Clause statutes or 13th Am |
-| **DE JURE vs DE FACTO** | DE JURE = segregation BY LAW (Plessy era); DE FACTO = segregation IN FACT (residential patterns); Court distinguishes for remedial purposes (Milliken v. Bradley 1974 limited cross-district busing absent de jure cause) |
-| **AFFIRMATIVE ACTION** | Term coined Kennedy EO 10925 1961; LBJ EO 11246 1965; race-conscious admissions struck SFFA 2023 |
-| **TITLE VI** | CRA 1964 prohibits discrimination in federally funded programs |
-| **TITLE VII** | CRA 1964 prohibits employment discrimination on race, color, religion, sex, national origin; created EEOC; extended to LGBTQ+ Bostock 2020 |
-| **TITLE IX** | 1972 prohibits sex discrimination in federally funded education |
-| **ADA** | Americans with Disabilities Act 1990 — Title I employment + II state/local + III public accommodations + IV telecom; reasonable accommodations |
-| **VRA PRECLEARANCE** | VRA §5 (1965) required jurisdictions with history of voting discrimination to get DOJ/court approval before changing voting practices |
-| **VRA §2** | Nationwide ban on racially discriminatory voting practices |
-| **MAJORITY-MINORITY DISTRICT** | District in which a racial or ethnic minority group makes up a majority of voters; limited by Shaw v. Reno 1993 when race is the only explanation for the lines |
-| **UNDUE BURDEN** | Casey 1992 (abortion regulations) — replaced Roe's trimester framework; rejected Dobbs 2022 |
-| **REASONABLE ACCOMMODATION** | ADA + Title VII religion requirement that employers + public accommodations make modifications for disabilities + religious practices unless undue hardship |
+| **Equal Protection Clause** | No state may deny any person the equal protection of the laws |
+| **State action** | The 14th Amendment limits government, not private people |
+| **Separate but equal** | The doctrine of *Plessy*, rejected in *Brown* |
+| ***De jure* segregation** | Required by law |
+| ***De facto* segregation** | Exists in practice, without a law |
+| **Affirmative action** | Policies meant to correct unequal opportunity in schools and jobs |
+| **Civil disobedience** | Breaking an unjust law openly and peacefully and accepting the penalty |
+| **Title II, Title VII** | Parts of the Civil Rights Act of 1964: public accommodations; employment |
+| **Title IX** | A 1972 law banning sex discrimination in education that receives federal money |
+| **Preclearance** | Federal approval before changing voting rules. Not in use since *Shelby County* (2013) |
+| **Majority-minority district** | A district where a minority group makes up most of the voters |
       `
     },
     {
       id: 'govcivr7-dropdown-3',
       type: 'dropdown-select' as const,
-      content: `**Match each civil rights case or law to its year.**`,
+      content: `**Which year?**`,
       exercise: {
         dropdowns: [
           {
-            label: "CIVIL RIGHTS ACT — bans discrimination in public accommodations (Title II), federally funded programs (Title VI) and employment (Title VII): ___",
+            label: 'Congress uses its commerce power to ban discrimination in hotels, restaurants and jobs: ___',
             options: ['1954', '1964', '1965', '1972', '1993', '2015', '2023']
           }
         ],
         correctAnswers: ['1964'],
-        hint1: 'Civil Rights Act 1964 — signed by LBJ after a long Senate filibuster; the Voting Rights Act followed in 1965.'
+        hint1: 'It was one year before the Voting Rights Act.'
       }
     },
     {
       id: 'govcivr7-content-5',
       type: 'text' as const,
       content: `
-## AP FRQ Strategy
+## Writing About Civil Rights
 
-**ARGUMENT ESSAY (FRQ 4) — typical civil rights prompt:**
-- "Develop an argument that explains whether or not the federal government should expand or restrict efforts to protect civil rights of LGBTQ+ Americans."
-- Use evidence from at least 1 required foundational document (e.g., LETTER FROM BIRMINGHAM JAIL, the Constitution including the 14th Am, Federalist 78) + a course concept such as BROWN v. BOARD 1954 (a required case, not a foundational document).
+**Supreme Court comparison.** If the new case is about schools or separation by race, think of *Brown*. If it is about race in drawing districts, think of *Shaw*. If it is about unequal district populations, think of *Baker*. Name the clause first, then compare one fact from each case.
 
-**SCOTUS COMPARISON (FRQ 3):**
-- Given non-required case + asked to compare to required case (BROWN v. BOARD 1954)
-- Steps: (1) Identify holding of required case; (2) Apply same reasoning to new case; (3) Explain similarity/difference in constitutional question, reasoning, or doctrine
+**Argument essay.** Choose a document that makes an *argument*. "Letter from a Birmingham Jail" argues for direct action. *Federalist No. 78* argues for independent courts. The 14th Amendment sets a rule you can apply.
 
-**FRQ 1 (CONCEPT APPLICATION):** apply civil rights concept to scenario
+**A sample paragraph.** "The federal government should enforce voting rights even when states object. The 15th Amendment gives Congress the power to enforce it by law. When enforcement was weak, from the 1890s to 1965, poll taxes and literacy tests kept most Black Southerners from voting. This shows that a right without enforcement is not a real right."
 
-**FRQ 2 (QUANTITATIVE ANALYSIS):** interpret data on civil rights (e.g., voter turnout by race, congressional representation, etc.)
+Count the jobs that paragraph does: claim, document, specific evidence, reasoning. All it still needs is an opposing view and a rebuttal.
 
-**STUDY TIPS:**
-- MEMORIZE: state action doctrine + how civil rights statutes reach private discrimination
-- MEMORIZE: required AP Gov cases (Brown v. Board 1954, Shaw v. Reno 1993; Baker v. Carr 1962 for redistricting)
-- MEMORIZE: Letter from Birmingham Jail key arguments + foundational document status
-- MEMORIZE: high-yield SCOTUS cases by category (race: Brown, Loving, SFFA; sex: Reed, VMI; LGBTQ+: Obergefell, Bostock; voting: Baker v. Carr, Shaw v. Reno; affirmative action: Bakke, Grutter, SFFA)
-- PRACTICE: 5-step civil rights case analysis framework
-
-> 🔑 Key takeaway: Strong civil rights answers rest on three tools. The first is doctrine: the Equal Protection Clause limits state action, while statutes such as the Civil Rights Act of 1964 reach private discrimination. The second is evidence: the required cases Brown v. Board and Shaw v. Reno, and required documents such as the 14th Amendment, King's Letter from Birmingham Jail and (new for the May 2027 exam) the Emancipation Proclamation. Remember that Brown is a required case and the 1964 and 1965 acts are statutes, not foundational documents. The third is method: the five-step analysis and a clear claim, evidence, reasoning and rebuttal in the argument essay.
+> 🔑 Key takeaway: Be precise. Name the clause, name the case, and say who acted.
       `
     },
     {
       id: 'govcivr7-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: which essay plan works?**`,
       exercise: {
         questions: [
           {
-            question: "AP FRQ 4 (Argument Essay) prompt: 'Develop an argument that explains whether the federal judiciary should INTERPRET the 14th Am Equal Protection Clause to permit race-conscious affirmative action in higher education admissions.' Which response BEST demonstrates AP-quality argumentation using foundational documents + course concepts?",
+            question: 'Prompt: "Develop an argument that explains whether the Equal Protection Clause should allow universities to consider race in admissions." Which plan would earn the most points?',
             options: [
-              "A defensible thesis, evidence from a foundational document such as the 14th Amendment, a course concept like stare decisis, reasoning, and a rebuttal of the opposing view.",
-              "A thesis restating the prompt, a summary of the 14th Amendment's history, a list of course concepts and cases without analysis, and a closing personal opinion about fairness in admissions.",
-              "A one-sided thesis, evidence only from news coverage of SFFA instead of any foundational document, and a conclusion that ignores the opposing view.",
-              "A balanced thesis that takes no side, two quotations from Brown with no explanation, a list of court cases, and a plea for Congress to decide.",
+              'Take a side, use the 14th Amendment and a specific case, explain the link, and answer the strongest objection',
+              'Take both sides, quote the 14th Amendment twice, list several cases, and end by asking Congress to decide it',
+              'Take a side, summarize the history of the 14th Amendment, and say that the other side is clearly mistaken',
+              'Take a side, describe news coverage of the 2023 decision, and explain how you feel about college admissions'
             ],
             correctAnswer: 0,
-            explanation: 'The argument essay rewards a defensible thesis (either side is acceptable), evidence from at least one required foundational document, a second piece of evidence such as a course concept, reasoning that explains how the evidence supports the claim, and a response to an opposing view. For example, a student could cite the 14th Amendment and argue it forbids racial classifications (the SFFA reading) or that it was adopted to remedy racial subordination (the Grutter reading), then use stare decisis as a second concept. Restating the prompt, citing only news coverage, listing cases without analysis, or refusing to take a side all fall short of the rubric.'
+            explanation: 'This plan covers the claim, two pieces of evidence, reasoning and a rebuttal. Either side can earn full points. Refusing to choose a side loses the thesis point. Summary without reasoning, or dismissing the other side without an argument, loses more. News coverage and feelings are not course evidence.'
           }
         ]
       }

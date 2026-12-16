@@ -7,99 +7,104 @@ export const govBureaucracyPart6Data = {
       content: `
 # 🏛️ The Federal Bureaucracy
 
-**Part 6 of 7 — Problem-Solving Workshop**
+**Part 6 of 7: Problem-Solving Workshop**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| 5-step framework for analyzing agency actions |
-| Worked example — EPA Superfund management under Reagan (1981-1983) |
-| Required AP Gov foundational documents linkage |
-| AP argument essay structure |
+| Five questions about any agency action |
+| Worked example: the EPA and Superfund |
+| Documents you can use |
+| A model argument essay |
 
-> 🔑 Key idea: You can analyze any agency action with five questions. What discretion did Congress delegate by statute? Did the agency follow required procedures, such as notice-and-comment rulemaking? How did Congress, the president and the courts check it? Which stakeholders and access points shaped it? What was the practical impact? This part applies the framework to the CED's illustrative example: EPA management of the Superfund program during the Reagan administration.
+> 🔑 Key idea: Questions about the bureaucracy almost always come down to this: an agency did something, so where did it get the power, and who can stop it?
       `
     },
     {
       id: 'govburea6-content',
       type: 'text' as const,
       content: `
-## 5-Step Framework for Analyzing Agency Actions
+## Five Questions
 
-| Step | Question | Why it matters |
-|---|---|---|
-| **1. STATUTORY AUTHORITY** | What power did Congress DELEGATE to this agency, and how much DISCRETION did the statute leave? | Agencies are CREATIONS OF CONGRESS; they interpret and implement policy through delegated discretionary authority (EK 2.13.A.1) |
-| **2. PROCEDURAL COMPLIANCE** | Did the agency publish the proposed rule, take public comments, and explain its final decision? | Notice-and-comment rulemaking gives the public and interest groups an access point before a rule binds anyone |
-| **3. CHECKS FROM THE BRANCHES** | How are Congress (hearings, investigations, power of the purse), the president (appointments, executive orders), and the courts (lawsuits) responding? | Each branch uses formal and informal powers to keep the bureaucracy accountable (EK 2.14.A.1, 2.14.B.1, 2.15.A.1) |
-| **4. STAKEHOLDERS + ACCESS POINTS** | Which interest groups, committees, and media are involved? Is this an iron triangle or an issue network? | Separation of powers creates multiple access points for stakeholders to influence policy (EK 2.15.B.1) |
-| **5. PRACTICAL IMPACT** | What changes for regulated parties + the public? Federalism + interest groups + economy + politics? | AP rubric values DEMONSTRATED REASONING about consequences |
+| Step | Ask |
+|---|---|
+| 1. **Statutory authority** | What did Congress tell the agency to do, and how much discretion did it leave? |
+| 2. **Procedure** | Did the agency follow the required steps, such as publishing a proposal and taking comments? |
+| 3. **Checks from the branches** | What are Congress, the President and the courts doing about it? |
+| 4. **Access points** | Which groups are trying to influence the decision, and where? |
+| 5. **Practical effect** | Who is better or worse off? |
+
+**A quick example.** A commission proposes a rule that limits bank fees.
+
+1. A law tells it to prevent "unfair" practices, so it has discretion to decide what is unfair.
+2. It publishes the proposal and takes comments for 60 days.
+3. Some members of Congress threaten its budget, and a bank group sues.
+4. Banks comment and lobby. Consumer groups do the same on the other side.
+5. Customers pay less, and banks earn less.
       `
     },
     {
       id: 'govburea6-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each step of the 5-step framework to its substantive question.**`,
+      content: `**Which question is being answered?**`,
       exercise: {
         dropdowns: [
           {
-            label: "What power did Congress delegate to the agency, and how much discretion did the statute leave? ___",
-            options: ['Statutory Authority', 'Procedural Compliance', 'Checks from the Branches', 'Practical Impact']
+            label: '"The Clean Water Act gives the agency room to decide which waters need protection": ___',
+            options: ['Statutory authority', 'Procedure', 'Checks from the branches', 'Practical effect']
           },
           {
-            label: "Did the agency publish the proposed rule, take public comments, and explain its final decision? ___",
-            options: ['Statutory Authority', 'Procedural Compliance', 'Checks from the Branches', 'Practical Impact']
+            label: '"The agency issued the rule without publishing a proposal or reading any comments": ___',
+            options: ['Statutory authority', 'Procedure', 'Checks from the branches', 'Practical effect']
           },
           {
-            label: "What changes for regulated parties + the public? Federalism + politics + economy implications: ___",
-            options: ['Statutory Authority', 'Procedural Compliance', 'Checks from the Branches', 'Practical Impact']
+            label: '"Farmers will pay more, and towns downstream will have cleaner water": ___',
+            options: ['Statutory authority', 'Procedure', 'Checks from the branches', 'Practical effect']
           }
         ],
-        correctAnswers: ['Statutory Authority', 'Procedural Compliance', 'Practical Impact'],
-        hint1: 'Statutory Authority = Step 1 — agencies use discretion that Congress delegates by statute.',
-        hint2: 'Procedural Compliance = Step 2 — notice-and-comment rulemaking + reasoned explanation.',
-        hint3: 'Practical Impact = Step 5 — AP rubric values demonstrated reasoning about real-world consequences.'
+        correctAnswers: ['Statutory authority', 'Procedure', 'Practical effect'],
+        hint1: 'Look for the law and the discretion it leaves.',
+        hint2: 'Look for the steps an agency has to follow.',
+        hint3: 'Look for who gains and who loses.',
+        explanation: 'Authority asks what Congress allowed, procedure asks whether the steps were followed, and practical effect asks who gains or loses. Checks from the branches would describe a hearing, an executive order or a lawsuit.'
       }
     },
     {
       id: 'govburea6-content-2',
       type: 'text' as const,
       content: `
-## Worked Example — EPA Superfund Management Under Reagan (1981-1983)
+## Worked Example: The EPA and Superfund (1981 to 1983)
 
-The CED lists "EPA Superfund management under the Reagan administration" as an illustrative example for holding the bureaucracy accountable (Topic 2.14).
+**What happened.** In 1980 Congress created **Superfund**, a program to clean up toxic waste sites and make polluters pay. President Reagan, who had promised to reduce regulation, chose Anne Gorsuch to lead the EPA. The agency's budget and enforcement staff were cut. Critics said it was going easy on polluters and using cleanup money for political purposes.
 
-**FACTS**: The Superfund law (1980) gave the EPA a trust fund (~\\$1.6B) and the authority to identify hazardous-waste sites, set cleanup priorities, and make polluters pay. President Reagan, who campaigned on cutting regulation, appointed Anne Gorsuch (later Burford) as EPA administrator; the agency's budget and enforcement staff were cut sharply. Critics charged that Superfund cleanup money and settlements with polluters were being handled to reward political allies and go easy on industry.
+**Working the questions**
 
-**APPLICATION**:
+1. **Authority.** The law let the EPA choose which sites to clean first and when to sue polluters. That is broad discretion.
+2. **Procedure.** The complaint was not about a rule. It was about how officials used their discretion in enforcement.
+3. **Checks.** House committees investigated and demanded records. When the administration refused to hand over some of them, the House voted in December 1982 to hold Gorsuch in contempt. The President fired the Superfund director, who was later convicted of lying to Congress. Gorsuch resigned in March 1983.
+4. **Access points.** Towns near waste sites, environmental groups, chemical companies and reporters all pressed Congress and the White House.
+5. **Effect.** Reagan brought back the EPA's first administrator to restore trust. In 1986 Congress renewed Superfund with much more money.
 
-| Step | Application to the Superfund controversy |
-|---|---|
-| **1. STATUTORY AUTHORITY** | The Superfund law delegated broad DISCRETION to the EPA — which sites to clean first, when to sue polluters, and what settlements to accept |
-| **2. PROCEDURAL COMPLIANCE** | The controversy was less about rule-writing than about ENFORCEMENT DISCRETION — critics argued lenient, politically timed settlements undercut what Congress intended |
-| **3. CHECKS FROM THE BRANCHES** | CONGRESS: House committees held hearings, investigated, and subpoenaed Superfund records; when the administration withheld documents, the House voted in December 1982 to hold Gorsuch in contempt of Congress (EK 2.14.A.1.ii). PRESIDENT: Reagan's deregulatory ideology shaped the agency's priorities (EK 2.14.B.1); he fired Superfund chief Rita Lavelle in early 1983. COURTS: Lavelle was later convicted of lying to Congress |
-| **4. STAKEHOLDERS + ACCESS POINTS** | Environmental groups, the chemical industry, communities near waste sites, and investigative journalists all pressed committees and the White House — multiple access points in action (EK 2.15.B.1) |
-| **5. PRACTICAL IMPACT** | Gorsuch resigned in March 1983; Reagan brought back William Ruckelshaus (the EPA's first administrator) to restore credibility; in 1986 Congress reauthorized and expanded Superfund (~\\$8.5B) — congressional oversight changed how the law was carried out (EK 2.14.A.1) |
-
-**AP takeaway:** one episode shows ALL THREE branches holding an agency accountable, and shows that presidential ideology and congressional intent can pull an agency in different directions (EK 2.14.A.2, 2.15.A.1).
+**What it shows.** A president's ideology can change how an agency carries out a law, and Congress can use **oversight** to push the agency back toward what the law intended.
       `
     },
     {
       id: 'govburea6-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: the Superfund case**`,
       exercise: {
         questions: [
           {
-            question: "Applying the 5-step framework to the 1982-83 EPA Superfund controversy, which action best fits Step 3, checks from the branches?",
+            question: 'In the Superfund case, which action is an example of congressional oversight?',
             options: [
-              "House committees held hearings and subpoenaed EPA records, then voted to hold the administrator in contempt of Congress",
-              "The Supreme Court struck down the Superfund law as an unconstitutional grant of power to the agency",
-              "Congress repealed the Superfund law so that states alone would clean up hazardous waste sites",
-              "The Senate impeached and removed the President for his management of the environmental agency"
+              'House committees held hearings and demanded records about how cleanup money was used',
+              'The President appointed an administrator who wanted to reduce environmental regulation',
+              'The EPA decided which toxic waste sites should be cleaned up before the others',
+              'A chemical company asked EPA officials for a smaller penalty than the one they proposed'
             ],
             correctAnswer: 0,
-            explanation: 'Step 3 asks how the branches check the agency. In 1982-83 House committees used OVERSIGHT — investigation, committee hearings, subpoenas, and a contempt citation (EK 2.14.A.1.ii) — and the EPA administrator resigned in March 1983. The Superfund law was never struck down or repealed; Congress EXPANDED it in 1986. No president was impeached over the episode.'
+            explanation: 'Oversight means Congress reviewing how the executive branch carries out a law. Appointing an administrator is a presidential power, choosing sites is agency discretion, and a company asking for a smaller penalty is an interested party using an access point.'
           }
         ]
       }
@@ -107,14 +112,14 @@ The CED lists "EPA Superfund management under the Reagan administration" as an i
     {
       id: 'govburea6-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Name the agency**`,
       exercise: {
         questions: [
           {
-            prompt: "Abbreviation of the independent agency that runs the Superfund hazardous-waste cleanup program.",
+            prompt: 'A town finds barrels of chemicals leaking near its wells and asks for a federal Superfund cleanup. Which agency, known by three letters, decides how urgent the site is?',
             answer: 'EPA',
             acceptableAnswers: ['EPA', 'Environmental Protection Agency', 'the EPA'],
-            hint: 'Created 1970; one of the rulemaking agencies the CED names.'
+            hint: 'Anne Gorsuch led it in 1981.'
           }
         ]
       }
@@ -123,34 +128,36 @@ The CED lists "EPA Superfund management under the Reagan administration" as an i
       id: 'govburea6-content-3',
       type: 'text' as const,
       content: `
-## Required AP Gov Foundational Documents Linkage
+## Documents You Can Use
 
-| Document | Linkage to bureaucracy |
+| Document | How it connects to agencies |
 |---|---|
-| **U.S. Constitution Art II § 2 cl. 1** | 'Principal Officer in each of the executive Departments' — constitutional foundation for departments + presidential supervision |
-| **U.S. Constitution Art II § 2 cl. 2** | Appointments Clause — president nominates + Senate confirms 'Officers of the United States'; Congress may vest inferior officer appointment in president, courts, or department heads |
-| **U.S. Constitution Art I § 8 cl. 18** | Necessary and Proper Clause — Congress\'s power to create agencies via statute |
-| **U.S. Constitution Art I § 9 cl. 7** | Appropriations Clause — 'No Money shall be drawn from the Treasury, but in Consequence of Appropriations made by Law' — congressional power of the purse over bureaucracy |
-| **Federalist 51 (Madison)** | 'Ambition must be made to counteract ambition' — separation of powers + checks-and-balances framework that includes bureaucratic oversight |
-| **Federalist 78 (Hamilton)** | An independent judiciary — courts can hear suits claiming an agency exceeded the law, without fear of political retaliation |
+| **Constitution, Article I** | Congress makes the laws that create agencies, and no money may be spent unless Congress approves it |
+| **Constitution, Article II** | The President must "take Care that the Laws be faithfully executed" and appoints officers with Senate approval |
+| ***Federalist No. 51*** | Each branch should be able to check the others, which is why all three supervise agencies |
+| ***Federalist No. 70*** | A single, energetic executive is easier to hold responsible. This supports strong presidential control of agencies |
+| ***Federalist No. 78*** | Independent judges can rule against the government, which includes agencies |
+| ***Brutus No. 1*** | A distant and powerful national government will be hard for citizens to control |
+
+Laws such as the Pendleton Act and the Clean Air Act are useful evidence too, but they are **not** founding documents. In the essay they count as your second piece of evidence, not your first.
       `
     },
     {
       id: 'govburea6-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: choosing a document**`,
       exercise: {
         questions: [
           {
-            question: "Which AP Gov foundational documents are most relevant to bureaucracy questions and how do they apply?",
+            question: 'You are arguing that the President should have firm control over every agency. Which required document gives you the best support?',
             options: [
-              "Article II's Appointments Clause, Article I's spending power and Federalist 51 frame most bureaucracy questions",
-              "The Pendleton Act, the APA and Federalist 10's factions are the required foundational documents for bureaucracy questions",
-              "The Declaration of Independence, Federalist 39 and the Letter from a Birmingham Jail frame most questions about agencies",
-              "The Articles of Confederation, Federalist 10 and the Declaration of Independence frame most bureaucracy questions directly"
+              'Federalist No. 70, which says one energetic executive is easier to hold responsible',
+              'Federalist No. 78, which says judges need independence in order to check the government',
+              'Brutus No. 1, which says that a distant national government will threaten liberty',
+              'The Pendleton Act, which says that federal jobs should be filled by competitive exam'
             ],
             correctAnswer: 0,
-            explanation: 'AP Gov foundational documents for bureaucracy: (1) ART II § 2 — Cl. 1 (Principal Officer of executive Departments) + Cl. 2 (Appointments Clause — president nominates + Senate confirms); (2) ART I § 8 cl. 18 (N&P Clause) — Congress creates agencies via statute; (3) ART I § 9 cl. 7 (Appropriations Clause) — power of the purse; (4) FEDERALIST 51 — "Ambition must be made to counteract ambition"; SoP + checks include bureaucratic oversight; (5) FEDERALIST 78 — an independent judiciary can rule against agencies. The Pendleton Act and the APA are statutes, not foundational documents.'
+            explanation: 'Hamilton argued in Federalist No. 70 that when one person is in charge, everyone knows whom to blame or praise. The Supreme Court used similar reasoning in Trump v. Slaughter (2026). Federalist No. 78 is about courts, Brutus warned against national power, and the Pendleton Act is a law that protects workers from political control, not a founding document.'
           }
         ]
       }
@@ -159,38 +166,42 @@ The CED lists "EPA Superfund management under the Reagan administration" as an i
       id: 'govburea6-content-4',
       type: 'text' as const,
       content: `
-## AP Argument Essay Structure
+## A Model Argument Essay
 
-**SAMPLE PROMPT**: Develop an argument that explains whether Congress or the president has more effective control over the federal bureaucracy.
+**Prompt.** Develop an argument that explains whether Congress or the President has more effective control over the bureaucracy. Use at least one of these documents: the Constitution, *Federalist No. 51*, *Federalist No. 70*.
 
-| Section | Approach | Example |
-|---|---|---|
-| **THESIS** | Take a defensible position with a line of reasoning | E.g.: CONGRESS has more effective control because it creates agencies, defines their authority, and controls their funding |
-| **EVIDENCE 1 — REQUIRED DOC** | Reference the U.S. Constitution or Federalist 51 | Article I's Appropriations Clause gives Congress the power of the purse; Federalist 51's "ambition must be made to counteract ambition" explains why Congress guards its power over agencies |
-| **EVIDENCE 2 — RELEVANT FACT** | Cite a specific example | Superfund 1982-83: House hearings, subpoenas, and a contempt vote forced the EPA administrator out and led Congress to rewrite the program |
-| **REASONING** | Explain how this evidence supports the thesis | Because agencies depend on Congress for both their legal authority and their budgets, congressional oversight can change agency behavior even when the president disagrees |
-| **OPPOSING PERSPECTIVE** | Acknowledge + REFUTE | Some argue the PRESIDENT has more control through appointments and executive orders — but appointees still need Senate confirmation and funding from Congress, so presidential direction works only within limits Congress sets |
+**Claim.** "Congress has more effective control, because agencies get both their authority and their money from Congress."
 
-> 🔑 Key takeaway: A strong answer about the bureaucracy names the statute that delegates discretion, explains the procedure the agency used, and identifies which branch checked it and how. In the Superfund case, presidential appointees changed how the EPA enforced the law, and congressional oversight hearings pushed back, showing that agencies answer to more than one branch.
+**Evidence 1.** "Article I says no money may be drawn from the Treasury unless Congress appropriates it."
+
+**Evidence 2.** "In 1982 and 1983 House investigations into the Superfund program led to the resignation of the head of the EPA."
+
+**Reasoning.** "An agency can survive without the President's approval for a time, but it cannot operate without legal authority or funding. That dependence gives Congress lasting influence."
+
+**Opposing view and rebuttal.** "Some argue that the President has more control because he chooses agency leaders and directs them with executive orders. But an order cannot give an agency money or powers that Congress has refused."
+
+A strong essay could also argue the other side. The rubric rewards support, not a particular position.
+
+> 🔑 Key takeaway: Tie every claim about an agency to a source of power: a law, a budget, an appointment or a court ruling.
       `
     },
     {
       id: 'govburea6-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Name the term**`,
       exercise: {
         questions: [
           {
-            prompt: "Term for Congress's review, monitoring, and investigation of how agencies carry out the laws it passes.",
+            prompt: 'A Senate committee spends a year reviewing how an agency has carried out a law. What is this kind of review called? (one word)',
             answer: 'oversight',
             acceptableAnswers: ['oversight', 'congressional oversight', 'legislative oversight'],
-            hint: 'EK 2.14.A.1 — hearings, investigations, power of the purse.'
+            hint: 'It means supervising, or "looking over," something.'
           },
           {
-            prompt: "A presidential directive that manages how federal agencies operate, issued without a vote of Congress, is an executive ___.",
+            prompt: 'Without any vote in Congress, the President signs a directive telling all agencies to freeze hiring. The directive is an executive ___.',
             answer: 'order',
             acceptableAnswers: ['order', 'orders', 'executive order', 'executive orders'],
-            hint: 'EK 2.4.A.2.iv.'
+            hint: 'The word also means a command.'
           }
         ]
       }
@@ -198,30 +209,30 @@ The CED lists "EPA Superfund management under the Reagan administration" as an i
     {
       id: 'govburea6-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: both sides**`,
       exercise: {
         questions: [
           {
-            question: "AP argument essay: Develop an argument about whether Congress or the president has more effective control over the federal bureaucracy. What is the strongest THESIS that CONGRESS has more control?",
+            question: 'Which thesis best argues that Congress has more effective control over the bureaucracy?',
             options: [
-              "Congress has more control because it creates agencies and decides both their authority and their budgets",
-              "Congress has more control because it appoints and removes agency heads without involving the President",
-              "Congress has more control because it can veto any agency rule within ten days",
-              "Congress has more control because the Constitution places every federal agency inside Article I as part of the legislature"
+              'Congress has more control because it decides what agencies may do and how much they may spend',
+              'Congress has more control because it appoints and removes agency heads without the President',
+              'Congress has more control because it can veto any agency rule within ten days of its release',
+              'Congress has more control because the Constitution places all agencies in the legislative branch'
             ],
             correctAnswer: 0,
-            explanation: 'A strong thesis is defensible and sets up a line of reasoning: Congress CREATES agencies by statute, DELEGATES their discretionary authority (EK 2.13.A.1), and holds the POWER OF THE PURSE (EK 2.14.A.1.iii), backed by Article I and Federalist 51. The President, not Congress, nominates agency heads (the Senate only confirms); Congress has no ten-day veto over rules; and agencies sit in the executive branch, not inside Article I.'
+            explanation: 'This thesis is accurate and gives two reasons the essay can develop. The President nominates agency heads, Congress has no ten-day veto over rules, and agencies belong to the executive branch.'
           },
           {
-            question: "What is the strongest COUNTER-THESIS that the PRESIDENT has more effective control over the bureaucracy?",
+            question: 'Which thesis best argues that the President has more effective control over the bureaucracy?',
             options: [
-              "The President has more control because he appoints agency leaders and directs them through executive orders",
-              "The President has more control because he sets every agency's budget without any vote of Congress",
-              "The President has more control because career civil servants must resign whenever a president of the other party takes office",
-              "The President has more control because federal courts cannot hear lawsuits against executive agencies"
+              'The President has more control because he picks agency leaders and can quickly change their priorities',
+              "The President has more control because he sets every agency's budget without a vote in Congress",
+              'The President has more control because career employees must resign when a new president takes office',
+              'The President has more control because courts are not allowed to hear lawsuits against his agencies'
             ],
             correctAnswer: 0,
-            explanation: 'The best counter-thesis rests on real presidential powers: appointing agency leaders (EK 2.5.A.1) and directing agencies through executive orders and directives (EK 2.5.A.3, 2.14.B.1). The President proposes a budget, but Congress appropriates; most career staff are protected by the merit system (EK 2.12.A.2); and courts do hear suits against agencies (EK 2.15.A.1).'
+            explanation: 'This thesis rests on real powers: appointment, removal and executive orders. Only Congress can approve budgets, the merit system protects most career employees when the presidency changes hands, and courts regularly hear suits against agencies.'
           }
         ]
       }

@@ -7,76 +7,68 @@ export const govCongressPart2Data = {
       content: `
 # 🏛️ Congress
 
-**Part 2 of 7 — Key Processes**
+**Part 2 of 7: Key Processes**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Lawmaking process: bill to law |
-| Committee system: standing, select, joint, conference |
-| Budget process: authorization vs appropriation; mandatory vs discretionary spending |
-| Chamber rules: filibuster, cloture, holds, unanimous consent, discharge petitions |
+| How a bill becomes a law |
+| What committees do |
+| Special rules in the House and the Senate |
+| The federal budget |
 
-> 🔑 Key idea: The legislative process is intentionally difficult: bicameralism + presentment + committee gatekeeping + Senate filibuster create multiple veto points designed to require broad consensus before federal law passes.
+> 🔑 Key idea: A bill must survive many separate steps, and it can die at any one of them. Opponents need to win only once. Supporters need to win every time.
       `
     },
     {
       id: 'govcong2-content',
       type: 'text' as const,
       content: `
-## Lawmaking Process: Bill to Law
+## From Bill to Law
 
-| Step | What happens | Where |
-|---|---|---|
-| 1. Introduction | Member introduces bill (HR for House, S for Senate); revenue bills MUST originate in House (Art I § 7) | House or Senate |
-| 2. Committee referral | Speaker / Majority Leader refers to relevant committee | Standing committee |
-| 3. Subcommittee + committee markup | Hearings, amendments, vote; ~90% of bills die here | Committee |
-| 4. Rules Committee (House) | Sets terms of floor debate (closed, open, modified rules) | House Rules Committee |
-| 5. Floor debate + vote | Simple majority required; House restrictive, Senate filibuster-vulnerable | Full chamber |
-| 6. Other chamber repeats | Bill goes through committee + floor in other chamber | Other chamber |
-| 7. Conference committee | Reconciles House + Senate versions if different | Joint conference committee |
-| 8. Final passage | Both chambers must pass identical text | Both chambers |
-| 9. Presentment | Sent to President (Art I § 7) | President's desk |
-| 10. President's options | Sign (becomes law); veto (returns to Congress; 2/3 override required); pocket veto (10 days no signature + Congress adjourned = dies); take no action 10 days while Congress in session (becomes law without signature) | White House |
+1. **Introduction.** A member introduces the bill. Revenue bills must start in the House.
+2. **Committee.** The bill goes to a committee on its subject. Members hold hearings, then **mark up** the bill by changing and adding to it. Most bills never leave this step.
+3. **Floor debate and vote.** The full chamber debates and votes. Passage takes a simple majority.
+4. **The other chamber.** The bill goes through the same steps there.
+5. **Conference committee.** If the two versions differ, members of both chambers can meet to write one version. Both chambers must then pass identical text.
+6. **The President.** The President has ten days (not counting Sundays) to act.
 
-## Committee System
+| The President... | Result |
+|---|---|
+| Signs the bill | It becomes law |
+| Vetoes it | It returns to Congress, which can override with two-thirds of each chamber |
+| Does nothing, and Congress stays in session | It becomes law without a signature |
+| Does nothing, and Congress adjourns within the ten days | It dies. This is a **pocket veto**, and it cannot be overridden |
 
-| Type | Description | Examples |
-|---|---|---|
-| **Standing** | Permanent; consider bills in their subject area | House Ways and Means; Senate Judiciary; House Appropriations |
-| **Select** | Temporary; investigate specific issues | Select Committee on January 6 (2021-22); Select Committee on Benghazi (2014-16) |
-| **Joint** | Members from both chambers; usually advisory | Joint Economic Committee; Joint Committee on Taxation |
-| **Conference** | Temporary; reconciles House + Senate versions of same bill | Created ad hoc for major legislation |
+## Committees
 
-## Powerful Standing Committees
+The majority party picks every committee chair, so it controls which bills move.
 
-| Committee | Function | Why powerful |
-|---|---|---|
-| House Ways and Means | All revenue legislation (tax bills) | Constitutional revenue-origination requirement makes this gatekeeper |
-| House Appropriations | All federal spending | Power of the purse |
-| Senate Finance | Senate counterpart to Ways and Means | Tax + Social Security + Medicare |
-| Senate Appropriations | Senate spending | Power of the purse |
-| Senate Judiciary | Judicial nominations | Confirms federal judges + SCOTUS justices |
-| House Rules | Sets terms of floor debate | Controls what bills reach floor + how |
+| Type | Purpose |
+|---|---|
+| **Standing** | Permanent. Handles bills in one subject, such as House Ways and Means (taxes) or Senate Judiciary (judges) |
+| **Select** | Usually temporary. Investigates a particular issue |
+| **Joint** | Members of both chambers. Usually studies or reports |
+| **Conference** | Temporary. Settles differences between House and Senate versions of one bill |
       `
     },
     {
       id: 'govcong2-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Lawmaking Process** 🎯`,
+      content: `**Concept check: committees**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the role of committees in the lawmaking process?",
+            question: 'A popular bill has 200 sponsors in the House, but the chair of the committee that received it never schedules a hearing. The session ends and the bill dies. What does this show?',
             options: [
-              "Committees act as gatekeepers, holding hearings and marking up bills, and most bills referred to them die there without ever reaching a vote on the floor",
-              "Committees only schedule floor debate, while the full chamber writes, amends, and reviews each bill line by line",
-              "Committees vote on final passage of bills, so a bill approved in committee becomes law without a floor vote",
-              "Committees are temporary panels formed for each new bill and disbanded right after the floor vote"
+              'Committee leaders act as gatekeepers, because most bills must get through a committee first',
+              'Committee leaders can veto bills, because the Constitution gives them the same power as the President',
+              'Committees only give advice, because the full House votes on every bill that is introduced',
+              'Committees are chosen by the Senate, because each chamber must check the work of the other'
             ],
             correctAnswer: 0,
-            explanation: 'Committees = central GATEKEEPERS: ~90% of bills die in committee. Committee chairs (majority party) have substantial agenda power. Committees hold hearings (experts + interest groups + agencies), markup (debate + amend), vote to report. Wilson 1885 "Congressional Government." Reflects policy specialization needed. Powerful: House Ways and Means (tax), House + Senate Appropriations (spending), Senate Judiciary (nominations).'
+            explanation: 'Chairs, who come from the majority party, decide which bills get hearings and markups. Most bills die in committee without any vote at all. No committee has a veto under the Constitution, the full House never votes on most bills, and each chamber picks its own committees.'
           }
         ]
       }
@@ -84,14 +76,14 @@ export const govCongressPart2Data = {
     {
       id: 'govcong2-input',
       type: 'input-boxes' as const,
-      content: `**Identification — process terminology**`,
+      content: `**Name the committee**`,
       exercise: {
         questions: [
           {
-            prompt: "The temporary committee created to reconcile differing House and Senate versions of the same bill. Two words.",
+            prompt: 'The House passes an infrastructure bill worth \\$400 billion, and the Senate passes one worth \\$550 billion. What kind of committee, with members from both chambers, works out a single version? (two words)',
             answer: 'conference committee',
             acceptableAnswers: ['conference committee', 'Conference Committee', 'Conference committee'],
-            hint: 'Members from both chambers; produces single text that both chambers must vote on; ad hoc.'
+            hint: 'It is temporary and exists for one bill.'
           }
         ]
       }
@@ -99,44 +91,45 @@ export const govCongressPart2Data = {
     {
       id: 'govcong2-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each step to its place in the lawmaking process.**`,
+      content: `**What happens next?**`,
       exercise: {
         dropdowns: [
           {
-            label: "Where revenue bills MUST originate (Art I § 7): ___",
-            options: ['House of Representatives', 'Senate', 'White House', 'Either chamber freely']
+            label: 'Congress sends the President a bill on a Monday. He does nothing, and Congress adjourns for the year four days later: ___',
+            options: ['It becomes law without a signature', 'It dies by pocket veto', 'It goes to conference committee', 'It goes to the Supreme Court']
           },
           {
-            label: "What sets terms of floor debate in the House (closed, open, modified rules): ___",
-            options: ['Speaker', 'Majority Leader', 'House Rules Committee', 'Committee of the Whole']
+            label: 'Congress sends the President a bill. He does nothing for two weeks while Congress remains in session: ___',
+            options: ['It becomes law without a signature', 'It dies by pocket veto', 'It goes to conference committee', 'It goes to the Supreme Court']
           },
           {
-            label: "Vote required in both chambers to override a presidential veto: ___",
-            options: ['Simple majority (51%)', '3/5 supermajority (60%)', '2/3 supermajority (67%)', '3/4 supermajority (75%)']
+            label: 'The President vetoes a bill, and supporters want to pass it anyway. What share of each chamber do they need? ___',
+            options: ['A simple majority', 'Three-fifths', 'Two-thirds', 'Three-fourths']
           }
         ],
-        correctAnswers: ['House of Representatives', 'House Rules Committee', '2/3 supermajority (67%)'],
-        hint1: 'Origination Clause Art I § 7 — gives the House control over taxation as the more democratic chamber.',
-        hint2: 'Speaker controls Rules Committee membership but Rules Committee formally sets terms.',
-        hint3: 'Article I § 7 — same for both chambers.'
+        correctAnswers: ['It dies by pocket veto', 'It becomes law without a signature', 'Two-thirds'],
+        hint1: 'Congress must still be in session for an unsigned bill to become law.',
+        hint2: 'The ten-day limit has passed.',
+        hint3: 'This is the same share Congress needs to propose a constitutional amendment.',
+        explanation: 'A regular veto can be overridden by two-thirds of each chamber. A pocket veto cannot be overridden. If Congress stays in session and the President does nothing, the bill becomes law.'
       }
     },
     {
       id: 'govcong2-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: the Origination Clause**`,
       exercise: {
         questions: [
           {
-            question: "What is the constitutional + political significance of the Origination Clause (Art I § 7), which requires revenue bills to originate in the House?",
+            question: 'The House passes a small tax bill. The Senate removes most of the text, writes in a large new tax plan, and passes it. The House then agrees to the Senate version. Does this violate the rule that revenue bills must start in the House?',
             options: [
-              "Revenue bills must start in the House as the chamber closest to the voters, though the Senate may amend them and can reshape them heavily",
-              "Revenue bills must start in the Senate because senators represent whole states, and the House may only approve or reject them without making any amendment",
-              "All bills of every kind must start in the House, so the Senate may never introduce its own legislation",
-              "Revenue bills must start in the House, and the Senate is barred from changing a single word before voting on them"
+              'No, because the bill began in the House and the Senate may amend revenue bills',
+              'Yes, because the Senate may only accept or reject a revenue bill without any changes',
+              'No, because the rule was repealed when voters began to elect senators in 1913',
+              'Yes, because only the House may vote on taxes, whichever chamber writes the bill'
             ],
             correctAnswer: 0,
-            explanation: 'Origination Clause (Art I § 7 cl 1): "All Bills for raising Revenue shall originate in the House of Representatives; but the Senate may propose or concur with Amendments as on other Bills." CONSTITUTIONAL: framers lodged taxing power in more democratic chamber (House population-based) vs. Senate (originally state legislatures) — British "taxation requires representation." POLITICAL: Senate amendment power eroded House advantage — Senate routinely "amends" by replacing entire text (SCOTUS accepted); nonetheless House Ways and Means remains powerful; shapes tax legislation choreography.'
+            explanation: 'Article I, Section 7 says revenue bills "shall originate in the House of Representatives; but the Senate may propose or concur with Amendments as on other Bills." The framers wanted the chamber closest to voters to begin tax bills, but they still gave the Senate a full part in shaping them. The 17th Amendment did not change this rule.'
           }
         ]
       }
@@ -145,47 +138,50 @@ export const govCongressPart2Data = {
       id: 'govcong2-content-2',
       type: 'text' as const,
       content: `
-## Budget Process
+## Rules That Belong to One Chamber
 
-| Stage | Action | Who |
+**House: rules help the majority move.**
+
+- The **Speaker**, elected by the House, presides and has great influence over what reaches the floor.
+- The **Rules Committee** sets the terms of debate for each bill, such as how long it lasts and which amendments are allowed.
+- The **Committee of the Whole** is the entire House meeting under looser rules so that debate moves faster.
+- A **discharge petition**, signed by a majority of members (218), forces a bill out of committee and onto the floor. It has been rare in most of the House's history, although several succeeded in 2025 and 2026.
+
+**Senate: rules help individuals and the minority.**
+
+- Most bills reach the floor by **unanimous consent**, so a single senator can slow things down.
+- A **hold** is a senator's request to keep a bill or nominee off the floor.
+- A **filibuster** prolongs debate in order to delay or prevent a vote.
+- **Cloture** ends debate. For most bills it takes 60 votes. Nominations need only a majority.
+
+## The Budget
+
+Congress must approve all federal spending. This is its **power of the purse**.
+
+| Type of spending | How it works | Examples |
 |---|---|---|
-| 1. President's budget | Proposal sent to Congress (typically February) | OMB + President |
-| 2. Congressional Budget Resolution | Sets overall spending + revenue targets | Budget Committees |
-| 3. Authorization | Statutes creating + structuring federal programs | Authorization committees (e.g., Armed Services) |
-| 4. Appropriation | 12 separate appropriations bills providing actual funding | Appropriations Committees |
-| 5. Mandatory vs discretionary | MANDATORY spending (Social Security, Medicare, Medicaid) is required by law; DISCRETIONARY spending (defense, education, infrastructure) is approved each year — as entitlements grow, discretionary room shrinks unless revenue or deficits rise (EK 2.2.A.4) | Whole Congress |
+| **Mandatory** | Required by existing law. Anyone who qualifies receives it, so it continues without a yearly vote | Social Security, Medicare, Medicaid |
+| **Discretionary** | Congress approves it every year | Defense, education, infrastructure |
 
-## Chamber-Specific Rules (EK 2.2.A.3)
-
-| Mechanism | Chamber | Description | Significance |
-|---|---|---|---|
-| **Speaker + Rules Committee** | House | Speaker (elected by a majority of members) presides; the Rules Committee sets the terms of debate for each bill | Majority party controls the House floor |
-| **Committee of the Whole** | House | The full House sits as one large committee to speed debate | Fewer formal requirements (smaller quorum) |
-| **Discharge petition** | House | A petition signed by a majority of members (218) forces a bill out of committee to the floor | Rarely succeeds — a check on committee gatekeeping |
-| **Unanimous consent** | Senate | Bills typically reach the floor by unanimous agreement | Any one senator can object |
-| **Hold** | Senate | A senator signals objection to keep a bill or nomination off the floor | Gives individual senators leverage |
-| **Filibuster** | Senate | Senator can speak indefinitely or refuse to allow a vote (threat alone often sufficient) | Effectively raises the Senate threshold from 51 to 60 for most legislation |
-| **Cloture** | Senate | Motion to end debate; requires 60 votes for legislation | The only way to overcome a filibuster |
-
-> 🔑 Key takeaway: The lawmaking process has multiple veto points (committee gatekeeping, Senate holds and filibusters, presidential veto), making major legislation difficult: the framers' design for deliberation, and a source of gridlock in polarized times (EK 2.3.A.1).
+As the population ages, the cost of **entitlements** such as Social Security and Medicare rises. Unless taxes go up or the government borrows more, less money is left for discretionary programs.
       `
     },
     {
       id: 'govcong2-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Lawmaking Process** 🎯`,
+      content: `**Concept check: the Senate**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes how Senate procedures let a minority of senators block a bill?",
+            question: 'A bill has the support of 56 senators. The other 44 are determined to stop it and refuse to end debate. What is the most likely result?',
             options: [
-              "A senator can place a hold or filibuster, and ending debate takes a cloture vote of 60",
-              "Any senator can veto a bill passed by the House, and only the Speaker can override that veto with a vote of the full Congress",
-              "The Senate Rules Committee can refuse to schedule a bill, and only a discharge petition signed by every senator can free it",
-              "The Vice President can filibuster any bill, and debate ends only when the President signs an order ending it"
+              'The bill stalls, because ending debate on most bills takes 60 votes',
+              'The bill passes, because 56 votes is a majority of the 100 senators',
+              'The bill goes to the House Rules Committee, which can end the debate',
+              'The bill passes, because the Vice President can end debate at any time'
             ],
             correctAnswer: 0,
-            explanation: 'EK 2.2.A.3.ii: in the Senate, bills usually reach the floor by unanimous consent, but a senator may place a HOLD to keep a bill off the floor; during debate a senator can FILIBUSTER, and only a CLOTURE motion (60 votes for legislation) ends debate. Senators do not veto House bills, the Rules Committee and discharge petitions are House procedures, and the Vice President does not filibuster.'
+            explanation: 'Passing a bill takes only a majority, but senators must first vote to end debate. Cloture takes 60 votes for most bills, so 44 determined opponents can block it. The Rules Committee that sets debate terms belongs to the House, and the Vice President votes only to break ties.'
           }
         ]
       }
@@ -193,20 +189,20 @@ export const govCongressPart2Data = {
     {
       id: 'govcong2-input-2',
       type: 'input-boxes' as const,
-      content: `**Identification — process terminology**`,
+      content: `**Name the procedure**`,
       exercise: {
         questions: [
           {
-            prompt: "The Senate procedure to end debate on a bill, requiring 60 votes since 1975. One word.",
+            prompt: 'Sixty senators vote to stop a filibuster and move to a final vote. What is this procedure called? (one word)',
             answer: 'cloture',
             acceptableAnswers: ['cloture', 'Cloture'],
-            hint: 'Replaced the 2/3 (67-vote) requirement; allows the Senate to bypass a filibuster.'
+            hint: 'The word comes from French and means "closing."'
           },
           {
-            prompt: "The rarely used House procedure in which a majority of members sign on to force a bill out of committee and onto the floor. Two words.",
+            prompt: 'A committee chair refuses to act on a bill, so 218 House members sign a document that brings it to the floor. What did they sign? (two words)',
             answer: 'discharge petition',
             acceptableAnswers: ['discharge petition', 'Discharge petition', 'Discharge Petition', 'discharge'],
-            hint: 'EK 2.2.A.3.i — needs 218 signatures.'
+            hint: 'It "discharges" the committee from its duty.'
           }
         ]
       }
@@ -214,22 +210,29 @@ export const govCongressPart2Data = {
     {
       id: 'govcong2-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: reading the budget**`,
       exercise: {
         questions: [
           {
-            question: "Spending on Social Security, Medicare, and Medicaid is growing faster than federal revenue. Unless taxes rise or the deficit grows, what is the most likely effect on the rest of the budget?",
+            question: 'A graph shows Social Security and Medicare growing from one-third of federal spending to nearly one-half. Taxes and borrowing stay the same. What does this mean for programs like highways and education?',
             options: [
-              "Room for the discretionary spending Congress approves each year shrinks",
-              "Entitlement spending stops growing on its own",
-              "The President may cut entitlement benefits without any approval from Congress",
-              "Defense spending rises automatically, since it is mandatory spending set by the Constitution"
+              'They face pressure to shrink, because less money is left for discretionary spending',
+              'They are protected, because they are paid for automatically under existing law',
+              'They grow at the same pace, because the Constitution requires a balanced budget',
+              'They move to the states, because Congress may fund only entitlement programs'
             ],
             correctAnswer: 0,
-            explanation: 'EK 2.2.A.4: MANDATORY spending is required by law for entitlement programs such as Social Security, Medicare, and Medicaid; DISCRETIONARY spending (defense, education, infrastructure) is approved annually. As entitlement costs grow, discretionary spending opportunities decrease unless tax revenues increase or the deficit increases. Entitlement growth is driven by law and demographics, the President cannot cut benefits alone, and defense is discretionary, not mandatory.'
+            explanation: 'Social Security and Medicare are mandatory spending, so their cost rises with the number of people who qualify. If total spending cannot grow, discretionary programs such as highways and education have to absorb the difference. The Constitution does not require a balanced budget, and Congress may fund both kinds of programs.'
           }
         ]
       }
+    },
+    {
+      id: 'govcong2-takeaway',
+      type: 'text' as const,
+      content: `
+> 🔑 Key takeaway: The House is designed for majority rule, and the Senate is designed to protect the minority. When you explain why a bill failed, name the exact step that stopped it: committee, filibuster, a disagreement between chambers, or a veto.
+      `
     }
   ]
 }

@@ -7,50 +7,61 @@ export const govCivilRightsPart2Data = {
       content: `
 # ✊ Civil Rights
 
-**Part 2 of 7 — Key Processes**
+**Part 2 of 7: Key Processes**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Civil Rights Movement strategies (litigation + direct action + electoral + legislative) |
-| Landmark civil rights legislation (CRA 1964, VRA 1965, FHA 1968, ADA 1990) |
-| Judicial doctrine evolution (Plessy → Brown → desegregation) |
-| Affirmative action evolution (Bakke → Grutter → SFFA) |
+| How the civil rights movement won |
+| The laws it produced |
+| From Plessy to Brown, and the fight over enforcement |
+| The Voting Rights Act today |
+| Affirmative action |
 
-> 🔑 Key idea: The Civil Rights Movement combined four strategies that reinforced each other: litigation in the courts, nonviolent direct action such as boycotts, sit-ins and marches, voter registration drives, and lobbying Congress. Together they produced the landmark statutes of the 1960s, especially the Civil Rights Act of 1964 and the Voting Rights Act of 1965. This part also traces how the Court moved from "separate but equal" in Plessy (1896) to Brown (1954), and how its affirmative action rulings shifted from Bakke (1978) to SFFA (2023).
+> 🔑 Key idea: A court ruling alone did not end segregation. Neither did protest alone or a law alone. Change came when the three reinforced each other.
       `
     },
     {
       id: 'govcivr2-content',
       type: 'text' as const,
       content: `
-## Four Parallel Civil Rights Movement Strategies
+## Four Ways to Make Change
 
-| Strategy | Organizations + Tactics + Examples |
+| Strategy | How it worked |
 |---|---|
-| **LITIGATION** | NAACP (founded 1909, W.E.B. Du Bois) + NAACP LEGAL DEFENSE & EDUCATIONAL FUND (founded 1940, Thurgood Marshall first director-counsel); systematic constitutional challenges to Jim Crow; Smith v. Allwright 1944 (white primary); Sweatt v. Painter 1950 + McLaurin v. Oklahoma 1950 (graduate education segregation); BROWN v. BOARD 1954 + BROWN II 1955; Cooper v. Aaron 1958; Loving v. Virginia 1967; Marshall later 1st Black Supreme Court Justice (1967-1991) |
-| **DIRECT ACTION** | SOUTHERN CHRISTIAN LEADERSHIP CONFERENCE (SCLC, founded 1957, MLK president) + STUDENT NONVIOLENT COORDINATING COMMITTEE (SNCC, founded 1960) + CONGRESS OF RACIAL EQUALITY (CORE, founded 1942, James Farmer); Montgomery Bus Boycott 1955-1956 (Rosa Parks, MLK rises); Greensboro lunch counter sit-ins Feb 1960; Freedom Rides 1961 (CORE + SNCC, integrated buses through South); Birmingham campaign 1963 (Bull Connor fire hoses + dogs televised — turned national opinion); March on Washington Aug 28 1963 (250,000+, "I Have a Dream"); Selma to Montgomery March 1965 ("Bloody Sunday" March 7 → VRA pushed through) |
-| **ELECTORAL** | Voter registration drives in South; Mississippi Freedom Summer 1964 (1,000+ northern volunteers — Goodman, Chaney, Schwerner murdered by Klan); Mississippi Freedom Democratic Party challenged seating of all-white Mississippi delegation at 1964 DNC; Fannie Lou Hamer "Is this America?" testimony; Selma march led directly to VRA 1965 |
-| **LEGISLATIVE** | Lobbying federal officials; alliance with religious groups, labor unions (UAW especially), Northern liberal Democrats, moderate Republicans; LBJ used Kennedy assassination momentum + legislative skill to push CRA 1964 + VRA 1965 + 24th Am 1964 + Immigration Act 1965 + Great Society programs |
+| **Litigation** | Lawyers for the **NAACP**, led by Thurgood Marshall, challenged segregation in court for years before they won *Brown* in 1954 |
+| **Nonviolent direct action** | The Montgomery bus boycott (1955 to 1956), lunch counter sit-ins (1960) and the Birmingham marches (1963) put pressure on businesses and officials and showed the country what segregation looked like |
+| **Voter registration** | Volunteers risked their lives to register Black voters in the South. In 1965 state troopers beat marchers in Selma, Alabama |
+| **Lobbying** | Leaders worked with religious groups, labor unions and members of both parties to pass laws |
+
+**Why use several?** *Brown* said that segregated schools were unconstitutional, but the Court could not make anyone obey. Protest created public pressure, and public pressure helped Congress pass laws with real penalties.
+
+## "Letter from a Birmingham Jail" (1963, required)
+
+Dr. Martin Luther King Jr. wrote this letter after he was arrested for marching. He was answering local clergy who told him to be patient. His main arguments:
+
+- People who have waited for centuries are right not to wait any longer.
+- Nonviolent direct action creates tension on purpose, so that a community has to face a problem and negotiate.
+- A person may break an **unjust law**, but must do it openly, peacefully and with a willingness to accept the penalty.
       `
     },
     {
       id: 'govcivr2-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: combining strategies**`,
       exercise: {
         questions: [
           {
-            question: "What were the FOUR PARALLEL STRATEGIES of the Civil Rights Movement and how did they combine to produce the landmark legislation of the 1960s?",
+            question: 'Ten years after Brown v. Board of Education, only a tiny share of Black students in the Deep South attended school with white students. After the Civil Rights Act of 1964 threatened to cut off federal money, integration sped up. What does this show?',
             options: [
-              "Litigation, nonviolent direct action, voter registration and coalition lobbying reinforced each other and produced the Civil Rights Act of 1964 and Voting Rights Act of 1965.",
-              "Armed self-defense, a third-party presidential campaign, a national boycott and court-packing pressure produced the Civil Rights Act of 1957 and the Fair Housing Act.",
-              "Litigation alone produced the 1960s statutes, since direct action, voter drives and lobbying were dropped after Brown v. Board was decided in 1954.",
-              "State ballot initiatives, constitutional conventions, tax strikes and petitions to the United Nations produced the 24th Amendment and the Voting Rights Act.",
+              'Court rulings may need laws and enforcement behind them to bring real change',
+              'Court rulings take effect only after Congress has voted to approve each of them',
+              'Court rulings matter less than protest, because judges have no influence on policy',
+              'Court rulings apply only to the one school district that was part of the lawsuit'
             ],
             correctAnswer: 0,
-            explanation: 'CIVIL RIGHTS MOVEMENT FOUR STRATEGIES: (1) LITIGATION — NAACP (1909) + LDF (1940, Marshall); Smith v. Allwright 1944, Sweatt + McLaurin 1950, BROWN 1954 + Brown II 1955, Cooper v. Aaron 1958, Loving 1967; Marshall 1st Black Justice 1967; (2) DIRECT ACTION — SCLC (1957, MLK) + SNCC (1960) + CORE (1942, Farmer); Montgomery 1955-1956 (Parks, MLK), Greensboro sit-ins Feb 1960, Freedom Rides 1961, Birmingham 1963 (Connor + Letter from Birmingham Jail), MOW Aug 28 1963 (250k+, "I Have a Dream"), Selma 1965 ("Bloody Sunday"); (3) ELECTORAL — Mississippi Freedom Summer 1964 (Goodman/Chaney/Schwerner), MFDP DNC challenge (Hamer), Selma → VRA; (4) LEGISLATIVE — religious groups + UAW + N. liberal Dems + moderate Reps; LBJ + Kennedy momentum; (5) PRODUCED CRA 1964 + 24th Am 1964 + VRA 1965 + Immigration Act 1965 + FHA 1968 + Great Society.'
+            explanation: 'Brown declared the principle, but the Court has no army and no budget. Congress added pressure with money, and the executive branch enforced the law. Rulings do not need a vote in Congress. Brown influenced policy greatly, and its principle applied to public schools everywhere.'
           }
         ]
       }
@@ -58,14 +69,14 @@ export const govCivilRightsPart2Data = {
     {
       id: 'govcivr2-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Name the year**`,
       exercise: {
         questions: [
           {
-            prompt: "Year of the VOTING RIGHTS ACT, which prohibits racial discrimination in voting.",
+            prompt: 'In March 1965 the nation watched troopers beat peaceful marchers in Selma, Alabama. Five months later President Johnson signed the Voting Rights Act. In what year?',
             answer: '1965',
             acceptableAnswers: ['1965'],
-            hint: 'Followed Selma "Bloody Sunday" March 7 1965; LBJ "We Shall Overcome" speech to Congress.'
+            hint: 'It was the same year as the march, and one year after the Civil Rights Act.'
           }
         ]
       }
@@ -74,48 +85,43 @@ export const govCivilRightsPart2Data = {
       id: 'govcivr2-content-2',
       type: 'text' as const,
       content: `
-## Landmark Civil Rights Legislation
+## The Laws That Changed Things
 
-| Statute | Provisions |
-|---|---|
-| **CIVIL RIGHTS ACT OF 1964** | (1) TITLE II — prohibits private discrimination in PUBLIC ACCOMMODATIONS (hotels, restaurants, theaters, etc.) on basis of race, color, religion, national origin; upheld Heart of Atlanta Motel v. US 1964 + Katzenbach v. McClung 1964 under Commerce Clause; (2) TITLE VI — prohibits discrimination in FEDERALLY FUNDED PROGRAMS (schools, hospitals, etc.); used to enforce school desegregation by threatening funding; (3) TITLE VII — prohibits discrimination in EMPLOYMENT on basis of race, color, religion, sex, national origin; created EEOC (Equal Employment Opportunity Commission); foundation of employment discrimination law (extended to LGBTQ+ in Bostock 2020); (4) Other titles addressed voting registration, public facilities, education |
-| **15TH AMENDMENT (1870)** | Last of the three Reconstruction Amendments: the right to vote cannot be denied "on account of race, color, or previous condition of servitude." Southern states evaded it for decades with poll taxes, literacy tests and white primaries, so Congress passed the Voting Rights Act to enforce it |
-| **VOTING RIGHTS ACT OF 1965** | (1) SECTION 2 — nationwide ban on voting practices that "deny or abridge the right of any citizen to vote on account of race or color"; basis for vote dilution challenges; (2) SECTION 5 — PRECLEARANCE — required jurisdictions with history of voting discrimination (mostly South + Alaska + parts of NY, AZ, CA) to get DOJ or DC District Court preclearance before changing voting practices; (3) suspended LITERACY TESTS and sent federal examiners to register voters, sharply raising Black registration in the South; (4) Reauthorized 1970, 1975 (added language minorities), 1982, 2006 (25-year extension) |
-| **24TH AMENDMENT (1964)** | Banned POLL TAXES in federal elections; Harper v. Virginia Board of Elections 1966 extended to state elections under Equal Protection |
-      `
-    },
-    {
-      id: 'govcivr2-content-2b',
-      type: 'text' as const,
-      content: `
-## Later Civil Rights Statutes
+**Civil Rights Act of 1964.** Three parts matter most.
 
-| Statute | Provisions |
+| Part | Bans discrimination in |
 |---|---|
-| **FAIR HOUSING ACT OF 1968** | Prohibits discrimination in sale, rental, financing of housing on basis of race, color, religion, national origin; expanded over time to sex (1974), disability + familial status (1988); enforcement by HUD; 13th Am companion: Jones v. Mayer 1968 + 42 USC 1982 |
-| **TITLE IX OF EDUCATION AMENDMENTS 1972** | Prohibits sex discrimination in federally funded education programs; transformed women's athletics; later applied to sexual harassment + Title IX investigations on campuses |
-| **AMERICANS WITH DISABILITIES ACT 1990** | Prohibits discrimination on basis of disability in (1) employment (Title I), (2) state/local government services (Title II), (3) public accommodations (Title III), (4) telecommunications (Title IV); requires "REASONABLE ACCOMMODATIONS"; signed by GHW Bush; landmark disability rights statute; Olmstead v. LC 1999 (community-based services for institutionalized) |
-| **LILLY LEDBETTER FAIR PAY ACT 2009** | First bill Obama signed; reset 180-day statute of limitations for pay discrimination claims with each discriminatory paycheck; reversed Ledbetter v. Goodyear 2007 |
-| **MATTHEW SHEPARD/JAMES BYRD HATE CRIMES ACT 2009** | Expanded federal hate crimes law to include crimes motivated by gender, sexual orientation, gender identity, disability |
-| **RESPECT FOR MARRIAGE ACT 2022** | Repealed Defense of Marriage Act 1996; required federal + state recognition of same-sex + interracial marriages performed legally elsewhere; bipartisan in response to Dobbs 2022 + Thomas concurrence suggesting reconsidering Obergefell |
+| **Title II** | Hotels, restaurants and other public accommodations |
+| **Title VI** | Programs that receive federal money |
+| **Title VII** | Employment |
+
+**Voting amendments.** The **15th Amendment** (1870) barred denying the vote because of race. Southern states got around it with poll taxes, literacy tests and violence. The **24th Amendment** (1964) banned poll taxes in federal elections.
+
+**Voting Rights Act of 1965.** This law finally put force behind the 15th Amendment.
+
+- It banned literacy tests and sent federal officials to register voters.
+- **Section 2** bans racial discrimination in voting everywhere in the country.
+- **Section 5** required places with a history of discrimination to get federal approval, called **preclearance**, before they changed any voting rule.
+
+**Preclearance is no longer in use.** In *Shelby County v. Holder* (2013) the Court struck down the formula that decided which places were covered, because it was based on old data. Congress has not written a new one. States that once needed approval can now change their voting rules without it.
       `
     },
     {
       id: 'govcivr2-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: which part of the law?**`,
       exercise: {
         questions: [
           {
-            question: "How did the CIVIL RIGHTS ACT OF 1964 use the Commerce Clause to reach private discrimination, and how do its key Titles operate?",
+            question: 'A hospital that receives federal money runs separate waiting rooms for patients of different races. Which part of the Civil Rights Act of 1964 fits best?',
             options: [
-              "Congress used the Commerce Clause to reach private businesses, with Title II covering public accommodations, Title VI federally funded programs and Title VII employment.",
-              "Congress used the 14th Amendment alone to reach private businesses, with Title II covering voting, Title VI housing sales and Title VII interstate bus terminals.",
-              "Congress used the Spending Clause to reach private businesses, with Title II covering schools, Title VI employment and Title VII hotels and restaurants serving travelers.",
-              "Congress used the 15th Amendment instead of the Commerce Clause to reach private businesses, with Title II covering polling places, Title VI juries and Title VII the civil service.",
+              'Title VI, which covers programs that receive federal money',
+              'Title VII, which covers hiring, pay and firing by employers',
+              'Title II, which covers the registration of voters by states',
+              'Title IX, which covers sports teams at public universities'
             ],
             correctAnswer: 0,
-            explanation: 'CRA 1964 + COMMERCE CLAUSE: (1) STATE ACTION PROBLEM — Civil Rights Cases 1883 struck CRA 1875 (14th Am state action only); (2) COMMERCE CLAUSE WORKAROUND — Congress used Article I §8 cl. 3 to reach PRIVATE discrimination; (3) TITLE II — public accommodations (hotels, restaurants, theaters); (4) HEART OF ATLANTA MOTEL 1964 — UPHELD Title II — motel serving interstate travelers; (5) KATZENBACH v. McCLUNG 1964 — UPHELD Title II for OLLIE\'S BARBECUE Birmingham AL under AGGREGATION PRINCIPLE (serves travelers + interstate supplies); (6) TITLE VI — federally funded programs (schools, hospitals); enforce desegregation by funding cutoff; (7) TITLE VII — employment (race, color, religion, sex, national origin); EEOC; sex added by Howard Smith as poison pill — backfired; sexual harassment (Meritor 1986); LGBTQ+ (BOSTOCK 2020).'
+            explanation: 'Title VI bans discrimination in programs that get federal funds, and the government can cut off the money. Title VII covers employment, and Title II covers public accommodations, not voter registration. Title IX is part of a different law, the Education Amendments of 1972, and covers sex discrimination in education.'
           }
         ]
       }
@@ -123,20 +129,20 @@ export const govCivilRightsPart2Data = {
     {
       id: 'govcivr2-input-2',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Name the year**`,
       exercise: {
         questions: [
           {
-            prompt: "Year of the CIVIL RIGHTS ACT (Title II + VI + VII).",
+            prompt: 'A Black family is refused a hotel room in 1962 and has no federal law to use. Two years later Congress bans discrimination in hotels, restaurants and jobs. In what year did this Civil Rights Act pass?',
             answer: '1964',
             acceptableAnswers: ['1964'],
-            hint: 'LBJ signed; passed after Kennedy assassination; a long Senate filibuster was broken by a cloture vote.'
+            hint: 'Add two to 1962.'
           },
           {
-            prompt: "Year the 15th Amendment barred denying the vote on account of race, color, or previous condition of servitude.",
+            prompt: 'The last of the three Reconstruction Amendments said that the vote could not be denied because of race. It was ratified two years after the 14th Amendment (1868). In what year?',
             answer: '1870',
             acceptableAnswers: ['1870'],
-            hint: 'The last of the three Reconstruction Amendments; it granted African American men the right to vote (EK 5.1.A.1.ii).'
+            hint: 'Add two to 1868.'
           }
         ]
       }
@@ -144,44 +150,88 @@ export const govCivilRightsPart2Data = {
     {
       id: 'govcivr2-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each civil rights statute to its key provision.**`,
+      content: `**Which law or amendment?**`,
       exercise: {
         dropdowns: [
           {
-            label: "Banned poll taxes in federal elections (extended to state by Harper v. Virginia Board 1966): ___",
-            options: ['CRA 1964 Title II', 'VRA 1965 Section 5', '24th Amendment 1964', 'FHA 1968', 'ADA 1990 Title I']
+            label: 'A state charges citizens two dollars to vote in a congressional election: ___',
+            options: ['Civil Rights Act of 1964', 'Voting Rights Act of 1965', '24th Amendment', 'Title IX']
           },
           {
-            label: "Required jurisdictions with history of voting discrimination to get DOJ or DC District Court preclearance before changing voting practices: ___",
-            options: ['CRA 1964 Title II', 'VRA 1965 Section 5', '24th Amendment 1964', 'FHA 1968', 'ADA 1990 Title I']
+            label: 'A county uses a reading test to keep Black citizens from registering: ___',
+            options: ['Civil Rights Act of 1964', 'Voting Rights Act of 1965', '24th Amendment', 'Title IX']
           },
           {
-            label: "Prohibits discrimination on basis of disability in employment, requires reasonable accommodations: ___",
-            options: ['CRA 1964 Title II', 'VRA 1965 Section 5', '24th Amendment 1964', 'FHA 1968', 'ADA 1990 Title I']
+            label: 'A restaurant owner refuses to serve customers because of their national origin: ___',
+            options: ['Civil Rights Act of 1964', 'Voting Rights Act of 1965', '24th Amendment', 'Title IX']
           }
         ],
-        correctAnswers: ['24th Amendment 1964', 'VRA 1965 Section 5', 'ADA 1990 Title I'],
-        hint1: '24th Am 1964 — banned POLL TAXES in federal elections; Harper v. Virginia Board of Elections 1966 extended to state elections under Equal Protection.',
-        hint2: 'VRA 1965 Section 5 — PRECLEARANCE for jurisdictions with history of voting discrimination (mostly South + parts of NY, AZ, CA).',
-        hint3: 'ADA 1990 Title I — employment discrimination; Title II — state/local government services; Title III — public accommodations; Title IV — telecommunications; signed by GHW Bush.'
+        correctAnswers: ['24th Amendment', 'Voting Rights Act of 1965', 'Civil Rights Act of 1964'],
+        hint1: 'Look for poll taxes.',
+        hint2: 'It banned literacy tests.',
+        hint3: 'Title II covers public accommodations.',
+        explanation: 'The 24th Amendment ended poll taxes in federal elections, the Voting Rights Act banned literacy tests, and the Civil Rights Act covers public accommodations, federally funded programs and employment.'
       }
     },
     {
       id: 'govcivr2-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: preclearance**`,
       exercise: {
         questions: [
           {
-            question: "Which statement best describes the Voting Rights Act of 1965 as a government response to the civil rights movement?",
+            question: 'Before 2013, Texas had to get federal approval before it changed its voting rules. After Shelby County v. Holder (2013) it did not. What had the Court decided?',
             options: [
-              "It prohibited racial discrimination in voting and sent federal oversight to places that had used literacy tests to block Black voters.",
-              "It granted women the right to vote in federal and state elections after decades of organizing and marching by the women's suffrage movement.",
-              "It lowered the voting age to 18 after student protests against the Vietnam War and the military draft swept college campuses.",
-              "It ended winner-take-all allocation of electors in the South so Black voters' presidential choices would count.",
+              'The formula for choosing which places needed approval was outdated and unconstitutional',
+              'The whole Voting Rights Act was unconstitutional, including the ban on literacy tests',
+              'The 15th Amendment no longer applied, because racial discrimination in voting had ended',
+              'The states had voted to end federal approval, and the Court had to accept their decision'
             ],
             correctAnswer: 0,
-            explanation: 'EK 3.11.A.1.iv: the Voting Rights Act of 1965 prohibits racial discrimination in voting. Passed after the Selma marches, it suspended literacy tests, sent federal examiners to register voters, and required covered jurisdictions to preclear changes in voting rules (Section 5). Women\'s suffrage came from the 19th Amendment (1920), the voting age of 18 from the 26th Amendment (1971), and the act did not change how states allocate electors.'
+            explanation: 'The Court struck down the coverage formula in Section 4(b). Without a formula, Section 5 preclearance covers almost no one unless Congress writes a new one. The rest of the act, including Section 2 and the ban on literacy tests, stayed in force, and so did the 15th Amendment. The states did not vote on it.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'govcivr2-content-2b',
+      type: 'text' as const,
+      content: `
+## Section 2 and Redistricting
+
+With preclearance gone, **Section 2** became the main tool for challenging voting rules and district maps. In *Louisiana v. Callais* (2026) the Court narrowed it. Challengers now need evidence that strongly suggests a state *intentionally* gave minority voters less opportunity, and they must show that the problem is race and not party. Supporters say this keeps race out of mapmaking. The dissenting justices said that it leaves the section with almost no force.
+
+## Later Civil Rights Laws
+
+| Law | What it does |
+|---|---|
+| **Fair Housing Act** (1968) | Bans discrimination in selling and renting homes |
+| **Title IX** (1972) | Bans sex discrimination in education programs that receive federal money. Best known for expanding women's sports |
+| **Americans with Disabilities Act** (1990) | Bans discrimination based on disability and requires reasonable accommodations |
+
+The meaning of a law can be fought over long after it passes. In 2020 the Court ruled that Title VII's ban on discrimination "because of sex" protects gay and transgender workers. In *West Virginia v. B. P. J.* (2026) it ruled that Title IX lets schools limit girls' teams to players who are female at birth.
+
+## The Fight Over *Brown*
+
+***Brown II*** (1955) told schools to desegregate "with all deliberate speed," which many officials took as permission to delay. More than 100 Southern members of Congress signed a statement opposing *Brown*. In 1957 President Eisenhower had to send Army troops to protect nine Black students entering a high school in Little Rock, Arkansas. Later cases allowed busing to integrate schools (*Swann*, 1971) and then limited it (*Milliken v. Bradley*, 1974).
+      `
+    },
+    {
+      id: 'govcivr2-applied-2',
+      type: 'multiple-choice' as const,
+      content: `**AP practice: limits on the Court**`,
+      exercise: {
+        questions: [
+          {
+            question: 'After Brown, many Southern officials delayed integration for years, until a president sent troops and Congress threatened to withhold money. Which limit on the Supreme Court does this show?',
+            options: [
+              'The Court depends on other officials to carry out its decisions, and they can delay',
+              'The Court must get approval from Congress before any of its rulings take effect',
+              'The Court may issue rulings about schools only when a state asks it to do so',
+              'The Court can send the National Guard to a state, but only if the governor agrees'
+            ],
+            correctAnswer: 0,
+            explanation: 'The AP course lists delay by presidents and states as one of the checks on the Court. The Court can decide a case but cannot enforce the result by itself. Its rulings do not need approval from Congress, states do not have to invite them, and the Court commands no troops.'
           }
         ]
       }
@@ -190,56 +240,59 @@ export const govCivilRightsPart2Data = {
       id: 'govcivr2-content-3',
       type: 'text' as const,
       content: `
-## Judicial Doctrine Evolution: Plessy → Brown → Desegregation
+## Segregation: By Law or in Fact?
 
-| Era | Cases |
-|---|---|
-| **Pre-Plessy** | CIVIL RIGHTS CASES 1883 — struck Civil Rights Act 1875 prohibiting private discrimination in public accommodations (state action requirement) |
-| **Separate but Equal** | PLESSY v. FERGUSON 1896 — upheld Louisiana railroad segregation under "separate but equal"; Harlan dissent: "Constitution is color-blind" |
-| **Cracks in Plessy** | Missouri ex rel. Gaines v. Canada 1938 (separate law school); SWEATT v. PAINTER 1950 (Texas separate law school inherently unequal — couldn't replicate intangibles); MCLAURIN v. OKLAHOMA 1950 (segregating Black graduate student within white classroom unequal) |
-| **Brown era** | BROWN v. BOARD OF EDUCATION 1954 — OVERRULED Plessy in education; "separate educational facilities are inherently unequal"; Warren unanimous; relied on Kenneth Clark doll studies; BROWN II 1955 — "all deliberate speed"; COOPER v. AARON 1958 — Little Rock, state officials bound by SCOTUS interpretation; per curiam decisions extended Brown to other public facilities |
-| **Massive resistance** | Southern Manifesto 1956 (101 Congressional signatories vowed to fight Brown); George Wallace "Stand in the Schoolhouse Door" 1963; Prince Edward County VA closed all public schools 1959-1964 |
-| **Desegregation enforcement** | GREEN v. COUNTY SCHOOL BOARD 1968 — "freedom of choice" plans inadequate; required affirmative steps to dismantle dual systems; SWANN v. CHARLOTTE-MECKLENBURG 1971 — upheld busing as remedy for de jure segregation; KEYES v. SCHOOL DISTRICT NO. 1 1973 (Denver — first non-Southern busing case); MILLIKEN v. BRADLEY 1974 — limited cross-district busing remedies (de jure required for cross-district remedy) |
-| **Recent limits** | PARENTS INVOLVED v. SEATTLE 2007: struck race-conscious K-12 student assignment plans; Roberts: "way to stop discrimination on basis of race is to stop discriminating on basis of race"; SFFA v. HARVARD 2023: struck race-conscious college admissions |
+- ***De jure*** segregation is created by law. Southern states had separate schools because statutes required them. *Brown* made this unconstitutional.
+- ***De facto*** segregation exists in practice without a law, often because of where people live. It is much harder to challenge in court, because no government rule requires it.
       `
-    },
-    {
-      id: 'govcivr2-applied-2',
-      type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
-      exercise: {
-        questions: [
-          {
-            question: "For years after *Brown v. Board of Education* (1954), many Southern officials delayed or refused to desegregate their schools until presidents sent federal troops and Congress threatened federal funds. What does this show about the Supreme Court's power?",
-            options: [
-              "The Court relies on the executive branch and states to enforce its rulings, so they can postpone implementation.",
-              "The Court can enforce its rulings directly by commanding the National Guard and arresting the state officials who resist.",
-              "The Court's rulings bind only the parties in the case, so other states were never legally required to desegregate any schools at all.",
-              "The Court's rulings take effect only after Congress votes to approve them, so desegregation waited for that vote.",
-            ],
-            correctAnswer: 0,
-            explanation: 'EK 2.11.B.1.iv: one restriction on the Supreme Court is the president and the states DELAYING IMPLEMENTATION of its decisions. The Court has no army or purse; after Brown (a required case) and Brown II\'s "all deliberate speed," Southern states resisted (Southern Manifesto 1956, Little Rock 1957, school closings) until Eisenhower sent the 101st Airborne and the Civil Rights Act of 1964 tied federal funds to desegregation. The Court cannot command troops, its constitutional rulings bind all states (Cooper v. Aaron 1958), and they take effect without a vote of Congress.'
-          }
-        ]
-      }
     },
     {
       id: 'govcivr2-content-4',
       type: 'text' as const,
       content: `
-## Affirmative Action Evolution
+## Affirmative Action
 
-| Case | Holding |
+**Affirmative action** means policies that try to correct unequal opportunity in schools and workplaces. The Supreme Court's debate is about whether the Equal Protection Clause allows them.
+
+| Case | Ruling |
 |---|---|
-| **REGENTS v. BAKKE (1978)** | Powell controlling — STRUCK UC Davis 16-of-100 racial QUOTA but ALLOWED race as ONE FACTOR in individualized admissions ("Harvard Plan"); compromise foundation |
-| **GRUTTER v. BOLLINGER (2003)** | UPHELD Michigan Law School holistic race-conscious admissions; diversity accepted as a goal; O'Connor 5-4; predicted 25-year sunset |
-| **GRATZ v. BOLLINGER (2003)** | STRUCK Michigan undergraduate point-based system (mechanical 20-point race bonus) |
-| **PARENTS INVOLVED v. SEATTLE (2007)** | Struck K-12 race-conscious student assignment plans |
-| **FISHER v. UNIVERSITY OF TEXAS II (2016)** | UPHELD UT Austin Top 10% + holistic plan |
-| **SFFA v. HARVARD/UNC (2023)** | Roberts 6-3 STRUCK Harvard and UNC race-conscious admissions, effectively OVERRULING Grutter; the majority found the programs' goals too vague to measure, saw race used as a negative for some applicants, and found no logical end point; applicants may still discuss how race affected their own lives; the Court did not decide the question for military academies |
+| *Regents v. Bakke* (1978) | No racial quotas, but race may be one factor |
+| *Grutter v. Bollinger* (2003) | A law school may consider race as one part of a full review |
+| *Students for Fair Admissions v. Harvard* (2023) | Race-conscious admissions violate equal protection |
 
-> 🔑 Key takeaway: Civil rights advanced when courts, protest movements and Congress pushed in the same direction. Litigation won Brown, direct action built public pressure, and Congress wrote protections into law: the Civil Rights Act of 1964 reached private discrimination through the Commerce Clause, and the Voting Rights Act of 1965 enforced the 15th Amendment. Court doctrine also changes over time. Plessy allowed segregation, Brown rejected it in schools, and later cases limited remedies such as busing. On affirmative action, the Court first allowed race as one factor (Bakke, Grutter) and then ruled against race-conscious admissions (SFFA, 2023).
+> 🔑 Key takeaway: For any civil rights change, ask who acted: movements, courts, Congress or the President. Then ask whether the change was enforced, because a right on paper is not the same as a right in practice.
       `
+    },
+    {
+      id: 'govcivr2-check-aa',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: segregation and affirmative action**`,
+      exercise: {
+        questions: [
+          {
+            question: 'A city has no law separating students by race, but its neighborhoods are divided, so most of its schools enroll students of mainly one race. Which term describes this situation?',
+            options: [
+              'De facto segregation, because it exists in practice without a law that requires it',
+              'De jure segregation, because the schools are run by the city and not by private groups',
+              'Affirmative action, because the city is taking steps to correct unequal opportunity',
+              'Preclearance, because the federal government has approved the way schools are assigned'
+            ],
+            correctAnswer: 0,
+            explanation: 'De facto means "in fact." Housing patterns produce the separation, and no law requires it. De jure segregation would need a law or official policy. Affirmative action is a policy that tries to correct unequal opportunity, and preclearance was federal approval of changes to voting rules.'
+          },
+          {
+            question: 'After Students for Fair Admissions v. Harvard (2023), which admissions policy is most clearly unconstitutional at a public university?',
+            options: [
+              "Adding points to an application because of the applicant's race",
+              'Adding points to an application because the applicant plays an instrument',
+              'Reading an essay about how an applicant dealt with discrimination',
+              'Recruiting students from low-income neighborhoods across the state'
+            ],
+            correctAnswer: 0,
+            explanation: 'The Court ruled that treating applicants differently because of their race violates equal protection. Talents and family income are not racial classifications. The majority said that applicants may still write about how race has affected their own lives.'
+          }
+        ]
+      }
     }
   ]
 }

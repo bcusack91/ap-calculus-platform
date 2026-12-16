@@ -7,64 +7,63 @@ export const govCongressPart4Data = {
       content: `
 # 🏛️ Congress
 
-**Part 4 of 7 — Connections & Interactions**
+**Part 4 of 7: Connections and Interactions**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Congress × President: lawmaking, war, oversight |
-| Congress × Judiciary: confirmation, jurisdiction, statutory interpretation |
-| Congress × Bureaucracy: oversight, appropriations, delegation |
-| Congress × Federalism: preemption, conditional spending, grants |
-| Congress × Parties: polarization, leadership |
+| Congress and the President: laws, war and appointments |
+| Congress and the courts |
+| Congress and federal agencies |
+| Congress and the states |
+| Polarization and gridlock |
 
-> 🔑 Key idea: Congress interacts with every other branch and with the states through its constitutional powers: lawmaking, the purse, confirmations, oversight and impeachment. Rising polarization since the 1990s has made many of these interactions more party-line.
+> 🔑 Key idea: Congress rarely acts alone. Almost everything it does either gives power to another institution or takes some back. As the parties have moved apart, these relationships have become more hostile.
       `
     },
     {
       id: 'govcong4-content',
       type: 'text' as const,
       content: `
-## Congress × President
+## Congress and the President
 
-| Function | Constitutional basis | Modern dynamic |
-|---|---|---|
-| Lawmaking | Art I § 7 (presentment + veto + override) | Unified government eases passage; divided government invites vetoes, gridlock, and votes against presidential initiatives (EK 2.3.A.3) |
-| War powers | Art I § 8 (declare war + fund military) vs. Art II § 2 (Commander in Chief) | Congress hasn't formally declared war since 1942; AUMFs (1973 War Powers Resolution + 2001/2002 AUMFs) substitute |
-| Treaties | Art II § 2 (President negotiates; Senate 2/3 ratifies) | Modern presidents use executive agreements (no Senate ratification) for many international commitments |
-| Confirmations | Art II § 2 (Senate "advice and consent") | Increasingly party-line; in divided government senators block or delay nominees, especially a lame-duck president's (EK 2.3.A.3) |
-| Oversight | Implied from legislative function (McGrain v. Daugherty 1927) | Congressional investigations (Watergate 1973-74; Iran-Contra 1987; Trump impeachments 2019/2021; January 6 Committee 2021-22) |
-| Impeachment | Art I §§ 2-3; Art II § 4 | 4 presidential impeachments (Andrew Johnson 1868; Clinton 1998; Trump 2019, 2021); 0 Senate convictions |
+**Lawmaking.** The President can veto bills, and Congress can override with two-thirds of each chamber. Under **divided government**, when one party holds the presidency and the other controls at least one chamber, vetoes and stalemates are more common. The 2026 midterm elections produced this situation: Democrats won both chambers while President Trump, a Republican, remained in office.
 
-## Congress × Judiciary
+**War.** Congress declares war, and the President commands the armed forces. In practice the President has gained ground. Congress last declared war in 1942. Since then, presidents have used force with a congressional authorization or on their own authority. The **War Powers Resolution** (1973) was an attempt to take power back. It says the President must notify Congress within 48 hours of sending troops into combat, and must withdraw them within about 60 days unless Congress approves. Presidents of both parties have disputed it.
 
-| Function | Description |
+**Appointments and treaties.** The Senate must confirm Cabinet members, ambassadors and federal judges, and two-thirds of senators must approve treaties. Senators of the other party often resist, especially when a president is a **lame duck** near the end of a final term.
+
+## Congress and the Courts
+
+Congress has several checks on the judicial branch.
+
+| Tool | Example |
 |---|---|
-| **Court structure** | Congress establishes lower federal courts (Art III § 1); SCOTUS size set by statute (9 since 1869) |
-| **Jurisdiction** | Congress can regulate Supreme Court appellate jurisdiction (Art III § 2 cl. 2) — used in Reconstruction (Ex parte McCardle 1869) |
-| **Confirmations** | Senate confirms federal judges + SCOTUS justices (Art II § 2); life tenure makes these the president's longest-lasting influence (EK 2.5.A.2) |
-| **Statutory override** | Congress can pass new statute to override Court's statutory (not constitutional) interpretation — e.g., Lilly Ledbetter Fair Pay Act 2009 overrode Ledbetter v. Goodyear 2007 |
-| **Constitutional override** | Constitutional amendment overrides Court's constitutional decision — 11th (overruled Chisholm v. Georgia 1793), 14th § 1 (overruled Dred Scott 1857), 16th (overruled Pollock 1895), 26th (overruled Oregon v. Mitchell 1970) |
-| **Impeachment** | House can impeach federal judges (Art II § 4); 8 federal judges removed in U.S. history; 0 SCOTUS justices removed |
+| Confirm or reject judges | The Senate took no action on Merrick Garland's Supreme Court nomination in 2016 |
+| Rewrite a law the Court has interpreted | The Lilly Ledbetter Fair Pay Act (2009) |
+| Propose a constitutional amendment | The 16th Amendment allowed an income tax the Court had struck down |
+| Set the number of justices and limit appeals | Nine justices since 1869, set by law |
+
+Because federal judges serve for life, confirmation fights matter long after the President who chose them is gone.
       `
     },
     {
       id: 'govcong4-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Inter-Branch Relations** 🎯`,
+      content: `**Concept check: war powers**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the modern dynamics of Congressional war powers?",
+            question: 'A president orders airstrikes on another country and tells Congress the next day. Congress has passed neither a declaration of war nor an authorization. Two months later the strikes continue. Which law would critics in Congress point to?',
             options: [
-              "Congress has not declared war since World War II, so military action now rests on force authorizations and the President's commander-in-chief power",
-              "Congress must declare war before any deployment, as the War Powers Resolution requires for every use of troops abroad",
-              "Congress has declared war several times since Vietnam, so the President rarely acts without a formal declaration",
-              "Congress has given up its war power by constitutional amendment after Vietnam, transferring it to the President"
+              'The War Powers Resolution, which requires approval or withdrawal after about 60 days',
+              'The Necessary and Proper Clause, which lets only Congress command troops in combat',
+              'The Budget and Impoundment Control Act, which forbids spending on undeclared wars',
+              'The 22nd Amendment, which limits how long a president may keep troops overseas'
             ],
             correctAnswer: 0,
-            explanation: 'Congressional war powers eroded: (1) NO formal declaration since WWII (Dec 1941); (2) Korea, Vietnam, Gulf, Afghanistan, Iraq, Libya, Syria, Ukraine = AUMFs or executive; (3) War Powers Resolution 1973 (48-hr notification, 60-90 day withdrawal) whose limits presidents often dispute; (4) Post-9/11 AUMFs (2001 al-Qaeda + 2002 Iraq) still in force 20+ years, used far beyond original scope; (5) Congress unable to pass replacements despite bipartisan recognition.'
+            explanation: 'The War Powers Resolution (1973) requires notice within 48 hours and sets a limit of about 60 days unless Congress approves. Presidents have often disputed it, so the argument is political as well as legal. The President, not Congress, commands troops. The 1974 budget law concerns spending that Congress has approved, and the 22nd Amendment limits how many times a person may be elected president.'
           }
         ]
       }
@@ -72,14 +71,14 @@ export const govCongressPart4Data = {
     {
       id: 'govcong4-input',
       type: 'input-boxes' as const,
-      content: `**Identification — institutions + practices**`,
+      content: `**Name the law**`,
       exercise: {
         questions: [
           {
-            prompt: "The 1973 statute requiring the President to notify Congress within 48 hours of deploying troops and to withdraw within 60-90 days absent congressional authorization. Three words.",
+            prompt: "After the Vietnam War, Congress passed a law over President Nixon's veto that requires the President to report to Congress within 48 hours of sending forces into combat. What is it called? (three words)",
             answer: 'War Powers Resolution',
             acceptableAnswers: ['War Powers Resolution', 'war powers resolution', 'War Powers Act'],
-            hint: 'Watergate-era reform; passed over Nixon\'s veto; presidents have often disputed its limits, but it has never been repealed.'
+            hint: 'It was passed in 1973, and its name describes what it limits.'
           }
         ]
       }
@@ -87,39 +86,40 @@ export const govCongressPart4Data = {
     {
       id: 'govcong4-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each interaction to its constitutional or statutory basis.**`,
+      content: `**Match each action to the power Congress is using.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Senate role in confirming presidential nominations and ratifying treaties: ___",
-            options: ['Article I § 7 (presentment)', 'Article II § 2 (advice and consent)', 'Article III § 1 (judicial vesting)', 'Tenth Amendment (reserved powers)']
+            label: 'The Senate questions a nominee for Attorney General for two days and then votes: ___',
+            options: ['Advice and consent', 'Power of the purse', 'Oversight', 'Veto override']
           },
           {
-            label: "Constitutional source of Congress's oversight authority over the executive branch: ___",
-            options: ['Article II § 3 (take care clause)', 'Article I § 8 (enumerated powers)', 'Implied power (inherent in lawmaking)', 'Tenth Amendment (reserved powers)']
+            label: 'A House committee orders agency leaders to testify about delays in helping disaster victims: ___',
+            options: ['Advice and consent', 'Power of the purse', 'Oversight', 'Veto override']
           }
         ],
-        correctAnswers: ['Article II § 2 (advice and consent)', 'Implied power (inherent in lawmaking)'],
-        hint1: '"He shall nominate, and by and with the Advice and Consent of the Senate..."',
-        hint2: 'Inherent in legislative authority; needed to inform legislation.'
+        correctAnswers: ['Advice and consent', 'Oversight'],
+        hint1: 'Article II uses this phrase.',
+        hint2: 'Congress is checking how a law is being carried out.',
+        explanation: 'The Senate gives advice and consent on nominees. Oversight means checking how the executive branch carries out the law, through hearings and investigations. The Constitution does not use the word, but the power is implied by the power to make laws.'
       }
     },
     {
       id: 'govcong4-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: judicial confirmations**`,
       exercise: {
         questions: [
           {
-            question: "What is the relationship between Senate confirmation and judicial polarization?",
+            question: 'Justice Antonin Scalia was confirmed 98 to 0 in 1986. Justice Ketanji Brown Jackson was confirmed 53 to 47 in 2022. What best explains the change?',
             options: [
-              "Once-bipartisan confirmations have become party-line fights, and ending the filibuster for nominees let narrow majorities confirm judges",
-              "Confirmations have become more bipartisan since the Bork hearings, as senators now defer to the President's judicial choices",
-              "Judicial polarization comes from judges' own elections, so Senate confirmation plays no role in shaping the ideological makeup of the federal courts",
-              "The Senate now confirms judges by a two-thirds vote, which forces Presidents to pick moderates acceptable to both parties"
+              'Parties are more polarized, and a nominee no longer needs 60 votes to reach a final vote',
+              'Parties are less polarized, and senators now judge each nominee on experience alone',
+              'The Constitution was amended to require a smaller majority for Supreme Court nominees',
+              'The Senate now confirms justices for ten-year terms, so each vote matters less than before'
             ],
             correctAnswer: 0,
-            explanation: 'Senate confirmation drives judicial polarization: (1) HISTORICAL NORM bipartisan through ~1980 (Scalia 98-0 1986, Ginsburg 96-3 1993, Breyer 87-9 1994); (2) ESCALATION (Bork 42-58 1987, Thomas 52-48 1991, Alito 58-42 2006); (3) NUCLEAR OPTIONS (2013 Reid eliminated filibuster executive + lower courts; 2017 McConnell eliminated for SCOTUS → Gorsuch 54-45); (4) GARLAND BLOCKADE (2016 McConnell refused 11 months); (5) PARTY-LINE (Kavanaugh 50-48 2018, Barrett 52-48 2020, Jackson 53-47 2022). Presidential elections partly judicial-confirmation elections.'
+            explanation: 'Presidents now choose judges who share their views, and senators mostly vote with their party. The Senate also ended the filibuster for lower-court and executive nominees in 2013 and for Supreme Court nominees in 2017, so a bare majority is enough. The Constitution was not amended, and justices still serve for life.'
           }
         ]
       }
@@ -128,56 +128,45 @@ export const govCongressPart4Data = {
       id: 'govcong4-content-2',
       type: 'text' as const,
       content: `
-## Congress × Bureaucracy
+## Congress and Federal Agencies
 
-| Mechanism | Description |
-|---|---|
-| **Statutory authorization** | Congress creates federal agencies + defines their authority through enabling statutes |
-| **Appropriations** | Congress funds agencies through annual appropriations bills (power of the purse) |
-| **Confirmation** | Senate confirms major agency heads (cabinet secretaries, agency commissioners) |
-| **Oversight hearings** | Congressional committees hold hearings + conduct investigations |
-| **Government Accountability Office** | GAO (formerly General Accounting Office) audits + investigates federal agencies for Congress |
+Congress creates agencies by law, decides what they may do, and pays for them. Then it watches them.
 
-## Congress × Federalism
+- **Oversight hearings** and investigations
+- **Power of the purse:** raising, cutting or attaching conditions to an agency's money
+- The **Government Accountability Office (GAO)**, which audits agencies for Congress
+- **New laws** that expand or shrink an agency's authority
 
-| Mechanism | Description | Example |
-|---|---|---|
-| **Preemption** | Federal law supersedes conflicting state law (Supremacy Clause) | Federal immigration law preempts state immigration enforcement |
-| **Conditional spending** | Congress conditions federal funding on state policy compliance | National minimum drinking age (highway funds, *South Dakota v. Dole* 1987) |
-| **Cooperative federalism grants** | Categorical + block grants tied to state implementation | Medicaid; ESEA Title I; Highway Trust Fund |
+## Congress and the States
 
-## Congress × Parties
+- **Preemption:** valid federal law overrides conflicting state law under the Supremacy Clause.
+- **Conditions on money:** Congress cannot order states to set a drinking age of 21, but it can reduce highway funds for states that refuse. The Court approved this approach in 1987.
 
-| Era | Polarization level | Significance |
-|---|---|---|
-| 1900-1940 | High → low | Progressive era polarization → New Deal coalition |
-| 1940-1970 | Low | Bipartisan consensus on Cold War + civil rights (cross-cutting Southern Democrats) |
-| 1970-1990 | Rising | Realignment + Reagan revolution |
-| 1990-PRESENT | Very high | Newt Gingrich (Speaker 1995-99) introduced confrontational party tactics; modern parties internally homogeneous + ideologically distant |
+## Parties, Polarization and Gridlock
 
-> 🔑 Polarization → reduced cross-party cooperation → partisan voting + gridlock (EK 2.3.A.1) → reliance on executive orders → more frequent shutdowns and debt-ceiling standoffs.
+**Polarization** means the parties have moved toward opposite ends of the political spectrum. In the 1960s each party had liberals and conservatives, so members often worked across party lines. Today there is almost no overlap, and most major votes split along party lines.
 
-## Pork-Barrel Spending and Earmarks
+When neither side will compromise, the result is **gridlock**: no action at all. A dramatic example is a **government shutdown**. If Congress and the President do not agree on spending by October 1, many agencies must close. A government-wide shutdown in fall 2025 lasted 43 days, longer than any before it.
 
-Members also use the power of the purse to serve their own districts. **Pork-barrel spending** is federal money for a local project in a member's district, such as a bridge or a research center. It is usually added to a larger appropriations bill as an **earmark**, a provision that directs funds to a specific project or recipient. Members value it because it helps them win reelection, and they often trade votes to pass it (**logrolling**, EK 2.2.A.5).
+Members also use spending to serve their districts. **Pork-barrel** spending pays for a local project inside a larger bill. An **earmark** is the provision that directs money to that project.
       `
     },
     {
       id: 'govcong4-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Inter-Branch Relations** 🎯`,
+      content: `**Concept check: polarization**`,
       exercise: {
         questions: [
           {
-            question: "How does modern partisan polarization affect Congress's institutional functioning?",
+            question: 'In a closely divided Congress, the parties vote almost completely along party lines. Few bills pass, and the President starts acting without Congress. Which action by the President would this situation most likely produce?',
             options: [
-              "Polarization cuts cross-party deals, raises party-line voting and gridlock, and pushes presidents toward executive orders",
-              "Polarization increases cross-party deals, since members facing safe primaries, strong parties, and united donors are freer to compromise",
-              "Polarization has made committee chairs more powerful, since members now defer to seniority, expertise, and regional coalitions over party leaders",
-              "Polarization has little effect on Congress, since the Constitution requires bipartisan majorities for all bills, nominations, and treaties"
+              "More executive orders directing agencies to carry out the administration's goals",
+              'More treaties sent to the Senate, since they need only a simple majority to pass',
+              'More constitutional amendments proposed by the President to get around Congress',
+              'More vetoes of bills passed by large majorities made up of members of both parties'
             ],
             correctAnswer: 0,
-            explanation: 'Polarization (highest in measured history per DW-NOMINATE; ~1995+) altered Congress: (1) REDUCED cross-party cooperation; (2) RELIANCE on executive orders (EK 2.5.A.3); (3) FREQUENT SHUTDOWNS (2013, 2018-19) + debt-ceiling standoffs (2011, 2023); (4) LEADERSHIP INSTABILITY (Boehner 2015, McCarthy 2023, weeks-long vacancy 2023); (5) IMPEACHMENT POLITICIZATION (4 total: Johnson 1868, Clinton 1998, Trump 2019, 2021; 3 in 30 years; 0 convictions); (6) NORMS EROSION (cloture, conference committees, CRs/omnibus).'
+            explanation: 'When Congress is gridlocked, presidents turn to tools that do not need a vote, such as executive orders and directives to agencies. Treaties need two-thirds of the Senate, so they get harder. Presidents have no formal role in proposing amendments. In gridlock, large two-party majorities are rare, so there are fewer such bills to veto.'
           }
         ]
       }
@@ -185,20 +174,20 @@ Members also use the power of the purse to serve their own districts. **Pork-bar
     {
       id: 'govcong4-input-2',
       type: 'input-boxes' as const,
-      content: `**Identification — institutions + practices**`,
+      content: `**Name the agency and the practice**`,
       exercise: {
         questions: [
           {
-            prompt: "The congressional agency that audits and investigates federal agencies for Congress (formerly the General Accounting Office). Three letters.",
+            prompt: 'Members of Congress want to know whether a $2 billion agency program wasted money, so they ask for an audit. Which agency works for Congress and does this? (three letters)',
             answer: 'GAO',
             acceptableAnswers: ['GAO', 'Government Accountability Office', 'general accounting office'],
-            hint: 'Renamed in 2004; headed by the Comptroller General of the United States.'
+            hint: 'The G stands for "Government" and the A for "Accountability."'
           },
           {
-            prompt: "Term for funding for a local project in a member's district that is added to a larger appropriations bill. Two words.",
+            prompt: "A large transportation bill includes $12 million for a small museum in one committee member's hometown. What is this kind of spending called? (two words)",
             answer: 'pork barrel',
             acceptableAnswers: ['pork barrel', 'pork-barrel', 'pork', 'pork-barrel legislation', 'pork barrel spending', 'earmark', 'earmarks'],
-            hint: 'EK 2.2.A.5 — often paired with logrolling.'
+            hint: 'The name compares the spending to salted meat stored in a barrel.'
           }
         ]
       }
@@ -206,34 +195,34 @@ Members also use the power of the purse to serve their own districts. **Pork-bar
     {
       id: 'govcong4-dropdown-2',
       type: 'dropdown-select' as const,
-      content: `**Match each interaction to its constitutional or statutory basis.**`,
+      content: `**Apply the Supremacy Clause.**`,
       exercise: {
         dropdowns: [
           {
-            label: "Doctrine under which a valid federal law supersedes a conflicting state law (Supremacy Clause): ___",
+            label: 'A state sets its own rules for airline safety that conflict with federal rules, and a court says the federal rules control: ___',
             options: ['Preemption', 'Reserved powers', 'Conditional spending', 'Necessary and Proper Clause']
           }
         ],
         correctAnswers: ['Preemption'],
-        hint1: 'Article VI — federal law is the supreme law of the land (EK 1.8.A.4).'
+        hint1: 'Valid federal law "preempts" conflicting state law.'
       }
     },
     {
       id: 'govcong4-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: delegation and control**`,
       exercise: {
         questions: [
           {
-            question: "How does the modern administrative state interact with Congress's Article I authority?",
+            question: 'Congress passes a law telling an agency to keep drinking water "safe" and leaves the details to the agency. Later, members think the agency has gone too far. What can Congress do?',
             options: [
-              "Congress delegates broad rulemaking power to agencies by statute, then relies on oversight, funding, and new laws to check how agencies use it",
-              "Agencies make law under Article II without any delegation from Congress, so Congress has no tools to check them",
-              "Congress must approve every agency regulation by majority vote in both chambers before it can take effect, so agencies cannot make binding rules on their own authority",
-              "Agencies are part of Congress, so legislators hire, supervise, and fire agency staff directly through committees"
+              "Hold hearings, cut the agency's funding, or rewrite the law to narrow its authority",
+              'Fire the head of the agency by a majority vote and choose the next one itself',
+              'Issue an executive order telling the agency to withdraw the rules that it wrote',
+              "Rule that the agency's actions are unconstitutional and order it to pay damages"
             ],
             correctAnswer: 0,
-            explanation: 'Admin state vs. Art I: (1) DELEGATION — agencies regulate under broad statutory grants (Clean Air 1970, SEA 1934); non-delegation last enforced 1935 (Schechter, Panama Refining); (2) APPROPRIATIONS check; (3) OVERSIGHT — committee hearings, investigations, GAO audits (EK 2.14.A.1); (4) NEW LEGISLATION to rewrite or narrow an agency\'s authority; (5) JUDICIAL CHECK — lawsuits claiming an agency exceeded its statute. Ongoing constitutional renegotiation legislative-executive boundary.'
+            explanation: 'Congress gave the agency its power, so Congress can watch how it is used, control its money and change the law. The President appoints and removes agency heads, with Senate confirmation for the appointment. Executive orders come from the President, and rulings on constitutionality come from the courts.'
           }
         ]
       }

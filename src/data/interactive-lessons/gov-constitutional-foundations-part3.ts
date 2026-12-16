@@ -7,48 +7,49 @@ export const govConstitutionalFoundationsPart3Data = {
       content: `
 # 🏛️ Constitutional Foundations
 
-**Part 3 of 7 — Patterns & Examples**
+**Part 3 of 7: Patterns and Examples**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Federalist No. 10 — factions in the extended republic |
-| Federalist No. 51 — separation of powers |
-| Brutus No. 1 — the Anti-Federalist case |
-| Three great compromises |
+| Federalist No. 10: factions and the large republic |
+| Federalist No. 51 and Brutus No. 1 |
+| Federalist No. 39: partly national, partly federal |
+| The compromises that made the Constitution possible |
 
-> 🔑 Key idea: The required AP foundational documents are the canonical statements of the founding-era constitutional debate. Reading them carefully is non-negotiable for both the multiple-choice section and the argumentative essay.
+> 🔑 Key idea: These documents disagree about one question. Will a large national republic protect liberty or destroy it? If you can state each author's answer and reason in one sentence, you can use the documents in an argument essay.
       `
     },
     {
       id: 'govconst3-content',
       type: 'text' as const,
       content: `
-## Federalist No. 10 — Madison, Nov 22, 1787
+## Federalist No. 10 (James Madison, 1787)
 
-> "Among the numerous advantages promised by a well-constructed Union, none deserves to be more accurately developed than its tendency to break and control the violence of faction."
+**The problem.** Madison defines a **faction** as a group of citizens, whether a majority or a minority, "united and actuated by some common impulse of passion, or of interest," that works against the rights of others or the good of the whole community. Today we might think of interest groups, parties or regional blocs.
 
-| Argument | Detail |
-|---|---|
-| Definition of faction | "A number of citizens, whether amounting to a majority or a minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adverse to the rights of other citizens, or to the permanent and aggregate interests of the community." |
-| Causes of faction | "Sown in the nature of man" — the diversity of human capabilities and the unequal distribution of property; cannot be eliminated without eliminating liberty itself |
-| Why pure democracy fails | "A pure democracy... can admit of no cure for the mischiefs of faction... such democracies have ever been spectacles of turbulence and contention" |
-| Why a republic succeeds | Representation refines and enlarges public views by passing them through a chosen body of citizens |
-| Why a *large* republic succeeds | "Extend the sphere, and you take in a greater variety of parties and interests; you make it less probable that a majority of the whole will have a common motive to invade the rights of other citizens" |
+**Why not just ban factions?** There are two ways to remove them, and Madison rejects both. Taking away liberty would be a cure worse than the disease. Giving everyone the same opinions is impossible, because people have different abilities, beliefs and amounts of property. The causes of faction are "sown in the nature of man."
+
+**So control their effects.** A small faction can be outvoted. The real danger is a majority faction. Madison offers two protections:
+
+1. **A republic, not a pure democracy.** Elected representatives "refine and enlarge the public views" instead of acting on every sudden passion.
+2. **A large republic.** "Extend the sphere, and you take in a greater variety of parties and interests; you make it less probable that a majority of the whole will have a common motive to invade the rights of other citizens."
+
+That second point surprised readers, because most people then believed republics had to be small. It is also the basis of **pluralist democracy**, the idea that many groups compete and none wins all the time.
       `
     },
     {
       id: 'govconst3-input',
       type: 'input-boxes' as const,
-      content: `**Term Sprint — name the foundational compromise**`,
+      content: `**Name the document**`,
       exercise: {
         questions: [
           {
-            prompt: 'The Federalist Papers number that argues a large republic is the best protection against the mischiefs of faction.',
+            prompt: 'A student writes: "In a country this big, farmers, bankers, city workers and religious groups all want different things, so no one group can easily take over." Which numbered Federalist Paper is the student using?',
             answer: 'Federalist No. 10',
             acceptableAnswers: ['Federalist No. 10', 'Federalist 10', 'Federalist No 10', 'Federalist Number 10', 'No. 10', '10'],
-            hint: 'Madison, Nov 22, 1787 — the most-cited Federalist Paper.'
+            hint: 'Madison wrote it about the "mischiefs of faction."'
           }
         ]
       }
@@ -57,46 +58,41 @@ export const govConstitutionalFoundationsPart3Data = {
       id: 'govconst3-content-2',
       type: 'text' as const,
       content: `
-## Federalist No. 51 — Madison, Feb 6, 1788
+## Federalist No. 51 (James Madison, 1788)
 
-> "If men were angels, no government would be necessary. If angels were to govern men, neither external nor internal controls on government would be necessary. In framing a government which is to be administered by men over men, the great difficulty lies in this: you must first enable the government to control the governed; and in the next place oblige it to control itself."
+Federalist No. 10 is about groups in society. Federalist No. 51 is about the government itself. Madison's starting point is human nature: "If men were angels, no government would be necessary." Since leaders are not angels, you must "enable the government to control the governed; and in the next place oblige it to control itself."
 
-| Argument | Detail |
-|---|---|
-| Why separation of powers | Each branch must have a will of its own — its members should "have as little agency as possible in the appointment of the members of the others" |
-| The genius of the system | "Ambition must be made to counteract ambition. The interest of the man must be connected with the constitutional rights of the place." |
-| Federalism as a second check | "Power surrendered by the people is first divided between two distinct governments, and then the portion allotted to each subdivided among distinct and separate departments. Hence a double security arises to the rights of the people. The different governments will control each other, at the same time that each will be controlled by itself." |
-| Bicameral legislature | Necessary because the legislative branch is "necessarily predominant" — must be subdivided to weaken it |
+- **Separate the branches** and give each one the means and the motive to resist the others. "Ambition must be made to counteract ambition."
+- **Divide the legislature.** Madison thought the lawmaking branch "necessarily predominates" in a republic, so he split it into two chambers.
+- **Divide power between nation and states.** With separate branches and two levels of government, the people get a "double security."
 
-## Brutus No. 1 — "Brutus" (likely Robert Yates), Oct 18, 1787
+## Brutus No. 1 (1787)
 
-> "In a republic, the manners, sentiments, and interests of the people should be similar... In a large extended country, it is impossible to have a representation, possessing the sentiments and of integrity, to declare the minds of the people, without having it so numerous and unwieldy, as to be subject in great measure to the inconveniency of a democratic government."
+Brutus, probably Robert Yates of New York, thought Madison's large republic was the danger, not the cure.
 
-| Argument | Detail |
-|---|---|
-| Why a large republic fails | A free republic requires shared interests, manners, and sentiments — impossible across the vast U.S. territory |
-| Necessary and Proper Clause is dangerous | Combined with the Supremacy Clause, will allow the federal government to absorb all state authority |
-| Standing army is dangerous | History shows that standing armies in peacetime have been the instrument of tyranny |
-| Federal taxing power is unlimited | The federal government's power to tax leaves no resource to the states |
-| The Constitution will be perpetual | Once power is transferred to a consolidated federal government, it cannot be reclaimed by the states or the people |
+- **Representation fails.** "In a republic, the manners, sentiments, and interests of the people should be similar." In a vast country, a few distant representatives cannot know or speak for everyone.
+- **The states will fade away.** The Necessary and Proper Clause and the Supremacy Clause give Congress nearly unlimited power, and the power to tax will drain the states.
+- **Liberty is at risk.** He feared a permanent army and warned that power once given to government is rarely given back.
+
+Brutus favored **participatory** ideas: small republics in which citizens stay close to their government.
       `
     },
     {
       id: 'govconst3-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Foundational Documents** 🎯`,
+      content: `**Concept check: Brutus No. 1**`,
       exercise: {
         questions: [
           {
-            question: 'Which best describes the Anti-Federalist case in *Brutus No. 1* (Oct 18, 1787)?',
+            question: 'A modern writer opposes a new federal education law, saying that Washington is too far away to understand local schools and that Congress keeps using vague clauses to take over state duties. How does this argument relate to Brutus No. 1?',
             options: [
-              "A republic as vast and diverse as the United States could not truly represent its people, and the Necessary and Proper and Supremacy Clauses would let Congress absorb the states",
-              "A large republic would protect liberty better than the states could, since competing factions would keep any single majority from dominating",
-              "The new Constitution left the states too much power, so a stronger national government was needed to tax and to regulate commerce",
-              "Congress should be divided into two chambers so that small states and large states would receive equal representation in each"
+              'It echoes Brutus, who said a distant government could not represent the people and would absorb the states',
+              'It contradicts Brutus, who said a large republic would protect liberty better than the states could',
+              'It echoes Brutus, who said a stronger national government was needed to tax and regulate commerce',
+              'It contradicts Brutus, who said Congress should set national standards for all of the states'
             ],
             correctAnswer: 0,
-            explanation: 'Brutus No. 1 (Oct 18 1787) argues large republic fails: (1) representation requires shared manners/sentiments/interests; (2) Necessary and Proper + Supremacy → federal absorbs state authority; (3) standing army = tyranny; (4) federal taxing power unlimited; (5) consolidated power once transferred cannot be reclaimed.'
+            explanation: 'Both writers make the same two points: a distant government cannot represent local people, and broad clauses let Congress take over state powers. Praise for large republics and for national taxing and commerce powers came from the Federalists. Brutus did not call for national standards.'
           }
         ]
       }
@@ -104,61 +100,104 @@ export const govConstitutionalFoundationsPart3Data = {
     {
       id: 'govconst3-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each AP-required document to its central argument.**`,
+      content: `**Match each idea to the document it comes from.**`,
       exercise: {
         dropdowns: [
           {
-            label: 'The argument that a large extended republic is the best protection against the mischiefs of faction: ___',
+            label: 'Many competing interests keep a majority faction from forming: ___',
             options: ['Federalist No. 10', 'Federalist No. 51', 'Brutus No. 1', 'Declaration of Independence']
           },
           {
-            label: 'The argument that "ambition must be made to counteract ambition" through separation of powers and federalism: ___',
+            label: 'Each branch needs the means and the motive to resist the others: ___',
             options: ['Federalist No. 10', 'Federalist No. 51', 'Brutus No. 1', 'Declaration of Independence']
           },
           {
-            label: 'The argument that a free republic cannot survive across a vast territory and that consolidated federal power threatens liberty: ___',
+            label: 'Representatives of a vast country cannot know or share the views of its people: ___',
             options: ['Federalist No. 10', 'Federalist No. 51', 'Brutus No. 1', 'Declaration of Independence']
           }
         ],
         correctAnswers: ['Federalist No. 10', 'Federalist No. 51', 'Brutus No. 1'],
-        hint1: 'Madison\'s extended-republic theory is in Federalist No. 10.',
-        hint2: '"Ambition must be made to counteract ambition" is the famous line from Federalist No. 51.',
-        hint3: 'The vast-territory critique is the central Anti-Federalist argument in Brutus No. 1.',
-        explanation: 'Required AP documents map to distinct arguments: Fed 10 (large republic cures faction), Fed 51 (separation + federalism = double security), Brutus 1 (large republic + consolidation threaten liberty), Declaration (natural rights + consent + revolution).'
+        hint1: 'This document is about factions in society.',
+        hint2: 'This document includes "Ambition must be made to counteract ambition."',
+        hint3: 'This is the required Anti-Federalist document.',
+        explanation: 'Federalist No. 10 relies on the size of the republic, Federalist No. 51 relies on the structure of government, and Brutus No. 1 rejects the large republic altogether. The Declaration of Independence states ideals and grievances rather than a plan of government.'
+      }
+    },
+    {
+      id: 'govconst3-fed39',
+      type: 'text' as const,
+      content: `
+## Federalist No. 39 (James Madison, 1788)
+
+Critics said the Constitution would merge the states into one consolidated nation. Madison answered that the plan was "neither a national nor a federal Constitution, but a composition of both."
+
+| Feature | National or federal? |
+|---|---|
+| House of Representatives | **National:** members represent the people directly |
+| Senate (as first designed) | **Federal:** states have equal votes |
+| Scope of power | **Federal:** the national government has only listed powers, and the states keep the rest |
+| Operation of power | **National:** federal law acts directly on individuals, not only on state governments |
+
+This document was added to the required list for the May 2027 exam. Use it for questions about **federalism**: dividing power this way limits how much any one part of government can control, and it gives citizens more than one level of government to turn to.
+      `
+    },
+    {
+      id: 'govconst3-check-fed39',
+      type: 'multiple-choice' as const,
+      content: `**Quick check: Federalist No. 39**`,
+      exercise: {
+        questions: [
+          {
+            question: 'Which feature of the Constitution would Madison use as evidence that the new government was partly federal, meaning based on the states, and not completely national?',
+            options: [
+              'Each state has the same number of votes in the Senate, whatever its population',
+              'Members of the House are elected by the people in districts of equal population',
+              'Federal laws apply directly to individual citizens as well as to states',
+              'The President commands the armed forces of the whole nation'
+            ],
+            correctAnswer: 0,
+            explanation: 'Equal votes for each state treat the states as political units, which is the federal side of the mixture. House districts represent people directly, and laws that act directly on individuals are the national side. Command of the armed forces belongs to one national officer.'
+          }
+        ]
       }
     },
     {
       id: 'govconst3-content-3',
       type: 'text' as const,
       content: `
-## Three Great Compromises
+## The Compromises
 
-| Compromise | Issue | Resolution |
+| Compromise | The dispute | The deal |
 |---|---|---|
-| **Connecticut (Great) Compromise** | Virginia Plan (Madison: bicameral with proportional representation in both chambers) vs. New Jersey Plan (Paterson: unicameral with equal representation per state) | Bicameral Congress — House proportional to population (favoring large states) + Senate with 2 senators per state regardless of population (favoring small states); originally Senate elected by state legislatures, changed to direct election by 17th Amendment (1913) |
-| **Three-Fifths Compromise** (Article I, § 2, clause 3) | Should enslaved persons count for House representation and direct taxation? Northern states said no (artificial inflation of Southern political power); Southern states said yes (population basis includes all residents) | Enslaved persons counted as 3/5 of a person for both representation and direct taxation; embedded slavery in the constitutional text; nullified by 13th Amendment (1865) abolishing slavery and 14th Amendment (1868) requiring counting "the whole number of persons" |
-| **Slave-Trade Compromise** (Article I, § 9, clause 1) | Should the international slave trade be prohibited immediately? | Congress prohibited from banning the international slave trade until 1808; Congress acted on the first available date (Act of March 2, 1807, effective Jan 1, 1808) |
-| **Electoral College Compromise** (Article II, § 1) | Should the President be elected by Congress (Virginia Plan), state legislatures, or the people? | Indirect election through electors chosen by each state in such manner as the state legislature directs (electors equal to total congressional delegation: senators + representatives); modified by 12th Amendment (1804) after the 1800 election crisis to require separate ballots for President and Vice President |
+| **Great (Connecticut) Compromise** | Large states wanted seats based on population (Virginia Plan). Small states wanted equal votes (New Jersey Plan) | Two chambers: a House based on population and a Senate with two members per state |
+| **Electoral College** | Should Congress or the voters choose the President? | Electors from each state, equal to its number of representatives plus senators |
+| **Three-Fifths Compromise** | Should enslaved people count when House seats and direct taxes are divided among the states? | Five enslaved people would count as three. This gave slaveholding states extra seats in the House, while enslaved people had no rights |
+| **Slave trade** | Should Congress be able to end the importation of enslaved people? | Not before 1808. Congress banned it starting that year |
+| **Bill of Rights** | Should rights be written down? | Amendments promised after ratification |
 
-> 🔑 Key takeaway: The required documents present three sustained arguments (Federalist 10: a large republic cures factionalism; Federalist 51: separation of powers plus federalism gives double security; Brutus 1: consolidated federal government threatens liberty), and the Constitution is the political compromise that gave Federalists most of what they wanted while conceding the Bill of Rights to Anti-Federalists.
+The 13th Amendment (1865) ended slavery, and the 14th Amendment (1868) required counting "the whole number of persons in each State," which replaced the three-fifths formula.
+
+The compromises settled enough to win ratification. They also left arguments open that continue today, such as how much power the national government should have over schools or surveillance.
+
+> 🔑 Key takeaway: Federalist No. 10 trusts a large republic, Federalist No. 51 trusts divided power, Federalist No. 39 describes a mix of national and state power, and Brutus No. 1 distrusts all of it. The final Constitution is a political bargain among people who disagreed.
       `
     },
     {
       id: 'govconst3-quiz-2',
       type: 'multiple-choice' as const,
-      content: `**Concept Check — Foundational Documents** 🎯`,
+      content: `**Concept check: the Three-Fifths Compromise**`,
       exercise: {
         questions: [
           {
-            question: 'Which best illustrates the Three-Fifths Compromise and its constitutional fate?',
+            question: 'How did the Three-Fifths Compromise affect political power in the new government?',
             options: [
-              "Counted three of every five enslaved people for House seats and direct taxes, a provision later made obsolete by the 13th and 14th Amendments",
-              "Counted enslaved people fully for House seats but not at all for direct taxes, a provision that Congress later repealed in the Missouri Compromise of 1820",
-              "Gave each state three-fifths of a Senate vote for every five enslaved residents, a provision the Court struck down in Dred Scott v. Sandford in 1857",
-              "Required states to count three-fifths of free women for House representation, a provision later replaced when the 19th Amendment was ratified in 1920"
+              'It gave slaveholding states more House seats and electoral votes than their free populations would have earned',
+              'It gave free states more House seats and electoral votes, since enslaved people were left out of the count',
+              'It gave enslaved people partial voting rights in elections for the House and for presidential electors',
+              'It gave every state equal power in the House, whatever the size of its enslaved population'
             ],
             correctAnswer: 0,
-            explanation: 'Three-Fifths Compromise (Article I § 2 cl 3): enslaved persons = 3/5 for House representation + direct taxation; gave slave states disproportionate political power (~70 years; 9 of first 15 presidents slaveholders); nullified by 13th (1865 abolition) + 14th § 2 (1868 "whole number of persons").'
+            explanation: 'Counting three-fifths of the enslaved population raised the population totals of slaveholding states, which gave them extra House seats. Since electoral votes depend partly on House seats, they gained there too. Enslaved people could not vote and gained nothing from the rule.'
           }
         ]
       }
@@ -166,20 +205,20 @@ export const govConstitutionalFoundationsPart3Data = {
     {
       id: 'govconst3-input-2',
       type: 'input-boxes' as const,
-      content: `**Term Sprint — name the foundational compromise**`,
+      content: `**Name the compromise and the document**`,
       exercise: {
         questions: [
           {
-            prompt: 'The compromise that created a bicameral legislature with proportional House and equal Senate representation.',
+            prompt: 'Wyoming and California have very different numbers of House members but the same number of senators. Which Convention compromise produced this arrangement?',
             answer: 'Connecticut Compromise',
             acceptableAnswers: ['Connecticut Compromise', 'Great Compromise', 'Connecticut/Great Compromise'],
-            hint: 'Sometimes called the Great Compromise; broke the impasse between the Virginia and New Jersey plans.'
+            hint: 'It blended the Virginia Plan and the New Jersey Plan.'
           },
           {
-            prompt: 'The Federalist Papers number that argues separation of powers and federalism create a "double security" for the rights of the people.',
+            prompt: 'A state court strikes down a governor\'s order while Congress investigates the same governor\'s use of federal money. Madison called this kind of protection, from separate branches and two levels of government, a "double security." In which numbered Federalist Paper?',
             answer: 'Federalist No. 51',
             acceptableAnswers: ['Federalist No. 51', 'Federalist 51', 'Federalist No 51', 'Federalist Number 51', 'No. 51', '51'],
-            hint: '"If men were angels, no government would be necessary."'
+            hint: 'The same essay says, "If men were angels, no government would be necessary."'
           }
         ]
       }
@@ -187,30 +226,30 @@ export const govConstitutionalFoundationsPart3Data = {
     {
       id: 'govconst3-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice — Argument Essay Evidence**`,
+      content: `**AP practice: building an argument**`,
       exercise: {
         questions: [
           {
             question: 'AP argument essay prompt: "Develop an argument that explains whether the U.S. constitutional design successfully protects against majority tyranny." Which response best uses required foundational documents as evidence?',
             options: [
-              "Federalist No. 10 and No. 51 show how the extended republic and separated powers check majorities, as when the Court in Brown v. Board protected a minority's rights",
-              "The design fails to protect against majority tyranny, as Brutus No. 1 shows by praising the Bill of Rights as the main check on the majority",
-              "The Declaration of Independence proves the design succeeds, since it established the separation of powers and the federal courts",
-              "Federalist No. 10 shows the design fails, since Madison argued that a large republic would let a single national majority faction rule unchecked across every one of the states"
+              'Federalist No. 10 and No. 51 explain how size and separated powers check majorities, as when the Court decided Brown v. Board',
+              'Brutus No. 1 shows that the design fails, since Brutus praised the Bill of Rights as the main check on majorities',
+              'The Declaration of Independence proves that the design works, since it set up the separate branches and the federal courts',
+              'Federalist No. 10 shows that the design fails, since Madison argued that a large republic would let one majority faction rule the nation'
             ],
             correctAnswer: 0,
-            explanation: 'Strong AP argument: takes a position (substantially successful but at counter-majoritarian cost) + uses Fed 10 + Fed 51 + supports with specific evidence (Brown, Gideon, Loving, Obergefell + Senate over-representation, Electoral College popular-vote losers 1824/1876/1888/2000/2016, filibuster, Citizens United). Earns thesis + evidence + complexity.'
+            explanation: 'This response uses two required documents accurately and adds a specific example. In Brown v. Board the Court, a separate branch, protected a minority when elected majorities in many states would not. Brutus No. 1 was written before the Bill of Rights existed, the Declaration did not create the branches or courts, and Madison argued that a large republic makes a single ruling faction less likely.'
           },
           {
-            question: 'Which AP "complexity" claim best illuminates a tension in the Federalist–Anti-Federalist debate?',
+            question: 'Which claim best evaluates how the debate between Federalists and Anti-Federalists has turned out?',
             options: [
               "Each side was right in part, since a stronger union enabled national growth yet federal power did expand at the states' expense as Brutus predicted",
-              "The Federalists were fully vindicated, since federal power has remained confined to the enumerated powers just as Madison promised",
-              "The Anti-Federalists were fully vindicated, since the Constitution failed and had to be replaced by a new national charter in 1868",
-              "Neither side was vindicated, since the Bill of Rights settled their dispute by restoring most powers to the states and ending the debate over federal authority"
+              'The Federalists were fully vindicated, since federal power has remained confined to the enumerated powers just as Madison promised',
+              'The Anti-Federalists were fully vindicated, since the Constitution failed and had to be replaced by a new national charter in 1868',
+              'Neither side was vindicated, since the Bill of Rights settled their dispute by restoring most powers to the states and ending the debate over federal authority'
             ],
             correctAnswer: 0,
-            explanation: 'AP complexity: BOTH sides partially vindicated — Federalists correct on union/economy/defense/stability (post-1789 federal authority enabled US emergence as economic + WWII superpower); Anti-Federalists correct on consolidation eroding state sovereignty (14th Amendment + commerce-clause + Great Society) AND Bill of Rights (now most-cited part of Constitution in litigation).'
+            explanation: 'Federal power did grow, as Brutus predicted, through broad readings of the Commerce Clause and the Necessary and Proper Clause. The stronger union also made national defense and a national economy possible, as the Federalists promised. Federal power has not stayed confined to a narrow reading of the enumerated powers, the Constitution was never replaced, and the Bill of Rights did not end the debate.'
           }
         ]
       }

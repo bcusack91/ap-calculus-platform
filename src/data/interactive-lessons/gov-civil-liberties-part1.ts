@@ -7,93 +7,98 @@ export const govCivilLibertiesPart1Data = {
       content: `
 # 🗽 Civil Liberties
 
-**Part 1 of 7 — Core Concepts**
+**Part 1 of 7: Core Concepts**
 
 ---
 
-| Section |
+| In this part |
 |---|
-| Civil liberties vs. civil rights distinction |
-| The Bill of Rights (1791) — 10 amendments |
-| Selective Incorporation via 14th Amendment Due Process Clause |
-| Why a Bill of Rights was added — the Anti-Federalist demand and the 9th Amendment |
+| Civil liberties and civil rights |
+| What the Bill of Rights protects |
+| How those protections came to apply to the states |
 
-> 🔑 Key idea: CIVIL LIBERTIES = constitutional PROTECTIONS FROM GOVERNMENT (what government CANNOT do); CIVIL RIGHTS = protections AGAINST DISCRIMINATION (what government MUST DO to ensure equality). Bill of Rights (1791): 10 amendments ratified after Anti-Federalist demand. SELECTIVE INCORPORATION applies most Bill of Rights protections to STATES via 14th Amendment Due Process Clause (1868), case by case, from Gitlow v. New York 1925 (1st Am speech) to McDonald v. Chicago 2010 (2nd Am) and Timbs v. Indiana 2019 (8th Am Excessive Fines).
+> 🔑 Key idea: Civil liberties are freedoms that the government may not take away. The Bill of Rights lists many of them. At first it limited only the national government. Today most of it limits your state, your city and your public school as well.
       `
     },
     {
       id: 'govcivil1-content',
       type: 'text' as const,
       content: `
-## Civil Liberties vs. Civil Rights
+## Liberties or Rights?
 
-| Concept | Civil Liberties | Civil Rights |
+The two phrases sound alike, but the exam treats them differently.
+
+| | Civil liberties | Civil rights |
 |---|---|---|
-| **Definition** | Constitutional PROTECTIONS FROM government action | Protections AGAINST DISCRIMINATION + ensuring equal treatment |
-| **Source** | Bill of Rights (1791) + 14th Amendment Due Process Clause (1868) | 13th, 14th, 15th, 19th, 24th, 26th Amendments + Civil Rights Act 1964 + Voting Rights Act 1965 |
-| **Question asked** | What can government NOT do to me? | Am I being treated EQUALLY by government and others? |
-| **Examples** | Free speech (1st), gun ownership (2nd), search-and-seizure (4th), due process (5th + 14th), jury trial (6th + 7th), no cruel and unusual punishment (8th) | Equal protection regardless of race, sex, national origin; voting rights; integration; non-discrimination in employment, housing, public accommodations |
-| **Key cases** | Schenck v. US 1919, Gideon v. Wainwright 1963, Mapp v. Ohio 1961, Engel v. Vitale 1962, McDonald v. Chicago 2010 | Brown v. Board 1954, Loving v. Virginia 1967, Reed v. Reed 1971, US v. Virginia 1996, Obergefell v. Hodges 2015 |
+| **Question** | Is the government interfering with my freedom? | Am I being treated unequally because of who I am? |
+| **Main source** | The Bill of Rights | The 14th Amendment's Equal Protection Clause, plus laws such as the Civil Rights Act of 1964 |
+| **Example** | Police search your phone without a warrant | A school refuses to admit students of one race |
+| **Required case** | *Tinker v. Des Moines* (student speech) | *Brown v. Board of Education* (school segregation) |
+
+**A quick test.** If everyone is being denied a freedom, think of civil liberties. If one group is being treated worse than another, think of civil rights.
       `
     },
     {
       id: 'govcivil1-content-2',
       type: 'text' as const,
       content: `
-## The Bill of Rights (1791)
+## What the Bill of Rights Protects
 
-The first 10 amendments were ratified December 15, 1791 to address Anti-Federalist concerns voiced by George Mason + Patrick Henry and other Anti-Federalists that the original Constitution lacked sufficient protection of individual liberty.
+The first ten amendments were ratified in 1791. Learn the ones in bold first, because the exam uses them most.
 
-| Amendment | Protections | Key cases |
-|---|---|---|
-| **1st** | Freedom of religion (Establishment + Free Exercise) + speech + press + assembly + petition | Engel v. Vitale 1962, Tinker v. Des Moines 1969, NYT v. US 1971, Citizens United v. FEC 2010, Wisconsin v. Yoder 1972 |
-| **2nd** | Right to keep and bear arms | DC v. Heller 2008 (individual right), McDonald v. Chicago 2010 (incorporated to states) |
-| **3rd** | No quartering of soldiers in private homes during peace | Engblom v. Carey 1982 (only major case; rarely litigated) |
-| **4th** | No unreasonable searches and seizures; warrant requirement | Mapp v. Ohio 1961 (exclusionary rule incorporated), Terry v. Ohio 1968 (stop-and-frisk), Carpenter v. US 2018 (cell phone location) |
-| **5th** | Grand jury indictment, no double jeopardy, no self-incrimination, due process, takings (eminent domain with just compensation) | Miranda v. Arizona 1966, Kelo v. City of New London 2005 |
-| **6th** | Speedy + public + jury trial in criminal cases; counsel; confrontation; subpoena | Gideon v. Wainwright 1963 (right to counsel), Crawford v. Washington 2004 |
-| **7th** | Jury trial in civil cases >\\$20 (federal) | Rarely litigated; not incorporated to the states |
-| **8th** | No excessive bail, no excessive fines, no cruel and unusual punishment | Furman v. Georgia 1972, Gregg v. Georgia 1976, Roper v. Simmons 2005, Timbs v. Indiana 2019 |
-| **9th** | Enumeration not denial of unenumerated rights | Griswold v. Connecticut 1965 (penumbral right to privacy), Roe v. Wade 1973 (overruled by Dobbs 2022) |
-| **10th** | Powers not delegated to federal government reserved to states + people | US v. Lopez 1995 (federalism limit on the Commerce Clause; required case) |
+| Amendment | Protects |
+|---|---|
+| **1st** | Religion, speech, press, assembly and petition |
+| **2nd** | The right to keep and bear arms |
+| 3rd | No soldiers housed in your home in peacetime |
+| **4th** | No unreasonable searches or seizures |
+| **5th** | No forced confession, no second trial for the same crime, **due process**, fair payment if the government takes property |
+| **6th** | In criminal cases: a lawyer, a speedy and public trial, an impartial jury |
+| 7th | A jury in many civil cases |
+| **8th** | No cruel and unusual punishment, no excessive bail or fines |
+| **9th** | People have other rights that are not listed |
+| **10th** | Powers not given to the national government belong to the states or the people |
+
+None of these protections is absolute. The Court constantly weighs a person's freedom against public order and safety.
       `
     },
     {
       id: 'govcivil1-dropdown',
       type: 'dropdown-select' as const,
-      content: `**Match each Bill of Rights amendment to its core protection.**`,
+      content: `**Which amendment protects them?**`,
       exercise: {
         dropdowns: [
           {
-            label: "No unreasonable searches + seizures; warrant requirement: ___",
+            label: 'Police enter an apartment without a warrant and go through every drawer: ___',
             options: ['1st Amendment', '4th Amendment', '6th Amendment', '8th Amendment']
           },
           {
-            label: "Speedy + public + jury trial; right to counsel; confrontation; subpoena: ___",
+            label: 'A man is put on trial for burglary without a lawyer because he cannot afford one: ___',
             options: ['1st Amendment', '4th Amendment', '6th Amendment', '8th Amendment']
           }
         ],
         correctAnswers: ['4th Amendment', '6th Amendment'],
-        hint1: '4th Amendment — search-and-seizure protections; warrant requirement based on probable cause; exclusionary rule (Mapp v. Ohio 1961).',
-        hint2: '6th Amendment — criminal trial rights including right to counsel (Gideon v. Wainwright 1963 incorporated to states).'
+        hint1: 'The key words are "unreasonable searches and seizures."',
+        hint2: 'This amendment lists the rights of people accused of crimes.',
+        explanation: 'The 4th Amendment covers searches, and the 6th covers the right to a lawyer and a fair trial. The 1st protects expression and religion, and the 8th limits punishments.'
       }
     },
     {
       id: 'govcivil1-applied',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: liberties or rights?**`,
       exercise: {
         questions: [
           {
-            question: "How does the distinction between civil liberties and civil rights map onto specific constitutional provisions and Supreme Court cases?",
+            question: 'Two students sue their public schools. One was suspended for wearing a political button. The other was kept out of a class because of her race. How should the two cases be classified?',
             options: [
-              "Liberties limit government through the Bill of Rights, as in Tinker, while rights demand equal treatment, as in Brown",
-              "Liberties demand equal treatment, as in Brown, while rights limit government through the Bill of Rights, as in Tinker v. Des Moines",
-              "Liberties come only from state constitutions, as in Yoder, while rights come from federal statutes alone",
-              "Liberties and rights are the same thing, so cases like Tinker and Brown rest on identical clauses of the 14th Amendment"
+              'The button case is about a civil liberty, and the class case is about a civil right',
+              'The button case is about a civil right, and the class case is about a civil liberty',
+              'Both cases are about civil liberties, because both involve actions by a public school',
+              'Both cases are about civil rights, because both students were punished unfairly'
             ],
             correctAnswer: 0,
-            explanation: 'CIVIL LIBERTIES (protections FROM government) ↔ Bill of Rights + 14th Am Due Process: 1st Am speech (Schenck 1919, Tinker 1969, Citizens United 2010), free exercise (Yoder 1972, Smith 1990), 4th Am (Mapp 1961, Carpenter 2018), 6th Am (Gideon 1963), 8th Am (Roper 2005), 2nd Am (Heller 2008, McDonald 2010, Bruen 2022). CIVIL RIGHTS (protections AGAINST DISCRIMINATION) ↔ 13th + 14th Equal Protection + 15th + 19th + 24th + 26th + CRA 1964 + VRA 1965 + ADA 1990: Brown 1954, Loving 1967, Reed 1971, US v. Virginia 1996, Obergefell 2015, Shaw v. Reno 1993, Shelby County 2013.'
+            explanation: 'Wearing a button is expression, so the question is whether the school violated freedom of speech, a civil liberty. Excluding someone because of race is unequal treatment, so the question is equal protection, a civil right. A public school is part of the government in both cases, but that does not decide which kind of claim it is.'
           }
         ]
       }
@@ -102,65 +107,55 @@ The first 10 amendments were ratified December 15, 1791 to address Anti-Federali
       id: 'govcivil1-content-3',
       type: 'text' as const,
       content: `
+## Why a Bill of Rights?
+
+Anti-Federalists warned that the new national government would threaten personal liberty and that the Constitution listed few protections. Federalists answered that a list was unnecessary and might suggest that unlisted rights did not exist. The promise of a Bill of Rights helped win ratification. The **9th Amendment** answers the Federalist worry: listing some rights does not mean there are no others.
+
 ## Selective Incorporation
 
-Original Bill of Rights applied ONLY to FEDERAL GOVERNMENT (Barron v. Baltimore 1833). After 14th Amendment ratified 1868, Supreme Court began INCORPORATING individual protections to STATES via DUE PROCESS CLAUSE on case-by-case basis.
+The 1st Amendment begins, "Congress shall make no law." For many years the whole Bill of Rights limited only the national government. The Supreme Court said so in *Barron v. Baltimore* (1833).
 
-| Year | Case | Right incorporated |
-|---|---|---|
-| 1925 | Gitlow v. New York | 1st Am free speech |
-| 1931 | Near v. Minnesota | 1st Am free press; no prior restraint |
-| 1937 | DeJonge v. Oregon | 1st Am freedom of assembly |
-| 1940 | Cantwell v. Connecticut | 1st Am free exercise of religion |
-| 1947 | Everson v. Board of Education | 1st Am establishment clause |
-| 1961 | Mapp v. Ohio | 4th Am exclusionary rule |
-| 1962 | Robinson v. California | 8th Am ban on cruel and unusual punishment |
-| 1963 | Gideon v. Wainwright | 6th Am right to counsel in felony cases |
-| 1964 | Malloy v. Hogan | 5th Am protection against self-incrimination |
-| 1969 | Benton v. Maryland | 5th Am protection against double jeopardy |
-| 2010 | McDonald v. Chicago | 2nd Am right to bear arms |
-| 2019 | Timbs v. Indiana | 8th Am excessive fines clause |
+The **14th Amendment** (1868) opened a new door. It says that no *state* may deprive a person of "life, liberty, or property, without due process of law." The Court decided that the word *liberty* includes many of the protections in the Bill of Rights, and it applied them to the states **one at a time**. This is **selective incorporation**.
 
-NOT INCORPORATED: 3rd Am quartering of soldiers (no major case); 5th Am grand jury indictment (Hurtado v. California 1884); 7th Am civil jury trial.
-
-## Why a Bill of Rights Was Added
-
-| Step | What happened |
+| Right applied to the states | Case |
 |---|---|
-| **Anti-Federalist demand** | Anti-Federalists, who wanted more power left to the states (Brutus No. 1 is the required Anti-Federalist document), warned that a strong central government endangered personal liberty and that the Constitution listed no protections for individuals |
-| **Ratification compromise** | Promising to add a Bill of Rights was one of the compromises needed to win ratification (EK 1.5.A.1); Madison drafted the amendments in the First Congress and ten were ratified in 1791 |
-| **9th Amendment** | Federalists worried that listing some rights would imply that unlisted rights were unprotected; the 9th Amendment answers this — 'the enumeration in the Constitution, of certain rights, shall not be construed to deny or disparage others retained by the people' — and is one basis for unenumerated rights such as privacy (EK 3.9.A.1) |
+| Freedom of speech | *Gitlow v. New York* (1925) |
+| Protection from illegally seized evidence | *Mapp v. Ohio* (1961) |
+| Right to a lawyer in felony cases | ***Gideon v. Wainwright*** (1963, required) |
+| Right to keep and bear arms | ***McDonald v. Chicago*** (2010, required) |
 
-> 🔑 Key takeaway: CIVIL LIBERTIES = protections FROM government (Bill of Rights 1791) vs. CIVIL RIGHTS = protections AGAINST DISCRIMINATION. SELECTIVE INCORPORATION applies most Bill of Rights to STATES case-by-case via 14th Amendment Due Process Clause from 1925 (Gitlow) to 2019 (Timbs). The Bill of Rights itself was added to answer the ANTI-FEDERALIST demand for written protections; the 9th Amendment protects rights the list leaves out.
+How does the Court choose? It asks whether a right is **fundamental** to American ideas of liberty and justice. Almost all of the Bill of Rights has now been applied to the states. A few parts have not, including the right to a grand jury and the right to a jury in civil cases.
+
+> 🔑 Key takeaway: The Bill of Rights limits the nation directly. The 14th Amendment's Due Process Clause is what lets courts apply it to your state.
       `
     },
     {
       id: 'govcivil1-quiz',
       type: 'multiple-choice' as const,
-      content: `**Concept Check** 🎯`,
+      content: `**Concept check: incorporation**`,
       exercise: {
         questions: [
           {
-            question: "Which best describes the doctrine of SELECTIVE INCORPORATION?",
+            question: 'A state jails a newspaper editor for criticizing the governor. The 1st Amendment says only that "Congress" shall make no law limiting the press. Why can the editor still use it against the state?',
             options: [
-              "The Court applies most Bill of Rights protections to the states case by case through the 14th Amendment's Due Process Clause",
-              "The Supreme Court applies the entire Bill of Rights to the states at once through the 10th Amendment's reserved powers",
-              "Congress applies chosen Bill of Rights protections to the states by statute under the Commerce Clause",
-              "The states choose which Bill of Rights protections to adopt, as Barron v. Baltimore required in 1833"
+              'The Court has applied freedom of the press to the states through the 14th Amendment',
+              'The 1st Amendment was rewritten in 1868 to name the states as well as Congress',
+              'The 10th Amendment requires every state to follow the whole Bill of Rights',
+              'Congress passed a law that makes the 1st Amendment binding on state officials'
             ],
             correctAnswer: 0,
-            explanation: 'SELECTIVE INCORPORATION = SCOTUS applies most Bill of Rights to STATES case-by-case via 14TH AM DUE PROCESS CLAUSE (1868). (1) ORIGINAL — Barron v. Baltimore 1833 — Bill of Rights only federal; (2) 14TH AM 1868 — no state shall deprive "life, liberty, or property without due process"; (3) INCORPORATION — from Gitlow 1925 (1st Am speech); "fundamental to ordered liberty" (Palko 1937) → "fundamental to American scheme of justice" (Duncan 1968); (4) MAJORS — Near 1931 (press); Cantwell 1940 (free exercise); Everson 1947 (establishment); Mapp 1961; Gideon 1963; McDonald 2010 (2nd Am); Timbs 2019 (excessive fines); (5) NOT INCORPORATED — 3rd Am, 5th Am grand jury (Hurtado 1884), 7th Am civil jury.'
+            explanation: 'This is selective incorporation. The 14th Amendment bars states from taking away liberty without due process, and the Court has ruled that freedom of the press is part of that liberty. The words of the 1st Amendment have never changed, the 10th Amendment reserves powers to the states, and no statute was needed.'
           },
           {
-            question: "Why was a Bill of Rights added to the Constitution soon after ratification?",
+            question: 'Why did the Anti-Federalists insist on adding a Bill of Rights?',
             options: [
-              "Anti-Federalists feared a strong central government, and promising one helped win their support",
-              "Federalists wanted to expand national power, and listing rights let Congress regulate them more freely",
-              "The Articles of Confederation required it, since every amendment had to protect the rights of states",
-              "The Supreme Court ordered it, ruling in Marbury v. Madison that the Constitution lacked individual rights"
+              'They feared that a strong national government would threaten personal liberty',
+              'They wanted the national government to have more control over state courts',
+              'They thought the Articles of Confederation already protected too many rights',
+              'They wanted to give the Supreme Court the power of judicial review over states'
             ],
             correctAnswer: 0,
-            explanation: 'The Bill of Rights answered the ANTI-FEDERALISTS (EK 1.3.A.2, 1.5.A.1): they wanted more power reserved to the states and warned that a large, centralized government endangered personal liberty, while the original Constitution listed few protections for individuals. Agreeing to add a Bill of Rights was one of the compromises needed to secure ratification; Madison drafted the amendments in the First Congress and ten were ratified in 1791. It did not come from the Articles of Confederation or from any Supreme Court ruling (Marbury v. Madison, 1803, established judicial review), and it limits government rather than expanding Congress\'s power.'
+            explanation: 'Anti-Federalists worried about a large, distant government, and the original Constitution listed few individual protections. Agreeing to add a list helped win ratification. They did not want more national control, and judicial review came later, in Marbury v. Madison (1803).'
           }
         ]
       }
@@ -168,26 +163,26 @@ NOT INCORPORATED: 3rd Am quartering of soldiers (no major case); 5th Am grand ju
     {
       id: 'govcivil1-input',
       type: 'input-boxes' as const,
-      content: `**Sprint quiz**`,
+      content: `**Put the pieces in order**`,
       exercise: {
         questions: [
           {
-            prompt: "Year the BILL OF RIGHTS was ratified.",
+            prompt: 'The Constitution took effect in 1789. Two years later the promise made to the Anti-Federalists was kept. In what year was the Bill of Rights ratified?',
             answer: '1791',
             acceptableAnswers: ['1791'],
-            hint: 'December 15; 4 years after Constitution drafted; 2 years after Washington inaugurated.'
+            hint: 'Add two to 1789.'
           },
           {
-            prompt: "Number of the amendment whose Due Process Clause is used to apply (incorporate) Bill of Rights protections to the states.",
+            prompt: 'A city tries to punish a speaker, and a court says the 1st Amendment applies to cities. Which amendment, by number, carries the 1st Amendment to state and local governments?',
             answer: '14',
             acceptableAnswers: ['14', '14th', 'fourteenth', 'fourteen'],
-            hint: 'Ratified in 1868 after the Civil War; it says no STATE may deprive any person of life, liberty, or property without due process of law.'
+            hint: 'It was ratified in 1868 and says "No State shall."'
           },
           {
-            prompt: "Year *MCDONALD v. CHICAGO* incorporated the 2nd Amendment to states via 14th Am Due Process Clause.",
+            prompt: 'Chicago banned handguns, and a retired maintenance engineer named Otis McDonald sued. In what year did the Supreme Court rule that the 2nd Amendment applies to the states?',
             answer: '2010',
             acceptableAnswers: ['2010'],
-            hint: 'Two years after DC v. Heller 2008 established individual right.'
+            hint: 'It is the same year as Citizens United, another required case.'
           }
         ]
       }
@@ -195,34 +190,34 @@ NOT INCORPORATED: 3rd Am quartering of soldiers (no major case); 5th Am grand ju
     {
       id: 'govcivil1-dropdown-2',
       type: 'dropdown-select' as const,
-      content: `**Match each Bill of Rights amendment to its core protection.**`,
+      content: `**Which amendment protects them?**`,
       exercise: {
         dropdowns: [
           {
-            label: "Freedom of religion + speech + press + assembly + petition: ___",
+            label: 'A group gathers peacefully outside city hall to ask for lower bus fares: ___',
             options: ['1st Amendment', '4th Amendment', '6th Amendment', '8th Amendment']
           }
         ],
         correctAnswers: ['1st Amendment'],
-        hint1: '1st Amendment — five freedoms: religion (Establishment + Free Exercise) + speech + press + assembly + petition.'
+        hint1: 'Assembly and petition are listed here, along with speech, press and religion.'
       }
     },
     {
       id: 'govcivil1-applied-2',
       type: 'multiple-choice' as const,
-      content: `**Applied AP Practice**`,
+      content: `**AP practice: what has not been incorporated**`,
       exercise: {
         questions: [
           {
-            question: "Why are some Bill of Rights provisions NOT INCORPORATED to apply against state governments?",
+            question: 'In some states a prosecutor can charge a person with a felony without using a grand jury, even though the 5th Amendment requires one in federal cases. Why is this allowed?',
             options: [
-              "The Court has not found them fundamental to ordered liberty, as with grand jury indictment in Hurtado v. California",
-              "The 14th Amendment lists the rights it excludes, such as the right to bear arms",
-              "States must vote to accept each amendment, and a few provisions never won approval from three-fourths of state legislatures",
-              "Those provisions were ruled obsolete by the Court, as with the Third Amendment's quartering ban in Griswold"
+              'The Court has not called grand juries fundamental, so that clause limits only federal cases',
+              'The 14th Amendment lists grand juries as one of the rights that states may choose to ignore',
+              'The states voted against that part of the 5th Amendment when the Bill of Rights was ratified',
+              'The Supreme Court removed grand juries from the 5th Amendment in Gideon v. Wainwright'
             ],
             correctAnswer: 0,
-            explanation: 'SOME NOT INCORPORATED: (1) NOT "fundamental to ordered liberty" (Palko 1937) or "fundamental to American scheme of justice" (Duncan 1968); (2) HISTORICAL — Hurtado v. California 1884 held 5TH AM GRAND JURY not required (states can use information); (3) NEVER LITIGATED — 3RD AM QUARTERING — almost no modern state action; (4) PROCEDURAL EFFICIENCY — 7TH AM CIVIL JURY TRIAL not incorporated (would burden state courts); (5) ONGOING — Timbs 2019 (excessive fines); Ramos v. Louisiana 2020 (unanimous criminal jury); (6) IMPLICATIONS — states have FLEXIBILITY (information vs. grand jury; civil jury rules — some non-unanimous or smaller).'
+            explanation: 'Incorporation is selective. The Court applies a protection to the states only if it finds the right fundamental, and it has never said that about grand juries. The 14th Amendment contains no list of exceptions, states ratified whole amendments instead of choosing parts, and the Court cannot remove words from the Constitution.'
           }
         ]
       }
