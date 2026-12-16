@@ -21,7 +21,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`An open tank sits on a stand 1.0 m tall. The water in the tank is 0.6 m deep, and a small hole in the tank's side is 0.2 m above the tank's base. The jet lands on the floor beside the stand. Which values are h and H?`,
         options: [r`h = 0.4 m and H = 1.2 m`, r`h = 0.4 m and H = 0.2 m`, r`h = 0.2 m and H = 1.2 m`, r`h = 0.6 m and H = 1.0 m`],
         correctAnswer: 0,
-        explanation: r`h is the depth of the hole below the surface, 0.6 − 0.2 = 0.4 m, and H is the hole's height above the floor where the jet lands, 1.0 + 0.2 = 1.2 m. H = 0.2 m forgets the stand, h = 0.2 m measures up from the tank's base, and the last pair uses the full water depth and the stand alone.`,
+        explanation: r`h is the depth of the hole below the surface, 0.6 − 0.2 = 0.4 m, and H is the hole's height above the floor where the jet lands, 1.0 + 0.2 = 1.2 m. H = 0.2 m forgets the stand, h = 0.2 m measures up from the tank's base, and h = 0.6 m with H = 1.0 m uses the full water depth and the stand alone.`,
       },
     ],
   },

@@ -101,7 +101,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'The spectrum shows only two kinds of atoms, of mass 63 and 65 amu. The 63.6 amu value is a weighted average, so no single atom has it; thinking every atom has the average mass is the misconception in the second option. Isotopes of one element have the same number of protons (and, as neutral atoms, electrons); the 2 amu difference comes from two extra neutrons.',
+      'The spectrum shows only two kinds of atoms, of mass 63 and 65 amu. The 63.6 amu value is a weighted average, so no single atom has it; thinking most atoms have a mass of 63.6 amu mistakes the average for the mass of a typical atom. Isotopes of one element have the same number of protons (and, as neutral atoms, electrons); the 2 amu difference comes from two extra neutrons.',
   },
 
   // ── Set chem-s003: PES ─────────────────────────────────────────────────

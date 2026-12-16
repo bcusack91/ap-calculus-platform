@@ -48,7 +48,7 @@ The Digital SAT includes informational graphics alongside some Reading & Writing
             question: 'A passage claims "Exercise significantly improves test scores." A table shows students who exercised 30 min/day scored an average of 82%, while non-exercisers scored 78%. Does the data support the claim?',
             options: ['It shows higher scores, but not that the gap is large enough to be significant', 'It shows a significant gain, but not whether exercise caused the higher scores', 'It shows exercise raises scores, but not how much each student improved', 'It shows exercise has no effect, but not why the two averages differ'],
             correctAnswer: 0,
-            explanation: 'The data does show higher scores for exercisers (82 vs 78), but a 4-point difference alone does not establish that the improvement is "significant": the passage\'s wording is stronger than the data warrants. The second option already grants that the gain is significant, the third assumes exercise CAUSES the higher scores (the table only compares two groups), and the fourth ignores a gap that does exist.'
+            explanation: 'The data does show higher scores for exercisers (82 vs 78), but a 4-point difference alone does not establish that the improvement is "significant": the passage\'s wording is stronger than the data warrants. "It shows a significant gain" already grants the point in question, "exercise raises scores" assumes exercise CAUSES the higher scores (the table only compares two groups), and "exercise has no effect" ignores a gap that does exist.'
           },
           {
             question: 'When a graph appears with a passage, you should read:',

@@ -31,7 +31,7 @@ const questions: EntranceQuizQuestion[] = [
       '$\\frac{x+5}{x^2-4x+4}$',
     ],
     correctIndex: 2,
-    explanation: '$\\frac{x+5}{x^2-x-2}$ is proper and its denominator is $(x - 2)(x + 1)$, two distinct linear factors. The first option is improper (equal degrees), $x^2 + 2x + 5$ does not factor, and $x^2 - 4x + 4 = (x - 2)^2$ is a repeated factor.',
+    explanation: '$\\frac{x+5}{x^2-x-2}$ is proper and its denominator is $(x - 2)(x + 1)$, two distinct linear factors. $\\frac{x^2+5}{x^2-x-2}$ is improper (equal degrees), $x^2 + 2x + 5$ does not factor, and $x^2 - 4x + 4 = (x - 2)^2$ is a repeated factor.',
     partNumber: 1,
     partTitle: 'The Concept',
   },

@@ -141,7 +141,7 @@ Two documents written a year apart show opposite American attitudes toward newco
               'The act turned nativism into law, but the poem welcomed newcomers'
             ],
             correctAnswer: 3,
-            explanation: 'The Exclusion Act suspended Chinese labor immigration and barred Chinese immigrants from naturalization, while Lazarus\'s poem, which had no legal force, cast newcomers as refugees to be welcomed. Only the act came from Congress, the act was renewed in 1892 and made permanent in 1902 (repealed in 1943), and the attitudes are reversed in the third choice.'
+            explanation: 'The Exclusion Act suspended Chinese labor immigration and barred Chinese immigrants from naturalization, while Lazarus\'s poem, which had no legal force, cast newcomers as refugees to be welcomed. Only the act came from Congress, the act was renewed in 1892 and made permanent in 1902 (repealed in 1943), and the poem did not treat newcomers as a threat.'
           }
         ]
       }

@@ -72,7 +72,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A cook mixes $x$ liters of a drink that is $10\%$ juice with enough of a drink that is $60\%$ juice to make $40$ liters of a drink that is $25\%$ juice. Which equation can be solved for $x$?`,
     options: [r`$0.10x + 0.60(40 - x) = 10$`, r`$0.10x + 0.60(40 - x) = 25$`, r`$0.10x + 0.60(40 + x) = 10$`, r`$10x + 60(40 - x) = 0.25$`],
     correctAnswer: 0,
-    explanation: r`Juice in equals juice out: the second drink is $40 - x$ liters, and the mixture holds $0.25 \times 40 = 10$ liters of juice, so $0.10x + 0.60(40 - x) = 10$. Setting the sum equal to $25$ uses the target percent instead of the amount of juice. Writing $40 + x$ makes the total more than $40$ liters, and the last equation mixes whole-number percents on one side with a decimal on the other.`,
+    explanation: r`Juice in equals juice out: the second drink is $40 - x$ liters, and the mixture holds $0.25 \times 40 = 10$ liters of juice, so $0.10x + 0.60(40 - x) = 10$. Setting the sum equal to $25$ uses the target percent instead of the amount of juice. Writing $40 + x$ makes the total more than $40$ liters, and $10x + 60(40 - x) = 0.25$ mixes whole-number percents on one side with a decimal on the other.`,
   },
   [r`A store marks an item up from its cost, then discounts the marked price. How do you find the profit as a percent of cost?`]: {
     question: r`A store buys a lamp for 40 dollars, marks the price up by $75\%$, and then sells the lamp at $20\%$ off the marked price. The store's profit is what percent of its cost?`,

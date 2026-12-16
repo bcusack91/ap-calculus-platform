@@ -87,7 +87,7 @@
       "Highland's capacity grew by 460 megawatts, from 450 to 910, more than either other region added."
     ],
     "correctIndex": 2,
-    "explanation": "Highland has the smallest value in both columns, and it added 460 megawatts (120 to 580), more than Coastal's 270 or Plains's 250. The Coastal option is accurate, but Coastal is the region with the most capacity, not the least. The option about Highland reaching 580 gives one year and no increase. The last option has the right increase but takes its two values from the Plains and Coastal rows.",
+    "explanation": "Highland has the smallest value in both columns, and it added 460 megawatts (120 to 580), more than Coastal's 270 or Plains's 250. The Coastal option is accurate, but Coastal is the region with the most capacity, not the least. The option about Highland reaching 580 gives one year and no increase. The option with the values 450 and 910 has the right increase but takes its two values from the Plains and Coastal rows.",
     "difficulty": "medium"
   },
   {

@@ -36,7 +36,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A student's long division of $2x^{2} + 5x + 1$ by $x + 3$ ends with $2x - 1$ on top and $4$ left over at the bottom. Which expression is equal to $\frac{2x^{2} + 5x + 1}{x + 3}$?`,
     options: [r`$2x - 1 + \frac{4}{x + 3}$`, r`$2x - 1 - \frac{4}{x + 3}$`, r`$2x - 1 + \frac{x + 3}{4}$`, r`$2x + 3 + \frac{4}{x - 1}$`],
     correctAnswer: 0,
-    explanation: r`The result is the quotient plus the remainder over the divisor: $2x - 1 + \frac{4}{x + 3}$. You can check it: $(x + 3)(2x - 1) + 4 = 2x^{2} + 5x + 1$. Subtracting the fraction has the wrong sign, $\frac{x + 3}{4}$ puts the divisor over the remainder, and the last expression mixes up the pieces of the quotient and the divisor.`,
+    explanation: r`The result is the quotient plus the remainder over the divisor: $2x - 1 + \frac{4}{x + 3}$. You can check it: $(x + 3)(2x - 1) + 4 = 2x^{2} + 5x + 1$. Subtracting the fraction has the wrong sign, $\frac{x + 3}{4}$ puts the divisor over the remainder, and $2x + 3 + \frac{4}{x - 1}$ mixes up the pieces of the quotient and the divisor.`,
   },
   [r`How are the zeros, the $x$-intercepts and the factors of a polynomial related?`]: {
     question: r`One factor of a polynomial $p(x)$ is $(x + 6)$. Which point must lie on the graph of $y = p(x)$ in the $xy$-plane?`,

@@ -258,7 +258,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A drug inhibits glutamine breakdown in proximal tubule cells. What is the effect on urinary NH₄⁺ and on the bicarbonate added to the blood?`,
     options: [r`Less NH₄⁺ in the urine and less new HCO₃⁻ in the blood`, r`Less NH₄⁺ in the urine and more new HCO₃⁻ in the blood`, r`More NH₄⁺ in the urine and less new HCO₃⁻ in the blood`, r`More NH₄⁺ in the urine and more new HCO₃⁻ in the blood`],
     correctAnswer: 0,
-    explanation: r`Ammoniagenesis splits glutamine into NH₄⁺, which is excreted, and alpha-ketoglutarate, which is metabolized to new bicarbonate for the blood. The two products are made together, so blocking the pathway lowers both. The mixed options treat ammonium and bicarbonate as a trade-off, and the last option has an inhibitor speeding the pathway up.`,
+    explanation: r`Ammoniagenesis splits glutamine into NH₄⁺, which is excreted, and alpha-ketoglutarate, which is metabolized to new bicarbonate for the blood. The two products are made together, so blocking the pathway lowers both. The mixed options treat ammonium and bicarbonate as a trade-off, and more of both would mean an inhibitor sped the pathway up.`,
   },
   [r`The thin descending limb of Henle is permeable to {{c1::water but not solute}}, so filtrate concentrates as it descends.`]: {
     question: r`Fluid enters the thin descending limb at 300 mOsm and reaches the tip of the loop at 1200 mOsm. Compared with the volume that entered, about how much fluid volume remains at the tip, and why?`,
@@ -294,7 +294,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`After a head injury, a patient passes 8 L of urine a day at 90 mOsm. One hour after a dose of desmopressin, urine osmolarity is 650 mOsm. What is the diagnosis and its basis?`,
     options: [r`Nephrogenic DI: ADH is present, but the duct cannot respond`, r`Central DI: ADH is present, but the duct cannot respond to it`, r`Central DI: ADH is missing, but the duct can respond to it`, r`SIADH: ADH is in excess, and the duct responds too strongly`],
     correctAnswer: 2,
-    explanation: r`Urine that concentrates promptly after desmopressin shows the collecting duct works and the missing piece was ADH itself, which is central diabetes insipidus. In nephrogenic diabetes insipidus the duct cannot respond, so desmopressin would change nothing. The third option pairs the right name with the wrong mechanism, and excess ADH would give concentrated urine from the start.`,
+    explanation: r`Urine that concentrates promptly after desmopressin shows the collecting duct works and the missing piece was ADH itself, which is central diabetes insipidus. In nephrogenic diabetes insipidus the duct cannot respond, so desmopressin would change nothing. "Central DI: ADH is present" pairs the right name with the wrong mechanism, and excess ADH would give concentrated urine from the start.`,
   },
   [r`Predict GFR, renal plasma flow, and filtration fraction for afferent versus efferent arteriolar constriction.`]: {
     question: r`Before a drug is given, GFR is 120 mL/min and renal plasma flow is 600 mL/min. Afterwards GFR is 130 mL/min and renal plasma flow is 500 mL/min. What did the drug do?`,
@@ -354,7 +354,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A patient with heavy albuminuria has a low plasma albumin and a markedly raised plasma cholesterol. What explains the high cholesterol?`,
     options: [r`The liver raises lipoprotein synthesis as oncotic pressure falls`, r`The kidney raises lipoprotein synthesis as oncotic pressure falls`, r`The liver lowers albumin synthesis as plasma lipid levels rise`, r`The gut raises cholesterol absorption as albumin enters the urine`],
     correctAnswer: 0,
-    explanation: r`Low plasma oncotic pressure stimulates the liver to increase protein output, and lipoprotein synthesis rises along with it, which raises cholesterol. The kidney does not make lipoproteins. The third option reverses cause and effect, since albumin is low because it is lost in urine, not because lipids suppressed it. Intestinal absorption is not the mechanism.`,
+    explanation: r`Low plasma oncotic pressure stimulates the liver to increase protein output, and lipoprotein synthesis rises along with it, which raises cholesterol. The kidney does not make lipoproteins. Saying that rising lipids lower albumin synthesis reverses cause and effect, since albumin is low because it is lost in urine, not because lipids suppressed it. Intestinal absorption is not the mechanism.`,
   },
   [r`Filtration fraction is GFR divided by renal plasma flow, normally about {{c1::20}} percent (125 of 600 mL/min).`]: {
     question: r`A person has a renal blood flow of 1000 mL/min, a hematocrit of 0.40, and a GFR of 120 mL/min. What is the filtration fraction?`,

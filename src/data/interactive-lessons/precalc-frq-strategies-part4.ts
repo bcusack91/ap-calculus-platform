@@ -94,7 +94,7 @@ On one cycle $0 \\le \\frac{\\pi}{3}t < 2\\pi$: $\\dfrac{\\pi}{3}t = \\dfrac{\\p
             question: 'Which function is equivalent to $h(t) = 40\\cos\\left(\\frac{\\pi}{3}t\\right) + 80$?',
             options: ['$40\\sin\\left(\\dfrac{\\pi}{3}(t + 1.5)\\right) + 80$', '$40\\sin\\left(\\dfrac{\\pi}{3}t\\right) + 80$', '$40\\sin\\left(\\dfrac{\\pi}{3}(t - 1.5)\\right) + 80$', '$80\\sin\\left(\\dfrac{\\pi}{3}(t + 1.5)\\right) + 40$'],
             correctAnswer: 0,
-            explanation: 'A sine curve reaches its maximum a quarter period after its midline crossing, so shifting sine left by $\\frac{6}{4} = 1.5$ puts the maximum at $t = 0$: $\\sin\\left(\\frac{\\pi}{3}(0 + 1.5)\\right) = \\sin\\frac{\\pi}{2} = 1$. Unshifted sine starts at the midline, shifting right $1.5$ starts at the minimum, and the last option has amplitude $80$ and midline $40$.'
+            explanation: 'A sine curve reaches its maximum a quarter period after its midline crossing, so shifting sine left by $\\frac{6}{4} = 1.5$ puts the maximum at $t = 0$: $\\sin\\left(\\frac{\\pi}{3}(0 + 1.5)\\right) = \\sin\\frac{\\pi}{2} = 1$. Unshifted sine starts at the midline, shifting right $1.5$ starts at the minimum, and $80\\sin\\left(\\frac{\\pi}{3}(t + 1.5)\\right) + 40$ has amplitude $80$ and midline $40$.'
           },
           {
             question: 'On the interval $3 < t < 4.5$, which statement is correct?',

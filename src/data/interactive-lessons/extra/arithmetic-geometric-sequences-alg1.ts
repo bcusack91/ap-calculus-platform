@@ -369,7 +369,7 @@ $$a_5 = 2 \\cdot 3^{\\,5-1} = 2 \\cdot 3^4 = 2 \\cdot 81 = 162$$
               question: 'Which sequence is geometric with $r = \\frac{1}{2}$?',
               options: ['$48, 24, 12, 6$', '$48, 46, 44, 42$', '$2, 4, 8, 16$', '$48, 24, 16, 12$'],
               correctAnswer: 0,
-              explanation: '$48, 24, 12, 6$ multiplies by $\\frac{1}{2}$ each step ($48\\cdot\\frac12 = 24$, etc.). $48,46,44,42$ is arithmetic; $2,4,8,16$ has $r=2$; the last one has a changing ratio.',
+              explanation: '$48, 24, 12, 6$ multiplies by $\\frac{1}{2}$ each step ($48\\cdot\\frac12 = 24$, etc.). $48,46,44,42$ is arithmetic; $2,4,8,16$ has $r=2$; $48,24,16,12$ has a changing ratio.',
             },
           ],
         },

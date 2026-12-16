@@ -452,7 +452,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     ],
     correctAnswer: 0,
     explanation:
-      'With 3 coin flips: P(0H)=$(1/2)^{3}$=1/8, P(1H)=3/8, P(2H)=3/8, P(3H)=1/8. These match answer (A).',
+      'With 3 coin flips: P(0H)=$(1/2)^{3}$=1/8, P(1H)=3/8, P(2H)=3/8, P(3H)=1/8. As decimals these are 0.125, 0.375, 0.375 and 0.125.',
     domain: 'unit-2-probability-distributions',
     topicSlug: 'discrete-random-variables',
     formSet: 'A',

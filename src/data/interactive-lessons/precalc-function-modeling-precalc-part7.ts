@@ -77,7 +77,7 @@ $N(12) \\approx 70.140$. **Answer:** "The model assumes the pattern of increasin
             question: 'The calculator reports the quadratic regression coefficients $a = 0.4178571$, $b = 0.2007143$ and $c = 7.56$. Which is the correctly stated model?',
             options: ['$N(t) = 0.418t^2 + 0.201t + 7.560$', '$N(t) = 0.42t^2 + 0.20t + 7.56$', '$N(t) = 0.417t^2 + 0.200t + 7.560$', '$N(t) = 7.560t^2 + 0.201t + 0.418$'],
             correctAnswer: 0,
-            explanation: 'Round each coefficient to three decimal places: $0.418$, $0.201$, $7.560$. Two decimals is not enough, truncating instead of rounding gives $0.417$ and $0.200$, and the last option assigns the coefficients to the wrong powers.'
+            explanation: 'Round each coefficient to three decimal places: $0.418$, $0.201$, $7.560$. Two decimals is not enough, truncating instead of rounding gives $0.417$ and $0.200$, and $N(t) = 7.560t^2 + 0.201t + 0.418$ assigns the coefficients to the wrong powers.'
           },
           {
             question: 'Which sentence correctly justifies choosing a quadratic model for the museum data?',

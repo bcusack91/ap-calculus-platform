@@ -54,6 +54,6 @@ export const checks: Record<string, CardCheck> = {
     question: r`Which of these sentences is punctuated correctly?`,
     options: [r`My neighbor, a retired nurse checked my ankle.`, r`My neighbor a retired nurse, checked my ankle.`, r`My neighbor, a retired nurse, checked my ankle.`, r`My neighbor, a retired nurse; checked my ankle.`],
     correctAnswer: 2,
-    explanation: r`"A retired nurse" is extra information in the middle, so it needs a comma on both sides. Two of the other versions have a comma on only one side. The last mixes a comma with a semicolon, but the two marks must match.`,
+    explanation: r`"A retired nurse" is extra information in the middle, so it needs a comma on both sides. Two of the other versions have a comma on only one side. The version with a semicolon after "nurse" mixes a comma with a semicolon, but the two marks must match.`,
   },
 }

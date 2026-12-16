@@ -123,7 +123,7 @@ const questions: EntranceQuizQuestion[] = [
     question: 'An SAQ asks you to explain one way Ottoman methods of legitimizing rule differed from Akbar\'s. Which response earns the point?',
     options: ['Both the Ottomans and Mughals used religion to make their rule look legitimate', 'The Ottoman Empire stayed strong longer, while the Mughal state weakened sooner', 'The Ottomans stressed their role as Sunni guardians of Mecca and Medina, while Akbar promoted peace among all faiths', 'Akbar built the new capital of Fatehpur Sikri during the 1570s'],
     correctIndex: 2,
-    explanation: 'This response names a specific contrast in how each ruler claimed legitimacy and supports both sides. The first option states a similarity, and the others do not compare methods of legitimacy.',
+    explanation: 'This response names a specific contrast in how each ruler claimed legitimacy and supports both sides. "Both the Ottomans and Mughals used religion" states a similarity, and the others do not compare methods of legitimacy.',
     partNumber: 6,
     partTitle: 'Exam Workshop: Sources, SAQs and the LEQ',
   },

@@ -167,7 +167,7 @@ const questions: EntranceQuizQuestion[] = [
       "The mayor discusses the drought in her speech and asks residents to use less water.",
     ],
     correctIndex: 1,
-    explanation: "A rhetorical analysis thesis must make a defensible claim about the writer's choices and their purpose. Arguing for conservation answers a different essay, labeling appeals names no choices, and the last option only summarizes.",
+    explanation: "A rhetorical analysis thesis must make a defensible claim about the writer's choices and their purpose. Arguing for conservation answers a different essay, labeling appeals names no choices, and saying that the mayor discusses the drought and asks residents to use less water only summarizes.",
     partNumber: 6,
     partTitle: "AP Practice: The Three Essays and the 6-Point Rubric",
   },

@@ -107,7 +107,7 @@ const questions: EntranceQuizQuestion[] = [
     question: 'Region $R$ is bounded by $y = \\sqrt{x}$ and $y = \\frac{x}{2}$, which meet at $x = 0$ and $x = 4$. Which integral gives the volume when $R$ is rotated about the line $y = 3$?',
     options: ['$\\pi\\int_0^4 \\left[(3 - \\sqrt{x})^2 - \\left(3 - \\frac{x}{2}\\right)^2\\right] dx$', '$\\pi\\int_0^4 \\left(\\sqrt{x} - \\frac{x}{2}\\right)^2 dx$', '$\\pi\\int_0^4 \\left[\\left(3 - \\frac{x}{2}\\right)^2 - (3 - \\sqrt{x})^2\\right] dx$', '$\\pi\\int_0^4 \\left(x - \\frac{x^2}{4}\\right) dx$'],
     correctIndex: 2,
-    explanation: 'On $(0, 4)$, $\\sqrt{x} > \\frac{x}{2}$, so the line $y = \\frac{x}{2}$ is farther from $y = 3$: outer radius $3 - \\frac{x}{2}$, inner radius $3 - \\sqrt{x}$. The last option is the volume about the $x$-axis.',
+    explanation: 'On $(0, 4)$, $\\sqrt{x} > \\frac{x}{2}$, so the line $y = \\frac{x}{2}$ is farther from $y = 3$: outer radius $3 - \\frac{x}{2}$, inner radius $3 - \\sqrt{x}$. $\\pi\\int_0^4 \\left(x - \\frac{x^2}{4}\\right) dx$ is the volume about the $x$-axis.',
     partNumber: 6,
     partTitle: 'AP-Style Workshop',
   },

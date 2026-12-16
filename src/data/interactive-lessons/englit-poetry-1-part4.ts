@@ -128,7 +128,7 @@ Blake could have written "crowded street" or "busy street." "Chartered" names a 
               `free in body and spirit despite their poverty`
             ],
             correctAnswer: 1,
-            explanation: `"Mind-forged" makes the manacles figurative: the restraints are made by minds, through habit, fear and ideology. The poem mentions no new prisons or factories, and "manacles" denies the freedom the last option claims.`
+            explanation: `"Mind-forged" makes the manacles figurative: the restraints are made by minds, through habit, fear and ideology. The poem mentions no new prisons or factories, and "manacles" rules out people who are "free in body and spirit."`
           },
           {
             question: `The repetition of "mark" as both verb and noun in lines 3–4 chiefly serves to`,

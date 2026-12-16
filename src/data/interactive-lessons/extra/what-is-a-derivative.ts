@@ -877,7 +877,7 @@ Answer all three to finish the lesson.`,
                 '$\\displaystyle\\lim_{h \\to 0} \\big(f(a + h) - f(a)\\big)$',
               ],
               correctAnswer: 0,
-              explanation: 'The derivative is the limit *of the difference quotient* — the whole fraction $\\frac{f(a+h)-f(a)}{h}$ — as $h \\to 0$. The second option is the average rate (a secant slope), not the derivative.',
+              explanation: 'The derivative is the limit *of the difference quotient*, the whole fraction $\\frac{f(a+h)-f(a)}{h}$, as $h \\to 0$. $\\frac{f(b) - f(a)}{b - a}$ is the average rate (a secant slope), not the derivative.',
             },
             {
               question: 'As $h \\to 0$, the secant line through $(a, f(a))$ and $(a + h, f(a + h))$ approaches the tangent line, and its slope approaches:',

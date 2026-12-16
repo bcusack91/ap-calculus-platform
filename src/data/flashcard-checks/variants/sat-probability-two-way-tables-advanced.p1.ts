@@ -190,7 +190,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A shop sold $120$ trail maps, $30$ of them waterproof, and $400$ guidebooks, $80$ of them waterproof. One map and one guidebook are selected at random. Which pair of probabilities that the item is waterproof is correct?`,
         options: [r`Map $0.25$ and guidebook $0.20$`, r`Map $0.27$ and guidebook $0.73$`, r`Map $0.06$ and guidebook $0.15$`, r`Map $0.20$ and guidebook $0.25$`],
         correctAnswer: 0,
-        explanation: r`Each item uses its own total: map $\frac{30}{120} = 0.25$ and guidebook $\frac{80}{400} = 0.20$. The pair $0.27$ and $0.73$ divides both counts by the $110$ waterproof items, and the pair $0.06$ and $0.15$ divides both by all $520$ items. The last pair has the two correct values attached to the wrong items.`,
+        explanation: r`Each item uses its own total: map $\frac{30}{120} = 0.25$ and guidebook $\frac{80}{400} = 0.20$. The pair $0.27$ and $0.73$ divides both counts by the $110$ waterproof items, and the pair $0.06$ and $0.15$ divides both by all $520$ items. Map $0.20$ and guidebook $0.25$ has the two correct values attached to the wrong items.`,
       },
       {
         question: r`Orchard 1 has $500$ trees, $100$ of them pear trees. Orchard 2 has $200$ trees, $50$ of them pear trees. Orchard 3 has $100$ trees, $30$ of them pear trees. For each orchard, one of its trees is selected at random. Which list orders the orchards from least to greatest probability that the tree is a pear tree?`,
@@ -295,7 +295,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Two buses each carry $40$ riders. On Bus A, $10$ riders have a monthly pass. On Bus B, $16$ riders have a monthly pass. One rider is selected at random from each bus. Which statement is true?`,
         options: [r`The riders are equally likely to have a pass, since each bus carries $40$.`, r`The Bus B rider is more likely to have a pass, $0.40$ against $0.25$.`, r`The Bus B rider is more likely to have a pass, $0.62$ against $0.38$.`, r`The Bus A rider is more likely to have a pass, $0.40$ against $0.25$.`],
         correctAnswer: 1,
-        explanation: r`Bus A: $\frac{10}{40} = 0.25$. Bus B: $\frac{16}{40} = 0.40$. Equal totals do not make the probabilities equal, because the counts differ. The pair $0.62$ and $0.38$ divides both counts by the $26$ pass holders, and the last statement attaches the two correct values to the wrong buses.`,
+        explanation: r`Bus A: $\frac{10}{40} = 0.25$. Bus B: $\frac{16}{40} = 0.40$. Equal totals do not make the probabilities equal, because the counts differ. The pair $0.62$ and $0.38$ divides both counts by the $26$ pass holders, and giving Bus A the $0.40$ attaches the two correct values to the wrong buses.`,
       },
       {
         question: r`Group 1 has $150$ members, $45$ of whom are left-handed. Group 2 has $60$ members, $18$ of whom are left-handed. One member is selected at random from each group. Which statement about the probability that each is left-handed is true?`,

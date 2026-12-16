@@ -137,7 +137,7 @@ const questions: EntranceQuizQuestion[] = [
       "The museum's attendance fell last year, and the new dinosaur exhibit drew record crowds.",
     ],
     correctIndex: 2,
-    explanation: "A semicolon followed by \"however\" joins the two clauses correctly and names the contrast. The first version is still a splice, the colon wrongly presents the exhibit as an explanation of the drop, and \"and\" is correct but names no contrast.",
+    explanation: "A semicolon followed by \"however\" joins the two clauses correctly and names the contrast. Putting \"however\" between commas after \"exhibit\" leaves a splice, the colon wrongly presents the exhibit as an explanation of the drop, and \"and\" is correct but names no contrast.",
     partNumber: 5,
     partTitle: "Conventions as Rhetoric, and Common Misconceptions",
   },

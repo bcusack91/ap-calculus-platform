@@ -56,7 +56,7 @@ The stem asks what both authors would agree with. The choice "Hard workouts late
 Which choice best describes a difference in how Ibsen and Zhao view open-plan offices?`,
     options: [r`Ibsen stresses the cost of interruptions, while Zhao stresses the ease of talking.`, r`Ibsen stresses the ease of talking, while Zhao stresses the high cost of the rent.`, r`Ibsen stresses the ease of talking, while Zhao stresses the cost of interruptions.`, r`Ibsen stresses that workers finish more, while Zhao stresses that they talk less.`],
     correctAnswer: 2,
-    explanation: r`Two columns: Ibsen, easy conversation; Zhao, interruptions that cut the work done. The first choice matches each half to its own author. The second gives each author the other's view, the third invents rent for Zhao, and the last matches neither text.`,
+    explanation: r`Two columns: Ibsen, easy conversation; Zhao, interruptions that cut the work done. The choice with ease of talking for Ibsen and interruptions for Zhao matches each half to its own author. Giving Ibsen the interruptions and Zhao the talking swaps the two views, the cost of the rent is invented for Zhao, and "workers finish more" matches neither text.`,
   },
   [r`What are the four ways a difference choice goes wrong?`]: {
     question: r`**Text 1:** Critic Ana Welch finds subtitles distracting and prefers dubbed films.

@@ -179,7 +179,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A cable is drawn in the $xy$-plane as a straight line through $(2, 3)$ and $(6, 5)$. Which of these is an equation of the line?`,
         options: [r`$y = \frac{1}{2}x + 2$`, r`$y = 2x - 1$`, r`$y = \frac{1}{2}x + 3$`, r`$y = \frac{1}{2}x - 2$`],
         correctAnswer: 0,
-        explanation: r`The slope is $\frac{5 - 3}{6 - 2} = \frac{1}{2}$, and $y - 3 = \frac{1}{2}(x - 2)$ simplifies to $y = \frac{1}{2}x + 2$. $y = 2x - 1$ inverts the slope, $+3$ uses the point's $y$-coordinate as the intercept, and $-2$ has a sign error; neither of the last two contains $(6, 5)$.`,
+        explanation: r`The slope is $\frac{5 - 3}{6 - 2} = \frac{1}{2}$, and $y - 3 = \frac{1}{2}(x - 2)$ simplifies to $y = \frac{1}{2}x + 2$. $y = 2x - 1$ inverts the slope, $+3$ uses the point's $y$-coordinate as the intercept, and $-2$ has a sign error; neither of those two lines contains $(6, 5)$.`,
       },
       {
         question: r`A line in the $xy$-plane passes through $(-3, 10)$ and $(3, -2)$. At which point does the line cross the $x$-axis?`,
@@ -367,7 +367,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A student wants to know whether the point $(8, 6)$ is on the line $y = \frac{1}{2}x + 3$. Which conclusion is correct?`,
         options: [r`On it: at $x = 8$ the line has $y = 6$`, r`Not on it: at $x = 8$ the line has $y = 7$`, r`Not on it: at $x = 8$ the line has $y = 4$`, r`On it: at $x = 6$ the line has $y = 8$`],
         correctAnswer: 1,
-        explanation: r`Substituting $x = 8$ gives $y = \frac{1}{2}(8) + 3 = 7$, which is not $6$, so the point is not on the line. $y = 6$ is a miscalculation, $y = 4$ leaves out the $+3$, and the last choice swaps the coordinates and is also false, since $x = 6$ gives $y = 6$.`,
+        explanation: r`Substituting $x = 8$ gives $y = \frac{1}{2}(8) + 3 = 7$, which is not $6$, so the point is not on the line. $y = 6$ is a miscalculation, $y = 4$ leaves out the $+3$, and using $x = 6$ with $y = 8$ swaps the coordinates and is also false, since $x = 6$ gives $y = 6$.`,
       },
       {
         question: r`The point $(-2, b)$ lies on the graph of $3x - 4y = 10$ in the $xy$-plane. What is the value of $b$?`,

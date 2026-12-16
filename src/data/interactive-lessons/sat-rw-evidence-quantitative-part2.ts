@@ -91,7 +91,7 @@ Which choice most effectively uses data from the table to complete the statement
         `the wood stove's time rose from 6.5 minutes to 8.0 minutes, a larger increase than either other stove showed.`
       ],
       correctAnswer: 0,
-      explanation: `"Affected the most" means the largest increase, so the answer must compare how much each stove slowed down: 3.0 minutes for wood, 1.8 for alcohol, and 0.7 for canister gas. The alcohol option gives the highest value in the table, which is not the largest change. The option comparing wood with canister gas at 3,000 meters compares two stoves at one altitude. The last option misreads the table: 8.0 is the alcohol stove's sea-level time.`
+      explanation: `"Affected the most" means the largest increase, so the answer must compare how much each stove slowed down: 3.0 minutes for wood, 1.8 for alcohol, and 0.7 for canister gas. The alcohol option gives the highest value in the table, which is not the largest change. The option comparing wood with canister gas at 3,000 meters compares two stoves at one altitude. Saying the wood stove rose to 8.0 minutes misreads the table: 8.0 is the alcohol stove's sea-level time.`
     },
     {
       id: 'eq2-misread',

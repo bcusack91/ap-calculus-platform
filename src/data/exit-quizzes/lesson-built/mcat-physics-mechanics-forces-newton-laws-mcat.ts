@@ -134,7 +134,7 @@ export const EXIT_POOL: LessonExitItem[] = [
       `The same gravitational force and five times the acceleration`,
     ],
     correctAnswer: 1,
-    explanation: `Weight is $mg$, so the heavier ball feels five times the force, but it also has five times the inertia, and $a = mg/m = g$ for both. An equal force ignores that weight grows with mass. Five times the acceleration forgets that the larger mass resists the larger force in the same proportion, and the last pairing makes both errors.`,
+    explanation: `Weight is $mg$, so the heavier ball feels five times the force, but it also has five times the inertia, and $a = mg/m = g$ for both. An equal force ignores that weight grows with mass. Five times the acceleration forgets that the larger mass resists the larger force in the same proportion, and an equal force with five times the acceleration makes both errors.`,
     difficulty: 'medium',
     yield: 'HIGH',
     part: 1,

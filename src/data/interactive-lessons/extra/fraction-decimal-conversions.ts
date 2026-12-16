@@ -623,7 +623,7 @@ Convert to decimals in your head (or on paper), then pick the correct symbol.`,
               question: 'Which list is ordered from LEAST to GREATEST?',
               options: ['$0.3,\\; \\frac{2}{5},\\; \\frac{1}{2}$', '$\\frac{1}{2},\\; \\frac{2}{5},\\; 0.3$', '$\\frac{2}{5},\\; 0.3,\\; \\frac{1}{2}$', '$0.3,\\; \\frac{1}{2},\\; \\frac{2}{5}$'],
               correctAnswer: 0,
-              explanation: 'Convert: $\\frac{2}{5}=0.4$ and $\\frac{1}{2}=0.5$. So the values are $0.3, 0.4, 0.5$ — already least to greatest in the first option.',
+              explanation: 'Convert: $\\frac{2}{5}=0.4$ and $\\frac{1}{2}=0.5$. From least to greatest that is $0.3, 0.4, 0.5$, or $0.3,\\; \\frac{2}{5},\\; \\frac{1}{2}$.',
             },
             {
               question: 'Convert $0.\\overline{12}$ to a fraction in lowest terms.',

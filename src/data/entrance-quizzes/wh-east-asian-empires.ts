@@ -123,7 +123,7 @@ const questions: EntranceQuizQuestion[] = [
     question: 'An SAQ asks you to explain one internal challenge to Russian state power between 1450 and 1750. Which response earns the point?',
     options: ['Russia was a very large country with many different peoples in it', 'Stenka Razin\'s revolt drew Cossacks and runaway serfs against lords and officials', 'Peter I founded the new city of St Petersburg on the Baltic in 1703', 'Qing forces fought Russian settlers at the Amur fort of Albazin'],
     correctIndex: 1,
-    explanation: 'Razin\'s 1670–1671 rising is specific evidence of resistance from within Russian society. The first option is vague, the third is not a challenge, and the fight at Albazin was an external conflict.',
+    explanation: 'Razin\'s 1670–1671 rising is specific evidence of resistance from within Russian society. "A very large country with many different peoples" is vague, founding St Petersburg is not a challenge, and the fight at Albazin was an external conflict.',
     partNumber: 6,
     partTitle: 'AP Exam Workshop: Sources, SAQs and the LEQ',
   },

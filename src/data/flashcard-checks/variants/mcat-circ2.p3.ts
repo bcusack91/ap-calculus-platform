@@ -97,7 +97,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`With dry hands, a person touching a fixed voltage carries 0.50 mA and absorbs 0.060 W. Sweat then makes the body's resistance 20 times smaller. At the same voltage, what are the new current and power?`,
         options: [r`10 mA and 24 W`, r`10 mA and 0.060 W`, r`0.025 mA and 0.0030 W`, r`10 mA and 1.2 W`],
         correctAnswer: 3,
-        explanation: r`At fixed voltage, I = V/R and P = V²/R both scale as 1/R, so both rise 20-fold: 0.50 × 20 = 10 mA and 0.060 × 20 = 1.2 W. The 24 W value squares the factor, 0.060 W leaves the power unchanged, and the last pair divides by 20 instead of multiplying.`,
+        explanation: r`At fixed voltage, I = V/R and P = V²/R both scale as 1/R, so both rise 20-fold: 0.50 × 20 = 10 mA and 0.060 × 20 = 1.2 W. The 24 W value squares the factor, 0.060 W leaves the power unchanged, and 0.025 mA with 0.0030 W divides by 20 instead of multiplying.`,
       },
       {
         question: r`With wet hands, a person touching a fixed voltage carries 40 mA and absorbs 4.0 W. After drying, the body's resistance is 50 times larger. At the same voltage, what are the new current and power?`,

@@ -117,7 +117,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Ruth Asawa wove wire into hanging sculptures. She learned the looping method from basket makers in Mexico in 1947 and went on using it for decades. Which choice has both a fitting verb and a fitting object as a statement of the text's main purpose?`,
         options: [r`To describe the source of an artist's signature technique`, r`To dispute the source of an artist's signature technique`, r`To describe the history of basket making across Mexico`, r`To criticize the methods of basket makers in Mexico`],
         correctAnswer: 0,
-        explanation: r`The text reports, without judging, where Asawa's method came from, so 'describe' plus that object fits. 'Dispute' pairs the right object with a verb the text does not support. 'The history of basket making' is the wrong object, and the last choice has the wrong verb and the wrong object.`,
+        explanation: r`The text reports, without judging, where Asawa's method came from, so 'describe' plus that object fits. 'Dispute' pairs the right object with a verb the text does not support. 'The history of basket making' is the wrong object, and criticizing the methods of basket makers has the wrong verb and the wrong object.`,
       },
       {
         question: r`A student narrows a main purpose question to two choices with the same object: 'To describe a plan to reroute a river' and 'To advocate a plan to reroute a river.' What should decide between them?`,

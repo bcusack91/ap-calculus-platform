@@ -321,7 +321,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'The ribosome reads codons three nucleotides at a time. One extra nucleotide shifts every later codon (a frameshift), usually scrambling the rest of the protein and often creating an early stop codon. Three extra nucleotides add exactly one codon, so one amino acid is added and the rest of the protein is unchanged. The second option swaps the two effects. Three added nucleotides keep the frame. The insertions are in the coding region, which is kept in the mRNA.',
+      'The ribosome reads codons three nucleotides at a time. One extra nucleotide shifts every later codon (a frameshift), usually scrambling the rest of the protein and often creating an early stop codon. Three extra nucleotides add exactly one codon, so one amino acid is added and the rest of the protein is unchanged. Saying mutation 1 keeps the frame and mutation 2 shifts it swaps the two effects. Three added nucleotides keep the frame. The insertions are in the coding region, which is kept in the mRNA.',
   },
   {
     id: 'bio-u6-007',
@@ -503,6 +503,6 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'An inducible operon is normally off and is switched on by a molecule such as the sugar it breaks down (like the lac operon). A repressible operon is normally on and is switched off when its end product is plentiful (like the trp operon). Operon A matches the first pattern and operon B the second. The second option reverses them. Operon B is shut off, not induced, by T. Neither operon is always on, since each depends on the medium.',
+      'An inducible operon is normally off and is switched on by a molecule such as the sugar it breaks down (like the lac operon). A repressible operon is normally on and is switched off when its end product is plentiful (like the trp operon). Operon A matches the first pattern and operon B the second. Calling A repressible and B inducible reverses them. Operon B is shut off, not induced, by T. Neither operon is always on, since each depends on the medium.',
   },
 ]

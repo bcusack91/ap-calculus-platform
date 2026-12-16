@@ -75,7 +75,7 @@ Notice the dashes in Roosevelt's opening from Part 2: "Yesterday, December 7th, 
               'We packed the car before driving to the coast.'
             ],
             correctAnswer: 1,
-            explanation: 'Repeating "and" between every item (polysyndeton) slows the list and piles the steps up, so the trip feels long. The version with no conjunctions speeds the steps along, the semicolon version spaces them out with transitions, and the last version folds the trip into one quick clause.'
+            explanation: 'Repeating "and" between every item (polysyndeton) slows the list and piles the steps up, so the trip feels long. The version with no conjunctions speeds the steps along, the semicolon version spaces them out with transitions, and "packed the car before driving to the coast" folds the trip into one quick clause.'
           }
         ]
       }

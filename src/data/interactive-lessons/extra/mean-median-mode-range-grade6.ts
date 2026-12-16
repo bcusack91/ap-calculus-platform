@@ -430,7 +430,7 @@ The number $4$ appears most (three times), so the **mode is $4$**.
               question: 'Which data set has **no mode**?',
               options: ['$1,\\ 2,\\ 3,\\ 4,\\ 5$', '$1,\\ 1,\\ 2,\\ 3$', '$5,\\ 5,\\ 5,\\ 6$', '$2,\\ 2,\\ 4,\\ 4$'],
               correctAnswer: 0,
-              explanation: 'In $1, 2, 3, 4, 5$ every value appears exactly once, so no value repeats — there is no mode. (The last one has two modes: $2$ and $4$.)',
+              explanation: 'In $1, 2, 3, 4, 5$ every value appears exactly once, so no value repeats and there is no mode. ($2, 2, 4, 4$ has two modes: $2$ and $4$.)',
             },
           ],
         },

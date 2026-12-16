@@ -399,7 +399,7 @@ These mix together everything from this lesson. Take your time!
                 '$|-6| = -6$ and $-6 < -1$'
               ],
               correctAnswer: 0,
-              explanation: 'Absolute value is always positive, so $|-6| = 6$. On the number line $-6$ is to the left of $-1$, so $-6 < -1$. Only the first option has both facts correct.'
+              explanation: 'Absolute value is a distance, so it is never negative: $|-6| = 6$. On the number line $-6$ is to the left of $-1$, so $-6 < -1$. Only "$|-6| = 6$ and $-6 < -1$" has both facts correct.'
             }
           ]
         }

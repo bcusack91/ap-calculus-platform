@@ -210,7 +210,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A puck moves around a circle at a steady 3 m/s. Compare its motion at one point with its motion half a revolution later.`,
     options: [r`The speed is unchanged, but the velocity has changed by 6 m/s`, r`The speed and the velocity are both the same as before`, r`The speed is unchanged, but the velocity has changed by 3 m/s`, r`The speed has changed by 6 m/s, but the velocity is the same`],
     correctAnswer: 0,
-    explanation: r`Speed stays at 3 m/s, but velocity is a vector tangent to the circle, and after half a turn it points the opposite way. The change is from +3 to −3 m/s, a difference of 6 m/s. Saying nothing changed treats velocity as speed, a 3 m/s change forgets the reversal, and the last statement swaps the two terms.`,
+    explanation: r`Speed stays at 3 m/s, but velocity is a vector tangent to the circle, and after half a turn it points the opposite way. The change is from +3 to −3 m/s, a difference of 6 m/s. Saying nothing changed treats velocity as speed, a 3 m/s change forgets the reversal, and changing the speed while keeping the velocity swaps the two terms.`,
   },
   [r`A block hangs from two symmetric ropes. How does rope angle affect tension?`]: {
     question: r`A 100 N sign hangs at rest from two ropes. Each rope makes a 30° angle with the horizontal ceiling (sin 30° = 0.50, cos 30° = 0.87). What is the tension in each rope?`,
@@ -402,7 +402,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A smudged formula sheet leaves three candidates for the torque of a rod's weight W (in N) about one end of a rod of length L (in m): WL/2, W/(2L) and WL²/2. Which one can be a torque?`,
     options: [r`WL/2, since it has units of N·m`, r`W/(2L), since it has units of N/m`, r`WL²/2, since it has units of N·m²`, r`WL/2, since it has units of N/m`],
     correctAnswer: 0,
-    explanation: r`Torque is force times distance, so it must carry N·m. WL/2 does, and the factor of ½ has no units. W/(2L) is in N/m, which is the unit of a spring constant, and WL²/2 is in N·m², so neither can be a torque. The last statement picks the right expression but gives it the wrong units.`,
+    explanation: r`Torque is force times distance, so it must carry N·m. WL/2 does, and the factor of ½ has no units. W/(2L) is in N/m, which is the unit of a spring constant, and WL²/2 is in N·m², so neither can be a torque. Saying WL/2 has units of N/m picks the right expression but gives it the wrong units.`,
   },
   [r`A ball on a string swings in a horizontal circle (conical pendulum). What does each component of tension do?`]: {
     question: r`A 0.40 kg ball on a string moves in a horizontal circle with the string at 37° from the vertical (sin 37° = 0.60, cos 37° = 0.80). Taking g = 10 m/s², what are the tension and the centripetal force?`,

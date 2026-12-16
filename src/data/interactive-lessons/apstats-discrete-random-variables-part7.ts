@@ -44,7 +44,7 @@ export const apStatsDiscreteRVPart7Data = {
             question: 'Which list of probabilities for the values 1, 2, 3 is a valid probability distribution?',
             options: ['0.4, 0.4, 0.4', '0.2, 0.3, 0.5', '0.6, 0.5, -0.1', '0.1, 0.2, 0.3'],
             correctAnswer: 1,
-            explanation: 'Valid probabilities are each between 0 and 1 and sum to 1: $0.2 + 0.3 + 0.5 = 1$. The first list sums to 1.2, the third contains a negative probability, and the last sums to only 0.6.'
+            explanation: 'Valid probabilities are each between 0 and 1 and sum to 1: $0.2 + 0.3 + 0.5 = 1$. 0.4, 0.4, 0.4 sums to 1.2; 0.6, 0.5, -0.1 contains a negative probability; and 0.1, 0.2, 0.3 sums to only 0.6.'
           },
           {
             question: 'The AP exam asks you to “interpret the expected value.” Which sentence opener fits?',

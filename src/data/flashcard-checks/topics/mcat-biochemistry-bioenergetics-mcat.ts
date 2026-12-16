@@ -24,7 +24,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`The same enzyme-catalyzed reaction, with ΔG°′ = −4 kJ/mol, is studied in two tissues. In liver it runs forward; in muscle, at the same temperature, it runs in reverse. Which statement explains this?`,
     options: [r`ΔG°′ and ΔG both change sign, because the standard state is redefined for each tissue`, r`ΔG°′ and ΔG are the same in both tissues, but each enzyme catalyzes only one direction`, r`ΔG°′ is the same in both tissues, but the actual ΔG changes sign with the concentrations`, r`ΔG is the same in both tissues, but the standard ΔG°′ changes sign with the concentrations`],
     correctAnswer: 2,
-    explanation: r`ΔG°′ is a fixed property of the reaction at standard concentrations, while the actual ΔG depends on the real concentrations of reactants and products, which can differ enough between tissues to reverse its sign. The second answer swaps the roles of the two quantities, enzymes speed both directions and never set the direction, and the standard state is a fixed reference that does not change from tissue to tissue.`,
+    explanation: r`ΔG°′ is a fixed property of the reaction at standard concentrations, while the actual ΔG depends on the real concentrations of reactants and products, which can differ enough between tissues to reverse its sign. Saying ΔG stays the same while ΔG°′ changes swaps the roles of the two quantities, enzymes speed both directions and never set the direction, and the standard state is a fixed reference that does not change from tissue to tissue.`,
   },
   [r`Across which membrane does the electron transport chain generate a proton gradient?`]: {
     question: r`A compound makes only the OUTER mitochondrial membrane freely permeable to protons and leaves the inner membrane intact. What happens to ATP synthesis driven by the electron transport chain?`,
@@ -144,7 +144,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`NADH carrying a radioactive label in its nicotinamide ring is made in the cytosol of a liver cell. After its electrons have been passed to the electron transport chain, where is the radioactive label found?`,
     options: [r`In matrix NADH, because NADH crosses on a dedicated carrier protein`, r`In matrix NAD⁺, because NADH crosses and is oxidized at Complex I`, r`In cytosolic NAD⁺, because only the electrons cross the inner membrane`, r`In cytosolic NADH, because its electrons cannot reach the chain at all`],
     correctAnswer: 2,
-    explanation: r`The inner mitochondrial membrane is impermeable to NADH and NAD⁺, so a shuttle carries only the electrons across on metabolites such as malate, leaving the labeled coenzyme in the cytosol as NAD⁺. The matrix answers assume the coenzyme itself crosses, and the last answer ignores the shuttles that regenerate cytosolic NAD⁺.`,
+    explanation: r`The inner mitochondrial membrane is impermeable to NADH and NAD⁺, so a shuttle carries only the electrons across on metabolites such as malate, leaving the labeled coenzyme in the cytosol as NAD⁺. The matrix answers assume the coenzyme itself crosses, and cytosolic NADH as the answer ignores the shuttles that regenerate cytosolic NAD⁺.`,
   },
   [r`How does cytochrome c differ from CoQ as an electron carrier?`]: {
     question: r`Mitochondria whose outer membrane has been removed are washed gently with a salt solution and no detergent. One electron carrier washes away and respiration stops. Which carrier is lost, and why?`,
@@ -312,7 +312,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`In a liver cell the NAD⁺/NADH ratio is about 700, while the NADP⁺/NADPH ratio is about 0.01. What do these ratios let the cell do?`,
     options: [r`NADH and NADPH both donate their electrons mainly to the electron transport chain`, r`NADP⁺ accepts electrons from fuel oxidation while NADH donates them to biosynthesis`, r`NAD⁺ donates electrons to fuel oxidation while NADPH accepts them from biosynthesis`, r`NAD⁺ accepts electrons from fuel oxidation while NADPH donates them to biosynthesis`],
     correctAnswer: 3,
-    explanation: r`A mostly oxidized NAD pool is ready to accept electrons in catabolism, and a mostly reduced NADP pool is ready to donate electrons to reductive biosynthesis and antioxidant defense. The second answer assigns each job to the scarce form of the wrong pool, the third has oxidized NAD⁺ donating electrons it does not have, and NADPH is not a major fuel for the electron transport chain.`,
+    explanation: r`A mostly oxidized NAD pool is ready to accept electrons in catabolism, and a mostly reduced NADP pool is ready to donate electrons to reductive biosynthesis and antioxidant defense. NADP⁺ accepting and NADH donating gives each job to the scarce form of the wrong pool, oxidized NAD⁺ has no electrons to donate to fuel oxidation, and NADPH is not a major fuel for the electron transport chain.`,
   },
   [r`Ubiquinone (CoQ): what kind of carrier is it, and from which sources does it collect electrons?`]: {
     question: r`A patient has a severe deficiency of coenzyme Q in the inner mitochondrial membrane. Electron flow from which sources is impaired?`,

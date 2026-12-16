@@ -589,7 +589,7 @@ export const checks: Record<string, CardCheck> = {
       r`A has cerebellar disease, and B has cerebellar disease`,
     ],
     correctAnswer: 0,
-    explanation: r`A tremor at rest that fades with movement is a basal ganglia sign, while a tremor that grows as the hand approaches its target is the intention tremor of cerebellar damage. The reversed option swaps the two tremor types, and the last two ignore that the tremors appear under opposite conditions.`,
+    explanation: r`A tremor at rest that fades with movement is a basal ganglia sign, while a tremor that grows as the hand approaches its target is the intention tremor of cerebellar damage. The reversed option swaps the two tremor types, and giving both patients the same disease ignores that the tremors appear under opposite conditions.`,
   },
   [r`{{c1::Ionotropic}} receptors are ligand-gated channels giving fast, brief responses; {{c2::metabotropic}} receptors act via G proteins, slower and longer.`]: {
     question: r`At one synapse, the postsynaptic response begins about 100 ms after the transmitter binds and lasts several seconds. A drug that inactivates G proteins abolishes the response. Which receptor type is involved, and which receptor is an example?`,

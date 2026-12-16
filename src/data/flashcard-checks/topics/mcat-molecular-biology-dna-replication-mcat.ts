@@ -732,7 +732,7 @@ export const checks: Record<string, CardCheck> = {
       r`About 10⁶ for one drug, and about 0.01 for all three`,
     ],
     correctAnswer: 3,
-    explanation: r`For one drug, 10¹⁰ × 10⁻⁴ = 10⁶ resistant virions arise each day, so resistance is already there when treatment begins. Three independent mutations have probability (10⁻⁴)³ = 10⁻¹², and 10¹⁰ × 10⁻¹² = 0.01 per day. This is why reverse transcriptase with no proofreading defeats single drugs but not triple therapy. The answer 100 uses only two mutations, 3 × 10⁵ divides by three instead of multiplying probabilities, and the last choice gives probabilities, not counts.`,
+    explanation: r`For one drug, 10¹⁰ × 10⁻⁴ = 10⁶ resistant virions arise each day, so resistance is already there when treatment begins. Three independent mutations have probability (10⁻⁴)³ = 10⁻¹², and 10¹⁰ × 10⁻¹² = 0.01 per day. This is why reverse transcriptase with no proofreading defeats single drugs but not triple therapy. The answer 100 uses only two mutations, 3 × 10⁵ divides by three instead of multiplying probabilities, and 10⁻⁴ and 10⁻¹² are probabilities, not counts.`,
   },
   [r`{{c1::RecQ}} family DNA helicases are defective in Werner and Bloom syndromes, giving genomic instability and cancer predisposition.`]: {
     question: r`A child has short stature, sun-sensitive skin and a strong predisposition to cancer. In culture, the child's cells show about ten times the normal rate of exchange between sister chromatids. Which kind of protein is most likely defective?`,

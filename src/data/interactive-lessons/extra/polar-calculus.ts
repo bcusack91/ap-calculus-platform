@@ -654,7 +654,7 @@ This is a legitimate setup; the integral itself requires a trig/hyperbolic subst
                 '$\\int_\\alpha^\\beta r\\, d\\theta$',
               ],
               correctAnswer: 0,
-              explanation: 'Arc length is $\\int \\sqrt{r^2 + (r\')^2}\\,d\\theta$. The middle two are the area formula and the rectangular arc-length formula respectively — neither applies here.',
+              explanation: 'Arc length is $\\int \\sqrt{r^2 + (r\')^2}\\,d\\theta$. $\\frac{1}{2}\\int r^2\\,d\\theta$ is the area formula, and putting $1$ in place of $r^2$ under the root borrows the rectangular arc-length formula. Neither applies here.',
             },
             {
               question: 'Set up the arc length of $r = 3\\theta$ from $\\theta = 0$ to $\\theta = 1$. Since $\\frac{dr}{d\\theta} = 3$, the integral is:',

@@ -84,7 +84,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`How do a 2p orbital and a 3p orbital of the same atom compare?`,
     options: [r`same shape, but the 3p is smaller and lower in energy`, r`same size, but the 3p has a more complex overall shape`, r`same energy, but the 3p has a different kind of shape`, r`same shape, but the 3p is larger and higher in energy`],
     correctAnswer: 3,
-    explanation: r`Both have $l = 1$, so both are dumbbell shaped, and the larger $n$ of the 3p makes it bigger and higher in energy. Calling the 3p smaller and lower reverses what $n$ does. The last two choices give the shape to $n$, but shape is set by $l$, and they wrongly keep size or energy fixed when $n$ changes.`,
+    explanation: r`Both have $l = 1$, so both are dumbbell shaped, and the larger $n$ of the 3p makes it bigger and higher in energy. Calling the 3p smaller and lower reverses what $n$ does. A more complex or different shape for the 3p credits shape to $n$, but shape is set by $l$, and those choices also wrongly keep size or energy fixed when $n$ changes.`,
   },
   [r`State Hund's rule and the observable property it explains.`]: {
     question: r`Beams of ground-state nitrogen atoms ($2p^3$) and zinc atoms ($3d^{10} 4s^2$) are each passed through a strong magnetic field. How do the two kinds of atom respond?`,

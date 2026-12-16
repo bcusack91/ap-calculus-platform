@@ -538,7 +538,7 @@ You can now (1) read a log as an exponent, (2) use the common/natural logs and i
               question: 'Which statement is FALSE?',
               options: ['$\\log_b(M + N) = \\log_b M + \\log_b N$', '$\\log_b(MN) = \\log_b M + \\log_b N$', '$\\log_b M^p = p\\log_b M$', '$\\log_b\\dfrac{M}{N} = \\log_b M - \\log_b N$'],
               correctAnswer: 0,
-              explanation: 'The product rule applies to a product *inside* the log, not a sum. There is no rule for $\\log_b(M+N)$, so the first statement is false.',
+              explanation: 'The product rule applies to a product *inside* the log, not a sum. There is no rule for $\\log_b(M+N)$, so $\\log_b(M + N) = \\log_b M + \\log_b N$ is false.',
             },
             {
               question: 'Condense $2\\log x - \\log y$ into a single logarithm.',

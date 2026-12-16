@@ -513,7 +513,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'A single object cannot have potential energy; potential energy belongs to the interacting pair. With the ball alone as the system, Earth is outside and gravity does positive work on the ball, increasing its K. With ball + Earth, gravity is internal, no external work is done, and the system’s Ug converts to K. The second option swaps these; "no work in free fall" ignores that gravity acts along the displacement; and the ball-Earth system’s total energy does not change.',
+      'A single object cannot have potential energy; potential energy belongs to the interacting pair. With the ball alone as the system, Earth is outside and gravity does positive work on the ball, increasing its K. With ball + Earth, gravity is internal, no external work is done, and the system’s Ug converts to K. Saying the ball\'s own potential energy becomes K and gravity does external work on the ball and Earth swaps these; "no work in free fall" ignores that gravity acts along the displacement; and the ball-Earth system’s total energy does not change.',
   },
   {
     id: 'phys1-u3-018',

@@ -49,7 +49,7 @@ export const FL4_CARS_A_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 0,
         explanation:
-          'The author calls consistency “at best a symptom” of the underlying pressure, “and a crude one,” so it is an unreliable indicator of what really produces belief. The author says the characters readers remember are the ones who do the unexpected, the opposite of the second option. The passage never distinguishes minor characters from protagonists. Planning writers are said to risk producing characters who follow a schedule, but the author does not describe consistency as a device they adopt for control.',
+          'The author calls consistency “at best a symptom” of the underlying pressure, “and a crude one,” so it is an unreliable indicator of what really produces belief. The author says the characters readers remember are the ones who do the unexpected, so consistency is not why they are remembered. The passage never distinguishes minor characters from protagonists. Planning writers are said to risk producing characters who follow a schedule, but the author does not describe consistency as a device they adopt for control.',
         optionExplanations: [
           'The author calls consistency “at best a symptom of such pressure, and a crude one,” meaning it only sometimes accompanies the real source of belief and is not itself the cause. That makes it an unreliable indicator of what actually convinces readers.',
           'The passage says the opposite: the characters readers remember “are forever doing things we did not expect of them,” and those surprising moments are when they “seem most alive.” Consistency is not credited with making characters memorable.',

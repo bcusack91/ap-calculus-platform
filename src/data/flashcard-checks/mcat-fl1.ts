@@ -291,7 +291,7 @@ export const checks: Record<string, CardCheck> = {
       r`Intercept 8000 Pa and slope 1.0 × 10⁵ Pa/m`,
     ],
     correctAnswer: 1,
-    explanation: r`The line is P = P₀ + ρgh, so it starts at P₀ = 1.0 × 10⁵ Pa at zero depth and has slope ρg = (800)(10) = 8000 Pa/m. An intercept of zero would describe only what the oil adds, not the total. A slope of 800 leaves out g, and the last choice swaps the two values.`,
+    explanation: r`The line is P = P₀ + ρgh, so it starts at P₀ = 1.0 × 10⁵ Pa at zero depth and has slope ρg = (800)(10) = 8000 Pa/m. An intercept of zero would describe only what the oil adds, not the total. A slope of 800 leaves out g, and an intercept of 8000 Pa with a slope of 1.0 × 10⁵ Pa/m swaps the two values.`,
   },
   [r`The depth of a point in an open lake doubles. What happens to the total pressure there?`]: {
     question: r`At a point in an open vat of oil, the total pressure is 1.5 × 10⁵ Pa. The air above the oil is at 1.0 × 10⁵ Pa. The point is then moved to twice the depth. What is the total pressure at the new point?`,

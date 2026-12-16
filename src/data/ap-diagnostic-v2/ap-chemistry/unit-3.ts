@@ -338,7 +338,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'A more polar mobile phase competes better with the polar silica for each compound, so every compound spends more time moving with the solvent and its Rf increases. The order of the compounds stays the same because the silica is still the most polar phase, so R remains the most strongly held; the third option overcorrects. Solvent molecules that occupy the silica would also free the compounds to move, not block them, and Rf values do depend on the solvent.',
+      'A more polar mobile phase competes better with the polar silica for each compound, so every compound spends more time moving with the solvent and its Rf increases. The order of the compounds stays the same because the silica is still the most polar phase, so R remains the most strongly held; a reversed order overcorrects. Solvent molecules that occupy the silica would also free the compounds to move, not block them, and Rf values do depend on the solvent.',
   },
 
   // ── Set chem-s014: Beer–Lambert calibration ────────────────────────────

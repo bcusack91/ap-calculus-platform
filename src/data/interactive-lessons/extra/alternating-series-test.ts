@@ -71,7 +71,7 @@ Here $b_n = \\dfrac{1}{n}$. The plain harmonic series $\\sum \\frac{1}{n}$ **div
                 '$\\sum_{n=1}^{\\infty} \\dfrac{2^n}{n!}$',
               ],
               correctAnswer: 0,
-              explanation: 'Only the first has a sign-flipping factor $(-1)^n$, so its terms go $+,-,+,-$. The other three are series of positive terms — nothing alternates.',
+              explanation: 'Only $\\sum \\frac{(-1)^n}{n^2}$ has a sign-flipping factor $(-1)^n$, so its terms go $-,+,-,+$. The other three are series of positive terms, so nothing alternates.',
             },
             {
               question: 'In the series $\\sum_{n=1}^{\\infty} (-1)^{n+1}\\,\\dfrac{1}{2n-1} = 1 - \\dfrac{1}{3} + \\dfrac{1}{5} - \\cdots$, what is $b_n$ (the size of each term)?',

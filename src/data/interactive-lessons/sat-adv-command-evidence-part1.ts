@@ -261,7 +261,7 @@ Which quotation from Brandt's essay most effectively illustrates the student's a
         '"Translation is the most humbling of the literary arts, and those who practice it seldom receive their due."'
       ],
       correctAnswer: 0,
-      explanation: `The claim ranks ear above vocabulary and must be stated in general terms. The first quotation does both: it prizes hearing "where a sentence breathes" and forgives a weak vocabulary, for any translator. The Hartwell quotation praises rhythm, but in one translation, which the student ruled out. The vast-vocabulary quotation reverses the ranking.`
+      explanation: `The claim ranks ear above vocabulary and must be stated in general terms. The quotation about hearing "where a sentence breathes" does both: it prizes the ear and forgives a weak vocabulary, for any translator. The Hartwell quotation praises rhythm, but in one translation, which the student ruled out. The vast-vocabulary quotation reverses the ranking.`
     },
     {
       id: 'advce1-rivals',

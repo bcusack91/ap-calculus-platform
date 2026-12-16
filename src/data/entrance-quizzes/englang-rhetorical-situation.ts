@@ -77,7 +77,7 @@ const questions: EntranceQuizQuestion[] = [
       "The nurse speaks to state officials who distrust figures, while the board writes to the hospital's own staff",
     ],
     correctIndex: 0,
-    explanation: "Same cause, different situations: formal figures suit officials who must be persuaded by evidence, and short defiant sentences suit a crowd that must be kept from giving up. Nothing in the passages supports a difference in timing or knowledge, and the audiences are reversed in the last option.",
+    explanation: "Same cause, different situations: formal figures suit officials who must be persuaded by evidence, and short defiant sentences suit a crowd that must be kept from giving up. Nothing in the passages supports a difference in timing or knowledge, and the claim that the nurse speaks to state officials and the board to hospital staff reverses the audiences.",
     partNumber: 3,
     partTitle: "Case Studies: Two Texts from 1776",
   },

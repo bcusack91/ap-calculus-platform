@@ -66,7 +66,7 @@ The Ratio and Root Tests sidestep this entirely. They ask one question:
                 '$\\sum \\dfrac{n}{n+5}$',
               ],
               correctAnswer: 0,
-              explanation: 'A factorial in the term ($n!$) is the classic signal for the Ratio Test, because $\\frac{(n+1)!}{n!} = n+1$ simplifies beautifully. The others are rational in $n$ (better for comparison / $p$-series) and the last one fails the $n$th-term test outright.',
+              explanation: 'A factorial in the term ($n!$) is the classic signal for the Ratio Test, because $\\frac{(n+1)!}{n!} = n+1$ simplifies beautifully. $\\sum \\frac{1}{n^2 + 1}$ and $\\sum \\frac{1}{\\sqrt{n}}$ involve only powers of $n$ (better for comparison / $p$-series), and $\\sum \\frac{n}{n+5}$ fails the $n$th-term test outright.',
             },
             {
               question: 'A geometric series $\\sum r^n$ converges precisely when:',

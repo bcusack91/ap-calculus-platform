@@ -157,7 +157,7 @@ const questions: EntranceQuizQuestion[] = [
       '$\\frac{8(0.1)^3}{6}$',
     ],
     correctIndex: 0,
-    explanation: 'The fourth derivative of $\\cos(2x)$ is $16\\cos(2x)$, so $M = 16$, and $|R_3| \\le \\frac{16(0.1)^4}{4!}$. Using $M = 1$ ignores the chain-rule factors $2^4$, and the last option uses the third derivative and $3!$.',
+    explanation: 'The fourth derivative of $\\cos(2x)$ is $16\\cos(2x)$, so $M = 16$, and $|R_3| \\le \\frac{16(0.1)^4}{4!}$. Using $M = 1$ ignores the chain-rule factors $2^4$, and $\\frac{8(0.1)^3}{6}$ uses the third derivative and $3!$.',
     partNumber: 7,
     partTitle: 'Lagrange Error Bound Mastery',
   },

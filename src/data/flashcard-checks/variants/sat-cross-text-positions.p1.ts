@@ -302,7 +302,7 @@ Based on the texts, how would Kemp (Text 1) most likely respond to the guidebook
 Which part of Text 1 would Sturgis most likely use to answer the installer's warning?`,
         options: [r`The mounts are built to bear far heavier loads`, r`The sheep keep the grass under the panels short`, r`The sheep do sometimes rub against the frames`, r`Animals that lean on the frames will damage them`],
         correctAnswer: 0,
-        explanation: r`The installer's point is damage from leaning animals, and Sturgis's side remark already answers it: the mounts are built for far heavier loads. Short grass is a benefit that does not address damage. That the sheep rub the frames is the concession, not the answer, and the last choice is the installer's warning itself.`,
+        explanation: r`The installer's point is damage from leaning animals, and Sturgis's side remark already answers it: the mounts are built for far heavier loads. Short grass is a benefit that does not address damage. That the sheep rub the frames is the concession, not the answer, and "Animals that lean on the frames will damage them" is the installer's warning itself.`,
       },
     ],
   },

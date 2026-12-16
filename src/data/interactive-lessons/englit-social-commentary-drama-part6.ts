@@ -296,7 +296,7 @@ Notice that the one piece of outside history, the German ending, appears in a si
               `Plays then usually restored the home, so Nora's exit acts as a verdict.`
             ],
             correctAnswer: 3,
-            explanation: `Linking the ending to the conventions it breaks explains why the door carries the play's argument. The first sentence summarizes, the second offers praise without context, and the third gives a fact without connecting it to any claim.`
+            explanation: `Linking the ending to the conventions it breaks explains why the door carries the play's argument. Saying that Nora leaves and the door shuts summarizes, calling her strong offers praise without context, and the 1879 date is a fact not connected to any claim.`
           },
           {
             question: `Which thesis best responds to practice prompt B, about a significant shift in power?`,
@@ -307,7 +307,7 @@ Notice that the one piece of outside history, the German ending, appears in a si
               `The Cherry Orchard is a comedy by Chekhov, who called it that even though much of the play is sad, slow and full of loss.`
             ],
             correctAnswer: 2,
-            explanation: `A defensible thesis makes a claim about what the shift means and hints at its complexity. The first only states the event, the second is too general to argue, and the fourth is about genre rather than power.`
+            explanation: `A defensible thesis makes a claim about what the shift means and hints at its complexity. Saying that Lopakhin buys the estate only states the event, power shifting "between many different groups" is too general to argue, and calling the play a comedy is about genre rather than power.`
           }
         ]
       }

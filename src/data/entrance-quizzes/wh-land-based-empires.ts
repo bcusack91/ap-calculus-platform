@@ -143,7 +143,7 @@ const questions: EntranceQuizQuestion[] = [
     question: 'Which thesis best answers the prompt "Compare the methods Russia and the Ottoman Empire used to control their elites, c. 1450–1750"?',
     options: ['Russia and the Ottomans had both similarities and differences in how they handled their elites', 'Both tied elites to state service, but Russia used landed nobles while the Ottomans used devshirme recruits', 'Both relied on exam-trained scholars, so their ways of managing elites were basically identical', 'The Ottomans had no elites to manage, since the sultan personally governed every single province'],
     correctIndex: 1,
-    explanation: 'This thesis states a specific similarity (service to the state) and a specific difference (hereditary landed nobility versus slave-recruited servants), which sets up a comparative argument. The first option is too vague to defend, and the others are false.',
+    explanation: 'This thesis states a specific similarity (service to the state) and a specific difference (hereditary landed nobility versus slave-recruited servants), which sets up a comparative argument. "Had both similarities and differences" is too vague to defend, and the others are false.',
     partNumber: 7,
     partTitle: 'AP Review',
   },

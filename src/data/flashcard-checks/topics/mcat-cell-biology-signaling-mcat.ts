@@ -330,7 +330,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`One dish of cells expressing only beta-1 receptors receives the beta-1 agonist dobutamine. A second dish expressing only alpha-1 receptors receives the alpha-1 agonist methoxamine. Which second-messenger changes are measured?`,
     options: [r`Dobutamine raises IP3; methoxamine raises cAMP`, r`Dobutamine raises cAMP; methoxamine raises IP3`, r`Dobutamine raises cAMP; methoxamine lowers cAMP`, r`Dobutamine lowers cAMP; methoxamine raises IP3`],
     correctAnswer: 1,
-    explanation: r`Beta receptors couple to Gs, which stimulates adenylyl cyclase and raises cAMP. Alpha-1 receptors couple to Gq, which activates phospholipase C and raises IP3 and Ca²⁺. Lowering cAMP is the Gi response of alpha-2 receptors, and the first option swaps the Gs and Gq assignments.`,
+    explanation: r`Beta receptors couple to Gs, which stimulates adenylyl cyclase and raises cAMP. Alpha-1 receptors couple to Gq, which activates phospholipase C and raises IP3 and Ca²⁺. Lowering cAMP is the Gi response of alpha-2 receptors, and pairing dobutamine with IP3 and methoxamine with cAMP swaps the Gs and Gq assignments.`,
   },
   [r`A colon cancer with an activating KRAS mutation does not respond to an anti-EGFR antibody. Why?`]: {
     question: r`Tumor X overproduces a normal EGF receptor and has normal Ras. Tumor Y has a normal amount of EGF receptor and a Ras locked in its GTP-bound form. Both are treated with an antibody that blocks the EGF receptor. Which tumor's MAPK signaling is silenced?`,

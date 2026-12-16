@@ -186,7 +186,7 @@ const questions: EntranceQuizQuestion[] = [
       '$\\int_{2\\pi/3}^{4\\pi/3}(1+2\\cos\\theta)\\,d\\theta$',
     ],
     correctIndex: 2,
-    explanation: 'The inner loop is traced while $r \\le 0$, from $\\theta = \\frac{2\\pi}{3}$ to $\\frac{4\\pi}{3}$ (where $\\cos\\theta = -\\frac{1}{2}$), and the area formula squares $r$. Reversed limits give a negative value, $0$ to $\\frac{2\\pi}{3}$ covers part of the outer loop, and the last option forgets the $\\frac{1}{2}$ and the square.',
+    explanation: 'The inner loop is traced while $r \\le 0$, from $\\theta = \\frac{2\\pi}{3}$ to $\\frac{4\\pi}{3}$ (where $\\cos\\theta = -\\frac{1}{2}$), and the area formula squares $r$. Reversed limits give a negative value, $0$ to $\\frac{2\\pi}{3}$ covers part of the outer loop, and $\\int_{2\\pi/3}^{4\\pi/3}(1+2\\cos\\theta)\\,d\\theta$ forgets the $\\frac{1}{2}$ and the square.',
     partNumber: 7,
     partTitle: 'Comprehensive Review',
   },

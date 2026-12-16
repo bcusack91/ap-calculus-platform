@@ -346,7 +346,7 @@ A weak essay says only that a play mocks something. A strong one names the targe
               `Neither play has a target beyond one foolish individual character`
             ],
             correctAnswer: 2,
-            explanation: `Pygmalion mocks snobbery with wit, sharpening only at moments, while Gogol's ending freezes the whole town and aims "You are laughing at yourself" past the stage. Neither ends in reform, the labels in the second option are reversed, and both satirize whole social systems.`
+            explanation: `Pygmalion mocks snobbery with wit, sharpening only at moments, while Gogol's ending freezes the whole town and aims "You are laughing at yourself" past the stage. Neither ends in reform, calling Shaw Juvenalian and Gogol Horatian reverses the labels, and both satirize whole social systems.`
           }
         ]
       }

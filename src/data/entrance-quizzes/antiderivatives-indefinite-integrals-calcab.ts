@@ -12,7 +12,7 @@ const questions: EntranceQuizQuestion[] = [
     question: 'Evaluate $\\displaystyle\\int \\left(6x^2 - \\frac{4}{x^3}\\right) dx$.',
     options: ['$2x^3 + \\frac{1}{2x^2} + C$', '$2x^3 - \\frac{2}{x^2} + C$', '$2x^3 + \\frac{2}{x^2} + C$', '$12x + \\frac{12}{x^4} + C$'],
     correctIndex: 2,
-    explanation: 'Rewrite as $6x^2 - 4x^{-3}$. The power rule gives $2x^3 - 4\\cdot\\frac{x^{-2}}{-2} = 2x^3 + 2x^{-2}$, plus $C$. The last option is the derivative, not an antiderivative.',
+    explanation: 'Rewrite as $6x^2 - 4x^{-3}$. The power rule gives $2x^3 - 4\\cdot\\frac{x^{-2}}{-2} = 2x^3 + 2x^{-2}$, plus $C$. $12x + \\frac{12}{x^4} + C$ comes from differentiating, not integrating.',
     partNumber: 1,
     partTitle: 'What is an Antiderivative?',
   },

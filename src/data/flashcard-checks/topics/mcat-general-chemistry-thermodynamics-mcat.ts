@@ -354,7 +354,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A straight-line plot of ΔG against T starts at ΔG = +50 kJ at T = 0 and slopes down to cross ΔG = 0 at T = 500 K. What are ΔH and ΔS?`,
     options: [r`ΔH = +50 kJ and ΔS = +100 J/K`, r`ΔH = +50 kJ and ΔS = −100 J/K`, r`ΔH = −50 kJ and ΔS = +100 J/K`, r`ΔH = +500 kJ and ΔS = +50 J/K`],
     correctAnswer: 0,
-    explanation: r`The intercept is ΔH = +50 kJ, and the slope is −ΔS: the line falls 50 kJ over 500 K, a slope of −0.100 kJ/K, so ΔS = +100 J/K. ΔS = −100 J/K forgets that the slope is the negative of ΔS, ΔH = −50 kJ misreads the intercept, and the last option swaps the crossing temperature and the intercept.`,
+    explanation: r`The intercept is ΔH = +50 kJ, and the slope is −ΔS: the line falls 50 kJ over 500 K, a slope of −0.100 kJ/K, so ΔS = +100 J/K. ΔS = −100 J/K forgets that the slope is the negative of ΔS, ΔH = −50 kJ misreads the intercept, and ΔH = +500 kJ with ΔS = +50 J/K swaps the crossing temperature and the intercept.`,
   },
   [r`In an isochoric (constant volume) process the work is {{c1::0}} and all the heat goes into {{c2::internal energy}}.`]: {
     question: r`The same 600 J of heat is added to two identical gas samples: one in a rigid sealed tank, one in a cylinder whose piston is free to move. Which sample ends up warmer, and why?`,

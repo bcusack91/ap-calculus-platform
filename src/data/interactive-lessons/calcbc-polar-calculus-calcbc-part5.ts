@@ -61,7 +61,7 @@ If $r(\\theta)$ is the distance (in meters) from a sprinkler to the edge of the 
             question: 'For a polar curve $r = f(\\theta)$, the derivative $\\dfrac{dy}{d\\theta}$ equals:',
             options: ['$r\'\\cos\\theta - r\\sin\\theta$', '$r\'\\sin\\theta - r\\cos\\theta$', '$r\'\\sin\\theta + r\\cos\\theta$', '$r\'\\cos\\theta$'],
             correctAnswer: 2,
-            explanation: 'With $y = r\\sin\\theta$, the product rule gives $\\frac{dy}{d\\theta} = r\'\\sin\\theta + r\\cos\\theta$. The first option is $dx/d\\theta$, the second has the wrong sign on $r\\cos\\theta$, and the last forgets the product rule.'
+            explanation: 'With $y = r\\sin\\theta$, the product rule gives $\\frac{dy}{d\\theta} = r\'\\sin\\theta + r\\cos\\theta$. $r\'\\cos\\theta - r\\sin\\theta$ is $dx/d\\theta$, $r\'\\sin\\theta - r\\cos\\theta$ has the wrong sign on $r\\cos\\theta$, and $r\'\\cos\\theta$ alone forgets the product rule.'
           }
         ]
       }

@@ -266,7 +266,7 @@ One email ticket is selected at random, and one chat ticket is selected at rando
         'The email probability is about 0.60 and the chat probability is about 0.30.'
       ],
       correctAnswer: 0,
-      explanation: `Each selection is made inside one channel, so each uses its own row total: email $\\frac{96}{320} = 0.30$ and chat $\\frac{78}{130} = 0.60$. The pair $0.30$ and $0.24$ divides both counts by the Same day column total, $324$, which makes email look more likely only because it has more tickets. The pair $0.14$ and $0.11$ divides both by $700$, and the last statement attaches the two correct values to the wrong channels.`
+      explanation: `Each selection is made inside one channel, so each uses its own row total: email $\\frac{96}{320} = 0.30$ and chat $\\frac{78}{130} = 0.60$. The pair $0.30$ and $0.24$ divides both counts by the Same day column total, $324$, which makes email look more likely only because it has more tickets. The pair $0.14$ and $0.11$ divides both by $700$, and giving email $0.60$ and chat $0.30$ attaches the two correct values to the wrong channels.`
     },
     {
       id: 'prob-adv-p1-q6',

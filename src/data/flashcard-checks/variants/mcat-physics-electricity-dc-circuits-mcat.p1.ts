@@ -486,7 +486,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A hobbyist has a 20 Ω motor winding and a 5 Ω lamp. She can connect them to each other in series or in parallel. What single resistance does each arrangement present?`,
         options: [r`4 Ω in series; 25 Ω in parallel`, r`25 Ω in series; 4 Ω in parallel`, r`25 Ω in series; 12.5 Ω in parallel`, r`25 Ω in series; 0.25 Ω in parallel`],
         correctAnswer: 1,
-        explanation: r`In series the resistances add: 20 + 5 = 25 Ω. In parallel 1/R = 1/20 + 1/5 = 5/20, so R = 4 Ω. The first answer swaps the two rules, 12.5 Ω is the average of the two resistors, and 0.25 is the sum of the reciprocals before it has been inverted.`,
+        explanation: r`In series the resistances add: 20 + 5 = 25 Ω. In parallel 1/R = 1/20 + 1/5 = 5/20, so R = 4 Ω. 4 Ω in series with 25 Ω in parallel swaps the two rules, 12.5 Ω is the average of the two resistors, and 0.25 is the sum of the reciprocals before it has been inverted.`,
       },
       {
         question: r`Three resistors of 2.0 kΩ, 500 Ω and 1.5 kΩ are connected in series on a circuit board. What is their total resistance?`,
@@ -830,7 +830,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A student wants to take one lamp "out" of a string of identical lamps in series across an ideal battery. She can either unscrew it, leaving a gap, or bridge it with a wire of negligible resistance. What do the other lamps do in each case?`,
         options: [r`Gap: they get brighter. Bridge: they all go out`, r`Gap: they all go out. Bridge: they get brighter`, r`Gap: they all go out. Bridge: they stay the same`, r`Gap: they get dimmer. Bridge: they get brighter`],
         correctAnswer: 1,
-        explanation: r`A gap opens the only path, so the current stops and every lamp goes out. A bridging wire shorts the lamp: the total resistance falls, the current rises, and the remaining lamps glow brighter. The first answer swaps the two cases, "stay the same" ignores the rise in current, and "dimmer" would need some current to keep flowing across the gap.`,
+        explanation: r`A gap opens the only path, so the current stops and every lamp goes out. A bridging wire shorts the lamp: the total resistance falls, the current rises, and the remaining lamps glow brighter. Brighter lamps for the gap and dark lamps for the bridge swaps the two cases, "stay the same" ignores the rise in current, and "dimmer" would need some current to keep flowing across the gap.`,
       },
     ],
   },

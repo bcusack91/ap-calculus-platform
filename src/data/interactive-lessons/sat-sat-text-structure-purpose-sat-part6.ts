@@ -51,7 +51,7 @@ Which choice best describes the overall structure of the text?`,
               `It describes a study, notes the doctors who funded it, and then explains how it changed London's water.`,
             ],
             correctAnswer: 1,
-            explanation: `Snow's map is described, the competing belief (foul air) is noted, and the last sentence explains the map's eventual importance as early evidence of waterborne spread. The text says the map "did not immediately change their minds," so "quickly embraced" breaks the first choice's final half. Snow's map challenged the foul-air belief rather than confirming it, and no funders or changes to London's water are mentioned.`,
+            explanation: `Snow's map is described, the competing belief (foul air) is noted, and the last sentence explains the map's eventual importance as early evidence of waterborne spread. The text says the map "did not immediately change their minds," so "quickly embraced" cannot be right. Snow's map challenged the foul-air belief rather than confirming it, and no funders or changes to London's water are mentioned.`,
           },
           {
             question: `Many bird species sing at dawn, and the reason has long puzzled scientists. One idea is that sound carries farther in the still, cool air of early morning. Yet when researchers measured how far birdsong traveled at different times of day, they found little difference between dawn and midday. The dawn chorus, it seems, needs another explanation.
@@ -64,7 +64,7 @@ Which choice best describes the function of the second sentence in the text as a
               `It offers the conclusion that the text goes on to support with measurements.`,
             ],
             correctAnswer: 2,
-            explanation: `The second sentence offers a possible explanation ("One idea is"), and the "Yet" sentence reports measurements that undercut it. The first choice restates the idea as if it were a fact, which is the content-not-function trap. The researchers measured at several times of day, not only at dawn, and the measurements contradict the idea rather than supporting it.`,
+            explanation: `The second sentence offers a possible explanation ("One idea is"), and the "Yet" sentence reports measurements that undercut it. Saying that birdsong "carries farther" restates the idea as if it were a fact, which is the content-not-function trap. The researchers measured at several times of day, not only at dawn, and the measurements contradict the idea rather than supporting it.`,
           },
         ],
       },

@@ -172,7 +172,7 @@ export const FL8_CARS_B_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 3,
         explanation:
-          'The third paragraph lists what the unlicensed wall supplies: “a place that already means something,” “passers-by who did not come to look at art,” and the shared knowledge that the piece “may be gone by Friday.” Those are the setting, the viewers, and the awareness of impermanence named in the first three options. Nothing in the passage mentions the size of the surface; the contrast with the studio concerns address and circumstance, not scale.',
+          'The third paragraph lists what the unlicensed wall supplies: “a place that already means something,” “passers-by who did not come to look at art,” and the shared knowledge that the piece “may be gone by Friday.” Those are the setting, the viewers, and the awareness of impermanence that the question’s other choices describe. Nothing in the passage mentions the size of the surface; the contrast with the studio concerns address and circumstance, not scale.',
         optionExplanations: [
           'The third paragraph names “a place that already means something” as one of the things the unlicensed wall gives the painter. A setting with prior meaning is explicitly on the list.',
           '“Passers-by who did not come to look at art” is the second item on the third paragraph’s list. Viewers who did not seek out art are explicitly offered by the wall.',

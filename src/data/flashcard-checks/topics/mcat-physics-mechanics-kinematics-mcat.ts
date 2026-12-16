@@ -24,7 +24,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A coin slides off a 1.25 m high counter moving horizontally at 2 m/s (g = 10 m/s², down taken as positive). Before solving, a student lists what is known on each axis. Which inventory is correct?`,
     options: [r`x: v = 2 m/s, a = 0; y: v₀ = 0, a = 10 m/s², Δy = 1.25 m`, r`x: v = 2 m/s, a = 10 m/s²; y: v₀ = 0, a = 0, Δy = 1.25 m`, r`x: v = 2 m/s, a = 0; y: v₀ = 2 m/s, a = 10 m/s², Δy = 1.25 m`, r`x: v = 0, a = 0; y: v₀ = 2 m/s, a = 10 m/s², Δy = 1.25 m`],
     correctAnswer: 0,
-    explanation: r`Each axis gets its own list. Horizontally the coin keeps its 2 m/s with no acceleration; vertically it starts with zero velocity, accelerates at g and falls 1.25 m. Putting g on the x axis swaps the two accelerations. Listing 2 m/s as the vertical starting velocity carries the horizontal speed onto the wrong axis, and the last list also drops the horizontal speed entirely.`,
+    explanation: r`Each axis gets its own list. Horizontally the coin keeps its 2 m/s with no acceleration; vertically it starts with zero velocity, accelerates at g and falls 1.25 m. Putting g on the x axis swaps the two accelerations. Listing 2 m/s as the vertical starting velocity carries the horizontal speed onto the wrong axis, and the list with v = 0 on the x axis also drops the horizontal speed entirely.`,
   },
   [r`How do you choose which Big 5 kinematic equation to use?`]: {
     question: r`A drone starts from rest and speeds up uniformly, covering 54 m in 6 s. You are asked for its acceleration; its final velocity is not given and not wanted. Which equation gives the answer in one step?`,
@@ -288,7 +288,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A delivery drone flies 600 m in a straight line to a house and then straight back to its base, taking 120 s for the whole trip. What are its average speed and its average velocity for the trip?`,
     options: [r`Average speed 10 m/s, average velocity 0 m/s`, r`Average speed 5 m/s, average velocity 0 m/s`, r`Average speed 10 m/s, average velocity 10 m/s`, r`Average speed 0 m/s, average velocity 10 m/s`],
     correctAnswer: 0,
-    explanation: r`Average speed uses the total path: 1200 m/120 s = 10 m/s. Average velocity uses displacement, which is zero because the drone ends where it began. 5 m/s counts only one leg of the path. Giving the average velocity as 10 m/s treats it as the same thing as speed, and the last answer swaps the two definitions.`,
+    explanation: r`Average speed uses the total path: 1200 m/120 s = 10 m/s. Average velocity uses displacement, which is zero because the drone ends where it began. 5 m/s counts only one leg of the path. Giving the average velocity as 10 m/s treats it as the same thing as speed, and an average speed of 0 with a velocity of 10 m/s swaps the two definitions.`,
   },
   [r`A person falls 2 m onto the floor. Estimate impact speed and fall time using $g = 10$.`]: {
     question: r`A cat slips off a shelf 0.8 m above the floor and falls from rest (g = 10 m/s²). About how fast is it moving at the floor, and how long does the fall take?`,
@@ -306,7 +306,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A puck is pushed up a frictionless ramp, slows, stops for an instant and slides back down, with the same constant acceleration throughout. Which pair of graphs describes the whole motion?`,
     options: [r`v-t is a V-shaped pair of lines; x-t is a parabola`, r`v-t is one straight sloped line; x-t is a straight line`, r`v-t is a parabola; x-t is one straight sloped line`, r`v-t is one straight sloped line; x-t is a parabola`],
     correctAnswer: 3,
-    explanation: r`Constant acceleration gives a velocity-time graph that is a single straight line, here passing through zero at the turnaround, and a position-time graph that is a parabola. A V shape is what speed looks like, not velocity, which changes sign. A straight position graph would mean constant velocity, and the last answer swaps the two shapes.`,
+    explanation: r`Constant acceleration gives a velocity-time graph that is a single straight line, here passing through zero at the turnaround, and a position-time graph that is a parabola. A V shape is what speed looks like, not velocity, which changes sign. A straight position graph would mean constant velocity, and a parabola for v-t with a straight line for x-t swaps the two shapes.`,
   },
   [r`Deceleration means {{c1::speed is decreasing}}, which requires acceleration to {{c1::oppose velocity}}, not merely to be negative.`]: {
     question: r`Take the positive direction to be east. Which of these carts is decelerating, meaning that its speed is decreasing?`,
@@ -336,7 +336,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A robot vacuum's velocity record shows a rectangle above the time axis, +0.5 m/s lasting 8 s, followed by a rectangle below it, −0.5 m/s lasting 4 s. What are the robot's displacement and the total distance it covers in the 12 s?`,
     options: [r`Displacement 6 m, distance 6 m`, r`Displacement 2 m, distance 6 m`, r`Displacement 2 m, distance 2 m`, r`Displacement 6 m, distance 2 m`],
     correctAnswer: 1,
-    explanation: r`The area above the axis is 0.5 × 8 = +4 m and the area below is −0.5 × 4 = −2 m. The signed sum is the displacement, 2 m; adding the magnitudes gives the distance, 6 m. A displacement of 6 m forgets that area below the axis is negative. A distance of 2 m uses the signed sum for distance, and the last answer swaps the two.`,
+    explanation: r`The area above the axis is 0.5 × 8 = +4 m and the area below is −0.5 × 4 = −2 m. The signed sum is the displacement, 2 m; adding the magnitudes gives the distance, 6 m. A displacement of 6 m forgets that area below the axis is negative. A distance of 2 m uses the signed sum for distance, and displacement 6 m with distance 2 m swaps the two.`,
   },
   [r`Two sprinters have identical average speed over 100 m but different acceleration profiles. What is equal on their v-t graphs?`]: {
     question: r`Two cyclists ride the same straight 300 m course from a standing start and both finish in exactly 30 s. One peaks at 14 m/s and the other at 11 m/s. What must be identical on their velocity-time graphs?`,

@@ -54,7 +54,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A leakage fault sends 1 mA through a patient's chest. A second, worse fault sends 100 mA along the same path. What is the best prediction for the two events?`,
     options: [r`The first is barely felt; the second can cause fibrillation`, r`Both are barely felt, since each is well below one ampere`, r`Both can cause fibrillation, since each exceeds a microampere`, r`The first can cause fibrillation; the second is barely felt`],
     correctAnswer: 0,
-    explanation: r`About 1 mA is the threshold of perception, and about 100 mA across the chest can trigger ventricular fibrillation. Calling both harmless assumes danger starts near an ampere, calling both lethal places the fibrillation threshold far too low, and the last choice reverses the two thresholds.`,
+    explanation: r`About 1 mA is the threshold of perception, and about 100 mA across the chest can trigger ventricular fibrillation. Calling both harmless assumes danger starts near an ampere, calling both lethal places the fibrillation threshold far too low, and having the 1 mA shock be the dangerous one reverses the two thresholds.`,
   },
   [r`A $120$ V shock passes hand to hand. The body path is $10^5\,\Omega$ with dry skin and $10^3\,\Omega$ with wet skin. Compare the currents.`]: {
     question: r`A person touches a 60 V source. With dry skin the resistance of the body path is 60 kΩ, and sweating lowers it to 600 Ω. What current flows in each case?`,

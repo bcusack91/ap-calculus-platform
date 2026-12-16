@@ -735,7 +735,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 2,
     explanation:
-      "Factor: $(2\\sin x - 1)(\\sin x + 1) = 0$, so $\\sin x = \\frac{1}{2}$ or $\\sin x = -1$. $\\sin x = \\frac{1}{2}$ gives $x = \\frac{\\pi}{6} + 2\\pi k$ and $x = \\frac{5\\pi}{6} + 2\\pi k$; $\\sin x = -1$ gives $x = \\frac{3\\pi}{2} + 2\\pi k$. The first choice drops the $\\sin x = -1$ factor. The second uses period $\\pi$, which is the period of tangent, not sine, and so includes extra angles. The last uses $\\sin x = 1$ instead of $-1$ and misses $\\frac{5\\pi}{6}$.",
+      "Factor: $(2\\sin x - 1)(\\sin x + 1) = 0$, so $\\sin x = \\frac{1}{2}$ or $\\sin x = -1$. $\\sin x = \\frac{1}{2}$ gives $x = \\frac{\\pi}{6} + 2\\pi k$ and $x = \\frac{5\\pi}{6} + 2\\pi k$; $\\sin x = -1$ gives $x = \\frac{3\\pi}{2} + 2\\pi k$. Listing only $\\frac{\\pi}{6} + 2\\pi k$ and $\\frac{5\\pi}{6} + 2\\pi k$ drops the $\\sin x = -1$ factor. Adding $\\pi k$ uses the period of tangent, not sine, and so includes extra angles. Using $\\frac{\\pi}{2} + 2\\pi k$ solves $\\sin x = 1$ instead of $-1$, and that answer also misses $\\frac{5\\pi}{6}$.",
   },
   // CED 3.10
   {
@@ -752,7 +752,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 1,
     explanation:
-      "The inequality is $\\cos x < -\\frac{1}{2}$. Cosine equals $-\\frac{1}{2}$ at $\\frac{2\\pi}{3}$ and $\\frac{4\\pi}{3}$, and between them (around $x = \\pi$, where $\\cos x = -1$) it is less than $-\\frac{1}{2}$, so the solution is $\\frac{2\\pi}{3} < x < \\frac{4\\pi}{3}$. The first choice is where $\\cos x > -\\frac{1}{2}$, the reverse. $\\frac{\\pi}{3} \\le x \\le \\frac{5\\pi}{3}$ is where $\\cos x \\le +\\frac{1}{2}$, a sign slip. The closed interval includes the endpoints, where the expression equals 0, not less than 0.",
+      "The inequality is $\\cos x < -\\frac{1}{2}$. Cosine equals $-\\frac{1}{2}$ at $\\frac{2\\pi}{3}$ and $\\frac{4\\pi}{3}$, and between them (around $x = \\pi$, where $\\cos x = -1$) it is less than $-\\frac{1}{2}$, so the solution is $\\frac{2\\pi}{3} < x < \\frac{4\\pi}{3}$. \"$0 \\le x < \\frac{2\\pi}{3}$ or $\\frac{4\\pi}{3} < x \\le 2\\pi$\" is where $\\cos x > -\\frac{1}{2}$, the reverse. $\\frac{\\pi}{3} \\le x \\le \\frac{5\\pi}{3}$ is where $\\cos x \\le +\\frac{1}{2}$, a sign slip. The closed interval includes the endpoints, where the expression equals 0, not less than 0.",
   },
   // CED 3.10
   {

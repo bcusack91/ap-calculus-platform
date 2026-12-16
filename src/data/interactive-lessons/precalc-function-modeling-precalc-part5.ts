@@ -156,7 +156,7 @@ The constant $1000$ is the tax already owed on the first bracket, so the bracket
             question: 'A table gives $y = 3, 7, 11, 15, 15, 15$ at $t = 0, 1, 2, 3, 4, 5$. Which piecewise model matches the data?',
             options: ['$y = 3 + 4t$ for $0 \\le t \\le 3$ and $y = 15$ for $3 < t \\le 5$', '$y = 4t$ for $0 \\le t \\le 3$ and $y = 15$ for $3 < t \\le 5$', '$y = 3 + 4t$ for $0 \\le t \\le 5$', '$y = 3 + 4t$ for $0 \\le t \\le 3$ and $y = 15 + 4(t - 3)$ for $3 < t \\le 5$'],
             correctAnswer: 0,
-            explanation: 'The values rise by $4$ per step from $3$ until $t = 3$ (where $3 + 4(3) = 15$), then stay constant at $15$. Starting from $4t$ gives $0$ at $t = 0$, one line would keep rising to $23$, and the last option keeps the growth going after $t = 3$.'
+            explanation: 'The values rise by $4$ per step from $3$ until $t = 3$ (where $3 + 4(3) = 15$), then stay constant at $15$. Starting from $4t$ gives $0$ at $t = 0$, one line would keep rising to $23$, and $y = 15 + 4(t - 3)$ keeps the growth going after $t = 3$.'
           },
           {
             question: 'For $p(x) = \\begin{cases} x + 3 & -3 \\le x < 1 \\\\ 5 & 1 \\le x \\le 4 \\end{cases}$, what is the range of $p$?',

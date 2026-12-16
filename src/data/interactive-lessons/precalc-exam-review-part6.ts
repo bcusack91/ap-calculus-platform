@@ -68,7 +68,7 @@ $\\arcsin(\\sin x) = x$ **only** when $x$ is in the range of arcsine; otherwise 
             question: 'What are all solutions of $\\sin(2\\theta) = \\dfrac{\\sqrt{3}}{2}$ on $0 \\le \\theta < \\pi$?',
             options: ['$\\theta = \\dfrac{\\pi}{6}$ and $\\theta = \\dfrac{\\pi}{3}$', '$\\theta = \\dfrac{\\pi}{3}$ and $\\theta = \\dfrac{2\\pi}{3}$', '$\\theta = \\dfrac{\\pi}{6}$ only', '$\\theta = \\dfrac{\\pi}{3}$ and $\\theta = \\dfrac{5\\pi}{3}$'],
             correctAnswer: 0,
-            explanation: 'For $0 \\le \\theta < \\pi$ the inside angle satisfies $0 \\le 2\\theta < 2\\pi$, where sine equals $\\frac{\\sqrt{3}}{2}$ at $2\\theta = \\frac{\\pi}{3}$ and $2\\theta = \\frac{2\\pi}{3}$. Dividing by $2$ gives $\\theta = \\frac{\\pi}{6}$ and $\\frac{\\pi}{3}$. The second option forgets to divide, the third misses the symmetric solution, and $\\frac{5\\pi}{3}$ is outside the interval.'
+            explanation: 'For $0 \\le \\theta < \\pi$ the inside angle satisfies $0 \\le 2\\theta < 2\\pi$, where sine equals $\\frac{\\sqrt{3}}{2}$ at $2\\theta = \\frac{\\pi}{3}$ and $2\\theta = \\frac{2\\pi}{3}$. Dividing by $2$ gives $\\theta = \\frac{\\pi}{6}$ and $\\frac{\\pi}{3}$. The pair $\\frac{\\pi}{3}$ and $\\frac{2\\pi}{3}$ forgets to divide, "$\\frac{\\pi}{6}$ only" misses the symmetric solution, and $\\frac{5\\pi}{3}$ is outside the interval.'
           },
           {
             question: 'For $\\sin\\theta \\ne 0$, the expression $\\dfrac{1 - \\cos^2\\theta}{\\sin\\theta}$ is equivalent to:',

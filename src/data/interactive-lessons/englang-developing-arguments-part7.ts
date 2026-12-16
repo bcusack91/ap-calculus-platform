@@ -203,7 +203,7 @@ Each question below asks which development move would fix one weakness in this p
               'Fear has been discussed by many writers, including William James.'
             ],
             correctAnswer: 2,
-            explanation: 'This thesis draws a distinction between short bursts and sustained work, which states how far fear motivates and sets up a line of reasoning. The first repeats the plan\'s absolute claim, the second sits on the fence, and the last takes no position.'
+            explanation: 'This thesis draws a distinction between short bursts and sustained work, which states how far fear motivates and sets up a line of reasoning. "Fear is a bad motivator" repeats the plan\'s absolute claim, "motivates some people and does not motivate others" sits on the fence, and noting that writers have discussed fear takes no position.'
           },
           {
             question: 'What is the best way to develop Body 1?',

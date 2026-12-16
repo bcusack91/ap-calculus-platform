@@ -1050,7 +1050,7 @@ export const BIO_BIOCHEM_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 0,
         explanation:
-          "B cells, as plasma cells, secrete antibodies, the basis of humoral immunity; cytotoxic (CD8+) T cells recognize and kill virus-infected or abnormal host cells, a core of cell-mediated immunity. T cells never secrete antibody, so any option assigning antibody production to them is wrong, and B cells are antigen-presenting cells rather than professional phagocytes of the macrophage or neutrophil type. The humoral and cell-mediated assignments in the last option are reversed.",
+          "B cells, as plasma cells, secrete antibodies, the basis of humoral immunity; cytotoxic (CD8+) T cells recognize and kill virus-infected or abnormal host cells, a core of cell-mediated immunity. T cells never secrete antibody, so any option assigning antibody production to them is wrong, and B cells are antigen-presenting cells rather than professional phagocytes of the macrophage or neutrophil type. Giving T cells humoral immunity and B cells cell-mediated immunity reverses the two.",
         skill: 'Adaptive immunity',
       },
     ],

@@ -194,7 +194,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'Figure 1 gives about 20% females at 28 °C and about 85% at 30 °C, so warmer nests would produce many more females. The environment changes how the same genotypes are expressed (phenotypic plasticity); no change in DNA is needed. The stem says these turtles do not use sex chromosomes. The second distractor reverses the trend. At 30 °C the figure shows 85% females, not 100%; only at 31 °C are all hatchlings female.',
+      'Figure 1 gives about 20% females at 28 °C and about 85% at 30 °C, so warmer nests would produce many more females. The environment changes how the same genotypes are expressed (phenotypic plasticity); no change in DNA is needed. The stem says these turtles do not use sex chromosomes. A fall from about 85% to about 20% reverses the trend. At 30 °C the figure shows 85% females, not 100%; only at 31 °C are all hatchlings female.',
   },
   {
     id: 'bio-u5-s4-q1',

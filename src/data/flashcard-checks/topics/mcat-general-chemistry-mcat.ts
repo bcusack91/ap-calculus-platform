@@ -192,7 +192,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`In BrF₅ the bromine atom has five bonds to fluorine and one lone pair. What are the electron geometry and the molecular geometry?`,
     options: [r`Trigonal bipyramidal electron geometry; square pyramidal shape`, r`Octahedral electron geometry; octahedral shape`, r`Octahedral electron geometry; square pyramidal shape`, r`Square pyramidal electron geometry; octahedral shape`],
     correctAnswer: 2,
-    explanation: r`Six electron domains give an octahedral electron geometry, and with one corner held by a lone pair the five atoms form a square pyramid. Trigonal bipyramidal counts only the five bonds, an octahedral shape treats the lone pair as an atom, and the last choice swaps the two terms.`,
+    explanation: r`Six electron domains give an octahedral electron geometry, and with one corner held by a lone pair the five atoms form a square pyramid. Trigonal bipyramidal counts only the five bonds, an octahedral shape treats the lone pair as an atom, and a square pyramidal electron geometry with an octahedral shape swaps the two terms.`,
   },
   [r`Rank an isoelectronic series such as $N^{3-}$, $O^{2-}$, $F^{-}$, $Ne$, $Na^{+}$, $Mg^{2+}$ by size.`]: {
     question: r`K⁺ and Cl⁻ each have 18 electrons. Which ion is larger, and why?`,

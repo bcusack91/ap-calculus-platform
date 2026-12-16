@@ -26,7 +26,7 @@ export const variants: Record<string, CardCheckVariants> = {
           r`Each additional 1 degree of temperature goes with a predicted height 0.6 meters lower.`,
         ],
         correctAnswer: 2,
-        explanation: r`The slope is $-0.6$, the predicted change in $T$ for each 1-unit increase in $h$, and one unit of $h$ is 100 meters, so each additional 100 meters goes with a temperature 0.6 degrees lower. The "1 meter" choice ignores the units of $h$, the "higher" choice ignores the negative sign, and the last choice reverses which variable is predicted.`,
+        explanation: r`The slope is $-0.6$, the predicted change in $T$ for each 1-unit increase in $h$, and one unit of $h$ is 100 meters, so each additional 100 meters goes with a temperature 0.6 degrees lower. The "1 meter" choice ignores the units of $h$, the "higher" choice ignores the negative sign, and the "1 degree of temperature" choice reverses which variable is predicted.`,
       },
     ],
   },

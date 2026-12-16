@@ -112,7 +112,7 @@ const questions: EntranceQuizQuestion[] = [
     question: 'A substance has a half-life of 10 years. How many years until 20% of the original amount remains?',
     options: ['$\\frac{10\\ln 0.2}{\\ln 2}$', '$\\frac{10\\ln 5}{\\ln 2}$', '$\\frac{10\\ln 1.25}{\\ln 2}$', '$\\frac{\\ln 5}{10\\ln 2}$'],
     correctIndex: 1,
-    explanation: 'Solve $\\left(\\frac{1}{2}\\right)^{t/10} = 0.2$: $t = \\frac{10\\ln 0.2}{\\ln 0.5} = \\frac{10\\ln 5}{\\ln 2} \\approx 23.2$ years. Using $\\ln 0.2$ over $\\ln 2$ gives a negative time, $\\ln 1.25$ answers "80% remains", and the last option places the 10 in the denominator.',
+    explanation: 'Solve $\\left(\\frac{1}{2}\\right)^{t/10} = 0.2$: $t = \\frac{10\\ln 0.2}{\\ln 0.5} = \\frac{10\\ln 5}{\\ln 2} \\approx 23.2$ years. Using $\\ln 0.2$ over $\\ln 2$ gives a negative time, $\\ln 1.25$ answers "80% remains", and $\\frac{\\ln 5}{10\\ln 2}$ places the 10 in the denominator.',
     partNumber: 6,
     partTitle: 'Practice Workshop',
   },

@@ -259,7 +259,7 @@ export const checks: Record<string, CardCheck> = {
       r`A: ambivalent; B: avoidant; C: secure`,
     ],
     correctAnswer: 0,
-    explanation: r`Prompt, consistent sensitivity predicts secure attachment, inconsistent care predicts ambivalence, and insensitive, rejecting care predicts avoidance. Swapping avoidant and ambivalent reverses the last two links, disorganized attachment is tied to frightening care and not to mere inconsistency, and the final option gives the sensitive mother an insecure baby.`,
+    explanation: r`Prompt, consistent sensitivity predicts secure attachment, inconsistent care predicts ambivalence, and insensitive, rejecting care predicts avoidance. Swapping avoidant and ambivalent reverses the last two links, disorganized attachment is tied to frightening care and not to mere inconsistency, and calling baby A ambivalent gives the sensitive mother an insecure baby.`,
   },
   [r`How does Bowlby's account of human attachment differ from Lorenz's imprinting?`]: {
     question: r`A student claims that human babies attach to their mothers 'the same way goslings imprint'. Which observation fits Bowlby's account of attachment but does not fit imprinting?`,
@@ -270,7 +270,7 @@ export const checks: Record<string, CardCheck> = {
       r`A baby's tie to her mother builds gradually across the first year`,
     ],
     correctAnswer: 3,
-    explanation: r`Bowlby described attachment as developing gradually over the first year, while imprinting is rapid, limited to a narrow critical period and aimed at the first moving object. The first two options describe imprinting itself, and bonding to the source of milk is the feeding account that neither Bowlby nor Lorenz proposed.`,
+    explanation: r`Bowlby described attachment as developing gradually over the first year, while imprinting is rapid, limited to a narrow critical period and aimed at the first moving object. Bonding within hours to the first moving thing, or only in one short window after birth, describes imprinting itself, and bonding to the source of milk is the feeding account that neither Bowlby nor Lorenz proposed.`,
   },
   [r`How do Piaget and Vygotsky each interpret a child talking aloud to herself while solving a puzzle?`]: {
     question: r`A researcher gives 6-year-olds easy mazes and hard mazes and counts how often each child talks aloud to themselves. The children talk to themselves far more on the hard mazes. Whose interpretation of this speech does the result support?`,
@@ -611,7 +611,7 @@ export const checks: Record<string, CardCheck> = {
       r`The cephalocaudal trend: control spreads from the trunk outward`,
     ],
     correctAnswer: 1,
-    explanation: r`Control of the shoulder before the fingers is the proximodistal trend, from the centre of the body outward, which is also why gross motor skill comes before fine motor skill. Cephalocaudal means head to toe, as in head control before walking. The last two options pair each name with the other trend's definition.`,
+    explanation: r`Control of the shoulder before the fingers is the proximodistal trend, from the centre of the body outward, which is also why gross motor skill comes before fine motor skill. Cephalocaudal means head to toe, as in head control before walking. "Proximodistal" with head downward, or "cephalocaudal" with trunk outward, pairs the name with the other trend's definition.`,
   },
   [r`Arnett's {{c1::emerging adulthood}}, roughly ages 18 to 25, brings identity exploration and instability and is a {{c2::culturally}} produced stage.`]: {
     question: r`In one farming society, people marry, become parents and take on full adult work at about 16. What does Arnett's account of emerging adulthood predict for 18- to 25-year-olds there?`,

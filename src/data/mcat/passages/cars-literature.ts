@@ -128,7 +128,7 @@ export const CARS_LITERATURE_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 1,
         explanation:
-          'The passage rejects the container picture, replaces it with the claim that "a shared expectation is what makes a departure legible," and applies that standard to free verse, which must "invent, and to publish, a form within the space of a single poem." The revival-of-meter option contradicts the author’s explicit respect for free verse that establishes its own expectations. The appeal to European descent is the historical accident the author concedes is arbitrary. The final option adopts the objection the fourth paragraph answers.',
+          'The passage rejects the container picture, replaces it with the claim that "a shared expectation is what makes a departure legible," and applies that standard to free verse, which must "invent, and to publish, a form within the space of a single poem." The revival-of-meter option contradicts the author’s explicit respect for free verse that establishes its own expectations. The appeal to European descent is the historical accident the author concedes is arbitrary. The claim that no formal choice can be judged better or worse adopts the objection the fourth paragraph answers.',
         skill: 'main-idea',
         needsReview: false,
       },
@@ -318,7 +318,7 @@ export const CARS_LITERATURE_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 3,
         explanation:
-          'The author rejects the sympathy defense ("I do not believe it") and replaces it: realism’s achievement is "not a moral achievement… it is a technical one, and it changed what could be said." The first option restates the defense the passage dismantles. The second takes the author’s premise and draws the opposite conclusion, since the whole middle of the passage insists realism remains defensible. The comparison with earlier forms is used to show what they could not do, not to rank realism below them.',
+          'The author rejects the sympathy defense ("I do not believe it") and replaces it: realism’s achievement is "not a moral achievement… it is a technical one, and it changed what could be said." The claim that realist novels increase sympathy restates the defense the passage dismantles. The claim that the novel has no defensible value takes the author’s premise and draws the opposite conclusion, since the whole middle of the passage insists realism remains defensible. The comparison with earlier forms is used to show what they could not do, not to rank realism below them.',
         skill: 'main-idea',
         needsReview: false,
       },
@@ -346,7 +346,7 @@ export const CARS_LITERATURE_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 2,
         explanation:
-          'The author glosses the word immediately — "not forbidden, but unnarratable in the way a chord is unplayable on an instrument that lacks the string" — and then names the missing techniques the realists supplied. The prohibition reading is ruled out by "not forbidden." The claim about readers’ incapacity substitutes an audience defect for the formal one the analogy describes. The last option converts a claim about representation into an absurd claim about human psychology.',
+          'The author glosses the word immediately ("not forbidden, but unnarratable in the way a chord is unplayable on an instrument that lacks the string") and then names the missing techniques the realists supplied. The prohibition reading is ruled out by "not forbidden." The claim about readers’ incapacity substitutes an audience defect for the formal one the analogy describes. The claim that ordinary people lacked complex inner lives converts a claim about representation into an absurd claim about human psychology.',
         skill: 'meaning-in-context',
         needsReview: false,
       },
@@ -360,7 +360,7 @@ export const CARS_LITERATURE_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 0,
         explanation:
-          'The author’s objection rests on the historical record: the reading classes were not the merciful ones, so "we should have noticed the output by now." A durable decline in cruelty that tracks the spread of realist fiction is precisely the output he says is missing. Readers reporting that they were moved concerns feeling rather than conduct, which the passage treats as the thing to be shown. Cruel novelists reinforce rather than undermine the author’s point. The last option challenges a historical claim about technique, not the argument about sympathy.',
+          'The author’s objection rests on the historical record: the reading classes were not the merciful ones, so "we should have noticed the output by now." A durable decline in cruelty that tracks the spread of realist fiction is precisely the output he says is missing. Readers reporting that they were moved concerns feeling rather than conduct, which the passage treats as the thing to be shown. Cruel novelists reinforce rather than undermine the author’s point. Earlier techniques resembling free indirect style would challenge a historical claim about technique, not the argument about sympathy.',
         skill: 'strengthen-weaken',
         needsReview: false,
       },
@@ -413,7 +413,7 @@ export const CARS_LITERATURE_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 2,
         explanation:
-          'The passage rejects the plea for admission and argues that foreknowledge "is in fact the condition of its precision," concluding with the call for "a second jurisdiction, with its own procedures and its own experts." The prose-comparison option is exactly the losing argument named in the first paragraph. The no-distinctions option is the rejoinder the fourth paragraph answers by claiming finer, not looser, discrimination. The last option overreaches: the author says literary instruments are ill-suited to genre, not that criticism should discard them.',
+          'The passage rejects the plea for admission and argues that foreknowledge "is in fact the condition of its precision," concluding with the call for "a second jurisdiction, with its own procedures and its own experts." The prose-comparison option is exactly the losing argument named in the first paragraph. The no-distinctions option is the rejoinder the fourth paragraph answers by claiming finer, not looser, discrimination. Calling on criticism to abandon its concern with originality overreaches: the author says literary instruments are ill-suited to genre, not that criticism should discard them.',
         skill: 'main-idea',
         needsReview: false,
       },
@@ -508,7 +508,7 @@ export const CARS_LITERATURE_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 1,
         explanation:
-          'The passage replaces the honor-roll framing with the syllabus framing and then concludes that "this should leave both parties less confident than they are," since standing partly manufactures its own evidence while centrality cannot be conferred by committee. The defense-against-revision option is the traditionalist position the author complicates. The any-list option is the objection answered in the third paragraph, where coordination is shown to select for real properties. The last option asserts a merit finding the passage explicitly says canonical standing cannot straightforwardly supply.',
+          'The passage replaces the honor-roll framing with the syllabus framing and then concludes that "this should leave both parties less confident than they are," since standing partly manufactures its own evidence while centrality cannot be conferred by committee. The defense-against-revision option is the traditionalist position the author complicates. The any-list option is the objection answered in the third paragraph, where coordination is shown to select for real properties. The claim that canonical works “have been shown” to possess literary qualities asserts a merit finding the passage explicitly says canonical standing cannot straightforwardly supply.',
         skill: 'main-idea',
         needsReview: false,
       },

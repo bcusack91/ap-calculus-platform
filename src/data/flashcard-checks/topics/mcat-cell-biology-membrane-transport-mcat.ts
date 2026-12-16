@@ -258,7 +258,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A cardiac cell removes cytosolic Ca²⁺ with two transporters: SERCA and the Na⁺/Ca²⁺ exchanger. ATP hydrolysis is suddenly blocked while the Na⁺ gradient is still intact. What happens in the first few seconds?`,
     options: [r`The exchanger stops at once; SERCA keeps working for now`, r`Both stop at once, since both of them hydrolyze ATP`, r`SERCA stops at once; the exchanger keeps working for now`, r`Both keep working, since neither one hydrolyzes ATP`],
     correctAnswer: 2,
-    explanation: r`SERCA is a primary active transporter that hydrolyzes ATP itself, so it stops immediately. The Na⁺/Ca²⁺ exchanger is secondary active: it spends the Na⁺ gradient and keeps running until that gradient decays. The reversed answer swaps the two classes, and the last two treat both transporters as the same type.`,
+    explanation: r`SERCA is a primary active transporter that hydrolyzes ATP itself, so it stops immediately. The Na⁺/Ca²⁺ exchanger is secondary active: it spends the Na⁺ gradient and keeps running until that gradient decays. The reversed answer swaps the two classes, and saying both stop or both keep working treats the two transporters as the same type.`,
   },
   [r`What is the chloride shift, and which transporter performs it?`]: {
     question: r`As blood passes through the lung capillaries, CO₂ is being released from the blood. What does the red cell Cl⁻/HCO₃⁻ exchanger (AE1) do there?`,

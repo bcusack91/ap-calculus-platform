@@ -218,7 +218,7 @@ An interested source is not useless. A company report can still supply accurate 
               'The report shows that batteries are getting cheaper, which is good news for buyers today.'
             ],
             correctAnswer: 2,
-            explanation: 'The effective commentary names the source\'s interest and then checks its figures against an independent source, so the reader knows how much weight the data can bear. Rejecting the report outright and trusting it outright both skip that evaluation, and the last choice summarizes the report without judging it.'
+            explanation: 'The effective commentary names the source\'s interest and then checks its figures against an independent source, so the reader knows how much weight the data can bear. Rejecting the report outright and trusting it outright both skip that evaluation, and saying only that batteries are getting cheaper summarizes the report without judging it.'
           }
         ]
       }

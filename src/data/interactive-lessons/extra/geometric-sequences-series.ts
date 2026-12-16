@@ -212,7 +212,7 @@ $$a_4 = 2 \\cdot (-3)^{4-1} = 2 \\cdot (-3)^{3} = 2 \\cdot (-27) = -54$$
               question: 'For the sequence $5,\\,15,\\,45,\\dots$, which formula gives the $n$th term?',
               options: ['$a_n = 5 \\cdot 3^{\\,n-1}$', '$a_n = 5 \\cdot 3^{\\,n}$', '$a_n = 3 \\cdot 5^{\\,n-1}$', '$a_n = 5 + 3(n-1)$'],
               correctAnswer: 0,
-              explanation: 'First term $a_1 = 5$, ratio $r = 15/5 = 3$. The explicit formula is $a_n = a_1 r^{n-1} = 5 \\cdot 3^{n-1}$. The last option is the *arithmetic* formula — wrong type.',
+              explanation: 'First term $a_1 = 5$, ratio $r = 15/5 = 3$. The explicit formula is $a_n = a_1 r^{n-1} = 5 \\cdot 3^{n-1}$. $a_n = 5 + 3(n-1)$ is an *arithmetic* formula, the wrong type.',
             },
             {
               question: 'Find the 6th term of $1,\\,2,\\,4,\\,8,\\dots$',
@@ -354,7 +354,7 @@ $$S_4 = 16 \\cdot \\frac{1 - \\left(\\frac{1}{2}\\right)^{4}}{1 - \\frac{1}{2}} 
               question: 'Which formula correctly gives the sum of the first $n$ terms of a geometric series?',
               options: ['$S_n = a_1 \\dfrac{1 - r^{\\,n}}{1 - r}$', '$S_n = a_1 \\dfrac{1 - r^{\\,n-1}}{1 - r}$', '$S_n = a_1 \\dfrac{1 - r}{1 - r^{\\,n}}$', '$S_n = a_1 \\cdot r^{\\,n-1}$'],
               correctAnswer: 0,
-              explanation: 'The finite geometric sum is $S_n = a_1 \\frac{1-r^n}{1-r}$. The last option is the *term* formula, not a sum.',
+              explanation: 'The finite geometric sum is $S_n = a_1 \\frac{1-r^n}{1-r}$. $S_n = a_1 \\cdot r^{n-1}$ uses the *term* formula, not a sum.',
             },
             {
               question: 'Find $S_3$ for $4,\\,12,\\,36,\\dots$',

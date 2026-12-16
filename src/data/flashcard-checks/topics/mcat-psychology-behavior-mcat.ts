@@ -434,7 +434,7 @@ export const checks: Record<string, CardCheck> = {
       r`High openness: longer life; high agreeableness: more disorders`,
     ],
     correctAnswer: 2,
-    explanation: r`Conscientiousness is the trait that best predicts longevity (and job performance), while neuroticism predicts risk for psychological disorders. The first option swaps the two traits. Extraversion, openness and agreeableness are not the traits tied to these two outcomes.`,
+    explanation: r`Conscientiousness is the trait that best predicts longevity (and job performance), while neuroticism predicts risk for psychological disorders. Linking neuroticism to longer life and conscientiousness to disorders swaps the two traits. Extraversion, openness and agreeableness are not the traits tied to these two outcomes.`,
   },
   [r`How did Eysenck explain the introversion-extraversion dimension biologically?`]: {
     question: r`Students may set the background noise to any level while they study. According to Eysenck, which group picks the quieter setting, and why?`,

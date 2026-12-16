@@ -234,7 +234,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`2,2-Dimethyloxirane is an epoxide with one CH₂ ring carbon and one ring carbon bearing two methyl groups. It is opened with NaOCH₃ in methanol, and separately with methanol and a trace of H₂SO₄. Where does the methoxy group end up?`,
     options: [r`On the CH₂ carbon under both sets of conditions`, r`Base: on the CH₂ carbon. Acid: on the dimethyl carbon`, r`Base: on the dimethyl carbon. Acid: on the CH₂ carbon`, r`On the dimethyl carbon under both sets of conditions`],
     correctAnswer: 1,
-    explanation: r`Methoxide attacks by SN2 at the less hindered CH₂ carbon. With acid the oxygen is protonated first and the more substituted carbon carries more positive charge, so methanol attacks there. The reversed answer swaps the two rules, and the last two ignore that the conditions change the site of attack.`,
+    explanation: r`Methoxide attacks by SN2 at the less hindered CH₂ carbon. With acid the oxygen is protonated first and the more substituted carbon carries more positive charge, so methanol attacks there. The reversed answer swaps the two rules, and one site for both sets of conditions ignores that the conditions change the site of attack.`,
   },
   [r`Contrast the energy diagrams: $S_N2$ has {{c1::one concerted step through a trigonal bipyramidal carbon}}; $S_N1$ has {{c2::two steps through a planar cation}}.`]: {
     question: r`An energy diagram for a substitution has two peaks with a dip between them. Relative to the reactants, the first peak is at 90 kJ/mol, the dip at 60 kJ/mol and the second peak at 70 kJ/mol. Which reading is correct?`,

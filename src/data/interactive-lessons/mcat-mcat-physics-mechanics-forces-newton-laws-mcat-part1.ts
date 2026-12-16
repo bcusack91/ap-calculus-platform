@@ -51,7 +51,7 @@ Equilibrium ($a = 0$) means forces balance in **each** direction separately: $\\
             options: [`Mass $70\\;\\text{kg}$, weight $700\\;\\text{N}$`, `Mass $11\\;\\text{kg}$, weight $112\\;\\text{N}$`, `Mass $70\\;\\text{kg}$, weight $112\\;\\text{N}$`, `Mass $112\\;\\text{kg}$, weight $70\\;\\text{N}$`],
             correctAnswer: 2,
             yield: 'HIGH',
-            explanation: `Mass never changes with location: still $70$ kg. Weight is $W = mg = (70)(1.6) = 112$ N. The $700$ N option is his Earth weight, the $11$ kg option wrongly shrinks the mass along with $g$, and the last option swaps mass and weight.`
+            explanation: `Mass never changes with location: still $70$ kg. Weight is $W = mg = (70)(1.6) = 112$ N. The $700$ N option is his Earth weight, the $11$ kg option wrongly shrinks the mass along with $g$, and a mass of $112$ kg with a weight of $70$ N swaps the two values.`
           },
           {
             question: `A puck slides on frictionless ice with zero net force acting on it. The puck:`,

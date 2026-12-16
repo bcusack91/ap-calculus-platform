@@ -203,7 +203,7 @@ Text as printed in W. E. B. Du Bois, *John Brown* (1909).
               'Guilt and innocence are matters of logos, not of ethos'
             ],
             correctAnswer: 0,
-            explanation: 'Misstating the purpose undermines the line of reasoning: Brown concedes his "interference" and attacks the justice of the sentence. He does address the court, the prompt is broader than scripture, and the last option is a confused labeling claim.'
+            explanation: 'Misstating the purpose undermines the line of reasoning: Brown concedes his "interference" and attacks the justice of the sentence. He does address the court, the prompt is broader than scripture, and the claim that guilt and innocence belong to logos only attaches a label.'
           }
         ]
       }

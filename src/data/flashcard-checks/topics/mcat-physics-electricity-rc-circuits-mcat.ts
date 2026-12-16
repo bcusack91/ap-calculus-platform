@@ -84,7 +84,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A 12 V battery, a 2.0 Ω resistor, a 4.0 Ω resistor and an uncharged capacitor are connected in one series loop. At the instant the switch closes, what are the voltages across the 2.0 Ω resistor, the 4.0 Ω resistor and the capacitor?`,
     options: [r`4.0 V, 8.0 V and 0 V`, r`0 V, 0 V and 12 V`, r`4.0 V, 4.0 V and 4.0 V`, r`2.0 V, 4.0 V and 6.0 V`],
     correctAnswer: 0,
-    explanation: r`An uncharged capacitor has no voltage across it, so at the first instant it acts like a wire and I = 12/6.0 = 2.0 A, giving 4.0 V and 8.0 V across the resistors. Putting 12 V on the capacitor and none on the resistors describes the steady state instead, the equal split treats all three parts alike, and the last answer gives the capacitor a voltage before any charge has arrived.`,
+    explanation: r`An uncharged capacitor has no voltage across it, so at the first instant it acts like a wire and I = 12/6.0 = 2.0 A, giving 4.0 V and 8.0 V across the resistors. Putting 12 V on the capacitor and none on the resistors describes the steady state instead, the equal split treats all three parts alike, and 2.0 V, 4.0 V and 6.0 V gives the capacitor a voltage before any charge has arrived.`,
   },
   [r`A defibrillator must deliver $200$ J from a $100\,\mu$F capacitor. What principle sets the charging voltage?`]: {
     question: r`A defibrillator with a 20 μF capacitor must store 90 J. To what voltage must the capacitor be charged?`,

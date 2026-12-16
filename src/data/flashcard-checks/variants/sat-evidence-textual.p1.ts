@@ -248,7 +248,7 @@ Which quotation from the essay most effectively illustrates the claim?`,
 Which quotation from the poem most effectively illustrates the claim?`,
         options: [r`'Come, frost, and do your worst upon the field; / I shall not grant you one more inch of yield.'`, r`'The frost came early, silvering the wheat, / and caught the reapers with their work half done.'`, r`'O for the loud green mornings of July, / when every hedge was busy and awake by five.'`, r`'Come, frost, and lay the furrows down to sleep; / I too have earned the quiet that you keep.'`],
         correctAnswer: 3,
-        explanation: r`In plain words, the first quotation invites the frost to put the fields to sleep and says the speaker has earned the same quiet: a welcome, and rest. The quotation that dares the frost to do its worst resists winter. The early frost catching the reapers is an unwelcome interruption, and the July lines long for summer.`,
+        explanation: r`In plain words, the quotation with "lay the furrows down to sleep" invites the frost to put the fields to sleep and says the speaker has earned the same quiet: a welcome, and rest. The quotation that dares the frost to do its worst resists winter. The early frost catching the reapers is an unwelcome interruption, and the July lines long for summer.`,
       },
       {
         question: r`A student claims that the speaker of a poem cannot stop thinking about the home they left. One option reads: 'I shut the gate; the gate has not shut me: / it swings in every dream I have at sea.'

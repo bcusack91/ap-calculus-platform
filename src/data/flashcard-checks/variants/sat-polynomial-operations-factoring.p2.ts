@@ -113,7 +113,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: "For $x \\neq -10$, the fraction $\\frac{x^{3} + 1000}{x + 10}$ simplifies to which trinomial?",
         options: ["$x^{2} + 10x + 100$", "$x^{2} - 20x + 100$", "$x^{2} - 10x + 100$", "$x^{2} - 100x + 10$"],
         correctAnswer: 2,
-        explanation: "$x^{3} + 1000 = (x + 10)(x^{2} - 10x + 100)$, so dividing by $x + 10$ leaves $x^{2} - 10x + 100$. A middle term of $+10x$ has the wrong sign, $-20x$ belongs to the perfect square $(x - 10)^{2}$, and the last choice swaps the $10$ and the $100$.",
+        explanation: "$x^{3} + 1000 = (x + 10)(x^{2} - 10x + 100)$, so dividing by $x + 10$ leaves $x^{2} - 10x + 100$. A middle term of $+10x$ has the wrong sign, $-20x$ belongs to the perfect square $(x - 10)^{2}$, and $x^{2} - 100x + 10$ swaps the $10$ and the $100$.",
       },
       {
         question: "The expression $64x^{3} + y^{3}$ is factored as a sum of cubes. Which binomial is one of its factors?",
@@ -177,7 +177,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: "A square has a side length of $x + 7$ units, where $x > 0$. Which expression is its area, in square units?",
         options: ["$x^{2} + 7x + 49$", "$x^{2} + 14x + 14$", "$x^{2} + 14x + 49$", "$x^{2} + 49x + 14$"],
         correctAnswer: 2,
-        explanation: "$(x + 7)^{2} = x^{2} + 2(7)x + 7^{2} = x^{2} + 14x + 49$. A middle term of $7x$ forgets to double, a constant of $14$ doubles the $7$ where it should be squared, and the last choice swaps the two numbers.",
+        explanation: "$(x + 7)^{2} = x^{2} + 2(7)x + 7^{2} = x^{2} + 14x + 49$. A middle term of $7x$ forgets to double, a constant of $14$ doubles the $7$ where it should be squared, and $x^{2} + 49x + 14$ swaps the two numbers.",
       },
       {
         question: "When $(5x - 2)^{2}$ is expanded and written in standard form, what is the coefficient of the $x$ term?",

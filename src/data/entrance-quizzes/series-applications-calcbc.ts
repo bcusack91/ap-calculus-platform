@@ -51,7 +51,7 @@ const questions: EntranceQuizQuestion[] = [
       '$x-\\frac{x^2}{4}+\\frac{x^3}{9}$',
     ],
     correctIndex: 3,
-    explanation: 'Dividing $\\ln(1 + t) = t - \\frac{t^2}{2} + \\frac{t^3}{3} - \\cdots$ by $t$ gives $1 - \\frac{t}{2} + \\frac{t^2}{3}$, and integrating gives $x - \\frac{x^2}{4} + \\frac{x^3}{9}$. The first option is $\\ln(1 + x)$ itself, the second is the integrand, and the third integrates without dividing by $t$.',
+    explanation: 'Dividing $\\ln(1 + t) = t - \\frac{t^2}{2} + \\frac{t^3}{3} - \\cdots$ by $t$ gives $1 - \\frac{t}{2} + \\frac{t^2}{3}$, and integrating gives $x - \\frac{x^2}{4} + \\frac{x^3}{9}$. $x-\\frac{x^2}{2}+\\frac{x^3}{3}$ is $\\ln(1 + x)$ itself, $1-\\frac{x}{2}+\\frac{x^2}{3}$ is the integrand, and $\\frac{x^2}{2}-\\frac{x^3}{6}+\\frac{x^4}{12}$ integrates without dividing by $t$.',
     partNumber: 2,
     partTitle: 'Integrating the "Unintegrable"',
   },

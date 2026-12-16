@@ -67,7 +67,7 @@ The ratio must be the **same** between every consecutive pair — that's the tes
               question: 'Which list is a geometric sequence?',
               options: ['$4,\\,8,\\,12,\\,16,\\dots$', '$4,\\,8,\\,16,\\,32,\\dots$', '$4,\\,7,\\,11,\\,16,\\dots$', '$4,\\,2,\\,0,\\,-2,\\dots$'],
               correctAnswer: 1,
-              explanation: '$4,8,16,32$ multiplies by $2$ each step ($r=2$). The first option *adds* $4$ each time (arithmetic), and the others have no constant ratio.',
+              explanation: '$4,8,16,32$ multiplies by $2$ each step ($r=2$). $4, 8, 12, 16$ *adds* $4$ each time (arithmetic), and the others have no constant ratio.',
             },
             {
               question: 'In the sequence $5,\\,10,\\,20,\\,40,\\dots$ the common ratio is:',
@@ -218,7 +218,7 @@ $$a_5 = 80 \\cdot \\left(\\tfrac{1}{2}\\right)^{4} = 80 \\cdot \\tfrac{1}{16} = 
               question: 'A geometric sequence has $a_1 = 5$ and $r = 3$. Its explicit formula is:',
               options: ['$a_n = 5 \\cdot 3^{n-1}$', '$a_n = 3 \\cdot 5^{n-1}$', '$a_n = 5 \\cdot 3^{n}$', '$a_n = 5 + 3(n-1)$'],
               correctAnswer: 0,
-              explanation: 'The explicit formula is $a_n = a_1 \\cdot r^{n-1}$. With $a_1 = 5$ and $r = 3$ that is $a_n = 5\\cdot 3^{n-1}$. (The last option is the *arithmetic* formula.)',
+              explanation: 'The explicit formula is $a_n = a_1 \\cdot r^{n-1}$. With $a_1 = 5$ and $r = 3$ that is $a_n = 5\\cdot 3^{n-1}$. ($a_n = 5 + 3(n-1)$ is an *arithmetic* formula.)',
             },
             {
               question: 'For $a_n = 2 \\cdot 4^{n-1}$, what is the 4th term?',

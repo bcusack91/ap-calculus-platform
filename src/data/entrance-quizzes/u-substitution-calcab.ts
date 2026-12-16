@@ -69,7 +69,7 @@ const questions: EntranceQuizQuestion[] = [
     question: 'Evaluate $\\displaystyle\\int x\\sqrt{x - 3}\\,dx$.',
     options: ['$\\frac{2}{3}x(x - 3)^{3/2} + C$', '$\\frac{2}{5}(x - 3)^{5/2} + C$', '$\\frac{2}{5}(x - 3)^{5/2} + 2(x - 3)^{3/2} + C$', '$\\frac{x^2}{3}(x - 3)^{3/2} + C$'],
     correctIndex: 2,
-    explanation: 'Let $u = x - 3$, so $x = u + 3$ and $dx = du$: $\\int (u + 3)u^{1/2}\\,du = \\frac{2}{5}u^{5/2} + 2u^{3/2} + C$. Treating the outside $x$ as a constant gives the first option, which does not differentiate back correctly.',
+    explanation: 'Let $u = x - 3$, so $x = u + 3$ and $dx = du$: $\\int (u + 3)u^{1/2}\\,du = \\frac{2}{5}u^{5/2} + 2u^{3/2} + C$. Treating the outside $x$ as a constant gives $\\frac{2}{3}x(x - 3)^{3/2} + C$, which does not differentiate back correctly.',
     partNumber: 4,
     partTitle: 'Trickier Substitutions',
   },

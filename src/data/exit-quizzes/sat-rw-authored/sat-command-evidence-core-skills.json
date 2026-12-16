@@ -100,7 +100,7 @@
       "the recorder was chosen by 5 percent of sixth graders and 40 percent of twelfth graders."
     ],
     "correctIndex": 1,
-    "explanation": "The example needs an instrument far more popular with sixth graders, and the recorder (40 percent against 5 percent) is one. The guitar is accurate but more popular with older students, the opposite case. The piano is about equal in both grades, and the last option swaps the recorder's two values.",
+    "explanation": "The example needs an instrument far more popular with sixth graders, and the recorder (40 percent against 5 percent) is one. The guitar is accurate but more popular with older students, the opposite case. The piano is about equal in both grades, and giving the recorder 5 percent in grade 6 and 40 percent in grade 12 swaps its two values.",
     "difficulty": "easy"
   },
   {

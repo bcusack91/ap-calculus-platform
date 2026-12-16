@@ -109,7 +109,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 2,
     explanation:
-      "The graph is on or below the $x$-axis to the left of $-2$ and to the right of $3$, and it also touches the axis at the single point $x = 1$, where $p(1) = 0$ satisfies $p(x) \\le 0$. Leaving out $x = 1$ answers the strict inequality $p(x) < 0$ instead. The interval $-2 \\le x \\le 3$ is where $p(x) \\ge 0$. The last option mixes a region where $p$ is positive with one where it is negative.",
+      "The graph is on or below the $x$-axis to the left of $-2$ and to the right of $3$, and it also touches the axis at the single point $x = 1$, where $p(1) = 0$ satisfies $p(x) \\le 0$. Leaving out $x = 1$ answers the strict inequality $p(x) < 0$ instead. The interval $-2 \\le x \\le 3$ is where $p(x) \\ge 0$. The answer \"$-2 \\le x \\le 1$ or $x \\ge 3$\" mixes a region where $p$ is positive with one where it is negative.",
   },
 
   // ---- precalc-s102: table of g ----
@@ -211,7 +211,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 1,
     explanation:
-      "Just to the left of the asymptote the graph shoots upward, so the left-hand limit is $\\infty$; just to the right it comes up from far below, so the right-hand limit is $-\\infty$. The first option reverses the two sides. Both sides going to $\\infty$ would require the graph to be above the axis on both sides of $x = 2$. A limit of 1 describes the end behavior, not what happens at the vertical asymptote.",
+      "Just to the left of the asymptote the graph shoots upward, so the left-hand limit is $\\infty$; just to the right it comes up from far below, so the right-hand limit is $-\\infty$. A left-hand limit of $-\\infty$ with a right-hand limit of $\\infty$ reverses the two sides. Both sides going to $\\infty$ would require the graph to be above the axis on both sides of $x = 2$. A limit of 1 describes the end behavior, not what happens at the vertical asymptote.",
   },
 
   // ---- precalc-s104: open box ----
@@ -265,7 +265,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      "End behavior is set by the leading term $-3x^5$: odd degree, negative leading coefficient. For large positive $x$ the term is a large negative number, so $f(x) \\to -\\infty$; for large negative $x$, $x^5$ is negative and $-3x^5$ is positive, so $f(x) \\to \\infty$. The second option is the behavior of a positive odd-degree leading term, and the last two are the even-degree patterns.",
+      "End behavior is set by the leading term $-3x^5$: odd degree, negative leading coefficient. For large positive $x$ the term is a large negative number, so $f(x) \\to -\\infty$; for large negative $x$, $x^5$ is negative and $-3x^5$ is positive, so $f(x) \\to \\infty$. Falling on the left and rising on the right is the behavior of a positive odd-degree leading term, and having the same limit on both sides is the even-degree pattern.",
   },
   // CED 1.5
   {
@@ -282,7 +282,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      "A zero of odd multiplicity is a crossing and a zero of even multiplicity is a touch. The multiplicities are 3 at $x = -2$ (crossing, with a flattened S shape), 2 at $x = 1$ (touch) and 1 at $x = 4$ (crossing). Treating multiplicity 3 as a touch gives the second and fourth options. Treating every zero as a crossing ignores the squared factor.",
+      "A zero of odd multiplicity is a crossing and a zero of even multiplicity is a touch. The multiplicities are 3 at $x = -2$ (crossing, with a flattened S shape), 2 at $x = 1$ (touch) and 1 at $x = 4$ (crossing). Treating multiplicity 3 as a touch gives the statements that the graph does not cross at $x = -2$. Treating every zero as a crossing ignores the squared factor.",
   },
   // CED 1.5
   {
@@ -896,7 +896,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ["$x^3 - 4x^2 + 6x - 4$", "$x^2 - 2x + 2$", "$x^3 - 2x - 4$", "$x^3 - 4x^2 + 6x + 4$"],
     correctIndex: 0,
     explanation:
-      "The conjugate $1 - i$ must also be a zero. The pair gives the factor $(x - 1 - i)(x - 1 + i) = (x - 1)^2 + 1 = x^2 - 2x + 2$, and multiplying by $(x - 2)$ gives $x^3 - 2x^2 + 2x - 2x^2 + 4x - 4 = x^3 - 4x^2 + 6x - 4$. $x^2 - 2x + 2$ leaves out the real zero 2. $x^3 - 2x - 4$ comes from using $x^2 + 2x + 2$, the factor for $-1 \\pm i$. The last option has the wrong sign on the constant term, since $(-2)(2) = -4$.",
+      "The conjugate $1 - i$ must also be a zero. The pair gives the factor $(x - 1 - i)(x - 1 + i) = (x - 1)^2 + 1 = x^2 - 2x + 2$, and multiplying by $(x - 2)$ gives $x^3 - 2x^2 + 2x - 2x^2 + 4x - 4 = x^3 - 4x^2 + 6x - 4$. $x^2 - 2x + 2$ leaves out the real zero 2. $x^3 - 2x - 4$ comes from using $x^2 + 2x + 2$, the factor for $-1 \\pm i$. $x^3 - 4x^2 + 6x + 4$ has the wrong sign on the constant term, since $(-2)(2) = -4$.",
   },
   // CED 1.5
   {

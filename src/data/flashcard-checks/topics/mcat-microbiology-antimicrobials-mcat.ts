@@ -240,7 +240,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`Bacteria treated with streptomycin produce full-length proteins that carry wrong amino acids at many positions. Which target and overall effect match this drug?`,
     options: [r`30S subunit decoding site; the effect is bacteriostatic`, r`30S subunit decoding site; the effect is bactericidal`, r`50S peptidyl transferase site; the effect is bactericidal`, r`50S peptide exit tunnel; the effect is bacteriostatic`],
     correctAnswer: 1,
-    explanation: r`Aminoglycosides bind the 30S subunit and distort decoding, so the message is misread, and the resulting faulty proteins make the effect lethal. Most other ribosome inhibitors are static, which is the trap in the first choice, and the 50S sites belong to chloramphenicol and the macrolides.`,
+    explanation: r`Aminoglycosides bind the 30S subunit and distort decoding, so the message is misread, and the resulting faulty proteins make the effect lethal. Most other ribosome inhibitors are static, which is the trap in calling this drug bacteriostatic, and the 50S sites belong to chloramphenicol and the macrolides.`,
   },
   [r`Tetracyclines block the ribosomal {{c1::A site}}, preventing aminoacyl-tRNA binding on the 30S subunit.`]: {
     question: r`Bacterial ribosomes are stalled by tetracycline in the middle of making a protein. What is found when they are examined?`,

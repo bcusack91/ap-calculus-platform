@@ -138,7 +138,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Which function has a graph that is the line $y = x + 3$ with the point $(2, 5)$ removed?`,
         options: [r`$\frac{x^{2}+5x+6}{x+2}$`, r`$\frac{x^{2}-x-6}{x-3}$`, r`$\frac{x^{2}-5x+6}{x-2}$`, r`$\frac{x^{2}+x-6}{x-2}$`],
         correctAnswer: 3,
-        explanation: r`The missing point at $x = 2$ means the canceled factor is $(x - 2)$, and the line $x + 3$ is what is left: $\frac{(x+3)(x-2)}{x-2} = \frac{x^{2}+x-6}{x-2}$. The version over $x + 2$ gives the right line but removes the point at $x = -2$, the one over $x - 3$ simplifies to $x + 2$, and the last simplifies to $x - 3$.`,
+        explanation: r`The missing point at $x = 2$ means the canceled factor is $(x - 2)$, and the line $x + 3$ is what is left: $\frac{(x+3)(x-2)}{x-2} = \frac{x^{2}+x-6}{x-2}$. The version over $x + 2$ gives the right line but removes the point at $x = -2$, the one over $x - 3$ simplifies to $x + 2$, and $\frac{x^{2}-5x+6}{x-2}$ simplifies to $x - 3$.`,
       },
       {
         question: r`For $x \neq 3$, the function $f$ is defined by $f(x) = \frac{5x^{2}-15x}{x-3}$. Which of these numbers is NOT a possible output of $f$?`,
@@ -401,7 +401,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A student combines $\frac{7}{x-6} - \frac{2}{x+1}$ over the denominator $(x-6)(x+1)$. Which numerator is set up correctly?`,
         options: [r`$7(x-6) - 2(x+1)$`, r`$7(x+1) + 2(x-6)$`, r`$7(x+1) - 2(x-6)$`, r`$7(x-1) - 2(x+6)$`],
         correctAnswer: 2,
-        explanation: r`Each numerator is multiplied by the factor its own denominator is missing: $7$ by $(x + 1)$ and $2$ by $(x - 6)$, with the subtraction kept. $7(x - 6) - 2(x + 1)$ uses each fraction's own denominator, the version with a plus changes the operation, and the last one reverses the signs inside both factors.`,
+        explanation: r`Each numerator is multiplied by the factor its own denominator is missing: $7$ by $(x + 1)$ and $2$ by $(x - 6)$, with the subtraction kept. $7(x - 6) - 2(x + 1)$ uses each fraction's own denominator, the version with a plus changes the operation, and $7(x-1) - 2(x+6)$ reverses the signs inside both factors.`,
       },
       {
         question: r`For $x \neq 3$ and $x \neq -3$, what is $\frac{1}{x-3} + \frac{1}{x+3}$ as a single fraction?`,

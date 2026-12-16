@@ -143,7 +143,7 @@ const questions: EntranceQuizQuestion[] = [
     question: 'Which thesis best answers the prompt "Evaluate the extent to which Enlightenment ideas caused revolutions in the Atlantic world, 1750–1850"?',
     options: ['Enlightenment ideas influenced revolutions in a variety of ways across the Atlantic world', 'Enlightenment ideas inspired revolutionary leaders, but crises such as Napoleon\'s invasion of Spain set the timing of revolt', 'Enlightenment ideas played no role, since every revolution of the period was purely economic', 'Revolutions broke out only in colonies where enslaved people had risen up first'],
     correctIndex: 1,
-    explanation: 'This thesis takes a clear position on extent and qualifies it with other causes, which sets up a line of reasoning and complexity. The first option is too vague to defend, and the others are false absolutes.',
+    explanation: 'This thesis takes a clear position on extent and qualifies it with other causes, which sets up a line of reasoning and complexity. "Influenced revolutions in a variety of ways" is too vague to defend, and the others are false absolutes.',
     partNumber: 7,
     partTitle: 'AP Review',
   },

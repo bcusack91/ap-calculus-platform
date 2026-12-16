@@ -186,7 +186,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A Lineweaver-Burk plot of $1/v$ (in s/μM) against $1/[S]$ (in mM⁻¹) has a y-intercept of 0.02 s/μM and an x-intercept of −0.5 mM⁻¹. What are $V_{max}$ and $K_M$?`,
     options: [r`$V_{max} = 50$ μM/s and $K_M = 2$ mM`, r`$V_{max} = 0.02$ μM/s and $K_M = 0.5$ mM`, r`$V_{max} = 50$ μM/s and $K_M = 0.5$ mM`, r`$V_{max} = 2$ μM/s and $K_M = 50$ mM`],
     correctAnswer: 0,
-    explanation: r`The y-intercept is $1/V_{max}$, so $V_{max}$ = 1/0.02 = 50 μM/s, and the x-intercept is $-1/K_M$, so $K_M$ = 1/0.5 = 2 mM. Reading 0.02 and 0.5 directly forgets that both intercepts are reciprocals, and taking only one reciprocal gives the mixed answer. The last pair assigns each intercept to the wrong constant.`,
+    explanation: r`The y-intercept is $1/V_{max}$, so $V_{max}$ = 1/0.02 = 50 μM/s, and the x-intercept is $-1/K_M$, so $K_M$ = 1/0.5 = 2 mM. Reading 0.02 and 0.5 directly forgets that both intercepts are reciprocals, and taking only one reciprocal gives the mixed answer. $V_{max}$ = 2 μM/s with $K_M$ = 50 mM assigns each intercept to the wrong constant.`,
   },
   [r`A competitive inhibitor raises {{c1::$K_M$}} while leaving {{c2::$V_{max}$}} unchanged.`]: {
     question: r`An enzyme has $V_{max} = 120$ μM/s and $K_M = 3$ mM. A competitive inhibitor is added at a fixed concentration. Which pair of apparent values is expected?`,

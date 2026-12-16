@@ -649,7 +649,7 @@ export const questions: AsvabExitQuestion[] = [
       'the daily special was the worst meal on the menu',
     ],
     correctAnswer: 1,
-    explanation: 'A line out the door, full tables and a sold-out special by 11:45 all show a busy lunch. The special ran out because it was popular, which contradicts the first two wrong choices, and nothing suggests closing.',
+    explanation: 'A line out the door, full tables and a sold-out special by 11:45 all show a busy lunch. The special sold out, so the cook had prepared food and it was not the worst meal on the menu, and nothing suggests the hall was closing for good.',
     difficulty: 'easy',
     domain: 'paragraph-comprehension',
     topicSlug: 'asvab-pc-inference',

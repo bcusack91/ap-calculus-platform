@@ -116,7 +116,7 @@ const questions: EntranceQuizQuestion[] = [
     question: "A table shows that a group's share of a city's population rose from 8 percent in 2000 to 15 percent in 2020. A free-response question asks students to describe the trend. Which response earns the point?",
     options: ["The group grew because relatives kept arriving through chain migration.", "It nearly doubled, climbing from 8 to 15 percent.", "At 15 percent, the group is now the largest ethnic group in the city.", "The group's share of the population changed over the period."],
     correctIndex: 1,
-    explanation: "A description gives the direction and size of the change from the data. The chain-migration claim is a cause the table does not show, the largest-group claim is unsupported, and the last response gives no direction or size.",
+    explanation: "A description gives the direction and size of the change from the data. The chain-migration claim is a cause the table does not show, the largest-group claim is unsupported, and \"changed over the period\" gives no direction or size.",
     partNumber: 6,
     partTitle: "AP Exam Practice: Segregation Data and Ethnic Landscapes",
   },

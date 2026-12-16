@@ -136,7 +136,7 @@ Which option restates the hypothesis that this result weakened?`,
       r`Removing the scarecrow did not bring the crows back.`,
     ],
     correctAnswer: 2,
-    explanation: r`The hypothesis was that the scarecrow kept the crows away, and the result (no crows even without it) weakens that idea, so an option that states it as the conclusion is reversed. The options about something else deterring the crows and the scarecrow not explaining their absence follow from the result, and the last option is the result itself.`,
+    explanation: r`The hypothesis was that the scarecrow kept the crows away, and the result (no crows even without it) weakens that idea, so "The scarecrow was what kept crows out of the field" states the weakened hypothesis. The options about something else deterring the crows and the scarecrow not explaining their absence follow from the result, and "Removing the scarecrow did not bring the crows back" is the result itself.`,
   },
   [r`What are the four wrong-answer families on inference questions?`]: {
     question: r`A text says: "Some of the letters in the archive were written by the queen's secretary." An option reads: "All of the letters in the archive were written by the queen's secretary."

@@ -74,7 +74,7 @@ export const hgPopulationGrowthPart7Data = {
               "Neo-Malthusian view: human ingenuity always overcomes scarcity"
             ],
             correctAnswer: 0,
-            explanation: "The intensification critique holds that population growth drives agricultural intensification. Malthus said food grows only arithmetically, and the last two pairings are reversed: cornucopians stress ingenuity, while neo-Malthusians stress resource limits."
+            explanation: "The intensification critique holds that population growth drives agricultural intensification. Malthus said food grows only arithmetically, and the Cornucopian and Neo-Malthusian claims are reversed: cornucopians stress ingenuity, while neo-Malthusians stress resource limits."
           },
           {
             question: "Which country would be most likely to adopt a pro-natalist policy?",

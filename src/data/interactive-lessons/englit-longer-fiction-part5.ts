@@ -249,7 +249,7 @@ Strong statements often include a **tension** or a **condition**: *suggests that
               `Frankenstein is about a scientist who makes a creature that kills people.`
             ],
             correctAnswer: 2,
-            explanation: `The strongest choice makes an arguable claim about the work that the creature's "misery made me a fiend" supports. A single word is a topic, the ban on creating life is a moral the novel does not state, and the last choice is plot summary.`
+            explanation: `The strongest choice makes an arguable claim about the work that the creature's "misery made me a fiend" supports. A single word is a topic, the ban on creating life is a moral the novel does not state, and the sentence about a scientist whose creature kills people is plot summary.`
           },
           {
             question: `The final sentence of *The Great Gatsby*, "So we beat on, boats against the current, borne back ceaselessly into the past," extends the green light's meaning chiefly by`,

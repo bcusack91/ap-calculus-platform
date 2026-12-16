@@ -9,7 +9,7 @@
       "herbal tea has 47 milligrams per cup, while black tea has 0."
     ],
     "correctAnswer": 2,
-    "explanation": "The statement needs a tea with no caffeine, and the table shows herbal tea at 0 milligrams. The green tea option is accurate, but both of its teas contain caffeine. The coffee option is accurate but is not about tea. The last option swaps the values for herbal tea and black tea."
+    "explanation": "The statement needs a tea with no caffeine, and the table shows herbal tea at 0 milligrams. The green tea option is accurate, but both of its teas contain caffeine. The coffee option is accurate but is not about tea. Giving herbal tea 47 milligrams and black tea 0 swaps their values."
   },
   {
     "part": 1,
@@ -45,7 +45,7 @@
       "chess has 60 members, and 20% of them are ninth graders."
     ],
     "correctAnswer": 1,
-    "explanation": "Chess has the highest percentage (50%) and the fewest members (40), so the answer gives both values with their units. The option saying 50 of them are ninth graders turns a percent into a count. The drama option is accurate but describes the largest club. The last option gives chess the values from the robotics row."
+    "explanation": "Chess has the highest percentage (50%) and the fewest members (40), so the answer gives both values with their units. The option saying 50 of them are ninth graders turns a percent into a count. The drama option is accurate but describes the largest club. The option giving chess 60 members and 20% uses the values from the robotics row."
   },
   {
     "part": 3,
@@ -69,6 +69,6 @@
       "Beefsteak plants averaged 13 tomatoes when watered daily and 9 when watered every third day."
     ],
     "correctAnswer": 1,
-    "explanation": "The claim says daily watering gives more fruit for every variety, so a variety that did better with less frequent watering weakens it: beefsteak, 9 against 13. The Roma option is accurate, but it supports the claim. The last option puts the beefsteak numbers in the wrong columns, which would also support the claim."
+    "explanation": "The claim says daily watering gives more fruit for every variety, so a variety that did better with less frequent watering weakens it: beefsteak, 9 against 13. The Roma option is accurate, but it supports the claim. Saying beefsteak averaged 13 when watered daily and 9 otherwise puts its numbers in the wrong columns, which would also support the claim."
   }
 ]

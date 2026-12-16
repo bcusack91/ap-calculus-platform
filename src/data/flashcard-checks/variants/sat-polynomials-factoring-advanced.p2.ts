@@ -314,7 +314,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Rewrite $y^{2} - x^{2} + 10x - 25$ as a product of two factors. Which product is correct?`,
         options: [r`$(y - x - 5)(y + x + 5)$`, r`$(y - x + 5)(y + x - 5)$`, r`$(y - x + 5)(y - x + 5)$`, r`$(y - x + 5)(y + x + 5)$`],
         correctAnswer: 1,
-        explanation: r`The last three terms are $-(x^{2} - 10x + 25) = -(x - 5)^{2}$, so the expression is $y^{2} - (x - 5)^{2} = (y - (x - 5))(y + (x - 5))$, which is $(y - x + 5)(y + x - 5)$. The pair with $y - x - 5$ comes from $(x + 5)^{2}$ and gives $-10x$. Squaring one factor gives $xy$ terms and $+x^{2}$, and the last pair mixes the two signs.`,
+        explanation: r`The last three terms are $-(x^{2} - 10x + 25) = -(x - 5)^{2}$, so the expression is $y^{2} - (x - 5)^{2} = (y - (x - 5))(y + (x - 5))$, which is $(y - x + 5)(y + x - 5)$. The pair with $y - x - 5$ comes from $(x + 5)^{2}$ and gives $-10x$. Squaring one factor gives $xy$ terms and $+x^{2}$, and $(y - x + 5)(y + x + 5)$ mixes the two signs.`,
       },
       {
         question: r`If $x - 2y = 9$ and $x + 2y = 7$, what is the value of $x^{2} - 10x + 25 - 4y^{2}$?`,

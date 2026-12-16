@@ -243,7 +243,7 @@ In a free-response answer, do not just name one. Explain the chain. For example:
               "Trust dropped from 72 to 33 percent, so about two-thirds of adults do not trust the media"
             ],
             correctAnswer: 0,
-            explanation: "The first response gives a cause (attacks and partisan outlets) and an effect (fewer shared facts). Newspaper prices do not explain a gap between parties. The claim about Gallup's wording is false and would not explain the trend. The last response describes numbers without giving a cause or a political effect."
+            explanation: "The answer about attacks on the press gives a cause (attacks and partisan outlets) and an effect (fewer shared facts). Newspaper prices do not explain a gap between parties. The claim about Gallup's wording is false and would not explain the trend. Saying trust dropped from 72 to 33 percent describes numbers without giving a cause or a political effect."
           }
         ]
       }

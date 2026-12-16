@@ -64,7 +64,7 @@ $$\\left(\\sqrt{x}\\right)^2 = 5^2 \\;\\Rightarrow\\; x = 25$$
               question: 'Which equation is a radical equation?',
               options: ['$x^2 + 4 = 13$', '$\\sqrt{x - 1} = 6$', '$\\frac{x}{2} = 9$', '$3x + 5 = 11$'],
               correctAnswer: 1,
-              explanation: 'A radical equation has the variable inside a root sign. Only $\\sqrt{x-1}=6$ has $x$ under a radical. The first is a quadratic, not radical.',
+              explanation: 'A radical equation has the variable inside a root sign. Only $\\sqrt{x-1}=6$ has $x$ under a radical. $x^2 + 4 = 13$ is a quadratic equation, not a radical one.',
             },
             {
               question: 'To undo a square root, you should:',

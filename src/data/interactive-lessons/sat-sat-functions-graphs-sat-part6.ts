@@ -132,7 +132,7 @@ $g(x) = 100 + 20x$ (linear) and $h(x) = 100(1.2)^x$ (exponential) both start at 
             question: 'Let $g(x) = 100 + 20x$ and $h(x) = 100(1.2)^x$. Which statement is true?',
             options: ['$h(x) > g(x)$ for all $x > 1$', '$g(x) > h(x)$ for all $x > 1$', '$h(x) = g(x)$ for all $x > 0$', '$g(x) > h(x)$ for all $x > 0$'],
             correctAnswer: 0,
-            explanation: 'The two functions are equal at $x = 0$ and $x = 1$. After that the exponential pulls ahead: $g(2) = 140$ but $h(2) = 144$, and the gap keeps growing ($g(5) = 200$, $h(5) \\approx 248.8$). The last choice fails at $x = 2$.'
+            explanation: 'The two functions are equal at $x = 0$ and $x = 1$. After that the exponential pulls ahead: $g(2) = 140$ but $h(2) = 144$, and the gap keeps growing ($g(5) = 200$, $h(5) \\approx 248.8$). Claiming $g(x) > h(x)$ for all $x > 0$, or for all $x > 1$, fails at $x = 2$.'
           }
         ]
       }

@@ -146,7 +146,7 @@ const questions: EntranceQuizQuestion[] = [
     question: 'Which thesis best answers the prompt "Evaluate the extent to which new technology transformed global trade, 1850–1900"?',
     options: ['New technology changed trade in a number of important ways during this period', 'New technology had no real effect, since trade had already been global since 1571', 'Trade grew in this period only because European governments cut every tariff', 'Steam and the telegraph greatly raised trade\'s speed and scale, yet deepened old colonial export patterns'],
     correctIndex: 3,
-    explanation: 'This thesis takes a position on extent (great change in speed and scale) and qualifies it with a continuity (raw-material exports from colonies), which sets up complexity. The first option is too vague, and the others are false or one-sided.',
+    explanation: 'This thesis takes a position on extent (great change in speed and scale) and qualifies it with a continuity (raw-material exports from colonies), which sets up complexity. "Changed trade in a number of important ways" is too vague, and the others are false or one-sided.',
     partNumber: 7,
     partTitle: 'AP Review',
   },

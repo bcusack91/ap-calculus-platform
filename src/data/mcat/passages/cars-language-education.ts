@@ -87,7 +87,7 @@ export const CARS_LANGUAGE_ED_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 0,
         explanation:
-          'This is the "costume" prescription stated as policy: teach the uniform worn where students are going, and do not frame home speech as an error. Correcting nonstandard forms in the name of disciplined thinking is precisely the disguised preference the author attacks. Declining to teach the standard is the advice the author says the adviser can afford and the student cannot. The last option is half right and half wrong: no variety is linguistically superior, but the author insists varieties are emphatically not equally useful in every setting, which is the entire practical problem.',
+          'This is the "costume" prescription stated as policy: teach the uniform worn where students are going, and do not frame home speech as an error. Correcting nonstandard forms in the name of disciplined thinking is precisely the disguised preference the author attacks. Declining to teach the standard is the advice the author says the adviser can afford and the student cannot. The policy of treating all varieties as equally useful is half right and half wrong: no variety is linguistically superior, but the author insists varieties are emphatically not equally useful in every setting, which is the entire practical problem.',
         skill: 'application',
         needsReview: false,
       },
@@ -126,7 +126,7 @@ export const CARS_LANGUAGE_ED_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 1,
         explanation:
-          'The author argues that a word’s meaning "was fixed long before I opened my mouth, by an accumulated public practice," and draws the consequence that a speaker "is answerable for the shape" of an instrument she did not make. The option calling intentions irrelevant overshoots: the author concedes "intentions plainly are not nothing" and explains their role in irony. The indeterminacy option reverses the passage, which insists meaning is strict even while not being frozen. The last option is the apology the passage sets out to defeat.',
+          'The author argues that a word’s meaning "was fixed long before I opened my mouth, by an accumulated public practice," and draws the consequence that a speaker "is answerable for the shape" of an instrument she did not make. The option calling intentions irrelevant overshoots: the author concedes "intentions plainly are not nothing" and explains their role in irony. The indeterminacy option reverses the passage, which insists meaning is strict even while not being frozen. The idea that a sincere statement of intent resolves the dispute is the apology the passage sets out to defeat.',
         skill: 'main-idea',
         needsReview: false,
       },
@@ -168,7 +168,7 @@ export const CARS_LANGUAGE_ED_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 2,
         explanation:
-          'The objection ("language could never change") is answered by the explicit distinction: "this confuses a meaning that is strict with a meaning that is fixed," after which the author shows that novelty is "parasitic on stability." Nothing is abandoned; the account survives the challenge intact. Metaphor is presented as intelligible and informative, not as tolerated error. The final option contradicts the paragraph’s closing line, which denies that any individual can move a meaning by private decision.',
+          'The objection ("language could never change") is answered by the explicit distinction: "this confuses a meaning that is strict with a meaning that is fixed," after which the author shows that novelty is "parasitic on stability." Nothing is abandoned; the account survives the challenge intact. Metaphor is presented as intelligible and informative, not as tolerated error. The claim that individual speakers steer linguistic change contradicts the paragraph’s closing line, which denies that any individual can move a meaning by private decision.',
         skill: 'function',
         needsReview: false,
       },
@@ -196,7 +196,7 @@ export const CARS_LANGUAGE_ED_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 1,
         explanation:
-          'The closing paragraph offers exactly this case: writers revise "because knowing what one meant has never been sufficient," and revision is "the working recognition that the words will go out and do their work in rooms where the author is not present." Insincerity is never at issue; the author treats the writer’s self-knowledge as genuine. Private fixing of meaning is the thing the passage says no individual can accomplish, and revision is the concession to that fact rather than an instance of it. The final option restates the intentionalist picture the passage rejects.',
+          'The closing paragraph offers exactly this case: writers revise "because knowing what one meant has never been sufficient," and revision is "the working recognition that the words will go out and do their work in rooms where the author is not present." Insincerity is never at issue; the author treats the writer’s self-knowledge as genuine. Private fixing of meaning is the thing the passage says no individual can accomplish, and revision is the concession to that fact rather than an instance of it. Calling the revision unnecessary restates the intentionalist picture the passage rejects.',
         skill: 'application',
         needsReview: false,
       },
@@ -221,7 +221,7 @@ export const CARS_LANGUAGE_ED_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 3,
         explanation:
-          'The author builds to the formulation that disclosure "guarantees that the persuasion has become an argument, and being an argument is the only condition under which anything can be answered at all." Accepting Plato’s charge outright contradicts a passage devoted to defending a legitimate rhetoric. The second option is the standard defense the author calls true but useless. The third is the trap of an overstated key: "if and only if" makes the test sufficient, which the author explicitly concedes it is not.',
+          'The author builds to the formulation that disclosure "guarantees that the persuasion has become an argument, and being an argument is the only condition under which anything can be answered at all." Accepting Plato’s charge outright contradicts a passage devoted to defending a legitimate rhetoric. The claim that every argument requires arrangement is the standard defense the author calls true but useless. The "if and only if" statement is the trap of an overstated key: it makes the test sufficient, which the author explicitly concedes it is not.',
         skill: 'main-idea',
         needsReview: false,
       },
@@ -411,7 +411,7 @@ export const CARS_LANGUAGE_ED_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 2,
         explanation:
-          'The author replaces the attention diagnosis with a different loss — "the practice in retreat is rereading" — then concedes the scarcity objection and converts it: "it was a discipline that scarcity used to enforce for free," so "rereading has to be built deliberately." The shortened-attention option is the diagnosis the passage argues against with the serial-drama evidence. The naturalness option is exactly what the author calls "simply false." The last option adopts the author’s practical advice but attaches the wrong goal, since retention is the aim of extraction, the mode the author demotes.',
+          'The author replaces the attention diagnosis with a different loss, "the practice in retreat is rereading," then concedes the scarcity objection and converts it: "it was a discipline that scarcity used to enforce for free," so "rereading has to be built deliberately." The shortened-attention option is the diagnosis the passage argues against with the serial-drama evidence. The naturalness option is exactly what the author calls "simply false." The advice to read fewer books adopts the author’s practical advice but attaches the wrong goal, since retention is the aim of extraction, the mode the author demotes.',
         skill: 'main-idea',
         needsReview: false,
       },

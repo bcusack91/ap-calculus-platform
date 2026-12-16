@@ -90,7 +90,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A student cannot remember Poiseuille's law but knows two facts about a long straw at a fixed pressure difference: honey runs through it more slowly than water, and a longer straw of the same radius passes less liquid. Which version of the law agrees with both facts?`,
         options: [r`Q = πr⁴ΔP/(8ηL)`, r`Q = πr⁴ΔPη/(8L)`, r`Q = πr⁴ΔPL/(8η)`, r`Q = πr⁴ηL/(8ΔP)`],
         correctAnswer: 0,
-        explanation: r`A thicker fluid and a longer tube both reduce the flow, so the viscosity η and the length L must both sit on the bottom, with the driving pressure on top. The version with η on top would make honey faster than water, the version with L on top would make a longer straw pass more, and the last version has both on top and the pressure on the bottom.`,
+        explanation: r`A thicker fluid and a longer tube both reduce the flow, so the viscosity η and the length L must both sit on the bottom, with the driving pressure on top. The version with η on top would make honey faster than water, the version with L on top would make a longer straw pass more, and Q = πr⁴ηL/(8ΔP) has both on top and the pressure on the bottom.`,
       },
       {
         question: r`The same pressure difference is applied in two tests. In test 1, a second fluid flows more slowly than the first through one tube. In test 2, one fluid flows more slowly through tube B than through tube A, and the two tubes have the same radius. The flow is laminar throughout. What explains both results?`,
@@ -259,7 +259,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Two long tubes each carry 64 mL/s in laminar flow, and each is replaced by a tube of the same length with half the radius. A metering pump forces the flow rate through the first to stay fixed. The second is driven by a fixed pressure difference. What flow rate passes through each new tube?`,
         options: [r`Pump: 64 mL/s. Fixed pressure: 16 mL/s`, r`Pump: 16 mL/s. Fixed pressure: 4.0 mL/s`, r`Pump: 64 mL/s. Fixed pressure: 4.0 mL/s`, r`Pump: 4.0 mL/s. Fixed pressure: 64 mL/s`],
         correctAnswer: 2,
-        explanation: r`The pump holds the flow rate at 64 mL/s whatever the tube, and only the speed and the pressure difference change. At a fixed pressure difference the flow goes as r⁴, so it falls to 64 ÷ 16 = 4.0 mL/s. The value 16 mL/s applies a squared rule to the flow, and the last option swaps the two cases.`,
+        explanation: r`The pump holds the flow rate at 64 mL/s whatever the tube, and only the speed and the pressure difference change. At a fixed pressure difference the flow goes as r⁴, so it falls to 64 ÷ 16 = 4.0 mL/s. The value 16 mL/s applies a squared rule to the flow, and 4.0 mL/s for the pump with 64 mL/s at fixed pressure swaps the two cases.`,
       },
       {
         question: r`Blood passes at 27 cm/s through a vessel of radius 1.0 mm into a widened section of radius 3.0 mm, and the same flow rate passes through both. What is the blood's average speed in the widened section?`,
@@ -363,7 +363,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A hypodermic needle has an inside radius of 0.20 mm and a length of 4.0 cm. Which values of r and L go into Poiseuille's law so that the flow rate comes out in m³/s?`,
         options: [r`2.0 × 10⁻³ m and 4.0 × 10⁻² m`, r`2.0 × 10⁻⁴ m and 4.0 × 10⁻³ m`, r`2.0 × 10⁻⁴ m and 4.0 × 10⁻² m`, r`2.0 × 10⁻¹ m and 4.0 × 10⁻¹ m`],
         correctAnswer: 2,
-        explanation: r`A millimeter is 10⁻³ m, so 0.20 mm = 2.0 × 10⁻⁴ m, and a centimeter is 10⁻² m, so 4.0 cm = 4.0 × 10⁻² m. The value 2.0 × 10⁻³ m is 2.0 mm, 4.0 × 10⁻³ m is 4.0 mm, and the last pair only shifts each decimal point by one place.`,
+        explanation: r`A millimeter is 10⁻³ m, so 0.20 mm = 2.0 × 10⁻⁴ m, and a centimeter is 10⁻² m, so 4.0 cm = 4.0 × 10⁻² m. The value 2.0 × 10⁻³ m is 2.0 mm, 4.0 × 10⁻³ m is 4.0 mm, and 2.0 × 10⁻¹ m with 4.0 × 10⁻¹ m only shifts each decimal point by one place.`,
       },
       {
         question: r`Blood plasma of viscosity 3.5 mPa·s is driven through a tube by a pressure difference of 12 kPa. Which values of η and ΔP go into Poiseuille's law so that the flow rate comes out in m³/s?`,
@@ -639,7 +639,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A long tube carries 8.0 mL/s in laminar flow at an average speed of 20 cm/s. It then narrows evenly to 84% of its radius while the pressure difference stays fixed. Using 0.84² ≈ 0.71 and 0.84⁴ ≈ 0.50, what are the new flow rate and average speed?`,
         options: [r`4.0 mL/s and about 28 cm/s`, r`4.0 mL/s and about 14 cm/s`, r`5.7 mL/s and about 14 cm/s`, r`6.7 mL/s and about 17 cm/s`],
         correctAnswer: 1,
-        explanation: r`At a fixed pressure difference the flow goes as r⁴, giving 0.50 × 8.0 = 4.0 mL/s, and the speed goes as r², giving 0.71 × 20 ≈ 14 cm/s. A speed of about 28 cm/s divides by 0.71, which is right only for a fixed flow rate, 5.7 mL/s applies the squared rule to the flow, and the last pair uses the first power of 0.84 for both.`,
+        explanation: r`At a fixed pressure difference the flow goes as r⁴, giving 0.50 × 8.0 = 4.0 mL/s, and the speed goes as r², giving 0.71 × 20 ≈ 14 cm/s. A speed of about 28 cm/s divides by 0.71, which is right only for a fixed flow rate, 5.7 mL/s applies the squared rule to the flow, and 6.7 mL/s with 17 cm/s uses the first power of 0.84 for both.`,
       },
     ],
   },

@@ -73,7 +73,7 @@ export const aasResistanceAbolitionPart7Data = {
               "In the twentieth century, the civil rights movement continued the long struggle for equality."
             ],
             "correctAnswer": 2,
-            "explanation": "Contextualization describes a broader development that frames the period. Douglass's escape is specific evidence rather than context, the civil rights movement comes too late, and the last sentence is a generic statement."
+            "explanation": "Contextualization describes a broader development that frames the period. Douglass's escape is specific evidence rather than context, the civil rights movement comes too late, and calling slavery an important, widely studied subject is a generic statement."
           },
           {
             "question": "A student uses Document 3, the Fugitive Slave Act's payment rule, to support the claim that African Americans drove abolition. Which explanation BEST connects the document to the claim?",

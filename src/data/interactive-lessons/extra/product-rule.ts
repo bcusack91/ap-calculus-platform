@@ -204,7 +204,7 @@ That matches $\\dfrac{d}{dx}x^5 = 5x^4$. The Product Rule is **provably correct*
               question: 'The Product Rule $(uv)\'$ equals:',
               options: ["$u'v + uv'$", "$u'v'$", "$u'v - uv'$", "$uv' - u'v$"],
               correctAnswer: 0,
-              explanation: "Differentiate each factor in turn and add: $(uv)' = u'v + uv'$. The middle option is the (wrong) naive rule; the last two have the wrong sign.",
+              explanation: "Differentiate each factor in turn and add: $(uv)' = u'v + uv'$. $u'v'$ is the (wrong) naive rule; the two versions with a minus sign subtract where the rule adds.",
             },
             {
               question: 'For $y = x^4\\,\\sin x$, the Product Rule gives which two terms (before simplifying)?',

@@ -408,7 +408,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A chemistry student meets the expression $\frac{a^{-1} + b^{-1}}{(ab)^{-2}}$ for nonzero $a$ and $b$ and rewrites every negative exponent as a fraction before dividing. Which result is correct?`,
         options: [r`$\frac{a + b}{ab}$`, r`$a^{2}b + ab^{2}$`, r`$\frac{ab}{a + b}$`, r`$\frac{a + b}{a^{3}b^{3}}$`],
         correctAnswer: 1,
-        explanation: r`The top is $\frac{1}{a} + \frac{1}{b} = \frac{a + b}{ab}$ and the bottom is $\frac{1}{a^{2}b^{2}}$. Dividing means multiplying by $a^{2}b^{2}$, which leaves $ab(a + b) = a^{2}b + ab^{2}$. The expression $\frac{a + b}{ab}$ is only the top, $\frac{ab}{a + b}$ inverts the wrong fraction, and the last multiplies by $\frac{1}{a^{2}b^{2}}$ instead of dividing.`,
+        explanation: r`The top is $\frac{1}{a} + \frac{1}{b} = \frac{a + b}{ab}$ and the bottom is $\frac{1}{a^{2}b^{2}}$. Dividing means multiplying by $a^{2}b^{2}$, which leaves $ab(a + b) = a^{2}b + ab^{2}$. The expression $\frac{a + b}{ab}$ is only the top, $\frac{ab}{a + b}$ inverts the wrong fraction, and $\frac{a + b}{a^{3}b^{3}}$ multiplies by $\frac{1}{a^{2}b^{2}}$ instead of dividing.`,
       },
       {
         question: r`A spreadsheet cell computes $\frac{x^{-2} - y^{-2}}{x^{-1} + y^{-1}}$ for positive numbers $x$ and $y$. Once the negative exponents are rewritten as fractions and the result is reduced, what does the cell show when $x = 2$ and $y = 6$?`,

@@ -180,7 +180,7 @@ export const FL8_CARS_A_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 1,
         explanation:
-          'The author argues that the tip is a wage moved “onto the customer’s conscience” and that it endures because it “feels like a gift to the person paying it,” a feeling worth something “to everyone who has the power to choose.” The supervising option is the incentive theory, which the evidence is said to be “unkind to.” The custom option is called true but explains “very little.” The last option is contradicted by the restaurants that did show the true price on the menu and then returned to tipping.',
+          'The author argues that the tip is a wage moved “onto the customer’s conscience” and that it endures because it “feels like a gift to the person paying it,” a feeling worth something “to everyone who has the power to choose.” The supervising option is the incentive theory, which the evidence is said to be “unkind to.” The custom option is called true but explains “very little.” The claim that restaurants would give tipping up at once is contradicted by the restaurants that did show the true price on the menu and then returned to tipping.',
         optionExplanations: [
           'This is the incentive theory, which the author says the evidence is “unkind to”: service quality accounts for very little of the difference between tips.',
           'The author argues that the tip is a wage moved “onto the customer’s conscience” and endures because it “feels like a gift to the person paying it,” a feeling “worth something to everyone who has the power to choose.”',
@@ -509,7 +509,7 @@ export const FL8_CARS_A_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 0,
         explanation:
-          'The author defends the supporter against the charge of self-deception and treats the belonging as something scarce and worth having, yet adds that “none of this makes fandom innocent,” since it carries hostility toward rivals. The author rejects the “absurd” charge as beside the point and does not minimize harm. The unearned character of the loyalty is presented as its very value, not as a matter for regret. The closing paragraphs deny that fandom is a means of flattering oneself, so the last option reinstates the view the author opposes.',
+          'The author defends the supporter against the charge of self-deception and treats the belonging as something scarce and worth having, yet adds that “none of this makes fandom innocent,” since it carries hostility toward rivals. The author rejects the “absurd” charge as beside the point and does not minimize harm. The unearned character of the loyalty is presented as its very value, not as a matter for regret. The closing paragraphs deny that fandom is a means of flattering oneself, so the claim that it “flatters those who share it” reinstates the view the author opposes.',
         optionExplanations: [
           'The author defends the supporter against the charge of self-deception and treats the belonging as something scarce and worth having, yet adds that “none of this makes fandom innocent” because it carries hostility toward rivals.',
           'The author rejects the “absurd” charge as beside the point, calling arbitrariness “a condition” of the attachment, and does not minimize harm; the last paragraph says there are stadiums where hostility “is the main event.”',

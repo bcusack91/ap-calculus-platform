@@ -117,7 +117,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'Trial 2 has 0.4902 g ÷ 204.22 g/mol = 2.400 × 10⁻³ mol KHP. The table value divides by 24.02 mL (0.0999 M), but only 24.02 − 0.20 = 23.82 mL of solution was delivered, so the true value is 2.400 × 10⁻³ ÷ 0.02382 L = 0.1008 M. Adding the bubble volume instead of subtracting it gives 0.0991 M. The bubble was air, not NaOH, so the third option has the right number for the wrong reason, and a correct mass of KHP does not fix an error in the volume.',
+      'Trial 2 has 0.4902 g ÷ 204.22 g/mol = 2.400 × 10⁻³ mol KHP. The table value divides by 24.02 mL (0.0999 M), but only 24.02 − 0.20 = 23.82 mL of solution was delivered, so the true value is 2.400 × 10⁻³ ÷ 0.02382 L = 0.1008 M. Adding the bubble volume instead of subtracting it gives 0.0991 M. The bubble was air, not NaOH, so saying the bubble added extra NaOH gives the right number for the wrong reason, and a correct mass of KHP does not fix an error in the volume.',
   },
 
   // ── Set chem-s021: precipitation ───────────────────────────────────────
@@ -136,7 +136,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'AgNO₃ and Na₂CrO₄ are soluble ionic compounds, so in solution they exist as separate ions; Na⁺ and NO₃⁻ stay dissolved and are spectators. Removing them leaves the ions that form the solid: two Ag⁺ for each CrO₄²⁻. The second and third equations write one soluble salt as an undissociated unit and keep a spectator ion, and the last equation is the molecular equation.',
+      'AgNO₃ and Na₂CrO₄ are soluble ionic compounds, so in solution they exist as separate ions; Na⁺ and NO₃⁻ stay dissolved and are spectators. Removing them leaves the ions that form the solid: two Ag⁺ for each CrO₄²⁻. The equations that mix Ag⁺ with Na₂CrO₄ or AgNO₃ with CrO₄²⁻ write one soluble salt as an undissociated unit and keep a spectator ion, and the one with both AgNO₃ and Na₂CrO₄ is the molecular equation.',
   },
   {
     id: 'chem-s021-q2',

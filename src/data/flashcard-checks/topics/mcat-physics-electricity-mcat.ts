@@ -240,7 +240,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A point in space is at an electric potential of 200 V. A +3 μC charge is then placed at that point. Which statement uses the correct quantities and units?`,
     options: [r`The charge has 6 × 10⁻⁴ V of energy; the point is at 200 J`, r`The charge has 6 × 10⁻⁴ J of energy; the point is at 200 J/C`, r`The charge has 6 × 10⁻⁴ J/C of energy; the point is at 200 J`, r`The charge has 200 J of energy; the point is at 6 × 10⁻⁴ J/C`],
     correctAnswer: 1,
-    explanation: r`Potential belongs to the location and is measured in volts, which are joules per coulomb, while potential energy belongs to a charge placed there: U = qV = (3 × 10⁻⁶)(200) = 6 × 10⁻⁴ J. Giving the energy in volts or J/C, or the potential in joules, swaps the two units. The last statement also swaps the two numbers.`,
+    explanation: r`Potential belongs to the location and is measured in volts, which are joules per coulomb, while potential energy belongs to a charge placed there: U = qV = (3 × 10⁻⁶)(200) = 6 × 10⁻⁴ J. Giving the energy in volts or J/C, or the potential in joules, swaps the two units. Giving the charge 200 J and the point 6 × 10⁻⁴ J/C swaps the two numbers.`,
   },
   [r`What is the sign of the potential energy of two like charges versus two unlike charges?`]: {
     question: r`Taking potential energy as zero at infinite separation, an Na⁺ ion is brought to 0.3 nm from a Cl⁻ ion, and separately an Na⁺ ion is brought to 0.3 nm from another Na⁺ ion. What is the sign of the potential energy of each pair?`,

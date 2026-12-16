@@ -132,7 +132,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`Cycloheximide blocks only eukaryotic cytosolic 80S ribosomes, and chloramphenicol blocks only bacterial-type ribosomes. Human cells are given labeled amino acids, and the proteins encoded by mitochondrial DNA are examined. What is seen?`,
     options: [r`Labeling continues with cycloheximide but stops with chloramphenicol`, r`Labeling stops with either drug, since both ribosome types are needed`, r`Labeling continues with chloramphenicol but stops with cycloheximide`, r`Labeling continues with either drug, since neither ribosome is needed`],
     correctAnswer: 0,
-    explanation: r`Mitochondria translate their own genes on bacterial-style (70S-like) ribosomes inside the matrix, so chloramphenicol stops that synthesis and cycloheximide does not. The reversed choice treats mitochondrial ribosomes as 80S, and the last two ignore that these proteins are made by one ribosome type only.`,
+    explanation: r`Mitochondria translate their own genes on bacterial-style (70S-like) ribosomes inside the matrix, so chloramphenicol stops that synthesis and cycloheximide does not. The reversed choice treats mitochondrial ribosomes as 80S, and the answers that treat the two drugs alike ignore that these proteins are made by one ribosome type only.`,
   },
   [r`Match mitochondrial compartments to contents: matrix vs intermembrane space.`]: {
     question: r`A researcher gently ruptures only the outer membrane of isolated mitochondria, leaving the inner membrane intact, and collects the soluble material that escapes. What does that material contain?`,

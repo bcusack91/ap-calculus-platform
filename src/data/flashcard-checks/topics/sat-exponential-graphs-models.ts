@@ -51,7 +51,7 @@ export const checks: Record<string, CardCheck> = {
       r`Asymptote $y = 2$; $y$-intercept $-5$`,
     ],
     correctAnswer: 0,
-    explanation: r`The added constant shifts the graph down $5$, so the asymptote is $y = -5$, and at $x = 0$ the output is $2 \cdot 1 - 5 = -3$. A $y$-intercept of $2$ forgets to add the $-5$, an asymptote of $y = 0$ ignores the shift, and the last choice swaps the roles of $2$ and $-5$.`,
+    explanation: r`The added constant shifts the graph down $5$, so the asymptote is $y = -5$, and at $x = 0$ the output is $2 \cdot 1 - 5 = -3$. A $y$-intercept of $2$ forgets to add the $-5$, an asymptote of $y = 0$ ignores the shift, and an asymptote of $y = 2$ with a $y$-intercept of $-5$ swaps the roles of $2$ and $-5$.`,
   },
   [r`How do you find $y = a \cdot b^{x}$ from the points $(0, 3)$ and $(2, 12)$?`]: {
     question: r`The graph of $y = a \cdot b^{x}$, with $b > 0$, passes through the points $(0, 7)$ and $(2, 175)$. Which equation matches the graph?`,

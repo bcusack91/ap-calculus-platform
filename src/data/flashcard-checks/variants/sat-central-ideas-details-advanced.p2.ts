@@ -84,7 +84,7 @@ Which choice best states the main idea of the text?`,
           r`Lighting alone does not explain the fall, since speed limits also changed.`,
         ],
         correctAnswer: 3,
-        explanation: r`A rival cause, the speed limits, arrived on eight streets and decides where crashes fell most, so lighting alone does not explain the result. Crashes still fell on the four streets without new limits, so "no effect" throws away that remainder. "Lighting alone" ignores the speed limits, and the last option adds advice.`,
+        explanation: r`A rival cause, the speed limits, arrived on eight streets and decides where crashes fell most, so lighting alone does not explain the result. Crashes still fell on the four streets without new limits, so "no effect" throws away that remainder. "Lighting alone" ignores the speed limits, and saying the city should lower speed limits adds advice.`,
       },
       {
         question: r`A farm credits a new fertilizer for a larger harvest.

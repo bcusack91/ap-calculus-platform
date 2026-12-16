@@ -2882,7 +2882,7 @@ const allQuestions: SatRwQuestion[] = [
       "The molten glass from the furnace is finally shaped into new glass bottles."
     ],
     "correctAnswer": 1,
-    "explanation": "The goal asks for the step immediately after sorting; the notes show that sorted glass is next crushed into cullet, which only the cullet-crushing choice states. The melting and shaping choices describe later steps, and the first choice skips the crushing step entirely.",
+    "explanation": "The goal asks for the step immediately after sorting; the notes show that sorted glass is next crushed into cullet, which only the cullet-crushing choice states. The melting and shaping choices describe later steps, and going straight from sorting to \"melted in a furnace\" skips the crushing step entirely.",
     "difficulty": "medium",
     "domain": "expression",
     "skill": "Rhetorical Synthesis"

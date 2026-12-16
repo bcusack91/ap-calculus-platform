@@ -121,7 +121,7 @@ export const variants: Record<string, CardCheckVariants> = {
           r`8 W in the series bulb, 32 W in each of the pair`,
         ],
         correctAnswer: 2,
-        explanation: r`The pair is 8 Ω/2 = 4 Ω, so the total is 8 + 4 = 12 Ω and the battery current is 24/12 = 2 A. The series bulb dissipates (2 A)² × 8 Ω = 32 W, and each bulb of the pair carries 1 A and dissipates (1 A)² × 8 Ω = 8 W. Halving the power along with the current gives 16 W, putting the full 24 V across every bulb gives 72 W, and the last choice swaps the two results.`,
+        explanation: r`The pair is 8 Ω/2 = 4 Ω, so the total is 8 + 4 = 12 Ω and the battery current is 24/12 = 2 A. The series bulb dissipates (2 A)² × 8 Ω = 32 W, and each bulb of the pair carries 1 A and dissipates (1 A)² × 8 Ω = 8 W. Halving the power along with the current gives 16 W, putting the full 24 V across every bulb gives 72 W, and 8 W in the series bulb with 32 W in each of the pair swaps the two results.`,
       },
       {
         question: r`A camping lantern holds three identical 12 Ω lamps, treated as ohmic, powered by a 9 V ideal battery. One lamp is in series with the other two, which are in parallel with each other. What voltage appears across the series lamp, and what voltage across each lamp of the parallel pair?`,

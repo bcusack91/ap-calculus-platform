@@ -338,7 +338,7 @@ $$980 \\;<\\; 1{,}052 \\;<\\; 1{,}205 \\;<\\; 1{,}250$$
                 '$380, \\; 308, \\; 803, \\; 830$',
               ],
               correctAnswer: 1,
-              explanation: 'Least to greatest: $308 < 380 < 803 < 830$. The first option swaps $830$ and $803$; the third is greatest-to-least; the fourth puts $380$ before $308$.',
+              explanation: 'Least to greatest: $308 < 380 < 803 < 830$. The list ending $830, \\; 803$ swaps those two; the list starting with $830$ is greatest-to-least; the list starting with $380$ puts $380$ before $308$.',
             },
             {
               question: 'You order $5{,}600,\\; 560,\\; 6{,}500,\\; 5{,}060$ from **greatest to least**. Which number comes first?',

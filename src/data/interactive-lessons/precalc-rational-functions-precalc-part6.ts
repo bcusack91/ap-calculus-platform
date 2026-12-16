@@ -96,7 +96,7 @@ $$\\boxed{(-\\infty, -3) \\cup [1, \\infty)}$$
               '$(-1, 2) \\cup (4, \\infty)$'
             ],
             correctAnswer: 0,
-            explanation: 'Critical values: $-1$ and $4$ (numerator zeros, included by $\\geq$) and $2$ (denominator zero, always excluded). Signs: $-$ for $x < -1$, $+$ on $(-1, 2)$, $-$ on $(2, 4)$, $+$ for $x > 4$. A bracket at $2$ includes an undefined point, the third choice keeps the negative intervals, and open endpoints at $-1$ and $4$ drop the zeros.'
+            explanation: 'Critical values: $-1$ and $4$ (numerator zeros, included by $\\geq$) and $2$ (denominator zero, always excluded). Signs: $-$ for $x < -1$, $+$ on $(-1, 2)$, $-$ on $(2, 4)$, $+$ for $x > 4$. A bracket at $2$ includes an undefined point, $(-\\infty, -1] \\cup (2, 4]$ keeps the negative intervals, and open endpoints at $-1$ and $4$ drop the zeros.'
           },
           {
             question: 'For the inequality $\\frac{x}{x-2} < 0$, the solution is:',

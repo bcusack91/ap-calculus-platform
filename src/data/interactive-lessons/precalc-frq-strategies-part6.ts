@@ -87,7 +87,7 @@ Pacing rules that hold up under pressure:
             question: 'Which response to "On $3 < t < 4.5$, is $h$ increasing or decreasing, and is its rate of change increasing or decreasing? Give a reason." earns both points?',
             options: ['$h$ is increasing because it rises from the minimum at $t = 3$ toward the midline; the rate of change is increasing because the graph is concave up there', '$h$ is increasing because it rises from the minimum at $t = 3$ toward the midline; the rate of change is decreasing because the graph flattens near the midline', '$h$ is increasing because the heights on the graph get bigger; the rate of change is increasing because the heights get bigger', '$h$ is decreasing because the tip has just passed its highest point; the rate of change is decreasing because the graph is concave down there'],
             correctAnswer: 0,
-            explanation: 'Both statements must be correct and each needs its own reason. Between a minimum and the midline a sinusoid is increasing and concave up, so its rate of change is increasing. The second option gets the concavity wrong (the curve steepens toward the midline), the third gives the same non-reason twice, and the fourth describes the interval just after $t = 0$.'
+            explanation: 'Both statements must be correct and each needs its own reason. Between a minimum and the midline a sinusoid is increasing and concave up, so its rate of change is increasing. Saying the graph "flattens near the midline" gets the concavity wrong (the curve steepens toward the midline), "the heights get bigger" is the same non-reason given twice, and a decreasing $h$ describes the interval just after $t = 0$.'
           }
         ]
       }

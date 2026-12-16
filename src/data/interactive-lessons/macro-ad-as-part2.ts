@@ -104,7 +104,7 @@ The same logic runs in reverse: if the price level falls while wages stay fixed,
               'A higher price level makes exports cheaper for foreign buyers'
             ],
             correctAnswer: 1,
-            explanation: 'When output prices rise while wages and other input prices stay fixed, each unit becomes more profitable, so firms produce more. The wealth, interest rate and export arguments are about aggregate demand, and the last two also have the direction wrong.'
+            explanation: 'When output prices rise while wages and other input prices stay fixed, each unit becomes more profitable, so firms produce more. The wealth, interest rate and export arguments are about aggregate demand, and all three have the direction wrong: a higher price level lowers real wealth, raises interest rates and makes exports more expensive.'
           },
           {
             question: 'The price level rises while nominal wage contracts remain in place. In the AD-AS model, this causes',

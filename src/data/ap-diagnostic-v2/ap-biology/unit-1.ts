@@ -346,6 +346,6 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'Within a strand, nucleotides are joined by covalent bonds between the sugar of one and the phosphate of the next. The two strands are held together only by hydrogen bonds between paired bases, which are far weaker, so moderate heat separates the strands without breaking either backbone. The second option swaps the two bond types. Losing the phosphates would break the backbone, which the stem rules out, and heat does not convert deoxyribose into ribose.',
+      'Within a strand, nucleotides are joined by covalent bonds between the sugar of one and the phosphate of the next. The two strands are held together only by hydrogen bonds between paired bases, which are far weaker, so moderate heat separates the strands without breaking either backbone. Putting covalent bonds between the strands and hydrogen bonds within them swaps the two bond types. Losing the phosphates would break the backbone, which the stem rules out, and heat does not convert deoxyribose into ribose.',
   },
 ]

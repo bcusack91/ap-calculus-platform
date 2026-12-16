@@ -251,7 +251,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A wire is 50 cm long and has a cross-sectional area of 2.0 mm². Which values belong in $R = \rho L/A$?`,
     options: [r`L = 0.50 m and A = 2.0 × 10⁻⁶ A`, r`L = 50 m and A = 2.0 × 10⁻⁶ m²`, r`L = 0.50 m and A = 2.0 × 10⁻⁶ m²`, r`L = 0.50 m and A = 2.0 × 10⁻³ m²`],
     correctAnswer: 2,
-    explanation: r`Length goes in meters and area in square meters: 50 cm = 0.50 m, and since 1 mm = 10⁻³ m, 1 mm² = 10⁻⁶ m². Using 10⁻³ forgets to square the conversion, 50 m leaves the length in centimeters, and the last choice gives the area the unit of current.`,
+    explanation: r`Length goes in meters and area in square meters: 50 cm = 0.50 m, and since 1 mm = 10⁻³ m, 1 mm² = 10⁻⁶ m². Using 10⁻³ forgets to square the conversion, 50 m leaves the length in centimeters, and "A = 2.0 × 10⁻⁶ A" gives the area the unit of current.`,
   },
   [r`State Ohm's law and the unit of resistance.`]: {
     question: r`The tissue between two skin electrodes has a resistance of 2.0 kΩ, and a stimulator pushes 3.0 mA through it. How many volts must the stimulator supply?`,

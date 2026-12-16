@@ -106,7 +106,7 @@ Based on the texts, how would the author of Text 2 most likely respond to Lam's 
 Which prediction best fits how Okada (Text 2) would respond to Sorel's claim in Text 1?`,
     options: [r`Agree: cold water eases soreness, and it speeds muscle growth.`, r`Qualify: cold water eases soreness, but it slows muscle growth.`, r`Disagree: cold water does nothing for soreness or for growth.`, r`Qualify: cold water builds muscle, but it adds to the soreness.`],
     correctAnswer: 1,
-    explanation: r`Okada's finding has two sides, less soreness and slower growth, so the prediction is "qualify" plus both sides. "Agree" turns slower growth into faster growth. "Disagree" ignores the eased soreness, and the last prediction has the two effects reversed.`,
+    explanation: r`Okada's finding has two sides, less soreness and slower growth, so the prediction is "qualify" plus both sides. "Agree" turns slower growth into faster growth. "Disagree" ignores the eased soreness, and "builds muscle, but it adds to the soreness" has the two effects reversed.`,
   },
   [r`The stem asks how the person in Text 1 would respond to the reasoning in Text 2. What changes, and what do you check first?`]: {
     question: r`**Text 1:** Curator Nell Abbas holds that textile galleries must be kept dim, since bright light breaks down dyes within a few years.

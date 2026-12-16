@@ -12,7 +12,7 @@ const questions: EntranceQuizQuestion[] = [
     question: 'Which limit is best handled by multiplying by a conjugate?',
     options: ['$\\lim_{x \\to 2} \\frac{\\sqrt{x + 7} - 3}{x - 2}$', '$\\lim_{x \\to 2} \\frac{x^2 - 4}{x - 2}$', '$\\lim_{x \\to 2} \\frac{\\sqrt{x + 7}}{x + 2}$', '$\\lim_{x \\to 2} \\frac{\\sqrt{x + 7} + 3}{x - 2}$'],
     correctIndex: 0,
-    explanation: 'Rationalizing is for a $\\frac{0}{0}$ form caused by a square root: $\\frac{\\sqrt{9} - 3}{0} = \\frac{0}{0}$. The polynomial quotient is handled by factoring, the third substitutes directly, and the last gives $\\frac{6}{0}$, which is not indeterminate.',
+    explanation: 'Rationalizing is for a $\\frac{0}{0}$ form caused by a square root: $\\frac{\\sqrt{9} - 3}{0} = \\frac{0}{0}$. The polynomial quotient is handled by factoring, $\\frac{\\sqrt{x + 7}}{x + 2}$ can be evaluated by direct substitution, and $\\frac{\\sqrt{x + 7} + 3}{x - 2}$ gives $\\frac{6}{0}$, which is not indeterminate.',
     partNumber: 1,
     partTitle: 'When to Use the Conjugate',
   },

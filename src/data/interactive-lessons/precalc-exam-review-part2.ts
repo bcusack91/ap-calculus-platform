@@ -64,7 +64,7 @@ export const precalcExamReviewPart2Data = {
             question: 'A polynomial of degree $3$ with real coefficients and leading coefficient $1$ has zeros $3$ and $2i$. Which is the polynomial?',
             options: ['$x^3 - 3x^2 + 4x - 12$', '$x^3 - 3x^2 - 4x + 12$', '$x^3 + 3x^2 + 4x + 12$', '$x^3 - 3x^2 + 2x - 6$'],
             correctAnswer: 0,
-            explanation: 'Real coefficients force the conjugate $-2i$ to be a zero too, so $p(x) = (x - 3)(x - 2i)(x + 2i) = (x - 3)(x^2 + 4) = x^3 - 3x^2 + 4x - 12$. The second option uses $x^2 - 4$, the third uses $x + 3$, and the fourth uses $x^2 + 2$.'
+            explanation: 'Real coefficients force the conjugate $-2i$ to be a zero too, so $p(x) = (x - 3)(x - 2i)(x + 2i) = (x - 3)(x^2 + 4) = x^3 - 3x^2 + 4x - 12$. $x^3 - 3x^2 - 4x + 12$ uses $x^2 - 4$, $x^3 + 3x^2 + 4x + 12$ uses $x + 3$, and $x^3 - 3x^2 + 2x - 6$ uses $x^2 + 2$.'
           }
         ]
       }

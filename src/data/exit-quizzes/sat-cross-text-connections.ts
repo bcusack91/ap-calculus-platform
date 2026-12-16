@@ -282,7 +282,7 @@ export const EXIT_POOL: SatCraftExitItem[] = [
       `Tool-making in young crows is entirely inborn and unaffected by experience.`,
     ],
     correctAnswer: 2,
-    explanation: `Pryce says young crows need years "before their tools work well," and Sorrell found that her crows' "early tools were crude," so both accept that first tools are less effective. Sorrell's hand-raised crows made tools without watching adults, which rules out "only by watching." Pryce describes regional styles, and Sorrell says watching may refine the skill, so the last two statements fail.`,
+    explanation: `Pryce says young crows need years "before their tools work well," and Sorrell found that her crows' "early tools were crude," so both accept that first tools are less effective. Sorrell's hand-raised crows made tools without watching adults, which rules out "only by watching." Pryce describes regional styles, and Sorrell says watching may refine the skill, so "the same style" in every region and "entirely inborn" both fail.`,
     difficulty: 'medium',
     part: 4,
   },
@@ -515,4 +515,18 @@ export const EXIT_POOL: SatCraftExitItem[] = [
   },
 ]
 
-export const generateExitQuiz = makeSatCraftExitQuiz(EXIT_POOL, 'sat-cross-text-connections', 'Cross-Text Connections')
+const generate = makeSatCraftExitQuiz(EXIT_POOL, 'sat-cross-text-connections', 'Cross-Text Connections')
+
+/** [corrected, original]: the SAT practice-test forms are frozen with the original wording (tests/lib/sat-form-v*.test.ts). */
+const REWORDED_AFTER_FREEZE = ['so "the same style" in every region and "entirely inborn" both fail.', 'so the last two statements fail.'] as const
+
+export const generateExitQuiz = (
+  count?: number,
+  topicSlug?: string,
+  difficulty?: Parameters<typeof generate>[2],
+  opts?: { frozenForms?: boolean },
+) => {
+  const questions = generate(count, topicSlug, difficulty)
+  if (!opts?.frozenForms) return questions
+  return questions.map((q) => ({ ...q, explanation: q.explanation.replace(...REWORDED_AFTER_FREEZE) }))
+}

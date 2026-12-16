@@ -171,7 +171,7 @@ export const checks: Record<string, CardCheck> = {
       r`Neither selective nor differential, because every organism can grow`,
     ],
     correctAnswer: 1,
-    explanation: r`A high salt concentration inhibits part of the flora while permitting the salt-tolerant organisms, which is exactly what selective means. Nothing in the medium distinguishes the survivors by appearance, so it is not differential, and the final choice contradicts the stated failure of most organisms to grow.`,
+    explanation: r`A high salt concentration inhibits part of the flora while permitting the salt-tolerant organisms, which is exactly what selective means. Nothing in the medium distinguishes the survivors by appearance, so it is not differential, and saying every organism can grow contradicts the stated failure of most organisms to grow.`,
   },
   [r`The true physiological inducer of the lac operon is {{c1::allolactose}}, which binds the LacI repressor and releases it from the operator.`]: {
     question: r`A strain carrying a complete deletion of lacZ is given lactose. Its lac permease and transacetylase genes are not induced, yet the synthetic inducer IPTG induces them normally. Why does lactose fail?`,

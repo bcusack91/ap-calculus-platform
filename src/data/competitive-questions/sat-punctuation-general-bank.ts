@@ -218,7 +218,7 @@ const allQuestions: SatPunctuationGeneralQuestion[] = [
       'The principal, who has served for ten years announced her retirement; the school board praised her leadership.'
     ],
     correctAnswer: 2,
-    explanation: '"Who has served for ten years" is nonrestrictive, so it takes paired commas (paired dashes would also work). The two main clauses are joined by a semicolon. The version with dashes joins the two main clauses with only a comma (a comma splice); another puts a comma between the subject and its verb ("years, announced"); and the last is missing the closing comma after "years."',
+    explanation: '"Who has served for ten years" is nonrestrictive, so it takes paired commas (paired dashes would also work). The two main clauses are joined by a semicolon. The version with dashes joins the two main clauses with only a comma (a comma splice); another puts a comma between the subject and its verb ("years, announced"); and the version with "years announced" is missing the closing comma after "years."',
     difficulty: 'hard',
   },
   {

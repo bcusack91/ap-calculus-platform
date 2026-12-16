@@ -32,7 +32,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Notes: "The Blue Trail is 3 miles long. The Red Trail is 5 miles long. Both trails pass a waterfall." Goal: tell readers one way the trails are alike. Which sentence should you pick?`,
         options: [r`The Red Trail is 2 miles longer than the Blue Trail.`, r`Both the Blue Trail and the Red Trail are 5 miles long.`, r`The Blue Trail is 3 miles long and passes a waterfall.`, r`Both the Blue Trail and the Red Trail pass a waterfall.`],
         correctAnswer: 3,
-        explanation: r`The goal asks for something the trails share, and the notes say both pass a waterfall. The sentence about 2 extra miles gives a difference. "Both are 5 miles long" gets a fact wrong, and the last sentence talks about only one trail.`,
+        explanation: r`The goal asks for something the trails share, and the notes say both pass a waterfall. The sentence about 2 extra miles gives a difference. "Both are 5 miles long" gets a fact wrong, and "3 miles long and passes a waterfall" talks about only one trail.`,
       },
       {
         question: r`Two choices are left, and both meet the goal. One of them says that a museum has 200 paintings, but the notes say 120. What should you do?`,

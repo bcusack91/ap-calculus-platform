@@ -119,7 +119,7 @@ Based on the texts, both Ngo and Okafor would most likely agree with which state
 Which choice best describes a difference in how Engel and Arlen interpret the census's count of shoemakers?`,
         options: [r`Engel infers that villagers bought shoes elsewhere, while Arlen infers that few wore shoes.`, r`Engel doubts that the census count is accurate, while Arlen accepts the count as it stands.`, r`Engel infers that few villagers wore shoes, while Arlen infers that the village had no market.`, r`Engel infers that few villagers wore shoes, while Arlen infers that they bought shoes elsewhere.`],
         correctAnswer: 3,
-        explanation: r`Both historians accept the count and read it in two ways: Engel as a sign of bare feet, Arlen as a sign of shoes bought elsewhere. The second choice gives each the other's reading. Engel never doubts the count, and Arlen says nothing about the village lacking a market.`,
+        explanation: r`Both historians accept the count and read it in two ways: Engel as a sign of bare feet, Arlen as a sign of shoes bought elsewhere. Saying Engel infers shoes bought elsewhere and Arlen infers few wore shoes gives each the other's reading. Engel never doubts the count, and Arlen says nothing about the village lacking a market.`,
       },
       {
         question: r`**Text 1:** Farmer Ebba Holt plows her fields each fall, saying that turning the soil buries weed seeds.
@@ -154,7 +154,7 @@ The choice "Fenn says all downtown offices will empty, while Menon denies that r
 Which choice has one accurate half and one invented half?`,
         options: [r`Moyo waters in the evening, while Roos waters in the morning.`, r`Moyo waters in the morning, while Roos waters in the evening.`, r`Moyo waters in the morning, while Roos avoids watering altogether.`, r`Moyo never waters his plants, while Roos floods hers each day.`],
         correctAnswer: 2,
-        explanation: r`"Moyo waters in the morning" is accurate, but Roos does water, in the evening, so "avoids watering altogether" is invented: one bad half. The evening-and-morning choice swaps the two gardeners. The morning-and-evening choice is accurate in both halves, and the last choice is false in both.`,
+        explanation: r`"Moyo waters in the morning" is accurate, but Roos does water, in the evening, so "avoids watering altogether" is invented: one bad half. The evening-and-morning choice swaps the two gardeners. The morning-and-evening choice is accurate in both halves, and the choice in which Moyo never waters and Roos floods is false in both.`,
       },
     ],
   },
@@ -169,7 +169,7 @@ Which choice has one accurate half and one invented half?`,
 Which choice pairs two true statements that are not views of one issue?`,
         options: [r`Okoye values the slowness of paper, while Etting values quick playback.`, r`Okoye values quick playback, while Etting values the slowness of paper.`, r`Okoye has scored eleven films, while Etting trained as a composer in Oslo.`, r`Okoye refuses to use any computer, while Etting has never used paper.`],
         correctAnswer: 2,
-        explanation: r`Both halves of the eleven-films choice are true, but one is about a career total and the other about training, so they are not views of one issue. The paper-and-playback choice is a real difference in view. The next choice swaps the composers, and the last is not supported by either text.`,
+        explanation: r`Both halves of the eleven-films choice are true, but one is about a career total and the other about training, so they are not views of one issue. The paper-and-playback choice is a real difference in view. Giving Okoye the quick playback swaps the composers, and "refuses to use any computer" is not supported by either text.`,
       },
       {
         question: r`**Text 1:** Coach Mia Dufour has her rowers train at dawn, when the lake is calm. Her crew won the regional title last year.
@@ -194,7 +194,7 @@ For a question about how the coaches view training times, a student writes: "Duf
 The hauler's evidence breaks which link in Greer's argument?`,
         options: [r`The observation that weekly trash fell by two bags`, r`The observation that the cafe changed to paper straws`, r`The recommendation that cafes stop selling bottles`, r`The inference that the straws caused the drop in trash`],
         correctAnswer: 3,
-        explanation: r`The hauler accepts that trash fell by two bags and offers the bottles as the source, which breaks the inference that the straws did it. Neither observation is disputed. Greer recommends switching straws, not ending bottle sales, so the last choice is not a link in the argument.`,
+        explanation: r`The hauler accepts that trash fell by two bags and offers the bottles as the source, which breaks the inference that the straws did it. Neither observation is disputed. Greer recommends switching straws, not ending bottle sales, so a recommendation to stop selling bottles is not a link in the argument.`,
       },
       {
         question: r`**Text 1:** Sales rose 12 percent after a grocery store moved its bakery to the entrance. The manager concludes that the smell of bread draws shoppers in, and she plans to move the bakery forward in all forty stores.

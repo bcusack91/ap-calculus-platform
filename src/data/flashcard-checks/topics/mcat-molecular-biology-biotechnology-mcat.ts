@@ -567,6 +567,6 @@ export const checks: Record<string, CardCheck> = {
       r`5'-TTGA-3', placing the repeated bases closest to the primer`,
     ],
     correctAnswer: 1,
-    explanation: r`Shorter fragments stopped nearer the primer, which is the 5' end of the synthesized region, so reading shortest to longest gives 5'-GTTA-3' for positions 31 to 34. Reading longest first reverses the strand, converting each base to its complement reports the template instead of the new strand, and the fourth option reorders the positions.`,
+    explanation: r`Shorter fragments stopped nearer the primer, which is the 5' end of the synthesized region, so reading shortest to longest gives 5'-GTTA-3' for positions 31 to 34. Reading longest first reverses the strand, converting each base to its complement reports the template instead of the new strand, and 5'-TTGA-3' reorders the positions.`,
   },
 }

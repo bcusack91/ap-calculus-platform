@@ -173,7 +173,7 @@ export const checks: Record<string, CardCheck> = {
       r`Codominance: black and white speckled; incomplete dominance: all black`,
     ],
     correctAnswer: 2,
-    explanation: r`Codominance shows both products fully and separately (black feathers and white feathers), while incomplete dominance gives one blended intermediate (grey). The first choice swaps the two terms, and an all-black heterozygote describes complete dominance, not either of these patterns.`,
+    explanation: r`Codominance shows both products fully and separately (black feathers and white feathers), while incomplete dominance gives one blended intermediate (grey). Grey under codominance and speckled under incomplete dominance swaps the two terms, and an all-black heterozygote describes complete dominance, not either of these patterns.`,
   },
   [r`Pedigree clue: the trait skips generations and appears in children of two unaffected parents. Mode = {{c1::autosomal recessive}}.`]: {
     question: r`Assume full penetrance and no new mutations. Which single family observation can be explained ONLY by autosomal recessive inheritance?`,
@@ -494,7 +494,7 @@ export const checks: Record<string, CardCheck> = {
       r`Codominant at the protein level; recessive at the clinical level`,
     ],
     correctAnswer: 3,
-    explanation: r`Two bands mean both alleles make their protein, which is codominance at the molecular level, while a heterozygote without anemia means the disease needs two copies, which is recessive at the clinical level. Dominant at either level would require the sickle allele alone to set the result, and the first choice swaps the two levels.`,
+    explanation: r`Two bands mean both alleles make their protein, which is codominance at the molecular level, while a heterozygote without anemia means the disease needs two copies, which is recessive at the clinical level. Dominant at either level would require the sickle allele alone to set the result, and recessive at the protein level with codominant at the clinical level swaps the two levels.`,
   },
   [r`Only 60 percent of people with a dominant allele show the trait, and those who do vary in severity.`]: {
     question: r`A dominant allele shows 60% penetrance. A heterozygous parent and a partner without the allele have a child. What is the chance that the child shows the trait?`,

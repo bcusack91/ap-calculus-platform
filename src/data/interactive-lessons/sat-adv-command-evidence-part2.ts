@@ -102,7 +102,7 @@ Which choice most effectively uses data from the table to support the student's 
         'Only 40 percent of viewers under 25 finished, so most finishers came from the 55 and 80 percent groups.'
       ],
       correctAnswer: 0,
-      explanation: `Multiply share by viewers: 3,200 finishers under 25, then 1,100 and 400, which total 1,500. The first option gives the lowest rate and the largest count of finishers. The option listing 8,000, 2,000 and 500 counts viewers, not finishers. The last option draws the conclusion that rates alone suggest, and the products show it is false.`
+      explanation: `Multiply share by viewers: 3,200 finishers under 25, then 1,100 and 400, which total 1,500. The option comparing 3,200 finishers with 1,500 gives the lowest rate and the largest count of finishers. The option listing 8,000, 2,000 and 500 counts viewers, not finishers. Saying most finishers came from the 55 and 80 percent groups draws the conclusion that rates alone suggest, and the products show it is false.`
     },
     {
       id: 'advce2-traps',

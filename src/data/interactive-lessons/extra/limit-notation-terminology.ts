@@ -785,7 +785,7 @@ In one sentence: *the limit exists, the value exists, and they agree.* Visually,
                 '$\\lim_{x \\to a} f(x)$ DNE',
               ],
               correctAnswer: 0,
-              explanation: 'Continuity needs the value and the limit to both exist *and* be equal. Only the first option has $f(a) = \\lim = 4$.',
+              explanation: 'Continuity needs the value and the limit to both exist *and* be equal. Only "$f(a) = 4$ and $\\lim_{x \\to a} f(x) = 4$" does both.',
             },
             {
               question: 'If $\\lim_{x \\to a} f(x) = 6$ but $f(a) = 1$, then $f$ at $x = a$ is:',

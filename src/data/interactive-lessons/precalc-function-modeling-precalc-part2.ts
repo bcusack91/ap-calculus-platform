@@ -125,7 +125,7 @@ $$H(t) = 2.009t + 1.995$$
             question: 'A projectile is launched from the ground, and its maximum height is $36$ feet at $t = 1.5$ seconds. Which quadratic models its height in feet?',
             options: ['$h(t) = -16(t - 1.5)^2 + 36$', '$h(t) = 16(t - 1.5)^2 + 36$', '$h(t) = -16(t + 1.5)^2 + 36$', '$h(t) = -36(t - 1.5)^2 + 16$'],
             correctAnswer: 0,
-            explanation: 'Vertex form with vertex $(1.5, 36)$ is $a(t - 1.5)^2 + 36$, and $h(0) = 0$ forces $2.25a = -36$, so $a = -16$. A positive $a$ would open upward (no maximum), $(t + 1.5)$ puts the vertex at $t = -1.5$, and the last option swaps the vertex coordinates.'
+            explanation: 'Vertex form with vertex $(1.5, 36)$ is $a(t - 1.5)^2 + 36$, and $h(0) = 0$ forces $2.25a = -36$, so $a = -16$. A positive $a$ would open upward (no maximum), $(t + 1.5)$ puts the vertex at $t = -1.5$, and $-36(t - 1.5)^2 + 16$ trades the $16$ and the $36$, so its maximum would be only $16$ feet.'
           }
         ]
       }

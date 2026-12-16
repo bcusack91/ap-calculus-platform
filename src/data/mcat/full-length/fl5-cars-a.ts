@@ -379,7 +379,7 @@ export const FL5_CARS_A_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 0,
         explanation:
-          'The author concedes that the mortality answer is true of some ruins; his claim is that it does not explain what distinguishes ruins from graveyards and rocks, so visitor reports of pleasant sadness are compatible with his view. He does not deny any link to mortality, so the second option misreads him. The second author is time acting on a plan, not a feeling in the viewer. The author argues from examples (follies, rebuilt ruins, fresh ruins), not from visitor reports.',
+          'The author concedes that the mortality answer is true of some ruins; his claim is that it does not explain what distinguishes ruins from graveyards and rocks, so visitor reports of pleasant sadness are compatible with his view. He does not deny any link to mortality, so the claim that he denies one misreads him. The second author is time acting on a plan, not a feeling in the viewer. The author argues from examples (follies, rebuilt ruins, fresh ruins), not from visitor reports.',
         optionExplanations: [
           'The author concedes that the mortality answer “is true of some ruins”; his claim is only that it does not explain what distinguishes ruins from graveyards and rocks, so visitors reporting pleasant sadness about time is compatible with his argument.',
           'The author never denies that ruins have anything to do with mortality; he grants that the mortality answer is true of some ruins, so this option attributes to him a denial he does not make.',
@@ -573,7 +573,7 @@ export const FL5_CARS_A_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 3,
         explanation:
-          'The objection is that the author has “divided what Nature has joined” because one mind can feel both curiosities; the reply is that a person can be generous one day and avaricious the next without the two being one virtue. The comparison keeps the curiosities distinct rather than merging them. It does not rank the second curiosity’s gravity against avarice. The author explicitly grants that both can inhabit the same breast, so he concedes the opposite of the third option.',
+          'The objection is that the author has “divided what Nature has joined” because one mind can feel both curiosities; the reply is that a person can be generous one day and avaricious the next without the two being one virtue. The comparison keeps the curiosities distinct rather than merging them. It does not rank the second curiosity’s gravity against avarice. The author explicitly grants that both can inhabit the same breast, so he does not concede that one person cannot feel both.',
         optionExplanations: [
           'The comparison keeps the two curiosities distinct rather than merging them; generosity and avarice are offered as two different qualities that one person can show on different days, not as a single disposition.',
           'The author does not rank the gravity of the second curiosity against avarice; the comparison is about how two distinct things can coexist in one person, not about how bad the desire to be informed is.',
@@ -632,7 +632,7 @@ export const FL5_CARS_A_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 2,
         explanation:
-          'The author states that the limit of the first curiosity is reached when the inquirer cannot bear what he has learned, “which is a reason for him to grow stronger, not for the subject to be fenced,” so a prohibition on a subject is the error he describes. The first option misuses the author’s point: the inquirer’s limit is personal, not a license to forbid subjects. The author does allow that learned things can be hard to bear, so the second option overstates him. The appetite test applies to the second curiosity and concerns what one will do with an item, not whether a subject may be forbidden.',
+          'The author states that the limit of the first curiosity is reached when the inquirer cannot bear what he has learned, “which is a reason for him to grow stronger, not for the subject to be fenced,” so a prohibition on a subject is the error he describes. Calling the prohibition justified by the strength of the inquirer misuses the author’s point: the inquirer’s limit is personal, not a license to forbid subjects. The author does allow that learned things can be hard to bear, so the claim that no knowledge is painful enough to burden anyone overstates him. The appetite test applies to the second curiosity and concerns what one will do with an item, not whether a subject may be forbidden.',
         optionExplanations: [
           'This misuses the author’s point: the limit set by the inquirer’s strength is personal and is “a reason for him to grow stronger, not for the subject to be fenced”; it gives no license for a government to forbid a subject.',
           'The author does allow that learned things can be hard to bear, since the inquirer may reach the point where he “can no longer bear the weight of what he has learned”; denying that any knowledge is painful overstates him.',

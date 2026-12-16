@@ -301,7 +301,7 @@ Speaking at a school for Native American students, Douglass places them explicit
               'Self-made people are admirable, and we should honor them.'
             ],
             correctAnswer: 2,
-            explanation: 'This sentence stipulates a sense of the key term that the essay can test examples against, which is what developing through definition means. The dictionary entry decides nothing, the relativist claim abandons the argument, and the last sentence praises without defining.'
+            explanation: 'This sentence stipulates a sense of the key term that the essay can test examples against, which is what developing through definition means. The dictionary entry decides nothing, the relativist claim abandons the argument, and saying that self-made people are admirable praises without defining.'
           }
         ]
       }

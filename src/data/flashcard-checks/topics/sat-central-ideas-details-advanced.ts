@@ -32,7 +32,7 @@ Which choice best states the main idea of the text?`,
       r`Ortiz argues that schools should open forty minutes early instead of serving breakfast.`,
     ],
     correctAnswer: 1,
-    explanation: r`Ortiz writes "may partly reflect", so the answer must be just as cautious: earlier arrival may explain some of the gain. "Demonstrates" and "no part" turn a doubt into a denial of the meal's effect, and "proves" inflates the same hedge in the other direction. The last option adds advice that Ortiz never gives.`,
+    explanation: r`Ortiz writes "may partly reflect", so the answer must be just as cautious: earlier arrival may explain some of the gain. "Demonstrates" and "no part" turn a doubt into a denial of the meal's effect, and "proves" inflates the same hedge in the other direction. Saying schools should open early instead of serving breakfast adds advice that Ortiz never gives.`,
   },
   [r`A choice recommends a policy ('the city should extend the rule...') after a passage that only describes a problem. Verdict?`]: {
     question: r`A river town built a levee that has kept its center dry through four floods. Surveyors report that the water turned aside by the levee now reaches farms downstream that had never flooded before.
@@ -125,7 +125,7 @@ Which choice does the text most strongly suggest?`,
       r`Office workers should be given standing desks in order to prevent back pain.`,
     ],
     correctAnswer: 1,
-    explanation: r`The modest option claims only what the trial recorded: desks were given, and reported pain fell somewhat. "Cure" inflates "somewhat less", and "proven to be the cause" ignores that standing time was never tracked. The last option turns a finding into a recommendation.`,
+    explanation: r`The modest option claims only what the trial recorded: desks were given, and reported pain fell somewhat. "Cure" inflates "somewhat less", and "proven to be the cause" ignores that standing time was never tracked. "Should be given standing desks" turns a finding into a recommendation.`,
   },
   [r`A text reports only a pattern ('the three shops that closed all stood on the street that lost its bus stop'). An option says shoppers 'disliked' the longer walk. What is the error?`]: {
     question: r`Of a company's twelve branches, the five whose sales fell last year were the five that had switched to self-checkout tills.
@@ -151,7 +151,7 @@ Which choice best states the main idea of the text?`,
       r`Larsen urges that beavers be brought back to other valleys in which willow has declined.`,
     ],
     correctAnswer: 2,
-    explanation: r`The standard account credits wolves, the complication is the beavers, and the claim's strength is fixed by "does not dispute" and "may owe as much". The no-part option turns a doubt into a denial, and the beavers-alone option adds "proves" and drops the wolves. The last option is advice the text does not contain.`,
+    explanation: r`The standard account credits wolves, the complication is the beavers, and the claim's strength is fixed by "does not dispute" and "may owe as much". The no-part option turns a doubt into a denial, and the beavers-alone option adds "proves" and drops the wolves. Urging that beavers be brought back to other valleys is advice the text does not contain.`,
   },
   [r`The text says 'in seven of nine trials' or 'most'. How must the answer state the count?`]: {
     question: r`A team resurveyed nine ponds where a rare frog was last recorded in 1990. The frog was found in seven of them. The survey suggests that the frog ______
@@ -203,7 +203,7 @@ Which choice best states the main idea of the text?`,
       r`Whether a checklist keeps errors down depends on who leads it and how it is used.`,
     ],
     correctAnswer: 3,
-    explanation: r`The audit finds the gain kept under one arrangement and lost under another, so the main idea is the condition. The every-ward option drops the condition and keeps only the first sentence. The less-careful option blames a group for a difference the text ties to how the list was run, and the last option adds advice.`,
+    explanation: r`The audit finds the gain kept under one arrangement and lost under another, so the main idea is the condition. The every-ward option drops the condition and keeps only the first sentence. The less-careful option blames a group for a difference the text ties to how the list was run, and saying hospitals should stop using checklists adds advice.`,
   },
   [r`A test or a trained model scores well at home and worse elsewhere, because it was reading a cue beside the thing it was meant to read. What does the right main-idea answer report?`]: {
     question: r`A dog trained to find truffles found 18 of 20 that its trainer had buried and 9 of 20 that a stranger wearing gloves had buried. The trainer concluded that the dog had in part been following the scent of her hands.

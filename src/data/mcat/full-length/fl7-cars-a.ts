@@ -431,7 +431,7 @@ export const FL7_CARS_A_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 2,
         explanation:
-          'The author says these people “have noticed half of this”: boredom does supply restlessness, but the fort of chairs requires chairs and a habit of making things, so boredom “contributes the restlessness and nothing more.” The author does not deny that boredom moves children; it is called a goad. No distinction between children and adults is drawn. The author has rejected the idea that boredom depends on the amount of stimulation, so the last option relies on a theory the passage discards.',
+          'The author says these people “have noticed half of this”: boredom does supply restlessness, but the fort of chairs requires chairs and a habit of making things, so boredom “contributes the restlessness and nothing more.” The author does not deny that boredom moves children; it is called a goad. No distinction between children and adults is drawn. The author has rejected the idea that boredom depends on the amount of stimulation, so the claim that empty afternoons are “too stimulating” relies on a theory the passage discards.',
         optionExplanations: [
           'The author does not deny that boredom moves children; boredom is called “a goad” that moves people powerfully. The disagreement is about what boredom contributes, not whether it motivates.',
           'No distinction between children and adults is drawn. The author’s criticism is that these people have noticed only half the truth about boredom, not that their point applies to one age group and not another.',

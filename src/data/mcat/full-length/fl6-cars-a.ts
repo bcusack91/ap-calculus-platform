@@ -302,7 +302,7 @@ export const FL6_CARS_A_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 1,
         explanation:
-          'The umbrella is one of three states a neighbor “cannot tell” apart, supporting the point that silence commits a spectator to nothing and that stillness “will cover them all.” The author is not ranking how well the two forms hold attention; the distracted spectator shows only that silence hides distraction. Embarrassment in a thin house belongs to the later discussion of laughter. The example shows that stillness is poor evidence of being moved, the reverse of the last option.',
+          'The umbrella is one of three states a neighbor “cannot tell” apart, supporting the point that silence commits a spectator to nothing and that stillness “will cover them all.” The author is not ranking how well the two forms hold attention; the distracted spectator shows only that silence hides distraction. Embarrassment in a thin house belongs to the later discussion of laughter. The example shows that stillness is poor evidence of being moved, not good evidence of it.',
         optionExplanations: [
           'The author is not ranking how well the two forms hold attention. The distracted spectator shows only that silence hides distraction; it says nothing about tragedy being less absorbing than comedy.',
           'The umbrella is one of three states a neighbor “cannot tell” apart, supporting the point that silence commits a spectator to nothing and that stillness “will cover them all.” It shows how much a silent house can conceal.',
@@ -639,7 +639,7 @@ export const FL6_CARS_A_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 1,
         explanation:
-          'Refusing the showy gift rebukes the giver “at the charge of the widow,” and it also stops the practice of giving that the author thinks can carry a vain man toward a better motive. The author says the precept of secrecy was given for the giver’s sake, not the receiver’s, so the first option misstates him. Nothing in the passage suggests that denying public credit turns givers toward domination. The author takes vanity in giving to be common enough to need discussing, so he would not call the rule needless.',
+          'Refusing the showy gift rebukes the giver “at the charge of the widow,” and it also stops the practice of giving that the author thinks can carry a vain man toward a better motive. The author says the precept of secrecy was given for the giver’s sake, not the receiver’s, so the claim that it was meant to spare the feelings of the poor misstates him. Nothing in the passage suggests that denying public credit turns givers toward domination. The author takes vanity in giving to be common enough to need discussing, so he would not call the rule needless.',
         optionExplanations: [
           'The author says the precept of secrecy was given for the giver’s sake, not the receiver’s, to whom “it is a matter of small moment whether his benefactor be seen.” This option misstates him.',
           'Refusing the showy gift rebukes the giver “at the charge of the widow,” and it also stops the practice of giving that the author thinks can carry a vain man toward a better motive. The rule costs both the poor and the giver.',

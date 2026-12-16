@@ -17,7 +17,7 @@ export const checks: Record<string, CardCheck> = {
       r`Infinitely many when $k = 11$; no solution otherwise`,
     ],
     correctAnswer: 1,
-    explanation: r`The left side is $7x - 14 + 3 = 7x - 11$, so the $x$-terms cancel and $-11 = k$ is left. That is true only when $k = -11$ (every $x$ works) and false for any other $k$ (no solution). The first statement swaps the two cases, $k = 1$ comes from not multiplying $7$ by $-2$, and $k = 11$ drops the negative sign.`,
+    explanation: r`The left side is $7x - 14 + 3 = 7x - 11$, so the $x$-terms cancel and $-11 = k$ is left. That is true only when $k = -11$ (every $x$ works) and false for any other $k$ (no solution). "No solution when $k = -11$" swaps the two cases, $k = 1$ comes from not multiplying $7$ by $-2$, and $k = 11$ drops the negative sign.`,
   },
   [r`What is the order of steps for solving a linear equation such as $3(x + 5) + 4 = 31$?`]: {
     question: r`A student solves $2(x - 7) + 5 = 19$ in four steps. Step 1: $2x - 7 + 5 = 19$. Step 2: $2x - 2 = 19$. Step 3: $2x = 21$. Step 4: $x = 10.5$. Where is the first error?`,

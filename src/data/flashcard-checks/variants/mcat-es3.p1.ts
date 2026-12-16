@@ -306,7 +306,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Two charged spheres on a balance have an electric potential energy of 0.90 J and repel each other with a force of 2.7 N. Their separation is tripled. What are the new potential energy and force?`,
         options: [r`0.30 J and 0.90 N`, r`0.10 J and 0.30 N`, r`0.30 J and 0.30 N`, r`0.10 J and 0.90 N`],
         correctAnswer: 2,
-        explanation: r`U ∝ 1/r, so tripling r gives 0.90/3 = 0.30 J; F ∝ 1/r², so the force drops to 2.7/9 = 0.30 N. 0.90 N divides the force by only 3, as for U, 0.10 J divides U by 9, as for the force, and the last pair swaps the two rules.`,
+        explanation: r`U ∝ 1/r, so tripling r gives 0.90/3 = 0.30 J; F ∝ 1/r², so the force drops to 2.7/9 = 0.30 N. 0.90 N divides the force by only 3, as for U, 0.10 J divides U by 9, as for the force, and 0.10 J with 0.90 N swaps the two rules.`,
       },
       {
         question: r`Two like charges are pushed closer until their electric potential energy has gone from 2.0 μJ to 8.0 μJ. By what factor has the force between them changed?`,
@@ -336,7 +336,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`In a torsion balance, two charged spheres 0.60 m apart have an electric potential energy of 0.24 J and a force of 0.40 N between them. They are moved to 0.20 m apart. What are the new potential energy and force?`,
         options: [r`0.72 J and 3.6 N`, r`0.72 J and 1.2 N`, r`2.2 J and 3.6 N`, r`0.080 J and 0.044 N`],
         correctAnswer: 0,
-        explanation: r`The separation becomes one-third as large, so U ∝ 1/r triples to 0.72 J and F ∝ 1/r² grows nine times to 3.6 N. 1.2 N triples the force as if it were U, 2.2 J multiplies U by 9 as if it were the force, and the last pair divides by 3 and 9 instead of multiplying.`,
+        explanation: r`The separation becomes one-third as large, so U ∝ 1/r triples to 0.72 J and F ∝ 1/r² grows nine times to 3.6 N. 1.2 N triples the force as if it were U, 2.2 J multiplies U by 9 as if it were the force, and 0.080 J with 0.044 N divides by 3 and 9 instead of multiplying.`,
       },
     ],
   },

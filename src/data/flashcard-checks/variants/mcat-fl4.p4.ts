@@ -102,7 +102,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Ultrasound measures the blood in one stretch of an artery on two visits, a year apart. Before, its area was 0.50 cm² and the blood moved at 30 cm/s. Now its area is 0.10 cm² and the blood moves at 60 cm/s. How has the flow rate through it changed?`,
         options: [r`It rose from 15 mL/s to 30 mL/s`, r`It stayed at 15 mL/s throughout`, r`It rose from 6.0 mL/s to 15 mL/s`, r`It fell from 15 mL/s to 6.0 mL/s`],
         correctAnswer: 3,
-        explanation: r`Before, the flow was 0.50 × 30 = 15 mL/s. Now it is 0.10 × 60 = 6.0 mL/s, so the flow fell even though the blood is faster. A rise to 30 mL/s assumes that twice the speed means twice the flow. An unchanged 15 mL/s would need a speed of 150 cm/s, and the last option swaps before and after.`,
+        explanation: r`Before, the flow was 0.50 × 30 = 15 mL/s. Now it is 0.10 × 60 = 6.0 mL/s, so the flow fell even though the blood is faster. A rise to 30 mL/s assumes that twice the speed means twice the flow. An unchanged 15 mL/s would need a speed of 150 cm/s, and a rise from 6.0 mL/s to 15 mL/s swaps before and after.`,
       },
       {
         question: r`A garden hose fills a 12 L bucket in 60 s. The bore of the hose has a cross-sectional area of 2.0 cm². How fast does the water move along the hose?`,
