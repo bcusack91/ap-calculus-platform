@@ -550,6 +550,105 @@ export function splitPollTable(question: string): { text: string; table: string 
 }
 
 /**
+ * Smallest share of full type size a one-column poll may shrink to before it
+ * is laid out in two columns instead: 0.8 keeps answer choices at 16 px or
+ * more on the 1,280 px frame.
+ */
+const ONE_COLUMN_MIN_FIT = 0.8
+
+/** Estimated height, in logical px at type scale `fit`, of a poll in one column. */
+function onePollColumnHeight(question: string, options: readonly string[], fit: number): number {
+  const plain = (t: string) => t.replace(/\*\*/g, '').replace(/\\[a-zA-Z]+/g, 'x').replace(/[{}$^_]/g, '')
+  let h = 80 + 8 + 20 * fit + 20 // frame padding, chip, gap under the question
+  let inTable = false
+  for (const line of question.split('\n')) {
+    if (TABLE_LINE.test(line)) {
+      h += (inTable ? 0 : 60) + (/^\s*\|[\s:|-]+\|\s*$/.test(line) ? 0 : 13 + 24 * fit)
+      inTable = true
+    } else {
+      inTable = false
+      const matrixRows = (line.match(/\\begin\{/g) ?? []).length + (line.match(/\\\\/g) ?? []).length
+      h += (38.5 * Math.max(1, Math.ceil((plain(line).length * 15.2 * fit) / 1168)) + 34 * matrixRows) * fit
+    }
+  }
+  for (const o of options) h += 38 + Math.max(36, 27.5 * Math.ceil((plain(o).length * 10.4 * fit) / 980)) * fit
+  return h + 12 + 26 * fit + 12 + 88 // status line and the explanation panel's reserved space
+}
+
+/**
+ * A poll whose passage or data tables would overflow the frame, or shrink the
+ * type below ONE_COLUMN_MIN_FIT, in the usual one-column layout: what to read
+ * (left) and what is asked (right, above the choices). Null for every poll
+ * that fits as it is, so short polls are laid out exactly as before. Decided
+ * from the text alone, so every viewer gets the same layout and the teacher's
+ * pen strokes keep landing on the same words.
+ */
+export function splitLongPoll(question: string, options: readonly string[]): { context: string; ask: string } | null {
+  let paragraphs = question.trim().split(/\n\s*\n/)
+  if (paragraphs.length < 2) {
+    // One paragraph: what is asked is its last sentence.
+    const at = question.trim().search(/(?<=[.!?]["”]?)\s+(?=[A-Z][^.!?]*\?$)/)
+    if (at < 0 || question.includes('\n')) return null
+    paragraphs = [question.trim().slice(0, at), question.trim().slice(at).trim()]
+  }
+  const ask = paragraphs[paragraphs.length - 1]
+  if (TABLE_LINE.test(ask.split('\n')[0]) || TABLE_LINE.test(ask.split('\n').pop()!)) return null
+  // One table already sits beside its question (splitPollTable): judge the taller side.
+  const beside = splitPollTable(question)
+  const height = beside
+    ? Math.max(
+        onePollColumnHeight(beside.table, options, ONE_COLUMN_MIN_FIT),
+        // The text shares the row with a table of up to 600 px.
+        onePollColumnHeight(beside.text.split('\n').map((l) => l.repeat(2)).join('\n'), options, ONE_COLUMN_MIN_FIT),
+      )
+    : onePollColumnHeight(question, options, ONE_COLUMN_MIN_FIT)
+  if (height <= STAGE_H) return null
+  return { context: paragraphs.slice(0, -1).join('\n\n'), ask }
+}
+
+const POLL_TABLE_CLASSES =
+  'text-gray-900 dark:text-white [&_p]:mb-2 [&_p]:mt-0 [&_table]:my-0 [&_table]:border-collapse [&_td]:border [&_td]:border-gray-200 [&_td]:px-3 [&_td]:py-1.5 [&_th]:border [&_th]:border-gray-200 [&_th]:bg-gray-50 [&_th]:px-3 [&_th]:py-1.5 [&_th]:font-semibold dark:[&_td]:border-gray-600 dark:[&_th]:border-gray-600 dark:[&_th]:bg-gray-700/50'
+
+/** The reading side of a two-column poll: paragraphs and tables, each with its own spacing. */
+function PollContext({ text }: { text: string }) {
+  const blocks: { table: boolean; text: string }[] = []
+  for (const part of text.split(/\n\s*\n/)) {
+    const lines = part.split('\n')
+    let run: string[] = []
+    let table = false
+    const flush = () => { if (run.join('').trim()) blocks.push({ table, text: run.join('\n').trim() }); run = [] }
+    for (const line of lines) {
+      const isTable = TABLE_LINE.test(line)
+      if (isTable !== table) { flush(); table = isTable }
+      run.push(line)
+    }
+    flush()
+  }
+  const show = (b: { table: boolean; text: string }, i: number) =>
+    b.table ? (
+      <MathText key={i} text={b.text} className={`text-[1.2em] leading-snug [&_table]:!my-0 [&_td]:!py-1 [&_th]:!py-1 ${POLL_TABLE_CLASSES}`} />
+    ) : (
+      <MathText key={i} text={b.text} className="text-[1.375em] leading-snug text-gray-900 dark:text-white" />
+    )
+  // Two small tables in a row ("Table 1", "Table 2") go side by side: stacked,
+  // their rows alone can fill the frame.
+  const isPair = (i: number) => !blocks[i]?.table && (blocks[i]?.text.length ?? 99) <= 40 && !!blocks[i + 1]?.table
+  const headWidth = (i: number) => blocks[i].text.split('\n')[0].length
+  const pairAt = blocks.findIndex((_, i) => isPair(i) && isPair(i + 2) && headWidth(i + 1) + headWidth(i + 3) <= 64)
+  if (pairAt < 0) return <div className="space-y-3">{blocks.map(show)}</div>
+  return (
+    <div className="space-y-3">
+      {blocks.slice(0, pairAt).map(show)}
+      <div className="flex gap-6">
+        <div className="space-y-3">{blocks.slice(pairAt, pairAt + 2).map(show)}</div>
+        <div className="space-y-3">{blocks.slice(pairAt + 2, pairAt + 4).map(show)}</div>
+      </div>
+      {blocks.slice(pairAt + 4).map(show)}
+    </div>
+  )
+}
+
+/**
  * The poll slide, identical for everyone so pen strokes line up: the teacher's
  * tallies and the student's "your answer" marker are overlaid without taking
  * layout space, the status line is a fixed one-line slot whatever it says,
@@ -582,23 +681,11 @@ export function PollSlideView({
   onPick?: (i: number) => void
   disabled?: boolean
 }) {
-  const withTable = splitPollTable(question)
-  return (
-    <div style={SLIDE_IN} className="flex min-h-full flex-col px-14 py-10">
-      <p className={`mb-2 inline-block self-start rounded-full px-3 py-1 text-[0.75em] font-bold uppercase tracking-wide ${palette.chip}`}>
-        {chipText}
-      </p>
-      {withTable ? (
-        <div className="mb-5 grid grid-cols-[minmax(0,1fr)_auto] items-start gap-8" data-poll-table>
-          <MathText text={withTable.text} className="text-[1.75em] font-semibold leading-snug text-gray-900 dark:text-white" />
-          <MathText
-            text={withTable.table}
-            className="max-w-[600px] text-[1.3em] text-gray-900 dark:text-white [&_p]:mb-2 [&_p]:mt-0 [&_table]:my-0 [&_table]:border-collapse [&_td]:border [&_td]:border-gray-200 [&_td]:px-3 [&_td]:py-1.5 [&_th]:border [&_th]:border-gray-200 [&_th]:bg-gray-50 [&_th]:px-3 [&_th]:py-1.5 [&_th]:font-semibold dark:[&_td]:border-gray-600 dark:[&_th]:border-gray-600 dark:[&_th]:bg-gray-700/50"
-          />
-        </div>
-      ) : (
-        <MathText text={question} className="mb-5 text-[1.75em] font-semibold leading-snug text-gray-900 dark:text-white" />
-      )}
+  const long = splitLongPoll(question, options)
+  const withTable = long ? null : splitPollTable(question)
+  // Sentence-long choices under a short text need the wider column.
+  const longChoices = !!long && !long.context.includes('|') && options.join('').length > long.context.length * 0.6
+  const optionList = (
       <div className="space-y-2.5">
         {options.map((opt, i) => {
           const st = states[i] ?? {}
@@ -638,6 +725,32 @@ export function PollSlideView({
           )
         })}
       </div>
+  )
+  return (
+    <div style={SLIDE_IN} className="flex min-h-full flex-col px-14 py-10">
+      <p className={`mb-2 inline-block self-start rounded-full px-3 py-1 text-[0.75em] font-bold uppercase tracking-wide ${palette.chip}`}>
+        {chipText}
+      </p>
+      {long ? (
+        <div className={`grid items-start gap-10 ${longChoices ? 'grid-cols-[2fr_3fr]' : 'grid-cols-2'}`} data-poll-columns>
+          <PollContext text={long.context} />
+          <div>
+            <MathText text={long.ask} className="mb-4 text-[1.5em] font-semibold leading-snug text-gray-900 dark:text-white" />
+            {optionList}
+          </div>
+        </div>
+      ) : withTable ? (
+        <div className="mb-5 grid grid-cols-[minmax(0,1fr)_auto] items-start gap-8" data-poll-table>
+          <MathText text={withTable.text} className="text-[1.75em] font-semibold leading-snug text-gray-900 dark:text-white" />
+          <MathText
+            text={withTable.table}
+            className="max-w-[600px] text-[1.3em] text-gray-900 dark:text-white [&_p]:mb-2 [&_p]:mt-0 [&_table]:my-0 [&_table]:border-collapse [&_td]:border [&_td]:border-gray-200 [&_td]:px-3 [&_td]:py-1.5 [&_th]:border [&_th]:border-gray-200 [&_th]:bg-gray-50 [&_th]:px-3 [&_th]:py-1.5 [&_th]:font-semibold dark:[&_td]:border-gray-600 dark:[&_th]:border-gray-600 dark:[&_th]:bg-gray-700/50"
+          />
+        </div>
+      ) : (
+        <MathText text={question} className="mb-5 text-[1.75em] font-semibold leading-snug text-gray-900 dark:text-white" />
+      )}
+      {!long && optionList}
       <p className="mt-3 h-[1.6em] text-[1em] text-gray-500 dark:text-gray-400">{statusText ?? ''}</p>
       <div
         className={`mt-3 min-h-[88px] flex-1 overflow-y-auto rounded-xl border p-4 ${

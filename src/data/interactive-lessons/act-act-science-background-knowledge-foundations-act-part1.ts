@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 1 of 2 — Living Things and Water**
 
-ACT Science is an optional section: 40 questions in 40 minutes. Almost every answer is in the tables and graphs. A few questions also need one fact from school science. This part teaches the facts about living things and about water, one at a time.
+ACT Science is an optional section: 40 questions in 40 minutes. Almost every answer is in the tables and graphs. A few questions also need one fact from school science. Start with the facts about living things and about water, one at a time.
 
 ### Cells and their parts
 

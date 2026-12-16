@@ -8,7 +8,7 @@ export const actEngCommasPart3Data = {
 
 **Part 3 of 3 — Unnecessary Commas**
 
-On the ACT, the right answer to a comma question is very often the choice with the **fewest commas, or none**. A comma is wrong unless a rule from Parts 1 and 2 calls for it.
+On the ACT, the right answer to a comma question is very often the choice with the **fewest commas, or none**. A comma is wrong unless one of the five rules calls for it.
 
 ### Never split what belongs together
 

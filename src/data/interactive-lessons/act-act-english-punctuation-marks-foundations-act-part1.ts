@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 1 of 2 — Apostrophes, End Marks and Quotation Marks**
 
-On the ACT, a punctuation question keeps the same words in every choice. Only the marks change. This part covers the small marks: the apostrophe, the period, the question mark and quotation marks.
+On the ACT, a punctuation question keeps the same words in every choice. Only the marks change. Start with the small marks: the apostrophe, the period, the question mark and quotation marks.
 
 ### What an apostrophe does
 

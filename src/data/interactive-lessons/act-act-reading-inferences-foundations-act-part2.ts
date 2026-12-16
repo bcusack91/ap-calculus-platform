@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 2 of 2 — Motives, Patterns and Assumptions**
 
-Part 1 joined clues to find a fact or a feeling. This part uses the same prove-it test on three more kinds of question.
+You have joined clues to find a fact or a feeling. Now use the same prove-it test on three more kinds of question.
 
 ### Motives: why did they do it?
 

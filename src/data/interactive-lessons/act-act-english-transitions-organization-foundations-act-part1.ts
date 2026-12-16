@@ -46,7 +46,7 @@ Two sentences can connect in five main ways. Each way has a plain test.
 
 **Step 3.** Try "so": *The bus broke down, so the team was late.* That makes sense.
 
-**Step 4.** "So" means cause. The answer is **As a result,**.
+**Step 4.** "So" means cause. **As a result,** is correct.
 
 ### Worked example 2
 
@@ -63,7 +63,7 @@ Two sentences can connect in five main ways. Each way has a plain test.
 
 **Step 3.** Try "but": *Sun was promised, but rain fell.* That makes sense.
 
-**Step 4.** "But" means contrast. The answer is **Nevertheless,**.
+**Step 4.** "But" means contrast. **Nevertheless,** is correct.
 
 ### NO CHANGE and new paragraphs
 

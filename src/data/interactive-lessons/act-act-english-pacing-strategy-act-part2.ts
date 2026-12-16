@@ -17,7 +17,7 @@ Where NO CHANGE is offered, it is right about as often as any other choice: roug
 
 ### The method
 
-1. Scan the choices to see what is tested (Part 1).
+1. Scan the choices to see what is tested.
 2. Apply that one rule to the original.
 3. If the original passes, and no other choice says the same thing in fewer words, choose NO CHANGE and move on. Do not hunt for a second problem that the choices never offer to fix.
 

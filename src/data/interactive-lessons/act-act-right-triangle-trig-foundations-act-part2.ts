@@ -10,7 +10,7 @@ export const lessonData = {
 
 ### Finding an angle
 
-In Part 1 you knew an angle and found a side. Now you know two sides and want the angle. Use an **inverse** button: $\\sin^{-1}$, $\\cos^{-1}$ or $\\tan^{-1}$. On most calculators it is 2nd, then sin, cos or tan. Read $\\sin^{-1}(0.5)$ as "the angle whose sine is 0.5." That angle is 30°.
+So far you knew an angle and found a side. Now you know two sides and want the angle. Use an **inverse** button: $\\sin^{-1}$, $\\cos^{-1}$ or $\\tan^{-1}$. On most calculators it is 2nd, then sin, cos or tan. Read $\\sin^{-1}(0.5)$ as "the angle whose sine is 0.5." That angle is 30°.
 
 **Worked example 1.** A right triangle has legs 5 and 9. To the nearest degree, what is the angle across from the 5?
 

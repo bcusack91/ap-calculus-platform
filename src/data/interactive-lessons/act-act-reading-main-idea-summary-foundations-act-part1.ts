@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 1 of 2 — Finding the Main Idea**
 
-Many ACT Reading questions ask for the **main idea**: the one big point the whole passage makes. This part shows you how to find it, one step at a time.
+Many ACT Reading questions ask for the **main idea**: the one big point the whole passage makes. Here is how to find it, one step at a time.
 
 ### Topic versus main idea
 

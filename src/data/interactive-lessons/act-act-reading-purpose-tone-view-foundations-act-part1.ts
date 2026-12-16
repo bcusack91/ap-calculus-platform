@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 1 of 2 — Why the Author Wrote It**
 
-Some ACT Reading questions ask **why** the author wrote something. These are **purpose** questions. This part shows you how to answer them one step at a time.
+Some ACT Reading questions ask **why** the author wrote something. These are **purpose** questions. Here is how to answer them, one step at a time.
 
 ### What "purpose" means
 

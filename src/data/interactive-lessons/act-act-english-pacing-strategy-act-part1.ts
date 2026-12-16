@@ -74,7 +74,7 @@ Before you decide what "sounds best," look **down** the four choices and ask one
 | The form of a verb | agreement or tense | Find the subject; look at nearby verbs |
 | A pronoun or an apostrophe | pronouns, possession | Which noun? Who owns what? |
 | A linking word | transitions | How do the two sentences relate? |
-| The length, with the same meaning | wordiness | Part 2 of this lesson |
+| The length, with the same meaning | wordiness | Test the shortest choice first |
 
 ### Worked example
 

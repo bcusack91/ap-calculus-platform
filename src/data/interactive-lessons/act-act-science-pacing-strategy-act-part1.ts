@@ -14,7 +14,7 @@ The Science section is optional on the Enhanced ACT: **40 questions in 40 minute
 |---|---|---|
 | Data representation | Tables and graphs with a short introduction | Go to the questions |
 | Research summaries | Two or three experiments and their results | Go to the questions |
-| Conflicting viewpoints | Two or more explanations in paragraphs | Read it all (Part 2) |
+| Conflicting viewpoints | Two or more explanations in paragraphs | Read it all first |
 
 ### Let the stem send you
 

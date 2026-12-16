@@ -55,8 +55,8 @@ A claim with two parts is supported only if **both** parts are true. Check each 
 
 **Worked example 3.** Dog A weighs 12 kg and eats 300 g of food a day. Dog B weighs 20 kg and eats 250 g a day. Claim: "Dog B weighs more and eats more than Dog A."
 
-**Part 1.** 20 is more than 12. True.
-**Part 2.** 250 is less than 300. False.
+**First half.** 20 is more than 12. True.
+**Second half.** 250 is less than 300. False.
 
 One false part means the whole claim is **not supported**.
 

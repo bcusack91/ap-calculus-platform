@@ -258,12 +258,16 @@ function stripMetaSections(markdown: string): string {
  * paragraph overflow slides and read poorly — split them into list blocks.
  */
 function splitNumberedRun(block: string): string[] {
+  // "**Step 1.** … **Step 2.** …" written as one paragraph: a line per step.
+  const steps = block.split(/\s+(?=\*\*Step \d+\b)/)
+  if (steps.length >= 3 || (steps.length === 2 && /^\*\*Step \d/.test(steps[0]))) return steps
   if (block.length < 160 || block.startsWith('|') || block.startsWith('$$')) return [block]
   const parts = block.split(/\s+(?=\d{1,2}\.\s+(?:\*\*|[A-Z$]))/)
   if (parts.length < 3) return [block] // need ≥2 numbered items to be an enumeration
   const [head, ...items] = parts[0].match(/^\d{1,2}\.\s/) ? ['', ...parts] : parts
   const out = head.trim() ? [head.trim()] : []
-  for (const item of items) out.push(`- ${item.trim()}`)
+  // The item's own number marks it; a bullet dot beside it was a second marker.
+  for (const item of items) out.push(item.trim())
   return out
 }
 
@@ -599,7 +603,11 @@ export function pollsInsideUnits(slides: readonly Slide[]): number[] {
     while (after < slides.length && slides[after].kind === 'poll') after++
     const a = slides[before]
     const b = slides[after]
-    if (a?.kind === 'content' && b?.kind === 'content' && sameSlideUnit(a.title, b.title)) bad.push(i)
+    if (a?.kind !== 'content' || b?.kind !== 'content') return
+    // A slide that carries no "(cont.)" or part suffix opens a section. Two
+    // lesson parts can share a heading; a poll between them interrupts nothing.
+    const opensSection = b.title.trim() === slideUnitKey(b.title)
+    if (!opensSection && sameSlideUnit(a.title, b.title)) bad.push(i)
   })
   return bad
 }
@@ -673,6 +681,137 @@ export function applyDeckFigures<T extends Slide>(
   return out as T[]
 }
 
+/* ---- Where a long section is cut into slides ---- */
+
+/** Logical px a content slide has for its blocks: the 720 px frame less padding and title. */
+const SLIDE_BODY_HEIGHT = 555
+const BLOCK_GAP = 16
+/** Characters a reader sees: LaTeX source counted by what it prints. */
+const visibleLength = (t: string) =>
+  t
+    .replace(/\*\*/g, '')
+    .replace(/\\(?:overline|text|mathrm|vec|sqrt)\b|\\[,;! ]/g, '')
+    .replace(/\\[dt]?frac/g, '')
+    .replace(/\\[a-zA-Z]+/g, 'x')
+    .replace(/[{}$^_]/g, '').length
+/** Rough height of a block at full type size (26 px text on a 1,120 px line). */
+export function blockHeight(block: string): number {
+  const isTable = block.includes('\n') && block.includes('|')
+  if (isTable) {
+    const rows = block.split('\n').filter((r) => !/^\s*\|[\s:|-]+\|\s*$/.test(r))
+    return 24 + rows.reduce((n, r) => {
+      const cells = r.split('|').slice(1, -1).map(visibleLength)
+      const perLine = 125 / Math.max(1, cells.length)
+      // One long cell takes width from the others, so judge it on twice its share.
+      return n + 13 + 28 * Math.max(1, Math.ceil(visibleLength(r) / 118), Math.ceil(Math.max(0, ...cells) / (perLine * 2)))
+    }, 0)
+  }
+  if (block.startsWith('$$')) return /\\(?:d?frac|begin)/.test(block) ? 150 : 105
+  const lines = Math.max(1, Math.ceil(visibleLength(block) / (/^[-*•]\s/.test(block) ? 80 : 84)))
+  if (/^(Solution:|→ )/.test(block)) return 26 + 36 * lines
+  return 36 * lines + (/\\(?:d?frac|begin)/.test(block) ? 14 * lines : 0)
+}
+const stackHeight = (blocks: readonly string[]) => blocks.reduce((n, b) => n + blockHeight(b), 0) + BLOCK_GAP * Math.max(0, blocks.length - 1)
+
+const isBullet = (b: string) => /^[-*•]\s/.test(b)
+const isStep = (b: string) => /^(?:[-*•]\s+)?\d{1,2}\.\s/.test(b)
+/** Answer choices written on one line: "NO CHANGE / let / will let / has let". */
+const isChoiceLine = (b: string) => b.length < 400 && !b.includes('\n') && !/^(?:[-*•]\s|\*\*(?:Step|Trap|Why|Answer))/.test(b) && b.split(' / ').length >= 4
+
+/**
+ * The block index after which a worked example's QUESTION ends (quoted text,
+ * stem and answer choices), or -1. The class should see all of it on one
+ * slide, with the solution on the next.
+ */
+export function questionEnd(title: string, blocks: readonly string[], quoted: ReadonlySet<number>): number {
+  const example = /example/i.test(title)
+  for (let i = 0; i < blocks.length; i++) {
+    if (isChoiceLine(blocks[i]) && (example || quoted.has(i - 1) || /NO CHANGE/.test(blocks[i]))) return i
+    if (!isBullet(blocks[i]) || isStep(blocks[i])) continue
+    let j = i
+    while (j + 1 < blocks.length && isBullet(blocks[j + 1]) && !isStep(blocks[j + 1])) j++
+    const n = j - i + 1
+    const lead = i > 0 ? blocks[i - 1] : ''
+    const noChange = blocks.slice(i, j + 1).some((b) => /NO CHANGE/.test(b))
+    if ((n === 4 || (noChange && n >= 3)) && (noChange || quoted.has(i - 1) || quoted.has(i - 2) || (example && /[?:][*"”]*$/.test(lead)))) return j
+    return -1
+  }
+  return -1
+}
+
+/**
+ * Split a section's blocks into slides. Filling each slide to the block and
+ * character budget (the old rule) cut wherever the count ran out: answer
+ * choices landed half on one slide and half on the next beside the solution, a
+ * line ending in ":" was parted from its list, and one leftover sentence got a
+ * slide to itself. That split is still used when it has none of those faults;
+ * otherwise the cheapest set of cuts that fits the frame replaces it.
+ */
+export function splitSection(title: string, blocks: readonly string[], limits: Pick<DeckLimits, 'maxBlocks' | 'maxChars'>, quoted: ReadonlySet<number> = new Set()): string[][] {
+  if (blocks.length === 0) return []
+  const greedy: number[] = [] // index each slide after the first starts at
+  for (let i = 0, count = 0, chars = 0; i < blocks.length; i++) {
+    if (count > 0 && (count >= limits.maxBlocks || chars + blocks[i].length > limits.maxChars)) { greedy.push(i); count = 0; chars = 0 }
+    count++
+    chars += blocks[i].length
+  }
+  const qEnd = questionEnd(title, blocks, quoted)
+  const cutCost = (i: number): number => { // cutting between blocks i-1 and i
+    const before = blocks[i - 1]
+    // Inside a question: between its text and its stem if it must be cut at
+    // all, never in the middle of the text or of the choices.
+    if (qEnd >= 0 && i <= qEnd) return quoted.has(i - 1) && !quoted.has(i) ? 45 : 80
+    if (qEnd >= 0 && i === qEnd + 1) return -40
+    if (quoted.has(i - 1)) return 40
+    // … or a bare label ("**Worked example.**") is parted from what it names.
+    if (/:[*"”]*$/.test(before) || /^\*\*[^*]+\*\*[.:]?$/.test(before)) return 50
+    if (/^\*\*Worked example/i.test(before) && /\?[*"”]*$/.test(before)) return 40
+    // A question stays with the table, figure or passage it is asked about.
+    if (/^\*[^*].*[?:]\*$/.test(blocks[i]) && (before.includes('\n') || /^\*{1,2}(?:Table|Figure|Passage|Experiment|Study)\b/.test(before))) return 30
+    // Two tables or figures read together stay together.
+    if (before.includes('\n') && /^\*\*(?:Table|Figure)\b/.test(blocks[i])) return 30
+    if (isStep(before) && isStep(blocks[i])) return 14
+    if (isBullet(before) && isBullet(blocks[i])) return 8
+    return 0
+  }
+  const chunkCost = (from: number, to: number): number => {
+    const part = blocks.slice(from, to)
+    const chars = part.reduce((n, b) => n + visibleLength(b), 0)
+    const height = stackHeight(part)
+    const isQuestion = qEnd >= 0 && to === qEnd + 1
+    let cost = 6
+    if (part.length > 1) {
+      const overBlocks = Math.max(0, part.length - limits.maxBlocks)
+      const overChars = Math.max(0, chars - limits.maxChars)
+      if (height > SLIDE_BODY_HEIGHT && (overBlocks > 0 || overChars > 0 || height > SLIDE_BODY_HEIGHT * 1.15)) return Infinity
+      if (!isQuestion && (overChars > limits.maxChars * 0.15 || overBlocks > 4)) return Infinity
+      if (!isQuestion) cost += overBlocks * 2 + (overChars > 0 ? 5 : 0)
+    }
+    if (part.length < blocks.length && height < (part.length === 1 ? 130 : 90)) cost += 25 // a leftover line on its own slide
+    return cost
+  }
+  const total = (starts: readonly number[]) => {
+    const edges = [0, ...starts, blocks.length]
+    let cost = 0
+    for (let k = 1; k < edges.length; k++) {
+      const c = chunkCost(edges[k - 1], edges[k])
+      cost += (Number.isFinite(c) ? c : 60) + (edges[k] < blocks.length ? cutCost(edges[k]) : 0)
+    }
+    return cost
+  }
+  const toSlides = (starts: readonly number[]) => [0, ...starts].map((from, k) => blocks.slice(from, starts[k] ?? blocks.length))
+  const best: { cost: number; prev: number }[] = [{ cost: 0, prev: -1 }]
+  for (let to = 1; to <= blocks.length; to++) {
+    best[to] = { cost: Infinity, prev: to - 1 }
+    for (let from = to - 1; from >= 0; from--) {
+      const cost = best[from].cost + (from > 0 ? cutCost(from) : 0) + chunkCost(from, to)
+      if (cost <= best[to].cost) best[to] = { cost, prev: from }
+    }
+  }
+  const starts: number[] = []
+  for (let at = best[blocks.length].prev; at > 0; at = best[at].prev) starts.unshift(at)
+  return toSlides(best[blocks.length].cost <= total(greedy) - 12 ? starts : greedy)
+}
 
 /** Lesson markdown → content slides: one per `##` section, long sections split. */
 export function contentSlidesFrom(markdown: string, fallbackTitle: string, limits: DeckLimits = DEFAULT_LIMITS, budget?: WorkedBudget): ContentSlide[] {
@@ -682,10 +821,14 @@ export function contentSlidesFrom(markdown: string, fallbackTitle: string, limit
   let blocks: string[] = []
   let paragraph: string[] = []
   let table: string[] = []
+  let quoted = new Set<number>() // indexes in `blocks` that were quoted text (a passage, a sentence to fix)
+  let quoting = false
 
   const flushParagraph = () => {
     if (paragraph.length > 0) {
-      blocks.push(...splitNumberedRun(paragraph.join(' ')).flatMap(splitLongParagraph))
+      const made = splitNumberedRun(paragraph.join(' ')).flatMap(splitLongParagraph)
+      if (quoting) made.forEach((_, i) => quoted.add(blocks.length + i))
+      blocks.push(...made)
       paragraph = []
     }
   }
@@ -721,6 +864,8 @@ export function contentSlidesFrom(markdown: string, fallbackTitle: string, limit
   const flushSlide = () => {
     flushTable()
     flushParagraph()
+    const marks = quoted
+    quoted = new Set()
     if (/^Key Takeaways\b/i.test(currentTitle)) {
       const grid = takeawayGridSlides(currentTitle, blocks)
       if (grid) {
@@ -737,39 +882,28 @@ export function contentSlidesFrom(markdown: string, fallbackTitle: string, limit
         return
       }
     }
-    // Chunk by block count AND character budget — a slide must fit one screen
-    // (teacher ink overlays are position-locked; scrolling would break them).
-    let chunk: string[] = []
-    let chars = 0
-    let continuation = false
-    const emit = () => {
-      if (chunk.length === 0) return
-      slides.push({
-        kind: 'content',
-        title: continuation ? `${currentTitle} (cont.)` : currentTitle,
-        blocks: chunk,
-      })
-      continuation = true
-      chunk = []
-      chars = 0
-    }
-    for (const b of blocks) {
-      if (chunk.length > 0 && (chunk.length >= limits.maxBlocks || chars + b.length > limits.maxChars)) emit()
-      chunk.push(b)
-      chars += b.length
-    }
-    emit()
+    // A slide must fit one screen (teacher ink overlays are position-locked;
+    // scrolling would break them).
+    splitSection(currentTitle, blocks, limits, marks).forEach((chunk, i) => {
+      slides.push({ kind: 'content', title: i > 0 ? `${currentTitle} (cont.)` : currentTitle, blocks: chunk })
+    })
     blocks = []
   }
 
   let inFence = false
   for (const raw of lines) {
-    const line = raw.trimEnd()
+    // Quoted text ("> …", a passage or a sentence to fix) is slide text like
+    // any other; its markers used to print as literal ">" signs.
+    const isQuote = /^\s{0,3}>/.test(raw) && !inFence
+    const line = (isQuote ? raw.replace(/^\s{0,3}>\s?/, '') : raw).trimEnd()
+    if (isQuote !== quoting) { flushTable(); flushParagraph(); quoting = isQuote }
     // Fenced code blocks are usually ASCII diagrams — they don't survive
     // slide rendering (and their pipes masquerade as table rows). Skip them.
     if (/^\s*```/.test(line)) { inFence = !inFence; continue }
     if (inFence) continue
     if (/^# [^#]/.test(line)) continue // the H1 becomes the deck title slide
+    // Rules and "Up Next: Part 2 …" pointers belong to the lesson page.
+    if (/^\s*-{3,}\s*$/.test(line) || /^\s*\**(?:Up next|Next up)\b[:*]/i.test(line)) { flushTable(); flushParagraph(); continue }
     const isTableRow = /^\s*\|.*\|\s*$/.test(line)
     if (!isTableRow) flushTable()
     const h2 = line.match(/^##+\s+(.*)/)
@@ -784,6 +918,9 @@ export function contentSlidesFrom(markdown: string, fallbackTitle: string, limit
       table.push(line.trim())
       continue
     }
+    // A numbered step starts its own block ("1. Swap … 2. Solve …" used to run
+    // together on one line); wrapped lines after it still join it.
+    if (/^\s*\d{1,2}\.\s+\S/.test(line)) flushParagraph()
     // Bullets, display math, and bold "Example:" lines are standalone blocks.
     if (/^\s*[-*]\s+/.test(line) || /^\$\$/.test(line.trim()) || /^\*\*/.test(line.trim())) {
       flushParagraph()
@@ -1265,12 +1402,16 @@ export async function generateSlideDeck(topicSlug: string): Promise<{ title: str
   }]
   // One teaching heading per lesson part first, then a second round, up to
   // six — not the first six headings, which were all Part 1's (and its recap).
-  const skipAgenda = (t: string) => t === topic.title || /^(Key Concepts|Worked Examples?|Key Takeaways|Common Traps)\b/i.test(t) || t.endsWith('(cont.)')
+  // Headings that name a step of the teaching, not a subject ("The trap", "How
+  // to spot it"), tell the class nothing on the agenda.
+  const genericHeading = /^(The (?:\w+ )?(?:traps?|method|check)\b|(?:How|Where) to spot\b|Worked\b.*\bexample|Reasoning$|Working it$|Sorting the choices$|Before the exit quiz$)/i
+  const skipAgenda = (t: string) => t === topic.title || /^(Key Concepts|Worked Examples?|Key Takeaways|Common Traps)\b/i.test(t) || genericHeading.test(t) || t.endsWith('(cont.)')
+  const onAgenda = new Set<string>()
   const headingsByPart = new Map<number, string[]>()
   for (const c of content) {
     if (skipAgenda(c.title)) continue
     const list = headingsByPart.get(slidePart.get(c) ?? 0) ?? []
-    if (!list.includes(c.title)) list.push(c.title)
+    if (!onAgenda.has(c.title)) { onAgenda.add(c.title); list.push(c.title) }
     headingsByPart.set(slidePart.get(c) ?? 0, list)
   }
   // Shares are dealt round-robin so every part is represented, then the

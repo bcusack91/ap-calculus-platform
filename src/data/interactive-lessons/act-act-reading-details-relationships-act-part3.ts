@@ -144,7 +144,7 @@ According to the passage, when the developer made an offer, the narrator's fathe
     {
       id: 'rdr3-wrap',
       type: 'text' as const,
-      content: `### Before the exit quiz
+      content: `### Review: the moves to remember
 
 - **Details:** find the sentence, then match it. Never answer from memory.
 - **EXCEPT and NOT:** mark each choice T or F; the lone F is the answer.

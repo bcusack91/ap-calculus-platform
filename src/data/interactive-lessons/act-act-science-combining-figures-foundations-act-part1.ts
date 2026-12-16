@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 1 of 2 — Comparing Two Data Sets**
 
-Many ACT Science questions put two sets of data side by side: two cups, two plants, two studies. (Science is an optional ACT section: 40 questions in 40 minutes.) This part shows how to compare them, one step at a time.
+Many ACT Science questions put two sets of data side by side: two cups, two plants, two studies. (Science is an optional ACT section: 40 questions in 40 minutes.) Here is how to compare them, one step at a time.
 
 ### Two data sets in one table
 

@@ -58,7 +58,7 @@ With numeric choices, testing is fast and safe. Put each choice into the origina
       type: 'text' as const,
       content: `### Radicals with different indices
 
-To combine radicals with different roots, convert every radical to a fractional exponent, then use the Part 1 rules on the fractions. A bare $x$ has exponent 1, and $\\sqrt[n]{x^m} = x^{m/n}$.
+To combine radicals with different roots, convert every radical to a fractional exponent, then use the exponent rules on the fractions. A bare $x$ has exponent 1, and $\\sqrt[n]{x^m} = x^{m/n}$.
 
 **Worked example.** For positive $y$, $\\frac{y^{2}\\sqrt[3]{y}}{\\sqrt{y^{3}}} = y^{k}$. What is $k$?
 

@@ -72,7 +72,7 @@ The **denominator is the root** and the numerator is the power. Take the root fi
 
 **With a negative sign.** $16^{-3/4}$: fourth root of 16 is 2, cubed is 8, and the negative exponent gives the reciprocal, $\\frac{1}{8}$.
 
-### Using the Part 1 rules
+### Using the exponent rules on radicals
 
 Every exponent rule still works. Rewrite each radical as a power, then add, subtract or multiply the fractions.
 

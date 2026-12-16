@@ -8,7 +8,7 @@ export const actLinEqPart2Data = {
 
 **Part 2 of 3 — Formulas & Linear Inequalities**
 
-A **literal equation** is a formula with several letters. "Solve for $W$" or "express $W$ in terms of $P$ and $L$" means: get $W$ alone. Treat every other letter as if it were a number and use the same moves as in Part 1.
+A **literal equation** is a formula with several letters. "Solve for $W$" or "express $W$ in terms of $P$ and $L$" means: get $W$ alone. Treat every other letter as if it were a number and use the same moves as in any linear equation.
 
 ### Worked example
 

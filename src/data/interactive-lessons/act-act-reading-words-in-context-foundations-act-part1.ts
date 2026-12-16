@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 1 of 2 — Common Words, New Meanings**
 
-Some ACT Reading questions point to one word and ask: "As it is used in the passage, the word *X* most nearly means:" This part shows you how to answer them, one step at a time.
+Some ACT Reading questions point to one word and ask: "As it is used in the passage, the word *X* most nearly means:" Here is how to answer them, one step at a time.
 
 ### Most words have more than one meaning
 

@@ -87,7 +87,7 @@ A student claims that Alloy S is both denser than Alloy R and has a higher melti
 - No; Alloy S is denser but has the lower melting point.
 - No; Alloy S has the lower density and melting point.
 
-Part 1: 7.8 is greater than 4.5, so S is denser. True. Part 2: 650 is less than 900. False. One false part sinks the claim: **No**, for the reason in the third choice. The second choice is the trap: a true reason for half of the claim.
+First half: 7.8 is greater than 4.5, so S is denser. True. Second half: 650 is less than 900. False. One false part sinks the claim: **No**, for the reason in the third choice. The second choice is the trap: a true reason for half of the claim.
 
 Likewise, a claim about "both experiments" fails if it holds in only one.
 

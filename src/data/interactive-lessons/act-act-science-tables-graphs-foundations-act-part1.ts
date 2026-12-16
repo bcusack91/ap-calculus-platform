@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 1 of 2 — Reading a Table and a Scale**
 
-ACT Science is an optional section: 40 questions in 40 minutes. Many of its questions ask you to find one number in a table or a graph. This part shows you how, one step at a time.
+ACT Science is an optional section: 40 questions in 40 minutes. Many of its questions ask you to find one number in a table or a graph. Here is how, one step at a time.
 
 ### What a table is
 

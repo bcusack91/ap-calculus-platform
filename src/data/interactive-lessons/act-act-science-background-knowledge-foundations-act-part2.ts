@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 2 of 2 — Matter, Motion and Rock Layers**
 
-This part covers the chemistry, physics and earth-science facts the ACT expects you to know. Each one is short. Learn the fact, then use it on the data.
+Here are the chemistry, physics and earth-science facts the ACT expects you to know. Each one is short. Learn the fact, then use it on the data.
 
 ### Atoms
 

@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 2 of 2 — Flipping the Sign, Number Lines and Absolute Value**
 
-Part 1 solved inequalities by dividing by a **positive** number. This part adds the one rule that is different for inequalities, then shows how to draw answers and how to handle absolute value.
+You can already solve an inequality by dividing by a **positive** number. Next comes the one rule that is different for inequalities, then how to draw answers and how to handle absolute value.
 
 ### The flip rule
 

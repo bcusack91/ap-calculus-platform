@@ -31,7 +31,7 @@ The same data answer "Which trial was fastest in either experiment?" Scan **both
 
 ### The shared trial
 
-When the experiments vary different things, one set of conditions usually appears in both. In Part 1, the dough with 2 g of yeast at 30°C was in both experiments and rose 4.5 cm each time. That **shared trial** shows that the experiments agree, and it is the bridge for combining them.
+When the experiments vary different things, one set of conditions usually appears in both. In the bread-dough study, the dough with 2 g of yeast at 30°C was in both experiments and rose 4.5 cm each time. That **shared trial** shows that the experiments agree, and it is the bridge for combining them.
 
 ### The traps
 

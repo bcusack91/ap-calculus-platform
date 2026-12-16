@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 2 of 2 — Joining Two Sentences**
 
-Part 1 was about pieces that are too small to be sentences. This part is about the opposite problem: two complete sentences pushed together the wrong way.
+A fragment is a piece too small to be a sentence. Now for the opposite problem: two complete sentences pushed together the wrong way.
 
 ### Two errors to know
 

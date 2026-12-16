@@ -45,7 +45,7 @@ Choices: NO CHANGE / things; flour, / things: flour, / things flour,
 
 **Step 2.** After the mark: a list, not a sentence, so the semicolon is out.
 
-**Step 3.** A complete sentence followed by a list takes a colon. The answer is **things: flour,**.
+**Step 3.** A complete sentence followed by a list takes a colon. **things: flour,** is correct.
 
 ### No colon after a verb
 

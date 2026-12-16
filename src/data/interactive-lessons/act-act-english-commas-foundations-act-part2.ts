@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 2 of 2 — Extra Information and Splitting Commas**
 
-Some commas come in **pairs**. Other commas are wrong because they **split** two words that belong together. This part teaches both.
+Some commas come in **pairs**. Other commas are wrong because they **split** two words that belong together. Here is how to handle both.
 
 ### Extra information gets two commas
 

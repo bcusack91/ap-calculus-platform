@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 1 of 2 — What Each Experiment Changed**
 
-ACT Science is an optional section: 40 questions in 40 minutes. Many of its passages describe two or three experiments on one topic. This part shows you how to tell the experiments apart.
+ACT Science is an optional section: 40 questions in 40 minutes. Many of its passages describe two or three experiments on one topic. Here is how to tell the experiments apart.
 
 ### Four words to know
 

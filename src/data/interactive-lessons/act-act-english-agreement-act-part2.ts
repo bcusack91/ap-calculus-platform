@@ -20,7 +20,7 @@ A **collective noun** names one group of many members: *team, family, committee,
 | everyone, everybody, everything | |
 | anyone, someone, no one, nobody | |
 
-Words ending in **-one, -body, -thing** are singular, and so is **each**. These words often come with an *of* phrase. Cross it out as in Part 1: *Each (of the players) **has** a locker. One (of the windows) **was** open.*
+Words ending in **-one, -body, -thing** are singular, and so is **each**. These words often come with an *of* phrase. Cross it out, as with any phrase between subject and verb: *Each (of the players) **has** a locker. One (of the windows) **was** open.*
 
 ### Worked example
 
@@ -31,7 +31,7 @@ Choices: NO CHANGE / were / have been / is
 1. Cross out *of the two bridges* and the clause *that cross the river*. The subject is **Neither**.
 2. *Neither* means "not one and not the other," so it is singular. The answer is **is**.
 
-Compare Part 1: *Neither **of** the bridges* is always singular. In *Neither the bridge **nor** the roads*, the nearer noun decides.
+Compare: *Neither **of** the bridges* is always singular. In *Neither the bridge **nor** the roads*, the nearer noun decides.
 
 ### Checking by substitution
 

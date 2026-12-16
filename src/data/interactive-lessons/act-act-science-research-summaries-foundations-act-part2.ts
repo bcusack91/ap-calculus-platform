@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 2 of 2 — Comparing Trials and Predicting New Ones**
 
-In Part 1 you learned to tell the experiments apart. Now you will read their tables together, and predict the result of a trial nobody ran.
+You can tell the experiments apart. Now you will read their tables together, and predict the result of a trial nobody ran.
 
 ### Best or worst of all the trials
 

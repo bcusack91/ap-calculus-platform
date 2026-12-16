@@ -8,7 +8,7 @@ export const lessonData = {
 
 **Part 2 of 2 — Phrases, Comparisons and Word Choice**
 
-Part 1 covered single words. Now the question may ask about a **phrase** (a group of words), a **comparison**, or what a word **suggests**.
+You can already handle single words. Now the question may ask about a **phrase** (a group of words), a **comparison**, or what a word **suggests**.
 
 ### Comparisons
 

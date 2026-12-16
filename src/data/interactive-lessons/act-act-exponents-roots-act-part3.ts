@@ -57,7 +57,7 @@ Compare the exponents first. The larger exponent wins, whatever the front number
       type: 'text' as const,
       content: `### Multiplying and dividing
 
-Work with the front numbers and the powers of ten separately, using the exponent rules from Part 1. Then fix the front number if needed.
+Work with the front numbers and the powers of ten separately, using the exponent rules. Then fix the front number if needed.
 
 - $(3 \\times 10^4)(5 \\times 10^7) = 15 \\times 10^{11} = 1.5 \\times 10^{12}$
 - $\\frac{8.4 \\times 10^9}{2 \\times 10^3} = 4.2 \\times 10^6$

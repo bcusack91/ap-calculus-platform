@@ -11,7 +11,7 @@ export const actStatsDataPart2Data = {
 
 ### Bar graphs and line graphs
 
-Read the title, the axis labels, and the scale (including notes such as "in thousands"), then pull out only the values the question needs. The rest is arithmetic or a measure from Part 1.
+Read the title, the axis labels, and the scale (including notes such as "in thousands"), then pull out only the values the question needs. The rest is arithmetic, or a mean, median or range.
 
 **Worked example (bar graph):** A bar graph shows books sold at a fair. The bar heights are Monday 35, Tuesday 50, Wednesday 20, and Thursday 45. What fraction of the four-day total was sold on Tuesday?
 
