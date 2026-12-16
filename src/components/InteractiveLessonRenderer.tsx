@@ -865,7 +865,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     }
     
     loadProgress()
-  }, [sessionKey, topicSlug, progressLoaded, urlPart, initialPart, totalParts, topicHasEntranceQuiz, fromDiagnostic])
+  }, [sessionKey, topicSlug, progressLoaded, urlPart, initialPart, totalParts, topicHasEntranceQuiz, fromDiagnostic, allParts, sessionUserId])
   
 
   // Smart batched saves: Save every 3 sections for progress tracking

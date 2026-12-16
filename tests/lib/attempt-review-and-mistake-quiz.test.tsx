@@ -92,9 +92,9 @@ describe('AttemptReview', () => {
   })
 
   it('teacher view: labels the student\'s answers with their name and hides the student-only actions', () => {
-    render(<AttemptReview attempt={attempt} studentName="Sabrina" />)
+    render(<AttemptReview attempt={attempt} studentName="Noor" />)
     const wrongOption = screen.getByText('Charlie').closest('li')!
-    expect(within(wrongOption).getByText("Sabrina's answer")).toBeInTheDocument()
+    expect(within(wrongOption).getByText("Noor's answer")).toBeInTheDocument()
     expect(screen.queryByText('Your answer')).toBeNull()
     expect(screen.getByText('Revised since this attempt')).toBeInTheDocument()
     expect(screen.queryByText('Make a flashcard')).toBeNull()

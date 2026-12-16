@@ -18,7 +18,7 @@ vi.mock('@/lib/teacher-auth', async () => {
       const session = await mockAuth()
       if (session?.user?.id !== 't1' || classroomId !== 'c1') return { error: NextResponse.json({ error: 'Classroom not found' }, { status: 404 }) }
       if (!['u1', 'u3'].includes(studentId)) return { error: NextResponse.json({ error: 'Student not in this class' }, { status: 404 }) }
-      return { student: { id: studentId, name: studentId === 'u1' ? 'Sabrina Bogat' : 'Other Student', email: null } }
+      return { student: { id: studentId, name: studentId === 'u1' ? 'Noor Sample' : 'Other Student', email: null } }
     }),
   }
 })
@@ -105,7 +105,7 @@ describe('GET /api/review/<kind>/<id>', () => {
     const res = await reviewGET(new Request('http://localhost/x?class=c1&student=u1'), { params: Promise.resolve({ kind: 'unit-test', id: 'ut1' }) })
     expect(res.status).toBe(200)
     const body = await res.json()
-    expect(body.student).toEqual({ id: 'u1', name: 'Sabrina Bogat' })
+    expect(body.student).toEqual({ id: 'u1', name: 'Noor Sample' })
     expect(body.attempt.items[0]).toMatchObject({ chosenIndex: 2, correctIndex: 1 })
   })
 
