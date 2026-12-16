@@ -138,12 +138,14 @@ function WeekPanel() {
                 {g.ladderLabel} · {g.divisionLabel} league
               </h2>
               <span className="text-xs text-gray-500 dark:text-gray-400">
-                Top {g.promoteCount} move up{g.relegateCount > 0 ? `, bottom ${g.relegateCount} move down` : ''}
+                {g.promoteCount + g.relegateCount === 0
+                  ? n < 5 ? 'Nobody moves until 5 players join' : ''
+                  : [g.promoteCount > 0 ? `Top ${g.promoteCount} with a win move up` : '', g.relegateCount > 0 ? `bottom ${g.relegateCount} move down` : ''].filter(Boolean).join(', ').replace(/^b/, 'B')}
               </span>
             </header>
             <ol>
               {g.standings.map((s) => {
-                const up = s.position <= g.promoteCount && s.points > 0
+                const up = s.position <= g.promoteCount && s.wins > 0
                 const down = g.relegateCount > 0 && s.position > n - g.relegateCount
                 return (
                   <li

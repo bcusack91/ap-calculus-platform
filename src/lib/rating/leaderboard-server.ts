@@ -11,7 +11,7 @@ import { getLadder, LADDERS, laddersForPicker } from '@/lib/ladders'
 import { accuracyPercent, ESTABLISHED_MATCHES } from '@/lib/rating/core'
 import {
   DIVISION_LABELS,
-  MIN_GROUP_FOR_RELEGATION,
+  MIN_GROUP_FOR_MOVES,
   PROMOTE_SHARE,
   RELEGATE_SHARE,
   leaguePoints,
@@ -215,8 +215,8 @@ export async function weekViewFor(userId: string | null | undefined, now: Date =
       division,
       divisionLabel: DIVISION_LABELS[division],
       groupNumber: league.groupNumber,
-      promoteCount: division === 'DIAMOND' ? 0 : Math.max(n > 0 ? 1 : 0, Math.floor(n * PROMOTE_SHARE)),
-      relegateCount: division === 'BRONZE' || n < MIN_GROUP_FOR_RELEGATION ? 0 : Math.floor(n * RELEGATE_SHARE),
+      promoteCount: division === 'DIAMOND' || n < MIN_GROUP_FOR_MOVES ? 0 : Math.floor(n * PROMOTE_SHARE),
+      relegateCount: division === 'BRONZE' || n < MIN_GROUP_FOR_MOVES ? 0 : Math.floor(n * RELEGATE_SHARE),
       standings: sorted.map((s, i) => ({
         position: i + 1,
         name: s.userId === userId ? 'You' : studentPublicName(s.user, 'Player'),

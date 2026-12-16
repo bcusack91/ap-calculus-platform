@@ -188,7 +188,7 @@ describe('server replay of a scripted opponent', () => {
     const r = catchUpScripted(s, plan, 20_000)
     expect(s.player2Answers).toHaveLength(2) // due at 5 s and 10 s; 15 s is past the clock
     expect(r.complete).toBe(true)
-    expect(r.winnerSlot).toBe('player2') // 2/2 beats 1/1 on answered count
+    expect(r.winnerSlot).toBe('player2') // 2 right beats 1 right
   })
 
   it('never records the key for a scripted wrong answer', () => {

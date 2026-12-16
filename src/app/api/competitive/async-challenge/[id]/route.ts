@@ -106,6 +106,8 @@ export async function GET(
       isRecipient,
       canPlay,
       isOpenInvite,
+      // Said before playing, so nobody expects a rating change.
+      unrated: isOpenInvite,
     }
 
     // Show both answers only when completed
@@ -115,6 +117,9 @@ export async function GET(
       response.recipientAnswers = challenge.recipientAnswers
       // W11: a result claimed from a guest play is unrated.
       response.unratedGuestClaim = await wasGuestClaim(id).catch(() => false)
+      response.unrated = !!(await prisma.ladderResult
+        .findFirst({ where: { userId: session.user.id, asyncChallengeId: id, unratedReason: 'open-link' }, select: { id: true } })
+        .catch(() => null))
     }
 
     return NextResponse.json(response)
@@ -219,7 +224,8 @@ export async function POST(
       )
 
       // === Atomic completion: challenge result + MMR / win-loss for both players ===
-      // Async challenges count toward the same competitive ladder as live matches.
+      // A rematch sent to one player counts toward the same competitive ladder as
+      // live matches; an open link is recorded but unrated.
       // Ties result in 0 MMR change for both players.
       //
       // Everything happens in ONE transaction: if any MMR bookkeeping fails, the
@@ -281,6 +287,10 @@ export async function POST(
             gameMode: 'ACCURACY_CHALLENGE',
             asyncChallengeId: id,
             winnerId,
+            // An open link can be played signed out first, answers and all, so
+            // it never moves ratings (owner, 2026-12-16). A rematch sent to one
+            // player can only be opened by that player, and still counts.
+            forceUnrated: challenge.recipientId === null ? 'open-link' : null,
             p1: {
               userId: challenge.challengerId,
               accuracy: challenge.questionCount > 0 ? challenge.challengerScore / challenge.questionCount : null,

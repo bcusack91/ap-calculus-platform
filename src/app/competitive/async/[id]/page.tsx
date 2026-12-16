@@ -58,6 +58,8 @@ interface ChallengeData {
   recipientAnswers?: Array<{ questionIndex: number; answerIndex: number; correct: boolean; timeMs?: number }>
   /** The recipient's result came from a guest play claimed at sign-up: unrated (W11). */
   unratedGuestClaim?: boolean
+  /** An open link: recorded, but no rating moves. */
+  unrated?: boolean
 }
 
 /** What a signed-out visitor sees (GET /api/guest-challenge/[id], W11 plan E1). */
@@ -677,6 +679,11 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
             </div>
           )}
 
+          {challenge.unrated && !challenge.unratedGuestClaim && (
+            <p className="mb-4 text-center text-xs text-muted-foreground">
+              {isCompleted ? 'Challenge links are for fun, so no rating changed.' : 'Challenge links are for fun: they do not change ratings.'}
+            </p>
+          )}
           {isCompleted && challenge.unratedGuestClaim && (
             <p className="mb-4 text-center text-xs text-muted-foreground">
               Played before signing up, so this result is unrated: no ladder rating changed.

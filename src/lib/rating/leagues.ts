@@ -5,8 +5,9 @@
  *   divisions (Bronze → Diamond). Weeks run Monday 00:00 UTC to Monday.
  * - Points come only from RATED results on that ladder (practice play, repeat
  *   opponents at 0%, win-trading and the daily cap earn nothing).
- * - The Monday cron closes last week's groups: the top 20% move up a
- *   division, the bottom 20% move down (never below Bronze or above Diamond).
+ * - The Monday cron closes last week's groups of five or more: the top 20%
+ *   who won a match move up a division, the bottom 20% move down (never below
+ *   Bronze or above Diamond). Smaller groups stay where they are.
  * - New players place in their first week from their ladder rating.
  * - Bots, hidden, demo and under-13 accounts are never placed (the caller
  *   checks isPubliclyRankable).
@@ -16,8 +17,11 @@ import { TIER_CEILINGS, type LadderTier } from '@/lib/ladders'
 export const LEAGUE_GROUP_SIZE = 30
 export const PROMOTE_SHARE = 0.2
 export const RELEGATE_SHARE = 0.2
-/** Groups smaller than this only promote (nobody is relegated from a tiny group). */
-export const MIN_GROUP_FOR_RELEGATION = 5
+/**
+ * Smaller groups change nobody's division: alone in a group, one loss was
+ * enough to be promoted every week (owner decision, 2026-12-16).
+ */
+export const MIN_GROUP_FOR_MOVES = 5
 
 export const DIVISIONS = ['BRONZE', 'SILVER', 'GOLD', 'PLATINUM', 'DIAMOND'] as const
 export type Division = (typeof DIVISIONS)[number]
@@ -115,14 +119,14 @@ export function sortStandings<T extends StandingRow>(rows: T[]): T[] {
 export function closeGroup<T extends StandingRow>(rows: T[], division: Division): Array<T & { finalRank: number; outcome: Outcome }> {
   const sorted = sortStandings(rows)
   const n = sorted.length
-  const canPromote = division !== 'DIAMOND'
-  const canRelegate = division !== 'BRONZE' && n >= MIN_GROUP_FOR_RELEGATION
-  const promoteN = canPromote ? Math.max(n > 0 ? 1 : 0, Math.floor(n * PROMOTE_SHARE)) : 0
+  const canPromote = division !== 'DIAMOND' && n >= MIN_GROUP_FOR_MOVES
+  const canRelegate = division !== 'BRONZE' && n >= MIN_GROUP_FOR_MOVES
+  const promoteN = canPromote ? Math.floor(n * PROMOTE_SHARE) : 0
   const relegateN = canRelegate ? Math.floor(n * RELEGATE_SHARE) : 0
   return sorted.map((r, i) => {
     let outcome: Outcome = 'STAYED'
-    // Only players who actually scored can move up.
-    if (i < promoteN && r.points > 0) outcome = 'PROMOTED'
+    // Only players who won a match can move up.
+    if (i < promoteN && r.wins > 0) outcome = 'PROMOTED'
     else if (i >= n - relegateN) outcome = 'RELEGATED'
     return { ...r, finalRank: i + 1, outcome }
   })

@@ -11,6 +11,7 @@
  */
 import type { CompetitiveMode, Prisma } from '@prisma/client'
 import { prisma } from '@/lib/prisma'
+import { accuracySide } from '@/lib/accuracy-match'
 import { matchTimeLimitSeconds } from '@/lib/bot-pacing'
 import { settleLiveMatch, unratedReasonText } from '@/lib/rating/settle-server'
 import { ratingStamp } from '@/lib/rating/match-stamp'
@@ -84,7 +85,8 @@ function humanSlotOf(plan: ScriptedPlan): Slot {
 /** Finish a scripted match: ratings through the rating service, then the match row. */
 async function finalize(tx: Tx, match: ScriptedMatchRow, gd: Gd, s: ScriptedMatchState, winnerSlot: Slot | null, plan: ScriptedPlan) {
   const winnerId = winnerSlot === 'player1' ? match.player1Id : winnerSlot === 'player2' ? match.player2Id : null
-  const acc = (a: StoredAnswer[]) => (a.length > 0 ? a.filter((x) => x.correct).length / a.length : null)
+  // An Accuracy Challenge is scored out of every question (src/lib/accuracy-match.ts).
+  const acc = (a: StoredAnswer[]) => (a.length === 0 ? null : match.gameMode === 'ACCURACY_CHALLENGE' ? accuracySide(a, s.questions.length).share : a.filter((x) => x.correct).length / a.length)
   const settled = await settleLiveMatch(
     tx,
     match,

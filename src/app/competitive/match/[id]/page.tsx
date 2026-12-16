@@ -924,7 +924,10 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
     const oppRawCorrect = opp.answers.filter(a => a.correct).length;
     const accuracyPct = (n: number, d: number) => (d > 0 ? Math.round((n / d) * 100) : 0);
     const scoreSub = (correct: number, answered: number) =>
-      isAccuracy ? `${correct}/${answered} correct · ${accuracyPct(correct, answered)}%` : `${correct}/${answered} correct`;
+      // Accuracy is scored out of every question; a blank at the end of the clock is wrong.
+      isAccuracy
+        ? `${correct}/${matchState.questions.length} correct${answered < matchState.questions.length ? ` · ${matchState.questions.length - answered} not answered` : ''}`
+        : `${correct}/${answered} correct`;
 
     const title = isTie ? "It's a Tie!" : isWinner ? 'Victory!' : 'Defeat';
     const subtitle = isTie
@@ -981,10 +984,10 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
                   <RankDelta before={playerMMRBefore} after={playerMMRAfter} />
                 )}
                 <div className={`grid grid-cols-2 gap-3 ${mmrChange !== 0 ? '' : 'sm:grid-cols-4'}`}>
-                  <StatTile label="Correct" value={totalCorrect} sub={`of ${totalAnswered} questions`} />
-                  <StatTile label="Accuracy" value={`${accuracyPct(totalCorrect, totalAnswered)}%`} sub="Unique questions" />
+                  <StatTile label="Correct" value={totalCorrect} sub={`of ${isAccuracy ? matchState.questions.length : totalAnswered} questions`} />
+                  <StatTile label="Accuracy" value={`${accuracyPct(totalCorrect, isAccuracy ? matchState.questions.length : totalAnswered)}%`} sub={isAccuracy ? 'Of all questions' : 'Unique questions'} />
                   <StatTile label="Best streak" value={<>{bestStreakOf(playerAnswers) >= 2 && <span aria-hidden className="mr-1">🔥</span>}{bestStreakOf(playerAnswers)}</>} sub="In a row" />
-                  <StatTile label="Opponent" value={`${accuracyPct(oppRawCorrect, opp.answers.length)}%`} sub="Their accuracy" />
+                  <StatTile label="Opponent" value={`${accuracyPct(oppRawCorrect, isAccuracy ? matchState.questions.length : opp.answers.length)}%`} sub="Their accuracy" />
                 </div>
               </div>
 
@@ -1167,7 +1170,7 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
   const myAccuracyLabel = (() => {
     const total = me.answers.length;
     const correct = me.answers.filter(a => a.correct).length;
-    return total > 0 ? `${Math.round((correct / total) * 100)}%` : '--';
+    return total > 0 ? `${correct} of ${total}` : '--';
   })();
 
   return (
@@ -1218,7 +1221,7 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
                 <span className="text-xs font-black text-muted-foreground sm:text-sm">VS</span>
               )}
               {isAccuracy && (
-                <span className="hidden text-[11px] font-semibold text-muted-foreground sm:block">Accuracy {myAccuracyLabel}</span>
+                <span className="hidden text-[11px] font-semibold text-muted-foreground sm:block">Correct {myAccuracyLabel}</span>
               )}
               {streak >= 2 && (
                 <span key={`hud-streak-${streak}`} className="animate-celebration-pop whitespace-nowrap text-[11px] font-bold text-amber-700 dark:text-amber-400 sm:text-xs">
@@ -1250,7 +1253,7 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
         {isAccuracy && matchState.status === 'IN_PROGRESS' && (
           <p className="mb-3 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
             <Target className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
-            {matchState.questions.length} questions · {formatMinutes(matchTimeLimitSeconds(matchState.gameData))} clock · highest accuracy wins
+            {matchState.questions.length} questions · {formatMinutes(matchTimeLimitSeconds(matchState.gameData))} clock · most correct wins · blanks count as wrong, and a tie goes to the faster finish
           </p>
         )}
 

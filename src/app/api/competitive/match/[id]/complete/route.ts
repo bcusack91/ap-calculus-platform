@@ -1,3 +1,4 @@
+import { accuracyMatchWinner, accuracySide } from '@/lib/accuracy-match';
 import { NextRequest, NextResponse } from 'next/server';
 import { recordCompetitiveAssignment } from '@/lib/assignment-autocomplete';
 import { auth } from '@/lib/auth';
@@ -95,14 +96,13 @@ export async function POST(
       const p2Answered = gameData.player2Answers?.length || 0;
       const p1Correct = gameData.player1Answers?.filter(a => a.correct).length || 0;
       const p2Correct = gameData.player2Answers?.filter(a => a.correct).length || 0;
-      const p1Accuracy = p1Answered > 0 ? p1Correct / p1Answered : 0;
-      const p2Accuracy = p2Answered > 0 ? p2Correct / p2Answered : 0;
-
-      let winnerId: string | null = null;
-      if (p1Accuracy > p2Accuracy) winnerId = current.player1Id;
-      else if (p2Accuracy > p1Accuracy) winnerId = current.player2Id;
-      else if (p1Answered > p2Answered) winnerId = current.player1Id;
-      else if (p2Answered > p1Answered) winnerId = current.player2Id;
+      const total = gameData.questions?.length ?? 0;
+      const p1Side = accuracySide(gameData.player1Answers, total);
+      const p2Side = accuracySide(gameData.player2Answers, total);
+      const p1Accuracy = p1Side.share;
+      const p2Accuracy = p2Side.share;
+      const winnerSlot = accuracyMatchWinner(p1Side, p2Side);
+      const winnerId = winnerSlot === 'player1' ? current.player1Id : winnerSlot === 'player2' ? current.player2Id : null;
 
       // Ratings through the one rating service (src/lib/rating): ladder
       // rating, guards, profile totals, accuracy, history and league points.

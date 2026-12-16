@@ -11,8 +11,8 @@ const SUNDAY_EVENING = new Date('2026-12-21T01:05:00Z')
 
 function db() {
   const leagues: League[] = [{ id: 'L1', ladder: 'sat', weekStart: LAST, division: 'SILVER', groupNumber: 1, closedAt: null }]
-  const members: Member[] = ['maya', 'leo'].map((userId, i) => ({
-    id: `m${i}`, leagueId: 'L1', userId, ladder: 'sat', weekStart: LAST, points: 50 - i * 30, wins: 5 - i, joinedAt: LAST, outcome: null, finalRank: null,
+  const members: Member[] = ['maya', 'leo', 'kim', 'ana', 'sam'].map((userId, i) => ({
+    id: `m${i}`, leagueId: 'L1', userId, ladder: 'sat', weekStart: LAST, points: 50 - i * 8, wins: 5 - i, joinedAt: LAST, outcome: null, finalRank: null,
   }))
   const tx = {
     $queryRaw: async () => [],

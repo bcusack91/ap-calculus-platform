@@ -1,3 +1,4 @@
+import { accuracyMatchWinner, accuracySide } from '@/lib/accuracy-match';
 import { NextRequest, NextResponse } from 'next/server';
 import { auth } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
@@ -164,7 +165,7 @@ export async function POST(
       }
     }
 
-    // ---- ACCURACY_CHALLENGE mode: scored by accuracy, paced timer ----
+    // ---- ACCURACY_CHALLENGE mode: scored out of every question, paced timer ----
     // (ACCURACY_TIME_LIMIT_MS is declared above for deadline enforcement.)
     const isAccuracyMode = match.gameMode === 'ACCURACY_CHALLENGE';
     const ACCURACY_TOTAL_QUESTIONS = questions.length;
@@ -192,14 +193,12 @@ export async function POST(
       const matchComplete = bothDone || deadlinePassed;
 
       if (matchComplete) {
-        const p1Accuracy = p1Answered > 0 ? player1Score / p1Answered : 0;
-        const p2Accuracy = p2Answered > 0 ? player2Score / p2Answered : 0;
-
-        let winnerId: string | null = null;
-        if (p1Accuracy > p2Accuracy) winnerId = match.player1Id;
-        else if (p2Accuracy > p1Accuracy) winnerId = match.player2Id;
-        else if (p1Answered > p2Answered) winnerId = match.player1Id;
-        else if (p2Answered > p1Answered) winnerId = match.player2Id;
+        const p1Side = accuracySide(gameData.player1Answers, ACCURACY_TOTAL_QUESTIONS);
+        const p2Side = accuracySide(gameData.player2Answers, ACCURACY_TOTAL_QUESTIONS);
+        const p1Accuracy = p1Side.share;
+        const p2Accuracy = p2Side.share;
+        const winnerSlot = accuracyMatchWinner(p1Side, p2Side);
+        const winnerId = winnerSlot === 'player1' ? match.player1Id : winnerSlot === 'player2' ? match.player2Id : null;
 
         // Ratings: one service for every human result (src/lib/rating). It
         // moves only this course's LADDER rating, applies the anti-padding
@@ -249,8 +248,8 @@ export async function POST(
             newMMR: isPlayer1 ? player1MMRAfter : player2MMRAfter,
             ratingNote: unratedReasonText(isPlayer1 ? settled.p1Reason : settled.p2Reason),
             accuracy: {
-              player1: { correct: player1Score, total: p1Answered, pct: Math.round(p1Accuracy * 100) },
-              player2: { correct: player2Score, total: p2Answered, pct: Math.round(p2Accuracy * 100) },
+              player1: { correct: player1Score, total: ACCURACY_TOTAL_QUESTIONS, pct: Math.round(p1Accuracy * 100) },
+              player2: { correct: player2Score, total: ACCURACY_TOTAL_QUESTIONS, pct: Math.round(p2Accuracy * 100) },
             },
           },
           status: 200,

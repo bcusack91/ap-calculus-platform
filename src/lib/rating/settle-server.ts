@@ -503,6 +503,8 @@ export function unratedReasonText(reason: UnratedReason | null | undefined): str
       return 'You reached today\'s 25 rated matches on this course. Keep playing for practice.'
     case 'ceiling':
       return 'You are at the top rating for this course. Try a harder course to climb further.'
+    case 'open-link':
+      return 'Challenge links are for fun: anyone can try the questions first, so they do not change ratings.'
     default:
       return null
   }

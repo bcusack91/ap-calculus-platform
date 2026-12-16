@@ -120,3 +120,19 @@ describe('questions', () => {
     expect((await start()).status).toBe(403)
   })
 })
+
+describe('ratings', () => {
+  const play = async (recipientId: string | null) => {
+    Object.assign(h.row, { status: 'WAITING_FOR_OPPONENT', challengerScore: 4, challengerTime: 90_000, recipientId })
+    h.userId = 'kim'
+    await start()
+    await submit({ answers: right(10) })
+    return h.settle.mock.calls[0][1]
+  }
+  it('an open link moves none: anyone can see the answers signed out first', async () => {
+    expect(await play(null)).toMatchObject({ winnerId: 'kim', forceUnrated: 'open-link' })
+  })
+  it('a rematch sent to one player still counts', async () => {
+    expect(await play('kim')).toMatchObject({ winnerId: 'kim', forceUnrated: null })
+  })
+})

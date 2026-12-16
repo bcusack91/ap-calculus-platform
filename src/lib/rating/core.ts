@@ -37,7 +37,7 @@ export const CEILING_BAND = 100
 export const MAX_OPEN_QUEUE_AGE_GAP = 3
 export const START_RATING = 1000
 
-export type UnratedReason = 'practice-play' | 'win-trading' | 'repeat-opponent' | 'daily-cap' | 'ceiling' | 'unranked-mode'
+export type UnratedReason = 'practice-play' | 'win-trading' | 'repeat-opponent' | 'daily-cap' | 'ceiling' | 'unranked-mode' | 'open-link'
 
 export interface LadderStanding {
   ladder: string

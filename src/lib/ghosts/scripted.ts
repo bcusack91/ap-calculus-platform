@@ -16,6 +16,8 @@
  * accuracy then most answered, on the match clock). CHAOS and team modes
  * never get scripted opponents.
  */
+import { accuracyMatchWinner, accuracySide } from '@/lib/accuracy-match'
+
 
 /** The student page shows right/wrong feedback this long before the next question. */
 export const SCRIPTED_FEEDBACK_MS = 1600
@@ -170,17 +172,10 @@ function answersOf(state: ScriptedMatchState, slot: Slot): StoredAnswer[] {
   return slot === 'player1' ? state.player1Answers : state.player2Answers
 }
 
-/** Accuracy Challenge winner, exactly as match/[id]/answer decides it. */
+/** Accuracy Challenge winner, by the one rule in src/lib/accuracy-match.ts. */
 export function accuracyWinner(state: ScriptedMatchState): Slot | null {
-  const p1n = state.player1Answers.length
-  const p2n = state.player2Answers.length
-  const p1a = p1n > 0 ? state.player1Score / p1n : 0
-  const p2a = p2n > 0 ? state.player2Score / p2n : 0
-  if (p1a > p2a) return 'player1'
-  if (p2a > p1a) return 'player2'
-  if (p1n > p2n) return 'player1'
-  if (p2n > p1n) return 'player2'
-  return null
+  const total = state.questions.length
+  return accuracyMatchWinner(accuracySide(state.player1Answers, total), accuracySide(state.player2Answers, total))
 }
 
 /** Ms since match start when the next scripted answer is due (null = none left). */

@@ -40,7 +40,7 @@ describe('groups', () => {
 })
 
 describe('promotion and relegation', () => {
-  const rows = (pts: number[]) => pts.map((p, i) => ({ userId: `u${i}`, points: p, wins: 0, joinedAt: new Date(2026, 0, 1, 0, i) }))
+  const rows = (pts: number[], wins = 1) => pts.map((p, i) => ({ userId: `u${i}`, points: p, wins, joinedAt: new Date(2026, 0, 1, 0, i) }))
 
   it('top 20% up, bottom 20% down', () => {
     const closed = closeGroup(rows([100, 90, 80, 70, 60, 50, 40, 30, 20, 10]), 'SILVER')
@@ -54,9 +54,10 @@ describe('promotion and relegation', () => {
     expect(closeGroup(rows([5, 4, 3, 2, 1]), 'DIAMOND').some((r) => r.outcome === 'PROMOTED')).toBe(false)
   })
 
-  it('tiny groups only promote, and a zero-point player never moves up', () => {
-    const closed = closeGroup(rows([0, 0, 0]), 'GOLD')
-    expect(closed.every((r) => r.outcome === 'STAYED')).toBe(true)
+  it('nobody moves in a group under five, or up without a win', () => {
+    for (const pts of [[2], [50, 10], [50, 40, 30, 20]]) expect(closeGroup(rows(pts), 'GOLD').every((r) => r.outcome === 'STAYED')).toBe(true)
+    expect(closeGroup(rows([10, 8, 6, 4, 2], 0), 'BRONZE').every((r) => r.outcome === 'STAYED')).toBe(true)
+    expect(closeGroup(rows([50, 8, 6, 4, 2]), 'BRONZE')[0].outcome).toBe('PROMOTED')
   })
 
   it('next week starts one division over', () => {
