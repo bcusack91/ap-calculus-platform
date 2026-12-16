@@ -128,7 +128,7 @@ The primary transcript (pre-mRNA, hnRNA) is processed co-transcriptionally insid
     {
       id: 'txn2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Splicing Mutation Passage** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

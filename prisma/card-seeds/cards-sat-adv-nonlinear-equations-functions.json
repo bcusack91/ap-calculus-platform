@@ -17,7 +17,7 @@
  {
   "topicSlug": "sat-nonlinear-equations-functions-advanced",
   "front": "Asked for the sum of $y$-coordinates of line-parabola intersections",
-  "back": "**Sum the $x$'s as $-\\frac{b}{a}$, then use the line: $y_1 + y_2 = m(x_1 + x_2) + 2b$**\n\nThe $x$-sum itself, and adding the constant once, are planted."
+  "back": "**Set the curves equal and sum the $x$'s as $-\\frac{b}{a}$; then with the line $y = mx + k$, $y_1 + y_2 = m(x_1 + x_2) + 2k$**\n\nThe $x$-sum itself, and adding the constant once, are planted."
  },
  {
   "topicSlug": "sat-nonlinear-equations-functions-advanced",

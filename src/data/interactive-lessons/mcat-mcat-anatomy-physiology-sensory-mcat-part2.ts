@@ -129,7 +129,7 @@ Central pathway: optic nerve → **optic chiasm**, where **NASAL retinal fibers 
     {
       id: 'sen2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Tracing the Cascade Through a Knockout** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

@@ -104,7 +104,7 @@ Utricle ≈ horizontal accelerations (car speeding up); saccule ≈ vertical (el
     {
       id: 'sen3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Localizing a Lesion Along the Auditory Chain** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

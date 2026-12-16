@@ -97,7 +97,7 @@ $$\\text{Key ratio:} \\quad FEV_1 / FVC$$
     {
       id: 'rsp4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Examples: Integration Passages** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

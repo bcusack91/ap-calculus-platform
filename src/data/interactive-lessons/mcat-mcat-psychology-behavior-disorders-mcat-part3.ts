@@ -128,7 +128,7 @@ Personality disorders are enduring, inflexible patterns, present from early adul
     {
       id: 'dis3-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Differential-Sorting Passage, Fully Read** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

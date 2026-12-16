@@ -105,7 +105,7 @@ Duration boundary: symptoms **> 1 month** = PTSD; a similar picture lasting up t
     {
       id: 'dis1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: An Emergency-Department Vignette, Fully Read** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

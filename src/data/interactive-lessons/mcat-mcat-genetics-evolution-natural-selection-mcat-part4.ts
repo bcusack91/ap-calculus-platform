@@ -113,7 +113,7 @@ Neutral mutations accumulate at a roughly constant average rate, so the number o
     {
       id: 'ns4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Interpreting a Resistance-Evolution Experiment** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

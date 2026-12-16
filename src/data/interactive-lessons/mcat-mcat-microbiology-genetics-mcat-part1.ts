@@ -155,7 +155,7 @@ Stamping onto minimal medium finds auxotrophs the same way: they are the colonie
     {
       id: 'mg1-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Examples: Reading Selection Experiments** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

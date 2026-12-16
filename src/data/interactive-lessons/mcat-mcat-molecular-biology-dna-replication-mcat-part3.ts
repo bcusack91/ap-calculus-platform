@@ -109,7 +109,7 @@ Replication is extraordinarily accurate because it stacks three filters:
     {
       id: 'dnar3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Telomeres and Immortal Cell Lines** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

@@ -98,7 +98,7 @@ Predictions that data confirm: alarm calls in Belding's ground squirrels are giv
     {
       id: 'ns2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Reading the Mode of Selection From a Distribution** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

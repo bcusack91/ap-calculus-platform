@@ -359,15 +359,15 @@ export const dopplerFigure = {
     open(360, 220) +
     [1, 2, 3, 4, 5]
       .map((k) => {
-        const d = 20
+        const d = 18
         const cx = 190 - 0.5 * k * d
         return `<circle cx="${r1(cx)}" cy="110" r="${k * d}" fill="none" stroke="currentColor" stroke-width="1.6" class="fig-accent"/>`
       })
       .join('') +
     `<circle cx="190" cy="110" r="5" fill="currentColor"/>` +
     arrow(190, 110, 225, 110, 'fig-accent-2', 2) +
-    text(190, 128, 'S', { bold: true }) +
-    text(232, 114, 'v<tspan dy="3" font-size="9">s</tspan>', { size: 11, anchor: 'start', cls: 'fig-accent-2' }) +
+    text(177, 115, 'S', { bold: true }) +
+    text(241, 114, 'v<tspan dy="3" font-size="9">s</tspan>', { size: 11, anchor: 'start', cls: 'fig-accent-2' }) +
     `<circle cx="330" cy="110" r="5" class="fig-bg" stroke="currentColor" stroke-width="2"/>` +
     text(330, 96, 'A', { bold: true }) +
     `<circle cx="30" cy="110" r="5" class="fig-bg" stroke="currentColor" stroke-width="2"/>` +

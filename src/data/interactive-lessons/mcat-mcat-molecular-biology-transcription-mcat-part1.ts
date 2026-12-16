@@ -120,7 +120,7 @@ No primer requirement is why primase (an RNA polymerase) can start replication �
     {
       id: 'txn1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Strand Bookkeeping Under Pressure** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

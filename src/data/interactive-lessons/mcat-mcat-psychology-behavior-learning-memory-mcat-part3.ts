@@ -98,7 +98,7 @@ export const mcatPsychLearnMemPart3Data = {
     {
       id: 'lmem3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Levels-of-Processing Experiment, Fully Read** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

@@ -114,7 +114,7 @@ Either verdict ("steal" or "don't steal") can be argued at ANY stage — items t
     {
       id: 'dev3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Moral-Reasoning Study, Fully Read** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

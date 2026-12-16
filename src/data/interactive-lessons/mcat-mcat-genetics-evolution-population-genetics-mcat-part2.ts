@@ -102,7 +102,7 @@ The **effective population size** $N_e$ is the size of an idealized population t
     {
       id: 'pg2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Reading a Drift Experiment** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

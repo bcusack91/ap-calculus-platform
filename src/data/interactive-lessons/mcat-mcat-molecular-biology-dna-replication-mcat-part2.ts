@@ -112,7 +112,7 @@ Because strands are antiparallel and the fork opens in one direction:
     {
       id: 'dnar2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Diagnosing Mutant Forks** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

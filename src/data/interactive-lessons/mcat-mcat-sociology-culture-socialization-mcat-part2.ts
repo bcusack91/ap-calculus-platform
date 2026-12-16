@@ -120,7 +120,7 @@ The sociological position is not that biology is irrelevant — it is that biolo
     {
       id: 'cult2-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Reading a Self Under Construction** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

@@ -105,7 +105,7 @@ Passive immunity is immediate but temporary — transferred antibodies degrade o
     {
       id: 'imm3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Reading Titer Curves After Vaccination** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

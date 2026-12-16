@@ -91,7 +91,7 @@ A health department reports on Disease Z in City Q's two districts: North, histo
     {
       id: 'hdis3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Auditing a Disparities Data Table** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

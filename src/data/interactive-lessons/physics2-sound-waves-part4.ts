@@ -146,12 +146,12 @@ A car horn emits $400\\,\\text{Hz}$ while the car moves at $34\\,\\text{m/s}$ to
             explanation: '$\\lambda_0 = \\frac{v}{f_s} = \\frac{340}{400} = 0.85\\,\\text{m}$.',
           },
           {
-            label: 'Wavelength reaching the listener ahead of the moving car (in m)',
+            label: 'Wavelength reaching the listener ahead of the moving car (in m, three significant figures)',
             correctAnswer: '0.765',
             explanation: 'The period is $T = 1/400 = 0.0025\\,\\text{s}$, so the spacing ahead is $(340 - 34)(0.0025) = 0.765\\,\\text{m}$.',
           },
           {
-            label: 'Frequency heard by the listener ahead (in Hz)',
+            label: 'Frequency heard by the listener ahead (in Hz, three significant figures)',
             correctAnswer: '444.4',
             explanation: 'The crests still travel at $340\\,\\text{m/s}$: $f = \\frac{340}{0.765} \\approx 444\\,\\text{Hz}$, higher than the 400 Hz emitted.',
           },

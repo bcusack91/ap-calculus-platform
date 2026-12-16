@@ -115,7 +115,7 @@ Hemoglobin runs at 64 kDa native and ~16 kDa on SDS-PAGE with or without a reduc
     {
       id: 'lm2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Examples: Electrophoresis** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

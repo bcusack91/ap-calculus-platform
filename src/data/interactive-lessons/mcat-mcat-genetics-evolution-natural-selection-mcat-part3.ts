@@ -122,7 +122,7 @@ Punctuated equilibrium was proposed by Niles Eldredge and Stephen Jay Gould (197
     {
       id: 'ns3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Classifying Reproductive Barriers** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

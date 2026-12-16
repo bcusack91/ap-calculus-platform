@@ -101,7 +101,7 @@ So the $9:3:3:1$ collapses to $9:7$: **duplicate recessive epistasis** in a two-
     {
       id: 'men4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Diagnosing a Modified Ratio** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

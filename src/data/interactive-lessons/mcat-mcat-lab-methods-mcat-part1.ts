@@ -281,7 +281,7 @@ A typical workup chains these steps: wash the reaction mixture to remove acids, 
     {
       id: 'lm1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Examples: Distillation, Recrystallization & Workup Design** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

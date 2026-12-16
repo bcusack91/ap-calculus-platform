@@ -103,7 +103,7 @@ Cleavage is a series of **rapid mitotic divisions with NO overall growth**: the 
     {
       id: 'emb1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Reading a Fertilization Experiment** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

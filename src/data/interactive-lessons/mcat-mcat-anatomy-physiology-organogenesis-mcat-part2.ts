@@ -79,7 +79,7 @@ A **gastrula** is an embryo undergoing gastrulation, the stage when cells move i
       id: 'emb4-intro-3',
       type: 'text' as const,
       content: `<!-- yield:low -->
-- This is the **Spemann-Mangold** experiment (1924); the dorsal lip is also called the Spemann organizer.
+- The organizer experiment, in which a grafted dorsal lip of the blastopore induced a second body axis, is the **Spemann-Mangold** experiment (1924). The dorsal lip is also called the Spemann organizer.
 <!-- /yield -->
 
 ### Morphogens: Concentration Encodes Fate

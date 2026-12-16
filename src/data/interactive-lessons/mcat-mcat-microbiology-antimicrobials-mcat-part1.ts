@@ -100,7 +100,7 @@ Penicillins, cephalosporins, carbapenems, and monobactams share the strained **b
     {
       id: 'abx1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Examples: Mechanism Reasoning** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

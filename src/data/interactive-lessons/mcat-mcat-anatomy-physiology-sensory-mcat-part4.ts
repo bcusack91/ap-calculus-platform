@@ -137,7 +137,7 @@ Taste cells are modified epithelial cells (not neurons) in taste buds; all five 
     {
       id: 'sen4-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Knockout Passage Across Two Senses** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

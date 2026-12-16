@@ -539,15 +539,15 @@ export const MCQS: MCQItem[] = [
       '$\\tfrac{3}{4}T$',
       '$\\tfrac{\\sqrt{3}}{2}T$',
       '$T$',
-      '$\\tfrac{2}{\\sqrt{3}}T$',
+      '$\\sqrt{\\tfrac{3}{2}}\\,T$',
     ],
     correctAnswer: 1,
-    explanation: 'An upward acceleration $a$ makes the effective field $g + a = \\tfrac{4}{3}g$, so $T\' = 2\\pi\\sqrt{L/g_{eff}} = \\tfrac{\\sqrt{3}}{2}T$. $\\tfrac{3}{4}T$ forgets the square root, $T$ ignores the acceleration, and $\\tfrac{2}{\\sqrt{3}}T$ subtracts the acceleration as if the elevator accelerated downward.',
+    explanation: 'An upward acceleration $a$ makes the effective field $g + a = \\tfrac{4}{3}g$, so $T\' = 2\\pi\\sqrt{L/g_{eff}} = \\tfrac{\\sqrt{3}}{2}T$. $\\tfrac{3}{4}T$ forgets the square root, $T$ ignores the acceleration, and $\\sqrt{\\tfrac{3}{2}}\\,T$ subtracts the acceleration as if the elevator accelerated downward.',
     optionExplanations: [
       '$\\tfrac{3}{4}T$ scales the period by $g/g_{eff}$ directly. The period depends on $1/\\sqrt{g_{eff}}$, so the factor is $\\sqrt{3/4}$.',
       'In the accelerating elevator the bob behaves as if gravity were $g_{eff} = g + g/3 = \\tfrac{4}{3}g$. Since $T = 2\\pi\\sqrt{L/g_{eff}}$, the new period is $T\\sqrt{3/4} = \\tfrac{\\sqrt{3}}{2}T$.',
       'The length and mass are unchanged, but the period also depends on the effective gravitational field. Accelerating upward increases the string tension needed, acting like a stronger $g$.',
-      '$\\tfrac{2}{\\sqrt{3}}T$ uses $g_{eff} = g - g/3$, the result for downward acceleration. Accelerating upward makes the effective field stronger, so the period gets shorter.',
+      '$\\sqrt{\\tfrac{3}{2}}\\,T$ uses $g_{eff} = g - g/3$, the result for downward acceleration. Accelerating upward makes the effective field stronger, so the period gets shorter.',
     ],
   },
   {

@@ -109,7 +109,7 @@ Sociology-of-culture passages lean on distinctive designs; know each one's chara
     {
       id: 'cult4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Moral Panic Passage, Fully Read** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

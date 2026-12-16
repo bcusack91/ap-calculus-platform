@@ -103,7 +103,7 @@ Every renal question is one of these four words. Reabsorption = tubule → blood
     {
       id: 'ren1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Examples: Filtration Logic** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

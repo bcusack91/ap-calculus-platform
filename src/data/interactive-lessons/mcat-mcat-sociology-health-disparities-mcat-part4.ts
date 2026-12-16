@@ -94,7 +94,7 @@ A state replaces its physician-referral system with automatic (opt-out) colorect
     {
       id: 'hdis4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Capstone Passage, Played by the Book** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

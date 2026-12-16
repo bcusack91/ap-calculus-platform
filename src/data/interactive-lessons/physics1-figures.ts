@@ -1359,8 +1359,9 @@ export const workBoxFig: LessonFigureSpec = (() => {
     ]) +
     angleArc(P[0], P[1], 22, 0, 30) +
     vec([60, 255], 0, 180, { label: 'd = 8 m', cls: 'fig-muted', w: 1.6, italic: false }) +
-    lines(300, 70, ['W_F = +416 J', 'W_f = −168 J', 'W_N = 0', 'W_g = 0', 'W_net = +248 J'], { size: 12, anchor: 'start', gap: 22 }) +
-    line(296, 150, 400, 150, { w: 1, cls: 'fig-muted' })
+    lines(300, 70, ['W_F = +416 J', 'W_f = −168 J', 'W_N = 0', 'W_g = 0'], { size: 12, anchor: 'start', gap: 22 }) +
+    text(300, 166, 'W_{net} = +248 J', { size: 12, anchor: 'start' }) +
+    line(296, 146, 400, 146, { w: 1, cls: 'fig-muted' })
   return {
     svg: svg(420, 272, s),
     alt: 'Dot force diagram of a 10 kilogram box pulled 8 m to the right. The pull F = 60 N points 30 degrees above horizontal; N = 70 N points up; the weight mg = 100 N points down; kinetic friction f k = 21 N points left. A displacement arrow d = 8 m points right. A list gives the work by each force: the pull +416 J, friction minus 168 J, the normal force 0, gravity 0, for a net work of +248 J.',

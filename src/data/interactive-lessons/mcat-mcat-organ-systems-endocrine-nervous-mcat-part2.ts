@@ -107,7 +107,7 @@ At the **neuromuscular junction**, ACh on nicotinic receptors always excites mus
     {
       id: 'endn2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Examples: Membranes to Circuits** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

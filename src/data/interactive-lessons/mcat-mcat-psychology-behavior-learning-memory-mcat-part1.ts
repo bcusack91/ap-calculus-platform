@@ -96,7 +96,7 @@ export const mcatPsychLearnMemPart1Data = {
     {
       id: 'lmem1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Labeling and Predicting in a Clinical Vignette** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

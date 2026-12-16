@@ -113,7 +113,7 @@ A secreted enzyme (mature form: 55 kDa) is studied in several patient cell lines
     {
       id: 'tln3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: From Gel Bands to Mutation Mechanism** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

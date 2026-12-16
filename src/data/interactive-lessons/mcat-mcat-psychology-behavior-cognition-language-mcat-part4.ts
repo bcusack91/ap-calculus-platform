@@ -112,7 +112,7 @@ Reward circuit: mesolimbic **dopamine** pathway (VTA → nucleus accumbens); tol
     {
       id: 'cog4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Sleep-and-Memory Passage, Fully Read** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

@@ -104,7 +104,7 @@ Muscle action potential → travels down **T-tubules** deep into the fiber → v
     {
       id: 'msk2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Reading Band Measurements Like an MCAT Passage** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

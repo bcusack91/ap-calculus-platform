@@ -130,7 +130,7 @@ Transfusion logic: match the DONOR's cell antigens against the RECIPIENT's antib
     {
       id: 'imm4-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: An Rh Pregnancy with ELISA Data** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

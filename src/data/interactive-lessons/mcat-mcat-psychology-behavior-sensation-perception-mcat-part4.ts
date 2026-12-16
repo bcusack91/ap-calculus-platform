@@ -96,7 +96,7 @@ A patient who can describe an object but cannot reach for it accurately (or vice
     {
       id: 'sp4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: An Expectation-and-Detection Passage, Fully Read** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

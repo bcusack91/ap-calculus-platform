@@ -95,7 +95,7 @@ Three hypotheses were on the table:
     {
       id: 'dnar1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Meselson-Stahl, Read Like a Passage** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

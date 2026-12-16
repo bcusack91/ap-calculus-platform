@@ -32,7 +32,7 @@ $$MAP \\approx P_{dias} + \\frac{1}{3}(P_{sys} - P_{dias}), \\qquad \\text{Pulse
       id: 'cvs2-intro-2',
       type: 'text' as const,
       content: `<!-- yield:low -->
-- This elastic-reservoir behavior of the large arteries is called the **Windkessel effect**.
+- The way large elastic arteries stretch during systole and recoil during diastole, keeping blood flowing between beats, is called the **Windkessel effect**.
 <!-- /yield -->
 
 ### Poiseuille's Law — Radius Rules
@@ -110,7 +110,7 @@ Aorta (MAP ~93) → arterioles (**largest drop**, to ~35) → capillaries (~35 �
     {
       id: 'cvs2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Examples: Pressure, Flow & Resistance** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

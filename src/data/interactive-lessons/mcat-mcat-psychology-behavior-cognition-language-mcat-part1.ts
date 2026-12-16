@@ -99,7 +99,7 @@ Three classic accounts, ordered by where the filter sits:
     {
       id: 'cog1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: An Attention Passage, Fully Read** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

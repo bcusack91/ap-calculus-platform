@@ -95,7 +95,7 @@ A **social institution** is a durable complex of statuses, roles, norms, and val
     {
       id: 'strat2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Tracing One Mechanism Through Two Institutions** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

@@ -136,7 +136,7 @@ Use $v = 340\\,\\text{m/s}$ for sound in air.
       exercise: {
         inputs: [
           {
-            label: 'Thunder is heard 4.5 s after a lightning flash. Distance to the lightning (in m)',
+            label: 'Thunder is heard 4.5 s after a lightning flash. Distance to the lightning (in m, three significant figures)',
             correctAnswer: '1530',
             explanation: 'Light arrives almost instantly, so the delay is the sound\'s travel time one way: $d = vt = (340)(4.5) = 1530\\,\\text{m}$. This is not an echo, so there is no factor of 2.',
           },

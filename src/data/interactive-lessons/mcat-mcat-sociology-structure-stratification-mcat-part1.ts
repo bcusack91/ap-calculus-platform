@@ -97,7 +97,7 @@ Passages rarely name the paradigm. They describe a researcher's CLAIM, and you i
     {
       id: 'strat1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: One Institution, Three Readings** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

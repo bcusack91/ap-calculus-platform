@@ -136,7 +136,7 @@ Passages love hybrid problems: get the CARRIER probability of an outside partner
     {
       id: 'pg4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: X-Linked Color Blindness, Both Sexes** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

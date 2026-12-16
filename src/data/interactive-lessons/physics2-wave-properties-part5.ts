@@ -143,7 +143,7 @@ A point source has an intensity of $0.36\\,\\text{W/m}^2$ at a distance of $1.0\
             explanation: 'Three times as far gives $\\frac{1}{9}$ the intensity: $\\frac{0.36}{9} = 0.040\\,\\text{W/m}^2$.',
           },
           {
-            label: 'Intensity at 0.50 m from the source (in W/m²)',
+            label: 'Intensity at 0.50 m from the source (in W/m², three significant figures)',
             correctAnswer: '1.44',
             explanation: 'Half the distance gives $2^2 = 4$ times the intensity: $4(0.36) = 1.44\\,\\text{W/m}^2$.',
           },

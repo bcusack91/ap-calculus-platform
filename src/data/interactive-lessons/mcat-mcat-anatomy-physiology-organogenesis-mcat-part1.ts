@@ -140,7 +140,7 @@ Programmed cell death is a normal sculpting tool: the webbing between embryonic 
     {
       id: 'emb3-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Following One Red Blood Cell Through the Fetus** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

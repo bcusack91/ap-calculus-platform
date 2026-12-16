@@ -126,7 +126,7 @@ The hypothalamus releases **GnRH in pulses** into the portal system; the anterio
     {
       id: 'rep2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Localizing a Lesion in the Axis** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

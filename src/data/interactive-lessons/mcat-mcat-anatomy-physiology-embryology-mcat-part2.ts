@@ -113,7 +113,7 @@ If an MCAT answer choice pairs a migratory, far-flung derivative (pigment cell i
     {
       id: 'emb2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Tracing a Lineage Through the Layers** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

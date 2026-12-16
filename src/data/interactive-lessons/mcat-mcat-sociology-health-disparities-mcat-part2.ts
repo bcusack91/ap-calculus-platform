@@ -129,7 +129,7 @@ Researchers investigate why Group M patients in a metropolitan area die of Disea
     {
       id: 'hdis2-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Finding the Disparity's Location** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

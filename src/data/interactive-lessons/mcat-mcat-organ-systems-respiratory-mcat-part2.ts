@@ -137,7 +137,7 @@ $$CO_2 + H_2O \\rightleftharpoons H_2CO_3 \\rightleftharpoons H^+ + HCO_3^-$$
     {
       id: 'rsp2-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Examples: Curves & Transport** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

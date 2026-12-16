@@ -98,7 +98,7 @@ Each E. coli strain has the chromosomal lac region plus an F' plasmid copy; LacZ
     {
       id: 'txn3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Merodiploid Operon Genetics** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

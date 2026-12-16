@@ -191,15 +191,15 @@ The octave is about **travel and report**; the sestet is about **sudden discover
             options: ['enjambment', 'end-stopping', 'a refrain', 'a caesura']
           },
           {
-            label: `Whitman's open form still shapes meaning through ___`,
-            options: ['line length and one long sentence', 'a rhyme that links every line end', 'four stanzas of equal length', 'a refrain closing each stanza']
+            label: `In Keats's sonnet, the volta, where reading turns into wonder, comes at ___`,
+            options: ['"Then felt I" (line 9)', '"And many goodly states" (line 2)', '"Till I heard Chapman" (line 8)', '"Silent, upon a peak" (line 14)']
           }
         ],
-        correctAnswers: ['shorter', 'enjambment', 'line length and one long sentence'],
+        correctAnswers: ['shorter', 'enjambment', '"Then felt I" (line 9)'],
         hint1: 'A season, then an evening, then a dying fire.',
         hint2: 'The thought "strides" over the line break.',
-        hint3: 'Look at how the lines grow and at where the poem\'s only sentence ends.',
-        explanation: 'Each quatrain shrinks the time left (a season, an evening, a fire\'s last glow); a sentence that continues across a line break is enjambment; and Whitman\'s open form works through lines that lengthen and one long sentence that ends in a short, quiet line. The poem has no rhyme scheme, no regular stanzas and no refrain.'
+        hint3: 'Find the first line of the sestet, where the rhyme sounds change too.',
+        explanation: 'Each quatrain shrinks the time left (a season, an evening, a fire\'s last glow); a sentence that continues across a line break is enjambment; and Keats turns at "Then felt I," the start of the sestet, where the report of his reading ends and the comparisons to discoverers begin. New rhyme sounds arrive at the same place.'
       }
     },
     {

@@ -84,7 +84,7 @@ Doing passages without rigorous review is how scores plateau. The growth happens
     {
       id: 'cs7-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Review Protocol That Actually Builds Skill** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

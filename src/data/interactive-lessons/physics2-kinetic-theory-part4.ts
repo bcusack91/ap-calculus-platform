@@ -117,7 +117,7 @@ Doubling $T$ doubles $v_{\\text{rms}}^2$, so $v_{\\text{rms}}$ rises by $\\sqrt{
       content: `
 **Your Turn**
 
-1) An oxygen molecule ($m = 5.3 \\times 10^{-26}\\,\\text{kg}$) with $v_x = 400\\,\\text{m/s}$ bounces elastically off a wall. Impulse on the wall, in units of $10^{-23}\\,\\text{N}\\cdot\\text{s}$:
+1) An oxygen molecule ($m = 5.3 \\times 10^{-26}\\,\\text{kg}$) with $v_x = 400\\,\\text{m/s}$ bounces elastically off a wall. Impulse on the wall, in units of $10^{-23}\\,\\text{N}\\cdot\\text{s}$ (three significant figures):
 
 2) Helium with density $0.18\\,\\text{kg/m}^3$ has $v_{\\text{rms}} = 1360\\,\\text{m/s}$. Its pressure, in kPa (three significant figures):
 

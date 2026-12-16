@@ -113,7 +113,7 @@ Global aphasia = both regions. Left-dominant in nearly all right-handers, most l
     {
       id: 'cog3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: An Aphasia-Localization Passage, Fully Read** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

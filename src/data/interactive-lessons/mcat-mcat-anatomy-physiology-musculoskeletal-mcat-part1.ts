@@ -120,7 +120,7 @@ Serum calcium is tightly defended (nerve and muscle excitability depend on it):
     {
       id: 'msk1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Growth-Plate and Calcium Two-Parter** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

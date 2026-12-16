@@ -94,7 +94,7 @@ MCAT sociology passages are mostly STUDY REPORTS. Apply a fixed reading order:
     {
       id: 'strat4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Full Passage Walkthrough** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

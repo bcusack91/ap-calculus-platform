@@ -108,7 +108,7 @@ A **group** is people who interact and share identity. A crowd at a bus stop is 
     {
       id: 'grp1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Diagnosing Role Trouble in a Clinical Vignette** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

@@ -134,7 +134,7 @@ Interaction research is where the MCAT most often shows you an actual EXPERIMENT
     {
       id: 'grp4-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: An Audit Study Passage, Dissected** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

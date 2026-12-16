@@ -99,7 +99,7 @@ Early environments program later health: childhood poverty predicts adult cardio
     {
       id: 'hdis1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Testing Fundamental Cause Theory Against Data** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

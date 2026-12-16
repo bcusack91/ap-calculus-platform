@@ -113,7 +113,7 @@ Example: 100 cells of an organism with g = 20 min, grown 2 hours → n = 6 doubl
     {
       id: 'bac2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Examples: Growth Problems** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

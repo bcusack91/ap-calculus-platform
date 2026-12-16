@@ -138,12 +138,12 @@ A class repeats the resonance-tube lab with four tuning forks. For each fork the
       exercise: {
         inputs: [
           {
-            label: 'Wavelength of the 320 Hz fork\'s sound (in m)',
+            label: 'Wavelength of the 320 Hz fork\'s sound (in m, three significant figures)',
             correctAnswer: '1.072',
             explanation: '$\\lambda = 2\\Delta L = 2(0.536) = 1.072\\,\\text{m}$.',
           },
           {
-            label: 'Speed of sound from the 320 Hz data (in m/s)',
+            label: 'Speed of sound from the 320 Hz data (in m/s, three significant figures)',
             correctAnswer: '343',
             explanation: '$v = f\\lambda = (320)(1.072) \\approx 343\\,\\text{m/s}$. Every row of the table gives about the same value.',
           },

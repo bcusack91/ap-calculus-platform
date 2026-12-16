@@ -156,7 +156,7 @@ A string $0.60\\,\\text{m}$ long with $\\mu = 0.0050\\,\\text{kg/m}$ is fixed at
             explanation: '$f_1 = v/(2L) = 120/1.2 = 100\\,\\text{Hz}$.',
           },
           {
-            label: 'Tension needed to raise the fundamental to 150 Hz (in N)',
+            label: 'Tension needed to raise the fundamental to 150 Hz (in N, three significant figures)',
             correctAnswer: '162',
             explanation: '$f_1 \\propto \\sqrt{F_T}$, so $F_T$ must grow by $(150/100)^2 = 2.25$: $F_T = 2.25(72) = 162\\,\\text{N}$.',
           },

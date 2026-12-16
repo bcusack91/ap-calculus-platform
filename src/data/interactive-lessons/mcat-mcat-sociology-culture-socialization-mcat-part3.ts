@@ -140,7 +140,7 @@ The interactionist entry: no act is deviant until labeled, and the LABEL itself 
     {
       id: 'cult3-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Four Theories, One Delinquent** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

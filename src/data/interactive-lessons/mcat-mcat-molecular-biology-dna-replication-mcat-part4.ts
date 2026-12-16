@@ -112,7 +112,7 @@ The standard example is foscarnet, a pyrophosphate analog that blocks the viral 
     {
       id: 'dnar4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: An Antiviral Passage, Fully Dissected** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

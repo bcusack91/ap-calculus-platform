@@ -117,7 +117,7 @@ Fitness components compete for the same energy budget: bright coloration attract
     {
       id: 'ns1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Guppy Coloration as a Fitness Trade-Off** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

@@ -142,7 +142,7 @@ In crowds, anonymity + arousal + diffused responsibility can suspend self-awaren
     {
       id: 'grp2-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: One Hospital Committee, Five Mechanisms** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

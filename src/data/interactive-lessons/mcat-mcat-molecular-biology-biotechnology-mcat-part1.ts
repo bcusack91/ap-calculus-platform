@@ -110,7 +110,7 @@ Each cycle, three temperature steps:
     {
       id: 'biot1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Cloning Experiment That Fails Informatively** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

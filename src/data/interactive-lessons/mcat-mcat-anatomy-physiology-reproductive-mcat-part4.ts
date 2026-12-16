@@ -95,7 +95,7 @@ Reproductive passages rarely ask you to recite the axis — they perturb it and 
     {
       id: 'rep4-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: A Drug Perturbation Passage** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

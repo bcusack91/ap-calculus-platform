@@ -138,7 +138,7 @@ Inequality also ranks nations (high-, middle-, low-income). Note the level-of-an
     {
       id: 'strat3-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Whose Mobility Is It?** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

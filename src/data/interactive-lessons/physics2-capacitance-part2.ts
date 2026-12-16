@@ -132,7 +132,7 @@ Disconnected first, so $Q$ is fixed. Doubling $d$ halves $C$, so $\\Delta V = Q/
 
 An air-filled parallel-plate capacitor has plates of area $0.020\\,\\text{m}^2$ separated by $1.0\\,\\text{mm}$, and it stays connected to a $12\\,\\text{V}$ battery. Use $\\varepsilon_0 = 8.85 \\times 10^{-12}\\,\\text{F/m}$.
 
-1) Capacitance, in picofarads:
+1) Capacitance, in picofarads (three significant figures):
 
 2) Charge on the positive plate, in nanocoulombs (three significant figures):
 

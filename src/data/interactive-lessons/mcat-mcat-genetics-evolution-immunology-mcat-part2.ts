@@ -135,7 +135,7 @@ Why does the repertoire pre-exist? **V(D)J recombination**: as each lymphocyte d
     {
       id: 'imm2-quiz1-3',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Tracing One Virus Through the Adaptive System** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

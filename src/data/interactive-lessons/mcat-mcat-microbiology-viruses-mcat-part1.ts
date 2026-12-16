@@ -98,7 +98,7 @@ The **one-step growth curve** shows an **eclipse period** (after uncoating, NO i
     {
       id: 'vir1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Examples: Life-Cycle Reasoning** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

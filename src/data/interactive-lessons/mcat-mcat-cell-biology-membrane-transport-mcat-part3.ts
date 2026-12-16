@@ -23,11 +23,11 @@ $$3\\ \\text{Na}^+_{in} + 2\\ \\text{K}^+_{out} + \\text{ATP} \\to 3\\ \\text{Na
       id: 'mt3-intro-2',
       type: 'text' as const,
       content: `<!-- yield:low -->
-- That phosphorylated intermediate makes it a **P-type ATPase**, the pump family that also includes the Ca$^{2+}$ and gastric H$^+$/K$^+$ pumps
+- The Na$^+$/K$^+$ pump is phosphorylated during its cycle, which makes it a **P-type ATPase**, the pump family that also includes the Ca$^{2+}$ and gastric H$^+$/K$^+$ pumps
 <!-- /yield -->
 
-- Inhibited by **ouabain** and **digoxin** (cardiac glycosides) from the extracellular side
-- Maintains the Na$^+$ gradient that powers secondary transport, osmotic balance (preventing cell swelling), and the resting membrane potential
+- The Na$^+$/K$^+$ pump is inhibited by **ouabain** and **digoxin** (cardiac glycosides) from the extracellular side
+- It maintains the Na$^+$ gradient that powers secondary transport, osmotic balance (preventing cell swelling), and the resting membrane potential
 
 ### Other Primary Pumps
 

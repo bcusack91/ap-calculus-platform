@@ -102,7 +102,7 @@ export const mcatPsychLearnMemPart2Data = {
     {
       id: 'lmem2-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Reading an Operant Passage's Design** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

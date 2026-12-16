@@ -113,7 +113,7 @@ Every sense follows the same logic: **stimulus energy → receptor potential (gr
     {
       id: 'sen1-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Decoding a Receptor from Its Recording** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {

@@ -131,7 +131,7 @@ The two halves of this part are one story: bureaucracies script front-stage perf
     {
       id: 'grp3-quiz1-2',
       type: 'multiple-choice' as const,
-      content: `**Quick check: Worked Example: Reading a Hospital Through Both Lenses** 🎯`,
+      content: `**Quick check: what you've read so far** 🎯`,
       exercise: {
         questions: [
           {
