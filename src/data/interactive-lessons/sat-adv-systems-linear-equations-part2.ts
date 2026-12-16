@@ -120,7 +120,7 @@ Shortcut: the gap closes at $260 \\div 2 = 130$ kilometers per hour, which is $r
 
 ### Before You Click
 
-Reread the last sentence and name three things: the unit (items or dollars, hours or miles), the subject (which category, which company, which tank), and the form (one value, a sum, or a difference). The graphing calculator will find an intersection point for you, but on these items the intersection is never the final answer.`
+Reread the last sentence and name three things: the unit (items or dollars, hours or miles), the subject (which category, which company, which tank), and the form (one value, a sum, or a difference). The graphing calculator will find an intersection point for you, but on these items the intersection is usually a step, not the final answer. Check what the question asks for before you stop.`
     },
     {
       id: 'advsys2-q2',

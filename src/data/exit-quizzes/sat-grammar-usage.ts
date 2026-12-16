@@ -9,6 +9,8 @@
  * Topics: subject-verb agreement, pronoun usage, verb tense, modifier placement
  */
 
+import { generateItem } from './sat-rw-form-originals'
+
 export interface ExitQuizQuestion {
   id: string
   question: string
@@ -107,9 +109,9 @@ const questionPool: QuestionTemplate[] = [
       const { options, correctIndex } = makeOptions('suggests', ['suggest', 'are suggesting', 'were suggesting'])
       return {
         id: this.id, category: this.category,
-        question: `Political scientist Amara Osei published a comprehensive review of voter participation data. The data from her analysis of three election cycles _______ that early voting options increase turnout among young adults by approximately fifteen percent.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
+        question: `Political scientist Amara Osei published a comprehensive review of voter participation data. Her analysis of the data from three election cycles _______ that early voting options increase turnout among young adults by approximately fifteen percent.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options, correctIndex,
-        explanation: `"Data" can be treated as singular or plural, but in context with "The data from her analysis" acting as a unified body of information, the singular "suggests" is the best choice on the SAT.`
+        explanation: `The subject is "analysis" (singular), not "data" or "cycles," which belong to the phrase that follows it. The singular verb "suggests" agrees with "analysis."`
       }
     }
   },
@@ -176,12 +178,12 @@ const questionPool: QuestionTemplate[] = [
     category: 'Pronoun Usage',
     difficulty: 'hard',
     generate() {
-      const { options, correctIndex } = makeOptions('whom', ['who', 'which', 'that'])
+      const { options, correctIndex } = makeOptions('they', ['it', 'he or she', 'one'])
       return {
         id: this.id, category: this.category,
-        question: `The literary award committee reviewed submissions from over two hundred novelists. The author _______ the committee ultimately selected had published only one previous book, a slim collection of interconnected short stories set in rural Appalachia.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
+        question: `The stories in the author's first book, a slim collection set in rural Appalachia, won praise from the award committee because _______ portray everyday life without sentimentality.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options, correctIndex,
-        explanation: `"Whom" is the object of "selected" (the committee selected whom). Use the objective case for objects of verbs and prepositions.`
+        explanation: `The pronoun refers to "stories" (plural), so "they" is correct, and it agrees with the plural verb "portray." The nearer nouns "book," "collection," and "committee" are not what portrays everyday life.`
       }
     }
   },
@@ -207,9 +209,9 @@ const questionPool: QuestionTemplate[] = [
       const { options, correctIndex } = makeOptions('they encounter', ['it encounters', 'one encounters', 'he or she encounters'])
       return {
         id: this.id, category: this.category,
-        question: `Medical researchers at Johns Hopkins University are studying how first-year residents cope with the emotional demands of clinical rotations. The study found that when _______ difficult patient outcomes for the first time, having an experienced mentor significantly reduces the likelihood of burnout.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
+        question: `Medical researchers at Johns Hopkins University are studying how first-year residents cope with the emotional demands of clinical rotations. The study found that these residents are less likely to burn out if an experienced mentor is available when _______ difficult patient outcomes for the first time.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options, correctIndex,
-        explanation: `The antecedent is "first-year residents" (plural), so the plural pronoun "they" with the plural verb "encounter" is correct: "when they encounter difficult patient outcomes."`
+        explanation: `The antecedent is "these residents" (plural), so the plural pronoun "they" with the plural verb "encounter" is correct: "when they encounter difficult patient outcomes."`
       }
     }
   },
@@ -276,10 +278,10 @@ const questionPool: QuestionTemplate[] = [
     category: 'Verb Tense',
     difficulty: 'hard',
     generate() {
-      const { options, correctIndex } = makeOptions('will have completed', ['will complete', 'has completed', 'completed'])
+      const { options, correctIndex } = makeOptions('will have completed', ['had completed', 'has completed', 'completed'])
       return {
         id: this.id, category: this.category,
-        question: `NASA's Artemis program aims to return astronauts to the lunar surface by 2027. If the current timeline holds, the agency _______ more than a decade of preparation before the first crewed landing mission launches.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
+        question: `NASA's Artemis program aims to return astronauts to the lunar surface later this decade. If the current timeline holds, the agency _______ more than a decade of preparation before the first crewed landing mission launches.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options, correctIndex,
         explanation: `The future perfect "will have completed" is used for an action that will be finished before a specific future point ("before the first crewed landing mission launches").`
       }
@@ -455,13 +457,13 @@ const questionPool: QuestionTemplate[] = [
     generate() {
       const { options, correctIndex } = makeOptions(
         'complex. Because the organisms',
-        ['complex, because the organisms', 'complex because the organisms', 'complex; because the organisms']
+        ['complex, because the organisms', 'complex because the organisms', 'complex; because, the organisms']
       )
       return {
         id: this.id, category: this.category,
         question: `Wetland ecosystems are among the most biologically _______ that inhabit them have adapted to conditions of both flooding and drought, these environments support an unusually diverse range of species.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options, correctIndex,
-        explanation: `A period after "complex" creates two complete sentences. "Because" introduces a dependent clause that attaches to the second independent clause. A semicolon before "because" is incorrect because "because" introduces a dependent clause.`
+        explanation: `A period after "complex" creates two complete sentences. "Because" introduces a dependent clause that attaches to the second independent clause. A comma alone before "because" splices the two sentences together, no punctuation runs them together, and a comma right after "because" separates the word from the clause it introduces.`
       }
     }
   },
@@ -492,9 +494,9 @@ const questionPool: QuestionTemplate[] = [
       const { options, correctIndex } = makeOptions('were', ['was', 'has been', 'is'])
       return {
         id: this.id, category: this.category,
-        question: `During the 2024 archaeological season, a pair of elaborately carved wooden masks _______ unearthed near the site of an ancient trading post. The masks, estimated to be at least three thousand years old, appear to depict ceremonial figures.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
+        question: `During the 2024 archaeological season, two elaborately carved wooden masks from the same workshop _______ unearthed near the site of an ancient trading post. The masks, estimated to be at least three thousand years old, appear to depict ceremonial figures.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options, correctIndex,
-        explanation: `"A pair of masks" takes a plural verb when referring to the individual items (the masks were unearthed). In SAT usage, "a pair of [plural noun]" typically takes a plural verb.`
+        explanation: `The subject is "masks" (plural), not "workshop," so the plural verb "were" is correct.`
       }
     }
   },
@@ -519,7 +521,7 @@ const questionPool: QuestionTemplate[] = [
     category: 'Verb Tense',
     difficulty: 'easy',
     generate() {
-      const { options, correctIndex } = makeOptions('wrote', ['writes', 'has written', 'had written'])
+      const { options, correctIndex } = makeOptions('wrote', ['will write', 'has written', 'is writing'])
       return {
         id: this.id, category: this.category,
         question: `In her 1962 book Silent Spring, biologist Rachel Carson _______ about the environmental dangers of widespread pesticide use. The book sparked a national conversation about chemical pollution and ultimately led to the creation of the Environmental Protection Agency.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
@@ -533,12 +535,12 @@ const questionPool: QuestionTemplate[] = [
     category: 'Verb Tense',
     difficulty: 'medium',
     generate() {
-      const { options, correctIndex } = makeOptions('have relied', ['relied', 'had relied', 'rely'])
+      const { options, correctIndex } = makeOptions('relied', ['have relied', 'are relying', 'rely'])
       return {
         id: this.id, category: this.category,
-        question: `For centuries, farmers in the Nile Delta _______ on the river's annual flooding cycle to deposit nutrient-rich silt across their fields. Today, however, the Aswan High Dam regulates the river's flow, and modern agriculture increasingly depends on synthetic fertilizers.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
+        question: `For centuries, farmers in the Nile Delta _______ on the river's annual flooding cycle to deposit nutrient-rich silt across their fields. The Aswan High Dam, completed in 1970, put an end to those floods, and farmers there now depend increasingly on synthetic fertilizers.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options, correctIndex,
-        explanation: `"For centuries" to "Today" spans past to present, requiring the present perfect "have relied" to show an action that began in the past and has ongoing relevance.`
+        explanation: `The floods have ended, so farmers no longer depend on them. The simple past "relied" describes a practice that is over. "Have relied," "are relying," and "rely" would all mean that it continues today.`
       }
     }
   },
@@ -593,12 +595,12 @@ const questionPool: QuestionTemplate[] = [
     category: 'Comparisons',
     difficulty: 'medium',
     generate() {
-      const { options, correctIndex } = makeOptions('as precisely as', ['as precisely than', 'more precisely as', 'so precisely as'])
+      const { options, correctIndex } = makeOptions('more precisely than', ['as precisely than', 'more precisely as', 'most precisely than'])
       return {
         id: this.id, category: this.category,
         question: `Using advanced laser-guided instruments, modern surveyors can measure property boundaries _______ their predecessors could a century ago. The technology has reduced boundary disputes and improved accuracy in land-use planning.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options, correctIndex,
-        explanation: `The correlative construction "as...as" is used for equal comparisons. "As precisely as" is the correct form.`
+        explanation: `A comparison of two groups uses "more ... than": "more precisely than their predecessors could." "As" pairs with "as," "more" pairs with "than," and "most" compares three or more.`
       }
     }
   },
@@ -623,12 +625,12 @@ const questionPool: QuestionTemplate[] = [
     category: 'Mixed Review',
     difficulty: 'hard',
     generate() {
-      const { options, correctIndex } = makeOptions('whom researchers have long studied', ['who researchers have long studied', 'whom have long been studied by researchers', 'who have long been studied by researchers'])
+      const { options, correctIndex } = makeOptions('which', ['that', 'they', 'whose'])
       return {
         id: this.id, category: this.category,
-        question: `The bonobo, a great ape _______, shares approximately 98.7% of its DNA with humans. Unlike chimpanzees, bonobos tend to resolve conflicts through social bonding rather than aggression.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
+        question: `Bonobos, _______ share approximately 98.7% of their DNA with humans, tend to resolve conflicts through social bonding rather than aggression.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options, correctIndex,
-        explanation: `"Whom" is the object of "studied" (researchers studied whom). The relative pronoun "whom" is used because it functions as the object in the relative clause.`
+        explanation: `The words between the commas are extra information, and "which" introduces that kind of clause. "That" introduces essential clauses, which take no commas. "They" would start a second main clause inside the sentence, and "whose" shows possession.`
       }
     }
   },
@@ -706,6 +708,6 @@ function selectTemplates(count: number, difficulty?: 'easy' | 'medium' | 'hard')
   return selected
 }
 
-export function generateExitQuiz(count: number = 10, _topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard'): ExitQuizQuestion[] {
-  return shuffle(selectTemplates(count, difficulty)).map(t => ({ ...t.generate(), difficulty: t.difficulty }))
+export function generateExitQuiz(count: number = 10, _topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard', opts?: { frozenForms?: boolean }): ExitQuizQuestion[] {
+  return shuffle(selectTemplates(count, difficulty)).map(t => ({ ...generateItem(t, opts?.frozenForms, shuffle), difficulty: t.difficulty }))
 }

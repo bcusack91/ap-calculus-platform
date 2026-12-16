@@ -23,12 +23,18 @@
  * and weak-distractor items), draws Standard English Conventions from the
  * SAT-format conventions bank (v3-bank/) as well as the pools, and draws Craft
  * and Structure from the Text Structure and Purpose and Cross-Text
- * Connections lesson pools as well as Words in Context. Version 4 (current)
+ * Connections lesson pools as well as Words in Context. Version 4
  * is v3 without SAT_FORM_V4_EXCLUDED (the original text of the 700-800 items
- * corrected in December 2026, plus late weak-distractor finds). Past attempts are
- * reviewed and graded by replaying the deterministic draw, so v1 and v2 must
- * keep rebuilding byte-for-byte (tests/fixtures/sat-form-v{1,2}-fingerprints
- * .json): every later-version difference is behind a version check, and a v1
+ * corrected in December 2026, plus late weak-distractor finds). Version 6
+ * (current) is v4 with written grid-ins (form-v6/grid-ins.ts) in place of the
+ * template generator on Tests 1-5, harder last questions in Test 6's harder
+ * Math Module 2, the generator's corrected notation on the PSAT forms, and
+ * without SAT_FORM_V6_EXCLUDED (Reading and Writing items corrected on
+ * 2026-12-16). There is no version 5: "form v5" is the name of Practice Test 6
+ * (./form-v5), a separate form that every version serves. Past attempts are
+ * reviewed and graded by replaying the deterministic draw, so every older
+ * version must keep rebuilding byte-for-byte (tests/fixtures/sat-form-v*-
+ * fingerprints.json): every later-version difference is behind a version check, and a v1
  * form carries no `formVersion` field at all. New tests build
  * CURRENT_SAT_FORM_VERSION; anything rebuilding a stored attempt passes the
  * attempt's version (formVersionForScoring in src/lib/sat-attempt-format.ts).
@@ -42,6 +48,8 @@ import { arrangeInPassageBlocks } from '@/lib/mcat-diagnostic-order'
 import { SAT_FORM_V2_EXCLUDED } from './form-v2-exclusions'
 import { SAT_FORM_V3_EXCLUDED } from './form-v3-exclusions'
 import { SAT_FORM_V4_EXCLUDED } from './form-v4-exclusions'
+import { SAT_FORM_V6_EXCLUDED } from './form-v6/exclusions'
+import { SAT_FORM_V6_GRID_INS, type SatFormGridIn, type SatGridInModule } from './form-v6/grid-ins'
 import { SAT_V3_CONVENTIONS } from './v3-bank/conventions'
 // Practice Test 6 is a fixed form of items written only for it (form v5):
 // tests 1-5 and their versions are untouched.
@@ -135,20 +143,21 @@ export type SatExam = 'sat' | 'psat'
  * Form version (see header): 1 = the original draw, 2 = the draw without
  * SAT_FORM_V2_EXCLUDED, 3 = the draw without SAT_FORM_V3_EXCLUDED plus the
  * conventions bank and the Craft and Structure lesson pools, 4 = the v3 draw
- * without SAT_FORM_V4_EXCLUDED. Stored on
+ * without SAT_FORM_V4_EXCLUDED, 6 = the v4 draw without SAT_FORM_V6_EXCLUDED
+ * and with written grid-ins. Stored on
  * attempts through scoringVersion (src/lib/sat-attempt-format.ts).
  */
-export type SatFormVersion = 1 | 2 | 3 | 4
+export type SatFormVersion = 1 | 2 | 3 | 4 | 6
 
 /** Every form version, oldest first. */
-export const SAT_FORM_VERSIONS: readonly SatFormVersion[] = [1, 2, 3, 4]
+export const SAT_FORM_VERSIONS: readonly SatFormVersion[] = [1, 2, 3, 4, 6]
 
 /** The version new tests are built at. */
-export const CURRENT_SAT_FORM_VERSION: SatFormVersion = 4
+export const CURRENT_SAT_FORM_VERSION: SatFormVersion = 6
 
-/** Coerce an unknown value to a form version (anything but 2, 3 or 4 is v1). */
+/** Coerce an unknown value to a form version (anything but 2, 3, 4 or 6 is v1). */
 export function satFormVersion(v: unknown): SatFormVersion {
-  return v === 4 ? 4 : v === 3 ? 3 : v === 2 ? 2 : 1
+  return v === 6 ? 6 : v === 4 ? 4 : v === 3 ? 3 : v === 2 ? 2 : 1
 }
 
 export interface SATFullTest {
@@ -156,7 +165,7 @@ export interface SATFullTest {
   format: 'full' | 'mini'
   /** 'psat' = an adaptive PSAT/NMSQT form (buildPsatForm); absent = SAT. */
   exam?: SatExam
-  /** 2, 3 or 4 on a v2+ form; absent = version 1 (never written on v1, keeping it byte-identical). */
+  /** 2, 3, 4 or 6 on a v2+ form; absent = version 1 (never written on v1, keeping it byte-identical). */
   formVersion?: SatFormVersion
   sections: SATTestSection[]
   totalQuestions: number
@@ -334,7 +343,7 @@ export const PSAT_DIFFICULTY_PROFILE: Record<'module1' | 'harder' | 'easier', Ps
 interface BuildContext {
   /** 0-based fixed form. */
   form: number
-  /** Form version: 2 skips SAT_FORM_V2_EXCLUDED, 3 skips SAT_FORM_V3_EXCLUDED (and adds the v3 pools), 4 skips SAT_FORM_V4_EXCLUDED. */
+  /** Form version: 2 skips SAT_FORM_V2_EXCLUDED, 3 skips SAT_FORM_V3_EXCLUDED (and adds the v3 pools), 4 skips SAT_FORM_V4_EXCLUDED, 6 skips SAT_FORM_V6_EXCLUDED. */
   version: SatFormVersion
   /** Which fixed form an item or passage id belongs to (default practiceFormOf). */
   formOf?: (id: string) => number
@@ -346,6 +355,8 @@ interface BuildContext {
   difficulty?: ModuleDifficulty
   /** Varies grid-in values between modules of one test. */
   seed: number
+  /** Version 6 on, SAT Tests 1-5 only: the practice test whose written grid-ins fill the module, and which set. */
+  writtenGridIns?: { testNumber: number; module: SatGridInModule }
 }
 
 function newContext(testNumber: number, salt: string, version: SatFormVersion): BuildContext {
@@ -357,6 +368,7 @@ function newContext(testNumber: number, salt: string, version: SatFormVersion): 
     usedStems: new Set(),
     usedPassageIds: new Set(),
     seed: hashString(`sat-grid-${salt}-${testNumber}`),
+    ...(version >= 6 ? { writtenGridIns: { testNumber: form + 1, module: 'module1' as const } } : {}),
   }
 }
 
@@ -394,7 +406,7 @@ const isHard = (q: { difficulty?: string }) => q.difficulty === 'hard'
 
 /** The ids a form version skips (null on v1: it skips nothing). */
 export function satFormExclusions(version: SatFormVersion): ReadonlySet<string> | null {
-  return version === 4 ? SAT_FORM_V4_EXCLUDED : version === 3 ? SAT_FORM_V3_EXCLUDED : version === 2 ? SAT_FORM_V2_EXCLUDED : null
+  return version === 6 ? SAT_FORM_V6_EXCLUDED : version === 4 ? SAT_FORM_V4_EXCLUDED : version === 3 ? SAT_FORM_V3_EXCLUDED : version === 2 ? SAT_FORM_V2_EXCLUDED : null
 }
 
 /** v2+ only: an item left off this version's forms. Always false on v1. */
@@ -674,14 +686,47 @@ function gridInsToTestQuestions(problems: GridInProblem[], salt: string): SATTes
   }))
 }
 
+/** Written grid-ins (form-v6/grid-ins.ts) as test questions, easiest first within the module. */
+function writtenGridInQuestions(items: readonly SatFormGridIn[]): SATTestQuestion[] {
+  const rank: Record<ModuleDifficulty, number> = { easy: 0, medium: 1, hard: 2 }
+  return items
+    .map((i) => ({
+      id: i.id,
+      question: i.question,
+      options: [],
+      correctIndex: -1,
+      explanation: i.explanation,
+      category: SAT_DOMAIN_LABELS[i.domain],
+      difficulty: i.difficulty,
+      section: 'math' as const,
+      sourceSlug: i.topicSlug,
+      domain: i.domain,
+      gridIn: { correctAnswer: i.answer, acceptableAnswers: [i.answer], tolerance: 0 },
+    }))
+    .sort((a, b) => rank[a.difficulty] - rank[b.difficulty])
+}
+
 /**
  * Build one Math module to the domain quotas: multiple-choice items followed
  * by student-produced-response (grid-in) items, as on the digital SAT.
  */
 async function generateMathModule(ctx: BuildContext): Promise<SATTestQuestion[]> {
   startModule(ctx)
-  const generated = withSeededRandom(ctx.seed, () => generateGridInProblems(60))
-  let gridPool = gridInsToTestQuestions(generated, String(ctx.seed)).filter(
+  if (ctx.writtenGridIns) {
+    const { testNumber, module } = ctx.writtenGridIns
+    const gridIns = writtenGridInQuestions(SAT_FORM_V6_GRID_INS[testNumber][module])
+    for (const q of gridIns) ctx.usedStems.add(stemOf(q.question))
+    const mcq: SATTestQuestion[] = []
+    for (const [domain, quota] of Object.entries(MATH_MODULE_QUOTA) as [MathDomain, number][]) {
+      mcq.push(...(await drawDomain(MATH_DOMAIN_SLUGS[domain], quota - GRID_IN_QUOTA[domain], 'math', domain, ctx)))
+    }
+    return [...shuffle(mcq, ctx.rng), ...gridIns]
+  }
+  // Versions 1-4 replay the template generator as it was; the PSAT forms keep
+  // it on version 6, with its notation corrected (and ids of their own).
+  const frozenForms = ctx.version < 6
+  const generated = withSeededRandom(ctx.seed, () => generateGridInProblems(60, { frozenForms }))
+  let gridPool = gridInsToTestQuestions(generated, frozenForms ? String(ctx.seed) : `v6-${ctx.seed}`).filter(
     (q) => !ctx.usedStems.has(stemOf(q.question)) && !excludedFrom(ctx, q.id),
   )
   const gridTotal = Object.values(GRID_IN_QUOTA).reduce((a, b) => a + b, 0)
@@ -829,7 +874,13 @@ async function assembleFullTest(testNumber: number, ctx: BuildContext): Promise<
   const rw1 = await generateRWModule(27, ctx)
   const rw2 = await generateRWModule(27, ctx)
   const math1 = await generateMathModule({ ...ctx, seed: ctx.seed ^ 0x1 })
-  const math2 = await generateMathModule({ ...ctx, seed: ctx.seed ^ 0x2 })
+  // The pre-built Module 2 is only a fallback for the earned route; like Test
+  // 6's, its written grid-ins are the harder route's.
+  const math2 = await generateMathModule({
+    ...ctx,
+    seed: ctx.seed ^ 0x2,
+    ...(ctx.writtenGridIns ? { writtenGridIns: { ...ctx.writtenGridIns, module: 'harder' as const } } : {}),
+  })
 
   const sections: SATTestSection[] = [
     { id: 'rw-1', name: 'Reading & Writing — Module 1', section: 'reading-writing', moduleNum: 1, questionCount: 27, timeLimitSeconds: 32 * 60, questions: rw1 },
@@ -872,18 +923,23 @@ export async function regenerateModule2(
   version: SatFormVersion = CURRENT_SAT_FORM_VERSION,
 ): Promise<SATTestSection> {
   if (exam === 'sat' && testNumber === SAT_FORM_V5_TEST_NUMBER) {
-    return satFormV5Module2(section.section, tier === 'easy' ? 'easier' : 'harder')
+    return satFormV5Module2(section.section, tier === 'easy' ? 'easier' : 'harder', version)
   }
   const salt = `m2-${section.section}-${tier}`
-  const ctx: BuildContext = {
-    ...(exam === 'psat'
+  const drawn: BuildContext =
+    exam === 'psat'
       ? newPsatContext(
           testNumber,
           salt,
           tier === 'hard' ? PSAT_DIFFICULTY_PROFILE.harder : PSAT_DIFFICULTY_PROFILE.easier,
           version,
         )
-      : newContext(testNumber, salt, version)),
+      : newContext(testNumber, salt, version)
+  const ctx: BuildContext = {
+    ...drawn,
+    ...(drawn.writtenGridIns
+      ? { writtenGridIns: { ...drawn.writtenGridIns, module: tier === 'easy' ? ('easier' as const) : ('harder' as const) } }
+      : {}),
     usedStems: new Set([...usedQuestionTexts].map(stemOf)),
     usedPassageIds: new Set(usedPassageIds),
     difficulty: tier,

@@ -16,14 +16,18 @@ const tally = (s: SATTestSection, correct: number): SectionTally => ({
 })
 
 describe('scoringVersion <-> form version', () => {
-  it('maps 4 to form v3, 3 to form v2 and everything else to v1', () => {
+  it('maps 6 to form v6, 5 to v4, 4 to v3, 3 to v2 and everything else to v1', () => {
+    expect(formVersionForScoring(6)).toBe(6)
+    expect(formVersionForScoring(5)).toBe(4)
     expect(formVersionForScoring(4)).toBe(3)
     expect(formVersionForScoring(3)).toBe(2)
     for (const v of [1, 2, null, undefined, 0]) expect(formVersionForScoring(v)).toBe(1)
+    expect(scoringVersionForForm(6)).toBe(6)
+    expect(scoringVersionForForm(4)).toBe(5)
     expect(scoringVersionForForm(3)).toBe(4)
     expect(scoringVersionForForm(2)).toBe(3)
     expect(scoringVersionForForm(1)).toBe(2)
-    expect(SAT_SCORING_VERSION).toEqual({ LEGACY: 1, ROUTED: 2, ROUTED_FORM_V2: 3, ROUTED_FORM_V3: 4, ROUTED_FORM_V4: 5 })
+    expect(SAT_SCORING_VERSION).toEqual({ LEGACY: 1, ROUTED: 2, ROUTED_FORM_V2: 3, ROUTED_FORM_V3: 4, ROUTED_FORM_V4: 5, ROUTED_FORM_V6: 6 })
   })
 })
 

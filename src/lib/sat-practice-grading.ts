@@ -182,7 +182,7 @@ async function responsesOnForm(
  * version deploy (or in a browser still running an old bundle) carries the
  * older version's question ids. Tries `preferred` (default: the current
  * version) first and keeps it when every submitted id belongs to it;
- * otherwise the newest other version (3, 2, 1) that every id belongs to;
+ * otherwise the newest other version that every id belongs to;
  * otherwise (a broken or tampered payload) whichever matches the most ids,
  * ties going to `preferred`, then to the newer version.
  */

@@ -6,6 +6,8 @@
  * subject-verb agreement in context.
  */
 
+import { generateItem } from './sat-rw-form-originals'
+
 export interface ExitQuizQuestion { id: string; question: string; options: string[]; correctIndex: number; explanation: string; category: string; difficulty?: 'easy' | 'medium' | 'hard' }
 interface QuestionTemplate { id: string; category: string; difficulty: 'easy' | 'medium' | 'hard'; generate: () => ExitQuizQuestion }
 
@@ -32,7 +34,7 @@ const questionPool: QuestionTemplate[] = [
   {
     id: 'sva-q2', category: 'Intervening Phrases', difficulty: 'medium',
     generate() {
-      const { options, correctIndex } = makeOptions('has', ['have', 'are having', 'had'])
+      const { options, correctIndex } = makeOptions('has', ['have', 'are having', 'were'])
       return { id: this.id, category: this.category,
         question: `The collection of rare manuscripts housed in the university's special archives _______ attracted scholars from around the world. The documents, some dating to the fifteenth century, include letters, maps, and illuminated religious texts.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options, correctIndex,
@@ -256,6 +258,6 @@ function selectTemplates(count: number, difficulty?: 'easy' | 'medium' | 'hard')
   return selected
 }
 
-export function generateExitQuiz(count: number = 10, _topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard'): ExitQuizQuestion[] {
-  return shuffle(selectTemplates(count, difficulty)).map(t => ({ ...t.generate(), difficulty: t.difficulty }))
+export function generateExitQuiz(count: number = 10, _topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard', opts?: { frozenForms?: boolean }): ExitQuizQuestion[] {
+  return shuffle(selectTemplates(count, difficulty)).map(t => ({ ...generateItem(t, opts?.frozenForms, shuffle), difficulty: t.difficulty }))
 }

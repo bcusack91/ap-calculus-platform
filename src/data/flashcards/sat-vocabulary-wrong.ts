@@ -61,7 +61,7 @@ cast: mold, remove, gather
 chart: graph, predict, criticize
 claim: assert, repair, spare
 coin: spend, reject, borrow
-pressing: ironing, minor, expensive
+pressing: heavy, minor, lasting
 rehearse: practice, refute, shorten
 settle: relocate, prolong, begin
 telling: talkative, unsurprising, unfair
@@ -86,7 +86,7 @@ assert: ask, deny, forget
 bolster: weaken, publish, revise
 candid: lengthy, dishonest, live
 catalyst: barrier, substitute, result
-circumvent: pay, support, raise
+circumvent: pay, challenge, raise
 coherent: confusing, tragic, lengthy
 complacent: alarmed, generous, curious
 comprehensive: brief, easy to read, outdated
@@ -94,10 +94,10 @@ concede: deny, boast, wonder
 constrain: widen, describe, justify
 contend: doubt, compete, discover
 contentious: settled, satisfying, minor
-contingent: ignorant, wasted, modeled
-convey: hide, transport, cure
+contingent: guaranteed, accidental, temporary
+convey: hide, transport, soothe
 corroborate: contradict, shorten, predate
-credible: shocking, doubtful, borrowed
+credible: shocking, doubtful, official
 cursory: thorough, critical, cheerful
 daunting: simple, relaxing, pointless
 deference: opposition, confusion, surprise
@@ -112,12 +112,12 @@ disseminate: censor, invent, oppose
 divergent: matching, hasty, final
 elicit: forbid, shorten, correct
 eloquent: clumsy, secret, angry
-empirical: popular, financial, royal
+empirical: popular, theoretical, financial
 emulate: avoid, measure, criticize
 endorse: reject, rewrite, overlook
 enhance: reduce, predict, replace
 entail: prevent, follow, conceal
-ephemeral: permanent, colorful, childish
+ephemeral: permanent, colorful, fragile
 erode: build, express, test
 evoke: erase, cancel, ruin
 exacerbate: prevent, reveal, measure
@@ -126,7 +126,7 @@ explicit: vague, unfair, secret
 facilitate: interrupt, record, ban
 feasible: attractive, dangerous, necessary
 fluctuate: vanish, remain steady, multiply
-hinder: begin, aid, film
+hinder: begin, aid, end
 hypothesize: prove, deny, hope
 illuminate: shorten, ruin, conceal
 impede: direct, attract, count
@@ -167,7 +167,7 @@ resilient: delicate, colorful, scarce
 robust: surprising, flimsy, expensive
 scrutinize: invent, skip, translate
 skeptical: certain, proud, unaware
-sparse: thick, colorful, poisonous
+sparse: thick, varied, short
 speculate: prove, forget, argue
 stagnant: rising, fair, secret
 subordinate: superior, harmful, similar

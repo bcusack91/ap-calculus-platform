@@ -3,7 +3,7 @@ import type { Prisma } from '@prisma/client'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { recordQuestions } from '@/lib/study-tracking'
-import { buildExamForm, PSAT_FORM_COUNT, type SatExam, type SatTestFormat } from '@/data/sat-practice/test-generator'
+import { buildExamForm, PSAT_FORM_COUNT, SAT_FORM_VERSIONS, type SatExam, type SatTestFormat } from '@/data/sat-practice/test-generator'
 import { PSAT_FULL_FORMAT, scoringVersionForForm } from '@/lib/sat-attempt-format'
 import {
   gradeSatPractice,
@@ -25,10 +25,10 @@ import { satPracticeRows } from '@/lib/sat-practice-rows'
  * on the PSAT routed curves (160-760) and stores format 'psat-full', which
  * keeps PSAT attempts out of every SAT score reader (see sat-attempt-format).
  *
- * Form version: new tests are built at form v4 and stored as scoringVersion
- * 5. A test started on an older version (before that version's successor was
+ * Form version: new tests are built at form v6 and stored as scoringVersion
+ * 6. A test started on an older version (before that version's successor was
  * deployed) is recognised by its question ids (satSubmissionFormVersion),
- * graded against that version and stored as scoringVersion 4 (v3), 3 (v2) or
+ * graded against that version and stored as scoringVersion 5 (v4), 4 (v3), 3 (v2) or
  * 2 (v1), so its review rebuilds the form it was actually taken on.
  */
 export async function POST(req: Request) {
@@ -68,7 +68,7 @@ export async function POST(req: Request) {
       exam,
       responses,
       // The runner says which version it built; older bundles say nothing.
-      preferred: body.formVersion === 1 || body.formVersion === 2 || body.formVersion === 3 || body.formVersion === 4 ? body.formVersion : undefined,
+      preferred: SAT_FORM_VERSIONS.find((v) => v === body.formVersion),
     })
     const grade = await gradeSatPractice({ testNumber, format, exam, responses, formVersion })
 

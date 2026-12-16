@@ -8,6 +8,8 @@
  * Domain: Standard English Conventions
  */
 
+import { generateItem } from './sat-rw-form-originals'
+
 export interface ExitQuizQuestion { id: string; question: string; options: string[]; correctIndex: number; explanation: string; category: string; difficulty?: 'easy' | 'medium' | 'hard' }
 interface QuestionTemplate { id: string; category: string; difficulty: 'easy' | 'medium' | 'hard'; generate: () => ExitQuizQuestion }
 
@@ -55,14 +57,14 @@ const questionPool: QuestionTemplate[] = [
       const correct = 'The festival features live music, artisanal food vendors, and interactive art installations.'
       const opts = shuffle([
         correct,
-        'The festival features live music, artisanal food vendors and interactive art installations.',
+        'The festival features live music, artisanal food vendors, and, interactive art installations.',
         'The festival features live music artisanal food vendors, and interactive art installations.',
         'The festival features, live music, artisanal food vendors, and interactive art installations.'
       ])
       return { id: this.id, category: this.category,
         question: `Every summer, the coastal town of Seaside hosts a three-day cultural celebration that draws visitors from across the region. _______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options: opts, correctIndex: opts.indexOf(correct),
-        explanation: `Items in a series of three or more should be separated by commas, including a comma before "and" (the Oxford comma) for clarity.`
+        explanation: `Commas separate the three items in the series. A comma is missing when "music artisanal" runs two items together, and no comma belongs after "and" or between the verb "features" and its object.`
       }
     }
   },
@@ -82,12 +84,12 @@ const questionPool: QuestionTemplate[] = [
   {
     id: 'gc-q5', category: 'Semicolons', difficulty: 'medium',
     generate() {
-      const correct = 'region; its'
-      const opts = shuffle([correct, 'region, its', 'region its', 'region: its'])
+      const correct = 'border; classic'
+      const opts = shuffle([correct, 'border, classic', 'border classic', 'border and classic'])
       return { id: this.id, category: this.category,
-        question: `The Basque Country spans the border between Spain and France, giving it a unique cultural identity that blends elements of both nations. The _______ cuisine, for example, incorporates French culinary techniques with Spanish ingredients, producing dishes that are celebrated in Michelin-starred restaurants worldwide.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
+        question: `The Basque Country spans the border between Spain and France. Cooks there draw on the traditions of both sides of the _______ French sauces, for example, are often served with Spanish ham and peppers.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options: opts, correctIndex: opts.indexOf(correct),
-        explanation: `Two closely related independent clauses not joined by a coordinating conjunction require a semicolon between them.`
+        explanation: `Each side of the blank is an independent clause, so a semicolon can join them. A comma alone makes a comma splice, no punctuation runs the clauses together, and "and" between two independent clauses needs a comma before it.`
       }
     }
   },
@@ -100,7 +102,7 @@ const questionPool: QuestionTemplate[] = [
         correct,
         'three qualities, intellectual curiosity, emotional resilience, and a willingness to collaborate.',
         'three qualities; intellectual curiosity, emotional resilience, and a willingness to collaborate.',
-        'three qualities—intellectual curiosity, emotional resilience, and a willingness to collaborate.'
+        'three: qualities, intellectual curiosity, emotional resilience, and a willingness to collaborate.'
       ])
       return { id: this.id, category: this.category,
         question: `In her commencement address, the university president told graduates that success in any field depends on _______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
@@ -113,11 +115,11 @@ const questionPool: QuestionTemplate[] = [
     id: 'gc-q7', category: 'Colons', difficulty: 'medium',
     generate() {
       const correct = 'conclusion: the proposed tax'
-      const opts = shuffle([correct, 'conclusion, the proposed tax', 'conclusion; the proposed tax', 'conclusion the proposed tax'])
+      const opts = shuffle([correct, 'conclusion, the proposed tax', 'conclusion; that the proposed tax', 'conclusion the proposed tax'])
       return { id: this.id, category: this.category,
         question: `After reviewing months of economic data and consulting with independent analysts, the committee reached a _______ increase would disproportionately affect small businesses in rural areas.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options: opts, correctIndex: opts.indexOf(correct),
-        explanation: `A colon can follow an independent clause to introduce a statement that explains or elaborates on the preceding clause. "The committee reached a conclusion" is complete, and the colon introduces what the conclusion is.`
+        explanation: `A colon can follow an independent clause to introduce a statement that explains or elaborates on the preceding clause. "The committee reached a conclusion" is complete, and the colon introduces what the conclusion is. A comma alone makes a comma splice, and a "that" clause cannot stand alone after a semicolon.`
       }
     }
   },
@@ -146,7 +148,7 @@ const questionPool: QuestionTemplate[] = [
       const opts = shuffle([
         correct,
         'single trait; the ability to adapt quickly to changing circumstances.',
-        'single trait, the ability to adapt quickly to changing circumstances.',
+        'single trait—the ability, to adapt quickly to changing circumstances.',
         'single trait the ability to adapt quickly to changing circumstances.'
       ])
       return { id: this.id, category: this.category,
@@ -175,9 +177,9 @@ const questionPool: QuestionTemplate[] = [
       const correct = "the researchers' findings"
       const opts = shuffle([correct, "the researcher's findings", "the researchers findings", "the researchers's findings"])
       return { id: this.id, category: this.category,
-        question: `Although the initial trial involved only a small sample, _______ were consistent with those of several larger studies. The team plans to expand the experiment to include participants from multiple age groups and geographic regions.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
+        question: `Although the initial trial involved only a small sample, _______ were consistent with those of several larger studies. The four researchers who ran the trial plan to expand it to include participants from multiple age groups and geographic regions.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options: opts, correctIndex: opts.indexOf(correct),
-        explanation: `Multiple researchers possess the findings. The plural possessive "researchers'" (apostrophe after the s) is correct.`
+        explanation: `The last sentence says that four researchers ran the trial, so the findings belong to more than one person. The plural possessive "researchers'" (apostrophe after the s) is correct.`
       }
     }
   },
@@ -276,11 +278,11 @@ const questionPool: QuestionTemplate[] = [
     id: 'gc-q18', category: 'Semicolons', difficulty: 'medium',
     generate() {
       const correct = 'experiment; the results'
-      const opts = shuffle([correct, 'experiment, the results', 'experiment the results', 'experiment: the results'])
+      const opts = shuffle([correct, 'experiment, the results', 'experiment the results', 'experiment and the results'])
       return { id: this.id, category: this.category,
         question: `The researchers initially planned to recruit 500 participants, but budget constraints forced them to reduce the sample size. This change significantly limited the statistical power of the _______ could not be generalized to the broader population with confidence.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options: opts, correctIndex: opts.indexOf(correct),
-        explanation: `Two independent clauses not joined by a coordinating conjunction require a semicolon between them. A comma would create a comma splice.`
+        explanation: `A semicolon can join two independent clauses. A comma alone would create a comma splice, no punctuation would run the clauses together, and "and" between two independent clauses needs a comma before it.`
       }
     }
   },
@@ -348,11 +350,11 @@ const questionPool: QuestionTemplate[] = [
     id: 'gc-q23', category: 'Colons', difficulty: 'hard',
     generate() {
       const correct = 'mandate: every new building'
-      const opts = shuffle([correct, 'mandate, every new building', 'mandate; every new building', 'mandate every new building'])
+      const opts = shuffle([correct, 'mandate, every new building', 'mandate; that every new building', 'mandate every new building'])
       return { id: this.id, category: this.category,
-        question: `In 2023, the California state legislature passed an ambitious environmental protection _______ constructed after January 1, 2025, must include rooftop solar panels and meet stringent energy efficiency standards.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
+        question: `After two years of public hearings, the town council passed an ambitious environmental _______ taller than six stories must include rooftop solar panels and meet strict energy efficiency standards.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options: opts, correctIndex: opts.indexOf(correct),
-        explanation: `A colon follows an independent clause and introduces a specification or elaboration. "The legislature passed a mandate" is complete, and the colon introduces the content of the mandate.`
+        explanation: `A colon follows an independent clause and introduces a specification or elaboration. "The town council passed an ambitious environmental mandate" is complete, and the colon introduces what the mandate says. A comma alone makes a comma splice, and a "that" clause cannot stand alone after a semicolon.`
       }
     }
   },
@@ -363,13 +365,13 @@ const questionPool: QuestionTemplate[] = [
       const opts = shuffle([
         correct,
         'idea—one that many investors initially dismissed as impractical eventually',
-        'idea, one that many investors initially dismissed as impractical, eventually',
+        'idea, one that many investors initially dismissed as impractical eventually',
         'idea—one that many investors initially dismissed as impractical, eventually'
       ])
       return { id: this.id, category: this.category,
         question: `The startup founder's original _______ transformed into a company valued at over two billion dollars. Her persistence in the face of skepticism became a commonly cited example of entrepreneurial resilience.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?`,
         options: opts, correctIndex: opts.indexOf(correct),
-        explanation: `The parenthetical phrase "one that many investors initially dismissed as impractical" interrupts the sentence and should be enclosed by matching dashes. While commas could also work, the question asks which choice conforms to conventions, and the dashes correctly set off the emphatic aside.`
+        explanation: `The parenthetical phrase "one that many investors initially dismissed as impractical" interrupts the sentence, so it needs matching punctuation on both sides. Only the pair of dashes closes what it opens. One dash or one comma alone leaves the interruption open, and a dash cannot be paired with a comma.`
       }
     }
   },
@@ -408,6 +410,6 @@ function selectTemplates(count: number, difficulty?: 'easy' | 'medium' | 'hard')
   return selected
 }
 
-export function generateExitQuiz(count: number = 10, _topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard'): ExitQuizQuestion[] {
-  return shuffle(selectTemplates(count, difficulty)).map(t => ({ ...t.generate(), difficulty: t.difficulty }))
+export function generateExitQuiz(count: number = 10, _topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard', opts?: { frozenForms?: boolean }): ExitQuizQuestion[] {
+  return shuffle(selectTemplates(count, difficulty)).map(t => ({ ...generateItem(t, opts?.frozenForms, shuffle), difficulty: t.difficulty }))
 }

@@ -63,8 +63,8 @@ const excludedPassageIds = new Set(
 )
 
 describe('SAT form v3', { timeout: 300_000 }, () => {
-  it('builds at version 3 when asked (v4 is now the default)', async () => {
-    expect(CURRENT_SAT_FORM_VERSION).toBe(4)
+  it('builds at version 3 when asked (v6 is now the default)', async () => {
+    expect(CURRENT_SAT_FORM_VERSION).toBe(6)
     expect((await buildSatForm(1, 'full', null, null, 3)).formVersion).toBe(3)
     expect((await buildSatForm(1, 'mini', null, null, 3)).formVersion).toBe(3)
     expect((await buildPsatForm(1, null, null, 3)).formVersion).toBe(3)

@@ -272,6 +272,14 @@ export async function regradeExitQuizSeeded(
   }
   if (key.size === 0) return null
 
+  // The pool or its draw can change after an attempt, so the same seed may no
+  // longer reproduce every question. Ids are content hashes: resolve the rest
+  // from the topic's whole static pool when it has one.
+  if (answers.some((a) => typeof a.questionId === 'string' && !key.has(a.questionId))) {
+    const stable = await getAnswerKey(topicSlug)
+    if (stable) for (const [id, entry] of stable) if (!key.has(id)) key.set(id, entry)
+  }
+
   return gradeAgainstKey(answers, key)
 }
 

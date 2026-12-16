@@ -29,6 +29,7 @@ vi.mock('katex/dist/katex.min.css', () => ({}))
 vi.mock('@/lib/katex-lazy', () => ({ preloadKatex: () => Promise.resolve() }))
 vi.mock('@/lib/render-rich-text', () => ({ renderRichText: (t: string) => t }))
 vi.mock('@/lib/shuffle-options', () => ({
+  OPTION_ORDER: 2,
   shuffleOptions: (options: string[], correctIndex: number) => ({ options, correctIndex }),
 }))
 vi.mock('@/components/ReportProblem', () => ({ default: () => null }))

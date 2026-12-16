@@ -139,7 +139,10 @@ async function drawHard(
   // sampling randomly: module N takes a different slice of each topic's items,
   // so the twelve modules are near-disjoint and a student working the whole
   // track meets ~240 distinct questions instead of re-seeing the same ones.
-  const { hardTierFor } = await import('../exit-quizzes/sat-hard-tier')
+  // Math tiers are laid out with the hardest items spread over the modules
+  // and the easier ones last (hardModuleTier); Reading and Writing tiers keep
+  // their order.
+  const { hardModuleTier } = await import('../exit-quizzes/sat-advanced')
   const ordered = rotate(slugs, moduleNumber)
   const out: DiagnosticQuestion[] = []
   const seenStems = new Set<string>()
@@ -148,7 +151,7 @@ async function drawHard(
   for (let pass = 0; pass < 6 && out.length < count; pass++) {
     for (const slug of ordered) {
       if (out.length >= count) break
-      const tier = hardTierFor(slug)
+      const tier = hardModuleTier(slug, HARD_MODULE_COUNT, slugs.indexOf(slug))
       if (tier.length === 0) continue
       // Offset by module so modules do not collide, then step by pass.
       const idx = ((moduleNumber - 1) + pass * HARD_MODULE_COUNT) % tier.length

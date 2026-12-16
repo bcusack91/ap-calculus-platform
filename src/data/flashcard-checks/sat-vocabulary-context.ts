@@ -2,7 +2,9 @@
  * SAT vocabulary checks (owner, 2026-12-16: "flashcard exit quizzes for the SAT
  * vocabulary cards that test them in a words in context problems"): one original
  * passage per deck word, in the Digital SAT's fill-in-the-blank form. Used by
- * topics/sat-words-in-context-blanks.ts for the daily card check. Solved without
+ * topics/sat-words-in-context-blanks.ts for the daily card check, as the FIRST
+ * check on a word: the clue sits beside the blank. Later checks use the harder
+ * passages in sat-vocabulary-context-hard.ts. Solved without
  * the key by a separate reviewer: 290 of 290 agreed.
  */
 export interface SatVocabContextItem {

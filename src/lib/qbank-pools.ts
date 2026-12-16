@@ -457,7 +457,8 @@ export async function buildSatPool(): Promise<QbankPool> {
     const discipline = SAT_DOMAIN_LABELS[domain]
     const topicSlug = GRID_IN_TOPIC[g.category] ?? 'sat-linear-equations-inequalities'
     // Grid-ins are keyed with no options and key -1, exactly as practice tests store them.
-    const key = questionKey({ question: g.question, options: [], correctIndex: -1 })
+    // A problem reworded by the December 2026 notation fix keeps the key its answers are logged under.
+    const key = questionKey({ question: g.legacyQuestion ?? g.question, options: [], correctIndex: -1 })
     add({
       id: key,
       passageId: null,

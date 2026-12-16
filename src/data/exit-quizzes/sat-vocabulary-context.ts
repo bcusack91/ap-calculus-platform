@@ -8,6 +8,8 @@
  * Domain: Craft and Structure — Words in Context
  */
 
+import { generateItem } from './sat-rw-form-originals'
+
 export interface ExitQuizQuestion { id: string; question: string; options: string[]; correctIndex: number; explanation: string; category: string; difficulty?: 'easy' | 'medium' | 'hard' }
 interface QuestionTemplate { id: string; category: string; difficulty: 'easy' | 'medium' | 'hard'; generate: () => ExitQuizQuestion }
 
@@ -166,7 +168,7 @@ const questionPool: QuestionTemplate[] = [
   {
     id: 'vocab-q14', category: 'Precise Meaning', difficulty: 'hard',
     generate() {
-      const { options, correctIndex } = makeOptions('supplanted', ['complemented', 'preceded', 'mimicked'])
+      const { options, correctIndex } = makeOptions('supplanted', ['inspired', 'preceded', 'mimicked'])
       return { id: this.id, category: this.category,
         question: `In many newsrooms, traditional print journalism has been largely _______ by digital media. Reporters who once focused exclusively on writing long-form articles now produce podcasts, video segments, and social media content as well, fundamentally altering the nature of their work.\n\nWhich choice completes the text with the most logical and precise word or phrase?`,
         options, correctIndex,
@@ -676,6 +678,6 @@ function selectTemplates(count: number, difficulty?: 'easy' | 'medium' | 'hard')
   return selected
 }
 
-export function generateExitQuiz(count: number = 10, _topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard'): ExitQuizQuestion[] {
-  return shuffle(selectTemplates(count, difficulty)).map(t => ({ ...t.generate(), difficulty: t.difficulty }))
+export function generateExitQuiz(count: number = 10, _topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard', opts?: { frozenForms?: boolean }): ExitQuizQuestion[] {
+  return shuffle(selectTemplates(count, difficulty)).map(t => ({ ...generateItem(t, opts?.frozenForms, shuffle), difficulty: t.difficulty }))
 }

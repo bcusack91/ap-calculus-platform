@@ -748,13 +748,13 @@ const allQuestions: SatPunctuationGeneralQuestion[] = [
     id: 63,
     question: 'Which sentence is punctuated correctly?',
     options: [
-      'The ingredients, flour, sugar, and eggs, were measured carefully.',
+      'The ingredients, flour, sugar, and eggs—were measured carefully.',
       'The ingredients: flour, sugar, and eggs: were measured carefully.',
       'The ingredients—flour, sugar, and eggs, were measured carefully.',
       'The ingredients—flour, sugar, and eggs—were measured carefully.'
     ],
     correctAnswer: 3,
-    explanation: 'Because the interrupting list already contains commas, paired dashes must set it off; commas would blur with the series and a colon cannot close the interruption.',
+    explanation: 'Because the interrupting list already contains commas, paired dashes must set it off. A dash cannot be paired with a comma, and a colon cannot close the interruption.',
     difficulty: 'hard',
   },
   {

@@ -7,6 +7,8 @@
  * Domain: Expression of Ideas
  */
 
+import { generateItem } from './sat-rw-form-originals'
+
 export interface ExitQuizQuestion { id: string; question: string; options: string[]; correctIndex: number; explanation: string; category: string; difficulty?: 'easy' | 'medium' | 'hard' }
 interface QuestionTemplate { id: string; category: string; difficulty: 'easy' | 'medium' | 'hard'; generate: () => ExitQuizQuestion }
 
@@ -244,12 +246,12 @@ const questionPool: QuestionTemplate[] = [
   {
     id: 'elu-q17', category: 'Transitions', difficulty: 'hard',
     generate() {
-      const correct = 'Admittedly,'
-      const opts = shuffle([correct, 'Undoubtedly,', 'Surprisingly,', 'Coincidentally,'])
+      const correct = 'However,'
+      const opts = shuffle([correct, 'Therefore,', 'Similarly,', 'For example,'])
       return { id: this.id, category: this.category,
         question: `Proponents of year-round schooling argue that eliminating the traditional summer break would reduce learning loss and improve academic outcomes for students from low-income families. _______ the evidence supporting this claim is mixed: some studies show modest gains in reading and mathematics, while others find no statistically significant difference in achievement between year-round and traditional calendar students.\n\nWhich choice completes the text with the most logical transition?`,
         options: opts, correctIndex: opts.indexOf(correct),
-        explanation: `The second sentence concedes a weakness in the proponents' argument (mixed evidence). "Admittedly" signals a concession—acknowledging a point that qualifies or weakens the preceding claim.`
+        explanation: `The first sentence gives what proponents argue, and the second says that the evidence for it is mixed. "However" signals this contrast. "Therefore" would make the mixed evidence a result of the argument, "For example" would make it an illustration, and "Similarly" would make it a matching point.`
       }
     }
   },
@@ -259,7 +261,7 @@ const questionPool: QuestionTemplate[] = [
       const correct = 'To that end,'
       const opts = shuffle([correct, 'Even so,', 'In retrospect,', 'By comparison,'])
       return { id: this.id, category: this.category,
-        question: `The city of Copenhagen has set an ambitious goal of becoming carbon-neutral by 2025. _______ officials have invested heavily in cycling infrastructure, wind energy, and energy-efficient public buildings, making the city a global model for sustainable urban development.\n\nWhich choice completes the text with the most logical transition?`,
+        question: `In 2012, the city of Copenhagen set an ambitious goal of becoming carbon-neutral by 2025. _______ officials invested heavily in cycling infrastructure, wind energy, and energy-efficient public buildings, and planners in other countries have studied the results.\n\nWhich choice completes the text with the most logical transition?`,
         options: opts, correctIndex: opts.indexOf(correct),
         explanation: `The second sentence describes actions taken to achieve the goal stated in the first sentence. "To that end" means "in order to achieve that goal," connecting the actions to the objective.`
       }
@@ -580,6 +582,6 @@ function selectTemplates(count: number, difficulty?: 'easy' | 'medium' | 'hard')
   return selected
 }
 
-export function generateExitQuiz(count: number = 10, _topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard'): ExitQuizQuestion[] {
-  return shuffle(selectTemplates(count, difficulty)).map(t => ({ ...t.generate(), difficulty: t.difficulty }))
+export function generateExitQuiz(count: number = 10, _topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard', opts?: { frozenForms?: boolean }): ExitQuizQuestion[] {
+  return shuffle(selectTemplates(count, difficulty)).map(t => ({ ...generateItem(t, opts?.frozenForms, shuffle), difficulty: t.difficulty }))
 }

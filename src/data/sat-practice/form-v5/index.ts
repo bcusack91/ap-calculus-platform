@@ -2,9 +2,10 @@
  * SAT Practice Test 6 ("form v5"): one fixed, adaptive full-length form built
  * from items written only for it (see ./types.ts for why).
  *
- * Unlike Practice Tests 1-5 this form is not drawn from pools, so it does not
- * depend on the form version (v1-v4 are versions of the pool draw): every
- * version builds the same Test 6, and the pool forms are untouched. Module 2
+ * Unlike Practice Tests 1-5 this form is not drawn from pools. Versions 1-4
+ * build the form as first published; from version 6 the harder Math Module 2
+ * has harder questions in positions 15-22 (math-module-2-harder-v6.ts) and
+ * everything else is the same. Module 2
  * comes in two authored routes, harder and easier, served by the same
  * routing rule as the other tests (routedModule2 in ../test-generator.ts).
  * The pre-built, unrouted Module 2 is the harder route: the runner swaps in
@@ -28,6 +29,7 @@ import { SAT_V5_RW_MODULE_2_HARDER } from './rw-module-2-harder'
 import { SAT_V5_RW_MODULE_2_EASIER } from './rw-module-2-easier'
 import { SAT_V5_MATH_MODULE_1 } from './math-module-1'
 import { SAT_V5_MATH_MODULE_2_HARDER } from './math-module-2-harder'
+import { SAT_V5_MATH_MODULE_2_HARDER_V6, SAT_V5_MATH_MODULE_2_HARDER_V6_NEW } from './math-module-2-harder-v6'
 import { SAT_V5_MATH_MODULE_2_EASIER } from './math-module-2-easier'
 
 export type { SatFormV5Item, SatFormV5ModuleKey } from './types'
@@ -44,8 +46,16 @@ export const SAT_FORM_V5_MODULES: Readonly<Record<SatFormV5ModuleKey, readonly S
   math2Easier: SAT_V5_MATH_MODULE_2_EASIER,
 }
 
-/** Every form v5 item, module by module. */
-export const SAT_FORM_V5_ITEMS: readonly SatFormV5Item[] = Object.values(SAT_FORM_V5_MODULES).flat()
+/** A module's items as served on a form version (SAT_FORM_V5_MODULES holds versions 1-4). */
+export function satFormV5Items(key: SatFormV5ModuleKey, version: SatFormVersion): readonly SatFormV5Item[] {
+  return key === 'math2Harder' && version >= 6 ? SAT_V5_MATH_MODULE_2_HARDER_V6 : SAT_FORM_V5_MODULES[key]
+}
+
+/** Every Test 6 item of any version, module by module. */
+export const SAT_FORM_V5_ITEMS: readonly SatFormV5Item[] = [
+  ...Object.values(SAT_FORM_V5_MODULES).flat(),
+  ...SAT_V5_MATH_MODULE_2_HARDER_V6_NEW,
+]
 
 const DOMAIN_CATEGORY: Record<SatFormV5Item['domain'], string> = {
   'craft-structure': 'Craft and Structure',
@@ -88,31 +98,29 @@ const SECTION_META: Record<SatFormV5ModuleKey, Omit<SATTestSection, 'questions' 
 }
 
 /** One authored module as a test section (a fresh copy each call). */
-export function satFormV5Section(key: SatFormV5ModuleKey, tier?: SATTestSection['tier']): SATTestSection {
+export function satFormV5Section(key: SatFormV5ModuleKey, version: SatFormVersion, tier?: SATTestSection['tier']): SATTestSection {
   const meta = SECTION_META[key]
-  const questions = SAT_FORM_V5_MODULES[key].map((item) => toQuestion(item, isMath(key) ? 'math' : 'reading-writing'))
+  const questions = satFormV5Items(key, version).map((item) => toQuestion(item, isMath(key) ? 'math' : 'reading-writing'))
   return { ...meta, ...(tier ? { tier } : {}), questionCount: questions.length, questions }
 }
 
 /** The Module 2 a route serves for a section ('harder' -> hard tier, 'easier' -> easy tier). */
-export function satFormV5Module2(section: SATSectionType, route: SatRoute): SATTestSection {
+export function satFormV5Module2(section: SATSectionType, route: SatRoute, version: SatFormVersion): SATTestSection {
   const key: SatFormV5ModuleKey =
     section === 'reading-writing' ? (route === 'harder' ? 'rw2Harder' : 'rw2Easier') : route === 'harder' ? 'math2Harder' : 'math2Easier'
-  return satFormV5Section(key, route === 'harder' ? 'hard' : 'easy')
+  return satFormV5Section(key, version, route === 'harder' ? 'hard' : 'easy')
 }
 
 /**
- * Practice Test 6, unrouted, in `format`. `version` only rides along on the
- * test object (so routing and submit treat it like any other test); it does
- * not change the items.
+ * Practice Test 6, unrouted, in `format`, as served on form `version`.
  */
 export function buildSatFormV5(format: SatTestFormat, version: SatFormVersion): SATFullTest {
   const sections: SATTestSection[] =
     format === 'full'
-      ? [satFormV5Section('rw1'), satFormV5Section('rw2Harder'), satFormV5Section('math1'), satFormV5Section('math2Harder')]
+      ? (['rw1', 'rw2Harder', 'math1', 'math2Harder'] as const).map((key) => satFormV5Section(key, version))
       : [
-          { ...satFormV5Section('rw1'), name: 'Reading & Writing' },
-          { ...satFormV5Section('math1'), name: 'Math' },
+          { ...satFormV5Section('rw1', version), name: 'Reading & Writing' },
+          { ...satFormV5Section('math1', version), name: 'Math' },
         ]
   return {
     testNumber: SAT_FORM_V5_TEST_NUMBER,

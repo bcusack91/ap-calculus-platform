@@ -20,15 +20,49 @@ export interface GridInProblem {
   explanation: string
   category: string
   difficulty: 'easy' | 'medium' | 'hard'
+  /**
+   * The wording this same problem had before the December 2026 notation fix
+   * ("0x + -5", "1x + 1y"), present only when it differs. Seen-tracking and
+   * the question bank keep keying on it, so a student who met the old wording
+   * is not served the problem again as new.
+   */
+  legacyQuestion?: string
 }
+
+export interface GridInOptions {
+  /**
+   * The templates exactly as practice-test forms v1-v4 were built with them
+   * (notation faults, degenerate systems and all). Only the form builder asks
+   * for this: stored attempts are graded by replaying the draw.
+   */
+  frozenForms?: boolean
+}
+
+type Generated = Omit<GridInProblem, 'id'>
 
 function rand(min: number, max: number): number {
   return Math.floor(Math.random() * (max - min + 1)) + min
 }
 
-/** Generate a pool of grid-in problems with randomized values */
-export function generateGridInProblems(count = 10): GridInProblem[] {
-  const allGenerators = [
+/** A linear term with its sign, as the first or a later term: 1 is not written, 0 drops out. */
+function signed(coef: number, symbol: string, first = false): string {
+  if (coef === 0) return ''
+  const size = Math.abs(coef)
+  const body = symbol ? `${size === 1 ? '' : size}${symbol}` : String(size)
+  if (first) return coef < 0 ? `-${body}` : body
+  return coef < 0 ? ` - ${body}` : ` + ${body}`
+}
+/** A number to subtract or add to, in parentheses when negative. */
+const paren = (n: number) => (n < 0 ? `(${n})` : String(n))
+
+/**
+ * Generate a pool of grid-in problems with randomized values. The random draws
+ * are the same with and without `frozenForms`; only the wording, and the few
+ * problems that had no single answer, differ.
+ */
+export function generateGridInProblems(count = 10, opts?: GridInOptions): GridInProblem[] {
+  const frozen = opts?.frozenForms === true
+  const allGenerators: ((frozen: boolean) => Generated)[] = [
     genLinearSolve,
     genPercentChange,
     genMeanCalculation,
@@ -65,7 +99,7 @@ export function generateGridInProblems(count = 10): GridInProblem[] {
   const shuffled = shuffleArray(allGenerators)
   return shuffled.slice(0, Math.min(count, shuffled.length)).map((gen, i) => ({
     id: `gridin-${i + 1}`,
-    ...gen(),
+    ...gen(frozen),
   }))
 }
 
@@ -89,13 +123,27 @@ function genLinearSolve(): Omit<GridInProblem, 'id'> {
   }
 }
 
-function genPercentChange(): Omit<GridInProblem, 'id'> {
+function genPercentChange(frozen: boolean): Generated {
   const original = rand(40, 200) * 5
   const pct = rand(10, 50)
   const increase = Math.round(original * pct / 100)
   const newVal = original + increase
+  const question = `A shirt's price increased from $${original} to $${newVal}. What is the percent increase?`
+  // The increase is rounded to a whole dollar, so the percent is not always a whole number.
+  if (!frozen && increase * 100 !== original * pct) {
+    return {
+      question: `${question} (Round to the nearest whole percent.)`,
+      legacyQuestion: question,
+      correctAnswer: pct,
+      acceptableAnswers: [pct],
+      tolerance: 0.01,
+      explanation: `The price rose by ${newVal} - ${original} = ${increase} dollars. Divide by the original price: $\\frac{${increase}}{${original}} \\approx ${(increase / original).toFixed(3)}$, which is ${pct}% to the nearest whole percent.`,
+      category: 'Problem Solving',
+      difficulty: 'easy',
+    }
+  }
   return {
-    question: `A shirt's price increased from $${original} to $${newVal}. What is the percent increase?`,
+    question,
     correctAnswer: pct,
     acceptableAnswers: [pct],
     tolerance: 0.01,
@@ -121,7 +169,7 @@ function genMeanCalculation(): Omit<GridInProblem, 'id'> {
   }
 }
 
-function genQuadraticRoot(): Omit<GridInProblem, 'id'> {
+function genQuadraticRoot(frozen: boolean): Generated {
   const r1 = rand(1, 8)
   const r2 = rand(r1 + 1, 12)
   // (x - r1)(x - r2) = x² - (r1+r2)x + r1*r2
@@ -130,7 +178,8 @@ function genQuadraticRoot(): Omit<GridInProblem, 'id'> {
   return {
     question: `If $x^2 ${b >= 0 ? '+ ' + b : '- ' + Math.abs(b)}x + ${c} = 0$ and $x > 0$, what is the larger value of $x$?`,
     correctAnswer: r2,
-    acceptableAnswers: [r1, r2],
+    // The frozen forms also accept the smaller solution; the question asks for the larger.
+    acceptableAnswers: frozen ? [r1, r2] : [r2],
     tolerance: 0,
     explanation: `Factor: $(x - ${r1})(x - ${r2}) = 0$, so $x = ${r1}$ or $x = ${r2}$. The larger value is ${r2}.`,
     category: 'Advanced Math',
@@ -138,17 +187,23 @@ function genQuadraticRoot(): Omit<GridInProblem, 'id'> {
   }
 }
 
-function genSystemsSolve(): Omit<GridInProblem, 'id'> {
+function genSystemsSolve(frozen: boolean): Generated {
   const x = rand(1, 8)
   const y = rand(1, 8)
   const a1 = rand(1, 4)
   const b1 = rand(1, 4)
   const c1 = a1 * x + b1 * y
   const a2 = rand(1, 4)
-  const b2 = rand(1, 4)
+  const drawnB2 = rand(1, 4)
+  // Proportional left sides describe one line, so x + y has no single value.
+  const oneLine = a1 * drawnB2 === a2 * b1
+  const b2 = !frozen && oneLine ? drawnB2 + 1 : drawnB2
   const c2 = a2 * x + b2 * y
+  const legacyQuestion = `In the system of equations $${a1}x + ${b1}y = ${c1}$ and $${a2}x + ${b2}y = ${c2}$, what is the value of $x + y$?`
+  const question = `In the system of equations $${signed(a1, 'x', true)}${signed(b1, 'y')} = ${c1}$ and $${signed(a2, 'x', true)}${signed(b2, 'y')} = ${c2}$, what is the value of $x + y$?`
   return {
-    question: `In the system of equations $${a1}x + ${b1}y = ${c1}$ and $${a2}x + ${b2}y = ${c2}$, what is the value of $x + y$?`,
+    question: frozen ? legacyQuestion : question,
+    ...(!frozen && !oneLine && question !== legacyQuestion ? { legacyQuestion } : {}),
     correctAnswer: x + y,
     acceptableAnswers: [x + y],
     tolerance: 0,
@@ -158,9 +213,11 @@ function genSystemsSolve(): Omit<GridInProblem, 'id'> {
   }
 }
 
-function genRatioProblems(): Omit<GridInProblem, 'id'> {
+function genRatioProblems(frozen: boolean): Generated {
   const a = rand(2, 5)
-  const b = rand(2, 5)
+  const drawnB = rand(2, 5)
+  // Equal parts have no "smaller number".
+  const b = !frozen && drawnB === a ? a + 1 : drawnB
   const total = (a + b) * rand(3, 8)
   const partA = (a / (a + b)) * total
   return {
@@ -205,7 +262,7 @@ function genAreaProblems(): Omit<GridInProblem, 'id'> {
   }
 }
 
-function genSlopeCalculation(): Omit<GridInProblem, 'id'> {
+function genSlopeCalculation(frozen: boolean): Generated {
   const x1 = rand(-5, 0)
   const y1 = rand(-5, 5)
   const x2 = rand(1, 6)
@@ -218,7 +275,7 @@ function genSlopeCalculation(): Omit<GridInProblem, 'id'> {
     correctAnswer: slope,
     acceptableAnswers: [slope],
     tolerance: 0.001,
-    explanation: `Slope $= (y_2 - y_1) / (x_2 - x_1) = (${y2} - ${y1}) / (${x2} - ${x1}) = ${rise} / ${run} = ${Number(slope.toFixed(3))}$.`,
+    explanation: `Slope $= (y_2 - y_1) / (x_2 - x_1) = ${frozen ? `(${y2} - ${y1}) / (${x2} - ${x1})` : `(${y2} - ${paren(y1)}) / (${x2} - ${paren(x1)})`} = ${rise} / ${run} = ${Number(slope.toFixed(3))}$.`,
     category: 'Algebra',
     difficulty: 'easy',
   }
@@ -456,7 +513,7 @@ function genPercentOfTotal(): Omit<GridInProblem, 'id'> {
   }
 }
 
-function genMidpointFormula(): Omit<GridInProblem, 'id'> {
+function genMidpointFormula(frozen: boolean): Generated {
   const x1 = rand(-8, 8) * 2
   const x2 = rand(-8, 8) * 2
   const midX = (x1 + x2) / 2
@@ -465,16 +522,30 @@ function genMidpointFormula(): Omit<GridInProblem, 'id'> {
     correctAnswer: midX,
     acceptableAnswers: [midX],
     tolerance: 0,
-    explanation: `Midpoint $x = (${x1} + ${x2}) / 2 = ${x1 + x2} / 2 = ${midX}$.`,
+    explanation: `Midpoint $x = (${x1} + ${frozen ? x2 : paren(x2)}) / 2 = ${x1 + x2} / 2 = ${midX}$.`,
     category: 'Geometry',
     difficulty: 'medium',
   }
 }
 
-function genSimplifyRadical(): Omit<GridInProblem, 'id'> {
+function genSimplifyRadical(frozen: boolean): Generated {
   const base = rand(2, 6)
-  const radicand = base * base * rand(1, 4)
+  const inside = rand(1, 4)
+  const radicand = base * base * inside
   const outsideRoot = base
+  if (!frozen && (inside === 1 || inside === 4)) {
+    // A perfect square leaves no radical, so there is no "coefficient outside" it.
+    const root = inside === 4 ? base * 2 : base
+    return {
+      question: `What is the value of $\\sqrt{${radicand}}$?`,
+      correctAnswer: root,
+      acceptableAnswers: [root],
+      tolerance: 0,
+      explanation: `Since $${root}^2 = ${radicand}$, $\\sqrt{${radicand}} = ${root}$.`,
+      category: 'Algebra',
+      difficulty: 'medium',
+    }
+  }
   return {
     question: `Simplify $\\sqrt{${radicand}}$. What is the coefficient outside the radical? (If $\\sqrt{${radicand}} = a\\sqrt{b}$, what is $a$?)`,
     correctAnswer: outsideRoot,
@@ -503,17 +574,22 @@ function genArithmeticSeries(): Omit<GridInProblem, 'id'> {
   }
 }
 
-function genQuadraticVertex(): Omit<GridInProblem, 'id'> {
+function genQuadraticVertex(frozen: boolean): Generated {
   const h = rand(-5, 5)
   const a = rand(1, 3)
   const b = -2 * a * h
   const c = rand(-10, 10)
+  const legacyQuestion = `For the parabola $y = ${a}x^2 ${b >= 0 ? '+' : '-'} ${Math.abs(b)}x + ${c}$, what is the x-coordinate of the vertex?`
+  const question = `For the parabola $y = ${signed(a, 'x^2', true)}${signed(b, 'x')}${signed(c, '')}$, what is the x-coordinate of the vertex?`
   return {
-    question: `For the parabola $y = ${a}x^2 ${b >= 0 ? '+' : '-'} ${Math.abs(b)}x + ${c}$, what is the x-coordinate of the vertex?`,
+    question: frozen ? legacyQuestion : question,
+    ...(!frozen && question !== legacyQuestion ? { legacyQuestion } : {}),
     correctAnswer: h,
     acceptableAnswers: [h],
     tolerance: 0,
-    explanation: `x-vertex $= -b/(2a) = -(${b})/(2\\cdot${a}) = ${-b}/${2 * a} = ${h}$.`,
+    explanation: frozen
+      ? `x-vertex $= -b/(2a) = -(${b})/(2\\cdot${a}) = ${-b}/${2 * a} = ${h}$.`
+      : `The vertex is at $x = -\\frac{b}{2a}$. Here $a = ${a}$ and $b = ${b === 0 ? 0 : b}$, so $x = ${h}$.`,
     category: 'Algebra',
     difficulty: 'medium',
   }

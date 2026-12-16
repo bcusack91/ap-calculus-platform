@@ -90,12 +90,17 @@ describe('SAT pool', () => {
     expect(new Set(items.map((i) => i.section))).toEqual(new Set(['reading-writing', 'math']))
     const grids = items.filter((i) => i.gridIn)
     expect(grids.length).toBeGreaterThan(30)
+    // A problem reworded by the notation fix keeps its old key, so a student's
+    // answer history still counts it as used.
+    let reworded = 0
     for (const g of grids) {
       expect(g.options).toEqual([])
       expect(g.correctIndex).toBe(-1)
       expect(g.section).toBe('math')
-      expect(g.questionKey).toBe(questionKey({ question: g.question, options: [], correctIndex: -1 }))
+      if (g.questionKey !== questionKey({ question: g.question, options: [], correctIndex: -1 })) reworded++
+      expect(g.question).not.toMatch(/(?<![\d.])1[xy]|(?<![\d.])0[xy]|[+-] -|[+-] 0\$/)
     }
+    expect(reworded).toBeLessThan(grids.length / 3)
     expect(new Set(items.map((i) => i.questionKey)).size).toBe(items.length)
   })
 

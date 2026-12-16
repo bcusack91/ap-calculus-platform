@@ -205,12 +205,16 @@ export async function startCardCheck(userId: string, now: Date = new Date()): Pr
   const picked = pickCheckCards(candidates, Math.random)
   if (picked.length === 0) return null
   const seen = await variantsSeen(userId)
+  const variantFor = (c: CheckCandidate): number => {
+    const questions = cardChecksFor(c.topicSlug, c.front)
+    return pickVariant(questions.length, seen.get(`${c.topicSlug}|${checkKey(c.front)}`) ?? [], Math.random, questions.map((q) => q.harder === true))
+  }
   const items: CheckItem[] = picked.map((c) => ({
     flashcardId: c.flashcardId,
     context: c.context,
     front: c.front,
     topicSlug: c.topicSlug,
-    variant: pickVariant(cardChecksFor(c.topicSlug, c.front).length, seen.get(`${c.topicSlug}|${checkKey(c.front)}`) ?? [], Math.random),
+    variant: variantFor(c),
     rating: c.rating,
     order: shuffledOrder(Math.random),
     chosen: null,

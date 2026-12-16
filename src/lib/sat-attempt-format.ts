@@ -55,15 +55,18 @@ export const SAT_FULL_LENGTH_ATTEMPTS = {
  *   4  server-graded on the same routed curves; form v3 (SAT_FORM_V3_EXCLUDED
  *      + the conventions bank + the Craft and Structure lesson pools)
  *   5  server-graded on the same routed curves; form v4 (SAT_FORM_V4_EXCLUDED)
+ *   6  server-graded on the same routed curves; form v6 (written grid-ins,
+ *      harder last questions in Test 6; there is no form version 5)
  *
  * Anything that rebuilds a stored attempt's questions passes
  * formVersionForScoring(attempt.scoringVersion) to the form builders.
  */
-export const SAT_SCORING_VERSION = { LEGACY: 1, ROUTED: 2, ROUTED_FORM_V2: 3, ROUTED_FORM_V3: 4, ROUTED_FORM_V4: 5 } as const
+export const SAT_SCORING_VERSION = { LEGACY: 1, ROUTED: 2, ROUTED_FORM_V2: 3, ROUTED_FORM_V3: 4, ROUTED_FORM_V4: 5, ROUTED_FORM_V6: 6 } as const
 
-/** The form version (1 | 2 | 3 | 4) an attempt with this scoringVersion was built at. */
-export function formVersionForScoring(scoringVersion: number | null | undefined): 1 | 2 | 3 | 4 {
+/** The form version (1 | 2 | 3 | 4 | 6) an attempt with this scoringVersion was built at. */
+export function formVersionForScoring(scoringVersion: number | null | undefined): 1 | 2 | 3 | 4 | 6 {
   const v = scoringVersion ?? SAT_SCORING_VERSION.LEGACY
+  if (v >= SAT_SCORING_VERSION.ROUTED_FORM_V6) return 6
   if (v >= SAT_SCORING_VERSION.ROUTED_FORM_V4) return 4
   if (v >= SAT_SCORING_VERSION.ROUTED_FORM_V3) return 3
   if (v >= SAT_SCORING_VERSION.ROUTED_FORM_V2) return 2
@@ -71,7 +74,8 @@ export function formVersionForScoring(scoringVersion: number | null | undefined)
 }
 
 /** The scoringVersion the submit route stores for a server-graded attempt on this form version. */
-export function scoringVersionForForm(formVersion: 1 | 2 | 3 | 4): number {
+export function scoringVersionForForm(formVersion: 1 | 2 | 3 | 4 | 6): number {
+  if (formVersion === 6) return SAT_SCORING_VERSION.ROUTED_FORM_V6
   if (formVersion === 4) return SAT_SCORING_VERSION.ROUTED_FORM_V4
   if (formVersion === 3) return SAT_SCORING_VERSION.ROUTED_FORM_V3
   return formVersion === 2 ? SAT_SCORING_VERSION.ROUTED_FORM_V2 : SAT_SCORING_VERSION.ROUTED

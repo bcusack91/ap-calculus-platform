@@ -1622,7 +1622,12 @@ async function blendHardTier(
   let tier: ExitQuizQuestion[]
   try {
     const mod = await import('./sat-hard-tier')
-    tier = frozenForms ? mod.hardTierForForms(topicSlug) : mod.hardTierFor(topicSlug)
+    if (frozenForms) tier = mod.hardTierForForms(topicSlug)
+    else {
+      // The same draw, with an honest label: a math item judged medium says so.
+      const { withHonestDifficulty } = await import('./sat-tier-levels')
+      tier = mod.hardTierFor(topicSlug).map(withHonestDifficulty)
+    }
   } catch {
     return generated
   }

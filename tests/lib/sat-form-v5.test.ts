@@ -27,6 +27,7 @@ import {
   SAT_FORM_V5_ITEMS,
   SAT_FORM_V5_MODULES,
   SAT_FORM_V5_TEST_NUMBER,
+  satFormV5Items,
   type SatFormV5Item,
   type SatFormV5ModuleKey,
 } from '@/data/sat-practice/form-v5'
@@ -197,6 +198,7 @@ describe('SAT form v5: served as Practice Test 6', { timeout: 120_000 }, () => {
 
   it('builds the same items on every form version, full and mini', async () => {
     for (const v of SAT_FORM_VERSIONS) {
+      // Version 6 changes only the harder Math Module 2 (sat-form-v6.test.ts).
       const full = await buildSatForm(6, 'full', null, null, v)
       expect(full.testNumber).toBe(6)
       expect(full.totalQuestions).toBe(98)
@@ -214,12 +216,14 @@ describe('SAT form v5: served as Practice Test 6', { timeout: 120_000 }, () => {
     const base = await buildSatForm(6, 'full')
     expect(ids((await routedModule2(base, 1, 'harder')).questions)).toEqual(moduleIds('rw2Harder'))
     expect(ids((await routedModule2(base, 1, 'easier')).questions)).toEqual(moduleIds('rw2Easier'))
-    expect(ids((await routedModule2(base, 3, 'harder')).questions)).toEqual(moduleIds('math2Harder'))
+    expect(ids((await routedModule2(base, 3, 'harder')).questions)).toEqual(satFormV5Items('math2Harder', CURRENT_SAT_FORM_VERSION).map((i) => i.id))
     expect(ids((await routedModule2(base, 3, 'easier')).questions)).toEqual(moduleIds('math2Easier'))
     expect((await routedModule2(base, 3, 'easier')).tier).toBe('easy')
     const routed = await buildSatForm(6, 'full', 'easier', 'harder')
     expect(ids(routed.sections[1].questions)).toEqual(moduleIds('rw2Easier'))
-    expect(ids(routed.sections[3].questions)).toEqual(moduleIds('math2Harder'))
+    expect(ids(routed.sections[3].questions)).toEqual(satFormV5Items('math2Harder', CURRENT_SAT_FORM_VERSION).map((i) => i.id))
+    const v4 = await buildSatForm(6, 'full', 'easier', 'harder', 4)
+    expect(ids(v4.sections[3].questions)).toEqual(moduleIds('math2Harder'))
   })
 
   it('serves options in authored order with per-option notes and grid-in keys', async () => {

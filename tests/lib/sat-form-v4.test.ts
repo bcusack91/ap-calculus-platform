@@ -1,5 +1,5 @@
 /**
- * SAT form version 4 (current): the v3 build minus SAT_FORM_V4_EXCLUDED (v3's
+ * SAT form version 4 (frozen; version 6 is current): the v3 build minus SAT_FORM_V4_EXCLUDED (v3's
  * list plus the original text of the 700-800 items corrected in December 2026
  * and late weak-distractor finds). Same pools, conventions bank and Craft and
  * Structure lesson pools as v3. v1-v3 stay frozen (sat-form-v2/v3 tests).
@@ -61,15 +61,15 @@ const excludedPassageIds = new Set(
 )
 
 describe('SAT form v4', { timeout: 300_000 }, () => {
-  it('is the current version: every builder defaults to it', async () => {
-    expect(CURRENT_SAT_FORM_VERSION).toBe(4)
-    expect((await buildSatForm(1, 'full')).formVersion).toBe(4)
-    expect((await buildSatForm(1, 'mini')).formVersion).toBe(4)
-    expect((await buildPsatForm(1)).formVersion).toBe(4)
-    expect((await generateFullTest(1)).formVersion).toBe(4)
-    expect((await generateMiniTest(1)).formVersion).toBe(4)
-    expect((await generatePsatFullTest(1)).formVersion).toBe(4)
-    expect(await buildSatForm(1, 'full')).toBe(await buildSatForm(1, 'full', null, null, 4))
+  it('builds at version 4 when asked (v6 is now the default)', async () => {
+    expect(CURRENT_SAT_FORM_VERSION).toBe(6)
+    expect((await buildSatForm(1, 'full', null, null, 4)).formVersion).toBe(4)
+    expect((await buildSatForm(1, 'mini', null, null, 4)).formVersion).toBe(4)
+    expect((await buildPsatForm(1, null, null, 4)).formVersion).toBe(4)
+    expect((await generateFullTest(1, 4)).formVersion).toBe(4)
+    expect((await generateMiniTest(1, 4)).formVersion).toBe(4)
+    expect((await generatePsatFullTest(1, 4)).formVersion).toBe(4)
+    expect(await buildSatForm(1, 'full')).not.toBe(await buildSatForm(1, 'full', null, null, 4))
   })
 
   it('is stored as scoringVersion 5 and read back as v4', () => {

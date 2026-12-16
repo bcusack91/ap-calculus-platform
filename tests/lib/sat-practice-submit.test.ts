@@ -2,9 +2,9 @@
  * POST /api/sat-practice/submit is authoritative: it rebuilds the form, grades
  * by question id, routes Module 2 from Module 1, scores on the routed curve,
  * and logs one QuestionActivity row per question. Client scores are ignored.
- * New tests are form v4 (scoringVersion 5); a test started on form v3, v2 or
- * v1 is recognised by its ids and graded/stored as that version (scoringVersion
- * 4, 3 or 2).
+ * New tests are form v6 (scoringVersion 6); a test started on form v4, v3, v2
+ * or v1 is recognised by its ids and graded/stored as that version
+ * (scoringVersion 5, 4, 3 or 2).
  */
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 
@@ -101,7 +101,7 @@ describe('POST /api/sat-practice/submit', { timeout: 180_000 }, () => {
       format: 'full',
       rwTier: 'harder',
       mathTier: 'easier',
-      scoringVersion: 5,
+      scoringVersion: 6,
       rwCorrect: 40,
       rwTotal: 54,
       mathCorrect: 10 + mathCorrectM2,
@@ -208,15 +208,31 @@ describe('POST /api/sat-practice/submit', { timeout: 180_000 }, () => {
     }
   })
 
-  it('a v4 test is stored as scoringVersion 5 even if the body claims an older version', async () => {
-    expect(base.formVersion).toBe(4)
+  it('a test started on form v4 is graded against v4 and stored as scoringVersion 5 (Tests 1 and 6)', async () => {
+    for (const testNumber of [1, 6]) {
+      const v4 = await buildSatForm(testNumber, 'full', null, null, 4)
+      const rw2 = await routedModule2(v4, 1, 'easier')
+      const m2 = await routedModule2(v4, 3, 'harder')
+      const responses = [...respond(v4.sections[0], 0, 5), ...respond(rw2, 1, 5), ...respond(v4.sections[2], 2, 22), ...respond(m2, 3, 5)]
+      for (const extra of [{ formVersion: 4 }, { formVersion: 6 }, {}]) {
+        mockAttemptCreate.mockClear()
+        await POST(req({ testNumber, format: 'full', responses, ...extra }))
+        const data = mockAttemptCreate.mock.calls[0][0].data as Row
+        expect(data, `${testNumber} ${JSON.stringify(extra)}`).toMatchObject({ scoringVersion: 5, rwTier: 'easier', mathTier: 'harder', mathCorrect: 27 })
+        expect((data.answers as Row[]).slice(76).map((a) => a.questionId)).toEqual(m2.questions.map((q) => q.id))
+      }
+    }
+  })
+
+  it('a v6 test is stored as scoringVersion 6 even if the body claims an older version', async () => {
+    expect(base.formVersion).toBe(6)
     const rw2 = await routedModule2(base, 1, 'easier')
     const responses = [...respond(base.sections[0], 0, 5), ...respond(rw2, 1, 5), ...respond(base.sections[2], 2, 22), ...respond(await routedModule2(base, 3, 'harder'), 3, 5)]
-    for (const extra of [{}, { formVersion: 4 }, { formVersion: 3 }, { formVersion: 2 }, { formVersion: 1 }]) {
+    for (const extra of [{}, { formVersion: 6 }, { formVersion: 4 }, { formVersion: 3 }, { formVersion: 2 }, { formVersion: 1 }]) {
       mockAttemptCreate.mockClear()
       await POST(req({ testNumber: 1, format: 'full', responses, ...extra }))
       const data = mockAttemptCreate.mock.calls[0][0].data as Row
-      expect(data, JSON.stringify(extra)).toMatchObject({ scoringVersion: 5, rwTier: 'easier', mathTier: 'harder' })
+      expect(data, JSON.stringify(extra)).toMatchObject({ scoringVersion: 6, rwTier: 'easier', mathTier: 'harder' })
     }
   })
 
@@ -242,21 +258,21 @@ describe('POST /api/sat-practice/submit', { timeout: 180_000 }, () => {
     await POST(req({ testNumber: 2, format: 'mini', responses: [...respond(mini1.sections[0], 0, 20), ...respond(mini1.sections[1], 1, 11)] }))
     expect(mockAttemptCreate.mock.calls[0][0].data).toMatchObject({ scoringVersion: 2, format: 'mini', rwCorrect: 20, mathCorrect: 11 })
 
-    for (const [v, sv] of [[2, 3], [3, 4], [4, 5]] as const) {
+    for (const [v, sv] of [[2, 3], [3, 4], [4, 5], [6, 6]] as const) {
       const mini = await buildSatForm(2, 'mini', null, null, v)
       mockAttemptCreate.mockClear()
       await POST(req({ testNumber: 2, format: 'mini', formVersion: v, responses: [...respond(mini.sections[0], 0, 20), ...respond(mini.sections[1], 1, 11)] }))
       expect(mockAttemptCreate.mock.calls[0][0].data).toMatchObject({ scoringVersion: sv, format: 'mini', rwCorrect: 20, mathCorrect: 11 })
     }
 
-    for (const v of [1, 2, 3, 4] as const) {
+    for (const v of [1, 2, 3, 4, 6] as const) {
       const p = await buildPsatForm(1, null, null, v)
       const rw2 = await routedModule2(p, 1, 'harder')
       const m2 = await routedModule2(p, 3, 'easier')
       mockAttemptCreate.mockClear()
       await POST(req({ testNumber: 1, exam: 'psat', responses: [...respond(p.sections[0], 0, 27), ...respond(rw2, 1, 10), ...respond(p.sections[2], 2, 3), ...respond(m2, 3, 12)] }))
       const data = mockAttemptCreate.mock.calls[0][0].data as Row
-      expect(data).toMatchObject({ scoringVersion: v + 1, format: 'psat-full', rwTier: 'harder', mathTier: 'easier' })
+      expect(data).toMatchObject({ scoringVersion: v === 6 ? 6 : v + 1, format: 'psat-full', rwTier: 'harder', mathTier: 'easier' })
       expect(data.rwScore).toBe(psatSectionScaledRouted({ m1Correct: 27, m1Total: 27, m2Correct: 10, m2Total: 27, tier: 'harder' }))
     }
   })
@@ -265,10 +281,13 @@ describe('POST /api/sat-practice/submit', { timeout: 180_000 }, () => {
     const v1 = await buildSatForm(3, 'full', null, null, 1)
     const v2 = await buildSatForm(3, 'full', null, null, 2)
     const v3 = await buildSatForm(3, 'full', null, null, 3)
-    const v4 = await buildSatForm(3, 'full')
+    const v4 = await buildSatForm(3, 'full', null, null, 4)
+    const v6 = await buildSatForm(3, 'full')
     const ids = (f: SATFullTest) => normalizeSatResponses({ responses: f.sections.flatMap((s, i) => respond(s, i, 10)) }, f.sections.map((s) => s.id))
     expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: ids(v4) })).toBe(4)
-    for (const preferred of [1, 2, 3, 4] as const) {
+    expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: ids(v6) })).toBe(6)
+    for (const preferred of [1, 2, 3, 4, 6] as const) {
+      expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: ids(v6), preferred })).toBe(6)
       expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: ids(v4), preferred })).toBe(4)
       expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: ids(v3), preferred })).toBe(3)
       expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: ids(v2), preferred })).toBe(2)
@@ -276,14 +295,14 @@ describe('POST /api/sat-practice/submit', { timeout: 180_000 }, () => {
     }
     expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: ids(v2) })).toBe(2)
     expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: ids(v1) })).toBe(1)
-    expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: [] })).toBe(4)
+    expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: [] })).toBe(6)
     expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: [], preferred: 1 })).toBe(1)
     const garbled = ids(v1).map((r, i) => (i % 3 === 0 ? { ...r, questionId: `fake-${i}` } : r))
     expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: garbled })).toBe(1)
     const garbled2 = ids(v2).map((r, i) => (i % 3 === 0 ? { ...r, questionId: `fake-${i}` } : r))
     expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: garbled2 })).toBe(2)
-    const fake = ids(v4).map((r, i) => ({ ...r, questionId: `fake-${i}` }))
-    expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: fake })).toBe(4)
+    const fake = ids(v6).map((r, i) => ({ ...r, questionId: `fake-${i}` }))
+    expect(await satSubmissionFormVersion({ testNumber: 3, format: 'full', responses: fake })).toBe(6)
   })
 
   it('rejects a bad test number and unauthenticated calls', async () => {

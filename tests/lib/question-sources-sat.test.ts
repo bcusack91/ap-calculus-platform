@@ -1,7 +1,7 @@
 /**
  * Rebuilding SAT attempts for review: practice tests from testNumber / format
  * / routes + stored answers, diagnostics from the stored review copy. The
- * form version comes from scoringVersion (5 = form v4, 4 = form v3, 3 = form v2, else v1).
+ * form version comes from scoringVersion (6 = form v6, 5 = form v4, 4 = form v3, 3 = form v2, else v1).
  */
 import { describe, it, expect } from 'vitest'
 import { buildSatForm, routedModule2, type SatFormVersion } from '@/data/sat-practice/test-generator'
@@ -33,7 +33,7 @@ describe('satPracticeReviewItems', { timeout: 180_000 }, () => {
       format: 'full',
       rwTier: grade.rw.tier,
       mathTier: grade.math.tier,
-      scoringVersion: 5,
+      scoringVersion: 6,
       answers: JSON.parse(JSON.stringify(stored)),
     })
     expect(items).toHaveLength(98)
@@ -74,6 +74,7 @@ describe('satPracticeReviewItems', { timeout: 180_000 }, () => {
     const v2 = await attemptOn(2)
     const v3 = await attemptOn(3)
     const v4 = await attemptOn(4)
+    const v6 = await attemptOn(6)
     for (const sv of [undefined, null, 1, 2]) {
       const items = await satPracticeReviewItems({ ...v1.attempt, scoringVersion: sv })
       expect(items, `scoringVersion ${sv}`).toHaveLength(98)
@@ -85,11 +86,14 @@ describe('satPracticeReviewItems', { timeout: 180_000 }, () => {
     const v3Items = await satPracticeReviewItems({ ...v3.attempt, scoringVersion: 4 })
     expect(v3Items).toHaveLength(98)
     expect(v3Items[76].question).toBe(v3.m2.questions[0].question)
-    for (const sv of [5, 6]) {
-      const v4Items = await satPracticeReviewItems({ ...v4.attempt, scoringVersion: sv })
-      expect(v4Items, `scoringVersion ${sv}`).toHaveLength(98)
-      expect(v4Items[76].question).toBe(v4.m2.questions[0].question)
-    }
+    const v4Items = await satPracticeReviewItems({ ...v4.attempt, scoringVersion: 5 })
+    expect(v4Items).toHaveLength(98)
+    expect(v4Items[76].question).toBe(v4.m2.questions[0].question)
+    const v6Items = await satPracticeReviewItems({ ...v6.attempt, scoringVersion: 6 })
+    expect(v6Items).toHaveLength(98)
+    expect(v6Items[76].question).toBe(v6.m2.questions[0].question)
+    expect((await satPracticeReviewItems({ ...v6.attempt, scoringVersion: 5 })).length).toBeLessThan(98)
+    expect((await satPracticeReviewItems({ ...v4.attempt, scoringVersion: 6 })).length).toBeLessThan(98)
     // The wrong version does not line up.
     expect((await satPracticeReviewItems({ ...v4.attempt, scoringVersion: 4 })).length).toBeLessThan(98)
     expect((await satPracticeReviewItems({ ...v3.attempt, scoringVersion: 3 })).length).toBeLessThan(98)

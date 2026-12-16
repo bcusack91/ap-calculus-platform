@@ -83,8 +83,8 @@ describe('SAT form versions', { timeout: 300_000 }, () => {
     for (const [, f] of forms) expect(f.formVersion).toBe(2)
   })
 
-  it('new tests default to the current version (3; see sat-form-v3.test.ts), never v2', async () => {
-    expect(CURRENT_SAT_FORM_VERSION).toBe(4)
+  it('new tests default to the current version (6; see sat-form-v6.test.ts), never v2', async () => {
+    expect(CURRENT_SAT_FORM_VERSION).toBe(6)
     expect((await generateFullTest(1, 2)).formVersion).toBe(2)
     expect((await generateMiniTest(1, 2)).formVersion).toBe(2)
     expect((await generatePsatFullTest(1, 2)).formVersion).toBe(2)
@@ -92,10 +92,11 @@ describe('SAT form versions', { timeout: 300_000 }, () => {
     expect(await buildSatForm(1, 'full')).not.toBe(await buildSatForm(1, 'full', null, null, 1))
   })
 
-  it('coerces stored versions: 2, 3 and 4 are themselves, anything else is v1', () => {
+  it('coerces stored versions: 2, 3, 4 and 6 are themselves, anything else is v1', () => {
     expect(satFormVersion(2)).toBe(2)
     expect(satFormVersion(3)).toBe(3)
     expect(satFormVersion(4)).toBe(4)
+    expect(satFormVersion(6)).toBe(6)
     for (const v of [1, undefined, null, 5, '2', '3', '4']) expect(satFormVersion(v)).toBe(1)
   })
 

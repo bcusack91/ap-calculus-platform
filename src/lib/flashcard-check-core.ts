@@ -13,6 +13,8 @@ export type CardCheck = {
   options: [string, string, string, string]
   correctAnswer: 0 | 1 | 2 | 3
   explanation: string
+  /** A test-level question, kept back until the student has had a check on the card (SAT vocabulary). */
+  harder?: true
 }
 
 /**
@@ -30,9 +32,18 @@ export const CARD_CHECK_QUESTIONS: Record<CardCheckKind, number> = { calc: 7, co
  * asked (at random, so classmates don't get the same order), else the one
  * asked longest ago. `lastSeen[i]` is when question i was last asked (ms), or
  * undefined.
+ *
+ * A card with a `harder` question (`harder[i]`) goes by level instead of at
+ * random: the student's first check on it is its first question, the next one is
+ * the harder question, and after that the usual rule applies.
  */
-export function pickVariant(count: number, lastSeen: readonly (number | undefined)[], rand: () => number): number {
+export function pickVariant(count: number, lastSeen: readonly (number | undefined)[], rand: () => number, harder: readonly boolean[] = []): number {
   if (count <= 1) return 0
+  if (harder.some(Boolean)) {
+    if (lastSeen.every((t) => t === undefined)) return 0
+    const next = harder.findIndex((h, i) => h && lastSeen[i] === undefined)
+    if (next !== -1) return next
+  }
   const unseen: number[] = []
   for (let i = 0; i < count; i++) if (lastSeen[i] === undefined) unseen.push(i)
   if (unseen.length > 0) return unseen[Math.min(unseen.length - 1, Math.floor(rand() * unseen.length))]
