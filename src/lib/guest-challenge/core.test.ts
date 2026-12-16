@@ -57,9 +57,15 @@ describe('clampGuestTime', () => {
   const start = new Date('2026-12-14T10:00:00Z')
   it('never exceeds server elapsed time (+2 s) or the clock', () => {
     const now = new Date('2026-12-14T10:01:00Z') // 60 s later
-    expect(clampGuestTime(30_000, start, now, 300)).toBe(30_000)
+    expect(clampGuestTime(58_000, start, now, 300)).toBe(58_000)
     expect(clampGuestTime(500_000, start, now, 300)).toBe(62_000)
     expect(clampGuestTime(500_000, start, new Date('2026-12-14T11:00:00Z'), 300)).toBe(300_000)
+  })
+  it('does not believe a claim to have finished faster than the server saw', () => {
+    const now = new Date('2026-12-14T10:01:00Z')
+    expect(clampGuestTime(1, start, now, 300)).toBe(57_000)
+    expect(clampGuestTime(30_000, start, now, 300)).toBe(57_000)
+    expect(clampGuestTime(1, start, new Date('2026-12-14T11:00:00Z'), 300)).toBe(300_000)
   })
   it('uses elapsed time when the report is missing or bogus', () => {
     const now = new Date('2026-12-14T10:00:10Z')

@@ -12,7 +12,7 @@
  * Client-safe and pure (no imports with side effects).
  */
 import { checkName } from '@/lib/name-moderation'
-import { firstNameOf, isStaffRole, isUnder13, type PublicNameFields } from '@/lib/display-name'
+import { firstNameOf, isUnder13, type PublicNameFields } from '@/lib/display-name'
 
 export type ShareKind = 'match' | 'diagnostic' | 'exit-quiz' | 'rank-up'
 export type ShareOutcome = 'win' | 'loss' | 'tie'
@@ -71,14 +71,14 @@ export function shareDisplayName(u: (PublicNameFields & { isDemo?: boolean | nul
   if (!u || u.isBot || u.isDemo) return null
   if (isUnder13(u.birthYear, now)) return null
   const alias = u.alias?.trim()
-  if (!isStaffRole(u.role) && u.aliasStatus === 'APPROVED' && alias && checkName(alias).ok) return alias.slice(0, 30)
+  if (u.aliasStatus === 'APPROVED' && alias && checkName(alias).ok) return alias.slice(0, 30)
   if (u.nameFlagged) return null
   const first = firstNameOf(u.name)
   if (!first || !checkName(first, { kind: 'firstName' }).ok) return null
   return first.slice(0, 30)
 }
 
-/** Build a payload from untrusted client fields plus the server-decided name. */
+/** Build a payload from the fields server.ts resolved, plus the server-decided name. */
 export function buildPayload(input: Record<string, unknown>, name: string | null, now: Date = new Date()): SharePayload | null {
   const k = input.kind
   if (k !== 'match' && k !== 'diagnostic' && k !== 'exit-quiz' && k !== 'rank-up') return null

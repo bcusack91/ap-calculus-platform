@@ -1,7 +1,7 @@
 import { NextRequest } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { requireAdmin } from '@/lib/auth-guard'
-import { PUBLIC_NAME_SELECT, studentPublicName } from '@/lib/display-name'
+import { PUBLIC_NAME_SELECT, teacherDisplayName } from '@/lib/display-name'
 import { berror, bjson, readJsonBody } from '@/lib/battles/http'
 
 export const dynamic = 'force-dynamic'
@@ -32,7 +32,7 @@ export async function GET(req: NextRequest) {
     }),
     prisma.teacherBattleInvite.findMany({ where: { usedById: { in: userIds } }, select: { id: true, usedById: true, revokedAt: true } }),
   ])
-  const userBy = new Map(users.map((u) => [u.id, { id: u.id, email: u.email, name: studentPublicName(u, 'Teacher') }]))
+  const userBy = new Map(users.map((u) => [u.id, { id: u.id, email: u.email, name: teacherDisplayName(u, 'Teacher') }]))
   const inviteBy = new Map(invites.map((i) => [i.usedById!, i]))
   return bjson({
     reports: reports.map((r) => ({

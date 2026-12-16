@@ -142,7 +142,7 @@ export function DisplayNameForm({ initial, onSaved, compact = false }: Props) {
             aria-label="First name"
             value={firstName}
             onChange={(e) => setFirstName(e.target.value)}
-            maxLength={20}
+            maxLength={40}
             placeholder="First name"
             className={inputClass}
             autoComplete="given-name"

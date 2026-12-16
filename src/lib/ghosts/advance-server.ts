@@ -16,6 +16,7 @@ import { settleLiveMatch, unratedReasonText } from '@/lib/rating/settle-server'
 import { ratingStamp } from '@/lib/rating/match-stamp'
 import {
   catchUpScripted,
+  lastStudentAnswerAt,
   scriptedOf,
   scriptedWorkDue,
   type ScriptedMatchState,
@@ -175,13 +176,30 @@ export async function catchUpScriptedInTx(
  * Bring a scripted match up to date (the match GET and the Accuracy timer
  * call this). Cheap no-op unless an answer is due or the clock ran out.
  * Returns true when it changed the match (re-read it).
+ *
+ * `opts` is for the abandoned-match sweep: in a Speed Race (no clock of its
+ * own) at least `minAgeMs` old, where the student has not answered for
+ * `playOutWhenIdleMs`, the opponent plays the rest of its script now instead
+ * of over the next hour. The result is the one the student would have got by
+ * staying away, so closing the tab is not a way out of a loss.
  */
-export async function advanceScriptedMatch(match: ScriptedMatchRow): Promise<boolean> {
+export async function advanceScriptedMatch(
+  match: ScriptedMatchRow,
+  opts: { playOutWhenIdleMs?: number; minAgeMs?: number } = {},
+): Promise<boolean> {
   if (match.status !== 'IN_PROGRESS') return false
   const plan = scriptedOf(match.gameData)
   if (!plan) return false
   const gd0 = (match.gameData && typeof match.gameData === 'object' ? match.gameData : {}) as Gd
-  if (!scriptedWorkDue(stateOf(match, gd0), plan, Date.now())) return false
+  /** The time to replay up to: now, or the end of the script for an abandoned Speed Race. */
+  const replayUntil = (row: ScriptedMatchRow, gd: Gd, p: ScriptedPlan): number => {
+    const now = Date.now()
+    if (opts.playOutWhenIdleMs === undefined || row.gameMode === 'ACCURACY_CHALLENGE' || !row.startedAt) return now
+    const started = new Date(row.startedAt).getTime()
+    const idle = now - (lastStudentAnswerAt(gd, p.slot) ?? started)
+    return now - started >= (opts.minAgeMs ?? 0) && idle >= opts.playOutWhenIdleMs ? Infinity : now
+  }
+  if (!scriptedWorkDue(stateOf(match, gd0), plan, replayUntil(match, gd0, plan))) return false
 
   let completed = false
   try {
@@ -211,7 +229,7 @@ export async function advanceScriptedMatch(match: ScriptedMatchRow): Promise<boo
         if (!p) return false
         const gd = (row.gameData && typeof row.gameData === 'object' ? { ...(row.gameData as object) } : {}) as Gd
         const s = stateOf(row, gd)
-        const res = catchUpScripted(s, p, Date.now())
+        const res = catchUpScripted(s, p, replayUntil(row, gd, p))
         if (res.complete) {
           await finalize(tx, row, gd, s, res.winnerSlot, p)
           completed = true

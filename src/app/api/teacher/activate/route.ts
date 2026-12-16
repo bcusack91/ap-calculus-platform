@@ -12,7 +12,14 @@ import { prisma } from '@/lib/prisma'
  * teacher account) instead of clobbering their subscription tier (role is a
  * single enum). Idempotent for
  * users who are already TEACHER/ADMIN.
+ *
+ * Refused when the birth year on the account is under 18 (teacher features
+ * show class rosters). An account with no birth year is allowed on the
+ * attestation, so a real teacher is never blocked by a missing field. The
+ * role grants nothing in peer play: display-name.ts shows a teacher to other
+ * players by the same rules as a student.
  */
+const MIN_TEACHER_AGE = 18
 export async function POST(req: NextRequest) {
   const session = await auth()
   if (!session?.user?.id) {
@@ -26,12 +33,22 @@ export async function POST(req: NextRequest) {
 
   const user = await prisma.user.findUnique({
     where: { id: session.user.id },
-    select: { role: true },
+    select: { role: true, birthYear: true },
   })
   if (!user) return NextResponse.json({ error: 'User not found' }, { status: 404 })
 
   if (user.role === 'TEACHER' || user.role === 'ADMIN') {
     return NextResponse.json({ success: true, role: user.role, alreadyTeacher: true })
+  }
+  if (user.birthYear != null && new Date().getFullYear() - user.birthYear < MIN_TEACHER_AGE) {
+    return NextResponse.json(
+      {
+        code: 'UNDER_18',
+        error:
+          'Teacher accounts are for adults. The birth year on this account is under 18. If you are a teacher and the year is wrong, email support@studymondo.com and we will fix it.',
+      },
+      { status: 403 },
+    )
   }
   if (user.role === 'PREMIUM') {
     // Not a dead end: say why, and give the two ways forward. The account

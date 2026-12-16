@@ -19,6 +19,9 @@ interface MatchGameData {
   [key: string]: unknown;
 }
 
+/** How far ahead of the server a browser's clock may be when it calls. */
+const EARLY_CALL_MS = 5000;
+
 // Force-complete an accuracy challenge match when timer expires
 export async function POST(
   request: NextRequest,
@@ -58,90 +61,85 @@ export async function POST(
       return NextResponse.json({ error: 'Not an accuracy match' }, { status: 400 });
     }
 
-    const gameData = (match.gameData && typeof match.gameData === 'object'
-      ? match.gameData
-      : {}) as MatchGameData;
-
-    // Verify the match clock actually expired (with 5s grace period). The
-    // clock is gameData.timeLimitSeconds, set from the questions' pacing at
-    // creation; matches created before pacing keep the legacy 5 minutes.
-    const ACCURACY_TIME_LIMIT_MS = matchTimeLimitSeconds(gameData) * 1000;
+    // Verify the match clock has expired. The clock is
+    // gameData.timeLimitSeconds, set from the questions' pacing at creation;
+    // matches created before pacing keep the legacy 5 minutes. A browser whose
+    // own clock runs a little fast calls this early, and it calls only once:
+    // wait out the last seconds here rather than end the match before time.
+    const ACCURACY_TIME_LIMIT_MS = matchTimeLimitSeconds(
+      (match.gameData && typeof match.gameData === 'object' ? match.gameData : {}) as MatchGameData
+    ) * 1000;
     const elapsed = match.startedAt ? Date.now() - new Date(match.startedAt).getTime() : 0;
-    if (elapsed < ACCURACY_TIME_LIMIT_MS - 5000) {
+    const early = ACCURACY_TIME_LIMIT_MS - elapsed;
+    if (early > EARLY_CALL_MS) {
       return NextResponse.json({ error: 'Timer has not expired' }, { status: 400 });
     }
+    if (early > 0) await new Promise((resolve) => setTimeout(resolve, early));
 
-    const p1Answered = gameData.player1Answers?.length || 0;
-    const p2Answered = gameData.player2Answers?.length || 0;
-    const p1Correct = gameData.player1Answers?.filter(a => a.correct).length || 0;
-    const p2Correct = gameData.player2Answers?.filter(a => a.correct).length || 0;
-    const p1Accuracy = p1Answered > 0 ? p1Correct / p1Answered : 0;
-    const p2Accuracy = p2Answered > 0 ? p2Correct / p2Answered : 0;
+    // Everything below happens inside ONE transaction with a row lock (#3).
+    // The match is re-read UNDER the lock and scored from that copy: an answer
+    // that landed after the read above counts, and is never overwritten by a
+    // stale gameData. Two clients can both fire /complete when the timer
+    // expires; FOR UPDATE serialises them and the status check makes the
+    // second one a no-op. Mirrors async-challenge/[id] and match/[id]/answer.
+    const result = await prisma.$transaction(async (tx) => {
+      await tx.$queryRaw`SELECT id FROM "CompetitiveMatch" WHERE id = ${matchId} FOR UPDATE`;
 
-    let winnerId: string | null = null;
-    if (p1Accuracy > p2Accuracy) winnerId = match.player1Id;
-    else if (p2Accuracy > p1Accuracy) winnerId = match.player2Id;
-    else if (p1Answered > p2Answered) winnerId = match.player1Id;
-    else if (p2Answered > p1Answered) winnerId = match.player2Id;
+      const current = await tx.competitiveMatch.findUnique({ where: { id: matchId } });
+      if (!current || current.status === 'COMPLETED') return null;
 
-    // All writes happen inside ONE transaction with a row lock + an in-tx
-    // status re-check (#3). Two clients can both fire /complete when the timer
-    // expires; without this each would read status='IN_PROGRESS', then both
-    // would increment wins/losses and create duplicate MMRHistory rows (double
-    // counting). FOR UPDATE serialises them and the re-check makes the second
-    // one a no-op. Mirrors async-challenge/[id] and match/[id]/answer.
-    try {
-      await prisma.$transaction(async (tx) => {
-        await tx.$queryRaw`SELECT id FROM "CompetitiveMatch" WHERE id = ${matchId} FOR UPDATE`;
+      const gameData = (current.gameData && typeof current.gameData === 'object'
+        ? current.gameData
+        : {}) as MatchGameData;
+      const p1Answered = gameData.player1Answers?.length || 0;
+      const p2Answered = gameData.player2Answers?.length || 0;
+      const p1Correct = gameData.player1Answers?.filter(a => a.correct).length || 0;
+      const p2Correct = gameData.player2Answers?.filter(a => a.correct).length || 0;
+      const p1Accuracy = p1Answered > 0 ? p1Correct / p1Answered : 0;
+      const p2Accuracy = p2Answered > 0 ? p2Correct / p2Answered : 0;
 
-        const current = await tx.competitiveMatch.findUnique({
-          where: { id: matchId },
-          select: { status: true },
-        });
-        if (!current || current.status === 'COMPLETED') {
-          throw Object.assign(new Error('Match already completed'), { code: 'ALREADY_COMPLETED' });
-        }
+      let winnerId: string | null = null;
+      if (p1Accuracy > p2Accuracy) winnerId = current.player1Id;
+      else if (p2Accuracy > p1Accuracy) winnerId = current.player2Id;
+      else if (p1Answered > p2Answered) winnerId = current.player1Id;
+      else if (p2Answered > p1Answered) winnerId = current.player2Id;
 
-        // Ratings through the one rating service (src/lib/rating): ladder
-        // rating, guards, profile totals, accuracy, history and league points.
-        // Practice (vs-bot) matches write nothing (#2/#3).
-        const settled = await settleLiveMatch(tx, match, gameData, winnerId, {
-          p1Accuracy: p1Answered > 0 ? p1Accuracy : null,
-          p2Accuracy: p2Answered > 0 ? p2Accuracy : null,
-          p1Performance: { score: p1Correct, totalAnswered: p1Answered, accuracy: p1Accuracy },
-          p2Performance: { score: p2Correct, totalAnswered: p2Answered, accuracy: p2Accuracy },
-        });
+      // Ratings through the one rating service (src/lib/rating): ladder
+      // rating, guards, profile totals, accuracy, history and league points.
+      // Practice (vs-bot) matches write nothing (#2/#3).
+      const settled = await settleLiveMatch(tx, current, gameData, winnerId, {
+        p1Accuracy: p1Answered > 0 ? p1Accuracy : null,
+        p2Accuracy: p2Answered > 0 ? p2Accuracy : null,
+        p1Performance: { score: p1Correct, totalAnswered: p1Answered, accuracy: p1Accuracy },
+        p2Performance: { score: p2Correct, totalAnswered: p2Answered, accuracy: p2Accuracy },
+      });
 
-        await tx.competitiveMatch.update({
-          where: { id: matchId },
-          data: {
-            status: 'COMPLETED',
-            winnerId,
-            completedAt: new Date(),
-            player1Score: p1Correct,
-            player2Score: p2Correct,
-            gameData: { ...gameData, ...ratingStamp(settled) } as unknown as Prisma.InputJsonValue,
-            player1MMRBefore: settled.player1MMRBefore,
-            player2MMRBefore: settled.player2MMRBefore,
-            player1MMRAfter: settled.player1MMRAfter,
-            player2MMRAfter: settled.player2MMRAfter,
-          },
-        });
-      }, { timeout: 15000 });
-    } catch (txError) {
-      // Lost the race — another request already completed this match. Report it
-      // as already-completed rather than 500 (idempotent from the caller's view).
-      if (txError && typeof txError === 'object' && 'code' in txError && txError.code === 'ALREADY_COMPLETED') {
-        return NextResponse.json({ status: 'already_completed' });
-      }
-      throw txError;
-    }
+      await tx.competitiveMatch.update({
+        where: { id: matchId },
+        data: {
+          status: 'COMPLETED',
+          winnerId,
+          completedAt: new Date(),
+          player1Score: p1Correct,
+          player2Score: p2Correct,
+          gameData: { ...gameData, ...ratingStamp(settled) } as unknown as Prisma.InputJsonValue,
+          player1MMRBefore: settled.player1MMRBefore,
+          player2MMRBefore: settled.player2MMRBefore,
+          player1MMRAfter: settled.player1MMRAfter,
+          player2MMRAfter: settled.player2MMRAfter,
+        },
+      });
+      return { winnerId };
+    }, { timeout: 15000 });
+
+    // Lost the race: another request already completed this match.
+    if (!result) return NextResponse.json({ status: 'already_completed' });
 
     // Auto-record COMPETITIVE_PRACTICE assignment submissions (best-effort).
     await recordCompetitiveAssignment(matchId);
     await recordMatchRuns(matchId); // W10: ghost runs + AI Rival training data (best-effort)
 
-    return NextResponse.json({ status: 'completed', winnerId });
+    return NextResponse.json({ status: 'completed', winnerId: result.winnerId });
   } catch (error) {
     console.error('Error completing match:', error);
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 });

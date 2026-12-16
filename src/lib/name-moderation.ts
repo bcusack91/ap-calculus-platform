@@ -7,8 +7,9 @@
  * playing (see nameChangeRequired in display-name.ts and name-gate-server.ts).
  *
  * How it works
- *  1. Shape: 2-20 characters; letters (any script), digits, space, "_" and "-"
- *     only; must contain a letter.
+ *  1. Shape: 2-20 characters (first names 1-40); letters (any script, with
+ *     their combining marks), digits, space, "_" and "-" only; must contain a
+ *     letter.
  *  2. Contact details: URLs, emails, @handles, phone-like digit runs and
  *     social-app names are refused (child safety: no off-site contact).
  *  3. Content: the text is normalized (accents stripped, common Cyrillic/Greek
@@ -22,6 +23,13 @@
  *       names safe from the "Scunthorpe problem".
  *     A small SAFE_WORDS list is removed before the substring pass for known
  *     innocent words that contain a stem (Scunthorpe, Shiitake, Badminton...).
+ *     - COMPOUNDS: an ambiguous short word is refused when it is joined to a
+ *       word that makes the meaning plain ("cocksucker", "rapeboy",
+ *       "killjews"), so "Hancock", "Grape" and "Jewel" stay fine.
+ *     - ALIASES ONLY: "shit" and "dick" are also matched inside a word, with
+ *       an allow-list of real names and words. A real FIRST name is never
+ *       refused on that weaker evidence, and a few real names that are also
+ *       slang (Kush, Bich) are allowed as first names.
  *  4. Impersonation of staff (admin, moderator, teacher, StudyMondo, staff,
  *     official, support...).
  *
@@ -46,6 +54,11 @@ export type NameCheckResult = { ok: true } | { ok: false; reason: string }
 
 export const NAME_MIN_LENGTH = 2
 export const NAME_MAX_LENGTH = 20
+/** Real first names can be long ("Christopher-Alexander", "Krishnamoorthyvenkatesan"). */
+export const FIRST_NAME_MAX_LENGTH = 40
+
+/** An alias is a choice, so it is held to a stricter list than a real first name. */
+export type NameKind = 'alias' | 'firstName' | 'lastName'
 
 const REASON_INAPPROPRIATE =
   'That name is not appropriate for StudyMondo. Please choose a different one.'
@@ -79,6 +92,78 @@ const SUBSTRING_STEMS: readonly string[] = [
   // violence and self-harm
   'murder', 'suicide', 'killyourself', 'killurself', 'killyou', 'killme', 'selfharm',
   'cutmyself', 'terrorist', 'genocide', 'massacre', 'behead', 'schoolshoot',
+  'holocaust', 'auschwitz', 'gaschamber', 'lynchmob', 'shootupthe', 'shootupschool',
+  // unambiguous sexual terms and insults
+  'suckmy', 'sukmy', 'azzhole', 'deepthroat', 'deeznut', 'masturbat', 'ejaculat', 'jerkoff', 'gangbang',
+  'creampie', 'bukkake', 'fellatio', 'cunnilingus', 'strapon', 'prostitut', 'butthole', 'buttplug',
+  'shemale', 'cameltoe', 'fukyou', 'fckyou', 'phucyou', 'fucku', 'cumshot', 'cumdump', 'cumguzz',
+  // unambiguous slurs
+  'niglet', 'nignog', 'niqqa', 'niqqer', 'faggit', 'chingchong', 'junglebunny', 'porchmonkey',
+  'cameljockey', 'jigaboo', 'zipperhead', 'retart',
+]
+
+/**
+ * Matched inside a single word, for ALIASES only: too many real first names
+ * contain them ("Rishit", "Benedick"). ALIAS_SAFE_WORDS are removed first.
+ */
+const ALIAS_WORD_STEMS: readonly string[] = ['shit', 'dick']
+const ALIAS_SAFE_WORDS: readonly string[] = [
+  // names with "shit"
+  'rishit', 'harshit', 'akshit', 'lakshit', 'darshit', 'dikshit', 'dakshit', 'rakshit', 'nishit', 'ishita',
+  'kshitij', 'kshitiz', 'shitij', 'shitiz', 'ashita', 'ashitey', 'krishit', 'hrishit', 'mishita', 'vishita',
+  'vashishit', 'deshitha', 'yoshita', 'kinoshita', 'morishita', 'yamashita', 'miyashita', 'noshita',
+  // "... it" phrases
+  'crushit', 'pushit', 'smashit', 'rushit', 'brushit', 'flashit', 'dashit', 'mashit', 'washit', 'trashit',
+  'slashit', 'wishit', 'dishit', 'fishit', 'finishit', 'cashit', 'lashit', 'hashit', 'polishit',
+  'freshitem', 'shital',
+  // names and words with "dick"
+  'dickens', 'dickins', 'dickinson', 'dickenson', 'dickerson', 'dickson', 'dickason', 'dickey', 'dickie',
+  'dicken', 'benedick', 'riddick', 'reddick', 'burdick', 'maddick', 'braddick', 'craddick', 'chaddick',
+  'haddick', 'murdick', 'bodick', 'tzadick', 'medick', 'mobydick', 'hickorydickory',
+]
+
+/**
+ * Short ambiguous words joined to something that settles the meaning. Run on
+ * the whole name with separators removed, for aliases and first names alike.
+ */
+const COMPOUND_RES: readonly RegExp[] = [
+  // sexual
+  /(suck|big|huge|mega|hard|long|black|fat|tiny|my|your|lick|love|ride|eat)(my|your|the|some)?(cock|kok)(s|z)?$/,
+  /(?<!pea|han|wood|game|hitch)cock(suck|suk|head|face|block|ring|slut|lover|eater|rider|monger|gobbler|in(ur|your|my))/,
+  /(?<![csf])lickmy/,
+  /^phucu$/,
+  /cum(slut|lord|boy|girl|king|queen|face|rag|bucket|stain|drip|inme|inside|onmy|lover|eater|drinker)/,
+  /(^i|love|eat|drink|my|hot|lick|swallow)cum$/,
+  /(?<!es|us|le)sex(god|goddess|lord|king|queen|boy|girl|toy|doll|machine|slave|addict|lover|master|offender|tape|bomb|pest|fiend|maniac|time)(?!t)/,
+  /(love|want|have|having|buy|need|butt|anal|oral|phone|free|hot|like|group|teen|cyber|rough|gimme|child|kid)sex$/,
+  /(big|nice|huge|fat|hot|show|love|my|your|suck|small|tiny|giant|saggy)(tit|tits|titz|boob|boobs)$/,
+  /(tits|boobs)(mc|out|lover|king|queen|pls|plz|please)/,
+  /anus(face|hole|lick|head|eater)/,
+  /(?<![bcp])anal(queen|king|lover|bead|probe|plug|fissure|slut|god|boy|girl|rape)/,
+  /(^|big|hard|huge|my)(boner|erection)s?$/,
+  /(?<![gdtc])rape(boy|lord|king|man|god|gang|kid|you|her|him|them|girl|fan|time|victim|culture)/,
+  /(^i|date|gang|love|like|will|child|anal|statutory|wanna|gonna)rape$/,
+  /(?<!e)rapist(?!ry)/,
+  /^pedo(s$|bear|teacher|file|phil|lover|king|lord|boy|man|hunter|killer|kid|guy|priest)/,
+  /(^|ur|youre|your|mr|im|iam|the|is|my|big|teacher)pedo$/,
+  // slurs
+  /(?<![a-z])fag(boy|got|let|lord|hater|killer|girl|king|queen|master|hag|face|basher)/,
+  /(gay|dirty|fat|ur|youre|im|stupid|dumb|kill|hate|damn)(the|all)?fag(s|z)?$/,
+  /(?<![a-z])chink(boy|girl|eye|eyed|s$|z$|killer|hater|face|man)/,
+  /(?<![a-z])(spic|gook|kike|coon|paki|wop|kaffir|dyke)(boy|girl|hunter|killer|hater|lover|basher|bashing|face|s$|z$)/,
+  /(dirty|stupid|filthy|damn|fuckin|fucking)(jew|paki|spic|gook|kike|coon|chink|arab|mexican|indian)s?$/,
+  // hate and violence
+  /((?<!s)kill|(?<![cw])hate|(?<!u)burn|lynch|shoot|stab|bomb|murder|exterminate|(?<!c)hang|deathto|(?<![gdtc])rape)(the|all|allthe|da|these)?(jew|black|gay|muslim|mexican|asian|white|woman|women|girl|trans|arab|indian|immigrant|kid|child|people|everyone|everybody)(?!mail|bird|hawk|berry|board|math)/,
+  /gas(the|all|allthe)?(jew|black|gay|muslim)/,
+  /((?<!s)kill|shoot|stab|bomb|(?<!u)burn)(the|my|all|this|our|up|upthe)?(school|teacher|class(?!ic))/,
+  /(jew|black|gay|muslim|mexican|asian|women|trans|arab|indian|immigrant)(killer|hater|slayer|burner|basher)/,
+  /^nazi(boy|lover|lord|king|youth|party|punk|german|salute|s|z|man|girl|gang)/,
+  /(neo|im|iam|ima|proud|real|heil|love)nazi(s|z)?$/,
+  /^(sieg)?heil(s|yeah)?$/,
+  /^(go|just|pls|plz|please|you|u|should|lol)?kys(now|already|plz|pls|lol|noob|bro|loser|kid|urself|yourself|lmao|u|you)?$/,
+  // drugs
+  /(smoke|smokin|smoking|sell|love|need|legalize|gotta|get|420|blunt|dank)(weed|kush|meth|crack|coke)$/,
+  /(?<![a-z])(weed|meth|crack|coke)(lord|head|man|king|queen|dealer|god|smoker|addict|lover|boy)/,
 ]
 
 /** Matched only as a whole word (or when the whole name, separators removed, equals it). */
@@ -103,7 +188,20 @@ const TOKEN_TERMS: readonly string[] = [
 const SAFE_WORDS: readonly string[] = [
   'scunthorpe', 'shiitake', 'shitake', 'matsushita', 'badminton', 'swank', 'atwater',
   'pissarro', 'penistone', 'shitij', 'ashita',
+  // real names that contain a stem
+  'penisimani', 'nwankwo', 'nwanko', 'nwankpa', 'nwanka', 'wankel',
+  'secretart', 'sweetwater',
 ]
+
+/**
+ * "-porn" is an ordinary ending (and "Porn-" a beginning) of Thai given
+ * names, so in a FIRST name only these readings are refused.
+ */
+const FIRST_NAME_PORN_RE =
+  /^porn(o|os|hub|star|king|queen|lord|god|boy|girl|addict|lover|fan|site|video|vid|time)?s?$|(gay|child|kid|kiddie|teen|free|love|like|watch|hot|anal|sex|my|revenge|food)porn$/
+
+/** Real first names that are also slang: allowed as a first name, refused as an alias. */
+const FIRST_NAME_OK: ReadonlySet<string> = new Set(['kush', 'bich'])
 
 /** Staff / official impersonation, matched anywhere. */
 const IMPERSONATION_STEMS: readonly string[] = [
@@ -191,6 +289,11 @@ function stretchPattern(term: string): string {
   return pattern
 }
 
+function longestFirst(terms: readonly string[]): readonly string[] {
+  // Longest first, so "kshitij" is removed before "shitij" leaves a fragment.
+  return [...terms].sort((a, b) => b.length - a.length)
+}
+
 function compileSubstring(terms: readonly string[]): RegExp[] {
   return terms.map((t) => new RegExp(stretchPattern(t)))
 }
@@ -199,6 +302,11 @@ function compileToken(terms: readonly string[]): RegExp[] {
 }
 
 const SUBSTRING_RE = compileSubstring(SUBSTRING_STEMS)
+/** First names: "porn" is judged by FIRST_NAME_PORN_RE instead. */
+const FIRST_NAME_SUBSTRING_RE = compileSubstring(SUBSTRING_STEMS.filter((t) => t !== 'porn'))
+const ALIAS_WORD_RE = compileSubstring(ALIAS_WORD_STEMS)
+const SAFE_SORTED = longestFirst(SAFE_WORDS)
+const ALIAS_SAFE_SORTED = longestFirst([...ALIAS_SAFE_WORDS, ...SAFE_WORDS])
 const TOKEN_RE = compileToken(TOKEN_TERMS)
 const IMPERSONATION_SUB_RE = compileSubstring(IMPERSONATION_STEMS)
 const IMPERSONATION_TOKEN_RE = compileToken(IMPERSONATION_TOKENS)
@@ -252,9 +360,35 @@ function hasBlockedNumber(raw: string): boolean {
 
 // ── Public API ──────────────────────────────────────────────────────────────
 
-/** True when the text contains an inappropriate term (ignores shape rules). */
-export function isInappropriate(text: string): boolean {
-  return hasBlockedNumber(text) || matches(text, SUBSTRING_RE, TOKEN_RE, SAFE_WORDS)
+/** "shit" ahead of "-al" / "-em" is two words run together ("spanishitalian", "freshitem"). */
+const CROSS_WORD_SHIT = /shit(?=al|em)/g
+
+function aliasWordHit(v: { tokens: string[] }): boolean {
+  return v.tokens.some((t) => {
+    const rest = removeSafe(t, ALIAS_SAFE_SORTED).replace(CROSS_WORD_SHIT, ' ')
+    return ALIAS_WORD_RE.some((re) => re.test(rest))
+  })
+}
+
+/**
+ * True when the text contains an inappropriate term (ignores shape rules).
+ * `kind: 'firstName'` is for a person's real name: only unambiguous terms count.
+ * `kind: 'lastName'` also skips the single-word list, because many of those
+ * words are ordinary surnames (Dick, Hooker, Weed, Coon).
+ */
+export function isInappropriate(text: string, kind: NameKind = 'alias'): boolean {
+  if (hasBlockedNumber(text)) return true
+  const variants = normalizedVariants(text)
+  if (variants.some((v) => COMPOUND_RES.some((re) => re.test(removeSafe(v.joined, SAFE_SORTED))))) return true
+  if (kind === 'alias') {
+    return matches(text, SUBSTRING_RE, TOKEN_RE, SAFE_SORTED) || variants.some(aliasWordHit)
+  }
+  if (variants.some((v) => wordCandidates(v).some((w) => FIRST_NAME_PORN_RE.test(w)))) return true
+  return variants.some((v) => {
+    if (FIRST_NAME_SUBSTRING_RE.some((re) => re.test(removeSafe(v.joined, SAFE_SORTED)))) return true
+    if (kind === 'lastName') return v.tokens.includes('shit')
+    return wordCandidates(v).some((w) => !FIRST_NAME_OK.has(w) && TOKEN_RE.some((re) => re.test(w)))
+  })
 }
 
 /** True when the text impersonates staff or an official account. */
@@ -268,7 +402,7 @@ export function isImpersonation(text: string): boolean {
  */
 export function checkName(
   text: string,
-  opts: { kind?: 'alias' | 'firstName' } = {},
+  opts: { kind?: NameKind } = {},
 ): NameCheckResult {
   const raw = (text ?? '').normalize('NFC').trim()
   // Real first names may be one letter ("J") and may use apostrophes or a
@@ -281,14 +415,17 @@ export function checkName(
       reason: isFirstName ? 'Please enter a first name.' : `Names need at least ${NAME_MIN_LENGTH} characters.`,
     }
   }
-  if (raw.length > NAME_MAX_LENGTH) {
-    return { ok: false, reason: `Names can be at most ${NAME_MAX_LENGTH} characters.` }
+  const maxLength = isFirstName ? FIRST_NAME_MAX_LENGTH : NAME_MAX_LENGTH
+  if (raw.length > maxLength) {
+    return { ok: false, reason: `Names can be at most ${maxLength} characters.` }
   }
   if (hasContactDetails(raw)) return { ok: false, reason: REASON_CONTACT }
-  if (isInappropriate(raw)) return { ok: false, reason: REASON_INAPPROPRIATE }
+  if (isInappropriate(raw, isFirstName ? 'firstName' : 'alias')) return { ok: false, reason: REASON_INAPPROPRIATE }
   if (isImpersonation(raw)) return { ok: false, reason: REASON_IMPERSONATION }
-  const shape = isFirstName ? /^[\p{L}\p{N} _.'’-]+$/u : /^[\p{L}\p{N} _-]+$/u
-  if (!shape.test(raw)) {
+  // Combining marks are part of the spelling in Hindi, Thai, Hebrew, Arabic...
+  // A mark must follow a letter, and long stacks ("zalgo" text) are refused.
+  const shape = isFirstName ? /^[\p{L}\p{M}\p{N} _.'’-]+$/u : /^[\p{L}\p{M}\p{N} _-]+$/u
+  if (!shape.test(raw) || /(^|[^\p{L}\p{M}])\p{M}/u.test(raw) || /\p{M}{4,}/u.test(raw)) {
     return {
       ok: false,
       reason: isFirstName

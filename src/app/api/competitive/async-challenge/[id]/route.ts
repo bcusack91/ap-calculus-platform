@@ -8,9 +8,11 @@ import { toPublicUser, PUBLIC_USER_SELECT } from '@/lib/display-name'
 // W11: challenge emails (E7) and the unrated-guest-claim flag (E1).
 import { notifyChallengeReceived, notifyChallengeCompleted } from '@/lib/social-notify/server'
 import { wasGuestClaim } from '@/lib/guest-challenge/server'
+import { clampGuestTime, recipientOutcome, scoreAnswers, winnerIdFor, type StoredQuestion } from '@/lib/guest-challenge/core'
+import { challengerStart, recipientStart } from '@/lib/guest-challenge/turn-clock'
 
 /**
- * GET  — Get async challenge details (questions visible only when it's your turn)
+ * GET  — Get async challenge details (questions only once it is over; ./start sends them for a turn)
  * POST — Submit all answers for your turn (challenger or recipient)
  */
 
@@ -80,7 +82,8 @@ export async function GET(
       if (course) courseSlug = course.slug
     }
 
-    // Build response — only show questions when it's their turn
+    // Build response. The questions (with their keys) are never here before the
+    // challenge is over: ./start sends them when the player's clock starts.
     const response: Record<string, unknown> = {
       id: challenge.id,
       topicSlug: challenge.topicSlug,
@@ -103,11 +106,6 @@ export async function GET(
       isRecipient,
       canPlay,
       isOpenInvite,
-    }
-
-    // Show questions only when it's the user's turn to play
-    if (canPlay) {
-      response.questions = challenge.questions
     }
 
     // Show both answers only when completed
@@ -144,7 +142,7 @@ export async function POST(
     const nameGate = await requirePlayableName(session.user.id)
     if (nameGate) return nameGate
 
-    if (!Array.isArray(answers)) {
+    if (!Array.isArray(answers) || answers.length > 100) {
       return NextResponse.json({ error: 'answers array is required' }, { status: 400 })
     }
 
@@ -166,24 +164,23 @@ export async function POST(
 
     const userId = session.user.id
     const isChallenger = challenge.challengerId === userId
-    const questions = challenge.questions as Array<{ answerIndex?: number; correctAnswer?: number }>
+    const questions = (Array.isArray(challenge.questions) ? challenge.questions : []) as StoredQuestion[]
 
-    // Score the answers
-    let score = 0
-    const scoredAnswers = answers.map((a: { questionIndex: number; answerIndex: number; timeMs?: number }) => {
-      const q = questions[a.questionIndex]
-      const correctIdx = q?.answerIndex ?? q?.correctAnswer ?? -1
-      const correct = a.answerIndex === correctIdx
-      if (correct) score++
-      return { ...a, correct }
-    })
+    // One answer per question, in range: a repeated or made-up index scores nothing.
+    const { score, scored: scoredAnswers } = scoreAnswers(questions, answers)
 
-    const safeTime = Math.max(0, Math.min(Number(totalTime) || 0, challenge.timeLimit * 1000))
+    // Equal scores are decided on time, so the time is the server's (./start).
+    // A submission with no recorded start is charged the whole clock.
+    const startedAt = isChallenger ? challengerStart(challenge.challengerAnswers) : recipientStart(challenge.recipientAnswers, userId)
+    const safeTime = startedAt === null
+      ? challenge.timeLimit * 1000
+      : clampGuestTime(totalTime, new Date(startedAt), new Date(), challenge.timeLimit)
 
     if (isChallenger && challenge.status === 'CHALLENGER_PLAYING') {
       // Challenger submitting their answers
-      const updated = await prisma.asyncChallenge.update({
-        where: { id },
+      // (guarded on the status, so a second submission cannot replace the first)
+      const updated = await prisma.asyncChallenge.updateMany({
+        where: { id, status: 'CHALLENGER_PLAYING' },
         data: {
           challengerScore: score,
           challengerTime: safeTime,
@@ -192,6 +189,9 @@ export async function POST(
           status: 'WAITING_FOR_OPPONENT',
         },
       })
+      if (updated.count === 0) {
+        return NextResponse.json({ error: 'Cannot submit answers in current state' }, { status: 409 })
+      }
       // W11: email a reserved recipient (rematch) that it is their turn. Never throws.
       after(() => notifyChallengeReceived(id))
 
@@ -199,7 +199,7 @@ export async function POST(
         score,
         total: questions.length,
         time: safeTime,
-        status: updated.status,
+        status: 'WAITING_FOR_OPPONENT',
         shareUrl: `/competitive/async/${id}`,
       })
     }
@@ -211,16 +211,12 @@ export async function POST(
       }
       // Recipient submitting their answers — determine winner
       const challengerScore = challenge.challengerScore
-      let winnerId: string | null = null
-      if (score > challengerScore) winnerId = userId
-      else if (challengerScore > score) winnerId = challenge.challengerId
-      else {
-        // Tie — faster player wins
-        const challengerTime = challenge.challengerTime || Infinity
-        if (safeTime < challengerTime) winnerId = userId
-        else if (challengerTime < safeTime) winnerId = challenge.challengerId
-        // else true tie — winnerId stays null
-      }
+      // Higher score wins, then the faster player; equal on both is a tie (null).
+      const winnerId = winnerIdFor(
+        recipientOutcome({ score, timeMs: safeTime }, { score: challengerScore, timeMs: challenge.challengerTime }),
+        userId,
+        challenge.challengerId,
+      )
 
       // === Atomic completion: challenge result + MMR / win-loss for both players ===
       // Async challenges count toward the same competitive ladder as live matches.

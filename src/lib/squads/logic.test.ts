@@ -126,6 +126,16 @@ describe('group streak', () => {
     expect(squadGroupStreak(counts, 2, d('2026-12-14')).current).toBe(1)
     expect(squadGroupStreak({}, 2, d('2026-12-14')).current).toBe(0)
   })
+  it('a friend joining today does not wipe the streak (size on each day counts)', () => {
+    const counts = new Map<string, number>()
+    for (let i = 1; i <= 15; i++) counts.set(`2026-12-${String(i).padStart(2, '0')}`, 2)
+    const today = d('2026-12-16')
+    const sizeOn = (day: string) => (day >= '2026-12-16' ? 5 : 4)
+    expect(squadGroupStreak(counts, sizeOn, today)).toMatchObject({ current: 15, threshold: 3, todayQualified: false })
+    // From the day after, the bigger squad needs three.
+    counts.set('2026-12-16', 2)
+    expect(squadGroupStreak(counts, sizeOn, d('2026-12-17')).current).toBe(0)
+  })
   it('stops at the lookback window', () => {
     const counts: Record<string, number> = {}
     for (let i = 0; i < 100; i++) counts[dayKeyOf(addDays(d('2026-12-14'), -i))] = 5

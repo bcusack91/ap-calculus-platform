@@ -5,6 +5,7 @@ import {
   nameChangeRequired,
   publicDisplayName,
   studentPublicName,
+  teacherDisplayName,
 } from './display-name'
 
 describe('publicDisplayName', () => {
@@ -28,6 +29,10 @@ describe('publicDisplayName', () => {
   it('firstNameOf', () => {
     expect(firstNameOf('A B')).toBe('A')
     expect(firstNameOf(' ')).toBeNull()
+    expect(firstNameOf('Smith, John')).toBe('John')
+    expect(firstNameOf('John.Smith')).toBe('John')
+    expect(firstNameOf('J.R. Smith')).toBe('J.R.')
+    expect(firstNameOf('Mr. Smith')).toBeNull()
   })
 })
 
@@ -48,11 +53,30 @@ describe('studentPublicName', () => {
     expect(studentPublicName(null)).toBe('Student')
     expect(studentPublicName({ name: null }, 'Classmate')).toBe('Classmate')
   })
-  it('shows teachers and admins by their name as entered (they are adults)', () => {
-    expect(studentPublicName({ name: 'Ms. Rivera', role: 'TEACHER' })).toBe('Ms. Rivera')
-    expect(studentPublicName({ name: 'Jordan Lee', role: 'FREE' })).toBe('Jordan')
-    expect(nameChangeRequired({ name: 'Teacher Bob', role: 'TEACHER' })).toEqual({ required: false })
-    expect(nameChangeRequired({ name: 'Teacher Bob', role: 'FREE' }).required).toBe(true)
+  it('never shows a self-made teacher\'s last name or unfiltered words to peers', () => {
+    for (const role of ['TEACHER', 'ADMIN', 'FREE']) {
+      expect(studentPublicName({ name: 'Jordan Lee', role })).toBe('Jordan')
+      expect(studentPublicName({ name: 'Ms. Rivera', role })).toBe('Student')
+      expect(studentPublicName({ name: 'Dr. Ana Rivera', role })).toBe('Ana')
+      expect(studentPublicName({ name: 'Fuck You Smith', role })).toBe('Student')
+      expect(studentPublicName({ name: 'Maya Smith', role, birthYear: year - 11 })).toBe('Student')
+      expect(studentPublicName({ name: 'Maya Smith', role, nameFlagged: true })).toBe('Student')
+      expect(studentPublicName({ name: 'Maya Smith', role, alias: 'MathWiz', aliasStatus: 'APPROVED' })).toBe('MathWiz')
+      expect(nameChangeRequired({ name: 'Fuck You Smith', role }).required).toBe(true)
+      expect(nameChangeRequired({ name: 'Maya Smith', role, aliasStatus: 'FLAGGED', alias: 'x' }).required).toBe(true)
+    }
+  })
+  it('does not stop a real teacher from playing', () => {
+    for (const name of ['Ms. Rivera', 'Teacher Bob', 'Jordan Lee', 'Coach Carter']) {
+      expect(nameChangeRequired({ name, role: 'TEACHER' })).toEqual({ required: false })
+    }
+  })
+  it('a class\'s own students still see their teacher\'s name as entered, unless it is not fit to show', () => {
+    expect(teacherDisplayName({ name: 'Ms. Rivera', role: 'TEACHER' })).toBe('Ms. Rivera')
+    expect(teacherDisplayName({ name: 'Jordan Lee', role: 'ADMIN' })).toBe('Jordan Lee')
+    expect(teacherDisplayName({ name: 'Fuck You Smith', role: 'TEACHER' })).toBe('Teacher')
+    expect(teacherDisplayName({ name: 'Maya Smith', role: 'TEACHER', birthYear: year - 11 })).toBe('Teacher')
+    expect(teacherDisplayName({ name: 'Maya Smith', role: 'FREE' })).toBe('Maya')
   })
   it('keeps a practice bot\'s stored name', () => {
     expect(studentPublicName({ name: 'AI Teammate', isBot: true })).toBe('AI Teammate')

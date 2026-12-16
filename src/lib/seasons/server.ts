@@ -23,10 +23,14 @@ function ladderFilter(inst: SeasonInstance): Prisma.LadderResultWhereInput {
   return inst.def.ladders === 'all' ? {} : { ladder: { in: inst.def.ladders } }
 }
 
-/** Head-to-head results per user on the season's ladders during the season. */
+/**
+ * Matches per user on the season's ladders during the season. The ledger has
+ * one row per OPPONENT, so a 2v2 writes two: rows are grouped by match (or
+ * async challenge) and each counts once.
+ */
 async function seasonMatchCounts(inst: SeasonInstance, userId?: string): Promise<Map<string, number>> {
   const rows = await prisma.ladderResult.groupBy({
-    by: ['userId'],
+    by: ['userId', 'matchId', 'asyncChallengeId'],
     where: {
       ...ladderFilter(inst),
       createdAt: { gte: inst.start, lt: inst.end },
@@ -34,7 +38,12 @@ async function seasonMatchCounts(inst: SeasonInstance, userId?: string): Promise
     },
     _count: { _all: true },
   })
-  return new Map(rows.map((r) => [r.userId, r._count._all]))
+  const counts = new Map<string, number>()
+  for (const r of rows) {
+    const n = r.matchId || r.asyncChallengeId ? 1 : r._count._all
+    counts.set(r.userId, (counts.get(r.userId) ?? 0) + n)
+  }
+  return counts
 }
 
 /** Add an earned cosmetic to a player's account (idempotent). */
@@ -78,8 +87,11 @@ export async function grantSeasonRewards(seasonId: string, now: Date = new Date(
     try {
       await prisma.seasonReward.create({ data: { userId, seasonId, cosmeticId: inst.def.rewardCosmeticId, matches } })
     } catch (err) {
-      if (err instanceof Prisma.PrismaClientKnownRequestError && err.code === 'P2002') continue
-      throw err
+      if (!(err instanceof Prisma.PrismaClientKnownRequestError && err.code === 'P2002')) throw err
+      // Recorded by an earlier run that may have stopped before the reward
+      // was delivered: make sure they have it (no second notification).
+      await giveCosmetic(userId, inst.def.rewardCosmeticId)
+      continue
     }
     await giveCosmetic(userId, inst.def.rewardCosmeticId)
     await recordInApp(userId, 'season-reward', seasonId, {

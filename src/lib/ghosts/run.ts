@@ -6,9 +6,11 @@
  *
  * Who can be a ghost: real students only. Bots, demo-class students and
  * anyone under 13 (at the time of the run, or now) never are. Hidden
- * (opted-out / owner) accounts may be, shown by the public-name helper.
- * Who a student never faces: their own runs and any run they have already
- * faced (GhostFaced), so a ghost can't be farmed.
+ * (opted-out / owner) accounts may be, but never by name or avatar:
+ * "A student's run".
+ * Who a student never faces: their own runs, any run they have already faced
+ * (GhostFaced), a run from a match they were in, and a run on questions they
+ * have just answered, so a ghost can't be farmed.
  */
 import { expectedScore } from '@/lib/rating/core'
 import {
@@ -26,6 +28,27 @@ export const GHOST_RATING_GAP = 35
 export const GHOST_WINDOWS = [75, 150, 250] as const
 /** Speed Race scripts are this long at most (extended past the recorded run). */
 export const MAX_SPEED_RACE_SCRIPT = 80
+/**
+ * A run needs this many recorded answers to be replayed. A Speed Race script
+ * repeats the recording, so one lucky answer would become a ghost that never misses.
+ */
+export const MIN_GHOST_ANSWERS = 5
+/** How far back a student's own answers count as "just seen". */
+export const SEEN_QUESTIONS_DAYS = 14
+/**
+ * A run is skipped when this share of its questions are ones the student has
+ * just answered. A few repeats happen in any match from the same bank; the
+ * same question set reached through another student's run is far above this.
+ */
+export const MAX_SEEN_SHARE = 0.25
+
+/** Share (0..1) of `keys` the student has recently answered. */
+export function seenShare(keys: readonly string[], seen: ReadonlySet<string>): number {
+  const distinct = [...new Set(keys.filter(Boolean))]
+  if (distinct.length === 0) return 0
+  return distinct.filter((k) => seen.has(k)).length / distinct.length
+}
+
 /** Modes that can be replayed (never CHAOS or team battles). */
 export const GHOST_MODES = ['SPEED_RACE', 'ACCURACY_CHALLENGE'] as const
 
@@ -92,7 +115,7 @@ export function buildRunAnswers(
  */
 export function ghostScript(run: RunAnswer[], gameMode: string): ScriptedAnswer[] {
   const recorded = run.filter((a) => typeof a.ms === 'number').map((a) => ({ c: a.c, ms: clampGap(a.ms as number) }))
-  if (recorded.length === 0) return []
+  if (recorded.length < MIN_GHOST_ANSWERS) return []
   if (gameMode === 'ACCURACY_CHALLENGE') return recorded
   const out = [...recorded]
   // The first gap includes page load; cycle the later gaps (feedback included).

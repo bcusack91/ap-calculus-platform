@@ -2,7 +2,7 @@ import { NextRequest } from 'next/server'
 import { Prisma } from '@prisma/client'
 import { prisma } from '@/lib/prisma'
 import { requireAdmin } from '@/lib/auth-guard'
-import { PUBLIC_NAME_SELECT, studentPublicName } from '@/lib/display-name'
+import { PUBLIC_NAME_SELECT, teacherDisplayName } from '@/lib/display-name'
 import { berror, bjson, readJsonBody } from '@/lib/battles/http'
 import { generateInviteCode } from '@/lib/battles/logic'
 
@@ -26,7 +26,7 @@ export async function GET() {
       createdAt: i.createdAt.toISOString(),
       usedAt: i.usedAt?.toISOString() ?? null,
       revokedAt: i.revokedAt?.toISOString() ?? null,
-      usedBy: i.usedBy ? { id: i.usedBy.id, email: i.usedBy.email, name: studentPublicName(i.usedBy, 'Teacher'), role: i.usedBy.role } : null,
+      usedBy: i.usedBy ? { id: i.usedBy.id, email: i.usedBy.email, name: teacherDisplayName(i.usedBy, 'Teacher'), role: i.usedBy.role } : null,
     })),
   })
 }

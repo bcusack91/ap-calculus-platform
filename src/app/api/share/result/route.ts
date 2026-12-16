@@ -5,24 +5,31 @@ import { getPublicAppUrl } from '@/lib/public-url'
 import { PUBLIC_NAME_SELECT } from '@/lib/display-name'
 import { buildPayload, shareDisplayName, shareText } from '@/lib/share/core'
 import { makeShareToken } from '@/lib/share/token'
-import { courseForCategory } from '@/lib/class-plan-config'
-import { getDiagnosticLabel, parseCategoryAndForm } from '@/lib/diagnostic-challenge-utils'
+import { resolveShareInput } from '@/lib/share/server'
+import { getClientIp, rateLimit } from '@/lib/rate-limit-v2'
+
+/** A signed-out school shares one address, so the limit is per hour and generous. */
+const shareLimiter = rateLimit({ maxRequests: 60, windowMs: 60 * 60 * 1000, prefix: 'share_result' })
 
 /**
  * POST /api/share/result
- *   { kind: 'match'|'diagnostic'|'exit-quiz'|'rank-up', subject, score, other,
- *     outcome?, extra?, courseSlug?, path? }
+ *   { kind: 'match' | 'rank-up', matchId | challengeId }   signed in, their own finished match
+ *   { kind: 'diagnostic', category | subject, score, other }
+ *   { kind: 'exit-quiz', path, courseSlug, score, other }
  * → { url, text }
  *
  * Mints a signed share link whose preview card names the SHARER only, by
  * public name (alias, else first name) and never under 13 (src/lib/share/core.ts).
- * The name always comes from the session, never from the request.
+ * The name comes from the session and every word on the card from our own
+ * catalog or the match row (src/lib/share/server.ts), never from the request.
  */
 export async function POST(request: Request) {
   const body = (await request.json().catch(() => null)) as Record<string, unknown> | null
   if (!body) return NextResponse.json({ error: 'Invalid request' }, { status: 400 })
 
   const session = await auth()
+  const { success } = await shareLimiter.check(session?.user?.id ? `u:${session.user.id}` : getClientIp(request))
+  if (!success) return NextResponse.json({ error: 'Too many share links. Please try again later.' }, { status: 429 })
   let name: string | null = null
   if (session?.user?.id) {
     const user = await prisma.user.findUnique({
@@ -32,18 +39,9 @@ export async function POST(request: Request) {
     name = shareDisplayName(user)
   }
 
-  // Diagnostics send their category ('ap-bio-diagnostic-3'); the label,
-  // colours and "take it too" link are resolved here.
-  if (body.kind === 'diagnostic' && typeof body.category === 'string') {
-    // 'ap-bio-diagnostic-3' (v1 form) or 'ap-bio-diagnostic-v2' (v2 bank) → 'ap-bio-diagnostic'
-    const base = (parseCategoryAndForm(body.category)?.baseCategory ?? body.category).replace(/-v\d+$/, '')
-    const course = courseForCategory(base)
-    body.subject = body.subject || course?.label || getDiagnosticLabel(base.replace(/-diagnostic$/, ''))
-    if (course?.courseSlug && !body.courseSlug) body.courseSlug = course.courseSlug
-    if (!body.path && /^[a-z0-9-]+$/.test(base)) body.path = `/${base}`
-  }
-
-  const payload = buildPayload(body, name)
+  const resolved = await resolveShareInput(body, session?.user?.id ?? null)
+  if (!resolved.ok) return NextResponse.json({ error: resolved.error }, { status: resolved.status })
+  const payload = buildPayload(resolved.input, name)
   if (!payload) return NextResponse.json({ error: 'Invalid share payload' }, { status: 400 })
   const token = makeShareToken(payload)
   if (!token) return NextResponse.json({ error: 'Sharing is not configured' }, { status: 503 })

@@ -8,7 +8,7 @@ interface TeamData {
   players: string[]
   score: number
   questionIndices: Record<string, number>
-  answers: Record<string, Array<{ questionIndex: number; answerIndex: number; correct: boolean }>>
+  answers: Record<string, Array<{ questionIndex: number; answerIndex: number; correct: boolean; at?: number }>>
 }
 
 interface TeamGameData {
@@ -100,9 +100,9 @@ export async function POST(
       // route shipping the answer up-front for ranked play (#1).
       const correctAnswerIndex = currentQuestion.answerIndex ?? null
 
-      // Record answer
+      // Record answer (`at`, server time, tells the abandoned-match sweep someone is playing)
       if (!myTeam.answers[userId]) myTeam.answers[userId] = []
-      myTeam.answers[userId].push({ questionIndex, answerIndex, correct: isCorrect })
+      myTeam.answers[userId].push({ questionIndex, answerIndex, correct: isCorrect, at: Date.now() })
 
       // Update team score
       if (isCorrect) {

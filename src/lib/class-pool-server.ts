@@ -14,7 +14,7 @@ import { prisma } from '@/lib/prisma'
 import { generateMatchQuestions, matchQuestionCount, SPEED_RACE_POOL_SIZE } from '@/lib/competitive-utils'
 import { paceMatchQuestions } from '@/lib/bot-pacing-server'
 import { teamBattleMatchData } from '@/lib/team-match-create'
-import { isStaffRole, studentPublicName, PUBLIC_NAME_SELECT, type PublicNameFields } from '@/lib/display-name'
+import { isStaffRole, studentPublicName, teacherDisplayName, PUBLIC_NAME_SELECT, type PublicNameFields } from '@/lib/display-name'
 import { isAIOpponent, practiceBotLabel } from '@/lib/ai-opponent'
 import { lessonCompetitiveAlias } from '@/lib/class-pool-topic'
 import { classVocabItems, vocabMatchQuestions } from '@/lib/class-vocab-match'
@@ -517,6 +517,7 @@ export async function buildPoolState(
     if (showFullNames) return nick || u?.name?.trim() || 'Student'
     // Roster imports store the full roster name as the nickname, so classmates
     // get it through the same first-name / alias filter as the account name.
+    if (teacherIds.has(id)) return teacherDisplayName(u)
     return studentPublicName({ ...(u ?? {}), name: nick || u?.name }, 'Classmate')
   }
   const player = (id: string, aiName?: string): PoolPlayerView => {

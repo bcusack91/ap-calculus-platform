@@ -1,98 +1,166 @@
 /**
  * Abandoned-match sweeper.
  *
- * A competitive match is left `IN_PROGRESS` whenever a player simply closes the
- * tab / loses connection mid-game: there is no client left to drive it to
- * COMPLETED, so it lingers forever. Lingering IN_PROGRESS matches are not just
- * cosmetic — the queue route (`existingMatch` check) and the GET-poll redirect
- * both treat a live match as a reason to refuse new queueing, so a single
- * abandoned match can wedge a user out of competitive play indefinitely.
+ * A competitive match is left `IN_PROGRESS` whenever the players close the tab
+ * or lose connection: no client is left to drive it to COMPLETED. Lingering
+ * matches are not just cosmetic: the queue routes treat a live match as a
+ * reason to refuse new queueing, so an abandoned one can lock a student out.
  *
- * This module finalizes such matches opportunistically: when any request
- * observes a match (or a user's match set) whose wall-clock age exceeds a
- * generous threshold, it marks the match COMPLETED with NO winner and writes
- * NO ranked stats / MMR history. That mirrors the existing "practice match" and
- * "tie" handling in match/[id]/answer and match/[id]/complete — an abandoned
- * game must award nothing, otherwise rage-quitting or stalling becomes a way to
- * deny an opponent their loss (or farm a forfeit).
+ * What counts as abandoned (isMatchAbandoned, pure). Age alone never ends a
+ * match: an Accuracy Challenge clock runs 5 to 45 minutes, and a Speed Race
+ * has no clock at all. A match must be at least STALE_MATCH_MS old AND quiet:
+ *  - Speed Race, Chaos, 2v2: no answer from anyone for MATCH_IDLE_MS.
+ *  - Accuracy Challenge: its own clock has run out and nobody answered for
+ *    MATCH_IDLE_MS; or, before the clock ends, nobody answered for
+ *    STALE_MATCH_MS and neither player has finished (a player who answered
+ *    everything is waiting for a result and must get one).
+ *  - Ghost / AI Rival: only the student's answers count as activity.
  *
- * Concurrency: identical shape to the finalize routes — one `$transaction`,
- * `SELECT ... FOR UPDATE` on the row, then an in-transaction re-check of the
- * live status + age before writing. If a real /complete or /answer finalized
- * the match in the meantime (or another sweeper already claimed it), the
- * re-check makes this a no-op. The whole thing is best-effort and never throws
- * to the caller: sweeping is a side benefit of a request, not its purpose.
+ * What happens to it: a ghost or Rival plays on the server's clock, so its
+ * match is brought up to date FIRST and settles normally. Closing the tab is a
+ * loss when the opponent gets there, not a match that never happened. Any
+ * other abandoned match is closed as COMPLETED with no winner and no
+ * rating or history rows, as before: with two people gone there is no fair result.
  *
- * NOTE: `CompetitiveMatch` has no `updatedAt`/`lastActivityAt` column (and we
- * can't add one here), so "age" is derived from `startedAt`. The threshold is
- * deliberately well beyond any legitimate match length (the longest mode,
- * ACCURACY_CHALLENGE, has a hard 5-minute server timer) so we never reap a
- * match that is genuinely still in progress.
+ * Concurrency: one `$transaction`, `SELECT ... FOR UPDATE` on the row, then
+ * the same check again under the lock, so an answer or a /complete that landed
+ * in the meantime wins. Best-effort: never throws to the caller.
  */
 import { prisma } from '@/lib/prisma'
 import { recordCompetitiveAssignment } from '@/lib/assignment-autocomplete'
+import { matchTimeLimitSeconds } from '@/lib/bot-pacing'
+import { advanceScriptedMatch } from '@/lib/ghosts/advance-server'
+import { lastStudentAnswerAt, scriptedOf } from '@/lib/ghosts/scripted'
 
-/**
- * How long after `startedAt` an IN_PROGRESS match is considered abandoned.
- * Longest real match (ACCURACY_CHALLENGE) is capped at 5 min server-side; we
- * add a wide safety margin so only truly dead games get reaped.
- */
+/** A match younger than this is never swept, whatever its mode. */
 export const STALE_MATCH_MS = 15 * 60 * 1000
+/** No answer for this long means nobody is playing (one question never takes ten minutes). */
+export const MATCH_IDLE_MS = 10 * 60 * 1000
 
-interface SweepableGameData {
-  isPracticeMatch?: boolean
-  [key: string]: unknown
+export interface SweepMatch {
+  status: string
+  startedAt: Date | null
+  gameMode: string
+  gameData: unknown
 }
 
+type AnswerLike = { at?: unknown }
+type TeamLike = { answers?: Record<string, AnswerLike[]> }
+interface SweepGameData {
+  questions?: unknown[]
+  player1Answers?: AnswerLike[]
+  player2Answers?: AnswerLike[]
+  team1?: TeamLike
+  team2?: TeamLike
+  timeLimitSeconds?: number
+}
+
+function gameDataOf(match: SweepMatch): SweepGameData {
+  return (match.gameData && typeof match.gameData === 'object' ? match.gameData : {}) as SweepGameData
+}
+
+/** Server time of the last answer by a person (match start when there is none, or on rows without stamps). */
+export function lastActivityMs(match: SweepMatch): number {
+  const start = match.startedAt ? new Date(match.startedAt).getTime() : 0
+  const gd = gameDataOf(match)
+  const scripted = scriptedOf(gd)
+  if (scripted) return lastStudentAnswerAt(gd, scripted.slot) ?? start
+  const lists = [
+    gd.player1Answers,
+    gd.player2Answers,
+    ...Object.values(gd.team1?.answers ?? {}),
+    ...Object.values(gd.team2?.answers ?? {}),
+  ]
+  let last = start
+  for (const list of lists) {
+    if (!Array.isArray(list)) continue
+    for (const a of list) if (typeof a?.at === 'number' && a.at > last) last = a.at
+  }
+  return last
+}
+
+/** PURE: nobody is playing this match any more (rules in the header). */
+export function isMatchAbandoned(match: SweepMatch, nowMs: number = Date.now()): boolean {
+  if (match.status !== 'IN_PROGRESS' || !match.startedAt) return false
+  const age = nowMs - new Date(match.startedAt).getTime()
+  if (age < STALE_MATCH_MS) return false
+  const idle = nowMs - lastActivityMs(match)
+  if (idle < MATCH_IDLE_MS) return false
+  if (match.gameMode !== 'ACCURACY_CHALLENGE') return true
+
+  const gd = gameDataOf(match)
+  if (age >= matchTimeLimitSeconds(gd) * 1000) return true
+  // The clock is still running. A ghost or Rival is settled when it ends.
+  if (scriptedOf(gd)) return false
+  const total = Array.isArray(gd.questions) ? gd.questions.length : 0
+  const finished = (a?: AnswerLike[]) => total > 0 && (a?.length ?? 0) >= total
+  return idle >= STALE_MATCH_MS && !finished(gd.player1Answers) && !finished(gd.player2Answers)
+}
+
+/** The fields advanceScriptedMatch and isMatchAbandoned read. */
+const SWEEP_SELECT = {
+  id: true,
+  player1Id: true,
+  player2Id: true,
+  topicSlug: true,
+  gameMode: true,
+  poolId: true,
+  player1MMRBefore: true,
+  player2MMRBefore: true,
+  player1Score: true,
+  player2Score: true,
+  startedAt: true,
+  status: true,
+  gameData: true,
+} as const
+
 /**
- * Finalize a single match by id IF it is stale.
+ * Finish a single match by id IF it is abandoned.
  *
- * Safe to call on any match id, in any state — it self-guards. Returns true
- * only if THIS call transitioned the match to COMPLETED (useful so a caller can
- * re-read fresh state), false otherwise (not stale, already finished, missing,
- * or lost the race). Never throws.
+ * Safe to call on any match id, in any state. Returns true only if THIS call
+ * changed the match (so the caller can re-read it), false otherwise (still
+ * being played, already finished, missing, or lost the race). Never throws.
  */
 export async function sweepStaleMatchById(matchId: string): Promise<boolean> {
-  const cutoff = new Date(Date.now() - STALE_MATCH_MS)
   try {
+    const seen = await prisma.competitiveMatch.findUnique({ where: { id: matchId }, select: SWEEP_SELECT })
+    if (!seen || seen.status !== 'IN_PROGRESS') return false
+
+    // A ghost or Rival first: give it everything it is due. In an abandoned
+    // Speed Race it plays its script out, which normally ends the match.
+    let advanced = false
+    if (scriptedOf(seen.gameData)) {
+      advanced = await advanceScriptedMatch(seen, { playOutWhenIdleMs: MATCH_IDLE_MS, minAgeMs: STALE_MATCH_MS })
+    } else if (!isMatchAbandoned(seen)) {
+      return false
+    }
+
     const swept = await prisma.$transaction(async (tx) => {
       // Lock the row first so a concurrent /complete, /answer, or sibling
       // sweeper can't interleave (mirrors match/[id]/complete).
       await tx.$queryRaw`SELECT id FROM "CompetitiveMatch" WHERE id = ${matchId} FOR UPDATE`
-
       const current = await tx.competitiveMatch.findUnique({
         where: { id: matchId },
-        select: { status: true, startedAt: true },
+        select: { status: true, startedAt: true, gameMode: true, gameData: true },
       })
+      if (!current || !isMatchAbandoned(current)) return false
 
-      // Re-check under the lock: only sweep a match that is STILL in progress
-      // AND still older than the cutoff. Anything else is left untouched.
-      if (!current || current.status !== 'IN_PROGRESS') return false
-      if (!current.startedAt || current.startedAt > cutoff) return false
-
-      // Mark abandoned: COMPLETED with no winner. We intentionally write NO
-      // CompetitiveProfile / MMRHistory rows — same as the practice-match and
-      // tie paths — so an abandoned game has zero ranked impact for either side.
-      // (Status stays COMPLETED rather than CANCELLED because the match client
-      //  only knows IN_PROGRESS/COMPLETED/PENDING and renders the end screen on
-      //  COMPLETED+winnerId=null as a tie; CANCELLED would poll forever.)
+      // No winner and no CompetitiveProfile / MMRHistory rows, same as the
+      // practice and tie paths. (Status is COMPLETED rather than CANCELLED
+      // because the match client renders COMPLETED + winnerId=null as a tie;
+      // CANCELLED would poll forever.)
       await tx.competitiveMatch.update({
         where: { id: matchId },
-        data: {
-          status: 'COMPLETED',
-          winnerId: null,
-          completedAt: new Date(),
-        },
+        data: { status: 'COMPLETED', winnerId: null, completedAt: new Date() },
       })
       return true
     }, { timeout: 15000 })
-    // Abandoned matches still carry real answer history — credit any matching
-    // COMPETITIVE_PRACTICE assignments (best-effort, no-ops without one). Only
-    // when THIS call did the transition, so credit records exactly once.
-    if (swept) {
-      await recordCompetitiveAssignment(matchId)
-    }
-    return swept
+    // Abandoned matches still carry real answer history: credit any matching
+    // COMPETITIVE_PRACTICE assignments (best-effort). Only when THIS call did
+    // the transition, so credit records exactly once. (A ghost or Rival match
+    // that settled above recorded its own.)
+    if (swept) await recordCompetitiveAssignment(matchId)
+    return swept || advanced
   } catch {
     // Best-effort: a lost race or transient DB hiccup must not break the
     // request that happened to trigger the sweep.
@@ -101,35 +169,28 @@ export async function sweepStaleMatchById(matchId: string): Promise<boolean> {
 }
 
 /**
- * Sweep every stale IN_PROGRESS match a user is currently a participant in.
+ * Sweep every abandoned IN_PROGRESS match a user is currently in.
  *
  * Used by entry points that gate on "does this user have a live match?" (the
  * queue routes) so an abandoned game doesn't permanently block re-queueing.
- * Each match is finalized in its own locked transaction. Returns the number of
- * matches this call finalized. Never throws.
+ * Returns the number of matches this call changed. Never throws.
  */
 export async function sweepStaleMatchesForUser(userId: string): Promise<number> {
-  const cutoff = new Date(Date.now() - STALE_MATCH_MS)
   let swept = 0
   try {
-    const stale = await prisma.competitiveMatch.findMany({
+    const old = await prisma.competitiveMatch.findMany({
       where: {
         status: 'IN_PROGRESS',
-        startedAt: { lt: cutoff },
+        startedAt: { lt: new Date(Date.now() - STALE_MATCH_MS) },
         OR: [{ player1Id: userId }, { player2Id: userId }],
       },
       select: { id: true },
     })
-    for (const m of stale) {
+    for (const m of old) {
       if (await sweepStaleMatchById(m.id)) swept++
     }
   } catch {
-    // Best-effort — never block the caller on cleanup.
+    // Best-effort: never block the caller on cleanup.
   }
   return swept
 }
-
-// (Type kept for callers that want to detect practice matches when extending
-//  this module; not used internally because abandonment writes no stats either
-//  way, so the practice/ranked distinction is irrelevant to the sweep itself.)
-export type { SweepableGameData }

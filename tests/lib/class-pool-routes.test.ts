@@ -227,7 +227,7 @@ beforeEach(() => {
   seed('liveSession', { id: 'live1', classroomId: 'class1', status: 'LIVE' })
   for (const u of ['teacher', 's1', 's2', 's3', 's4', 'outsider', 'pub1', 'pub2', 'pub3']) {
     // role: the W3 name gate reads it (a student literally named "TEACHER" would be asked to rename).
-    seed('user', { id: u, name: u.toUpperCase(), role: u === 'teacher' ? 'TEACHER' : 'FREE', email: `${u}@example.com`, topicProgress: [], competitiveProfile: { overallMMR: 1000 }, matchmakingEntry: null })
+    seed('user', { id: u, name: u === 'teacher' ? 'Ms. Rivera' : u.toUpperCase(), role: u === 'teacher' ? 'TEACHER' : 'FREE', email: `${u}@example.com`, topicProgress: [], competitiveProfile: { overallMMR: 1000 }, matchmakingEntry: null })
   }
   for (const s of ['s1', 's2', 's3', 's4']) seed('classroomMember', { id: `m-${s}`, classroomId: 'class1', userId: s, isActive: true, nickname: null })
   // The public queue route reads the user with matchmakingEntry included.

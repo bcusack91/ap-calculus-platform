@@ -150,6 +150,7 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
   const [guestView, setGuestView] = useState<GuestView | null>(null)
   const [guestResult, setGuestResult] = useState<GuestResult | null>(null)
   const [guestStarting, setGuestStarting] = useState(false)
+  const [turnStarting, setTurnStarting] = useState(false)
   const claimTriedRef = useRef(false)
   const arrivedRef = useRef(false)
   const [loading, setLoading] = useState(true)
@@ -429,6 +430,29 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
 
 
 
+  // Signed in: the server starts this player's clock and sends the questions.
+  // Coming back to an unfinished turn picks the same clock up again.
+  const startTurn = useCallback(async () => {
+    if (turnStarting) return
+    setTurnStarting(true)
+    try {
+      const res = await fetch(`/api/competitive/async-challenge/${id}/start`, { method: 'POST' })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) {
+        setError(data.reason || data.error || 'Could not start the challenge')
+        return
+      }
+      const questions = data.questions as Question[]
+      prefetchMatchFigures(questions)
+      setChallenge(prev => (prev ? { ...prev, questions } : prev))
+      startPlaying({ questions, timeLimit: data.timeLimit, remaining: data.remaining })
+    } catch {
+      setError('Could not start the challenge')
+    } finally {
+      setTurnStarting(false)
+    }
+  }, [id, turnStarting, startPlaying])
+
   // Guest: fetch the question set (starts the server clock), then play.
   const startGuestPlay = useCallback(async () => {
     if (!guestView || guestStarting) return
@@ -663,18 +687,8 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
           {isCompleted && (challenge.isChallenger || challenge.isRecipient) && challenge.recipientScore != null && (
             <ShareResult
               kind="match"
-              subject={topicLabel}
+              challengeId={challenge.id}
               courseSlug={challenge.courseSlug ?? undefined}
-              path="/competitive"
-              score={challenge.isChallenger ? challenge.challengerScore : challenge.recipientScore}
-              other={challenge.isChallenger ? challenge.recipientScore : challenge.challengerScore}
-              outcome={
-                challenge.winnerId === null
-                  ? 'tie'
-                  : challenge.winnerId === (challenge.isChallenger ? challenge.challenger.id : challenge.recipient?.id)
-                    ? 'win'
-                    : 'loss'
-              }
               className="mb-6"
             />
           )}
@@ -721,7 +735,8 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
               <>
                 <p className="text-muted-foreground mb-6">You created this challenge. Play your round first, then share the link with a friend!</p>
                 <button
-                  onClick={() => startPlaying()}
+                  onClick={() => void startTurn()}
+                  disabled={turnStarting}
                   className="w-full py-3 bg-accent text-white font-bold rounded-xl hover:bg-accent-hover text-lg transition-colors"
                 >
                   Start Playing
@@ -744,7 +759,8 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
                 </div>
                 <p className="text-muted-foreground text-sm mb-6">Answer the same {challenge.questionCount} questions and see who scores higher. You have {Math.floor(challenge.timeLimit / 60)} minutes.</p>
                 <button
-                  onClick={() => startPlaying()}
+                  onClick={() => void startTurn()}
+                  disabled={turnStarting}
                   className="w-full py-3 bg-emerald-600 text-white font-bold rounded-xl hover:bg-emerald-700 text-lg transition-colors"
                 >
                   Accept & Play

@@ -3,7 +3,7 @@ import { auth } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
 import { isAIOpponent } from '@/lib/ai-opponent';
 import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name';
-import { sweepStaleMatchById, STALE_MATCH_MS } from '../../_lib/sweep-stale-matches';
+import { isMatchAbandoned, sweepStaleMatchById } from '../../_lib/sweep-stale-matches';
 import { advanceScriptedMatch } from '@/lib/ghosts/advance-server';
 import { unratedReasonText } from '@/lib/rating/settle-server';
 import type { UnratedReason } from '@/lib/rating/core';
@@ -91,29 +91,18 @@ export async function GET(
       return NextResponse.json({ error: 'Unauthorized' }, { status: 403 });
     }
 
-    // Abandoned-match sweep: if this match has been IN_PROGRESS past the stale
-    // threshold (a player disconnected and never finished it), finalize it here
-    // — COMPLETED, no winner, no MMR — so it doesn't linger and block requeueing.
-    // The sweep is race-safe (locked transaction + re-check); if it actually
-    // transitioned the match, re-read so the response reflects the final state.
-    if (
-      match.status === 'IN_PROGRESS' &&
-      match.startedAt &&
-      Date.now() - new Date(match.startedAt).getTime() >= STALE_MATCH_MS
-    ) {
-      const swept = await sweepStaleMatchById(matchId);
-      if (swept) {
-        const refreshed = await prisma.competitiveMatch.findUnique({
-          where: { id: matchId },
-          include: matchInclude,
-        });
-        if (refreshed) match = refreshed;
-      }
+    // W10: a ghost / AI Rival answers on the server clock. Apply whatever is
+    // due (the page polls every 500 ms); a no-op for every other match. This
+    // runs before the sweep so a finished one settles with its real result.
+    if (match.status === 'IN_PROGRESS' && (await advanceScriptedMatch(match))) {
+      const refreshed = await prisma.competitiveMatch.findUnique({ where: { id: matchId }, include: matchInclude });
+      if (refreshed) match = refreshed;
     }
 
-    // W10: a ghost / AI Rival answers on the server clock. Apply whatever is
-    // due (the page polls every 500 ms); a no-op for every other match.
-    if (match.status === 'IN_PROGRESS' && (await advanceScriptedMatch(match))) {
+    // Abandoned-match sweep: past its clock or long quiet, with nobody
+    // answering (isMatchAbandoned), so it doesn't linger and block requeueing.
+    // Race-safe (locked transaction + re-check); re-read when it changed.
+    if (isMatchAbandoned(match) && (await sweepStaleMatchById(matchId))) {
       const refreshed = await prisma.competitiveMatch.findUnique({ where: { id: matchId }, include: matchInclude });
       if (refreshed) match = refreshed;
     }
@@ -136,17 +125,27 @@ export async function GET(
       ? rawQuestions
       : stripAnswerFields(rawQuestions);
 
-    // The opponent's per-question answer history (player1Answers/player2Answers)
-    // does NOT contain the correct index — only what was submitted — so it is
-    // safe to forward. But `gameData.questions` would re-expose the answers, so
-    // overwrite it with the scrubbed copy in the forwarded gameData too.
+    // Both players get the SAME questions in the same order, so the opponent's
+    // answer list (which option, and whether it was right) is the key to every
+    // question the viewer has not reached yet. While the match is live the
+    // viewer gets only HOW MANY answers the opponent has given (and the score,
+    // as always); the full list follows once the match is over. Practice bots
+    // run in the browser, so their match keeps everything.
+    // `gameData.questions` would re-expose the answers too: send the scrubbed copy.
     // Also drop the bot's stored avatar/name from the client copy: it's already
     // surfaced at the top level (player2Avatar/Name), and the SVG is several KB
     // that would otherwise ship on every 500ms poll for no reason.
     // W10: `scripted` is the ghost / Rival's whole match: server-only.
     const { aiAvatar: _aiAvatar, aiName: _aiName, scripted: _scripted, ...gameDataForClient } = gameData;
     void _aiAvatar; void _aiName; void _scripted;
-    const safeGameData = { ...gameDataForClient, questions: safeQuestions };
+    const viewerIsP1 = session.user.id === match.player1Id;
+    const answerCount = (v: unknown) => (Array.isArray(v) ? v.length : 0);
+    const player1AnswerCount = answerCount(gameData.player1Answers);
+    const player2AnswerCount = answerCount(gameData.player2Answers);
+    const safeGameData: typeof gameDataForClient = { ...gameDataForClient, questions: safeQuestions };
+    if (!matchOver && !isPracticeMatch) {
+      delete safeGameData[viewerIsP1 ? 'player2Answers' : 'player1Answers'];
+    }
 
     // CHAOS: a player's 50/50 result (two eliminated WRONG indices) is answer
     // intel for a question the OTHER player may later see (both cycle the same
@@ -158,7 +157,7 @@ export async function GET(
         player1?: { fiftyFifty?: unknown };
         player2?: { fiftyFifty?: unknown };
       };
-      const viewerIsPlayer1 = session.user.id === match.player1Id;
+      const viewerIsPlayer1 = viewerIsP1;
       safeGameData.powerUps = {
         ...pu,
         player1: pu.player1 && !viewerIsPlayer1 ? { ...pu.player1, fiftyFifty: undefined } : pu.player1,
@@ -191,6 +190,8 @@ export async function GET(
         player2IsAI: p2IsAI,
         player1Avatar: p1IsAI && aiAvatar ? aiAvatar : match.player1.avatarData,
         player2Avatar: p2IsAI && aiAvatar ? aiAvatar : match.player2.avatarData,
+        player1AnswerCount,
+        player2AnswerCount,
         player1QuestionIndex: gameData?.player1QuestionIndex ?? 0,
         player2QuestionIndex: gameData?.player2QuestionIndex ?? 0,
         questions: safeQuestions,

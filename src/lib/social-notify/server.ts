@@ -232,7 +232,8 @@ export async function runFriendNudges(now: Date = new Date()): Promise<{ candida
   let emailed = 0
   for (const n of nudges) {
     const friend = friendById.get(n.friendId)
-    if (!friend || friend.isBot || friend.isDemo) continue
+    // A student who hid from rankings is never named in a score comparison.
+    if (!friend || friend.isBot || friend.isDemo || friend.hideFromRankings) continue
     const friendName = studentPublicName(friend, 'A friend')
     const already = await prisma.socialNotification.findUnique({
       where: { userId_kind_refId_channel: { userId: n.userId, kind: 'friend-passed', refId: week, channel: 'inapp' } },

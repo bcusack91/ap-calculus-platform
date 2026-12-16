@@ -69,7 +69,8 @@ export async function POST(request: NextRequest) {
       },
     })
 
-    return NextResponse.json({ challengeId: challenge.id, questions, timeLimit: safeTimeLimit })
+    // Not the questions: ./[id]/start sends them when the challenger's clock starts.
+    return NextResponse.json({ challengeId: challenge.id, timeLimit: safeTimeLimit })
   } catch (error) {
     console.error('Error creating async challenge:', error)
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 })

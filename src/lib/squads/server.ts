@@ -90,6 +90,8 @@ interface MemberRow {
   userId: string
   role: SquadRoleValue
   name: string
+  /** Student-local day they joined ("YYYY-MM-DD"). */
+  joinedDay: string
 }
 
 function squadStats(
@@ -114,7 +116,8 @@ function squadStats(
     const days = act.secondsByUserDay.get(m.userId)
     if (!days) continue
     for (const [key, secs] of days) {
-      if (secs >= SQUAD_STUDIED_DAY_MIN_SECONDS) studiedCountByDay.set(key, (studiedCountByDay.get(key) ?? 0) + 1)
+      // Only days they were in the squad: their earlier study is not the squad's.
+      if (key >= m.joinedDay && secs >= SQUAD_STUDIED_DAY_MIN_SECONDS) studiedCountByDay.set(key, (studiedCountByDay.get(key) ?? 0) + 1)
     }
   }
 
@@ -129,7 +132,8 @@ function squadStats(
   return {
     members: memberViews,
     goal: squadGoalProgress(squad.goalType, squad.goalTarget, totals),
-    streak: squadGroupStreak(studiedCountByDay, members.length, act.today),
+    // Judged by who was in the squad on each day, so inviting a friend never wipes it.
+    streak: squadGroupStreak(studiedCountByDay, (day) => members.filter((m) => m.joinedDay <= day).length, act.today),
     leaderboard,
   }
 }
@@ -137,6 +141,13 @@ function squadStats(
 const MEMBER_INCLUDE = {
   orderBy: { joinedAt: 'asc' as const },
   select: { userId: true, role: true, joinedAt: true, user: { select: SQUAD_NAME_SELECT } },
+}
+
+function memberRow(
+  m: { userId: string; role: SquadRoleValue; joinedAt: Date; user: Parameters<typeof squadMemberName>[0] },
+  tz: number | null,
+): MemberRow {
+  return { userId: m.userId, role: m.role, name: squadMemberName(m.user), joinedDay: dayKeyOf(studentLocalDay(m.joinedAt, tz)) }
 }
 
 /** The full squad page, or null when it doesn't exist, is archived, or the viewer isn't a member. */
@@ -149,7 +160,7 @@ export async function loadSquadView(squadId: string, viewerId: string, tz: numbe
   const me = squad.members.find((m) => m.userId === viewerId)
   if (!me) return null
 
-  const members: MemberRow[] = squad.members.map((m) => ({ userId: m.userId, role: m.role, name: squadMemberName(m.user) }))
+  const members = squad.members.map((m) => memberRow(m, tz))
   const now = new Date()
   const act = await loadActivity(members.map((m) => m.userId), tz, now)
   const stats = squadStats(squad, members, viewerId, act)
@@ -206,7 +217,7 @@ export async function listMySquads(viewerId: string, tz: number | null): Promise
   const allIds = [...new Set(memberships.flatMap((m) => m.squad.members.map((x) => x.userId)))]
   const act = await loadActivity(allIds, tz)
   return memberships.map(({ role, squad }) => {
-    const members: MemberRow[] = squad.members.map((m) => ({ userId: m.userId, role: m.role, name: squadMemberName(m.user) }))
+    const members = squad.members.map((m) => memberRow(m, tz))
     const stats = squadStats(squad, members, viewerId, act)
     return {
       id: squad.id,

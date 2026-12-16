@@ -7,6 +7,7 @@ import {
   GHOST_RATING_GAP,
   MAX_SPEED_RACE_SCRIPT,
   pickGhost,
+  seenShare,
   type GhostCandidate,
   type PickGhostInput,
   type RunAnswer,
@@ -113,11 +114,25 @@ describe('ghost runs', () => {
       { q: 0, c: true, ms: 9000, t: 'medium', e: 60 },
       { q: 1, c: false, ms: 7000, t: 'medium', e: 60 },
       { q: 2, c: true, ms: 8000, t: 'medium', e: 60 },
+      { q: 3, c: true, ms: 6000, t: 'medium', e: 60 },
+      { q: 4, c: false, ms: 9000, t: 'medium', e: 60 },
     ]
     const speed = ghostScript(run, 'SPEED_RACE')
     expect(speed.slice(0, 3)).toEqual([{ c: true, ms: 9000 }, { c: false, ms: 7000 }, { c: true, ms: 8000 }])
     expect(speed).toHaveLength(MAX_SPEED_RACE_SCRIPT)
-    expect(ghostScript(run, 'ACCURACY_CHALLENGE')).toHaveLength(3)
+    expect(ghostScript(run, 'ACCURACY_CHALLENGE')).toHaveLength(5)
+  })
+
+  it('does not turn a run of one or two answers into a ghost', () => {
+    const one: RunAnswer[] = [{ q: 0, c: true, ms: 20_000, t: 'easy', e: 60 }]
+    expect(ghostScript(one, 'SPEED_RACE')).toEqual([])
+    expect(ghostScript(one, 'ACCURACY_CHALLENGE')).toEqual([])
+  })
+
+  it('measures how much of a run the student has just answered', () => {
+    expect(seenShare(['a', 'b', 'c', 'd'], new Set(['a']))).toBe(0.25)
+    expect(seenShare(['a', 'a', ''], new Set(['a']))).toBe(1)
+    expect(seenShare([], new Set(['a']))).toBe(0)
   })
 
   it('labels a run with a public name and weekday only', () => {

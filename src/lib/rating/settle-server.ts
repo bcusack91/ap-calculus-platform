@@ -58,6 +58,20 @@ function standingOf(row: { ladder: string; rating: number; matches: number }): L
   return { ladder: row.ladder, tier: def.tier, rating: row.rating, matches: row.matches }
 }
 
+/**
+ * One settlement at a time per player. persist() writes ratings worked out
+ * from values it read first, so two matches finishing together for the same
+ * player (a popular challenge link) would keep only one of the two changes.
+ * Held until the transaction ends. Always in id order, so two settlements
+ * that share players cannot deadlock. Take it BEFORE loadPlayer.
+ */
+export async function lockPlayersForRating(tx: Tx, userIds: string[]): Promise<void> {
+  for (const id of [...new Set(userIds)].sort()) {
+    const key = `rating:${id}`
+    await tx.$queryRaw`SELECT 1 AS ok FROM (SELECT pg_advisory_xact_lock(hashtext(${key}))) AS l`
+  }
+}
+
 /** A player's ladder state for one ladder (a missing ladder starts at the headline, capped at the ceiling). */
 export async function loadPlayer(tx: Tx, userId: string, ladder: LadderDef, now: Date): Promise<LoadedPlayer> {
   const [user, rows] = await Promise.all([
@@ -303,6 +317,7 @@ export interface SettleResult {
 export async function settleOneVsOne(tx: Tx, input: SettleOneVsOneInput): Promise<SettleResult> {
   const now = input.now ?? new Date()
   const { ladder } = input
+  await lockPlayersForRating(tx, [input.p1.userId, input.p2.userId])
   const [a, b] = await Promise.all([
     loadPlayer(tx, input.p1.userId, ladder, now),
     loadPlayer(tx, input.p2.userId, ladder, now),
@@ -351,6 +366,7 @@ export interface SettleVsGhostInput {
 export async function settleVsGhost(tx: Tx, input: SettleVsGhostInput): Promise<PlayerOutcome & { headline: number }> {
   const now = input.now ?? new Date()
   const { ladder } = input
+  await lockPlayersForRating(tx, [input.userId])
   const me = await loadPlayer(tx, input.userId, ladder, now)
   const history = await pairHistory(tx, me.userId, [input.runnerId], now)
   const ghost: PlayerRatingState = {
@@ -405,6 +421,7 @@ export async function settleTeamMatch(tx: Tx, input: SettleTeamInput): Promise<M
   const now = input.now ?? new Date()
   const { ladder } = input
   const all = [...input.team1, ...input.team2]
+  await lockPlayersForRating(tx, all)
   const loaded = new Map<string, LoadedPlayer>()
   for (const id of all) loaded.set(id, await loadPlayer(tx, id, ladder, now))
   const avg = (ids: string[]) => Math.round(ids.reduce((s, id) => s + (loaded.get(id)?.state.rating ?? 1000), 0) / Math.max(1, ids.length))

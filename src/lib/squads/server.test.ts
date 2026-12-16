@@ -95,6 +95,22 @@ describe('loadSquadView', () => {
   })
 })
 
+describe('group streak', () => {
+  it('survives new members, and does not credit study from before someone joined', async () => {
+    const at = (s: string) => new Date(`${s}T18:00:00Z`)
+    const join = (userId: string, joinedAt: Date) => ({ userId, role: 'MEMBER', joinedAt, user: user(userId) })
+    const squad = { id: 's1', name: 'Calc Crew', code: 'ABC234', archived: false, goalType: 'MINUTES', goalTarget: 300, createdAt: at('2026-12-10') }
+    const old = ['a', 'b', 'c', 'd'].map((u) => join(u, at('2026-12-10')))
+    const studied = ['2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13', '2026-12-14', '2026-12-15']
+      .flatMap((x) => ['a', 'b'].map((u) => ({ userId: u, day: day(x), _sum: { seconds: 600 } })))
+    db.activeTimeDaily.groupBy.mockResolvedValue([...studied, { userId: 'a', day: day('2026-12-09'), _sum: { seconds: 600 } }, { userId: 'b', day: day('2026-12-09'), _sum: { seconds: 600 } }])
+    db.squad.findUnique.mockResolvedValue({ ...squad, members: old })
+    expect((await loadSquadView('s1', 'a', 300))!.streak.current).toBe(6)
+    db.squad.findUnique.mockResolvedValue({ ...squad, members: [...old, join('e', at('2026-12-16')), join('f', at('2026-12-16'))] })
+    expect((await loadSquadView('s1', 'a', 300))!.streak).toMatchObject({ current: 6, threshold: 3 })
+  })
+})
+
 describe('listMySquads', () => {
   it('summarizes each active squad with one activity query', async () => {
     db.squadMember.findMany.mockResolvedValue([

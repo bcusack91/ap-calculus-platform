@@ -16,8 +16,11 @@ import type { ShareKind, ShareOutcome } from '@/lib/share/core'
  */
 export interface ShareResultProps {
   kind: ShareKind
-  /** Course, topic or diagnostic label. Diagnostics may send `category` instead. */
+  /** Practice exam name, used by the server only to look up one of its own labels. */
   subject?: string
+  /** match / rank-up: the finished match or challenge. The server reads the result from it. */
+  matchId?: string
+  challengeId?: string
   /** Diagnostic category ('ap-bio-diagnostic-3'): the server resolves the label. */
   category?: string
   /** match: my score; diagnostic / exit quiz: correct answers. */

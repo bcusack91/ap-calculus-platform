@@ -107,6 +107,9 @@ interface MatchState {
   player2IsAI?: boolean;
   player1Avatar?: AvatarData | null;
   player2Avatar?: AvatarData | null;
+  /** Answers given so far. The opponent's answers themselves arrive only when the match is over. */
+  player1AnswerCount?: number;
+  player2AnswerCount?: number;
   player1QuestionIndex: number;
   player2QuestionIndex: number;
   questions: Question[];
@@ -777,25 +780,26 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
 
   // ---- Presentation-only derivations (hooks must run before early returns) ----
   // Opponent activity: a brief "+1 / ✗" pulse on their avatar whenever their
-  // answer history grows. Reads the answer list the GET already forwards.
-  const oppAnswersLen = matchState
-    ? ((currentUserId === matchState.player1Id ? matchState.gameData?.player2Answers : matchState.gameData?.player1Answers)?.length ?? 0)
-    : 0;
-  const oppLastCorrect = matchState
-    ? !!(currentUserId === matchState.player1Id ? matchState.gameData?.player2Answers : matchState.gameData?.player1Answers)?.[oppAnswersLen - 1]?.correct
-    : false;
+  // answer count grows. Their answers are not sent mid-match, so right or
+  // wrong is read from the score: only a right answer raises it.
+  const viewerIsP1 = !!matchState && currentUserId === matchState.player1Id;
+  const oppAnswersLen = matchState ? ((viewerIsP1 ? matchState.player2AnswerCount : matchState.player1AnswerCount) ?? 0) : 0;
+  const oppScoreNow = matchState ? (viewerIsP1 ? matchState.player2Score : matchState.player1Score) : 0;
   const [oppActivity, setOppActivity] = useState<{ key: number; correct: boolean } | null>(null);
   const oppSeenRef = useRef<number | null>(null);
+  const oppScoreSeenRef = useRef(0);
   useEffect(() => {
     if (!currentUserId) return;
+    const scoreUp = oppScoreNow > oppScoreSeenRef.current;
+    oppScoreSeenRef.current = oppScoreNow;
     if (oppSeenRef.current !== null && oppAnswersLen > oppSeenRef.current) {
-      setOppActivity({ key: Date.now(), correct: oppLastCorrect });
+      setOppActivity({ key: Date.now(), correct: scoreUp });
       const t = setTimeout(() => setOppActivity(null), 1400);
       oppSeenRef.current = oppAnswersLen;
       return () => clearTimeout(t);
     }
     oppSeenRef.current = oppAnswersLen;
-  }, [oppAnswersLen, oppLastCorrect, currentUserId]);
+  }, [oppAnswersLen, oppScoreNow, currentUserId]);
 
   // Desktop shortcuts route through the SAME handler as a click, under the
   // same conditions a tile is enabled. Off while any chaos effect is on you,
@@ -1020,7 +1024,7 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
                   </button>
                 )}
               </div>
-              <MatchShare subject={courseName} topicSlug={matchState.topicSlug} courseSlug={fromSlug} myScore={me.score} theirScore={opp.score} outcome={outcome === 'draw' ? 'tie' : outcome} mmrBefore={playerMMRBefore} mmrAfter={playerMMRAfter} />
+              <MatchShare matchId={matchState.id} courseSlug={fromSlug} mmrBefore={playerMMRBefore} mmrAfter={playerMMRAfter} />
             </div>
           </ResultHero>
 
@@ -1149,16 +1153,16 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
   // Shared progress math for the versus header.
   const totalQuestions = matchState.questions.length || 1;
   const p1Progress = isAccuracy
-    ? ((matchState.gameData?.player1Answers?.length || 0) / totalQuestions) * 100
+    ? ((matchState.player1AnswerCount ?? 0) / totalQuestions) * 100
     : (matchState.player1Score / 10) * 100;
   const p2Progress = isAccuracy
-    ? ((matchState.gameData?.player2Answers?.length || 0) / totalQuestions) * 100
+    ? ((matchState.player2AnswerCount ?? 0) / totalQuestions) * 100
     : (matchState.player2Score / 10) * 100;
   const p1ProgressLabel = isAccuracy
-    ? `${matchState.gameData?.player1Answers?.length || 0}/${matchState.questions.length}`
+    ? `${matchState.player1AnswerCount ?? 0}/${matchState.questions.length}`
     : `${matchState.player1Score}/10`;
   const p2ProgressLabel = isAccuracy
-    ? `${matchState.gameData?.player2Answers?.length || 0}/${matchState.questions.length}`
+    ? `${matchState.player2AnswerCount ?? 0}/${matchState.questions.length}`
     : `${matchState.player2Score}/10`;
   const myAccuracyLabel = (() => {
     const total = me.answers.length;

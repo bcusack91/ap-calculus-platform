@@ -7,11 +7,15 @@
  * Exception: a student's own teacher may see the full name inside private
  * class views (roster, gradebook, reports).
  *
+ * The same rule covers TEACHER and ADMIN accounts in peer play (2026-12-16):
+ * anyone can turn on teacher features, so a role is not proof of an adult.
+ * Where a class's own students see THEIR teacher, use teacherDisplayName().
+ *
  * Server code should select PUBLIC_NAME_SELECT on the user and render
  * studentPublicName(user) before the name leaves the API. Client code that
  * only has a raw name string uses publicDisplayName(name).
  */
-import { checkName } from './name-moderation'
+import { checkName, isInappropriate } from './name-moderation'
 
 export type AliasStatusValue = 'NONE' | 'APPROVED' | 'FLAGGED'
 
@@ -22,7 +26,7 @@ export interface PublicNameFields {
   aliasStatus?: AliasStatusValue | string | null
   nameFlagged?: boolean | null
   birthYear?: number | null
-  /** UserRole. TEACHER / ADMIN accounts are adults shown by their own name. */
+  /** UserRole. Never loosens the public name; only teacherDisplayName shows a staff name whole. */
   role?: string | null
   /** Practice-bot accounts keep their stored name (W2 labels them). */
   isBot?: boolean | null
@@ -36,7 +40,7 @@ function isBotAccount(u: PublicNameFields): boolean {
   return !!u.isBot || (!!u.email && u.email.toLowerCase().endsWith(BOT_EMAIL_DOMAIN))
 }
 
-/** Staff roles: adults whose professional name students already know. */
+/** Staff roles. Self-serve (api/teacher/activate), so this is never an age or identity check. */
 export function isStaffRole(role: string | null | undefined): boolean {
   return role === 'TEACHER' || role === 'ADMIN'
 }
@@ -52,15 +56,31 @@ export const PUBLIC_NAME_SELECT = {
   isBot: true,
 } as const
 
-/** The first word of a name, or null when there is nothing usable. */
+/** "Ms. Rivera", "Dr Lee": the next word is a LAST name unless another follows it. */
+const HONORIFIC_RE = /^(mr|mrs|ms|miss|mx|dr|prof|professor|coach|sir|madam|teacher)\.?$/i
+
+/**
+ * The first name in a stored name, or null when there is nothing usable.
+ * "John Smith", "Smith, John", "John.Smith" and "Dr. John Smith" all give
+ * "John"; "Ms. Rivera" gives null, because only a last name is known.
+ */
 export function firstNameOf(name: string | null | undefined): string | null {
   if (!name) return null
   const trimmed = name.trim()
   if (!trimmed) return null
   // Treat email addresses defensively: never show the local part as a "name".
   if (trimmed.includes('@')) return null
-  const first = trimmed.split(/\s+/)[0]
-  return first || null
+  // "Last, First": the part after the comma holds the first name.
+  const comma = trimmed.indexOf(',')
+  const ordered = comma > 0 && trimmed.slice(comma + 1).trim() ? trimmed.slice(comma + 1).trim() : trimmed.replace(/,+$/, '')
+  const words = ordered.split(/\s+/).filter(Boolean)
+  if (words.length > 1 && HONORIFIC_RE.test(words[0])) {
+    words.shift()
+    if (words.length < 2) return null
+  }
+  // "John.Smith" typed as one word (initials such as "J.R." stay whole).
+  const dotted = /^(\p{L}[\p{L}\p{M}'’-]+)\.\p{L}{2,}/u.exec(words[0] ?? '')
+  return (dotted ? dotted[1] : words[0]) || null
 }
 
 /**
@@ -83,25 +103,36 @@ export function isUnder13(birthYear: number | null | undefined, now: Date = new 
 /**
  * The name other students, guests and the public see for a user:
  *  - a practice bot -> its stored name (W2 adds the "Practice bot" label);
- *  - a TEACHER / ADMIN account -> their name as entered ("Ms. Rivera"): they
- *    are adults, and this rule protects students (judgement call, W3);
  *  - under-13 (self-reported birth year) -> the fallback ("Student");
  *  - an APPROVED alias that still passes the filter -> the alias;
  *  - a flagged name -> the fallback;
  *  - otherwise the first name (publicDisplayName).
+ * TEACHER / ADMIN accounts follow exactly the same rules: a class's own
+ * students see their teacher through teacherDisplayName instead.
  */
 export function studentPublicName(u: PublicNameFields | null | undefined, fallback = 'Student'): string {
   if (!u) return fallback
   if (isBotAccount(u)) return u.name?.trim() || fallback
-  if (isStaffRole(u.role)) {
-    const full = u.name?.trim()
-    return full && !full.includes('@') ? full : fallback
-  }
   if (isUnder13(u.birthYear)) return fallback
   const alias = u.alias?.trim()
   if (u.aliasStatus === 'APPROVED' && alias && checkName(alias).ok) return alias
   if (u.nameFlagged) return fallback
   return publicDisplayName(u.name, fallback)
+}
+
+/**
+ * A teacher's name as entered ("Ms. Rivera"), for people who already know
+ * them: the students of their own class, their own sessions and invites, and
+ * teacher-to-teacher or admin screens. NEVER for match opponents, lobbies,
+ * leaderboards, squads, ghosts or anything a stranger can open. A name that
+ * fails the word filter, and any non-staff account, gets the public name.
+ */
+export function teacherDisplayName(u: PublicNameFields | null | undefined, fallback = 'Teacher'): string {
+  if (!u) return fallback
+  const full = u.name?.trim()
+  if (!isStaffRole(u.role) || isUnder13(u.birthYear)) return studentPublicName(u, fallback)
+  if (!full || full.includes('@') || u.nameFlagged || isInappropriate(full, 'lastName')) return fallback
+  return full
 }
 
 export type NameChangeStatus = { required: false } | { required: true; reason: string }
@@ -113,7 +144,7 @@ export type NameChangeStatus = { required: false } | { required: true; reason: s
  */
 export function nameChangeRequired(u: PublicNameFields | null | undefined): NameChangeStatus {
   if (!u) return { required: false }
-  if (isStaffRole(u.role) || isBotAccount(u)) return { required: false } // the rule covers students
+  if (isBotAccount(u)) return { required: false }
   if (u.aliasStatus === 'FLAGGED') {
     return { required: true, reason: 'Your display name was flagged. Please choose a new one.' }
   }

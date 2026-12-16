@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { apiMutationLimiter } from '@/lib/rate-limit-v2'
-import { checkName } from '@/lib/name-moderation'
+import { checkName, isInappropriate } from '@/lib/name-moderation'
 import { nameChangeRequired, studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 /**
@@ -14,7 +14,8 @@ import { nameChangeRequired, studentPublicName, PUBLIC_NAME_SELECT } from '@/lib
  *            emailOptIn, isUnder13 }
  * PATCH { firstName?, lastName?, hideFromRankings?, emailOptIn? }
  *   - firstName must pass the name filter (others see it when there is no alias);
- *   - lastName is private: shape and length only;
+ *   - lastName is private (only the student's own teacher sees it): shape,
+ *     length and unambiguous abuse only;
  *   - emailOptIn mirrors EmailSubscriber.unsubscribed, the opt-out every
  *     reminder/digest cron already honours.
  */
@@ -100,6 +101,9 @@ export async function PATCH(req: NextRequest) {
         { error: 'Last names can use letters, spaces, apostrophes and "-" only.', field: 'lastName' },
         { status: 400 },
       )
+    }
+    if (last && isInappropriate(last, 'lastName')) {
+      return NextResponse.json({ error: 'Please enter your real last name.', field: 'lastName' }, { status: 400 })
     }
     data.name = last ? `${first} ${last}` : first
     // A clean new first name clears a name flag (aliases are flagged separately).

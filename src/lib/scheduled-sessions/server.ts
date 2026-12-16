@@ -9,7 +9,7 @@ import { prisma } from '@/lib/prisma'
 import { sendEmail } from '@/lib/email-provider'
 import { getPublicAppUrl } from '@/lib/public-url'
 import { makeUnsubscribeToken } from '@/lib/unsubscribe-token'
-import { firstNameOf, studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
+import { firstNameOf, teacherDisplayName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 import { buildSessionEmail, type SessionMailKind } from './email'
 import { buildFullMessage, buildOccurrenceMessage, type IcsContext, type IcsRow } from './ics'
 import { formatSeries, formatWhen, localParts } from './time'
@@ -368,7 +368,7 @@ export async function getSessionForUser(id: string, userId: string) {
     cancelled: row.status !== 'SCHEDULED',
     className: row.classroom.name,
     classroomId: isHost ? row.classroomId : null,
-    teacherName: studentPublicName(row.teacher, 'Your teacher'),
+    teacherName: teacherDisplayName(row.teacher, 'Your teacher'),
     meetingUrl: row.status === 'SCHEDULED' ? row.meetingUrl : null,
     liveSessionId: row.status === 'SCHEDULED' && !row.meetingUrl ? await liveSessionFor(row, now) : null,
     isHost,

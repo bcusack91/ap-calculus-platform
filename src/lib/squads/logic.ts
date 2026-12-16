@@ -146,22 +146,27 @@ export interface GroupStreak {
  * `studiedCountByDay` maps day key -> number of members who studied that day
  * (>= SQUAD_STUDIED_DAY_MIN_SECONDS). Today not yet qualifying does NOT break
  * the streak: the count runs from yesterday until today qualifies.
+ *
+ * `memberCount` may be a function of the day: pass the squad's size ON that
+ * day, so a friend who joins today does not raise the bar for last week.
  */
 export function squadGroupStreak(
   studiedCountByDay: ReadonlyMap<string, number> | Record<string, number>,
-  memberCount: number,
+  memberCount: number | ((day: string) => number),
   today: Date,
   lookbackDays = SQUAD_STREAK_LOOKBACK_DAYS,
 ): GroupStreak {
   const get = (k: string) =>
     studiedCountByDay instanceof Map ? (studiedCountByDay.get(k) ?? 0) : ((studiedCountByDay as Record<string, number>)[k] ?? 0)
-  const threshold = squadStreakThreshold(memberCount)
+  const thresholdOn = (k: string) => squadStreakThreshold(typeof memberCount === 'function' ? memberCount(k) : memberCount)
+  const threshold = thresholdOn(dayKeyOf(today))
   const todayCount = get(dayKeyOf(today))
   const todayQualified = todayCount >= threshold
   let current = 0
   let day = todayQualified ? today : addDays(today, -1)
   for (let i = 0; i < lookbackDays; i++) {
-    if (get(dayKeyOf(day)) < threshold) break
+    const key = dayKeyOf(day)
+    if (get(key) < thresholdOn(key)) break
     current++
     day = addDays(day, -1)
   }

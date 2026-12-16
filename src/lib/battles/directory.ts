@@ -5,7 +5,7 @@
  * address and never student data.
  */
 import { prisma } from '@/lib/prisma'
-import { PUBLIC_NAME_SELECT, studentPublicName } from '@/lib/display-name'
+import { PUBLIC_NAME_SELECT, teacherDisplayName } from '@/lib/display-name'
 import { listSupportedCourses } from '@/lib/teacher-lobby-courses'
 
 export interface ListingView {
@@ -117,7 +117,7 @@ export async function teacherNames(ids: string[]): Promise<Map<string, string>> 
     prisma.user.findMany({ where: { id: { in: ids } }, select: { id: true, ...PUBLIC_NAME_SELECT } }),
   ])
   const out = new Map<string, string>()
-  for (const u of users) out.set(u.id, studentPublicName(u, 'Teacher'))
+  for (const u of users) out.set(u.id, teacherDisplayName(u, 'Teacher'))
   for (const l of listings) out.set(l.teacherId, l.schoolName ? `${l.displayName} (${l.schoolName})` : l.displayName)
   return out
 }

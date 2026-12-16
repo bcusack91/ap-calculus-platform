@@ -4,7 +4,8 @@
  *  1. Ghost: a real recorded run on the same ladder and mode, whose rating
  *     puts the student's expected win near 55% (about 35 below them),
  *     widening the window when nothing fits. Never the student's own runs,
- *     runs they already faced, under-13 runners, bots or demo students; the
+ *     runs they already faced, runs from a match they were in or on questions
+ *     they have just answered, under-13 runners, bots or demo students; the
  *     open-queue age-gap guard applies too. Replayed on the SAME questions
  *     with its real timing, labelled "Maya's run · Tuesday" (public name:
  *     alias or first name only), and rated against the run's rating then.
@@ -33,7 +34,11 @@ import {
   ghostLabel,
   ghostScript,
   isGhostMode,
+  MAX_SEEN_SHARE,
+  MIN_GHOST_ANSWERS,
   pickGhost,
+  seenShare,
+  SEEN_QUESTIONS_DAYS,
   type GhostCandidate,
   type RunAnswer,
 } from '@/lib/ghosts/run'
@@ -91,6 +96,7 @@ export async function createGhostMatch(input: ScriptedMatchInput): Promise<Creat
       replayable: true,
       under13: false,
       userId: { not: userId },
+      answered: { gte: MIN_GHOST_ANSWERS },
       ladderRatingAtRun: { gte: target - widest, lte: target + widest },
       facedBy: { none: { userId } },
       user: {
@@ -113,13 +119,32 @@ export async function createGhostMatch(input: ScriptedMatchInput): Promise<Creat
       replayable: true,
       createdAt: true,
       matchId: true,
+      questionKeys: true,
       answers: true,
     },
   })
   if (rows.length === 0) return null
 
+  // The student must not have seen the answers: not a match they played in
+  // (the result screen shows every key), nor the same questions again through
+  // another student's run of them.
+  const [playedIn, myRuns] = await Promise.all([
+    prisma.competitiveMatch.findMany({
+      where: { id: { in: [...new Set(rows.map((r) => r.matchId))] }, OR: [{ player1Id: userId }, { player2Id: userId }] },
+      select: { id: true },
+    }),
+    prisma.ghostRun.findMany({
+      where: { userId, createdAt: { gte: new Date(now.getTime() - SEEN_QUESTIONS_DAYS * 86_400_000) } },
+      orderBy: { createdAt: 'desc' },
+      take: 100,
+      select: { questionKeys: true },
+    }),
+  ])
+  const played = new Set(playedIn.map((m) => m.id))
+  const seen = new Set(myRuns.flatMap((r) => r.questionKeys))
+
   const allowed = new Set([input.topicSlug, ...input.completedTopicSlugs])
-  let pool: GhostCandidate[] = rows
+  let pool: GhostCandidate[] = rows.filter((r) => !played.has(r.matchId) && seenShare(r.questionKeys, seen) < MAX_SEEN_SHARE)
   for (let attempt = 0; attempt < 4 && pool.length > 0; attempt++) {
     const pick = pickGhost(pool, {
       studentId: userId,
@@ -139,9 +164,10 @@ export async function createGhostMatch(input: ScriptedMatchInput): Promise<Creat
     const script = ghostScript((Array.isArray(run.answers) ? run.answers : []) as unknown as RunAnswer[], input.gameMode)
     if (questions.length === 0 || script.length === 0) continue
 
-    const runner = await prisma.user.findUnique({ where: { id: run.userId }, select: { ...PUBLIC_NAME_SELECT, avatarData: true } })
+    const runner = await prisma.user.findUnique({ where: { id: run.userId }, select: { ...PUBLIC_NAME_SELECT, avatarData: true, hideFromRankings: true } })
     if (!runner) continue
-    const label = ghostLabel(studentPublicName(runner), run.createdAt)
+    // Opted out of rankings: the run may still be played, but not under their name or avatar.
+    const label = ghostLabel(runner.hideFromRankings ? 'Student' : studentPublicName(runner), run.createdAt)
     const practicePlay = await practicePlayFor(prisma, [userId], ladder)
     const ghostBotId = await scriptedBotUserId(prisma, 'ghost')
     const opponent: OpponentInfo = {
@@ -180,7 +206,7 @@ export async function createGhostMatch(input: ScriptedMatchInput): Promise<Creat
               ...(src.paceCourseKey ? { paceCourseKey: src.paceCourseKey } : {}),
               ...(input.gameMode === 'ACCURACY_CHALLENGE' && typeof src.timeLimitSeconds === 'number' ? { timeLimitSeconds: src.timeLimitSeconds } : {}),
               aiName: label,
-              aiAvatar: runner.avatarData ?? null,
+              aiAvatar: runner.hideFromRankings ? null : (runner.avatarData ?? null),
               opponent,
               scripted: { kind: 'ghost', slot: 'player2', answers: script, runnerId: run.userId },
               ratingPreview: preview,

@@ -1,8 +1,9 @@
 /**
  * Signed share tokens: base64url(JSON payload) + '.' + HMAC-SHA256 (first
  * 16 bytes, base64url). No database row: the card's content travels in the
- * link, and the signature means nobody can mint a card with another
- * person's name or a score the site never issued. Server only.
+ * link, and the signature means a card's name and words are ones this site
+ * chose (server.ts). It does not prove a diagnostic or quiz score, which the
+ * browser reports. Server only.
  */
 import { createHmac, timingSafeEqual } from 'node:crypto'
 import type { SharePayload } from './core'

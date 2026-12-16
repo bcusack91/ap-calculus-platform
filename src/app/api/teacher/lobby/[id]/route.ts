@@ -3,7 +3,7 @@ import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { requireTeacher, requireLobbyHost } from '@/lib/teacher-auth'
 import { closeIfTimeIsUp } from '@/lib/lobby-expiry'
-import { isStaffRole, studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
+import { isStaffRole, studentPublicName, teacherDisplayName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 interface Ctx { params: Promise<{ id: string }> }
 
@@ -62,9 +62,11 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
       : { id: u.id, name: studentPublicName(u), email: null, image: null }
   const safeLobby = {
     ...rawLobby,
-    teacher: isStaffRole(lobby.teacher.role) || lobby.teacher.id === session.user.id
+    // Strangers can open a public or student-hosted lobby: any role can host one,
+    // so the host is named like any player. A class lobby shows its teacher.
+    teacher: lobby.teacher.id === session.user.id
       ? { id: lobby.teacher.id, name: lobby.teacher.name, email: fullView ? lobby.teacher.email : null }
-      : { id: lobby.teacher.id, name: studentPublicName(lobby.teacher), email: null },
+      : { id: lobby.teacher.id, name: lobby.isPublic || lobby.studentHosted ? studentPublicName(lobby.teacher) : teacherDisplayName(lobby.teacher), email: null },
     participants: lobby.participants.map((p) => ({ ...p, user: userView(p.user) })),
   }
   return NextResponse.json({ lobby: safeLobby, isTeacher })

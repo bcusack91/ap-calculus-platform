@@ -75,17 +75,23 @@ export function scoreAnswers(questions: StoredQuestion[], answers: unknown): { s
   return { score, scored }
 }
 
+/** Network time on either side of a turn that a player is not charged for. */
+export const TIME_SLACK_MS = 3000
+
 /**
- * The time a guest is credited with: what the browser reported, but never
- * less than zero, never more than the clock, and never more than the time
- * that really passed on the server since the play started (+2 s for latency).
+ * The time a player (guest or signed in) is credited with: the browser's
+ * figure, held to within a few seconds of what really passed on the server
+ * since the turn started, and never more than the clock. Equal scores are
+ * decided on time, so a browser cannot claim to have finished in an instant.
  */
 export function clampGuestTime(reportedMs: unknown, startedAt: Date, now: Date, timeLimitSec: number): number {
   const limit = Math.max(0, timeLimitSec) * 1000
-  const elapsed = Math.max(0, now.getTime() - startedAt.getTime()) + 2000
+  const passed = Math.max(0, now.getTime() - startedAt.getTime())
+  const elapsed = passed + 2000
+  const floor = Math.max(0, passed - TIME_SLACK_MS)
   const reported = Number(reportedMs)
   const base = Number.isFinite(reported) && reported > 0 ? reported : elapsed
-  return Math.round(Math.max(0, Math.min(base, elapsed, limit)))
+  return Math.round(Math.min(Math.max(floor, Math.min(base, elapsed)), limit))
 }
 
 export type Outcome = 'win' | 'loss' | 'tie'

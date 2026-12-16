@@ -4,7 +4,10 @@
  * Membership is created lazily the first time an eligible player earns points
  * on a ladder in a week; the Monday cron (api/cron/weekly-leagues) closes the
  * previous week's groups and records each member's outcome, which decides
- * their division the next time they play that ladder.
+ * their division the next time they play that ladder. A player who plays in
+ * the new week before that job has run (the minutes after 00:00 UTC, which is
+ * Sunday evening in the US, or after a failed run) has their old group closed
+ * on the spot, so a promotion is never lost.
  */
 import type { Prisma, PrismaClient } from '@prisma/client'
 import type { LadderDef } from '@/lib/ladders'
@@ -49,10 +52,19 @@ export async function awardLeaguePoints(tx: Tx, input: AwardInput): Promise<void
     const last = await tx.weeklyLeagueMember.findFirst({
       where: { userId: input.userId, ladder, weekStart: { lt: weekStart } },
       orderBy: { weekStart: 'desc' },
-      select: { outcome: true, league: { select: { division: true } } },
+      select: { id: true, outcome: true, leagueId: true, league: { select: { division: true } } },
     })
+    let outcome = (last?.outcome as Outcome | null) ?? null
+    if (last && !outcome) {
+      const closed = await closeLeagueGroup(tx, last.leagueId, input.now)
+      outcome =
+        closed.find((r) => r.id === last.id)?.outcome ??
+        // The cron closed it while we waited for the lock.
+        ((await tx.weeklyLeagueMember.findUnique({ where: { id: last.id }, select: { outcome: true } }))?.outcome as Outcome | null) ??
+        null
+    }
     const division = nextWeekDivision(
-      last ? { division: last.league.division as Division, outcome: (last.outcome as Outcome | null) ?? null } : null,
+      last ? { division: last.league.division as Division, outcome } : null,
       input.rating,
       input.ladder.tier,
     )
@@ -85,6 +97,28 @@ export async function awardLeaguePoints(tx: Tx, input: AwardInput): Promise<void
 }
 
 /**
+ * Close one finished group: final ranks and promote/stay/relegate outcomes.
+ * Locked and re-checked, so the Monday job and a player's first match of the
+ * new week can both call it. Returns the closed rows ([] when already closed).
+ */
+async function closeLeagueGroup(tx: Tx, leagueId: string, now: Date): Promise<Array<{ id: string; outcome: Outcome }>> {
+  const lockKey = `league-close:${leagueId}`
+  await tx.$queryRaw`SELECT 1 AS ok FROM (SELECT pg_advisory_xact_lock(hashtext(${lockKey}))) AS l`
+  const league = await tx.weeklyLeague.findUnique({ where: { id: leagueId }, select: { division: true, closedAt: true } })
+  if (!league || league.closedAt) return []
+  const rows = await tx.weeklyLeagueMember.findMany({
+    where: { leagueId },
+    select: { id: true, userId: true, points: true, wins: true, joinedAt: true },
+  })
+  const closed = closeGroup(rows, league.division as Division)
+  for (const r of closed) {
+    await tx.weeklyLeagueMember.update({ where: { id: r.id }, data: { finalRank: r.finalRank, outcome: r.outcome } })
+  }
+  await tx.weeklyLeague.update({ where: { id: leagueId }, data: { closedAt: now } })
+  return closed.map((r) => ({ id: r.id, outcome: r.outcome }))
+}
+
+/**
  * Close every still-open league group from weeks before `now`'s week: final
  * ranks and promote/stay/relegate outcomes. Idempotent (closed groups are
  * skipped). Returns how many groups were closed.
@@ -93,22 +127,13 @@ export async function closeFinishedWeeks(db: PrismaClient, now: Date = new Date(
   const thisWeek = weekStartUTC(now)
   const open = await db.weeklyLeague.findMany({
     where: { weekStart: { lt: thisWeek }, closedAt: null },
-    select: { id: true, division: true },
+    select: { id: true },
     take: 2000,
   })
   let members = 0
   for (const league of open) {
     await db.$transaction(async (tx) => {
-      const rows = await tx.weeklyLeagueMember.findMany({
-        where: { leagueId: league.id },
-        select: { id: true, userId: true, points: true, wins: true, joinedAt: true },
-      })
-      const closed = closeGroup(rows, league.division as Division)
-      for (const r of closed) {
-        await tx.weeklyLeagueMember.update({ where: { id: r.id }, data: { finalRank: r.finalRank, outcome: r.outcome } })
-      }
-      await tx.weeklyLeague.update({ where: { id: league.id }, data: { closedAt: now } })
-      members += closed.length
+      members += (await closeLeagueGroup(tx, league.id, now)).length
     }, { timeout: 30000 })
   }
   return { groups: open.length, members }

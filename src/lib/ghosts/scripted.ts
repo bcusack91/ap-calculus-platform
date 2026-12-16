@@ -92,6 +92,22 @@ export function opponentInfoOf(gameData: unknown): OpponentInfo | null {
   return info as OpponentInfo
 }
 
+/**
+ * Server time (ms) of the student's last answer in a scripted match, or null
+ * when they have not answered (or the row has no stamps). `slot` is the
+ * OPPONENT's slot.
+ */
+export function lastStudentAnswerAt(gameData: unknown, slot: Slot): number | null {
+  const gd = (gameData && typeof gameData === 'object' ? gameData : {}) as { player1Answers?: unknown; player2Answers?: unknown }
+  const mine = slot === 'player1' ? gd.player2Answers : gd.player1Answers
+  if (!Array.isArray(mine)) return null
+  let last: number | null = null
+  for (const a of mine as Array<{ at?: unknown }>) {
+    if (typeof a?.at === 'number' && (last === null || a.at > last)) last = a.at
+  }
+  return last
+}
+
 /** Clamp one scripted gap to a human range. */
 export function clampGap(ms: number): number {
   if (!Number.isFinite(ms)) return MIN_SCRIPTED_GAP_MS
