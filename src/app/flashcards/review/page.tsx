@@ -8,6 +8,7 @@ import StudyModeSwitcher from '@/components/StudyModeSwitcher'
 import FlashcardDailyLimits from '@/components/FlashcardDailyLimits'
 import { CardCheckBanner } from '@/components/CardCheckBanner'
 import VocabProgressNote from '@/components/VocabProgressNote'
+import ClassMatchBanner from '@/components/competitive/ClassMatchBanner'
 import { formatTimeUntil } from '@/lib/format-due-time'
 import { NextStudyStepButton } from '@/components/StudyPlanNextUp'
 import { FLASHCARD_UNLOCK_RULE } from '@/lib/flashcard-links'
@@ -89,9 +90,10 @@ export default function FlashcardReviewDashboard() {
           Master your knowledge with smart spaced repetition
         </p>
 
+        <ClassMatchBanner />
         {/* Deck scope — switching modes swaps the whole deck, so refetch */}
         <StudyModeSwitcher onChanged={() => { setLoading(true); void loadStats() }} />
-        {/* SAT students: how many vocabulary words they have and what unlocks more. */}
+        {/* SAT and ASVAB students: how many vocabulary words they have and what unlocks more. */}
         <VocabProgressNote className="mb-8" />
 
         {/* Stats Grid */}

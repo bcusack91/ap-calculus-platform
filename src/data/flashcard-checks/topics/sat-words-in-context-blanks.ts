@@ -1,13 +1,34 @@
 import type { CardCheck } from '@/lib/flashcard-check-core'
+import { SAT_VOCAB_CONTEXT } from '@/data/flashcard-checks/sat-vocabulary-context'
+import { SAT_VOCABULARY, satVocabCard } from '@/data/flashcards/sat-vocabulary'
 
 /**
- * Card-check questions for the cards of `sat-words-in-context-blanks`: one per card, keyed by the
+ * Card-check questions for the cards of `sat-words-in-context-blanks`: the word
+ * cards (sat-vocabulary-context.ts), then the strategy cards. One per card, keyed by the
  * card's exact front text. Each asks the student to use the card's idea in a
  * new situation. Gate: scripts/flashcard-checks/validate.ts.
  */
 const r = String.raw
 
+/** The word cards: a new passage for each word, in the test's own form. */
+const WORDS = new Map(SAT_VOCABULARY.map((w) => [w.word, w]))
+const wordChecks: Record<string, CardCheck> = Object.fromEntries(
+  SAT_VOCAB_CONTEXT.map((q, i) => {
+    const at = (i % 4) as 0 | 1 | 2 | 3
+    return [
+      satVocabCard(WORDS.get(q.word)!).front,
+      {
+        question: `${q.text} Which choice completes the text with the most logical and precise word or phrase?`,
+        options: [...q.wrong.slice(0, at), q.answer, ...q.wrong.slice(at)] as [string, string, string, string],
+        correctAnswer: at,
+        explanation: `${q.why} "${q.answer[0].toUpperCase()}${q.answer.slice(1)}" fits: ${WORDS.get(q.word)!.definition[0].toLowerCase()}${WORDS.get(q.word)!.definition.slice(1)}`,
+      },
+    ]
+  }),
+)
+
 export const checks: Record<string, CardCheck> = {
+  ...wordChecks,
   [r`What are the four steps for a 'Which choice completes the text' question with a blank?`]: {
     question: r`Riya is working on a blank question. She has covered the options and found that the text describes a footbridge as "built in a week from scrap lumber". According to the four-step method, what does she do next?`,
     options: [r`Say her own plain word for the blank`, r`Uncover the options and compare them`, r`Reread the sentence with each option`, r`Cut any option that she cannot define`],

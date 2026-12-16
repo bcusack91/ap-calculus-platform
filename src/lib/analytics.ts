@@ -402,7 +402,8 @@ export function trackCompetitiveMatchComplete(input: {
         result: input.result,
         is_bot: input.isBot,
         is_class_pool: input.isClassPool,
-        topic_slug: input.topicSlug,
+        // A vocabulary match's slug carries the class id, which never leaves the site.
+        topic_slug: input.topicSlug?.startsWith('class-vocab:') ? 'class-vocab' : input.topicSlug,
       }),
     ),
   )

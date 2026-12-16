@@ -4,7 +4,8 @@ import { prisma } from '@/lib/prisma'
 import { generateMatchQuestions, matchQuestionCount, SPEED_RACE_POOL_SIZE, type MatchTier } from '@/lib/competitive-utils'
 import { paceMatchQuestions } from '@/lib/bot-pacing-server'
 import type { Prisma } from '@prisma/client'
-import { classroomRole } from '@/lib/class-pool-server'
+import { classroomRole, drawPoolQuestions } from '@/lib/class-pool-server'
+import { isClassVocabSlug } from '@/lib/class-vocab-slug'
 import { PRACTICE_BOT_ACCOUNTS } from '@/lib/ai-opponent'
 import { requirePlayableNameByEmail } from '@/lib/name-gate-server'
 
@@ -27,6 +28,8 @@ export async function POST(req: NextRequest) {
 
     const body = await req.json()
     let { topicSlug, gameMode } = body
+    // A class's word list is playable only through that class's own pool (below).
+    if (isClassVocabSlug(topicSlug)) return NextResponse.json({ error: 'Open this from your class match.' }, { status: 400 })
     const { aiDifficulty = 'medium' } = body
     // Optional question-difficulty tier (distinct from aiDifficulty = bot strength)
     const tier: MatchTier | undefined = ['easy', 'medium', 'hard'].includes(body.tier) ? body.tier : undefined
@@ -131,7 +134,9 @@ export async function POST(req: NextRequest) {
 
       // AI team battle uses the same team-match route (modulo cycling, first-to-15),
       // so it gets the same deep buffer as live team battles.
-      const drawn = await generateMatchQuestions(SPEED_RACE_POOL_SIZE, topicSlug, completedTopicSlugs, tier)
+      const drawn = isClassVocabSlug(topicSlug)
+        ? await drawPoolQuestions(SPEED_RACE_POOL_SIZE, topicSlug)
+        : await generateMatchQuestions(SPEED_RACE_POOL_SIZE, topicSlug, completedTopicSlugs, tier)
       const { questions, pacing } = await paceMatchQuestions(drawn, topicSlug || 'the-unit-circle', 'TEAM_BATTLE')
 
       const team1Players = [user.id, aiTeammate.id]
@@ -193,7 +198,9 @@ export async function POST(req: NextRequest) {
     // ---- Standard 1v1 match ----
     const aiOpponent = await getOrCreateAIBot(PRACTICE_BOT_ACCOUNTS.opponent)
     const questionCount = matchQuestionCount(gameMode)
-    const drawn = await generateMatchQuestions(questionCount, topicSlug, completedTopicSlugs, tier)
+    const drawn = isClassVocabSlug(topicSlug)
+      ? await drawPoolQuestions(questionCount, topicSlug)
+      : await generateMatchQuestions(questionCount, topicSlug, completedTopicSlugs, tier)
     // The bot paces itself off these numbers (bot-pacing.ts): the course's
     // exam pacing × item difficulty × item length, stored once here.
     const { questions, pacing } = await paceMatchQuestions(drawn, topicSlug || 'the-unit-circle', gameMode || 'SPEED_RACE')

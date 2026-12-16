@@ -1,7 +1,17 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { syncStudentDecks } from '@/lib/flashcard-deck-sync'
+import { catchUpClassVocab } from '@/lib/vocab-release'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
+
+/**
+ * A student who joins late ends up with the same deck as the class: cards they
+ * earned before on what it teaches, then every vocabulary word it has been given.
+ */
+async function updateDecks(classroomId: string, userId: string) {
+  await syncStudentDecks(userId).catch((e) => console.error('deck sync failed (non-fatal):', e))
+  await catchUpClassVocab(classroomId, [userId], { arriving: true }).catch((e) => console.error('vocabulary catch-up failed (non-fatal):', e))
+}
 
 /**
  * POST /api/teacher/classrooms/join — student joins a classroom by code
@@ -59,7 +69,7 @@ export async function POST(req: NextRequest) {
       where: { id: user.id, studyContext: 'personal' },
       data: { studyContext: `class:${classroom.id}` },
     })
-    await syncStudentDecks(user.id).catch((e) => console.error('deck sync failed (non-fatal):', e))
+    await updateDecks(classroom.id, user.id)
     return NextResponse.json({
       success: true,
       classroom: { name: classroom.name, teacher: classroom.teacher?.name },
@@ -80,8 +90,7 @@ export async function POST(req: NextRequest) {
     where: { id: user.id, studyContext: 'personal' },
     data: { studyContext: `class:${classroom.id}` },
   })
-  // Cards already earned on what this class teaches join its deck.
-  await syncStudentDecks(user.id).catch((e) => console.error('deck sync failed (non-fatal):', e))
+  await updateDecks(classroom.id, user.id)
 
   return NextResponse.json({
     success: true,

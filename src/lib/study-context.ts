@@ -123,11 +123,21 @@ export interface StudentClassDeck {
   presented: ReadonlySet<string>
 }
 
+/**
+ * The courses a class teaches: the ones ticked in its settings, plus ASVAB for
+ * a class whose Subject is "ASVAB" (teachers fill in the subject and stop there).
+ */
+export function classCourseSlugs(c: { subject?: string | null; courses: readonly { courseSlug: string }[] }): string[] {
+  const slugs = c.courses.map((x) => x.courseSlug)
+  if (c.subject?.trim().toUpperCase() === 'ASVAB' && !slugs.includes('asvab')) slugs.push('asvab')
+  return slugs
+}
+
 /** The student's active classes, with what each one teaches and has presented to them. */
 export async function studentClassDecks(userId: string): Promise<StudentClassDeck[]> {
   const memberships = await prisma.classroomMember.findMany({
     where: { userId, isActive: true, classroom: { isActive: true } },
-    select: { classroomId: true, classroom: { select: { courses: { select: { courseSlug: true } } } } },
+    select: { classroomId: true, classroom: { select: { subject: true, courses: { select: { courseSlug: true } } } } },
   })
   if (memberships.length === 0) return []
   const decks = await prisma.slideDeck.findMany({
@@ -136,7 +146,7 @@ export async function studentClassDecks(userId: string): Promise<StudentClassDec
   })
   return memberships.map((m) => ({
     classroomId: m.classroomId,
-    courses: new Set(m.classroom.courses.map((c) => c.courseSlug)),
+    courses: new Set(classCourseSlugs(m.classroom)),
     presented: new Set(decks.filter((d) => d.session.classroomId === m.classroomId).map((d) => d.topicSlug)),
   }))
 }

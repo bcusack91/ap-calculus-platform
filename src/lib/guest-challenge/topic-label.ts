@@ -1,3 +1,5 @@
+import { classVocabSlugTitle, isClassVocabSlug } from '@/lib/class-vocab-slug'
+
 /**
  * Human labels for competitive topic slugs (client-safe table + humanizer).
  * Used by challenge pages, share cards and notification copy.
@@ -32,6 +34,7 @@ export const CHALLENGE_TOPIC_LABELS: Record<string, string> = {
 
 /** A readable label for any slug: the table, else "some-topic-slug" → "Some Topic Slug". */
 export function humanizeTopicSlug(slug: string): string {
+  if (isClassVocabSlug(slug)) return classVocabSlugTitle(slug)
   if (CHALLENGE_TOPIC_LABELS[slug]) return CHALLENGE_TOPIC_LABELS[slug]
   return slug
     .replace(/^multi:/, '')

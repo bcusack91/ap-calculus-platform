@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { CalendarPlus, Gamepad2, Play, Radio, Swords, Trophy } from 'lucide-react'
 import FocusTrapDialog from '@/components/FocusTrapDialog'
+import VocabMatchPanel from '@/components/competitive/VocabMatchPanel'
 import HelpLink, { HELP_ARTICLES } from '@/components/HelpLink'
 import ClassGameOptions, {
   DEFAULT_CLASS_GAME,
@@ -300,6 +301,11 @@ export default function ClassGames({
                 )}
               </p>
             </div>
+            {fixedClassId && !isDemoClass(fixedClassId) && (
+              <div className="md:col-span-2 empty:hidden">
+                <VocabMatchPanel classroomId={fixedClassId} />
+              </div>
+            )}
             <div className="md:col-span-2">
               <h3 className="mb-2 text-sm font-bold text-gray-700 dark:text-gray-300">Recent live games</h3>
               {lobbies === null ? (

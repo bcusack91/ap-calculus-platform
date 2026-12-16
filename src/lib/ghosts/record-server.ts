@@ -14,6 +14,7 @@
 import { prisma } from '@/lib/prisma'
 import { isAIOpponent, isUnder13 } from '@/lib/ai-opponent'
 import { questionKey } from '@/lib/question-key'
+import { isClassVocabSlug } from '@/lib/class-vocab-slug'
 import { buildRunAnswers, isGhostMode } from '@/lib/ghosts/run'
 import { opponentInfoOf, type StoredAnswer } from '@/lib/ghosts/scripted'
 
@@ -110,6 +111,8 @@ export async function recordMatchRuns(matchId: string): Promise<number> {
       },
     })
     if (!match || match.status !== 'COMPLETED' || !isGhostMode(match.gameMode)) return 0
+    // A class's word list is its own: nobody outside it can be offered this run.
+    if (isClassVocabSlug(match.topicSlug)) return 0
     const gd = (match.gameData && typeof match.gameData === 'object' ? match.gameData : {}) as RecordGameData
     if (gd.isPracticeMatch || gd.isTeamBattle) return 0
     const questions = Array.isArray(gd.questions) ? gd.questions : []

@@ -3,6 +3,8 @@ import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { isPoolMode, POOL_MODE_LABELS } from '@/lib/class-pool'
 import { resolvePoolTopic } from '@/lib/class-pool-topic'
+import { classVocabCounts } from '@/lib/class-vocab-match'
+import { classVocabSlug, MIN_CLASS_VOCAB_WORDS, type ClassVocabDeck } from '@/lib/class-vocab-slug'
 import {
   autoCloseIfSessionEnded,
   classroomRole,
@@ -19,9 +21,12 @@ import {
  *   → the class's open pool (or null) for the student banner / teacher panel.
  *     Teachers also get `suggestion`: the topic of the session's current or
  *     most recent slide deck, to default the topic picker.
+ *     With `vocab=1`, teachers also get `vocab`: released words per deck the
+ *     class teaches ({ sat?: n, asvab?: n }).
  * POST /api/competitive/class-pool  { classroomId, liveSessionId?, topicSlug,
  *   courseSlug?, gameMode, joinAsPlayer? } → teacher/co-teacher opens a pool
- *   (closing any other open pool of that class).
+ *   (closing any other open pool of that class). `vocabDeck` ('sat' | 'asvab' |
+ *   'all') instead of `topicSlug` plays the vocabulary released to the class.
  */
 
 async function resolveClassroom(req: NextRequest): Promise<{ classroomId: string; liveSessionId: string | null } | null> {
@@ -83,7 +88,8 @@ export async function GET(req: NextRequest) {
     }
   }
 
-  return NextResponse.json({ pool: summary, role, suggestion }, { headers: { 'Cache-Control': 'private, no-store' } })
+  const vocab = role === 'teacher' && req.nextUrl.searchParams.get('vocab') === '1' ? await classVocabCounts(target.classroomId) : undefined
+  return NextResponse.json({ pool: summary, role, suggestion, vocab }, { headers: { 'Cache-Control': 'private, no-store' } })
 }
 
 export async function POST(req: NextRequest) {
@@ -91,7 +97,8 @@ export async function POST(req: NextRequest) {
   if (!session?.user?.id) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
   const body = await req.json().catch(() => ({}))
   const classroomId = typeof body?.classroomId === 'string' ? body.classroomId : ''
-  const topicSlug = typeof body?.topicSlug === 'string' ? body.topicSlug.trim() : ''
+  const vocabDeck: ClassVocabDeck | null = ['sat', 'asvab', 'all'].includes(body?.vocabDeck) ? body.vocabDeck : null
+  const topicSlug = vocabDeck ? classVocabSlug(classroomId, vocabDeck) : typeof body?.topicSlug === 'string' ? body.topicSlug.trim() : ''
   const gameMode = body?.gameMode ?? 'SPEED_RACE'
   if (!classroomId || !topicSlug || topicSlug.length > 200) {
     return NextResponse.json({ error: 'Pick a class and a topic.' }, { status: 400 })
@@ -109,14 +116,25 @@ export async function POST(req: NextRequest) {
     liveSessionId = body.liveSessionId
   }
 
+  if (vocabDeck) {
+    const counts = await classVocabCounts(classroomId)
+    const words = vocabDeck === 'all' ? Object.values(counts).reduce((a, b) => a + b, 0) : counts[vocabDeck] ?? 0
+    if (words < MIN_CLASS_VOCAB_WORDS) {
+      return NextResponse.json(
+        { error: `Release at least ${MIN_CLASS_VOCAB_WORDS} words to this class first (it has ${words}).` },
+        { status: 422 },
+      )
+    }
+  }
+
   // The topic's own course wins over what the client sent (BC classes present AB topics).
-  const topic = await prisma.topic.findUnique({
+  const topic = vocabDeck ? null : await prisma.topic.findUnique({
     where: { slug: topicSlug },
     select: { category: { select: { course: { select: { slug: true } } } } },
   })
-  const courseSlug = topic?.category.course.slug ?? (typeof body?.courseSlug === 'string' && body.courseSlug ? body.courseSlug : null)
-  const resolved = await resolvePoolTopic(topicSlug, courseSlug)
-  if (resolved.scope === 'none' || !resolved.matchTopicSlug) {
+  const courseSlug = vocabDeck ? null : topic?.category.course.slug ?? (typeof body?.courseSlug === 'string' && body.courseSlug ? body.courseSlug : null)
+  const resolved = vocabDeck ? { scope: 'topic' as const, matchTopicSlug: topicSlug } : await resolvePoolTopic(topicSlug, courseSlug)
+  if (!resolved.matchTopicSlug || resolved.scope === 'none') {
     return NextResponse.json(
       { error: 'This course has no competitive questions yet, so a class match can’t start on it.' },
       { status: 422 },

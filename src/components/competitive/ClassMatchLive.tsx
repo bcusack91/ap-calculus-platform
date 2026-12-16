@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation'
 import { useSession } from 'next-auth/react'
 import { Swords, Users, X } from 'lucide-react'
 import ClassPoolRoster from '@/components/competitive/ClassPoolRoster'
+import { VocabMatchStarter } from '@/components/competitive/VocabMatchPanel'
 import { orderLauncherCourses, classCourseCount, type LauncherCourse } from '@/lib/deck-launcher-courses'
 import { classPoolFrom, POOL_MODE_LABELS, type PoolMode } from '@/lib/class-pool'
 import type { PoolStateView } from '@/lib/class-pool-server'
@@ -32,7 +33,7 @@ interface PoolSummary {
 
 interface Suggestion { topicSlug: string; title: string; courseSlug: string | null }
 
-const MODE_CHOICES: PoolMode[] = ['SPEED_RACE', 'TEAM_BATTLE', 'CHAOS', 'ACCURACY_CHALLENGE']
+export const MODE_CHOICES: PoolMode[] = ['SPEED_RACE', 'TEAM_BATTLE', 'CHAOS', 'ACCURACY_CHALLENGE']
 
 function usePoolSummary(sessionId: string, intervalMs: number) {
   const [pool, setPool] = useState<PoolSummary | null>(null)
@@ -106,7 +107,12 @@ function TeacherPanel({ sessionId, classroomId }: { sessionId: string; classroom
   if (!loaded) return null
   return pool
     ? <OpenPoolPanel poolId={pool.id} onClosed={refresh} />
-    : <StartPoolForm sessionId={sessionId} classroomId={classroomId} suggestion={suggestion} onStarted={refresh} />
+    : (
+      <>
+        <StartPoolForm sessionId={sessionId} classroomId={classroomId} suggestion={suggestion} onStarted={refresh} />
+        <div className="mb-4"><VocabMatchStarter classroomId={classroomId} liveSessionId={sessionId} onStarted={refresh} /></div>
+      </>
+    )
 }
 
 function PanelShell({ children }: { children: React.ReactNode }) {
@@ -297,7 +303,7 @@ function StartPoolForm({ sessionId, classroomId, suggestion, onStarted }: {
   )
 }
 
-function OpenPoolPanel({ poolId, onClosed }: { poolId: string; onClosed: () => void }) {
+export function OpenPoolPanel({ poolId, onClosed }: { poolId: string; onClosed: () => void }) {
   const router = useRouter()
   const [state, setState] = useState<PoolStateView | null>(null)
   const { data: authSession } = useSession()

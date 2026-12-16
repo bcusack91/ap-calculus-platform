@@ -234,11 +234,12 @@ import { variants as v231 } from './sat-vocabulary-context-advanced.p1'
 import { variants as v232 } from './sat-vocabulary-context-advanced.p2'
 import { variants as v233 } from './sat-vocabulary-context-core-skills.p1'
 import { variants as v234 } from './sat-words-in-context-blanks.p1'
-import { variants as v235 } from './sat-words-in-context-meaning.p1'
-import { variants as v236 } from './sequences-series-precalc.p1'
-import { variants as v237 } from './solubility-equilibrium.p1'
-import { variants as v238 } from './solubility-ksp.p1'
-import { variants as v239 } from './weak-acids-bases-ka-kb.p1'
+import { variants as v235 } from './sat-words-in-context-blanks.p2'
+import { variants as v236 } from './sat-words-in-context-meaning.p1'
+import { variants as v237 } from './sequences-series-precalc.p1'
+import { variants as v238 } from './solubility-equilibrium.p1'
+import { variants as v239 } from './solubility-ksp.p1'
+import { variants as v240 } from './weak-acids-bases-ka-kb.p1'
 
 /**
  * Further check questions per card, by set (a topic slug or a video deck key).
@@ -412,10 +413,10 @@ export const VARIANTS: Record<string, Record<string, CardCheckVariants>> = {
   'sat-verbs-modifiers-parallelism': { ...v230 },
   'sat-vocabulary-context-advanced': { ...v231, ...v232 },
   'sat-vocabulary-context-core-skills': { ...v233 },
-  'sat-words-in-context-blanks': { ...v234 },
-  'sat-words-in-context-meaning': { ...v235 },
-  'sequences-series-precalc': { ...v236 },
-  'solubility-equilibrium': { ...v237 },
-  'solubility-ksp': { ...v238 },
-  'weak-acids-bases-ka-kb': { ...v239 },
+  'sat-words-in-context-blanks': { ...v234, ...v235 },
+  'sat-words-in-context-meaning': { ...v236 },
+  'sequences-series-precalc': { ...v237 },
+  'solubility-equilibrium': { ...v238 },
+  'solubility-ksp': { ...v239 },
+  'weak-acids-bases-ka-kb': { ...v240 },
 }

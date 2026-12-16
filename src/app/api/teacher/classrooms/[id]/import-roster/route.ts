@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { catchUpClassVocab } from '@/lib/vocab-release'
 import { prisma } from '@/lib/prisma'
 import { requireClassroomAccess } from '@/lib/teacher-auth'
 import { parseRoster, MAX_ROSTER_ROWS } from '@/lib/roster-parse'
@@ -145,6 +146,9 @@ export async function POST(
         data: { isActive: true },
       })
     }
+    // Students added late get the vocabulary words the class already has.
+    const arriving = [...toCreate.map((m) => m.userId), ...toReactivate]
+    await catchUpClassVocab(classroomId, arriving, { arriving: true }).catch((e) => console.error('vocabulary catch-up failed (non-fatal):', e))
 
     return NextResponse.json({
       success: true,

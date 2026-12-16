@@ -19,12 +19,14 @@ import {
   accuracyChallengeLimitSeconds,
   annotateExpectedSeconds,
   asyncChallengeDefaultLimit,
+  classVocabCourseKey,
   courseKeyFromPatterns,
   courseKeyFromTables,
   isUnitCircleSlug,
   slowestCourse,
   type PaceCourseKey,
 } from '@/lib/bot-pacing'
+import { isClassVocabSlug } from '@/lib/class-vocab-slug'
 import { isMultiSlug, parseMultiSlug, type MatchQuestion } from '@/lib/competitive-utils'
 
 type SlugCarrier = { topicSlug?: string }
@@ -102,6 +104,7 @@ async function satCourseKey(slug: string): Promise<PaceCourseKey | null> {
 export async function resolvePaceCourseKey(topicSlug: string | null | undefined): Promise<PaceCourseKey> {
   if (isUnitCircleSlug(topicSlug)) return 'unit-circle'
   const slug = (topicSlug as string).trim()
+  if (isClassVocabSlug(slug)) return classVocabCourseKey(slug)
 
   if (isMultiSlug(slug)) return slowestCourse(await Promise.all(parseMultiSlug(slug).map(resolvePaceCourseKey)))
 
@@ -119,6 +122,9 @@ export async function resolvePaceCourseKey(topicSlug: string | null | undefined)
   return courseKeyFromPatterns(slug)
 }
 
+/** A solid student's time on a "most nearly means" question. */
+const VOCAB_QUESTION_SECONDS = 12
+
 export interface MatchPacing {
   paceCourseKey: PaceCourseKey
   /** Only for ACCURACY_CHALLENGE: the match clock derived from the questions. */
@@ -135,7 +141,10 @@ export async function paceMatchQuestions<T extends MatchQuestion>(
   gameMode: string | null | undefined,
 ): Promise<{ questions: T[]; pacing: MatchPacing }> {
   const paceCourseKey = await resolvePaceCourseKey(topicSlug)
-  const paced = annotateExpectedSeconds(questions, paceCourseKey)
+  // One-word synonym questions are far quicker than the exam's average question.
+  const paced = isClassVocabSlug(topicSlug)
+    ? questions.map((q) => ({ ...q, expectedSeconds: VOCAB_QUESTION_SECONDS }))
+    : annotateExpectedSeconds(questions, paceCourseKey)
   const pacing: MatchPacing =
     gameMode === 'ACCURACY_CHALLENGE'
       ? { paceCourseKey, timeLimitSeconds: accuracyChallengeLimitSeconds(paced, paceCourseKey) }

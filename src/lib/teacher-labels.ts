@@ -4,6 +4,8 @@
  * Pure, so the mapping is unit-tested (src/lib/__tests__/teacher-labels.test.ts).
  */
 
+import { classVocabSlugTitle, isClassVocabSlug } from '@/lib/class-vocab-slug'
+
 export type Tone = 'green' | 'amber' | 'gray' | 'red' | 'accent'
 
 /** A scheduled class game (ScheduledCompetition.status). */
@@ -76,6 +78,7 @@ const SMALL_WORDS = new Set(['a', 'an', 'and', 'as', 'at', 'by', 'for', 'in', 'o
  * "chain-rule-calcab" → "Chain Rule".
  */
 export function humanizeSlug(slug: string): string {
+  if (isClassVocabSlug(slug)) return classVocabSlugTitle(slug)
   const core = slug.replace(SLUG_PREFIXES, '').replace(SLUG_SUFFIXES, '')
   return core
     .split('-')

@@ -31,6 +31,7 @@ import {
   parseMultiSlug,
 } from '@/lib/competitive-utils'
 import { CALC_CATEGORIES } from '@/lib/course-includes'
+import { isClassVocabSlug, parseClassVocabSlug } from '@/lib/class-vocab-slug'
 
 export type BotStrength = 'easy' | 'medium' | 'hard'
 export type ItemDifficulty = 'easy' | 'medium' | 'hard'
@@ -295,6 +296,11 @@ export function courseKeyFromPatterns(slug: string): PaceCourseKey {
   return 'unknown'
 }
 
+/** Vocabulary matches pace (and rate) as the deck's exam; a mix of both counts as the easier one. */
+export function classVocabCourseKey(slug: string): PaceCourseKey {
+  return parseClassVocabSlug(slug)?.deck === 'sat' ? 'sat-rw' : 'asvab'
+}
+
 /**
  * The pacing course for a match topic slug, from the static routing tables
  * and slug conventions only (no bank scan — this runs on the client too).
@@ -310,6 +316,7 @@ export function courseKeyForTopic(topicSlug: string | null | undefined): PaceCou
   if (!topicSlug) return 'unit-circle'
   const slug = topicSlug.trim()
   if (!slug || UNIT_CIRCLE_SLUGS.has(slug)) return 'unit-circle'
+  if (isClassVocabSlug(slug)) return classVocabCourseKey(slug)
 
   if (isMultiSlug(slug)) return slowestCourse(parseMultiSlug(slug).map(courseKeyForTopic))
 

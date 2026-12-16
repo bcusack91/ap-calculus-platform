@@ -519,7 +519,7 @@ describe('surfaces', () => {
       expect(src, f).toContain('paceMatchQuestions(')
       // One pacing spread per draw: every created match carries paceCourseKey
       // (team matches hand `pacing` to teamBattleMatchData, which spreads it).
-      expect(src.match(/\.\.\.pacing,|^\s+pacing,$/gm)?.length ?? 0, f).toBe(src.match(/generateMatchQuestions\(/g)!.length)
+      expect(src.match(/\.\.\.pacing,|^\s+pacing,$/gm)?.length ?? 0, f).toBe(src.match(/const drawn = /g)!.length)
     }
     expect(repoFile('src/lib/team-match-create.ts')).toContain('...pacing,')
     expect(repoFile('src/app/api/competitive/async-challenge/route.ts')).toContain('paceAsyncChallenge(')

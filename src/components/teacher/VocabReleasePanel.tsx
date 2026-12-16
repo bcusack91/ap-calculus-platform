@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { BookOpenText } from 'lucide-react'
 
-type Student = { id: string; name: string; held: number; attended: boolean | null }
+type Student = { id: string; name: string; held: number; behind?: number; attended: boolean | null }
 type Deck = { key: string; label: string; orderNote: string; totalWords: number; suggested: number; max: number; students: Student[] }
 
 const inputCls =
@@ -97,6 +97,25 @@ function DeckBox({ deck, endpoint, sessionId, reload }: { deck: Deck; endpoint: 
     }
   }
 
+  // Students who joined late (before joining caught them up) or missed a batch.
+  const behind = deck.students.filter((s) => (s.behind ?? 0) > 0).length
+  const catchUp = async () => {
+    setSaving(true)
+    setError(null)
+    setNotice(null)
+    try {
+      const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ deck: deck.key, catchUp: true }) })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) throw new Error(data.error || 'Couldn’t catch them up. Try again.')
+      setNotice(`Caught up ${data.caughtUp} student${data.caughtUp === 1 ? '' : 's'}.`)
+      await reload()
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'Couldn’t catch them up. Try again.')
+    } finally {
+      setSaving(false)
+    }
+  }
+
   return (
     <div className="rounded-2xl bg-white p-6 text-left shadow-lg dark:bg-gray-800">
       <h2 className="mb-1 flex items-center gap-2 text-xl font-bold text-gray-900 dark:text-white">
@@ -163,6 +182,14 @@ function DeckBox({ deck, endpoint, sessionId, reload }: { deck: Deck; endpoint: 
             </li>
           ))}
         </ul>
+      )}
+      {behind > 0 && (
+        <div className="mt-4 flex flex-wrap items-center gap-3 text-sm text-gray-700 dark:text-gray-200">
+          <span>{behind === 1 ? '1 student is' : `${behind} students are`} missing words the rest of the class has.</span>
+          <button type="button" onClick={() => void catchUp()} disabled={saving} className="font-semibold text-accent hover:underline disabled:opacity-50">
+            Catch {behind === 1 ? 'them' : 'all of them'} up
+          </button>
+        </div>
       )}
       {error && <p className="mt-3 text-sm text-red-600 dark:text-red-400" role="alert">{error}</p>}
       {notice && <p className="mt-3 text-sm text-green-700 dark:text-green-400" role="status">{notice}</p>}

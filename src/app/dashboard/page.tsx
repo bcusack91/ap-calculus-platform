@@ -11,6 +11,7 @@ import AchievementToast from '@/components/AchievementToast'
 import DashboardSkeleton from '@/components/dashboard/DashboardSkeleton'
 import DashboardTutorial from '@/components/DashboardTutorial'
 import NextStepCard from '@/components/dashboard/NextStepCard'
+import ClassMatchBanner from '@/components/competitive/ClassMatchBanner'
 import DashboardAlertStrip from '@/components/dashboard/DashboardAlertStrip'
 import YourExamsCard, { type YourExamsPlan } from '@/components/dashboard/YourExamsCard'
 import TodayStrip from '@/components/dashboard/TodayStrip'
@@ -337,6 +338,8 @@ function DashboardContent() {
 
         {/* 1. The one next step. Each input loads from its own endpoint, so a
             failed stats payload never hides class work or due cards. */}
+        {/* Only while the student's class has a match open. */}
+        <ClassMatchBanner />
         <NextStepCard step={nextStep} hasSchedule={hasSchedule} />
 
         {/* 2. One compact strip: live class, card check, announcements, verify email */}

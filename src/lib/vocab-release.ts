@@ -1,6 +1,6 @@
 import { prisma } from '@/lib/prisma'
 import { effectiveDailyLimits } from '@/lib/flashcard-daily-limits'
-import { resolveUnlockContexts } from '@/lib/study-context'
+import { classCourseSlugs, resolveUnlockContexts } from '@/lib/study-context'
 import {
   SAT_VOCABULARY,
   SAT_VOCAB_LEGACY_TOPIC_SLUG,
@@ -51,8 +51,6 @@ export interface VocabDeckInfo {
   orderNote: string
   starter: number
   perTopic: number
-  /** Also counts a class whose Subject is the exam's name, with no course ticked. */
-  matchSubject: boolean
   /** Word card (trickled) or strategy card (unlocks with the topic)? */
   isWord: (card: { id: string; front: string }) => boolean
 }
@@ -76,7 +74,6 @@ export const VOCAB_DECKS: Record<VocabDeckKey, VocabDeckInfo> = {
     orderNote: 'everyday words used in a second sense come first',
     starter: 30,
     perTopic: 15,
-    matchSubject: false,
     isWord: (c) => isVocabWordFront(c.front),
   },
   asvab: {
@@ -88,7 +85,6 @@ export const VOCAB_DECKS: Record<VocabDeckKey, VocabDeckInfo> = {
     orderNote: 'the most common words come first',
     starter: 30,
     perTopic: 10,
-    matchSubject: true,
     isWord: (c) => c.id.startsWith('asvab-vocab-'),
   },
 }
@@ -155,18 +151,27 @@ export function nextVocabBatch(wordIds: readonly string[], held: ReadonlySet<str
 
 // ── Database ────────────────────────────────────────────────────────────────
 
-const deckCache = new Map<VocabDeckKey, { at: number; deck: { wordIds: string[]; strategyIds: string[] } }>()
+interface LoadedVocabDeck {
+  /** Word cards in release order. */
+  wordIds: string[]
+  strategyIds: string[]
+  /** Word card id to its word. */
+  headwords: ReadonlyMap<string, string>
+}
+const deckCache = new Map<VocabDeckKey, { at: number; deck: LoadedVocabDeck }>()
 const DECK_TTL_MS = 10 * 60 * 1000
 
 /** The live deck, split and ordered (cached for 10 minutes; ~300 rows). */
-export async function loadVocabDeck(key: VocabDeckKey): Promise<{ wordIds: string[]; strategyIds: string[] }> {
+export async function loadVocabDeck(key: VocabDeckKey): Promise<LoadedVocabDeck> {
   const hit = deckCache.get(key)
   if (hit && Date.now() - hit.at < DECK_TTL_MS) return hit.deck
   const cards = await prisma.flashcard.findMany({
     where: { topic: { slug: { in: [...VOCAB_DECKS[key].topicSlugs] } }, videoDeck: null },
     select: { id: true, front: true },
   })
-  const deck = splitVocabDeck(cards, key)
+  const split = splitVocabDeck(cards, key)
+  const words = new Set(split.wordIds)
+  const deck = { ...split, headwords: new Map(cards.filter((c) => words.has(c.id)).map((c) => [c.id, vocabHeadword(c.front)])) }
   deckCache.set(key, { at: Date.now(), deck })
   return deck
 }
@@ -184,7 +189,7 @@ async function heldAmong(userId: string, ids: readonly string[]): Promise<Set<st
 
 /** Of these classrooms, the ones that teach the deck's course: it is one of their courses, or they presented one of its lessons. */
 export async function vocabClassroomIds(classroomIds: readonly string[], key: VocabDeckKey): Promise<Set<string>> {
-  const { courseSlug, label, matchSubject } = VOCAB_DECKS[key]
+  const { courseSlug } = VOCAB_DECKS[key]
   if (classroomIds.length === 0) return new Set()
   const classes = await prisma.classroom.findMany({
     where: { id: { in: [...classroomIds] } },
@@ -198,7 +203,7 @@ export async function vocabClassroomIds(classroomIds: readonly string[], key: Vo
   const out = new Set<string>()
   const presentedBy = new Map<string, Set<string>>()
   for (const c of classes) {
-    if (c.courses.some((x) => x.courseSlug === courseSlug) || (matchSubject && c.subject?.trim().toUpperCase() === label)) {
+    if (classCourseSlugs(c).includes(courseSlug)) {
       out.add(c.id)
       continue
     }
@@ -245,8 +250,13 @@ export async function releaseVocabWords(userId: string, count: number, key: Voca
   const { wordIds } = await loadVocabDeck(key)
   const held = await heldAmong(userId, wordIds)
   const batch = nextVocabBatch(wordIds, held, Math.min(count, VOCAB_MAX_RELEASE))
-  if (batch.length === 0) return { released: 0, held: held.size, total: wordIds.length }
+  await giveWords(userId, batch, key, extraContexts)
+  return { released: batch.length, held: held.size + batch.length, total: wordIds.length }
+}
 
+/** File these words in the student's decks, the first day's worth due now and the rest in daily waves. */
+async function giveWords(userId: string, batch: readonly string[], key: VocabDeckKey, extraContexts: readonly string[]): Promise<void> {
+  if (batch.length === 0) return
   const [{ contexts }, user] = await Promise.all([
     resolveUnlockContexts(userId, VOCAB_DECKS[key].courseSlug, VOCAB_DECKS[key].topicSlugs),
     prisma.user.findUnique({ where: { id: userId }, select: { flashcardNewPerDay: true } }),
@@ -270,7 +280,64 @@ export async function releaseVocabWords(userId: string, count: number, key: Voca
       skipDuplicates: true,
     })
   }
-  return { released: batch.length, held: held.size + batch.length, total: wordIds.length }
+}
+
+// ── The class's words ───────────────────────────────────────────────────────
+
+/**
+ * The words a class has been given, in release order: those held by at least
+ * half of the students who have any. Releases aren't logged, and this reads
+ * the same when a batch went to the whole class, when somebody has studied
+ * ahead alone, or when new students have none yet.
+ */
+export function wordsMostHave(wordIds: readonly string[], heldBy: ReadonlyMap<string, ReadonlySet<string>>): string[] {
+  const holders = [...heldBy.values()].filter((s) => s.size > 0)
+  return wordIds.filter((id) => holders.length > 0 && holders.filter((s) => s.has(id)).length * 2 >= holders.length)
+}
+
+/** Which of a deck's words each of these students holds, in any deck. */
+async function holdingsOf(userIds: readonly string[], wordIds: readonly string[]): Promise<Map<string, Set<string>>> {
+  const out = new Map<string, Set<string>>(userIds.map((id) => [id, new Set()]))
+  if (userIds.length === 0 || wordIds.length === 0) return out
+  const rows = await prisma.flashcardProgress.findMany({
+    where: { userId: { in: [...userIds] }, flashcardId: { in: [...wordIds] } },
+    select: { userId: true, flashcardId: true },
+    distinct: ['userId', 'flashcardId'],
+  })
+  for (const r of rows) out.get(r.userId)?.add(r.flashcardId)
+  return out
+}
+
+/** The class's words for one deck, judged by its active students (leaving out `except`, the ones just arriving). */
+export async function classVocabWordIds(classroomId: string, key: VocabDeckKey, except: readonly string[] = []): Promise<string[]> {
+  const { wordIds } = await loadVocabDeck(key)
+  const members = await prisma.classroomMember.findMany({
+    where: { classroomId, isActive: true, userId: { notIn: [...except] } },
+    select: { userId: true },
+  })
+  return wordsMostHave(wordIds, await holdingsOf(members.map((m) => m.userId), wordIds))
+}
+
+/**
+ * Bring students level with their class (owner, 2026-12-16: "students who join
+ * late have their deck updated to match the rest of the class"): each gets the
+ * class's words they don't have. Run when they join, or from the teacher's
+ * vocabulary box. Returns how many words each student received.
+ */
+export async function catchUpClassVocab(classroomId: string, userIds: readonly string[], opts: { arriving?: boolean; only?: VocabDeckKey } = {}): Promise<Map<string, number>> {
+  const given = new Map<string, number>(userIds.map((id) => [id, 0]))
+  for (const key of opts.only ? [opts.only] : VOCAB_DECK_KEYS) {
+    if (!(await vocabClassroomIds([classroomId], key)).has(classroomId)) continue
+    const classWords = await classVocabWordIds(classroomId, key, opts.arriving ? userIds : [])
+    if (classWords.length === 0) continue
+    const held = await holdingsOf(userIds, classWords)
+    for (const userId of userIds) {
+      const missing = classWords.filter((id) => !held.get(userId)!.has(id))
+      await giveWords(userId, missing, key, [`class:${classroomId}`])
+      given.set(userId, given.get(userId)! + missing.length)
+    }
+  }
+  return given
 }
 
 /**

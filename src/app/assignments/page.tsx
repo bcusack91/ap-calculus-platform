@@ -7,6 +7,7 @@ import Link from 'next/link'
 import ClassroomAnnouncements from '@/components/ClassroomAnnouncements'
 import ClassRecordings from '@/components/ClassRecordings'
 import LiveNowBanner from '@/components/LiveNowBanner'
+import ClassMatchBanner from '@/components/competitive/ClassMatchBanner'
 import ClassDiagnosticBanner from '@/components/ClassDiagnosticBanner'
 import { unitTestRouteFor, frqRouteFor } from '@/lib/course-activity-routes'
 import { formatDue } from '@/lib/due-date'
@@ -252,6 +253,7 @@ export default function StudentAssignmentsPage() {
         <LiveNowBanner />
 
         {/* Assigned class diagnostics not yet taken */}
+        <ClassMatchBanner />
         <ClassDiagnosticBanner />
 
         {/* Header */}

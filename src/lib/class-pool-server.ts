@@ -17,6 +17,8 @@ import { teamBattleMatchData } from '@/lib/team-match-create'
 import { isStaffRole, studentPublicName, PUBLIC_NAME_SELECT, type PublicNameFields } from '@/lib/display-name'
 import { isAIOpponent, practiceBotLabel } from '@/lib/ai-opponent'
 import { lessonCompetitiveAlias } from '@/lib/class-pool-topic'
+import { classVocabItems, vocabMatchQuestions } from '@/lib/class-vocab-match'
+import { classVocabSlugTitle, isClassVocabSlug } from '@/lib/class-vocab-slug'
 import { sweepStaleMatchesForUser } from '@/app/api/competitive/_lib/sweep-stale-matches'
 import {
   botOfferFor,
@@ -65,11 +67,16 @@ export async function closePoolsForSession(liveSessionId: string): Promise<numbe
   return open.length
 }
 
-/** A pool whose live session has ended closes itself on the next read. */
+/** A pool opened from the class page (no live session) closes itself after this long. */
+export const POOL_MAX_OPEN_MS = 3 * 60 * 60 * 1000
+
+/** A pool whose live session has ended, or that was left open after class, closes itself on the next read. */
 export async function autoCloseIfSessionEnded(pool: ClassMatchPool): Promise<ClassMatchPool> {
-  if (pool.status !== 'OPEN' || !pool.liveSessionId) return pool
-  const live = await prisma.liveSession.findUnique({ where: { id: pool.liveSessionId }, select: { status: true } })
-  if (live && live.status === 'LIVE') return pool
+  if (pool.status !== 'OPEN') return pool
+  if (pool.liveSessionId) {
+    const live = await prisma.liveSession.findUnique({ where: { id: pool.liveSessionId }, select: { status: true } })
+    if (live && live.status === 'LIVE') return pool
+  } else if (Date.now() - pool.createdAt.getTime() < POOL_MAX_OPEN_MS) return pool
   await closePool(pool.id)
   return { ...pool, status: 'CLOSED', closedAt: new Date() }
 }
@@ -205,6 +212,12 @@ interface RawPoolMatch {
 
 class PoolRaceError extends Error {}
 
+/** A match's questions: the class's released words for a vocabulary pool, else the competitive banks. */
+export async function drawPoolQuestions(count: number, matchTopicSlug: string) {
+  if (!isClassVocabSlug(matchTopicSlug)) return generateMatchQuestions(count, matchTopicSlug, [])
+  return vocabMatchQuestions(await classVocabItems(matchTopicSlug), count)
+}
+
 /**
  * One pairing pass. Returns the ids of matches it created (empty when nothing
  * paired, the pool is closed, or another pass holds the pool).
@@ -254,7 +267,7 @@ export async function tickPool(poolId: string, now: number = Date.now()): Promis
       const created: string[] = []
       for (const [a, b] of plan.pairs) {
         await claim([a.userId, b.userId])
-        const drawn = await generateMatchQuestions(matchQuestionCount(mode), pool.matchTopicSlug, [])
+        const drawn = await drawPoolQuestions(matchQuestionCount(mode), pool.matchTopicSlug)
         const { questions, pacing } = await paceMatchQuestions(drawn, pool.matchTopicSlug, mode)
         const m = await tx.competitiveMatch.create({
           data: {
@@ -284,7 +297,7 @@ export async function tickPool(poolId: string, now: number = Date.now()): Promis
       }
       for (const g of plan.teams) {
         await claim([...g.team1, ...g.team2].map((p) => p.userId))
-        const drawn = await generateMatchQuestions(SPEED_RACE_POOL_SIZE, pool.matchTopicSlug, [])
+        const drawn = await drawPoolQuestions(SPEED_RACE_POOL_SIZE, pool.matchTopicSlug)
         const { questions, pacing } = await paceMatchQuestions(drawn, pool.matchTopicSlug, 'TEAM_BATTLE')
         const m = await tx.competitiveMatch.create({
           data: teamBattleMatchData({
@@ -447,6 +460,7 @@ export function poolScope(pool: Pick<ClassMatchPool, 'topicSlug' | 'matchTopicSl
 }
 
 export async function poolTitles(pool: Pick<ClassMatchPool, 'topicSlug' | 'courseSlug'>) {
+  if (isClassVocabSlug(pool.topicSlug)) return { topicTitle: classVocabSlugTitle(pool.topicSlug), courseName: null }
   const [topic, course] = await Promise.all([
     prisma.topic.findUnique({ where: { slug: pool.topicSlug }, select: { title: true } }),
     pool.courseSlug ? prisma.course.findUnique({ where: { slug: pool.courseSlug }, select: { name: true } }) : null,

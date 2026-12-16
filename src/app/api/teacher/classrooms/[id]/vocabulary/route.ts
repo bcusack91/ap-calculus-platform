@@ -5,6 +5,8 @@ import {
   VOCAB_DECKS,
   VOCAB_DECK_KEYS,
   VOCAB_MAX_RELEASE,
+  catchUpClassVocab,
+  classVocabWordIds,
   isVocabDeckKey,
   loadVocabDeck,
   releaseVocabWords,
@@ -72,7 +74,9 @@ export async function GET(req: NextRequest, { params }: Ctx) {
       if (!(await vocabClassroomIds([id], key)).has(id)) return null
       const { wordIds } = await loadVocabDeck(key)
       if (wordIds.length === 0) return null
-      const held = await heldCounts(students.map((s) => s.id), wordIds)
+      const ids = students.map((s) => s.id)
+      const classWords = await classVocabWordIds(id, key)
+      const [held, ofClass] = await Promise.all([heldCounts(ids, wordIds), heldCounts(ids, classWords)])
       return {
         key,
         label: VOCAB_DECKS[key].label,
@@ -80,7 +84,7 @@ export async function GET(req: NextRequest, { params }: Ctx) {
         totalWords: wordIds.length,
         suggested: SUGGESTED,
         max: VOCAB_MAX_RELEASE,
-        students: students.map((s) => ({ ...s, held: held.get(s.id) ?? 0 })),
+        students: students.map((s) => ({ ...s, held: held.get(s.id) ?? 0, behind: classWords.length - (ofClass.get(s.id) ?? 0) })),
       }
     }),
   )
@@ -91,6 +95,7 @@ export async function GET(req: NextRequest, { params }: Ctx) {
  * POST { deck, count, sessionId?, studentIds? }: give each student their next `count` words of that deck.
  * With sessionId, only students who attended that session get them; with
  * studentIds, only those of them the teacher picked.
+ * POST { deck, catchUp: true }: give every student the class's words they are missing.
  */
 export async function POST(req: NextRequest, { params }: Ctx) {
   const { id } = await params
@@ -98,13 +103,18 @@ export async function POST(req: NextRequest, { params }: Ctx) {
   if ('error' in access) return access.error
 
   const body = await req.json().catch(() => ({}))
+  // Pages opened before ASVAB had a deck send no `deck`.
+  const deck = body?.deck ?? 'sat'
+  if (!isVocabDeckKey(deck)) return NextResponse.json({ error: 'Unknown vocabulary deck.' }, { status: 400 })
+  if (body?.catchUp === true) {
+    const members = await prisma.classroomMember.findMany({ where: { classroomId: id, isActive: true }, select: { userId: true } })
+    const given = await catchUpClassVocab(id, members.map((m) => m.userId), { only: deck })
+    return NextResponse.json({ caughtUp: [...given.values()].filter((n) => n > 0).length })
+  }
   const count = Number(body?.count)
   if (!Number.isInteger(count) || count < 1 || count > VOCAB_MAX_RELEASE) {
     return NextResponse.json({ error: `Choose between 1 and ${VOCAB_MAX_RELEASE} words.` }, { status: 400 })
   }
-  // Pages opened before ASVAB had a deck send no `deck`.
-  const deck = body?.deck ?? 'sat'
-  if (!isVocabDeckKey(deck)) return NextResponse.json({ error: 'Unknown vocabulary deck.' }, { status: 400 })
   const sessionId = typeof body?.sessionId === 'string' ? body.sessionId : null
   const students = await audience(id, sessionId)
   if (!students) return NextResponse.json({ error: 'Session not found' }, { status: 404 })
