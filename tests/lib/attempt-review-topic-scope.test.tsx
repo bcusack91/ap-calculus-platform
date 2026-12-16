@@ -73,7 +73,7 @@ describe('AttemptReview topic filter', () => {
 
   it('uses teacher wording and hides the filter for attempts without studied flags', () => {
     vi.stubGlobal('fetch', vi.fn(() => Promise.resolve(new Response(JSON.stringify({ stats: [] }), { status: 200 }))))
-    render(<AttemptReview attempt={attempt} studentName="Jaslyn" />)
+    render(<AttemptReview attempt={attempt} studentName="Maya" />)
     expect(screen.getByRole('button', { name: 'Studied topics (2)' })).toBeTruthy()
     cleanup()
     render(<AttemptReview attempt={{ ...attempt, studiedSplit: null, items: attempt.items.map((i) => (i ? { ...i, studied: undefined } : i)) }} />)

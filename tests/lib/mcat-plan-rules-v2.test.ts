@@ -1,10 +1,9 @@
 /**
  * MCAT plan rules v2 (src/lib/mcat-plan-evidence.ts): the CARS cooldown and
- * backfill from the student's own diagnostic answers. The Jaslyn case is the
- * owner's example: her Dec 5 plan swapped three already-cleared
- * recommendations for organic chemistry siblings, Spectroscopy (2/2 on her
- * diagnostics) among them, while Immunology (0/3), Transcription (0/2) and
- * Biological Basis of Behavior (1/3) were never recommended.
+ * backfill from the student's own diagnostic answers. In the worked case a plan
+ * swapped three already-cleared recommendations for organic chemistry siblings,
+ * Spectroscopy (2/2) among them, while Immunology (0/3), Transcription (0/2)
+ * and Biological Basis of Behavior (1/3) were never recommended.
  */
 import { describe, expect, it } from 'vitest'
 import {

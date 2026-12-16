@@ -26,9 +26,9 @@ vi.mock('@/lib/prisma', () => ({
     },
     slideResponse: {
       findMany: vi.fn(async () => [
-        { userId: 'stu1', userName: 'Jaslyn Blanco', answerIndex: 1 },
-        { userId: 'stu2', userName: 'Sabrina Bogat', answerIndex: 1 },
-        { userId: 'stu3', userName: 'Farina Hussain', answerIndex: 2 },
+        { userId: 'stu1', userName: 'Maya Sample', answerIndex: 1 },
+        { userId: 'stu2', userName: 'Noor Sample', answerIndex: 1 },
+        { userId: 'stu3', userName: 'Leo Sample', answerIndex: 2 },
       ]),
     },
     liveBoard: { findUnique: vi.fn(async () => null) },
@@ -43,7 +43,7 @@ describe('live poll privacy', () => {
     mockAuth.mockResolvedValue({ user: { id: 't1' } })
     const { deck } = await get()
     expect(deck.poll).toEqual({ counts: [0, 2, 1, 0], total: 3, myAnswer: null, classSize: 8 })
-    expect(JSON.stringify(deck)).not.toMatch(/Jaslyn|Sabrina|Farina/)
+    expect(JSON.stringify(deck)).not.toMatch(/Maya|Noor|Leo|Sample/)
   })
 
   it('student before the reveal: only their own answer', async () => {
