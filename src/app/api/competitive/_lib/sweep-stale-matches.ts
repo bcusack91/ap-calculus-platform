@@ -29,6 +29,7 @@
 import { prisma } from '@/lib/prisma'
 import { recordCompetitiveAssignment } from '@/lib/assignment-autocomplete'
 import { matchTimeLimitSeconds } from '@/lib/bot-pacing'
+import { onTeamWhere } from '@/lib/team-match-live'
 import { advanceScriptedMatch } from '@/lib/ghosts/advance-server'
 import { lastStudentAnswerAt, scriptedOf } from '@/lib/ghosts/scripted'
 
@@ -182,7 +183,8 @@ export async function sweepStaleMatchesForUser(userId: string): Promise<number> 
       where: {
         status: 'IN_PROGRESS',
         startedAt: { lt: new Date(Date.now() - STALE_MATCH_MS) },
-        OR: [{ player1Id: userId }, { player2Id: userId }],
+        // onTeamWhere: a 2v2 partner is listed only inside gameData.
+        OR: [{ player1Id: userId }, { player2Id: userId }, onTeamWhere(userId)],
       },
       select: { id: true },
     })

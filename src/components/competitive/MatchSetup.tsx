@@ -31,6 +31,8 @@ export interface MatchSetupProps {
   queuePosition?: number
   queueEstimatedWait?: number
   queueTimedOut: boolean
+  /** Why the last Find match / practice bot press did not start anything. */
+  startError?: string | null
   showBotOptions: boolean
   onToggleBotOptions: () => void
   onFindMatch: () => void
@@ -134,6 +136,7 @@ export function MatchSetupPanel(props: MatchSetupProps) {
         ) : (
           <div className="space-y-3">
             {props.queueTimedOut && <TimedOutNotice />}
+            {props.startError && <p role="alert" className="text-sm text-red-700 dark:text-red-400">{props.startError}</p>}
             <FindMatchButton disabled={!selectedTopic} onClick={props.onFindMatch} className="w-full py-3.5 text-lg" />
             <div className="flex items-center gap-3 pt-1 text-xs font-medium text-muted-foreground">
               <span className="h-px flex-1 bg-card-border" /> or play solo <span className="h-px flex-1 bg-card-border" />
@@ -190,6 +193,7 @@ export function MatchSetupBar(props: MatchSetupProps) {
           )}
           <div className="px-4 pt-3 pb-3">
             {props.queueTimedOut && <div className="mb-2"><TimedOutNotice /></div>}
+            {props.startError && <p role="alert" className="mb-2 text-sm text-red-700 dark:text-red-400">{props.startError}</p>}
             <div className="flex items-center gap-3">
               <div data-qa="setup-summary" className="min-w-0 flex-1">
                 <p className="truncate text-xs font-medium text-muted-foreground">

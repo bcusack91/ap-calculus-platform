@@ -67,7 +67,7 @@ export async function POST(req: NextRequest, { params }: Ctx) {
 
   const me = await prisma.teacherLobbyParticipant.findUnique({
     where: { lobbyId_userId: { lobbyId: id, userId } },
-    select: { id: true, team: true, powerUps: true, user: { select: PUBLIC_NAME_SELECT } },
+    select: { id: true, team: true, powerUps: true, lastQuestionIndex: true, user: { select: PUBLIC_NAME_SELECT } },
   })
   if (!me) return NextResponse.json({ error: 'Not in lobby' }, { status: 403 })
 
@@ -105,7 +105,12 @@ export async function POST(req: NextRequest, { params }: Ctx) {
   // ---- Self items: resolve entirely on the caller's own row. ----
   if (def.kind === 'self') {
     let fifty: LobbyPlayerChaos['fiftyFifty'] | undefined
-    if (powerUpId === 'fifty-fifty' && typeof questionIndex === 'number') {
+    if (powerUpId === 'fifty-fifty') {
+      // Only the question in front of the player: any other index would spend
+      // the item on nothing, or look ahead in the bank.
+      if (questionIndex !== me.lastQuestionIndex) {
+        return NextResponse.json({ error: 'Use 50/50 before you answer the question.' }, { status: 400 })
+      }
       const pool = await prisma.teacherLobby.findUnique({
         where: { id }, select: { questionPool: true },
       })
@@ -113,14 +118,15 @@ export async function POST(req: NextRequest, { params }: Ctx) {
         ? (pool.questionPool as Array<{ correctAnswer: number; options: string[] }>)
         : []
       const q = questions[questionIndex]
-      if (q) {
-        const wrong = q.options.map((_, i) => i).filter((i) => i !== q.correctAnswer)
-        for (let i = wrong.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1))
-          ;[wrong[i], wrong[j]] = [wrong[j], wrong[i]]
-        }
-        fifty = { questionIndex, eliminated: wrong.slice(0, 2) }
+      if (!q || q.options.length < 3) {
+        return NextResponse.json({ error: "50/50 can't be used on this question" }, { status: 400 })
       }
+      const wrong = q.options.map((_, i) => i).filter((i) => i !== q.correctAnswer)
+      for (let i = wrong.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1))
+        ;[wrong[i], wrong[j]] = [wrong[j], wrong[i]]
+      }
+      fifty = { questionIndex, eliminated: wrong.slice(0, 2) }
     }
 
     const mine = await prisma.$transaction(async (tx) => {

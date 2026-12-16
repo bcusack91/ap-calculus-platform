@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from 'next/navigation'
 import { useSession } from 'next-auth/react'
 import { GAME_MODE_CARDS } from '@/lib/competitive-modes'
 import AsyncChallengeButton from '@/components/AsyncChallengeButton'
-import QueueSearchPanel, { QUEUE_POLL_TIMEOUT_SEC } from '@/components/competitive/QueueSearchPanel'
+import QueueSearchPanel, { QUEUE_POLL_TIMEOUT_SEC, useLeaveQueueOnExit } from '@/components/competitive/QueueSearchPanel'
 import RivalButton, { rivalModeSupported } from '@/components/competitive/RivalButton'
 import { toBankSlugs } from '@/lib/mcat-topic-map'
 import { ChevronDown, ChevronRight, Check, Shuffle, Users, Bot, Info } from 'lucide-react'
@@ -123,6 +123,8 @@ function McatCompetitiveInner() {
     try { await fetch('/api/competitive/queue', { method: 'DELETE' }) } catch { /* best effort */ }
     setInQueue(false); setQueueStatus(null); setQueuedSlug(null)
   }, [])
+
+  useLeaveQueueOnExit(inQueue)
 
   // Poll while queued — with a hard ceiling so we never poll forever.
   useEffect(() => {

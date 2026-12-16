@@ -3,6 +3,7 @@ import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { generateLobbyCode, normalizeLobbyCode } from '@/lib/lobby-codes'
 import { requirePlayableName } from '@/lib/name-gate-server'
+import { sweepStaleMatchById } from '../_lib/sweep-stale-matches'
 
 // Create a new private lobby (host) — POST
 // Join an existing lobby by code — POST with { code }
@@ -49,6 +50,15 @@ export async function POST(req: NextRequest) {
       if (lobby.guestId && lobby.guestId !== userId) {
         return NextResponse.json({ error: 'Lobby is full' }, { status: 409 })
       }
+      // The last guest left mid-match: the room would send a new guest into a
+      // match they are not in. Let them in once it is over.
+      if (lobby.status === 'IN_MATCH' && lobby.guestId !== userId && lobby.currentMatchId) {
+        await sweepStaleMatchById(lobby.currentMatchId) // only if nobody is playing it any more
+        const current = await prisma.competitiveMatch.findUnique({ where: { id: lobby.currentMatchId }, select: { status: true } })
+        if (current?.status === 'IN_PROGRESS') {
+          return NextResponse.json({ error: 'A match is still being played here. You can join when it ends.' }, { status: 423 })
+        }
+      }
 
       // Ensure the joiner has a competitive profile (auto-unlock for invited play, mirroring async-challenge accept flow)
       await prisma.competitiveProfile.upsert({
@@ -57,11 +67,14 @@ export async function POST(req: NextRequest) {
         create: { userId, competitiveModeUnlocked: true },
       })
 
-      const updated = await prisma.competitiveLobby.update({
-        where: { id: lobby.id },
+      // Take the seat only if it is still free. Two people opening the link at
+      // once both got "joined", and the first was then shut out of the room.
+      const seated = await prisma.competitiveLobby.updateMany({
+        where: { id: lobby.id, status: { not: 'CLOSED' }, OR: [{ guestId: null }, { guestId: userId }] },
         data: { guestId: userId },
       })
-      return NextResponse.json({ code: updated.code, lobbyId: updated.id, role: 'guest' })
+      if (seated.count === 0) return NextResponse.json({ error: 'Lobby is full' }, { status: 409 })
+      return NextResponse.json({ code: lobby.code, lobbyId: lobby.id, role: 'guest' })
     }
 
     // CREATE
@@ -86,7 +99,6 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ code: lobby.code, lobbyId: lobby.id, role: 'host' })
   } catch (err) {
     console.error('[lobby POST] error:', err)
-    const message = err instanceof Error ? err.message : 'Internal error'
-    return NextResponse.json({ error: message }, { status: 500 })
+    return NextResponse.json({ error: 'Could not open the lobby. Please try again.' }, { status: 500 })
   }
 }

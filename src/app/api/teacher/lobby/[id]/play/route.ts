@@ -20,7 +20,8 @@ interface Ctx { params: Promise<{ id: string }> }
 //   reaches its victim (this GET is the delivery channel).
 //   ?light=1 omits the question bank (the play page polls this way once it has
 //   the questions, so a 30-player room is not re-downloading 200 questions
-//   every few seconds).
+//   every few seconds), and the server does not read it either.
+//   `serverNow` lets the page run the timer on the server's clock.
 //   The questions array intentionally excludes correctAnswer to avoid leaking answers.
 export async function GET(req: NextRequest, { params }: Ctx) {
   const { id } = await params
@@ -30,6 +31,7 @@ export async function GET(req: NextRequest, { params }: Ctx) {
 
   const stored = await prisma.teacherLobby.findUnique({
     where: { id },
+    omit: { questionPool: light },
     include: {
       participants: {
         orderBy: { joinedAt: 'asc' },
@@ -58,8 +60,9 @@ export async function GET(req: NextRequest, { params }: Ctx) {
     return NextResponse.json({ status: lobby.status })
   }
 
-  const pool = Array.isArray(lobby.questionPool)
-    ? (lobby.questionPool as Array<{
+  const bank = (lobby as { questionPool?: unknown }).questionPool
+  const pool = Array.isArray(bank)
+    ? (bank as Array<{
         id: number | string
         question: string
         options: string[]
@@ -112,6 +115,7 @@ export async function GET(req: NextRequest, { params }: Ctx) {
 
   return NextResponse.json({
     status: lobby.status,
+    serverNow: Date.now(),
     endsAt: lobby.endsAt,
     startedAt: lobby.startedAt,
     durationSec: lobby.durationSec,

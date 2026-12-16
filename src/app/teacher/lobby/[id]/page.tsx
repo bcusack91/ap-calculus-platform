@@ -83,13 +83,16 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
 
   // Live countdown
   const [now, setNow] = useState(() => Date.now())
+  // Device clock minus server clock, so a wrong clock cannot end the match early here.
+  const clockSkew = useRef(0)
   useEffect(() => {
-    const t = setInterval(() => setNow(Date.now()), 500)
+    const t = setInterval(() => setNow(Date.now() - clockSkew.current), 500)
     return () => clearInterval(t)
   }, [])
 
   // Opening the lobby's link joins it, once. Someone who has already been in
   // it is never pulled back in: the poll can still fire after they leave.
+  const closed = useRef(false)
   const linkJoin = useRef<'ready' | 'joining' | 'done'>('ready')
 
   const load = useCallback(async () => {
@@ -121,6 +124,8 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
       }
       if (linkJoin.current !== 'done') setError(null)
       linkJoin.current = 'done'
+      if (typeof json.serverNow === 'number') clockSkew.current = Date.now() - json.serverNow
+      closed.current = json.lobby.status === 'CLOSED'
       setLobby(json.lobby)
       setIsTeacher(json.isTeacher)
     } catch (e) {
@@ -136,7 +141,8 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
     if (status === 'authenticated') {
       void load()
       const t = setInterval(() => {
-        void load()
+        // A finished match never changes: stop asking.
+        if (!closed.current) void load()
       }, 1500)
       return () => clearInterval(t)
     }
@@ -170,7 +176,7 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
     // player back into /play here is what hid the final scores.
     if (
       lobby?.status === 'IN_PROGRESS' &&
-      !lobbyTimeIsUp(lobby) &&
+      !lobbyTimeIsUp(lobby, Date.now() - clockSkew.current) &&
       (!isTeacher || lobby.studentHosted)
     ) {
       router.replace(`/teacher/lobby/${id}/play`)
@@ -320,7 +326,14 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
     return (
       <>
         <NameChangeGate />
-        <div className="p-8 text-gray-600">{error || 'Loading…'}</div>
+        <div className="p-8 text-gray-600">
+          <p>{error || 'Loading…'}</p>
+          {error && (
+            <button onClick={() => router.push('/competitive')} className="mt-3 font-semibold text-indigo-700 underline">
+              Back to Competitive
+            </button>
+          )}
+        </div>
       </>
     )
   }

@@ -3,6 +3,7 @@ import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { requireTeacher, requireLobbyHost } from '@/lib/teacher-auth'
 import { closeIfTimeIsUp } from '@/lib/lobby-expiry'
+import { isImpersonation, isInappropriate } from '@/lib/name-moderation'
 import { isStaffRole, studentPublicName, teacherDisplayName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 interface Ctx { params: Promise<{ id: string }> }
@@ -15,6 +16,8 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
 
   const stored = await prisma.teacherLobby.findUnique({
     where: { id },
+    // Every player polls this; the ~200-question bank must not be read each time.
+    omit: { questionPool: true },
     include: {
       teacher: { select: { id: true, email: true, ...PUBLIC_NAME_SELECT } },
       classroom: { select: { id: true, name: true } },
@@ -48,10 +51,8 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
     })
   }
 
-  // Never leak questionPool (contains correctAnswer indices) over this endpoint —
-  // students fetch the safe version from /play.
-  const { questionPool: _omit, ...rawLobby } = lobby
-  void _omit
+  // questionPool (it holds the correct answers) is never read above; students
+  // fetch the safe version from /play.
   // Names (W3, owner rule 2026-12-14): the class's own adult teacher sees full
   // names and emails; everyone else (classmates, and student hosts of open
   // lobbies) sees alias / first names only, with no emails or photos.
@@ -61,15 +62,19 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
       ? { id: u.id, name: u.name, email: u.email, image: u.image ?? null }
       : { id: u.id, name: studentPublicName(u), email: null, image: null }
   const safeLobby = {
-    ...rawLobby,
+    ...lobby,
     // Strangers can open a public or student-hosted lobby: any role can host one,
     // so the host is named like any player. A class lobby shows its teacher.
     teacher: lobby.teacher.id === session.user.id
       ? { id: lobby.teacher.id, name: lobby.teacher.name, email: fullView ? lobby.teacher.email : null }
       : { id: lobby.teacher.id, name: lobby.isPublic || lobby.studentHosted ? studentPublicName(lobby.teacher) : teacherDisplayName(lobby.teacher), email: null },
-    participants: lobby.participants.map((p) => ({ ...p, user: userView(p.user) })),
+    // powerUps is each player's private Chaos inventory (only /play sends it, to its owner).
+    participants: lobby.participants.map(({ powerUps: _private, ...p }) => {
+      void _private
+      return { ...p, user: userView(p.user) }
+    }),
   }
-  return NextResponse.json({ lobby: safeLobby, isTeacher })
+  return NextResponse.json({ lobby: safeLobby, isTeacher, serverNow: Date.now() })
 }
 
 // PATCH — teacher updates name/topic/numTeams (while OPEN)
@@ -86,15 +91,23 @@ export async function PATCH(req: NextRequest, { params }: Ctx) {
 
   const body = await req.json().catch(() => ({}))
   const data: Record<string, unknown> = {}
-  if (typeof body.name === 'string') data.name = body.name.trim() || lobby.name
-  if (typeof body.gameMode === 'string') data.gameMode = body.gameMode
+  if (typeof body.name === 'string') {
+    const name = body.name.trim().slice(0, 60)
+    // Strangers see a student-hosted lobby's title: same filter as creating one.
+    if (lobby.studentHosted && name && (isInappropriate(name) || isImpersonation(name))) {
+      return NextResponse.json({ error: 'Please choose a different lobby name.' }, { status: 400 })
+    }
+    data.name = name || lobby.name
+  }
+  if (typeof body.gameMode === 'string') data.gameMode = body.gameMode === 'CHAOS' ? 'CHAOS' : 'competitive'
   if (body.chaosIntensity === 'full' || body.chaosIntensity === 'gentle') {
     data.chaosIntensity = body.chaosIntensity
   }
-  if (typeof body.numTeams === 'number') {
+  // A student-hosted lobby was listed as a 2v2 or a race, and its size follows that.
+  if (!lobby.studentHosted && typeof body.numTeams === 'number') {
     data.numTeams = Math.max(2, Math.min(8, Math.floor(body.numTeams)))
   }
-  if (body.format === 'RACE_FFA' || body.format === null) {
+  if (!lobby.studentHosted && (body.format === 'RACE_FFA' || body.format === null)) {
     data.format = body.format
   }
   if (typeof body.courseSlug === 'string' || body.courseSlug === null) {

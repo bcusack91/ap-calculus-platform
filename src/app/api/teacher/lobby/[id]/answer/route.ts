@@ -73,9 +73,11 @@ export async function POST(req: NextRequest, { params }: Ctx) {
     })
     if (!participant) return { kind: 'missing' as const }
 
-    // Idempotent guard: only credit if this is the next-or-greater index
-    // (prevents double-counting if the client retries the same submission).
+    // Idempotent guard: a retry of an answer that already counted is not
+    // counted again, and nobody can jump ahead (the whole bank is in the
+    // browser, so skipping meant answering only the questions you know).
     if (questionIndex < participant.lastQuestionIndex) return { kind: 'duplicate' as const, participant }
+    if (questionIndex > participant.lastQuestionIndex) return { kind: 'ahead' as const, participant }
 
     const correct = selectedIndex === q.correctAnswer
 
@@ -143,10 +145,15 @@ export async function POST(req: NextRequest, { params }: Ctx) {
   })
 
   if (result.kind === 'missing') return NextResponse.json({ error: 'Not in lobby' }, { status: 403 })
+  if (result.kind === 'ahead') {
+    // The page reloads its place from this (lastQuestionIndex = next to answer).
+    return NextResponse.json({ error: 'Out of step', questionIndex: result.participant.lastQuestionIndex }, { status: 409 })
+  }
   if (result.kind === 'duplicate') {
     const { participant } = result
     return NextResponse.json({
-      correct: false,
+      correct: selectedIndex === q.correctAnswer,
+      scoreDelta: 0,
       correctAnswer: q.correctAnswer,
       score: participant.score,
       questionsAnswered: participant.questionsAnswered,

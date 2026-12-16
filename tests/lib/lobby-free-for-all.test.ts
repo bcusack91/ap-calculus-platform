@@ -86,7 +86,7 @@ describe('free-for-all reaches every surface', () => {
     const room = repoFile('src/app/teacher/lobby/[id]/page.tsx')
     expect(room).toContain('const isFfa = isFreeForAll(lobby)')
     expect(room).toContain('(needsBalancing && unassigned.length > 0)')
-    expect(room).toContain('!lobbyTimeIsUp(lobby)')
+    expect(room).toContain('!lobbyTimeIsUp(lobby, ')
   })
 
   it('chaos can be chosen for student-hosted races and team battles', () => {

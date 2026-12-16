@@ -408,6 +408,8 @@ export interface SettleTeamInput {
   team1: string[]
   team2: string[]
   winningTeam: 1 | 2
+  /** Answers given by each player. Someone who gave none gains nothing from a win. */
+  answered?: Record<string, number>
   now?: Date
 }
 
@@ -442,7 +444,7 @@ export async function settleTeamMatch(tx: Tx, input: SettleTeamInput): Promise<M
       winnerId: won ? id : 'team',
       pairHistory: history,
       now,
-      forceUnrated: anyBot ? 'unranked-mode' : anyPractice ? 'practice-play' : null,
+      forceUnrated: anyBot ? 'unranked-mode' : anyPractice ? 'practice-play' : won && input.answered?.[id] === 0 ? 'no-answers' : null,
     })
     const headline = await persist(tx, {
       player: me,
@@ -503,6 +505,8 @@ export function unratedReasonText(reason: UnratedReason | null | undefined): str
       return 'You reached today\'s 25 rated matches on this course. Keep playing for practice.'
     case 'ceiling':
       return 'You are at the top rating for this course. Try a harder course to climb further.'
+    case 'no-answers':
+      return 'You did not answer any questions, so this win does not change your rating.'
     case 'open-link':
       return 'Challenge links are for fun: anyone can try the questions first, so they do not change ratings.'
     default:

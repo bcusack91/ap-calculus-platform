@@ -3,11 +3,13 @@ import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { generateMatchQuestions, matchQuestionCount, SPEED_RACE_POOL_SIZE, type MatchTier } from '@/lib/competitive-utils'
 import { paceMatchQuestions } from '@/lib/bot-pacing-server'
-import type { Prisma } from '@prisma/client'
-import { classroomRole, drawPoolQuestions } from '@/lib/class-pool-server'
+import type { CompetitiveMode, Prisma } from '@prisma/client'
+import { activeMatchFor, classroomRole, drawPoolQuestions } from '@/lib/class-pool-server'
 import { isClassVocabSlug } from '@/lib/class-vocab-slug'
 import { PRACTICE_BOT_ACCOUNTS } from '@/lib/ai-opponent'
 import { requirePlayableNameByEmail } from '@/lib/name-gate-server'
+
+const PRACTICE_MODES: CompetitiveMode[] = ['SPEED_RACE', 'ACCURACY_CHALLENGE', 'SURVIVAL', 'MIXED', 'TEAM_BATTLE', 'CHAOS']
 
 /**
  * Create a practice match against an AI opponent
@@ -26,11 +28,13 @@ export async function POST(req: NextRequest) {
     const nameGate = await requirePlayableNameByEmail(session.user.email)
     if (nameGate) return nameGate
 
-    const body = await req.json()
-    let { topicSlug, gameMode } = body
+    const body = (await req.json().catch(() => null)) ?? {}
+    let topicSlug: string | undefined = typeof body.topicSlug === 'string' && body.topicSlug.length <= 200 ? body.topicSlug : undefined
+    let gameMode = (body.gameMode || 'SPEED_RACE') as CompetitiveMode
+    if (!PRACTICE_MODES.includes(gameMode)) return NextResponse.json({ error: 'Unknown game mode' }, { status: 400 })
     // A class's word list is playable only through that class's own pool (below).
     if (isClassVocabSlug(topicSlug)) return NextResponse.json({ error: 'Open this from your class match.' }, { status: 400 })
-    const { aiDifficulty = 'medium' } = body
+    const aiDifficulty: 'easy' | 'medium' | 'hard' = ['easy', 'medium', 'hard'].includes(body.aiDifficulty) ? body.aiDifficulty : 'medium'
     // Optional question-difficulty tier (distinct from aiDifficulty = bot strength)
     const tier: MatchTier | undefined = ['easy', 'medium', 'hard'].includes(body.tier) ? body.tier : undefined
 
@@ -65,9 +69,19 @@ export async function POST(req: NextRequest) {
       const role = await classroomRole(pool.classroomId, user.id, session.user.role)
       if (!role) return NextResponse.json({ error: 'You are not in this class.' }, { status: 403 })
       await prisma.matchmakingQueue.deleteMany({ where: { userId: user.id, poolId: pool.id } })
+      // Classmates may have been paired with this player a moment before the
+      // click. That match is real and rated, so it wins over the bot game.
+      const paired = await activeMatchFor(user.id)
+      if (paired?.poolId === pool.id) {
+        return NextResponse.json({ status: 'matched', matchId: paired.id, isTeamMatch: paired.isTeam })
+      }
       poolId = pool.id
       topicSlug = pool.matchTopicSlug
       gameMode = pool.gameMode
+    } else {
+      // Starting a bot game takes the player out of the public queue, so nobody
+      // is matched with someone who is already playing.
+      await prisma.matchmakingQueue.deleteMany({ where: { userId: user.id, poolId: null } })
     }
 
     // Get or create a practice-bot account. Bots are flagged at the data level
@@ -135,7 +149,7 @@ export async function POST(req: NextRequest) {
       // AI team battle uses the same team-match route (modulo cycling, first-to-15),
       // so it gets the same deep buffer as live team battles.
       const drawn = isClassVocabSlug(topicSlug)
-        ? await drawPoolQuestions(SPEED_RACE_POOL_SIZE, topicSlug)
+        ? await drawPoolQuestions(SPEED_RACE_POOL_SIZE, topicSlug as string)
         : await generateMatchQuestions(SPEED_RACE_POOL_SIZE, topicSlug, completedTopicSlugs, tier)
       const { questions, pacing } = await paceMatchQuestions(drawn, topicSlug || 'the-unit-circle', 'TEAM_BATTLE')
 
@@ -199,7 +213,7 @@ export async function POST(req: NextRequest) {
     const aiOpponent = await getOrCreateAIBot(PRACTICE_BOT_ACCOUNTS.opponent)
     const questionCount = matchQuestionCount(gameMode)
     const drawn = isClassVocabSlug(topicSlug)
-      ? await drawPoolQuestions(questionCount, topicSlug)
+      ? await drawPoolQuestions(questionCount, topicSlug as string)
       : await generateMatchQuestions(questionCount, topicSlug, completedTopicSlugs, tier)
     // The bot paces itself off these numbers (bot-pacing.ts): the course's
     // exam pacing × item difficulty × item length, stored once here.
@@ -254,10 +268,6 @@ export async function POST(req: NextRequest) {
 
   } catch (error) {
     console.error('Error creating AI practice match:', error)
-    console.error('Error details:', JSON.stringify(error, null, 2))
-    return NextResponse.json({ 
-      error: 'Internal server error', 
-      details: error instanceof Error ? error.message : 'Unknown error' 
-    }, { status: 500 })
+    return NextResponse.json({ error: 'Internal server error' }, { status: 500 })
   }
 }

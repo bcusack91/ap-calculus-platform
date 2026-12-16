@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Search } from 'lucide-react'
 import { GHOST_FALLBACK_AFTER_MS } from '@/lib/ghosts/run'
 
@@ -43,6 +43,34 @@ export function useQueueElapsed(active: boolean): number {
     return () => clearInterval(i)
   }, [active])
   return active ? elapsed : 0
+}
+
+/**
+ * Leave the public queue when the searching page goes away (tab closed, or
+ * another page opened). The row used to stay for up to five minutes, and the
+ * next players were matched with an empty chair. Class pools are not touched.
+ */
+export function useLeaveQueueOnExit(inQueue: boolean): void {
+  const searching = useRef(inQueue)
+  useEffect(() => { searching.current = inQueue }, [inQueue])
+  useEffect(() => {
+    const leave = () => {
+      if (!searching.current) return
+      void fetch('/api/competitive/queue', { method: 'DELETE', keepalive: true }).catch(() => {})
+    }
+    window.addEventListener('pagehide', leave)
+    return () => { window.removeEventListener('pagehide', leave); leave() }
+  }, [])
+}
+
+/**
+ * Match page for a queue reply. The server can answer with a match in another
+ * mode than the one picked (a game the student is still in), so its own
+ * isTeamMatch wins over the selection.
+ */
+export function queueMatchPath(reply: { matchId?: unknown; isTeamMatch?: unknown }, selectedMode: string): string {
+  const team = typeof reply.isTeamMatch === 'boolean' ? reply.isTeamMatch : selectedMode === 'TEAM_BATTLE'
+  return `/competitive/${team ? 'team-match' : 'match'}/${String(reply.matchId)}`
 }
 
 /**

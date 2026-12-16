@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { settleTeamMatch } from '@/lib/rating/settle-server'
+import { recordCompetitiveAssignment } from '@/lib/assignment-autocomplete'
 import type { Prisma } from '@prisma/client'
 
 interface TeamData {
@@ -35,9 +36,9 @@ export async function POST(
     }
 
     const { id: matchId } = await params
-    const body = await request.json()
-    const questionIndex = typeof body.questionIndex === 'number' ? body.questionIndex : -1
-    const answerIndex = typeof body.answerIndex === 'number' ? body.answerIndex : -1
+    const body = (await request.json().catch(() => null)) ?? {}
+    const questionIndex = Number.isInteger(body.questionIndex) ? (body.questionIndex as number) : -1
+    const answerIndex = Number.isInteger(body.answerIndex) ? (body.answerIndex as number) : -1
 
     if (questionIndex < 0 || answerIndex < 0) {
       return NextResponse.json({ error: 'Invalid input' }, { status: 400 })
@@ -163,6 +164,7 @@ export async function POST(
           team1: gameData.team1.players,
           team2: gameData.team2.players,
           winningTeam: winningTeamNum,
+          answered: Object.fromEntries([gameData.team1, gameData.team2].flatMap((t) => t.players.map((id) => [id, t.answers[id]?.length ?? 0]))),
         })
         const teamAvg = (ids: string[], key: 'before' | 'after') =>
           Math.round(ids.reduce((s, id) => s + (outcomes.get(id)?.[key] ?? gameData.playerMMRs[id] ?? 1000), 0) / Math.max(1, ids.length))
@@ -231,6 +233,8 @@ export async function POST(
     if ('error' in result) {
       return NextResponse.json({ error: result.error }, { status: result.status })
     }
+    // Class homework set as game practice counts 2v2 games too (best-effort, never throws).
+    if ('matchComplete' in result.data && result.data.matchComplete) await recordCompetitiveAssignment(matchId)
     return NextResponse.json(result.data, { status: result.status })
   } catch (error) {
     console.error('Error submitting team answer:', error)

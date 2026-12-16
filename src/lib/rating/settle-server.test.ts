@@ -61,3 +61,21 @@ describe('two matches settling at once for the same player', () => {
     expect(db.lockOrder[0]).toEqual(['rating:a', 'rating:b', 'rating:c', 'rating:d'])
   })
 })
+
+describe('a 2v2 teammate who never answered', () => {
+  const settle = async (winningTeam: 1 | 2) => {
+    const db = memoryDb()
+    for (const id of ['a', 'idle', 'c', 'd']) db.ratings.set(id, 1200)
+    return (await db.transaction((tx) => settleTeamMatch(tx, {
+      ladder: LADDERS.sat, topicSlug: 'sat-math', matchId: 'm', team1: ['a', 'idle'], team2: ['c', 'd'], winningTeam, answered: { a: 20, idle: 0, c: 9, d: 9 },
+    }))) as Map<string, { before: number; after: number; reason: string | null }>
+  }
+  it('gains nothing from the win their partner earned', async () => {
+    const r = await settle(1)
+    expect(r.get('idle')).toMatchObject({ before: 1200, after: 1200, reason: 'no-answers' })
+    expect(r.get('a')!.after).toBeGreaterThan(1200)
+  })
+  it('still takes a loss, so leaving is not a way out', async () => {
+    expect((await settle(2)).get('idle')!.after).toBeLessThan(1200)
+  })
+})

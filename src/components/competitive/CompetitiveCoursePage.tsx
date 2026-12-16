@@ -19,7 +19,7 @@ import { useSession } from 'next-auth/react'
 import { ArrowLeft, Check, ChevronDown, Lock, Star, Swords } from 'lucide-react'
 import { GAME_MODE_CARDS } from '@/lib/competitive-modes'
 import { COMPETITIVE_COURSES } from '@/lib/competitive-catalog'
-import { QUEUE_POLL_TIMEOUT_SEC, queuePositionOf } from '@/components/competitive/QueueSearchPanel'
+import { QUEUE_POLL_TIMEOUT_SEC, queueMatchPath, queuePositionOf, useLeaveQueueOnExit } from '@/components/competitive/QueueSearchPanel'
 import { MatchSetupBar, MatchSetupPanel, ModeCard, type MatchSetupProps } from '@/components/competitive/MatchSetup'
 
 export interface CompetitiveCoursePageConfig {
@@ -61,6 +61,7 @@ function CompetitiveCoursePageInner({ config }: { config: CompetitiveCoursePageC
   const [inQueue, setInQueue] = useState(false)
   const [queueStatus, setQueueStatus] = useState<QueueStatus | null>(null)
   const [queueTimedOut, setQueueTimedOut] = useState(false)
+  const [startError, setStartError] = useState<string | null>(null)
   const [showAIOptions, setShowAIOptions] = useState(false)
   /** Explicit expand/collapse per unit; unset = open when the unit has anything playable. */
   const [openUnits, setOpenUnits] = useState<Record<string, boolean>>({})
@@ -101,8 +102,7 @@ function CompetitiveCoursePageInner({ config }: { config: CompetitiveCoursePageC
       if (data.status === 'not_in_queue') { setInQueue(false); setQueueStatus(null) }
       else if (data.status === 'matched') {
         setInQueue(false)
-        const matchPath = selectedMode === 'TEAM_BATTLE' ? 'team-match' : 'match'
-        router.push(`/competitive/${matchPath}/${data.matchId}?from=${slug}`)
+        router.push(`${queueMatchPath(data, selectedMode)}?from=${slug}`)
       } else setQueueStatus(data)
     } catch (err) { console.error('Error checking queue:', err) }
   }, [router, selectedMode, slug])
@@ -114,6 +114,8 @@ function CompetitiveCoursePageInner({ config }: { config: CompetitiveCoursePageC
     setInQueue(false)
     setQueueStatus(null)
   }, [])
+
+  useLeaveQueueOnExit(inQueue)
 
   // Poll while queued — with a hard ceiling so we never poll forever.
   useEffect(() => {
@@ -138,6 +140,7 @@ function CompetitiveCoursePageInner({ config }: { config: CompetitiveCoursePageC
   }, [topicsData, recommendedTopic])
 
   const joinQueue = async () => {
+    setStartError(null)
     try {
       const queueEndpoint = selectedMode === 'TEAM_BATTLE' ? '/api/competitive/team-queue' : '/api/competitive/queue'
       const res = await fetch(queueEndpoint, {
@@ -146,19 +149,24 @@ function CompetitiveCoursePageInner({ config }: { config: CompetitiveCoursePageC
         body: JSON.stringify({ topicSlug: selectedTopic || fallbackTopicSlug, gameMode: selectedMode }),
       })
       const data: QueueStatus = await res.json()
-      if (data.status === 'matched') {
-        const matchPath = selectedMode === 'TEAM_BATTLE' ? 'team-match' : 'match'
-        router.push(`/competitive/${matchPath}/${data.matchId}?from=${slug}`)
+      if (!res.ok) {
+        setStartError(typeof data.error === 'string' ? data.error : data.status === 'in_class_pool' ? 'Leave your class match first.' : 'Could not join the queue. Please try again.')
+      } else if (data.status === 'matched') {
+        router.push(`${queueMatchPath(data, selectedMode)}?from=${slug}`)
       } else {
         queueJoinedAt.current = Date.now()
         setQueueTimedOut(false)
         setInQueue(true)
         setQueueStatus(data)
       }
-    } catch (err) { console.error('Error joining queue:', err) }
+    } catch (err) {
+      console.error('Error joining queue:', err)
+      setStartError('Could not join the queue. Please try again.')
+    }
   }
 
   const startAIPractice = async (difficulty: 'easy' | 'medium' | 'hard') => {
+    setStartError(null)
     try {
       const res = await fetch('/api/competitive/practice-ai', {
         method: 'POST',
@@ -169,8 +177,13 @@ function CompetitiveCoursePageInner({ config }: { config: CompetitiveCoursePageC
       if (data.matchId) {
         const matchPath = data.isTeamMatch ? 'team-match' : 'match'
         router.push(`/competitive/${matchPath}/${data.matchId}?from=${slug}`)
+      } else {
+        setStartError(data.error || 'Could not start a practice match. Please try again.')
       }
-    } catch (err) { console.error('Error starting AI practice:', err) }
+    } catch (err) {
+      console.error('Error starting AI practice:', err)
+      setStartError('Could not start a practice match. Please try again.')
+    }
   }
 
   if (status === 'loading' || loading) {
@@ -205,6 +218,7 @@ function CompetitiveCoursePageInner({ config }: { config: CompetitiveCoursePageC
     queuePosition: queuePositionOf(queueStatus),
     queueEstimatedWait: queueStatus?.estimatedWait,
     queueTimedOut,
+    startError,
     showBotOptions: showAIOptions,
     onToggleBotOptions: () => setShowAIOptions(!showAIOptions),
     onFindMatch: joinQueue,

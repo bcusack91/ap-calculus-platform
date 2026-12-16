@@ -5,7 +5,7 @@ import { GAME_MODE_CARDS } from '@/lib/competitive-modes'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { useSession } from 'next-auth/react'
 import AsyncChallengeButton from '@/components/AsyncChallengeButton'
-import { useQueueElapsed, formatElapsed, QUEUE_FALLBACK_AFTER_SEC, QUEUE_POLL_TIMEOUT_SEC, SCRIPTED_FALLBACK_AFTER_SEC } from '@/components/competitive/QueueSearchPanel'
+import { useLeaveQueueOnExit, queueMatchPath, useQueueElapsed, formatElapsed, QUEUE_FALLBACK_AFTER_SEC, QUEUE_POLL_TIMEOUT_SEC, SCRIPTED_FALLBACK_AFTER_SEC } from '@/components/competitive/QueueSearchPanel'
 import RivalButton, { rivalModeSupported } from '@/components/competitive/RivalButton'
 import { ChevronDown, Check, Users, Bot, SlidersHorizontal, Lock, X } from 'lucide-react'
 import { BOT_STRENGTH_COPY } from '@/lib/bot-pacing'
@@ -110,7 +110,7 @@ function SatCompetitiveInner() {
       const res = await fetch(selectedMode === 'TEAM_BATTLE' ? '/api/competitive/team-queue' : '/api/competitive/queue')
       const d: QueueStatus = await res.json()
       if (d.status === 'not_in_queue') { setInQueue(false); setQueueStatus(null) }
-      else if (d.status === 'matched') { setInQueue(false); router.push(`/competitive/${selectedMode === 'TEAM_BATTLE' ? 'team-match' : 'match'}/${d.matchId}?from=sat`) }
+      else if (d.status === 'matched') { setInQueue(false); router.push(`${queueMatchPath(d, selectedMode)}?from=sat`) }
       else setQueueStatus(d)
     } catch { /* transient poll failure */ }
   }, [router, selectedMode])
@@ -119,6 +119,8 @@ function SatCompetitiveInner() {
     try { await fetch('/api/competitive/queue', { method: 'DELETE' }) } catch { /* best effort */ }
     setInQueue(false); setQueueStatus(null)
   }, [])
+
+  useLeaveQueueOnExit(inQueue)
 
   // Poll while queued — with a hard ceiling so we never poll forever.
   useEffect(() => {
@@ -243,7 +245,7 @@ function SatCompetitiveInner() {
       })
       const d: QueueStatus = await res.json()
       if (!res.ok) { setError((d as { error?: string }).error || 'Could not join the queue.'); return }
-      if (d.status === 'matched') router.push(`/competitive/${selectedMode === 'TEAM_BATTLE' ? 'team-match' : 'match'}/${d.matchId}?from=sat`)
+      if (d.status === 'matched') router.push(`${queueMatchPath(d, selectedMode)}?from=sat`)
       else { queueJoinedAt.current = Date.now(); setQueueTimedOut(false); setInQueue(true); setQueueStatus(d) }
     } catch { setError('Could not join the queue.') }
   }
@@ -258,7 +260,7 @@ function SatCompetitiveInner() {
       })
       const d = await res.json()
       if (!res.ok) { setError(d.error || 'Could not start a practice match.'); return }
-      if (d.matchId) router.push(`/competitive/${selectedMode === 'TEAM_BATTLE' ? 'team-match' : 'match'}/${d.matchId}?from=sat`)
+      if (d.matchId) router.push(`${queueMatchPath(d, selectedMode)}?from=sat`)
     } catch { setError('Could not start a practice match.') }
   }
 

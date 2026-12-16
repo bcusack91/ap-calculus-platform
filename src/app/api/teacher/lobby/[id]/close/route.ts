@@ -11,11 +11,11 @@ export async function POST(_req: NextRequest, { params }: Ctx) {
   // student-hosted open lobbies. See requireLobbyHost.
   const result = await requireLobbyHost(id)
   if ('error' in result) return result.error
-  const lobby = result.lobby
 
-  const updated = await prisma.teacherLobby.update({
-    where: { id },
+  // Already closed (a second click, or the timer ran out first): keep its time.
+  await prisma.teacherLobby.updateMany({
+    where: { id, status: { not: 'CLOSED' } },
     data: { status: 'CLOSED', closedAt: new Date() },
   })
-  return NextResponse.json({ lobby: updated })
+  return NextResponse.json({ lobby: { id, status: 'CLOSED' } })
 }

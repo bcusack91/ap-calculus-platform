@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
+import { isAIOpponent } from '@/lib/ai-opponent'
+import { isMatchAbandoned, sweepStaleMatchById } from '../../_lib/sweep-stale-matches'
 
 interface TeamData {
   players: string[]
@@ -35,6 +37,11 @@ function stripTeamAnswerFields(
   })
 }
 
+/**
+ * GET /api/competitive/team-match/[id]: the match page polls this.
+ * ?light=1 leaves the question bank out while the match is live (the page asks
+ * for that once it has the questions; they never change during a match).
+ */
 export async function GET(
   request: NextRequest,
   { params }: { params: Promise<{ id: string }> }
@@ -47,19 +54,15 @@ export async function GET(
 
     const { id: matchId } = await params
 
-    const match = await prisma.competitiveMatch.findUnique({
-      where: { id: matchId },
-      include: {
-        player1: { select: { id: true, avatarData: true } },
-        player2: { select: { id: true, avatarData: true } },
-      },
-    })
+    const light = request.nextUrl.searchParams.get('light') === '1'
+
+    let match = await prisma.competitiveMatch.findUnique({ where: { id: matchId } })
 
     if (!match) {
       return NextResponse.json({ error: 'Match not found' }, { status: 404 })
     }
 
-    const gameData = match.gameData as unknown as TeamGameData | null
+    let gameData = match.gameData as unknown as TeamGameData | null
     if (!gameData?.isTeamBattle) {
       return NextResponse.json({ error: 'Not a team battle match' }, { status: 400 })
     }
@@ -70,12 +73,31 @@ export async function GET(
       return NextResponse.json({ error: 'Unauthorized' }, { status: 403 })
     }
 
+    // Everyone left: close it, so it stops counting as a live match for all
+    // four players. Race-safe (locked re-check); re-read when it changed.
+    if (isMatchAbandoned(match) && (await sweepStaleMatchById(matchId))) {
+      match = (await prisma.competitiveMatch.findUnique({ where: { id: matchId } })) ?? match
+      gameData = (match.gameData as unknown as TeamGameData | null) ?? gameData
+    }
+
     // Fetch all 4 player names
     const playerRecords = await prisma.user.findMany({
       where: { id: { in: allPlayers } },
       select: { id: true, ...PUBLIC_NAME_SELECT, email: true, avatarData: true },
     })
     const playerMap = Object.fromEntries(playerRecords.map(p => [p.id, p]))
+
+    const playerView = (id: string) => {
+      const p = playerMap[id]
+      return {
+        id,
+        // Alias or first name only (W3); bots keep their stored name.
+        name: p ? studentPublicName(p, 'Player') : 'Player',
+        avatar: p?.avatarData,
+        // The page plays the practice bots' turns, so it must know which they are.
+        ...(p && isAIOpponent(p.id, p.email, p.isBot) ? { isBot: true } : {}),
+      }
+    }
 
     // Determine which team the current user is on
     const isTeam1 = gameData.team1.players.includes(session.user.id)
@@ -97,25 +119,9 @@ export async function GET(
         winnerId: match.winnerId,
         startedAt: match.startedAt?.toISOString(),
         completedAt: match.completedAt?.toISOString(),
-        team1: {
-          players: gameData.team1.players.map(id => ({
-            id,
-            // Alias or first name only (W3); bots keep their stored name.
-            name: playerMap[id] ? studentPublicName(playerMap[id], 'Player') : 'Player',
-            avatar: playerMap[id]?.avatarData,
-          })),
-          score: gameData.team1.score,
-        },
-        team2: {
-          players: gameData.team2.players.map(id => ({
-            id,
-            // Alias or first name only (W3); bots keep their stored name.
-            name: playerMap[id] ? studentPublicName(playerMap[id], 'Player') : 'Player',
-            avatar: playerMap[id]?.avatarData,
-          })),
-          score: gameData.team2.score,
-        },
-        questions: safeQuestions,
+        team1: { players: gameData.team1.players.map(playerView), score: gameData.team1.score },
+        team2: { players: gameData.team2.players.map(playerView), score: gameData.team2.score },
+        ...(light && !matchOver ? {} : { questions: safeQuestions }),
         myQuestionIndex,
         // The current user's own answer history (chronological). Powers the
         // post-match review; it's only ever the requester's answers, so it

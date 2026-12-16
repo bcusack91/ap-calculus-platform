@@ -85,8 +85,9 @@ export default function LobbyRoomPage({ params }: { params: Promise<{ code: stri
           body: JSON.stringify({ code }),
         }).catch(() => null)
         const joined = await join?.json().catch(() => null)
-        // A dropped connection or the display-name check can be tried again.
-        const retry = !join || joined?.code === 'NAME_CHANGE_REQUIRED'
+        // A dropped connection, the display-name check, or a match still being
+        // played in the room (423) can be tried again.
+        const retry = !join || joined?.code === 'NAME_CHANGE_REQUIRED' || join.status === 423
         inviteJoin.current = join?.ok || retry ? 'ready' : 'done'
         if (!join?.ok) {
           setError(

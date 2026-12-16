@@ -53,12 +53,6 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'That lobby has closed — its host left' }, { status: 410 })
   }
 
-  // Open lobbies advertise a capacity (2v2 = 4, FFA = up to 8). Teacher lobbies
-  // set no maxPlayers and are unaffected.
-  if (lobby.maxPlayers && lobby.participants.length >= lobby.maxPlayers) {
-    return NextResponse.json({ error: 'Lobby is full' }, { status: 400 })
-  }
-
   // Snapshot the student's overall MMR at join time
   const profile = await prisma.competitiveProfile.findUnique({
     where: { userId },
@@ -66,11 +60,29 @@ export async function POST(req: NextRequest) {
   })
   const mmr = profile?.overallMMR ?? 1000
 
-  await prisma.teacherLobbyParticipant.create({
-    data: { lobbyId: lobby.id, userId, mmrAtJoin: mmr },
+  // Seat the player under the lobby's row lock (the start route takes it too).
+  // Two people joining at once could both see the last free seat, and a 2v2
+  // with five players can never start; a join during Start landed a player in
+  // a running match with no team.
+  const seat = await prisma.$transaction(async (tx) => {
+    await tx.$queryRaw`SELECT id FROM "TeacherLobby" WHERE id = ${lobby.id} FOR UPDATE`
+    const now = await tx.teacherLobby.findUnique({
+      where: { id: lobby.id },
+      select: { status: true, maxPlayers: true, participants: { select: { userId: true } } },
+    })
+    if (!now) return 'gone' as const
+    if (now.participants.some((p) => p.userId === userId)) return 'already' as const
+    if (now.status !== 'OPEN') return 'started' as const
+    // Open lobbies advertise a capacity (2v2 = 4, FFA = up to 8). Teacher
+    // lobbies set no maxPlayers and are unaffected.
+    if (now.maxPlayers && now.participants.length >= now.maxPlayers) return 'full' as const
+    await tx.teacherLobbyParticipant.create({ data: { lobbyId: lobby.id, userId, mmrAtJoin: mmr } })
+    return 'seated' as const
   })
-
-  return NextResponse.json({ lobbyId: lobby.id })
+  if (seat === 'gone') return NextResponse.json({ error: 'Lobby not found' }, { status: 404 })
+  if (seat === 'started') return NextResponse.json({ error: 'Lobby is no longer accepting joiners' }, { status: 400 })
+  if (seat === 'full') return NextResponse.json({ error: 'Lobby is full' }, { status: 400 })
+  return NextResponse.json({ lobbyId: lobby.id, ...(seat === 'already' ? { alreadyJoined: true } : {}) })
 }
 
 // DELETE — student leaves the lobby (only while OPEN)
@@ -82,14 +94,16 @@ export async function DELETE(req: NextRequest) {
   const lobbyId = url.searchParams.get('lobbyId')
   if (!lobbyId) return NextResponse.json({ error: 'lobbyId required' }, { status: 400 })
 
-  const lobby = await prisma.teacherLobby.findUnique({ where: { id: lobbyId } })
-  if (!lobby) return NextResponse.json({ error: 'Not found' }, { status: 404 })
-  if (lobby.status !== 'OPEN') {
-    return NextResponse.json({ error: 'Cannot leave once started' }, { status: 400 })
-  }
-
-  await prisma.teacherLobbyParticipant.deleteMany({
-    where: { lobbyId, userId: session.user.id },
+  const userId = session.user.id
+  const left = await prisma.$transaction(async (tx) => {
+    await tx.$queryRaw`SELECT id FROM "TeacherLobby" WHERE id = ${lobbyId} FOR UPDATE`
+    const lobby = await tx.teacherLobby.findUnique({ where: { id: lobbyId }, select: { status: true } })
+    if (!lobby) return 'gone' as const
+    if (lobby.status !== 'OPEN') return 'started' as const
+    await tx.teacherLobbyParticipant.deleteMany({ where: { lobbyId, userId } })
+    return 'left' as const
   })
+  if (left === 'gone') return NextResponse.json({ error: 'Not found' }, { status: 404 })
+  if (left === 'started') return NextResponse.json({ error: 'Cannot leave once started' }, { status: 400 })
   return NextResponse.json({ ok: true })
 }

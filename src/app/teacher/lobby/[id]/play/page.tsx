@@ -41,6 +41,7 @@ interface LobbyChaosState {
 
 interface PlayState {
   status: 'OPEN' | 'IN_PROGRESS' | 'CLOSED'
+  serverNow?: number
   endsAt?: string
   durationSec?: number
   gameMode?: string
@@ -173,6 +174,11 @@ export default function ClassMatchPlayPage({ params }: { params: Promise<{ id: s
   // seconds should not re-download 200 questions each time.
   const haveQuestions = useRef(false)
   const pollTick = useRef(0)
+  // This device's clock minus the server's. A laptop a few minutes fast used
+  // to see "time up" in a running match, and a slow one kept playing past the end.
+  const clockSkew = useRef(0)
+  // Where this player is in the bank is read from the server once, on arrival.
+  const resumed = useRef(false)
   // Every effect id ever received, so re-polling the same attack neither
   // restarts it nor re-toasts it every two seconds.
   const seenEffects = useRef<Set<string>>(new Set())
@@ -221,6 +227,8 @@ export default function ClassMatchPlayPage({ params }: { params: Promise<{ id: s
         setError(json.error || 'Failed to load match')
         return
       }
+      setError(null)
+      if (typeof json.serverNow === 'number') clockSkew.current = Date.now() - json.serverNow
       if (Array.isArray(json.questions)) haveQuestions.current = true
       setState((prev) => ({ ...json, questions: json.questions ?? prev?.questions }))
       if (json.chaos) {
@@ -231,12 +239,13 @@ export default function ClassMatchPlayPage({ params }: { params: Promise<{ id: s
         setScore(json.myProgress.score)
         setQuestionsCorrect(json.myProgress.questionsCorrect)
         setQuestionsAnswered(json.myProgress.questionsAnswered)
-        // Resume from last index if reloaded mid-game
-        setQuestionIndex(prev =>
-          prev === 0 && json.myProgress.lastQuestionIndex > 0
-            ? json.myProgress.lastQuestionIndex
-            : prev,
-        )
+        // Resume where they left off after a reload. Once only: a poll landing
+        // during question 1's feedback used to move the page on by itself, and
+        // the feedback timer then skipped question 2.
+        if (!resumed.current) {
+          resumed.current = true
+          setQuestionIndex(json.myProgress.lastQuestionIndex)
+        }
       }
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Failed')
@@ -262,7 +271,7 @@ export default function ClassMatchPlayPage({ params }: { params: Promise<{ id: s
 
   // Local clock tick for the timer display
   useEffect(() => {
-    const t = setInterval(() => setNow(Date.now()), 250)
+    const t = setInterval(() => setNow(Date.now() - clockSkew.current), 250)
     return () => clearInterval(t)
   }, [])
 
@@ -335,6 +344,11 @@ export default function ClassMatchPlayPage({ params }: { params: Promise<{ id: s
           setFeedback({ correct: false, correctAnswer: -1 })
           return
         }
+        if (res.status === 409 && typeof json?.questionIndex === 'number') {
+          setQuestionIndex(json.questionIndex)
+          setSelected(null)
+          return
+        }
         throw new Error(json.error || 'Submission failed')
       }
       setFeedback({
@@ -360,10 +374,12 @@ export default function ClassMatchPlayPage({ params }: { params: Promise<{ id: s
       advanceTimer.current = setTimeout(() => {
         setSelected(null)
         setFeedback(null)
-        setQuestionIndex(i => i + 1)
+        setQuestionIndex(questionIndex + 1)
       }, 900)
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Failed')
+      // Say so on screen: a silent failure looked like a frozen question.
+      console.error('Lobby answer failed:', e)
+      setToasts((prev) => [...prev, { id: `ans-${Date.now()}`, text: 'That answer did not go through. Try again.' }])
       setSelected(null)
     } finally {
       setSubmitting(false)
@@ -421,7 +437,16 @@ export default function ClassMatchPlayPage({ params }: { params: Promise<{ id: s
   }, [])
 
   if (authStatus === 'loading' || !state) {
-    return <div className="p-8 text-gray-600">{error || 'Loading match…'}</div>
+    return (
+      <div className="p-8 text-gray-600">
+        <p>{error || 'Loading match…'}</p>
+        {error && (
+          <button onClick={() => router.push(`/teacher/lobby/${id}`)} className="mt-3 font-semibold text-indigo-700 underline">
+            Back to lobby
+          </button>
+        )}
+      </div>
+    )
   }
 
   // Pre-game: lobby still OPEN

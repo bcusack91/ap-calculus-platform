@@ -75,42 +75,60 @@ export async function POST(
       : undefined) as MatchTier | undefined
 
   const drawn = await generateMatchQuestions(questionCount, topicSlug, [], tier)
+  if (drawn.length === 0) return NextResponse.json({ error: 'No questions found for that topic.' }, { status: 400 })
   const { questions, pacing } = await paceMatchQuestions(drawn, topicSlug, gameMode)
 
-  const match = await prisma.competitiveMatch.create({
-    data: {
-      player1Id: lobby.hostId,
-      player2Id: lobby.guestId,
-      gameMode,
-      topicSlug,
-      player1MMRBefore: hostMMR,
-      player2MMRBefore: guestMMR,
-      player1MMRAfter: hostMMR,
-      player2MMRAfter: guestMMR,
-      status: 'IN_PROGRESS',
-      startedAt: new Date(),
-      gameData: {
-        questions,
-        player1QuestionIndex: 0,
-        player2QuestionIndex: 0,
-        lobbyCode: code,
-        ...pacing,
-      } as unknown as Prisma.InputJsonValue,
-    },
-  })
+  // Create the match under the lobby's row lock, on a fresh read: a double
+  // click made two matches and split the players between them, and a guest who
+  // had just left was pulled into a match they never saw.
+  const result = await prisma.$transaction(async (tx) => {
+    await tx.$queryRaw`SELECT id FROM "CompetitiveLobby" WHERE id = ${lobby.id} FOR UPDATE`
+    const now = await tx.competitiveLobby.findUnique({
+      where: { id: lobby.id },
+      select: { status: true, guestId: true, currentMatchId: true },
+    })
+    if (now?.status === 'IN_MATCH') return { matchId: now.currentMatchId, status: 'already_in_match' }
+    if (!now || now.status === 'CLOSED') return { error: 'Lobby closed' }
+    if (!now.guestId || now.guestId !== lobby.guestId) return { error: 'Your opponent just left. Wait for someone to join.' }
 
-  await prisma.competitiveLobby.update({
-    where: { id: lobby.id },
-    // Persist what was actually played so a public listing (and the next
-    // rematch's prefill) reflect the host's real settings, not stale ones.
-    data: {
-      status: 'IN_MATCH',
-      currentMatchId: match.id,
-      topicSlug,
-      gameMode,
-      difficulty: tier ?? null,
-    },
-  })
+    const match = await tx.competitiveMatch.create({
+      data: {
+        player1Id: lobby.hostId,
+        player2Id: now.guestId,
+        gameMode,
+        topicSlug,
+        player1MMRBefore: hostMMR,
+        player2MMRBefore: guestMMR,
+        player1MMRAfter: hostMMR,
+        player2MMRAfter: guestMMR,
+        status: 'IN_PROGRESS',
+        startedAt: new Date(),
+        gameData: {
+          questions,
+          player1QuestionIndex: 0,
+          player2QuestionIndex: 0,
+          lobbyCode: code,
+          ...pacing,
+        } as unknown as Prisma.InputJsonValue,
+      },
+    })
 
-  return NextResponse.json({ matchId: match.id, status: 'started' })
+    await tx.competitiveLobby.update({
+      where: { id: lobby.id },
+      // Persist what was actually played so a public listing (and the next
+      // rematch's prefill) reflect the host's real settings, not stale ones.
+      data: {
+        status: 'IN_MATCH',
+        currentMatchId: match.id,
+        topicSlug,
+        gameMode,
+        difficulty: tier ?? null,
+      },
+    })
+
+    return { matchId: match.id, status: 'started' }
+  }, { timeout: 15000 })
+
+  if ('error' in result) return NextResponse.json({ error: result.error }, { status: 400 })
+  return NextResponse.json(result)
 }

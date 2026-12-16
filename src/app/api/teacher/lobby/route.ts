@@ -12,6 +12,9 @@ export async function GET() {
   const lobbies = await prisma.teacherLobby.findMany({
     where: { teacherId: teacher.id },
     orderBy: { createdAt: 'desc' },
+    // The bank holds every correct answer (and ~200 questions per lobby). A
+    // host who also plays could read the key of a running match from this list.
+    omit: { questionPool: true },
     include: {
       _count: { select: { participants: true } },
       classroom: { select: { id: true, name: true } },

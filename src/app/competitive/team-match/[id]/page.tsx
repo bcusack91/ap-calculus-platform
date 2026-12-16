@@ -7,7 +7,7 @@ import { preloadKatex } from '@/lib/katex-lazy'
 import { classPoolIdFromParam, matchBackPath } from '@/lib/class-pool'
 import { trackCompetitiveMatchComplete } from '@/lib/analytics'
 import { renderRichText } from '@/lib/render-rich-text'
-import { botAnswerIndex, botAnswerPlan, matchPaceCourseKey } from '@/lib/bot-pacing'
+import { useTeamBots } from '@/components/competitive/team-match/useTeamBots'
 import TeamMatchReview, { summarizeAnswers, type ReviewAnswer } from '@/components/competitive/team-match/TeamMatchReview'
 import { MatchFigure, prefetchMatchFigures } from '@/components/competitive/MatchFigure'
 import {
@@ -46,6 +46,8 @@ interface TeamPlayer {
   id: string
   name: string
   avatar?: unknown
+  /** Practice bot: this page plays its turns. */
+  isBot?: boolean
 }
 
 interface TeamInfo {
@@ -72,7 +74,16 @@ interface TeamMatchState {
   player2MMRBefore?: number
   player1MMRAfter?: number
   player2MMRAfter?: number
+  // Practice matches only: what the bots need to pace themselves.
+  isPracticeMatch?: boolean
+  aiDifficulty?: unknown
+  paceCourseKey?: unknown
+  questionIndices?: Record<string, number>
 }
+
+/** Failed polls in a row before the page says it has lost the connection. */
+const OFFLINE_AFTER_POLLS = 4
+const FEEDBACK_MS = 1200
 
 export default function TeamMatchPage({ params }: { params: Promise<{ id: string }> }) {
   const resolvedParams = use(params)
@@ -92,6 +103,18 @@ export default function TeamMatchPage({ params }: { params: Promise<{ id: string
   const [streak, setStreak] = useState(0)
   const [showReview, setShowReview] = useState(false)
   const [submitting, setSubmitting] = useState(false)
+  // The question on screen while its feedback shows. The poll moves
+  // myQuestionIndex on first; without this the next question appeared already
+  // marked right or wrong.
+  const [heldIndex, setHeldIndex] = useState<number | null>(null)
+  const [answerError, setAnswerError] = useState<string | null>(null)
+  const [offline, setOffline] = useState(false)
+  const submittingRef = useRef(false)
+  const haveQuestionsRef = useRef(false)
+  const failedPollsRef = useRef(0)
+  // Polls can overlap on a slow phone: never let an older reply undo a newer one.
+  const pollSeqRef = useRef(0)
+  const appliedSeqRef = useRef(0)
   const pollingRef = useRef<ReturnType<typeof setInterval> | null>(null)
   // Re-render trigger only: renderRichText shows raw TeX until the lazily
   // loaded KaTeX module resolves (tables and bold render at once).
@@ -102,25 +125,38 @@ export default function TeamMatchPage({ params }: { params: Promise<{ id: string
   }, [])
 
   const fetchMatchState = useCallback(async () => {
+    const seq = ++pollSeqRef.current
     try {
-      const res = await fetch(`/api/competitive/team-match/${resolvedParams.id}`)
-      if (!res.ok) {
-        const data = await res.json()
+      const res = await fetch(`/api/competitive/team-match/${resolvedParams.id}${haveQuestionsRef.current ? '?light=1' : ''}`)
+      if (res.status === 400 || res.status === 403 || res.status === 404) {
+        // Not this player's match, or no match: polling will not change that.
+        const data = await res.json().catch(() => ({}))
+        if (pollingRef.current) clearInterval(pollingRef.current)
         setError(data.error || 'Failed to load match')
+        setLoading(false)
         return
       }
+      if (!res.ok) throw new Error(`poll failed: ${res.status}`)
       const data = await res.json()
-      setMatchState(data.match)
-      prefetchMatchFigures(data.match?.questions)
+      failedPollsRef.current = 0
+      setOffline(false)
+      if (seq < appliedSeqRef.current) return
+      appliedSeqRef.current = seq
+      if (Array.isArray(data.match.questions)) {
+        haveQuestionsRef.current = true
+        prefetchMatchFigures(data.match.questions)
+      }
+      setMatchState(prev => ({ ...data.match, questions: data.match.questions ?? prev?.questions ?? [] }))
       setCurrentUserId(data.currentUserId)
       setLoading(false)
     } catch {
-      setError('Failed to load match state')
+      // A dropped poll is not the end of the match: keep the board, keep trying.
+      failedPollsRef.current += 1
+      if (failedPollsRef.current >= OFFLINE_AFTER_POLLS) setOffline(true)
     }
   }, [resolvedParams.id])
 
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
     fetchMatchState()
     pollingRef.current = setInterval(fetchMatchState, 800)
     return () => {
@@ -151,102 +187,53 @@ export default function TeamMatchPage({ params }: { params: Promise<{ id: string
     trackCompetitiveMatchComplete({
       matchId: matchState.id,
       mode: 'team',
-      result: myTeam.score >= 15 ? 'win' : 'loss',
-      isBot: !!(matchState as unknown as Record<string, unknown>).isPracticeMatch,
+      result: matchState.winnerId === null ? 'draw' : myTeam.score >= 15 ? 'win' : 'loss',
+      isBot: !!matchState.isPracticeMatch,
       isClassPool: !!classPoolId,
       topicSlug: matchState.topicSlug,
     })
   }, [matchState, classPoolId])
 
-  // --- AI Bot Simulation for Practice Team Matches ---
-  const matchStateRef = useRef(matchState)
-  useEffect(() => {
-    matchStateRef.current = matchState
-  }, [matchState])
-
-  useEffect(() => {
-    const ms = matchStateRef.current
-    if (!ms || ms.status !== 'IN_PROGRESS') return
-    if (!(ms as unknown as Record<string, unknown>).isPracticeMatch) return
-
-    const questionIndices = (ms as unknown as Record<string, Record<string, number>>).questionIndices || {}
-    const aiDifficultyVal = ((ms as unknown as Record<string, unknown>).aiDifficulty || 'medium') as string
-
-    // Detect AI bots by name
-    const allPlayers = [...ms.team1.players, ...ms.team2.players]
-    const aiPlayers = allPlayers.filter(
-      p => p.name === 'AI Teammate' || p.name === 'AI Opponent 1' || p.name === 'AI Opponent 2' || p.name === 'AI Practice Bot'
-    )
-    if (aiPlayers.length === 0) return
-
-    // Each bot paces itself off the question (bot-pacing.ts): the course's
-    // exam pacing × item difficulty × item length, times its strength factor.
-    // The pacing course was stored at creation; older matches resolve it from
-    // the topic slug.
-    const paceCourse = matchPaceCourseKey({
-      topicSlug: ms.topicSlug,
-      gameData: { paceCourseKey: (ms as unknown as Record<string, unknown>).paceCourseKey },
-    })
-
-    const timeouts: ReturnType<typeof setTimeout>[] = []
-
-    for (const aiPlayer of aiPlayers) {
-      const aiQIndex = questionIndices[aiPlayer.id] ?? 0
-      const plannedQ = ms.questions[aiQIndex]
-      if (!plannedQ) continue
-      const plan = botAnswerPlan(plannedQ, paceCourse, aiDifficultyVal)
-
-      const timeoutId = setTimeout(async () => {
-        try {
-          const currentQ = ms.questions[aiQIndex]
-          if (!currentQ) return
-          const answerIndex = botAnswerIndex(currentQ, plan.correct)
-          await fetch(`/api/competitive/team-match/${resolvedParams.id}/answer`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              questionIndex: aiQIndex,
-              answerIndex,
-              playerId: aiPlayer.id,
-            }),
-          })
-        } catch (err) {
-          console.error('AI team bot error:', err)
-        }
-      }, plan.delayMs)
-      timeouts.push(timeoutId)
-    }
-
-    return () => timeouts.forEach(t => clearTimeout(t))
-  }, [matchState?.team1?.score, matchState?.team2?.score, matchState?.status, resolvedParams.id])
+  useTeamBots(matchState, resolvedParams.id)
 
   async function submitAnswer(answerIdx: number) {
-    if (!matchState || submitting) return
+    if (!matchState || submittingRef.current) return
+    submittingRef.current = true
     setSubmitting(true)
     setSelectedAnswer(answerIdx)
+    setAnswerError(null)
+    const questionIndex = matchState.myQuestionIndex
+    setHeldIndex(questionIndex)
+    const release = () => {
+      setSelectedAnswer(null)
+      setAnswerResult(null)
+      setHeldIndex(null)
+      setSubmitting(false)
+      submittingRef.current = false
+    }
 
     try {
       const res = await fetch(`/api/competitive/team-match/${resolvedParams.id}/answer`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          questionIndex: matchState.myQuestionIndex,
-          answerIndex: answerIdx,
-        }),
+        body: JSON.stringify({ questionIndex, answerIndex: answerIdx }),
       })
+      if (!res.ok) throw new Error(`answer failed: ${res.status}`)
       const data = await res.json()
       setAnswerResult({ correct: data.correct })
       setStreak(prev => (data.correct ? prev + 1 : 0))
 
       // Brief feedback, then advance
-      setTimeout(() => {
-        setSelectedAnswer(null)
-        setAnswerResult(null)
-        setSubmitting(false)
-        fetchMatchState()
-      }, 1200)
+      setTimeout(async () => {
+        await fetchMatchState()
+        release()
+      }, FEEDBACK_MS)
     } catch {
-      setSubmitting(false)
+      // Not graded (connection, or the match moved on). Never show it as wrong:
+      // load where the match really is and let the player answer from there.
+      await fetchMatchState()
+      release()
+      setAnswerError('That answer did not go through. Please try again.')
     }
   }
 
@@ -255,7 +242,7 @@ export default function TeamMatchPage({ params }: { params: Promise<{ id: string
   }
 
   // Desktop shortcuts: same handler as a click, only while a tile would be enabled.
-  const hkQuestion = matchState?.questions?.[matchState?.myQuestionIndex ?? -1]
+  const hkQuestion = matchState?.questions?.[heldIndex ?? matchState?.myQuestionIndex ?? -1]
   useAnswerHotkeys(
     matchState?.status === 'IN_PROGRESS' && !!hkQuestion && !submitting,
     hkQuestion?.options?.length ?? 0,
@@ -264,7 +251,7 @@ export default function TeamMatchPage({ params }: { params: Promise<{ id: string
 
   const fromSlug = searchParams.get('from')
 
-  if (loading) {
+  if (loading && !offline) {
     return (
       <div className="min-h-screen bg-gray-50 px-3 py-4 dark:bg-gray-950 sm:px-4 sm:py-6" aria-busy="true" aria-label="Loading team battle">
         <div className="mx-auto max-w-3xl space-y-4">
@@ -282,7 +269,7 @@ export default function TeamMatchPage({ params }: { params: Promise<{ id: string
     return (
       <div className="min-h-screen bg-gray-50 dark:bg-gray-950 flex items-center justify-center px-4">
         <div className="rounded-3xl border border-card-border bg-card p-6 text-center shadow-sm sm:p-8">
-          <p className="mb-4 text-lg font-semibold text-foreground">{error || 'Match not found'}</p>
+          <p className="mb-4 text-lg font-semibold text-foreground">{error || (offline ? 'Could not reach the match. Trying again…' : 'Match not found')}</p>
           <button
             onClick={() => router.push(lobbyPath)}
             className="rounded-xl bg-gradient-to-r from-accent to-accent-secondary px-6 py-3 font-semibold text-white hover:from-accent-hover hover:to-accent-secondary-hover"
@@ -297,7 +284,8 @@ export default function TeamMatchPage({ params }: { params: Promise<{ id: string
   const myTeam = matchState.myTeam === 1 ? matchState.team1 : matchState.team2
   const opponentTeam = matchState.myTeam === 1 ? matchState.team2 : matchState.team1
   const teammate = myTeam.players.find(p => p.id !== currentUserId)
-  const question = matchState.questions[matchState.myQuestionIndex]
+  const questionIndex = heldIndex ?? matchState.myQuestionIndex
+  const question = matchState.questions[questionIndex]
   const avatarsOf = (t: TeamInfo) => t.players.map(p => (p.avatar ?? null) as AnyAvatarData | null)
   const namesOf = (t: TeamInfo, markYou: boolean) =>
     t.players.map(p => (markYou && p.id === currentUserId ? `${p.name} (you)` : p.name)).join(' & ')
@@ -307,6 +295,8 @@ export default function TeamMatchPage({ params }: { params: Promise<{ id: string
     const myTeamWon = matchState.myTeam === 1
       ? matchState.team1.score >= 15
       : matchState.team2.score >= 15
+    // Closed because everyone stopped playing: nobody won and no rating moved.
+    const noResult = matchState.winnerId === null
 
     // Personal review data: server-stored per-player answer history plus the
     // full questions (explanations included once the match is COMPLETED).
@@ -317,13 +307,13 @@ export default function TeamMatchPage({ params }: { params: Promise<{ id: string
       <div className="min-h-screen bg-gray-50 px-3 py-6 dark:bg-gray-950 sm:px-4 sm:py-10">
         <div className="mx-auto max-w-3xl space-y-6">
           <ResultHero
-            outcome={myTeamWon ? 'win' : 'loss'}
-            title={myTeamWon ? 'Victory!' : 'Defeat'}
-            subtitle={myTeamWon ? 'Your team dominated!' : 'Better luck next time!'}
+            outcome={noResult ? 'draw' : myTeamWon ? 'win' : 'loss'}
+            title={noResult ? 'No result' : myTeamWon ? 'Victory!' : 'Defeat'}
+            subtitle={noResult ? 'Everyone stopped playing, so nobody won this one.' : myTeamWon ? 'Your team dominated!' : 'Better luck next time!'}
           >
             <FinalScore
               you={{ name: 'Your team', teamAvatars: avatarsOf(myTeam), score: myTeam.score, sub: namesOf(myTeam, true), won: myTeamWon }}
-              opponent={{ name: 'Opponents', teamAvatars: avatarsOf(opponentTeam), score: opponentTeam.score, sub: namesOf(opponentTeam, false), won: !myTeamWon }}
+              opponent={{ name: 'Opponents', teamAvatars: avatarsOf(opponentTeam), score: opponentTeam.score, sub: namesOf(opponentTeam, false), won: !noResult && !myTeamWon }}
             />
             <div className="space-y-4 p-4 sm:p-7">
               <div className="flex justify-center">
@@ -427,9 +417,15 @@ export default function TeamMatchPage({ params }: { params: Promise<{ id: string
           </p>
         )}
 
+        {(offline || answerError) && (
+          <p role="alert" className="mb-3 rounded-xl bg-amber-100 px-3 py-2 text-center text-sm font-semibold text-amber-900 dark:bg-amber-900/40 dark:text-amber-200">
+            {offline ? 'Connection lost. Trying to reconnect…' : answerError}
+          </p>
+        )}
+
         {/* Question Area */}
         {question && (
-          <QuestionCard questionIndex={matchState.myQuestionIndex} counter={`Question ${matchState.myQuestionIndex + 1}`} difficulty={question.difficulty}>
+          <QuestionCard questionIndex={questionIndex} counter={`Question ${questionIndex + 1}`} difficulty={question.difficulty}>
             <MatchFigure figureRef={question.figureRef} />
             <div
               data-qa="question-stem"

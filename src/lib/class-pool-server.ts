@@ -14,6 +14,7 @@ import { prisma } from '@/lib/prisma'
 import { generateMatchQuestions, matchQuestionCount, SPEED_RACE_POOL_SIZE } from '@/lib/competitive-utils'
 import { paceMatchQuestions } from '@/lib/bot-pacing-server'
 import { teamBattleMatchData } from '@/lib/team-match-create'
+import { liveTeamMatchFor } from '@/lib/team-match-live'
 import { isStaffRole, studentPublicName, teacherDisplayName, PUBLIC_NAME_SELECT, type PublicNameFields } from '@/lib/display-name'
 import { isAIOpponent, practiceBotLabel } from '@/lib/ai-opponent'
 import { lessonCompetitiveAlias } from '@/lib/class-pool-topic'
@@ -140,20 +141,9 @@ type RawExec = Pick<typeof prisma, '$queryRaw'>
  * pool is polled every 2 s by every player, so the full JSON must never ride
  * along. Newest first.
  */
-async function loadPoolMatches(db: RawExec, poolId: string, opts: { liveTeamOnly?: boolean; limit?: number } = {}): Promise<PoolMatchRow[]> {
+async function loadPoolMatches(db: RawExec, poolId: string, opts: { limit?: number } = {}): Promise<PoolMatchRow[]> {
   const limit = opts.limit ?? 40
-  const rows = opts.liveTeamOnly
-    ? await db.$queryRaw<RawPoolMatch[]>`
-        SELECT id, "player1Id", "player2Id", "gameMode"::text AS "gameMode", status::text AS status, "player1Score", "player2Score", "winnerId",
-               "player1MMRBefore", "player1MMRAfter", "player2MMRBefore", "player2MMRAfter", "startedAt", "completedAt",
-               ("gameData"->>'isTeamBattle') = 'true' AS "isTeam",
-               "gameData"->'team1'->'players' AS "t1", ("gameData"->'team1'->>'score')::int AS "t1Score",
-               "gameData"->'team2'->'players' AS "t2", ("gameData"->'team2'->>'score')::int AS "t2Score",
-               ("gameData"->>'isPracticeMatch') = 'true' AS "practice", "gameData"->>'aiName' AS "aiName"
-        FROM "CompetitiveMatch"
-        WHERE "poolId" = ${poolId} AND status = 'IN_PROGRESS' AND "gameMode" = 'TEAM_BATTLE'
-        ORDER BY "startedAt" DESC LIMIT ${limit}`
-    : await db.$queryRaw<RawPoolMatch[]>`
+  const rows = await db.$queryRaw<RawPoolMatch[]>`
         SELECT id, "player1Id", "player2Id", "gameMode"::text AS "gameMode", status::text AS status, "player1Score", "player2Score", "winnerId",
                "player1MMRBefore", "player1MMRAfter", "player2MMRBefore", "player2MMRAfter", "startedAt", "completedAt",
                ("gameData"->>'isTeamBattle') = 'true' AS "isTeam",
@@ -331,21 +321,16 @@ export async function tickPool(poolId: string, now: number = Date.now()): Promis
 /* Join / leave                                                              */
 /* ------------------------------------------------------------------------ */
 
-/** The user's live match, if any: { id, poolId, isTeam }. Team members who aren't a lead are found via their pool's matches. */
-export async function activeMatchFor(userId: string, poolId?: string) {
+/** The user's live match, if any: { id, poolId, isTeam }. Finds 2v2 partners too, who are listed only in gameData. */
+export async function activeMatchFor(userId: string) {
   const direct = await prisma.competitiveMatch.findFirst({
     where: { status: 'IN_PROGRESS', OR: [{ player1Id: userId }, { player2Id: userId }] },
     orderBy: { startedAt: 'desc' },
     select: { id: true, poolId: true, gameMode: true },
   })
   if (direct) return { id: direct.id, poolId: direct.poolId, isTeam: direct.gameMode === 'TEAM_BATTLE' }
-  if (!poolId) return null
-  const teamMatches = await loadPoolMatches(prisma, poolId, { liveTeamOnly: true })
-  for (const m of teamMatches) {
-    const [a, b] = matchSides(m)
-    if (a.includes(userId) || b.includes(userId)) return { id: m.id, poolId, isTeam: true }
-  }
-  return null
+  const team = await liveTeamMatchFor(prisma, userId)
+  return team ? { id: team.id, poolId: team.poolId, isTeam: true } : null
 }
 
 export type JoinResult =
@@ -366,7 +351,7 @@ export async function joinPool(pool: ClassMatchPool, userId: string): Promise<Jo
   })
 
   await sweepStaleMatchesForUser(userId)
-  const live = await activeMatchFor(userId, pool.id)
+  const live = await activeMatchFor(userId)
   if (live) {
     return live.poolId === pool.id
       ? { status: 'matched', matchId: live.id, isTeam: live.isTeam }
@@ -396,7 +381,7 @@ export async function joinPool(pool: ClassMatchPool, userId: string): Promise<Jo
   }
 
   await tickPool(pool.id)
-  const after = await activeMatchFor(userId, pool.id)
+  const after = await activeMatchFor(userId)
   if (after?.poolId === pool.id) return { status: 'matched', matchId: after.id, isTeam: after.isTeam }
   return { status: 'waiting' }
 }

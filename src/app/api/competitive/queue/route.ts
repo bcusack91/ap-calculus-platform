@@ -5,6 +5,7 @@ import { generateMatchQuestions, matchQuestionCount } from '@/lib/competitive-ut
 import { paceMatchQuestions } from '@/lib/bot-pacing-server'
 import { queueJoinSchema, parseBody } from '@/lib/validations'
 import { sweepStaleMatchesForUser } from '../_lib/sweep-stale-matches'
+import { liveTeamMatchFor } from '@/lib/team-match-live'
 import type { Prisma } from '@prisma/client'
 import { resolveLadder } from '@/lib/rating/ladder-resolve-server'
 import { currentLadderRating, practicePlayFor } from '@/lib/rating/settle-server'
@@ -69,15 +70,21 @@ export async function POST(req: NextRequest) {
         OR: [{ player1Id: user.id }, { player2Id: user.id }],
       },
       orderBy: { startedAt: 'desc' },
-      select: { id: true },
+      select: { id: true, gameMode: true },
     })
 
     if (existingMatch) {
       return NextResponse.json({
         status: 'matched',
         matchId: existingMatch.id,
+        isTeamMatch: existingMatch.gameMode === 'TEAM_BATTLE',
         alreadyInMatch: true,
       })
+    }
+    // A 2v2 partner is listed only inside the match data.
+    const liveTeam = await liveTeamMatchFor(prisma, user.id, { humansOnly: true })
+    if (liveTeam) {
+      return NextResponse.json({ status: 'matched', matchId: liveTeam.id, isTeamMatch: true, alreadyInMatch: true })
     }
 
     // Ratings are per course LADDER (src/lib/ladders.ts): queue on this
@@ -91,9 +98,14 @@ export async function POST(req: NextRequest) {
     if (user.matchmakingEntry?.poolId) {
       return NextResponse.json({ status: 'in_class_pool', poolId: user.matchmakingEntry.poolId }, { status: 409 })
     }
-    if (user.matchmakingEntry) {
+    // A leftover search for another topic or mode (a 2v2, say) is over: the
+    // player is asking for this one now.
+    const waiting = user.matchmakingEntry
+    if (waiting && (waiting.topicSlug !== topicSlug || waiting.gameMode !== (gameMode || 'SPEED_RACE'))) {
+      await prisma.matchmakingQueue.deleteMany({ where: { id: waiting.id, poolId: null } })
+    } else if (waiting) {
       const queueCount = await prisma.matchmakingQueue.count({
-        where: { topicSlug: user.matchmakingEntry.topicSlug, poolId: null },
+        where: { topicSlug: waiting.topicSlug, poolId: null },
       })
       return NextResponse.json({
         status: 'already_in_queue',
@@ -303,13 +315,14 @@ export async function GET() {
           OR: [{ player1Id: user.id }, { player2Id: user.id }],
         },
         orderBy: { startedAt: 'desc' },
-        select: { id: true },
+        select: { id: true, gameMode: true },
       })
 
       if (activeMatch) {
         return NextResponse.json({
           status: 'matched',
           matchId: activeMatch.id,
+          isTeamMatch: activeMatch.gameMode === 'TEAM_BATTLE',
         })
       }
 
@@ -320,6 +333,8 @@ export async function GET() {
     if (entry.poolId) {
       return NextResponse.json({ status: 'in_class_pool', poolId: entry.poolId })
     }
+    // Nor is a 2v2 search: it needs four players (team-queue pairs those).
+    if (entry.gameMode === 'TEAM_BATTLE') return NextResponse.json({ status: 'not_in_queue' })
 
     // Expand MMR range based on how long the player has waited
     const waitMs = Date.now() - entry.joinedAt.getTime()
@@ -362,15 +377,16 @@ export async function GET() {
 
       // Lock + re-read the candidate. If a competitor already claimed it, the
       // locked read returns nothing and we bail (fall through to "still waiting").
+      // Our OWN row is locked with it: if someone claimed us a moment ago, this
+      // player already has a match and must not be put into a second one. One
+      // statement in id order, so two players claiming each other can't deadlock.
       const locked = await tx.$queryRaw<Array<{ id: string; userId: string; mmr: number; tier: string | null }>>`
-        SELECT id, "userId", mmr, "tier" FROM "MatchmakingQueue" WHERE id = ${candidate.id} AND "poolId" IS NULL FOR UPDATE
+        SELECT id, "userId", mmr, "tier" FROM "MatchmakingQueue" WHERE id IN (${candidate.id}, ${entry.id}) AND "poolId" IS NULL ORDER BY id FOR UPDATE
       `
-      const opponent = locked[0]
-      if (!opponent) return null
+      const opponent = locked.find((r) => r.id === candidate.id)
+      if (!opponent || !locked.some((r) => r.id === entry.id)) return null
 
       // Claim the opponent and remove our own queue entry in the same tx.
-      // deleteMany (not delete) for our own entry so a concurrently-consumed
-      // entry is a no-op rather than a P2025 that rolls back the whole pairing.
       await tx.matchmakingQueue.delete({ where: { id: opponent.id } })
       await tx.matchmakingQueue.deleteMany({ where: { id: entry.id } })
 

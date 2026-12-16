@@ -13,6 +13,10 @@ export async function POST(_req: NextRequest, { params }: Ctx) {
   const result = await requireLobbyHost(id)
   if ('error' in result) return result.error
   const lobby = result.lobby
+  // Moving players between teams mid-match would carry their points with them.
+  if (lobby.status !== 'OPEN') {
+    return NextResponse.json({ error: 'Teams are set once the match starts.' }, { status: 400 })
+  }
   if (lobby.participants.length < lobby.numTeams) {
     return NextResponse.json(
       { error: `Need at least ${lobby.numTeams} participants to balance` },

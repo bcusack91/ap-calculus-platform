@@ -556,10 +556,13 @@ export async function recordAssignmentStarted(params: {
   }
 }
 
+/** A race is first to 10, so a full race has at least this many answers. */
+const RACE_MIN_ANSWERS = 10
+
 /**
  * Record COMPETITIVE_PRACTICE submissions for both players of a completed
- * match. Score = per-player accuracy over the server-written answer history
- * in gameData (never client-supplied). Players without matching classroom
+ * match, or all four of a 2v2. Score = per-player accuracy over the
+ * server-written answer history in gameData (never client-supplied). Players without matching classroom
  * assignments (including AI bots) are no-ops.
  */
 export async function recordCompetitiveAssignment(matchId: string): Promise<void> {
@@ -576,18 +579,29 @@ export async function recordCompetitiveAssignment(matchId: string): Promise<void
       questions?: unknown[]
       player1Answers?: Array<{ correct: boolean }>
       player2Answers?: Array<{ correct: boolean }>
+      team1?: { answers?: Record<string, Array<{ correct: boolean }>> }
+      team2?: { answers?: Record<string, Array<{ correct: boolean }>> }
       isPracticeMatch?: boolean
     }
     // Practice-vs-AI matches ship answer keys to the client (to drive the bot),
     // so they are trivially gameable — mirror the MMR guard and never grade them.
     if (gd.isPracticeMatch) return
-    // Grade over the match's FULL question set, not just questions answered —
-    // otherwise answering one question and idling out the clock scores 100%.
-    const totalQuestions = Array.isArray(gd.questions) ? gd.questions.length : 0
+    // An Accuracy Challenge is graded over its FULL question set. A race or a
+    // 2v2 ends at a score, long before its deck of 40 runs out, so it is graded
+    // on the questions answered, and on at least RACE_MIN_ANSWERS of them:
+    // one right answer and then idling never scores 100%.
+    const totalQuestions = match.gameMode === 'ACCURACY_CHALLENGE' && Array.isArray(gd.questions) ? gd.questions.length : RACE_MIN_ANSWERS
     const accuracy = (answers?: Array<{ correct: boolean }>) => {
       if (!answers || answers.length === 0) return null
       const denom = Math.max(totalQuestions, answers.length, 1)
       return Math.min(1, answers.filter((a) => a.correct === true).length / denom)
+    }
+    if (match.gameMode === 'TEAM_BATTLE') {
+      for (const [userId, answers] of [gd.team1, gd.team2].flatMap((t) => Object.entries(t?.answers ?? {}))) {
+        const score = accuracy(answers)
+        if (score !== null) await recordAssignmentCompletion({ userId, topicSlug: match.topicSlug, types: ['COMPETITIVE_PRACTICE'], score })
+      }
+      return
     }
     const p1 = accuracy(gd.player1Answers)
     const p2 = accuracy(gd.player2Answers)
