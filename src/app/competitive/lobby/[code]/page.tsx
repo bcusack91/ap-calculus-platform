@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useCallback, use } from 'react'
+import { useState, useEffect, useCallback, useRef, use } from 'react'
 import { useRouter } from 'next/navigation'
 import { useSession } from 'next-auth/react'
 import Link from 'next/link'
@@ -67,12 +67,43 @@ export default function LobbyRoomPage({ params }: { params: Promise<{ code: stri
   const [prefilled, setPrefilled] = useState(false)
   const [starting, setStarting] = useState(false)
 
+  // Opening an invite link joins the lobby, once. Someone who has already been
+  // in it is never pulled back in: the poll can still fire after they leave.
+  const inviteJoin = useRef<'ready' | 'joining' | 'done'>('ready')
+
   const fetchLobby = useCallback(async () => {
+    if (inviteJoin.current === 'joining') return
     try {
-      const res = await fetch(`/api/competitive/lobby/${code}`, { cache: 'no-store' })
+      let res = await fetch(`/api/competitive/lobby/${code}`, { cache: 'no-store' })
       if (res.status === 404) { setError('Lobby not found'); setLoaded(true); return }
-      if (res.status === 403) { setError('You are not a participant in this lobby'); setLoaded(true); return }
+      if (res.status === 403) {
+        if (inviteJoin.current !== 'ready') { setLoaded(true); return }
+        inviteJoin.current = 'joining'
+        const join = await fetch('/api/competitive/lobby', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ code }),
+        }).catch(() => null)
+        const joined = await join?.json().catch(() => null)
+        // A dropped connection or the display-name check can be tried again.
+        const retry = !join || joined?.code === 'NAME_CHANGE_REQUIRED'
+        inviteJoin.current = join?.ok || retry ? 'ready' : 'done'
+        if (!join?.ok) {
+          setError(
+            join?.status === 409 ? 'This lobby already has two players. Ask your friend to start a new one.'
+              : join?.status === 404 || join?.status === 410 ? 'This lobby has closed. Ask your friend for a new link.'
+              : joined?.error || 'Could not join this lobby. Trying again…',
+          )
+          setLoaded(true)
+          return
+        }
+        res = await fetch(`/api/competitive/lobby/${code}`, { cache: 'no-store' })
+      }
+      if (!res.ok) return
       const data: LobbyState = await res.json()
+      // Only the join's own message: a failed start must stay on screen.
+      if (inviteJoin.current !== 'done') setError(null)
+      inviteJoin.current = 'done'
       setLobby(data)
       setLoaded(true)
     } catch (e) {
@@ -164,9 +195,6 @@ export default function LobbyRoomPage({ params }: { params: Promise<{ code: stri
     } catch { /* noop */ }
   }
 
-  if (authStatus === 'loading' || !loaded) {
-    return <div className="p-8 text-center text-gray-500">Loading lobby…</div>
-  }
   if (authStatus === 'unauthenticated') {
     return (
       <div className="mx-auto max-w-md p-6 text-center">
@@ -175,6 +203,9 @@ export default function LobbyRoomPage({ params }: { params: Promise<{ code: stri
           className="rounded-lg bg-blue-600 px-5 py-2.5 font-semibold text-white">Sign In</Link>
       </div>
     )
+  }
+  if (authStatus === 'loading' || !loaded) {
+    return <div className="p-8 text-center text-gray-500">Loading lobby…</div>
   }
   if (error && !lobby) {
     return (

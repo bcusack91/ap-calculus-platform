@@ -1,10 +1,11 @@
 'use client'
 
-import { use, useCallback, useEffect, useMemo, useState } from 'react'
+import { use, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { useSession } from 'next-auth/react'
 import { isFreeForAll, lobbyTimeIsUp, rankPlayers } from '@/lib/lobby-standings'
 import { lobbyStatusLabel } from '@/lib/teacher-labels'
+import NameChangeGate, { isNameChangeResponse } from '@/components/NameChangeGate'
 
 interface Participant {
   id: string
@@ -87,14 +88,39 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
     return () => clearInterval(t)
   }, [])
 
+  // Opening the lobby's link joins it, once. Someone who has already been in
+  // it is never pulled back in: the poll can still fire after they leave.
+  const linkJoin = useRef<'ready' | 'joining' | 'done'>('ready')
+
   const load = useCallback(async () => {
+    if (linkJoin.current === 'joining') return
     try {
-      const res = await fetch(`/api/teacher/lobby/${id}`)
+      let res = await fetch(`/api/teacher/lobby/${id}`)
+      if (res.status === 403) {
+        if (linkJoin.current !== 'ready') return
+        linkJoin.current = 'joining'
+        const join = await fetch('/api/teacher/lobby/join', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ lobbyId: id }),
+        }).catch(() => null)
+        // A dropped connection or the display-name check can be tried again.
+        const retry = !join || (await isNameChangeResponse(join))
+        linkJoin.current = join?.ok || retry ? 'ready' : 'done'
+        if (!join?.ok) {
+          const reason = await join?.json().catch(() => null)
+          setError(reason?.error || 'Could not join this lobby. Trying again…')
+          return
+        }
+        res = await fetch(`/api/teacher/lobby/${id}`)
+      }
       const json = await res.json()
       if (!res.ok) {
         setError(json.error || 'Failed to load')
         return
       }
+      if (linkJoin.current !== 'done') setError(null)
+      linkJoin.current = 'done'
       setLobby(json.lobby)
       setIsTeacher(json.isTeacher)
     } catch (e) {
@@ -291,7 +317,12 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
   }, [teamGroups])
 
   if (status === 'loading' || !lobby) {
-    return <div className="p-8 text-gray-600">{error || 'Loading…'}</div>
+    return (
+      <>
+        <NameChangeGate />
+        <div className="p-8 text-gray-600">{error || 'Loading…'}</div>
+      </>
+    )
   }
 
   // Free-for-all: no sides, no balancing, one leaderboard. (Each player still

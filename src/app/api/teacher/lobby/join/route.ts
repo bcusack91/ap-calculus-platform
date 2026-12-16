@@ -4,7 +4,8 @@ import { prisma } from '@/lib/prisma'
 import { normalizeTeacherLobbyCode } from '@/lib/teacher-lobby'
 import { requirePlayableName } from '@/lib/name-gate-server'
 
-// POST /api/teacher/lobby/join — student joins via 6-char code
+// POST /api/teacher/lobby/join — student joins via 6-char code, or by opening
+// the lobby's own link ({ lobbyId }, an unguessable id).
 export async function POST(req: NextRequest) {
   const session = await auth()
   if (!session?.user?.id) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
@@ -14,11 +15,12 @@ export async function POST(req: NextRequest) {
   if (nameGate) return nameGate
 
   const body = await req.json().catch(() => ({}))
+  const linkId = typeof body?.lobbyId === 'string' ? body.lobbyId : ''
   const code = normalizeTeacherLobbyCode(typeof body?.code === 'string' ? body.code : '')
-  if (!code) return NextResponse.json({ error: 'Invalid code' }, { status: 400 })
+  if (!linkId && !code) return NextResponse.json({ error: 'Invalid code' }, { status: 400 })
 
   const lobby = await prisma.teacherLobby.findUnique({
-    where: { joinCode: code },
+    where: linkId ? { id: linkId } : { joinCode: code },
     include: { participants: { select: { userId: true } } },
   })
   if (!lobby) return NextResponse.json({ error: 'Lobby not found' }, { status: 404 })
