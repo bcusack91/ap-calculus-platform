@@ -83,20 +83,20 @@ export const govCivilRightsPart1Data = {
     {
       id: 'govcivr1-input',
       type: 'input-boxes' as const,
-      content: `**Put it in order**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'The Equal Protection Clause was added to the Constitution after the Civil War, two years before the 15th Amendment (1870). In what year was the 14th Amendment ratified?',
-            answer: '1868',
-            acceptableAnswers: ['1868'],
-            hint: 'Subtract two from 1870.'
+            prompt: "The Equal Protection Clause was added to the Constitution in 1868, after the Civil War. Which amendment contains it? (number)",
+            answer: "14th",
+            acceptableAnswers: ["14th", "14", "fourteenth", "Fourteenth", "14th Amendment", "Fourteenth Amendment", "the 14th Amendment"],
+            hint: "It is the second of the three Reconstruction Amendments."
           },
           {
-            prompt: 'The Court ruled that segregated public schools violate equal protection 58 years after Plessy v. Ferguson (1896). In what year was Brown v. Board of Education decided?',
-            answer: '1954',
-            acceptableAnswers: ['1954'],
-            hint: 'Add 58 to 1896.'
+            prompt: "In 1954 a unanimous Court ruled that segregated public schools violate equal protection. Name the case.",
+            answer: "Brown v. Board of Education",
+            acceptableAnswers: ["Brown", "Brown v. Board", "Brown v Board", "Brown v. Board of Education", "Brown v Board of Education", "Brown vs. Board of Education", "Brown vs Board of Education", "Brown v. Board of Education of Topeka"],
+            hint: "The plaintiff was a father in Topeka, Kansas, suing for his daughter Linda."
           }
         ]
       }
@@ -183,14 +183,14 @@ Government responds through **court rulings**, such as *Brown*, and through **la
     {
       id: 'govcivr1-input-2',
       type: 'input-boxes' as const,
-      content: `**Name the year**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: "A university gives men's teams a new stadium and gives women's teams almost nothing. A federal law passed eight years after the Civil Rights Act of 1964 bans sex discrimination in schools that receive federal money. In what year did Title IX pass?",
-            answer: '1972',
-            acceptableAnswers: ['1972'],
-            hint: 'Add eight to 1964.'
+            prompt: "A university gives men's teams a new stadium and gives women's teams almost nothing. Which 1972 federal law bans sex discrimination in schools that receive federal money?",
+            answer: "Title IX",
+            acceptableAnswers: ["Title IX", "title ix", "Title 9", "Title Nine", "IX"],
+            hint: "It is called by the word Title and a Roman numeral."
           }
         ]
       }

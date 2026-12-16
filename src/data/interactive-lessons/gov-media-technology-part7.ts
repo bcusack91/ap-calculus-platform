@@ -258,7 +258,7 @@ Three sentences worth remembering:
               "State that social media has good and bad effects, describe both kinds in detail, and leave the final judgment to the reader"
             ],
             correctAnswer: 0,
-            explanation: "The first plan has a document, reasoning that connects it to the claim, and a response to another view. A quotation without explanation earns evidence at most. A list of companies is not an argument. A plan that never takes a side has no defensible thesis."
+            explanation: "The plan that explains how filter bubbles separate factions has a document, reasoning that connects it to the claim, and a response to another view. A quotation without explanation earns evidence at most. A list of companies is not an argument. A plan that never takes a side has no defensible thesis."
           }
         ]
       }

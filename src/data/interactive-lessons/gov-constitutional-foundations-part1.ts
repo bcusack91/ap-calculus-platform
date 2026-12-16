@@ -91,7 +91,7 @@ The AP course names four democratic ideals. Each one shows up in the founding do
       content: `
 ## Three Documents, One Problem
 
-**Declaration of Independence (1776).** Thomas Jefferson was the main author. It claims that all people have natural rights, that governments get "their just powers from the consent of the governed," and that the people may "alter or abolish" a government that violates their rights. It is a statement of ideals. It set up no government.
+**Declaration of Independence (1776).** Thomas Jefferson was the main author. It claims that all people have natural rights, that governments get "their just powers from the consent of the governed," and that the people have the right "to alter or to abolish" a government that violates their rights. It is a statement of ideals. It set up no government.
 
 **Articles of Confederation (ratified 1781).** Having just escaped a powerful king, the states created a weak national government: a "league of friendship" among independent states. Its problems were built in.
 

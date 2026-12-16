@@ -161,7 +161,7 @@ Notice that every answer uses facts from both cases when the question asks for a
               "Both this case and Schenck v. United States involved speech, and the Court has decided many cases about speech since 1919"
             ],
             correctAnswer: 0,
-            explanation: "A comparison must connect a fact or principle found in both cases. The first answer does that with prior restraint, which means stopping publication before it happens. One of the others describes only the required case, one gives an opinion, and one offers a link so broad that it could fit hundreds of cases."
+            explanation: "A comparison must connect a fact or principle found in both cases. The answer about blocking publication in advance does that with prior restraint, which means stopping publication before it happens. One of the others describes only the required case, one gives an opinion, and one offers a link so broad that it could fit hundreds of cases."
           }
         ]
       }

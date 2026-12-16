@@ -132,7 +132,7 @@ Two changes ended the age of the middle.
 - **Regulation changed.** In 1987 the FCC repealed the Fairness Doctrine. Radio stations could now fill the day with hosts from one side. Conservative talk radio, led by Rush Limbaugh, grew quickly.
 - **Technology changed.** Cable offered dozens of channels. CNN began 24-hour news in 1980. Fox News and MSNBC, both launched in 1996, came to serve audiences with different political views.
 
-The Fairness Doctrine had never applied to cable or to newspapers. Even so, its end marked a new attitude: balance was now a choice and not a rule.
+The Fairness Doctrine was written for radio and TV stations. It never covered newspapers, and cable news channels such as CNN did not need a broadcast license. Even so, its end marked a new attitude: balance was now a choice and not a rule.
       `
     },
     {

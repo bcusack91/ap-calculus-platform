@@ -45,14 +45,14 @@ For a few years federal troops enforced these promises in the South. Black men v
     {
       id: 'govcivr5-input',
       type: 'input-boxes' as const,
-      content: `**Put it in order**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'Reconstruction produced the 13th Amendment in 1865 and the 15th in 1870. In between came the amendment that promised equal protection. In what year was it ratified?',
-            answer: '1868',
-            acceptableAnswers: ['1868'],
-            hint: 'It was three years after the 13th and two years before the 15th.'
+            prompt: "Reconstruction produced the 13th Amendment in 1865 and the 15th in 1870. In 1868 came the one between them. What did its best-known clause promise everyone? (two words)",
+            answer: "equal protection",
+            acceptableAnswers: ["equal protection", "equal protection of the laws", "Equal Protection Clause", "the Equal Protection Clause"],
+            hint: "Brown v. Board of Education was based on this clause."
           }
         ]
       }
@@ -199,20 +199,20 @@ Two earlier landmarks belong in any timeline of political equality.
     {
       id: 'govcivr5-input-2',
       type: 'input-boxes' as const,
-      content: `**Put it in order**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: "The campaign for women's suffrage is often dated from Seneca Falls in 1848. It won a constitutional amendment 72 years later. In what year?",
-            answer: '1920',
-            acceptableAnswers: ['1920'],
-            hint: 'Add 72 to 1848.'
+            prompt: "The campaign for women's suffrage is often dated from Seneca Falls in 1848. It won a constitutional amendment in 1920. Which amendment? (number)",
+            answer: "19th",
+            acceptableAnswers: ["19th", "19", "nineteenth", "Nineteenth", "19th Amendment", "Nineteenth Amendment", "the 19th Amendment"],
+            hint: "It comes right after the one that began Prohibition, the 18th."
           },
           {
-            prompt: 'Tennessee last redrew its legislative districts in 1901. Sixty-one years later the Supreme Court said that federal courts could hear a challenge. In what year was Baker v. Carr decided?',
-            answer: '1962',
-            acceptableAnswers: ['1962'],
-            hint: 'Add 61 to 1901.'
+            prompt: "Tennessee had not redrawn its legislative districts since 1901. In 1962 the Supreme Court said that federal courts could hear a challenge. Name the case.",
+            answer: "Baker v. Carr",
+            acceptableAnswers: ["Baker", "Baker v. Carr", "Baker v Carr", "Baker vs. Carr", "Baker vs Carr"],
+            hint: "Both last names are short. The first is also someone who makes bread."
           }
         ]
       }

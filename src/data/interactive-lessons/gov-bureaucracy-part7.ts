@@ -139,10 +139,10 @@ Cover the right column and test yourself.
       exercise: {
         questions: [
           {
-            prompt: '"To the victor belong the spoils" described federal hiring for about 50 years. In what year did the Pendleton Act begin to replace that practice?',
-            answer: '1883',
-            acceptableAnswers: ['1883'],
-            hint: 'It was two years after President Garfield was shot.'
+            prompt: "\"To the victor belong the spoils\" described federal hiring for about 50 years. What is the practice of giving government jobs to political supporters called?",
+            answer: "patronage",
+            acceptableAnswers: ["patronage", "spoils system", "the spoils system", "political patronage", "spoils"],
+            hint: "The slogan names it. A one-word term that begins with the letter P also works."
           },
           {
             prompt: 'The Postal Service charges for stamps and competes with private delivery companies. What type of agency is it? (two words)',

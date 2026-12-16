@@ -40,20 +40,20 @@ Liberties are most at risk in a crisis. In 1942 President Franklin Roosevelt sig
     {
       id: 'govcivil4-input',
       type: 'input-boxes' as const,
-      content: `**Name the year**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'The Court ruled in 1990 that people must follow general laws even when their religion objects. Three years later Congress answered with the Religious Freedom Restoration Act. In what year did it pass?',
-            answer: '1993',
-            acceptableAnswers: ['1993'],
-            hint: 'Add three to 1990.'
+            prompt: "In 1990 the Court ruled that people must follow general laws even when their religion objects. Congress answered with a law that gives religious exercise more protection. Name the law.",
+            answer: "Religious Freedom Restoration Act",
+            acceptableAnswers: ["Religious Freedom Restoration Act", "the Religious Freedom Restoration Act", "RFRA", "Religious Freedom Restoration"],
+            hint: "Its initials are RFRA. Congress wanted to restore something."
           },
           {
-            prompt: 'Congress passed the PATRIOT Act only weeks after terrorist attacks on New York and Washington. In what year?',
-            answer: '2001',
-            acceptableAnswers: ['2001'],
-            hint: 'The attacks took place on September 11 of that year.'
+            prompt: "Only weeks after the terrorist attacks of September 11, 2001, Congress gave the government more power to search and to watch communications. Name the law.",
+            answer: "PATRIOT Act",
+            acceptableAnswers: ["PATRIOT Act", "USA PATRIOT Act", "the PATRIOT Act", "Patriot", "the USA PATRIOT Act"],
+            hint: "Its name is also a word for someone who loves their country."
           }
         ]
       }

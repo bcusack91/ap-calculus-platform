@@ -158,7 +158,7 @@ Then write the pieces that earn points:
               "\"Ambition must be made to counteract ambition. The interest of the man must be connected with the constitutional rights of the place\"",
               "\"Energy in the Executive is a leading character in the definition of good government\"",
               "\"The Congress shall have Power . . . To declare War\"",
-              "\"The judiciary . . . has neither FORCE nor WILL, but merely judgment\""
+              "\"The judiciary . . . may truly be said to have neither FORCE nor WILL, but merely judgment\""
             ],
             correctAnswer: 1,
             explanation: "Hamilton's line from Federalist No. 70 supports quick action by a single executive. The line about ambition (Federalist No. 51) supports checks, Article I supports Congress, and the line about the judiciary comes from Federalist No. 78."

@@ -252,7 +252,7 @@ A strong essay chooses one view, gives evidence and answers the other.
               "Brutus No. 1 argued for more lobbying, so the Anti-Federalists would have supported interest groups today"
             ],
             correctAnswer: 0,
-            explanation: "The first choice uses a required document and explains how it supports the thesis. The date of the essay proves nothing. The point about wealthy industries supports the opposite thesis. Brutus No. 1 did not call for lobbying."
+            explanation: "The answer about many competing factions uses a required document and explains how it supports the thesis. The date of the essay proves nothing. The point about wealthy industries supports the opposite thesis. Brutus No. 1 did not call for lobbying."
           }
         ]
       }

@@ -161,10 +161,10 @@ For example, a farm group, the agriculture committees and the Department of Agri
       exercise: {
         questions: [
           {
-            prompt: "A president's supporter expects a government job as a reward and is furious when he does not get one. After a man like this shot President Garfield, Congress passed the Pendleton Act. In what year?",
-            answer: '1883',
-            acceptableAnswers: ['1883'],
-            hint: 'It was two years after the assassination in 1881.'
+            prompt: "A president's supporter expects a government job as a reward and is furious when he does not get one. After a man like this shot President Garfield, Congress passed a law requiring many workers to be hired by merit. Name the law.",
+            answer: "Pendleton Act",
+            acceptableAnswers: ["Pendleton", "Pendleton Act", "the Pendleton Act", "Pendleton Civil Service Reform Act", "Pendleton Civil Service Act", "Pendleton Civil Service Reform Act of 1883", "Pendleton Act of 1883"],
+            hint: "It is named for a senator from Ohio and passed in 1883."
           },
           {
             prompt: 'An agency hires the applicant with the best qualifications and exam score, without asking about her politics. What is this system called? (two words)',

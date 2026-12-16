@@ -102,20 +102,20 @@ Congress tried early. The Civil Rights Act of 1875 banned discrimination in hote
     {
       id: 'govcivr4-input-2',
       type: 'input-boxes' as const,
-      content: `**Put it in order**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: "Lincoln's order freeing enslaved people in rebelling states took effect on New Year's Day, in the same year as the Gettysburg Address. In what year?",
-            answer: '1863',
-            acceptableAnswers: ['1863'],
-            hint: 'The Gettysburg Address was given in November of this year, in the middle of the Civil War.'
+            prompt: "On New Year's Day, 1863, President Lincoln's order declared enslaved people in the rebelling states free. Name this document.",
+            answer: "Emancipation Proclamation",
+            acceptableAnswers: ["Emancipation Proclamation", "the Emancipation Proclamation"],
+            hint: "The first word means being set free."
           },
           {
-            prompt: 'A year after the Civil Rights Act of 1964, President Johnson ordered companies with federal contracts to practice affirmative action. In what year did he sign Executive Order 11246?',
-            answer: '1965',
-            acceptableAnswers: ['1965'],
-            hint: 'It is also the year of the Voting Rights Act.'
+            prompt: "In 1965 President Johnson told companies with federal contracts to take active steps to hire and promote people fairly, whatever their race. What is this kind of policy called?",
+            answer: "affirmative action",
+            acceptableAnswers: ["affirmative action", "Affirmative Action"],
+            hint: "The first word means positive. Taking positive steps goes further than just not discriminating."
           }
         ]
       }

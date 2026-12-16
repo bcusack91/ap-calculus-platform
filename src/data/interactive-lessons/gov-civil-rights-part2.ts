@@ -69,14 +69,14 @@ Dr. Martin Luther King Jr. wrote this letter after he was arrested for marching.
     {
       id: 'govcivr2-input',
       type: 'input-boxes' as const,
-      content: `**Name the year**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'In March 1965 the nation watched troopers beat peaceful marchers in Selma, Alabama. Five months later President Johnson signed the Voting Rights Act. In what year?',
-            answer: '1965',
-            acceptableAnswers: ['1965'],
-            hint: 'It was the same year as the march, and one year after the Civil Rights Act.'
+            prompt: "In March 1965 the nation watched on television as state troopers beat peaceful marchers who wanted the right to vote. In which Alabama city did this happen?",
+            answer: "Selma",
+            acceptableAnswers: ["Selma", "Selma, Alabama", "Selma Alabama"],
+            hint: "It is not Birmingham or Montgomery. The marchers were on their way from this city to Montgomery."
           }
         ]
       }
@@ -99,7 +99,7 @@ Dr. Martin Luther King Jr. wrote this letter after he was arrested for marching.
 
 **Voting Rights Act of 1965.** This law finally put force behind the 15th Amendment.
 
-- It banned literacy tests and sent federal officials to register voters.
+- It suspended literacy tests in places with a history of discrimination, and Congress later banned them nationwide. It also sent federal officials to register voters.
 - **Section 2** bans racial discrimination in voting everywhere in the country.
 - **Section 5** required places with a history of discrimination to get federal approval, called **preclearance**, before they changed any voting rule.
 
@@ -129,20 +129,20 @@ Dr. Martin Luther King Jr. wrote this letter after he was arrested for marching.
     {
       id: 'govcivr2-input-2',
       type: 'input-boxes' as const,
-      content: `**Name the year**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'A Black family is refused a hotel room in 1962 and has no federal law to use. Two years later Congress bans discrimination in hotels, restaurants and jobs. In what year did this Civil Rights Act pass?',
-            answer: '1964',
-            acceptableAnswers: ['1964'],
-            hint: 'Add two to 1962.'
+            prompt: "A Black family is refused a hotel room in 1962 and has no federal law to use. In 1964 Congress bans discrimination in hotels, restaurants and jobs. Name the law.",
+            answer: "Civil Rights Act",
+            acceptableAnswers: ["Civil Rights Act", "the Civil Rights Act", "Civil Rights Act of 1964", "the Civil Rights Act of 1964"],
+            hint: "The name uses the general term for protection from unequal treatment."
           },
           {
-            prompt: 'The last of the three Reconstruction Amendments said that the vote could not be denied because of race. It was ratified two years after the 14th Amendment (1868). In what year?',
-            answer: '1870',
-            acceptableAnswers: ['1870'],
-            hint: 'Add two to 1868.'
+            prompt: "The last of the three Reconstruction Amendments, ratified in 1870, said that the vote could not be denied because of race. Which amendment is it? (number)",
+            answer: "15th",
+            acceptableAnswers: ["15th", "15", "fifteenth", "Fifteenth", "15th Amendment", "Fifteenth Amendment", "the 15th Amendment"],
+            hint: "The first one, which ended slavery, is the 13th."
           }
         ]
       }
@@ -168,9 +168,9 @@ Dr. Martin Luther King Jr. wrote this letter after he was arrested for marching.
         ],
         correctAnswers: ['24th Amendment', 'Voting Rights Act of 1965', 'Civil Rights Act of 1964'],
         hint1: 'Look for poll taxes.',
-        hint2: 'It banned literacy tests.',
+        hint2: 'It suspended literacy tests.',
         hint3: 'Title II covers public accommodations.',
-        explanation: 'The 24th Amendment ended poll taxes in federal elections, the Voting Rights Act banned literacy tests, and the Civil Rights Act covers public accommodations, federally funded programs and employment.'
+        explanation: 'The 24th Amendment ended poll taxes in federal elections, the Voting Rights Act suspended literacy tests, and the Civil Rights Act covers public accommodations, federally funded programs and employment.'
       }
     },
     {

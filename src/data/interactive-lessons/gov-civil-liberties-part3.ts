@@ -63,14 +63,14 @@ export const govCivilLibertiesPart3Data = {
     {
       id: 'govcivil3-input',
       type: 'input-boxes' as const,
-      content: `**Name the year**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'Clarence Gideon wrote to the Supreme Court by hand from a Florida prison. One year after Engel v. Vitale (1962), the Court ruled for him. In what year?',
-            answer: '1963',
-            acceptableAnswers: ['1963'],
-            hint: 'Add one to 1962.'
+            prompt: "A man charged with a felony in Florida could not afford a lawyer, so he wrote to the Supreme Court by hand from prison. In 1963 the Court ruled that the state had to give him one. Name the case.",
+            answer: "Gideon v. Wainwright",
+            acceptableAnswers: ["Gideon", "Gideon v. Wainwright", "Gideon v Wainwright", "Gideon vs. Wainwright", "Gideon vs Wainwright"],
+            hint: "His first name was Clarence."
           }
         ]
       }
@@ -151,14 +151,14 @@ Newer cases test this line. In *Kennedy v. Bremerton* (2022) the Court protected
     {
       id: 'govcivil3-input-2',
       type: 'input-boxes' as const,
-      content: `**Name the year**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: "New York's official school prayer was voluntary and named no religion, yet the Court struck it down the year before it decided Gideon (1963). In what year was Engel v. Vitale decided?",
-            answer: '1962',
-            acceptableAnswers: ['1962'],
-            hint: 'Subtract one from 1963.'
+            prompt: "New York's official school prayer was voluntary and named no religion, yet in 1962 the Court struck it down. Name the case.",
+            answer: "Engel v. Vitale",
+            acceptableAnswers: ["Engel", "Engel v. Vitale", "Engel v Vitale", "Engel vs. Vitale", "Engel vs Vitale"],
+            hint: "The first name begins with E. The case is the usual comparison for school-sponsored prayer."
           }
         ]
       }

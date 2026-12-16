@@ -258,7 +258,7 @@ Be accurate about how change could happen. An amendment needs two-thirds of both
 | Federalist No. 51 | Limits on majorities through divided power |
 | Brutus No. 1 | Fear that distant representatives will lose touch with the people |
 | *Baker v. Carr* (1962) | Courts may hear challenges to unfair districts |
-| *Shaw v. Reno* (1993) | Voters may challenge districts drawn mainly by race |
+| *Shaw v. Reno* (1993) | Voters may challenge districts that can be explained only by race |
 | *Citizens United v. FEC* (2010) | Independent spending is protected speech |
       `
     },

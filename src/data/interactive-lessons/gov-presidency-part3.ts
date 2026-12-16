@@ -51,7 +51,7 @@ Richard Nixon (1969 to 1974) went further. He ordered bombing in Cambodia withou
       exercise: {
         questions: [
           {
-            prompt: "In 1939 the White House staff that plans budgets and national security policy was grouped into one organization. Give its three-letter abbreviation.",
+            prompt: "In 1939 Congress let President Franklin Roosevelt group his staff agencies into one organization. Today it includes the Office of Management and Budget and the National Security Council. Give its three-letter abbreviation.",
             answer: "EOP",
             acceptableAnswers: ["EOP", "E.O.P.", "Executive Office of the President", "Executive Office"],
             hint: "The letters stand for the Executive O___ of the P___."

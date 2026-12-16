@@ -59,7 +59,7 @@ It has costs. Voters learn who is winning without learning what the winner would
               "\"Lee grew up on a farm and served in the Navy\""
             ],
             correctAnswer: 0,
-            explanation: "The poll headline is about who is winning. The report on the health plan covers policy, the report on gifts is watchdog journalism, and the last headline is about the candidate's background and qualifications."
+            explanation: "The poll headline is about who is winning. The report on the health plan covers policy, the report on gifts is watchdog journalism, and the headline about the farm and the Navy is about the candidate's background and qualifications."
           }
         ]
       }

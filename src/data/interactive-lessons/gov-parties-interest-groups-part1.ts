@@ -266,7 +266,7 @@ Be ready for questions that describe an organization and ask which it is. The qu
               "A linkage institution only, because it is not a party or an interest group"
             ],
             correctAnswer: 0,
-            explanation: "The organization influences elections and policy, but no one runs under its name, so it is an interest group. Third parties nominate their own candidates. Interest groups are one kind of linkage institution, so the last choice leaves out the correct label."
+            explanation: "The organization influences elections and policy, but no one runs under its name, so it is an interest group. Third parties nominate their own candidates. Interest groups are one kind of linkage institution, so calling it a linkage institution only leaves out the correct label."
           }
         ]
       }

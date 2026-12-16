@@ -47,20 +47,20 @@ The AP exam rarely asks for an exact date. It asks what caused something or what
     {
       id: 'govconst7-input',
       type: 'input-boxes' as const,
-      content: `**Put it in order**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'The Constitution was written in 1787 and ratified in 1788. In what year did the new government, with George Washington as president, begin work?',
-            answer: '1789',
-            acceptableAnswers: ['1789'],
-            hint: 'It is the year after ratification and two years before the Bill of Rights was ratified.'
+            prompt: "The Constitution was written in 1787 and ratified in 1788. It replaced an earlier plan of government that gave Congress no power to tax. Name that earlier plan.",
+            answer: "Articles of Confederation",
+            acceptableAnswers: ["Articles of Confederation", "the Articles of Confederation", "Articles", "the Articles"],
+            hint: "The second half of its name means a loose union of states."
           },
           {
-            prompt: 'Selective incorporation depends on an amendment that says "No State shall ... deprive any person of life, liberty, or property, without due process of law." In what year was it ratified?',
-            answer: '1868',
-            acceptableAnswers: ['1868'],
-            hint: 'The three Reconstruction Amendments were ratified in 1865, this year, and 1870.'
+            prompt: "Selective incorporation depends on an amendment ratified in 1868. It says, \"No State shall ... deprive any person of life, liberty, or property, without due process of law.\" Which amendment is it? (number)",
+            answer: "14th",
+            acceptableAnswers: ["14th", "14", "fourteenth", "Fourteenth", "14th Amendment", "Fourteenth Amendment", "the 14th Amendment"],
+            hint: "It is the second of the three Reconstruction Amendments."
           }
         ]
       }
@@ -90,7 +90,7 @@ You must know the facts, holding and reasoning of these cases. Grouping them hel
 | *Tinker v. Des Moines* (1969) | Students' armbands were protected speech |
 | *New York Times v. United States* (1971) | Heavy presumption against stopping publication in advance |
 | *Wisconsin v. Yoder* (1972) | Amish families could not be forced to send children to school past eighth grade |
-| *Citizens United v. FEC* (2010) | Political spending by corporations and unions is protected speech |
+| *Citizens United v. FEC* (2010) | Independent political spending by corporations and unions is protected speech |
 
 **The 14th Amendment and the states**
 
@@ -99,7 +99,7 @@ You must know the facts, holding and reasoning of these cases. Grouping them hel
 | *Brown v. Board of Education* (1954) | Segregated public schools violate equal protection |
 | *Baker v. Carr* (1962) | Federal courts may hear challenges to unequal legislative districts |
 | *Gideon v. Wainwright* (1963) | States must provide lawyers to felony defendants who cannot afford one |
-| *Shaw v. Reno* (1993) | Districts drawn mainly by race can be challenged under equal protection |
+| *Shaw v. Reno* (1993) | Districts that can be explained only by race can be challenged under equal protection |
 | *McDonald v. Chicago* (2010) | The 2nd Amendment applies to the states |
 
 *Griswold*, *Roe* and *Dobbs*, the privacy cases, are named in the course but are not on the required list.
@@ -128,14 +128,14 @@ You must know the facts, holding and reasoning of these cases. Grouping them hel
     {
       id: 'govconst7-input-2',
       type: 'input-boxes' as const,
-      content: `**Put it in order**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: "John Marshall's Court first struck down part of an act of Congress sixteen years before it decided McCulloch v. Maryland (1819). In what year was that earlier case, Marbury v. Madison, decided?",
-            answer: '1803',
-            acceptableAnswers: ['1803'],
-            hint: 'Thomas Jefferson was president.'
+            prompt: "In 1803 John Marshall's Court struck down part of an act of Congress for the first time. What power of the courts did this case establish? (two words)",
+            answer: "judicial review",
+            acceptableAnswers: ["judicial review", "Judicial Review"],
+            hint: "The Constitution does not mention it, but Federalist No. 78 argues for it."
           }
         ]
       }

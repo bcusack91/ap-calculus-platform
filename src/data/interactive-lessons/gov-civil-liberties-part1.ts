@@ -163,14 +163,14 @@ How does the Court choose? It asks whether a right is **fundamental** to America
     {
       id: 'govcivil1-input',
       type: 'input-boxes' as const,
-      content: `**Put the pieces in order**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'The Constitution took effect in 1789. Two years later the promise made to the Anti-Federalists was kept. In what year was the Bill of Rights ratified?',
-            answer: '1791',
-            acceptableAnswers: ['1791'],
-            hint: 'Add two to 1789.'
+            prompt: "Anti-Federalists feared that the new Constitution did not protect individual rights. In 1791 the states ratified ten amendments to answer them. What are these ten amendments called together?",
+            answer: "Bill of Rights",
+            acceptableAnswers: ["Bill of Rights", "the Bill of Rights"],
+            hint: "The name uses the legal word for a formal list."
           },
           {
             prompt: 'A city tries to punish a speaker, and a court says the 1st Amendment applies to cities. Which amendment, by number, carries the 1st Amendment to state and local governments?',
@@ -179,10 +179,10 @@ How does the Court choose? It asks whether a right is **fundamental** to America
             hint: 'It was ratified in 1868 and says "No State shall."'
           },
           {
-            prompt: 'Chicago banned handguns, and a retired maintenance engineer named Otis McDonald sued. In what year did the Supreme Court rule that the 2nd Amendment applies to the states?',
-            answer: '2010',
-            acceptableAnswers: ['2010'],
-            hint: 'It is the same year as Citizens United, another required case.'
+            prompt: "Chicago banned handguns, and a retired maintenance engineer named Otis sued. In 2010 the Supreme Court ruled that the 2nd Amendment applies to the states. Name the case.",
+            answer: "McDonald v. Chicago",
+            acceptableAnswers: ["McDonald v. Chicago", "McDonald", "McDonald v Chicago", "McDonald vs. Chicago", "McDonald vs Chicago", "McDonald v. City of Chicago", "McDonald v City of Chicago"],
+            hint: "Cases are named for the people on each side. The city is on one side, and Otis's last name is on the other."
           }
         ]
       }

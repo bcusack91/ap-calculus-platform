@@ -115,26 +115,26 @@ If the exam uses another case, such as *Rucho v. Common Cause* (2019) on partisa
     {
       id: 'govcong7-input',
       type: 'input-boxes' as const,
-      content: `**Name the case**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: '"The power to tax involves the power to destroy," wrote Chief Justice Marshall when he struck down a state tax. In what year was this case decided?',
-            answer: '1819',
-            acceptableAnswers: ['1819'],
-            hint: 'The case is McCulloch v. Maryland, decided 16 years after Marbury (1803).'
+            prompt: "\"The power to tax involves the power to destroy,\" wrote Chief Justice Marshall in 1819, when he struck down a state tax on the national bank. Name the case.",
+            answer: "McCulloch v. Maryland",
+            acceptableAnswers: ["McCulloch", "McCulloch v. Maryland", "McCulloch v Maryland", "McCulloch vs. Maryland", "McCulloch vs Maryland"],
+            hint: "The second name is the state that passed the tax."
           },
           {
-            prompt: 'City voters in Tennessee sued because rural districts with far fewer people had the same number of seats. In what year did the Supreme Court rule that federal courts could hear the case?',
-            answer: '1962',
-            acceptableAnswers: ['1962'],
-            hint: 'The case is Baker v. Carr, decided two years before the Civil Rights Act of 1964.'
+            prompt: "City voters in Tennessee sued because rural districts with far fewer people had the same number of seats. In 1962 the Supreme Court ruled that federal courts could hear the case. Name the case.",
+            answer: "Baker v. Carr",
+            acceptableAnswers: ["Baker", "Baker v. Carr", "Baker v Carr", "Baker vs. Carr", "Baker vs Carr"],
+            hint: "Charles, the voter who sued, has a last name that is also a job in a bread shop."
           },
           {
-            prompt: 'White voters in North Carolina sued over a long, narrow district drawn after the 1990 census. In what year did the Supreme Court rule in Shaw v. Reno?',
-            answer: '1993',
-            acceptableAnswers: ['1993'],
-            hint: 'The ruling came three years after that census and two years before Lopez (1995).'
+            prompt: "White voters in North Carolina sued over a long, narrow district drawn after the 1990 census. In 1993 the Court let the challenge go forward. Which clause of the 14th Amendment did the voters use?",
+            answer: "Equal Protection Clause",
+            acceptableAnswers: ["Equal Protection", "Equal Protection Clause", "the Equal Protection Clause"],
+            hint: "It is the clause about treating people the same under the law."
           }
         ]
       }

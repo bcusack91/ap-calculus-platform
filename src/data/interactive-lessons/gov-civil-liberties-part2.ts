@@ -160,10 +160,10 @@ These three are named in the AP course but are not on the list of required cases
       exercise: {
         questions: [
           {
-            prompt: 'For almost 50 years states could not ban abortion early in pregnancy. Then the Court held that the Constitution does not protect a right to abortion. In what year was Dobbs decided?',
-            answer: '2022',
-            acceptableAnswers: ['2022'],
-            hint: 'The decision overruled Roe v. Wade (1973).'
+            prompt: "For almost 50 years states could not ban abortion early in pregnancy. In 2022 the Court held that the Constitution does not protect a right to abortion. Name the case.",
+            answer: "Dobbs v. Jackson Women's Health Organization",
+            acceptableAnswers: ["Dobbs", "Dobbs v. Jackson", "Dobbs v Jackson", "Dobbs vs. Jackson", "Dobbs vs Jackson", "Dobbs v. Jackson Women's Health Organization", "Dobbs v Jackson Women's Health Organization"],
+            hint: "The first name belongs to Mississippi's health officer."
           },
           {
             prompt: 'Police break into a garage without a warrant and find stolen goods. The judge says the goods cannot be used as evidence at trial. What is this rule called? (two words)',

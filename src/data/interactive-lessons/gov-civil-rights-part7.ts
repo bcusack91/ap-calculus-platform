@@ -90,14 +90,14 @@ export const govCivilRightsPart7Data = {
     {
       id: 'govcivr7-input',
       type: 'input-boxes' as const,
-      content: `**Put it in order**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'Roe v. Wade lasted 49 years after it was decided in 1973. In what year did Dobbs overrule it?',
-            answer: '2022',
-            acceptableAnswers: ['2022'],
-            hint: 'Add 49 to 1973.'
+            prompt: "Roe v. Wade stood from 1973 to 2022. Name the case that overruled it.",
+            answer: "Dobbs v. Jackson Women's Health Organization",
+            acceptableAnswers: ["Dobbs", "Dobbs v. Jackson", "Dobbs v Jackson", "Dobbs vs. Jackson", "Dobbs vs Jackson", "Dobbs v. Jackson Women's Health Organization", "Dobbs v Jackson Women's Health Organization"],
+            hint: "The case came from Mississippi. The first name begins with D."
           }
         ]
       }
@@ -147,7 +147,7 @@ export const govCivilRightsPart7Data = {
     {
       id: 'govcivr7-input-2',
       type: 'input-boxes' as const,
-      content: `**Name the case or year**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
@@ -157,10 +157,10 @@ export const govCivilRightsPart7Data = {
             hint: 'The other party was the Board of Education of Topeka, Kansas.'
           },
           {
-            prompt: 'After the 1990 census North Carolina drew a district that followed a highway. Three years later the Court ruled on it. In what year was Shaw v. Reno decided?',
-            answer: '1993',
-            acceptableAnswers: ['1993'],
-            hint: 'Add three to 1990.'
+            prompt: "After the 1990 census North Carolina drew a long, narrow district that followed a highway. In 1993 the Court ruled that voters could challenge it. Name the case.",
+            answer: "Shaw v. Reno",
+            acceptableAnswers: ["Shaw", "Shaw v. Reno", "Shaw v Reno", "Shaw vs. Reno", "Shaw vs Reno"],
+            hint: "The second name belongs to the Attorney General at the time, Janet."
           }
         ]
       }

@@ -42,20 +42,20 @@ Then came *Gitlow v. New York* (1925). Benjamin Gitlow lost his case, but the Co
     {
       id: 'govcivil5-input',
       type: 'input-boxes' as const,
-      content: `**Put it in order**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'Selective incorporation rests on an amendment that was ratified three years after the Civil War ended in 1865. In what year?',
-            answer: '1868',
-            acceptableAnswers: ['1868'],
-            hint: 'Add three to 1865.'
+            prompt: "Selective incorporation rests on one clause of the 14th Amendment, which was ratified in 1868. Name the clause.",
+            answer: "Due Process Clause",
+            acceptableAnswers: ["Due Process", "Due Process Clause", "the Due Process Clause"],
+            hint: "It says that no state may take away life, liberty or property without this."
           },
           {
-            prompt: "World War I ended in November 1918. The next year the Court upheld Charles Schenck's conviction for mailing leaflets against the draft. In what year?",
-            answer: '1919',
-            acceptableAnswers: ['1919'],
-            hint: 'Add one to 1918.'
+            prompt: "In 1919 the Court upheld a man's conviction for mailing leaflets against the draft. It said that speech creating a \"clear and present danger\" is not protected. Name the case.",
+            answer: "Schenck v. United States",
+            acceptableAnswers: ["Schenck", "Schenck v. United States", "Schenck v United States", "Schenck v. U.S.", "Schenck v US", "Schenck v. US", "Schenck vs. United States"],
+            hint: "His first name was Charles, and the federal government was on the other side."
           }
         ]
       }
@@ -104,14 +104,14 @@ Supporters said the Court was finally enforcing the Constitution for everyone. C
     {
       id: 'govcivil5-input-2',
       type: 'input-boxes' as const,
-      content: `**Put it in order**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'In 1965 a 13-year-old named Mary Beth Tinker was suspended for wearing a black armband. Four years later the Supreme Court ruled for her. In what year?',
-            answer: '1969',
-            acceptableAnswers: ['1969'],
-            hint: 'Add four to 1965.'
+            prompt: "In 1965 Iowa students were suspended for wearing black armbands to protest the Vietnam War. In 1969 the Court ruled for them. Name the case.",
+            answer: "Tinker v. Des Moines",
+            acceptableAnswers: ["Tinker", "Tinker v. Des Moines", "Tinker v Des Moines", "Tinker vs. Des Moines", "Tinker vs Des Moines", "Tinker v. Des Moines Independent Community School District"],
+            hint: "Mary Beth was one of the students. The case has her last name and the name of Iowa's capital."
           }
         ]
       }

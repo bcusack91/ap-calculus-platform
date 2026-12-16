@@ -256,7 +256,7 @@ Each answer uses a fact from the scenario. That is what separates *applying* a c
               "Nurses do important work, and Congress should listen to them when it makes decisions about health care"
             ],
             correctAnswer: 0,
-            explanation: "The first sentence ties the tactic to the size of the association and explains the effect on lawmakers. The second is an accurate definition but uses nothing from the scenario. The third is too general, and the fourth is an opinion."
+            explanation: "The sentence about 200,000 members ties the tactic to the size of the association and explains the effect on lawmakers. The definition of grassroots lobbying is accurate but uses nothing from the scenario. The sentence about the early years of the country is too general, and the one about nurses doing important work is an opinion."
           }
         ]
       }
@@ -276,7 +276,7 @@ Each answer uses a fact from the scenario. That is what separates *applying* a c
               "It cannot be judged, since Madison lived long ago and modern politics has nothing in common with his time"
             ],
             correctAnswer: 0,
-            explanation: "The first thesis takes a clear position that evidence can support on both sides. Citizens United increased outside spending. Federalist No. 10 expected factions and did not ban parties. Saying that the question cannot be judged avoids taking a position."
+            explanation: "The thesis that Madison's plan works in part takes a clear position, and it has evidence for both halves of the claim. Citizens United increased outside spending. Federalist No. 10 expected factions and did not ban parties. Saying that the question cannot be judged avoids taking a position."
           }
         ]
       }

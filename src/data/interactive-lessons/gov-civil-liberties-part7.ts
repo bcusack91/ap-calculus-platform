@@ -85,7 +85,7 @@ Required cases are in bold. Look at how many of these decisions came between 196
 | 2001 | USA PATRIOT Act | Wider surveillance after September 11 |
 | 2008 | *Heller* | An individual right to keep a handgun at home |
 | **2010** | ***McDonald*** | The 2nd Amendment applies to the states |
-| **2010** | ***Citizens United*** | Political spending by corporations and unions is protected speech |
+| **2010** | ***Citizens United*** | Independent political spending by corporations and unions is protected speech |
 | 2014 | *Riley* | Warrant needed to search a phone |
 | 2015 | USA Freedom Act | Ends bulk collection of phone metadata |
 | 2015 | *Obergefell* | Right to same-sex marriage |
@@ -101,7 +101,7 @@ Required cases are in bold. Look at how many of these decisions came between 196
     {
       id: 'govcivil7-input',
       type: 'input-boxes' as const,
-      content: `**Name the case or year**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
@@ -111,10 +111,10 @@ Required cases are in bold. Look at how many of these decisions came between 196
             hint: 'The other party in the case was the city of Chicago.'
           },
           {
-            prompt: 'Two years after the Snowden leaks of 2013, Congress ended the bulk collection of phone records. In what year did the USA Freedom Act pass?',
-            answer: '2015',
-            acceptableAnswers: ['2015'],
-            hint: 'Add two to 2013.'
+            prompt: "In 2013 Edward Snowden revealed that the government was collecting phone records in bulk. Which amendment, about searches and seizures, do critics say this kind of program violates? (number)",
+            answer: "4th",
+            acceptableAnswers: ["4th", "4", "fourth", "Fourth", "4th Amendment", "Fourth Amendment", "the 4th Amendment", "the Fourth Amendment"],
+            hint: "It is the amendment that usually requires police to get a warrant."
           }
         ]
       }

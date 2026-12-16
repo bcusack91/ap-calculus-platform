@@ -208,7 +208,7 @@ In a free-response answer, do not just name one. Explain the chain. For example:
               "As a result, users must register with a party, and turnout in primary elections goes up"
             ],
             correctAnswer: 0,
-            explanation: "The first choice connects the technology to beliefs and then to debate, which is the full chain. The sentence about advertising is about business. The app does not show every view equally, and it has nothing to do with party registration."
+            explanation: "The sentence about reinforced beliefs connects the technology to beliefs and then to debate, which is the full chain. The sentence about advertising is about business. The app does not show every view equally, and it has nothing to do with party registration."
           }
         ]
       }

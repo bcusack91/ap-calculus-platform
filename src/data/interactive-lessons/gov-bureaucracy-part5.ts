@@ -64,14 +64,14 @@ It had real costs. Workers were chosen for loyalty, not skill, and they were oft
     {
       id: 'govburea5-input',
       type: 'input-boxes' as const,
-      content: `**Name the year**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'In 1880 a clerk could be fired for voting for the losing party. A law passed two years after President Garfield was shot in 1881 began to change that. In what year did the Pendleton Act pass?',
-            answer: '1883',
-            acceptableAnswers: ['1883'],
-            hint: 'Add two to the year Garfield was shot.'
+            prompt: "In 1880 a clerk could be fired for voting for the losing party. The Pendleton Act of 1883 began to replace that practice with hiring by exam and qualifications. What is this kind of hiring system called?",
+            answer: "merit system",
+            acceptableAnswers: ["merit", "merit system", "the merit system", "merit-based", "merit based", "merit-based hiring", "civil service", "civil service system"],
+            hint: "People are chosen for what they can do, not for whom they support."
           }
         ]
       }

@@ -235,14 +235,14 @@ Each side has an argument. A state may want diversity, fair representation or or
     {
       id: 'govcivr6-input-2',
       type: 'input-boxes' as const,
-      content: `**Name the year**`,
+      content: `**Name it**`,
       exercise: {
         questions: [
           {
-            prompt: 'King wrote his letter from jail in April, four months before the March on Washington and one year before the Civil Rights Act of 1964. In what year?',
-            answer: '1963',
-            acceptableAnswers: ['1963'],
-            hint: 'Subtract one from 1964.'
+            prompt: "In 1963 King was jailed for leading protests without a permit and wrote an answer to clergymen who called the protests \"unwise and untimely.\" In which Alabama city was he jailed?",
+            answer: "Birmingham",
+            acceptableAnswers: ["Birmingham", "Birmingham, Alabama", "Birmingham Alabama"],
+            hint: "The city is in the title of his letter."
           }
         ]
       }
