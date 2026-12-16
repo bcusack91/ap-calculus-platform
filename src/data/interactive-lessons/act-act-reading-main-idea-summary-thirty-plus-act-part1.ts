@@ -100,7 +100,7 @@ Which choice best summarizes the author's overall position?`,
         `Every library should end late fines at once, whatever its other policies.`
       ],
       correctAnswer: 2,
-      explanation: `The author grants the critics' worry, answers that fines should still go, and limits the claim to libraries that also use renewals and reminders; only the third choice keeps that condition. The "more harm than good" choice is reversed, since it turns the conceded worry into the verdict. The staff-time choice is one piece of evidence (too narrow), and "whatever its other policies" is extreme because it drops the "only as part of a plan" limit.`
+      explanation: `The author grants the critics' worry, answers that fines should still go, and limits the claim to libraries that also use renewals and reminders; only "worthwhile if libraries also act to get books returned" keeps that condition. The "more harm than good" choice is reversed, since it turns the conceded worry into the verdict. The staff-time choice is one piece of evidence (too narrow), and "whatever its other policies" is extreme because it drops the "only as part of a plan" limit.`
     },
     {
       id: 'rmit1-q4',

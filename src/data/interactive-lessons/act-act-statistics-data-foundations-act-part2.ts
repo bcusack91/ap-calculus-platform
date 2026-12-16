@@ -90,5 +90,21 @@ A **line of best fit** runs through the middle of the points. To make a predicti
       correctAnswer: 3,
       explanation: `Substitute $x = 6$: $3(6) + 12 = 18 + 12 = 30$. The value $18$ stops after multiplying and leaves out the $12$. The value $21$ adds $3 + 6 + 12$, and $15$ adds $3 + 12$ and ignores the $6$ hours.`,
     },
+    {
+      id: 'stdf2-q5',
+      type: 'quiz' as const,
+      question: `A bar graph shows the number of books students borrowed from a library on four days. The bar heights are Monday 35, Tuesday 18, Wednesday 47, and Thursday 29. How many more books were borrowed on Wednesday than on Tuesday?`,
+      options: [`$12$`, `$18$`, `$29$`, `$65$`],
+      correctAnswer: 2,
+      explanation: `Subtract the heights of the two bars: $47 - 18 = 29$. Adding them gives 65. Comparing Wednesday with Monday, the next tallest bar, gives 12, and 18 is the height for Tuesday alone.`,
+    },
+    {
+      id: 'stdf2-q6',
+      type: 'quiz' as const,
+      question: `A scatterplot shows the age $x$ of each car on a lot and its price $y$. The points fall from the upper left to the lower right and lie close to a straight line. Which phrase best describes the association between age and price?`,
+      options: [`Strong positive`, `Strong negative`, `Weak positive`, `Weak negative`],
+      correctAnswer: 1,
+      explanation: `Points that fall from left to right show a negative association: older cars cost less. Points close to a line make it strong. "Positive" would need points that rise from left to right, and "weak" would need points that are loosely scattered.`,
+    },
   ],
 }

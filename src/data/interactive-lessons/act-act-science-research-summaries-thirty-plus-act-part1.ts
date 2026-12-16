@@ -78,7 +78,7 @@ A student claims that the number of roots depends on the length of the cutting a
         `No; in Experiment 2 the cuttings formed the same number of roots at every dose.`
       ],
       correctAnswer: 0,
-      explanation: `The claim has three parts, and the third fails: Experiment 3 shows the root count rising from 5 to 8 as the water warmed from 10°C to 20°C, so temperature does matter in that range. The "Yes" choice that cites Experiments 1 and 2 checks only the first two parts, and the one that cites 20°C and 30°C uses only part of the Experiment 3 trend. The last choice misreads Experiment 2, where the count rose from 8 to 20.`
+      explanation: `The claim has three parts, and the third fails: Experiment 3 shows the root count rising from 5 to 8 as the water warmed from 10°C to 20°C, so temperature does matter in that range. The "Yes" choice that cites Experiments 1 and 2 checks only the first two parts, and the one that cites 20°C and 30°C uses only part of the Experiment 3 trend. "The same number of roots at every dose" misreads Experiment 2, where the count rose from 8 to 20.`
     },
     {
       id: 'srst1-design',

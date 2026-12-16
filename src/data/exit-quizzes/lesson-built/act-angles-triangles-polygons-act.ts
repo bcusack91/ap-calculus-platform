@@ -317,6 +317,36 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `In a right triangle, the altitude drawn to the hypotenuse divides the hypotenuse into segments of lengths 4 and 9. What is the length of the shorter leg of the triangle?`,
+    options: [`$6$`, `$\\frac{13}{2}$`, `$2\\sqrt{13}$`, `$3\\sqrt{13}$`],
+    correctAnswer: 2,
+    explanation: `The altitude makes two smaller triangles similar to the whole one. The shorter leg is the hypotenuse of the small triangle that contains the segment 4, so $\\frac{\\text{leg}}{13} = \\frac{4}{\\text{leg}}$ and $\\text{leg} = \\sqrt{52} = 2\\sqrt{13}$. The altitude is $\\sqrt{4 \\cdot 9} = 6$. Using the segment 9 gives the longer leg, $3\\sqrt{13}$, and $\\frac{13}{2}$ is half the hypotenuse.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Each interior angle of a regular polygon is 8 times as large as each exterior angle. How many sides does the polygon have?`,
+    options: [`$9$`, `$16$`, `$18$`, `$20$`],
+    correctAnswer: 2,
+    explanation: `An interior angle and its exterior angle make a straight line, so $8e + e = 180$ and $e = 20$ degrees. The exterior angles of any polygon add to 360 degrees, so there are $360 \\div 20 = 18$ sides. Dividing 180 by 20 gives 9, and 20 is the exterior angle, not the number of sides. Doubling 8 gives 16.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A triangle has sides of lengths 7, 12 and $x$, where $x$ is an integer. For how many values of $x$ is the triangle obtuse?`,
+    options: [`$4$`, `$5$`, `$9$`, `$13$`],
+    correctAnswer: 2,
+    explanation: `The triangle inequality allows $5 < x < 19$, so $x$ is 6 through 18. If $x$ is the longest side, it is obtuse when $x^2 > 7^2 + 12^2 = 193$: $x = 14$ through 18, which is 5 values. If 12 is the longest side, it is obtuse when $144 > 49 + x^2$, so $x^2 < 95$: $x = 6$ through 9, which is 4 values. Counting only one case gives 5 or 4, and counting every possible triangle gives 13.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-angles-triangles-polygons-act')

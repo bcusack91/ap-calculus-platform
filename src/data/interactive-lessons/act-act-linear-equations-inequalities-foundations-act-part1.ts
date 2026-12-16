@@ -98,5 +98,13 @@ In worked example 1, $5x = 35$ is not the answer. The question asks for $x$, so 
       correctAnswer: 0,
       explanation: `In $d = rt$, the $t$ is multiplied by $r$, so divide both sides by $r$: $t = \\frac{d}{r}$. Check: 60 miles per hour for 2 hours is 120 miles, and $\\frac{120}{60} = 2$. The choice $dr$ multiplies where it should divide, $\\frac{r}{d}$ is the right answer turned upside down, and $d - r$ subtracts, which only undoes adding.`
     },
+    {
+      id: 'leif1-q5',
+      type: 'quiz' as const,
+      question: `A school bus can carry at most 48 passengers. Which inequality describes the number of passengers $p$ that the bus can carry?`,
+      options: [`$p < 48$`, `$p > 48$`, `$p \\ge 48$`, `$p \\le 48$`],
+      correctAnswer: 3,
+      explanation: `"At most 48" means 48 or fewer, and exactly 48 is allowed, so $p \\le 48$. The sign $<$ would leave out a full bus of 48. The signs $>$ and $\\ge$ describe more than 48 passengers, which is what the rule forbids.`,
+    },
   ],
 }

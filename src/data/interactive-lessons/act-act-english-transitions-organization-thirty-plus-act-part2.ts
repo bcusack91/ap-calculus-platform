@@ -116,7 +116,7 @@ Which choice best concludes the paragraph?`,
         `In the end, the co-op's switch to paper bags turned out to be a failure.`,
       ],
       correctAnswer: 0,
-      explanation: `The paragraph reports two gains (praise and less waste) and one problem (torn bags), and only the first choice keeps both sides. "Better than plastic in every way" ignores the torn bags, while "turned out to be a failure" ignores the praise and the drop in waste. The way paper is made is a new topic.`,
+      explanation: `The paragraph reports two gains (praise and less waste) and one problem (torn bags), and only "cut waste and won praise, though the bags were less sturdy" keeps both sides. "Better than plastic in every way" ignores the torn bags, while "turned out to be a failure" ignores the praise and the drop in waste. The way paper is made is a new topic.`,
     },
     {
       id: 'etot2-q4',

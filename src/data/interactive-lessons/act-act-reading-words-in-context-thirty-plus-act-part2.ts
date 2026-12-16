@@ -61,7 +61,7 @@ Monte's description of "superfood" as "an opinion wearing a lab coat" most nearl
         `makes a marketing claim sound like a finding.`,
       ],
       correctAnswer: 3,
-      explanation: `The opinion is the advertising claim, and the lab coat is a disguise that makes it look scientific: the word "sounds as though it came out of a study" when no scientific body defines it. Invented by scientists and used by hospital staff both read "lab coat" literally, and the first reverses Monte's point. Unhealthy foods are contradicted, since she says the foods are "all worth eating."`
+      explanation: `The opinion is the advertising claim, and the lab coat is a disguise that makes it look scientific: the word "sounds as though it came out of a study" when no scientific body defines it. Invented by scientists and used by hospital staff both read "lab coat" literally, and "invented by scientists" also reverses Monte's point. Unhealthy foods are contradicted, since she says the foods are "all worth eating."`
     },
     {
       id: 'rwct2-map',

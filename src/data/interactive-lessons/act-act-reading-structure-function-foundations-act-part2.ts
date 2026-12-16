@@ -113,7 +113,7 @@ The sentence "Then, at age sixty, Vance lost much of his hearing" signals a shif
         `Vance's loud early music to his quiet later music`,
       ],
       correctAnswer: 3,
-      explanation: `Before the sentence, the passage describes Vance's loud orchestra music; after it, his quiet later pieces. The first choice has the same two halves in the reverse order. Other composers are never mentioned, and the violin is one detail about the later music, not a history.`,
+      explanation: `Before the sentence, the passage describes Vance's loud orchestra music; after it, his quiet later pieces. "Quiet later music to his loud early music" has the same two halves in the reverse order. Other composers are never mentioned, and the violin is one detail about the later music, not a history.`,
     },
     {
       id: 'rsff2-q4',
@@ -130,7 +130,7 @@ The passage shifts from:`,
         `a busy fishing dock to a quiet house in the city`,
       ],
       correctAnswer: 1,
-      explanation: `Paragraph 1 describes trips that happened every Saturday long ago, and paragraph 2 begins "This morning," one recent trip. The first choice has the two halves reversed. The father's own view is never given, and there is no house in the city, so those choices are unsupported.`,
+      explanation: `Paragraph 1 describes trips that happened every Saturday long ago, and paragraph 2 begins "This morning," one recent trip. "One recent morning to many mornings in childhood" has the two halves reversed. The father's own view is never given, and there is no house in the city, so those choices are unsupported.`,
     },
   ],
 }

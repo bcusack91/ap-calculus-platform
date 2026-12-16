@@ -7,6 +7,12 @@
  */
 import { makeLessonExitQuiz, type LessonExitItem } from '../lesson-built'
 
+const MARSH_PASSAGE = `Each autumn, the salt marsh at Penrow lost more of its grass to bare mud along the creeks, and for years the local naturalists blamed the crabs. The crabs were easy to blame. They dig, and wherever the grass was gone, their burrows were everywhere. In 2014 Halvard Nyquist fenced off ten plots so that no crab could enter them, and waited. Grass died in the fenced plots nearly as fast as it died outside.
+
+Nyquist's next experiment concerned the water. Farms upstream had doubled their use of fertilizer since 1990, and the creeks now carried far more nitrogen than the marsh had ever received. Grass given extra nitrogen in his greenhouse grew taller and greener than any in the marsh. It also put down only a third as many roots. A plant that can find its food at the surface, Nyquist explained, does not go looking for it.
+
+Roots are what hold a creek bank together. In the marsh, banks with few roots slumped into the channel at the highest tides of autumn, carrying the tall grass with them, and left the soft, open mud that crabs prefer for digging. The burrows, in other words, had come afterward. Nyquist does not claim that the crabs are harmless; a bank riddled with holes, he notes, probably crumbles sooner when the next high tide comes. But a marsh that lost its crabs tomorrow would go on losing its grass, and one whose creeks ran clean might well keep both.`
+
 export const EXIT_POOL: LessonExitItem[] = [
   // ───────────────────────── Part 1 — Finding Stated Details ─────────────────────────
   {
@@ -164,7 +170,7 @@ According to the passage, glucose protects a freezing wood frog by:`,
       `keeping the water within its cells from freezing.`,
     ],
     correctAnswer: 3,
-    explanation: `The second sentence says glucose "keeps the water inside the cells from freezing." Ice does form on the skin, and that is what sets off the release of glucose, so the first choice is contradicted. The fluid between the cells does turn solid, but the passage presents that as happening in spite of the glucose, not because of it. The heart restarting is a later event that the passage does not connect to glucose.`,
+    explanation: `The second sentence says glucose "keeps the water inside the cells from freezing." Ice does form on the skin, and that is what sets off the release of glucose, so "preventing ice from forming on the frog's skin" is contradicted. The fluid between the cells does turn solid, but the passage presents that as happening in spite of the glucose, not because of it. The heart restarting is a later event that the passage does not connect to glucose.`,
     difficulty: 'hard',
     yield: 'ULTRA_HIGH',
     part: 1,
@@ -504,7 +510,7 @@ According to the passage, compared with her early music, Farkas's late works are
       `longer but written for fewer players.`,
     ],
     correctAnswer: 2,
-    explanation: `The early symphony needs more than a hundred players and lasts ninety minutes; the late works use three or four instruments and rarely pass ten minutes. That is shorter and for fewer players. The first choice reverses both traits, and the other two each get one trait right and one wrong, so check both halves of a comparison.`,
+    explanation: `The early symphony needs more than a hundred players and lasts ninety minutes; the late works use three or four instruments and rarely pass ten minutes. That is shorter and for fewer players. "Longer and written for more players" reverses both traits, and the other two each get one trait right and one wrong, so check both halves of a comparison.`,
     difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
@@ -586,6 +592,30 @@ The passage indicates that Vlach and Haddad disagree about:`,
     correctAnswer: 2,
     explanation: `Vlach says farming answered hunger; Haddad says grain was first grown for feast beer. Those are two answers to why farming began. The date of about 7,000 years ago is given as a fact that neither disputes, and "Both agree" that there was no going back, so that choice names a point of agreement. Stored grain is mentioned, but how it was stored is never discussed.`,
     difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `${MARSH_PASSAGE}
+
+According to the passage, which sequence shows how the marsh came to lose its grass and fill with burrows?`,
+    options: [`Crab burrows, then fewer roots, then slumping banks, then bare mud`, `Extra nitrogen, then crab burrows, then fewer roots, then slumping banks`, `Extra nitrogen, then fewer roots, then slumping banks, then crab burrows`, `Slumping banks, then extra nitrogen, then fewer roots, then crab burrows`],
+    correctAnswer: 2,
+    explanation: `The passage tells the steps out of order, so rebuild them: the fertilized water lets the grass grow with few roots, banks with few roots slump at high tide, and the open mud that is left draws the crabs ("The burrows, in other words, had come afterward"). Starting with the burrows repeats the naturalists' mistake, which the fenced plots ruled out. The other two sequences use the right pieces but put the burrows or the slumping too early.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${MARSH_PASSAGE}
+
+The passage presents the crabs' part in the loss of the grass as:`,
+    options: [`a result of the damage that may also speed it up.`, `the main cause, as the fenced plots confirmed.`, `a sign of the damage that plays no part in it.`, `a help to the grass, since burrows loosen the mud.`],
+    correctAnswer: 0,
+    explanation: `Two statements have to be held together: the burrows "had come afterward," which makes them a result, and a bank full of holes "probably crumbles sooner," which makes them a small contributor as well. Grass died even where crabs were fenced out, so they are not the main cause. Saying that they play no part ignores Nyquist's statement that he does not claim they are harmless, and no help to the grass is ever mentioned.`,
+    difficulty: 'hard',
+    top: true,
     yield: 'HIGH',
     part: 3,
   },

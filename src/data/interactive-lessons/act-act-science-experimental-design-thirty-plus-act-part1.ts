@@ -78,7 +78,7 @@ A classmate claims the results show that warmer vinegar produces more gas. Is th
         `No, because the vinegar was at 22°C in every trial`,
       ],
       correctAnswer: 3,
-      explanation: `The vinegar temperature was 22°C in every trial, so the experiment cannot show any effect of warmer vinegar. The rise in gas comes from the added baking soda, so the first choice credits the wrong variable. The second choice states something the table never measured, and the third misreads the gas column, which changes in every row.`,
+      explanation: `The vinegar temperature was 22°C in every trial, so the experiment cannot show any effect of warmer vinegar. The rise in gas comes from the added baking soda, so "the gas volume rose" credits the wrong variable. "The reaction warmed the vinegar" states something the table never measured, and "the gas volume was the same" misreads the gas column, which changes in every row.`,
     },
     {
       id: 'sedt1-controls',

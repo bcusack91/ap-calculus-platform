@@ -104,5 +104,21 @@ After dividing by a negative, many students keep the old sign. Always test a num
       correctAnswer: 1,
       explanation: `$|x| > 3$ means more than 3 units from 0, so $x < -3$ or $x > 3$: two pieces outside, with open circles because 3 and $-3$ are not included. Shading between is the graph of $|x| < 3$, and closed circles would mean $\\ge$. Shading only to the right of 3 forgets the case on the negative side, such as $x = -5$, where $|-5| = 5$.`
     },
+    {
+      id: 'leif2-q5',
+      type: 'quiz' as const,
+      question: `When 5 is added to a number $x$, the result is greater than 1 and less than 9. Which describes all possible values of $x$?`,
+      options: [`$-4 < x < 4$`, `$6 < x < 14$`, `$-4 < x < 9$`, `$1 < x < 4$`],
+      correctAnswer: 0,
+      explanation: `Subtract 5 from all three parts: $1 - 5 < x < 9 - 5$, so $-4 < x < 4$. Adding 5 gives $6 < x < 14$. Subtracting from only one end gives $-4 < x < 9$ or $1 < x < 4$.`,
+    },
+    {
+      id: 'leif2-q6',
+      type: 'quiz' as const,
+      question: `The equation $|3x - 2| = 10$ has two solutions. One of them is 4. What is the other?`,
+      options: [`$-4$`, `$-\\frac{8}{3}$`, `$\\frac{8}{3}$`, `$12$`],
+      correctAnswer: 1,
+      explanation: `The inside can be 10 or $-10$. If $3x - 2 = 10$, then $x = 4$; if $3x - 2 = -10$, then $3x = -8$ and $x = -\\frac{8}{3}$. Changing the sign of 4 to get the other solution gives $-4$, which does not work here, and $\\frac{8}{3}$ loses the negative sign. The value 12 stops at $3x = 12$.`,
+    },
   ],
 }

@@ -89,5 +89,21 @@ Adding the squares every time. First find the hypotenuse, across from the right 
       correctAnswer: 0,
       explanation: `The barn's shadow is $27 \\div 3 = 9$ times the signpost's shadow, so the barn is $2 \\times 9 = 18$ meters tall. Flipping the comparison, $27 \\times \\frac{3}{2}$, gives 40.5. Taking away the 1-meter difference, $27 - 1$, gives 26, which adds instead of multiplying, and 54 multiplies $2 \\times 27$ without dividing by 3.`,
     },
+    {
+      id: 'atpf2-q5',
+      type: 'quiz' as const,
+      question: `The legs of a right triangle are 5 inches and 12 inches long. What is the length of the hypotenuse, in inches?`,
+      options: [`$7$`, `$13$`, `$17$`, `$169$`],
+      correctAnswer: 1,
+      explanation: `Square the legs, add, and take the square root: $25 + 144 = 169$, and $\\sqrt{169} = 13$. Adding the legs gives 17, and subtracting them gives 7. Stopping before the square root gives 169.`,
+    },
+    {
+      id: 'atpf2-q6',
+      type: 'quiz' as const,
+      question: `A square tile with sides of 4 centimeters is cut along a diagonal into two 45°-45°-90° triangles. How long is the cut, in centimeters?`,
+      options: [`$4$`, `$4\\sqrt{2}$`, `$4\\sqrt{3}$`, `$8$`],
+      correctAnswer: 1,
+      explanation: `In a 45°-45°-90° triangle the hypotenuse is a leg times $\\sqrt{2}$, so it is $4\\sqrt{2}$, about 5.7. The factor $\\sqrt{3}$ and the doubling that gives 8 both belong to a 30°-60°-90° triangle. The hypotenuse is always longer than a leg, so it cannot be 4.`,
+    },
   ],
 }

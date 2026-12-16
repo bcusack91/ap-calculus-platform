@@ -31,8 +31,9 @@
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
-  "front": "Passage B grants one of A's points, then turns with 'but'. Does B challenge A or qualify it?",
-  "back": "**Qualify**\n\nIf B first grants A a point, a later \"but\" limits A rather than rejecting it."
+  "front": "Passage B grants one of A's points, then turns with 'but'. How do you tell whether B qualifies A or challenges it?",
+  "back": "**Read what follows \"but\"**\n\nIf B only limits A's claim, B qualifies it. If B goes on to reject A's main claim, B challenges it, even after granting a point.",
+  "renameFrom": "Passage B grants one of A's points, then turns with 'but'. Does B challenge A or qualify it?"
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",

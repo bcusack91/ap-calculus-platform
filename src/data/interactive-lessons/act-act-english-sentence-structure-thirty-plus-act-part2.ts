@@ -52,7 +52,7 @@ Which choice is correct?`,
         `contaminated the second batch, therefore, had`,
       ],
       correctAnswer: 2,
-      explanation: `The first clause ends at "contaminated," and the second clause begins with its subject "the second batch," so the semicolon goes after "contaminated"; "therefore" only interrupts and takes a pair of commas. Putting the semicolon beside "therefore" splits the subject "the second batch" from its verb "had." The original joins the clauses with a comma alone, a splice, and the last option has no join at all, a run-on.`,
+      explanation: `The first clause ends at "contaminated," and the second clause begins with its subject "the second batch," so the semicolon goes after "contaminated"; "therefore" only interrupts and takes a pair of commas. Putting the semicolon beside "therefore" splits the subject "the second batch" from its verb "had." The original joins the clauses with a comma alone, a splice, and "contaminated the second batch" has no join at all, a run-on.`,
     },
     {
       id: 'esst2-q2',

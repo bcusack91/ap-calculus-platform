@@ -136,7 +136,7 @@ Does the graph support Tan's explanation of the kelp's recovery?`,
         `No, because kelp and urchins moved in opposite ways`
       ],
       correctAnswer: 2,
-      explanation: `Tan's account predicts that once otters returned in 2012, urchins would fall and kelp would rise, and the bars show exactly that: urchins 12, 8, 3, 2 and kelp 1, 3, 7, 9. The graph has no bars for otters, so the first choice cites something not in the figure. A few remaining urchins do not contradict the account, and the opposite movement of kelp and urchins is what the account expects, not evidence against it.`
+      explanation: `Tan's account predicts that once otters returned in 2012, urchins would fall and kelp would rise, and the bars show exactly that: urchins 12, 8, 3, 2 and kelp 1, 3, 7, 9. The graph has no bars for otters, so "otter numbers rising" cites something not in the figure. A few remaining urchins do not contradict the account, and the opposite movement of kelp and urchins is what the account expects, not evidence against it.`
     }
   ]
 }

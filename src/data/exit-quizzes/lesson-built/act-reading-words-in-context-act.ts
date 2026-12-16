@@ -7,6 +7,12 @@
  */
 import { makeLessonExitQuiz, type LessonExitItem } from '../lesson-built'
 
+const TRANSLATOR_PASSAGE = `Critics liked to call Josefa Lund's translations transparent, and she learned to hate the word. A window is transparent, she told a student once; nobody thanks it. What she did at her desk was closer to what a stage actor does, who says someone else's lines eight times a week and is never supposed to have chosen how.
+
+Her best-known book, a version of the Varga poems, took eleven years. The poems are short and their vocabulary is poor: bread, snow, dog, door. Reviewers who knew the originals admired Lund's restraint in keeping the English just as bare. Restraint was not the difficulty, she said. Any fool can be plain. In Varga's language the word for "door" is also the word for a certain hour of the evening, and every reader there hears the hour inside the door without being told. Lund could have explained this in a note. She thought notes were an admission of defeat, and she had a professional's vanity on the point. Instead she moved the poems, by a word here and a word there, until they all took place at dusk.
+
+One scholar charged her with taking liberties. He published a list of forty-one places where her English says something that the original does not. Lund replied in a single line. She had taken nothing, she wrote; she had put some things back.`
+
 export const EXIT_POOL: LessonExitItem[] = [
   // ───────── Single-sentence items carried over from the old pools (Part 1) ─────────
   {
@@ -465,6 +471,42 @@ The narrator's use of the word "lingered" most strongly suggests that Mr. Hallor
     correctAnswer: 2,
     explanation: `To linger is to stay longer than one needs to. Mr. Halloran does it only at this gate and only on evenings when Davy is kept indoors, and he has already slowed his walk on this stretch, so the word suggests he is waiting for the boy. Worry about rain takes "studying the sky" at face value and does not explain why he stops here. Tiredness and a wish to speak to the narrator have no support.`,
     difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `${TRANSLATOR_PASSAGE}
+
+As it is used in the passage, the word "poor" most nearly means:`,
+    options: [`low in quality.`, `hard to understand.`, `small and plain.`, `deserving of pity.`],
+    correctAnswer: 2,
+    explanation: `The colon explains the word: "bread, snow, dog, door" is a short list of everyday words, and the next sentence calls the English version "just as bare." So "poor" means that the poems use few, plain words. It is not a judgment of quality, since the reviewers admire the result, and nothing suggests that such simple words are hard to understand or pitiful.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `${TRANSLATOR_PASSAGE}
+
+Lund's statement that "she had put some things back" most strongly suggests that she believed her changes:`,
+    options: [`restored what a word-for-word version would have lost.`, `corrected mistakes that Varga had made in the poems.`, `undid most of the changes that the scholar had listed.`, `gave English readers more than Varga's readers had.`],
+    correctAnswer: 0,
+    explanation: `The example of "door" shows what she means. Readers of the original hear the evening hour in the word, a literal English version drops it, and setting the poems at dusk returns it. She is answering the charge of "taking liberties," so "put back" does not mean that she reversed her own changes. The passage never says that Varga made mistakes, and giving back what his readers already heard is not giving more.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${TRANSLATOR_PASSAGE}
+
+By saying that Lund "had a professional's vanity on the point," the author most nearly means that she:`,
+    options: [`worried about how she appeared to the public.`, `thought that scholars knew less than she did.`, `was tired of being asked to explain her work.`, `wanted the poem to solve the problem itself.`],
+    correctAnswer: 3,
+    explanation: `"The point" is the use of notes, which she thought "an admission of defeat." Her vanity is the pride of a skilled worker who will not lean on an explanation outside the poem, and the next sentence shows what she did "instead." Concern about her appearance takes "vanity" in its everyday sense. The scholar enters only later, and nothing says that she was tired of explaining.`,
+    difficulty: 'hard',
+    top: true,
     yield: 'HIGH',
     part: 3,
   },

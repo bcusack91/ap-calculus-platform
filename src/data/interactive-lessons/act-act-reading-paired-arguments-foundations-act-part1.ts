@@ -76,7 +76,7 @@ According to Passage B, most of the pool's lifeguards:`,
         `also watch over the splash fountain`
       ],
       correctAnswer: 2,
-      explanation: `Passage B says "most of the lifeguards are high school students." Being already trained is Passage A's point, so that choice comes from the wrong passage. Neither passage says the guards want more work, and B says the fountain needs no lifeguard at all, so the last choice is contradicted.`
+      explanation: `Passage B says "most of the lifeguards are high school students." Being already trained is Passage A's point, so that choice comes from the wrong passage. Neither passage says the guards want more work, and B says the fountain needs no lifeguard at all, so "also watch over the splash fountain" is contradicted.`
     },
     {
       id: 'rpaf1-q2',

@@ -186,7 +186,7 @@ Based on Figure 1, what was the rate of photosynthesis for Group 2 at a light in
     options: [`6`, `11`, `14`, `17`],
     correctAnswer: 3,
     explanation: `The key uses ppm, not group numbers, so translate first: Group 2 was grown at 800 ppm. The 800 ppm curve at a light intensity of 1,000 is at 17. 11 is the 400 ppm curve, which is the second curve listed but is Group 1. 14 is the right curve read at 600, and 6 is the 200 ppm curve.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -215,7 +215,7 @@ Of the two trials that used 0.10 g of magnesium, the one that finished faster us
     options: [`0.5 mol/L`, `1.0 mol/L`, `2.0 mol/L`, `4.0 mol/L`],
     correctAnswer: 1,
     explanation: `Table 1 shows that Trials 1 and 3 used 0.10 g, and Trial 3 finished faster (35 s against 80 s). Carry "Trial 3" to Table 2: its acid was 1.0 mol/L. 2.0 mol/L belongs to Trial 4, the fastest trial overall, which used 0.20 g. 0.5 mol/L is the slower trial, Trial 1, and 4.0 copies the temperature rise of Trial 3.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -233,7 +233,7 @@ At the station where the S wave arrived 40 s after the P wave, the distance from
     options: [`120 km`, `240 km`, `360 km`, `480 km`],
     correctAnswer: 3,
     explanation: `The stem asks for the gap between the two arrivals, which is no column of the table, so subtract in each row: 10 s, 20 s, 30 s and 40 s. The 40 s gap is Station D, at 480 km. 240 km is the station where the P wave arrived 40 s after the earthquake, a match of the number and not of the stem. 360 km has a gap of only 30 s.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -452,7 +452,7 @@ Which surface absorbed the greatest fraction of the incoming sunlight, and what 
     options: [`Fresh snow, 0.85`, `Fresh snow, 0.15`, `Asphalt, 0.10`, `Asphalt, 0.90`],
     correctAnswer: 3,
     explanation: `Use the definition the passage gives: albedo is the fraction reflected, so the fraction absorbed is 1 minus the albedo. The lowest albedo, 0.10 for asphalt, means the most absorbed: 1 − 0.10 = 0.90. Fresh snow has the largest number in the column, but that number is what it reflects. "Asphalt, 0.10" names the right surface and gives the fraction it reflected.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -655,7 +655,7 @@ Which statement is supported by the table?`,
       `Both enzymes gained activity from 10°C to 30°C, and only Enzyme B gained from 30°C to 40°C.`
     ],
     correctAnswer: 3,
-    explanation: `Test the first half of each choice. Enzyme B was most active at 40°C (36), not 30°C, and it gained from 30°C to 40°C, so the first two choices are out. Both remaining choices start with a true half, so test the second: at 40°C Enzyme A had 18 and Enzyme B had 36, so A did not lead at every temperature. Only Enzyme B rose from 30°C to 40°C (24 to 36), while Enzyme A fell (41 to 18).`,
+    explanation: `Test the first half of each choice. Enzyme B was most active at 40°C (36), not 30°C, and it gained from 30°C to 40°C, so the choice that names 30°C as the peak and the choice that says both lost activity are out. Both remaining choices start with a true half, so test the second: at 40°C Enzyme A had 18 and Enzyme B had 36, so A did not lead at every temperature. Only Enzyme B rose from 30°C to 40°C (24 to 36), while Enzyme A fell (41 to 18).`,
     difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
@@ -672,7 +672,7 @@ Which statement is supported by the table?`,
 If the light meter had been placed 30 cm from the lamp, the reading would most likely have been closest to:`,
     options: [`450 lux`, `250 lux`, `180 lux`, `60 lux`],
     correctAnswer: 2,
-    explanation: `30 cm lies between 20 cm and 40 cm, so the reading lies between 400 and 100 lux, which removes 450 and 60. To choose between the last two, use the pattern: each doubling of distance divides the intensity by 4, so the drop is steep at first and then flattens, and the reading at 30 cm is below the halfway value of 250. Tripling the distance from 10 cm divides 1,600 by 9, about 180 lux.`,
+    explanation: `30 cm lies between 20 cm and 40 cm, so the reading lies between 400 and 100 lux, which removes 450 and 60. To choose between 250 and 180, use the pattern: each doubling of distance divides the intensity by 4, so the drop is steep at first and then flattens, and the reading at 30 cm is below the halfway value of 250. Tripling the distance from 10 cm divides 1,600 by 9, about 180 lux.`,
     difficulty: 'hard',
     yield: 'HIGH',
     part: 3,
@@ -697,7 +697,7 @@ A student concludes that adding more nitrogen always increases the grain yield. 
     ],
     correctAnswer: 0,
     explanation: `Check the reasons first. The yield at 100 kg (5.8) was higher than at 50 kg (4.6), and the yield did not rise at every step, so those two reasons misstate the table. Two true reasons remain. The yield at 200 kg does beat the yield at 0 kg, but "always" needs every step to rise, and the fall from 6.1 to 5.5 breaks it, so the answer is No.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'ULTRA_HIGH',
     part: 3,
   },
@@ -725,6 +725,161 @@ If a cart of mass 4.0 kg were pulled with a force of 6 N on the same track, its 
     correctAnswer: 1,
     explanation: `Use direction first. At 6 N the heavier cart accelerated less (3.0 against 6.0), so a cart heavier still must come in below 3.0, which removes 3.0 and 12. Then use the pattern: doubling the mass from 1.0 kg to 2.0 kg halved the acceleration, so doubling again to 4.0 kg halves 3.0 to 1.5. 0.75 halves twice, and 12 doubles the acceleration of the light cart.`,
     difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `Table 1 gives the spectral class, distance and brightness of five stars. Table 2 gives the surface temperatures of stars in each class.
+
+Table 1
+
+| Star | Class | Distance (light-years) | Luminosity (Sun = 1) |
+|---|---|---|---|
+| V | A | 26 | 50 |
+| W | G | 12 | 0.9 |
+| X | F | 40 | 4 |
+| Y | B | 140 | 300 |
+| Z | F | 18 | 6 |
+
+Table 2
+
+| Class | Surface temperature (K) |
+|---|---|
+| B | 10,000 to 30,000 |
+| A | 7,500 to 10,000 |
+| F | 6,000 to 7,500 |
+| G | 5,000 to 6,000 |
+
+Of the stars in Table 1 that must have surface temperatures of at least 7,500 K, the one closest to Earth has a luminosity of:`,
+    options: [`0.9`, `6`, `50`, `300`],
+    correctAnswer: 2,
+    explanation: `Start with the filter. Only Classes A and B are entirely at or above 7,500 K, so Table 2 leaves Stars V and Y. Star V is closer, 26 light-years against 140, and its luminosity is 50. The answer 6 belongs to Star Z, whose class can be as cool as 6,000 K. The answer 0.9 belongs to the nearest star of all, which is too cool, and 300 is the other hot star, which is farther away.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A fluid is *thixotropic* if its viscosity (resistance to flow) falls the longer it is stirred at one speed. It is *shear-thinning* if its viscosity is lower at higher stirring speeds, however long it is stirred.
+
+A technician stirred a fresh sample of Fluid N slowly and measured a viscosity of 50 units after 1 min. The technician then stirred the same sample fast for 9 min more and measured 20 units. The technician concluded that Fluid N is shear-thinning.
+
+Which additional test, on a fresh sample, would best show whether the technician is right?`,
+    options: [`Stirring it slowly for 1 min again to see if the viscosity is 50`, `Stirring it fast for 1 min to see if the viscosity is below 50`, `Stirring it fast for 10 min to see if the viscosity is near 20`, `Stirring it slowly for 1 min, then fast for 9 min, to see if it is 20`],
+    correctAnswer: 1,
+    explanation: `The second measurement differed from the first in both speed and time, so the drop to 20 could come from either one. Fast stirring for 1 min changes only the speed from the first measurement: a value below 50 would mean that speed matters, and 50 would point to time. Ten minutes of fast stirring again mixes both causes. Repeating the slow minute, or the whole original procedure, shows only that the numbers can be reproduced.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Two students explain why a metal spoon can feel colder than a wooden spoon.
+
+Student 1: Metal stays several degrees cooler than the wood around it, in any room.
+
+Student 2: Objects in a room all reach room temperature. What a hand feels depends on how fast heat flows into or out of it. Heat flows from warmer to cooler, and it flows faster through steel than through glass.
+
+Skin has a temperature of about 33°C. A person touches four objects: steel at 45°C, glass at 45°C, steel at 20°C and glass at 20°C. According to Student 2, which list ranks the objects from the one that feels hottest to the one that feels coldest?`,
+    options: [`Steel at 45°C, glass at 45°C, steel at 20°C, glass at 20°C`, `Glass at 45°C, steel at 45°C, glass at 20°C, steel at 20°C`, `Steel at 45°C, glass at 45°C, glass at 20°C, steel at 20°C`, `Glass at 45°C, steel at 45°C, steel at 20°C, glass at 20°C`],
+    correctAnswer: 2,
+    explanation: `Use 33°C as the dividing line. At 45°C heat flows into the hand, and it flows faster from steel, so the steel feels hotter than the glass. At 20°C heat flows out of the hand, and it flows out faster into steel, so the steel feels colder than the glass. The order of the materials therefore reverses. Keeping steel first at both temperatures misses the change in direction, and keeping steel second at both uses Student 1's idea that metal is always cooler.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The total distance a car travels after its driver sees a hazard has two parts. During the first second the driver reacts, and the car keeps its speed. Then the car brakes. The table gives braking distances on a dry road. On a wet road, braking distances are twice as long.
+
+| Speed (m/s) | Braking distance on a dry road (m) |
+|---|---|
+| 10 | 5 |
+| 20 | 20 |
+| 30 | 45 |
+| 40 | 80 |
+
+On a wet road, a car traveled 60 m from the moment its driver saw a hazard until it stopped. The car's speed was closest to:`,
+    options: [`20 m/s`, `24 m/s`, `26 m/s`, `35 m/s`],
+    correctAnswer: 0,
+    explanation: `Test a choice against both parts. At 20 m/s the car covers 20 m while the driver reacts and 2 × 20 = 40 m while braking on a wet road, for 60 m in all. Treating all 60 m as wet braking means 30 m on a dry road, or about 24 m/s. Including the reaction but forgetting the wet road gives about 26 m/s. Looking up 60 m in the table without either correction gives about 35 m/s.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `When batteries are connected in a chain (in series), their voltages add. The capacity of the chain equals the capacity of the battery in it that has the LEAST capacity. The time a battery or chain can run a device, in hours, is its capacity divided by the current that the device uses.
+
+| Battery | Voltage (V) | Capacity (mAh) |
+|---|---|---|
+| A | 1.5 | 2,400 |
+| B | 3.0 | 1,000 |
+| C | 3.7 | 2,000 |
+| D | 9.0 | 600 |
+
+A radio needs at least 5.0 V and uses a current of 200 mA. Which of the following would run the radio for the longest time?`,
+    options: [`One Battery C`, `One Battery D`, `Batteries B and C in a chain`, `Batteries A and C in a chain`],
+    correctAnswer: 3,
+    explanation: `Apply the voltage rule first. Battery C alone gives only 3.7 V, so it cannot run the radio, although it would seem to last 10 h. Batteries A and C together give 5.2 V with a capacity of 2,000 mAh, the smaller of the two: 10 h. Batteries B and C give 6.7 V, but the chain is limited to 1,000 mAh, or 5 h. Battery D has plenty of voltage but lasts only 3 h. Choosing by voltage alone, or by adding the capacities in a chain, picks the wrong setup.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Every clear material has an *index of refraction*. Light that passes into a material with a higher index bends *toward the normal*. Light that passes into a material with a lower index bends *away from the normal*.
+
+| Material | Index of refraction |
+|---|---|
+| Water | 1.33 |
+| Ethanol | 1.36 |
+| Glycerin | 1.47 |
+
+A student tested two unknown liquids, X and Y.
+
+| Light passes from | into | Light bends |
+|---|---|---|
+| X | ethanol | away from the normal |
+| glycerin | X | away from the normal |
+| Y | X | toward the normal |
+| Y | water | away from the normal |
+
+Which values could be the indexes of X and Y?`,
+    options: [`X = 1.35 and Y = 1.42`, `X = 1.42 and Y = 1.35`, `X = 1.42 and Y = 1.30`, `X = 1.50 and Y = 1.40`],
+    correctAnswer: 1,
+    explanation: `Translate each row. Bending away on going from X into ethanol puts X above 1.36, and bending away on going from glycerin into X puts X below 1.47. Bending toward the normal from Y into X puts Y below X, and bending away from Y into water puts Y above 1.33. Only X = 1.42 with Y = 1.35 passes all four. Switching the two values fails the first and third rows, Y = 1.30 fails the last row, and X = 1.50 fails the glycerin row.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Geese on long flights often form a V.
+
+Scientist 1: Each goose rides on air pushed up by the wings of the bird ahead, so geese in a V work less than geese flying alone. The lead bird gets no such help and works harder than the birds behind it.
+
+Scientist 2: The V only lets each goose see the others and avoid collisions. It saves no effort.
+
+A team recorded each bird's mean heart rate over a 3-hour flight in a V. The mean rates of all the birds, including the one that led at takeoff, were the same, and they were lower than the rates of geese flying alone. Which additional fact would best allow Scientist 1 to explain ALL of these results?`,
+    options: [`The bird that led at takeoff was the largest bird in the flock.`, `The geese took turns flying in the lead position during the flight.`, `The geese flying alone flew at the same speed as the geese in the V.`, `The geese kept the V even when fog kept them from seeing one another.`],
+    correctAnswer: 1,
+    explanation: `The low rates already fit Scientist 1; the difficulty is that the lead bird did not show a higher rate. If the birds traded places, each one led for part of the 3 hours, so their averages would match even though leading is harder. The size of the first leader does not explain a match. Equal flying speeds make the comparison with lone geese fair, but they do not address the leader. Keeping the V in fog weakens Scientist 2 without solving Scientist 1's problem.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The number of bacteria in a dish was counted every 20 minutes.
+
+| Time (min) | 0 | 20 | 40 | 60 |
+|---|---|---|---|---|
+| Bacteria | 500 | 1,000 | 2,000 | 4,000 |
+
+At 60 min a drug was added. Every 10 minutes the drug kills half of the bacteria that are present, while the bacteria that are still alive keep dividing as before. The number of bacteria at 100 min was closest to:`,
+    options: [`250`, `1,000`, `4,000`, `16,000`],
+    correctAnswer: 1,
+    explanation: `Two processes act at once, so combine them over one 20-minute period. Dividing doubles the number, and the drug halves it twice, so the net result is 2 × ½ × ½ = ½. From 60 to 100 min there are two such periods: 4,000 to 2,000 to 1,000. Counting only the drug gives four halvings and 250, and counting only the growth gives 16,000. Letting one doubling cancel one halving in each period forgets that the drug acts twice as often, which would hold the number at 4,000.`,
+    difficulty: 'hard',
+    top: true,
     yield: 'HIGH',
     part: 3,
   },

@@ -89,6 +89,30 @@ Multiplying exponents when you should add. $x^3 \\cdot x^4$ is $x^7$, not $x^{12
       options: [`$4.8 \\times 10^{-6}$`, `$4.8 \\times 10^{5}$`, `$4.8 \\times 10^{6}$`, `$4.8 \\times 10^{7}$`],
       correctAnswer: 2,
       explanation: `The decimal point moves 6 places left to sit after the 4, and the number is large, so it is $4.8 \\times 10^6$. $4.8 \\times 10^{5}$ counts the five zeros instead of the moves, and $4.8 \\times 10^{7}$ counts all seven digits. $4.8 \\times 10^{-6}$ has a negative exponent, which describes a number less than 1.`
-    }
+    },
+    {
+      id: 'exrf1-q5',
+      type: 'quiz' as const,
+      question: `Which expression is equivalent to $6x^4 \\cdot 2x^5$ for every real number $x$?`,
+      options: [`$8x^{9}$`, `$12x^{9}$`, `$12x^{20}$`, `$8x^{20}$`],
+      correctAnswer: 1,
+      explanation: `Multiply the numbers in front, $6 \\cdot 2 = 12$, and add the exponents, $4 + 5 = 9$: $12x^9$. Adding the 6 and the 2 gives 8 in front. Multiplying the exponents gives $x^{20}$, but that rule is for a power of a power, such as $(x^4)^5$.`,
+    },
+    {
+      id: 'exrf1-q6',
+      type: 'quiz' as const,
+      question: `A grain of pollen has a mass of $7.4 \\times 10^{-4}$ gram. How is this mass written as an ordinary decimal, in grams?`,
+      options: [`$0.0074$`, `$0.00074$`, `$0.000074$`, `$74{,}000$`],
+      correctAnswer: 1,
+      explanation: `The exponent is $-4$, so move the decimal point 4 places to the left: $7.4$ becomes $0.00074$. Moving 3 places gives 0.0074, and moving 5 places gives 0.000074. Moving 4 places to the right, as for a positive exponent, gives 74,000.`,
+    },
+    {
+      id: 'exrf1-q7',
+      type: 'quiz' as const,
+      question: `A machine makes $4 \\times 10^3$ pins each minute. At this rate, how many pins does it make in $2 \\times 10^6$ minutes?`,
+      options: [`$6 \\times 10^{9}$`, `$6 \\times 10^{18}$`, `$8 \\times 10^{9}$`, `$8 \\times 10^{18}$`],
+      correctAnswer: 2,
+      explanation: `Multiply the pins per minute by the number of minutes. The front numbers give $4 \\times 2 = 8$, and the exponents on 10 add, $3 + 6 = 9$: $8 \\times 10^9$. Multiplying the exponents gives $10^{18}$. Adding the front numbers gives 6 in place of 8.`,
+    },
   ]
 }

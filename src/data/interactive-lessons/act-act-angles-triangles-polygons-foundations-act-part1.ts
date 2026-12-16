@@ -88,5 +88,21 @@ Stopping early. Finding $x$ is often only the middle of the problem. Before you 
       correctAnswer: 1,
       explanation: `The interior angles of a polygon with $n$ sides add to $(n - 2) \\times 180^\\circ$, so a hexagon gives $4 \\times 180 = 720^\\circ$. Multiplying $6 \\times 180$ forgets to subtract 2 and gives 1,080°. Subtracting only 1 gives $5 \\times 180 = 900^\\circ$, and 360° is the sum for a four-sided shape.`,
     },
+    {
+      id: 'atpf1-q5',
+      type: 'quiz' as const,
+      question: `In triangle XYZ, angle X measures 54° and angle Y measures 83°. What is the measure of angle Z?`,
+      options: [`29°`, `43°`, `53°`, `137°`],
+      correctAnswer: 1,
+      explanation: `The three angles of a triangle add to 180°. $54 + 83 = 137$, and $180 - 137 = 43$, so angle Z is 43°. Stopping at the sum gives 137°. Subtracting 54 from 83 gives 29°, and 53° is a slip of 10 in the last subtraction.`,
+    },
+    {
+      id: 'atpf1-q6',
+      type: 'quiz' as const,
+      question: `In parallelogram ABCD, angle A measures 110°. What is the measure of angle B, the angle next to angle A?`,
+      options: [`20°`, `70°`, `110°`, `250°`],
+      correctAnswer: 1,
+      explanation: `Neighboring angles of a parallelogram add to 180°, so angle B is $180 - 110 = 70$ degrees. The angle across from A is 110°, not the one next to it. Subtracting 90 gives 20°, and subtracting from 360 gives 250°, the sum of the other three angles.`,
+    },
   ],
 }

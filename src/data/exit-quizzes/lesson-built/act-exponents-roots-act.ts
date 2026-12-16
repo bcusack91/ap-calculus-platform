@@ -372,6 +372,37 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `If $2^a = 5$ and $2^b = 3$, what is the value of $2^{2a - b + 1}$?`,
+    options: [`$8$`, `$\\frac{25}{3}$`, `$\\frac{50}{3}$`, `$23$`],
+    correctAnswer: 2,
+    explanation: `Split the exponent: $2^{2a - b + 1} = \\frac{(2^a)^2 \\cdot 2^1}{2^b} = \\frac{25 \\cdot 2}{3} = \\frac{50}{3}$. Leaving out the factor $2^1$ gives $\\frac{25}{3}$. Putting 5 and 3 in for $a$ and $b$ themselves, $2(5) - 3 + 1$, gives 8, and turning the exponent operations into $25 - 3 + 1$ gives 23.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `If $\\sqrt{11 + 6\\sqrt{2}} = a + b\\sqrt{2}$, where $a$ and $b$ are positive integers, what is the value of $a + b$?`,
+    options: [`$4$`, `$9$`, `$11$`, `$17$`],
+    correctAnswer: 0,
+    explanation: `Square the right side: $(a + b\\sqrt{2})^2 = a^2 + 2b^2 + 2ab\\sqrt{2}$. So $ab = 3$ and $a^2 + 2b^2 = 11$, which $a = 3$, $b = 1$ satisfies (the other order gives $1 + 18 = 19$). The sum is 4. Adding $11 + 6$ gives 17, and 11 and 9 are $a^2 + 2b^2$ and $a^2$, not $a + b$.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `When the number $4^{15} \\times 5^{26}$ is written out in full, how many digits does it have?`,
+    options: [`$26$`, `$27$`, `$28$`, `$41$`],
+    correctAnswer: 2,
+    explanation: `Pair 2s with 5s: $4^{15} = 2^{30}$, so the product is $2^4 \\times (2^{26} \\times 5^{26}) = 16 \\times 10^{26}$. That is 16 followed by 26 zeros, or 28 digits. Counting only the zeros gives 26, and treating 16 as a single digit gives 27. Adding the exponents, $15 + 26$, gives 41.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-exponents-roots-act')

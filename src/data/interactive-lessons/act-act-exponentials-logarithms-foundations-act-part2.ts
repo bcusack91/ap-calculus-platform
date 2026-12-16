@@ -98,5 +98,29 @@ Doing the same operation inside the log that you see outside. $\\log_2 4 + \\log
       correctAnswer: 2,
       explanation: `The power rule moves the 3 up as an exponent: $3\\log_2 5 = \\log_2 5^3 = \\log_2 125$. $\\log_2 15$ multiplies 3 by 5 instead of cubing 5, and $\\log_2 8$ adds them. $\\log_2 243$ is $\\log_2 3^5$, with the base and the exponent switched.`
     },
+    {
+      id: 'exlf2-q5',
+      type: 'quiz' as const,
+      question: `The number 1 can be written as a power of 8. Which number does $\\log_8 1$ equal?`,
+      options: [`$0$`, `$1$`, `$\\frac{1}{8}$`, `$8$`],
+      correctAnswer: 0,
+      explanation: `The question is: 8 to what power equals 1? Any base to the power 0 is 1, so $\\log_8 1 = 0$. The value 1 is $\\log_8 8$. The values $\\frac{1}{8}$ and 8 come from dividing or multiplying 1 and 8, but a log is an exponent.`,
+    },
+    {
+      id: 'exlf2-q6',
+      type: 'quiz' as const,
+      question: `Written as a single logarithm, what is $\\log_3 40 - \\log_3 5$?`,
+      options: [`$\\log_3 35$`, `$\\log_3 8$`, `$\\log_3 200$`, `$\\frac{40}{5}$`],
+      correctAnswer: 1,
+      explanation: `Subtracting logs with the same base means dividing the numbers inside: $\\log_3 \\frac{40}{5} = \\log_3 8$. Subtracting inside gives $\\log_3 35$, and multiplying, the rule for adding logs, gives $\\log_3 200$. The log must stay, so $\\frac{40}{5}$ alone is not equal to it.`,
+    },
+    {
+      id: 'exlf2-q7',
+      type: 'quiz' as const,
+      question: `When no base is written, $\\log$ means base 10. What number does $\\log 1{,}000{,}000$ equal?`,
+      options: [`$5$`, `$6$`, `$7$`, `$100{,}000$`],
+      correctAnswer: 1,
+      explanation: `The log asks for the power of 10 that gives 1,000,000. That number is a 1 followed by 6 zeros, so $10^6 = 1{,}000{,}000$ and the log is 6. Counting all 7 digits gives 7, and missing a zero gives 5. Dividing by 10 gives 100,000.`,
+    },
   ]
 }

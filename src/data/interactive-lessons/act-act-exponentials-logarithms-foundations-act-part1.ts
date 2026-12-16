@@ -100,5 +100,13 @@ Treating the exponent as a multiplier. In $120 \\cdot 2^3$, the 3 means "multipl
       correctAnswer: 3,
       explanation: `Earning 2% each year multiplies the balance by 1.02 every year, and repeated multiplication is exponential. The gym charge, the pool and the pay raise each change by the same fixed amount per period, which is linear. A fixed number of dollars or gallons per period is the sign of a linear model.`
     },
+    {
+      id: 'exlf1-q5',
+      type: 'quiz' as const,
+      question: `To what power must 5 be raised to give 125?`,
+      options: [`$3$`, `$5$`, `$25$`, `$120$`],
+      correctAnswer: 0,
+      explanation: `Ask how many 5s multiply to 125: $5 \\cdot 5 \\cdot 5 = 125$, so $x = 3$. Dividing 125 by 5 gives 25, and subtracting 5 gives 120. The value 5 is the base, not the exponent.`,
+    },
   ]
 }

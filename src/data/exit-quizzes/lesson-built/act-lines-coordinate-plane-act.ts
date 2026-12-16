@@ -371,6 +371,27 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `In the standard $(x, y)$ coordinate plane, $A$ is $(1, 2)$ and $B$ is $(7, 6)$. Point $P$ can be anywhere on the $x$-axis. What is the least possible value of $AP + PB$?`,
+    options: [`$2\\sqrt{13}$`, `$8$`, `$10$`, `$2 + 6\\sqrt{2}$`],
+    correctAnswer: 2,
+    explanation: `Reflect $A$ across the $x$-axis to $A'(1, -2)$. For any $P$ on the axis, $AP = A'P$, so the shortest path is the straight segment from $A'$ to $B$: $\\sqrt{6^2 + 8^2} = 10$. The straight distance from $A$ to $B$, $2\\sqrt{13}$, never touches the axis. Going straight down from $A$ to $(1, 0)$ first gives $2 + 6\\sqrt{2} \\approx 10.5$, and 8 adds only the two heights.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `In the standard $(x, y)$ coordinate plane, what is the area, in square units, of the triangle bounded by the line $y = -x + 6$, the line $y = \\frac{1}{2}x$ and the $x$-axis?`,
+    options: [`$4$`, `$6$`, `$12$`, `$18$`],
+    correctAnswer: 1,
+    explanation: `The base lies on the $x$-axis from $(0, 0)$ to $(6, 0)$, where the two lines cross it. The lines meet where $\\frac{1}{2}x = -x + 6$, at $(4, 2)$, so the height is 2 and the area is $\\frac{1}{2}(6)(2) = 6$. Leaving out the $\\frac{1}{2}$ gives 12. Using 4, the $x$-coordinate of the meeting point, as the base gives 4, and using the triangle cut off by the two axes gives 18.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-lines-coordinate-plane-act')

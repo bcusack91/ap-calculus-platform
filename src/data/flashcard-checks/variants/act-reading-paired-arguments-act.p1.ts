@@ -208,7 +208,7 @@ Which choice best describes the relationship between the passages?`,
       },
     ],
   },
-  [r`Passage B grants one of A's points, then turns with 'but'. Does B challenge A or qualify it?`]: {
+  [r`Passage B grants one of A's points, then turns with 'but'. How do you tell whether B qualifies A or challenges it?`]: {
     kind: 'concept',
     more: [
       {

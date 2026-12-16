@@ -167,7 +167,7 @@ The students now want to find out whether the height of a candle affects the tim
         `A 3 cm candle under a 0.5 L jar and an 8 cm candle under a 2 L jar, recording the time for each`
       ],
       correctAnswer: 2,
-      explanation: `The new trials should change only candle height, keep one candle under a 1 L jar (the trial shared by Experiments 1 and 2), and record the same result, the time until the flame goes out. Recording the mass of melted wax measures something that cannot be compared with the earlier times. Changing the jar along with the candle varies two things at once, and the first choice simply repeats Experiment 1.`
+      explanation: `The new trials should change only candle height, keep one candle under a 1 L jar (the trial shared by Experiments 1 and 2), and record the same result, the time until the flame goes out. Recording the mass of melted wax measures something that cannot be compared with the earlier times. Changing the jar along with the candle varies two things at once, and keeping a 5 cm candle while the jar size changes simply repeats Experiment 1.`
     }
   ]
 }

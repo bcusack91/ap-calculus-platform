@@ -48,7 +48,7 @@ export const variants: Record<string, CardCheckVariants> = {
           r`No; it respires, but it makes no oxygen`,
         ],
         correctAnswer: 2,
-        explanation: r`Plants respire day and night; in bright light the oxygen made by photosynthesis simply outweighs the oxygen used by respiration, so the level still rises. Both "Yes" answers repeat the trap that plants stop respiring in light. The plant clearly makes oxygen, since the level rose, so the last option contradicts the data.`,
+        explanation: r`Plants respire day and night; in bright light the oxygen made by photosynthesis simply outweighs the oxygen used by respiration, so the level still rises. Both "Yes" answers repeat the trap that plants stop respiring in light. The plant clearly makes oxygen, since the level rose, so "it makes no oxygen" contradicts the data.`,
       },
     ],
   },

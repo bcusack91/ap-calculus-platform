@@ -409,6 +409,36 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `A regular hexagon is inscribed in a circle of radius 6. What is the area of the region that is inside the circle but outside the hexagon?`,
+    options: [`$36\\pi - 9\\sqrt{3}$`, `$36\\pi - 27\\sqrt{3}$`, `$36\\pi - 54\\sqrt{3}$`, `$36\\pi - 108\\sqrt{3}$`],
+    correctAnswer: 2,
+    explanation: `Lines from the center cut the hexagon into 6 equilateral triangles with side 6, each with area $\\frac{\\sqrt{3}}{4}(36) = 9\\sqrt{3}$. The hexagon is $54\\sqrt{3}$, so the region is $36\\pi - 54\\sqrt{3}$. Subtracting one triangle gives $36\\pi - 9\\sqrt{3}$, and using an inscribed equilateral triangle in place of the hexagon gives $36\\pi - 27\\sqrt{3}$. Leaving out the $\\frac{1}{2}$ in each triangle doubles the hexagon to $108\\sqrt{3}$.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A cone with its point at the bottom has a height of 12 inches and a top radius of 6 inches. Water fills it to a depth of 6 inches. How many more cubic inches of water are needed to fill the cone?`,
+    options: [`$18\\pi$`, `$72\\pi$`, `$108\\pi$`, `$126\\pi$`],
+    correctAnswer: 3,
+    explanation: `The full cone holds $\\frac{1}{3}\\pi(6^2)(12) = 144\\pi$. At half the depth the water forms a similar cone with radius 3: $\\frac{1}{3}\\pi(3^2)(6) = 18\\pi$, which is $\\left(\\frac{1}{2}\\right)^3$ of the whole. So $144\\pi - 18\\pi = 126\\pi$ is needed. Assuming half the depth is half the volume gives $72\\pi$, and using $\\left(\\frac{1}{2}\\right)^2$ gives $108\\pi$. The water already there is $18\\pi$.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `In a circle, a chord 16 inches long is 6 inches from the center. How long, in inches, is a chord that is 8 inches from the center of the same circle?`,
+    options: [`$6$`, `$10$`, `$12$`, `$21\\frac{1}{3}$`],
+    correctAnswer: 2,
+    explanation: `The segment from the center meets a chord at its midpoint, so $r^2 = 6^2 + 8^2$ and $r = 10$. For the other chord, half its length is $\\sqrt{10^2 - 8^2} = 6$, so the chord is 12 inches. Stopping at half the chord gives 6, and 10 is the radius. Setting up a proportion, $\\frac{16}{6} = \\frac{L}{8}$, gives $21\\frac{1}{3}$, but a chord gets shorter as it moves away from the center.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-circles-area-volume-act')

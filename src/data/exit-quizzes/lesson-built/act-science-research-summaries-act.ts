@@ -138,6 +138,82 @@ Experiment 2 (40 mL of water per day):
 | 12 | 15 |
 | 16 | 17 |`
 
+const YEAST_STUDY = `Students measured the rate at which yeast in a sugar solution gave off carbon dioxide (CO₂).
+
+Experiment 1 (20°C, 5% sugar):
+
+| Yeast (g) | CO₂ (mL/h) |
+|---|---|
+| 1 | 10 |
+| 2 | 20 |
+| 4 | 40 |
+
+Experiment 2 (2 g of yeast, 5% sugar):
+
+| Temperature (°C) | CO₂ (mL/h) |
+|---|---|
+| 10 | 8 |
+| 20 | 20 |
+| 30 | 44 |
+| 40 | 50 |
+| 50 | 4 |
+
+Experiment 3 (4 g of yeast, 30°C):
+
+| Sugar (%) | CO₂ (mL/h) |
+|---|---|
+| 0 | 2 |
+| 2 | 60 |
+| 5 | 88 |
+| 10 | 88 |
+`
+
+const BEETLE_STUDY = `Biologists placed 40 beetles in a chamber whose two halves had different conditions. After 1 hour they counted the beetles in each half.
+
+| Experiment | Half A | Beetles in A | Half B | Beetles in B |
+|---|---|---|---|---|
+| 1 | Dark, dry | 32 | Lit, dry | 8 |
+| 2 | Dark, moist | 30 | Dark, dry | 10 |
+| 3 | Dark, dry | 14 | Lit, moist | 26 |
+`
+
+const MAGNET_TUBE_STUDY = `Students dropped a small magnet down vertical tubes and timed its fall from top to bottom.
+
+Experiment 1 (copper tubes, walls 2 mm thick):
+
+| Tube length (cm) | Time (s) |
+|---|---|
+| 20 | 1.0 |
+| 40 | 2.0 |
+| 60 | 3.0 |
+
+Experiment 2 (copper tubes, 40 cm long):
+
+| Wall thickness (mm) | Time (s) |
+|---|---|
+| 1 | 1.0 |
+| 2 | 2.0 |
+| 3 | 3.0 |
+
+Experiment 3 (tubes 40 cm long, walls 2 mm thick):
+
+| Tube material | Time (s) |
+|---|---|
+| Copper | 2.0 |
+| Aluminum | 1.2 |
+| Plastic | 0.3 |
+`
+
+const HORMONE_STUDY = `Scientists soaked cut pieces of pea plants in solutions of a plant hormone and measured how much each piece grew in one day.
+
+| Hormone (mg/L) | Experiment 1: stem growth (mm) | Experiment 2: root growth (mm) |
+|---|---|---|
+| 0 | 2 | 6 |
+| 1 | 5 | 4 |
+| 10 | 9 | 1 |
+| 100 | 4 | 0 |
+`
+
 export const EXIT_POOL: LessonExitItem[] = [
   // ───────────────────── Part 1: How the Experiments Differ ─────────────────────
   // Copied from the old act-science-experiments-act pool.
@@ -614,7 +690,7 @@ If the students had also tested a jar wrapped in 6 cm of foam, its cooling time 
     ],
     correctAnswer: 0,
     explanation: `Comparing fresh and salt water while holding the dish at 10 cm² and the fan at speed 1, the shared condition of the earlier experiments, changes only the salt and measures the same outcome as before. Testing salt water alone at several dish sizes never compares it with fresh water. Running the two waters at different fan speeds adds a confound, and measuring temperature switches the dependent variable, so the results cannot be compared with the earlier evaporation rates.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -641,7 +717,7 @@ Suppose Experiment 2 had been repeated with a ramp height of 40 cm instead of 20
     ],
     correctAnswer: 3,
     explanation: `Experiment 1 shows a 500 g cart reaches 2.8 m/s from 40 cm, and Experiment 2 shows that mass does not change the speed, so every cart should reach about 2.8 m/s. Keeping 2.0 m/s ignores the higher ramp. Doubling to 4.0 m/s assumes speed doubles with height, but Experiment 1 gives 2.8 m/s, and nothing suggests the speed would start to depend on mass.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'ULTRA_HIGH',
     part: 3,
   },
@@ -663,7 +739,7 @@ Suppose Experiment 2 had been carried out at 15°C instead of 25°C. Based on Ex
     options: [`30`, `60`, `90`, `150`],
     correctAnswer: 2,
     explanation: `A plate with 2% disinfectant, 5 min of exposure and 15°C is exactly the first trial of Experiment 3, which had 90 colonies. A count of 60 is the 25°C result and ignores the change, and 30 is the 35°C result, the effect of warming instead of cooling. The value 150 belongs to the 1 min plate of Experiment 2.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'ULTRA_HIGH',
     part: 3,
   },
@@ -679,7 +755,7 @@ Suppose Experiment 2 had been repeated with 2.0 mol/L acid instead of 1.0 mol/L 
     ],
     correctAnswer: 2,
     explanation: `Acid concentration was varied in Experiment 1, where the time fell from 80 s to 20 s as the concentration rose, so the chips should take less than their original 90 s. "More than 90 s" reads Experiment 1 backward. Experiment 2 used one concentration and Experiment 3 varied temperature, so neither can be the evidence for what concentration does.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'ULTRA_HIGH',
     part: 3,
   },
@@ -770,9 +846,95 @@ Suppose Experiment 2 had been repeated with 80 mL of water per day instead of 40
     options: [`9 cm`, `15 cm`, `17 cm`, `30 cm`],
     correctAnswer: 0,
     explanation: `Seedlings with 12 hours of light and 80 mL of water are exactly the last trial of Experiment 1, which averaged 9 cm. A height of 15 cm is the 40 mL result and ignores the change. Doubling 15 cm to 30 cm assumes that twice the water gives twice the height, but Experiment 1 shows the height fell at 80 mL, and 17 cm belongs to the 16 hour trial.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `${YEAST_STUDY}
+Based on the three experiments, 1 g of yeast in a 10% sugar solution at 30°C would most likely give off CO₂ at a rate closest to:`,
+    options: [`10 mL/h`, `22 mL/h`, `44 mL/h`, `88 mL/h`],
+    correctAnswer: 1,
+    explanation: `Experiment 3 gives 88 mL/h for 4 g of yeast at 30°C and 10% sugar. Experiment 1 shows that the rate goes up in step with the mass of yeast, so 1 g gives one-fourth as much: 22 mL/h. Stopping at the table value gives 88. The value 44 is the rate for 2 g at 30°C in Experiment 2, and 10 is the rate for 1 g at 20°C, which ignores the warmer solution.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${YEAST_STUDY}
+The students then tested 8 g of yeast at 30°C in 5% sugar. They expected 176 mL/h but measured 120 mL/h. Which explanation is consistent with all three experiments?`,
+    options: [`The mass of yeast has no effect on the rate at 30°C.`, `Yeast works more slowly at 30°C than it does at 20°C.`, `At 30°C, sugar above 2% has no further effect on the yeast.`, `The sugar was enough for 4 g of yeast but too little for 8 g.`],
+    correctAnswer: 3,
+    explanation: `With 4 g of yeast, raising the sugar from 5% to 10% changed nothing, so 5% was already enough for that much yeast. Twice as much yeast uses sugar faster and can run short, which would hold the rate below double. The rate still rose from 88 to 120, so yeast mass does matter. Experiment 2 shows faster work at 30°C than at 20°C, and in Experiment 3 the rate rose from 60 to 88 between 2% and 5% sugar.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `${BEETLE_STUDY}
+Before every experiment, the beetles had been kept in dry air for a day. A student suggests that the result of Experiment 3 shows only that the beetles were thirsty, not that they usually prefer moisture to darkness. Which result would best support the student's idea?`,
+    options: [`Beetles kept in moist air for a day mostly choose the moist half in Experiment 3.`, `Beetles kept in moist air for a day mostly choose the dark half in Experiment 3.`, `Beetles kept in dry air for a day mostly choose the moist half in Experiment 2.`, `Beetles kept in moist air for a day mostly choose the dark half in Experiment 1.`],
+    correctAnswer: 1,
+    explanation: `If thirst caused the choice in Experiment 3, removing the thirst should reverse it. Beetles kept in moist air would then leave the lit, moist half and choose the dark, dry one. If they still chose moisture, the preference would not depend on thirst. Experiment 2 offers darkness on both sides, and Experiment 1 offers no moisture at all, so neither one sets the two preferences against each other, whatever the beetles do there.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${BEETLE_STUDY}
+Suppose a chamber were divided into four equal parts: dark and moist, dark and dry, lit and moist, and lit and dry. Based on the three experiments, which list ranks the parts from the most to the fewest beetles after 1 hour?`,
+    options: [`Dark moist, dark dry, lit moist, lit dry`, `Dark moist, lit moist, dark dry, lit dry`, `Lit moist, dark moist, dark dry, lit dry`, `Dark moist, dark dry, lit dry, lit moist`],
+    correctAnswer: 1,
+    explanation: `Build the ranking from the pairs that were tested. Experiment 2 puts dark moist above dark dry, Experiment 1 puts dark dry above lit dry, and Experiment 3 puts lit moist above dark dry. The part that combines both favored conditions belongs at the top, so the order is dark moist, lit moist, dark dry, lit dry. Placing dark dry second compares the 32 of Experiment 1 with the 26 of Experiment 3, but those counts came from different choices.`,
     difficulty: 'hard',
     yield: 'HIGH',
     part: 3,
+  },
+  {
+    question: `${MAGNET_TUBE_STUDY}
+Assume that length, wall thickness and material each change the time by a constant factor, whatever the other two are. Based on the three experiments, the magnet would fall through an aluminum tube 60 cm long with walls 1 mm thick in about:`,
+    options: [`0.6 s`, `0.9 s`, `1.5 s`, `1.8 s`],
+    correctAnswer: 1,
+    explanation: `All three experiments share one trial: copper, 40 cm, 2 mm, 2.0 s. Change one feature at a time from there. A length of 60 cm makes the time 1.5 times as long (3.0 s), walls of 1 mm cut it in half (1.5 s), and aluminum makes it 1.2 ÷ 2.0 = 0.6 times as long: 0.9 s. Leaving out the material gives 1.5 s, leaving out the wall thickness gives 1.8 s, and leaving out the length gives 0.6 s.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${MAGNET_TUBE_STUDY}
+A second magnet, the same size as the first but stronger, falls through a copper tube 40 cm long with walls 2 mm thick in 8.0 s. Assume that in metal tubes the stronger magnet always takes the same number of times as long as the first magnet, and that length and wall thickness act independently. In which tube would the stronger magnet take closest to 2.0 s?`,
+    options: [`Copper, 40 cm long, walls 2 mm thick`, `Copper, 40 cm long, walls 1 mm thick`, `Copper, 20 cm long, walls 1 mm thick`, `Copper, 60 cm long, walls 1 mm thick`],
+    correctAnswer: 2,
+    explanation: `The stronger magnet takes 8.0 ÷ 2.0 = 4 times as long. For it to take 2.0 s, the first magnet must take 0.5 s in the same tube. The first magnet takes 1.0 s in a 20 cm tube with 2 mm walls, and walls of 1 mm cut that in half to 0.5 s. In the 40 cm tube with 1 mm walls the first magnet takes 1.0 s, so the stronger one takes 4.0 s. The 40 cm tube with 2 mm walls gives 2.0 s for the first magnet, not the stronger one.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `${HORMONE_STUDY}
+When whole plants are sprayed, the stems receive the hormone at full strength, but only one-tenth of that strength reaches the roots. Based on the results, which spray strength would give the greatest stem growth while keeping root growth at 4 mm or more?`,
+    options: [`1 mg/L`, `5 mg/L`, `10 mg/L`, `100 mg/L`],
+    correctAnswer: 2,
+    explanation: `The roots must be looked up at one-tenth of the spray strength. A 10 mg/L spray gives the stems 10 mg/L (9 mm of growth) and the roots 1 mg/L (4 mm), so both conditions are met. A 100 mg/L spray gives the roots 10 mg/L, and they grow only 1 mm. Using the same row of the table for both plant parts makes 10 mg/L look harmful to the roots and points to 1 mg/L. A spray of 5 mg/L would be safe, but the stems would grow less than at 10 mg/L.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${HORMONE_STUDY}
+When a pea seedling is laid on its side, the hormone builds up along the lower side of both the stem and the root. Suppose the level is 10 mg/L on the lower side and 1 mg/L on the upper side. Based on the results of both experiments, in which directions will the stem and the root bend as they grow?`,
+    options: [`Both the stem and the root will bend upward`, `Both the stem and the root will bend downward`, `The stem will bend downward, and the root will bend upward`, `The stem will bend upward, and the root will bend downward`],
+    correctAnswer: 3,
+    explanation: `A plant part bends away from the side that grows faster. In the stem the lower side grows 9 mm and the upper side 5 mm, so the stem is pushed upward. In the root the lower side grows only 1 mm and the upper side 4 mm, so the root bends downward. Using the stem data for both parts sends both upward. Reading the faster side as the direction of the bend turns both answers around.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
   },
 ]
 

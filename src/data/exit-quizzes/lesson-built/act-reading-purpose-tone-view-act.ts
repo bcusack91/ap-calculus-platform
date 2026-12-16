@@ -6,6 +6,12 @@
  */
 import { makeLessonExitQuiz, type LessonExitItem } from '../lesson-built'
 
+const LIBRARY_PASSAGE = `The city has installed a machine in the central library that can find any of its two million volumes in ninety seconds. I have watched it work, and I would be ashamed to say for how long. An arm glides down an aisle no person can enter, stops, and draws out a single gray box from a wall of gray boxes. The director, showing visitors around, likes to say that no book will ever be lost again.
+
+I believe him. I also remember how I came by the book that made me a historian, which I was not looking for. It had been put back on the wrong shelf, among the railway timetables, by someone in a hurry whose name I would give a good deal to know. In the new building it could not happen. The machine does not misplace things, and readers do not wander, since there is nowhere now to wander; one sits at a screen, asks for what one already knows the name of, and gets it.
+
+None of this is an argument against the machine. The old stacks were damp, and students waited two days for books that nobody could find. Ninety seconds is a marvel, and the people who say otherwise have mostly never had a deadline. But when the director's visitors ask him what the machine cost, he tells them the price, and I notice that he believes he has answered the question.`
+
 export const EXIT_POOL: LessonExitItem[] = [
   // ───────────────────────── Part 1 — Why the Author Wrote It ─────────────────────────
   {
@@ -619,6 +625,31 @@ The author regards the claim that "the photograph killed the painted portrait" a
     difficulty: 'hard',
     yield: 'ULTRA_HIGH',
     part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `${LIBRARY_PASSAGE}
+
+The main purpose of the passage is to:`,
+    options: [`argue that the library should return to open shelves.`, `point out a loss that a real improvement has hidden.`, `explain how the new machine stores and finds a book.`, `persuade doubtful readers that the machine is worth it.`],
+    correctAnswer: 1,
+    explanation: `The author grants the machine its success ("I believe him," "a marvel") and sets beside it something that it ended: finding a book you were not looking for. The closing line, that the director "believes he has answered the question," says that the real cost is being missed. "None of this is an argument against the machine" rules out a call for open shelves. How the arm works is only the opening scene, and praise for the machine is a concession, not the goal.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `${LIBRARY_PASSAGE}
+
+The author's attitude toward the director is best described as:`,
+    options: [`polite doubt that the machine does what he claims.`, `full agreement with the way he describes the library.`, `gentle irony about what he fails to see.`, `open anger at his lack of interest in books.`],
+    correctAnswer: 2,
+    explanation: `The author accepts the director's facts, so this is not doubt about the machine: "I believe him." The irony comes in the last line, where the director gives the price and "believes he has answered the question," although the passage has just described a cost that no price covers. That gap also rules out full agreement. The tone stays mild, and nothing suggests that he does not care about books.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
   },
 ]
 

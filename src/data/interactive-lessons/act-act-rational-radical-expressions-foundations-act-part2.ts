@@ -93,5 +93,21 @@ Vertical lines are written $x = $ a number. Horizontal lines are written $y = $ 
       correctAnswer: 0,
       explanation: `The top and bottom have the same highest power of $x$, so divide the leading coefficients: $y = \\frac{4}{2} = 2$. Using only the top coefficient gives $y = 4$, and dividing the constants gives $y = -\\frac{1}{6}$. The line $x = -3$ is the vertical asymptote, where the bottom is 0.`,
     },
+    {
+      id: 'rref2-q5',
+      type: 'quiz' as const,
+      question: `Which value of $x$ cannot be a solution of $\\frac{6}{x + 4} = \\frac{2}{3}$, because it makes a denominator equal to 0?`,
+      options: [`$-4$`, `$0$`, `$4$`, `$5$`],
+      correctAnswer: 0,
+      explanation: `A denominator is 0 when $x + 4 = 0$, so $x = -4$ is never allowed. The value 4 changes the sign by mistake. The value 0 makes the bottom 4, which is fine, and 5 is the actual solution, since $\\frac{6}{9} = \\frac{2}{3}$.`,
+    },
+    {
+      id: 'rref2-q6',
+      type: 'quiz' as const,
+      question: `The graph of $y = \\frac{5}{x - 2}$ gets closer and closer to one vertical line but never touches it. What is the equation of that line?`,
+      options: [`$x = -2$`, `$x = 2$`, `$y = 2$`, `$x = 5$`],
+      correctAnswer: 1,
+      explanation: `The vertical asymptote is where the bottom is 0: $x - 2 = 0$ gives $x = 2$. Copying the sign in the bottom gives $x = -2$. A vertical line has an equation that starts with $x$, so $y = 2$ is a flat line, and 5 is only the number on top.`,
+    },
   ],
 }

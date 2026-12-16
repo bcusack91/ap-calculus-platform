@@ -165,7 +165,7 @@ Which statement best describes a difference between the two mapmakers?`,
               `Ellis mapped only the downtown, while Marsh mapped only the outlying farms.`
             ],
             correctAnswer: 1,
-            explanation: `"By contrast" marks the difference: Ellis drew everything to exact scale, while Marsh enlarged downtown and shrank the farms to make the maps easier to read. The passage says both worked from the same surveys, so Marsh did not invent measurements. The audiences are switched in the third choice, and both men mapped the city as a whole.`
+            explanation: `"By contrast" marks the difference: Ellis drew everything to exact scale, while Marsh enlarged downtown and shrank the farms to make the maps easier to read. The passage says both worked from the same surveys, so Marsh did not invent measurements. "Visitors" for Ellis and "builders" for Marsh switch the audiences, and both men mapped the city as a whole.`
           },
           {
             question: `By the time Gran's letter arrived, Theo had already accepted the job in Denver. He had spent the spring sending applications, and in May, after two interviews, the offer had come. The letter, postmarked in April, urged him to stay close to home.

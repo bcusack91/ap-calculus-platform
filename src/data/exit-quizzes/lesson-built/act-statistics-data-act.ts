@@ -352,6 +352,26 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `Five different positive integers have a mean of 12 and a median of 15. What is the greatest possible value of the largest of the five integers?`,
+    options: [`$24$`, `$26$`, `$27$`, `$42$`],
+    correctAnswer: 1,
+    explanation: `The sum is $5 \\times 12 = 60$. To make the largest as big as possible, make the others as small as possible: 1 and 2 below the median, 15, and 16 just above it. Then $60 - (1 + 2 + 15 + 16) = 26$. Using 15 twice, although the integers are different, gives 27. Forgetting that a number above 15 is still needed gives $60 - 18 = 42$, and starting the small numbers at 2 and 3 gives 24.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The mean of $n$ numbers is 20. When one of the numbers, 44, is removed, the mean of the remaining numbers is 18. What is the value of $n$?`,
+    options: [`$12$`, `$13$`, `$22$`, `$31$`],
+    correctAnswer: 1,
+    explanation: `The original sum is $20n$, and the new sum is $18(n - 1)$, so $20n - 44 = 18(n - 1)$. Then $2n = 26$ and $n = 13$. Check: $260 - 44 = 216 = 18 \\times 12$. The value 12 counts the numbers that remain. Using $18n$ instead of $18(n - 1)$ for the new sum gives 22, and expanding it as $18n + 18$ gives $2n = 62$ and 31.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-statistics-data-act')

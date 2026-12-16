@@ -58,7 +58,7 @@ The main point of Passage B is that the protected bike lane:`,
         `would stop delivery trucks from blocking traffic`
       ],
       correctAnswer: 2,
-      explanation: `Passage B ends with its proposal: "Put the protected lane there," meaning Elm Street. The author says "I am not against bicycles" and wants a lane built, so "not anywhere" is contradicted. The bicycle rack is a detail from Passage A (wrong passage), and B predicts that trucks would stop in the bike lane, the reverse of the last choice.`
+      explanation: `Passage B ends with its proposal: "Put the protected lane there," meaning Elm Street. The author says "I am not against bicycles" and wants a lane built, so "not anywhere" is contradicted. The bicycle rack is a detail from Passage A (wrong passage), and B predicts that trucks would stop in the bike lane, the reverse of "would stop delivery trucks from blocking traffic."`
     },
     {
       id: 'rpa1-q2',

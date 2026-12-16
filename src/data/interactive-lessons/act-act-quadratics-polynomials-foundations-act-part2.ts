@@ -89,5 +89,29 @@ The graph of a quadratic is a U-shaped curve called a **parabola**. Its turning 
       correctAnswer: 2,
       explanation: `Use $x = -\\frac{b}{2a}$ with $a = 2$ and $b = 12$: $x = -\\frac{12}{2(2)} = -\\frac{12}{4} = -3$. Leaving out the negative sign gives $x = 3$. Dividing by 2 instead of $2a = 4$ gives $-6$, and not dividing at all gives $-12$.`
     },
+    {
+      id: 'qdpf2-q5',
+      type: 'quiz' as const,
+      question: `The path of a jumping fish follows $y = -4(x - 6)^2 + 11$, where $y$ is its height in inches. What is the greatest height it reaches, in inches?`,
+      options: [`$-4$`, `$6$`, `$-6$`, `$11$`],
+      correctAnswer: 3,
+      explanation: `In vertex form the vertex is $(6, 11)$. The number in front, $-4$, is negative, so the graph opens down and the vertex is its highest point. The maximum value is the $y$-number, 11. The value 6 is the $x$ where the maximum happens, $-6$ copies the sign inside the parentheses, and $-4$ only tells which way the graph opens.`,
+    },
+    {
+      id: 'qdpf2-q6',
+      type: 'quiz' as const,
+      question: `At which values of $x$ does the parabola $y = (x - 5)(x + 1)$ cross the $x$-axis?`,
+      options: [`$5$ and $-1$`, `$-5$ and $1$`, `$5$ and $1$`, `$-5$ only`],
+      correctAnswer: 0,
+      explanation: `An $x$-intercept is where $y = 0$, so one factor must be 0. $x - 5 = 0$ gives 5, and $x + 1 = 0$ gives $-1$. Copying the signs in the factors gives $-5$ and 1. The value $-5$ alone is the $y$-intercept, found by putting in $x = 0$.`,
+    },
+    {
+      id: 'qdpf2-q7',
+      type: 'quiz' as const,
+      question: `A toy rocket is launched from a platform. Its height, in feet, $t$ seconds after launch is $h = -16t^2 + 64t + 20$. How high above the ground, in feet, is the platform?`,
+      options: [`$0$`, `$16$`, `$20$`, `$64$`],
+      correctAnswer: 2,
+      explanation: `At launch $t = 0$, and $h = -16(0)^2 + 64(0) + 20 = 20$ feet. The number with no $t$ is the starting height. The number 64 goes with the launch speed, and 16 comes from gravity. A height of 0 would mean that the rocket started on the ground.`,
+    },
   ]
 }

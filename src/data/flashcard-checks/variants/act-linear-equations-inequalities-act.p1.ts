@@ -141,7 +141,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`Multiply every term by 12, the 14 too: $4x + 3x = 168$, so $7x = 168$ and $x = 24$ km. 2 km multiplies only the fractions and leaves $7x = 14$. 168 km stops before dividing by 7, and 49 km adds the fractions as $\frac{2x}{7}$.`,
       },
       {
-        question: r`Multiplying through by the LCD, solve $\frac{2x}{5} - 1 = \frac{x}{2}$. What is $x$?`,
+        question: r`One number satisfies $\frac{2x}{5} - 1 = \frac{x}{2}$. What is $x$?`,
         options: [r`$-1$`, r`$-10$`, r`$10$`, r`$-5$`],
         correctAnswer: 1,
         explanation: r`The LCD is 10, and every term is multiplied: $4x - 10 = 5x$, so $x = -10$ (check: $-4 - 1 = -5$). Leaving the 1 unmultiplied gives $4x - 1 = 5x$ and $-1$. Multiplying the 1 by 5 only gives $-5$, and 10 loses the sign when collecting.`,
@@ -480,7 +480,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`Case 1, $x + 9 = 2x + 3$, gives $x = 6$, and $|15| = 15 = 2(6) + 3$ checks. Case 2, $x + 9 = -2x - 3$, gives $x = -4$, but the right side would be $-5$, so $-4$ is extraneous. 4 drops that sign, and $-2$ comes from writing $-(2x + 3)$ as $-2x + 3$.`,
       },
       {
-        question: r`Test both case answers of $|2x + 3| = 9 - x$ in the original equation. What is the solution set?`,
+        question: r`Which set holds every value of $x$ that makes $|2x + 3| = 9 - x$ true?`,
         options: [r`$\{-12, 2\}$`, r`$\{2\}$`, r`$\{-12\}$`, r`$\{-2, 2\}$`],
         correctAnswer: 0,
         explanation: r`Case 1, $2x + 3 = 9 - x$, gives $x = 2$, and $|7| = 7 = 9 - 2$ checks. Case 2, $2x + 3 = -(9 - x)$, gives $x = -12$, and $|-21| = 21 = 9 + 12$ also checks, because the right side stays positive. The check can keep both answers: $\{2\}$ and $\{-12\}$ each throw out a valid solution, and $\{-2, 2\}$ assumes opposites.`,

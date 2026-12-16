@@ -530,7 +530,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`The point $(3, -1)$ is a solution of which of the following inequalities?`,
         options: [r`$y > 2x - 7$`, r`$y \ge 2x - 7$`, r`$y < -x + 2$`, r`$y > x - 3$`],
         correctAnswer: 1,
-        explanation: r`For $y \ge 2x - 7$: $-1 \ge -1$ is true, because the point is on the boundary and $\ge$ includes it. The strict $y > 2x - 7$ gives $-1 > -1$, false, and $y < -x + 2$ gives $-1 < -1$, also false on a dashed boundary. The last gives $-1 > 0$, false.`,
+        explanation: r`For $y \ge 2x - 7$: $-1 \ge -1$ is true, because the point is on the boundary and $\ge$ includes it. The strict $y > 2x - 7$ gives $-1 > -1$, false, and $y < -x + 2$ gives $-1 < -1$, also false on a dashed boundary. $y > x - 3$ gives $-1 > 0$, false.`,
       },
     ],
   },

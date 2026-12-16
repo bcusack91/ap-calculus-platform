@@ -10,11 +10,12 @@
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs'
 import path from 'path'
+import { optionPositionHits } from './option-position'
 
 const ROOT = path.resolve(__dirname, '../..')
 const PIPE = path.join(ROOT, 'lesson-yield-pipeline/act-rebuild')
 type Spec = { n: number; name: string; title: string; camel: string; pre: string }
-type Q = { id: string; kind: 'practice' | 'entrance' | 'pool'; question: string; options: string[]; answer: number; difficulty?: string; part?: number }
+type Q = { id: string; kind: 'practice' | 'entrance' | 'pool'; question: string; options: string[]; answer: number; explanation?: string; difficulty?: string; part?: number }
 
 const bare$ = (s: string) => /(^|[^\\$])\$(?=\d)/.test(s.replace(/\$[^$\n]+\$/g, ''))
 
@@ -57,7 +58,7 @@ async function check(section: string, spec: Spec, doExport: boolean): Promise<nu
         if (typeof s.correctAnswer !== 'number' || s.correctAnswer < 0 || s.correctAnswer > 3) problems.push(`part ${p} ${s.id}: bad correctAnswer`)
         if (!s.explanation || s.explanation.length < 60) problems.push(`part ${p} ${s.id}: explanation too short`)
         if (bare$(`${s.question} ${(s.options ?? []).join(' ')} ${s.explanation}`)) problems.push(`part ${p} ${s.id}: bare dollar sign`)
-        qs.push({ id: s.id, kind: 'practice', question: s.question ?? '', options: s.options ?? [], answer: s.correctAnswer ?? -1, part: p })
+        qs.push({ id: s.id, kind: 'practice', question: s.question ?? '', options: s.options ?? [], answer: s.correctAnswer ?? -1, explanation: s.explanation, part: p })
       } else problems.push(`part ${p} ${s.id}: unexpected section type ${s.type}`)
     }
     if (teach !== 2) problems.push(`part ${p}: ${teach} teaching sections (want 2)`)
@@ -73,7 +74,7 @@ async function check(section: string, spec: Spec, doExport: boolean): Promise<nu
     const m = src.match(/const questions[^=]*=\s*\[/)
     if (!m) problems.push('entrance: no `const questions` array')
     // Evaluate through the module's generator: every exported generator returns the questions.
-    let list: { id: string; question: string; options: string[]; correctIndex: number; partNumber: number }[] = []
+    let list: { id: string; question: string; options: string[]; correctIndex: number; explanation?: string; partNumber: number }[] = []
     try {
       const out = fn ? (fn() as unknown) : null
       list = (Array.isArray(out) ? out : ((out as { questions?: unknown[] } | null)?.questions ?? [])) as typeof list
@@ -81,7 +82,7 @@ async function check(section: string, spec: Spec, doExport: boolean): Promise<nu
     if (list.length !== 6) problems.push(`entrance: ${list.length} questions (want 6)`)
     for (const p of [1, 2, 3]) if (list.filter((q) => q.partNumber === p).length !== 2) problems.push(`entrance: part ${p} needs 2 questions`)
     // The generator shuffles options, so read the answer TEXT from it.
-    for (const q of list) qs.push({ id: q.id, kind: 'entrance', question: q.question, options: q.options, answer: q.correctIndex, part: q.partNumber })
+    for (const q of list) qs.push({ id: q.id, kind: 'entrance', question: q.question, options: q.options, answer: q.correctIndex, explanation: q.explanation, part: q.partNumber })
   }
 
   const pf = path.join(ROOT, `src/data/exit-quizzes/lesson-built/${slug}.ts`)
@@ -101,7 +102,7 @@ async function check(section: string, spec: Spec, doExport: boolean): Promise<nu
       if (![1, 2, 3].includes(x.part)) problems.push(`${id}: part ${x.part}`)
       if (x.yield === 'LOW') problems.push(`${id}: LOW yield`)
       if (bare$(`${x.question} ${x.options.join(' ')} ${x.explanation}`)) problems.push(`${id}: bare dollar sign`)
-      qs.push({ id, kind: 'pool', question: x.question, options: x.options, answer: x.correctAnswer, difficulty: x.difficulty, part: x.part })
+      qs.push({ id, kind: 'pool', question: x.question, options: x.options, answer: x.correctAnswer, explanation: x.explanation, difficulty: x.difficulty, part: x.part })
     })
     console.log(`  pool ${pool.length}: easy ${by('easy')}, medium ${by('medium')}, hard ${by('hard')}`)
   }
@@ -114,6 +115,7 @@ async function check(section: string, spec: Spec, doExport: boolean): Promise<nu
     if (seen.has(k)) problems.push(`${q.id} repeats the stem of ${seen.get(k)}`)
     seen.set(k, q.id)
   }
+  for (const q of qs) for (const h of [q.question, q.explanation].flatMap(optionPositionHits)) problems.push(`${q.id}: names an option by its position (options are shuffled; quote it): ${h}`)
   const practice = qs.filter((q) => q.kind !== 'entrance')
   const pos = [0, 1, 2, 3].map((i) => practice.filter((q) => q.answer === i).length)
   if (practice.length && Math.max(...pos) > practice.length * 0.4) warn.push(`answer positions uneven: ${pos.join('/')}`)

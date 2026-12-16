@@ -128,7 +128,7 @@ Which statement about the rise in attendance is best supported by the passage?`,
         `The rise in attendance led the school to start later.`
       ],
       correctAnswer: 1,
-      explanation: `Two other changes came the same fall, and the researcher says only that the later start "likely played a part," so a hedged claim of one cause among several fits. The "by itself" choice repeats the newsletter's overstatement, and crediting the texts alone is just as unproven. The last choice reverses the order: the start time changed before attendance rose.`
+      explanation: `Two other changes came the same fall, and the researcher says only that the later start "likely played a part," so a hedged claim of one cause among several fits. The "by itself" choice repeats the newsletter's overstatement, and crediting the texts alone is just as unproven. "The rise in attendance led the school to start later" reverses the order: the start time changed before attendance rose.`
     }
   ]
 }

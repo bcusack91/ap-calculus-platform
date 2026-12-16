@@ -11,7 +11,7 @@ Read first: the regular lesson `src/data/interactive-lessons/act-act-<name>-act-
 
 ## Foundations: 2 parts
 Files `src/data/interactive-lessons/act-act-<name>-foundations-act-part1.ts` and `-part2.ts`, each `export const lessonData = { topicSlug: 'act-<name>-foundations-act', sections: [...] }`.
-- Each part: ONE teaching `text` section of 2,200-3,200 characters (first line `# <Topic title>: Foundations`, then `**Part N of 2 — <part title>**`; `###` headings), then FOUR `quiz` sections. Part 1 = the most basic half of the easy item types, part 2 = the rest.
+- Each part: ONE teaching `text` section of 2,200-3,200 characters (first line `# <Topic title>: Foundations`, then `**Part N of 2 — <part title>**`; `###` headings), then FOUR to EIGHT `quiz` sections (every easy item type in the pool gets a practice question). Part 1 = the most basic half of the easy item types, part 2 = the rest.
 - Teach from zero: define every term, one idea per heading, short sentences, small numbers, at least two complete worked examples per part with every step shown, and the one trap a beginner falls into.
 - The 8 practice questions are EASY, the same types as the pool's easy items, with fresh numbers, contexts and wording (never a near-copy of a pool item or of a regular-lesson practice question).
 - Section ids: `<pre>f1-...`, `<pre>f2-...` where `<pre>` is the topic's id prefix from the topic spec.

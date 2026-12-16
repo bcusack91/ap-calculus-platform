@@ -69,7 +69,7 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`$ad - bc = (-4)(2) - (-3)(5) = -8 + 15 = 7$. The value $-23$ is $-8 - 15$, which loses the double negative. The value $-7$ subtracts in the reverse order, and 23 treats both products as positive.`,
   },
   [r`What is $\sqrt{-36}$, and how do you find a large power of $i$ such as $i^{27}$?`]: {
-    question: r`Rewrite each square root with $i$ first, then multiply: what is $\sqrt{-25} \cdot \sqrt{-4}$?`,
+    question: r`What is the product $\sqrt{-25} \cdot \sqrt{-4}$?`,
     options: [r`$10$`, r`$-10$`, r`$10i$`, r`$-10i$`],
     correctAnswer: 1,
     explanation: r`$\sqrt{-25} = 5i$ and $\sqrt{-4} = 2i$, so the product is $10i^2 = -10$. The value 10 multiplies under one root, $\sqrt{100}$, which fails for negatives. The values $10i$ and $-10i$ treat $i \cdot i$ as $i$ instead of $i^2 = -1$.`,

@@ -90,6 +90,22 @@ To tell them apart: $y = 7x$ and $y = \\frac{x}{7}$ are direct, $y = \\frac{7}{x
       options: [`6`, `7`, `11`, `13.5`],
       correctAnswer: 0,
       explanation: `The job is $4 \\times 9 = 36$ pump-hours, so 6 pumps take $36 \\div 6 = 6$ hours. 13.5 sets up a direct proportion, which would mean more pumps take longer. 11 adds 2 hours for the 2 extra pumps, and 7 subtracts 2.`
-    }
+    },
+    {
+      id: 'rrpf2-q5',
+      type: 'quiz' as const,
+      question: `A painter works at a constant rate and finishes a whole room in 7 hours. What fraction of the room does the painter finish in 3 hours?`,
+      options: [`$\\frac{1}{7}$`, `$\\frac{3}{10}$`, `$\\frac{3}{7}$`, `$\\frac{7}{3}$`],
+      correctAnswer: 2,
+      explanation: `In 1 hour the painter finishes $\\frac{1}{7}$ of the room, so in 3 hours they finish $3 \\times \\frac{1}{7} = \\frac{3}{7}$. Stopping after one hour gives $\\frac{1}{7}$. Turning the fraction over gives $\\frac{7}{3}$, which is more than a whole room, and adding 7 and 3 for the bottom gives $\\frac{3}{10}$.`,
+    },
+    {
+      id: 'rrpf2-q6',
+      type: 'quiz' as const,
+      question: `In which of the following equations does $y$ vary inversely with $x$?`,
+      options: [`$y = 5x$`, `$y = \\frac{x}{5}$`, `$y = x - 5$`, `$y = \\frac{5}{x}$`],
+      correctAnswer: 3,
+      explanation: `Inverse variation has $x$ on the bottom, $y = \\frac{k}{x}$, so $y = \\frac{5}{x}$ is the one. Both $y = 5x$ and $y = \\frac{x}{5}$ are direct variation, because $y$ grows when $x$ grows. $y = x - 5$ only subtracts a number, so it is neither kind.`,
+    },
   ]
 }

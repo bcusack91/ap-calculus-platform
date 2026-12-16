@@ -10,6 +10,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs'
 import path from 'path'
 import { pathToFileURL } from 'url'
+import { optionPositionHits } from './option-position'
 
 const ROOT = path.resolve(__dirname, '../..')
 const PIPE = path.join(ROOT, 'lesson-yield-pipeline/act-rebuild')
@@ -41,7 +42,8 @@ async function checkTwin(kind: 'foundations' | 'thirty-plus', spec: Spec, proble
     if (!texts[0]?.content?.includes(`**Part ${p} of ${parts}`)) problems.push(`${tag}: first text lacks "Part ${p} of ${parts}"`)
     if (kind === 'foundations') {
       if (texts.length !== 1) problems.push(`${tag}: ${texts.length} text sections (want 1)`)
-      if (quizzes.length !== 4) problems.push(`${tag}: ${quizzes.length} quiz sections (want 4)`)
+      // Four, plus up to four more where the easy pool has item types the first four do not practise.
+      if (quizzes.length < 4 || quizzes.length > 8) problems.push(`${tag}: ${quizzes.length} quiz sections (want 4 to 8)`)
       const len = texts[0]?.content?.length ?? 0
       if (len < 2000 || len > 3500) problems.push(`${tag}: teaching text ${len} chars (want 2,200-3,200)`)
     } else {
@@ -64,6 +66,7 @@ async function checkTwin(kind: 'foundations' | 'thirty-plus', spec: Spec, proble
       if (typeof x.correctAnswer !== 'number' || x.correctAnswer < 0 || x.correctAnswer > 3) problems.push(`${tag} ${x.id}: bad correctAnswer`)
       if (!x.explanation || x.explanation.length < 60) problems.push(`${tag} ${x.id}: explanation too short`)
       if (bare$(`${x.question} ${(x.options ?? []).join(' ')} ${x.explanation}`)) problems.push(`${tag} ${x.id}: bare dollar sign`)
+      for (const h of [x.question, x.explanation].flatMap(optionPositionHits)) problems.push(`${tag} ${x.id}: names an option by its position (options are shuffled; quote it): ${h}`)
       if (known.has(norm(x.question ?? ''))) problems.push(`${tag} ${x.id}: repeats a regular-lesson or pool question`)
       qs.push({ id: `${kind === 'foundations' ? 'F' : 'T'}-${x.id}`, question: x.question ?? '', options: x.options ?? [], answer: x.correctAnswer ?? -1 })
     }

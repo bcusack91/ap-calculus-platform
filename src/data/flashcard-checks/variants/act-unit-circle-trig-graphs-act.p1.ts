@@ -510,7 +510,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`The model is already factored as $\sin(B(t - h))$ with $h = 2$, a shift of 2 to the right, which is 2 hours later on a time axis. "Earlier" reads the minus sign backward. $\frac{\pi}{3}$ multiplies out $\frac{\pi}{6} \cdot 2$, the amount inside the sine rather than the time shift, and 12 hours is the period.`,
       },
       {
-        question: r`Factor the inside of $y = \sin(\pi x - \pi)$ to describe its shift from $y = \sin(\pi x)$.`,
+        question: r`The wave $y = \sin(\pi x)$ is slid sideways to make $y = \sin(\pi x - \pi)$. Which way, and how far?`,
         options: [r`1 unit to the right`, r`1 unit to the left`, r`$\pi$ units to the right`, r`$\pi^2$ units to the right`],
         correctAnswer: 0,
         explanation: r`Factor out π: $\sin(\pi(x - 1))$, so the shift is 1 unit to the right. π units skips the factoring, and $\pi^2$ multiplies by B instead of dividing. "Left" reads the minus sign backward.`,

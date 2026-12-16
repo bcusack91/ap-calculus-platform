@@ -30,6 +30,8 @@ export interface LessonExitItem {
   yield: LessonYield
   /** The lesson part that teaches it. */
   part: number
+  /** A hard item that an independent solver also rated hard (Dec 2026). The 30+ quizzes lead with these. */
+  top?: true
 }
 
 export interface LessonExitQuestion {
@@ -248,12 +250,25 @@ export function makeLessonExitQuiz(pool: readonly LessonExitItem[], topicSlug: s
  * its base topic's pool, EASY items only for Foundations and HARD items only
  * for 30+ (every rebuilt pool holds at least 10 of each). Part numbers are
  * dropped: they point into the base lesson's parts, not the twin's.
+ *
+ * A 30+ quiz takes most of its questions from the items confirmed hard (`top`),
+ * because "hard" here only means harder than the rest of the pool.
  */
+const TOP_PER_QUIZ = 7
+
 export function lessonTierQuizModule(pool: readonly LessonExitItem[], tier: 'easy' | 'hard', twinSlug: string) {
   return {
     EXIT_POOL: pool.filter((q) => q.difficulty === tier).map((q) => ({ ...q, part: 0 })),
     generateExitQuiz: (count = 10, topicSlug?: string, difficulty?: 'easy' | 'medium' | 'hard', opts?: { includeLowYield?: boolean }) =>
-      makeLessonExitQuiz(pool.filter((q) => q.difficulty === tier), twinSlug)(count, topicSlug, difficulty, opts).map((q) => ({ ...q, partNumber: undefined })),
+      makeLessonExitQuiz(tier === 'hard' ? leadWithTop(pool.filter((q) => q.difficulty === tier), count, !!opts?.includeLowYield) : pool.filter((q) => q.difficulty === tier), twinSlug)(count, topicSlug, difficulty, opts).map((q) => ({ ...q, partNumber: undefined })),
   }
 }
 
+
+/** `count` items, up to TOP_PER_QUIZ of them confirmed hard; the whole pool when none are, or when more are asked for than it holds. */
+function leadWithTop(pool: readonly LessonExitItem[], count: number, includeLowYield: boolean): LessonExitItem[] {
+  const eligible = eligibleItems(pool, includeLowYield)
+  if (count >= eligible.length) return eligible
+  const top = shuffle(eligible.filter((q) => q.top)).slice(0, Math.min(TOP_PER_QUIZ, count))
+  return [...top, ...shuffle(eligible.filter((q) => !q.top)).slice(0, count - top.length), ...shuffle(eligible.filter((q) => q.top && !top.includes(q)))].slice(0, count)
+}

@@ -120,7 +120,7 @@ The experiment was designed to answer which of the following questions?`,
         `Does the voltage of a solar cell change the color it reflects?`,
       ],
       correctAnswer: 0,
-      explanation: `The filter color was the only thing the technician changed, and voltage was what was recorded, so the question links color to voltage. Distance (30 cm) and temperature (25°C) were held constant, so the experiment cannot answer questions about either. The last choice reverses the two variables: voltage was the result, not the thing that was set.`,
+      explanation: `The filter color was the only thing the technician changed, and voltage was what was recorded, so the question links color to voltage. Distance (30 cm) and temperature (25°C) were held constant, so the experiment cannot answer questions about either. Asking whether the voltage changes the color reverses the two variables: voltage was the result, not the thing that was set.`,
     },
   ],
 }

@@ -335,6 +335,37 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `For how many values of $x$ with $0 \\le x < 2\\pi$ is $2\\sin^2 x - \\sin x - 1 = 0$?`,
+    options: [`$1$`, `$2$`, `$3$`, `$4$`],
+    correctAnswer: 2,
+    explanation: `Factor: $(2\\sin x + 1)(\\sin x - 1) = 0$. $\\sin x = 1$ happens once, at $\\frac{\\pi}{2}$, and $\\sin x = -\\frac{1}{2}$ happens twice, at $\\frac{7\\pi}{6}$ and $\\frac{11\\pi}{6}$, for 3 in all. Counting one angle for each factor gives 2, and counting two for each gives 4. Keeping only $\\sin x = 1$ gives 1.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `If $\\sin\\theta + \\cos\\theta = \\frac{1}{2}$, what is the value of $\\sin\\theta\\cos\\theta$?`,
+    options: [`$-\\frac{3}{4}$`, `$-\\frac{3}{8}$`, `$\\frac{1}{8}$`, `$\\frac{3}{8}$`],
+    correctAnswer: 1,
+    explanation: `Square both sides: $\\sin^2\\theta + 2\\sin\\theta\\cos\\theta + \\cos^2\\theta = \\frac{1}{4}$. Since $\\sin^2\\theta + \\cos^2\\theta = 1$, $2\\sin\\theta\\cos\\theta = -\\frac{3}{4}$ and the product is $-\\frac{3}{8}$. Forgetting to divide by 2 gives $-\\frac{3}{4}$, and subtracting in the other order gives $\\frac{3}{8}$. Leaving out the 1 gives $\\frac{1}{8}$.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The depth of the water at a dock, in feet, is modeled by $d = 5\\cos\\left(\\frac{\\pi}{6}(t - 4)\\right) + 12$, where $t$ is the number of hours after midnight. During each 12-hour cycle, for how many hours is the water more than 14.5 feet deep?`,
+    options: [`$2$`, `$4$`, `$6$`, `$8$`],
+    correctAnswer: 1,
+    explanation: `$5\\cos(\\ldots) + 12 > 14.5$ means the cosine is greater than $\\frac{1}{2}$, so the angle $\\frac{\\pi}{6}(t - 4)$ is between $-\\frac{\\pi}{3}$ and $\\frac{\\pi}{3}$. Then $t - 4$ is between $-2$ and 2, a span of 4 hours. Counting only the side after high tide gives 2. The water is above its midline, 12 feet, for 6 hours, and it is below 14.5 feet for 8 hours.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-unit-circle-trig-graphs-act')

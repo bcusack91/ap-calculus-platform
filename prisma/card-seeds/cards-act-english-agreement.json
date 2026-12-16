@@ -26,8 +26,9 @@
  },
  {
   "topicSlug": "act-english-agreement-act",
-  "front": "'Either the two assistants or the professor ___ the room each morning.' Which subject does the verb match?",
-  "back": "**The nearer one: \"the professor,\" so \"unlocks\"**\n\nWith \"or\" and \"neither ... nor,\" the verb matches the closest subject; only \"and\" makes it plural."
+  "front": "'Either the two assistants or the professor ___ (unlock) the room each morning.' Which subject does the verb match, and which form is right?",
+  "back": "**The nearer one: \"the professor,\" so \"unlocks\"**\n\nWith \"or\" and \"neither ... nor,\" the verb matches the closest subject; only \"and\" makes it plural.",
+  "renameFrom": "'Either the two assistants or the professor ___ the room each morning.' Which subject does the verb match?"
  },
  {
   "topicSlug": "act-english-agreement-act",

@@ -395,6 +395,37 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `What is the product of all real solutions of $|x - 4| + |x + 2| = 10$?`,
+    options: [`$-24$`, `$-8$`, `$6$`, `$24$`],
+    correctAnswer: 0,
+    explanation: `For $x \\ge 4$: $(x - 4) + (x + 2) = 10$ gives $x = 6$. For $x < -2$: $-(x - 4) - (x + 2) = 10$ gives $x = -4$. Between $-2$ and 4 the sum is always 6, so there are no others, and the product is $-24$. Finding only the first solution gives 6, and losing the sign of the second gives 24. The product of the zeros of the two absolute values, $4(-2)$, is $-8$.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `For which value or values of the constant $k$ does the equation $(k^2 - 9)x = k - 3$ have no solution?`,
+    options: [`$3$ only`, `$-3$ only`, `$3$ and $-3$`, `$0$ and $9$`],
+    correctAnswer: 1,
+    explanation: `No solution needs 0 on the left times $x$ and a nonzero number on the right. The coefficient is 0 when $k = 3$ or $k = -3$. At $k = -3$ the equation is $0x = -6$, which has no solution; at $k = 3$ it is $0x = 0$, which every $x$ satisfies. Stopping at $k^2 = 9$ gives both values, and choosing 3 picks the case with infinitely many solutions.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `If $a$ is a constant and $a < 2$, which of the following describes all solutions of $ax + 5 > 2x + 11$?`,
+    options: [`$x > \\frac{6}{a - 2}$`, `$x < \\frac{16}{a - 2}$`, `$x > \\frac{6}{2 - a}$`, `$x < \\frac{6}{a - 2}$`],
+    correctAnswer: 3,
+    explanation: `Collect terms: $(a - 2)x > 6$. Since $a < 2$, the number $a - 2$ is negative, so dividing by it reverses the inequality: $x < \\frac{6}{a - 2}$. Try $a = 1$: $x + 5 > 2x + 11$ gives $x < -6$, which matches. Keeping the direction gives $x > \\frac{6}{a - 2}$. Adding 5 to 11 gives the version with 16, and $\\frac{6}{2 - a}$ changes the sign of the boundary.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-linear-equations-inequalities-act')

@@ -83,7 +83,7 @@ When two describing words sit together, decide each one separately.
 - The **last** word describes the verb (adverb), or a noun after a linking verb such as *was, seems, looks* (adjective): *was unusually **thorough***.
 - The **first** word describes the second word, so it is an adverb: ***unusually** thorough*.
 
-With a comparison, add the count: two things take *more* or *-er*, three or more take *most* or *-est*. Adverbs ending in *-ly* take *more* and *most*, never *-er*.
+With a comparison, add the count: two things take *more* or *-er*, three or more take *most* or *-est*. Adverbs made by adding *-ly* to an adjective take *more* and *most*, not *-er*: *more quickly*. (*Early* is different: *earlier*.)
 
 ### Worked example
 

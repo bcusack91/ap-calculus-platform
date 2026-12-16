@@ -352,6 +352,41 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `The cellist's decision to open the recital with a piece that she had learned only a week earlier, and that her teacher had begged her to leave off the [program, surprising] everyone who knew how carefully she usually prepared.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `program; surprising`, `program, surprised`, `program, and it surprised`],
+    correctAnswer: 2,
+    explanation: `Strip the sentence to its core: "The cellist's decision ... surprised everyone." Both "that" clauses describe the piece, so the subject "decision" still needs a main verb. "Surprising" leaves a fragment, with a comma or with a semicolon. "And it surprised" adds a second subject, which leaves "decision" with no verb at all.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The committee had expected the new trail to draw a few hundred hikers in its first [summer; instead,] more than six thousand signed the register before the end of July.
+
+Which choice is NOT an acceptable alternative to the bracketed portion?`,
+    options: [`summer, but`, `summer. Instead,`, `summer, instead,`, `summer; in fact,`],
+    correctAnswer: 2,
+    explanation: `There are two complete sentences here, so the join must be a period, a semicolon, or a comma with a conjunction such as "but." "Summer, instead," has only commas, and "instead" is an adverb, not a conjunction, so it makes a comma splice. The question asks for the one that does not work: the period, the semicolon and "but" versions are all complete and keep a sensible meaning.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `[Because the dam was finished a year ahead of schedule,] the valley's farmers still waited three more seasons for the canals that would carry its water to their fields.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `Since the dam was finished a year ahead of schedule,`, `Although the dam was finished a year ahead of schedule,`, `The dam was finished a year ahead of schedule,`],
+    correctAnswer: 2,
+    explanation: `An early finish should have meant water sooner, but the farmers "still waited," so the two facts pull against each other and need "although." "Because" and "since" both claim that the early finish caused the wait. With no opening word at all, two complete sentences are joined by only a comma.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-english-sentence-structure-act')

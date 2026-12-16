@@ -60,7 +60,7 @@ Which statement best captures how the author's view of the market differs from t
         `The writers praised it; the author prefers the cathedral.`,
       ],
       correctAnswer: 2,
-      explanation: `The author accepts the guidebook's description word for word but rejects its standard: the writers fault the market for lacking order, while the author values how it grew from the families who use it. "Noisy versus calm" is contradicted, since the author agrees the market is noisy. The first and last choices reverse who holds which view, because the writers called it "without a plan" and urged visitors toward the cathedral.`,
+      explanation: `The author accepts the guidebook's description word for word but rejects its standard: the writers fault the market for lacking order, while the author values how it grew from the families who use it. "Noisy versus calm" is contradicted, since the author agrees the market is noisy. "The writers saw a plan in it" and "The writers praised it" reverse who holds which view, because the writers called it "without a plan" and urged visitors toward the cathedral.`,
     },
     {
       id: 'rpgt3-purpose',

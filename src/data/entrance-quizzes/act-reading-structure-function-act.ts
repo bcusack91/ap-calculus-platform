@@ -59,7 +59,7 @@ const questions: EntranceQuizQuestion[] = [
       `explain how the feeding lever was designed`,
     ],
     correctIndex: 2,
-    explanation: `"People often say" marks a popular belief, and the next sentence ("Experiments suggest otherwise") turns against it. The author's own position is the opposite of the first sentence, so calling it the author's opinion is contradicted. The experiment's result comes later, which makes that answer a description of a different sentence.`,
+    explanation: `"People often say" marks a popular belief, and the next sentence ("Experiments suggest otherwise") turns against it. The author's own position is the opposite of the first sentence, so calling it the author's opinion is contradicted. The experiment's result comes later, so "report the main result" describes a different sentence.`,
     partNumber: 2,
     partTitle: 'The Function of a Paragraph or Sentence',
   },

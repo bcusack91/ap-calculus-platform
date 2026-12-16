@@ -614,6 +614,40 @@ Which choice best maintains the tone of the passage?`,
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `The senator's reply was so [discrete] that only the two people who had asked the question understood that she had refused.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `discreet`, `distinct`, `indiscreet`],
+    correctAnswer: 1,
+    explanation: `"Discreet" means careful not to reveal something, which fits a refusal that only two people noticed. "Discrete" means separate or in distinct parts, and it sounds exactly the same. "Distinct" would make the refusal easy to notice, and "indiscreet" means careless about what is revealed, the opposite of the sentence.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The glaciologist's measurements were accurate [to within a millimeter], a precision that older instruments could not approach.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `and exact`, `to a certain extent`, `DELETE the bracketed portion`],
+    correctAnswer: 0,
+    explanation: `The words after the comma, "a precision that older instruments could not approach," point back to a particular degree of precision, so the sentence needs the figure. Deleting it makes the sentence shorter, but then "a precision" has nothing to refer to. "And exact" only repeats "accurate," and "to a certain extent" weakens a claim that the rest of the sentence strengthens. The shortest choice wins only when nothing needed is lost.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `For thirty years the lighthouse keeper recorded the weather every hour. He left no diary, no letters and no account of his own life. [The logbooks contain a great deal of weather information.]
+
+Given that all the choices are true, which one best concludes the passage by suggesting what the logbooks reveal about the keeper while keeping the style of the passage?`,
+    options: [`NO CHANGE`, `In the logbooks, though, he never once missed an hour.`, `Talk about a guy who was seriously into his job.`, `The logbooks are now stored in a climate-controlled room.`],
+    correctAnswer: 1,
+    explanation: `The passage says that the keeper left nothing about himself, so an ending that reveals him must come through the records: never missing an hour in thirty years shows how steady he was. The original describes the books, not the man. The line about "a guy who was seriously into his job" reveals something but breaks the plain, serious style, and the storage room says nothing about him.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-english-word-choice-concision-act')

@@ -126,7 +126,7 @@ Which choice is correct?`,
       },
     ],
   },
-  [r`'Either the two assistants or the professor ___ the room each morning.' Which subject does the verb match?`]: {
+  [r`'Either the two assistants or the professor ___ (unlock) the room each morning.' Which subject does the verb match, and which form is right?`]: {
     kind: 'concept',
     more: [
       {

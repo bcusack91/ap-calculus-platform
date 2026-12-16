@@ -373,6 +373,43 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `Among the items that the divers brought up from the wreck [were] a brass compass whose needle still swung freely.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `was`, `have been`, `are`],
+    correctAnswer: 1,
+    explanation: `The sentence is turned around: the subject is "a brass compass," which comes after the verb, so the verb must be the singular "was." Read it as "A brass compass was among the items." "Were," "have been" and "are" all match "items" or "divers," which sit inside the opening phrase and cannot be the subject.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Dr. Osei is one of the few linguists who [has] studied every surviving recording of the language.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `have`, `is having`, `was to have`],
+    correctAnswer: 1,
+    explanation: `"Who" stands for the noun just before it, "linguists," so the sentence says that a few linguists have studied every recording and Dr. Osei is one of them. That makes the verb plural. "Has" matches "Dr. Osei" or "one," which would be right only after a phrase such as "the only one of the linguists who." The other two change the meaning and are still singular.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The award honors [whomever] the students believe has done the most to improve the school.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `whoever`, `whomsoever`, `them who`],
+    correctAnswer: 1,
+    explanation: `Lift out "the students believe," and the clause reads "whoever has done the most to improve the school." The pronoun is the subject of "has done," so it takes the subject form. "Whomever" and "whomsoever" are object forms, chosen because the word follows the verb "honors," but here the whole clause is the object. "Them who" uses an object form as well and does not match the singular "has."`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-english-agreement-act')

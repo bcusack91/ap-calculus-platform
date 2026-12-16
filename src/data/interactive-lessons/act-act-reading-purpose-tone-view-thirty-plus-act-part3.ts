@@ -65,7 +65,7 @@ Which choice best describes the author's view of the claim that the home refrige
         `It gives the wrong date for the first refrigerators.`
       ],
       correctAnswer: 1,
-      explanation: `"It is often said" tags the claim as a reported view, and the author grants the outcome ("The ice companies did collapse") before adding the step the story skips: factory-made ice had taken the lake harvest's place first. "Accurate and needs no correction" stops at that concession. The author says the companies did collapse, which contradicts the third choice, and the passage never says anyone has the refrigerator's date wrong.`
+      explanation: `"It is often said" tags the claim as a reported view, and the author grants the outcome ("The ice companies did collapse") before adding the step the story skips: factory-made ice had taken the lake harvest's place first. "Accurate and needs no correction" stops at that concession. The author says the companies did collapse, which contradicts "the ice companies never failed," and the passage never says anyone has the refrigerator's date wrong.`
     },
     {
       id: 'rptt3-narrator',

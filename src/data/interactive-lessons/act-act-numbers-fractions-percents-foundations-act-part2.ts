@@ -92,5 +92,21 @@ A **discount** takes a percent off a price. A **sales tax** adds a percent on. F
       correctAnswer: 2,
       explanation: `The discount is $0.30 \\times 70 = 21$ dollars, so the price is $70 - 21 = 49$ dollars. $21$ is the amount saved, not the price paid. $40$ takes off 30 dollars instead of $30\\%$, and $91$ adds the discount instead of subtracting it.`,
     },
+    {
+      id: 'nfpf2-q5',
+      type: 'quiz' as const,
+      question: `Which fraction, in lowest terms, is equal to the decimal $0.36$?`,
+      options: [`$\\frac{3}{6}$`, `$\\frac{9}{25}$`, `$\\frac{18}{25}$`, `$\\frac{9}{250}$`],
+      correctAnswer: 1,
+      explanation: `The last digit is in the hundredths place, so $0.36 = \\frac{36}{100}$. Divide the top and bottom by 4: $\\frac{9}{25}$. Using the two digits as the top and the bottom gives $\\frac{3}{6}$, which is 0.5. Writing 36 over 1,000 gives $\\frac{9}{250}$, and $\\frac{18}{25}$ divides the top by 2 and the bottom by 4.`,
+    },
+    {
+      id: 'nfpf2-q6',
+      type: 'quiz' as const,
+      question: `A bicycle costs 250 dollars, and an $8\\%$ sales tax is added. What is the total cost, in dollars?`,
+      options: [`$230$`, `$258$`, `$270$`, `$450$`],
+      correctAnswer: 2,
+      explanation: `The tax is $0.08 \\times 250 = 20$ dollars, and a tax is added, so the total is $250 + 20 = 270$ dollars. Subtracting the tax gives 230. Adding 8 as if the percent were dollars gives 258, and using 0.8 for 8% gives a tax of 200 and a total of 450.`,
+    },
   ],
 }

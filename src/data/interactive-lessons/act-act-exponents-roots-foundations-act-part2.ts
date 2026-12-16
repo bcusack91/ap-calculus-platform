@@ -88,6 +88,14 @@ Dividing instead of taking a root. $\\sqrt{40}$ is not 20, and $\\sqrt[3]{27}$ i
       options: [`$\\sqrt[4]{x}$`, `$\\frac{x}{4}$`, `$\\frac{1}{x^4}$`, `$4\\sqrt{x}$`],
       correctAnswer: 0,
       explanation: `The bottom number of a fraction exponent names the root, so $x^{1/4}$ is the fourth root of $x$. $\\frac{x}{4}$ treats the exponent as dividing by 4, and $\\frac{1}{x^4}$ is $x^{-4}$, a negative exponent. $4\\sqrt{x}$ turns the 4 into a number in front instead of the kind of root.`
-    }
+    },
+    {
+      id: 'exrf2-q5',
+      type: 'quiz' as const,
+      question: `A rectangle is $\\sqrt{32}$ inches long and $\\sqrt{2}$ inches wide. What is its area, in square inches?`,
+      options: [`$\\sqrt{34}$`, `$8$`, `$34$`, `$64$`],
+      correctAnswer: 1,
+      explanation: `Multiply under one root: $\\sqrt{2} \\cdot \\sqrt{32} = \\sqrt{64} = 8$. Forgetting to take the root gives 64. Adding under the root gives $\\sqrt{34}$, and adding with no root at all gives 34.`,
+    },
   ]
 }

@@ -338,6 +338,36 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `If $x + \\frac{1}{x} = 5$, what is the value of $x^2 + \\frac{1}{x^2}$?`,
+    options: [`$10$`, `$23$`, `$25$`, `$27$`],
+    correctAnswer: 1,
+    explanation: `Square both sides: $x^2 + 2\\left(x \\cdot \\frac{1}{x}\\right) + \\frac{1}{x^2} = 25$, and the middle term is 2, so $x^2 + \\frac{1}{x^2} = 23$. Forgetting the middle term gives 25, and adding it instead of subtracting gives 27. Doubling 5 instead of squaring gives 10.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `What is the solution of $\\sqrt{x + 7} + \\sqrt{x} = 7$?`,
+    options: [`$3$`, `$9$`, `$21$`, `$42$`],
+    correctAnswer: 1,
+    explanation: `Isolate one radical: $\\sqrt{x + 7} = 7 - \\sqrt{x}$. Squaring gives $x + 7 = 49 - 14\\sqrt{x} + x$, so $\\sqrt{x} = 3$ and $x = 9$. Check: $4 + 3 = 7$. Stopping at $\\sqrt{x}$ gives 3. Squaring each radical separately, $x + 7 + x = 49$, gives 21, and 42 is $49 - 7$ with the middle term left out.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `For all $x$ except 2 and $-3$, $\\frac{7x + 1}{(x - 2)(x + 3)} = \\frac{A}{x - 2} + \\frac{B}{x + 3}$, where $A$ and $B$ are constants. What is the value of $A - B$?`,
+    options: [`$-1$`, `$1$`, `$7$`, `$12$`],
+    correctAnswer: 0,
+    explanation: `Multiply by $(x - 2)(x + 3)$: $7x + 1 = A(x + 3) + B(x - 2)$. At $x = 2$, $15 = 5A$, so $A = 3$. At $x = -3$, $-20 = -5B$, so $B = 4$, and $A - B = -1$. Subtracting in the other order gives 1. The sum $A + B$ is 7, the coefficient of $x$, and the product $AB$ is 12.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-rational-radical-expressions-act')

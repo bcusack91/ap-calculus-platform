@@ -7,6 +7,10 @@
  */
 import { makeLessonExitQuiz, type LessonExitItem } from '../lesson-built'
 
+const STREETLIGHT_PASSAGES = `Passage A: The night sky over Corran had been lost to streetlights for two generations when the council voted, in 2016, to switch them off from midnight to five. The objection was crime, and the objection has been answered. Reported crime in the dark hours did not rise in the first year, or the second, or the third. Meanwhile the town saves 40,000 dollars annually, moths have returned to the river path, and children who had never seen the Milky Way are taken out of bed to look at it. Other towns write to ask how it was done. The answer is that nothing needed doing. The danger was in our heads, and we had been paying to light it.
+
+Passage B: I like the stars as much as anyone, and I concede the figures: reported crime in Corran did not rise after the lights went out. But a crime must first have a victim on the street. The night nurses at the hospital used to walk home along the river path; a survey by their union found that two in three now pay for a taxi or wait for daylight. The bakery moved its first shift from four o'clock to half past five. A street that no one uses after midnight will have very little crime, as will a street that has been bricked up. The savings are real too. I would only ask the council to record who is paying for them.`
+
 export const EXIT_POOL: LessonExitItem[] = [
   // ───────────── Part 1 — each passage alone, agreement, difference ─────────────
   {
@@ -166,7 +170,7 @@ Which choice best describes the main difference between the authors' positions?`
       `A would build a fish ladder; B would drain the reservoir`,
     ],
     correctAnswer: 1,
-    explanation: `Passage A argues for "taking the dam out," while Passage B wants the lake left in place with a fish ladder beside the dam. The first and last choices swap the two authors: recreation and the fish ladder belong to B. A is confident that salmon would return, so the third choice is contradicted.`,
+    explanation: `Passage A argues for "taking the dam out," while Passage B wants the lake left in place with a fish ladder beside the dam. "A values the lake for recreation" and "A would build a fish ladder" both swap the two authors: recreation and the fish ladder belong to B. A is confident that salmon would return, so "A doubts that salmon would return" is contradicted.`,
     difficulty: 'medium',
     yield: 'ULTRA_HIGH',
     part: 1,
@@ -623,6 +627,41 @@ Which of the following statements is NOT something the graph alone can confirm?`
     correctAnswer: 3,
     explanation: `The graph's y-axis is the number of days of ice cover, not the dates on which ice formed or melted. It shows the season shrinking from 112 days to 81, about a month, but it cannot show whether that loss came from later freezing, earlier thawing, or both; that detail comes from Lund's sentence in the passage. The other three statements can each be read directly from the plotted values.`,
     difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `${STREETLIGHT_PASSAGES}
+
+How does the author of Passage B respond to the crime figures given in Passage A?`,
+    options: [`B accepts them but says they show that people now avoid the streets.`, `B rejects them, arguing that many crimes were never reported.`, `B accepts them but says that the rise in crime came years later.`, `B rejects them, since the council counted only the first year.`],
+    correctAnswer: 0,
+    explanation: `B says "I concede the figures" and then explains them in another way: "a crime must first have a victim on the street," and the nurses and the bakers are no longer there. So the numbers are right, but they do not show that the dark is safe. B never claims that crimes went unreported, although the phrase "reported crime" may suggest it. A gives three years of figures, and B mentions no later rise.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${STREETLIGHT_PASSAGES}
+
+The author of Passage B mentions "a street that has been bricked up" in order to:`,
+    options: [`propose that the council close the river path at night.`, `admit that streetlights never did much to prevent crime.`, `describe how dark the town looks after midnight.`, `show that little crime need not mean a safe street.`],
+    correctAnswer: 3,
+    explanation: `The bricked-up street is an extreme case: it has no crime because nobody can use it, so a low count cannot prove that a street is working well. That is B's answer to A's main evidence. B wants people to be able to use the path, so closing it is the reverse of the point. The comparison is about emptiness, not darkness, and B admits nothing about whether the lights prevented crime.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${STREETLIGHT_PASSAGES}
+
+Which of the following findings, if true, would most weaken the argument in Passage B?`,
+    options: [`Reported crime also held steady in nearby towns that kept their lights on.`, `As many people walk in Corran after midnight now as did before 2016.`, `Most people in Corran say that they enjoy being able to see the stars.`, `The price of a taxi ride in Corran has gone up every year since 2016.`],
+    correctAnswer: 1,
+    explanation: `B's whole explanation is that crime stayed level because people left the streets. If just as many people still walk after midnight, that explanation fails, and A's reading of the figures stands. Steady crime in lighted towns says nothing about who is out walking in Corran. B already grants that the stars are pleasant, and higher taxi fares would strengthen the point about who pays.`,
+    difficulty: 'hard',
+    top: true,
     yield: 'HIGH',
     part: 3,
   },

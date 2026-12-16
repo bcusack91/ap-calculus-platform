@@ -23,7 +23,7 @@ export const checks: Record<string, CardCheck> = {
       r`The mean is unchanged; the median rises by 10.`,
     ],
     correctAnswer: 0,
-    explanation: r`The total rises by 10, and $10 \div 5 = 2$, so the mean becomes 80. The middle score is still 78, so the median does not move. A mean rise of 10 forgets to share the change over 5 scores, a median rise of 2 treats the median like the mean, and the last option swaps the roles of the two measures.`,
+    explanation: r`The total rises by 10, and $10 \div 5 = 2$, so the mean becomes 80. The middle score is still 78, so the median does not move. A mean rise of 10 forgets to share the change over 5 scores, a median rise of 2 treats the median like the mean, and "the mean is unchanged" swaps the roles of the two measures.`,
   },
   [r`After 4 rounds a bowler's mean score is 150. What must the bowler score in round 5 for the mean of all 5 rounds to be 156?`]: {
     question: r`The mean of 5 numbers is 20. One of the numbers, 12, is replaced by a new number, and the mean of the 5 numbers becomes 23. What is the new number?`,

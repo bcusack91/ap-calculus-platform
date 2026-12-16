@@ -112,7 +112,7 @@ Which choice is correct?`,
         `showed perhaps, surprisingly, that`,
       ],
       correctAnswer: 2,
-      explanation: `"Perhaps surprisingly" interrupts between the verb "showed" and its object, the "that" clause. Lift it out and "The rider survey showed that most commuters prefer the earlier train" is complete, so the interrupter takes a comma on each side. The original and the next choice each supply only one comma, which splits the verb from its object, and the last choice cuts "perhaps" off from the word it describes.`,
+      explanation: `"Perhaps surprisingly" interrupts between the verb "showed" and its object, the "that" clause. Lift it out and "The rider survey showed that most commuters prefer the earlier train" is complete, so the interrupter takes a comma on each side. The original and "showed perhaps surprisingly, that" each supply only one comma, which splits the verb from its object, and "showed perhaps, surprisingly, that" cuts "perhaps" off from the word it describes.`,
     },
     {
       id: 'ecmt3-q4',

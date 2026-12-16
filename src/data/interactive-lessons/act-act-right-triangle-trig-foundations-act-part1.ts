@@ -98,5 +98,13 @@ Opposite and adjacent depend on which angle you stand at. A side that is opposit
       correctAnswer: 1,
       explanation: `The height is across from the 32° angle (opposite), and the 25 meters touches the angle (adjacent). O and A call for tangent: 25 tan 32° ≈ 15.6, or 16 meters. 13 and 21 come from 25 sin 32° and 25 cos 32°, which treat the 25-meter ground distance as the hypotenuse. 40 divides by tan 32° instead of multiplying.`,
     },
+    {
+      id: 'rttf1-q5',
+      type: 'quiz' as const,
+      question: `In right triangle JKL, angle L is the right angle. The legs measure JL = 20 and KL = 21, and the hypotenuse JK = 29. What is $\\tan J$?`,
+      options: [`$\\frac{20}{29}$`, `$\\frac{21}{29}$`, `$\\frac{20}{21}$`, `$\\frac{21}{20}$`],
+      correctAnswer: 3,
+      explanation: `Stand at angle J. The side across from it is KL = 21, and the leg next to it is JL = 20, so $\\tan J = \\frac{21}{20}$. Turning it over gives $\\tan K$, which is $\\frac{20}{21}$. The fractions with 29 use the hypotenuse, so they are $\\sin J$ and $\\cos J$.`,
+    },
   ],
 }

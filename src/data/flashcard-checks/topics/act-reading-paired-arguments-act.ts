@@ -94,7 +94,7 @@ Which choice best describes the relationship between the passages?`,
     correctAnswer: 3,
     explanation: r`Passage B accepts A's point ("does keep scraps out of landfills") and adds to it with "it does more," naming fertilizer savings and better soil, so B extends A. B never disputes A, so "challenges" is wrong, and B sets no limit on where composting works. B says nothing about what causes landfill methane.`,
   },
-  [r`Passage B grants one of A's points, then turns with 'but'. Does B challenge A or qualify it?`]: {
+  [r`Passage B grants one of A's points, then turns with 'but'. How do you tell whether B qualifies A or challenges it?`]: {
     question: r`Passage A: The city should allow small backyard cottages on every residential lot. They add homes without new roads, and they let older owners earn rent or house a grown child.
 
 Passage B: Backyard cottages are a sensible way to add homes, and the city should allow them. But on the narrow lots of the Old Quarter, a cottage would leave no room for trees or parking. Allow them everywhere except there.

@@ -372,6 +372,36 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `A train 300 feet long travels at a constant speed. It takes 10 seconds to pass completely by a signal post. At the same speed, how many seconds pass from the moment the front of the train enters a 900-foot tunnel until the back of the train leaves it?`,
+    options: [`$20$`, `$30$`, `$40$`, `$50$`],
+    correctAnswer: 2,
+    explanation: `Passing the post means moving its own length, 300 feet, in 10 seconds, so the speed is 30 feet per second. To clear the tunnel the front must travel $900 + 300 = 1{,}200$ feet, which takes $1{,}200 \\div 30 = 40$ seconds. Using the tunnel length alone gives 30, and subtracting the train length gives 20. Adding the train length twice gives 50.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Pipe A alone fills an empty tank in 4 hours, and Pipe B alone fills it in 6 hours. An open drain empties the full tank in 3 hours. The tank is half full when both pipes and the drain are opened together. How many hours will it take for the tank to become full?`,
+    options: [`$\\frac{2}{3}$`, `$1\\frac{1}{5}$`, `$6$`, `$12$`],
+    correctAnswer: 2,
+    explanation: `The net rate is $\\frac{1}{4} + \\frac{1}{6} - \\frac{1}{3} = \\frac{1}{12}$ of the tank per hour. Half a tank is left to fill, so the time is $\\frac{1}{2} \\div \\frac{1}{12} = 6$ hours. Starting from an empty tank gives 12, and leaving out the drain gives $\\frac{1}{2} \\div \\frac{5}{12} = 1\\frac{1}{5}$. Adding the drain as if it filled the tank gives $\\frac{2}{3}$.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `In Alloy X, the ratio of copper to tin by mass is $3 : 1$. In Alloy Y, it is $1 : 2$. Some of each alloy will be melted together to make a mixture with equal masses of copper and tin. What must be the ratio of the mass of Alloy X used to the mass of Alloy Y used?`,
+    options: [`$1 : 1$`, `$2 : 3$`, `$3 : 2$`, `$4 : 3$`],
+    correctAnswer: 1,
+    explanation: `Copper is $\\frac{3}{4}$ of X and $\\frac{1}{3}$ of Y, and it must be $\\frac{1}{2}$ of the mixture. Each gram of X has $\\frac{1}{4}$ gram too much copper and each gram of Y has $\\frac{1}{6}$ gram too little, so $\\frac{x}{4} = \\frac{y}{6}$ and $x : y = 2 : 3$. Solving for $y : x$ gives $3 : 2$, and assuming that equal amounts balance gives $1 : 1$. The ratio $4 : 3$ just compares the total parts in the two alloys.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-ratios-rates-proportions-act')

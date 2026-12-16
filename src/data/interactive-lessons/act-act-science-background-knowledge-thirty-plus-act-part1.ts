@@ -49,7 +49,7 @@ Which statement is best supported by the results?`,
         `P blocks translation, and Q blocks transcription`,
       ],
       correctAnswer: 3,
-      explanation: `With Drug P, DNA and mRNA are normal and only protein is low, so P blocks translation; with Drug Q, the first low value is mRNA, so Q blocks transcription, and its low protein simply follows. "Both block translation" judges each drug by its protein level alone. "Q blocks both steps" reads every low value as a separate block, and the first option swaps the two drugs.`,
+      explanation: `With Drug P, DNA and mRNA are normal and only protein is low, so P blocks translation; with Drug Q, the first low value is mRNA, so Q blocks transcription, and its low protein simply follows. "Both block translation" judges each drug by its protein level alone. "Q blocks both steps" reads every low value as a separate block, and "P blocks transcription, and Q blocks translation" swaps the two drugs.`,
     },
     {
       id: 'sbkt1-q2',

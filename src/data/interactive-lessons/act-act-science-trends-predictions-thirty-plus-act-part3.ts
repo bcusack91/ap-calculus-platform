@@ -117,7 +117,7 @@ Which graph, with time on the x-axis and temperature on the y-axis, best represe
         `Hot line rises, cold line falls, and they cross near 8 min`,
       ],
       correctAnswer: 0,
-      explanation: `The gaps between the cubes are 80, 44, 24, 13 and 6°C, so the hot cube stays on top in every row: the lines close in on each other and on 50°C but never cross. "Near 4 min" extends the first 2-minute changes as straight lines until they meet. "Near 8 min" assumes a falling line and a rising line must meet, and the last choice also swaps the directions.`,
+      explanation: `The gaps between the cubes are 80, 44, 24, 13 and 6°C, so the hot cube stays on top in every row: the lines close in on each other and on 50°C but never cross. "Near 4 min" extends the first 2-minute changes as straight lines until they meet. "Near 8 min" assumes a falling line and a rising line must meet, and "Hot line rises, cold line falls" also swaps the directions.`,
     },
     {
       id: 'strt3-q4',

@@ -88,6 +88,30 @@ Using the diameter where the radius belongs. A circle with a diameter of 10 has 
       options: [`$100\\pi$`, `$25\\pi$`, `$20\\pi$`, `$10\\pi$`],
       correctAnswer: 1,
       explanation: `The radius is half the diameter, 5, so the area is $\\pi(5)^2 = 25\\pi$. Squaring the diameter instead of the radius gives $100\\pi$. The value $10\\pi$ is the circumference, and $20\\pi$ puts the diameter into $2\\pi r$ as if it were the radius.`
-    }
+    },
+    {
+      id: 'cavf1-q5',
+      type: 'quiz' as const,
+      question: `A square tile has a perimeter of 28 centimeters. What is the area of the tile, in square centimeters?`,
+      options: [`$7$`, `$28$`, `$49$`, `$196$`],
+      correctAnswer: 2,
+      explanation: `A square has 4 equal sides, so each side is $28 \\div 4 = 7$ centimeters, and the area is $7 \\times 7 = 49$. Stopping at the side gives 7. Dividing 28 by 2 gives a side of 14 and an area of 196, and 28 is the perimeter itself.`,
+    },
+    {
+      id: 'cavf1-q6',
+      type: 'quiz' as const,
+      question: `A circular pond has a circumference of $18\\pi$ meters. What is the area of the pond, in square meters?`,
+      options: [`$9\\pi$`, `$36\\pi$`, `$81\\pi$`, `$324\\pi$`],
+      correctAnswer: 2,
+      explanation: `Find the radius first: $2\\pi r = 18\\pi$, so $r = 9$. Then the area is $\\pi(9)^2 = 81\\pi$. Using 18 as the radius gives $324\\pi$. Forgetting to square gives $9\\pi$, and doubling the circumference gives $36\\pi$.`,
+    },
+    {
+      id: 'cavf1-q7',
+      type: 'quiz' as const,
+      question: `A paint roller has a diameter of 30 millimeters. In one full turn it paints a strip of what length, in millimeters?`,
+      options: [`$15\\pi$`, `$30\\pi$`, `$60\\pi$`, `$225\\pi$`],
+      correctAnswer: 1,
+      explanation: `In one turn the roller covers a length equal to its circumference, $\\pi d = 30\\pi$ millimeters. Using $2\\pi$ times the diameter gives $60\\pi$, and using $\\pi$ times the radius gives $15\\pi$. The value $225\\pi$ is the area of the round end, not the distance around it.`,
+    },
   ]
 }

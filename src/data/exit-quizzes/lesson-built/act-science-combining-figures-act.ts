@@ -600,7 +600,7 @@ Which of the following statements is supported by Tables 1 and 2?`,
     ],
     correctAnswer: 3,
     explanation: `By nitrate, from most to least, the sites rank 4, 2, 3, 1. By algae, matched by label, they rank 2, 4, 3, 1. Site 1 is last in both, so the site with the least nitrate had the least algae. The site with the most nitrate is Site 4, but the most algae is at Site 2, so the two rankings are not the same and the "most nitrate" statement fails. The two low-nitrate sites, 1 and 3, had the least algae, not the most.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -800,7 +800,7 @@ Based on the passage and the table, by Week 4 how many tadpoles in total had die
     options: [`11`, `25`, `53`, `67`],
     correctAnswer: 2,
     explanation: `The text identifies the predator tanks as Tanks 1 and 2 and gives the starting count of 60 in each. By Week 4, 60 − 30 = 30 had died in Tank 1 and 60 − 37 = 23 in Tank 2, a total of 53. The value 67 is the number still alive in those tanks, which is what the table counts. The value 25 counts only deaths between Week 2 and Week 4, and 11 is the total for the tanks without predators.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -831,7 +831,7 @@ Based on the passage and Tables 1 and 2, in how many of the five months could tr
     options: [`1`, `2`, `3`, `4`],
     correctAnswer: 1,
     explanation: `Carry each month's temperature into Table 2: May 9.5, June 7.2, July 5.2, August 4.6 and September 6.0 mg/L. Only July and August are below 6.0, so the answer is 2. Answering 3 counts September, but exactly 6.0 is not below 6.0. Answering 4 counts every month except the one with the most oxygen, which ignores the cutoff in the text.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -850,7 +850,7 @@ Based on the passage and the table, compared with the half-life of Isotope B, th
     options: [`one-half as long`, `the same length`, `2 times as long`, `4 times as long`],
     correctAnswer: 2,
     explanation: `Apply the definition to each column: half of 80 g is 40 g. Isotope A reaches 40 g at Day 4, and Isotope B reaches 40 g at Day 2, so A's half-life (4 days) is 2 times B's (2 days). "4 times" compares the masses left at Day 8 (20 g and 5 g), not the times. "One-half as long" reverses the two isotopes.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -875,7 +875,235 @@ Based on the passage and Tables 1 and 2, which of the following lists the unknow
     options: [`Z, X, Y`, `Y, X, Z`, `X, Y, Z`, `Z, Y, X`],
     correctAnswer: 0,
     explanation: `Use the rule in the text with Table 1. Z scratched gypsum but not calcite, so its hardness is between 2 and 3. X scratched calcite but not apatite, so it is between 3 and 5. Y scratched apatite but not quartz, so it is between 5 and 7. From softest to hardest that is Z, X, Y. The list Y, X, Z is the same order reversed, hardest first, and X, Y, Z is only the order of the rows in Table 2.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `Table 1 gives the air pressure at several altitudes. Figure 1 is a line graph of air pressure (kPa) on the x-axis against the boiling point of water (°C) on the y-axis. Its line passes through (60, 86), (70, 90), (80, 93.5), (90, 97) and (100, 100). Table 2 gives the time needed to cook beans in boiling water at several temperatures.
+
+Table 1
+
+| Altitude (km) | Air pressure (kPa) |
+|---|---|
+| 0 | 100 |
+| 1 | 90 |
+| 2 | 80 |
+| 3 | 70 |
+| 4 | 60 |
+
+Table 2
+
+| Water temperature (°C) | Cooking time (min) |
+|---|---|
+| 86 | 55 |
+| 90 | 40 |
+| 93.5 | 32 |
+| 97 | 25 |
+| 100 | 20 |
+
+A hiker's beans took 25 min to cook in boiling water at Camp 1 and 40 min at Camp 2. Based on the tables and Figure 1, Camp 2 was how much higher than Camp 1?`,
+    options: [`1 km`, `2 km`, `3 km`, `4 km`],
+    correctAnswer: 1,
+    explanation: `Run the chain backward for each camp. A time of 25 min means 97°C, which is 90 kPa in Figure 1 and 1 km in Table 1. A time of 40 min means 90°C, then 70 kPa, then 3 km. The difference is 3 - 1 = 2 km. The answer 3 km is the altitude of Camp 2, and 1 km is the altitude of Camp 1. Reading 90°C as 90 kPa mixes up the two steps.`,
     difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `In a cell extract, Compound X is made at a rate that depends only on temperature (Table 1) and used up at a rate that depends only on how much X is present (Table 2).
+
+Table 1
+
+| Temperature (°C) | X made (units/min) |
+|---|---|
+| 10 | 2 |
+| 20 | 4 |
+| 30 | 8 |
+| 40 | 6 |
+
+Table 2
+
+| Amount of X present (units) | X used (units/min) |
+|---|---|
+| 10 | 2 |
+| 20 | 4 |
+| 30 | 6 |
+| 40 | 8 |
+
+An extract is held at a constant temperature until the amount of X stops changing. If the final amount of X is 30 units, the temperature is:`,
+    options: [`10°C`, `20°C`, `30°C`, `40°C`],
+    correctAnswer: 3,
+    explanation: `The amount stops changing when X is made exactly as fast as it is used. With 30 units present, Table 2 gives a use of 6 units/min, so X must also be made at 6 units/min. Table 1 shows that rate at 40°C. At 30°C X is made at 8 units/min, which would hold the amount at 40 units, so matching the 30 units with 30°C mixes up the two tables. At 10°C and 20°C the amount would settle at 10 and 20 units.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The absorbance of a dye solution depends on its concentration. Figure 1 is a graph of dye concentration (mg/L) on the x-axis against absorbance on the y-axis. Its line is straight and passes through (0, 0) and (10, 0.50).
+
+Some samples were too dark to measure, so they were diluted with water first. A sample diluted 5 times has one-fifth of its original concentration.
+
+| Sample | Times diluted | Absorbance after dilution |
+|---|---|---|
+| 1 | 1 (not diluted) | 0.40 |
+| 2 | 2 | 0.30 |
+| 3 | 3 | 0.25 |
+| 4 | 10 | 0.10 |
+
+Which sample had the greatest dye concentration before it was diluted?`,
+    options: [`Sample 1`, `Sample 2`, `Sample 3`, `Sample 4`],
+    correctAnswer: 3,
+    explanation: `Use Figure 1 for the measured concentration, then undo the dilution. An absorbance of 0.50 means 10 mg/L, so each 0.05 is 1 mg/L. The samples measured 8, 6, 5 and 2 mg/L, and before dilution they were 8, 12, 15 and 20 mg/L. Sample 4 was the most concentrated. Sample 1 has the highest absorbance, but it was the only one not diluted.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The seeds of a wildflower sprout only after at least 8 weeks below 5°C. Seedlings come up 12 days after the soil warms to 10°C, and a frost after they come up kills them. On a certain mountain, soil at sea level warms to 10°C on day 100 of the year. The soil warms 4 days later for every 100 m of elevation.
+
+| Site | Elevation (m) | Weeks below 5°C | Day of last frost |
+|---|---|---|---|
+| W | 0 | 6 | 105 |
+| X | 250 | 8 | 121 |
+| Y | 500 | 11 | 135 |
+| Z | 750 | 14 | 141 |
+
+Based on the passage and the table, at which sites would seedlings come up and survive?`,
+    options: [`Sites W and X only`, `Sites X and Z only`, `Sites Y and Z only`, `Sites X, Y and Z`],
+    correctAnswer: 1,
+    explanation: `The warming day must be worked out first: day 100 at W, 110 at X, 120 at Y and 130 at Z. Adding 12 days, seedlings would come up on days 112, 122, 132 and 142. Compared with the last frosts, W, X and Z are late enough and Y is 3 days too early. Site W had only 6 weeks of cold, so its seeds never sprout, which leaves X and Z. Checking only the weeks of cold keeps Y, and checking only the frost keeps W.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A certain fish shows stress when the dissolved oxygen in its water falls to 3 mg/L. Table 1 gives the dissolved oxygen in fresh tank water at three temperatures. Table 2 gives the oxygen that one fish uses.
+
+Table 1
+
+| Temperature (°C) | Dissolved oxygen (mg/L) |
+|---|---|
+| 10 | 11 |
+| 20 | 9 |
+| 30 | 7.5 |
+
+Table 2
+
+| Temperature (°C) | Oxygen used (mg/h) |
+|---|---|
+| 10 | 4 |
+| 20 | 8 |
+| 30 | 15 |
+
+One fish is sealed in a tank that holds 10 L of fresh water at 20°C and no air. After about how long will the fish show stress?`,
+    options: [`0.75 h`, `3.75 h`, `7.5 h`, `11.25 h`],
+    correctAnswer: 2,
+    explanation: `At 20°C the water starts at 9 mg/L, and stress begins at 3 mg/L, so 6 mg/L can be used. In 10 L that is 60 mg, and 60 ÷ 8 = 7.5 h. Using all of the oxygen, 90 mg, gives 11.25 h. Forgetting to multiply by the 10 L gives 0.75 h, and using the 30 mg that is left in the water instead of the 60 mg that is used gives 3.75 h.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Table 1 gives the width of the ring that a tree added in each of four years. Figure 1 is a graph of yearly rainfall (mm) on the x-axis against ring width (mm) on the y-axis. Its line passes through (200, 0.8), (300, 1.2), (400, 1.6) and (500, 2.0). Table 2 gives the wheat harvest on nearby farms for different amounts of rainfall.
+
+Table 1
+
+| Year | Ring width (mm) |
+|---|---|
+| 1901 | 1.2 |
+| 1902 | 2.0 |
+| 1903 | 0.8 |
+| 1904 | 1.6 |
+
+Table 2
+
+| Rainfall (mm) | Wheat harvest (tonnes per hectare) |
+|---|---|
+| 200 | 1.0 |
+| 300 | 2.5 |
+| 400 | 3.5 |
+| 500 | 3.0 |
+
+Based on the tables and Figure 1, in which year was the wheat harvest most likely greatest?`,
+    options: [`1901`, `1902`, `1903`, `1904`],
+    correctAnswer: 3,
+    explanation: `Work back from the goal. The greatest harvest in Table 2, 3.5, comes with 400 mm of rain. In Figure 1, 400 mm goes with a ring 1.6 mm wide, and Table 1 shows that width in 1904. The widest ring, in 1902, marks the wettest year, but at 500 mm the harvest drops to 3.0. The rings of 1901 and 1903 point to 300 and 200 mm, which gave smaller harvests.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Table 1 gives the pH of four ponds. Figure 1 is a graph of pH on the x-axis against the percent of young animals that survive on the y-axis, with one curve for mayflies and one for clams.
+
+Table 1
+
+| Pond | pH |
+|---|---|
+| 1 | 5 |
+| 2 | 6 |
+| 3 | 7 |
+| 4 | 8 |
+
+Points on the curves in Figure 1
+
+| pH | Mayflies (%) | Clams (%) |
+|---|---|---|
+| 5 | 10 | 5 |
+| 6 | 45 | 45 |
+| 7 | 80 | 70 |
+| 8 | 60 | 85 |
+
+If 100 young mayflies and 200 young clams were placed in each pond, in which pond would the greatest total number of animals survive?`,
+    options: [`Pond 1`, `Pond 2`, `Pond 3`, `Pond 4`],
+    correctAnswer: 3,
+    explanation: `Turn the percents into animals before adding. Pond 3 (pH 7) keeps 80 mayflies and 70% of 200, or 140, clams: 220. Pond 4 (pH 8) keeps 60 mayflies and 170 clams: 230, the most. Adding the percents instead favors Pond 3, 150 to 145, but there are twice as many clams as mayflies. Ponds 1 and 2 keep only 20 and 135 animals.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Table 1 gives the energy used by each gram of four animals at 20°C, and their body masses. When the air warms from 20°C to 30°C, the energy used by a frog or a lizard doubles, and the energy used by a bird or a mouse falls by one-fourth.
+
+Table 1
+
+| Animal | Energy used at 20°C (kJ per gram per day) | Body mass (g) |
+|---|---|---|
+| Bird | 2.4 | 15 |
+| Mouse | 1.6 | 20 |
+| Frog | 0.5 | 50 |
+| Lizard | 0.1 | 200 |
+
+Which list ranks the animals from most to least total energy used in a day at 30°C?`,
+    options: [`Bird, mouse, frog, lizard`, `Frog, lizard, bird, mouse`, `Frog, lizard, mouse, bird`, `Lizard, frog, mouse, bird`],
+    correctAnswer: 1,
+    explanation: `Find the totals at 20°C first: bird 36, mouse 32, frog 25 and lizard 20 kJ. Then apply the passage: at 30°C the bird uses 27, the mouse 24, the frog 50 and the lizard 40 kJ. The order is frog, lizard, bird, mouse. Stopping at 20°C puts the bird and the mouse first, which is also the order by energy per gram. Ranking by body mass alone puts the lizard first.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `When a layer of volcanic ash forms, it contains atoms of Isotope P but none of Isotope D. Over time, P changes into D. Half of the P atoms present change every 10 million years.
+
+| Ash layer | Position | P atoms in sample | D atoms in sample |
+|---|---|---|---|
+| 1 | top | 80 | 80 |
+| 2 | middle | 30 | 90 |
+| 3 | bottom | 10 | 70 |
+
+A fossil was found in the rock between Layers 2 and 3. If lower layers are older, the age of the fossil is most likely:`,
+    options: [`less than 10 million years`, `between 10 and 20 million years`, `between 20 and 30 million years`, `between 30 and 70 million years`],
+    correctAnswer: 2,
+    explanation: `Every D atom was once a P atom, so add the two to get the starting amount. Layer 2 began with 120 P and has 30 left, one-fourth, which takes two halvings: 20 million years. Layer 3 began with 80 and has 10 left, one-eighth, or three halvings: 30 million years. The fossil lies between them. The range from 10 to 20 fits the rock between Layers 1 and 2, and 70 is a count of D atoms, not an age.`,
+    difficulty: 'hard',
+    top: true,
     yield: 'HIGH',
     part: 3,
   },

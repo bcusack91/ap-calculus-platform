@@ -106,5 +106,13 @@ What is the range of the heights?`,
       correctAnswer: 2,
       explanation: `The shortest plant is $14$ inches and the tallest is $35$ inches, so the range is $35 - 14 = 21$. The value $2$ subtracts only the stems ($3 - 1$), and $1$ subtracts only the last and first leaves ($5 - 4$). The value $35$ is the tallest height, not a difference.`,
     },
+    {
+      id: 'stdf1-q5',
+      type: 'quiz' as const,
+      question: `A dot plot shows the number of goals a team scored in each game this season. There are 4 dots above 0, 6 dots above 1, 3 dots above 2, and 2 dots above 3. How many games did the team play this season?`,
+      options: [`$4$`, `$6$`, `$15$`, `$18$`],
+      correctAnswer: 2,
+      explanation: `Each dot is one game, so count all the dots: $4 + 6 + 3 + 2 = 15$. The value 18 is the number of goals, $6(1) + 3(2) + 2(3)$. There are 4 stacks of dots, and 6 is the tallest stack.`,
+    },
   ],
 }

@@ -340,6 +340,37 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'ULTRA_HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `When a positive integer $n$ is divided by 12, the remainder is 7. When $n$ is divided by 8, the remainder is 3. How many such integers $n$ are less than 200?`,
+    options: [`$2$`, `$8$`, `$9$`, `$17$`],
+    correctAnswer: 1,
+    explanation: `List the numbers that leave 7 on division by 12 (7, 19, 31, 43, ...) and keep those that leave 3 on division by 8: 19 works, and after that the pattern repeats every $\\text{LCM}(12, 8) = 24$. The values 19, 43, 67, 91, 115, 139, 163 and 187 make 8. Repeating every $12 \\times 8 = 96$ instead of every 24 gives 2, and checking only the first condition gives 17. Counting the multiples of 24 up to 200 and adding 1 gives 9.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The product $1 \\times 2 \\times 3 \\times \\cdots \\times 30$ is divisible by $3^k$. What is the greatest possible integer value of $k$?`,
+    options: [`$3$`, `$10$`, `$13$`, `$14$`],
+    correctAnswer: 3,
+    explanation: `Each multiple of 3 from 1 to 30 gives one factor of 3 (10 of them), each multiple of 9 gives a second (9, 18, 27), and 27 gives a third: $10 + 3 + 1 = 14$. Counting only the multiples of 3 gives 10, and forgetting the extra factor in 27 gives 13. The value 3 comes from the largest single power, $27 = 3^3$, and ignores the other factors.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A store raises the price of a lamp by $x\\%$ and later lowers the new price by $x\\%$. The final price is $91\\%$ of the original price. What is the value of $x$?`,
+    options: [`$3$`, `$4.5$`, `$9$`, `$30$`],
+    correctAnswer: 3,
+    explanation: `The two changes multiply: $\\left(1 + \\frac{x}{100}\\right)\\left(1 - \\frac{x}{100}\\right) = 1 - \\frac{x^2}{10{,}000} = 0.91$, so $x^2 = 900$ and $x = 30$. Check: $1.3 \\times 0.7 = 0.91$. Reading the 9% drop as $x$ gives 9, and splitting it over the two changes gives 4.5. Taking the square root of 9 without converting from a percent gives 3.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-numbers-fractions-percents-act')

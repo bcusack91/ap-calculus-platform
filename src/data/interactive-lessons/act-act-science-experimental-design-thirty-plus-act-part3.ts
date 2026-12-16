@@ -146,7 +146,7 @@ Which conclusion is justified by these tests?`,
         `A thicker sand layer gave cloudier water with fine gravel.`,
       ],
       correctAnswer: 0,
-      explanation: `Prototypes X and Y differ only in gravel, both with 8 cm of sand, and the cloudiness rose from 11 to 15, so that claim rests on a fair pair. The only 4 cm prototypes, W and Z, differ in both charcoal and gravel, so neither the 4 cm gravel claim nor the charcoal claim is supported. W and X show that thicker sand gave clearer water, the opposite of the last choice.`,
+      explanation: `Prototypes X and Y differ only in gravel, both with 8 cm of sand, and the cloudiness rose from 11 to 15, so that claim rests on a fair pair. The only 4 cm prototypes, W and Z, differ in both charcoal and gravel, so neither the 4 cm gravel claim nor the charcoal claim is supported. W and X show that thicker sand gave clearer water, the opposite of "cloudier water with fine gravel."`,
     },
   ],
 }

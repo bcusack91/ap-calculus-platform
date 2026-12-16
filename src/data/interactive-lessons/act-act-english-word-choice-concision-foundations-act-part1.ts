@@ -115,7 +115,7 @@ Which choice most effectively combines the two sentences?`,
         `Playing the trumpet, the piano is also played by Jamal.`,
       ],
       correctAnswer: 0,
-      explanation: `Both sentences are about Jamal, so the best version names him once and joins the two instruments with "and." Joining two full sentences with only a comma is a comma splice. The version with "Jamal" twice and "as well too" repeats itself, and the last choice makes it sound as if the piano is playing the trumpet.`,
+      explanation: `Both sentences are about Jamal, so the best version names him once and joins the two instruments with "and." Joining two full sentences with only a comma is a comma splice. The version with "Jamal" twice and "as well too" repeats itself, and "Playing the trumpet, the piano is also played" makes it sound as if the piano is playing the trumpet.`,
     },
   ],
 }

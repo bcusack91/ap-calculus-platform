@@ -78,6 +78,8 @@ Before each section begins, run a five-second pre-brief: "Checkpoints at ___. Tw
 <details>
 <summary><b>Example 1: An English question with the decision loop</b></summary>
 
+**Question:** Which choice correctly replaces the words in italics?
+
 **Sentence:** "The museum's new exhibit, which opened last spring, *have attracted* visitors from across the state."
 
 **Choices:** A. NO CHANGE  B. has attracted  C. attracting  D. have been attracting
@@ -91,6 +93,8 @@ Before each section begins, run a five-second pre-brief: "Checkpoints at ___. Tw
 
 <details>
 <summary><b>Example 2: Triage at the end of Math</b></summary>
+
+**Question:** In what order should Keisha work?
 
 **Situation:** Keisha has 9 minutes left and 10 questions remaining (36–45). A quick scan shows:
 - Q36, Q39, Q41: short, one-step algebra

@@ -375,6 +375,42 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `Of the two brothers who founded the press, it was [the younger Emil] who insisted on printing poetry that no one else would touch.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `the younger, Emil,`, `the younger, Emil`, `the younger Emil,`],
+    correctAnswer: 1,
+    explanation: `"The younger" of two brothers already picks out one person, so the name only adds information and needs a comma on both sides. One comma alone, before or after "Emil," splits the sentence without closing the interruption. With no commas, "the younger Emil" suggests that there were two men named Emil.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `What the first mapmakers of the delta could not have [known, was, that] the river would abandon its main channel within a generation.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `known, was that`, `known was, that`, `known was that`],
+    correctAnswer: 3,
+    explanation: `The whole clause "What the first mapmakers of the delta could not have known" is the subject, and "was" is its verb, so no comma belongs between them however long the subject is. A comma after "was" splits the verb from the "that" clause that completes it. Each of the other versions puts a comma in at least one of those two places.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `The inspector climbed the narrow, [rusting, iron staircase,] testing each step with her boot before she trusted it.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `rusting iron staircase,`, `rusting iron staircase`, `rusting, iron, staircase`],
+    correctAnswer: 1,
+    explanation: `"Narrow" and "rusting" are equal descriptions and take a comma between them, but "iron staircase" works as one unit: "rusting and iron staircase" sounds wrong, so no comma follows "rusting." The comma after "staircase" must stay, because "testing each step" describes the inspector, not the staircase. Dropping it removes that signal, and a comma between "iron" and "staircase" cuts a describing word off from its noun.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-english-commas-act')

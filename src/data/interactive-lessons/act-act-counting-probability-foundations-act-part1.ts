@@ -82,5 +82,20 @@ If a point lands at a random spot on a shape, compare **areas**: the target's ar
       correctAnswer: 0,
       explanation: `Compare areas: the sandbox is $5 \\times 5 = 25$ square meters and the field is $20 \\times 15 = 300$, so the probability is $\\frac{25}{300} = \\frac{1}{12}$. $\\frac{1}{4}$ and $\\frac{1}{3}$ compare a side of the sandbox to a side of the field. $\\frac{2}{7}$ compares perimeters, 20 meters to 70 meters.`,
     },
+    {
+      id: 'cprf1-q5',
+      type: 'quiz' as const,
+      question: `The table shows how 120 visitors traveled to a museum.
+
+| | Bus | Car | Walk | Total |
+|---|---|---|---|---|
+| Adults | 14 | 36 | 10 | 60 |
+| Children | 22 | 30 | 8 | 60 |
+
+One of the children is chosen at random. What is the probability that the child came by car?`,
+      options: [`$\\frac{1}{4}$`, `$\\frac{5}{11}$`, `$\\frac{1}{2}$`, `$\\frac{11}{20}$`],
+      correctAnswer: 2,
+      explanation: `The pick comes only from the children, so the bottom number is 60. Of them, 30 came by car: $\\frac{30}{60} = \\frac{1}{2}$. Dividing by all 120 visitors gives $\\frac{1}{4}$, and dividing by the 66 people who came by car gives $\\frac{5}{11}$. Counting everyone who came by car, $\\frac{66}{120}$, gives $\\frac{11}{20}$.`,
+    },
   ],
 }

@@ -161,7 +161,7 @@ A student claims that caffeine raises a water flea's heart rate. Which choice gi
     correctAnswer: 3,
     explanation: r`Caffeine was varied only in Experiment 2, where the rate rose from 240 to 300 as the caffeine increased. The rise from 180 to 300 is true, but it comes from warmer water with no caffeine. Both experiments did give 240 at 20°C, but that is the shared trial with no caffeine and says nothing about its effect, and "fell from 300 to 240" reads the caffeine table backward.`,
   },
-  [r`A crushed tablet at 10°C (Experiment 2) dissolved in 60 s. How do you find the temperature at which a whole tablet (Experiment 1) took the same time?`]: {
+  [r`Whole tablets (Experiment 1) took 120, 90, 60 and 45 s at 10, 20, 30 and 40°C. A crushed tablet at 10°C (Experiment 2) took 60 s. At what temperature did a whole tablet take the same time?`]: {
     question: r`Students added 5 mL of lemon juice to 100 mL of milk and timed how long the milk took to curdle. Experiment 1 used whole milk. Experiment 2 repeated the procedure, except that skim milk was used.
 
 | Milk temperature (°C) | Experiment 1, whole milk (s) | Experiment 2, skim milk (s) |
@@ -223,7 +223,7 @@ A student notices that each experiment has a trial that produced 2.0 V and calls
     correctAnswer: 0,
     explanation: r`The two 2.0 V trials had the same conditions, 3 blades and the fan on medium, so they are the shared trial run twice and should agree. Varying different things does not stop one trial from appearing in both experiments. The turbine reached 2.6 V on high, so 2.0 V is not its maximum, and Experiment 2 kept the fan on medium, the same setting as that Experiment 1 trial.`,
   },
-  [r`A question asks about a trial nobody ran: a 40 cm² panel (area varied in Experiment 1) with the lamp 10 cm away (distance varied in Experiment 2). What is the two-link chain?`]: {
+  [r`Experiment 1 (lamp at 20 cm): 20 cm² gave 60 mA and 40 cm² gave 120 mA. Experiment 2 (20 cm² panel): the lamp at 10 cm gave 240 mA. About what current would a 40 cm² panel give with the lamp at 10 cm?`]: {
     question: r`Students coated metal keys with copper by passing a current through a copper solution, and measured the mass of copper deposited.
 
 | Experiment 1 (current 1 A) | Copper deposited (g) |

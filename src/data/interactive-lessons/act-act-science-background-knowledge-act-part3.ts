@@ -77,7 +77,7 @@ What happened to the bulb that remained in each circuit?`,
         `It went out in both Circuit 1 and Circuit 2`,
       ],
       correctAnswer: 1,
-      explanation: `A series circuit has only one path, so removing a bulb opens the loop and the other bulb goes out. In a parallel circuit the other branch is still a complete path to the battery, so its bulb stays lit. The first option swaps the two circuit types, and the last two treat both circuits as if they were the same kind.`,
+      explanation: `A series circuit has only one path, so removing a bulb opens the loop and the other bulb goes out. In a parallel circuit the other branch is still a complete path to the battery, so its bulb stays lit. "Stayed lit in Circuit 1 and went out in Circuit 2" swaps the two circuit types, and the two "both" answers treat the circuits as if they were the same kind.`,
     },
     {
       id: 'sbk3-earth',

@@ -68,7 +68,7 @@ Which two trials, taken together, contradict the hypothesis?`,
     options: [`Trials 2 and 3`, `Trials 1 and 2`, `Trials 3 and 4`, `Trials 1 and 4`],
     correctAnswer: 0,
     explanation: `Trials 2 and 3 used the same 150 cm drop height but gave different bounce heights, so something besides drop height (the type of ball) matters, which breaks the word "only." Each of the other pairs compares different drop heights that gave different bounces, which is consistent with drop height mattering, as the hypothesis already claims.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -207,7 +207,7 @@ Do the results support the hypothesis?`,
     ],
     correctAnswer: 0,
     explanation: `The hypothesis predicts that photosynthesis speeds up (float time falls) and then stops changing. The times fell from 22 to 9 min by 300 units and stayed at 9 min after that, which is that pattern. The fall from 100 to 300 units agrees with the hypothesis, so it is not a reason for No, and the hypothesis never expects float time to rise. Float time did not keep falling after 300 units.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'ULTRA_HIGH',
     part: 1,
   },
@@ -228,7 +228,7 @@ Are the results consistent with her hypothesis?`,
     ],
     correctAnswer: 3,
     explanation: `Brand X ran from 4.8 to 5.3 h and Brand Y from 4.9 to 5.2 h, with nearly equal averages (about 5.1 h and 5.0 h), so the brands do not differ by more than the trial-to-trial scatter. One longest trial does not show a brand effect when the same brand also had the shortest trial. Repeated trials never match exactly, and Brand Y did not outlast Brand X in every trial.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -411,7 +411,7 @@ Which conclusion is supported by Study 2 but not by Study 1 alone?`,
       `Nitrate is the only factor that controls algae growth.`,
     ],
     correctAnswer: 0,
-    explanation: `In Study 2 the researchers changed only the nitrate and kept everything else the same, so the extra algae can be tied to the nitrate: that is evidence of cause. Study 1 only observed ponds, so by itself it shows the association in the second choice and cannot rule out a third factor or a backward cause. Neither study shows algae raising nitrate, and neither tested any other factor, so "only" is unsupported.`,
+    explanation: `In Study 2 the researchers changed only the nitrate and kept everything else the same, so the extra algae can be tied to the nitrate: that is evidence of cause. Study 1 only observed ponds, so by itself it shows only that high-nitrate ponds tended to have more algae, and cannot rule out a third factor or a backward cause. Neither study shows algae raising nitrate, and neither tested any other factor, so "only" is unsupported.`,
     difficulty: 'hard',
     yield: 'HIGH',
     part: 2,
@@ -604,7 +604,7 @@ A student claims that Material K is a superabsorber. Is the claim correct?`,
     ],
     correctAnswer: 3,
     explanation: `The rule compares water absorbed with dry mass: 240 ÷ 5 = 48, which is less than 50, so Material K is not a superabsorber. Absorbing the most water, or more than 50 g, uses the raw amount instead of the ratio the definition asks for. K does have the greatest dry mass, but that fact alone is not the test; the ratio is.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -618,7 +618,7 @@ A student claims that Material K is a superabsorber. Is the claim correct?`,
     ],
     correctAnswer: 2,
     explanation: `If hearing is what the bats use, covering the ears should cut the catch sharply, and if sight is not needed, covering the eyes should change little. The reversed pair points to sight instead of hearing. A sharp drop with the eyes covered contradicts "do not need sight" even if the ears matter too, and no drop in either case would mean neither sense is needed, so hearing is not shown to matter.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -655,6 +655,141 @@ A student claims: "For both materials, doubling the thickness at least doubled t
     ],
     correctAnswer: 3,
     explanation: `Netting some branches changes only whether bees can reach the flowers, so less fruit on the netted branches ties fruit directly to the bees. More orchards with the same pattern only repeats the association and cannot rule out a third factor. Extra wildflowers and older, taller trees are third factors of that kind: they offer other explanations, so they weaken the hypothesis instead of supporting it.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `A student hypothesized that the product of a reaction slows the enzyme by competing with the starting material for the same spot on it, so that enough starting material can overcome the effect of the product completely. The student measured the rate of the reaction (units/min) with and without added product.
+
+| Starting material (units) | 10 | 20 | 40 | 80 | 160 |
+|---|---|---|---|---|---|
+| Rate without added product | 4 | 6 | 8 | 9 | 9 |
+| Rate with added product | 1 | 3 | 6 | 8 | 9 |
+
+Do the results support the hypothesis?`,
+    options: [`Yes; the added product lowered the rate at every amount of starting material.`, `Yes; the gap between the two rates shrank and was gone at 160 units.`, `No; the added product still lowered the rate at 10, 20, 40 and 80 units.`, `No; the rate without product stopped rising once it reached 9 units/min.`],
+    correctAnswer: 1,
+    explanation: `The hypothesis predicts more than a slower reaction: it predicts that the slowing will vanish when there is plenty of starting material. The gap is 3, 3, 2, 1 and then 0, which is that pattern. A lower rate at small amounts is part of the prediction, so it does not count against the hypothesis, and it was not lower at every amount. The leveling at 9 shows the enzyme's top speed, which the product does not change.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Volunteers planted tree seedlings by one of two methods. A year later, the survivors were counted.
+
+| Site | Method P: planted | Method P: survived | Method Q: planted | Method Q: survived |
+|---|---|---|---|---|
+| Shaded | 10 | 2 | 90 | 27 |
+| Sunny | 90 | 63 | 10 | 8 |
+| Total | 100 | 65 | 100 | 35 |
+
+A student concludes that Method P is the better way to plant seedlings, since 65 of 100 survived compared with 35 of 100. Do the data justify this conclusion?`,
+    options: [`Yes, because Method P had the higher total survival at equal numbers planted.`, `Yes, because more Method P seedlings survived at the sunny site.`, `No, because Method Q had the higher survival rate at each kind of site.`, `No, because each method was tested on fewer than 200 seedlings.`],
+    correctAnswer: 2,
+    explanation: `Compare like with like. In shade, 2 of 10 (20%) survived with Method P and 27 of 90 (30%) with Method Q. In sun it was 63 of 90 (70%) and 8 of 10 (80%). Method Q did better at both sites; Method P leads in the totals only because most of its seedlings were planted in the sun, where survival is high. The counts of 63 and 8 look lopsided because 9 times as many Method P seedlings were planted there.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Study 1: Among 30 lakes, those visited by more ducks had more of a certain parasite in the water.
+
+Study 2: Researchers stretched nets over 5 of 10 similar lakes so that ducks could not land on them. After two years, the parasite level had fallen from 40 to 10 units in the netted lakes and from 40 to 38 units in the others.
+
+The researchers conclude that ducks are the main source of the parasite in the lakes. Which of the following facts would most weaken this conclusion?`,
+    options: [`Ducks visited the lakes without nets about as often as they had before.`, `The netted lakes still had some of the parasite after two years.`, `Herons, which also carry the parasite, could not land on the netted lakes.`, `Ducks caught near the lakes had the parasite in their bodies.`],
+    correctAnswer: 2,
+    explanation: `Study 2 is strong evidence only if the nets changed nothing except the visits of ducks. If they also kept out herons that carry the parasite, the drop could be due to herons, and Study 1 cannot settle it, since it shows only an association. Steady duck visits at the other lakes make the comparison fair. A few parasites left over fit a main source, which need not be the only one. Infected ducks support the conclusion.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Steel samples were left in salt water, and the total mass each had lost was recorded after 1 month and after 2 months. A steel is called self-protecting if it loses less than half as much mass in the second month as in the first.
+
+| Chromium (%) | 8 | 10 | 12 | 14 |
+|---|---|---|---|---|
+| Total lost after 1 month (mg) | 40 | 30 | 20 | 10 |
+| Total lost after 2 months (mg) | 76 | 44 | 29 | 16 |
+
+An engineer claims that every sample with at least 10% chromium is self-protecting. Do the data support this claim?`,
+    options: [`Yes; each of those samples lost less mass in the second month than in the first.`, `Yes; the total mass lost after 2 months fell each time chromium was added.`, `No; the 10% sample lost 44 mg in 2 months, more than the 30 mg it lost in 1 month.`, `No; the 14% sample lost 6 mg in the second month, more than half of 10 mg.`],
+    correctAnswer: 3,
+    explanation: `The table gives totals, so subtract to get the loss in the second month: 36, 14, 9 and 6 mg. Half of the first-month losses is 20, 15, 10 and 5 mg. The 10% and 12% samples pass (14 < 15 and 9 < 10), but the 14% sample fails (6 > 5), so the claim is false. Losing less than in the first month is not enough; it must be less than half. A total is always at least as large as the first month's loss, so comparing 44 with 30 tests nothing.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A student hypothesized that doubling the temperature difference between a hot object and the room always doubles the rate at which the object loses heat.
+
+| Temperature difference (°C) | 10 | 20 | 30 | 40 |
+|---|---|---|---|---|
+| Rate of heat loss (units) | 4 | 8 | 12 | 13 |
+
+Which statement best evaluates the hypothesis?`,
+    options: [`Supported, because the rate rose at every step`, `Supported, because the rate doubled from 10°C to 20°C`, `Contradicted, because the rate did not double from 20°C to 30°C`, `Contradicted, because the rate did not double from 20°C to 40°C`],
+    correctAnswer: 3,
+    explanation: `Look for pairs in which the difference doubles. From 10°C to 20°C the rate goes from 4 to 8, which fits, but from 20°C to 40°C it goes from 8 to only 13, not 16. The word "always" means that one failure is enough. Going from 20°C to 30°C does not double the difference, so it cannot test the hypothesis. A rate that rises at every step is a weaker claim than one that doubles.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A farmer split each of five fields in half and treated one half with a new fertilizer.
+
+| Field | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Yield of treated half (bags) | 52 | 71 | 33 | 90 | 44 |
+| Yield of untreated half (bags) | 50 | 68 | 30 | 88 | 42 |
+
+A student says: "The means are 58.0 and 55.6. That gap is tiny compared with the differences from field to field, so the results give no evidence that the fertilizer works." Which is the best evaluation of the student's statement?`,
+    options: [`It is sound, because the yields ranged from 30 to 90 bags.`, `It is sound, because no field gained more than 3 bags.`, `It is flawed, because the treated half did better in all five fields.`, `It is flawed, because the mean of the treated halves was higher.`],
+    correctAnswer: 2,
+    explanation: `Each treated half has its own partner in the same field, so the fair comparison is within fields. The treated half won by 2, 3, 3, 2 and 2 bags: a small gain, but the same direction every time. The large differences from field to field affect both halves alike and do not hide that. Pointing to the wide range repeats the student's mistake. A small gain is still a gain, and a higher mean alone would not answer the student, who already knows the means.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The seeds of one plant normally sprout only after a cold winter and then only in light. Scientists tested whether a chemical called G affects sprouting.
+
+| Group | Weeks of cold | Light? | G added? | Sprouted (%) |
+|---|---|---|---|---|
+| 1 | 0 | yes | no | 0 |
+| 2 | 8 | no | no | 4 |
+| 3 | 8 | yes | no | 82 |
+| 4 | 0 | yes | yes | 80 |
+| 5 | 0 | no | yes | 79 |
+
+Which conclusion is best supported by the results?`,
+    options: [`G can take the place of both cold and light.`, `G can take the place of cold but not of light.`, `Cold and light cause the seeds to make their own G.`, `Either cold or light is enough to make most seeds sprout.`],
+    correctAnswer: 0,
+    explanation: `Group 4 had no cold, and Group 5 had neither cold nor light, yet with G about as many seeds sprouted as in Group 3, which had both. So G can replace both conditions. Stopping at Group 4 suggests that light is still needed, but Group 5 shows otherwise. Groups 1 and 2 show that cold alone or light alone is not enough. The idea that seeds make their own G may be true, but no group was tested for the G inside the seeds.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Hatchling sea turtles were released at night on a beach that slopes down to the sea.
+
+| Trial | Brightest direction | Hatchlings that went toward the sea | Hatchlings that went away from the sea |
+|---|---|---|---|
+| 1 | the sea | 20 | 0 |
+| 2 | a lamp uphill, away from the sea | 2 | 18 |
+| 3 | none (completely dark) | 16 | 4 |
+
+A researcher claims: "Hatchlings find their way by light alone, and the slope of the beach has no effect." Which is the best evaluation of this claim?`,
+    options: [`It is supported, because in Trial 2 most hatchlings crawled uphill toward the lamp.`, `It is supported, because in Trial 3 some of the hatchlings went away from the sea.`, `It is not supported, because in Trial 1 the light and the slope pointed the same way.`, `It is not supported, because in Trial 3 most hatchlings went downhill without any light.`],
+    correctAnswer: 3,
+    explanation: `The claim has two parts. Trial 2 shows that light wins when the two cues disagree, which fits the first part. In Trial 3 there was no light to follow, and if slope had no effect about half should have gone each way, but 16 of 20 went downhill. So slope does have an effect when light is absent, and the word "alone" fails. Trial 1 cannot separate the cues, so it neither supports nor refutes the claim. Four strays in the dark do not show that slope is ignored.`,
     difficulty: 'hard',
     yield: 'HIGH',
     part: 3,

@@ -87,5 +87,13 @@ To **factor** means to write an expression as a product. Try these in order.
       correctAnswer: 3,
       explanation: `$x^2 - 81$ is a difference of squares, $x^2 - 9^2$, so it equals $(x + 9)(x - 9)$. $(x - 9)^2$ and $(x + 9)^2$ each have a middle term, $-18x$ or $+18x$, and a plus 81. The numbers 3 and $-27$ multiply to $-81$ but leave a middle term of $-24x$.`
     },
+    {
+      id: 'qdpf1-q5',
+      type: 'quiz' as const,
+      question: `The area of a rectangle is $x^2 + 9x + 14$ square feet. Which product could be its length times its width?`,
+      options: [`$(x + 1)(x + 14)$`, `$(x - 2)(x - 7)$`, `$(x + 2)(x + 7)$`, `$(x + 4)(x + 5)$`],
+      correctAnswer: 2,
+      explanation: `Find two numbers that multiply to 14 and add to 9: they are 2 and 7, so the factors are $(x + 2)(x + 7)$. The numbers 1 and 14 multiply to 14 but add to 15. The numbers 4 and 5 add to 9 but multiply to 20, and $(x - 2)(x - 7)$ gives $-9x$ in the middle.`,
+    },
   ]
 }

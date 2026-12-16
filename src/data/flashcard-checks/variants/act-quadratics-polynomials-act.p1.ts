@@ -100,7 +100,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`The original gives $(1 - 4)^2 = (-3)^2 = 9$, so the equivalent choice must also give 9. A choice of $x^2 - 16$ gives $-15$ and $x^2 + 16$ gives 17; both drop the middle term. The value $-3$ forgets to square.`,
       },
       {
-        question: r`Expanding $(5 - 2x)^2$ with the pattern $(a - b)^2 = a^2 - 2ab + b^2$ gives which result?`,
+        question: r`Written without parentheses, what is $(5 - 2x)^2$?`,
         options: [r`$4x^2 + 25$`, r`$4x^2 - 10x + 25$`, r`$4x^2 - 20x + 25$`, r`$4x^2 - 25$`],
         correctAnswer: 2,
         explanation: r`With $a = 5$ and $b = 2x$: $25 - 2(5)(2x) + 4x^2 = 4x^2 - 20x + 25$. Squaring each piece gives $4x^2 + 25$ or, with a sign slip, $4x^2 - 25$, and neither has the middle term. Counting the middle product once gives $-10x$.`,
@@ -147,7 +147,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`$x^4 - 81 = (x^2)^2 - 9^2 = (x^2 + 9)(x^2 - 9)$, and $x^2 - 9$ is again a difference of squares, so the result is $(x^2 + 9)(x + 3)(x - 3)$. Stopping at $(x^2 + 9)(x^2 - 9)$ is not complete. $(x + 3)^2(x - 3)^2$ equals $(x^2 - 9)^2$, and so does the choice that starts with $x^2 - 9$; the sum $x^2 + 9$ stays as it is.`,
       },
       {
-        question: r`Use $a^2 - b^2 = (a + b)(a - b)$ to find $53^2 - 47^2$.`,
+        question: r`Without a calculator, what is $53^2 - 47^2$?`,
         options: [r`600`, r`36`, r`100`, r`6`],
         correctAnswer: 0,
         explanation: r`$53^2 - 47^2 = (53 + 47)(53 - 47) = 100 \cdot 6 = 600$. The value 36 is $(53 - 47)^2$, which is not the same as the difference of the squares. 100 and 6 are only one of the two factors each.`,
@@ -282,7 +282,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`Set each factor to zero: $2x - 3 = 0$ gives $x = \frac{3}{2}$, and $x + 4 = 0$ gives $x = -4$. The value 3 forgets to divide by 2, and $\frac{2}{3}$ divides the wrong way. $-\frac{3}{2}$ and 4 copy the signs from the factors.`,
       },
       {
-        question: r`Move every term to one side and factor to solve $x^2 + 6 = 5x$. What numbers result?`,
+        question: r`For which numbers is $x^2 + 6$ equal to $5x$?`,
         options: [r`$x = 2$ and $x = 3$`, r`$x = -2$ and $x = -3$`, r`$x = 1$ and $x = 6$`, r`$x = -1$ and $x = 6$`],
         correctAnswer: 0,
         explanation: r`Zero on one side: $x^2 - 5x + 6 = 0$, so $(x - 2)(x - 3) = 0$ and $x = 2$ or $x = 3$. $-2$ and $-3$ are the numbers in the factors, whose signs must be reversed. 1 and 6 multiply to 6 but add to 7, and $-1$ and 6 solve $x^2 - 5x - 6 = 0$, which has the wrong constant.`,
@@ -323,7 +323,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`Add 8 and multiply by 2: $x^2 = 16$, so $x = \pm 4$. Giving 4 only forgets the negative root. $\pm 2\sqrt{2}$ comes from dividing 8 by 2 instead of multiplying, and $\pm 16$ stops at $x^2 = 16$.`,
       },
       {
-        question: r`Divide first, then take roots: which values of $x$ satisfy $3(x - 5)^2 = 48$?`,
+        question: r`Which values of $x$ satisfy $3(x - 5)^2 = 48$?`,
         options: [r`$x = 9$ only`, r`$x = -1$ and $x = -9$`, r`$x = 21$ and $x = -11$`, r`$x = 9$ and $x = 1$`],
         correctAnswer: 3,
         explanation: r`Divide by 3: $(x - 5)^2 = 16$, so $x - 5 = 4$ or $x - 5 = -4$, and $x = 9$ or $x = 1$. Giving 9 only forgets the negative root. Moving the 5 with the wrong sign gives $-1$ and $-9$, and skipping the square root ($x - 5 = \pm 16$) gives 21 and $-11$.`,
@@ -633,7 +633,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`No remainder means $x + 1$ is a factor, so $P(-1) = 0$: $2 - k - 5 = 0$ and $k = -3$. Putting in $x = 1$ gives $2 + k - 5 = 0$ and 3. Writing the constant as $+5$ gives 7 with $x = -1$, and $-7$ with $x = 1$.`,
       },
       {
-        question: r`Testing values with the remainder rule, which binomial divides $x^3 - 7x + 6$ with no remainder?`,
+        question: r`Which binomial divides $x^3 - 7x + 6$ with no remainder?`,
         options: [r`$x + 1$`, r`$x - 3$`, r`$x + 2$`, r`$x - 2$`],
         correctAnswer: 3,
         explanation: r`$x - 2$ goes with $P(2) = 8 - 14 + 6 = 0$, a remainder of 0, so it is a factor. $x + 1$ goes with $P(-1) = -1 + 7 + 6 = 12$, $x - 3$ with $P(3) = 27 - 21 + 6 = 12$, and $x + 2$ with $P(-2) = -8 + 14 + 6 = 12$, all nonzero.`,

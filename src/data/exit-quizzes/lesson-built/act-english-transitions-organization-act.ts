@@ -515,6 +515,41 @@ Which sequence of sentences makes the paragraph most logical?`,
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `Early reviewers complained that the novel had no plot. [Nevertheless,] its admirers agreed that it had none; they praised the sentences, not the story.
+
+Which choice provides the most logical transition?`,
+    options: [`NO CHANGE`, `Therefore,`, `For instance,`, `Indeed,`],
+    correctAnswer: 3,
+    explanation: `The second sentence does not argue with the complaint. Even the admirers "agreed that it had none," so it confirms the point and strengthens it, which is the job of "Indeed." "Nevertheless" promises something that stands against the missing plot, but both groups say the same thing about it. "Therefore" makes the admirers' view a result of the complaint, and "For instance" promises an example.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `[1] The bridge at Calder Falls was designed to carry horses. [2] When trucks arrived in the 1920s, engineers added steel beams beneath the deck. [3] Those beams, in turn, proved too weak for the logging rigs of the 1950s. [4] Each repair had been meant to last a century; none lasted forty years. [5] A second set was bolted alongside the first.
+
+For the sake of logic and coherence, Sentence 5 should be placed:`,
+    options: [`where it is now`, `after Sentence 1`, `after Sentence 2`, `after Sentence 3`],
+    correctAnswer: 3,
+    explanation: `"A second set" needs an earlier set to be second to, and "the first" points to the beams of Sentence 2. Sentence 3 then gives the reason for adding more: those beams proved too weak. So Sentence 5 follows Sentence 3. After Sentence 2, the second set would arrive before anyone knew the first was weak, and "Those beams" would become unclear. Sentence 4 looks back on all the repairs, so it must come last.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `[Many animals are known for building things.] A male bowerbird may spend weeks weaving an arch of twigs, and he will carry a single blue bottle cap half a mile to set beside it. No eggs are ever laid in the arch, and no chick is raised there. Once a female has looked it over and chosen him, it has done its job.
+
+Which choice most effectively opens the paragraph by introducing the point that the rest of it develops?`,
+    options: [`NO CHANGE`, `The bowerbird's bower is a display, not a home.`, `Bowerbirds collect blue objects of many kinds.`, `Female bowerbirds raise their chicks in nests.`],
+    correctAnswer: 1,
+    explanation: `The paragraph describes an elaborate structure, then says that it holds no eggs or chicks and is finished once a female has chosen. The point that covers all of this is that the bower exists for show. "Many animals" is too broad, and the line about blue objects covers only one detail. Where the females nest may be true, but the paragraph is about the arch that the male builds.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-english-transitions-organization-act')

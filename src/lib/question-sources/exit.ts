@@ -50,6 +50,15 @@ export async function exitReviewItems(attempt: StoredExitAttempt): Promise<(Revi
   // The exit quiz records only its total time; an even split would read as a
   // real per-question time, so none is shown.
   const perQuestionMs = null
+  // Some pools number their questions by slot ("<topic>-3"). Once such a pool
+  // is edited, an old seed draws other questions. The stored verdicts give it
+  // away: if any disagrees, show none of it rather than the wrong questions.
+  const slotId = (a: SubmittedAnswer) => typeof a.questionId === 'string' && /-\d{1,2}$/.test(a.questionId) && a.questionId.startsWith(attempt.topicSlug)
+  const redrawn = answers.some((a, i) => {
+    const item = items[i]
+    return item && slotId(a) && typeof a.correct === 'boolean' && a.correct !== (a.selectedAnswer === item.correctIndex)
+  })
+  if (redrawn) return answers.map(() => null)
   return answers.map((a, i) => {
     const item = items[i]
     if (!item) return null

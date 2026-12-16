@@ -366,6 +366,27 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `For which value or values of $k$ does the system $kx + 3y = 6$ and $12x + ky = 12$ have no solution?`,
+    options: [`$4$ only`, `$6$ only`, `$-6$ only`, `$6$ and $-6$`],
+    correctAnswer: 2,
+    explanation: `The lines are parallel or identical when $\\frac{k}{12} = \\frac{3}{k}$, so $k^2 = 36$ and $k = 6$ or $k = -6$. At $k = 6$ both equations become $2x + y = 2$, the same line, so there are infinitely many solutions. At $k = -6$ they become $2x - y = -2$ and $2x - y = 2$, which never meet. Keeping both values skips that check, and 4 comes from solving $3k = 12$.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `At a school store, 3 pens, 5 notebooks and 1 ruler cost 23 dollars in all, while 5 pens, 9 notebooks and 1 ruler cost 39 dollars. What is the total cost, in dollars, of 1 pen, 1 notebook and 1 ruler?`,
+    options: [`$7$`, `$8$`, `$16$`, `$31$`],
+    correctAnswer: 0,
+    explanation: `There are three unknowns and two equations, so combine them to get the sum directly: $2(3p + 5n + r) - (5p + 9n + r) = p + n + r$, which is $2(23) - 39 = 7$. The difference of the two totals, 16, is the cost of 2 pens and 4 notebooks, and half of it, 8, is the cost of 1 pen and 2 notebooks. Averaging the two totals gives 31.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-systems-word-problems-act')

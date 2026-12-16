@@ -140,7 +140,7 @@ Questions 1 and 2 use $h(t) = 18\\sin\\left(\\frac{\\pi}{15}t\\right) + 22$, the
             question: 'At a harbor, the water is 9 feet deep at high tide and 1 foot deep at low tide. In a sinusoidal model of the depth, what are the amplitude and the midline?',
             options: ['Amplitude 8, midline y = 5', 'Amplitude 4, midline y = 4', 'Amplitude 4, midline y = 5', 'Amplitude 5, midline y = 4'],
             correctAnswer: 2,
-            explanation: 'Amplitude = (9 − 1)/2 = 4 and midline = (9 + 1)/2 = 5. An amplitude of 8 uses the full high-to-low distance, a midline of 4 confuses the midline with the amplitude, and the last choice swaps the two values.'
+            explanation: 'Amplitude = (9 − 1)/2 = 4 and midline = (9 + 1)/2 = 5. An amplitude of 8 uses the full high-to-low distance, a midline of 4 confuses the midline with the amplitude, and "Amplitude 5, midline y = 4" swaps the two values.'
           },
           {
             question: 'The tides at a beach have a period of 12.6 hours. If high tide occurs at 3:00 a.m., how many hours later does the next low tide occur?',

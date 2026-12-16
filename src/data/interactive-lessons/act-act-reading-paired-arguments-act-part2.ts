@@ -74,7 +74,7 @@ Which choice best describes how Passage B relates to Passage A?`,
         `B turns to a subject unrelated to who could own books`
       ],
       correctAnswer: 2,
-      explanation: `Passage B opens by accepting A's point ("low price mattered") and adds "so did where it was sold," a second reason, so B extends A. B never questions the sales, and "did not only make books cheaper" keeps price as a cause, so the first two choices are contradicted. B stays on the same subject, who could get books.`
+      explanation: `Passage B opens by accepting A's point ("low price mattered") and adds "so did where it was sold," a second reason, so B extends A. B never questions the sales, and "did not only make books cheaper" keeps price as a cause, so "disputes A's claim" and "price had no effect" are both contradicted. B stays on the same subject, who could get books.`
     },
     {
       id: 'rpa2-respond',

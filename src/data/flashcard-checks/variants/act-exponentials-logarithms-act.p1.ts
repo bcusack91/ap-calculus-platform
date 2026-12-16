@@ -478,13 +478,13 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`Combine into one log and evaluate: $\log_3 6 + \log_3 18 - \log_3 4$.`,
+        question: r`What is the value of $\log_3 6 + \log_3 18 - \log_3 4$?`,
         options: [r`$27$`, r`$\log_3 20$`, r`$\log_3 432$`, r`$3$`],
         correctAnswer: 3,
         explanation: r`Adding multiplies and subtracting divides: $\log_3 \frac{6 \cdot 18}{4} = \log_3 27 = 3$. $27$ stops at the number inside the log. $\log_3 20$ adds and subtracts inside the log, and $\log_3 432$ multiplies all three numbers, ignoring the minus sign.`,
       },
       {
-        question: r`Use the power rule first, then combine: what does $2\log_6 3 + \log_6 4$ equal?`,
+        question: r`What does $2\log_6 3 + \log_6 4$ equal?`,
         options: [r`$2$`, r`$\log_6 10$`, r`$\log_6 24$`, r`$36$`],
         correctAnswer: 0,
         explanation: r`The coefficient goes up as a power, $2\log_6 3 = \log_6 9$, and adding multiplies: $\log_6 36 = 2$. $\log_6 24$ multiplies $2 \cdot 3 \cdot 4$, treating the coefficient as a factor inside. $\log_6 10$ makes that error and then adds, and $36$ never takes the log.`,
@@ -612,7 +612,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`Divide first: $\log_2 x = 4$, then $x = 2^4 = 16$. $4$ stops at the value of the log. $4{,}096 = 2^{12}$ skips dividing by 3, and $8$ multiplies $2 \cdot 4$ instead of raising 2 to the 4th power.`,
       },
       {
-        question: r`Move the logs to one side and solve $\log_2 x = 3 - \log_2(x - 2)$ for $x$.`,
+        question: r`Solve $\log_2 x = 3 - \log_2(x - 2)$ for $x$.`,
         options: [r`$-2$`, r`$5$`, r`$1 + \sqrt{7}$`, r`$4$`],
         correctAnswer: 3,
         explanation: r`$\log_2 x + \log_2(x - 2) = 3$, so $x(x - 2) = 8$ and $(x - 4)(x + 2) = 0$. Reject $x = -2$, which puts negatives inside both logs, leaving $x = 4$. $5$ adds inside the log, $2x - 2 = 8$, and $1 + \sqrt{7}$ uses $2 \cdot 3 = 6$ in place of $2^3$.`,

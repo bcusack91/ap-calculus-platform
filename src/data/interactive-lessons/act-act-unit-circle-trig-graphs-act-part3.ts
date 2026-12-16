@@ -61,7 +61,7 @@ A graph of the form $y = A\\cos(Bx) + D$ has a maximum at $(0, 9)$ and its next 
       ],
       correctAnswer: 0,
       explanation:
-        'Amplitude: $\\frac{11 - 3}{2} = 4$. Midline: $\\frac{11 + 3}{2} = 7$. The period is $6\\pi$, so $B = \\frac{2\\pi}{6\\pi} = \\frac{1}{3}$. Using $B = 3$ turns that fraction upside down and gives a period of $\\frac{2\\pi}{3}$. An amplitude of 8 uses the whole distance from bottom to top, and the last choice puts the period in for B and the minimum in for the midline.',
+        'Amplitude: $\\frac{11 - 3}{2} = 4$. Midline: $\\frac{11 + 3}{2} = 7$. The period is $6\\pi$, so $B = \\frac{2\\pi}{6\\pi} = \\frac{1}{3}$. Using $B = 3$ turns that fraction upside down and gives a period of $\\frac{2\\pi}{3}$. An amplitude of 8 uses the whole distance from bottom to top, and $y = 4\\sin(6\\pi x) + 3$ puts the period in for B and the minimum in for the midline.',
     },
     {
       id: 'uct3-models',

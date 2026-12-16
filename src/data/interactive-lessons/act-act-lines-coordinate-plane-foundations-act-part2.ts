@@ -98,5 +98,21 @@ Mixing up the two numbers. The number multiplying the variable is the rate (the 
       correctAnswer: 0,
       explanation: `The growth each week is the slope, the number multiplying $w$, which is 1.5. The 4 is the height when $w = 0$, the starting height, not a weekly amount. The value 5.5 is the height after one week, and 6 multiplies the two numbers in the model.`,
     },
+    {
+      id: 'lcpf2-q5',
+      type: 'quiz' as const,
+      question: `On a grid map, a straight road passes through $(-2, 5)$ and $(-2, 1)$. What is the equation of the road?`,
+      options: [`$y = -2$`, `$y = 5$`, `$x = -2$`, `$x = 5$`],
+      correctAnswer: 2,
+      explanation: `Both points have $x = -2$, so the road goes straight up and down, and every point on it has $x = -2$. The equation $y = -2$ is a flat line, which mixes up the two kinds. The 5 belongs to only one of the points.`,
+    },
+    {
+      id: 'lcpf2-q6',
+      type: 'quiz' as const,
+      question: `The amount of water $W$, in liters, in a tank after $m$ minutes of draining is modeled by $W = -6m + 180$. What does the number $180$ represent?`,
+      options: [`The liters that drain each minute`, `The liters in the tank at the start`, `The minutes it takes to empty the tank`, `The liters left after 6 minutes`],
+      correctAnswer: 1,
+      explanation: `Put in $m = 0$, the start: $W = 180$, so the tank holds 180 liters before any water drains. The liters that drain each minute are 6, the number multiplied by $m$. The tank is empty after $180 \\div 6 = 30$ minutes, and after 6 minutes it holds 144 liters.`,
+    },
   ],
 }

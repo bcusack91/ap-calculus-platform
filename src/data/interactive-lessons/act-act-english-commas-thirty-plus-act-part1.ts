@@ -119,7 +119,7 @@ Which choice is correct?`,
         `practices, the old, concert hall`,
       ],
       correctAnswer: 1,
-      explanation: `The main verb is "fills," and what fills is "the old concert hall," so the opener "Whenever the orchestra practices" ends at "practices" and takes the comma. Inside the subject, "concert" tells the hall's purpose and binds to the noun, so no comma follows "old." The original reads "practices the old" as one unit, the choice with a comma after "hall" splits the subject from its verb, and the last choice adds a comma that the swap test rejects.`,
+      explanation: `The main verb is "fills," and what fills is "the old concert hall," so the opener "Whenever the orchestra practices" ends at "practices" and takes the comma. Inside the subject, "concert" tells the hall's purpose and binds to the noun, so no comma follows "old." The original reads "practices the old" as one unit, the choice with a comma after "hall" splits the subject from its verb, and the version with commas after both "practices" and "old" adds a comma that the swap test rejects.`,
     },
   ],
 }

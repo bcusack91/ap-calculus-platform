@@ -105,7 +105,7 @@ Which of the following best summarizes the passage?`,
         `Free buses fill up so fast that no city can offer them without first adding a great many more buses.`
       ],
       correctAnswer: 0,
-      explanation: `The three beats are the gain (riders, many from cars), the cost (lost fares, crowding), and the landing (free outer routes now, more buses before free inner ones); only the first choice has all three. The full-fares choice contradicts Sohn's report, which "did not call for a return to full fares." The ridership choice is accurate but stops before the cost and the verdict, and the "no city" choice overstates one city's crowding into a general law.`
+      explanation: `The three beats are the gain (riders, many from cars), the cost (lost fares, crowding), and the landing (free outer routes now, more buses before free inner ones); only the summary with the new riders, the strained routes and the partial plan has all three. The full-fares choice contradicts Sohn's report, which "did not call for a return to full fares." The ridership choice is accurate but stops before the cost and the verdict, and the "no city" choice overstates one city's crowding into a general law.`
     },
     {
       id: 'rmit2-q4',

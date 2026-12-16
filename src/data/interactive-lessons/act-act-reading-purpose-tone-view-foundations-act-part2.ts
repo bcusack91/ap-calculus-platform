@@ -120,7 +120,7 @@ Which choice best describes the author's view of the idea that cracking knuckles
         `The author thinks it is true for older people only.`
       ],
       correctAnswer: 1,
-      explanation: `"Many people believe" tags the idea as other people's, and the author then reports a study that found no link, so the author does not share it. The first choice mistakes a reported belief for the author's own. The doctors' study went against the idea, so they did not propose it, and age is never mentioned.`
+      explanation: `"Many people believe" tags the idea as other people's, and the author then reports a study that found no link, so the author does not share it. "Accepts it because many people believe it" mistakes a reported belief for the author's own. The doctors' study went against the idea, so they did not propose it, and age is never mentioned.`
     }
   ]
 }

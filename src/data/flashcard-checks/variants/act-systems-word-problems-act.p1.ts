@@ -235,7 +235,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`Substitute: $2(3y) + 5y = 33$, so $11y = 33$, $y = 3$ and $x = 9$, which makes $x + y = 12$. 3 and 9 are $y$ and $x$ alone, each a planted answer to a question not asked. 6 is $x - y$.`,
       },
       {
-        question: r`The variables in $a = 2b - 5$ and $3b - a = 9$ are linked by substitution. What is $a$?`,
+        question: r`Two numbers satisfy both $a = 2b - 5$ and $3b - a = 9$. What is $a$?`,
         options: [r`4`, r`3`, r`14`, r`23`],
         correctAnswer: 1,
         explanation: r`$3b - (2b - 5) = 9$ gives $b + 5 = 9$, so $b = 4$ and $a = 2(4) - 5 = 3$. 4 is $b$. Writing $3b - 2b - 5$ loses the sign change on the 5 and gives $b = 14$, which makes $a = 23$.`,
@@ -270,7 +270,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`Doubling every term gives $6x + 4y = 22$, and adding the first equation gives $11x = 33$, so $x = 3$ (and $y = 1$). 2 doubles the left side but leaves the 11 on the right, so $11x = 22$. 1 is $y$, and 33 is $11x$.`,
       },
       {
-        question: r`Using elimination on $3x + 2y = 22$ and $5x + 2y = 30$, what is the value of $x$?`,
+        question: r`The lines $3x + 2y = 22$ and $5x + 2y = 30$ cross at one point. What is its $x$-coordinate?`,
         options: [r`$5$`, r`$4$`, r`$6.5$`, r`$-4$`],
         correctAnswer: 1,
         explanation: r`The $y$-terms have the same sign, so subtract: $2x = 8$ and $x = 4$ (then $y = 5$). 6.5 adds the equations and drops the $y$-terms anyway, $8x = 52$. $-4$ subtracts in one order on the left and the other order on the right, and 5 is $y$.`,

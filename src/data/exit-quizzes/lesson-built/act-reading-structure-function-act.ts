@@ -41,6 +41,14 @@ const OCTOPUS = `Octopuses are far better problem solvers than their relatives t
 
 const TREES = `When a city plants trees along a street, crime on that street tends to fall. The finding has been repeated in several cities, and it is tempting to conclude that greenery calms people. Perhaps it does. But trees are not planted at random. Cities tend to plant first where neighborhood groups ask for them, and a block organized enough to ask for trees may be organized enough to watch its own sidewalks. One study tried to separate the two by comparing blocks that requested trees and received them with blocks that requested trees and were still waiting. Crime fell on both, though somewhat more where the trees had arrived.`
 
+const BRIDGE_PASSAGE = `The bridge over the Anselm was supposed to be boring. That was the word its designer, Mirela Toth, used in her proposal, and she meant it as a promise. The town had lost two handsome bridges in thirty years, one to ice and one to debt.
+
+Toth's drawings show a low concrete deck on five plain piers. There is nothing to admire in them. A newspaper at the time compared the design to a loading dock, and the town council approved it by one vote, mostly because it was cheap. What the drawings do not show, because Toth mentioned it only in a footnote, is that the piers are hollow. Each contains a shaft wide enough for a worker with a lamp.
+
+For decades no one had reason to care about the shafts. Then, in 1987, engineers inspecting every river bridge in the province found that most needed divers, closures and months of drilling before anyone could say whether they were sound. At the Anselm, an inspector went down a ladder on a Tuesday morning and was finished by lunch. She found a crack the length of her hand, and it was repaired that week. Four of the province's more admired bridges were closed the same year, and two were never reopened.
+
+The town has lately begun to put the bridge on its postcards. It is photographed from above, at sunset, with the river doing most of the work.`
+
 export const EXIT_POOL: LessonExitItem[] = [
   // ───────────── Kept from the earlier Reading Strategy pool (its Part 1) ─────────────
   {
@@ -214,7 +222,7 @@ export const EXIT_POOL: LessonExitItem[] = [
       `Two judges give differing accounts of a single contest`,
     ],
     correctAnswer: 1,
-    explanation: `The passage opens in the auditorium, steps back with "She had stood at that microphone herself in eighth grade," and returns with "The boy on stage cleared his throat." The first-to-last answer assumes the events are told in the order they happened, but the older contest is told in the middle. No plans for the future and no second judge's account appear.`,
+    explanation: `The passage opens in the auditorium, steps back with "She had stood at that microphone herself in eighth grade," and returns with "The boy on stage cleared his throat." "From the first to the last" assumes the events are told in the order they happened, but the older contest is told in the middle. No plans for the future and no second judge's account appear.`,
     difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
@@ -692,6 +700,41 @@ export const EXIT_POOL: LessonExitItem[] = [
     difficulty: 'hard',
     yield: 'ULTRA_HIGH',
     part: 2,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `${BRIDGE_PASSAGE}
+
+The main function of the third paragraph is to:`,
+    options: [`show the value of a feature that few people had noticed.`, `explain why the province decided to inspect its river bridges.`, `cast doubt on Toth's promise that the bridge would be boring.`, `describe the methods engineers use to repair cracked concrete.`],
+    correctAnswer: 0,
+    explanation: `The second paragraph leaves the hollow piers as an odd detail in a footnote. The third pays that detail off: the shafts allow an inspection before lunch while other bridges need divers and months, and the admired bridges close. The paragraph does not say why the inspections were ordered. An uneventful inspection fits Toth's promise rather than casting doubt on it, and the repair gets only half a sentence.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${BRIDGE_PASSAGE}
+
+The last sentence of the passage mainly serves to:`,
+    options: [`show that the town has finally improved the look of its bridge.`, `warn that the river may one day bring the bridge down.`, `blame the photographer for leaving out the repaired crack.`, `suggest, with humor, that the bridge is still plain.`],
+    correctAnswer: 3,
+    explanation: `On the postcards, the sunset and the river supply the beauty, "doing most of the work," so the joke is that the bridge is as plain as ever. That fits a passage in which its value lies in what cannot be seen. Nothing was done to its appearance, "work" refers to the picture and not to damage by the river, and the crack was fixed long before and has nothing to do with the photograph.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${BRIDGE_PASSAGE}
+
+Which of the following best describes how the passage is organized?`,
+    options: [`A problem is stated, two solutions are compared, and the cheaper one is chosen`, `A plain design is shown, an overlooked detail is noted, and a later event proves its value`, `A designer's promise is quoted, tested by engineers, and shown to have been mistaken`, `Several bridges are described one after another, in the order in which they were built`],
+    correctAnswer: 1,
+    explanation: `The links are the "boring" design, the hollow piers mentioned "only in a footnote," and the 1987 inspections in which those piers matter. No second design is compared, although cheapness is one reason for the vote. The promise of a boring bridge turns out to be kept, not mistaken. Other bridges appear only as background, and the passage does not move through them in order.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
   },
 ]
 

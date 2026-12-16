@@ -7,6 +7,24 @@
  */
 import { makeLessonExitQuiz, type LessonExitItem } from '../lesson-built'
 
+const SUPPER_PASSAGE = `Marguerite had set two places. She did it the way other people turn a key, without looking, and only when she went back for the salt did she see the second fork lying there. She left it.
+
+Her daughter arrived at six, not having called, with a casserole and the tone of voice she used for clients. The house was lovely, the daughter said; the house was a great deal to keep up. There were places now that were nothing like what people imagined. There was one with a garden. Marguerite said that she had a garden. She said it pleasantly, and passed the bread.
+
+"I only mean that you wouldn't have to think about it," her daughter said.
+
+"About what?"
+
+Her daughter looked at the window, where the light was going. "Any of it. The gutters." She had sat down, without seeming to notice, at the second place, and had picked up the fork. Marguerite watched her eat. The girl held it too far down the handle, almost by the tines, exactly as he had, as though it were a tool that might slip. Thirty-one years of that across the table; she had corrected it in the child and never once in the man.
+
+"The gutters were done in April," Marguerite said. Then, because her daughter's face had fallen a little, she added, "Tell me about the garden." She did not plan to remember the answer. But she wanted to go on sitting there, and the fork was going up and down.`
+
+const PORT_PASSAGE = `When the port of Sarn switched to automated cranes in 2011, its managers promised that ships would spend less time at the dock. They were right. The average stay fell from 31 hours to 19 within two years, and the port's brochures have quoted the figure ever since. Ines Fabrega, who studies the history of labor, accepts the figure. What she questions is the word that usually follows it, which is "because."
+
+Between 2009 and 2012, she points out, the shipping lines that use Sarn were themselves changing. Several merged. Smaller ships, which carry mixed cargo and are slow to unload, were sold or sent elsewhere, and by 2013 nearly every vessel calling at Sarn was of a single large design, stacked with identical containers. Such a ship is quick to unload with any crane. Fabrega found the records of Dunmarrow, a port sixty miles north, which kept its old cranes and its old crews and which lost its smaller ships to the same mergers. There, too, the average stay had been 31 hours. It fell to 21.
+
+Fabrega does not conclude that the cranes did nothing. Two hours is two hours, she writes, and over a thousand ships it is real money. She asks only that the next port to consider buying the cranes be shown both sets of numbers.`
+
 export const EXIT_POOL: LessonExitItem[] = [
   // ───────────────────────── Part 1 — The Supported Inference ─────────────────────────
   {
@@ -578,6 +596,52 @@ Based on the passage, a new paved road would most likely help a remote town's ec
     difficulty: 'hard',
     yield: 'HIGH',
     part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `${SUPPER_PASSAGE}
+
+It can reasonably be inferred that Marguerite set the second place:`,
+    options: [`for her daughter, whom she expected at six o'clock.`, `from habit, having shared the table for years.`, `on purpose, as a quiet way to honor her husband.`, `in the hope that a neighbor would join her.`],
+    correctAnswer: 1,
+    explanation: `She sets the place "the way other people turn a key, without looking," and is surprised to see the second fork. "Thirty-one years of that across the table" tells whose place it was. The daughter had not called ahead, so the place was not for her, although she ends up sitting there. An act done without looking is not done on purpose, which rules out a deliberate tribute, and no neighbor is mentioned.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `${SUPPER_PASSAGE}
+
+Marguerite asks to hear about the garden mainly because she:`,
+    options: [`has begun to think that a smaller place might suit her.`, `hopes to prove that her own garden is the better one.`, `feels that she has been rude about her daughter's casserole.`, `wants to keep her daughter sitting there with the fork.`],
+    correctAnswer: 3,
+    explanation: `The passage says that "she wanted to go on sitting there, and the fork was going up and down": her daughter holds it exactly as Marguerite's husband did. She "did not plan to remember the answer," so she is not considering a move or comparing gardens. She does notice that her daughter's face has fallen, but what she said was about the gutters, and the casserole is never criticized.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${PORT_PASSAGE}
+
+Fabrega's reasoning about the two ports depends on the assumption that:`,
+    options: [`the ships that called at Dunmarrow were larger than the ones that called at Sarn.`, `the cranes at Sarn cost more to buy than the port's managers had promised.`, `nothing else that would speed up unloading changed at Dunmarrow in those years.`, `the shipping lines would not have merged if Sarn had kept its old cranes.`],
+    correctAnswer: 2,
+    explanation: `Fabrega uses Dunmarrow to show how much the stay falls from the change in ships alone. That works only if no other change there, such as a new way of unloading, caused part of the drop; if one did, the ships would explain less than she claims. She treats the ships at the two ports as alike, so a difference in size would hurt her argument. The price of the cranes and the cause of the mergers have no role in her comparison.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `${PORT_PASSAGE}
+
+Based on the passage, Fabrega would most likely say that the automated cranes account for about how much of the 12-hour drop at Sarn?`,
+    options: [`None of it`, `2 hours`, `10 hours`, `All 12 hours`],
+    correctAnswer: 1,
+    explanation: `At Dunmarrow, which had the same new ships but kept its old cranes, the stay fell by 10 hours, from 31 to 21. That leaves about 2 of Sarn's 12 hours for the cranes, which matches her line "Two hours is two hours." Choosing 10 hours gives the cranes the share that belongs to the ships. All 12 is the claim in the brochures, and she "does not conclude that the cranes did nothing."`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
   },
 ]
 

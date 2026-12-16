@@ -376,7 +376,7 @@ Which choice best describes how the narrator's view of the sister's leaving chan
           r`bitter then; still bitter now`,
         ],
         correctAnswer: 1,
-        explanation: r`"I was twelve" and "abandoned us" give the narrator then: bitter. "Only after I moved away myself... did I understand" marks the narrator now: sympathetic. The first choice reverses the two times, "still bitter" ignores the shift, and the child never admired the leaving.`,
+        explanation: r`"I was twelve" and "abandoned us" give the narrator then: bitter. "Only after I moved away myself... did I understand" marks the narrator now: sympathetic. "Sympathetic then; bitter now" reverses the two times, "still bitter" ignores the shift, and the child never admired the leaving.`,
       },
     ],
   },

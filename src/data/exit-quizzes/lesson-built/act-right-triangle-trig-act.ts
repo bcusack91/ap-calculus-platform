@@ -379,6 +379,27 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `From a point on level ground, the angle of elevation to the top of a tower is 30°. From a second point 40 meters closer to the tower, along the same straight line, the angle of elevation is 60°. What is the height of the tower, in meters?`,
+    options: [`$20$`, `$20\\sqrt{3}$`, `$40$`, `$40\\sqrt{3}$`],
+    correctAnswer: 1,
+    explanation: `Let $d$ be the distance from the closer point to the base. Then $h = d\\sqrt{3}$ and $h = \\frac{d + 40}{\\sqrt{3}}$, so $3d = d + 40$, $d = 20$ and $h = 20\\sqrt{3}$. The value 20 is the distance from the closer point, not the height. Using 40 as that distance gives $40\\sqrt{3}$, and 40 is also the straight-line distance from the closer point to the top.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Two sides of a triangle are 5 inches and 8 inches long, and the angle between them is acute. The area of the triangle is $10\\sqrt{3}$ square inches. What is the length, in inches, of the third side?`,
+    options: [`$7$`, `$\\sqrt{69}$`, `$\\sqrt{89}$`, `$\\sqrt{129}$`],
+    correctAnswer: 0,
+    explanation: `From the area, $\\frac{1}{2}(5)(8)\\sin C = 10\\sqrt{3}$, so $\\sin C = \\frac{\\sqrt{3}}{2}$ and the acute angle is 60°. The law of cosines gives $c^2 = 25 + 64 - 2(5)(8)\\left(\\frac{1}{2}\\right) = 49$, so $c = 7$. Using the obtuse angle, 120°, gives $\\sqrt{129}$, and treating the angle as a right angle gives $\\sqrt{89}$. Leaving out the 2 in the last term gives $\\sqrt{69}$.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-right-triangle-trig-act')

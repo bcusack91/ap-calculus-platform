@@ -191,7 +191,7 @@ Which statement is supported by the table?`,
     ],
     correctAnswer: 2,
     explanation: `The dry and moist columns rise at every step, but the wet column goes 34, 52, 61, 47, 22: it rises and then falls. So "all three" fails on the wet column. Wet soil was highest only at 10°C and 15°C, and moist soil was highest only from 20°C up, so neither "at every temperature" statement holds.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -210,7 +210,7 @@ Based on the table, as depth increases, the difference between the summer temper
     options: [`increases only`, `remains constant`, `decreases, then increases`, `decreases only`],
     correctAnswer: 3,
     explanation: `Subtract in each row: 22, 19, 11, 5 and 2°C. The difference gets smaller at every step, so it decreases only. "Increases only" describes the winter column alone for the first three depths. "Remains constant" looks only at the winter values below 10 m, and no step in the list of differences turns back upward.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -233,7 +233,7 @@ Compared with the plant at low CO₂, the plant at high CO₂ reached its greate
     ],
     correctAnswer: 0,
     explanation: `The low CO₂ column peaks at 15 units at 20°C. The high CO₂ column peaks at 35 units at 30°C. So the peak moved to a higher temperature and a higher rate. The "lower temperature" choices swap the two columns, and "that rate was lower" compares 15 with 35 the wrong way round.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -621,7 +621,7 @@ Based on the table, a slice would most likely show no change in mass if it were 
     options: [`between 0% and 1%`, `between 1% and 2%`, `between 2% and 3%`, `greater than 3%`],
     correctAnswer: 1,
     explanation: `No change means a value of 0, and the change in mass passes from +5 to −2 between Trials 2 and 3, so the concentration is between 1% and 2%. "Between 0% and 1%" answers with the concentration 0 instead of looking for a mass change of 0. "Between 2% and 3%" and "greater than 3%" are ranges where the slice is already losing mass.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -722,7 +722,7 @@ Which graph, with month on the x-axis and population on the y-axis, best represe
     ],
     correctAnswer: 0,
     explanation: `X goes up (50 to 130) and Y goes down (120 to 80). In Month 3, X is still below Y (90 against 100), and in Month 4, X is above Y (110 against 90), so the lines cross between Months 3 and 4. A crossing between Months 2 and 3 would need X to be above Y by Month 3. "Never cross" checks only the first month, where Y is on top.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -742,7 +742,149 @@ Which graph, with pressure on the x-axis from 0 to 8 atm and volume on the y-axi
     ],
     correctAnswer: 2,
     explanation: `The volume drops 12 L over the first 1 atm, then 6 L over the next 2 atm, then 3 L over the next 4 atm: 12, then 3, then less than 1 L per atm. The fall is steep at first and then flattens. A straight line would need the same drop per atm throughout, and the pressures are not evenly spaced. The rising curve has the direction backward.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `Engineers measured the drag force on flat plates pulled through water.
+
+| Trial | Speed (m/s) | Plate area (m²) | Water temperature (°C) | Drag force (N) |
+|---|---|---|---|---|
+| 1 | 2 | 1 | 10 | 3.0 |
+| 2 | 4 | 1 | 10 | 12.0 |
+| 3 | 6 | 1 | 10 | 27.0 |
+| 4 | 2 | 1 | 30 | 2.5 |
+| 5 | 2 | 2 | 30 | 5.0 |
+
+Based on the table, a plate with an area of 3 m² pulled at 4 m/s through water at 30°C would most likely have a drag force of about:`,
+    options: [`10 N`, `15 N`, `30 N`, `36 N`],
+    correctAnswer: 2,
+    explanation: `Start from a trial at 30°C, since temperature also changes the force. Trial 4 gives 2.5 N. Trials 4 and 5 show that the force grows in step with the area, so 3 m² gives 7.5 N. Trials 1 and 2 show that doubling the speed makes the force 4 times as large, so it becomes 30 N. Starting from Trial 2 and missing the change in temperature gives 36 N. Letting doubled speed only double the force gives 15 N, and leaving out the area gives 10 N.`,
     difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A cup of hot liquid was left in a large room that was kept at a constant temperature.
+
+| Time (min) | 0 | 5 | 10 | 15 |
+|---|---|---|---|---|
+| Temperature of the liquid (°C) | 84 | 52 | 36 | 28 |
+
+Based on the trend in the table, the temperature of the room was closest to:`,
+    options: [`0°C`, `20°C`, `24°C`, `28°C`],
+    correctAnswer: 1,
+    explanation: `The drops are 32, 16 and 8°C, each half of the one before. The drops still to come are 4, 2, 1 and so on, which add up to about 8°C more, so the liquid levels off near 28 - 8 = 20°C, the temperature of the room. Check: the liquid was 64, 32, 16 and 8°C above 20. The value 24°C is only the next reading, at 20 min, and 28°C is the last one measured. Expecting the drops to go on to 0°C ignores that they are shrinking.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The total volume of gas given off by two reactions was recorded every 10 s.
+
+| Time (s) | 0 | 10 | 20 | 30 | 40 |
+|---|---|---|---|---|---|
+| Reaction 1, total gas (mL) | 0 | 30 | 50 | 60 | 60 |
+| Reaction 2, total gas (mL) | 0 | 10 | 28 | 50 | 60 |
+
+During which interval did the two reactions give off gas at the most nearly equal rates?`,
+    options: [`0 s to 10 s`, `10 s to 20 s`, `20 s to 30 s`, `30 s to 40 s`],
+    correctAnswer: 1,
+    explanation: `The table lists totals, so a rate is the change from one column to the next. Reaction 1 gave 30, 20, 10 and 0 mL in the four intervals, and Reaction 2 gave 10, 18, 22 and 10 mL. The closest pair is 20 and 18 mL, from 10 s to 20 s. The totals become equal at 40 s, but during the last interval one reaction had stopped and the other had not. The totals are 22 mL apart at 20 s, which makes the right interval look like a poor match.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The heights of two vines were measured each week.
+
+| Week | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Vine A (cm) | 10 | 18 | 24 | 28 |
+| Vine B (cm) | 8 | 13 | 18 | 23 |
+
+If the pattern in each row continues, in which weekly measurement will Vine B first be taller than Vine A?`,
+    options: [`Week 5`, `Week 6`, `Week 10`, `Vine B will never be taller than Vine A`],
+    correctAnswer: 1,
+    explanation: `Look at the gains, not just the heights. Vine B gains 5 cm every week, but Vine A gains 8, 6 and 4 cm, so its next gains are 2 and 0. At Week 5 the heights are 30 and 28 cm, and at Week 6 they are 30 and 33 cm, so B is first taller at Week 6. Keeping Vine A at its latest gain of 4 cm puts the change at Week 10. Using its average gain, 6 cm, makes it seem that B can never catch up.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `The table describes four fish of the same species swimming steadily.
+
+| Body length (cm) | Speed (cm/s) | Tail beats per second |
+|---|---|---|
+| 10 | 60 | 10 |
+| 20 | 96 | 8 |
+| 30 | 126 | 7 |
+| 40 | 144 | 6 |
+
+As body length increases, the distance that a fish swims with each tail beat, measured in body lengths:`,
+    options: [`increases`, `decreases`, `stays the same`, `increases, then decreases`],
+    correctAnswer: 2,
+    explanation: `Two steps are hidden here. Speed divided by tail beats gives the distance per beat: 6, 12, 18 and 24 cm. Dividing by each fish's own length gives 0.6 body length every time, so the quantity does not change. Stopping at centimeters gives an increase. The tail beats per second decrease, and so does speed measured in body lengths per second (6.0, 4.8, 4.2 and 3.6), but neither of those is the distance for one beat.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The table gives the rate at which water evaporates from a tray (g/h) at two temperatures and three wind speeds.
+
+| Temperature (°C) | Wind 2 m/s | Wind 4 m/s | Wind 6 m/s |
+|---|---|---|---|
+| 10 | 4 | 8 | 12 |
+| 30 | 10 | 20 | 30 |
+
+Assume that the rate changes evenly between the values in the table. At 20°C and a wind speed of 5 m/s, the rate would be closest to:`,
+    options: [`10 g/h`, `14 g/h`, `17.5 g/h`, `21 g/h`],
+    correctAnswer: 2,
+    explanation: `Two estimates are needed, one for each variable. At 5 m/s, halfway between 4 and 6, the rate is 10 at 10°C and 25 at 30°C. At 20°C, halfway between those, it is (10 + 25) ÷ 2 = 17.5. Adjusting only the temperature gives 14 at 4 m/s or 21 at 6 m/s. Adjusting only the wind speed in the 10°C row gives 10.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Different masses of Solids A and B were mixed and heated until no more product formed.
+
+| Trial | Solid A (g) | Solid B (g) | Product (g) |
+|---|---|---|---|
+| 1 | 2 | 10 | 3 |
+| 2 | 4 | 10 | 6 |
+| 3 | 6 | 10 | 9 |
+| 4 | 8 | 10 | 9 |
+| 5 | 8 | 20 | 12 |
+| 6 | 12 | 20 | 18 |
+
+If 16 g of Solid A were heated with 20 g of Solid B, the mass of product would most likely be:`,
+    options: [`9 g`, `18 g`, `24 g`, `36 g`],
+    correctAnswer: 1,
+    explanation: `While there is enough B, each gram of A gives 1.5 g of product. With 10 g of B the product stops at 9 g (Trials 3 and 4), because the B runs out. Twice as much B should allow twice as much product, 18 g, which Trial 6 reaches with 12 g of A. Extra A beyond that has no B to react with. Using 1.5 × 16 = 24 ignores the limit, 9 g is the limit for 10 g of B, and 36 g adds the two starting masses.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A cart started from rest, and the total distance it had rolled was recorded each second.
+
+| Time (s) | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Total distance (m) | 0 | 2 | 8 | 18 | 32 |
+
+Which graph, with time on the x-axis and the cart's SPEED on the y-axis, best represents the motion?`,
+    options: [`A straight line that rises from zero`, `A curve that rises more and more steeply`, `A level line above zero`, `A curve that rises and then levels off`],
+    correctAnswer: 0,
+    explanation: `Speed is the distance covered in each second: 2, 6, 10 and 14 m. These grow by the same amount, 4, every second, so the speed climbs along a straight line. A curve that gets steeper is the graph of the total distance, which is what the table lists. A level line would need equal distances each second, and leveling off would need the gains to shrink.`,
+    difficulty: 'hard',
+    top: true,
     yield: 'HIGH',
     part: 3,
   },

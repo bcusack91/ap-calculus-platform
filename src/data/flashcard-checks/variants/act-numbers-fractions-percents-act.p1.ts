@@ -275,7 +275,7 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`Flip the divisor and multiply: what is $3\frac{3}{4} \div 1\frac{1}{2}$?`,
+        question: r`As a mixed number, what does $3\frac{3}{4} \div 1\frac{1}{2}$ equal?`,
         options: [r`$5\frac{5}{8}$`, r`$\frac{2}{5}$`, r`$4\frac{1}{2}$`, r`$2\frac{1}{2}$`],
         correctAnswer: 3,
         explanation: r`As improper fractions: $\frac{15}{4} \div \frac{3}{2} = \frac{15}{4} \times \frac{2}{3} = \frac{30}{12} = 2\frac{1}{2}$. $5\frac{5}{8}$ multiplies without flipping. $\frac{2}{5}$ flips the first fraction instead of the second, and $4\frac{1}{2}$ divides the whole numbers and the fractions separately ($3 \div 1$ and $\frac{3}{4} \div \frac{1}{2}$).`,

@@ -27,7 +27,7 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`Solve first: $3x = 21$, so $x = 7$, and $6x - 10 = 42 - 10 = 32$. (Faster: $6x - 10$ is exactly $2(3x - 5) = 2 \cdot 16$.) The choice 7 is $x$ itself, 21 is $3x$, and 42 is $6x$ without the $-10$.`,
   },
   [r`How do you clear the fractions in $\frac{x}{4} + \frac{x}{6} = 10$, and in $\frac{x + 3}{5} = \frac{x - 1}{3}$?`]: {
-    question: r`Cross-multiplying is the fastest route for $\frac{x - 2}{4} = \frac{x + 4}{6}$. What is the value of $x$?`,
+    question: r`The fractions $\frac{x - 2}{4}$ and $\frac{x + 4}{6}$ are equal for one value of $x$. What is that value?`,
     options: [r`$3$`, r`$14$`, r`$-16$`, r`$2$`],
     correctAnswer: 1,
     explanation: r`Cross-multiply and keep each numerator in parentheses: $6(x - 2) = 4(x + 4)$, so $6x - 12 = 4x + 16$, $2x = 28$ and $x = 14$ (check: $\frac{12}{4} = 3 = \frac{18}{6}$). Dropping the parentheses gives $6x - 2 = 4x + 4$ and 3. Subtracting 12 from 16 gives $2x = 4$ and 2, and multiplying each numerator by its own denominator gives $4(x - 2) = 6(x + 4)$ and $-16$.`,

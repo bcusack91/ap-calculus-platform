@@ -106,7 +106,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`The left side is $x^{4 + 3a}$, so the exponents must agree: $4 + 3a = 19$, $3a = 15$ and $a = 5$. $12$ adds $a + 3$ instead of multiplying, solving $4 + a + 3 = 19$. $15$ stops before dividing by 3, and $\frac{23}{3}$ moves the 4 across without changing its sign.`,
       },
       {
-        question: r`Rewrite both sides with base 2 to solve $4^{x} = 8$. What is the value of $x$?`,
+        question: r`Raising 4 to the power $x$ gives 8, so $4^{x} = 8$. Find the exponent $x$.`,
         options: [r`$\frac{3}{2}$`, r`$\frac{2}{3}$`, r`$2$`, r`$3$`],
         correctAnswer: 0,
         explanation: r`With base 2, $4^x = 2^{2x}$ and $8 = 2^3$, so $2x = 3$ and $x = \frac{3}{2}$. Check: $4^{3/2} = 2^3 = 8$. $\frac{2}{3}$ divides the wrong way, $2$ divides 8 by 4, and $3$ forgets that $4 = 2^2$ on the left.`,
@@ -159,7 +159,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`Adding like terms adds the coefficients and keeps the power: $3x^4 + 2x^4 = 5x^4$. $5x^{8}$ also adds the exponents, which only happens when multiplying. $6x^{8}$ is the product $3x^4 \cdot 2x^4$, and $6x^{4}$ multiplies the coefficients while keeping the power.`,
       },
       {
-        question: r`Rewrite each term with base 2: if $8^{5} + 8^{5} = 2^{m}$, what is the value of $m$?`,
+        question: r`Two copies of $8^{5}$ are added, and the total is written as $2^{m}$. Find $m$.`,
         options: [r`$30$`, r`$16$`, r`$15$`, r`$10$`],
         correctAnswer: 1,
         explanation: r`Each term is $8^5 = 2^{15}$, and two copies of $2^{15}$ is $2 \cdot 2^{15} = 2^{16}$, so $m = 16$. $30$ adds the exponents as if multiplying, and $15$ forgets that there are two copies. $10$ adds $5 + 5$ without first rewriting 8 as $2^3$.`,
@@ -340,7 +340,7 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`Simplify the side first, then square: what is the value of $(\sqrt{8} + \sqrt{2})^{2}$?`,
+        question: r`Simplified to a whole number, what is $(\sqrt{8} + \sqrt{2})^{2}$?`,
         options: [r`$18$`, r`$10$`, r`$9$`, r`$6$`],
         correctAnswer: 0,
         explanation: r`$\sqrt{8} = 2\sqrt{2}$, so the sum is $3\sqrt{2}$, and $(3\sqrt{2})^2 = 9 \cdot 2 = 18$. $10$ squares each term separately ($8 + 2$), which is not how a sum is squared. $9$ squares only the 3, and $6$ multiplies 3 by 2 without squaring.`,
@@ -428,7 +428,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`$\sqrt{x^3} = x^{3/2}$ and $\sqrt{x^5} = x^{5/2}$, and multiplying adds: $x^{8/2} = x^4$. $x^{8}$ adds the exponents but forgets the square root. $x^{15/4}$ multiplies $\frac{3}{2} \cdot \frac{5}{2}$, and $x^{15/2}$ multiplies the insides, 3 times 5.`,
       },
       {
-        question: r`Solve for positive $x$ by raising both sides to the reciprocal power: $x^{2/5} = 4$.`,
+        question: r`Which positive number $x$ makes $x^{2/5} = 4$ true?`,
         options: [r`$32$`, r`$10$`, r`$1.6$`, r`$1{,}024$`],
         correctAnswer: 0,
         explanation: r`Raise both sides to the $\frac{5}{2}$ power: $x = 4^{5/2} = (\sqrt{4})^5 = 2^5 = 32$. Check: $32^{2/5} = 2^2 = 4$. $10$ multiplies 4 by $\frac{5}{2}$, and $1.6$ multiplies 4 by $\frac{2}{5}$. $1{,}024$ is $4^5$, which skips the square root.`,
@@ -452,7 +452,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`The power of a power multiplies, $(x^{3/4})^2 = x^{3/2}$, and multiplying adds: $\frac{3}{2} - \frac{1}{2} = 1$. $x^{2}$ adds $\frac{1}{2}$ instead of subtracting it. $x^{9/4}$ adds 2 to $\frac{3}{4}$ instead of multiplying, and $x^{-3/4}$ multiplies $\frac{3}{2}$ by $-\frac{1}{2}$ instead of adding.`,
       },
       {
-        question: r`Isolate the power first, then undo it: if $4x^{3/2} = 32$ for positive $x$, what is $x$?`,
+        question: r`Four times $x^{3/2}$ is 32, and $x$ is positive. What is $x$?`,
         options: [r`$12$`, r`$64$`, r`$\frac{16}{3}$`, r`$4$`],
         correctAnswer: 3,
         explanation: r`Divide by 4: $x^{3/2} = 8$. Raise to the $\frac{2}{3}$ power: $x = 8^{2/3} = (\sqrt[3]{8})^2 = 4$. Check: $4 \cdot 4^{3/2} = 4 \cdot 8 = 32$. $12$ multiplies 8 by $\frac{3}{2}$, $\frac{16}{3}$ multiplies 8 by $\frac{2}{3}$, and $64$ squares 8 without taking the cube root.`,

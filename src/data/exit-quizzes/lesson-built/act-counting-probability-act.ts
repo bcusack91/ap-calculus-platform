@@ -471,6 +471,37 @@ What is the expected number of pets per household?`,
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `A committee of 4 people will be chosen from a club of 9 members that includes Ana and Ben. How many different committees include at least one of these two people?`,
+    options: [`$21$`, `$70$`, `$91$`, `$112$`],
+    correctAnswer: 2,
+    explanation: `Count all committees and subtract those with neither: $\\binom{9}{4} - \\binom{7}{4} = 126 - 35 = 91$. Placing Ana or Ben and then choosing 3 from the other 8, $2\\binom{8}{3} = 112$, counts the committees with both of them twice. Committees with exactly one of them number $2\\binom{7}{3} = 70$, and committees with both number $\\binom{7}{2} = 21$.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `In how many different orders can the 7 letters of the word BALLOON be arranged if the two Os must be next to each other?`,
+    options: [`$180$`, `$360$`, `$720$`, `$1{,}260$`],
+    correctAnswer: 1,
+    explanation: `Treat the two Os as one block. That leaves 6 things to arrange, B, A, L, L, N and OO, and the two Ls are identical, so there are $\\frac{6!}{2!} = 360$ orders. Forgetting that the Ls are identical gives 720, and dividing by another 2 for the Os inside the block gives 180, although swapping them changes nothing. With no condition on the Os there are $\\frac{7!}{2!\\,2!} = 1{,}260$ orders.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Box 1 holds 2 red and 3 blue marbles, and Box 2 holds 4 red and 1 blue marble. One of the boxes is picked at random, and one marble is drawn from it at random. Given that the marble is red, what is the probability that it came from Box 2?`,
+    options: [`$\\frac{2}{5}$`, `$\\frac{1}{2}$`, `$\\frac{2}{3}$`, `$\\frac{4}{5}$`],
+    correctAnswer: 2,
+    explanation: `The chance of a red marble from Box 1 is $\\frac{1}{2} \\times \\frac{2}{5} = \\frac{1}{5}$, and from Box 2 it is $\\frac{1}{2} \\times \\frac{4}{5} = \\frac{2}{5}$. Given red, the probability of Box 2 is $\\frac{2}{5} \\div \\left(\\frac{1}{5} + \\frac{2}{5}\\right) = \\frac{2}{3}$. The value $\\frac{4}{5}$ is the chance of red given Box 2, the reverse question. Stopping at $\\frac{2}{5}$ gives the chance of both events, and $\\frac{1}{2}$ ignores that the marble is red.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-counting-probability-act')

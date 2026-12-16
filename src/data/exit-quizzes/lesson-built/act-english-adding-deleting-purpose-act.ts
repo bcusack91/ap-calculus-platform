@@ -596,7 +596,7 @@ The writer wants to emphasize both the danger of the pass and the courier's fami
       `whose rockslides she has learned to hear before she sees them`,
     ],
     correctAnswer: 3,
-    explanation: `The goal names two things, and the answer must do both. Rockslides show the danger, and having "learned to hear" them before seeing them shows long familiarity, so the last choice covers both halves. The rockslides that close the road show danger only, and eleven years of weekly crossings show familiarity only. The original is vague about danger and silent about the courier.`,
+    explanation: `The goal names two things, and the answer must do both. Rockslides show the danger, and having "learned to hear" them before seeing them shows long familiarity, so "whose rockslides she has learned to hear before she sees them" covers both halves. The rockslides that close the road show danger only, and eleven years of weekly crossings show familiarity only. The original is vague about danger and silent about the courier.`,
     difficulty: 'hard',
     yield: 'ULTRA_HIGH',
     part: 3,
@@ -629,6 +629,41 @@ Suppose the writer's primary purpose had been to describe an instrument and trac
     ],
     correctAnswer: 3,
     explanation: `The goal has two parts: describe an instrument, and trace how its music has changed. The essay does the first thoroughly and the second not at all, so the answer is No. The first Yes reason is true but covers only half of the goal, and one mention of weddings is not a history of change. Covering one instrument is what the goal asks for, so that No reason is wrong.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `When the town's only theater closed, its seats were sold for five dollars each. They turned up on porches, in barbershops, and once in the back of a fishing boat. [The theater had opened in 1938 with 412 seats.] For a while, residents said, you could sit down almost anywhere in town and feel as though a film were about to begin.
+
+The writer is considering deleting the bracketed sentence. Should it be kept or deleted?`,
+    options: [`Kept, because it shows how large the theater was when it first opened.`, `Kept, because it explains why the seats were sold so cheaply.`, `Deleted, because it interrupts the account of where the seats ended up.`, `Deleted, because it contradicts the claim that the seats were sold.`],
+    correctAnswer: 2,
+    explanation: `The sentences around it follow the seats out into the town, from porches and a boat to the feeling of sitting in them. The opening date and the seat count break that line of thought. The fact is true and even mentions seats, but a related topic is not enough if the sentence does no work where it stands. It gives no reason for the low price, and nothing in it contradicts the sale.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Historians once described the canal as a failure, since it never earned back its cost. [They measured it by its tolls.] The mills, warehouses and entire towns that grew along its banks do not appear in the canal company's books.
+
+If the writer were to delete the bracketed sentence, the passage would primarily lose:`,
+    options: [`a reason to doubt that the canal's tolls were ever recorded`, `an explanation of why the historians' judgment was too narrow`, `evidence that the canal earned more than it cost to build`, `a concession that the historians were right about the canal`],
+    correctAnswer: 1,
+    explanation: `The short sentence names the yardstick the historians used, and the next sentence lists what that yardstick misses. Together they explain why "a failure" was too narrow a judgment. The passage does not question that the tolls were recorded, and it never says that the canal earned back its cost. The sentence prepares a criticism of the historians, so it is not a concession to them.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Each evening the ferry's engineer, Ruta Balode, wipes down an engine that was built before her mother was born. [She has worked on the ferry for a number of years.]
+
+The writer wants to suggest Balode's respect for the engine without stating it directly. Which choice best accomplishes that goal?`,
+    options: [`NO CHANGE`, `She respects the old engine more than any newer machine.`, `She lowers her voice when visitors ask how soon it will be replaced.`, `The engine burns eleven gallons of fuel on every crossing.`],
+    correctAnswer: 2,
+    explanation: `The goal has two parts: show respect, and do not say so outright. Lowering her voice, as though the engine might overhear talk of its replacement, shows respect through an action. "She respects the old engine" states it directly, which the goal rules out. Her years on the job and the fuel figure are facts that suggest nothing about how she regards the engine.`,
     difficulty: 'hard',
     yield: 'HIGH',
     part: 3,

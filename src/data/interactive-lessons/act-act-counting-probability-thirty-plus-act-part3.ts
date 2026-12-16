@@ -76,7 +76,7 @@ The link between the two shapes is a shared length:
 
 The diagonal is $\\sqrt{8^2 + 6^2} = 10$, so the radius is 5 and the circle's area is $25\\pi \\approx 78.5$. $P = \\frac{48}{78.5} \\approx 0.61$.
 
-**Trap.** Taking 8 as the diameter gives a circle smaller than the rectangle. A square with diagonal $d$ has area $\\frac{d^2}{2}$.
+**Trap.** Taking 8, the longer side, as the diameter gives a circle that the rectangle does not fit inside. A square with diagonal $d$ has area $\\frac{d^2}{2}$.
 
 ### Segments with an edge
 

@@ -162,7 +162,7 @@ Based on the table, the mass of the sand grain is how many times the mass of the
     options: [`0.002`, `50`, `500`, `2,000`],
     correctAnswer: 2,
     explanation: `Divide sand by dust: 3 ÷ 6 = 0.5, and the exponents give -6 - (-9) = 3, so the ratio is 0.5 × 1,000 = 500. The value 2,000 divides the front numbers the wrong way round (6 ÷ 3) while keeping 10³. The value 0.002 divides dust by sand, which answers the opposite question.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -179,7 +179,7 @@ Based on the table, how much water does Emitter B release in 1 hour?`,
     options: [`0.3 L`, `5 L`, `18 L`, `300 L`],
     correctAnswer: 2,
     explanation: `One hour is 60 × 60 = 3,600 s, so Emitter B releases 5 × 3,600 = 18,000 mL, and 18,000 mL ÷ 1,000 = 18 L. The value 0.3 L uses only 60 s, which is one minute and not one hour. The value 300 L multiplies 5 by 60 and calls the result liters with no conversion from milliliters.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -196,7 +196,7 @@ A laser emits light with a wavelength of 550 nm. Based on the table, the laser's
     options: [`Violet`, `Green`, `Red`, `None of the three`],
     correctAnswer: 1,
     explanation: `Convert: 550 nm = 550 × 10⁻⁹ m, and moving the decimal point two places gives 5.5 × 10⁻⁷ m, the value for green. Deciding that none of the colors match comes from comparing 550 with the front numbers 4.0, 5.5 and 7.0 without converting. Red comes from picking the largest table value to go with a large-looking number.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -331,7 +331,7 @@ What was the time to dissolve in Trial 4?`,
     options: [`11.7 s`, `12 s`, `13 s`, `48 s`],
     correctAnswer: 2,
     explanation: `An average of 12 s over four trials means the times total 12 × 4 = 48 s. The first three total 35 s, so Trial 4 took 48 - 35 = 13 s. The value 12 s assumes the missing trial equals the average, and 11.7 s is the mean of the three known trials. The value 48 s is the total for all four trials.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -354,7 +354,7 @@ A student claims that Group B had the highest germination rate (the percent of p
     ],
     correctAnswer: 3,
     explanation: `The rates are 30 ÷ 40 = 75%, 42 ÷ 60 = 70%, 20 ÷ 25 = 80%, and 36 ÷ 50 = 72%, so Group C is highest. Group B has the largest count only because it had the most seeds planted; a count is not a rate. Group A's 75% does beat Group B, but it is not the highest of the four.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'ULTRA_HIGH',
     part: 2,
   },
@@ -375,7 +375,7 @@ Which statement about the change from 2000 to 2020 is supported by the table?`,
     ],
     correctAnswer: 0,
     explanation: `Deer rose by 100 animals, which is 100 ÷ 200 = 50%. Foxes rose by only 20 animals, but 20 ÷ 20 = 100%. So deer lead in number and foxes lead in percent. Giving both to the deer assumes that the larger change in number must also be the larger percent change, which ignores the very different starting values.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -539,7 +539,149 @@ Based on the formula and the table, which lamp produces the greatest light inten
     options: [`Lamp 1`, `Lamp 2`, `Lamp 3`, `Lamp 4`],
     correctAnswer: 3,
     explanation: `Divide power by area: Lamp 1 gives 200 ÷ 0.5 = 400, Lamp 2 gives 300, Lamp 3 gives 450 ÷ 1.5 = 300, and Lamp 4 gives 100 ÷ 0.2 = 500 W/m². Lamp 4 is greatest even though its power is the lowest, because its light falls on the smallest area. Lamp 3 comes from choosing the largest power without dividing, and Lamp 1 from stopping before Lamp 4 is worked out.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `Gold leaf is gold hammered into an extremely thin sheet.
+
+| Quantity | Value |
+|---|---|
+| Density of gold | about 20 g/cm³ |
+| Thickness of the leaf | $1 \\times 10^{-5}$ cm |
+
+Based on the table, 2 g of gold can be hammered into gold leaf with an area of about how many square meters? (1 m = 100 cm)`,
+    options: [`0.01 m²`, `1 m²`, `100 m²`, `10,000 m²`],
+    correctAnswer: 1,
+    explanation: `The volume is 2 ÷ 20 = 0.1 cm³. Area is volume divided by thickness: 0.1 ÷ 0.00001 = 10,000 cm². A square meter is 100 cm by 100 cm, or 10,000 cm², so the area is 1 m². Stopping before the unit change gives 10,000, and dividing by 100 only once gives 100. Dividing by 100 three times gives 0.01.`,
     difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A pump delivers a drug solution to a patient with a mass of 60 kg.
+
+| Quantity | Value |
+|---|---|
+| Concentration of the drug | 4 mg/mL |
+| Rate of the pump | 0.5 mL/min |
+
+Based on the table, how many micrograms (µg) of the drug does the patient receive per kilogram of body mass each hour? (1 mg = 1,000 µg)`,
+    options: [`2`, `33`, `2,000`, `120,000`],
+    correctAnswer: 2,
+    explanation: `The pump gives 4 × 0.5 = 2 mg per minute, which is 120 mg per hour. Divided by 60 kg, that is 2 mg, or 2,000 µg, per kilogram each hour. Leaving the answer in milligrams gives 2. Using one minute instead of one hour gives 2,000 ÷ 60, or about 33. Leaving out the body mass gives 120,000.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Biologists estimated the number of deer per km² in the two habitats that make up a park.
+
+| Year | Forest area (km²) | Deer per km² of forest | Meadow area (km²) | Deer per km² of meadow |
+|---|---|---|---|---|
+| 2000 | 40 | 10 | 60 | 5 |
+| 2020 | 20 | 12 | 80 | 6 |
+
+For the park as a whole, the number of deer per km² from 2000 to 2020:`,
+    options: [`rose by about 3%`, `rose by 20%`, `rose by 40%`, `fell by about 3%`],
+    correctAnswer: 0,
+    explanation: `The share of each habitat changed, so find the totals. In 2000 there were 40 × 10 + 60 × 5 = 700 deer, or 7.0 per km². In 2020 there were 20 × 12 + 80 × 6 = 720 deer on the same 100 km², or 7.2 per km², a rise of about 3%. Each habitat's density rose by 20%, but the park now has less of the crowded habitat. Adding the two 20% rises gives 40%. Dividing the change the wrong way around, as 7.0 - 7.2, gives a fall.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `When two samples of water are mixed and no heat escapes, the heat lost by the warmer sample equals the heat gained by the cooler one. For water, heat is proportional to mass times change in temperature.
+
+| Sample | Mass (g) | Starting temperature (°C) |
+|---|---|---|
+| Cool water | 300 | 20 |
+| Hot water | 100 | 80 |
+
+After the samples are mixed, the temperature will be closest to:`,
+    options: [`27°C`, `35°C`, `50°C`, `65°C`],
+    correctAnswer: 1,
+    explanation: `There is 3 times as much cool water, so it changes one-third as much as the hot water does. The 60°C gap splits 3 to 1: the hot water drops 45°C and the cool water rises 15°C, and both reach 35°C. Check: 300 × 15 = 100 × 45. A plain average of 20 and 80 gives 50°C and ignores the masses, and reversing the masses gives 65°C. Dividing 80 by 3 gives about 27°C.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The period of a pendulum, the time for one full swing, is $T = 2\\pi\\sqrt{\\frac{L}{g}}$, where $L$ is the length of the pendulum and $g$ is the acceleration due to gravity.
+
+A pendulum has a period of 2 s on Earth. On a moon where $g$ is one-fourth of its value on Earth, a pendulum 4 times as long would have a period of:`,
+    options: [`2 s`, `4 s`, `8 s`, `32 s`],
+    correctAnswer: 2,
+    explanation: `The fraction under the root has a top 4 times as large and a bottom one-fourth as large, so it becomes 16 times as large. The square root of 16 is 4, and 4 × 2 = 8 s. Skipping the square root gives 32 s. Letting the two changes cancel gives 2 s, but a smaller g makes the period longer, not shorter. Counting only one of the two changes gives 4 s.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A graph shows speed (m/s, y-axis) against time (s, x-axis) for two cyclists on the same road. At 0 s Cyclist 2 passes Cyclist 1, who is just starting to move, and both ride in the same direction. The line for Cyclist 1 rises straight from (0, 0) to (4, 8) and then stays level at 8 m/s. The line for Cyclist 2 is level at 6 m/s the whole time. The distance covered by a cyclist equals the area under that cyclist's line.
+
+At about what time does Cyclist 1 catch up with Cyclist 2?`,
+    options: [`2.7 s`, `3 s`, `4 s`, `8 s`],
+    correctAnswer: 3,
+    explanation: `Catching up means equal distances, which are equal areas. At 4 s Cyclist 1 has covered ½ × 4 × 8 = 16 m and Cyclist 2 has covered 24 m, so Cyclist 1 is 8 m behind. After that Cyclist 1 gains 8 - 6 = 2 m each second and needs 4 more seconds: 8 s. The lines cross at 3 s, but that is when the speeds are equal. At 4 s Cyclist 1 reaches top speed, and 2.7 s is how long Cyclist 2 takes to ride 16 m.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A patient's body contains 5 L of blood. The safe limit for lead is 5 micrograms (µg) per deciliter (dL) of blood. A 2 mL sample of the patient's blood contains 0.16 µg of lead. A treatment removes 60 µg of lead from the blood each day.
+
+About how many days of treatment will bring the patient's blood down to the safe limit? (1 L = 10 dL; 1 dL = 100 mL)`,
+    options: [`0.25`, `2.5`, `4.2`, `6.7`],
+    correctAnswer: 1,
+    explanation: `First put the sample in the units of the limit: 0.16 µg in 2 mL is 8 µg in 100 mL, or 8 µg/dL. That is 3 µg/dL over the limit. The patient has 50 dL of blood, so 150 µg must be removed, which takes 150 ÷ 60 = 2.5 days. Removing all of the lead, 400 µg, would take 6.7 days. Using the limit itself, 5 µg/dL, as the amount to remove gives 4.2, and using 5 in place of 50 dL gives 0.25.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Figure 1 is a graph of the percent of Salt K in a solution, by mass, on the x-axis against the freezing point of the solution (°C) on the y-axis. Its curve passes through (10, −6), (15, −10), (20, −16) and (30, −34).
+
+A student mixes 300 g of a solution that is 10% Salt K with 100 g of a solution that is 30% Salt K. Based on Figure 1, the mixture will freeze at about:`,
+    options: [`−10°C`, `−13°C`, `−16°C`, `−20°C`],
+    correctAnswer: 0,
+    explanation: `Find the percent in the mixture before using the graph. It holds 30 g + 30 g = 60 g of salt in 400 g of solution, which is 15%, and the curve gives −10°C there. Averaging 10% and 30% as if the masses were equal gives 20% and −16°C. Averaging the two freezing points gives −20°C, or −13°C if the masses are counted, but freezing point is not a straight-line function of the percent, so it cannot be averaged.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A passage states that the electric force between two charged objects is $F = k\\frac{q_1 q_2}{r^{2}}$, where $q_1$ and $q_2$ are the charges, $r$ is the distance between the objects, and $k$ is a constant.
+
+Figure 1 is a graph of $r$ (cm) on the x-axis against $F$ (units) on the y-axis for Objects 1 and 2. The curve passes through (1, 144), (2, 36), (3, 16), (4, 9) and (6, 4). Objects 3 and 4 each have twice the charge of Objects 1 and 2.
+
+Based on the passage and Figure 1, at what distance is the force between Objects 3 and 4 equal to 36 units?`,
+    options: [`1 cm`, `2 cm`, `4 cm`, `6 cm`],
+    correctAnswer: 2,
+    explanation: `Doubling both charges makes the force 4 times as large at every distance. Objects 3 and 4 therefore have a force of 36 units where Objects 1 and 2 would have 36 ÷ 4 = 9 units, and the curve gives 9 at 4 cm. Reading 36 straight from the graph gives 2 cm, which ignores the larger charges. Multiplying 36 by 4 instead of dividing gives 144 and 1 cm. The distance 6 cm goes with 4 units, the factor and not a force for this pair.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A passage states that the drag force on a falling object is $F = CAv^{2}$, where $A$ is the area of the object in m², $v$ is its speed in m/s, and $F$ is the force in kg·m/s².
+
+For the units to agree, the units of $C$ must be:`,
+    options: [`kg/m`, `kg/m³`, `kg·m³`, `kg/(m²·s)`],
+    correctAnswer: 1,
+    explanation: `Solve for C: C = F ÷ (Av²). The units of Av² are m² × m²/s² = m⁴/s². Dividing kg·m/s² by m⁴/s² cancels the s² and leaves kg/m³. Leaving the area out of the division gives kg/m. Turning the powers of m over gives kg·m³, and forgetting to square the speed gives kg/(m²·s).`,
+    difficulty: 'hard',
+    top: true,
     yield: 'HIGH',
     part: 3,
   },

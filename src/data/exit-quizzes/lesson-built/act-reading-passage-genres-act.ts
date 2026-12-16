@@ -7,6 +7,12 @@
  */
 import { makeLessonExitQuiz, type LessonExitItem } from '../lesson-built'
 
+const FINCH_PASSAGE = `House finches, small songbirds common across North America, sing at a higher pitch in noisy cities than in quiet canyons. The discovery was explained almost as soon as it was reported: traffic rumbles at low frequencies, and a high song carries over it. The birds, it was said, had adjusted their voices to the noise.
+
+Biologist Renske Maas thought the explanation was probably right and certainly untested. Noise, she noted, is not the only thing that changes in a city. Urban birds live closer together and quarrel more, and an agitated bird may sing high whatever it hears. She therefore played recorded traffic to canyon birds that had never met a car. Within minutes most of them had raised the lowest notes of their songs. When the recording stopped, they dropped them again.
+
+This settled one question and opened another. If a canyon bird can raise its pitch in minutes, then the city birds need not have changed over generations, as some had supposed; each might simply be doing, all day long, what the canyon birds did for an afternoon. To find out, Maas could raise city chicks in silence. She has declined so far. A chick learns its song by listening to its neighbors, she points out, so a chick that grew up hearing nothing would tell her little about the city and a good deal about loneliness.`
+
 export const EXIT_POOL: LessonExitItem[] = [
   // ───────────── Part 1 — Literary Narrative ─────────────
   {
@@ -568,6 +574,41 @@ The author's attitude toward the six years spent counting barnacles is best desc
     correctAnswer: 1,
     explanation: `"For better or worse, the kind of person I was" is a dry, accepting remark: the author neither boasts nor complains. Boredom is contradicted, since the discovery is precisely that the author could do this "and not be bored." Pride in the result is contradicted by "not the result," and nothing in the passage is bitter.`,
     difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `${FINCH_PASSAGE}
+
+The results of Maas's experiment with recorded traffic most directly support the conclusion that:`,
+    options: [`city birds are born with higher voices than canyon birds.`, `living close together has no effect on how birds sing.`, `canyon birds learn new songs by listening to city birds.`, `noise by itself can cause a bird to raise its pitch.`],
+    correctAnswer: 3,
+    explanation: `The canyon birds had no city life, no crowding and no city neighbors, only the recording, and most raised their low notes within minutes. So noise alone is enough to cause the change. The experiment did not test crowding, so it cannot show that crowding has no effect. A change that appears and vanishes in minutes argues against inborn voices, and no city birds were there to copy.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${FINCH_PASSAGE}
+
+Maas has declined to raise city chicks in silence mainly because:`,
+    options: [`the silence itself would alter the chicks' singing.`, `the question has been settled by her first experiment.`, `chicks taken from a city do not live long indoors.`, `city birds and canyon birds sing in the same way.`],
+    correctAnswer: 0,
+    explanation: `Chicks learn to sing by listening to their neighbors, so a chick raised in silence would sing oddly for lack of neighbors, and the result would say "little about the city." The method changes more than the one thing that she wants to test. The passage says that her first experiment "opened another" question, so it is not settled. It says nothing about how long chicks live indoors, and its opening sentence denies that the two groups sing alike.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${FINCH_PASSAGE}
+
+The question that Maas's first experiment "opened" is whether:`,
+    options: [`traffic noise is lower in pitch than the songs of canyon birds.`, `crowding or noise is what makes city birds quarrel.`, `city birds' high pitch is a fixed trait or a constant response.`, `canyon birds would raise their pitch if they heard traffic.`],
+    correctAnswer: 2,
+    explanation: `The sentence after "opened another" states the two possibilities: the birds may have changed over generations, or each may be doing "all day long" what the canyon birds did for an afternoon. That is a lasting trait against a response that never gets a rest. Whether canyon birds respond to traffic is the question that the experiment settled. The pitch of traffic was already known, and nobody asks what makes the birds quarrel.`,
+    difficulty: 'hard',
+    top: true,
     yield: 'HIGH',
     part: 3,
   },

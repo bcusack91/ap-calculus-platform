@@ -379,6 +379,36 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `For every positive integer $n$, the sum of the first $n$ terms of a sequence is $3n^2 + 2n$. What is the 10th term of the sequence?`,
+    options: [`$32$`, `$59$`, `$261$`, `$320$`],
+    correctAnswer: 1,
+    explanation: `The 10th term is the sum of the first 10 terms minus the sum of the first 9: $(300 + 20) - (243 + 18) = 320 - 261 = 59$. The value 320 is the sum of all 10 terms, and 261 is the sum of the first 9. Dividing 320 by 10 gives 32, the average term.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `If $A = \\begin{bmatrix} 1 & 2 \\\\ 0 & 1 \\end{bmatrix}$, what is the entry in the first row and second column of $A^{10}$?`,
+    options: [`$2$`, `$10$`, `$20$`, `$1{,}024$`],
+    correctAnswer: 2,
+    explanation: `Multiply a few times to see the pattern: $A^2 = \\begin{bmatrix} 1 & 4 \\\\ 0 & 1 \\end{bmatrix}$ and $A^3 = \\begin{bmatrix} 1 & 6 \\\\ 0 & 1 \\end{bmatrix}$, so the entry grows by 2 each time and is $2 \\times 10 = 20$ in $A^{10}$. Raising the entry itself to the 10th power gives $2^{10} = 1{,}024$, which is not how matrices multiply. Assuming the entry never changes gives 2, and 10 is just the exponent.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `If $i^2 = -1$, what is the value of $(1 + i)^8$?`,
+    options: [`$2$`, `$16$`, `$16i$`, `$256$`],
+    correctAnswer: 1,
+    explanation: `Square first: $(1 + i)^2 = 1 + 2i - 1 = 2i$. Then $(1 + i)^8 = (2i)^4 = 16i^4 = 16$. Raising each term separately, $1^8 + i^8$, gives 2. Forgetting that $i^4 = 1$ leaves $16i$, and treating $1 + i$ as 2 gives $2^8 = 256$.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-sequences-matrices-complex-act')

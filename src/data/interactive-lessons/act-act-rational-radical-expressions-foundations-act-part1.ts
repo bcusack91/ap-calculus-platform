@@ -90,5 +90,21 @@ The beginner's trap is adding the bottoms. $\\frac{4}{x} + \\frac{1}{y}$ is not 
       correctAnswer: 3,
       explanation: `The common bottom is $xy$: $\\frac{3y}{xy} - \\frac{2x}{xy} = \\frac{3y - 2x}{xy}$. Multiplying each top by its own bottom letter instead of the other one gives $\\frac{3x - 2y}{xy}$. Subtracting tops and bottoms separately gives $\\frac{1}{x - y}$, and putting $3 - 2$ over $xy$ skips rewriting the tops.`,
     },
+    {
+      id: 'rref1-q5',
+      type: 'quiz' as const,
+      question: `When $10x^2 + 15x$ is divided by $5x$, where $x \\neq 0$, what is the result?`,
+      options: [`$2x + 3$`, `$2x + 15x$`, `$5x$`, `$2x^2 + 3$`],
+      correctAnswer: 0,
+      explanation: `Split the top and divide each term by $5x$: $\\frac{10x^2}{5x} + \\frac{15x}{5x} = 2x + 3$. Dividing only the first term gives $2x + 15x$. Dividing by 5 but forgetting one $x$ gives $2x^2 + 3$, and $5x$ is the bottom, not the result.`,
+    },
+    {
+      id: 'rref1-q6',
+      type: 'quiz' as const,
+      question: `What is the sum of $\\frac{4}{3x}$ and $\\frac{5}{3x}$, in simplest form, when $x \\neq 0$?`,
+      options: [`$\\frac{9}{6x}$`, `$\\frac{3}{x}$`, `$\\frac{20}{3x}$`, `$\\frac{9}{x}$`],
+      correctAnswer: 1,
+      explanation: `The bottoms already match, so add the tops and keep the bottom: $\\frac{9}{3x}$, which reduces to $\\frac{3}{x}$. Adding the bottoms as well gives $\\frac{9}{6x}$. Multiplying the tops gives $\\frac{20}{3x}$, and dropping the 3 from the bottom without dividing the top gives $\\frac{9}{x}$.`,
+    },
   ],
 }

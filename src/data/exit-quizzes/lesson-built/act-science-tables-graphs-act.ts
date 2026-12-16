@@ -194,7 +194,7 @@ A pond has a pH of 6.8, a temperature of 24°C and a dissolved oxygen level of 5
     options: [`1`, `2`, `3`, `4`],
     correctAnswer: 1,
     explanation: `Test all three columns for each species. V fails on temperature (24 is above 22), Y fails on pH (6.8 is above 6.5), and Z fails on oxygen (it needs at least 7). W and X pass all three, so the answer is 2. Answering 3 skips the oxygen column and keeps Z, and 4 checks only the pH column.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -232,7 +232,7 @@ A fifth rock is 6% silicon, 14% iron, 0.4% calcium and 22% magnesium by mass. If
     options: [`Sample 1`, `Sample 2`, `Sample 3`, `Sample 4`],
     correctAnswer: 0,
     explanation: `Turn each percent into a symbol with the key: silicon 6% is ○, iron 14% is ●, calcium 0.4% is blank and magnesium 22% is ●. That pattern is the Sample 1 row. Sample 4 has the same three elements present and calcium blank, but its circles are the wrong kind for all three. Sample 3 shows calcium, which the fifth rock nearly lacks.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -363,7 +363,7 @@ Based on Figure 1, for about how long did the medicine work?`,
     options: [`1 h`, `2 h`, `7 h`, `8 h`],
     correctAnswer: 2,
     explanation: `The curve is at or above the 40 gridline from the first crossing, at 1 h, to the second, at 8 h: 8 − 1 = 7 h. Answering 8 h reads the time of the second crossing as if the medicine had worked from 0 h. Answering 2 h gives the time of the peak, and 1 h gives the time of the first crossing.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -472,7 +472,7 @@ A sample at 100°C and 1 atm is squeezed until its pressure is 4 atm while its t
     ],
     correctAnswer: 1,
     explanation: `Place both points. At 1 atm, 100°C is above 60°C, so the sample starts in the gas region. At 4 atm, 100°C lies between 40°C and 120°C, the liquid region, so it changes from a gas to a liquid. "Remains a gas" uses the 1 atm boundaries for both points, and "remains a liquid" uses the 4 atm boundaries for both.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -494,7 +494,7 @@ According to Figure 1, exactly two of the four species can grow at which of the 
     options: [`10°C`, `35°C`, `50°C`, `70°C`],
     correctAnswer: 0,
     explanation: `A species grows at a temperature if its bar covers that temperature. At 10°C, the bars for A (5 to 30) and D (0 to 20) both cover it, and the other two do not. At 35°C only B's bar covers the value, since A's bar ends at 30 and C's starts at 40. At 50°C and at 70°C only C's bar covers the value.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -511,6 +511,145 @@ Which statement is supported by Figure 1?`,
     correctAnswer: 2,
     explanation: `Each segment is its top minus its bottom. Gas was 70 − 50 = 20 units in 2010 and 75 − 40 = 35 units in 2020. "From 70 to 75" and "from 80 to 100" read the tops of the gas and solar segments, which are running totals; solar was really 10 and then 25. Coal went from 50 down to 40, so the coal statement has the two years reversed.`,
     difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `The table gives the greatest mass of Salt J that dissolves in 100 g of water at three temperatures. When a solution cools, any salt beyond this limit comes out as crystals.
+
+| Temperature (°C) | Salt J (g per 100 g of water) |
+|---|---|
+| 20 | 15 |
+| 40 | 27 |
+| 60 | 46 |
+
+A student dissolves 90 g of Salt J in 200 g of water at 60°C and then cools the solution to 20°C. Based on the table, what mass of crystals forms?`,
+    options: [`31 g`, `60 g`, `62 g`, `75 g`],
+    correctAnswer: 1,
+    explanation: `The table is for 100 g of water, so 200 g of water at 20°C can hold 2 × 15 = 30 g. The solution contains 90 g, and 90 - 30 = 60 g comes out. Forgetting to double the limit gives 90 - 15 = 75 g. Assuming that the solution was full at 60°C gives 92 - 30 = 62 g, and 31 g is the difference between the two table values.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Figure 1 is a line graph for a water tank, with time (h) on the x-axis and rate of flow (L/min) on the y-axis. The solid line is the rate at which water enters the tank. It falls steadily from 10 L/min at 0 h to 2 L/min at 6 h. The dashed line is the rate at which water leaves the tank. It stays level at 6 L/min from 0 h to 6 h.
+
+Based on Figure 1, at what time did the tank hold the most water?`,
+    options: [`0 h`, `2 h`, `3 h`, `6 h`],
+    correctAnswer: 2,
+    explanation: `The graph shows rates, not the amount of water. The tank gains water as long as water enters faster than it leaves, so the amount peaks where the lines cross. The solid line drops 8 L/min in 6 h, so it reaches 6 L/min halfway, at 3 h. At 0 h water is entering fastest, but the tank has only started to gain. By 6 h the tank has been losing water for 3 hours, and at 2 h it is still filling.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Figure 1 is a chart with wavelength of light (nm) on the x-axis, from 400 to 700. Each pigment has horizontal bars that cover the wavelengths it absorbs. Light of any other wavelength passes through it.
+
+| Pigment | Wavelengths covered by its bars (nm) |
+|---|---|
+| P | 400 to 450 and 640 to 680 |
+| Q | 430 to 500 and 600 to 650 |
+| R | 480 to 560 |
+
+A lamp gives off light of every wavelength from 460 nm to 620 nm and no other light. Its light passes through a solution of Pigment R and then strikes a solution of Pigment Q. Based on Figure 1, Pigment Q absorbs light of which wavelengths?`,
+    options: [`480 nm to 500 nm only`, `460 nm to 500 nm and 600 nm to 620 nm`, `430 nm to 480 nm and 600 nm to 650 nm`, `460 nm to 480 nm and 600 nm to 620 nm`],
+    correctAnswer: 3,
+    explanation: `Work in order. The lamp supplies 460 to 620 nm, and Pigment R removes 480 to 560 nm, which leaves 460 to 480 nm and 560 to 620 nm. Of that light, Q absorbs 460 to 480 nm and 600 to 620 nm. Skipping Pigment R leaves 460 to 500 nm in the answer. Skipping the limits of the lamp stretches the ranges to 430 and 650 nm, and 480 to 500 nm is where the bars for Q and R overlap, light that never reaches Q.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A compound called a hydrate loses exactly 36% of its mass, all of it water, when it is heated until it is dry. Sand loses no mass. Samples that were mixtures of the hydrate and sand, each 50 g at the start, were heated and weighed.
+
+| Sample | Mass at 10 min (g) | Mass at 20 min (g) | Mass at 30 min (g) |
+|---|---|---|---|
+| 1 | 44 | 41 | 41 |
+| 2 | 47 | 45 | 44 |
+
+Based on the passage and the table, what percent of Sample 1 was hydrate before heating?`,
+    options: [`18%`, `25%`, `36%`, `50%`],
+    correctAnswer: 3,
+    explanation: `Sample 1 stopped losing mass at 41 g, so it was dry and had lost 9 g of water. That 9 g is 36% of the hydrate alone, not of the whole sample, so there were 9 ÷ 0.36 = 25 g of hydrate. In a 50 g sample that is 50%. Dividing the 9 g by 50 g gives 18%, the percent of the sample that was water. The 25 is a mass in grams, and 36% describes pure hydrate.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The table shows whether a solid forms when each reagent is added to a solution that contains a certain ion.
+
+| Ion | Reagent 1 | Reagent 2 | Reagent 3 |
+|---|---|---|---|
+| A | solid | no solid | no solid |
+| B | solid | solid | no solid |
+| C | no solid | solid | solid |
+| D | no solid | no solid | solid |
+
+A chemist adds Reagent 1 to an unknown solution until no more solid forms, filters out the solid, and keeps the liquid. Reagent 2 forms no solid in this liquid. Reagent 3 then does form a solid in it. Which ions must have been in the unknown solution?`,
+    options: [`A and D, and no others`, `D, and at least one of A and B`, `B and D, and no others`, `D, and at least one of A and C`],
+    correctAnswer: 1,
+    explanation: `The order of the steps matters. Reagent 1 formed a solid that was filtered out, so A, B or both were present, and whichever was there is now gone from the liquid. No solid with Reagent 2 rules out only C, since any B had already been removed. The solid with Reagent 3 must then come from D. Concluding that B was absent from the start, which leaves exactly A and D, would be right only if Reagent 2 had been added to the original solution.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Figure 1 is a graph for two samples of sand. The x-axis is grain width (µm), and the y-axis is the percent of the grains in the sample that are narrower than that width. Both curves start at (0, 0) and pass through the points below.
+
+| Width (µm) | Sample 1 (%) | Sample 2 (%) |
+|---|---|---|
+| 10 | 5 | 20 |
+| 20 | 30 | 60 |
+| 30 | 70 | 75 |
+| 40 | 90 | 85 |
+| 50 | 100 | 100 |
+
+For which range of widths do the two samples have the most nearly equal percents of their grains?`,
+    options: [`10 µm to 20 µm`, `20 µm to 30 µm`, `30 µm to 40 µm`, `40 µm to 50 µm`],
+    correctAnswer: 3,
+    explanation: `A curve like this gives running totals, so the share in a range is the rise across it. From 10 to 50 µm the rises are 25, 40, 20 and 10 for Sample 1 and 40, 15, 10 and 15 for Sample 2. The differences are 15, 25, 10 and 5, so 40 to 50 µm is the closest match. The two curves come closest together, and cross, between 30 and 40 µm, but that means that their totals are nearly equal there, not their shares.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Figure 1 is a bar graph of the mean mass gained by four groups of fish, with 10 fish in each group. Each bar has an error bar that extends the same distance above and below the mean. Two means are clearly different only if their error bars do not overlap.
+
+| Group | Mean gain (g) | Error bar covers (g) |
+|---|---|---|
+| W | 20 | 17 to 23 |
+| X | 25 | 21 to 29 |
+| Y | 32 | 30 to 34 |
+| Z | 28 | 25 to 31 |
+
+Measuring 4 times as many fish makes each error bar half as long. If the study were repeated with 40 fish in each group and the means did not change, how many of the 6 possible pairs of means would be clearly different?`,
+    options: [`3`, `4`, `5`, `6`],
+    correctAnswer: 2,
+    explanation: `Shrink each bar toward its mean: W covers 18.5 to 21.5, X 23 to 27, Y 31 to 33, and Z 26.5 to 29.5. Now only X and Z overlap, from 26.5 to 27, so 5 of the 6 pairs are clearly different. With the original bars the count is 3. Assuming that smaller bars must separate every pair gives 6, which skips the check on X and Z. Dividing the bars by 4 in place of 2 also gives 6.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Figure 1 is a contour map of a hill. Every point on a contour line has the same elevation, and a line is drawn for every 20 m of elevation. A straight path crosses the hill. The table lists every point at which the path crosses a contour line.
+
+| Distance along path (km) | 0 | 1 | 1.5 | 3 | 4 | 5 | 7 |
+|---|---|---|---|---|---|---|---|
+| Elevation of contour line (m) | 100 | 120 | 140 | 160 | 160 | 140 | 120 |
+
+Based on Figure 1, the highest point on the path is:`,
+    options: [`exactly 160 m high, at 3 km or at 4 km`, `between 160 m and 180 m high, between 3 km and 4 km`, `between 140 m and 160 m high, between 1.5 km and 3 km`, `exactly 160 m high, at every point from 3 km to 4 km`],
+    correctAnswer: 1,
+    explanation: `The path climbs to the 160 m line at 3 km and crosses that same line again at 4 km before it goes down. Between those points it must keep rising past 160 m and then return. It never reaches 180 m, because it would have crossed that contour line. So the top is above 160 m and below 180 m. Choosing exactly 160 m takes the highest line that the path touches as the highest point, and a level stretch would have to run along the line instead of crossing it.`,
+    difficulty: 'hard',
+    top: true,
     yield: 'HIGH',
     part: 3,
   },

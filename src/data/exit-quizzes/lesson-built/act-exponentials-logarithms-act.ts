@@ -386,6 +386,34 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `What are all real solutions of $\\log_2 x + \\log_2 (x - 6) = 4$?`,
+    options: [`$-2$ and $8$`, `$-2$ only`, `$5$ only`, `$8$ only`],
+    correctAnswer: 3,
+    explanation: `Combine the logs: $\\log_2 [x(x - 6)] = 4$, so $x^2 - 6x = 16$ and $(x - 8)(x + 2) = 0$. At $x = -2$ both logs would be of negative numbers, so only 8 works. Keeping both roots skips that check. Adding $x$ and $x - 6$ and setting the sum equal to 4 gives 5.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `For a base $b > 1$, let $\\log_b 2 = p$ and $\\log_b 3 = q$. Which expression is equal to $\\log_b (18b)$?`,
+    options: [`$p + 2q$`, `$2pq + 1$`, `$p + q^2 + 1$`, `$p + 2q + 1$`],
+    correctAnswer: 3,
+    explanation: `Write $18b = 2 \\cdot 3^2 \\cdot b$. Then $\\log_b(18b) = \\log_b 2 + 2\\log_b 3 + \\log_b b = p + 2q + 1$. Dropping $\\log_b b$, which is 1, gives $p + 2q$. Squaring $q$ instead of doubling it gives $p + q^2 + 1$, and multiplying the logs instead of adding them gives $2pq + 1$.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A sample of a radioactive substance loses $75\\%$ of its mass every 10 years. After how many years will $\\frac{1}{64}$ of the original mass remain?`,
+    options: [`$30$`, `$40$`, `$60$`, `$160$`],
+    correctAnswer: 0,
+    explanation: `Losing 75% leaves $\\frac{1}{4}$ every 10 years. Since $\\frac{1}{64} = \\left(\\frac{1}{4}\\right)^3$, three periods pass: 30 years. Treating 10 years as a half-life needs six periods and gives 60. Dividing 64 by 4 instead of using powers gives 16 periods and 160 years, and starting the count of $1, \\frac{1}{4}, \\frac{1}{16}, \\frac{1}{64}$ at one period gives 40.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-exponentials-logarithms-act')

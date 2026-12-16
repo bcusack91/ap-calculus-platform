@@ -164,7 +164,7 @@ The drug most likely interferes directly with:`,
     ],
     correctAnswer: 2,
     explanation: `The route is DNA to mRNA to protein. DNA and mRNA are both at normal levels, so the steps up to and including transcription still work, and the block must be at translation, where ribosomes build protein from mRNA. Blocking transcription would lower the mRNA level, and a problem with copying or storing DNA would show in the DNA row.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -354,7 +354,7 @@ If the bead were cut into two equal halves and both were dropped in, each half w
     ],
     correctAnswer: 0,
     explanation: `Cutting the bead halves both its mass and its volume, so its density stays 1.2 g/mL: still denser than water and less dense than syrup. The options that move the half-bead upward judge by mass alone, and the one that sinks it judges by volume alone. Where an object rests depends on density, not on mass or size.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -372,7 +372,7 @@ Which two particles are neutral atoms that are isotopes of the same element?`,
     options: [`P and Q`, `P and S`, `Q and R`, `R and S`],
     correctAnswer: 0,
     explanation: `Isotopes have the same number of protons and different numbers of neutrons: P and Q both have 17 protons, with 18 and 20 neutrons, and both are neutral. P and S have identical nuclei; S is simply the ion of P with one extra electron. Q and R share a mass number of 37 but have different proton counts, and R and S share only an electron count.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -388,7 +388,7 @@ Is the student's claim correct?`,
     ],
     correctAnswer: 3,
     explanation: `The iron reacted with oxygen from the air, and the oxygen atoms that joined the solid account for the extra 0.8 g; the total mass of iron plus oxygen did not change. Atoms are not created in a reaction, and an atom's mass does not change when it is heated. The law applies to all the reactants and products together, not to the solid alone.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -442,7 +442,7 @@ The main energy change as the car rolls down the hill is:`,
       `kinetic energy to chemical potential energy`,
     ],
     correctAnswer: 0,
-    explanation: `The car loses height, so it loses gravitational potential energy, and it gains speed, so it gains kinetic energy. The second option describes the reverse trip, a car coasting up a hill. No chemical energy is stored, and thermal energy is not turning into height.`,
+    explanation: `The car loses height, so it loses gravitational potential energy, and it gains speed, so it gains kinetic energy. "Kinetic energy to gravitational potential energy" describes the reverse trip, a car coasting up a hill. No chemical energy is stored, and thermal energy is not turning into height.`,
     difficulty: 'easy',
     yield: 'ULTRA_HIGH',
     part: 3,
@@ -573,7 +573,7 @@ The lamp looked equally bright throughout. Which statement best explains these r
       `The bell rings at a lower frequency when the air is removed`,
     ],
     correctAnswer: 1,
-    explanation: `Sound is carried by vibrations of a material, so with almost no air it can hardly leave the jar, while light crosses empty space and the lamp looks the same. If both needed air, the lamp would have dimmed too. The third option reverses the two kinds of wave, and a lower frequency would change the pitch of the bell, not make it almost silent.`,
+    explanation: `Sound is carried by vibrations of a material, so with almost no air it can hardly leave the jar, while light crosses empty space and the lamp looks the same. If both needed air, the lamp would have dimmed too. "Light needs a material to travel through, but sound does not" reverses the two kinds of wave, and a lower frequency would change the pitch of the bell, not make it almost silent.`,
     difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
@@ -601,7 +601,7 @@ A meter placed between Bulb 2 and the battery would read:`,
     ],
     correctAnswer: 1,
     explanation: `In a series circuit there is one path, so the same current passes through every part: 0.2 A everywhere. Bulbs do not use up current; they convert electrical energy into light and heat while the charge keeps flowing. Currents add only where separate branches of a parallel circuit join.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -617,6 +617,122 @@ An astronaut has a mass of 80 kg on Earth. On the surface of Planet Z, the astro
     options: [`80 kg and 800 N`, `32 kg and 320 N`, `32 kg and 800 N`, `80 kg and 320 N`],
     correctAnswer: 3,
     explanation: `Mass is the amount of matter and does not change with location, so it stays 80 kg. Weight is mass times gravity: 80 × 4 = 320 N on Planet Z. The options with 32 kg scale the mass down as if it were the weight, and 800 N is the astronaut's weight on Earth.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `Three sealed jars each started with air that was 21% oxygen. After two days the oxygen was measured.
+
+| Jar | Contents | Light | Oxygen (%) |
+|---|---|---|---|
+| 1 | Plant | Yes | 25 |
+| 2 | Plant | No | 19 |
+| 3 | Snail | Yes | 17 |
+
+A snail uses oxygen at the same rate in light and in darkness. If a jar with the same kind of plant and the same kind of snail were kept in darkness for two days, the oxygen level would be closest to:`,
+    options: [`15%`, `17%`, `19%`, `21%`],
+    correctAnswer: 0,
+    explanation: `In darkness the plant cannot carry out photosynthesis, but it still respires: Jar 2 fell by 2 points. The snail uses 4 points (Jar 3), and darkness does not change that. Together they lower the oxygen by 6 points, from 21% to 15%. The answer 17% leaves out the plant's respiration, and 19% leaves out the snail. Using the plant's gain in light, +4, to cancel the snail gives 21%, but that gain needs light.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `In mice, the allele for black fur (B) is dominant to the allele for brown fur (b). A black mouse and a brown mouse had both black and brown offspring. Two of the black offspring were then mated.
+
+Of the BLACK mice produced by this second mating, about what fraction would be expected to carry the b allele?`,
+    options: [`one-fourth`, `one-half`, `two-thirds`, `three-fourths`],
+    correctAnswer: 2,
+    explanation: `The brown parent is bb, so every black offspring of the first mating received a b and must be Bb. Crossing Bb with Bb gives 1 BB to 2 Bb to 1 bb. The question asks only about the black mice, BB and Bb, and 2 of every 3 of those carry b. One-half is the share of all offspring that are Bb, three-fourths is the share that are black, and one-fourth is the share that are brown.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A drop of 1 pH unit means 10 times the concentration of hydrogen ions. A student slowly added a base to samples of a strong acid until each sample was neutral.
+
+| Sample | Volume of acid (mL) | pH of acid | Volume of base needed (mL) |
+|---|---|---|---|
+| 1 | 100 | 1 | 40 |
+| 2 | 50 | 1 | 20 |
+| 3 | 50 | 2 | ? |
+
+How much of the same base was most likely needed for Sample 3?`,
+    options: [`2 mL`, `4 mL`, `10 mL`, `40 mL`],
+    correctAnswer: 0,
+    explanation: `The base must match the number of hydrogen ions. Samples 1 and 2 show that half the volume needs half the base. Going from pH 1 to pH 2 makes the ions 10 times less concentrated, so Sample 3 needs one-tenth of the 20 mL used for Sample 2: 2 mL. Starting from Sample 1 but forgetting the smaller volume gives 4 mL. Treating pH 2 as half as acidic gives 10 mL, and treating it as twice as acidic gives 40 mL.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The table shows the speed of a skydiver, who opened a parachute at 25 s.
+
+| Time (s) | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 |
+|---|---|---|---|---|---|---|---|---|
+| Speed (m/s) | 40 | 52 | 55 | 55 | 55 | 6 | 5 | 5 |
+
+At which time was the force of air resistance on the skydiver greater than the force of gravity?`,
+    options: [`8 s`, `18 s`, `27 s`, `38 s`],
+    correctAnswer: 2,
+    explanation: `Read the forces from the change in speed. At 8 s the skydiver is still speeding up, so gravity is larger. At 18 s and at 38 s the speed is constant, so the two forces are equal. Between 25 s and 30 s the skydiver slows sharply while still falling, which takes an upward force larger than gravity. Choosing 18 s links the highest speed with the greatest air resistance, but steady speed means balanced forces, with or without the parachute.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A bag was made of a membrane with tiny pores. Iodine, which turns blue-black when it touches starch, can pass through the membrane. Starch cannot.
+
+In a first test, the bag held starch and water, and the beaker around it held iodine and water. After an hour the liquid in the bag was blue-black, the liquid in the beaker was still amber, and the bag had gained mass.
+
+In a second test, the two liquids were switched: the bag held the iodine mixture and the beaker held the starch mixture. After an hour, what was most likely observed?`,
+    options: [`Blue-black liquid in the bag; the bag had gained mass`, `Blue-black liquid in the bag; the bag had lost mass`, `Blue-black liquid in the beaker; the bag had gained mass`, `Blue-black liquid in the beaker; the bag had lost mass`],
+    correctAnswer: 3,
+    explanation: `Two separate movements must be followed. Iodine moves and starch does not, so the color appears wherever the starch is, which is now the beaker. The first test shows that water moves toward the starch side, since the bag gained mass. With the starch outside, water leaves the bag and the bag loses mass. Keeping the first result for either the color or the mass forgets that both depend on where the starch is.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A student put 100 g of water and a 10 g tablet in a flask that has a mass of 140 g and sealed it with a cap that has a mass of 5 g. The tablet fizzed, giving off a gas. With the cap still on, the total mass was 255 g. The student then removed the cap, let all of the gas escape, and put the cap back on. The total mass was then 251 g.
+
+If the student had repeated the experiment but left the cap beside the flask, on the same balance, the whole time, the total mass at the end would have been:`,
+    options: [`241 g`, `246 g`, `251 g`, `255 g`],
+    correctAnswer: 2,
+    explanation: `The reaction neither makes nor destroys mass. In the sealed flask the total stayed at 100 + 10 + 140 + 5 = 255 g, and the drop to 251 g shows that 4 g of gas formed. With the flask open, the same 4 g escapes during the reaction, so the end result is the same, 251 g. The cap is on the balance, so leaving it out, 246 g, is an error. The value 255 g assumes that no gas leaves, and 241 g takes the mass of the whole tablet off as well as the gas.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A 1 kg cart and a 4 kg cart stand at rest on a level track with a compressed spring between them. Friction is too small to matter. When the spring is released it pushes the carts apart, and the 1 kg cart leaves at 8 m/s.
+
+Compared with the 1 kg cart, the 4 kg cart was pushed by the spring with:`,
+    options: [`a force 4 times as large, and it left at 8 m/s`, `the same amount of force, and it left at 2 m/s`, `the same amount of force, and it left at 8 m/s`, `a force one-fourth as large, and it left at 2 m/s`],
+    correctAnswer: 1,
+    explanation: `The spring pushes equally hard on both carts, in opposite directions, and for the same time. The same push gives 4 times as much mass only one-fourth of the speed: 8 ÷ 4 = 2 m/s. Expecting 8 m/s forgets that a heavier cart is harder to speed up, or pairs it with a larger force to make up for that. Seeing the slower cart and deciding that its force was smaller mixes up force with speed.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Planets 1 and 2 orbit the same star. On one planet, seasons occur because its axis is tilted. On the other, the axis is not tilted, and seasons occur because its distance from the star changes a great deal during each orbit. The table gives mean temperatures (°C) at cities in the northern and southern halves of each planet, at two opposite points in the orbit.
+
+| | Planet 1, north | Planet 1, south | Planet 2, north | Planet 2, south |
+|---|---|---|---|---|
+| First point | 30 | 28 | 25 | −3 |
+| Opposite point | −5 | −6 | −2 | 24 |
+
+At the first point, what is most likely true?`,
+    options: [`Planet 1 is close to the star; Planet 2's northern half is tilted toward it.`, `Planet 1's northern half is tilted toward the star; Planet 2 is close to it.`, `Planet 1 is far from the star; Planet 2's southern half is tilted toward it.`, `Both planets are close to the star, since their northern cities are warm.`],
+    correctAnswer: 0,
+    explanation: `A change in distance warms or cools a whole planet at once, while a tilt gives the two halves opposite seasons. On Planet 1 both cities are warm at the first point and cold at the second, so distance is the cause, and the planet is close when it is warm. On Planet 2 the north is warm while the south is cold, so tilt is the cause, with the north leaning toward the star. Looking only at the northern cities, which behave alike, hides the difference.`,
     difficulty: 'hard',
     yield: 'HIGH',
     part: 3,

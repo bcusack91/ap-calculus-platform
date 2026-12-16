@@ -88,6 +88,14 @@ Mixing up volume and surface area. Volume fills the inside: it multiplies three 
       options: [`13`, `24`, `72`, `108`],
       correctAnswer: 2,
       explanation: `Volume multiplies all three dimensions: $6 \\times 4 \\times 3 = 72$ cubic inches. The value 24 is the area of the bottom, never multiplied by the height, and 13 adds the three dimensions. The value 108 is the surface area, $2(24) + 2(18) + 2(12)$, which covers the outside instead of filling the inside.`
-    }
+    },
+    {
+      id: 'cavf2-q5',
+      type: 'quiz' as const,
+      question: `A gift box is a cube with edges of 5 inches. How many square inches of paper cover all of its faces exactly, with no overlap?`,
+      options: [`$25$`, `$100$`, `$125$`, `$150$`],
+      correctAnswer: 3,
+      explanation: `Each face is a square with area $5 \\times 5 = 25$, and a cube has 6 faces, so the surface area is $6 \\times 25 = 150$. One face alone gives 25, and counting only the 4 sides gives 100. The value 125 is the volume, $5 \\times 5 \\times 5$.`,
+    },
   ]
 }

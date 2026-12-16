@@ -351,6 +351,30 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `The [judges' scores and the audience's] agreed on the winner, which had not happened in eleven years.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `judge's scores and the audiences`, `judges scores and the audience's`, `judges' scores and the audiences`],
+    correctAnswer: 0,
+    explanation: `The sentence means "the scores of the judges and the scores of the audience," with the second "scores" understood. The plural "judges" takes an apostrophe after the s, and "audience" takes "'s" even though the word it owns is not repeated. Each of the other versions leaves at least one owner without its apostrophe, and "audiences" also turns one audience into several.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The archive holds exactly what a historian of the strike would hope to [find: and] what the company spent forty years insisting did not exist: the foremen's own diaries.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `find, and:`, `find; and`, `find and`],
+    correctAnswer: 3,
+    explanation: `"And" joins two equal parts, "what a historian would hope to find" and "what the company insisted did not exist," both objects of "holds," so nothing separates them. The one colon the sentence needs is already there, before "the foremen's own diaries." A colon or a semicolon before "and" cuts the pair in two, and a colon may not follow "and," where the thought is incomplete.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-english-punctuation-marks-act')

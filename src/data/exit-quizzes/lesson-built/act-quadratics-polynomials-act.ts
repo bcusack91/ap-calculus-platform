@@ -372,6 +372,36 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `What is the sum of the squares of the two solutions of $x^2 - 6x + 4 = 0$?`,
+    options: [`$20$`, `$28$`, `$36$`, `$44$`],
+    correctAnswer: 1,
+    explanation: `If the solutions are $r$ and $s$, then $r + s = 6$ and $rs = 4$, so $r^2 + s^2 = (r + s)^2 - 2rs = 36 - 8 = 28$. Stopping at $(r + s)^2$ gives 36, and adding $2rs$ instead of subtracting it gives 44. The discriminant, $36 - 16 = 20$, is the square of the difference of the solutions.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `For how many integer values of $k$ can $x^2 + kx + 12$ be factored as $(x + m)(x + n)$, where $m$ and $n$ are integers?`,
+    options: [`$3$`, `$4$`, `$6$`, `$12$`],
+    correctAnswer: 2,
+    explanation: `$m$ and $n$ multiply to 12, so the pairs are 1 and 12, 2 and 6, 3 and 4, and the same three pairs with both numbers negative. The sums are 13, 8, 7, $-13$, $-8$ and $-7$: 6 values of $k$. Forgetting the negative pairs gives 3, and leaving out 1 and 12 gives 4 from the two pairs left. Counting each pair in both orders gives 12, although the order does not change $k$.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The polynomial $p(x) = x^3 - 4x^2 + kx + 6$ has 3 as a zero. What is the product of the other two zeros of $p(x)$?`,
+    options: [`$-6$`, `$-2$`, `$1$`, `$2$`],
+    correctAnswer: 1,
+    explanation: `$p(3) = 27 - 36 + 3k + 6 = 0$, so $k = 1$. Dividing $x^3 - 4x^2 + x + 6$ by $x - 3$ leaves $x^2 - x - 2 = (x - 2)(x + 1)$, whose zeros, 2 and $-1$, multiply to $-2$. The value 1 is $k$ itself (and the sum of the other zeros). The product of all three zeros is $-6$, and 2 is just one of them.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-quadratics-polynomials-act')

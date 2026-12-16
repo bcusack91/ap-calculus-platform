@@ -6,6 +6,12 @@
  */
 import { makeLessonExitQuiz, type LessonExitItem } from '../lesson-built'
 
+const CEILING_PASSAGE = `Visitors to the chapel at Morvane often ask the guides which parts of the ceiling are original. It is a reasonable question, and for two hundred years it was the only one that restorers asked as well. Each generation of them scraped away what the last had added, hoping to reach the painter's own hand. In 1871 a team removed what it took for a later varnish and removed, with it, most of the blue.
+
+When Adaeze Corrin was hired to clean the ceiling in 2009, she began by photographing the additions. One angel had been repainted so many times that it had four left hands, stacked like pages. Corrin did not choose among them. She learned that the second hand dated from a year of plague, when the villagers had paid a sign painter to make the angel point toward the door; that the third had been turned back again by a bishop; that the fourth had been added by a restorer who believed he was uncovering the first.
+
+Corrin cleaned the ceiling, and she stopped it from flaking. She left the hand where it was. The original, she wrote in her report, is not hiding under the others. It is a ceiling that people have been unable to leave alone, and the evidence of that is the painting now. The parish council, which had hoped for something brighter, asked whether she might at least bring back the blue. She sent them the 1871 receipts.`
+
 export const EXIT_POOL: LessonExitItem[] = [
   // ───────────────────────── Part 1 — The Main Idea of a Passage ─────────────────────────
   {
@@ -285,7 +291,7 @@ Which of the following best summarizes the passage?`,
       `Tracking tags have shown that the older maps of bird routes were accurate.`,
     ],
     correctAnswer: 1,
-    explanation: `The passage has three stages: the old method and its weakness, the new tags, and what the tags revealed. The correct summary carries all three. The recovery rate covers only the first stage and the ocean crossing only the last (each incomplete). The final choice changes a fact: the results "overturned old assumptions", so the older picture was not confirmed.`,
+    explanation: `The passage has three stages: the old method and its weakness, the new tags, and what the tags revealed. The correct summary carries all three. The recovery rate covers only the first stage and the ocean crossing only the last (each incomplete). "The older maps of bird routes were accurate" changes a fact: the results "overturned old assumptions", so the older picture was not confirmed.`,
     difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
@@ -537,6 +543,31 @@ Which of the following best states a central theme of the passage?`,
     difficulty: 'hard',
     yield: 'HIGH',
     part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `${CEILING_PASSAGE}
+
+Which of the following best states the main idea of the passage?`,
+    options: [`The changes made to the ceiling over time are part of what it is, not damage to clear away.`, `Restorers should find out how old each layer of a painting is before they remove any of it.`, `Corrin's patient cleaning finally uncovered the hand that the first painter had given the angel.`, `Earlier restorers did so much harm to the ceiling that little of value is left for visitors to see.`],
+    correctAnswer: 0,
+    explanation: `The passage begins with the question everyone asks, what is original, and ends with Corrin rejecting it: the ceiling "that people have been unable to leave alone" is "the painting now." Dating the layers is something she does, but her point is not a rule for removing them, since she leaves them in place. She says that the original "is not hiding under the others," so nothing was uncovered. The lost blue is one harm, not a verdict on the whole ceiling.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `${CEILING_PASSAGE}
+
+Which of the following best summarizes the second paragraph?`,
+    options: [`Corrin worked out which of the four hands had been made by the ceiling's first painter.`, `A bishop and the villagers quarreled for years over which way the angel ought to point.`, `One angel's repainted hand records what different people wanted from the ceiling.`, `Corrin took photographs that showed an angel with four left hands stacked like pages.`],
+    correctAnswer: 2,
+    explanation: `Each hand in the paragraph comes with a reason: the plague year, the bishop, the restorer who thought he was finding the first. Together they show people reshaping the angel for their own needs. The photographs and the four hands are only the starting detail. The paragraph says that Corrin "did not choose among them," and the bishop's change came after the villagers' change, with no quarrel described.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
   },
 ]
 

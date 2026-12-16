@@ -98,5 +98,13 @@ For $\\langle 3, 4 \\rangle$: $\\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} =
       correctAnswer: 1,
       explanation: `Square each component, add, then take the root: $\\sqrt{(-6)^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$. Adding the components, $-6 + 8$, gives 2, and adding them without the sign gives 14. The value 100 stops before taking the square root.`,
     },
+    {
+      id: 'smcf2-q5',
+      type: 'quiz' as const,
+      question: `A robot moves along the vector $\\langle -3, 8 \\rangle$ and then along the vector $\\langle 5, -2 \\rangle$. Which single vector describes its total move?`,
+      options: [`$\\langle -8, 10 \\rangle$`, `$\\langle 2, -6 \\rangle$`, `$\\langle 2, 6 \\rangle$`, `$\\langle -15, -16 \\rangle$`],
+      correctAnswer: 2,
+      explanation: `Add the first numbers and add the second numbers: $-3 + 5 = 2$ and $8 + (-2) = 6$. Subtracting gives $\\langle -8, 10 \\rangle$, and multiplying gives $\\langle -15, -16 \\rangle$. Taking the sign of the $-2$ for the whole answer gives $-6$ in place of 6.`,
+    },
   ],
 }

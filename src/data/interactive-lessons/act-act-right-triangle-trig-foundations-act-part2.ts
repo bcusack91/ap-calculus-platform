@@ -80,5 +80,13 @@ The law of cosines gives $c^2$, not $c$. Take the square root at the end. In the
       correctAnswer: 3,
       explanation: `Put a = 40, b = 25 and C = 75° into the formula, then take the square root, because the formula gives $c^2$. The expression with no square root stops at $c^2$. The one with a plus sign adds the cosine term instead of subtracting it, and $\\sqrt{40^2 + 25^2}$ is the Pythagorean theorem, which needs a 90° angle.`,
     },
+    {
+      id: 'rttf2-q5',
+      type: 'quiz' as const,
+      question: `The law of sines states that $\\frac{a}{\\sin A} = \\frac{b}{\\sin B}$. In triangle ABC, angle A measures 64°, angle B measures 38°, and side $a$, opposite angle A, is 12 units long. Which equation can be used to find side $b$, opposite angle B?`,
+      options: [`$\\frac{12}{\\sin 38^\\circ} = \\frac{b}{\\sin 64^\\circ}$`, `$\\frac{12}{\\sin 64^\\circ} = \\frac{b}{\\sin 38^\\circ}$`, `$\\frac{12}{\\sin 64^\\circ} = \\frac{b}{\\sin 78^\\circ}$`, `$12 \\sin 64^\\circ = b \\sin 38^\\circ$`],
+      correctAnswer: 1,
+      explanation: `Each side goes over the sine of the angle across from it. Side 12 is across from 64°, and side $b$ is across from 38°, so $\\frac{12}{\\sin 64^\\circ} = \\frac{b}{\\sin 38^\\circ}$. Pairing 12 with 38° crosses the sides and angles. The angle 78° belongs to C, not B, and multiplying instead of dividing changes the rule.`,
+    },
   ],
 }

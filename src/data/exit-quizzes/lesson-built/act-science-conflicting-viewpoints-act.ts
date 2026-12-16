@@ -42,6 +42,24 @@ Scientist 1: People reached Keru about 700 years ago and hunted the birds, which
 
 Scientist 2: Keru's climate slowly dried over the last 3,000 years, and the forests the birds fed in shrank to a few valleys. Bird numbers fell steadily the whole time. When people arrived about 700 years ago, only a few birds were left, and hunting merely finished off a species that was already dying out. Even if people had never come, the drying climate alone would have wiped out the last birds within a century or two.`
 
+const STONE_VIEWS = `On the flat clay bed of a dry lake, stones sit at the ends of long tracks. For years no one had seen them move.
+
+Scientist 1: After rain, the clay becomes slick, and strong winds push the stones across it. No ice is needed. A heavy stone is harder to push, so in the same storm it leaves a shorter track than a light stone nearby.
+
+Scientist 2: After rain, shallow water covers the clay and freezes on cold nights into thin sheets that grip the stones. In the morning a light wind pushes a whole sheet, and every stone frozen into it is carried along. Stones in one sheet move the same distance along the same path, whatever their mass.
+
+Scientist 3: The lake bed is not quite level. After rain, the wet clay lets the stones slide slowly downhill under gravity, toward the low southern end. Neither wind nor ice is needed. Heavier stones press harder on the clay and slide farther.
+`
+
+const PINK_LAKE_VIEWS = `The salty water of Lake Orsa is clear in May and turns pink every August.
+
+Student 1: Algae in the lake make a red pigment when the water becomes very salty. By August, evaporation has raised the salt level enough to set this off. Sunlight makes no difference. The pigment stays inside the algae cells.
+
+Student 2: Dry August winds blow red clay dust into the lake. The dust grains, which are far smaller than algae cells, stay mixed in the water and color it. Neither algae nor the salt level has anything to do with the color.
+
+Student 3: Algae in the lake make a red pigment that protects them from strong sunlight. August is the sunniest month. The salt level makes no difference, and algae kept in shade stay colorless. The pigment stays inside the algae cells.
+`
+
 export const EXIT_POOL: LessonExitItem[] = [
   // ───────────────────── Part 1: Mapping Each Viewpoint ─────────────────────
   {
@@ -184,7 +202,7 @@ Suppose the number of birds living on Keru 800 years ago could be known. Compare
     ],
     correctAnswer: 2,
     explanation: `Eight hundred years ago is before people arrived. Scientist 1 says the birds were plentiful and nothing had changed until people came, so the number would be about the same. Scientist 2 says numbers fell steadily for 3,000 years, so it would be much lower. The reversed choice swaps the views, and the two "both" choices miss that this is exactly where the scientists disagree.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -287,7 +305,7 @@ A dry can holding only hot air is sealed and cooled under cold running water in 
     ],
     correctAnswer: 0,
     explanation: `Student 1 says a sealed can of hot air alone would dent a little but would not crumple, which is exactly the result. Student 2 says any hot can cooled that suddenly would crumple, and Student 3 says a can of hot air would crumple just as fully, so the result contradicts both. Any choice that includes Student 3 misses that this is the exact test Student 3 described.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -351,7 +369,7 @@ Which finding would support Scientist 2's view but not Scientist 1's view?`,
     ],
     correctAnswer: 3,
     explanation: `Bones growing scarcer long before people arrived match Scientist 2's steady decline and contradict Scientist 1, who says the birds were plentiful until people came. The 600-year-old youngest bones are the shared observation. Cut bones in cooking sites are Scientist 1's evidence, and both views accept that people hunted. Unchanged forests would weaken Scientist 2, not support that view.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'ULTRA_HIGH',
     part: 2,
   },
@@ -474,7 +492,7 @@ Which finding would support Hypothesis 1 but NOT Hypothesis 2?`,
     ],
     correctAnswer: 2,
     explanation: `Seawater would reach the wells nearest the coast first, while road salt should foul wells beside busy roads, so salty coastal wells and fresh roadside wells fit Hypothesis 1 and contradict Hypothesis 2. A spring peak right after snowmelt matches the road-salt mechanism instead. A steady rise in salt and saltier-tasting water are the shared observation both hypotheses explain, so they cannot separate them.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -487,7 +505,7 @@ A loaf sealed in an airtight bag lost no water and took in no moisture, yet it b
     options: [`Student 1 only`, `Student 2 only`, `Students 1 and 3 only`, `Students 1, 2, and 3`],
     correctAnswer: 1,
     explanation: `Student 2 says staling happens even without water loss, which matches a sealed loaf going stale. Student 1 requires water to leave the bread, and Student 3 requires moisture to enter it from the air; the loaf did neither, so the result contradicts both. Any answer that includes Student 1 or Student 3 therefore fails.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -632,7 +650,7 @@ The same kind of bird lived on a neighboring island that had the same climate hi
       `Both scientists: the birds died out there about 600 years ago.`,
     ],
     correctAnswer: 1,
-    explanation: `For Scientist 1 the cause is hunting, and with no people that cause is removed, so the birds should have lived on. For Scientist 2 the cause is the drying climate, which the neighboring island shared, and Scientist 2 says that climate alone would have wiped out the birds even if people had never come, so the birds should have died out there as well. The first choice swaps the two views, and each "both" choice runs one scientist's mechanism for both of them.`,
+    explanation: `For Scientist 1 the cause is hunting, and with no people that cause is removed, so the birds should have lived on. For Scientist 2 the cause is the drying climate, which the neighboring island shared, and Scientist 2 says that climate alone would have wiped out the birds even if people had never come, so the birds should have died out there as well. Having the birds die out for Scientist 1 and live on for Scientist 2 swaps the two views, and each "both" choice runs one scientist's mechanism for both of them.`,
     difficulty: 'hard',
     yield: 'HIGH',
     part: 3,
@@ -671,6 +689,124 @@ Suppose predators were brought to Island K while its insects stayed the same. Ov
     correctAnswer: 1,
     explanation: `Scientist 1 says the lizards are large because they live long without predators, so adding predators should shorten their lives and shrink their average size. Predicting no change because the insects stay the same applies Scientist 2's food mechanism, not Scientist 1's. Neither scientist mentions competition for insects or which lizards predators would eat.`,
     difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `${STONE_VIEWS}
+After one storm, researchers measured four tracks. Stones J and L had started 5 m apart, and Stones K and M had started 5 m apart in another part of the lake bed.
+
+| Stone | Mass (kg) | Track length (m) | Direction |
+|---|---|---|---|
+| J | 2 | 90 | northeast |
+| L | 40 | 90 | northeast |
+| K | 2 | 30 | northeast |
+| M | 40 | 30 | northeast |
+
+Which feature of these data can be explained by Scientist 2 but not by Scientist 1?`,
+    options: [`All four of the stones moved toward the northeast.`, `Stones J and K have equal masses but unequal tracks.`, `Stones J and L have unequal masses but equal tracks.`, `All four of the stones moved after the same storm.`],
+    correctAnswer: 2,
+    explanation: `Scientist 1 says that a heavy stone leaves a shorter track than a light stone nearby, so the equal tracks of J and L conflict with that view. Scientist 2 expects them, because stones in one sheet move together whatever their mass. Both scientists use wind, which can push everything northeast after a storm. Stones J and K were in different places, where the wind or the ice sheet could differ, so neither scientist is troubled by their unequal tracks.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${STONE_VIEWS}
+Instruments recorded four nights, all after rain.
+
+| Night | Lowest temperature (°C) | Wind | Did stones move? |
+|---|---|---|---|
+| 1 | −4 | light | yes |
+| 2 | 7 | strong | yes |
+| 3 | −4 | none | no |
+| 4 | 7 | none | no |
+
+A geologist claims that Scientists 1 and 2 are each right on some nights but that neither explanation covers every night. Which two nights, taken together, best support this claim?`,
+    options: [`Nights 1 and 2`, `Nights 1 and 3`, `Nights 2 and 4`, `Nights 3 and 4`],
+    correctAnswer: 0,
+    explanation: `The claim needs a night that only Scientist 2 can explain and a night that only Scientist 1 can explain. On Night 1 ice could form but the wind was light, which fits Scientist 2 and not Scientist 1, who needs strong wind. On Night 2 it was too warm for ice and the wind was strong, which fits only Scientist 1. With no wind, both scientists expect no movement, so Nights 3 and 4 fit both and instead count against Scientist 3.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `${STONE_VIEWS}
+Which of the following events could be explained by every one of the three scientists?`,
+    options: [`After rain, on a −5°C night with strong wind from the north, a stone moves south.`, `After rain, on a −5°C night with strong wind from the south, a stone moves north.`, `After rain, on an 8°C night with strong wind from the north, a stone moves south.`, `After rain, on a −5°C night with no wind at all, a stone moves south.`],
+    correctAnswer: 0,
+    explanation: `Collect every requirement: Scientist 1 needs wet clay and strong wind, Scientist 2 needs water, freezing and wind, and Scientist 3 needs wet clay and movement toward the low southern end. Only a freezing night after rain with strong wind from the north, and a stone that moves south, meets them all. Movement to the north is uphill and rules out Scientist 3. At 8°C no ice forms, which rules out Scientist 2, and with no wind only Scientist 3 is left.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `${STONE_VIEWS}
+In one storm on a freezing night, a 40 kg stone moved 12 m and a 2 kg stone that started 5 m away moved 40 m. Both moved south. Which additional fact would allow Scientist 2 to explain these results?`,
+    options: [`The clay under the two stones stayed slick for the whole night.`, `The two stones were frozen into sheets of ice that broke apart.`, `The wind blew from the north and was strong enough to push both stones.`, `The southern end of the lake bed is lower than the place they started.`],
+    correctAnswer: 1,
+    explanation: `For Scientist 2, stones in one sheet move the same distance, so 12 m and 40 m are a problem unless the stones were not in one sheet. If the ice broke into separate sheets, each piece could drift its own distance. Slick clay and a strong wind are what Scientist 1 uses, and a lower southern end is what Scientist 3 uses. None of those facts explains, in Scientist 2's terms, why two neighbors moved different distances.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${PINK_LAKE_VIEWS}
+Scientists took pink lake water in August and collected its algae on a filter. They put the algae into clear water in a dark box for 10 minutes, and the algae were still pink. One scientist concludes that Student 3 must be wrong, since Student 3 says that algae kept in shade are colorless. Is this conclusion justified?`,
+    options: [`Yes, because the algae were pink although the box was dark.`, `Yes, because the filter removed the dust that colors the water.`, `No, because the algae may have made their pigment before the test.`, `No, because the clear water was less salty than the lake in August.`],
+    correctAnswer: 2,
+    explanation: `Student 3 says what makes algae produce the pigment, and that algae kept in shade never turn pink. These algae had already spent August in strong sun and were pink when collected, and the pigment stays in the cells. Ten minutes in the dark tests nothing about how it was first made, so both algae views survive. Dust concerns Student 2, not Student 3. Student 3 gives salt no role, so the salt level of the box cannot rescue or defeat that view.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${PINK_LAKE_VIEWS}
+Colorless algae were kept for a month in four tanks of lake water with no dust.
+
+| Tank | Light | Salt level | Color after a month |
+|---|---|---|---|
+| 1 | strong sun | low | clear |
+| 2 | shade | low | clear |
+| 3 | strong sun | high | pink |
+| 4 | shade | high | clear |
+
+Which statement about Students 1 and 3 is supported by these results?`,
+    options: [`Only Student 1 is right, since pink water appeared only at a high salt level.`, `Only Student 3 is right, since pink water appeared only in strong sun.`, `Each names one needed condition but is wrong that the other does not matter.`, `Neither names a needed condition, since three of the four tanks stayed clear.`],
+    correctAnswer: 2,
+    explanation: `Test each view in every tank. Student 1 predicts pink in Tanks 3 and 4, but Tank 4 stayed clear. Student 3 predicts pink in Tanks 1 and 3, but Tank 1 stayed clear. Only high salt together with strong sun gave pink water, so each student found a real condition and wrongly dismissed the other. Judging by Tank 3 alone seems to support either student, which is why Tanks 1 and 4 decide the question.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `${PINK_LAKE_VIEWS}
+Less summer rain leaves the lake saltier. The table describes four summers.
+
+| Summer | Rain (mm) | Hours of strong sun in August | Days of dusty wind | Lake in August |
+|---|---|---|---|---|
+| A | 5 | 290 | 20 | pink |
+| B | 6 | 120 | 0 | clear |
+| C | 90 | 280 | 19 | pink |
+| D | 95 | 110 | 21 | clear |
+
+The four summers, taken together, are consistent with the explanation(s) of:`,
+    options: [`Student 1 only`, `Student 2 only`, `Student 3 only`, `Students 2 and 3 only`],
+    correctAnswer: 2,
+    explanation: `Turn each column into a prediction. Low rain means high salt, so Student 1 expects pink in Summers A and B, but B was clear and C was pink. Student 2 expects pink in the dusty summers A, C and D, but D was clear. Student 3 expects pink in the sunny summers, A and C, which is what happened. Summers A and C alone would fit Student 2 as well, so Summer D is the one that separates those two views.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `${PINK_LAKE_VIEWS}
+Scientists will place colorless algae in two tanks, with no dust. For which pair of tanks would Students 1 and 3 make opposite predictions about BOTH tanks?`,
+    options: [`High salt in strong sun; low salt in shade`, `High salt in shade; low salt in strong sun`, `High salt in strong sun; low salt in strong sun`, `High salt in shade; low salt in shade`],
+    correctAnswer: 1,
+    explanation: `Student 1 looks only at salt, and Student 3 looks only at sun, so a tank separates them when it has one condition without the other. High salt in shade should be pink for Student 1 and clear for Student 3, and low salt in sun should be the reverse. With high salt in sun both predict pink, and with low salt in shade both predict clear. Each remaining pair includes one of those tanks, so it separates the students in only one tank.`,
+    difficulty: 'hard',
     yield: 'HIGH',
     part: 3,
   },

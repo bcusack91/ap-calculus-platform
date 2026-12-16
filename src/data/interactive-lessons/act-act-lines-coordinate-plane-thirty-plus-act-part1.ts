@@ -46,7 +46,7 @@ The vertical leg is $4 - (-4) = 8$. With a distance of 17, the horizontal leg is
     {
       id: 'lcpt1-q2',
       type: 'quiz' as const,
-      question: `In the standard $(x, y)$ coordinate plane, the points $(-2,\\ \\text{m})$ and $(6, 3)$ are 17 units apart, and $m > 3$. What is the value of $m$?`,
+      question: `In the standard $(x, y)$ coordinate plane, the points $(-2, m)$ and $(6, 3)$ are 17 units apart, and $m > 3$. What is the value of $m$?`,
       options: [`$20$`, `$18$`, `$12$`, `$-12$`],
       correctAnswer: 1,
       explanation: `The horizontal leg is $6 - (-2) = 8$ and the distance is 17, so the vertical leg is 15 (an 8-15-17 triangle). Since $m > 3$, move up: $m = 3 + 15 = 18$. Moving down gives $-12$, which breaks the condition, and adding the whole distance gives $20$. The value $12$ comes from computing $15 - 3$.`,

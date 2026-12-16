@@ -54,7 +54,7 @@ Which choice is correct?`,
     correctAnswer: 0,
     explanation: r`Cross out "of the tickets" and "of the drive," and what is left is "The cost ... and the length," two things joined by "and." A compound subject joined by "and" is plural, so the verb is "explain." "Explains," "has explained" and "is explaining" are singular forms that agree with "drive," the nearest noun, or with only one half of the subject.`,
   },
-  [r`'Either the two assistants or the professor ___ the room each morning.' Which subject does the verb match?`]: {
+  [r`'Either the two assistants or the professor ___ (unlock) the room each morning.' Which subject does the verb match, and which form is right?`]: {
     question: r`Which choice completes the sentence correctly?
 
 "Either the principal or the two vice principals ___ the ribbon at noon."`,

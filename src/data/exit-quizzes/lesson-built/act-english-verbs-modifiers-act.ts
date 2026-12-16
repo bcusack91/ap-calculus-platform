@@ -428,6 +428,40 @@ export const EXIT_POOL: LessonExitItem[] = [
     yield: 'ULTRA_HIGH',
     part: 3,
   },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `If the surveyors [would have checked] the older deeds, the dispute over the boundary might never have reached a courtroom.
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `had checked`, `have checked`, `checked`],
+    correctAnswer: 1,
+    explanation: `The sentence imagines a past that did not happen: the surveyors did not check. The "if" part of such a sentence takes "had" plus the verb form, and the result takes "might have." "Would have" belongs only in the result part. "Have checked" and "checked" treat the checking as something real or still possible, which does not fit "might never have reached."`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Working by lantern light in a tunnel barely a meter high, [the fossil took the team nine days to free from the rock].
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `nine days were needed by the team to free the fossil from the rock`, `freeing the fossil from the rock took the team nine days`, `the team needed nine days to free the fossil from the rock`],
+    correctAnswer: 3,
+    explanation: `The opening phrase has no subject of its own, so the first noun after the comma must be the one working by lantern light. Only "the team" can do that. The other versions put "the fossil," "nine days" or "freeing the fossil" in that spot, and each one ends up working in the tunnel. Naming the team later in the sentence does not repair the link.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The critic argued that the sequel was not only longer than the original but also [it had less to say].
+
+Which choice is correct?`,
+    options: [`NO CHANGE`, `that it said less`, `having less to say`, `less substantial`],
+    correctAnswer: 3,
+    explanation: `"Not only ... but also" must join matching parts, and what follows "not only" is the describing phrase "longer than the original." After "was," that calls for another describing phrase: "less substantial." "It had less to say" and "that it said less" are clauses, and "having less to say" is an "-ing" phrase, so none of them matches "longer."`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-english-verbs-modifiers-act')

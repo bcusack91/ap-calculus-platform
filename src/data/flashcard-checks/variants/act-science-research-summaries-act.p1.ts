@@ -342,7 +342,7 @@ A student claims that gelatin swells more in warmer water. Which result is the b
       },
     ],
   },
-  [r`A crushed tablet at 10°C (Experiment 2) dissolved in 60 s. How do you find the temperature at which a whole tablet (Experiment 1) took the same time?`]: {
+  [r`Whole tablets (Experiment 1) took 120, 90, 60 and 45 s at 10, 20, 30 and 40°C. A crushed tablet at 10°C (Experiment 2) took 60 s. At what temperature did a whole tablet take the same time?`]: {
     kind: 'concept',
     more: [
       {
@@ -488,7 +488,7 @@ The count for the 15°C trial of Experiment 2 was lost. Based on the results, th
       },
     ],
   },
-  [r`A question asks about a trial nobody ran: a 40 cm² panel (area varied in Experiment 1) with the lamp 10 cm away (distance varied in Experiment 2). What is the two-link chain?`]: {
+  [r`Experiment 1 (lamp at 20 cm): 20 cm² gave 60 mA and 40 cm² gave 120 mA. Experiment 2 (20 cm² panel): the lamp at 10 cm gave 240 mA. About what current would a 40 cm² panel give with the lamp at 10 cm?`]: {
     kind: 'calc',
     more: [
       {

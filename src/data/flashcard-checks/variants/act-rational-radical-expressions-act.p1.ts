@@ -124,7 +124,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`The original denominator $x + 5$ is 0 at $x = -5$, so the original is undefined there even though $x - 5$ is not. Saying no value comes from checking the simplified form. The value 5 makes the top 0, which is allowed, so listing it is wrong.`,
       },
       {
-        question: r`Set the denominator of $\frac{x + 6}{4x^2 - 9}$ equal to 0. Which inputs give that expression no value?`,
+        question: r`Which inputs give $\frac{x + 6}{4x^2 - 9}$ no value?`,
         options: [r`$\frac{3}{2}$ only`, r`$-\frac{9}{4}$ and $\frac{9}{4}$`, r`$-\frac{3}{2}$ and $\frac{3}{2}$`, r`$-\frac{2}{3}$ and $\frac{2}{3}$`],
         correctAnswer: 2,
         explanation: r`$4x^2 - 9 = (2x - 3)(2x + 3) = 0$ gives $x = \frac{3}{2}$ or $x = -\frac{3}{2}$. Keeping only the positive root gives $\frac{3}{2}$ only, and stopping at $x^2 = \frac{9}{4}$ gives the answer with $\frac{9}{4}$. Dividing the wrong way gives $\pm\frac{2}{3}$. The zero of the top, $-6$, is not excluded.`,
@@ -275,7 +275,7 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`Clear the small fractions in $\dfrac{\frac{1}{x} - \frac{1}{4}}{x - 4}$ by multiplying its top and bottom by $4x$. For $x \neq 0$ and $x \neq 4$, what does it reduce to?`,
+        question: r`For $x \neq 0$ and $x \neq 4$, what does $\dfrac{\frac{1}{x} - \frac{1}{4}}{x - 4}$ reduce to?`,
         options: [r`$\frac{1}{4x}$`, r`$-\frac{1}{4x}$`, r`$-\frac{x}{4}$`, r`$\frac{4 - x}{4x}$`],
         correctAnswer: 1,
         explanation: r`Multiply top and bottom by $4x$: $\frac{4 - x}{4x(x - 4)}$. Since $4 - x = -(x - 4)$, this is $-\frac{1}{4x}$. Treating $4 - x$ as $x - 4$ gives $\frac{1}{4x}$, and simplifying only the top while dropping the bottom gives $\frac{4 - x}{4x}$. $-\frac{x}{4}$ is the answer turned upside down.`,
@@ -316,7 +316,7 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`Multiply every term by the common denominator to solve $\frac{6}{x} - \frac{1}{2} = \frac{1}{x}$. What is $x$?`,
+        question: r`What value of $x$ makes $\frac{6}{x} - \frac{1}{2} = \frac{1}{x}$ true?`,
         options: [r`$10$`, r`$11$`, r`$-10$`, r`$14$`],
         correctAnswer: 0,
         explanation: r`Multiply every term by $2x$: $12 - x = 2$, so $x = 10$. Check: $\frac{6}{10} - \frac{1}{2} = \frac{1}{10}$. Forgetting to multiply the right side gives $12 - x = 1$ and 11. A sign slip on the middle term gives $12 + x = 2$ and $-10$, and adding 2 to 12 instead of subtracting gives 14.`,
@@ -328,7 +328,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`Cross-multiply: $5b = 3(b + 12) = 3b + 36$, so $2b = 36$ and $b = 18$. Check: $\frac{18}{30} = \frac{3}{5}$. Failing to distribute ($5b = 3b + 12$) gives 6, and 30 is the number of girls. Stopping at $2b = 36$ gives 36.`,
       },
       {
-        question: r`Cross-multiplying $\frac{x}{2} = \frac{8}{x}$ leads to a quadratic. What are all real solutions of the original equation?`,
+        question: r`Half of a number $x$ is equal to 8 divided by $x$, so $\frac{x}{2} = \frac{8}{x}$. Which values can $x$ have?`,
         options: [r`$4$ only`, r`$-16$ and $16$`, r`$-4$ and $4$`, r`$-2$ and $2$`],
         correctAnswer: 2,
         explanation: r`Cross-multiply: $x^2 = 16$, so $x = 4$ or $x = -4$, and neither makes a denominator 0. Check: $\frac{-4}{2} = -2 = \frac{8}{-4}$. Keeping only the positive root gives 4 only, and stopping at $x^2 = 16$ gives $\pm 16$. Dividing 8 by 2 instead of multiplying gives $x^2 = 4$ and $\pm 2$.`,
@@ -415,7 +415,7 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`Isolate the radical first, then square: if $2\sqrt{x + 3} + 1 = 9$, what is the value of $x$?`,
+        question: r`If $2\sqrt{x + 3} + 1 = 9$, what is the value of $x$?`,
         options: [r`$1$`, r`$13$`, r`$61$`, r`$29$`],
         correctAnswer: 1,
         explanation: r`Subtract 1 and divide by 2: $\sqrt{x + 3} = 4$. Square: $x + 3 = 16$, so $x = 13$. Forgetting to square gives $x + 3 = 4$ and 1, and skipping the division by 2 gives $\sqrt{x + 3} = 8$ and 61. Squaring $2\sqrt{x + 3}$ as $2(x + 3)$ gives $2(x + 3) = 64$ and 29.`,

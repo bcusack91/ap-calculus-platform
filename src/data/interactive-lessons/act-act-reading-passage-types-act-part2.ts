@@ -249,7 +249,7 @@ Give yourself about four minutes.
               `traffic backed up for blocks on every street`
             ],
             correctAnswer: 2,
-            explanation: `The passage says crashes fell while travel times rose by less than a minute. The first choice reverses both directions, and the second ignores the drop in crashes. Backups of several blocks are Bell's warning about the busiest routes, not a result on his corridors.`
+            explanation: `The passage says crashes fell while travel times rose by less than a minute. "Crashes rose and average travel times fell" reverses both directions, and "crashes stayed the same" ignores the drop in crashes. Backups of several blocks are Bell's warning about the busiest routes, not a result on his corridors.`
           },
           {
             question: `Bell would most likely agree with which statement?`,

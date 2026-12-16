@@ -181,7 +181,7 @@ A student says the experiment was designed to show how the volume of oxygen coll
     ],
     correctAnswer: 3,
     explanation: `Collection time was 60 s in every trial, so it is a controlled variable and the experiment says nothing about how oxygen changes over time. The quantity that was varied is the mass of catalyst. "Later trials" confuses trial number with time: Trial 4 collected more because it had more catalyst. The oxygen volume changed in every row, so it was not held constant.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'ULTRA_HIGH',
     part: 1,
   },
@@ -254,7 +254,7 @@ The student wants to add one trial that, compared with one of the existing trial
     ],
     correctAnswer: 3,
     explanation: `A 1.0 m, 100 g, 10° trial differs from Trial 1 only in length, so comparing them isolates length. A 1.0 m, 200 g, 20° trial differs from Trial 2 only in angle, and a 0.5 m, 100 g, 20° trial differs from Trial 1 only in angle, so both test angle. A 0.5 m, 200 g, 20° trial differs from each existing trial in two variables at once.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -364,7 +364,7 @@ The student wants to add one trial that, compared with an existing trial, shows 
     ],
     correctAnswer: 0,
     explanation: `Copy the trial that already has 4 mg at 35°C (Trial 4) and change only the pH: pH 5, 35°C, 4 mg. The trial with 2 mg at 35°C would isolate pH against Trial 3, but at the wrong enzyme amount. The pH 5, 25°C, 4 mg trial differs from every existing trial in at least two variables, and the pH 7, 25°C, 4 mg trial changes temperature, not pH.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -437,7 +437,7 @@ Which factor is a confounding variable in this experiment?`,
     ],
     correctAnswer: 0,
     explanation: `The design has two flaws: light changed along with the plant food (a confound), and 2 plants per group is too few to trust; putting every plant in the same spot and using more plants fixes both. A dark-closet group adds yet another uncontrolled difference. Counting leaves changes the dependent variable without fixing the design, and doubling the food makes the conditions more different instead of making the comparison fair.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'ULTRA_HIGH',
     part: 3,
   },
@@ -514,7 +514,7 @@ Which conclusion is justified by these tests?`,
       `Longer blades lowered the power at a blade angle of 10°.`,
     ],
     correctAnswer: 0,
-    explanation: `Prototypes B and C differ only in blade angle (10° and 20°), and the power fell from 2.9 W to 2.5 W, so that conclusion rests on a fair comparison. The only 20 cm prototypes, A and D, differ in both angle and material, so neither the angle claim nor the plastic claim can be drawn from them. A and B show that longer blades raised the power at 10°, the opposite of the last choice.`,
+    explanation: `Prototypes B and C differ only in blade angle (10° and 20°), and the power fell from 2.9 W to 2.5 W, so that conclusion rests on a fair comparison. The only 20 cm prototypes, A and D, differ in both angle and material, so neither the angle claim nor the plastic claim can be drawn from them. A and B show that longer blades raised the power at 10°, not lowered it.`,
     difficulty: 'hard',
     yield: 'HIGH',
     part: 3,
@@ -538,7 +538,7 @@ Which tower best meets the design requirements?`,
     ],
     correctAnswer: 1,
     explanation: `Tower J is only 48 cm tall, Tower L fell in the fan test, and Tower M used 110 straws, so each fails one requirement. Tower K is the only tower that meets all three, so it is best even though it supported the smallest load. Choosing M or J picks a large load without checking the straw limit or the height.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -602,7 +602,7 @@ How did the net most likely affect the estimate?`,
     ],
     correctAnswer: 2,
     explanation: `The net let small fish escape, so the sample held mostly larger fish and its average is higher than the lake's true average. This is sampling bias. A large sample does not cure it: 200 fish chosen in a biased way are still biased. Using one balance avoids measurement error, but it cannot fix which fish were caught.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -620,6 +620,143 @@ Which addition to the experiment would most improve it?`,
     explanation: `There is no control group, so nobody knows how many unsprayed plants would have had aphids; perhaps also 2 in 10. Plants sprayed with plain water give that baseline. A double-dose group or a third week still has nothing to be compared with, and counting leaves measures something the conclusion is not about.`,
     difficulty: 'medium',
     yield: 'ULTRA_HIGH',
+    part: 3,
+  },
+  // ───────────────────────── Last-ten-questions items (Dec 2026): the hardest of the section ─────────────────────────
+  {
+    question: `Students placed leafy twigs, and twigs with the leaves removed, in flasks of water. Some flasks had a layer of oil on the water, which stops the water's surface from evaporating. All of the flasks lost mass in one day.
+
+| Flask | Leaves? | Oil? | Fan blowing? | Mass lost (g) |
+|---|---|---|---|---|
+| 1 | yes | yes | no | 8 |
+| 2 | no | yes | no | 1 |
+| 3 | yes | no | yes | 20 |
+| 4 | no | no | yes | 9 |
+
+Based on the results, by how much did the fan increase the loss of water through the leaves in one day?`,
+    options: [`4 g`, `8 g`, `11 g`, `12 g`],
+    correctAnswer: 0,
+    explanation: `Isolate the leaves in each condition before comparing. Without the fan, the flasks with and without leaves differ by 8 - 1 = 7 g. With the fan, they differ by 20 - 9 = 11 g. So the fan raised the loss through the leaves by 4 g. Comparing Flask 3 with Flask 1 directly gives 12 g, but those flasks also differ in oil, so that figure includes water from the surface. Comparing the leafless flasks gives 8 g, and 11 g is the whole leaf loss with the fan.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `To learn whether music affects memory, a researcher gave two groups of volunteers two equally difficult memory tests, one with music and one in silence.
+
+| Group | First test | Mean score | Second test | Mean score |
+|---|---|---|---|---|
+| 1 | silence | 10 | music | 15 |
+| 2 | music | 11 | silence | 14 |
+
+Which conclusion about the effects of music and of practice is best supported?`,
+    options: [`Music raised scores by 5 points, and practice had no effect.`, `Practice raised scores by about 4 points, and music by about 1 point.`, `Music raised scores for one group and lowered them for the other.`, `Music and practice each raised scores by about 4 points.`],
+    correctAnswer: 1,
+    explanation: `Both groups did better the second time, whichever condition came second, so practice helps: by 5 points when music was added and by 3 when it was removed, about 4 on average. At the same stage, music beat silence by 1 point (11 against 10 on the first test, 15 against 14 on the second). Using Group 1 alone credits music with all 5 points. Comparing the two tests within each group makes music seem to help one group and hurt the other, but that comparison includes practice.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A student burned a peanut under a can of water to find the energy in the peanut. The student used this formula:
+
+energy per gram = (mass of water × 4.2 × temperature rise) ÷ (mass of peanut burned)
+
+The mass of peanut burned was found by weighing the holder and peanut before and after burning. Which error would make the calculated energy per gram too high?`,
+    options: [`Some of the heat warmed the air instead of the water.`, `The can held less water than the mass the student recorded.`, `Unburned crumbs fell off the holder before the last weighing.`, `The balance read 0.2 g too low each time it was used on the peanut.`],
+    correctAnswer: 1,
+    explanation: `Trace each error through the formula. If the can held less water than was recorded, the smaller amount of water warmed more, and that larger rise was multiplied by a mass that was too big, so the result is too high. Heat lost to the air makes the temperature rise too small, which lowers the result. Lost crumbs are counted as burned, so the bottom of the fraction is too big and the result is too low. The same balance error in both weighings cancels in the subtraction.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Engineers are designing an air filter that must remove at least 95% of dust while letting through at least 2.0 L/min of air. They tested four prototypes.
+
+| Prototype | Fiber | Thickness (cm) | Dust removed (%) | Air flow (L/min) |
+|---|---|---|---|---|
+| 1 | Fine | 1 | 93 | 2.6 |
+| 2 | Fine | 2 | 97 | 1.7 |
+| 3 | Coarse | 2 | 85 | 3.4 |
+| 4 | Coarse | 3 | 91 | 2.9 |
+
+Which new prototype is most likely to meet both requirements?`,
+    options: [`Coarse fiber, 2.5 cm thick`, `Coarse fiber, 1.0 cm thick`, `Fine fiber, 3.0 cm thick`, `Fine fiber, 1.5 cm thick`],
+    correctAnswer: 3,
+    explanation: `For either fiber, more thickness removes more dust but lets through less air. Fine fiber misses the dust goal at 1 cm (93%) and the air goal at 2 cm (1.7 L/min), so a thickness between them, with about 95% removed and about 2.15 L/min, is the best chance. At 3 cm, fine fiber would let through even less than 1.7 L/min. Coarse fiber at 2.5 cm would remove between 85% and 91%, and at 1 cm less than 85%, so neither reaches 95%.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Researchers divided 400 patients at random into four groups to test a pain medicine.
+
+| Group | Pill contained medicine? | Patients were told that the pill: | Felt better (%) |
+|---|---|---|---|
+| 1 | no | had no medicine | 10 |
+| 2 | no | had medicine | 18 |
+| 3 | yes | had no medicine | 22 |
+| 4 | yes | had medicine | 30 |
+
+Which conclusion is supported by the results?`,
+    options: [`The medicine helps only those patients who believe that they are taking it.`, `Believing that the pill has medicine helps only patients who really get it.`, `The medicine adds about the same benefit whatever the patients believe.`, `Most of the benefit seen in Group 4 comes from what the patients believe.`],
+    correctAnswer: 2,
+    explanation: `Change one thing at a time. The medicine adds 22 - 10 = 12 points when patients think there is none, and 30 - 18 = 12 points when they expect it, so its benefit does not depend on belief. Belief adds 8 points without the medicine and 8 points with it. That rules out either one working only alongside the other, and it makes the medicine's share of Group 4's benefit, 12 points, larger than belief's 8.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `To estimate the number of fish in a pond, a biologist caught and marked 40 fish and released them. A week later the biologist caught 50 fish, and 10 of them had marks. The estimate was found with this formula:
+
+number in pond = (fish marked × fish caught later) ÷ (marked fish caught later)
+
+Suppose that fish that had been caught once were more likely than other fish to avoid the net. How would this affect the estimate?`,
+    options: [`Too high, because too few marked fish were caught later`, `Too low, because too few marked fish were caught later`, `Too high, because too many fish were marked at first`, `No effect, because the later catch was still 50 fish`],
+    correctAnswer: 0,
+    explanation: `The method assumes that marked and unmarked fish are equally easy to catch. If marked fish avoid the net, the 10 at the bottom of the formula is smaller than it should be. Dividing by a smaller number gives a larger result, so the estimate of 200 is too high. Calling it too low sees the right cause but reverses its effect on the fraction. The size of the later catch does not fix the share of it that is marked.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A student wants to know whether 2 g of fertilizer helps bean plants more in bright light than in dim light. The student has grown four pots.
+
+| Pot | Light | Fertilizer (g) | Water per day (mL) | Height (cm) |
+|---|---|---|---|---|
+| 1 | bright | 0 | 100 | 20 |
+| 2 | bright | 2 | 100 | 30 |
+| 3 | dim | 0 | 100 | 12 |
+| 4 | dim | 2 | 200 | 18 |
+
+Which one additional pot would best allow the student to answer the question?`,
+    options: [`Dim light, 2 g of fertilizer, 100 mL of water`, `Dim light, 0 g of fertilizer, 200 mL of water`, `Bright light, 2 g of fertilizer, 200 mL of water`, `Bright light, 0 g of fertilizer, 200 mL of water`],
+    correctAnswer: 0,
+    explanation: `The question compares fertilizer's effect in bright light with its effect in dim light, so water has to be the same in all four pots that are used. Pots 1, 2 and 3 all had 100 mL, so the missing pot is dim light with 2 g and 100 mL. A dim pot with 0 g and 200 mL makes a fair pair with Pot 4, but then the dim pair gets more water than the bright pair. Either new bright pot at 200 mL leaves the dim pair unfair.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A student heated two beakers for 5 minutes and calculated several results from the thermometer readings. Later the student checked the thermometer against an accurate one.
+
+| True temperature (°C) | 0 | 20 | 40 | 60 |
+|---|---|---|---|---|
+| Student's thermometer (°C) | 0 | 22 | 44 | 66 |
+
+Which of the student's results is still correct?`,
+    options: [`The number of degrees that Beaker 1 warmed`, `The difference between the final temperatures of the beakers`, `The time at which Beaker 1 reached 50°C`, `The number of times as much that Beaker 1 warmed as Beaker 2 did`],
+    correctAnswer: 3,
+    explanation: `The error is not a fixed amount: every reading is 1.1 times the true value. Subtracting two readings leaves a difference that is also 1.1 times too large, so a temperature rise and a difference between beakers are both wrong. In a ratio of two rises, the factor of 1.1 is in the top and the bottom and cancels. When the thermometer showed 50°C the water was only about 45°C, so that time is wrong too. Subtraction removes an error only if the error is the same at every temperature.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
     part: 3,
   },
 ]
