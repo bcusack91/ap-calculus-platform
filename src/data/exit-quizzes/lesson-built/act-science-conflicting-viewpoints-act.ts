@@ -441,7 +441,7 @@ Researchers then found that warblers in a distant protected forest, where no pes
     options: [`Hypothesis 1 only`, `Hypothesis 3 only`, `Hypotheses 1 and 2`, `Hypotheses 2 and 3`],
     correctAnswer: 2,
     explanation: `The protected forest had neither pesticide nor logging, yet the birds declined just as sharply, so the decline does not need either of those causes; that weakens both Hypothesis 1 and Hypothesis 2. Weakening only the pesticide explanation ignores that logging was also absent. The virus found in the dead birds fits Hypothesis 3, so any choice that weakens Hypothesis 3 has the finding backward.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -807,6 +807,308 @@ Scientists will place colorless algae in two tanks, with no dust. For which pair
     correctAnswer: 1,
     explanation: `Student 1 looks only at salt, and Student 3 looks only at sun, so a tank separates them when it has one condition without the other. High salt in shade should be pink for Student 1 and clear for Student 3, and low salt in sun should be the reverse. With high salt in sun both predict pink, and with low salt in shade both predict clear. Each remaining pair includes one of those tanks, so it separates the students in only one tank.`,
     difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────── December 2026: harder items for the 30+ quiz (all parts), added at the end so earlier positions stay put ─────────
+  {
+    question: `A candle stands in a shallow dish of water. A student lowers a glass jar over the burning candle until the rim of the jar is under the water. The flame goes out after a few seconds, and water rises inside the jar.
+
+Student 1: The flame uses up the oxygen in the jar, and the water rises to fill the space that the oxygen had taken up. Burning also makes carbon dioxide, but it dissolves in the water at once and takes up no space. Heating of the air has no effect on the water level.
+
+Student 2: The gases made by burning take up as much space as the oxygen that was used, so burning leaves no empty space. Instead, the flame heats the air around it as the jar comes down, and some of the hot, expanded air escapes. Once the flame is out, the air left in the jar cools and contracts, and the water is pushed up into the jar. Several candles heat more air than one candle does, so they make the water rise higher.
+
+A video shows that the water level inside the jar did not change while the candle burned. All of the rise came in the minute after the flame went out. This observation most weakens the explanation of:`,
+    options: [`Student 2, because no air could escape after the flame went out`, `Student 1, because the oxygen was used up while the flame burned`, `Student 1, because carbon dioxide formed while the flame burned`, `Student 2, because the air was hottest while the flame burned`],
+    correctAnswer: 1,
+    explanation: `In Student 1's view the water fills the space left by oxygen, and oxygen disappears only while the flame burns, so the water should rise during the burning. It did not. Student 1 already accounts for carbon dioxide by saying it dissolves at once, so its forming is no problem. Student 2 expects the rise only after the flame is out, when the air cools, so the air being hottest during the burning fits that view. Student 2 has the air escaping as the jar comes down, not after the flame goes out.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A candle stands in a shallow dish of water. A student lowers a glass jar over the burning candle until the rim of the jar is under the water. The flame goes out after a few seconds, and water rises inside the jar.
+
+Student 1: The flame uses up the oxygen in the jar, and the water rises to fill the space that the oxygen had taken up. Burning also makes carbon dioxide, but it dissolves in the water at once and takes up no space. Heating of the air has no effect on the water level.
+
+Student 2: The gases made by burning take up as much space as the oxygen that was used, so burning leaves no empty space. Instead, the flame heats the air around it as the jar comes down, and some of the hot, expanded air escapes. Once the flame is out, the air left in the jar cools and contracts, and the water is pushed up into the jar. Several candles heat more air than one candle does, so they make the water rise higher.
+
+The candle was replaced by an electric coil that heated the air as much as the candle had but burned nothing. The jar was lowered over the hot coil, and the coil was then switched off. The water rose, but only half as far as it had with the candle. Which conclusion do the two trials best support?`,
+    options: [`Student 2 is right, because the water rose when nothing was burned.`, `Student 1 is right, because the water rose farther when something burned.`, `Cooling air raises the water, but it did not cause the whole rise.`, `Using up oxygen raises the water, but cooling air has no effect on it.`],
+    correctAnswer: 2,
+    explanation: `With the coil there was no burning, so only Student 2's cooling air can account for that rise. Student 1 said heating has no effect, which is now contradicted. But equal heating gave only half the rise, so something more happened with the candle, and Student 2 said that burning adds nothing. Each student is right about one part and wrong to leave out the other.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A candle stands in a shallow dish of water. A student lowers a glass jar over the burning candle until the rim of the jar is under the water. The flame goes out after a few seconds, and water rises inside the jar.
+
+Student 1: The flame uses up the oxygen in the jar, and the water rises to fill the space that the oxygen had taken up. Burning also makes carbon dioxide, but it dissolves in the water at once and takes up no space. Heating of the air has no effect on the water level.
+
+Student 2: The gases made by burning take up as much space as the oxygen that was used, so burning leaves no empty space. Instead, the flame heats the air around it as the jar comes down, and some of the hot, expanded air escapes. Once the flame is out, the air left in the jar cools and contracts, and the water is pushed up into the jar. Several candles heat more air than one candle does, so they make the water rise higher.
+
+The candle test was repeated with the dish filled with a light oil. Carbon dioxide does not dissolve in this oil. The flame went out after the same time as before, and the oil rose exactly as far as the water had. How does this result bear on the two explanations?`,
+    options: [`It weakens Student 1's, because the new gas could not dissolve.`, `It weakens Student 2's, because the oil could not take up the gas.`, `It supports Student 1's, because the flame still used up oxygen.`, `It fits both, because the liquid rose exactly as far as before.`],
+    correctAnswer: 0,
+    explanation: `Student 1 needs the carbon dioxide to dissolve at once, because otherwise it would fill the space the oxygen left. With oil it cannot dissolve, so Student 1 would expect little or no rise, yet the oil rose just as far. Student 2 never said that any gas dissolves: the heated air cools in either case, so the same rise fits. Oxygen being used up is not enough for Student 1 if another gas takes its place.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A candle stands in a shallow dish of water. A student lowers a glass jar over the burning candle until the rim of the jar is under the water. The flame goes out after a few seconds, and water rises inside the jar.
+
+Student 1: The flame uses up the oxygen in the jar, and the water rises to fill the space that the oxygen had taken up. Burning also makes carbon dioxide, but it dissolves in the water at once and takes up no space. Heating of the air has no effect on the water level.
+
+Student 2: The gases made by burning take up as much space as the oxygen that was used, so burning leaves no empty space. Instead, the flame heats the air around it as the jar comes down, and some of the hot, expanded air escapes. Once the flame is out, the air left in the jar cools and contracts, and the water is pushed up into the jar. Several candles heat more air than one candle does, so they make the water rise higher.
+
+In identical jars, the water rose 2 cm with one candle and 5 cm with three candles. Student 2 says that this shows Student 1 is wrong, since both jars held the same amount of oxygen. Which additional finding would best allow Student 1 to explain the result without giving up any part of the original view?`,
+    options: [`Three candles heat the air in the jar more than one candle does.`, `Three candles make more carbon dioxide than can dissolve in the water.`, `One candle goes out while much of the oxygen is still in the jar.`, `Three candles go out in less time than one candle does.`],
+    correctAnswer: 2,
+    explanation: `Student 1 ties the rise to the oxygen used, not to the oxygen present at the start. If one candle goes out with much oxygen left and three candles use more of it, three candles leave more space and the water rises higher. More heating is Student 2's reason, and Student 1 says heating has no effect. Going out sooner says nothing about how much oxygen was used. Carbon dioxide that stays undissolved would take up space and make the rise smaller.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `The thin air of Planet Osk contains methane. Sunlight destroys any methane in the air within about 300 years.
+
+Scientist 1: Microbes living just below the ground make the methane. They are active only in the warm season, when liquid water is present there, so the methane level should rise in each warm season.
+
+Scientist 2: The methane forms deep underground, where liquid water meets hot rock. No living thing is involved. The gas leaks out through cracks at the same rate all year.
+
+Scientist 3: No methane is being made on Osk today. Methane was trapped in ice below the ground billions of years ago. In each warm season some of this ice turns to vapor and lets its methane out, so the methane level should rise.
+
+Which statement must be accepted by all three scientists?`,
+    options: [`Methane has entered Osk's air in the last 300 years.`, `Methane is still being made somewhere on Osk at present.`, `The methane level on Osk is highest in the warm season.`, `Liquid water is present at least part of the year on Osk.`],
+    correctAnswer: 0,
+    explanation: `Sunlight destroys methane within about 300 years, so any methane in the air now must have entered recently. All three views supply it: from microbes, from leaks or from ice. Scientist 3 says that no methane is being made today, and needs only ice and vapor, not liquid water. Scientist 2 expects a steady leak, with no warm-season high.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The thin air of Planet Osk contains methane. Sunlight destroys any methane in the air within about 300 years.
+
+Scientist 1: Microbes living just below the ground make the methane. They are active only in the warm season, when liquid water is present there, so the methane level should rise in each warm season.
+
+Scientist 2: The methane forms deep underground, where liquid water meets hot rock. No living thing is involved. The gas leaks out through cracks at the same rate all year.
+
+Scientist 3: No methane is being made on Osk today. Methane was trapped in ice below the ground billions of years ago. In each warm season some of this ice turns to vapor and lets its methane out, so the methane level should rise.
+
+A space probe finds that the methane level on Osk rises in every warm season. Which additional finding would best show which of the remaining explanations is correct?`,
+    options: [`The ice below the ground holds no trapped methane at all.`, `The methane enters the air through cracks in the ground.`, `The methane level rises by the same amount in each warm season.`, `The ice below the ground turns to vapor in each warm season.`],
+    correctAnswer: 0,
+    explanation: `The warm-season rise goes against Scientist 2, so the choice is between Scientists 1 and 3. If the ice holds no methane, Scientist 3's source is gone and Scientist 1's remains. Ice turning to vapor is something Scientist 3 needs, but Scientist 1 never denies it, so it does not decide between them. A rise of equal size each year, or gas coming up through cracks, could happen with either source.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The thin air of Planet Osk contains methane. Sunlight destroys any methane in the air within about 300 years.
+
+Scientist 1: Microbes living just below the ground make the methane. They are active only in the warm season, when liquid water is present there, so the methane level should rise in each warm season.
+
+Scientist 2: The methane forms deep underground, where liquid water meets hot rock. No living thing is involved. The gas leaks out through cracks at the same rate all year.
+
+Scientist 3: No methane is being made on Osk today. Methane was trapped in ice below the ground billions of years ago. In each warm season some of this ice turns to vapor and lets its methane out, so the methane level should rise.
+
+Suppose that the methane level on Osk were found to stay the same all year, every year. Which statement would be consistent with this finding but NOT shown by it?`,
+    options: [`Methane forms where liquid water meets hot rock.`, `Methane has been entering the air in recent years.`, `Methane does not enter the air faster in the warm season.`, `Methane enters the air about as fast as sunlight destroys it.`],
+    correctAnswer: 0,
+    explanation: `A steady level shows that methane arrives as fast as it is destroyed, that this is still going on, and that the warm season brings no extra supply. It weakens Scientists 1 and 3, but that does not prove where the gas comes from. Any source that leaked steadily would give the same steady level, so the meeting of water and hot rock remains an untested part of Scientist 2's view.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The thin air of Planet Osk contains methane. Sunlight destroys any methane in the air within about 300 years.
+
+Scientist 1: Microbes living just below the ground make the methane. They are active only in the warm season, when liquid water is present there, so the methane level should rise in each warm season.
+
+Scientist 2: The methane forms deep underground, where liquid water meets hot rock. No living thing is involved. The gas leaks out through cracks at the same rate all year.
+
+Scientist 3: No methane is being made on Osk today. Methane was trapped in ice below the ground billions of years ago. In each warm season some of this ice turns to vapor and lets its methane out, so the methane level should rise.
+
+For Scientist 3's explanation to work, which of the following must be true?`,
+    options: [`Microbes lived on Osk when the ice trapped the methane.`, `Sunlight does not destroy methane trapped in the ice.`, `The rock below the ice is too cold to react with water.`, `The ice with the methane formed within the last 300 years.`],
+    correctAnswer: 1,
+    explanation: `Scientist 3 says the methane was trapped billions of years ago and is still being let out. Sunlight destroys methane in the air within 300 years, so the trapped methane must have been protected from it. Ice only 300 years old contradicts Scientist 3's own account. Scientist 3 says nothing about how the ancient methane was made, so microbes are not required. Cold rock would count against Scientist 2, but Scientist 3's source would work either way.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `In autumn, a certain songbird flies southwest at night. Even birds raised by people, which have never made the trip, fly the right way.
+
+Scientist 1: In its first summer, a young bird watches the night sky and learns the point around which the stars turn. Later it flies by the stars. A bird that cannot see stars has no sense of direction, and Earth's magnetic field is of no use to it.
+
+Scientist 2: The birds are born with a magnetic sense that tells them which way is southwest. Nothing has to be learned, and the stars play no part.
+
+Scientist 3: The birds are born with a magnetic sense. In its first summer, a young bird uses this sense to learn which stars lie to the southwest. From then on it flies by the stars alone whenever it can see them, and it uses its magnetic sense only when it cannot see stars or has never learned them.
+
+Adult birds that had made the trip before were tested on a clear night in an open cage. Coils around the cage reversed the direction of the magnetic field. The birds still headed southwest. This result is consistent with the view(s) of:`,
+    options: [`Scientist 1 only`, `Scientists 1 and 3 only`, `Scientist 2 only`, `Scientists 2 and 3 only`],
+    correctAnswer: 1,
+    explanation: `These birds could see the stars and had already learned them. Scientist 1 says that they fly by the stars and ignore the field, and Scientist 3 says that they fly by the stars alone whenever they can see them. Both expect southwest. Scientist 2 expects the reversed field to send the birds the opposite way. It is easy to drop Scientist 3, who does include a magnetic sense, but only for nights without stars or for birds that have not learned them.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `In autumn, a certain songbird flies southwest at night. Even birds raised by people, which have never made the trip, fly the right way.
+
+Scientist 1: In its first summer, a young bird watches the night sky and learns the point around which the stars turn. Later it flies by the stars. A bird that cannot see stars has no sense of direction, and Earth's magnetic field is of no use to it.
+
+Scientist 2: The birds are born with a magnetic sense that tells them which way is southwest. Nothing has to be learned, and the stars play no part.
+
+Scientist 3: The birds are born with a magnetic sense. In its first summer, a young bird uses this sense to learn which stars lie to the southwest. From then on it flies by the stars alone whenever it can see them, and it uses its magnetic sense only when it cannot see stars or has never learned them.
+
+For which test of adult birds that have made the trip before would Scientists 2 and 3 make the same prediction and Scientist 1 a different one?`,
+    options: [`A clear night with the natural magnetic field`, `A cloudy night with the natural magnetic field`, `A clear night with the magnetic field reversed`, `A planetarium with its star pattern turned halfway around`],
+    correctAnswer: 1,
+    explanation: `On a cloudy night no stars can be seen. Scientist 1 says the birds have no direction, while Scientists 2 and 3 both have them use the magnetic sense and head southwest. On a clear natural night all three predict southwest. With the field reversed, Scientists 1 and 3 say southwest and Scientist 2 says northeast. With the stars turned around, Scientists 1 and 3 say northeast and Scientist 2 says southwest.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `In autumn, a certain songbird flies southwest at night. Even birds raised by people, which have never made the trip, fly the right way.
+
+Scientist 1: In its first summer, a young bird watches the night sky and learns the point around which the stars turn. Later it flies by the stars. A bird that cannot see stars has no sense of direction, and Earth's magnetic field is of no use to it.
+
+Scientist 2: The birds are born with a magnetic sense that tells them which way is southwest. Nothing has to be learned, and the stars play no part.
+
+Scientist 3: The birds are born with a magnetic sense. In its first summer, a young bird uses this sense to learn which stars lie to the southwest. From then on it flies by the stars alone whenever it can see them, and it uses its magnetic sense only when it cannot see stars or has never learned them.
+
+Young birds spend their whole first summer outdoors, where they can see the stars, but coils reverse the magnetic field around their cage. In autumn the coils are switched off, and the birds are tested on a clear night. Which set of predictions fits the three views?`,
+    options: [`Scientist 1: southwest; Scientist 2: northeast; Scientist 3: northeast`, `Scientist 1: southwest; Scientist 2: southwest; Scientist 3: southwest`, `Scientist 1: southwest; Scientist 2: southwest; Scientist 3: northeast`, `Scientist 1: southwest; Scientist 2: northeast; Scientist 3: southwest`],
+    correctAnswer: 2,
+    explanation: `Scientist 1's birds learned the turning of the stars, which the coils do not change, so they go southwest. Scientist 2's birds learn nothing, and on the test night the field is natural, so they go southwest too. Scientist 3's birds used the reversed field all summer to learn which stars lie to the southwest, so they learned the wrong ones, and on a clear night they follow the stars alone: northeast. Sending Scientist 2's birds northeast forgets that the coils were off for the test.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `In autumn, a certain songbird flies southwest at night. Even birds raised by people, which have never made the trip, fly the right way.
+
+Scientist 1: In its first summer, a young bird watches the night sky and learns the point around which the stars turn. Later it flies by the stars. A bird that cannot see stars has no sense of direction, and Earth's magnetic field is of no use to it.
+
+Scientist 2: The birds are born with a magnetic sense that tells them which way is southwest. Nothing has to be learned, and the stars play no part.
+
+Scientist 3: The birds are born with a magnetic sense. In its first summer, a young bird uses this sense to learn which stars lie to the southwest. From then on it flies by the stars alone whenever it can see them, and it uses its magnetic sense only when it cannot see stars or has never learned them.
+
+Young birds were raised in rooms from which they never saw the sky. In autumn, in a closed room with the natural magnetic field, they headed southwest. What does this result show about the three views?`,
+    options: [`It supports Scientist 2 over Scientists 1 and 3, because no stars were needed.`, `It weakens Scientist 1 but does not help choose between Scientists 2 and 3.`, `It supports Scientist 3 over Scientists 1 and 2, because the birds were young.`, `It weakens Scientists 1 and 3, because the birds had never learned the stars.`],
+    correctAnswer: 1,
+    explanation: `Scientist 1 says that a bird that cannot see stars has no sense of direction, so this result goes against that view. Scientist 2 expects southwest from the inborn magnetic sense. Scientist 3 expects it as well, because a bird that has never learned the stars uses its magnetic sense. Stars matter in Scientist 3's view only for birds that have learned them and can see them, so their absence here is no problem for it.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Two identical open cups, one holding water at 80°C and one holding an equal mass of water at 30°C, were set on a frost-covered shelf in a freezer. The hot water froze solid first.
+
+Student 1: Much of the hot water evaporated, so less water was left to freeze. If evaporation were prevented, the hot water would not freeze first.
+
+Student 2: Heating drove out the gases that were dissolved in the hot water. Dissolved gas lowers the temperature at which water freezes, so the cooler water, which still held its gases, had to get colder before it froze. If neither cup held dissolved gas, the hot water would not freeze first.
+
+Student 3: The hot cup melted the frost under it and then sat directly on the cold shelf, so it lost heat quickly. The frost under the cooler cup kept heat in. If the cups did not rest on frost, the hot water would not freeze first.
+
+The cups were weighed after freezing. The cup that had held hot water had lost 15% of its water, and the other cup had lost 2%. Student 1 says that this proves that evaporation is the reason the hot water froze first. Is Student 1 justified?`,
+    options: [`No, because some water evaporated from the cup of cooler water as well.`, `Yes, because less water was left to freeze in the cup of hot water.`, `Yes, because the hot water lost more water than the cooler water did.`, `No, because Students 2 and 3 could accept that more hot water evaporated.`],
+    correctAnswer: 3,
+    explanation: `The weighing confirms that evaporation happened, not that it was the reason for the faster freezing. Nothing in the views of Students 2 and 3 denies that hot water evaporates more. They say that something else made the difference, and this result fits their explanations too. The small loss from the cooler cup does not hurt Student 1, who needs only that the hot water lost more.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Two identical open cups, one holding water at 80°C and one holding an equal mass of water at 30°C, were set on a frost-covered shelf in a freezer. The hot water froze solid first.
+
+Student 1: Much of the hot water evaporated, so less water was left to freeze. If evaporation were prevented, the hot water would not freeze first.
+
+Student 2: Heating drove out the gases that were dissolved in the hot water. Dissolved gas lowers the temperature at which water freezes, so the cooler water, which still held its gases, had to get colder before it froze. If neither cup held dissolved gas, the hot water would not freeze first.
+
+Student 3: The hot cup melted the frost under it and then sat directly on the cold shelf, so it lost heat quickly. The frost under the cooler cup kept heat in. If the cups did not rest on frost, the hot water would not freeze first.
+
+Some water was boiled, covered, and cooled to 30°C. Equal masses of this water and of ordinary water at 30°C were put in identical open cups on the frost-covered shelf. The boiled water froze first. Which student's explanation predicts this result?`,
+    options: [`Student 1's and Student 2's, because the water had once been hot`, `Student 3's only, because both cups stood on frost`, `Student 2's only, because boiling drives out dissolved gas`, `Student 1's only, because some water is lost during boiling`],
+    correctAnswer: 2,
+    explanation: `Both cups began at 30°C with equal masses. They would lose about the same amount to evaporation in the freezer and melt about the same amount of frost, so Students 1 and 3 expect no difference. Boiling drove out the dissolved gas, so Student 2 expects the boiled water to freeze sooner. Water lost during the boiling does not matter, because the masses were equal when the cups went into the freezer.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Two identical open cups, one holding water at 80°C and one holding an equal mass of water at 30°C, were set on a frost-covered shelf in a freezer. The hot water froze solid first.
+
+Student 1: Much of the hot water evaporated, so less water was left to freeze. If evaporation were prevented, the hot water would not freeze first.
+
+Student 2: Heating drove out the gases that were dissolved in the hot water. Dissolved gas lowers the temperature at which water freezes, so the cooler water, which still held its gases, had to get colder before it froze. If neither cup held dissolved gas, the hot water would not freeze first.
+
+Student 3: The hot cup melted the frost under it and then sat directly on the cold shelf, so it lost heat quickly. The frost under the cooler cup kept heat in. If the cups did not rest on frost, the hot water would not freeze first.
+
+A teacher wants a test in which Student 1 would predict that the hot water freezes first and Students 2 and 3 would predict that it does not. In the test, the cups should be:`,
+    options: [`open and hung from strings, with neither sample boiled beforehand`, `covered and hung from strings, with both samples boiled beforehand`, `open and hung from strings, with both samples boiled beforehand`, `open and set on frost, with both samples boiled beforehand`],
+    correctAnswer: 2,
+    explanation: `Keep the cause Student 1 names and take away the other two. Open cups allow evaporation. Boiling both samples leaves dissolved gas in neither, which removes Student 2's cause, and hanging the cups keeps them off the frost, which removes Student 3's. Setting the cups on frost lets Student 3 expect the hot water to win, leaving the samples unboiled lets Student 2 expect it, and covering the cups removes Student 1's own cause.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `The Tarn River does not go around Cobb Ridge, a long ridge of hard rock. It flows straight through the ridge in a deep, narrow gap.
+
+Scientist 1: The river is older than the ridge. It was already flowing across flat land when the ridge began to rise slowly across its path. The river kept its course and cut the gap as the ridge rose.
+
+Scientist 2: The ridge is older than the river. Long after the ridge had formed, thick layers of soft sediment buried it and left a flat surface on top. The river began on that flat surface and cut down through the soft layers until it reached the buried ridge. By then it was held in its own valley, so it went on cutting down through the hard rock. Later, the rest of the soft sediment washed away from around the ridge.
+
+Geologists find river gravel on the flat top of Cobb Ridge, right beside the gap and far above the river. How does this finding bear on the two explanations?`,
+    options: [`It supports only Scientist 1's, since rising rock would lift the gravel.`, `It supports only Scientist 2's, since the river once ran above the ridge.`, `It fits both, since each has the river once flowing at the ridge top's level.`, `It fits neither, since a river lays down gravel only at its present level.`],
+    correctAnswer: 2,
+    explanation: `In Scientist 1's view the river ran over the land before the ridge rose, so its old bed would be carried up with the rock. In Scientist 2's view the river cut down from above and crossed the top of the ridge before it cut the gap. Either way, gravel would be left on top. Each single-view choice gives a true reason but overlooks that the other view also explains the gravel.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The Tarn River does not go around Cobb Ridge, a long ridge of hard rock. It flows straight through the ridge in a deep, narrow gap.
+
+Scientist 1: The river is older than the ridge. It was already flowing across flat land when the ridge began to rise slowly across its path. The river kept its course and cut the gap as the ridge rose.
+
+Scientist 2: The ridge is older than the river. Long after the ridge had formed, thick layers of soft sediment buried it and left a flat surface on top. The river began on that flat surface and cut down through the soft layers until it reached the buried ridge. By then it was held in its own valley, so it went on cutting down through the hard rock. Later, the rest of the soft sediment washed away from around the ridge.
+
+New measurements show that Cobb Ridge finished rising 60 million years ago and that the Tarn River is only 10 million years old. Which statement about the two explanations is best supported?`,
+    options: [`Scientist 1's is ruled out, but the soft layers still need evidence.`, `Scientist 2's is confirmed, because only two explanations were given.`, `Scientist 1's still holds if the ridge rose slowly enough to be cut.`, `Both are ruled out, because the river is much younger than the ridge.`],
+    correctAnswer: 0,
+    explanation: `Scientist 1 needs the river to be there before the ridge rose, and these ages rule that out no matter how slowly the ridge rose. Scientist 2 needs the ridge to be older, so the ages fit that view. But the ages do not show that soft sediment once buried the ridge, and that is the heart of Scientist 2's explanation. Ruling out one of two ideas does not prove the other, because both could be wrong.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `The Tarn River does not go around Cobb Ridge, a long ridge of hard rock. It flows straight through the ridge in a deep, narrow gap.
+
+Scientist 1: The river is older than the ridge. It was already flowing across flat land when the ridge began to rise slowly across its path. The river kept its course and cut the gap as the ridge rose.
+
+Scientist 2: The ridge is older than the river. Long after the ridge had formed, thick layers of soft sediment buried it and left a flat surface on top. The river began on that flat surface and cut down through the soft layers until it reached the buried ridge. By then it was held in its own valley, so it went on cutting down through the hard rock. Later, the rest of the soft sediment washed away from around the ridge.
+
+Which finding, if it were made, would be the hardest for Scientist 1 to explain?`,
+    options: [`River gravel on top of the ridge, laid down before the ridge rose`, `Thick lake mud just upstream of the ridge, laid down as the ridge rose`, `Soft sediment near the ridge, laid down long after the ridge had risen`, `River sand just downstream of the ridge, laid down as the ridge rose`],
+    correctAnswer: 1,
+    explanation: `Scientist 1 needs the river to cut down as fast as the ridge rose, so that it never stopped flowing across. A lake that formed just upstream as the ridge rose would mean that the ridge had dammed the river. Gravel from before the rise and river sand downstream during the rise are both what Scientist 1 expects. Sediment laid down near the ridge long after it had risen came too late to affect how the gap formed in Scientist 1's view.`,
+    difficulty: 'hard',
+    top: true,
     yield: 'HIGH',
     part: 3,
   },

@@ -936,6 +936,436 @@ When a pea seedling is laid on its side, the hormone builds up along the lower s
     yield: 'HIGH',
     part: 1,
   },
+  // ───────── December 2026: harder items for the 30+ quiz (all parts), added at the end so earlier positions stay put ─────────
+  {
+    question: `Scientists soaked lettuce seeds in water in the dark, treated them, and then kept them in the dark until the sprouted seeds were counted.
+
+Experiment 1: Seeds were given flashes of red or far-red light, one right after the other.
+
+| Flashes, in order | Seeds sprouted (%) |
+|---|---|
+| None | 8 |
+| Red | 90 |
+| Red, far-red | 10 |
+| Red, far-red, red | 89 |
+
+Experiment 2: Seeds were given a red flash, kept in the dark for a time, and then given a far-red flash.
+
+| Time between flashes (h) | Seeds sprouted (%) |
+|---|---|
+| 0 | 10 |
+| 4 | 35 |
+| 8 | 70 |
+| 12 | 89 |
+
+Experiment 3: Seeds were soaked in a plant hormone instead of water and given no red light.
+
+| Flash | Seeds sprouted (%) |
+|---|---|
+| None | 88 |
+| Far-red | 87 |
+
+Based on the results of the experiments, which of these treatments would most likely give the lowest percent of sprouted seeds?`,
+    options: [`Red flash, 12 h of dark, then far-red flash`, `Hormone soak, red flash, then far-red flash`, `Far-red flash, red flash, then 12 h of dark`, `Red flash, far-red flash, then 12 h of dark`],
+    correctAnswer: 3,
+    explanation: `In Experiment 1 the last flash decides the result when the flashes come one right after the other, so red followed at once by far-red gives about 10%, and waiting in the dark afterward adds nothing new. After 12 hours of dark, a far-red flash comes too late to cancel the red (Experiment 2: 89%). Ending with red gives about 90%. Seeds with the hormone sprout even after far-red light (Experiment 3: 87%).`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Scientists soaked lettuce seeds in water in the dark, treated them, and then kept them in the dark until the sprouted seeds were counted.
+
+Experiment 1: Seeds were given flashes of red or far-red light, one right after the other.
+
+| Flashes, in order | Seeds sprouted (%) |
+|---|---|
+| None | 8 |
+| Red | 90 |
+| Red, far-red | 10 |
+| Red, far-red, red | 89 |
+
+Experiment 2: Seeds were given a red flash, kept in the dark for a time, and then given a far-red flash.
+
+| Time between flashes (h) | Seeds sprouted (%) |
+|---|---|
+| 0 | 10 |
+| 4 | 35 |
+| 8 | 70 |
+| 12 | 89 |
+
+Experiment 3: Seeds were soaked in a plant hormone instead of water and given no red light.
+
+| Flash | Seeds sprouted (%) |
+|---|---|
+| None | 88 |
+| Far-red | 87 |
+
+Which explanation best fits the results of all three experiments?`,
+    options: [`Red light makes the hormone, and far-red light destroys it after it is made.`, `The hormone lets a seed respond to red light, and far-red light blocks it.`, `Red light starts a slow build-up of the hormone, and far-red light stops it.`, `Red light and the hormone work only together, and far-red light parts them.`],
+    correctAnswer: 2,
+    explanation: `In Experiment 2, the longer the red flash was left to act, the less a far-red flash could undo, which fits a slow build-up of something. In Experiment 3 the hormone alone gave 88%, so it can stand in for what red light builds up. Far-red light did not lower that result, so it does not destroy the hormone. Seeds sprouted with red light alone and with the hormone alone, so the two do not need to be together, and the hormone worked with no red light at all.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Students studied a solar panel. (Power = voltage × current.)
+
+Experiment 1: The panel was kept at 25°C.
+
+| Light (units) | Voltage (V) | Current (A) |
+|---|---|---|
+| 200 | 20 | 1 |
+| 400 | 20 | 2 |
+| 800 | 20 | 4 |
+
+Experiment 2: The light was kept at 800 units.
+
+| Panel temperature (°C) | Voltage (V) | Current (A) |
+|---|---|---|
+| 25 | 20 | 4 |
+| 45 | 18 | 4 |
+| 65 | 16 | 4 |
+
+Experiment 3: The panel was taken outdoors, where the air was at 25°C, and the temperature that the panel reached was recorded.
+
+| Light (units) | Panel temperature (°C) |
+|---|---|
+| 0 | 25 |
+| 400 | 45 |
+| 800 | 65 |
+
+When the light on the panel outdoors in Experiment 3 rose from 400 to 800 units, the power from the panel most likely rose from:`,
+    options: [`36 W to 64 W`, `36 W to 72 W`, `40 W to 64 W`, `40 W to 80 W`],
+    correctAnswer: 0,
+    explanation: `Outdoors, the panel also warms as the light rises. At 400 units it is at 45°C, where the voltage is 18 V, and the current is 2 A: 36 W. At 800 units it is at 65°C, where the voltage is 16 V, and the current is 4 A: 64 W. Going from 40 W to 80 W uses Experiment 1, where the panel stayed at 25°C. Going from 36 W to 72 W doubles the power with the light and misses the extra warming.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Students studied a solar panel. (Power = voltage × current.)
+
+Experiment 1: The panel was kept at 25°C.
+
+| Light (units) | Voltage (V) | Current (A) |
+|---|---|---|
+| 200 | 20 | 1 |
+| 400 | 20 | 2 |
+| 800 | 20 | 4 |
+
+Experiment 2: The light was kept at 800 units.
+
+| Panel temperature (°C) | Voltage (V) | Current (A) |
+|---|---|---|
+| 25 | 20 | 4 |
+| 45 | 18 | 4 |
+| 65 | 16 | 4 |
+
+Experiment 3: The panel was taken outdoors, where the air was at 25°C, and the temperature that the panel reached was recorded.
+
+| Light (units) | Panel temperature (°C) |
+|---|---|
+| 0 | 25 |
+| 400 | 45 |
+| 800 | 65 |
+
+The panel is next used outdoors in light of 800 units on a day when the air is at 5°C. If the light warms the panel above the temperature of the air by the same amount as before, the power from the panel will be closest to:`,
+    options: [`64 W`, `72 W`, `80 W`, `88 W`],
+    correctAnswer: 1,
+    explanation: `In Experiment 3, light of 800 units brought the panel to 65°C in air at 25°C, or 40 degrees above the air. In air at 5°C the panel will reach 45°C. Experiment 2 gives 18 V and 4 A at 45°C, or 72 W. The value 64 W keeps the panel at 65°C. The value 88 W puts the panel itself at 5°C, where the trend would give 22 V, and 80 W is for a panel at 25°C.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Students studied a solar panel. (Power = voltage × current.)
+
+Experiment 1: The panel was kept at 25°C.
+
+| Light (units) | Voltage (V) | Current (A) |
+|---|---|---|
+| 200 | 20 | 1 |
+| 400 | 20 | 2 |
+| 800 | 20 | 4 |
+
+Experiment 2: The light was kept at 800 units.
+
+| Panel temperature (°C) | Voltage (V) | Current (A) |
+|---|---|---|
+| 25 | 20 | 4 |
+| 45 | 18 | 4 |
+| 65 | 16 | 4 |
+
+Experiment 3: The panel was taken outdoors, where the air was at 25°C, and the temperature that the panel reached was recorded.
+
+| Light (units) | Panel temperature (°C) |
+|---|---|
+| 0 | 25 |
+| 400 | 45 |
+| 800 | 65 |
+
+In Experiment 3, the students also found that the voltage fell from 20 V to 18 V to 16 V as the light increased. One student says that the stronger light itself lowered the voltage. Which result shows that this is not the case?`,
+    options: [`In Experiment 1, the voltage stayed the same as the light increased.`, `In Experiment 2, the voltage fell as the panel became warmer.`, `In Experiment 3, the panel became warmer as the light increased.`, `In Experiment 2, the current stayed the same as the voltage fell.`],
+    correctAnswer: 0,
+    explanation: `Outdoors, light and panel temperature rose together, so either one might have lowered the voltage. To clear the light of blame, look for a test in which only the light changed: in Experiment 1 the panel stayed at 25°C and the voltage stayed at 20 V. Experiment 2 shows that warming CAN lower the voltage, but it does not show that light cannot. The warming in Experiment 3 is what makes the two causes hard to separate.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Scientists studied duckweed, a small plant that floats on ponds, and algae, which grow below the surface. Each tank was given a nitrogen level that was kept steady.
+
+Experiment 1: Each was grown alone.
+
+| Nitrogen (units) | Duckweed (g) | Algae (g) |
+|---|---|---|
+| 1 | 10 | 20 |
+| 5 | 40 | 30 |
+| 20 | 60 | 35 |
+
+Experiment 2: Both were grown together.
+
+| Nitrogen (units) | Duckweed (g) | Algae (g) |
+|---|---|---|
+| 1 | 3 | 18 |
+| 5 | 32 | 11 |
+| 20 | 60 | 3 |
+
+Experiment 3: Algae were grown alone at 20 units of nitrogen under a floating plastic sheet that covered the tank.
+
+| Sheet | Algae (g) |
+|---|---|
+| Clear | 34 |
+| Black | 2 |
+
+Based on all three experiments, how do duckweed and algae most likely harm each other when they grow together?`,
+    options: [`Algae take nitrogen from duckweed, and duckweed blocks light from algae.`, `Each one harms the other mainly by taking nitrogen.`, `Duckweed takes nitrogen from algae, and algae block light from duckweed.`, `Each one harms the other mainly by blocking light.`],
+    correctAnswer: 0,
+    explanation: `Duckweed did much worse with algae only when nitrogen was scarce: 3 g instead of 10 g at 1 unit, but 60 g either way at 20 units. That points to a shortage of nitrogen. The algae did worst at 20 units, where nitrogen was plentiful but the duckweed was thickest, and Experiment 3 shows that a dark cover alone cuts the algae to 2 g. That points to a shortage of light. Since duckweed floats on top, algae below the surface cannot shade it.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Scientists studied duckweed, a small plant that floats on ponds, and algae, which grow below the surface. Each tank was given a nitrogen level that was kept steady.
+
+Experiment 1: Each was grown alone.
+
+| Nitrogen (units) | Duckweed (g) | Algae (g) |
+|---|---|---|
+| 1 | 10 | 20 |
+| 5 | 40 | 30 |
+| 20 | 60 | 35 |
+
+Experiment 2: Both were grown together.
+
+| Nitrogen (units) | Duckweed (g) | Algae (g) |
+|---|---|---|
+| 1 | 3 | 18 |
+| 5 | 32 | 11 |
+| 20 | 60 | 3 |
+
+Experiment 3: Algae were grown alone at 20 units of nitrogen under a floating plastic sheet that covered the tank.
+
+| Sheet | Algae (g) |
+|---|---|
+| Clear | 34 |
+| Black | 2 |
+
+What was the main purpose of testing the clear sheet in Experiment 3?`,
+    options: [`To find out whether algae grow better under a sheet than under duckweed`, `To find out how much nitrogen the algae use when they are covered`, `To find out how much the algae grow when they have no light`, `To find out whether a cover harms algae in ways other than by blocking light`],
+    correctAnswer: 3,
+    explanation: `A black sheet blocks light, but like any cover it might also keep out air or hold in heat. The clear sheet does those things without blocking light. The algae grew to 34 g under it, almost the same as the 35 g with no cover, so the loss under the black sheet can be put down to the lack of light. The black sheet, not the clear one, shows growth without light. Nitrogen was kept at one level throughout and its use was not measured.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Students studied how metals corrode. When two metals touch in salt water, one of them may corrode faster than it would alone, and the other more slowly.
+
+Experiment 1: Iron nails were kept in four tubes for a week.
+
+| Tube | Contents | Iron lost (mg) |
+|---|---|---|
+| 1 | dry air | 0 |
+| 2 | water and air | 5 |
+| 3 | salt water and air | 12 |
+| 4 | salt water with no air | 0 |
+
+Experiment 2: Each nail was wrapped with a strip of another metal and kept in salt water and air for a week.
+
+| Strip | Iron lost (mg) | Strip metal lost (mg) |
+|---|---|---|
+| Copper | 20 | 0 |
+| Tin | 16 | 0 |
+| Zinc | 0 | 15 |
+
+Experiment 3: Strips of copper, tin and zinc were kept alone in salt water and air for a week.
+
+| Strip | Metal lost (mg) |
+|---|---|
+| Copper | 0 |
+| Tin | 1 |
+| Zinc | 4 |
+
+If strips of copper and zinc were wrapped together, with no iron, and kept in salt water and air for a week, what would most likely be observed?`,
+    options: [`Copper would lose none, and zinc would lose over 4 mg.`, `Copper would lose some mass, and zinc would lose none.`, `Copper would lose none, and zinc would lose just 4 mg.`, `Copper would lose none, and zinc would lose none.`],
+    correctAnswer: 0,
+    explanation: `In Experiment 2, the metal that corrodes more easily was lost faster than when alone, and the other metal was protected. Iron gave way to copper, and zinc gave way to iron, so zinc gives way to copper even more easily. Zinc lost 4 mg alone and 15 mg when wrapped with iron, so touching copper should also raise its loss above 4 mg. The answer of exactly 4 mg treats the metals as if they were not touching.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Students studied how metals corrode. When two metals touch in salt water, one of them may corrode faster than it would alone, and the other more slowly.
+
+Experiment 1: Iron nails were kept in four tubes for a week.
+
+| Tube | Contents | Iron lost (mg) |
+|---|---|---|
+| 1 | dry air | 0 |
+| 2 | water and air | 5 |
+| 3 | salt water and air | 12 |
+| 4 | salt water with no air | 0 |
+
+Experiment 2: Each nail was wrapped with a strip of another metal and kept in salt water and air for a week.
+
+| Strip | Iron lost (mg) | Strip metal lost (mg) |
+|---|---|---|
+| Copper | 20 | 0 |
+| Tin | 16 | 0 |
+| Zinc | 0 | 15 |
+
+Experiment 3: Strips of copper, tin and zinc were kept alone in salt water and air for a week.
+
+| Strip | Metal lost (mg) |
+|---|---|
+| Copper | 0 |
+| Tin | 1 |
+| Zinc | 4 |
+
+Three iron cans are kept in salt water and air. One is bare, one is coated with tin, and one is coated with zinc. A small scratch on each coated can lets salt water touch both the coating and the iron under it. Which list ranks the cans by how fast the exposed iron corrodes, from fastest to slowest?`,
+    options: [`Zinc-coated, bare, tin-coated`, `Tin-coated, bare, zinc-coated`, `Bare, tin-coated, zinc-coated`, `Bare, zinc-coated, tin-coated`],
+    correctAnswer: 1,
+    explanation: `At the scratch, iron touches another metal in salt water, just as in Experiment 2. Iron touching tin lost 16 mg, more than the 12 mg that a bare nail lost in salt water in Experiment 1, and iron touching zinc lost none. So the scratched tin coating makes the exposed iron corrode faster than no coating at all. Putting the bare can first assumes that any coating must help, even after it is broken.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Leaves take in carbon dioxide through tiny openings whose width changes. Photosynthesis uses up the carbon dioxide inside a leaf. Scientists measured the width of the openings under several conditions.
+
+Experiment 1: Normal leaves were used.
+
+| Light | Carbon dioxide in the air | Width (µm) |
+|---|---|---|
+| Light | normal | 8 |
+| Dark | normal | 1 |
+| Dark | none | 7 |
+| Light | very high | 2 |
+
+Experiment 2: The leaves were first treated with a chemical that stops photosynthesis but does no other harm.
+
+| Light | Carbon dioxide in the air | Width (µm) |
+|---|---|---|
+| Light | normal | 1 |
+| Light | none | 7 |
+
+Based on both experiments, how does light most likely cause the openings to widen?`,
+    options: [`It adds to the effect of having a high level of carbon dioxide.`, `It widens them directly, whatever the level of carbon dioxide is.`, `It widens them only when there is no carbon dioxide in the air.`, `It lets photosynthesis lower the carbon dioxide inside the leaf.`],
+    correctAnswer: 3,
+    explanation: `The openings are wide whenever carbon dioxide inside the leaf would be low: in light with normal air, and in air with none, even in the dark. With photosynthesis stopped, light in normal air gave only 1 µm, the same as darkness, so light does nothing unless photosynthesis can use up carbon dioxide. That rules out a direct effect of light. High carbon dioxide kept the openings narrow even in the light, and light widened them in normal air, not only in air with none.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Leaves take in carbon dioxide through tiny openings whose width changes. Photosynthesis uses up the carbon dioxide inside a leaf. Scientists measured the width of the openings under several conditions.
+
+Experiment 1: Normal leaves were used.
+
+| Light | Carbon dioxide in the air | Width (µm) |
+|---|---|---|
+| Light | normal | 8 |
+| Dark | normal | 1 |
+| Dark | none | 7 |
+| Light | very high | 2 |
+
+Experiment 2: The leaves were first treated with a chemical that stops photosynthesis but does no other harm.
+
+| Light | Carbon dioxide in the air | Width (µm) |
+|---|---|---|
+| Light | normal | 1 |
+| Light | none | 7 |
+
+A leaf is treated with the chemical that stops photosynthesis and is then kept in the dark in air with no carbon dioxide. The width of its openings will most likely be closest to:`,
+    options: [`1 µm`, `2 µm`, `4 µm`, `7 µm`],
+    correctAnswer: 3,
+    explanation: `In air with no carbon dioxide, the openings were 7 µm wide in a normal leaf in the dark and also 7 µm wide in a treated leaf in the light. Neither darkness nor the chemical kept them from widening, because what matters is the low level of carbon dioxide, and it is low here too. The value 1 µm matches darkness or the chemical in NORMAL air. The value 4 µm splits the difference between 1 and 7, but nothing in the results suggests a halfway effect.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Students used one rubber band to launch balls along a level track and measured how far each ball rolled. Experiment 2 was done a day after Experiment 1, when the room was colder.
+
+Experiment 1: 10 g ball
+
+| Stretch of rubber band (cm) | Distance (m) |
+|---|---|
+| 2 | 1.0 |
+| 4 | 4.0 |
+| 6 | 9.0 |
+
+Experiment 2: rubber band stretched 4 cm
+
+| Mass of ball (g) | Distance (m) |
+|---|---|
+| 10 | 3.2 |
+| 20 | 1.6 |
+| 40 | 0.8 |
+
+If a 40 g ball had been launched on the day of Experiment 2 with the rubber band stretched 8 cm, it would most likely have rolled about:`,
+    options: [`1.6 m`, `3.2 m`, `4.0 m`, `12.8 m`],
+    correctAnswer: 1,
+    explanation: `In Experiment 1, doubling the stretch from 2 cm to 4 cm made the distance 4 times as large. In Experiment 2, a 40 g ball launched with a 4 cm stretch rolled 0.8 m, so an 8 cm stretch should give 4 × 0.8 = 3.2 m. The value 1.6 m only doubles the distance. The value 4.0 m uses the 10 g distance from the warmer day as its starting point, and 12.8 m is for a 10 g ball.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Students used one rubber band to launch balls along a level track and measured how far each ball rolled. Experiment 2 was done a day after Experiment 1, when the room was colder.
+
+Experiment 1: 10 g ball
+
+| Stretch of rubber band (cm) | Distance (m) |
+|---|---|
+| 2 | 1.0 |
+| 4 | 4.0 |
+| 6 | 9.0 |
+
+Experiment 2: rubber band stretched 4 cm
+
+| Mass of ball (g) | Distance (m) |
+|---|---|
+| 10 | 3.2 |
+| 20 | 1.6 |
+| 40 | 0.8 |
+
+Which feature of the data shows that something besides stretch and mass affected how far the balls rolled?`,
+    options: [`In Experiment 1, tripling the stretch made the distance more than 3 times as large.`, `Three stretches were tested in Experiment 1 but only one in Experiment 2.`, `Distance rose with stretch in Experiment 1 but fell with mass in Experiment 2.`, `A 10 g ball and a 4 cm stretch gave 4.0 m in Experiment 1 but 3.2 m in Experiment 2.`],
+    correctAnswer: 3,
+    explanation: `To see the effect of something else, compare trials in which stretch and mass were the same. Only one pair of trials matches: a 10 g ball with a 4 cm stretch was launched in both experiments, and the distances differ. The cause is most likely the colder rubber band. The opposite trends in the two experiments are just the separate effects of stretch and mass, and the number of stretches tested is part of the plan, not a result.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 1,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-science-research-summaries-act')

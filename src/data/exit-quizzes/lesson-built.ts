@@ -254,7 +254,7 @@ export function makeLessonExitQuiz(pool: readonly LessonExitItem[], topicSlug: s
  * A 30+ quiz takes most of its questions from the items confirmed hard (`top`),
  * because "hard" here only means harder than the rest of the pool.
  */
-const TOP_PER_QUIZ = 7
+const TOP_PER_QUIZ = 8
 
 export function lessonTierQuizModule(pool: readonly LessonExitItem[], tier: 'easy' | 'hard', twinSlug: string) {
   return {

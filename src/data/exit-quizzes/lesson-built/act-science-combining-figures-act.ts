@@ -548,7 +548,7 @@ Based on Tables 1 and 2, which of the following lists the samples from least den
     options: [`C, A, B, D`, `C, D, A, B`, `B, C, A, D`, `D, A, C, B`],
     correctAnswer: 2,
     explanation: `Match by label, then divide: A is 60 ÷ 20 = 3, B is 90 ÷ 60 = 1.5, C is 40 ÷ 20 = 2, and D is 120 ÷ 30 = 4 g/cm³. From least to most dense the order is B, C, A, D. The list C, A, B, D ranks by mass alone. The list C, D, A, B pairs the tables row by row instead of by label, and D, A, C, B is the correct order reversed.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -1104,6 +1104,268 @@ A fossil was found in the rock between Layers 2 and 3. If lower layers are older
     explanation: `Every D atom was once a P atom, so add the two to get the starting amount. Layer 2 began with 120 P and has 30 left, one-fourth, which takes two halvings: 20 million years. Layer 3 began with 80 and has 10 left, one-eighth, or three halvings: 30 million years. The fossil lies between them. The range from 10 to 20 fits the rock between Layers 1 and 2, and 70 is a count of D atoms, not an age.`,
     difficulty: 'hard',
     top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────── December 2026: harder items for the 30+ quiz (all parts), added at the end so earlier positions stay put ─────────
+  {
+    question: `A clam's shell grows at its outer edge, so the outer edge is the newest part. Scientists measured the oxygen ratio at three places on the shell of a clam that had lived in the sea.
+
+Table 1
+
+| Distance in from the outer edge (mm) | Oxygen ratio (units) |
+|---|---|
+| 0 | +1 |
+| 10 | 0 |
+| 20 | −2 |
+
+Figure 1 is a graph of the water temperature (°C) in which shell forms, on the x-axis, against the oxygen ratio of that shell, on the y-axis. Its line is straight and passes through (8, +2), (16, 0) and (24, −2).
+
+Table 2
+
+| Depth of water (m) | Temperature (°C) |
+|---|---|
+| 0 | 24 |
+| 100 | 16 |
+| 200 | 12 |
+| 300 | 8 |
+
+Based on the tables and Figure 1, how did the clam's depth change as it grew?`,
+    options: [`From 200 m to 0 m`, `From 0 m to 200 m`, `From 0 m to 300 m`, `From 0 m to 100 m`],
+    correctAnswer: 1,
+    explanation: `The oldest shell is 20 mm in from the edge. Its ratio of −2 means 24°C, which is found at 0 m. The newest shell has a ratio of +1, halfway between 0 and +2, so the water was halfway between 16°C and 8°C, or 12°C, which is found at 200 m. Going from 200 m to 0 m reads Table 1 from top to bottom, which is newest to oldest. A depth of 100 m matches the ratio of 0, and 300 m matches +2.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Volunteers took one dose of a pain drug. Table 1 gives the average level of the drug in their blood. Figure 1 is a graph of drug level (units) on the x-axis with two curves: the percent of volunteers who got relief, and the percent who felt sick.
+
+Table 1
+
+| Time after dose (h) | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| Drug level (units) | 4 | 10 | 8 | 6 | 4 | 2 |
+
+Points on the curves in Figure 1
+
+| Drug level (units) | Got relief (%) | Felt sick (%) |
+|---|---|---|
+| 2 | 40 | 0 |
+| 4 | 80 | 2 |
+| 6 | 88 | 8 |
+| 8 | 89 | 15 |
+| 10 | 90 | 30 |
+
+At which of the times in Table 1 would at least 80% of volunteers be expected to have relief while fewer than 10% felt sick?`,
+    options: [`1, 2, 3, 4 and 5 h`, `4 and 5 h only`, `1 and 5 h only`, `1, 4 and 5 h only`],
+    correctAnswer: 3,
+    explanation: `Relief of at least 80% needs a level of 4 units or more, and fewer than 10% sick needs a level of 6 units or less. The level is between 4 and 6 units at 1 h on the way up and at 4 h and 5 h on the way down. Counting 2 h and 3 h meets the relief goal only, since 15% to 30% feel sick then. Listing just 4 h and 5 h misses the rise, and just 1 h and 5 h misses the 6-unit level.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Figure 1 is a graph of the force pulling on a spring (N) on the x-axis against the stretch of the spring (cm) on the y-axis. Its line is straight and passes through (0, 0) and (4, 8). On Earth, a mass of 100 g pulls down with a force of 1 N.
+
+A rock hung from the spring stretched it 12 cm in air. With the rock completely under water, the spring stretched only 8 cm, because water pushes up on an object.
+
+Table 1
+
+| Volume of object under water (cm³) | Upward push of water (N) |
+|---|---|
+| 100 | 1 |
+| 200 | 2 |
+| 300 | 3 |
+
+Table 2
+
+| Type of rock | Density (g/cm³) |
+|---|---|
+| J | 1.5 |
+| K | 2.0 |
+| L | 3.0 |
+| M | 6.0 |
+
+Based on the figure and the tables, the rock is most likely of which type?`,
+    options: [`Type K`, `Type M`, `Type L`, `Type J`],
+    correctAnswer: 2,
+    explanation: `Figure 1 gives 2 cm of stretch for each newton, so the rock pulls with 6 N in air (600 g) and 4 N under water. The water pushes up with 2 N, so the volume is 200 cm³, and the density is 600 ÷ 200 = 3.0 g/cm³, Type L. Type K comes from using the 4 N reading for the mass. Type J is 6 N divided by 4 N, which is not a density. Type M divides the 12 cm stretch by 2.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Table 1 gives the power made by two wind turbines at three wind speeds. Table 2 gives the number of hours each day that the wind blows at each speed at two sites. (Energy = power × time.)
+
+Table 1
+
+| Wind speed (m/s) | Turbine 1 (kW) | Turbine 2 (kW) |
+|---|---|---|
+| 5 | 1 | 3 |
+| 10 | 8 | 11 |
+| 15 | 20 | 11 |
+
+Table 2
+
+| Wind speed (m/s) | Site X (h) | Site Y (h) |
+|---|---|---|
+| 5 | 12 | 4 |
+| 10 | 8 | 8 |
+| 15 | 4 | 12 |
+
+Which turbine would make more energy each day at each site?`,
+    options: [`Turbine 1 at both sites`, `Turbine 2 at both sites`, `Turbine 2 at Site X and Turbine 1 at Site Y`, `Turbine 1 at Site X and Turbine 2 at Site Y`],
+    correctAnswer: 2,
+    explanation: `Multiply each power by its hours and add. At Site X, Turbine 1 makes 12 + 64 + 80 = 156 kWh and Turbine 2 makes 36 + 88 + 44 = 168 kWh. At Site Y, Turbine 1 makes 4 + 64 + 240 = 308 kWh and Turbine 2 makes 12 + 88 + 132 = 232 kWh. Turbine 1 has the highest power in the table, and Turbine 2 wins at two of the three speeds, but neither fact settles both sites.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Three grasses grow beside a river. Where they grow together, the one that grows fastest crowds out the others.
+
+Table 1
+
+| Distance from river (m) | 10 | 20 | 30 | 40 | 50 |
+|---|---|---|---|---|---|
+| Soil moisture in a normal year (%) | 40 | 30 | 20 | 15 | 10 |
+
+Table 2
+
+| Soil moisture (%) | Grass P (cm/week) | Grass Q (cm/week) | Grass R (cm/week) |
+|---|---|---|---|
+| 10 | 1 | 3 | 6 |
+| 15 | 2 | 5 | 6 |
+| 20 | 4 | 7 | 5 |
+| 25 | 6 | 8 | 3 |
+| 30 | 9 | 7 | 2 |
+| 40 | 10 | 4 | 1 |
+| 50 | 8 | 2 | 0 |
+
+In a wet year, the soil moisture is 10 percentage points higher at every distance. At which of the distances in Table 1 would Grass Q be found in a wet year?`,
+    options: [`30 m only`, `40 m only`, `30 m, 40 m and 50 m`, `40 m and 50 m only`],
+    correctAnswer: 3,
+    explanation: `Add 10 to each moisture first: 50, 40, 30, 25 and 20. Grass Q is the fastest only at 25% (40 m) and 20% (50 m). At 30 m the moisture is 30%, where Q still grows 7 cm per week, but P grows 9 and crowds it out. The answer 30 m only describes a normal year, and 40 m only is where Q grows its very fastest.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Figure 1 is a graph of the surface temperature of a star (K) on the x-axis against its power output (units) on the y-axis. The curve passes through (4,500, 1.5), (6,000, 5), (8,000, 16) and (10,000, 50). Table 1 describes four stars that lie on this curve.
+
+Table 1
+
+| Star | Surface temperature (K) | Distance from Earth (units) |
+|---|---|---|
+| W | 8,000 | 4 |
+| X | 6,000 | 1 |
+| Y | 10,000 | 5 |
+| Z | 4,500 | 0.5 |
+
+When a star is moved twice as far away, it looks one-fourth as bright. Which list ranks the stars from the one that looks brightest from Earth to the one that looks dimmest?`,
+    options: [`Y, W, X, Z`, `Z, X, Y, W`, `Z, X, W, Y`, `Y, X, W, Z`],
+    correctAnswer: 1,
+    explanation: `Twice the distance means one-fourth the brightness, so divide the power output by the distance squared: W is 16 ÷ 16 = 1, X is 5 ÷ 1 = 5, Y is 50 ÷ 25 = 2, and Z is 1.5 ÷ 0.25 = 6. The order is Z, X, Y, W. The order Y, W, X, Z ranks power output alone, and Z, X, W, Y ranks nearness alone. Dividing by the distance without squaring it gives Y, X, W, Z.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `In a set of ponds, the water fleas produce 10 young per 100 fleas each day. The only deaths are of fleas eaten by fish. Table 1 gives the number of fleas that one fish eats in a day when different numbers of fleas are present. Table 2 describes four ponds.
+
+Table 1
+
+| Fleas in the pond | Fleas eaten by one fish each day |
+|---|---|
+| 100 | 5 |
+| 200 | 9 |
+| 400 | 12 |
+| 800 | 13 |
+
+Table 2
+
+| Pond | Fleas | Fish |
+|---|---|---|
+| 1 | 100 | 3 |
+| 2 | 200 | 2 |
+| 3 | 400 | 3 |
+| 4 | 800 | 7 |
+
+In which ponds will the number of fleas fall over the next day?`,
+    options: [`Ponds 3 and 4 only`, `Pond 4 only`, `Ponds 1 and 4 only`, `Ponds 2 and 3 only`],
+    correctAnswer: 2,
+    explanation: `Compare young produced with fleas eaten in each pond. Pond 1: 10 produced, 15 eaten. Pond 2: 20 produced, 18 eaten. Pond 3: 40 produced, 36 eaten. Pond 4: 80 produced, 91 eaten. The numbers fall in Ponds 1 and 4. Ponds 3 and 4 lose the most fleas, but Pond 3 replaces all of them. Ponds 2 and 3 are the ones in which the fleas increase.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `In a pressure cooker, steam builds up until the pressure inside is 100 kPa greater than the pressure of the air outside. A valve then holds it there.
+
+Table 1
+
+| Altitude (km) | Pressure of the air outside (kPa) |
+|---|---|
+| 0 | 100 |
+| 5.5 | 50 |
+
+Figure 1 is a graph of the pressure on water (kPa) on the x-axis against the temperature at which the water boils (°C) on the y-axis. The curve passes through (50, 81), (100, 100), (150, 111) and (200, 120).
+
+Table 2
+
+| Temperature of boiling water (°C) | Time to cook beans (min) |
+|---|---|
+| 81 | 240 |
+| 100 | 60 |
+| 111 | 28 |
+| 120 | 15 |
+
+How long would it take to cook the beans in the boiling water of a pressure cooker at an altitude of 5.5 km?`,
+    options: [`15 min`, `28 min`, `60 min`, `240 min`],
+    correctAnswer: 1,
+    explanation: `The passage says that the cooker adds 100 kPa to the outside pressure, so at 5.5 km the pressure inside is 50 + 100 = 150 kPa. Water then boils at 111°C, and the beans take 28 min. The time of 15 min is for a cooker at sea level, where the pressure inside is 200 kPa. The time of 60 min treats 100 kPa as the pressure inside, and 240 min is for an open pot at 5.5 km.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Enzymes X and Y each cut DNA wherever a certain sequence occurs. One cut in a circle of DNA turns it into one straight piece, and each further cut adds one more piece. In a gel, pieces of DNA spread out by length, and pieces of equal length form a single band. Figure 1 is a graph of the length of a piece (thousands of bases) on the x-axis against the distance it moves (mm) on the y-axis. The curve passes through (1, 40), (2, 30), (4, 20) and (8, 10).
+
+Samples of a circle of DNA that is 8 thousand bases long were cut and run in the gel.
+
+| Enzyme used | Distance moved by each band (mm) |
+|---|---|
+| X only | 10 |
+| Y only | 20 |
+
+If a sample were cut by X and Y together, which set of bands would be possible?`,
+    options: [`10 mm and 20 mm`, `20 mm and 30 mm`, `30 mm only`, `20 mm, 30 mm and 40 mm`],
+    correctAnswer: 1,
+    explanation: `Enzyme X gives one piece of 8 thousand bases, so it cuts once. Enzyme Y gives a band at 4 thousand, and the pieces must add to 8, so Y cuts twice and makes two equal pieces. Together they make three cuts and three pieces: one piece of 4 stays whole and X cuts the other, for example into 2 and 2. That gives bands at 20 mm and 30 mm. Bands at 10 mm and 20 mm just combine the two rows, but no piece of 8 can remain. Pieces of 4, 2 and 1 add to only 7, and a single band of 2's would need four pieces.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `As air rises, it cools by 10°C for each kilometer. Its dew point, the temperature at which clouds form, falls by 2°C for each kilometer. Clouds form at the height where the two become equal.
+
+| Station | Altitude of station (km) | Air temperature (°C) | Dew point (°C) |
+|---|---|---|---|
+| A | 0 | 30 | 14 |
+| B | 1.0 | 24 | 18 |
+| C | 0.2 | 28 | 20 |
+| D | 0 | 20 | 8 |
+
+If air rises from each station, over which station will clouds form at the lowest altitude above sea level?`,
+    options: [`Station C`, `Station A`, `Station D`, `Station B`],
+    correctAnswer: 0,
+    explanation: `The gap between the two temperatures closes by 8°C for each kilometer of rise. The gaps of 16, 6, 8 and 12 degrees close after 2.0, 0.75, 1.0 and 1.5 km. Adding the altitude of each station gives 2.0, 1.75, 1.2 and 1.5 km above sea level, so the lowest clouds form over Station C. Station B has the smallest gap, but its air starts 1 km up. Station D starts at sea level with the coolest air, but its gap is larger.`,
+    difficulty: 'hard',
     yield: 'HIGH',
     part: 3,
   },

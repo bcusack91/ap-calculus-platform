@@ -554,7 +554,7 @@ What is the most likely reason for using a new panel in every drop?`,
     ],
     correctAnswer: 3,
     explanation: `If a panel were reused, damage too small to see could make it crack on a later drop, and the crack would be blamed on the case being tested. A fresh panel keeps the starting condition the same for every drop. A new panel of the same kind does not change the mass, and using different types of glass or different heights would add variables, the opposite of the purpose.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -756,6 +756,151 @@ Which of the student's results is still correct?`,
     explanation: `The error is not a fixed amount: every reading is 1.1 times the true value. Subtracting two readings leaves a difference that is also 1.1 times too large, so a temperature rise and a difference between beakers are both wrong. In a ratio of two rises, the factor of 1.1 is in the top and the bottom and cancels. When the thermometer showed 50°C the water was only about 45°C, so that time is wrong too. Subtraction removes an error only if the error is the same at every temperature.`,
     difficulty: 'hard',
     top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────── December 2026: harder items for the 30+ quiz (all parts), added at the end so earlier positions stay put ─────────
+  {
+    question: `A scientist kept two beating frog hearts in separate dishes of salt solution. When the scientist stimulated the nerve attached to Heart 1, Heart 1 slowed down. Solution from the dish of Heart 1 was then moved to the dish of Heart 2, which has no nerve attached, and Heart 2 slowed down too.
+
+As a control, the steps were repeated with two new hearts, but the nerve was not stimulated. Moving the solution did not slow the second heart.
+
+Which explanation for the slowing of Heart 2 does the control rule out?`,
+    options: [`Stimulating a nerve can affect a heart it is not attached to.`, `Heart 1's nerve gave off a chemical that slows a heart.`, `Solution from around any beating heart will slow a heart.`, `A chemical can pass between hearts through a solution.`],
+    correctAnswer: 2,
+    explanation: `The control kept everything the same except the stimulation. Since the second heart did not slow, solution that has simply been around a beating heart does not do it. The slowing depends on the stimulation. That leaves standing, and in fact supports, the ideas that the nerve gave off a chemical, that the chemical traveled in the solution, and that the stimulation therefore affected a heart with no nerve attached.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Bean plants grow taller in garden soil that has been baked in an oven. Baking kills the microbes in soil, but it may also change the soil in other ways. To learn more, students grew beans in three pots.
+
+| Pot | Soil | Height (cm) |
+|---|---|---|
+| 1 | not baked | 10 |
+| 2 | baked | 16 |
+| 3 | baked, with live soil microbes then added back | 15 |
+
+Which conclusion is best supported by the results?`,
+    options: [`Other effects of baking caused only about 1 cm of the extra growth.`, `Killing the microbes caused all 6 cm of the extra growth.`, `Other effects of baking caused about 5 cm of the extra growth.`, `Killing the microbes caused about 5 cm of the extra growth.`],
+    correctAnswer: 2,
+    explanation: `Pots 2 and 3 were both baked and differ only in their microbes, so the microbes account for about 1 cm. Pots 1 and 3 both have live microbes and differ only in the other effects of baking, and they differ by 5 cm. So most of the gain came from something other than killing the microbes. Comparing only Pots 1 and 2 cannot separate the two causes, and giving 5 cm to the microbes swaps the two comparisons.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A student wants to know how the surface area of a sugar sample affects the time it takes to dissolve. All other features of the sample, including its mass, should stay the same. The student can cut solid cubes of sugar of any size from one large block.
+
+Which two samples should the student compare?`,
+    options: [`Two 1 cm cubes and one 2 cm cube`, `Four 1 cm cubes and one 2 cm cube`, `Eight 1 cm cubes and one 2 cm cube`, `One 1 cm cube and one 2 cm cube`],
+    correctAnswer: 2,
+    explanation: `The mass must match, so the volumes must match. A 2 cm cube has a volume of 2 × 2 × 2 = 8 cm³, the same as eight 1 cm cubes. The surface areas then differ: 24 cm² for the large cube and 48 cm² for the eight small ones. Four 1 cm cubes have the same surface area as the large cube, 24 cm², but half the mass, which is the reverse of what is needed. Two cubes match the lengths but not the mass.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A student measured the fastest swimming speed of one fish at three water temperatures. The fish swam five trials in a row, and it tired by the same amount in each trial.
+
+| Trial | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Temperature (°C) | 10 | 15 | 20 | 15 | 10 |
+| Speed (cm/s) | 50 | 58 | 66 | 52 | 38 |
+
+If the fish had been fully rested before every trial, its speed at 20°C would most likely have been:`,
+    options: [`66 cm/s`, `69 cm/s`, `72 cm/s`, `78 cm/s`],
+    correctAnswer: 2,
+    explanation: `Use the repeated temperatures to measure the tiring. At 10°C the speed fell 12 cm/s from Trial 1 to Trial 5, four trials later, or 3 cm/s per trial. At 15°C it fell 6 cm/s in two trials, which agrees. By Trial 3 the fish had already swum two trials, so it had lost 6 cm/s, and rested it would have reached 72 cm/s. The value 69 allows for only one trial of tiring, and 78 takes 6 cm/s as the loss for each trial.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A meter measures how much light a sample absorbs. The absorbance of a dye is proportional to its concentration, but the glass tube and the water in it also absorb some light.
+
+| What was placed in the meter | Absorbance |
+|---|---|
+| Empty tube | 0.05 |
+| Tube filled with water | 0.08 |
+| Tube filled with dye solution, 2.0 mg/L | 0.28 |
+| Tube filled with dye solution, unknown | 0.48 |
+
+The concentration of the unknown dye solution is closest to:`,
+    options: [`3.4 mg/L`, `3.7 mg/L`, `4.0 mg/L`, `4.8 mg/L`],
+    correctAnswer: 2,
+    explanation: `Only the dye's own absorbance is proportional to its concentration, so first subtract what the tube and water absorb together, 0.08. The known solution gives 0.20 for 2.0 mg/L, and the unknown gives 0.40, so it is 4.0 mg/L. Using the readings as they stand gives about 3.4 mg/L. Subtracting only the empty tube gives about 3.7 mg/L. The value 4.8 subtracts the 0.08 from the known solution but not from the unknown.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Fish placed in fresh tap water died, but fish placed in tap water that had been bubbled with air lived. Tap water contains chlorine and only a little oxygen. Bubbling any gas through water drives out the other gases dissolved in it, including chlorine and oxygen.
+
+Which additional tank would best show whether the fish were saved by the added oxygen or by the loss of chlorine?`,
+    options: [`Tap water bubbled with air for twice as long`, `Chlorine-free water, low in oxygen, bubbled with air`, `Tap water bubbled with pure oxygen`, `Chlorine-free water, low in oxygen, not bubbled`],
+    correctAnswer: 3,
+    explanation: `The test must change only one of the two things. Chlorine-free water that is not bubbled lacks chlorine but is still low in oxygen: if fish live there, losing chlorine was enough, and if they die, the oxygen mattered. Bubbling with pure oxygen adds oxygen and drives out chlorine at the same time, as air did. Bubbling with air for longer only repeats both changes. Chlorine-free water bubbled with air has plenty of oxygen and no chlorine, so fish would live under either idea.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A student will test Fertilizers A, B and C on nine plants set out in 3 rows and 3 columns. Row 1 is nearest the window and gets the most light, and Row 3 gets the least. A water pipe runs along the columns: plants in Column 1 get the most water, and plants in Column 3 get the least.
+
+Which arrangement, listed from Column 1 to Column 3 in each row, best keeps light and water from affecting the comparison of the fertilizers?`,
+    options: [`Row 1: A B C; Row 2: B C A; Row 3: C A B`, `Row 1: A A A; Row 2: B B B; Row 3: C C C`, `Row 1: A B C; Row 2: A B C; Row 3: A B C`, `Row 1: A B C; Row 2: C B A; Row 3: A B C`],
+    correctAnswer: 0,
+    explanation: `Each fertilizer should appear once in every row, so that all get the same mix of light, and once in every column, so that all get the same mix of water. Only the arrangement with rows A B C, B C A and C A B does both. Repeating A B C in each row evens out the light but always gives A the most water. Whole rows of one fertilizer give A the most light. Reversing just the middle row still leaves B in Column 2 every time.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A student found the acceleration due to gravity, g, by timing a pendulum. The student timed 10 full swings, divided by 10 to get the time T for one swing, and used the formula g = 39.5 × L ÷ T², where L is the distance from the support to the center of the bob.
+
+Which mistake would make the calculated value of g too high?`,
+    options: [`Recording a mass for the bob that was too small`, `Measuring L only to the top of the bob`, `Counting 10 swings when only 9 had taken place`, `Stopping the timer a little after the last swing ended`],
+    correctAnswer: 2,
+    explanation: `T is in the bottom of the formula, so a T that is too small makes g too high. If only 9 swings took place but the time was divided by 10, T comes out too small. Stopping the timer late makes T too large and g too low. Measuring only to the top of the bob makes L too small, which also makes g too low. The mass of the bob is not in the formula at all.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A rope must hold at least 800 kg, and a 100 m length of it must have a mass of no more than 15 kg. Engineers tested two thin ropes made of the chosen material.
+
+| Diameter (mm) | Load held before breaking (kg) | Mass of 100 m (kg) |
+|---|---|---|
+| 5 | 125 | 2 |
+| 10 | 500 | 8 |
+
+If the pattern in the table continues, which diameter would meet both requirements?`,
+    options: [`12 mm`, `13 mm`, `14 mm`, `16 mm`],
+    correctAnswer: 1,
+    explanation: `Doubling the diameter made both the load and the mass 4 times as large, so both depend on the diameter squared. At 10 mm, where the square is 100, each unit of the square adds 5 kg of load and 0.08 kg of mass. For 13 mm the square is 169: about 845 kg and 13.5 kg, which meets both. For 12 mm the load is only 720 kg. For 14 mm the mass is about 15.7 kg. Treating the load as directly proportional to the diameter leads to 16 mm, which would be far too heavy.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A biologist netted fish in a lake in two years. The net used in 2020 had larger holes, and many fish shorter than 20 cm could slip through it. Neither net let longer fish escape. All other steps were the same.
+
+| Length of fish | Caught in 2010 (small holes) | Caught in 2020 (large holes) |
+|---|---|---|
+| Less than 10 cm | 180 | 5 |
+| 10 cm to 20 cm | 80 | 45 |
+| More than 20 cm | 40 | 40 |
+
+Which conclusion about the lake is best supported by the data?`,
+    options: [`The fish in the lake were longer, on average, in 2020.`, `The total number of fish fell by more than half.`, `The number of fish longer than 20 cm changed little.`, `The number of fish shorter than 10 cm fell sharply.`],
+    correctAnswer: 2,
+    explanation: `Only the fish longer than 20 cm were caught equally well by both nets, so only their numbers can be compared from year to year, and they stayed at 40. The drops in the smaller sizes, and so the drop in the total from 300 to 90, could come from fish slipping through the larger holes. For the same reason, the longer average in the 2020 catch may describe the net and not the lake.`,
+    difficulty: 'hard',
     yield: 'HIGH',
     part: 3,
   },

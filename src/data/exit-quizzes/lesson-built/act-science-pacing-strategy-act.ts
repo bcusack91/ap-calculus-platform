@@ -883,6 +883,247 @@ At 60 min a drug was added. Every 10 minutes the drug kills half of the bacteria
     yield: 'HIGH',
     part: 3,
   },
+  // ───────── December 2026: harder items for the 30+ quiz (all parts), added at the end so earlier positions stay put ─────────
+  {
+    question: `An earthquake sends out fast P waves and slower S waves. The time between their arrivals at a station depends on the station's distance from the earthquake. An earthquake has a single magnitude, no matter where it is recorded.
+
+Table 1
+
+| Time between P and S waves (s) | Distance (km) |
+|---|---|
+| 10 | 80 |
+| 20 | 160 |
+| 40 | 320 |
+
+Table 2: height of the largest wave recorded (mm)
+
+| Distance (km) | Magnitude 4 | Magnitude 5 | Magnitude 6 |
+|---|---|---|---|
+| 80 | 10 | 100 | 1,000 |
+| 160 | 2 | 20 | 200 |
+| 320 | 0.4 | 4 | 40 |
+
+For one earthquake, Station J recorded 20 s between the P and S waves and a largest wave of 20 mm. Station K recorded 40 s between the waves. The largest wave recorded at Station K was most likely:`,
+    options: [`4 mm`, `10 mm`, `20 mm`, `40 mm`],
+    correctAnswer: 0,
+    explanation: `Station J is 160 km away, and a 20 mm wave there means magnitude 5. Station K is 320 km away, and the magnitude is still 5, so Table 2 gives 4 mm. The value 10 mm assumes that twice the distance means half the height. The value 20 mm keeps the height, rather than the magnitude, the same at both stations, and 40 mm pairs the longer time with a larger magnitude.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Blood picks up oxygen in the lungs and gives some of it up in the muscles. The table shows the percent of a species' blood that is loaded with oxygen at different oxygen pressures.
+
+| Oxygen pressure (units) | Species A (% loaded) | Species B (% loaded) |
+|---|---|---|
+| 30 | 60 | 35 |
+| 60 | 90 | 60 |
+| 100 | 98 | 95 |
+
+In both species, the oxygen pressure in the muscles is 30 units. In the lungs it is 100 units at sea level and 60 units high in the mountains. Which species' blood delivers more oxygen to the muscles at each place?`,
+    options: [`Species A at sea level and Species B in the mountains`, `Species B at sea level and Species A in the mountains`, `Species A at both places`, `Species B at both places`],
+    correctAnswer: 1,
+    explanation: `The oxygen delivered is the percent loaded in the lungs minus the percent still loaded when the blood leaves the muscles. At sea level, A delivers 98 − 60 = 38 and B delivers 95 − 35 = 60. In the mountains, A delivers 90 − 60 = 30 and B delivers 60 − 35 = 25. Species A has the higher percent in every row, but its blood also keeps more of its oxygen in the muscles.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A glacier gains ice from snow and loses ice by melting. The front of the glacier moves forward or back in response to a gain or loss of ice, but only about 10 years after it happens.
+
+| Years | Ice gained from snow (units) | Ice lost by melting (units) |
+|---|---|---|
+| 1950 to 1960 | 30 | 20 |
+| 1960 to 1970 | 28 | 24 |
+| 1970 to 1980 | 25 | 27 |
+| 1980 to 1990 | 22 | 30 |
+
+Based on the passage and the table, the front of the glacier was farthest forward in about:`,
+    options: [`1960`, `1970`, `1980`, `1990`],
+    correctAnswer: 2,
+    explanation: `The glacier gained more ice than it lost until 1970, so its mass was greatest in 1970. The front responds about 10 years later, so it went on moving forward until about 1980. The year 1970 is right for the mass but leaves out the delay. The net gain was largest from 1950 to 1960, but the glacier kept growing, more slowly, for another 10 years. By 1990 the front had been moving back for years.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A radioactive isotope can be used to find the age of a sample only if between 1 and 5 half-lives have passed since the sample formed.
+
+| Isotope | Half-life (years) | Found in |
+|---|---|---|
+| J | 5,000 | bone |
+| K | 100,000 | cave stone |
+| L | 2 million | volcanic ash |
+
+| Site | Sample | Likely age (years) |
+|---|---|---|
+| 1 | bone | 40,000 |
+| 2 | cave stone | 60,000 |
+| 3 | volcanic ash | 1 million |
+| 4 | cave stone | 400,000 |
+
+At which site could the sample be dated with one of these isotopes?`,
+    options: [`Site 2`, `Site 1`, `Site 3`, `Site 4`],
+    correctAnswer: 3,
+    explanation: `Divide each age by the half-life of the isotope found in that kind of sample. Site 1 is 40,000 ÷ 5,000 = 8 half-lives, which is too many. Site 2 is 0.6 of a half-life and Site 3 is 0.5, which are too few. Site 4 is 400,000 ÷ 100,000 = 4, which is in the range. An age smaller than the half-life may look safe, but too little of the isotope has changed by then.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The *apparent magnitude* of a star tells how bright it looks from Earth. Its *absolute magnitude* tells how bright it would look from a distance of 10 parsecs. On both scales, a lower number means a brighter star.
+
+| Star | Apparent magnitude | Absolute magnitude |
+|---|---|---|
+| P | 1.0 | −4.0 |
+| R | −1.0 | 1.5 |
+| S | 8.0 | 11.0 |
+| T | 6.0 | 3.0 |
+
+Which star is farthest from Earth?`,
+    options: [`Star R`, `Star P`, `Star T`, `Star S`],
+    correctAnswer: 1,
+    explanation: `A star that looks much dimmer from Earth than it would from 10 parsecs must be much farther away than 10 parsecs. Dimmer means a higher number, so look for the apparent magnitude that is the most above the absolute one. For P it is 5 higher, and for T it is 3 higher. For R and S it is lower, so those two are closer than 10 parsecs. Star S looks the dimmest from Earth, but only because it gives off very little light. Star P is so bright that it looks bright even from far away.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A crab is called a *conformer* at salt levels where its body fluid matches the water around it, and a *regulator* at salt levels where its body fluid stays nearly steady as the water changes. The table gives the salt level in the body fluid (units) of three kinds of crab.
+
+| Salt level of water (units) | Crab J | Crab K | Crab L |
+|---|---|---|---|
+| 15 | 15 | 30 | 26 |
+| 25 | 25 | 30 | 27 |
+| 35 | 35 | 30 | 35 |
+| 45 | 45 | 30 | 45 |
+
+A scientist has a crab of one of these kinds. Its body fluid was at 35 units in water at 35 units, and at 45 units in water at 45 units. Which kinds could it be, and which test would tell for certain?`,
+    options: [`J only; no other test is needed`, `J or L; test it in water at 40 units`, `K or L; test it in water at 25 units`, `J or L; test it in water at 15 units`],
+    correctAnswer: 3,
+    explanation: `In water at 35 and 45 units, both J and L match the water, so the results fit either one. At 15 units they differ widely: J would be at 15 and L at about 26. At 40 units both would most likely be at 40, so that test tells nothing. K stays at 30 in all water, so it is already ruled out. Crab L is a regulator only in less salty water, which is why a test in salty water cannot separate it from J.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `After a nerve cell fires, it cannot fire at all for the next 2 ms (the *absolute refractory period*). For the 3 ms after that (the *relative refractory period*), it fires only if a stimulus is at least 20 mV. At any other time, a stimulus of at least 10 mV makes it fire. A stimulus that does not make the cell fire has no effect on these periods.
+
+A cell that had been at rest was given six stimuli.
+
+| Time (ms) | 0 | 1 | 4 | 6 | 7 | 9 |
+|---|---|---|---|---|---|---|
+| Stimulus (mV) | 10 | 30 | 15 | 10 | 25 | 25 |
+
+How many times did the cell fire?`,
+    options: [`2`, `3`, `4`, `6`],
+    correctAnswer: 1,
+    explanation: `The cell fires at 0 ms. At 1 ms it cannot fire at all, and at 4 ms it needs 20 mV but gets 15. At 6 ms more than 5 ms have passed, so 10 mV is enough, and it fires. That starts the periods again: at 7 ms it cannot fire, but at 9 ms, 3 ms after firing, 25 mV is enough. It fires 3 times, at 0, 6 and 9 ms. Counting 4 forgets that the periods start over at 6 ms. Counting 6 looks only for stimuli of at least 10 mV.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Two students explain why dry sand looks darker when it is wet.
+
+Student 1: Water absorbs some of the light that passes through it. A film of water on any surface makes the surface look darker.
+
+Student 2: Water itself absorbs almost no light. When water fills the gaps between grains, light goes deeper into the sand and bounces among more grains before it comes out. The grains absorb a little more light at every bounce.
+
+Which result would go against Student 1's explanation and be expected from Student 2's?`,
+    options: [`Wet sand becomes lighter in color as the water in it dries up.`, `A smooth white tile looks no darker when a film of water covers it.`, `Wet sand looks darker when a deeper layer of water covers it.`, `Dry sand with large grains looks darker than dry sand with fine grains.`],
+    correctAnswer: 1,
+    explanation: `Student 1 says that a film of water darkens any surface, so a wet tile should look darker. Student 2 says that the darkening comes from bounces among grains, and a smooth tile has no gaps for water to fill, so no change is expected. Wet sand growing lighter as it dries fits both views. A deeper layer darkening the sand more is what Student 1 would expect. Neither student says anything about the grain size of dry sand.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The *fundamental range* of a species is where it can live when it is alone. Its *realized range* is where it actually lives when other species are present. Two kinds of barnacle grow on shore rocks. The lowest height at which each can live is the same in any climate, and the highest is set by how dry the rocks get.
+
+| Barnacle | Fundamental range (m above low tide) | Realized range (m above low tide) |
+|---|---|---|
+| P | 0 to 6 | 0 to 6 |
+| Q | 2 to 8 | 6 to 8 |
+
+If the climate became drier and lowered the highest point at which each barnacle can live by 2 m, the realized range of Barnacle Q would most likely be:`,
+    options: [`2 m to 6 m`, `4 m to 8 m`, `4 m to 6 m`, `6 m to 8 m`],
+    correctAnswer: 2,
+    explanation: `Barnacle P lives everywhere it can, and Q is missing from the 2 m to 6 m zone that P fills, so P keeps Q out wherever the two overlap. In the drier climate P would reach only 4 m, and Q could live no higher than 6 m. Q would therefore hold 4 m to 6 m. The range from 2 m to 6 m is Q's new fundamental range, which ignores P. The range from 4 m to 8 m lowers the limit for P but not for Q.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Water in an open pot at sea level was heated on a burner, and its temperature was recorded every 2 minutes.
+
+| Time (min) | 0 | 2 | 4 | 6 | 8 |
+|---|---|---|---|---|---|
+| Temperature (°C) | 20 | 38 | 54 | 68 | 80 |
+
+If the heating continued and some water remained in the pot, the temperature at 14 minutes was most likely closest to:`,
+    options: [`92°C`, `100°C`, `104°C`, `116°C`],
+    correctAnswer: 1,
+    explanation: `The gains are 18, 16, 14 and 12 degrees, so the next ones would be 10, 8 and 6, giving 90°C, 98°C and then 104°C. But water in an open pot at sea level cannot get hotter than its boiling point, so the reading stays at 100°C. The value 116°C adds 12 degrees for each of the three steps and also passes the boiling point. The value 92°C adds just one more step of 12 degrees.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A 100 g block of metal at 100°C was dropped into different masses of water at 20°C. No heat escaped, and the final temperature was recorded.
+
+| Mass of water (g) | 100 | 200 |
+|---|---|---|
+| Final temperature (°C) | 28 | 24 |
+
+If the block had been dropped into 400 g of water at 20°C, the final temperature would have been closest to:`,
+    options: [`12°C`, `16°C`, `20°C`, `22°C`],
+    correctAnswer: 3,
+    explanation: `The final temperature must be above the water's starting temperature of 20°C, since the water can only gain heat from the hotter metal. That removes 12°C (half of 24) and 16°C (4 degrees less for each 100 g). What depends on the mass of water is the rise: 8 degrees for 100 g and 4 degrees for 200 g, so 2 degrees for 400 g. The final temperature is 22°C. A reading of 20°C would mean that the metal gave up no heat.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A cart of adjustable mass was rolled at a set speed into a soft barrier, and the distance it took to stop was recorded. One of the six distances was written down incorrectly.
+
+| Trial | Mass (kg) | Speed (m/s) | Stopping distance (cm) |
+|---|---|---|---|
+| 1 | 1 | 10 | 5 |
+| 2 | 2 | 10 | 10 |
+| 3 | 1 | 20 | 20 |
+| 4 | 2 | 20 | 30 |
+| 5 | 1 | 30 | 45 |
+| 6 | 3 | 10 | 15 |
+
+Which trial's distance was most likely written down incorrectly?`,
+    options: [`Trial 5`, `Trial 4`, `Trial 6`, `Trial 3`],
+    correctAnswer: 1,
+    explanation: `At 10 m/s, the distance is proportional to the mass: 5, 10 and 15 cm. For 1 kg, the distance grows with the square of the speed: 5, 20 and 45 cm for speeds of 10, 20 and 30 m/s. Both patterns predict 40 cm for 2 kg at 20 m/s, but Trial 4 says 30. Trials 3 and 5 look like big jumps, but they agree with each other. Trial 4 looks reasonable only because 30 falls between 20 and 45.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `The table gives the time that the bacteria in a certain food need to double in number.
+
+| Temperature (°C) | Doubling time (h) |
+|---|---|
+| 10 | 8 |
+| 20 | 2 |
+| 30 | 0.5 |
+
+Food that held 1,000 bacteria per gram was left at 20°C for 6 hours and then moved to 10°C. The food is unsafe once it holds 64,000 bacteria per gram. How many hours after it was moved did the food become unsafe?`,
+    options: [`6 h`, `18 h`, `24 h`, `48 h`],
+    correctAnswer: 2,
+    explanation: `Six hours at 20°C is three doublings, so the food held 8,000 bacteria per gram when it was moved. Going from 8,000 to 64,000 takes three more doublings, and at 10°C each takes 8 hours: 24 hours. The value 6 h is the time needed if the food had stayed at 20°C. The value 48 h counts all six doublings at 10°C. The value 18 h takes the first 6 hours away from 24, but the question counts from the move.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-science-pacing-strategy-act')

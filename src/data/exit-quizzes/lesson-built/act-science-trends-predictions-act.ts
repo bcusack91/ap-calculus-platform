@@ -323,7 +323,7 @@ Which is the most reasonable estimate of the percent sprouted by Day 15?`,
     ],
     correctAnswer: 2,
     explanation: `The percent sprouted is a running total, so it cannot fall below 88%, and no more than 100% of the seeds can sprout; with the gains already shrinking from 32 to 24, the value will lie between those limits. Continuing the latest or the early gain gives 136% or 152%, which extrapolates straight past the 100% ceiling. Shrinking gains mean slower sprouting, not fewer sprouted seeds, so a total cannot drop to 70%.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 2,
   },
@@ -883,6 +883,214 @@ Which graph, with time on the x-axis and the cart's SPEED on the y-axis, best re
     options: [`A straight line that rises from zero`, `A curve that rises more and more steeply`, `A level line above zero`, `A curve that rises and then levels off`],
     correctAnswer: 0,
     explanation: `Speed is the distance covered in each second: 2, 6, 10 and 14 m. These grow by the same amount, 4, every second, so the speed climbs along a straight line. A curve that gets steeper is the graph of the total distance, which is what the table lists. A level line would need equal distances each second, and leveling off would need the gains to shrink.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────── December 2026: harder items for the 30+ quiz (all parts), added at the end so earlier positions stay put ─────────
+  {
+    question: `The table gives the mean rate at which water entered and left a reservoir in each of four months.
+
+| Month | Water entering (million L/day) | Water leaving (million L/day) |
+|---|---|---|
+| March | 20 | 30 |
+| April | 22 | 28 |
+| May | 24 | 25 |
+| June | 27 | 22 |
+
+Which statement describes the amount of water in the reservoir over the four months?`,
+    options: [`It fell from March through May and then rose in June.`, `It rose from March through May and then fell in June.`, `It rose during all four months.`, `It fell during all four months.`],
+    correctAnswer: 0,
+    explanation: `The amount falls whenever more water leaves than enters. The changes are −10, −6, −1 and +5 million liters per day, so the reservoir lost water in March, April and May and gained water only in June. More water entered and less water left with each month, which makes it look as if the amount kept rising, but until June that only made the loss slower.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The rate of a certain reaction is directly proportional to the concentration of Compound M. A student ran four trials and changed both the temperature and the concentration.
+
+| Trial | Temperature (°C) | Concentration of M (mol/L) | Rate (units) |
+|---|---|---|---|
+| 1 | 10 | 1 | 2 |
+| 2 | 20 | 2 | 4 |
+| 3 | 30 | 4 | 8 |
+| 4 | 40 | 8 | 12 |
+
+If the concentration were held constant, raising the temperature from 10°C to 40°C would most likely cause the rate to:`,
+    options: [`increase throughout`, `stay about the same, then decrease`, `increase, then stay about the same`, `stay about the same throughout`],
+    correctAnswer: 1,
+    explanation: `Because the rate is proportional to the concentration, divide it out: 2 ÷ 1, 4 ÷ 2, 8 ÷ 4 and 12 ÷ 8 give 2, 2, 2 and 1.5 units for each mol/L. From 10°C to 30°C the rising concentration explains the whole increase, so temperature made no difference there. At 40°C the rate should have been 16, but it was only 12, so the higher temperature lowered it. The rates in the table rise in every trial only because the concentration does.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Students measured the oxygen dissolved in seawater and river water at five places.
+
+| Place | Salt (g/L) | Temperature (°C) | Dissolved oxygen (mg/L) |
+|---|---|---|---|
+| 1 | 5 | 25 | 8.0 |
+| 2 | 5 | 15 | 9.8 |
+| 3 | 20 | 15 | 8.9 |
+| 4 | 20 | 5 | 11.3 |
+| 5 | 35 | 5 | 10.2 |
+
+Based on the table, at a constant temperature, how does the dissolved oxygen change as the amount of salt increases?`,
+    options: [`It increases, then decreases.`, `It stays the same.`, `It decreases.`, `It increases.`],
+    correctAnswer: 2,
+    explanation: `Compare only places with the same temperature. At 15°C, going from 5 to 20 g/L of salt lowers the oxygen from 9.8 to 8.9. At 5°C, going from 20 to 35 g/L lowers it from 11.3 to 10.2. Both pairs show a decrease. Reading down the whole table, the saltier places seem to hold more oxygen, but that is because they are also colder, and cold water holds more.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A pH that is 1 unit lower means a concentration of hydrogen ions that is 10 times as great. The growth rate of a kind of bacteria was measured at four pH values.
+
+| pH | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|
+| Growth rate (units) | 40 | 30 | 20 | 10 |
+
+Which statement describes how the growth rate changed as the concentration of hydrogen ions increased?`,
+    options: [`It became 10 times as great each time the concentration became 10 times as great.`, `It fell by 10 units each time the concentration became 10 times as great.`, `It rose by 10 units each time the concentration became 10 times as great.`, `It rose by 10 units each time the concentration rose by the same amount.`],
+    correctAnswer: 2,
+    explanation: `A higher concentration means a lower pH, so read the table from right to left: the growth rate rises from 10 to 40 as the ions increase. Each step of 1 pH unit multiplies the concentration by 10 and adds 10 units of growth. The growth falls only as the pH rises. The steps in concentration are equal factors, not equal amounts, and the growth rate adds 10 rather than being multiplied by 10.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The eggs of a certain insect do not develop at 10°C or below. Above 10°C, the time they take to hatch was measured at three temperatures.
+
+| Temperature (°C) | 14 | 18 | 26 |
+|---|---|---|---|
+| Time to hatch (days) | 40 | 20 | 10 |
+
+At a constant 12°C, the eggs would most likely hatch in about:`,
+    options: [`45 days`, `47 days`, `50 days`, `80 days`],
+    correctAnswer: 3,
+    explanation: `Count degrees above 10°C, where development starts: 4, 8 and 16 degrees give 40, 20 and 10 days. Each time the degrees above 10 double, the time is cut in half. At 12°C there are only 2 degrees above 10, half of 4, so the time doubles to 80 days. Continuing the straight-line drop of 5 days per degree gives 50 days, but the times climb faster and faster as 10°C is approached. The value 47 days treats the time as inversely proportional to the temperature itself.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Light was measured at several depths in a lake. Each 10 m of water lets through half of the light that enters it.
+
+| Depth (m) | 0 | 10 | 20 | 30 |
+|---|---|---|---|---|
+| Light (units) | 80 | 40 | 20 | 10 |
+
+At what depth would the light most likely be 30 units?`,
+    options: [`Between 10 m and 15 m`, `Exactly 15 m`, `Between 15 m and 20 m`, `Between 5 m and 10 m`],
+    correctAnswer: 0,
+    explanation: `A level of 30 units is halfway between 40 and 20, which suggests 15 m, but the light does not fall along a straight line. It falls faster at first and more slowly later, so from 10 m to 20 m it loses more than half of the 20 units in the first 5 m. It has therefore already dropped below 30 units by 15 m, and it reaches 30 a little before that. The light is 40 units at 10 m, so 30 units must be deeper than 10 m.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A dish holds 100 g of a solution made by dissolving 15 g of salt in 85 g of water. The dish was left in a warm, dry room, and the mass of the solution was recorded.
+
+| Time (h) | 0 | 2 | 4 | 6 |
+|---|---|---|---|---|
+| Mass (g) | 100 | 80 | 60 | 40 |
+
+If the pattern in the table continued for as long as it could, the mass of what was left in the dish after 10 hours would be closest to:`,
+    options: [`0 g`, `5 g`, `15 g`, `20 g`],
+    correctAnswer: 2,
+    explanation: `The mass falls by 10 g each hour, which would reach 0 g at 10 hours. But only the water evaporates, and there were only 85 g of it. It is gone after about 8.5 hours, and the 15 g of solid salt stays in the dish from then on. The value 20 g is the mass at 8 hours, when 5 g of water is still left, and 5 g is that remaining water without the salt.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A ball was thrown straight up, and its height was recorded each second.
+
+| Time (s) | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| Height (m) | 0 | 25 | 40 | 45 |
+
+If the pattern in the table continued, the height of the ball at 5 s was closest to:`,
+    options: [`25 m`, `45 m`, `50 m`, `55 m`],
+    correctAnswer: 0,
+    explanation: `The height changed by 25, then 15, then 5 m, so each change is 10 m less than the one before. The next changes are −5 m and −15 m, which give 40 m at 4 s and 25 m at 5 s: the ball is on its way down. The value 55 m adds 5 m for each of the next two seconds. The values 45 m and 50 m assume that the ball levels off near its highest point, but a ball thrown upward falls back.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Scientists measured the rate of photosynthesis of a plant at different levels of light and carbon dioxide. At any moment, the rate is limited by whichever of the two is in shorter supply.
+
+| Trial | Light (units) | Carbon dioxide (units) | Rate (units) |
+|---|---|---|---|
+| 1 | 1 | 1 | 5 |
+| 2 | 2 | 1 | 8 |
+| 3 | 4 | 1 | 8 |
+| 4 | 2 | 2 | 10 |
+| 5 | 4 | 2 | 16 |
+| 6 | 4 | 3 | 20 |
+
+With light at 3 units and carbon dioxide at 3 units, the rate would most likely be closest to:`,
+    options: [`10 units`, `15 units`, `20 units`, `24 units`],
+    correctAnswer: 1,
+    explanation: `Trials 1, 4 and 6 show the limit set by light: 5, 10 and 20 units for light of 1, 2 and 4, or 5 for each unit of light. Trials 2, 3 and 5 show the limit set by carbon dioxide: 8 units for each unit. With both at 3, light allows 15 and carbon dioxide allows 24, so the lower one, 15, sets the rate. The value 24 uses only the carbon dioxide limit, and 20 is the rate at 4 units of light.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `The volume of a gas sample was measured at several pressures. The temperature did not change.
+
+| Pressure (kPa) | 50 | 100 | 200 | 400 |
+|---|---|---|---|---|
+| Volume (L) | 8 | 4 | 2 | 1 |
+
+A student plots a graph with PRESSURE on the x-axis and 1 ÷ VOLUME on the y-axis. Which describes the graph?`,
+    options: [`A curve that rises and levels off`, `A curve that falls and levels off`, `A straight line that rises`, `A straight line that falls`],
+    correctAnswer: 2,
+    explanation: `Find the values that are plotted: 1 ÷ 8, 1 ÷ 4, 1 ÷ 2 and 1 ÷ 1 are 0.125, 0.25, 0.5 and 1. Each time the pressure doubles, 1 ÷ volume doubles too, so the two are directly proportional and the points lie on a straight line that rises. A curve that falls and levels off is the graph of volume itself. Turning the values upside down changes the direction of the trend and, here, the shape as well.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A hot piece of metal was dropped into cool water. The table gives both temperatures over time.
+
+| Time (min) | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| Metal (°C) | 90 | 60 | 45 | 39 |
+| Water (°C) | 10 | 20 | 25 | 27 |
+
+Which describes a graph with the temperature of the metal on the x-axis and the temperature of the water on the y-axis?`,
+    options: [`A curve that rises and levels off`, `A curve that falls and levels off`, `A straight line that falls`, `A straight line that rises`],
+    correctAnswer: 2,
+    explanation: `Compare the changes in the two temperatures. The metal fell by 30, 15 and 6 degrees while the water rose by 10, 5 and 2, so every 3-degree drop in the metal goes with a 1-degree rise in the water. That constant ratio makes a straight line, and it slopes down from left to right because the water is coolest when the metal is hottest. Plotted against TIME, each temperature gives a curve that levels off, but time is not on either axis here.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A light meter was placed in a dim room and pointed at a lamp. Sheets of tinted plastic were then placed right over the lamp. The light already in the room reached the meter in every trial.
+
+| Trial | Lamp | Sheets over the lamp | Meter reading (units) |
+|---|---|---|---|
+| 1 | off | none | 4 |
+| 2 | on | none | 104 |
+| 3 | on | 1 blue | 54 |
+| 4 | on | 2 blue | 29 |
+| 5 | on | 1 gray | 24 |
+
+With the lamp on and 1 blue sheet and 1 gray sheet over it, the reading would most likely be closest to:`,
+    options: [`10 units`, `12 units`, `14 units`, `27 units`],
+    correctAnswer: 2,
+    explanation: `Trial 1 shows that 4 units come from the room in every reading. Take them away to get the light from the lamp: 100 with no sheets, 50 with one blue, 25 with two blue and 20 with one gray. A blue sheet lets through one-half and a gray sheet one-fifth, so together they let through 10 units, and the room adds 4: 14 units. The value 10 forgets to put the room light back. The value 12 takes half of 24 without removing the room light first, and 27 takes half of 54, which is two blue sheets.`,
     difficulty: 'hard',
     top: true,
     yield: 'HIGH',

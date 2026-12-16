@@ -641,7 +641,7 @@ A student claims: "For both materials, doubling the thickness at least doubled t
     ],
     correctAnswer: 1,
     explanation: `Check each part. Wool: 55 to 110 min is exactly double. Cork: 40 to 75 min is less than the 80 min that doubling requires, so "for both materials" fails and the whole claim fails. The first "Yes" choice checks wool and the comparison but skips cork, and a rise is not the same as a doubling. Wool's times were longer than cork's, so its ice melted later, not sooner.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -790,6 +790,221 @@ A researcher claims: "Hatchlings find their way by light alone, and the slope of
     options: [`It is supported, because in Trial 2 most hatchlings crawled uphill toward the lamp.`, `It is supported, because in Trial 3 some of the hatchlings went away from the sea.`, `It is not supported, because in Trial 1 the light and the slope pointed the same way.`, `It is not supported, because in Trial 3 most hatchlings went downhill without any light.`],
     correctAnswer: 3,
     explanation: `The claim has two parts. Trial 2 shows that light wins when the two cues disagree, which fits the first part. In Trial 3 there was no light to follow, and if slope had no effect about half should have gone each way, but 16 of 20 went downhill. So slope does have an effect when light is absent, and the word "alone" fails. Trial 1 cannot separate the cues, so it neither supports nor refutes the claim. Four strays in the dark do not show that slope is ignored.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────── December 2026: harder items for the 30+ quiz (all parts), added at the end so earlier positions stay put ─────────
+  {
+    question: `When bacteria are spread on a dish that contains an antibiotic, a few resistant ones survive and form colonies. A scientist hypothesized that contact with the antibiotic itself makes a small, constant fraction of any bacteria become resistant.
+
+In Group 1, five equal samples from one large flask of bacteria were each spread on a dish. In Group 2, five small flasks were each started from a few bacteria and grown separately, and an equal sample from each was spread on a dish.
+
+| Dish | 1 | 2 | 3 | 4 | 5 | Mean |
+|---|---|---|---|---|---|---|
+| Group 1 (colonies) | 11 | 9 | 10 | 12 | 8 | 10 |
+| Group 2 (colonies) | 1 | 31 | 3 | 0 | 15 | 10 |
+
+Which statement best evaluates the hypothesis?`,
+    options: [`Contradicted, because the numbers varied so much more in Group 2`, `Supported, because the two groups had the same mean number of colonies`, `Contradicted, because the antibiotic killed most of the bacteria in each group`, `Supported, because colonies formed only after contact with the antibiotic`],
+    correctAnswer: 0,
+    explanation: `If contact with the antibiotic changed a constant fraction, every equal sample should give about 10 colonies, no matter which flask it came from. Group 1 fits that, but Group 2 ranges from 0 to 31. Something must have differed among the separate flasks before they met the antibiotic. The equal means hide this difference. Colonies can be counted only on the dishes, so their appearing there does not show when the resistance arose. That most bacteria die is part of the hypothesis, not evidence against it.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A student hypothesized that the caffeine in a drink, and not its sugar, shortens reaction time. Groups of volunteers were tested after having one of three drinks.
+
+| Drink | Mean reaction time (ms) |
+|---|---|
+| Water | 270 |
+| Water with sugar | 270 |
+| Water with sugar and caffeine | 240 |
+
+Which statement describes what the results show?`,
+    options: [`Caffeine shortened reaction time, at least when sugar was present.`, `Sugar and caffeine must be taken together to shorten reaction time.`, `Sugar has no effect on reaction time, with or without caffeine.`, `Caffeine shortens reaction time whether or not sugar is present.`],
+    correctAnswer: 0,
+    explanation: `Adding caffeine to the sugar drink cut the time by 30 ms, so caffeine mattered in that setting. No group had caffeine without sugar, so the results cannot say whether caffeine works alone or needs the sugar. That leaves both "whether or not sugar is present" and "must be taken together" untested. Sugar did nothing by itself, but its effect in the presence of caffeine was never measured.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A biologist hypothesized that a certain frog calls ONLY on nights when the air is at least 15°C and rain has fallen in the past 24 hours.
+
+| Night | Air temperature (°C) | Hours since last rain | Did frogs call? |
+|---|---|---|---|
+| 1 | 18 | 5 | yes |
+| 2 | 19 | 40 | no |
+| 3 | 12 | 3 | no |
+| 4 | 16 | 30 | yes |
+| 5 | 20 | 6 | no |
+
+Which night's result contradicts the hypothesis?`,
+    options: [`Night 2`, `Night 3`, `Night 5`, `Night 4`],
+    correctAnswer: 3,
+    explanation: `The word ONLY says that frogs never call unless both conditions are met. On Night 4 frogs called although the last rain was 30 hours earlier, so this night breaks the hypothesis. On Night 5 both conditions were met and the frogs were silent, which looks like a problem, but the hypothesis does not say that they call on every such night. On Nights 2 and 3 a condition was missing and the frogs were silent, as expected.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Engineers bent metal strips back and forth at different stresses until the strips broke. One engineer claims that each time the stress is lowered by 10 units, the lifetime of a strip doubles.
+
+| Stress (units) | 100 | 90 | 80 | 60 | 50 |
+|---|---|---|---|---|---|
+| Lifetime (bends) | 1,000 | 2,000 | 4,000 | 16,000 | 24,000 |
+
+Do the data support the claim?`,
+    options: [`Yes; the lifetime doubled from 100 to 90 and again from 90 to 80.`, `No; the lifetime became only 1.5 times as long from 60 to 50.`, `Yes; the lifetime rose each time the stress was lowered.`, `No; the lifetime became 4 times as long from 80 to 60.`],
+    correctAnswer: 1,
+    explanation: `Check the size of each step. From 80 to 60 the stress falls by 20 units, which is two steps, so the lifetime should double twice and become 4 times as long. It does, so that jump supports the claim. From 60 to 50 is one step, and the lifetime should reach 32,000 but is only 24,000. The claim is about every step, so doubling twice at the start is not enough, and neither is a lifetime that merely keeps rising.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `After a year with ordinary weather, a farm agency picked the 20 fields with the lowest yields out of 400 and treated them with a soil spray. The next year, the mean yield of these 20 fields rose from 30 to 38 bags. The mean yield of the other 380 fields was 51 bags in both years.
+
+An agent concludes that the spray raised the yields. What is the best evaluation of this conclusion?`,
+    options: [`Justified, because the other fields show that the weather did not cause the rise`, `Not justified, because fields picked for unusually low yields often do better the next year`, `Justified, because the mean yield of the treated fields rose by more than one-fourth`, `Not justified, because the treated fields still yielded less than the other fields`],
+    correctAnswer: 1,
+    explanation: `The fields were picked because they were at the very bottom that year. Some were there partly through bad luck, such as pests or a late planting, and luck like that usually does not repeat, so their mean would tend to rise even without the spray. The steady 51 bags rules out better weather, but it does not rule this out. What is missing is a set of equally poor fields left untreated. Staying below the other fields does not matter, since the claim is only that yields rose.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The water in two similar lakes was becoming less clear. At the end of 2012, Lake T was treated with a chemical meant to slow the loss of clarity. Lake U was never treated. The table gives the depth (cm) at which a white disk could still be seen.
+
+| Year | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
+|---|---|---|---|---|---|---|
+| Lake T | 300 | 290 | 280 | 275 | 273 | 272 |
+| Lake U | 220 | 200 | 180 | 170 | 166 | 164 |
+
+Do the data show that the treatment slowed the loss of clarity in Lake T?`,
+    options: [`No, because Lake T went on losing clarity after the treatment`, `Yes, because Lake T lost less clarity each year after the treatment than before it`, `No, because the yearly losses shrank by the same factor in Lake U`, `Yes, because Lake T lost less clarity than Lake U in every year`],
+    correctAnswer: 2,
+    explanation: `Look at the yearly losses. Lake T: 10, 10, then 5, 2, 1. Lake U: 20, 20, then 10, 4, 2. After 2012 the loss was cut to the same fraction in both lakes, so whatever slowed it also acted on the untreated lake. Lake T's smaller losses look like proof until Lake U is checked. Lake T was losing half as much as Lake U even before the treatment. Going on losing clarity would not rule out a treatment that only slows the loss.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A meter cannot detect a pesticide when its level is below 2 parts per billion (ppb).
+
+| Soil sample | How the sample was tested | Meter reading |
+|---|---|---|
+| Before the rain | not diluted | 15 ppb |
+| After the rain | diluted to 10 times its volume | none detected |
+
+Which conclusion about the pesticide in the soil is justified?`,
+    options: [`The rain washed away all of the pesticide.`, `The rain lowered the level to less than 2 ppb.`, `The level may have been the same after the rain.`, `The rain lowered the level by at least 13 ppb.`],
+    correctAnswer: 2,
+    explanation: `Diluting a sample to 10 times its volume cuts the level to one-tenth. "None detected" means that the diluted sample was below 2 ppb, so the soil itself could have held anything up to 20 ppb. Soil still at 15 ppb would read 1.5 ppb after dilution, which the meter would miss. The results therefore do not show any change at all. "Less than 2 ppb" and "at least 13 ppb" both forget the dilution.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A plant makes its purple pigment in several steps, turning one colorless compound into another until the last one becomes the pigment. Three white mutants each lack one working step. Scientists fed each mutant either Compound X or Compound Y, two of the colorless compounds.
+
+| Mutant | Fed Compound X | Fed Compound Y |
+|---|---|---|
+| 1 | stayed white | turned purple |
+| 2 | turned purple | turned purple |
+| 3 | stayed white | stayed white |
+
+Which conclusion do the results support?`,
+    options: [`X is made before Y, and Mutant 1 lacks a step between X and Y.`, `X is made before Y, and Mutant 2 lacks a step between X and Y.`, `Y is made before X, and Mutant 3 lacks a step between Y and X.`, `Y is made before X, and Mutant 1 lacks a step between Y and X.`],
+    correctAnswer: 0,
+    explanation: `Feeding a compound helps only if it comes after the broken step. Mutant 1 can use Y but not X, so its broken step comes after X and before Y, which puts X first. Mutant 2 can use either one, so its broken step comes before both. Mutant 3 can use neither, so its broken step comes after both. If Y came before X, a mutant that could use Y would have to pass through X, so feeding it X would have worked too.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A quick test for a disease in cattle was tried on a herd of 110 cows whose health was already known.
+
+| Cows | Number | Number with a positive test |
+|---|---|---|
+| Sick | 10 | 9 |
+| Healthy | 100 | 10 |
+
+A farmer says: "The test is right for 9 out of 10 cows, so if one cow from this herd tests positive, the chance that she is sick is about 90%." What is the best evaluation of this statement?`,
+    options: [`Flawed, because most positive tests came from healthy cows`, `Sound, because 9 of the 10 sick cows tested positive`, `Flawed, because 1 of the 10 sick cows tested negative`, `Sound, because 90 of the 100 healthy cows tested negative`],
+    correctAnswer: 0,
+    explanation: `In all, 9 + 10 = 19 cows tested positive, and only 9 of them were sick, so a cow with a positive test has a little less than an even chance of being sick. The 90% figures are real, but they answer a different question: how often sick cows test positive and healthy cows test negative. There are so many more healthy cows that even their small share of wrong results outnumbers the right ones. The missed sick cow affects negative tests, not positive ones.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `To learn whether lamp color affects the number of moths a lamp attracts, students ran two lamps on one night. A student then learned that the white lamp had been brighter, so a third lamp was tested on a similar night.
+
+| Lamp | Brightness (units) | Moths caught |
+|---|---|---|
+| White | 200 | 90 |
+| Yellow | 100 | 20 |
+| White | 100 | 60 |
+
+Which conclusion do the three results support?`,
+    options: [`Both matter, and the change in brightness made the larger difference.`, `Only color matters, because each white lamp caught more than the yellow lamp.`, `Only brightness matters, because the dimmer white lamp caught fewer moths.`, `Both matter, and the change in color made the larger difference.`],
+    correctAnswer: 3,
+    explanation: `Compare lamps that differ in one way at a time. The white lamps at 200 and 100 units differ only in brightness: 90 against 60, a difference of 30 moths. The white and yellow lamps at 100 units differ only in color: 60 against 20, a difference of 40. Both matter here, and color made the larger difference. Each "only" conclusion uses one of these comparisons and ignores the other.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `At a constant temperature, doubling the pressure on a certain gas always cuts its volume in half. A student measured the volume of one sealed sample of this gas.
+
+| Trial | Pressure (kPa) | Temperature (K) | Volume (L) |
+|---|---|---|---|
+| 1 | 100 | 300 | 60 |
+| 2 | 200 | 300 | 30 |
+| 3 | 400 | 600 | 30 |
+
+The student claims that temperature has no effect on the volume of the gas. Do the results support this claim?`,
+    options: [`No, because pressure alone would have made the volume 15 L in Trial 3.`, `Yes, because the volume depended only on pressure in Trials 1 and 2.`, `No, because pressure and temperature both changed, so nothing can be concluded.`, `Yes, because the volume was 30 L at both 300 K and 600 K.`],
+    correctAnswer: 0,
+    explanation: `From Trial 2 to Trial 3 the pressure doubled, which by itself would cut the volume to 15 L. The volume stayed at 30 L, so the higher temperature must have doubled it. Equal volumes in Trials 2 and 3 show two effects canceling, not a lack of effect. Two variables did change together, but the rule for pressure is known, so its share can be removed. Trials 1 and 2 were at one temperature and cannot test the claim.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `When insects chew on a sagebrush plant, nearby plants start to make a bitter chemical. A scientist hypothesizes that the damaged plant gives off a gas that travels through the air to its neighbors. In the first test, however, all of the pots stood in one tray of water, so a signal could also have passed from root to root.
+
+Which result would most weaken the hypothesis about the gas?`,
+    options: [`One tray, with glass between the plants: the neighbor becomes bitter.`, `Separate trays, with open air between the plants: the neighbor becomes bitter.`, `One tray, with glass between the plants: the neighbor does not become bitter.`, `Separate trays, with glass between the plants: the neighbor does not become bitter.`],
+    correctAnswer: 0,
+    explanation: `To weaken the gas idea, block the air and see whether the signal still arrives. With glass between the plants and one shared tray, a neighbor that still becomes bitter did not need the gas. If it does not become bitter there, blocking the air stopped the signal, which supports the gas. A bitter neighbor in a separate tray with open air also supports the gas. With both paths blocked, no signal is expected under either idea.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `On a rocky shore, starfish eat mussels. A biologist hypothesized that starfish keep many species on the shore by eating mussels, which would otherwise take up all of the space.
+
+| Plot | Animals removed | Species after 3 years |
+|---|---|---|
+| 1 | none | 15 |
+| 2 | starfish | 8 |
+| 3 | starfish and mussels | 14 |
+
+How does the result for Plot 3 bear on the hypothesis?`,
+    options: [`It contradicts it, because Plot 3 had fewer species than Plot 1.`, `It does not bear on it, because two kinds of animals were removed.`, `It supports it, because starfish mattered only where there were mussels.`, `It contradicts it, because many species lived there with no starfish.`],
+    correctAnswer: 2,
+    explanation: `The hypothesis says that starfish help other species only by holding back the mussels. If so, taking the mussels away should make starfish unnecessary, and Plot 3 kept 14 species without them. A high number with no starfish seems to go against the hypothesis until Plot 2 is considered: without starfish, numbers crashed only where mussels were left. Removing both animals is what makes the test useful. The difference between 14 and 15 is tiny beside the drop to 8.`,
     difficulty: 'hard',
     yield: 'HIGH',
     part: 3,

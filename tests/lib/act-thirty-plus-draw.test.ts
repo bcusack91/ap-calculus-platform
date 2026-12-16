@@ -7,14 +7,14 @@ const item = (i: number, top: boolean): LessonExitItem => ({ question: `${top ? 
 const tops = (qs: { question: string }[]) => qs.filter((q) => q.question.startsWith('top')).length
 
 describe('a 30+ draw', () => {
-  it('takes seven confirmed items when it can, never repeats one, and always fills the quiz', () => {
+  it('takes eight confirmed items when it can, never repeats one, and always fills the quiz', () => {
     const pool = [...Array(9)].map((_, i) => item(i, true)).concat([...Array(6)].map((_, i) => item(i, false)))
     const seen = new Set<string>()
     for (let n = 0; n < 40; n++) {
       const qs = lessonTierQuizModule(pool, 'hard', 't').generateExitQuiz(10)
       expect(qs).toHaveLength(10)
       expect(new Set(qs.map((q) => q.question)).size).toBe(10)
-      expect(tops(qs)).toBe(7)
+      expect(tops(qs)).toBe(8)
       qs.forEach((q) => seen.add(q.question))
     }
     expect(seen.size).toBe(15)

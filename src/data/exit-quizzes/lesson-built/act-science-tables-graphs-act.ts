@@ -214,7 +214,7 @@ Based on the table, during which hour did rain fall at Station 2 but not at Stat
     options: [`Hour 0 to hour 1`, `Hour 1 to hour 2`, `Hour 2 to hour 3`, `Hour 3 to hour 4`],
     correctAnswer: 3,
     explanation: `Both columns are running totals, so a total that does not change means no rain fell in that hour. From hour 3 to hour 4, Station 1 stays at 14 mm while Station 2 rises from 5 to 11 mm. Hour 0 to hour 1 and hour 2 to hour 3 are the reverse: rain at Station 1 and none at Station 2. From hour 1 to hour 2 both totals rise.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 1,
   },
@@ -650,6 +650,165 @@ Based on Figure 1, the highest point on the path is:`,
     explanation: `The path climbs to the 160 m line at 3 km and crosses that same line again at 4 km before it goes down. Between those points it must keep rising past 160 m and then return. It never reaches 180 m, because it would have crossed that contour line. So the top is above 160 m and below 180 m. Choosing exactly 160 m takes the highest line that the path touches as the highest point, and a level stretch would have to run along the line instead of crossing it.`,
     difficulty: 'hard',
     top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────── December 2026: harder items for the 30+ quiz (all parts), added at the end so earlier positions stay put ─────────
+  {
+    question: `Biologists marked 1,000 newly hatched birds and counted how many were still alive at each birthday.
+
+| Age (years) | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Number still alive | 1,000 | 400 | 300 | 270 | 90 |
+
+During which year of life did a bird that was alive at the start of the year have the greatest chance of dying?`,
+    options: [`The second year (age 1 to 2)`, `The first year (age 0 to 1)`, `The third year (age 2 to 3)`, `The fourth year (age 3 to 4)`],
+    correctAnswer: 3,
+    explanation: `The chance of dying is the number that died divided by the number alive at the start of that year. First year: 600 of 1,000, or 60%. Second: 100 of 400, or 25%. Third: 30 of 300, or 10%. Fourth: 180 of 270, or about 67%. The most deaths came in the first year, but there were far more birds then, so each bird's chance was a little lower than in the fourth year.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Stations A, B, C and D are on a straight road. The table gives the distance (km) between each pair of stations.
+
+| | A | B | C | D |
+|---|---|---|---|---|
+| A | 0 | 5 | 3 | 9 |
+| B | 5 | 0 | 8 | 4 |
+| C | 3 | 8 | 0 | 12 |
+| D | 9 | 4 | 12 | 0 |
+
+Station E, on the same road, is 6 km from Station A and 1 km from Station B. How far is Station E from Station C?`,
+    options: [`3 km`, `5 km`, `7 km`, `9 km`],
+    correctAnswer: 3,
+    explanation: `Work out the order first. C and D are the farthest apart (12 km), with A 3 km from C and B 8 km from C, so the order is C, A, B, D. Station E is 6 km from A and B is 5 km from A, so E lies 1 km past B, on the side toward D. Its distance from C is 3 + 6 = 9 km. The value 3 km places C on the same side of A as E (6 − 3), 7 km places E 1 km on the near side of B, and 5 km is only 6 − 1.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `The table gives the wind chill, the temperature that the air feels like to a person, for several air temperatures and wind speeds. The wind speed that matters is the speed of the air moving past the person.
+
+| Wind speed past the person (km/h) | Air at 0°C | Air at −5°C | Air at −10°C |
+|---|---|---|---|
+| 10 | −3°C | −9°C | −15°C |
+| 20 | −5°C | −12°C | −18°C |
+| 30 | −6°C | −13°C | −20°C |
+| 40 | −7°C | −14°C | −21°C |
+
+The air is at −5°C, and the wind blows from the west at 30 km/h. A runner moves east at 10 km/h, turns around, and moves west at 10 km/h. When the runner turns around, the wind chill changes from:`,
+    options: [`−9°C to −13°C`, `−12°C to −14°C`, `−13°C to −13°C`, `−14°C to −12°C`],
+    correctAnswer: 1,
+    explanation: `A wind from the west blows toward the east, the way the runner first moves, so the air passes the runner at only 30 − 10 = 20 km/h: −12°C. After the turn the runner moves into the wind, and the air passes at 30 + 10 = 40 km/h: −14°C. The answer −14°C to −12°C takes a wind from the west to be blowing toward the west. The answer −13°C to −13°C uses the 30 km/h wind and ignores the running.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Figure 1 is a graph of time (h) on the x-axis against the number of live bacteria in a sample on the y-axis. The y-axis is a log scale with evenly spaced gridlines labeled 1, 10, 100, 1,000 and 10,000. The graph is a straight line from the 10,000 gridline at 0 h to the 1 gridline at 8 h.
+
+About how many times as many bacteria died from 0 h to 2 h as died from 2 h to 4 h?`,
+    options: [`1`, `2`, `10`, `100`],
+    correctAnswer: 2,
+    explanation: `The line drops four gridlines in 8 hours, or one gridline, a factor of 10, every 2 hours. The number was 10,000 at 0 h, 1,000 at 2 h and 100 at 4 h. So 9,000 bacteria died in the first 2 hours and 900 in the next 2 hours, 10 times as many. A straight line looks like a steady loss, which leads to 1, but on a log scale equal drops mean equal factors, not equal amounts. The value 100 compares 10,000 with 100.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Figure 1 describes a lake in summer. Depth (m) is on the y-axis, with 0 at the top and larger depths farther down. Temperature (°C) is on the x-axis. The curve passes through these points and is nearly straight between them.
+
+| Temperature (°C) | Depth (m) |
+|---|---|
+| 20 | 0 |
+| 19 | 10 |
+| 9 | 15 |
+| 7 | 40 |
+
+At which depths does the temperature change fastest with depth, and what does the curve look like there?`,
+    options: [`From 0 m to 10 m, where the curve is closest to vertical`, `From 15 m to 40 m, where the curve is closest to vertical`, `From 10 m to 15 m, where the curve is closest to horizontal`, `From 10 m to 15 m, where the curve is closest to vertical`],
+    correctAnswer: 2,
+    explanation: `From 10 m to 15 m the temperature falls 10 degrees in 5 m, far faster than anywhere else. Because depth is on the y-axis, a large change in temperature over a small change in depth moves the curve far sideways and only a little down, so it is nearly horizontal there. A nearly vertical part, as from 0 m to 10 m or from 15 m to 40 m, means that the temperature hardly changes. The usual rule that steeper means faster works only when the changing quantity is on the y-axis.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Figure 1 is a box plot of the masses of 100 beetles. The box runs from 20 g to 26 g, with a line inside it at 24 g. Thin lines extend from the box to the smallest mass, 10 g, and to the largest mass, 40 g. In a box plot, the ends of the box and the line inside it divide the data into four groups with equal numbers of values.
+
+In which range are the masses of the beetles packed most closely together?`,
+    options: [`10 g to 20 g`, `20 g to 24 g`, `24 g to 26 g`, `26 g to 40 g`],
+    correctAnswer: 2,
+    explanation: `Each of the four parts holds 25 beetles, no matter how long it looks. The part from 24 g to 26 g fits its 25 beetles into only 2 g, so the masses are packed most closely there. The part from 26 g to 40 g is the longest, but it holds no more beetles than the others. Its length means that they are spread out.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Figure 1 is a line graph of the time of day on the x-axis against the DIFFERENCE between the temperatures of two cities (City A minus City B) on the y-axis. The line passes through +6°C at 6 a.m., 0°C at 10 a.m., −4°C at 2 p.m., 0°C at 6 p.m. and +6°C at 10 p.m.
+
+| Time | 6 a.m. | 10 a.m. | 2 p.m. | 6 p.m. | 10 p.m. |
+|---|---|---|---|---|---|
+| Temperature in City B (°C) | 4 | 12 | 18 | 15 | 7 |
+
+At which of these times was City A warmest?`,
+    options: [`6 a.m.`, `2 p.m.`, `6 p.m.`, `10 p.m.`],
+    correctAnswer: 2,
+    explanation: `Add each difference to the temperature in City B to get the temperature in City A: 10, 12, 14, 15 and 13°C. City A was warmest at 6 p.m. At 2 p.m. City B was at its warmest, but City A was 4 degrees cooler than City B. The high points of the line, at 6 a.m. and 10 p.m., show when City A was warmest compared with City B, not when it was warmest of all.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Figure 1 is a graph of body mass on the x-axis against brain mass (g) on the y-axis for several kinds of mammals. The y-axis is a log scale with evenly spaced gridlines labeled 1, 10, 100 and 1,000. A dashed line shows the brain mass that is expected for each body mass.
+
+Species P is on the gridline for 10 g, directly above a point where the dashed line is at 1 g. Species Q is halfway between the gridlines for 100 g and 1,000 g, directly above a point where the dashed line is at 100 g.
+
+The brain mass of each species is about how many times its expected brain mass?`,
+    options: [`Species P: 10 times; Species Q: 10 times`, `Species P: 5 times; Species Q: 10 times`, `Species P: 10 times; Species Q: 3 times`, `Species P: 10 times; Species Q: 5.5 times`],
+    correctAnswer: 2,
+    explanation: `On this axis, going up one full space multiplies the brain mass by 10. Species P is one full space above the line, so its brain is 10 times the expected mass. Species Q is half a space above, and two half spaces together must multiply by 10, so half a space multiplies by about 3 (3 × 3 is close to 10). That puts Q at about 300 g. The value 5.5 times reads halfway as 550 g, as if the axis were an ordinary one. Species Q is farther from the line in grams, but not in number of times.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Figure 1 is a graph of the number of hares in a valley on the x-axis against the number of lynx, which eat the hares, on the y-axis. Each point shows both numbers in one year. Arrows join the points in order of time and form a closed loop that is traced again and again: Point 1, Point 2, Point 3, Point 4, and back to Point 1. Each arrow stands for 2 years.
+
+| Point | Hares | Lynx |
+|---|---|---|
+| 1 | 200 | 10 |
+| 2 | 700 | 20 |
+| 3 | 450 | 45 |
+| 4 | 150 | 30 |
+
+Based on Figure 1, the number of lynx reaches its peak:`,
+    options: [`about 2 years after the number of hares does`, `about 4 years after the number of hares does`, `in the same year as the number of hares does`, `about 6 years after the number of hares does`],
+    correctAnswer: 0,
+    explanation: `Hares are most numerous at Point 2, the point farthest to the right. Lynx are most numerous at Point 3, the highest point. One arrow joins Point 2 to Point 3, so the lynx peak comes about 2 years after the hare peak, when hares are already falling. The value 6 years counts the three arrows from Point 3 around to the next Point 2, which is the time from a lynx peak to the next hare peak. The value 4 years is the time from Point 1 to Point 3.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Figure 1 is a map of a level underground layer of sand and four wells that reach it. Water in the sand flows from places where the water surface has a high elevation toward places where it has a low elevation.
+
+| Well | Elevation of the ground (m) | Depth from the ground to the water surface (m) |
+|---|---|---|
+| P | 50 | 10 |
+| Q | 45 | 2 |
+| R | 60 | 25 |
+| S | 42 | 5 |
+
+A chemical leaks into the water at Well P. Based on Figure 1, the chemical could be carried toward which of the other wells?`,
+    options: [`Wells R and S only`, `Wells Q and S only`, `Well S only`, `Well R only`],
+    correctAnswer: 0,
+    explanation: `Subtract each depth from the elevation of the ground to find the elevation of the water surface: P 40 m, Q 43 m, R 35 m and S 37 m. Water flows from P toward lower water surfaces, at R and S. The ground at Q and S is lower than the ground at P, but the water at Q stands higher than at P, so water flows from Q toward P. The ground at R is the highest of all, yet its water surface is the lowest.`,
+    difficulty: 'hard',
     yield: 'HIGH',
     part: 3,
   },

@@ -617,7 +617,7 @@ An astronaut has a mass of 80 kg on Earth. On the surface of Planet Z, the astro
     options: [`80 kg and 800 N`, `32 kg and 320 N`, `32 kg and 800 N`, `80 kg and 320 N`],
     correctAnswer: 3,
     explanation: `Mass is the amount of matter and does not change with location, so it stays 80 kg. Weight is mass times gravity: 80 × 4 = 320 N on Planet Z. The options with 32 kg scale the mass down as if it were the weight, and 800 N is the astronaut's weight on Earth.`,
-    difficulty: 'hard',
+    difficulty: 'medium',
     yield: 'HIGH',
     part: 3,
   },
@@ -734,6 +734,203 @@ At the first point, what is most likely true?`,
     correctAnswer: 0,
     explanation: `A change in distance warms or cools a whole planet at once, while a tilt gives the two halves opposite seasons. On Planet 1 both cities are warm at the first point and cold at the second, so distance is the cause, and the planet is close when it is warm. On Planet 2 the north is warm while the south is cold, so tilt is the cause, with the north leaning toward the star. Looking only at the northern cities, which behave alike, hides the difference.`,
     difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  // ───────── December 2026: harder items for the 30+ quiz (all parts), added at the end so earlier positions stay put ─────────
+  {
+    question: `A potted plant was sealed in a clear chamber for one full day. Sensors recorded how the amount of carbon dioxide in the chamber changed.
+
+| Period | Length (h) | Change in carbon dioxide (mL per hour) |
+|---|---|---|
+| Light | 10 | −6 |
+| Dark | 14 | +4 |
+
+The plant carries out cellular respiration at the same rate in light and in darkness. During the whole day, how much carbon dioxide did the plant's photosynthesis take in?`,
+    options: [`4 mL`, `60 mL`, `100 mL`, `116 mL`],
+    correctAnswer: 2,
+    explanation: `Only respiration runs in the dark, so it gives off 4 mL each hour, in the light too. For the level to fall 6 mL per hour in the light, photosynthesis must take in 10 mL per hour, and 10 hours of that is 100 mL. The value 60 mL counts only the drop that the sensor saw. The value 4 mL is the net change for the day (60 − 56), and 116 mL adds the two totals.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `In a molecule of DNA, each A on one strand is paired with a T on the other strand, and each G is paired with a C. In a certain molecule, 20% of all the bases, counting both strands, are A. In Strand 1 alone, 30% of the bases are A.
+
+What percent of the bases in Strand 1 are T?`,
+    options: [`10%`, `20%`, `30%`, `40%`],
+    correctAnswer: 0,
+    explanation: `The strands are the same length, so the 20% for the whole molecule is the average of the two strands. Strand 1 is 30% A, so Strand 2 must be 10% A. Each of those A's is paired with a T in Strand 1, so Strand 1 is 10% T. A and T are equal only over the whole molecule, which is why 20% and 30% fail for a single strand. The value 40% is A and T together.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `In a grassland, mice eat only grass, snakes eat only mice, and owls eat both mice and snakes. At every step, about 10% of the energy in the food an animal eats becomes part of the animal's body.
+
+Last year the owls added 100 kJ of energy to their bodies. Half of the energy they ate came from mice and half came from snakes. About how much energy in grass was needed to support this growth?`,
+    options: [`5,500 kJ`, `10,000 kJ`, `55,000 kJ`, `100,000 kJ`],
+    correctAnswer: 2,
+    explanation: `To store 100 kJ, the owls ate 1,000 kJ: 500 kJ of mice and 500 kJ of snakes. The mice took 5,000 kJ of grass. The snakes took 5,000 kJ of mice, which took 50,000 kJ of grass. The total is 55,000 kJ. The value 5,500 kJ leaves out the owls' own 10% step. The values 10,000 kJ and 100,000 kJ treat the owls as eating only mice or only snakes.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Sprouting seeds use oxygen and give off carbon dioxide. Equal masses of the same sprouting seeds were sealed in two flasks of air. Flask 1 also held a chemical that absorbs all of the carbon dioxide the seeds give off. The temperature did not change.
+
+| Flask | Carbon dioxide absorbed? | Change in gas volume after 1 hour (mL) |
+|---|---|---|
+| 1 | yes | −6 |
+| 2 | no | −2 |
+
+How much carbon dioxide did the seeds in Flask 2 give off in the hour?`,
+    options: [`2 mL`, `4 mL`, `6 mL`, `8 mL`],
+    correctAnswer: 1,
+    explanation: `In Flask 1 the carbon dioxide never adds to the gas, so the 6 mL drop is the oxygen used. The seeds in Flask 2 also used 6 mL of oxygen, but the gas fell by only 2 mL, so 4 mL of carbon dioxide must have been added. The value 6 mL is the oxygen used, 2 mL is the net change, and 8 mL adds numbers that should be subtracted.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A student measured the pH of a solution of hydrochloric acid, then diluted samples of it with pure water and measured again.
+
+| Times diluted | pH |
+|---|---|
+| 1 (not diluted) | 3.0 |
+| 10 | 4.0 |
+| 100 | 5.0 |
+| 1,000 | 6.0 |
+
+If another sample were diluted 100,000 times with pure water, its pH would be closest to:`,
+    options: [`5.0`, `6.0`, `7.0`, `8.0`],
+    correctAnswer: 2,
+    explanation: `Following the pattern of 1 pH unit for each tenfold dilution gives 8.0, but a pH above 7 is basic, and adding neutral water to an acid cannot make a base. As the acid is diluted more and more, the pH gets closer and closer to that of pure water, 7.0. It has already reached 6.0 after a dilution of 1,000 times, so 5.0 and 6.0 are too low.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `An ion of Element Z has a charge of 1− and 17 protons. An ion of Element Y has a charge of 2+, 20 neutrons, and the same number of electrons as the ion of Element Z.
+
+What is the mass number of the ion of Element Y?`,
+    options: [`36`, `37`, `38`, `40`],
+    correctAnswer: 3,
+    explanation: `A charge of 1− means one more electron than protons, so the Z ion has 18 electrons. The Y ion also has 18 electrons, but its 2+ charge means it has two more protons than electrons, or 20 protons. Its mass number is 20 + 20 = 40. The value 36 subtracts the 2 instead of adding it, 37 gives Y the 17 protons of Z, and 38 uses the 18 electrons in place of protons.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Solid W melts at 60°C. A student warms a sample of W until half of it has melted and the mixture of solid and liquid is at 60°C. The student then moves the sample into a sealed chamber in which the air and every surface are kept at exactly 60°C.
+
+A day later, the sample will most likely be:`,
+    options: [`all liquid, slightly above 60°C`, `all solid, at 60°C`, `all liquid, at 60°C`, `half solid and half liquid, at 60°C`],
+    correctAnswer: 3,
+    explanation: `Melting takes in heat, and heat flows only from a warmer object to a cooler one. Here the sample and the chamber are at the same temperature, so no heat flows either way and nothing more melts or freezes. Being at the melting point is not enough to melt the rest: more heat must come in, and that takes surroundings above 60°C. Freezing would need surroundings below 60°C.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Hydrogen gas and oxygen gas react to form water and nothing else. When 4 g of hydrogen and 32 g of oxygen are sparked in a sealed container, both are used up completely.
+
+If 10 g of hydrogen and 40 g of oxygen were sparked in a sealed container, what would the container hold afterward?`,
+    options: [`50 g of water and no gas`, `45 g of water and 5 g of hydrogen`, `45 g of water and 5 g of oxygen`, `36 g of water and 14 g of hydrogen`],
+    correctAnswer: 1,
+    explanation: `The first trial shows that 8 g of oxygen reacts with each gram of hydrogen. All 40 g of oxygen can react with only 5 g of hydrogen, which makes 45 g of water and leaves 5 g of hydrogen. The total is still 50 g, as it must be, but not all of it is water. Having 5 g of oxygen left would mean that hydrogen ran out first. The 36 g in the first trial is not a limit on how much water can form.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A resistor is connected to a battery, and an ammeter beside the battery reads 3 A. A second, identical resistor is then added so that each resistor is joined directly to the two ends of the battery. (The voltage of the battery does not change.) A second ammeter is placed beside the first resistor, where it measures only the current in that resistor.
+
+The ammeter beside the battery and the ammeter beside the first resistor will read:`,
+    options: [`3 A and 1.5 A`, `3 A and 3 A`, `1.5 A and 1.5 A`, `6 A and 3 A`],
+    correctAnswer: 3,
+    explanation: `Each resistor is joined directly to the battery, so each one has the full battery voltage and carries 3 A, just as the first one did alone. The battery supplies both, so the current beside it is 6 A. The readings 3 A and 1.5 A assume that the battery always gives out the same current and splits it. The readings 1.5 A and 1.5 A fit two resistors connected one after the other.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A hiker stands between two tall cliffs that face each other and claps once. The hiker hears an echo from one cliff 1 s after the clap and an echo from the other cliff 3 s after the clap. Sound travels at 340 m/s in air.
+
+About how far apart are the two cliffs?`,
+    options: [`340 m`, `510 m`, `680 m`, `1,360 m`],
+    correctAnswer: 2,
+    explanation: `Each echo travels to a cliff and back, so the one-way times are 0.5 s and 1.5 s. The distances are 170 m and 510 m, and the hiker is between the cliffs, so they add to 680 m. The value 1,360 m forgets that sound makes a round trip, 510 m is the distance to the farther cliff only, and 340 m subtracts the two distances.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `At local noon on four dates, students in City M measured the shadow of an upright stick 1 m tall. The shadow pointed south every time.
+
+| Date | Length of noon shadow (m) |
+|---|---|
+| March 21 | 0.8 |
+| June 21 | 1.9 |
+| September 21 | 0.8 |
+| December 21 | 0.3 |
+
+In which half of Earth is City M, and near which of these dates are its days longest?`,
+    options: [`Northern half; June 21`, `Northern half; December 21`, `Southern half; December 21`, `Southern half; June 21`],
+    correctAnswer: 2,
+    explanation: `A shadow points away from the sun, so the noon sun is always to the north, and the city is well south of the equator. The noon sun is highest when the shadow is shortest, on December 21, and that is summer in the southern half of Earth, when days are longest. Choosing June 21 mistakes the longest shadow for the longest day. A city well north of the equator would have noon shadows that point north.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A ball is dropped from rest 8 m above the floor in a tall tube with no air in it. Potential energy is measured from the floor.
+
+At what height above the floor is the ball's kinetic energy 3 times its potential energy?`,
+    options: [`2 m`, `2.7 m`, `4 m`, `6 m`],
+    correctAnswer: 0,
+    explanation: `With no air, the total of the two energies stays equal to the starting potential energy. If the kinetic energy is 3 parts and the potential energy is 1 part, the potential energy is one-fourth of the total, so the ball is at one-fourth of 8 m, or 2 m. The value 2.7 m takes one-third of 8 m. At 6 m the ball has fallen only 2 m, so there the potential energy is 3 times the kinetic energy.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Three balls have the same size and shape but different weights. Each was dropped from a high tower and, after a while, fell at a steady speed. The air resistance on a ball of this size and shape depends only on its speed.
+
+| Ball | Weight (N) | Steady speed (m/s) |
+|---|---|---|
+| 1 | 1 | 5 |
+| 2 | 4 | 10 |
+| 3 | 16 | 20 |
+
+As Ball 3 speeds up and passes 10 m/s, the total (net) force on it is:`,
+    options: [`0 N`, `4 N`, `12 N`, `16 N`],
+    correctAnswer: 2,
+    explanation: `At a steady speed the forces balance, so the air resistance on Ball 2 at 10 m/s equals its weight, 4 N. Ball 3 has the same size and shape, so at 10 m/s it also meets 4 N of air resistance. Its net force is 16 − 4 = 12 N downward. The value 4 N is the air resistance alone, 16 N ignores the air, and 0 N is true only once Ball 3 reaches 20 m/s.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A chain of islands formed as an ocean plate moved over a hot spot, a source of magma that stays in one place deep below the plate. Each island was an active volcano only while it was over the hot spot. A new volcano is over the hot spot today.
+
+| Island | Distance from the hot spot (km) | Age of the island (millions of years) |
+|---|---|---|
+| J | 200 | 2 |
+| K | 400 | 4 |
+| L | 700 | 10 |
+
+About how fast was the plate moving 8 million years ago?`,
+    options: [`50 km per million years`, `70 km per million years`, `88 km per million years`, `100 km per million years`],
+    correctAnswer: 0,
+    explanation: `Eight million years ago falls between the time Island L formed (10) and the time Island K formed (4). In those 6 million years the plate carried Island L from the hot spot to a point 300 km beyond where K formed, so it moved 50 km per million years. The value 70 is the average over all 10 million years, 100 is the speed during the last 4 million years, and 88 divides 700 km by 8.`,
+    difficulty: 'hard',
+    top: true,
     yield: 'HIGH',
     part: 3,
   },

@@ -685,6 +685,99 @@ For the units to agree, the units of $C$ must be:`,
     yield: 'HIGH',
     part: 3,
   },
+  // ───────── December 2026: harder items for the 30+ quiz (all parts), added at the end so earlier positions stay put ─────────
+  {
+    question: `Cells of a certain kind are shaped like cubes that measure 10 micrometers (µm) along each edge. One milliliter (mL) is the volume of a cube that measures 1 cm along each edge.
+
+| Unit | Equal to |
+|---|---|
+| 1 cm | $1 \\times 10^{-2}$ m |
+| 1 µm | $1 \\times 10^{-6}$ m |
+
+About how many of these cells, packed with no space between them, would fill 1 mL?`,
+    options: [`$1 \\times 10^{3}$`, `$1 \\times 10^{6}$`, `$1 \\times 10^{9}$`, `$1 \\times 10^{12}$`],
+    correctAnswer: 2,
+    explanation: `Since 1 cm is $10^{4}$ µm, a row 1 cm long holds $10^{4} \\div 10 = 10^{3}$ cells. The cube is $10^{3}$ cells long, wide and high, so it holds $10^{9}$ cells. The value $10^{3}$ is one row, $10^{6}$ is one flat layer, and $10^{12}$ is the number of cubes only 1 µm along each edge.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A storm dropped rain to a depth of 5 mm over a town with an area of 2 km². The town's swimming pool holds 2,500 m³ of water.
+
+The rain that fell on the town would fill the pool about how many times? (1 km = 1,000 m; 1 m = 1,000 mm)`,
+    options: [`0.004`, `0.4`, `4`, `400`],
+    correctAnswer: 2,
+    explanation: `A square 1 km on each side is 1,000 m by 1,000 m, so 2 km² is 2,000,000 m². The depth is 0.005 m, so the volume is 2,000,000 × 0.005 = 10,000 m³, enough to fill the pool 4 times. The value 0.004 comes from using 1 km² = 1,000 m². The value 400 comes from using 0.5 m for the depth, and 0.4 comes from using 0.0005 m.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Fresh berries are 90% water by mass. They are dried until they are 80% water by mass. Only water is lost.
+
+What is the mass of the dried berries made from 100 g of fresh berries?`,
+    options: [`50 g`, `80 g`, `89 g`, `90 g`],
+    correctAnswer: 0,
+    explanation: `The solid part does not change: 10 g in the fresh berries and 10 g in the dried ones. After drying, the solid is 100% − 80% = 20% of the mass, so the total mass is 10 ÷ 0.20 = 50 g. The value 90 g takes away 10% of the mass because the water percent fell by 10. The value 80 g reads 80% as the part of the mass that is left, and 89 g divides 80 by 0.90.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The table gives the greatest mass of water vapor that air can hold. Relative humidity is the mass of water vapor in the air divided by this greatest mass, written as a percent.
+
+| Temperature (°C) | Greatest mass of water vapor (g per m³ of air) |
+|---|---|
+| 10 | 9 |
+| 20 | 17 |
+| 30 | 30 |
+
+Outdoor air at 10°C and 100% relative humidity fills a room with a volume of 50 m³ and is warmed to 30°C. What mass of water vapor must be added to the room to bring its relative humidity to 60%?`,
+    options: [`270 g`, `450 g`, `900 g`, `1,050 g`],
+    correctAnswer: 1,
+    explanation: `Warming the air does not change the 9 g of vapor in each cubic meter. At 30°C, a relative humidity of 60% means 0.60 × 30 = 18 g per cubic meter, so 9 g must be added to each, or 450 g for 50 m³. The value 900 g forgets the vapor that is already there. The value 1,050 g would bring the air to 100%, and 270 g takes 60% of 9 g instead of 60% of 30 g.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The period T of a pendulum is the time for one full swing. Figure 1 is a graph of the length of a pendulum, L (m), on the x-axis against $T^{2}$ (s²) on the y-axis. The line is straight and passes through (0, 0) and (1, 4).
+
+Based on Figure 1, how long would a pendulum with a length of 2.25 m take to make 10 full swings?`,
+    options: [`20 s`, `30 s`, `45 s`, `90 s`],
+    correctAnswer: 1,
+    explanation: `The line shows $T^{2} = 4L$. For L = 2.25 m, $T^{2}$ = 9 s², so T = 3 s and 10 swings take 30 s. The value 90 s reads the y-axis as T instead of $T^{2}$. The value 45 s starts from the correct 2 s period at 1 m but then treats T as proportional to L. The value 20 s is the time for the 1 m pendulum.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Sound levels are given in decibels (dB). Each time the intensity of a sound is multiplied by 10, its level rises by 10 dB. Each time the intensity is multiplied by 2, its level rises by about 3 dB. The intensity of the sound from a machine is proportional to $\\frac{1}{d^{2}}$, where d is the distance from the machine.
+
+One machine has a level of 80 dB at a distance of 10 m. About what level would 4 of these machines, all running together at the same spot, have at a distance of 20 m?`,
+    options: [`74 dB`, `80 dB`, `86 dB`, `92 dB`],
+    correctAnswer: 1,
+    explanation: `Work with intensity. Four machines multiply it by 4, and doubling the distance divides it by 4, so the intensity and the level are the same as at first: 80 dB. The value 86 dB counts the four machines (two doublings, 3 + 3) but not the distance, and 74 dB counts the distance but not the extra machines. The value 92 dB adds both changes instead of letting them cancel.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A car can go around a flat curve without sliding as long as the force it needs, $F = \\frac{mv^{2}}{r}$, is no greater than the friction force on its tires. Here m is the mass of the car, v is its speed and r is the radius of the curve. The greatest friction force on a wet road is half of what it is on a dry road.
+
+On a dry road, the greatest safe speed on a curve with a radius of 50 m is 20 m/s. On a wet road, the greatest safe speed for the same car on a curve with a radius of 200 m is closest to:`,
+    options: [`14 m/s`, `20 m/s`, `28 m/s`, `40 m/s`],
+    correctAnswer: 2,
+    explanation: `Rearranged, $v^{2} = \\frac{Fr}{m}$. The force is half as large and the radius is 4 times as large, so $v^{2}$ is 2 times as large: 2 × 400 = 800, and v is about 28 m/s. The value 40 m/s doubles v itself, or leaves out the wet road. The value 14 m/s counts the wet road but not the larger radius. The value 20 m/s takes the square root of the radius change but not of the force change.`,
+    difficulty: 'hard',
+    top: true,
+    yield: 'HIGH',
+    part: 3,
+  },
 ]
 
 export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-science-math-units-act')
