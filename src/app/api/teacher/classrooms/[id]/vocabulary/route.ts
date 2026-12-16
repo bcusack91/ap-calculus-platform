@@ -2,18 +2,23 @@ import { NextRequest, NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { requireClassroomAccess } from '@/lib/teacher-auth'
 import {
+  VOCAB_DECKS,
+  VOCAB_DECK_KEYS,
   VOCAB_MAX_RELEASE,
-  VOCAB_WORDS_PER_TOPIC,
+  isVocabDeckKey,
   loadVocabDeck,
   releaseVocabWords,
-  satClassroomIds,
-} from '@/lib/sat-vocab-release'
+  vocabClassroomIds,
+} from '@/lib/vocab-release'
+
+/** Words suggested for one release. */
+const SUGGESTED = 15
 
 interface Ctx { params: Promise<{ id: string }> }
 
 /**
- * SAT vocabulary release for a class (src/lib/sat-vocab-release.ts). Students
- * in a class that teaches SAT get vocabulary words only when their teacher
+ * Vocabulary release for a class (src/lib/vocab-release.ts). Students in a
+ * class that teaches SAT or ASVAB get that exam's words only when their teacher
  * releases them: after a live session (to the students who attended) or from
  * the Assignments tab (to the whole class).
  */
@@ -53,27 +58,37 @@ async function heldCounts(userIds: string[], wordIds: string[]): Promise<Map<str
   return counts
 }
 
-/** GET ?sessionId= — does this class teach SAT, and how many words each student holds. */
+/** GET ?sessionId= : each word deck this class teaches, and how many of its words each student holds. */
 export async function GET(req: NextRequest, { params }: Ctx) {
   const { id } = await params
   const access = await requireClassroomAccess(id)
   if ('error' in access) return access.error
 
   const sessionId = req.nextUrl.searchParams.get('sessionId')
-  const [teaches, students, deck] = await Promise.all([satClassroomIds([id]), audience(id, sessionId), loadVocabDeck()])
+  const students = await audience(id, sessionId)
   if (!students) return NextResponse.json({ error: 'Session not found' }, { status: 404 })
-  const held = await heldCounts(students.map((s) => s.id), deck.wordIds)
-  return NextResponse.json({
-    teachesSat: teaches.has(id),
-    totalWords: deck.wordIds.length,
-    suggested: VOCAB_WORDS_PER_TOPIC,
-    max: VOCAB_MAX_RELEASE,
-    students: students.map((s) => ({ ...s, held: held.get(s.id) ?? 0 })),
-  })
+  const decks = await Promise.all(
+    VOCAB_DECK_KEYS.map(async (key) => {
+      if (!(await vocabClassroomIds([id], key)).has(id)) return null
+      const { wordIds } = await loadVocabDeck(key)
+      if (wordIds.length === 0) return null
+      const held = await heldCounts(students.map((s) => s.id), wordIds)
+      return {
+        key,
+        label: VOCAB_DECKS[key].label,
+        orderNote: VOCAB_DECKS[key].orderNote,
+        totalWords: wordIds.length,
+        suggested: SUGGESTED,
+        max: VOCAB_MAX_RELEASE,
+        students: students.map((s) => ({ ...s, held: held.get(s.id) ?? 0 })),
+      }
+    }),
+  )
+  return NextResponse.json({ decks: decks.filter((d) => d !== null) })
 }
 
 /**
- * POST { count, sessionId?, studentIds? } — give each student their next `count` words.
+ * POST { deck, count, sessionId?, studentIds? }: give each student their next `count` words of that deck.
  * With sessionId, only students who attended that session get them; with
  * studentIds, only those of them the teacher picked.
  */
@@ -87,6 +102,9 @@ export async function POST(req: NextRequest, { params }: Ctx) {
   if (!Number.isInteger(count) || count < 1 || count > VOCAB_MAX_RELEASE) {
     return NextResponse.json({ error: `Choose between 1 and ${VOCAB_MAX_RELEASE} words.` }, { status: 400 })
   }
+  // Pages opened before ASVAB had a deck send no `deck`.
+  const deck = body?.deck ?? 'sat'
+  if (!isVocabDeckKey(deck)) return NextResponse.json({ error: 'Unknown vocabulary deck.' }, { status: 400 })
   const sessionId = typeof body?.sessionId === 'string' ? body.sessionId : null
   const students = await audience(id, sessionId)
   if (!students) return NextResponse.json({ error: 'Session not found' }, { status: 404 })
@@ -96,9 +114,9 @@ export async function POST(req: NextRequest, { params }: Ctx) {
 
   const results = []
   for (const s of targets) {
-    const r = await releaseVocabWords(s.id, count, [`class:${id}`])
+    const r = await releaseVocabWords(s.id, count, deck, [`class:${id}`])
     results.push({ id: s.id, name: s.name, released: r.released, held: r.held })
   }
-  const totalWords = (await loadVocabDeck()).wordIds.length
+  const totalWords = (await loadVocabDeck(deck)).wordIds.length
   return NextResponse.json({ totalWords, results })
 }

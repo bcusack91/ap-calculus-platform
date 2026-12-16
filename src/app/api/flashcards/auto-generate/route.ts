@@ -3,7 +3,7 @@ import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { resolveUnlockContexts } from '@/lib/study-context'
 import { generateFlashcardsFromContent, getTopFlashcards } from '@/lib/flashcard-generation'
-import { isVocabTopicSlug, isVocabWordFront } from '@/lib/sat-vocab-release'
+import { withoutVocabWords } from '@/lib/vocab-release'
 
 /**
  * POST /api/flashcards/auto-generate
@@ -58,8 +58,8 @@ export async function POST(req: NextRequest) {
     // Check if flashcards already exist for this topic
     if (topic.flashcards.length > 0) {
       // Initialize progress for existing flashcards
-      // SAT vocabulary words trickle in (src/lib/sat-vocab-release.ts); never hand them all out here.
-      const handOut = isVocabTopicSlug(topic.slug) ? topic.flashcards.filter((f) => !isVocabWordFront(f.front)) : topic.flashcards
+      // Vocabulary words arrive in batches (src/lib/vocab-release.ts); never hand them all out here.
+      const handOut = withoutVocabWords(topic.slug, topic.flashcards)
       for (const flashcard of handOut) {
         for (const context of contexts) {
           await prisma.flashcardProgress.upsert({

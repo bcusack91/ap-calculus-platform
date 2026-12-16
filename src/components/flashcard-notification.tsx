@@ -9,7 +9,7 @@ interface FlashcardNotificationProps {
   newCards: number
   totalActive: number
   topicTitle: string
-  /** SAT vocabulary words this unlock also released (src/lib/sat-vocab-release.ts). */
+  /** Vocabulary words this unlock also released (src/lib/vocab-release.ts). */
   newVocabWords?: number
   /** When set, "Review Now" opens the rated session for this topic's cards. */
   topicSlug?: string
@@ -64,7 +64,7 @@ export function FlashcardNotification({ show, newCards, totalActive, topicTitle,
               )}
               {newVocabWords > 0 && (
                 <>
-                  {' '}Plus <strong>{newVocabWords}</strong> new vocabulary word{newVocabWords === 1 ? '' : 's'} in your SAT deck.
+                  {' '}Plus <strong>{newVocabWords}</strong> new vocabulary word{newVocabWords === 1 ? '' : 's'}.
                 </>
               )}
             </p>

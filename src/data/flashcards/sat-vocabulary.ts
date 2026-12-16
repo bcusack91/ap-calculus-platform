@@ -17,7 +17,7 @@
  * ("Words in Context: Completing the Text") by scripts/seed-sat-vocabulary.ts.
  * The topic's strategy cards unlock with its lesson + exit quiz like any
  * topic's cards; the WORD cards trickle in instead, in this list's order
- * (src/lib/sat-vocab-release.ts: 30 for Words in Context, 15 per other SAT
+ * (src/lib/vocab-release.ts: 30 for Words in Context, 15 per other SAT
  * topic, or released by the teacher of an SAT class). Until 2026-12-07 the deck sat on
  * 'sat-vocabulary-context', which was cut into two one-hour lessons
  * (src/lib/sat-topic-split.ts); prisma/split-sat-rw.ts moves the existing rows,

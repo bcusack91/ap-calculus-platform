@@ -12,7 +12,7 @@
  *   - other cards on the topic are left alone.
  *
  * The word cards reach students through the vocabulary trickle
- * (src/lib/sat-vocab-release.ts), not all at once with the topic. Students
+ * (src/lib/vocab-release.ts), not all at once with the topic. Students
  * who unlocked the topic BEFORE this seed only get the new cards on their next
  * unlock event; pass --enroll to re-run the unlock rule now for every student
  * who already has progress on the topic's cards (it re-checks the rule, so it

@@ -1,10 +1,11 @@
 /**
- * SAT vocabulary trickle (owner decision 2026-12-14): the Words in Context
+ * Vocabulary decks that arrive in batches. SAT (owner decision 2026-12-14): the Words in Context
  * topic unlocks only its strategy cards; word cards arrive 30 for finishing
  * Words in Context + 15 per other SAT topic, or by teacher release.
  */
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { SAT_VOCABULARY, satVocabCard } from '@/data/flashcards/sat-vocabulary'
+import { ASVAB_VOCABULARY, asvabVocabCard, asvabVocabCardId } from '@/data/flashcards/asvab-vocabulary'
 
 const mockTopicFindUnique = vi.fn()
 const mockCreateMany = vi.fn()
@@ -29,8 +30,8 @@ vi.mock('@/lib/study-context', () => ({
   resolveUnlockContexts: vi.fn().mockResolvedValue({ contexts: ['personal'], activeContext: 'personal' }),
 }))
 vi.mock('@/data/exit-quizzes', () => ({ hasExitQuiz: () => true }))
-vi.mock('@/lib/sat-vocab-release', async (importOriginal) => ({
-  ...(await importOriginal<typeof import('@/lib/sat-vocab-release')>()),
+vi.mock('@/lib/vocab-release', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('@/lib/vocab-release')>()),
   trickleVocabForSelfStudy: (...a: unknown[]) => mockTrickle(...a),
 }))
 
@@ -39,7 +40,8 @@ import {
   nextVocabBatch,
   selfStudyVocabTarget,
   splitVocabDeck,
-} from '@/lib/sat-vocab-release'
+  withoutVocabWords,
+} from '@/lib/vocab-release'
 
 const word = (i: number) => ({ id: `w-${SAT_VOCABULARY[i].word}`, front: satVocabCard(SAT_VOCABULARY[i]).front })
 const STRATEGY = [
@@ -64,10 +66,10 @@ describe('telling word cards from strategy cards', () => {
 
 describe('how many words a student has earned', () => {
   it('30 for Words in Context, 15 per other SAT topic', () => {
-    expect(selfStudyVocabTarget({ finishedWordsInContext: false, otherSatTopics: 0 })).toBe(0)
-    expect(selfStudyVocabTarget({ finishedWordsInContext: true, otherSatTopics: 0 })).toBe(30)
-    expect(selfStudyVocabTarget({ finishedWordsInContext: false, otherSatTopics: 2 })).toBe(30)
-    expect(selfStudyVocabTarget({ finishedWordsInContext: true, otherSatTopics: 4 })).toBe(90)
+    expect(selfStudyVocabTarget({ finishedVocabTopic: false, otherTopics: 0 })).toBe(0)
+    expect(selfStudyVocabTarget({ finishedVocabTopic: true, otherTopics: 0 })).toBe(30)
+    expect(selfStudyVocabTarget({ finishedVocabTopic: false, otherTopics: 2 })).toBe(30)
+    expect(selfStudyVocabTarget({ finishedVocabTopic: true, otherTopics: 4 })).toBe(90)
   })
 
   it('the next batch skips words already held and stops at the count', () => {
@@ -97,7 +99,7 @@ describe('maybeUnlockFlashcards on SAT topics', () => {
     const handed = (mockCreateMany.mock.calls[0][0].data as { flashcardId: string }[]).map((r) => r.flashcardId).sort()
     expect(handed).toEqual(['s-colon', 's-steps'])
     expect(result.totalCards).toBe(2)
-    expect(mockTrickle).toHaveBeenCalledWith('user-1')
+    expect(mockTrickle).toHaveBeenCalledWith('user-1', 'sat')
     expect(result.newVocabWords).toBe(30)
   })
 
@@ -123,5 +125,35 @@ describe('maybeUnlockFlashcards on SAT topics', () => {
     const result = await maybeUnlockFlashcards('user-1', 'mcat-renal')
     expect(mockTrickle).not.toHaveBeenCalled()
     expect(result.newVocabWords).toBeUndefined()
+  })
+
+  it('an ASVAB topic trickles ASVAB words, and the deck topic keeps its strategy cards', async () => {
+    const t = new Date('2026-01-01')
+    const asvab = (i: number) => ({ id: asvabVocabCardId(ASVAB_VOCABULARY[i].word), front: asvabVocabCard(ASVAB_VOCABULARY[i]).front })
+    mockTopicFindUnique.mockResolvedValue({
+      id: 'topic-wk', title: 'Vocabulary in Context', textContent: '', exampleProblems: [],
+      flashcards: [asvab(0), { id: 's-brief', front: 'Brief (as a verb)' }, asvab(1)].map((c) => ({ ...c, examYield: null, createdAt: t })),
+      category: { course: { slug: 'asvab' } },
+    })
+    const { maybeUnlockFlashcards } = await import('@/lib/flashcard-unlock')
+    await maybeUnlockFlashcards('user-1', 'asvab-wk-vocabulary-in-context')
+    expect((mockCreateMany.mock.calls[0][0].data as { flashcardId: string }[]).map((r) => r.flashcardId)).toEqual(['s-brief'])
+    expect(mockTrickle).toHaveBeenCalledWith('user-1', 'asvab')
+  })
+})
+
+describe('the ASVAB deck', () => {
+  const asvab = (i: number) => ({ id: asvabVocabCardId(ASVAB_VOCABULARY[i].word), front: asvabVocabCard(ASVAB_VOCABULARY[i]).front })
+  it('releases words in authored order and leaves one-word strategy cards alone', () => {
+    const deck = splitVocabDeck([asvab(7), { id: 'cuid1', front: 'Brief (as a verb)' }, asvab(0)], 'asvab')
+    expect(deck.wordIds).toEqual([asvab(0).id, asvab(7).id])
+    expect(deck.strategyIds).toEqual(['cuid1'])
+  })
+  it('gives 30 words for the topic and 10 per other ASVAB topic', () => {
+    expect(selfStudyVocabTarget({ finishedVocabTopic: true, otherTopics: 3 }, 'asvab')).toBe(60)
+  })
+  it('a topic without a word deck keeps every card', () => {
+    expect(withoutVocabWords('asvab-wk-word-parts', [asvab(0)])).toHaveLength(1)
+    expect(withoutVocabWords('asvab-wk-vocabulary-in-context', [asvab(0)])).toHaveLength(0)
   })
 })

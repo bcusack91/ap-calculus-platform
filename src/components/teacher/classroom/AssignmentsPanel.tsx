@@ -202,7 +202,7 @@ export default function AssignmentsPanel({
       </div>
       {/* Class diagnostics live here too: assigning one is assigning work. */}
       <ClassDiagnosticsPanel classroomId={classroomId} openSignal={diagnosticSignal} onAssigned={onChanged} />
-      {/* SAT classes: the teacher releases vocabulary words (renders nothing otherwise). */}
+      {/* SAT and ASVAB classes: the teacher releases vocabulary words (renders nothing otherwise). */}
       <VocabReleasePanel classroomId={classroomId} />
     </div>
   )

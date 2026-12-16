@@ -1,6 +1,6 @@
 /**
  * One-off (owner decision 2026-12-14): bring students who received the whole
- * SAT vocabulary deck at once back to the trickle rule (src/lib/sat-vocab-release.ts).
+ * SAT vocabulary deck at once back to the trickle rule (src/lib/vocab-release.ts).
  *
  * For each student holding vocabulary word cards:
  *   - keep the words they have earned under the self-study rule (30 for
@@ -17,7 +17,9 @@
  */
 import { config } from 'dotenv'
 import { PrismaClient } from '@prisma/client'
-import { SAT_COURSE_SLUG, VOCAB_TOPIC_SLUGS, selfStudyVocabTarget, splitVocabDeck } from '../src/lib/sat-vocab-release'
+import { SAT_COURSE_SLUG, VOCAB_DECKS, selfStudyVocabTarget, splitVocabDeck } from '../src/lib/vocab-release'
+
+const VOCAB_TOPIC_SLUGS = VOCAB_DECKS.sat.topicSlugs
 
 const env: Record<string, string> = {}
 config({ path: process.env.PROD ? '.env' : '.env.local', processEnv: env })
@@ -46,7 +48,7 @@ async function main() {
 
   let totalRemoved = 0
   for (const [userId, list] of byUser) {
-    const [finished, otherSatTopics] = await Promise.all([
+    const [finished, otherTopics] = await Promise.all([
       // Same test as the app: holds a strategy card, or took the topic's exit quiz under either slug.
       Promise.all([
         prisma.flashcardProgress.findFirst({ where: { userId, flashcardId: { in: strategyIds } }, select: { id: true } }),
@@ -60,7 +62,7 @@ async function main() {
         },
       }),
     ])
-    const target = selfStudyVocabTarget({ finishedWordsInContext: finished, otherSatTopics })
+    const target = selfStudyVocabTarget({ finishedVocabTopic: finished, otherTopics })
     const heldWords = new Set(list.map((r) => r.flashcardId))
     const reviewed = new Set(list.filter((r) => r.reviewCount > 0).map((r) => r.flashcardId))
     const keep = new Set([...wordIds.filter((id) => heldWords.has(id)).slice(0, target), ...reviewed])
@@ -68,7 +70,7 @@ async function main() {
     const rowsToRemove = list.filter((r) => remove.includes(r.flashcardId) && r.reviewCount === 0).length
     console.log(
       `student …${userId.slice(-6)}: holds ${heldWords.size} words, reviewed ${reviewed.size}; ` +
-        `earned ${target} (Words in Context ${finished ? 'done' : 'not done'}, ${otherSatTopics} other SAT topics) → keep ${keep.size}, remove ${remove.length} words (${rowsToRemove} rows)`,
+        `earned ${target} (Words in Context ${finished ? 'done' : 'not done'}, ${otherTopics} other SAT topics) → keep ${keep.size}, remove ${remove.length} words (${rowsToRemove} rows)`,
     )
     totalRemoved += rowsToRemove
     if (APPLY && remove.length > 0) {
