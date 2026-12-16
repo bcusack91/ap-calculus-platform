@@ -198,7 +198,7 @@ Without the null check, the second pass calls \`length()\` on null and throws a 
       `
     },
     {
-      id: 'csaarray4-objects',
+      id: 'csaarray4-objects-check',
       type: 'dropdown-select' as const,
       content: `
 **Objects in a for-each Loop** 🔍

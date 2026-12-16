@@ -291,8 +291,9 @@ export function pickWarmupQuestions(previousSections: readonly AnySection[], see
 
 const RESUME_PREFIX = 'lessonSections:'
 
-export function sectionProgressKey(topicSlug: string, part: number, variant: number): string {
-  return `${RESUME_PREFIX}${topicSlug}:p${part}:v${variant}`
+/** `owner`: the student's id, or null signed out. A shared computer holds one place per student. */
+export function sectionProgressKey(topicSlug: string, part: number, variant: number, owner: string | null): string {
+  return `${RESUME_PREFIX}${owner ?? 'guest'}:${topicSlug}:p${part}:v${variant}`
 }
 
 /** Stable keys for sections: the authored id, else the position. */
@@ -320,9 +321,9 @@ export function saveSectionProgress(key: string, doneKeys: readonly string[]): v
 }
 
 /** Forget a topic's saved sections (all parts and variants), e.g. before a review run. */
-export function clearSectionProgress(topicSlug: string): void {
+export function clearSectionProgress(topicSlug: string, owner: string | null): void {
   try {
-    const prefix = `${RESUME_PREFIX}${topicSlug}:`
+    const prefix = `${RESUME_PREFIX}${owner ?? 'guest'}:${topicSlug}:`
     for (let i = window.localStorage.length - 1; i >= 0; i--) {
       const k = window.localStorage.key(i)
       if (k && k.startsWith(prefix)) window.localStorage.removeItem(k)
@@ -335,6 +336,11 @@ export function resumeIndex(sectionCount: number, done: ReadonlySet<number>): nu
   if (done.size === 0) return 0
   for (let i = 0; i < sectionCount; i++) if (!done.has(i)) return i
   return 0
+}
+
+/** Where the parts an entrance quiz tested out are kept on this device, per student. */
+export function entranceMasteryKey(topicSlug: string, owner: string | null): string {
+  return `entranceQuiz_${owner ?? 'guest'}_${topicSlug}`
 }
 
 // ── Read aloud ──────────────────────────────────────────────────────────────

@@ -59,7 +59,7 @@ import MarkForReview from '@/components/MarkForReview'
 import ScratchPad from '@/components/ScratchPad'
 import { hasReferenceSheet, getCourseSlugFromTopic } from '@/data/ap-reference-sheets'
 import { shuffleArray } from '@/lib/shuffle-options'
-import { isAnswerMatch } from '@/lib/lesson-answer-match'
+import { integerMustBeExact, isAnswerMatch } from '@/lib/lesson-answer-match'
 import { useLessonProgressSaver } from '@/hooks/useLessonProgressSaver'
 import { useActivitySurface } from '@/hooks/useActivitySurface'
 import { useStudyCourse } from '@/lib/use-study-course'
@@ -82,6 +82,7 @@ import {
   MCQ_OPEN,
   answerMcq,
   clearSectionProgress,
+  entranceMasteryKey,
   loadSectionProgress,
   mcqSettled,
   navStates,
@@ -462,6 +463,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
   const totalParts = preloadedParts.length || 1
   const entersCompetitiveModeOnComplete = completionDestination === 'competitive'
   const practiceModeParts = practiceModePropParts ?? []
+  const allParts = useMemo(() => Array.from({ length: totalParts }, (_, i) => (i + 1) as LessonPart), [totalParts])
 
   // Pre-load KaTeX lazily on mount
   useEffect(() => { preloadKatex() }, [])
@@ -767,8 +769,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
           // left over from before the quiz names a part that isn't on the list.
           if (restoredFailedParts.length > 0) {
             setFailedExitParts(restoredFailedParts)
-            const unlocked = new Set<LessonPart>(restoredFailedParts.map(p => p as LessonPart))
-            setUnlockedParts(unlocked)
+            setUnlockedParts(new Set(allParts))
             if (!urlPart || !restoredFailedParts.includes(initialPart)) {
               setLessonPart(restoredFailedParts[0] as LessonPart)
             }
@@ -791,7 +792,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
             const serverParts = Array.isArray(data.progress.masteredParts)
               ? (data.progress.masteredParts as number[])
               : null
-            const saved = localStorage.getItem(`entranceQuiz_${topicSlug}`)
+            const saved = localStorage.getItem(entranceMasteryKey(topicSlug, sessionUserId ?? null))
             {
               const savedParts: number[] = serverParts ?? (saved ? JSON.parse(saved) : [])
               if (Array.isArray(savedParts) && savedParts.length > 0) {
@@ -826,7 +827,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
         } else if ((topicHasEntranceQuiz || fromDiagnostic) && !urlPart) {
           // Restore entrance quiz mastered parts even without DB progress
           try {
-            const saved = localStorage.getItem(`entranceQuiz_${topicSlug}`)
+            const saved = localStorage.getItem(entranceMasteryKey(topicSlug, sessionUserId ?? null))
             if (saved) {
               const savedParts: number[] = JSON.parse(saved)
               if (Array.isArray(savedParts) && savedParts.length > 0) {
@@ -994,7 +995,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
   // Section-level resume: finished sections are kept in localStorage per
   // topic, part and variant (src/lib/lesson-engine.ts), and a part reopens at
   // its first unfinished section. Server progress stays part-level.
-  const resumeKey = sectionProgressKey(topicSlug, lessonPart, variant)
+  const resumeKey = sectionProgressKey(topicSlug, lessonPart, variant, sessionUserId ?? null)
   const resumeKeys = useMemo(() => sectionKeys(sections as never[]), [sections])
   const restoredKeyRef = useRef<string | null>(null)
   useEffect(() => {
@@ -1181,7 +1182,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     // Lessons with content variants move to the next variant for the review.
     const nextVariant = totalVariants > 1 && variant < totalVariants ? variant + 1 : variant
     // The review starts each part from its first section.
-    clearSectionProgress(topicSlug)
+    clearSectionProgress(topicSlug, sessionUserId ?? null)
     // Forget this visit's answers too, or a check finished earlier reopens as
     // already answered and never marks its section complete (Next stays locked).
     checkMemory.clear()
@@ -1238,9 +1239,9 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
       // starts on the first part to study, not there.
       setEntranceQuizPhase(null)
 
-      // Unlock only the failed parts for this review
-      const newUnlocked = new Set<LessonPart>(partsToRedo.map(p => p as LessonPart))
-      setUnlockedParts(newUnlocked)
+      // The review list is where the student is sent; every other part stays
+      // open too, to reread before the next try.
+      setUnlockedParts(new Set(allParts))
 
       window.scrollTo({ top: 0, behavior: 'smooth' })
     }
@@ -1275,7 +1276,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     )
     if (masteredParts.size !== totalParts) return { saved: false }
     try {
-      localStorage.setItem(`entranceQuiz_${topicSlug}`, JSON.stringify(Array.from(masteredParts)))
+      localStorage.setItem(entranceMasteryKey(topicSlug, sessionUserId ?? null), JSON.stringify(Array.from(masteredParts)))
     } catch {}
     if (!session?.user) return { saved: false }
     try {
@@ -1296,7 +1297,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     } catch {
       return { saved: false }
     }
-  }, [totalParts, topicSlug, session?.user, cachedTopicId, sendProgress])
+  }, [totalParts, topicSlug, session?.user, sessionUserId, cachedTopicId, sendProgress])
 
   // Entrance quiz completion: skip mastered parts, credit them
   const handleEntranceQuizComplete = useCallback((quizMasteredParts: Set<number>, destination?: 'dashboard' | 'course' | 'competitive') => {
@@ -1314,7 +1315,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     if (masteredParts.size > 0) {
       try {
         localStorage.setItem(
-          `entranceQuiz_${topicSlug}`,
+          entranceMasteryKey(topicSlug, sessionUserId ?? null),
           JSON.stringify(Array.from(masteredParts))
         )
       } catch {}
@@ -1399,7 +1400,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
       }
     }
     window.scrollTo({ top: 0, behavior: 'smooth' })
-  }, [totalParts, topicSlug, linkCourseSlug, router, session?.user, cachedTopicId, sendProgress])
+  }, [totalParts, topicSlug, linkCourseSlug, router, session?.user, sessionUserId, cachedTopicId, sendProgress])
 
   const [retryCounts, setRetryCounts] = useState<Record<number, number>>({})
   const isCurrentSectionComplete = completedSections.has(currentSectionIndex)
@@ -1416,11 +1417,12 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
   }, [rereadFrom, currentSectionIndex])
   const checkContext = useMemo(
     () => ({
+      topicSlug,
       memory: checkMemory,
       memoryKey: `${lessonPart}:${variant}:${currentSection?.id ?? currentSectionIndex}:${retryCounts[currentSectionIndex] || 0}`,
       onReread: rereadFrom === null ? null : handleReread,
     }),
-    [checkMemory, lessonPart, variant, currentSection?.id, currentSectionIndex, retryCounts, rereadFrom, handleReread],
+    [topicSlug, checkMemory, lessonPart, variant, currentSection?.id, currentSectionIndex, retryCounts, rereadFrom, handleReread],
   )
 
   // Warm-up: at the start of Part N > 1, two retrieval questions from Part
@@ -1803,8 +1805,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
                   const isUnlocked = unlockedParts.has(partNumber)
                   // Hide parts mastered via entrance quiz (only in non-retry mode)
                   if (!failedExitParts && entranceQuizMasteredParts.has(partNumber)) return null
-                  // In retry mode, only show failed parts
-                  if (failedExitParts && !failedExitParts.includes(partNumber)) return null
+                  const toReview = !!failedExitParts?.includes(partNumber) && !reviewedParts.has(partNumber)
 
                   return (
                     <button
@@ -1820,6 +1821,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
                       }`}
                     >
                       {!isUnlocked && '🔒 '}Part {partNumber}: <InlineLatex text={partConfig.title} />
+                      {toReview && <span className="ml-2 rounded-full bg-amber-100 px-2 py-0.5 text-xs font-semibold text-amber-900">Review</span>}
                     </button>
                   )
                 })}
@@ -3655,6 +3657,7 @@ function FadeInText({ content, onComplete }: { content: string; onComplete?: () 
  * "Reread this section" action (null when there is no reading before it).
  */
 const LessonCheckContext = createContext<{
+  topicSlug: string
   memory: Map<string, unknown>
   memoryKey: string
   onReread: (() => void) | null
@@ -4820,8 +4823,10 @@ function InputBoxExercise({
   const revealAfter = norm ? inputRevealAfter(norm) : 4
   const correctAnswersList = boxes.map((b) => b.answer)
 
+  // Format D boxes carry their own question; the grid's questions are all in the content.
+  const exactInteger = boxes.map((b) => integerMustBeExact(check?.topicSlug ?? '', b.label || section.content || ''))
   const isBoxCorrect = (index: number, answer: string): boolean =>
-    (boxes[index]?.accepted ?? []).some((a) => isAnswerMatch(answer, a))
+    (boxes[index]?.accepted ?? []).some((a) => isAnswerMatch(answer, a, { exactInteger: exactInteger[index] }))
   const areAllCorrect = (studentAnswers: string[]): boolean =>
     studentAnswers.length === numBoxes && studentAnswers.every((a, i) => isBoxCorrect(i, a))
 
@@ -4839,7 +4844,10 @@ function InputBoxExercise({
   const { answers, misses, submitted: hasSubmitted, revealed: showAnswer } = run
   const inputRefs = useRef<(HTMLInputElement | null)[]>([])
 
+  // A blank is not a try: four blank tries used to reveal the answers and pass the check.
+  const allFilled = answers.every((a) => a.trim() !== '')
   const handleSubmit = () => {
+    if (!allFilled) return
     const allRight = areAllCorrect(answers)
     const rightNow = answers.filter((a, i) => isBoxCorrect(i, a)).length
     const firstTry = run.firstTry ?? rightNow
@@ -4962,9 +4970,10 @@ function InputBoxExercise({
       {!isComplete && !showAnswer && (
         <button
           onClick={handleSubmit}
-          className="w-full py-3 bg-accent hover:bg-accent-hover text-white font-bold rounded-lg text-lg transition-colors"
+          disabled={!allFilled}
+          className="w-full py-3 bg-accent hover:bg-accent-hover text-white font-bold rounded-lg text-lg transition-colors disabled:cursor-not-allowed disabled:opacity-60"
         >
-          Check Answer
+          {allFilled ? 'Check Answer' : numBoxes > 1 ? 'Fill in every box to check' : 'Type an answer to check'}
         </button>
       )}
 
@@ -5094,14 +5103,12 @@ function DropdownExercise({
 
   // Compare a selected option against the keyed answer (format-insensitive:
   // see dropdownMatch in src/lib/lesson-section-schema.ts).
-  const ddMatch = dropdownMatch
+  const ddMatch = (index: number) => dropdownMatch(answers[index], correctAnswersList[index], dropdowns[index]?.options ?? [])
 
   const handleSubmit = () => {
     setValidated(true)
-    const isCorrect = correctAnswersList.every((correctAnswer: string, index: number) =>
-      ddMatch(answers[index], correctAnswer)
-    )
-    const rightNow = correctAnswersList.filter((correctAnswer: string, index: number) => ddMatch(answers[index], correctAnswer)).length
+    const isCorrect = correctAnswersList.every((_: string, index: number) => ddMatch(index))
+    const rightNow = correctAnswersList.filter((_: string, index: number) => ddMatch(index)).length
     const first = firstTry ?? rightNow
     if (firstTry === null) setFirstTry(rightNow)
     
@@ -5123,9 +5130,7 @@ function DropdownExercise({
     }
   }
 
-  const isFullyCorrect = validated && correctAnswersList.every((correctAnswer: string, index: number) =>
-    ddMatch(answers[index], correctAnswer)
-  )
+  const isFullyCorrect = validated && correctAnswersList.every((_: string, index: number) => ddMatch(index))
 
   const filledCount = answers.filter(a => a !== '').length
   const allFilled = filledCount === dropdowns.length
@@ -5136,7 +5141,7 @@ function DropdownExercise({
 
       <div className="space-y-3">
         {dropdowns.map((dropdown: ExerciseDropdown, index: number) => {
-          const isCorrect = ddMatch(answers[index], correctAnswersList[index])
+          const isCorrect = ddMatch(index)
           const showFeedback = validated && answers[index] !== ''
           const isAnswered = answers[index] !== ''
 

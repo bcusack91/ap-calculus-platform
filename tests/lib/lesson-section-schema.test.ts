@@ -72,6 +72,9 @@ describe('every interactive lesson section matches the schema', () => {
         // that mentions `sections` but exports none is a broken lesson.
         if (lessons.length === 0 && /\bsections\s*:/.test(readFileSync(file, 'utf8'))) noLesson.push(path.relative(ROOT, file))
         for (const lesson of lessons) {
+          const ids = lesson.sections.map((s) => (s as { id?: string })?.id).filter(Boolean)
+          // Saved progress is keyed by section id: a repeat marks both done.
+          if (new Set(ids).size !== ids.length) problems.push(`${path.relative(ROOT, file)}: two sections share an id`)
           for (const section of lesson.sections) {
             sectionCount++
             typesSeen.add(String((section as { type?: unknown })?.type))

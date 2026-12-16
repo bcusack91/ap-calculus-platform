@@ -73,3 +73,27 @@ describe('shuffleOptions', () => {
     expect(result.options[result.correctIndex]).toBe('unique')
   })
 })
+
+describe('ACT English option order', () => {
+  const options = ['NO CHANGE', 'was', 'were', 'DELETE the underlined portion.']
+  it('keeps NO CHANGE first and DELETE last, with the key remapped', () => {
+    const middles = new Set<string>()
+    for (let i = 0; i < 60; i++) {
+      for (const key of [0, 1, 2, 3]) {
+        const s = shuffleOptions(options, key, `q${i}`)
+        expect(s.options[0]).toBe('NO CHANGE')
+        expect(s.options[3]).toBe('DELETE the underlined portion.')
+        expect(s.options[s.correctIndex]).toBe(options[key])
+        middles.add(s.options[1])
+      }
+    }
+    expect(middles.size).toBe(2)
+  })
+  it('answers saved before the change are rebuilt in the order they were shown', () => {
+    const old = Array.from({ length: 30 }, (_, i) => shuffleOptions(options, 0, `q${i}`, 1).options[0])
+    expect(new Set(old).size).toBeGreaterThan(1)
+  })
+  it('changes nothing for any other question', () => {
+    for (let i = 0; i < 20; i++) expect(shuffleOptions(['a', 'b', 'c', 'd'], 2, `${i}`)).toEqual(shuffleOptions(['a', 'b', 'c', 'd'], 2, `${i}`, 1))
+  })
+})

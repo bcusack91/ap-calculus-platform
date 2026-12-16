@@ -14,7 +14,7 @@ import ScratchPad from '@/components/ScratchPad'
 import DesmosCalculatorLink from '@/components/DesmosCalculatorLink'
 import StudyPlanNextUp from '@/components/StudyPlanNextUp'
 import PartPassageCard from '@/components/PartPassageCard'
-import { shuffleOptions } from '@/lib/shuffle-options'
+import { OPTION_ORDER, shuffleOptions } from '@/lib/shuffle-options'
 import QuestionFigure from '@/components/QuestionFigure'
 import { isSatMathTopic } from '@/lib/sat-math-topics'
 import { trackExitQuizComplete } from '@/lib/analytics'
@@ -106,7 +106,7 @@ export default function ExitQuiz({
   const [currentQuestion, setCurrentQuestion] = useState(0)
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null)
   const [showExplanation, setShowExplanation] = useState(false)
-  const [answers, setAnswers] = useState<{ questionId: string; selectedAnswer: number; correct: boolean }[]>([])
+  const [answers, setAnswers] = useState<{ questionId: string; selectedAnswer: number; correct: boolean; order: number }[]>([])
   const [quizComplete, setQuizComplete] = useState(false)
   // Flips once the results POST has settled (success or failure) — the
   // study-plan panel waits for it so its status fetch sees this attempt.
@@ -187,6 +187,7 @@ export default function ExitQuiz({
     setShowExplanation(true)
     setAnswers(prev => [...prev, {
       questionId: question.id,
+      order: OPTION_ORDER,
       selectedAnswer,
       correct
     }])
@@ -195,6 +196,7 @@ export default function ExitQuiz({
   const handleGuessing = () => {
     setAnswers(prev => [...prev, {
       questionId: question.id,
+      order: OPTION_ORDER,
       selectedAnswer: -1,
       correct: false
     }])

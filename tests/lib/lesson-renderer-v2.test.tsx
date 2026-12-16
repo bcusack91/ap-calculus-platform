@@ -183,6 +183,16 @@ describe('InteractiveLessonRenderer: lessons v2', () => {
 })
 
 describe('InteractiveLessonRenderer: typed-answer hints (A12)', () => {
+  it('blank boxes are not a try, so pressing the button cannot reveal the answer', async () => {
+    await open([part('Blank', [
+      { id: 'b', type: 'input-boxes', content: 'Compute: **1)** $2 + 3$', exercise: { boxes: 1, correctAnswers: ['5'], explanation: '2 + 3 = 5' } },
+    ])], /Compute/)
+    const button = (await screen.findByText('Type an answer to check')) as HTMLButtonElement
+    expect(button.disabled).toBe(true)
+    for (let i = 0; i < 5; i++) fireEvent.click(button)
+    expect((screen.getByRole('textbox') as HTMLInputElement).disabled).toBe(false)
+  })
+
   it('a one-box exercise shows hint 1, then hint 2, on further misses', async () => {
     await open([part('Hints', [
       { id: 'h', type: 'input-boxes', content: 'Compute: **1)** $2 + 3$', exercise: { boxes: 1, correctAnswers: ['5'], hint1: 'Count up from 2.', hint2: 'Two plus three.', hint3: 'It is five.', explanation: '2 + 3 = 5' } },

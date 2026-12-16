@@ -36,6 +36,8 @@ export interface SubmittedAnswer {
   questionId?: string | number
   selectedAnswer?: number | string
   correct?: boolean
+  /** OPTION_ORDER the options were shown under; missing on answers saved before it existed. */
+  order?: number
 }
 
 export interface RegradeResult {
@@ -91,8 +93,8 @@ function entryFor(q: { options?: unknown; correctIndex?: unknown; question?: unk
 }
 
 /** The question as the client rendered it: same seeded shuffle as ExitQuiz.tsx. */
-function resolveEntry(id: string, entry: AnswerKeyEntry): ResolvedExitItem {
-  const shown = shuffleOptions(entry.options, entry.correctIndex, id + entry.question)
+function resolveEntry(id: string, entry: AnswerKeyEntry, order: number | undefined): ResolvedExitItem {
+  const shown = shuffleOptions(entry.options, entry.correctIndex, id + entry.question, order ?? 1)
   return {
     questionId: id,
     question: entry.question,
@@ -119,7 +121,7 @@ function gradeAgainstKey(answers: SubmittedAnswer[], key: AnswerKey | null): Reg
     let ok: boolean
     if (id && entry && typeof answer.selectedAnswer === 'number') {
       // Reproduce the exact deterministic shuffle the client rendered.
-      const item = resolveEntry(id, entry)
+      const item = resolveEntry(id, entry, answer.order)
       ok = answer.selectedAnswer === item.correctIndex
       items.push(item)
       resolvedCount++

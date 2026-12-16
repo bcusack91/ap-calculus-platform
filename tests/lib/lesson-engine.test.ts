@@ -134,12 +134,17 @@ describe('warm-up', () => {
 describe('section-level resume', () => {
   beforeEach(() => window.localStorage.clear())
   it('merges finished sections per topic, part and variant, and can be cleared', () => {
-    const key = sectionProgressKey('topic', 2, 1)
+    const key = sectionProgressKey('topic', 2, 1, 'u1')
     saveSectionProgress(key, ['a'])
     saveSectionProgress(key, ['b'])
     expect(loadSectionProgress(key).sort()).toEqual(['a', 'b'])
-    expect(loadSectionProgress(sectionProgressKey('topic', 1, 1))).toEqual([])
-    clearSectionProgress('topic')
+    expect(loadSectionProgress(sectionProgressKey('topic', 1, 1, 'u1'))).toEqual([])
+    // Another student on the same computer, and the same one signed out, start fresh.
+    expect(loadSectionProgress(sectionProgressKey('topic', 2, 1, 'u2'))).toEqual([])
+    expect(loadSectionProgress(sectionProgressKey('topic', 2, 1, null))).toEqual([])
+    clearSectionProgress('topic', 'u2')
+    expect(loadSectionProgress(key)).toHaveLength(2)
+    clearSectionProgress('topic', 'u1')
     expect(loadSectionProgress(key)).toEqual([])
   })
   it('resumes at the first unfinished section', () => {

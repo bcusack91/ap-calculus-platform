@@ -137,6 +137,32 @@ describe('coming back to a review', () => {
   })
 })
 
+describe('rereading another part during a review', () => {
+  it('every part opens, the ones to review are marked, and the review carries on after', async () => {
+    saved = { masteryLevel: 1, variant: 1, failedExitParts: [3] }
+    open()
+    await screen.findByText('Gamma section 1')
+    const tabs = screen.getAllByRole('button').filter((b) => /^Part \d:/.test(b.textContent ?? ''))
+    expect(tabs.map((b) => b.textContent)).toEqual(['Part 1: Alpha', 'Part 2: Beta', 'Part 3: GammaReview', 'Part 4: Delta'])
+    await act(async () => { fireEvent.click(tabs[1]) })
+    await screen.findByText('Beta section 1')
+    await click(); await click()
+    await screen.findByText('Gamma section 1')
+    expect(list()).toEqual([3]) // still to review
+  })
+})
+
+describe('a shared computer', () => {
+  it("does not open one student's lesson where another left it", async () => {
+    window.localStorage.setItem('lessonSections:u2:moles-molar-mass:p1:v1', JSON.stringify(['#0', '#1']))
+    window.localStorage.setItem('lessonSections:moles-molar-mass:p1:v1', JSON.stringify(['#0', '#1']))
+    saved = { masteryLevel: 0, variant: 1, failedExitParts: null }
+    open()
+    await screen.findByText('Alpha section 1')
+    expect(document.body.textContent).not.toContain('100% Complete')
+  })
+})
+
 describe('failing the quiz', () => {
   it('saves the list when the results appear, before any button is pressed', async () => {
     search = 'exitQuiz=1'

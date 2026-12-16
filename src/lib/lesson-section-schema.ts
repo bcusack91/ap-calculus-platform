@@ -405,8 +405,10 @@ const dropdownExerciseSchema = z
     norm.dropdowns.forEach((dd, i) => {
       if (dd.options.length < 2) ctx.addIssue({ code: 'custom', message: `dropdown ${i + 1} has fewer than 2 options`, path: ['dropdowns', i] })
       if (!dd.answer) ctx.addIssue({ code: 'custom', message: `dropdown ${i + 1} has no answer`, path: ['dropdowns', i] })
-      else if (!dd.options.some((o) => dropdownMatch(o, dd.answer))) {
-        ctx.addIssue({ code: 'custom', message: `dropdown ${i + 1}: answer "${dd.answer}" is not one of its options`, path: ['dropdowns', i] })
+      else {
+        const right = [...new Set(dd.options)].filter((o) => dropdownMatch(o, dd.answer, dd.options))
+        if (right.length === 0) ctx.addIssue({ code: 'custom', message: `dropdown ${i + 1}: answer "${dd.answer}" is not one of its options`, path: ['dropdowns', i] })
+        if (right.length > 1) ctx.addIssue({ code: 'custom', message: `dropdown ${i + 1}: ${right.length} different options count as right`, path: ['dropdowns', i] })
       }
     })
   })
@@ -463,15 +465,18 @@ export function normalizeDropdownExercise(ex: unknown): { dropdowns: NormalizedD
 }
 
 /**
- * A selected dropdown option against the key: exact, else equal after
- * dropping `$`, collapsing whitespace and lowercasing (some keys are written
- * `$-5 < x < 5$` against an option `-5 < x < 5`). Never equates different content.
+ * A selected dropdown option against the key: equal after dropping `$` and
+ * collapsing whitespace (some keys are written `$-5 < x < 5$` against an option
+ * `-5 < x < 5`). Upper and lower case are ignored only when no option matches
+ * the key's own case: "Dd" and "DD", or $f$ and $F$, are different answers.
  */
-export function dropdownMatch(selected: string, correct: string): boolean {
+export function dropdownMatch(selected: string, correct: string, options: readonly string[]): boolean {
   if (selected === correct) return true
   if (typeof selected !== 'string' || typeof correct !== 'string') return false
-  const norm = (s: string) => s.replace(/\$/g, '').replace(/\s+/g, ' ').trim().toLowerCase()
-  return norm(selected) === norm(correct)
+  const norm = (s: string) => s.replace(/\$/g, '').replace(/\s+/g, ' ').trim()
+  if (norm(selected) === norm(correct)) return true
+  if (options.some((o) => norm(o) === norm(correct))) return false
+  return norm(selected).toLowerCase() === norm(correct).toLowerCase()
 }
 
 // ── The other section shapes ────────────────────────────────────────────────

@@ -322,11 +322,30 @@ function sameNumber(a: number, b: number): boolean {
 /** Minimum significant figures a decimal must carry to stand in for an exact non-terminating key. */
 export const MIN_DECIMAL_SIG_FIGS = 3
 
+const SCIENCE_TOPIC = /physics|chem|mcat|apes|environmental/
+const ROUNDED = /\b(?:approx\w*|round(?:ed|ing)?|nearest|estimat\w*|significant figures?|sig\.? figs?|about how (?:many|much))\b|≈/i
+
+/**
+ * Must a whole-number key be typed exactly? The 0.5% tolerance is for measured
+ * and rounded results. On a year or a count it accepted 1864 for 1865 and 4130
+ * for 4120. So it stays only where the prompt asks for a rounded number, or in
+ * science calculations, where a different rounding of g or R is not a mistake.
+ * A year is always exact.
+ */
+export function integerMustBeExact(topicSlug: string, prompt: string): boolean {
+  if (/\byear\b/i.test(prompt) && !/\b(?:per|each|every|a|one) year\b|\/\s*year/i.test(prompt)) return true
+  if (ROUNDED.test(prompt)) return false
+  return !SCIENCE_TOPIC.test(topicSlug)
+}
+
+/** A decimal that rounds to the whole-number key ("1875.6" for 1876). */
+const roundsTo = (student: NumericAnswer, key: number) => student.isDecimal && Math.round(student.value) === key
+
 /**
  * Does a student's typed answer match one authored key?
  * See the module comment for the rules; non-numeric keys compare as normalized strings.
  */
-export function isAnswerMatch(studentAnswer: string, correctAnswer: string): boolean {
+export function isAnswerMatch(studentAnswer: string, correctAnswer: string, opts: { exactInteger?: boolean } = {}): boolean {
   if (!studentAnswer || !correctAnswer) return false
   const sa = normalizeForString(studentAnswer)
   const ca = normalizeForString(correctAnswer)
@@ -350,6 +369,7 @@ export function isAnswerMatch(studentAnswer: string, correctAnswer: string): boo
     // Decimal or integer key: the long-standing sig-fig tolerance, now for any
     // student form (a fraction or π-form evaluates to its value first).
     if (key.value === 0) return Math.abs(student.value) < 0.001
+    if (opts.exactInteger && !key.isDecimal) return roundsTo(student, key.value)
     return Math.abs(student.value - key.value) / Math.abs(key.value) < 0.005
   }
 

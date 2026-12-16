@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isAnswerMatch, parseNumericAnswer } from '@/lib/lesson-answer-match'
+import { integerMustBeExact, isAnswerMatch, parseNumericAnswer } from '@/lib/lesson-answer-match'
 
 // Keys below are real input-box keys from the AP Calculus AB/BC lessons
 // (src/data/interactive-lessons/calcab-*/calcbc-*), quoted as authored.
@@ -178,5 +178,21 @@ describe('isAnswerMatch — accents are ignored in word answers', () => {
     expect(isAnswerMatch('Mladić', 'Mladic')).toBe(true)
     expect(isAnswerMatch('Sahagun', 'Sahagún')).toBe(true)
     expect(isAnswerMatch('Kohl', 'Köhler')).toBe(false)
+  })
+})
+
+describe('whole-number keys', () => {
+  const typed = (a: string, key: string, topic: string, prompt: string) => isAnswerMatch(a, key, { exactInteger: integerMustBeExact(topic, prompt) })
+  it('a year or a count must be typed exactly', () => {
+    expect(typed('1954', '1954', 'aas-civil-rights', 'Brown v. Board of Education')).toBe(true)
+    for (const a of ['1955', '1953', '1950']) expect(typed(a, '1954', 'aas-civil-rights', 'Brown v. Board of Education'), a).toBe(false)
+    expect(typed('4130', '4120', 'macro-fiscal-policy', 'What is the debt at the end of next year?')).toBe(false)
+    expect(typed('4,120', '4120', 'macro-fiscal-policy', 'What is the debt?')).toBe(true)
+    expect(typed('1914', '1913', 'physics2-modern', 'In what year did Bohr publish his model?')).toBe(false)
+  })
+  it('rounded and science results keep the tolerance', () => {
+    expect(typed('1880', '1876', 'physics2-modern', 'Wavelength, in nm')).toBe(true)
+    expect(typed('13050', '13000', 'gov-parties', 'Lobbyists, rounded to the nearest thousand')).toBe(true)
+    expect(typed('1875.6', '1876', 'precalc-exponential', 'Find A')).toBe(true)
   })
 })

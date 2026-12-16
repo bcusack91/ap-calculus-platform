@@ -41,6 +41,7 @@ const submitSchema = z.object({
         questionId: z.union([z.string().max(200), z.number()]).optional(),
         selectedAnswer: z.union([z.number(), z.string().max(500)]).optional(),
         correct: z.boolean().optional(),
+        order: z.number().int().min(1).max(9).optional(),
       })
     )
     .max(100)

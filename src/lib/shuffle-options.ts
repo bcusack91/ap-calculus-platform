@@ -30,10 +30,26 @@ export function keepsAuthoredOrder(options: readonly string[]): boolean {
   return numbered || lettered
 }
 
+/**
+ * ACT English prints NO CHANGE first and "DELETE the underlined portion" last,
+ * and the lessons teach students to expect that. They keep those places; the
+ * options between them shuffle.
+ */
+const isFirstOption = (o: string) => /^\W*NO CHANGE\W*$/.test(o)
+const isLastOption = (o: string) => /^\W*(?:DELETE|OMIT) the (?:underlined|bracketed)\b/.test(o)
+
+/**
+ * Which rules an exit-quiz answer's option index was recorded under. Answers
+ * saved before 2 were shown with NO CHANGE shuffled like any option, and are
+ * rebuilt that way (src/lib/exit-quiz-regrade.ts).
+ */
+export const OPTION_ORDER = 2
+
 export function shuffleOptions(
   options: string[],
   correctIndex: number,
   seed: string,
+  order: number = OPTION_ORDER,
 ): { options: string[]; correctIndex: number } {
   if (options.length <= 1 || keepsAuthoredOrder(options)) return { options, correctIndex }
 
@@ -44,11 +60,16 @@ export function shuffleOptions(
   }
 
   // Fisher-Yates shuffle with LCG PRNG
-  const indices = options.map((_, i) => i)
+  let indices = options.map((_, i) => i)
   for (let i = indices.length - 1; i > 0; i--) {
     hash = (hash * 1664525 + 1013904223) | 0
     const j = ((hash >>> 0) % (i + 1))
     ;[indices[i], indices[j]] = [indices[j], indices[i]]
+  }
+
+  if (order >= 2) {
+    const rank = (i: number) => (isFirstOption(options[i]) ? 0 : isLastOption(options[i]) ? 2 : 1)
+    indices = [0, 1, 2].flatMap((r) => indices.filter((i) => rank(i) === r))
   }
 
   return {

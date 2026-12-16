@@ -255,7 +255,7 @@ Every letter of \`first\` is compared with every letter of \`second\`, so the in
       `
     },
     {
-      id: 'csaloops3-strings',
+      id: 'csaloops3-strings-check',
       type: 'multiple-choice' as const,
       content: `
 **Letter Pairs Check** 🎯
