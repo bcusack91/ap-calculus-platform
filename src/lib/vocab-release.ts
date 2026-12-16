@@ -285,22 +285,27 @@ async function giveWords(userId: string, batch: readonly string[], key: VocabDec
 // ── The class's words ───────────────────────────────────────────────────────
 
 /**
- * The words a class has been given, in release order: those held by at least
- * half of the students who have any. Releases aren't logged, and this reads
- * the same when a batch went to the whole class, when somebody has studied
- * ahead alone, or when new students have none yet.
+ * The words a class has been given, in release order. `heldBy` is each active
+ * student's words in THIS class's deck: a teacher's release or catch-up files
+ * them there, while words a student earned alone before joining are only in
+ * their own decks and never count. A word counts once it reached two students
+ * (one, if only one has any) and at least a quarter of the class, so extra
+ * words given to one student stay theirs, and a batch for the few who came to
+ * a lesson still counts.
  */
-export function wordsMostHave(wordIds: readonly string[], heldBy: ReadonlyMap<string, ReadonlySet<string>>): string[] {
+export function wordsClassWasGiven(wordIds: readonly string[], heldBy: ReadonlyMap<string, ReadonlySet<string>>): string[] {
   const holders = [...heldBy.values()].filter((s) => s.size > 0)
-  return wordIds.filter((id) => holders.length > 0 && holders.filter((s) => s.has(id)).length * 2 >= holders.length)
+  if (holders.length === 0) return []
+  const need = Math.max(Math.min(2, holders.length), Math.ceil(heldBy.size / 4))
+  return wordIds.filter((id) => holders.filter((s) => s.has(id)).length >= need)
 }
 
-/** Which of a deck's words each of these students holds, in any deck. */
-async function holdingsOf(userIds: readonly string[], wordIds: readonly string[]): Promise<Map<string, Set<string>>> {
+/** Which of a deck's words each of these students holds, in any deck or in one. */
+async function holdingsOf(userIds: readonly string[], wordIds: readonly string[], context?: string): Promise<Map<string, Set<string>>> {
   const out = new Map<string, Set<string>>(userIds.map((id) => [id, new Set()]))
   if (userIds.length === 0 || wordIds.length === 0) return out
   const rows = await prisma.flashcardProgress.findMany({
-    where: { userId: { in: [...userIds] }, flashcardId: { in: [...wordIds] } },
+    where: { userId: { in: [...userIds] }, flashcardId: { in: [...wordIds] }, ...(context ? { context } : {}) },
     select: { userId: true, flashcardId: true },
     distinct: ['userId', 'flashcardId'],
   })
@@ -315,7 +320,7 @@ export async function classVocabWordIds(classroomId: string, key: VocabDeckKey, 
     where: { classroomId, isActive: true, userId: { notIn: [...except] } },
     select: { userId: true },
   })
-  return wordsMostHave(wordIds, await holdingsOf(members.map((m) => m.userId), wordIds))
+  return wordsClassWasGiven(wordIds, await holdingsOf(members.map((m) => m.userId), wordIds, `class:${classroomId}`))
 }
 
 /**

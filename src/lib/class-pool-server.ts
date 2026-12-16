@@ -213,10 +213,11 @@ interface RawPoolMatch {
 class PoolRaceError extends Error {}
 
 /** A match's questions: the class's released words for a vocabulary pool, else the competitive banks. */
-export async function drawPoolQuestions(count: number, matchTopicSlug: string) {
+export async function drawPoolQuestions(count: number, matchTopicSlug: string, vocabItems?: VocabItems | null) {
   if (!isClassVocabSlug(matchTopicSlug)) return generateMatchQuestions(count, matchTopicSlug, [])
-  return vocabMatchQuestions(await classVocabItems(matchTopicSlug), count)
+  return vocabMatchQuestions(vocabItems ?? (await classVocabItems(matchTopicSlug)), count)
 }
+type VocabItems = Awaited<ReturnType<typeof classVocabItems>>
 
 /**
  * One pairing pass. Returns the ids of matches it created (empty when nothing
@@ -230,6 +231,12 @@ export async function tickPool(poolId: string, now: number = Date.now()): Promis
     prisma.matchmakingQueue.count({ where: { poolId, joinedAt: { lte: new Date(now - POOL_SETTLE_MS) } } }),
   ])
   if (waitingCount < 2 || settledCount === 0) return []
+  // The class's words, read once here: reading them for every pair inside the
+  // transaction below held the pool locked through a whole class of lookups.
+  const slug = (await prisma.classMatchPool.findUnique({ where: { id: poolId }, select: { matchTopicSlug: true } }))?.matchTopicSlug
+  const vocabItems = slug && isClassVocabSlug(slug) ? await classVocabItems(slug) : null
+  // No words left to ask (everyone who had them left): nobody can be paired.
+  if (vocabItems?.length === 0) return []
   try {
     return await prisma.$transaction(async (tx) => {
       const locked = await tx.$queryRaw<Array<{ id: string; status: string; gameMode: string; matchTopicSlug: string }>>`
@@ -267,7 +274,7 @@ export async function tickPool(poolId: string, now: number = Date.now()): Promis
       const created: string[] = []
       for (const [a, b] of plan.pairs) {
         await claim([a.userId, b.userId])
-        const drawn = await drawPoolQuestions(matchQuestionCount(mode), pool.matchTopicSlug)
+        const drawn = await drawPoolQuestions(matchQuestionCount(mode), pool.matchTopicSlug, vocabItems)
         const { questions, pacing } = await paceMatchQuestions(drawn, pool.matchTopicSlug, mode)
         const m = await tx.competitiveMatch.create({
           data: {
@@ -297,7 +304,7 @@ export async function tickPool(poolId: string, now: number = Date.now()): Promis
       }
       for (const g of plan.teams) {
         await claim([...g.team1, ...g.team2].map((p) => p.userId))
-        const drawn = await drawPoolQuestions(SPEED_RACE_POOL_SIZE, pool.matchTopicSlug)
+        const drawn = await drawPoolQuestions(SPEED_RACE_POOL_SIZE, pool.matchTopicSlug, vocabItems)
         const { questions, pacing } = await paceMatchQuestions(drawn, pool.matchTopicSlug, 'TEAM_BATTLE')
         const m = await tx.competitiveMatch.create({
           data: teamBattleMatchData({

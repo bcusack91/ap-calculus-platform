@@ -20,8 +20,8 @@ vi.mock('@/lib/prisma', () => ({
     classroom: { findMany: vi.fn(async () => [{ id: 'c1', subject: db.subject, courses: [], liveSessions: [] }]) },
     classroomMember: { findMany: vi.fn(async ({ where }: { where: { userId?: { notIn: string[] } } }) => db.members.filter((m) => !where.userId?.notIn.includes(m.userId))) },
     flashcardProgress: {
-      findMany: vi.fn(async ({ where }: { where: { userId: { in: string[] }; flashcardId: { in: string[] } } }) =>
-        db.rows.filter((r) => where.userId.in.includes(r.userId) && where.flashcardId.in.includes(r.flashcardId)),
+      findMany: vi.fn(async ({ where }: { where: { userId: { in: string[] }; flashcardId: { in: string[] }; context?: string } }) =>
+        db.rows.filter((r) => (!where.context || r.context === where.context) && where.userId.in.includes(r.userId) && where.flashcardId.in.includes(r.flashcardId)),
       ),
       createMany: vi.fn(async ({ data }: { data: typeof db.rows }) => { db.rows.push(...data); return { count: data.length } }),
     },
@@ -35,12 +35,12 @@ vi.mock('@/lib/study-context', async (orig) => ({
 
 import { classVocabItems, vocabMatchQuestions } from '@/lib/class-vocab-match'
 import { classVocabSlug, classVocabSlugTitle, parseClassVocabSlug } from '@/lib/class-vocab-slug'
-import { catchUpClassVocab, wordsMostHave } from '@/lib/vocab-release'
+import { catchUpClassVocab, wordsClassWasGiven } from '@/lib/vocab-release'
 import { ladderForTopic } from '@/lib/ladders'
 import { courseKeyForTopic } from '@/lib/bot-pacing'
 
 const id = (i: number) => asvabVocabCardId(ASVAB_VOCABULARY[i].word)
-const give = (userId: string, from: number, to: number) => { for (let i = from; i < to; i++) db.rows.push({ userId, flashcardId: id(i) }) }
+const give = (userId: string, from: number, to: number, context = 'class:c1') => { for (let i = from; i < to; i++) db.rows.push({ userId, flashcardId: id(i), context }) }
 
 beforeEach(() => { db.members = ['a', 'b', 'c', 'd'].map((userId) => ({ userId })); db.rows = []; db.subject = 'ASVAB' })
 
@@ -53,17 +53,30 @@ describe('SAT wrong answers', () => {
 
 describe('the words a class has been given', () => {
   const order = ['w1', 'w2', 'w3']
-  it('counts words half the word-holders have, ignoring students with none and one who studied ahead', () => {
-    const held = new Map([['a', new Set(['w1', 'w2', 'w3'])], ['b', new Set(['w1'])], ['c', new Set(['w1'])], ['new1', new Set<string>()], ['new2', new Set<string>()], ['new3', new Set<string>()]])
-    expect(wordsMostHave(order, held)).toEqual(['w1'])
-    expect(wordsMostHave(order, new Map([['a', new Set<string>()]]))).toEqual([])
+  const cls = (...sets: string[][]) => new Map(sets.map((s, i) => [`s${i}`, new Set(s)]))
+  it('leaves out extra words one student was given, and students with none do not matter', () => {
+    expect(wordsClassWasGiven(order, cls(['w1', 'w2', 'w3'], ['w1'], ['w1'], [], [], []))).toEqual(['w1'])
+  })
+  it('two holders: only the words both were given', () => {
+    expect(wordsClassWasGiven(order, cls(['w1', 'w2', 'w3'], ['w1']))).toEqual(['w1'])
+  })
+  it('a class of one counts', () => {
+    expect(wordsClassWasGiven(order, cls(['w1', 'w2']))).toEqual(['w1', 'w2'])
+  })
+  it('a second batch for the four of ten who came still counts; words one of ten has do not', () => {
+    const ten = [...Array(4).fill(['w1', 'w2']), ...Array(6).fill(['w1'])] as string[][]
+    expect(wordsClassWasGiven(order, cls(...ten))).toEqual(['w1', 'w2'])
+    expect(wordsClassWasGiven(order, cls(['w1'], ...Array(9).fill([])))).toEqual([])
+  })
+  it('nothing held, nothing given', () => {
+    expect(wordsClassWasGiven(order, new Map([['a', new Set<string>()]]))).toEqual([])
   })
 })
 
 describe('a late joiner', () => {
   it('gets exactly the words the class has, in the class deck too', async () => {
     for (const u of ['a', 'b', 'c', 'd']) give(u, 0, 30)
-    give('a', 30, 50) // studied ahead alone
+    give('a', 30, 50, 'personal') // studied ahead alone
     db.members.push({ userId: 'late' })
     expect((await catchUpClassVocab('c1', ['late'], { arriving: true })).get('late')).toBe(30)
     const mine = db.rows.filter((r) => r.userId === 'late')
@@ -75,8 +88,13 @@ describe('a late joiner', () => {
 
   it('keeps words they already had and gets only the missing ones', async () => {
     for (const u of ['a', 'b']) give(u, 0, 15)
-    give('late', 0, 5)
+    give('late', 0, 5, 'personal')
     expect((await catchUpClassVocab('c1', ['late'], { arriving: true })).get('late')).toBe(10)
+  })
+
+  it('gets nothing when classmates only studied ahead on their own', async () => {
+    give('a', 0, 300, 'personal')
+    expect((await catchUpClassVocab('c1', ['late'], { arriving: true })).get('late')).toBe(0)
   })
 
   it('gets nothing in a class that teaches neither exam', async () => {
