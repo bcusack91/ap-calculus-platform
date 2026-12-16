@@ -618,6 +618,8 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
   const totalVariants = totalVariantsProp ?? 1
   // Parts the student must redo after exit quiz failure (null = all parts)
   const [failedExitParts, setFailedExitParts] = useState<number[] | null>(null)
+  // Answers to this visit's checks, so rereading a section doesn't lose them.
+  const [checkMemory] = useState(() => new Map<string, unknown>())
   // Parts of that list finished in this review. The server keeps only what is
   // left, so a student who leaves comes back to the parts still to review.
   const [reviewedParts, setReviewedParts] = useState<ReadonlySet<number>>(new Set())
@@ -1180,6 +1182,9 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     const nextVariant = totalVariants > 1 && variant < totalVariants ? variant + 1 : variant
     // The review starts each part from its first section.
     clearSectionProgress(topicSlug)
+    // Forget this visit's answers too, or a check finished earlier reopens as
+    // already answered and never marks its section complete (Next stays locked).
+    checkMemory.clear()
     if (session?.user) {
       sendProgress({
         topicId: cachedTopicId,
@@ -1401,8 +1406,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
 
   // ── Lessons v2 (site review Dec 2026, Plan B), continued ──────────
   // Check loop: a check's answers survive a trip back to the reading
-  // ("Reread this section"), keyed by part, variant, section and retry.
-  const [checkMemory] = useState(() => new Map<string, unknown>())
+  // ("Reread this section"), keyed by part, variant, section and retry (checkMemory above).
   const rereadFrom = currentSection ? rereadTarget(sections as never[], currentSectionIndex) : null
   const handleReread = useCallback(() => {
     if (rereadFrom === null) return
