@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from 'react'
 import Link from 'next/link'
 import { CalendarPlus, Pencil, Repeat, Users, XCircle } from 'lucide-react'
 import FocusTrapDialog from '@/components/FocusTrapDialog'
-import type { HostClass, HostSession } from '@/lib/scheduled-sessions/server'
+import type { HostClass, HostSession, OwedCancellation } from '@/lib/scheduled-sessions/server'
 import { formatDuration } from '@/lib/scheduled-sessions/time'
 import SessionForm from './SessionForm'
 import { describeSend } from './summary'
@@ -14,10 +14,11 @@ type Open = { kind: 'new' } | { kind: 'edit' | 'people' | 'cancel'; id: string }
 
 const fmt = (iso: string) => new Date(iso).toLocaleString(undefined, { weekday: 'long', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })
 const PAGE = 10
+const RETRY_CANCEL = 'Use "Send the cancellation again" on this page.'
 
 /** /teacher/sessions: the admin's sessions, with replies and invite status. */
 export default function SessionsManager({ openNew, initialClassId }: { openNew: boolean; initialClassId: string | null }) {
-  const [data, setData] = useState<{ sessions: HostSession[]; classes: HostClass[]; emailOn: boolean } | null>(null)
+  const [data, setData] = useState<{ sessions: HostSession[]; classes: HostClass[]; owed: OwedCancellation[]; emailOn: boolean } | null>(null)
   const [loadError, setLoadError] = useState(false)
   const [open, setOpen] = useState<Open>(openNew ? { kind: 'new' } : null)
   const [outcome, setOutcome] = useState<{ text: string; problem: boolean } | null>(null)
@@ -77,6 +78,7 @@ export default function SessionsManager({ openNew, initialClassId }: { openNew: 
           {outcome.text}
         </p>
       )}
+      {data && data.owed.length > 0 && <OwedCancellations owed={data.owed} onDone={finish} />}
       {loadError && (
         <p role="alert" className={`mb-4 ${ERROR}`}>
           Your sessions did not load. <button type="button" onClick={() => void load()} className="font-semibold underline">Try again</button>
@@ -118,6 +120,27 @@ export default function SessionsManager({ openNew, initialClassId }: { openNew: 
       {data && selected && open?.kind === 'people' && (
         <PeopleDialog s={selected} now={now} laterCount={laterCount} cls={data.classes.find((c) => c.id === selected.classroomId) ?? null} onClose={() => setOpen(null)} onChanged={(o) => { setOutcome(o); void load() }} />
       )}
+    </div>
+  )
+}
+
+/** Cancelled sessions whose students have not been told yet. */
+function OwedCancellations({ owed, onDone }: { owed: OwedCancellation[]; onDone: (o: { text: string; problem: boolean }) => void }) {
+  const [busy, setBusy] = useState(false)
+  const send = async () => {
+    setBusy(true)
+    const res = await fetch('/api/teacher/sessions/cancellations', { method: 'POST' }).catch(() => null)
+    const d = await res?.json().catch(() => ({}))
+    setBusy(false)
+    onDone(res?.ok ? describeSend('', d.email, RETRY_CANCEL) : { text: 'The cancellation emails were not sent. Please try again.', problem: true })
+  }
+  return (
+    <div className="mb-4 rounded-lg border border-amber-300 bg-amber-50 px-3 py-3 text-sm text-amber-900 dark:border-amber-700 dark:bg-amber-950/30 dark:text-amber-200">
+      <p className="font-semibold">These students still have a cancelled session on their calendar:</p>
+      <ul className="my-2 list-disc pl-5">
+        {owed.map((o) => <li key={`${o.seriesId}:${o.userId}`}>{o.name}: {o.title}, {fmt(o.startsAt)}{o.sessionIds.length > 1 ? ` and ${o.sessionIds.length - 1} more` : ''}</li>)}
+      </ul>
+      <button type="button" disabled={busy} onClick={() => void send()} className={BTN_QUIET}>{busy ? 'Sending…' : 'Send the cancellation again'}</button>
     </div>
   )
 }
@@ -176,7 +199,7 @@ function CancelDialog({ s, laterCount, onClose, onDone }: { s: HostSession; late
       setBusy(false)
       return
     }
-    onDone(describeSend(d.count === 1 ? 'Session cancelled.' : `${d.count} sessions cancelled.`, d.email))
+    onDone(describeSend(d.count === 1 ? 'Session cancelled.' : `${d.count} sessions cancelled.`, d.email, RETRY_CANCEL))
   }
   return (
     <FocusTrapDialog open onClose={() => { if (!busy) onClose() }} title="Cancel session" className="max-w-md w-full mx-4">
@@ -218,7 +241,7 @@ function PeopleDialog({ s, now, laterCount, cls, onClose, onChanged }: {
       setMessage({ text: d?.error || 'That did not work. Please try again.', problem: true })
       return
     }
-    const o = describeSend(done, d.email)
+    const o = describeSend(done, d.email, action === 'remove' ? RETRY_CANCEL : undefined)
     setMessage(o)
     onChanged(o)
   }

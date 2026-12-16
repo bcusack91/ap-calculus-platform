@@ -155,6 +155,23 @@ const seriesOf = (row: SeriesRow) => ({
 })
 
 /**
+ * One student's calendar rows: every session of the series from their first to
+ * their last. A session between those that they were never invited to (it was
+ * cancelled or moved before they joined) is there as inactive, because the
+ * repeat rule counts weeks and needs to skip it by date.
+ */
+export function attendeeRows<R extends { status: string; invites: { userId: string; removedAt: Date | null }[] }>(rows: R[], userId: string): (R & { active: boolean })[] {
+  const invites = rows.map((r) => r.invites.find((i) => i.userId === userId))
+  const first = invites.findIndex(Boolean)
+  const last = invites.length - 1 - [...invites].reverse().findIndex(Boolean)
+  if (first < 0) return []
+  return rows.slice(first, last + 1).map((row, k) => {
+    const invite = invites[first + k]
+    return { ...row, active: row.status === 'SCHEDULED' && !!invite && !invite.removedAt }
+  })
+}
+
+/**
  * Email the current state of a series.
  *  - userIds: who to email (default: everyone on the affected sessions).
  *  - affectedIds: the sessions this message is about.
@@ -188,14 +205,25 @@ export async function sendSeriesEmails(params: {
   const inClass = new Set(members.map((m) => m.userId))
   const appUrl = getPublicAppUrl()
 
+  // Owed until sent: a failed or unfinished send must not look delivered.
+  await prisma.scheduledSessionInvite.updateMany({
+    where: { userId: { in: [...people.keys()] }, sessionId: { in: affected.map((r) => r.id) } },
+    data: { emailStatus: 'PENDING' },
+  })
+
   for (const user of people.values()) {
     const mine = rows.flatMap((r) => r.invites.filter((i) => i.userId === user.id).map((invite) => ({ row: r, invite })))
     const about = mine.filter((m) => params.affectedIds.includes(m.row.id)).map((m) => m.row)
     const hadInvite = mine.some((m) => m.invite.emailedAt)
     const label = user.name?.trim() || 'A student'
+    // Anything but a change to one occurrence carries the whole series.
+    const full = !params.one || !hadInvite
     const mark = (emailStatus: 'SENT' | 'FAILED' | 'SKIPPED') =>
       prisma.scheduledSessionInvite.updateMany({
-        where: { userId: user.id, sessionId: { in: about.map((r) => r.id) } },
+        where: {
+          userId: user.id,
+          sessionId: { in: (emailStatus === 'SENT' && full ? mine.map((m) => m.row).filter((r) => about.includes(r) || r.startsAt.getTime() > Date.now()) : about).map((r) => r.id) },
+        },
         data: emailStatus === 'SENT' ? { emailStatus, emailedAt: new Date() } : { emailStatus },
       })
 
@@ -217,14 +245,13 @@ export async function sendSeriesEmails(params: {
     }
     // Their first email is always the full invite, whatever prompted it.
     const kind = params.kind === 'update' && !hadInvite ? 'invite' : params.kind
-    const full = !params.one || !hadInvite
     const upcoming = mine.filter((m) => m.row.status === 'SCHEDULED' && !m.invite.removedAt && m.row.startsAt.getTime() > Date.now()).map((m) => m.row)
     try {
       await sendOne({
         kind,
         audience: 'student',
         to: { name: user.name, email: user.email! },
-        icsRows: mine.map(({ row, invite }) => ({ ...row, active: row.status === 'SCHEDULED' && !invite.removedAt })),
+        icsRows: attendeeRows(rows, user.id),
         occurrenceId: full ? undefined : about[0].id,
         affected: kind === 'invite' && upcoming.length ? upcoming : about,
         series: seriesOf(head),
@@ -383,6 +410,52 @@ export async function listHostSessions(teacherId: string, now = new Date()) {
   }))
 }
 export type HostSession = Awaited<ReturnType<typeof listHostSessions>>[number]
+
+/**
+ * Students who were invited to a coming session, are no longer on it (it was
+ * cancelled, or they were taken off) and have not been told: the email failed
+ * or ran out of time. The session has left the list, so this is the only way
+ * back to it.
+ */
+export async function listOwedCancellations(teacherId: string, now = new Date()) {
+  const rows = await prisma.scheduledSessionInvite.findMany({
+    where: {
+      emailStatus: { in: ['PENDING', 'FAILED'] },
+      emailedAt: { not: null },
+      session: { teacherId, startsAt: { gt: now } },
+      OR: [{ removedAt: { not: null } }, { session: { status: 'CANCELLED' } }],
+    },
+    select: { userId: true, user: { select: { name: true } }, session: { select: { id: true, seriesId: true, title: true, startsAt: true } } },
+    orderBy: { session: { startsAt: 'asc' } },
+  })
+  const out = new Map<string, { seriesId: string; userId: string; name: string; title: string; startsAt: string; sessionIds: string[] }>()
+  for (const r of rows) {
+    const key = `${r.session.seriesId}:${r.userId}`
+    const had = out.get(key)
+    if (had) had.sessionIds.push(r.session.id)
+    else out.set(key, { seriesId: r.session.seriesId, userId: r.userId, name: r.user.name?.trim() || 'Unnamed student', title: r.session.title, startsAt: r.session.startsAt.toISOString(), sessionIds: [r.session.id] })
+  }
+  return [...out.values()]
+}
+export type OwedCancellation = Awaited<ReturnType<typeof listOwedCancellations>>[number]
+
+/** Send every cancellation still owed. */
+export async function sendOwedCancellations(teacherId: string): Promise<SendSummary> {
+  const started = Date.now()
+  const total: SendSummary = { emailOn: !!process.env.RESEND_API_KEY, sent: 0, failed: [], skipped: [], pending: 0, hostCopy: false }
+  for (const o of await listOwedCancellations(teacherId)) {
+    if (!total.emailOn || Date.now() - started > SEND_BUDGET_MS) {
+      total.pending++
+      continue
+    }
+    const s = await sendSeriesEmails({ seriesId: o.seriesId, kind: 'cancel', affectedIds: o.sessionIds, userIds: [o.userId], hostCopy: false })
+    total.sent += s.sent
+    total.pending += s.pending
+    total.failed.push(...s.failed)
+    total.skipped.push(...s.skipped)
+  }
+  return total
+}
 
 /** The teacher's own active classes and who can be invited from each. */
 export async function listHostClasses(teacherId: string) {

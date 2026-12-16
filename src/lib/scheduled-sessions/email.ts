@@ -42,7 +42,7 @@ export function buildSessionEmail(m: SessionMailInput): { subject: string; text:
           cancel: `${m.teacherName} cancelled this session. You don't need to do anything.`,
         }[m.kind]
   const calendarLine = {
-    invite: "The calendar invite is attached. If it isn't on your calendar yet, choose Yes in the invite or open the attached file.",
+    invite: "The calendar invite is attached. If it isn't on your calendar yet, open the attached file. To tell your teacher whether you can come, use the button above: a reply inside your calendar does not reach the site.",
     update: "The updated calendar invite is attached. If your calendar doesn't change by itself, open the attached file.",
     cancel: "The cancellation is attached. If the session is still on your calendar, open the attached file or delete it.",
   }[m.kind]

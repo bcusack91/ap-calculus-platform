@@ -9,6 +9,7 @@ vi.mock('@/lib/auth-guard', () => ({ requireAdmin: async () => ({ error: NextRes
 import * as list from '@/app/api/teacher/sessions/route'
 import * as test from '@/app/api/teacher/sessions/test/route'
 import * as one from '@/app/api/teacher/sessions/[id]/route'
+import * as owed from '@/app/api/teacher/sessions/cancellations/route'
 import * as people from '@/app/api/teacher/sessions/[id]/people/route'
 
 const req = (method: string) => new NextRequest('http://localhost/x', { method, ...(method === 'GET' || method === 'DELETE' ? {} : { body: '{}' }) })
@@ -23,6 +24,7 @@ describe('scheduled sessions are admin only', () => {
     ['POST test', () => test.POST(req('POST'))],
     ['PATCH edit', () => one.PATCH(req('PATCH'), ctx)],
     ['DELETE cancel', () => one.DELETE(req('DELETE'), ctx)],
+    ['POST owed cancellations', () => owed.POST()],
     ['POST people', () => people.POST(req('POST'), ctx)],
   ])('%s refuses before touching anything', async (_name, call) => {
     expect((await call())?.status).toBe(403)

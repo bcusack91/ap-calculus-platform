@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { requireAdmin } from '@/lib/auth-guard'
 import { prisma } from '@/lib/prisma'
 import { createSchema, firstIssue, planStarts } from '@/lib/scheduled-sessions/validate'
-import { listHostClasses, listHostSessions, sendSeriesEmails } from '@/lib/scheduled-sessions/server'
+import { listHostClasses, listHostSessions, listOwedCancellations, sendSeriesEmails } from '@/lib/scheduled-sessions/server'
 
 export const dynamic = 'force-dynamic'
 // Invites go out one at a time inside the request.
@@ -12,8 +12,8 @@ export const maxDuration = 60
 export async function GET() {
   const gate = await requireAdmin()
   if ('error' in gate) return gate.error
-  const [sessions, classes] = await Promise.all([listHostSessions(gate.user.id), listHostClasses(gate.user.id)])
-  return NextResponse.json({ sessions, classes, emailOn: !!process.env.RESEND_API_KEY }, { headers: { 'Cache-Control': 'private, no-store' } })
+  const [sessions, classes, owed] = await Promise.all([listHostSessions(gate.user.id), listHostClasses(gate.user.id), listOwedCancellations(gate.user.id)])
+  return NextResponse.json({ sessions, classes, owed, emailOn: !!process.env.RESEND_API_KEY }, { headers: { 'Cache-Control': 'private, no-store' } })
 }
 
 /** POST: save a session (or weekly series) and send its invites. */

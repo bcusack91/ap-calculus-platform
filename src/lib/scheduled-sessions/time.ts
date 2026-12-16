@@ -114,11 +114,15 @@ export function formatWhen(at: Date, tz: string): string {
 
 const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 
+const zoneName = (at: Date, tz: string) => new Intl.DateTimeFormat('en-US', { timeZone: tz, timeZoneName: 'short' }).formatToParts(at).find((p) => p.type === 'timeZoneName')?.value ?? ''
+
 /** "Tuesdays and Thursdays at 7:00 PM EST, Dec 16 to Jan 29 (14 sessions)" */
 export function formatSeries(starts: Date[], tz: string): string {
   const days = [...new Set(starts.map((s) => localParts(s, tz).weekday))].sort((a, b) => a - b).map((d) => `${DAY_NAMES[d]}s`)
   const dayText = days.length <= 2 ? days.join(' and ') : `${days.slice(0, -1).join(', ')} and ${days[days.length - 1]}`
-  const time = starts[0].toLocaleTimeString('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }).replace(/\u202f/g, ' ')
+  // Across a clock change "EST" is wrong for half the series: say "ET" instead.
+  const offsets = new Set([starts[0], starts[starts.length - 1]].map((s) => zoneName(s, tz)))
+  const time = starts[0].toLocaleTimeString('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit', timeZoneName: offsets.size > 1 ? 'shortGeneric' : 'short' }).replace(/\u202f/g, ' ')
   const day = (d: Date) => d.toLocaleDateString('en-US', { timeZone: tz, month: 'short', day: 'numeric' })
   return `${dayText} at ${time}, ${day(starts[0])} to ${day(starts[starts.length - 1])} (${starts.length} sessions)`
 }
