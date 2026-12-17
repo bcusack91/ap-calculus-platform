@@ -9,7 +9,7 @@ import {
   shiftDivision,
   weekStartUTC,
 } from '@/lib/rating/leagues'
-import { openQueueAgeWhere, ratingPreview } from '@/lib/rating/queue-guards'
+import { ratingPreview } from '@/lib/rating/queue-guards'
 import { LADDERS } from '@/lib/ladders'
 
 describe('weeks', () => {
@@ -76,12 +76,6 @@ describe('promotion and relegation', () => {
 })
 
 describe('queue guards', () => {
-  it('age filter only when the birth year is known', () => {
-    expect(openQueueAgeWhere(null)).toEqual({})
-    expect(openQueueAgeWhere(2010)).toEqual({
-      user: { OR: [{ birthYear: null }, { birthYear: { gte: 2007, lte: 2013 } }] },
-    })
-  })
   it('practice play is announced up front', () => {
     expect(ratingPreview(LADDERS['grades-4-8'], true).practicePlay).toBe(true)
     expect(ratingPreview(LADDERS['grades-4-8'], true).note).toMatch(/will not change ratings/)

@@ -4,7 +4,6 @@ import {
   ABOVE_CEILING_FACTOR,
   CEILING_BAND,
   DAILY_RATED_CAP,
-  agesCompatible,
   accuracyPercent,
   ceilingMultiplier,
   computeHeadline,
@@ -190,14 +189,6 @@ describe('win-trading', () => {
     })
     expect(out.matchReason).toBe('win-trading')
     expect(out.b.delta).toBe(0)
-  })
-})
-
-describe('age gap (open queue)', () => {
-  it('allows up to 3 years apart and unknown birth years', () => {
-    expect(agesCompatible(2010, 2013)).toBe(true)
-    expect(agesCompatible(2008, 2013)).toBe(false)
-    expect(agesCompatible(null, 2013)).toBe(true)
   })
 })
 

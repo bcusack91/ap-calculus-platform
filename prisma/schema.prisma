@@ -1189,6 +1189,8 @@ model CompetitiveLobby {
   status         LobbyStatus @default(WAITING)
   currentMatchId String?
   lastMatchId    String?
+  // Players the host removed: they cannot rejoin unless the host lets them.
+  removedUserIds String[]    @default([])
   createdAt      DateTime    @default(now())
   updatedAt      DateTime    @updatedAt
   closedAt       DateTime?
@@ -1237,6 +1239,8 @@ model TeacherLobby {
   format         String?
   difficulty     String?
   hostLastSeenAt DateTime           @default(now())
+  // Players the host removed: they cannot rejoin unless the host lets them.
+  removedUserIds String[]           @default([])
   status         TeacherLobbyStatus @default(OPEN)
   createdAt      DateTime           @default(now())
   startedAt      DateTime?

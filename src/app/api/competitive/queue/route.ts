@@ -9,7 +9,7 @@ import { liveTeamMatchFor } from '@/lib/team-match-live'
 import type { Prisma } from '@prisma/client'
 import { resolveLadder } from '@/lib/rating/ladder-resolve-server'
 import { currentLadderRating, practicePlayFor } from '@/lib/rating/settle-server'
-import { openQueueAgeWhere, ratingPreview } from '@/lib/rating/queue-guards'
+import { ratingPreview } from '@/lib/rating/queue-guards'
 import { requirePlayableNameByEmail } from '@/lib/name-gate-server'
 import { GHOST_FALLBACK_AFTER_MS } from '@/lib/ghosts/run'
 import { startQueueFallback } from '@/lib/ghosts/match-server'
@@ -148,8 +148,6 @@ export async function POST(req: NextRequest) {
         // Accuracy waiter; critical for CHAOS, which must never leak power-ups
         // into a ranked opponent's match.)
         gameMode: gameMode || 'SPEED_RACE',
-        // Open queue: never pair players more than 3 years apart in age.
-        ...openQueueAgeWhere(user.birthYear),
       }
       const candidate =
         (await tx.matchmakingQueue.findFirst({ where: { ...baseWhere, tier: tier ?? null }, orderBy: { joinedAt: 'asc' }, select: { id: true } }))
@@ -367,8 +365,6 @@ export async function GET() {
         mmr: { gte: entry.mmr - mmrRange, lte: entry.mmr + mmrRange },
         // Same-mode pairing only (mirrors the POST handler's hard filter).
         gameMode: entry.gameMode || 'SPEED_RACE',
-        // Open queue: never pair players more than 3 years apart in age.
-        ...openQueueAgeWhere(user.birthYear),
       }
       const candidate =
         (await tx.matchmakingQueue.findFirst({ where: { ...baseWhere, tier: entry.tier ?? null }, orderBy: { joinedAt: 'asc' }, select: { id: true } }))
@@ -435,7 +431,7 @@ export async function GET() {
     // W10 empty-queue fallback: after ~20 s with no live opponent, play a
     // recorded run by another student (rated), else the AI Rival (unrated).
     if (waitMs >= GHOST_FALLBACK_AFTER_MS) {
-      const fallback = await startQueueFallback({ userId: user.id, birthYear: user.birthYear, entry, completedTopicSlugs, ladder })
+      const fallback = await startQueueFallback({ userId: user.id, entry, completedTopicSlugs, ladder })
       if (fallback) {
         return NextResponse.json({ status: 'matched', matchId: fallback.matchId, opponentKind: fallback.kind, opponentLabel: fallback.label, rating: fallback.rating })
       }

@@ -34,7 +34,6 @@ export async function prepareScriptedEntry(userId: string, body: unknown, via: S
     where: { id: userId },
     select: {
       id: true,
-      birthYear: true,
       competitiveProfile: { select: { id: true } },
       topicProgress: {
         where: { status: { in: ['COMPLETED', 'MASTERED'] }, masteryLevel: { gte: 0.8 } },
@@ -61,7 +60,6 @@ export async function prepareScriptedEntry(userId: string, body: unknown, via: S
   return {
     input: {
       userId: user.id,
-      birthYear: user.birthYear,
       topicSlug,
       gameMode,
       ladder,

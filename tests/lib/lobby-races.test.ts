@@ -62,10 +62,12 @@ vi.mock('@/lib/prisma', () => {
       updateMany: async ({ data }: { data: Row }) => {
         h.onLock?.(); h.onLock = null
         if (h.duel.guestId && h.duel.guestId !== data.guestId) return { count: 0 }
+        if ((h.duel.removedUserIds as unknown[]).includes(data.guestId)) return { count: 0 }
         bump(h.duel, data)
         return { count: 1 }
       },
     },
+    user: { findMany: async ({ where }: { where: { id: { in: string[] } } }) => where.id.in.map(person) },
     competitiveMatch: { findUnique: async () => h.duelMatch, create: async () => ({ id: `match${++h.created}` }) },
     $queryRaw: async () => { h.onLock?.(); h.onLock = null; return [] },
   }
@@ -79,6 +81,9 @@ import { GET as room, PATCH as patch } from '@/app/api/teacher/lobby/[id]/route'
 import { GET as play } from '@/app/api/teacher/lobby/[id]/play/route'
 import { POST as answer } from '@/app/api/teacher/lobby/[id]/answer/route'
 import { POST as powerup } from '@/app/api/teacher/lobby/[id]/powerup/route'
+import { POST as remove } from '@/app/api/teacher/lobby/[id]/remove/route'
+import { POST as duelRemove } from '@/app/api/competitive/lobby/[code]/remove/route'
+import { GET as duelRoom } from '@/app/api/competitive/lobby/[code]/route'
 import { POST as duelJoin } from '@/app/api/competitive/lobby/route'
 import { POST as duelStart } from '@/app/api/competitive/lobby/[code]/start/route'
 
@@ -89,9 +94,9 @@ const Q = { question: 'q', options: ['a', 'b', 'c', 'd'], correctAnswer: 0 }
 
 beforeEach(() => {
   h.me = 'host'; h.onLock = null; h.created = 0; h.duelMatch = null; h.omits = []
-  h.lobby = { id: 'L', joinCode: 'ABC234', teacherId: 'host', name: 'Race', status: 'OPEN', format: 'TEAM_2V2', studentHosted: true, isPublic: true, maxPlayers: 4, numTeams: 2, courseSlug: 'sat', topicSlugs: [], durationSec: 300, difficulty: null, gameMode: 'competitive', chaosIntensity: 'gentle', hostLastSeenAt: new Date(), endsAt: null, questionPool: null }
+  h.lobby = { id: 'L', joinCode: 'ABC234', teacherId: 'host', name: 'Race', status: 'OPEN', format: 'TEAM_2V2', studentHosted: true, isPublic: true, maxPlayers: 4, numTeams: 2, courseSlug: 'sat', topicSlugs: [], durationSec: 300, difficulty: null, gameMode: 'competitive', chaosIntensity: 'gentle', hostLastSeenAt: new Date(), endsAt: null, questionPool: null, removedUserIds: [] }
   h.seats = ['host', 'a', 'b'].map((u) => seat(u))
-  h.duel = { id: 'D', code: 'ABC234', hostId: 'host', guestId: 'kim', status: 'WAITING', isPublic: false, currentMatchId: null, hostLastSeenAt: new Date() }
+  h.duel = { id: 'D', code: 'ABC234', hostId: 'host', guestId: 'kim', status: 'WAITING', isPublic: false, currentMatchId: null, hostLastSeenAt: new Date(), removedUserIds: [] }
 })
 
 describe('2v2 and race lobbies', () => {
@@ -196,5 +201,60 @@ describe('friend (1v1) lobbies', () => {
     expect((await duelJoin(req({ code: 'ABC234' }))).status).toBe(423)
     h.duelMatch = { status: 'COMPLETED' }
     expect((await duelJoin(req({ code: 'ABC234' }))).status).toBe(200)
+  })
+})
+
+describe('a host removing a player', () => {
+  const code = { params: Promise.resolve({ code: 'ABC234' }) }
+  const REMOVED = { error: 'The host removed you from this lobby.', code: 'REMOVED' }
+
+  it('race or 2v2: out, and kept out, until the host lets them back in', async () => {
+    expect((await remove(req({ userId: 'a' }), ctx))?.status).toBe(200)
+    expect(h.seats.map((s) => s.userId)).toEqual(['host', 'b'])
+    expect((await (await room(req() as never, ctx)).json()).lobby.removed).toEqual([{ id: 'a', name: 'a' }])
+    h.me = 'a'
+    expect(await (await room(req() as never, ctx)).json()).toEqual(REMOVED)
+    expect(await (await join(req({ lobbyId: 'L' }))).json()).toEqual(REMOVED)
+    expect(await (await join(req({ code: 'ABC234' }))).json()).toEqual(REMOVED)
+    h.me = 'host'
+    expect((await remove(req({ userId: 'a', letBackIn: true }), ctx))?.status).toBe(200)
+    h.me = 'a'
+    expect((await join(req({ lobbyId: 'L' }))).status).toBe(200)
+  })
+  it('other players cannot remove anyone, or see who was removed', async () => {
+    h.me = 'a'
+    h.lobby.removedUserIds = ['zed']
+    expect((await remove(req({ userId: 'b' }), ctx))?.status).toBe(403)
+    expect(JSON.stringify(await (await room(req() as never, ctx)).json())).not.toContain('zed')
+    h.duel.guestId = 'a'
+    expect((await duelRemove(req({ userId: 'host' }), code)).status).toBe(403)
+  })
+  it('a teacher hosts a class lobby the same way; a student id on one cannot', async () => {
+    h.lobby.studentHosted = false
+    expect((await remove(req({ userId: 'a' }), ctx))?.status).toBe(403) // role FREE
+    expect(h.seats).toHaveLength(3)
+  })
+  it('not themselves, and not once the match has started', async () => {
+    expect((await remove(req({ userId: 'host' }), ctx))?.status).toBe(400)
+    h.onLock = () => { h.lobby.status = 'IN_PROGRESS' }
+    expect((await remove(req({ userId: 'a' }), ctx))?.status).toBe(409)
+    expect(h.seats).toHaveLength(3)
+  })
+  it('1v1: the seat opens for someone else and the removed player stays out', async () => {
+    expect((await duelRemove(req({ userId: 'kim' }), code)).status).toBe(200)
+    expect(h.duel.guestId).toBeNull()
+    h.me = 'kim'
+    expect(await (await duelRoom(req(), code)).json()).toEqual(REMOVED)
+    expect(await (await duelJoin(req({ code: 'ABC234' }))).json()).toEqual(REMOVED)
+    h.me = 'leo'
+    expect((await duelJoin(req({ code: 'ABC234' }))).status).toBe(200)
+  })
+  it('1v1: not while the match is being played, but yes after it', async () => {
+    Object.assign(h.duel, { status: 'IN_MATCH', currentMatchId: 'm' })
+    h.duelMatch = { status: 'IN_PROGRESS' }
+    expect((await duelRemove(req({ userId: 'kim' }), code)).status).toBe(409)
+    expect(h.duel.guestId).toBe('kim')
+    h.duelMatch = { status: 'COMPLETED' }
+    expect((await duelRemove(req({ userId: 'kim' }), code)).status).toBe(200)
   })
 })

@@ -38,7 +38,7 @@ const run = (over: Partial<Run> = {}): Run => ({
   answers: Array.from({ length: 5 }, (_, q) => ({ q, c: true, ms: 20_000, t: 'easy', e: 60 })), ...over,
 })
 const play = () =>
-  createGhostMatch({ userId: 'leo', birthYear: 2008, topicSlug: 'sat-math', gameMode: 'SPEED_RACE', ladder: { id: 'sat', label: 'SAT®', tier: 4 } as never, completedTopicSlugs: [], via: 'direct' })
+  createGhostMatch({ userId: 'leo', topicSlug: 'sat-math', gameMode: 'SPEED_RACE', ladder: { id: 'sat', label: 'SAT®', tier: 4 } as never, completedTopicSlugs: [], via: 'direct' })
 
 beforeEach(() => {
   Object.assign(h, { runs: [run()], mine: [], playedIn: [], created: null, where: null })

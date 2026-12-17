@@ -5,8 +5,8 @@
  *     puts the student's expected win near 55% (about 35 below them),
  *     widening the window when nothing fits. Never the student's own runs,
  *     runs they already faced, runs from a match they were in or on questions
- *     they have just answered, under-13 runners, bots or demo students; the
- *     open-queue age-gap guard applies too. Replayed on the SAME questions
+ *     they have just answered, under-13 runners, bots or demo students.
+ *     Replayed on the SAME questions
  *     with its real timing, labelled "Maya's run · Tuesday" (public name:
  *     alias or first name only), and rated against the run's rating then.
  *  2. AI Rival: the student's persistent, openly-AI character for the ladder,
@@ -25,7 +25,7 @@ import { questionExpectedSeconds } from '@/lib/bot-pacing'
 import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 import type { LadderDef } from '@/lib/ladders'
 import { currentLadderRating, practicePlayFor } from '@/lib/rating/settle-server'
-import { openQueueAgeWhere, ratingPreview } from '@/lib/rating/queue-guards'
+import { ratingPreview } from '@/lib/rating/queue-guards'
 import { scriptedBotUserId } from '@/lib/ghosts/accounts-server'
 import { matchQuestionKey } from '@/lib/ghosts/record-server'
 import {
@@ -51,7 +51,6 @@ export type ScriptedMode = 'SPEED_RACE' | 'ACCURACY_CHALLENGE'
 
 export interface ScriptedMatchInput {
   userId: string
-  birthYear: number | null
   topicSlug: string
   gameMode: ScriptedMode
   ladder: LadderDef
@@ -87,7 +86,6 @@ export async function createGhostMatch(input: ScriptedMatchInput): Promise<Creat
   const target = studentRating - GHOST_RATING_GAP
   const widest = GHOST_WINDOWS[GHOST_WINDOWS.length - 1]
   const youngestAllowed = now.getUTCFullYear() - 13
-  const ageGap = openQueueAgeWhere(input.birthYear) as { user?: Prisma.UserWhereInput }
 
   const rows = await prisma.ghostRun.findMany({
     where: {
@@ -103,7 +101,7 @@ export async function createGhostMatch(input: ScriptedMatchInput): Promise<Creat
         isBot: false,
         isDemo: false,
         NOT: { email: { endsWith: AI_BOT_EMAIL_DOMAIN } },
-        AND: [{ OR: [{ birthYear: null }, { birthYear: { lte: youngestAllowed } }] }, ...(ageGap.user ? [ageGap.user] : [])],
+        OR: [{ birthYear: null }, { birthYear: { lte: youngestAllowed } }],
       },
     },
     orderBy: { createdAt: 'desc' },
@@ -306,7 +304,6 @@ export async function createScriptedMatch(input: ScriptedMatchInput): Promise<Cr
  */
 export async function startQueueFallback(input: {
   userId: string
-  birthYear: number | null
   entry: { id: string; topicSlug: string; gameMode: string; tier: string | null; mmr: number }
   completedTopicSlugs: string[]
   ladder: LadderDef
@@ -320,7 +317,6 @@ export async function startQueueFallback(input: {
   try {
     return await createScriptedMatch({
       userId: input.userId,
-      birthYear: input.birthYear,
       topicSlug: entry.topicSlug,
       gameMode: entry.gameMode as ScriptedMode,
       ladder: input.ladder,

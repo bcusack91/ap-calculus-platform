@@ -33,8 +33,6 @@ export const PRACTICE_PLAY_TIER_GAP = 2
 export const ABOVE_CEILING_FACTOR = 0.25
 /** …until the rating is this far above the ceiling, where gains stop. */
 export const CEILING_BAND = 100
-/** Open-queue age guard (years, from birthYear). */
-export const MAX_OPEN_QUEUE_AGE_GAP = 3
 export const START_RATING = 1000
 
 export type UnratedReason = 'practice-play' | 'win-trading' | 'repeat-opponent' | 'daily-cap' | 'ceiling' | 'unranked-mode' | 'open-link' | 'no-answers'
@@ -158,12 +156,6 @@ export function utcDayKey(d: Date): string {
 /** Rated-today count for a stored (ratedToday, ratedDay) pair as of `now`. */
 export function ratedTodayAsOf(ratedToday: number, ratedDay: string | null | undefined, now: Date): number {
   return ratedDay === utcDayKey(now) ? ratedToday : 0
-}
-
-/** Open-queue age guard: both birth years known and more than 3 years apart → no pairing. */
-export function agesCompatible(birthYearA: number | null | undefined, birthYearB: number | null | undefined): boolean {
-  if (typeof birthYearA !== 'number' || typeof birthYearB !== 'number') return true
-  return Math.abs(birthYearA - birthYearB) <= MAX_OPEN_QUEUE_AGE_GAP
 }
 
 // ── The outcome ────────────────────────────────────────────────────────────

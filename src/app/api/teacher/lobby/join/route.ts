@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { normalizeTeacherLobbyCode } from '@/lib/teacher-lobby'
+import { removedResponse } from '@/lib/lobby-removal'
 import { requirePlayableName } from '@/lib/name-gate-server'
 
 // POST /api/teacher/lobby/join — student joins via 6-char code, or by opening
@@ -32,6 +33,8 @@ export async function POST(req: NextRequest) {
   if (lobby.participants.some(p => p.userId === userId)) {
     return NextResponse.json({ lobbyId: lobby.id, alreadyJoined: true })
   }
+
+  if (lobby.removedUserIds.includes(userId)) return removedResponse()
 
   // Don't allow joining once teams are running
   if (lobby.status !== 'OPEN') {
@@ -68,10 +71,11 @@ export async function POST(req: NextRequest) {
     await tx.$queryRaw`SELECT id FROM "TeacherLobby" WHERE id = ${lobby.id} FOR UPDATE`
     const now = await tx.teacherLobby.findUnique({
       where: { id: lobby.id },
-      select: { status: true, maxPlayers: true, participants: { select: { userId: true } } },
+      select: { status: true, maxPlayers: true, removedUserIds: true, participants: { select: { userId: true } } },
     })
     if (!now) return 'gone' as const
     if (now.participants.some((p) => p.userId === userId)) return 'already' as const
+    if (now.removedUserIds.includes(userId)) return 'removed' as const
     if (now.status !== 'OPEN') return 'started' as const
     // Open lobbies advertise a capacity (2v2 = 4, FFA = up to 8). Teacher
     // lobbies set no maxPlayers and are unaffected.
@@ -80,6 +84,7 @@ export async function POST(req: NextRequest) {
     return 'seated' as const
   })
   if (seat === 'gone') return NextResponse.json({ error: 'Lobby not found' }, { status: 404 })
+  if (seat === 'removed') return removedResponse()
   if (seat === 'started') return NextResponse.json({ error: 'Lobby is no longer accepting joiners' }, { status: 400 })
   if (seat === 'full') return NextResponse.json({ error: 'Lobby is full' }, { status: 400 })
   return NextResponse.json({ lobbyId: lobby.id, ...(seat === 'already' ? { alreadyJoined: true } : {}) })

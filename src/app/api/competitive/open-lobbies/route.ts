@@ -67,13 +67,13 @@ export async function GET() {
 
   const [duels, races] = await Promise.all([
     prisma.competitiveLobby.findMany({
-      where: { isPublic: true, status: 'WAITING', guestId: null, createdAt: { gte: cutoff } },
+      where: { isPublic: true, status: 'WAITING', guestId: null, createdAt: { gte: cutoff }, NOT: { removedUserIds: { has: session.user.id } } },
       include: { host: { select: { id: true, ...PUBLIC_NAME_SELECT } } },
       orderBy: { createdAt: 'desc' },
       take: 50,
     }),
     prisma.teacherLobby.findMany({
-      where: { isPublic: true, studentHosted: true, status: 'OPEN', createdAt: { gte: cutoff } },
+      where: { isPublic: true, studentHosted: true, status: 'OPEN', createdAt: { gte: cutoff }, NOT: { removedUserIds: { has: session.user.id } } },
       include: {
         teacher: { select: { id: true, ...PUBLIC_NAME_SELECT } },
         participants: { select: { userId: true } },

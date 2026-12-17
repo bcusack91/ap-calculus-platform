@@ -3,6 +3,7 @@ import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { requireTeacher, requireLobbyHost } from '@/lib/teacher-auth'
 import { closeIfTimeIsUp } from '@/lib/lobby-expiry'
+import { removedPlayers, removedResponse } from '@/lib/lobby-removal'
 import { isImpersonation, isInappropriate } from '@/lib/name-moderation'
 import { isStaffRole, studentPublicName, teacherDisplayName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
@@ -34,6 +35,7 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
   const isTeacher = lobby.teacherId === session.user.id
   const isParticipant = lobby.participants.some(p => p.userId === session.user.id)
   if (!isTeacher && !isParticipant) {
+    if (lobby.removedUserIds.includes(session.user.id)) return removedResponse()
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 })
   }
 
@@ -61,8 +63,11 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
     fullView
       ? { id: u.id, name: u.name, email: u.email, image: u.image ?? null }
       : { id: u.id, name: studentPublicName(u), email: null, image: null }
+  // Only the host sees who was removed.
+  const { removedUserIds, ...shared } = lobby
   const safeLobby = {
-    ...lobby,
+    ...shared,
+    ...(isTeacher ? { removed: await removedPlayers(removedUserIds) } : {}),
     // Strangers can open a public or student-hosted lobby: any role can host one,
     // so the host is named like any player. A class lobby shows its teacher.
     teacher: lobby.teacher.id === session.user.id

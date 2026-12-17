@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation'
 import { useSession } from 'next-auth/react'
 import Link from 'next/link'
 import { COMPETITIVE_COURSES } from '@/lib/competitive-catalog'
+import RemovedPlayers from '@/components/RemovedPlayers'
 import CompetitiveTopicPicker, { composeTopicSlug, decomposeTopicSlug } from '@/components/CompetitiveTopicPicker'
 
 interface PlayerInfo { id: string; name: string | null; image: string | null }
@@ -32,6 +33,8 @@ interface LobbyState {
   gameMode?: string | null
   difficulty?: string | null
   closedAt: string | null
+  /** Host only: players they removed. */
+  removed?: { id: string; name: string }[]
 }
 
 
@@ -70,13 +73,22 @@ export default function LobbyRoomPage({ params }: { params: Promise<{ code: stri
   // Opening an invite link joins the lobby, once. Someone who has already been
   // in it is never pulled back in: the poll can still fire after they leave.
   const inviteJoin = useRef<'ready' | 'joining' | 'done'>('ready')
+  const removedByHost = useRef(false)
 
   const fetchLobby = useCallback(async () => {
-    if (inviteJoin.current === 'joining') return
+    if (inviteJoin.current === 'joining' || removedByHost.current) return
     try {
       let res = await fetch(`/api/competitive/lobby/${code}`, { cache: 'no-store' })
       if (res.status === 404) { setError('Lobby not found'); setLoaded(true); return }
       if (res.status === 403) {
+        const why = await res.json().catch(() => null)
+        if (why?.code === 'REMOVED') {
+          removedByHost.current = true
+          setLobby(null)
+          setError(why.error)
+          setLoaded(true)
+          return
+        }
         if (inviteJoin.current !== 'ready') { setLoaded(true); return }
         inviteJoin.current = 'joining'
         const join = await fetch('/api/competitive/lobby', {
@@ -180,6 +192,21 @@ export default function LobbyRoomPage({ params }: { params: Promise<{ code: stri
     fetchLobby()
   }
 
+  const removePlayer = async (player: { id: string; name: string | null }, letBackIn = false) => {
+    if (!letBackIn && !confirm(`Remove ${player.name || 'this player'}? They can't rejoin unless you let them back in.`)) return
+    setError(null)
+    const res = await fetch(`/api/competitive/lobby/${code}/remove`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ userId: player.id, letBackIn }),
+    }).catch(() => null)
+    if (!res?.ok) {
+      const data = await res?.json().catch(() => null)
+      setError(data?.error || 'That did not go through. Please try again.')
+    }
+    fetchLobby()
+  }
+
   const leaveLobby = async () => {
     await fetch(`/api/competitive/lobby/${code}/leave`, { method: 'POST' })
     router.push('/competitive/lobby')
@@ -264,8 +291,12 @@ export default function LobbyRoomPage({ params }: { params: Promise<{ code: stri
         {/* Players */}
         <div className="grid gap-3 sm:grid-cols-2">
           <PlayerCard label="Host" player={lobby.host} isYou={me === lobby.host?.id} />
-          <PlayerCard label="Guest" player={lobby.guest} isYou={me === lobby.guest?.id} placeholder="Waiting for opponent…" />
+          <PlayerCard label="Guest" player={lobby.guest} isYou={me === lobby.guest?.id} placeholder="Waiting for opponent…"
+            onRemove={lobby.youAreHost && lobby.guest && lastMatch?.status !== 'IN_PROGRESS' ? () => removePlayer(lobby.guest!) : undefined} />
         </div>
+        {!!lobby.removed?.length && (
+          <RemovedPlayers players={lobby.removed} onLetBackIn={(p) => removePlayer(p, true)} />
+        )}
 
         {error && (
           <div className="rounded-lg border border-red-300 bg-red-50 px-4 py-3 text-sm text-red-700 dark:border-red-700 dark:bg-red-900/30 dark:text-red-300">
@@ -374,7 +405,7 @@ export default function LobbyRoomPage({ params }: { params: Promise<{ code: stri
   )
 }
 
-function PlayerCard({ label, player, isYou, placeholder }: { label: string; player: PlayerInfo | null; isYou: boolean; placeholder?: string }) {
+function PlayerCard({ label, player, isYou, placeholder, onRemove }: { label: string; player: PlayerInfo | null; isYou: boolean; placeholder?: string; onRemove?: () => void }) {
   return (
     <div className="rounded-2xl border border-gray-200 bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800">
       <div className="flex items-center gap-3">
@@ -387,6 +418,16 @@ function PlayerCard({ label, player, isYou, placeholder }: { label: string; play
             {player?.name || placeholder || 'Empty'} {isYou && <span className="text-xs text-blue-600 dark:text-blue-400">(you)</span>}
           </p>
         </div>
+        {onRemove && (
+          <button
+            type="button"
+            onClick={onRemove}
+            aria-label={`Remove ${player?.name || 'player'}`}
+            className="ml-auto shrink-0 rounded-lg border border-red-300 px-3 py-2 text-sm font-medium text-red-600 hover:bg-red-50 dark:border-red-700 dark:text-red-400 dark:hover:bg-red-900/30"
+          >
+            Remove
+          </button>
+        )}
       </div>
     </div>
   )

@@ -3,6 +3,7 @@ import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { generateLobbyCode, normalizeLobbyCode } from '@/lib/lobby-codes'
 import { requirePlayableName } from '@/lib/name-gate-server'
+import { removedResponse } from '@/lib/lobby-removal'
 import { sweepStaleMatchById } from '../_lib/sweep-stale-matches'
 
 // Create a new private lobby (host) — POST
@@ -47,6 +48,7 @@ export async function POST(req: NextRequest) {
       if (lobby.hostId === userId) {
         return NextResponse.json({ code: lobby.code, lobbyId: lobby.id, role: 'host' })
       }
+      if (lobby.removedUserIds.includes(userId)) return removedResponse()
       if (lobby.guestId && lobby.guestId !== userId) {
         return NextResponse.json({ error: 'Lobby is full' }, { status: 409 })
       }
@@ -70,7 +72,7 @@ export async function POST(req: NextRequest) {
       // Take the seat only if it is still free. Two people opening the link at
       // once both got "joined", and the first was then shut out of the room.
       const seated = await prisma.competitiveLobby.updateMany({
-        where: { id: lobby.id, status: { not: 'CLOSED' }, OR: [{ guestId: null }, { guestId: userId }] },
+        where: { id: lobby.id, status: { not: 'CLOSED' }, NOT: { removedUserIds: { has: userId } }, OR: [{ guestId: null }, { guestId: userId }] },
         data: { guestId: userId },
       })
       if (seated.count === 0) return NextResponse.json({ error: 'Lobby is full' }, { status: 409 })

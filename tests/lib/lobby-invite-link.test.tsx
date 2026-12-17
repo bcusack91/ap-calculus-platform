@@ -20,6 +20,7 @@ import DuelLobby from '@/app/competitive/lobby/[code]/page'
 import ClassLobby from '@/app/teacher/lobby/[id]/page'
 
 let inLobby = false
+let removed = false
 let joins: unknown[] = []
 let joinReply: { status: number; body: unknown } = { status: 200, body: {} }
 const reply = (status: number, body: unknown) => new Response(JSON.stringify(body), { status })
@@ -30,6 +31,7 @@ const race = { lobby: { id: 'L1', name: 'Friday race', joinCode: 'ABC234', statu
 beforeEach(() => {
   vi.useFakeTimers({ shouldAdvanceTime: true })
   inLobby = false
+  removed = false
   joins = []
   joinReply = { status: 200, body: {} }
   vi.stubGlobal('fetch', vi.fn(async (url: string, init?: RequestInit) => {
@@ -38,6 +40,7 @@ beforeEach(() => {
       if (joinReply.status === 200) inLobby = true
       return reply(joinReply.status, joinReply.body)
     }
+    if (removed) return reply(403, { error: 'The host removed you from this lobby.', code: 'REMOVED' })
     if (!inLobby) return reply(403, { error: 'Not a participant' })
     return reply(200, url.includes('/teacher/') ? race : duel)
   }))
@@ -100,5 +103,49 @@ describe('class lobby link', () => {
     await poll(4000)
     expect(screen.getByText(/no longer accepting joiners/)).toBeTruthy()
     expect(joins).toHaveLength(1)
+  })
+})
+
+describe('removed by the host', () => {
+  it.each([
+    ['1v1', () => <DuelLobby params={{ code: 'ABC234' } as never} />, 'Maya'],
+    ['class or race', () => <ClassLobby params={{ id: 'L1' } as never} />, 'Friday race'],
+  ])('%s: the player is told, and is not put back in', async (_kind, page, shown) => {
+    await open(page())
+    await screen.findByText(shown)
+    removed = true
+    await poll(6000)
+    expect(screen.getByText('The host removed you from this lobby.')).toBeTruthy()
+    expect(screen.queryByText(shown)).toBeNull()
+    expect(joins).toHaveLength(1)
+  })
+})
+
+describe('the host’s Remove button', () => {
+  const click = async (name: string) => act(async () => { screen.getByRole('button', { name }).click() })
+  beforeEach(() => { inLobby = true; vi.stubGlobal('confirm', () => true) })
+  afterEach(() => { Object.assign(duel, { youAreHost: false, removed: undefined }); race.isTeacher = false; Object.assign(race.lobby, { participants: [], removed: undefined }) })
+
+  it('1v1: removes the guest, and lets them back in', async () => {
+    Object.assign(duel, { youAreHost: true, removed: [{ id: 'sam', name: 'Sam' }] })
+    await open(<DuelLobby params={{ code: 'ABC234' } as never} />)
+    await click('Remove Leo')
+    await click('Let Sam back in')
+    expect(joins).toEqual([
+      { url: '/api/competitive/lobby/ABC234/remove', userId: 'guest', letBackIn: false },
+      { url: '/api/competitive/lobby/ABC234/remove', userId: 'sam', letBackIn: true },
+    ])
+  })
+  it('race: a button for every player but the host; none for other players', async () => {
+    const p = (id: string, name: string) => ({ id: `s-${id}`, userId: id, team: null, mmrAtJoin: 1000, user: { id, name, email: null, image: null } })
+    Object.assign(race.lobby, { participants: [p('t', 'Host'), p('leo', 'Leo')] })
+    await open(<ClassLobby params={{ id: 'L1' } as never} />)
+    expect(screen.queryByRole('button', { name: /^Remove/ })).toBeNull()
+    cleanup()
+    race.isTeacher = true
+    await open(<ClassLobby params={{ id: 'L1' } as never} />)
+    expect(screen.getAllByRole('button', { name: /^Remove/ })).toHaveLength(1)
+    await click('Remove Leo')
+    expect(joins).toEqual([{ url: '/api/teacher/lobby/L1/remove', userId: 'leo', letBackIn: false }])
   })
 })

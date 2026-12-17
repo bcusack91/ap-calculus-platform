@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation'
 import { useSession } from 'next-auth/react'
 import { isFreeForAll, lobbyTimeIsUp, rankPlayers } from '@/lib/lobby-standings'
 import { lobbyStatusLabel } from '@/lib/teacher-labels'
+import RemovedPlayers from '@/components/RemovedPlayers'
 import NameChangeGate, { isNameChangeResponse } from '@/components/NameChangeGate'
 
 interface Participant {
@@ -41,6 +42,8 @@ interface LobbyDetail {
   teacher: { id: string; name: string | null; email: string | null }
   classroom: { id: string; name: string } | null
   participants: Participant[]
+  /** Host only: players they removed. */
+  removed?: { id: string; name: string }[]
 }
 
 interface CourseInfo { slug: string; name: string }
@@ -100,6 +103,13 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
     try {
       let res = await fetch(`/api/teacher/lobby/${id}`)
       if (res.status === 403) {
+        const why = await res.json().catch(() => null)
+        if (why?.code === 'REMOVED') {
+          closed.current = true // stop polling
+          setLobby(null)
+          setError(why.error)
+          return
+        }
         if (linkJoin.current !== 'ready') return
         linkJoin.current = 'joining'
         const join = await fetch('/api/teacher/lobby/join', {
@@ -290,6 +300,25 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
     } catch (e) { setError(e instanceof Error ? e.message : 'Failed') } finally { setBusy(false) }
   }
 
+  async function removePlayer(player: { id: string; name: string | null }, letBackIn = false) {
+    if (!letBackIn && !confirm(`Remove ${player.name || 'this player'}? They can't rejoin unless you let them back in.`)) return
+    setBusy(true); setError(null)
+    let problem: string | null = null
+    try {
+      const res = await fetch(`/api/teacher/lobby/${id}/remove`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ userId: player.id, letBackIn }),
+      })
+      if (!res.ok) problem = (await res.json().catch(() => null))?.error || 'That did not go through. Please try again.'
+      await load()
+    } catch {
+      problem = 'That did not go through. Please try again.'
+    }
+    if (problem) setError(problem)
+    setBusy(false)
+  }
+
   async function leave() {
     if (!confirm('Leave this lobby?')) return
     try {
@@ -354,6 +383,19 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
   // A student host auto-drafts at start (2v2) or plays free-for-all, so only
   // the teacher's classic team game still needs everyone placed first.
   const needsBalancing = !isFfa && !lobby.studentHosted
+
+  const removeButton = (p: Participant) =>
+    isTeacher && p.userId !== lobby.teacher.id ? (
+      <button
+        type="button"
+        onClick={() => removePlayer(p.user)}
+        disabled={busy}
+        aria-label={`Remove ${p.user.name || 'player'}`}
+        className="ml-3 px-2 py-1 font-sans text-sm font-medium text-rose-700 hover:underline disabled:opacity-50"
+      >
+        Remove
+      </button>
+    ) : null
 
   const endsAtMs = lobby.endsAt ? new Date(lobby.endsAt).getTime() : null
   const remainingSec = endsAtMs ? Math.max(0, Math.floor((endsAtMs - now) / 1000)) : null
@@ -649,6 +691,10 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
           </>
         )}
 
+        {lobby.status === 'OPEN' && !!lobby.removed?.length && (
+          <RemovedPlayers players={lobby.removed} onLetBackIn={p => removePlayer(p, true)} />
+        )}
+
         {lobby.status === 'OPEN' && isFfa && (
           <>
             <h2 className="text-lg font-semibold text-gray-900 mb-2">
@@ -658,7 +704,7 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
               {lobby.participants.map(p => (
                 <li key={p.id} className="flex justify-between p-3 text-sm">
                   <span>{p.user.name || p.user.email || 'Anonymous'}</span>
-                  <span className="font-mono text-gray-500">MMR {p.mmrAtJoin}</span>
+                  <span className="shrink-0 font-mono text-gray-500">MMR {p.mmrAtJoin}{removeButton(p)}</span>
                 </li>
               ))}
               {lobby.participants.length === 0 && (
@@ -687,9 +733,9 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
                   <div className="text-xs mb-2">{s.count} players</div>
                   <ul className="space-y-1">
                     {teamGroups[s.team].map(p => (
-                      <li key={p.id} className="flex justify-between text-sm">
+                      <li key={p.id} className="flex items-center justify-between text-sm">
                         <span className="truncate">{p.user.name || p.user.email || 'Anonymous'}</span>
-                        <span className="font-mono text-xs opacity-70">{p.mmrAtJoin}</span>
+                        <span className="shrink-0 font-mono text-xs"><span className="opacity-70">{p.mmrAtJoin}</span>{removeButton(p)}</span>
                       </li>
                     ))}
                     {teamGroups[s.team].length === 0 && (
@@ -707,7 +753,7 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
                   {unassigned.map(p => (
                     <li key={p.id} className="flex justify-between p-3 text-sm">
                       <span>{p.user.name || p.user.email || 'Anonymous'}</span>
-                      <span className="font-mono text-gray-500">MMR {p.mmrAtJoin}</span>
+                      <span className="shrink-0 font-mono text-gray-500">MMR {p.mmrAtJoin}{removeButton(p)}</span>
                     </li>
                   ))}
                 </ul>
