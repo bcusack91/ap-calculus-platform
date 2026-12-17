@@ -553,7 +553,7 @@ const allQuestions: ActMathQuestion[] = [
   },
   {
     id: 68,
-    question: 'Solve the system: $x + y = 7$ and $x - y = 3$.',
+    question: 'Solve the system: $$\\begin{cases} x + y = 7 \\\\ x - y = 3 \\end{cases}$$',
     options: ['$x = 5, y = 2$', '$x = 4, y = 3$', '$x = 3, y = 4$', '$x = 6, y = 1$'],
     correctAnswer: 0,
     explanation: 'Adding: $2x = 10 \\Rightarrow x = 5$. Then $y = 7 - 5 = 2$.',
@@ -1201,10 +1201,10 @@ const allQuestions: ActMathQuestion[] = [
   },
   {
     id: 149,
-    question: 'If $\\tan\\theta = \\frac{3}{4}$ and $\\theta$ is in the third quadrant, what is $\\sin\\theta$?',
-    options: ['$-\\frac{3}{5}$', '$\\frac{3}{5}$', '$-\\frac{4}{5}$', '$\\frac{4}{5}$'],
+    question: 'If $\\tan\\theta = \\dfrac{3}{4}$ and $\\theta$ is in the third quadrant, what is $\\sin\\theta$?',
+    options: ['$-\\dfrac{3}{5}$', '$\\dfrac{3}{5}$', '$-\\dfrac{4}{5}$', '$\\dfrac{4}{5}$'],
     correctAnswer: 0,
-    explanation: 'In QIII, $\\sin$ is negative. $\\sin\\theta = -\\frac{3}{5}$ (from $3$-$4$-$5$ triangle).',
+    explanation: 'In QIII, $\\sin$ is negative. $\\sin\\theta = -\\dfrac{3}{5}$ (from $3$-$4$-$5$ triangle).',
     difficulty: 'hard',
   },
   {
@@ -1233,7 +1233,7 @@ const allQuestions: ActMathQuestion[] = [
   },
   {
     id: 153,
-    question: 'Solve the system: $y = x^2$ and $y = 2x + 3$.',
+    question: 'Solve the system: $$\\begin{cases} y = x^{2} \\\\ y = 2x + 3 \\end{cases}$$',
     options: ['$(-1, 1)$ and $(3, 9)$', '$(1, 1)$ and $(3, 9)$', '$(-3, 9)$ and $(1, 1)$', '$(0, 3)$ and $(2, 7)$'],
     correctAnswer: 0,
     explanation: '$x^2 = 2x + 3 \\Rightarrow x^2 - 2x - 3 = 0 \\Rightarrow (x-3)(x+1) = 0$. Points: $(-1,1)$ and $(3,9)$.',
@@ -1633,7 +1633,7 @@ const allQuestions: ActMathQuestion[] = [
   {"id":215,"question":"A student's grade is $60\\%$ tests and $40\\%$ homework. If the test average is $80$ and the homework average is $90$, what is the overall weighted average?","options":["$85$","$86$","$83$","$84$"],"correctAnswer":3,"explanation":"Weighted average $= 0.6(80) + 0.4(90) = 48 + 36 = 84$.","difficulty":"medium"},
   {"id":216,"question":"What is the equation of a circle with center $(2, -3)$ and radius $5$?","options":["$(x-2)^2+(y+3)^2=25$","$(x+2)^2+(y-3)^2=25$","$(x-2)^2+(y+3)^2=5$","$(x-2)^2+(y-3)^2=25$"],"correctAnswer":0,"explanation":"A circle with center $(h, k)$ and radius $r$ has equation $(x - h)^2 + (y - k)^2 = r^2$, giving $(x - 2)^2 + (y + 3)^2 = 25$.","difficulty":"medium"},
   {"id":217,"question":"What is the product $(3 + 2i)(1 - 4i)$, where $i = \\sqrt{-1}$?","options":["$11+10i$","$11-10i$","$-5-10i$","$3-8i$"],"correctAnswer":1,"explanation":"$(3 + 2i)(1 - 4i) = 3 - 12i + 2i - 8i^2 = 3 - 10i + 8 = 11 - 10i$ (since $i^2 = -1$).","difficulty":"hard"},
-  {"id":218,"question":"What is the matrix product $\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$?","options":["$\\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$","$\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$","$\\begin{pmatrix} 2 & 4 \\\\ 1 & 3 \\end{pmatrix}$","$\\begin{pmatrix} 0 & 2 \\\\ 3 & 0 \\end{pmatrix}$"],"correctAnswer":0,"explanation":"Row-by-column: top row $[1\\cdot0 + 2\\cdot1,\\ 1\\cdot1 + 2\\cdot0] = [2, 1]$; bottom row $[3\\cdot0 + 4\\cdot1,\\ 3\\cdot1 + 4\\cdot0] = [4, 3]$.","difficulty":"hard"},
+  {"id":218,"question":"What is the matrix product $$\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}?$$","options":["$\\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$","$\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$","$\\begin{pmatrix} 2 & 4 \\\\ 1 & 3 \\end{pmatrix}$","$\\begin{pmatrix} 0 & 2 \\\\ 3 & 0 \\end{pmatrix}$"],"correctAnswer":0,"explanation":"Row-by-column: top row $[1\\cdot0 + 2\\cdot1,\\ 1\\cdot1 + 2\\cdot0] = [2, 1]$; bottom row $[3\\cdot0 + 4\\cdot1,\\ 3\\cdot1 + 4\\cdot0] = [4, 3]$.","difficulty":"hard"},
   {"id":219,"question":"In triangle $ABC$, sides $a = 7$ and $b = 8$ meet at angle $C = 60^\\circ$. What is the length of side $c$?","options":["$\\sqrt{113}$","$\\sqrt{57}$","$13$","$\\sqrt{41}$"],"correctAnswer":1,"explanation":"By the law of cosines, $c^2 = 7^2 + 8^2 - 2(7)(8)\\cos 60^\\circ = 49 + 64 - 112(0.5) = 57$, so $c = \\sqrt{57}$.","difficulty":"hard"},
   {"id":220,"question":"In a triangle, angle $A = 30^\\circ$ is opposite side $a = 6$, and angle $B = 45^\\circ$ is opposite side $b$. What is the length of $b$?","options":["$3\\sqrt{2}$","$6\\sqrt{2}$","$6$","$12$"],"correctAnswer":1,"explanation":"By the law of sines, $\\frac{b}{\\sin B} = \\frac{a}{\\sin A}$, so $b = \\frac{6 \\sin 45^\\circ}{\\sin 30^\\circ} = \\frac{6 \\cdot \\frac{\\sqrt{2}}{2}}{\\frac{1}{2}} = 6\\sqrt{2}$.","difficulty":"hard"},
   {"id":221,"question":"Solve for $x$: $\\log_3(x) + \\log_3(x - 6) = 3$.","options":["$-3$","$3$","$9$","$27$"],"correctAnswer":2,"explanation":"$\\log_3[x(x-6)] = 3 \\Rightarrow x^2 - 6x = 27 \\Rightarrow x^2 - 6x - 27 = 0 \\Rightarrow (x-9)(x+3) = 0$. Only $x = 9$ is valid, since a logarithm requires a positive argument.","difficulty":"hard"},

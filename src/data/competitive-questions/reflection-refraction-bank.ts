@@ -33,20 +33,20 @@ export const reflectionRefractionQuestions: CompetitiveQuestion[] = [
     type: 'multiple-choice',
     category: 'sign-convention',
     difficulty: 'easy',
-    question: 'Using Cartesian sign convention with light traveling right, a ray hits 5 cm to the LEFT of the optical axis. What is the y-coordinate?',
+    question: 'Using Cartesian sign convention with light traveling right, a ray hits 5 cm to the LEFT of the optical axis. What is the $y$-coordinate?',
     options: ['+5 cm', '-5 cm', '+5 m', '-5 m'],
     correctAnswer: 1,
-    explanation: 'Left of the optical axis is negative. The vertical position is y = -5 cm.'
+    explanation: 'Left of the optical axis is negative. The vertical position is $y = -5$ cm.'
   },
   {
     id: 'sign-2',
     type: 'multiple-choice',
     category: 'sign-convention',
     difficulty: 'medium',
-    question: 'Light traveling rightward hits a mirror at x = 10 cm and reflects to cross the axis at x = 20 cm. What is $x_{2}$ in Cartesian convention?',
+    question: 'Light traveling rightward hits a mirror at $x = 10$ cm and reflects to cross the axis at $x = 20$ cm. What is $x_{2}$ in Cartesian convention?',
     options: ['-20 cm', '-10 cm', '+10 cm', '+20 cm'],
     correctAnswer: 3,
-    explanation: 'After reflection, light is still traveling right (positive direction), and the crossing point is 20 cm to the right, so $x_{2}$ = +20 cm.'
+    explanation: 'After reflection, light is still traveling right (positive direction), and the crossing point is 20 cm to the right, so $x_{2} = +20$ cm.'
   },
   {
     id: 'sign-3',
@@ -175,9 +175,9 @@ export const reflectionRefractionQuestions: CompetitiveQuestion[] = [
     category: 'index',
     difficulty: 'medium',
     question: 'Light slows down by 25% when entering a material. What is the material\'s index of refraction?',
-    options: ['n = 0.75', 'n = 1.25', 'n = 1.33', 'n = 4.0'],
+    options: ['$n = 0.75$', '$n = 1.25$', '$n = 1.33$', '$n = 4.0$'],
     correctAnswer: 2,
-    explanation: 'If speed reduces by 25%, new speed = 0.75c. Therefore n = c/(0.75c) = 1/0.75 = 1.33.'
+    explanation: 'If speed reduces by 25%, new speed $= 0.75c$. Therefore $n = \\dfrac{c}{0.75c} = \\dfrac{1}{0.75} = 1.33$.'
   },
   {
     id: 'index-4',
@@ -194,10 +194,10 @@ export const reflectionRefractionQuestions: CompetitiveQuestion[] = [
     type: 'multiple-choice',
     category: 'index',
     difficulty: 'medium',
-    question: 'A material has n = 1.5. What fraction of the speed of light does light travel in this material?',
-    options: ['1.5c', '0.67c', '0.50c', '2.25c'],
+    question: 'A material has $n = 1.5$. What fraction of the speed of light does light travel in this material?',
+    options: ['$1.5c$', '$0.67c$', '$0.50c$', '$2.25c$'],
     correctAnswer: 1,
-    explanation: 'v = c/n = c/1.5 = 0.67c. Light travels at 67% of its vacuum speed in this material.'
+    explanation: '$v = \\dfrac{c}{n} = \\dfrac{c}{1.5} = 0.67c$. Light travels at 67% of its vacuum speed in this material.'
   },
   {
     id: 'index-6',
@@ -328,7 +328,7 @@ export const reflectionRefractionQuestions: CompetitiveQuestion[] = [
     type: 'multiple-choice',
     category: 'snell',
     difficulty: 'medium',
-    question: 'Light travels from air (n=1.0) into water (n=1.33) at 0° (perpendicular to surface). What happens?',
+    question: 'Light travels from air ($n = 1.0$) into water ($n = 1.33$) at 0° (perpendicular to surface). What happens?',
     options: ['Bends toward normal', 'Bends away from normal', 'No bending (continues straight)', 'Total internal reflection'],
     correctAnswer: 2,
     explanation: 'At 0° incidence (perpendicular), light is already ON the normal, so there is no bending. It continues straight but slows down.'
@@ -409,10 +409,10 @@ export const reflectionRefractionQuestions: CompetitiveQuestion[] = [
     type: 'multiple-choice',
     category: 'snell',
     difficulty: 'medium',
-    question: 'A laser pointer in water (n=1.33) shines up at the surface. At what minimum angle from vertical will the light escape to air?',
-    options: ['0° (always escapes)', '42°', '48.8°', '90°'],
+    question: 'A laser pointer in water ($n = 1.33$) shines up at the surface. What is the largest angle from the vertical at which some light still escapes into the air?',
+    options: ['0° (only straight up)', '42°', '48.8°', '90°'],
     correctAnswer: 2,
-    explanation: 'This is asking for angles LESS than the critical angle. θc = $\\sin^{-1}(1.0/1.33)$ = 48.8°. At angles > 48.8° from vertical (normal), TIR occurs.'
+    explanation: 'Light escapes only at angles smaller than the critical angle. $\\theta_{c} = \\sin^{-1}\\left(\\dfrac{1.0}{1.33}\\right) = 48.8^{\\circ}$. At angles $> 48.8^{\\circ}$ from the vertical (the normal), all the light reflects back into the water.'
   },
   {
     id: 'snell-10',
@@ -420,9 +420,9 @@ export const reflectionRefractionQuestions: CompetitiveQuestion[] = [
     category: 'snell',
     difficulty: 'easy',
     question: 'Which equation correctly represents Snell\'s Law?',
-    options: ['$n_{1}/n_{2}$ = $\\sin (\\theta_{2})/\\sin (\\theta_{1})$', '$n_{1}\\sin (\\theta_{1})$ = $n_{2}\\sin (\\theta_{2})$', '$n_{1}\\theta_{1}$ = $n_{2}\\theta_{2}$', '$n_{1}$ + $\\theta_{1}$ = $n_{2}$ + $\\theta_{2}$'],
+    options: ['$\\dfrac{n_{1}}{n_{2}} = \\dfrac{\\sin\\theta_{1}}{\\sin\\theta_{2}}$', '$n_{1}\\sin\\theta_{1} = n_{2}\\sin\\theta_{2}$', '$n_{1}\\theta_{1} = n_{2}\\theta_{2}$', '$n_{1} + \\theta_{1} = n_{2} + \\theta_{2}$'],
     correctAnswer: 1,
-    explanation: 'Snell\'s Law: $n_{1}\\sin (\\theta_{1})$ = $n_{2}\\sin (\\theta_{2})$. Note it involves SINE of angles, not angles directly!'
+    explanation: 'Snell\'s Law: $n_{1}\\sin\\theta_{1} = n_{2}\\sin\\theta_{2}$. Note it involves SINE of angles, not angles directly! Written as a ratio it is $\\dfrac{n_{1}}{n_{2}} = \\dfrac{\\sin\\theta_{2}}{\\sin\\theta_{1}}$, with the angles in the opposite order from the indices.'
   },
 
   // ========== TOTAL INTERNAL REFLECTION & CRITICAL ANGLE (10) ==========
@@ -522,20 +522,20 @@ export const reflectionRefractionQuestions: CompetitiveQuestion[] = [
     type: 'multiple-choice',
     category: 'tir',
     difficulty: 'medium',
-    question: 'Why is the critical angle for diamond (n=2.42) so small (24.4°)?',
-    options: ['Diamonds are very dense', 'n is very high, making $n_{2}/n_{1}$ small', 'Diamonds absorb light', 'Diamond has low n'],
+    question: 'Why is the critical angle for diamond ($n = 2.42$) so small (24.4°)?',
+    options: ['Diamonds are very dense', '$n$ is very high, making $n_{2}/n_{1}$ small', 'Diamonds absorb light', 'Diamond has low $n$'],
     correctAnswer: 1,
-    explanation: 'θc = $\\sin^{-1}(n_{2}/n_{1})$ = $\\sin^{-1}(1.0/2.42)$ = 24.4°. High $n_{1}$ makes the ratio small, giving a small critical angle. This is why diamonds sparkle!'
+    explanation: '$\\theta_{c} = \\sin^{-1}\\left(\\frac{n_{2}}{n_{1}}\\right) = \\sin^{-1}\\left(\\frac{1.0}{2.42}\\right) = 24.4^{\\circ}$. High $n_{1}$ makes the ratio small, giving a small critical angle. This is why diamonds sparkle!'
   },
   {
     id: 'tir-7',
     type: 'multiple-choice',
     category: 'tir',
     difficulty: 'hard',
-    question: 'Light in water (n=1.33) going to glass (n=1.5). Can total internal reflection occur?',
-    options: ['Yes, at any angle', 'Yes, at angles > critical angle', 'No, because $n_{\\text{glass}}$ > $n_{\\text{water}}$', 'Only at exactly 90°'],
+    question: 'Light in water ($n = 1.33$) going to glass ($n = 1.5$). Can total internal reflection occur?',
+    options: ['Yes, at any angle', 'Yes, at angles > critical angle', 'No, because $n_{\\text{glass}} > n_{\\text{water}}$', 'Only at exactly 90°'],
     correctAnswer: 2,
-    explanation: 'No! TIR requires going from high n to low n. Since glass (1.5) > water (1.33), the light is entering a DENSER medium, so TIR cannot occur.'
+    explanation: 'No! TIR requires going from high $n$ to low $n$. Since glass (1.5) > water (1.33), the light is entering a DENSER medium, so TIR cannot occur.'
   },
   {
     id: 'tir-8',

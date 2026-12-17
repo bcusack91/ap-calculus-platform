@@ -204,7 +204,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 13,
-    "question": "The system $x + y = 10$ and $x - y = 4$ has solution $(x, y)$. What is the value of $x$?",
+    "question": "The system $$\\begin{cases} x + y = 10 \\\\ x - y = 4 \\end{cases}$$ has solution $(x, y)$. What is the value of $x$?",
     "options": [
       "$3$",
       "$6$",
@@ -324,7 +324,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 21,
-    "question": "In the system $y = 2x + 1$ and $3x + y = 11$, what is the value of $y$?",
+    "question": "In the system $$\\begin{cases} y = 2x + 1 \\\\ 3x + y = 11 \\end{cases}$$ what is the value of $y$?",
     "options": [
       "$2$",
       "$4$",
@@ -369,7 +369,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 24,
-    "question": "In the system $2x + 3y = 12$ and $4x - 3y = 6$, what is the value of $x + y$?",
+    "question": "In the system $$\\begin{cases} 2x + 3y = 12 \\\\ 4x - 3y = 6 \\end{cases}$$ what is the value of $x + y$?",
     "options": [
       "$1$",
       "$3$",
@@ -459,7 +459,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 30,
-    "question": "For what value of $k$ does the system $y = 4x + 3$ and $y = kx - 5$ have no solution?",
+    "question": "For what value of $k$ does the system $$\\begin{cases} y = 4x + 3 \\\\ y = kx - 5 \\end{cases}$$ have no solution?",
     "options": [
       "$-5$",
       "$-4$",
@@ -519,7 +519,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 34,
-    "question": "In the system $5x + 3y = 29$ and $x + 3y = 13$, what is the value of $x$?",
+    "question": "In the system $$\\begin{cases} 5x + 3y = 29 \\\\ x + 3y = 13 \\end{cases}$$ what is the value of $x$?",
     "options": [
       "$3$",
       "$5$",
@@ -594,12 +594,12 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 39,
-    "question": "In the system of equations $ax + 3y = 12$ and $8x + 6y = 15$, for what value of $a$ does the system have no solution?",
+    "question": "In the system of equations $$\\begin{cases} ax + 3y = 12 \\\\ 8x + 6y = 15 \\end{cases}$$ for what value of $a$ does the system have no solution?",
     "options": [
       "$16$",
       "$-4$",
       "$4$",
-      "$\\frac{1}{2}$"
+      "$\\dfrac{1}{2}$"
     ],
     "correctAnswer": 2,
     "explanation": "No solution means the lines are parallel: the $x$- and $y$-coefficient ratios match but the constant ratio differs. Setting $\\frac{a}{8} = \\frac{3}{6} = \\frac{1}{2}$ gives $a = 4$. Since $\\frac{12}{15} = \\frac{4}{5} \\neq \\frac{1}{2}$, the constants differ, so the system truly has no solution.",
@@ -609,12 +609,12 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 40,
-    "question": "In the system of equations $3x - y = 7$ and $9x - 3y = c$, for what value of $c$ does the system have infinitely many solutions?",
+    "question": "In the system of equations $$\\begin{cases} 3x - y = 7 \\\\ 9x - 3y = c \\end{cases}$$ for what value of $c$ does the system have infinitely many solutions?",
     "options": [
       "$7$",
       "$21$",
       "$-21$",
-      "$\\frac{7}{3}$"
+      "$\\dfrac{7}{3}$"
     ],
     "correctAnswer": 1,
     "explanation": "Infinitely many solutions require the second equation to be a scalar multiple of the first. Multiplying $3x - y = 7$ by $3$ gives $9x - 3y = 21$, so $c = 21$.",
@@ -624,11 +624,11 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 41,
-    "question": "For what value of $k$ does the system $kx + 4y = 10$ and $3x + 2y = 7$ have exactly one solution?",
+    "question": "For what value of $k$ does the system $$\\begin{cases} kx + 4y = 10 \\\\ 3x + 2y = 7 \\end{cases}$$ have exactly one solution?",
     "options": [
       "$k = 6$",
       "$k \\neq 12$",
-      "$k \\neq \\frac{3}{2}$",
+      "$k \\neq \\dfrac{3}{2}$",
       "$k \\neq 6$"
     ],
     "correctAnswer": 3,
@@ -639,12 +639,12 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 42,
-    "question": "The system $y = \\frac{2}{5}x - 3$ and $y = (m + 1)x + 4$ has no solution. What is the value of $m$?",
+    "question": "The system $$\\begin{cases} y = \\dfrac{2}{5}x - 3 \\\\ y = (m + 1)x + 4 \\end{cases}$$ has no solution. What is the value of $m$?",
     "options": [
-      "$-\\frac{3}{5}$",
-      "$\\frac{2}{5}$",
-      "$\\frac{7}{5}$",
-      "$-\\frac{2}{5}$"
+      "$-\\dfrac{3}{5}$",
+      "$\\dfrac{2}{5}$",
+      "$\\dfrac{7}{5}$",
+      "$-\\dfrac{2}{5}$"
     ],
     "correctAnswer": 0,
     "explanation": "No solution means the lines are parallel: equal slopes but different $y$-intercepts. Setting $m + 1 = \\frac{2}{5}$ gives $m = -\\frac{3}{5}$. The intercepts $-3$ and $4$ differ, confirming no solution.",
@@ -654,10 +654,10 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 43,
-    "question": "In the system of equations $6x + 2y = 8$ and $9x + 3y = t$, for what value of $t$ does the system have infinitely many solutions?",
+    "question": "In the system of equations $$\\begin{cases} 6x + 2y = 8 \\\\ 9x + 3y = t \\end{cases}$$ for what value of $t$ does the system have infinitely many solutions?",
     "options": [
       "$24$",
-      "$\\frac{4}{3}$",
+      "$\\dfrac{4}{3}$",
       "$12$",
       "$8$"
     ],
@@ -669,12 +669,12 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 44,
-    "question": "For what value of $b$ does the system $2x - 5y = 9$ and $bx + 15y = 4$ have no solution?",
+    "question": "For what value of $b$ does the system $$\\begin{cases} 2x - 5y = 9 \\\\ bx + 15y = 4 \\end{cases}$$ have no solution?",
     "options": [
       "$6$",
       "$-6$",
-      "$-\\frac{1}{3}$",
-      "$\\frac{15}{2}$"
+      "$-\\dfrac{1}{3}$",
+      "$\\dfrac{15}{2}$"
     ],
     "correctAnswer": 1,
     "explanation": "No solution requires the coefficient ratios to be equal: $\\frac{2}{b} = \\frac{-5}{15} = -\\frac{1}{3}$. Cross-multiplying gives $-b = 6$, so $b = -6$. Since $\\frac{9}{4} \\neq -\\frac{1}{3}$, the constants differ and the lines are parallel with no solution.",
@@ -684,12 +684,12 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 45,
-    "question": "For what value of $c$ does the system $cx + 5y = 8$ and $2x + 10y = 3$ have exactly one solution?",
+    "question": "For what value of $c$ does the system $$\\begin{cases} cx + 5y = 8 \\\\ 2x + 10y = 3 \\end{cases}$$ have exactly one solution?",
     "options": [
       "$c = 1$",
       "$c \\neq 4$",
       "$c \\neq 1$",
-      "$c \\neq \\frac{1}{2}$"
+      "$c \\neq \\dfrac{1}{2}$"
     ],
     "correctAnswer": 2,
     "explanation": "Exactly one solution requires unequal slopes, so the coefficient ratios must differ: $\\frac{c}{2} \\neq \\frac{5}{10} = \\frac{1}{2}$. This gives $c \\neq 1$. (At $c = 1$ the lines are parallel.)",
@@ -909,7 +909,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 60,
-    "question": "The system of equations $3x + 2y = 19$ and $5x - 2y = 5$ has solution $(x, y)$. What is the value of $xy$?",
+    "question": "The system of equations $$\\begin{cases} 3x + 2y = 19 \\\\ 5x - 2y = 5 \\end{cases}$$ has solution $(x, y)$. What is the value of $xy$?",
     "options": [
       "$8$",
       "$15$",
@@ -924,7 +924,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 61,
-    "question": "The system of equations $y = 3x - 4$ and $2x + ay = 10$ has a solution in which $x = 2$. What is the value of $a$?",
+    "question": "The system of equations $$\\begin{cases} y = 3x - 4 \\\\ 2x + ay = 10 \\end{cases}$$ has a solution in which $x = 2$. What is the value of $a$?",
     "options": [
       "$3$",
       "$2$",
@@ -939,7 +939,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 62,
-    "question": "The system of equations $\\frac{x}{2} + \\frac{y}{4} = 4$ and $x + y = 10$ has solution $(x, y)$. What is the value of $x$?",
+    "question": "The system of equations $$\\begin{cases} \\dfrac{x}{2} + \\dfrac{y}{4} = 4 \\\\ x + y = 10 \\end{cases}$$ has solution $(x, y)$. What is the value of $x$?",
     "options": [
       "$4$",
       "$8$",
@@ -1059,7 +1059,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 70,
-    "question": "The system of equations $x + 2y = a$ and $3x - y = b$ has the solution $(4, 1)$. What is the value of $a + b$?",
+    "question": "The system of equations $$\\begin{cases} x + 2y = a \\\\ 3x - y = b \\end{cases}$$ has the solution $(4, 1)$. What is the value of $a + b$?",
     "options": [
       "$15$",
       "$13$",
@@ -1194,7 +1194,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 79,
-    "question": "For the system of equations $x + y = 10$ and $x - y = 4$, what is the value of $x$?",
+    "question": "For the system of equations $$\\begin{cases} x + y = 10 \\\\ x - y = 4 \\end{cases}$$ what is the value of $x$?",
     "options": [
       "$3$",
       "$6$",
@@ -1284,7 +1284,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 85,
-    "question": "For the system of equations $2x + 3y = 16$ and $x = y + 3$, what is the value of $y$?",
+    "question": "For the system of equations $$\\begin{cases} 2x + 3y = 16 \\\\ x = y + 3 \\end{cases}$$ what is the value of $y$?",
     "options": [
       "$1$",
       "$2$",
@@ -1659,7 +1659,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 110,
-    "question": "Solve the system $y = x^2 - 1$ and $y = 3x + 3$. What are the $x$-values of the solutions?",
+    "question": "Solve the system $$\\begin{cases} y = x^2 - 1 \\\\ y = 3x + 3 \\end{cases}$$ What are the $x$-values of the solutions?",
     "options": [
       "$x = -1$ and $x = 4$",
       "$x = 1$ and $x = -4$",
@@ -1854,7 +1854,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 123,
-    "question": "One solution to the system $y = x^2$ and $y = x + 6$ is $(3, 9)$. What is the other solution?",
+    "question": "One solution to the system $$\\begin{cases} y = x^2 \\\\ y = x + 6 \\end{cases}$$ is $(3, 9)$. What is the other solution?",
     "options": [
       "$(-2, 4)$",
       "$(2, 4)$",
@@ -1961,9 +1961,9 @@ const allQuestions: SatMathQuestion[] = [
     "id": 130,
     "question": "The equation $2x^2 + 6x + k = 0$ has no real solutions. Which of the following must be true about $k$?",
     "options": [
-      "$k > \\frac{9}{2}$",
-      "$k < \\frac{9}{2}$",
-      "$k = \\frac{9}{2}$",
+      "$k > \\dfrac{9}{2}$",
+      "$k < \\dfrac{9}{2}$",
+      "$k = \\dfrac{9}{2}$",
       "$k < 3$"
     ],
     "correctAnswer": 0,
@@ -3219,7 +3219,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 214,
-    "question": "Data set A is {50, 50, 50, 50, 50} and data set B is {30, 40, 50, 60, 70}. Both have a mean of 50. Which statement correctly compares their standard deviations?",
+    "question": "Data set A is $\\{50, 50, 50, 50, 50\\}$ and data set B is $\\{30, 40, 50, 60, 70\\}$. Both have a mean of 50. Which statement correctly compares their standard deviations?",
     "options": [
       "Data set A has the greater standard deviation because it has identical values.",
       "The two data sets have equal standard deviations because they have the same mean.",
@@ -3324,7 +3324,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 221,
-    "question": "Two data sets each contain 6 values. Data set X is {19, 20, 20, 21, 20, 20} and data set Y is {5, 35, 18, 3, 40, 19}. Which data set has the greater standard deviation, and why?",
+    "question": "Two data sets each contain 6 values. Data set X is $\\{19, 20, 20, 21, 20, 20\\}$ and data set Y is $\\{5, 35, 18, 3, 40, 19\\}$. Which data set has the greater standard deviation, and why?",
     "options": [
       "Data set X, because its values are clustered close together.",
       "Data set Y, because its values are more spread out from its mean.",
@@ -3339,7 +3339,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 222,
-    "question": "A data set consists of the values {12, 14, 15, 16, 18}. A new value, 90, is added to the data set. Which statement best describes the effect on the mean and the median?",
+    "question": "A data set consists of the values $\\{12, 14, 15, 16, 18\\}$. A new value, 90, is added to the data set. Which statement best describes the effect on the mean and the median?",
     "options": [
       "Both the mean and the median remain unchanged.",
       "The median increases much more than the mean.",
@@ -3519,7 +3519,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 234,
-    "question": "A data set is {8, 9, 10, 11, 62}. If the value 62 is removed from the data set, what happens to the mean?",
+    "question": "A data set is $\\{8, 9, 10, 11, 62\\}$. If the value 62 is removed from the data set, what happens to the mean?",
     "options": [
       "The mean increases substantially.",
       "The mean stays the same.",
@@ -3699,7 +3699,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 246,
-    "question": "A biologist records a quantity $y$ at times $x = 0, 1, 2, 3$ and obtains $y = 4, 12, 36, 108$. Which type of function best models this data?",
+    "question": "A biologist records a quantity $y$ at times $x$ and obtains the values shown.\n\n| $x$ | $0$ | $1$ | $2$ | $3$ |\n|---|---|---|---|---|\n| $y$ | $4$ | $12$ | $36$ | $108$ |\n\nWhich type of function best models this data?",
     "options": [
       "A linear function, because $y$ increases by a constant amount.",
       "A quadratic function, because the second differences are constant.",
@@ -4109,7 +4109,7 @@ const allQuestions: SatMathQuestion[] = [
       "$7\\sqrt{2}$",
       "$14$",
       "$7\\sqrt{3}$",
-      "$\\frac{7}{\\sqrt{2}}$"
+      "$\\dfrac{7}{\\sqrt{2}}$"
     ],
     "correctAnswer": 0,
     "explanation": "In a $45$-$45$-$90$ triangle, the hypotenuse equals a leg times $\\sqrt{2}$: $7\\sqrt{2}$.",
@@ -4124,7 +4124,7 @@ const allQuestions: SatMathQuestion[] = [
       "$5\\sqrt{2}$",
       "$10$",
       "$5\\sqrt{3}$",
-      "$\\frac{5}{2}$"
+      "$\\dfrac{5}{2}$"
     ],
     "correctAnswer": 2,
     "explanation": "In a $30$-$60$-$90$ triangle, the sides are in ratio $1 : \\sqrt{3} : 2$. The side opposite $60^\\circ$ is $5\\sqrt{3}$.",
@@ -4584,11 +4584,11 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 305,
-    "question": "A circle has radius $8$. An arc of the circle is intercepted by a central angle of $\\frac{3\\pi}{4}$ radians. What is the length of the arc?",
+    "question": "A circle has radius $8$. An arc of the circle is intercepted by a central angle of $\\dfrac{3\\pi}{4}$ radians. What is the length of the arc?",
     "options": [
       "$24\\pi$",
       "$6\\pi$",
-      "$\\frac{3\\pi}{2}$",
+      "$\\dfrac{3\\pi}{2}$",
       "$12\\pi$"
     ],
     "correctAnswer": 1,
@@ -4721,10 +4721,10 @@ const allQuestions: SatMathQuestion[] = [
     "id": 314,
     "question": "What is the exact value of $\\tan 45^\\circ$?",
     "options": [
-      "$\\frac{1}{2}$",
+      "$\\dfrac{1}{2}$",
       "$1$",
       "$\\sqrt{3}$",
-      "$\\frac{\\sqrt{3}}{2}$"
+      "$\\dfrac{\\sqrt{3}}{2}$"
     ],
     "correctAnswer": 1,
     "explanation": "In a $45^\\circ$-$45^\\circ$-$90^\\circ$ triangle the two legs are equal, so $\\tan 45^\\circ = \\frac{\\text{opposite}}{\\text{adjacent}} = 1$.",
@@ -4751,10 +4751,10 @@ const allQuestions: SatMathQuestion[] = [
     "id": 316,
     "question": "From a point on level ground $50$ feet from the base of a vertical flagpole, the angle of elevation to the top of the pole is $30^\\circ$. What is the height of the flagpole, in feet?",
     "options": [
-      "$\\frac{50\\sqrt{3}}{3}$",
+      "$\\dfrac{50\\sqrt{3}}{3}$",
       "$50\\sqrt{3}$",
       "$25\\sqrt{3}$",
-      "$\\frac{50}{3}$"
+      "$\\dfrac{50}{3}$"
     ],
     "correctAnswer": 0,
     "explanation": "The height $h$ satisfies $\\tan 30^\\circ = \\frac{h}{50}$, so $h = 50\\tan 30^\\circ = 50\\cdot\\frac{1}{\\sqrt{3}} = \\frac{50\\sqrt{3}}{3}$ feet.",

@@ -19,6 +19,7 @@ import { CosmeticNameplate } from '@/components/PowerUps';
 import { AvatarData } from '@/types/avatar';
 import { renderKatexSync, preloadKatex } from '@/lib/katex-lazy';
 import { CompetitiveRichText } from '@/components/competitive/CompetitiveRichText';
+import { splitPassage } from '@/lib/question-text';
 import { MatchFigure, prefetchMatchFigures } from '@/components/competitive/MatchFigure';
 import { POWER_UPS, activeEffects, type ActiveEffect, type PowerUpId, type PowerUpsState } from '@/lib/chaos-powerups';
 import { ingestEffects } from '@/lib/chaos-arrival';
@@ -498,17 +499,6 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
     }, 1000);
     return () => clearInterval(t);
   }, [chaosBotActive, botIsPlayer1, botIsPlayer2, matchId]);
-
-  // Reading & Writing items carry a short passage (or notes, or two texts)
-  // above the question, separated by a blank line. Rendered inside the bold,
-  // centered question heading, the paragraphs and note bullets ran together
-  // on one line. Split the passage off and show it as a left-aligned text
-  // block that keeps its line breaks; the last paragraph is the question.
-  const splitPassage = (text: string): { passage: string | null; stem: string } => {
-    const cut = text.lastIndexOf('\n\n')
-    if (cut < 0) return { passage: null, stem: text }
-    return { passage: text.slice(0, cut).trim(), stem: text.slice(cut + 2).trim() }
-  }
 
   // Stems, options and explanations all render through the shared rich-text
   // pipeline (CompetitiveRichText → renderRichText): markdown pipe tables,

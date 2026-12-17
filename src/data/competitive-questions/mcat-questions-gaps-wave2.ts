@@ -707,7 +707,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
       "1.20"
     ],
     "correctAnswer": 2,
-    "explanation": "With equal volumes, densities average directly: (0.8 + 1.2)/2 = 1.0. The 0.96 trap is the harmonic mean, which applies to equal MASSES, not equal volumes.",
+    "explanation": "With equal volumes, densities average directly: $\\dfrac{0.8 + 1.2}{2} = 1.0$. The 0.96 trap is the harmonic mean, which applies to equal MASSES, not equal volumes.",
     "difficulty": "medium"
   },
   {

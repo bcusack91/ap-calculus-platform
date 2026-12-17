@@ -20,6 +20,7 @@
  * is the static part both sides share.
  */
 
+import { visibleLength } from '@/lib/question-text'
 import {
   AP_LESSON_BANK_TOPICS,
   COURSE_GROUPING_LESSONS,
@@ -370,15 +371,16 @@ const TABLE_OR_FIGURE = /\|\s*:?-{2,}|<svg|<table|<img|!\[/i
 export function lengthFactor(q: PaceableQuestion): number {
   const stem = typeof q.question === 'string' ? q.question : typeof q.prompt === 'string' ? q.prompt : ''
   let factor = 1
-  const over = stem.length - AVERAGE_STEM_CHARS
+  const over = visibleLength(stem) - AVERAGE_STEM_CHARS
   if (over > 0) factor += 0.1 * (over / 100)
   if (TABLE_OR_FIGURE.test(stem)) factor += 0.25
-  const mathSpans = Math.floor((stem.match(/\$/g)?.length ?? 0) / 2)
+  // A lone `$x$` reads like a word; only real expressions slow a reader down.
+  const mathSpans = (stem.match(/\$\$?[^$]+\$\$?/g) ?? []).filter((m) => visibleLength(m) > 4).length
   if (mathSpans >= 6) factor += 0.2
   else if (mathSpans >= 3) factor += 0.1
   const options = Array.isArray(q.options) ? q.options.filter((o) => typeof o === 'string') : []
   if (options.length > 0) {
-    const avg = options.reduce((s, o) => s + o.length, 0) / options.length
+    const avg = options.reduce((s, o) => s + visibleLength(o), 0) / options.length
     if (avg > 80) factor += 0.2
     else if (avg > 40) factor += 0.1
   }

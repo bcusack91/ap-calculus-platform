@@ -96,7 +96,7 @@ const allQuestions: AlgebraQuestion[] = [
   },
   {
     id: 11,
-    question: 'Solve the system: $x + y = 5$, $x - y = 1$',
+    question: 'Solve the system: $$\\begin{cases} x + y = 5 \\\\ x - y = 1 \\end{cases}$$',
     options: ['$(3, 2)$', '$(2, 3)$', '$(4, 1)$', '$(1, 4)$'],
     correctAnswer: 0,
     explanation: 'Add equations: $2x = 6 \\Rightarrow x = 3$. Then $y = 2$.',

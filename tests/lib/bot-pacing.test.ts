@@ -173,7 +173,7 @@ describe('expectedSolveSeconds', () => {
     const calc = expectedSolveSeconds(calcHardLong, 'ap-calculus-ab')
     const alg = expectedSolveSeconds(algebraEasyShort, 'algebra-1')
     expect(alg).toBe(24) // 40 × 0.6 × 1.0
-    expect(calc).toBeGreaterThanOrEqual(110 * 1.5 * 1.35)
+    expect(calc).toBeGreaterThanOrEqual(110 * 1.5 * 1.3)
     expect(calc / alg).toBeGreaterThanOrEqual(6)
   })
 
@@ -189,8 +189,8 @@ describe('expectedSolveSeconds', () => {
     expect(lengthFactor({ question: 'x'.repeat(220), options: ['a'] })).toBeCloseTo(1.1, 5)
     expect(lengthFactor({ question: 'see the table\n|---|---|\n', options: ['a'] })).toBeCloseTo(1.25, 5)
     expect(lengthFactor({ question: 'see the figure <svg></svg>', options: ['a'] })).toBeCloseTo(1.25, 5)
-    expect(lengthFactor({ question: '$a$ $b$ $c$', options: ['a'] })).toBeCloseTo(1.1, 5)
-    expect(lengthFactor({ question: '$a$ $b$ $c$ $d$ $e$ $f$', options: ['a'] })).toBeCloseTo(1.2, 5)
+    expect(lengthFactor({ question: '$a+b=1$ $b+c=2$ $c+d=3$', options: ['a'] })).toBeCloseTo(1.1, 5)
+    expect(lengthFactor({ question: '$a+b=1$ $b+c=2$ $c+d=3$ $d+e=4$ $e+f=5$ $f+g=6$', options: ['a'] })).toBeCloseTo(1.2, 5)
     expect(lengthFactor({ question: 'q', options: ['x'.repeat(50), 'y'.repeat(50)] })).toBeCloseTo(1.1, 5)
     expect(lengthFactor({ question: 'q', options: ['x'.repeat(90)] })).toBeCloseTo(1.2, 5)
     const monster = { question: 'x'.repeat(2000) + ' |---| $a$ $b$ $c$ $d$ $e$ $f$', options: ['y'.repeat(200)] }

@@ -102,6 +102,30 @@ describe('CompetitiveRichText (the 1v1 match page render path)', () => {
     expect(renderCompetitiveText('costs \\$5 each')).toBe('costs $5 each')
   })
 
+  it('never typesets a whole sentence because it contains one bare command', () => {
+    const html = renderCompetitiveText('A function is defined by f(x) = sin(x)/x for x \\neq 0. What is the type of discontinuity at x = 0?')
+    expect(html).not.toContain('class="katex"')
+    expect(html).toContain('A function is defined by')
+  })
+
+  it('keeps code as code: indentation, generics, and no table or math inside', () => {
+    const text = 'Consider this code.\n\n```java\nfor (int i = 0; i < n; i++) {\n  if (a || b) list.add(x * 2 * y);\n}\n```\n\nWhat does `ArrayList<Integer>` hold for $n = 3$?'
+    const host = document.createElement('div')
+    host.innerHTML = renderCompetitiveText(text)
+    expect(host.querySelector('.rich-code-block code')?.textContent).toBe('for (int i = 0; i < n; i++) {\n  if (a || b) list.add(x * 2 * y);\n}')
+    expect(host.querySelector('code.rich-code')?.textContent).toBe('ArrayList<Integer>')
+    expect(host.querySelectorAll('.katex')).toHaveLength(1)
+    expect(host.querySelector('table')).toBeNull()
+  })
+
+  it('a piecewise function comes out as a brace with one line per piece', () => {
+    const host = document.createElement('div')
+    host.innerHTML = renderCompetitiveText('The function $$f(x) = \\begin{cases} 2x + 1, & x < 1 \\\\ 3, & x = 1 \\end{cases}$$ is examined at $x = 1$.')
+    expect(host.querySelector('.katex-display')).not.toBeNull()
+    expect(host.querySelectorAll('.katex-display mtable mtr')).toHaveLength(2)
+    expect(host.querySelector('.katex-error')).toBeNull()
+  })
+
   it('a bare currency $ in the prose before a table does not swallow the table into a math span', () => {
     const text = 'Revenue (in $1000s) by interval:\n\n| $h$ | $0.05$ | $0.5$ |\n|---|---|---|\n| Rate | 9 | 8 |\n\nEstimate the rate.'
     const host = document.createElement('div')

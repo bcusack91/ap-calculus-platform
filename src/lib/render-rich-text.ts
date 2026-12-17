@@ -1,3 +1,4 @@
+import { visibleLength } from '@/lib/question-text'
 import { renderKatexSync } from '@/lib/katex-lazy'
 import { protectTableMathPipes } from '@/lib/table-math-pipes'
 import { escapeAllCurrencyParagraphs } from '@/lib/escape-currency-math'
@@ -229,6 +230,9 @@ function emphasisIntact(html: string): boolean {
   )
 }
 
+/** Inline math this short (as shown, not as typed) never wraps. */
+const SHORT_MATH = 14
+
 const INLINE_MATH = /(?<!\\)\$((?:[^$\\]|\\.)+)\$/g
 
 /**
@@ -260,7 +264,11 @@ function renderInlineMath(text: string, stash: (html: string) => string): string
       continue
     }
     let rendered: string
-    try { rendered = stash(renderKatexSync(latex.trim(), { displayMode: false })) }
+    try {
+      const html = renderKatexSync(latex.trim(), { displayMode: false })
+      // KaTeX may break a line after `=`; a short "x = 1" should stay in one piece.
+      rendered = stash(visibleLength(latex) <= SHORT_MATH ? `<span class="whitespace-nowrap">${html}</span>` : html)
+    }
     catch { rendered = latex }
     out += text.slice(i, m.index) + rendered
     i = m.index + m[0].length
@@ -268,7 +276,29 @@ function renderInlineMath(text: string, stash: (html: string) => string): string
   return out
 }
 
+/**
+ * Code: a fenced block (```java … ```) becomes a <pre> that keeps its
+ * indentation, and `inline code` becomes <code>. Before this every AP CSA and
+ * CSP stem ran its program together in the sentence font with the indentation
+ * gone. Lifted out first, so nothing inside code is read as a table, emphasis
+ * or math, and put back last. Spans, not <div>s: stems render in headings and
+ * options in buttons.
+ */
+const CODE_FENCE = /\n*```[A-Za-z]*[ \t]*\n([\s\S]*?)\n?[ \t]*```[ \t]*\n*/g
+const INLINE_CODE = /`([^`\n]+)`/g
+const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+
 export function renderRichText(text: string): string {
+  if (!text.includes('`')) return renderWithoutCode(text)
+  const code: string[] = []
+  const park = (html: string) => `\uE002${code.push(html) - 1}\uE003`
+  const parked = text
+    .replace(CODE_FENCE, (_, body: string) => park(`<span class="rich-code-block"><code>${escapeHtml(body)}</code></span>`))
+    .replace(INLINE_CODE, (_, body: string) => park(`<code class="rich-code">${escapeHtml(body)}</code>`))
+  return renderWithoutCode(parked).replace(/\uE002(\d+)\uE003/g, (_, i: string) => code[Number(i)])
+}
+
+function renderWithoutCode(text: string): string {
   const html = renderPipeline(text, true)
   // Safety net: in a handful of authored strings a bare currency `$` pairs with
   // a real math `$`, and the span between them swallows an emphasis tag into

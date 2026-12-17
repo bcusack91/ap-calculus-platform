@@ -20,14 +20,26 @@ import 'katex/dist/katex.min.css'
  * delimiters at all (`\frac{1}{2}`, old unit-circle items). renderRichText
  * would print that as text, so it is typeset whole, as the page always did.
  * Multi-line text and anything with a `|` never take this path — those are
- * prose or tables, not a formula.
+ * prose or tables, not a formula. Neither does a sentence that merely contains
+ * a command ("…sin(x)/x for x \\neq 0. To classify the…"): typeset whole, it
+ * lost every space and ran off the screen as one long formula (owner report
+ * 2026-12-17).
  */
+const WORDS_IN_A_ROW = /[A-Za-z]{2,}[,.;:]?\s+[A-Za-z]{2,}/
+
+/** True when bare LaTeX is a formula, not a sentence with a command in it. */
+function isBareFormula(text: string): boolean {
+  const withoutTex = text.replace(/\\(?:text|mathrm|textbf|operatorname)\s*\{[^}]*\}/g, ' ').replace(/\\[A-Za-z]+/g, ' ')
+  return !WORDS_IN_A_ROW.test(withoutTex)
+}
+
 export function renderCompetitiveText(text: string): string {
   if (
     !text.includes('$') &&
     /\\[A-Za-z]/.test(text) &&
     !text.includes('\n') &&
-    !text.includes('|')
+    !text.includes('|') &&
+    isBareFormula(text)
   ) {
     try {
       return renderKatexSync(text, { throwOnError: false, displayMode: false })

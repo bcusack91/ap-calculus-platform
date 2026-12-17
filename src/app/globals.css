@@ -735,6 +735,54 @@ h3 .inline-table {
   font-weight: 400;
 }
 
+/* Code in quiz questions (fenced blocks and `inline` code, render-rich-text.ts).
+   Always left-aligned and normal weight: stems are bold headings, sometimes centered. */
+.rich-code-block {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  background-color: #f3f4f6;
+  color: #171717;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: left;
+  white-space: pre;
+}
+
+.rich-code-block code,
+.rich-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.rich-code {
+  padding: 0.1em 0.35em;
+  border-radius: 0.25rem;
+  background-color: #f3f4f6;
+  color: #171717;
+  font-size: 0.9em;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.dark .rich-code-block,
+.dark .rich-code {
+  border-color: #4b5563;
+  background-color: #1f2937;
+  color: #e5e7eb;
+}
+
+@media (max-width: 480px) {
+  .rich-code-block {
+    padding: 0.6rem 0.75rem;
+    font-size: 0.8rem;
+  }
+}
+
 /* Inside a centered card (the live match card) center the table too. */
 .text-center .inline-table {
   margin-left: auto;

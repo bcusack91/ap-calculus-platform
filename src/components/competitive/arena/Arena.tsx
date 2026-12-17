@@ -6,6 +6,7 @@
  * match logic (polling, timers, bot, payloads) stays where it was.
  */
 
+import { visibleLength } from '@/lib/question-text'
 import { useEffect, type ReactNode } from 'react'
 import { Check, X } from 'lucide-react'
 import AvatarDisplay from '@/components/AvatarDisplay'
@@ -288,7 +289,7 @@ export function useAnswerHotkeys(enabled: boolean, optionCount: number, pick: (i
 export function answerGridClass(options: string[] | undefined): string {
   const opts = options ?? []
   if (opts.length === 0 || opts.some(o => o.includes('|') || o.includes('\n'))) return ''
-  const longest = Math.max(...opts.map(o => o.replace(/\$/g, '').length))
+  const longest = Math.max(...opts.map(visibleLength))
   if (longest <= 12) return 'grid-cols-2'
   if (longest <= 32) return 'sm:grid-cols-2'
   return ''
