@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -160,7 +159,6 @@ export default function APCalculusABHub() {
         canonicalPath: '/ap-calculus-ab',
       })) }}
     />
-      <CourseUniqueIntro slug="ap-calculus-ab" />
       <CourseHero
         courseName='AP Calculus AB'
         tagline={`Interactive lessons for all ${UNIT_COUNT} units, diagnostic assessments, flashcards, daily questions, and competitive challenges — everything you need to score a 5.`}

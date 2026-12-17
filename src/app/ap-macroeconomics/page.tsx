@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -188,7 +187,6 @@ export default function ApMacroeconomicsHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-macroeconomics" />
       <CourseHero
         courseName="AP Macroeconomics"
         tagline='Interactive lessons on GDP, monetary & fiscal policy, international trade, and all macroeconomics concepts.'

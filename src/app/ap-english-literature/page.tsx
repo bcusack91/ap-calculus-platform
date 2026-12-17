@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -209,7 +208,6 @@ export default function ApEnglishLiteratureHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-english-literature" />
       <CourseHero
         courseName='AP English Literature'
         tagline='Interactive lessons on prose fiction, poetry, drama, figurative language, and literary analysis techniques.'

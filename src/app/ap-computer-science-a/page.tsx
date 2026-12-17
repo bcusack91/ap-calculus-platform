@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -174,7 +173,6 @@ export default function ApComputerScienceAHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-computer-science-a" />
       <CourseHero
         courseName='AP Computer Science A'
         tagline='Interactive lessons on Java programming — variables, control flow, arrays, OOP, inheritance, and algorithms.'

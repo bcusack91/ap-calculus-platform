@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -207,7 +206,6 @@ export default function APPhysicsCMechanicsHub() {
         canonicalPath: '/ap-physics-c-mechanics',
       })) }}
     />
-      <CourseUniqueIntro slug="ap-physics-c-mechanics" />
       <CourseHero
         courseName='AP Physics C: Mechanics'
         tagline='Calculus-based mechanics — from kinematics and Newton&apos;s laws to rotation, oscillations, and gravitation. Diagnostics, FRQ practice, daily questions, and competitive mode.'

@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -197,7 +196,6 @@ export default function APBiologyHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-biology" />
       <CourseHero
         courseName="AP Biology"
         tagline='175+ interactive lessons, diagnostic assessments, flashcards, daily questions, and competitive challenges — everything you need to score a 5.'

@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -174,7 +173,6 @@ export default function ApHumanGeographyHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-human-geography" />
       <CourseHero
         courseName='AP Human Geography'
         tagline='Interactive lessons covering all units of AP Human Geography — population, culture, political geography, urbanization, and more.'

@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -166,7 +165,6 @@ export default function APPhysics2Hub() {
         canonicalPath: '/ap-physics-2',
       })) }}
     />
-      <CourseUniqueIntro slug="ap-physics-2" />
       <CourseHero
         courseName='AP Physics 2'
         tagline='126+ interactive lessons covering fluids, thermodynamics, electromagnetism, optics, and modern physics — everything you need to score a 5.'

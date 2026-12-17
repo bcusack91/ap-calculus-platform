@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
@@ -200,7 +199,6 @@ export default function ACTLandingPage() {
         })) }}
       />
       {/* Hero */}
-      <CourseUniqueIntro slug="act" />
       <CourseHero
         courseName='ACT'
         tagline='Interactive lessons, daily practice, flashcards, and competitive challenges across all four ACT sections — English, Math, Reading, and Science.'

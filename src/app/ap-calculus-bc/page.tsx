@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -160,7 +159,6 @@ export default function APCalculusBCHub() {
         canonicalPath: '/ap-calculus-bc',
       })) }}
     />
-      <CourseUniqueIntro slug="ap-calculus-bc" />
       <CourseHero
         courseName='AP Calculus BC'
         tagline={`Interactive lessons for all ${UNIT_COUNT} units: every AB topic plus series, parametric equations, polar coordinates, and advanced integration — everything you need to score a 5.`}

@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -163,7 +162,6 @@ export default function ApCsPrinciplesHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-cs-principles" />
       <CourseHero
         courseName='AP CS Principles'
         tagline='Interactive lessons on computing, data, algorithms, the internet, and the impact of technology on society.'

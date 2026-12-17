@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -50,7 +49,6 @@ export default function OrganicChemistry1Hub() {
           canonicalPath: '/organic-chemistry-1',
         })) }}
       />
-      <CourseUniqueIntro slug="organic-chemistry-1" />
       <CourseHero
         courseName='Organic Chemistry 1'
         tagline={<>Structure and bonding, stereochemistry, substitution and elimination, alkene/alkyne/radical reactions, alcohols, and 1D spectroscopy. Includes a <strong>1&ndash;5 AP-equivalent score predictor</strong>.</>}

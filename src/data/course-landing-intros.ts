@@ -1,6 +1,6 @@
 /**
  * Per-course unique narrative paragraphs surfaced on each course landing page
- * via <CourseUniqueIntro />.
+ * in the "About" block of <CourseLandingGuide /> (near the bottom of the page; the owner asked for it off the top, Dec 2026).
  *
  * Why this exists: every AP / test-prep landing page on the site previously
  * shared the same "Features" + "What's Covered" + "About the Exam" template,

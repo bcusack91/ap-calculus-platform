@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -164,7 +163,6 @@ export default function APStatisticsHub() {
         canonicalPath: '/ap-statistics',
       })) }}
     />
-      <CourseUniqueIntro slug="ap-statistics" />
       <CourseHero
         courseName='AP Statistics'
         tagline='Interactive lessons, diagnostic assessments, flashcards, daily questions, and competitive challenges — everything you need to score a 5.'

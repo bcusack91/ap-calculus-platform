@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -209,7 +208,6 @@ export default function ApWorldHistoryHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-world-history" />
       <CourseHero
         courseName="AP World History"
         tagline='From ancient civilizations to modern globalization — interactive lessons covering every AP World History period.'

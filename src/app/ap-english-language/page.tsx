@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -209,7 +208,6 @@ export default function ApEnglishLanguageHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-english-language" />
       <CourseHero
         courseName='AP English Language'
         tagline='Interactive lessons on rhetorical analysis, argumentation, synthesis, and persuasive writing techniques.'

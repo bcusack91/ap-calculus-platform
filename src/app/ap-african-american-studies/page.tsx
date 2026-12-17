@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -174,7 +173,6 @@ export default function ApAfricanAmericanStudiesHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-african-american-studies" />
       <CourseHero
         courseName='AP African American Studies'
         tagline='Interactive lessons covering African origins, the diaspora, resistance, cultural movements, and contemporary issues.'

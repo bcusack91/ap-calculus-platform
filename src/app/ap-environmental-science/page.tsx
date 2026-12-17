@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -174,7 +173,6 @@ export default function ApEnvironmentalScienceHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-environmental-science" />
       <CourseHero
         courseName='AP Environmental Science'
         tagline='Interactive lessons covering ecosystems, biodiversity, energy, pollution, climate change, and sustainability.'

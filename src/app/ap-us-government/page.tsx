@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -174,7 +173,6 @@ export default function ApUsGovernmentHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-us-government" />
       <CourseHero
         courseName='AP US Government'
         tagline='Interactive lessons covering the Constitution, civil liberties, political parties, voting, and all AP Gov units.'

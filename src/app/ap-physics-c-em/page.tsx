@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -193,7 +192,6 @@ export default function APPhysicsCEMHub() {
         canonicalPath: '/ap-physics-c-em',
       })) }}
     />
-      <CourseUniqueIntro slug="ap-physics-c-em" />
       <CourseHero
         courseName='AP Physics C: E&amp;M'
         tagline='Calculus-based electricity &amp; magnetism — from electrostatics and circuits to magnetic fields and electromagnetic induction. Diagnostics, FRQ practice, daily questions, and competitive mode.'

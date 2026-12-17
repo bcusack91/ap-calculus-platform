@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -174,7 +173,6 @@ export default function ApMicroeconomicsHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-microeconomics" />
       <CourseHero
         courseName='AP Microeconomics'
         tagline='Interactive lessons on supply & demand, market structures, elasticity, factor markets, and market failure.'

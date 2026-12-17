@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import { InArticleAd } from '@/components/ad-banner'
 import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
@@ -174,7 +173,6 @@ export default function ApUsHistoryHub() {
       })) }}
     />
       {/* Hero */}
-      <CourseUniqueIntro slug="ap-us-history" />
       <CourseHero
         courseName='AP US History'
         tagline='From colonial America to the modern era — interactive lessons covering every APUSH period with DBQ and LEQ practice.'

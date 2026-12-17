@@ -3,6 +3,7 @@ import { prisma } from '@/lib/prisma'
 import { breadcrumbJsonLd, faqJsonLd } from '@/lib/jsonld'
 import { fixedLayoutHubSections, visibleTopics } from '@/lib/course-hub-sections'
 import { coursesIn } from '@/lib/course-includes'
+import { courseLandingIntros } from '@/data/course-landing-intros'
 import {
   courseLanding,
   landingBreadcrumbs,
@@ -76,6 +77,7 @@ export default async function CourseLandingGuide({ course }: { course: string })
   const resources = landingResources(c)
   const faqs = landingFaqs(c, { lessonCount, unitNames: sections.map((s) => s.name) })
   const related = relatedLandings(c)
+  const intro = courseLandingIntros[c.key]
   const also = c.short && c.short !== c.name ? ` (${c.short})` : ''
 
   return (
@@ -145,6 +147,18 @@ export default async function CourseLandingGuide({ course }: { course: string })
                 </li>
               ))}
             </ul>
+          </div>
+        )}
+
+        {intro && (
+          <div className={card}>
+            <h2 className={h2}>About {c.name}</h2>
+            <p className="mt-2 font-semibold text-gray-900 dark:text-white">{intro.headline}</p>
+            {intro.paragraphs.map((paragraph) => (
+              <p key={paragraph} className="mt-3 text-gray-600 dark:text-gray-400">
+                {paragraph}
+              </p>
+            ))}
           </div>
         )}
 
