@@ -12,6 +12,7 @@ import { StudyHeatmap } from '@/components/StudyHeatmap'
 import { PaidAnalyticsGate } from '@/components/PaidAnalyticsGate'
 import { isFullLengthCourse, type FullLengthCourse } from '@/lib/full-length-progress'
 import { isGoalCourse, type GoalCourse } from '@/lib/exam-goals'
+import { visiblePlans } from '@/lib/hidden-plans'
 
 interface AchievementData {
   id: string
@@ -29,8 +30,8 @@ export function ExamDetails() {
     let active = true
     fetch('/api/study-plan/plan-status')
       .then((r) => (r.ok ? r.json() : null))
-      .then((d: { plans?: { courseKey: string; label: string }[] } | null) => {
-        if (active && Array.isArray(d?.plans)) setCourses(d.plans.map((p) => ({ key: p.courseKey, label: p.label })))
+      .then((d: { plans?: { courseKey: string; label: string; hidden?: boolean }[] } | null) => {
+        if (active && Array.isArray(d?.plans)) setCourses(visiblePlans(d.plans).map((p) => ({ key: p.courseKey, label: p.label })))
       })
       .catch(() => {})
     return () => { active = false }

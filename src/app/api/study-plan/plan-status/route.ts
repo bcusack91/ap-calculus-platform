@@ -18,6 +18,7 @@ import { apTrackOverridesForUser } from '@/lib/ap-track-server'
 import { daysUntilApExam } from '@/lib/ap-exam-dates'
 import { apScoreRange } from '@/lib/ap-scoring'
 import { topicsWithVideoLessons } from '@/lib/video-lessons-server'
+import { isPlanHidden, type HiddenPlanRow } from '@/lib/hidden-plans'
 
 /**
  * Video lessons (src/lib/video-lessons-server.ts): every plan topic with a
@@ -28,7 +29,15 @@ import { topicsWithVideoLessons } from '@/lib/video-lessons-server'
  * `preferredFormat` and `videoTopics` say the same thing for whole-payload
  * readers. A failed lookup leaves every link on the text lesson.
  */
-async function withVideoLessons<P extends { topics: { slug: string }[] }>(userId: string, plans: P[]) {
+async function withVideoLessons<P extends { courseKey: string; takenAt: string; topics: { slug: string }[] }>(userId: string, plans: P[]) {
+  // Plans the student took off their dashboard are flagged, not dropped: the
+  // course page and the lessons still follow them. A failed lookup hides nothing.
+  let hiddenRows: HiddenPlanRow[] = []
+  try {
+    hiddenRows = await prisma.hiddenStudyPlan.findMany({ where: { userId }, select: { courseKey: true, hiddenAt: true } })
+  } catch (err) {
+    console.error('[plan-status] hidden plans lookup failed (ignored):', err)
+  }
   const slugs = Array.from(new Set(plans.flatMap((p) => p.topics.map((t) => t.slug))))
   let video = new Set<string>()
   let preferVideo = false
@@ -45,6 +54,7 @@ async function withVideoLessons<P extends { topics: { slug: string }[] }>(userId
   return {
     plans: plans.map((p) => ({
       ...p,
+      hidden: isPlanHidden(p, hiddenRows),
       topics: p.topics.map((t) => (video.has(t.slug) ? { ...t, hasVideoLesson: true, ...(preferVideo ? { videoPreferred: true } : {}) } : t)),
     })),
     preferredFormat: preferVideo ? ('VIDEO' as const) : ('TEXT' as const),

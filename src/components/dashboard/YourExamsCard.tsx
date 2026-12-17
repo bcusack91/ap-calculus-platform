@@ -1,8 +1,8 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
-import { CalendarClock, ChevronDown, ClipboardList, Gauge, Target } from 'lucide-react'
+import { CalendarClock, ChevronDown, ClipboardList, Gauge, Target, X } from 'lucide-react'
 import HelpLink, { HELP_ARTICLES } from '@/components/HelpLink'
 import { isFullLengthCourse } from '@/lib/full-length-progress'
 import { isGoalCourse } from '@/lib/exam-goals'
@@ -14,9 +14,12 @@ import {
   type ExamRowPlan,
   type ExamRowReadiness,
 } from '@/lib/dashboard-exams'
+import { visiblePlans } from '@/lib/hidden-plans'
 
 export interface YourExamsPlan extends ExamRowPlan {
   courseKey: string
+  /** The student took this course off the dashboard (src/lib/hidden-plans.ts). */
+  hidden?: boolean
   topics: {
     slug: string
     name: string
@@ -26,7 +29,7 @@ export interface YourExamsPlan extends ExamRowPlan {
   }[]
 }
 
-function ExamRow({ plan }: { plan: YourExamsPlan }) {
+function ExamRow({ plan, onRemove }: { plan: YourExamsPlan; onRemove?: () => void }) {
   const [readiness, setReadiness] = useState<ExamRowReadiness | null>(null)
   const [goalScore, setGoalScore] = useState<number | null>(null)
   const [goalTarget, setGoalTarget] = useState<number | null>(null)
@@ -66,7 +69,7 @@ function ExamRow({ plan }: { plan: YourExamsPlan }) {
   return (
     <li className="py-3 first:pt-0 last:pb-0">
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-        <div className="min-w-0 flex-1">
+        <div className="min-w-0 flex-1 basis-full sm:basis-0">
           <p className="font-semibold text-gray-900 dark:text-white">{plan.label}</p>
           <p className="mt-0.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-600 dark:text-gray-400">
             {predicted && (
@@ -110,6 +113,17 @@ function ExamRow({ plan }: { plan: YourExamsPlan }) {
           >
             {step.cta} →
           </Link>
+          {onRemove && (
+            <button
+              type="button"
+              onClick={onRemove}
+              aria-label={`Remove ${plan.label} from your dashboard`}
+              title="Remove from dashboard"
+              className="rounded-lg p-1.5 text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white"
+            >
+              <X className="h-4 w-4" aria-hidden />
+            </button>
+          )}
         </div>
       </div>
       {open && (
@@ -137,10 +151,29 @@ function ExamRow({ plan }: { plan: YourExamsPlan }) {
 /**
  * "Your exams": one row per course with a study plan (predicted score, days
  * to the exam, the next readiness step). The full readiness bar and the
- * score-goal editor live on /progress.
+ * score-goal editor live on /progress. A course can be taken off the list;
+ * nothing about it is deleted, and "Show hidden" puts it back.
  */
-export default function YourExamsCard({ plans }: { plans: YourExamsPlan[] }) {
+export default function YourExamsCard({ plans, onHiddenChange }: {
+  plans: YourExamsPlan[]
+  onHiddenChange?: (courseKey: string, hidden: boolean) => Promise<boolean>
+}) {
+  const [showHidden, setShowHidden] = useState(false)
+  const [notice, setNotice] = useState<{ text: string; undo?: YourExamsPlan } | null>(null)
+  // The row a keyboard user was on is gone after "Remove": move them to the message.
+  const noticeRef = useRef<HTMLParagraphElement>(null)
+  useEffect(() => { if (notice) noticeRef.current?.focus() }, [notice])
+
   if (plans.length === 0) return null
+  const shown = visiblePlans(plans)
+  const hidden = plans.filter((p) => p.hidden)
+
+  const change = async (plan: YourExamsPlan, hide: boolean) => {
+    if (!onHiddenChange) return
+    setNotice(hide ? { text: `${plan.label} removed from your dashboard. Your scores and progress are saved.`, undo: plan } : { text: `${plan.label} is back on your dashboard.` })
+    const ok = await onHiddenChange(plan.courseKey, hide)
+    if (!ok) setNotice({ text: `Couldn't save that change for ${plan.label}. Check your connection and try again.` })
+  }
   return (
     <section
       data-tour="study-plans"
@@ -158,8 +191,48 @@ export default function YourExamsCard({ plans }: { plans: YourExamsPlan[] }) {
         </Link>
       </div>
       <ul className="divide-y divide-gray-100 dark:divide-gray-700">
-        {plans.map((p) => <ExamRow key={p.courseKey} plan={p} />)}
+        {shown.map((p) => <ExamRow key={p.courseKey} plan={p} onRemove={onHiddenChange ? () => void change(p, true) : undefined} />)}
       </ul>
+      {notice && (
+        <p ref={noticeRef} tabIndex={-1} role="status" className="mt-3 rounded-lg bg-gray-50 px-3 py-2 text-sm text-gray-700 focus:outline-none dark:bg-gray-900/40 dark:text-gray-300">
+          {notice.text}
+          {notice.undo && (
+            <button type="button" onClick={() => void change(notice.undo!, false)} className="ml-2 font-semibold text-accent-hover hover:underline dark:text-accent-muted">
+              Undo
+            </button>
+          )}
+        </p>
+      )}
+      {hidden.length > 0 && onHiddenChange && (
+        <div className="mt-3 border-t border-gray-100 pt-3 dark:border-gray-700">
+          <button
+            type="button"
+            onClick={() => setShowHidden((v) => !v)}
+            aria-expanded={showHidden}
+            aria-controls="hidden-exams"
+            className="text-sm font-medium text-gray-600 hover:text-gray-900 hover:underline dark:text-gray-400 dark:hover:text-white"
+          >
+            {showHidden ? 'Hide' : 'Show'} hidden ({hidden.length})
+          </button>
+          {showHidden && (
+            <ul id="hidden-exams" className="mt-2 space-y-1">
+              {hidden.map((p) => (
+                <li key={p.courseKey} className="flex items-center justify-between gap-3 text-sm text-gray-700 dark:text-gray-300">
+                  {p.label}
+                  <button
+                    type="button"
+                    onClick={() => void change(p, false)}
+                    aria-label={`Put ${p.label} back on your dashboard`}
+                    className="rounded-lg px-2 py-1 font-semibold text-accent-hover hover:underline dark:text-accent-muted"
+                  >
+                    Put back
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
     </section>
   )
 }

@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, Suspense } from 'react'
+import { useState, useEffect, useRef, Suspense } from 'react'
 import { useSession } from 'next-auth/react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import Link from 'next/link'
@@ -32,6 +32,7 @@ import { isFullLengthCourse } from '@/lib/full-length-progress'
 import { courseDiagnosticForSlug } from '@/lib/student-courses'
 import { getCourseHref } from '@/data/course-metadata'
 import { legacyDashboardTabHref } from '@/lib/dashboard-tabs'
+import { visiblePlans } from '@/lib/hidden-plans'
 
 interface DashboardData {
   overview: {
@@ -104,6 +105,7 @@ function DashboardContent() {
   const [newAchievements, setNewAchievements] = useState<string[]>([])
   const [streakAtRisk, setStreakAtRisk] = useState(false)
   const [plansLoaded, setPlansLoaded] = useState(false)
+  const hiddenSave = useRef<Promise<Response | null>>(Promise.resolve(null))
   const [studyPlans, setStudyPlans] = useState<StudyPlan[]>([])
   // The plan request failed: say so, never guess "take a diagnostic".
   const [plansFailed, setPlansFailed] = useState(false)
@@ -244,6 +246,24 @@ function DashboardContent() {
     } catch { /* silent */ }
   }
 
+  /** Take a course off the dashboard or put it back. False when it couldn't be saved. */
+  const setPlanHidden = async (courseKey: string, hidden: boolean): Promise<boolean> => {
+    const mark = (value: boolean) => setStudyPlans((all) => all.map((p) => (p.courseKey === courseKey ? { ...p, hidden: value } : p)))
+    mark(hidden)
+    // One at a time, in click order: a quick Remove then Undo must end as Undo.
+    const res = await (hiddenSave.current = hiddenSave.current.then(() => fetch('/api/study-plan/hidden', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ courseKey, hidden }),
+      // Queued behind the page's own loading on a slow connection: leaving
+      // the page must not drop it.
+      keepalive: true,
+    }).catch(() => null)))
+    if (res?.ok) return true
+    mark(!hidden)
+    return false
+  }
+
   const retryFetch = () => {
     setFetchError(false)
     setLoading(true)
@@ -277,7 +297,8 @@ function DashboardContent() {
     pendingAssignments,
     classDiagnostics: classDiags,
     dueFlashcards,
-    plans: plansLoaded ? studyPlans : null,
+    // A course the student removed is never the next step.
+    plans: plansLoaded ? visiblePlans(studyPlans) : null,
     preferredCourse,
     firstTopicSlug: pathTopic,
   })
@@ -384,7 +405,7 @@ function DashboardContent() {
             {avatarLoaded && !avatarData && !firstVisit && <AvatarPrompt onSaved={setAvatarData} />}
 
             {/* 3. Your exams: one row per course with a plan */}
-            {plansLoaded && <YourExamsCard plans={studyPlans} />}
+            {plansLoaded && <YourExamsCard plans={studyPlans} onHiddenChange={setPlanHidden} />}
 
             {/* 4. Today */}
             <TodayStrip

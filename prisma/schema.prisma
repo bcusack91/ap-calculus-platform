@@ -137,6 +137,7 @@ model User {
   qbankSessions              QbankSession[]
   userFlashcards             UserFlashcard[]
   examGoals                  ExamGoal[]
+  hiddenStudyPlans           HiddenStudyPlan[]
   frqAttempts                FrqAttempt[]
   diagnosticChallenges       DiagnosticChallenge[]
   diagnosticChallengeEntries DiagnosticChallengeEntry[]
@@ -836,6 +837,18 @@ model UserFlashcard {
 
   @@index([userId, nextReview])
   @@index([userId, courseSlug])
+}
+
+/// A course the student took off their dashboard (src/lib/hidden-plans.ts).
+/// Retaking the course's diagnostic after hiddenAt brings it back.
+model HiddenStudyPlan {
+  id        String   @id @default(cuid())
+  userId    String
+  courseKey String // CLASS_PLAN_COURSES key
+  hiddenAt  DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, courseKey])
 }
 
 /// A student's score goal for an exam, with the colleges it's aimed at.
