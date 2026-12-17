@@ -8,6 +8,7 @@ import path from 'path'
 import { coursesWithUnitTests } from '@/lib/unit-tests/course-units'
 import { loadRecaps } from '@/lib/unit-tests/recaps-server'
 import { generateShownUnitTest, generateUnitTest, reviewTopic, splitUnitPool, unitPool, type CourseUnitTestConfig } from '@/lib/unit-tests/engine'
+import { ACT_REBUILD_TOPICS } from '@/lib/act-rebuild-topics'
 import { unitTestVersion, type UnitTestRecord } from '@/lib/unit-tests/repeats'
 import { missedByTopic, nextVersion, pickPractice, planReview, seenQuestions, stemKey, versionStatuses, type TakenVersion } from '@/lib/unit-tests/review'
 
@@ -56,6 +57,7 @@ describe('versions', () => {
       const added = new Set(c.pool.filter((q) => q.addedIn).map((q) => q.question))
       const before = { ...c, pool: c.pool.filter((q) => !q.addedIn) }
       for (const u of c.units) {
+        if (!unitPool(before, u.id).length) continue // replaced outright: ACT English and Reading
         const old = generateShownUnitTest(c, u.id, 3, 1)
         expect(old.questions.some((q) => added.has(q.question))).toBe(false)
         expect(old).toEqual(generateShownUnitTest(before, u.id, 3, 1))
@@ -78,6 +80,26 @@ describe('layout 1, frozen', () => {
         "0 19 16 29 46 22 1 7 11 26 25 30",
       ]
     `)
+  })
+})
+
+describe('ACT English and Reading', () => {
+  const act = new Map(CONFIGS).get('act-prep')!
+  it.each(['english', 'reading'])('%s: the nine rebuilt topics, 14 questions each, in every version a spread of topics', (id) => {
+    const pool = unitPool(act, id)
+    const topics = ACT_REBUILD_TOPICS.filter((t) => t.section === id).map((t) => t.slug)
+    expect([...new Set(pool.map((q) => q.topicSlug))].sort()).toEqual([...topics].sort())
+    for (const t of topics) expect(pool.filter((q) => q.topicSlug === t), t).toHaveLength(14)
+    const { versions } = splitUnitPool(act, id)
+    for (const v of versions) expect(new Set(v.map((q) => q.topicSlug)).size).toBeGreaterThanOrEqual(6)
+    // Equally hard, so scores on two versions can be compared.
+    for (const level of [0, 1, 2]) {
+      const counts = versions.map((v) => v.filter((q) => q.level === level).length)
+      expect(Math.max(...counts) - Math.min(...counts), `level ${level}: ${counts}`).toBeLessThanOrEqual(1)
+    }
+  })
+  it('an attempt on the old questions marks nothing as seen', () => {
+    expect(seenQuestions(act, [took(1, { unitId: 'english', layout: 1 })]).size).toBe(0)
   })
 })
 

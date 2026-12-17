@@ -36,6 +36,8 @@ export interface UnitPoolQuestion {
   figureAlt?: string
   /** Set on questions added with layout 2 (src/data/unit-tests/extra), which layout 1 must not draw. */
   addedIn?: 2
+  /** 0 easy to 2 hard, where a pool is rated: versions then get the same mix. */
+  level?: 0 | 1 | 2
 }
 
 export interface UnitDef {
@@ -264,7 +266,10 @@ function computeSplit(config: CourseUnitTestConfig, unitId: string): UnitSplit {
     from.reduce((best, t) => (share(t) < share(best) ? t : best)).take++
   }
   const versions: UnitPoolQuestion[][] = Array.from({ length: variants }, () => [])
-  topics.flatMap((t) => t.items.slice(0, t.take)).forEach((q, i) => versions[i % variants].push(q))
+  topics
+    .flatMap((t) => t.items.slice(0, t.take))
+    .sort((a, b) => (a.level ?? 0) - (b.level ?? 0)) // stable: topics stay together within a level
+    .forEach((q, i) => versions[i % variants].push(q))
   return { versions, reserve: topics.flatMap((t) => t.items.slice(t.take)) }
 }
 

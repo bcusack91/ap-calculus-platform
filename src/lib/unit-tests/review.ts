@@ -55,7 +55,7 @@ export function seenQuestions(config: CourseUnitTestConfig, taken: readonly Take
     }
     if (config.layout1Varied && asLayout(t.layout) === 1) continue
     const id = `${t.unitId}|${t.variant}|${asLayout(t.layout)}`
-    if (done.has(id) || !getUnit(config, t.unitId) || !unitPool(config, t.unitId).length) continue
+    if (done.has(id) || !getUnit(config, t.unitId) || !unitPool(config, t.unitId, asLayout(t.layout)).length) continue
     done.add(id)
     for (const q of generateUnitTest(config, t.unitId, t.variant, asLayout(t.layout)).questions) seen.add(stemKey(q.question))
   }
