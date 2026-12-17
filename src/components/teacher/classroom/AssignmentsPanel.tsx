@@ -74,7 +74,8 @@ export default function AssignmentsPanel({
     })
   }
 
-  // Upcoming/undated first (soonest due first), past-due below.
+  // Upcoming/undated first (soonest due first), then past-due work someone
+  // still owes, then past assignments everyone has finished.
   const nowMs = Date.now()
   const isPastDue = (a: Assignment) => !!a.dueDate && new Date(a.dueDate).getTime() < nowMs
   const upcoming = assignments
@@ -85,11 +86,17 @@ export default function AssignmentsPanel({
       if (b.dueDate) return 1
       return new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
     })
-  const pastDue = assignments
+  const everyoneDone = (a: Assignment) => {
+    const s = details?.[a.id]?.stats
+    return !!s && s.completed > 0 && s.notStarted + s.inProgress === 0
+  }
+  const past = assignments
     .filter(isPastDue)
     .sort((a, b) => new Date(b.dueDate!).getTime() - new Date(a.dueDate!).getTime())
+  const pastDue = past.filter((a) => !everyoneDone(a))
+  const finished = past.filter(everyoneDone)
 
-  const card = (a: Assignment, late: boolean) => {
+  const card = (a: Assignment, late: boolean, done = false) => {
     const detail = details?.[a.id] ?? null
     return (
       <div
@@ -125,7 +132,7 @@ export default function AssignmentsPanel({
           </div>
           {a.dueDate && (
             <p className={`text-xs shrink-0 ${late ? 'font-semibold text-amber-700 dark:text-amber-400' : 'text-gray-600 dark:text-gray-400'}`}>
-              {late ? 'Was due' : 'Due'}: {new Date(a.dueDate).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}
+              {late || done ? 'Was due' : 'Due'}: {new Date(a.dueDate).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}
             </p>
           )}
         </div>
@@ -195,6 +202,12 @@ export default function AssignmentsPanel({
               <div className="pt-4 mt-4 border-t border-gray-200 dark:border-gray-700">
                 <h3 className="text-sm font-bold text-gray-600 dark:text-gray-400 mb-3">Past due ({pastDue.length})</h3>
                 <div className="space-y-3">{pastDue.map((a) => card(a, true))}</div>
+              </div>
+            )}
+            {finished.length > 0 && (
+              <div className="pt-4 mt-4 border-t border-gray-200 dark:border-gray-700">
+                <h3 className="text-sm font-bold text-gray-600 dark:text-gray-400 mb-3">Finished by everyone ({finished.length})</h3>
+                <div className="space-y-3">{finished.map((a) => card(a, false, true))}</div>
               </div>
             )}
           </div>

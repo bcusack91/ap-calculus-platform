@@ -114,6 +114,33 @@ const getDashboard = async () => {
   return res.json()
 }
 
+describe('Upcoming Assignments (owner, 2026-12-17: finished work was called overdue)', () => {
+  const due = (id: string, dueDate: Date, done: string[], open: string[]) => ({
+    id, title: id, classroomId: 'c1', groupId: null, dueDate, classroom: { id: 'c1', name: 'c1' },
+    _count: { submissions: done.length + open.length },
+    submissions: [...done.map((studentId) => ({ studentId, status: 'COMPLETED' })), ...open.map((studentId) => ({ studentId, status: 'NOT_STARTED' }))],
+  })
+  const list = async (rows: ReturnType<typeof due>[]) => {
+    m.classrooms.mockResolvedValue([classroom('c1')])
+    m.members.mockResolvedValue(['s1', 's2'].map((userId) => ({ userId, classroomId: 'c1', joinedAt: daysAgo(9) })))
+    // The overdue query asks for dueDate < now; the upcoming one also lists only finished submissions.
+    m.assignmentFindMany.mockImplementation(async (q: { where: { dueDate: { lt?: Date } } }) =>
+      q.where.dueDate.lt
+        ? rows.filter((r) => r.dueDate < NOW)
+        : rows.map((r) => ({ ...r, submissions: r.submissions.filter((s) => s.status === 'COMPLETED') })))
+    return (await getDashboard()).upcomingAssignments.map((a: { id: string; isOverdue: boolean; completedCount: number }) => [a.id, a.isOverdue, a.completedCount])
+  }
+
+  it('past its date: overdue while someone owes it, gone once everyone is done', async () => {
+    expect(await list([due('done', daysAgo(1), ['s1', 's2'], []), due('owed', daysAgo(1), ['s1'], ['s2']), due('next', daysAgo(-2), [], ['s1', 's2'])]))
+      .toEqual([['owed', true, 1], ['next', false, 0]])
+  })
+  it('work already cleared before it was assigned is not overdue', async () => {
+    m.settle.mockResolvedValue([{ assignmentId: 'owed', studentId: 's2' }])
+    expect(await list([due('owed', daysAgo(1), ['s1'], ['s2'])])).toEqual([])
+  })
+})
+
 describe('a brand-new teacher', () => {
   it('has no cross-class average (removed in Plan G4) and an empty checklist', async () => {
     const body = await getDashboard()

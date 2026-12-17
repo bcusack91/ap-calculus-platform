@@ -82,7 +82,7 @@ export async function GET() {
       classroom: { select: { id: true, name: true } },
     },
     orderBy: { dueDate: 'asc' },
-    take: 10,
+    take: 50, // cut to 10 below, once finished ones are out
   })
 
   // Upcoming competitions — scheduled live games that haven't been launched
@@ -213,12 +213,16 @@ export async function GET() {
   const inGroup = new Set(groupRows.map((r) => `${r.groupId}|${r.member.userId}`))
   const justSettled = new Set(settled.map((s) => `${s.assignmentId}|${s.studentId}`))
 
+  // Past its date AND someone still owes it. A date alone is not overdue:
+  // work everyone had finished was showing as overdue (owner, 2026-12-17).
+  const stillOwed = new Map<string, number>()
   for (const a of overdueAssignments) {
     const submitted = new Set(a.submissions.filter((s) => s.status === 'COMPLETED').map((s) => s.studentId))
     for (const { userId: studentId, joinedAt } of membersByClassroom.get(a.classroomId) ?? []) {
       if (a.groupId && !inGroup.has(`${a.groupId}|${studentId}`)) continue
       if (a.dueDate && joinedAt > a.dueDate) continue
       if (!submitted.has(studentId) && !justSettled.has(`${a.id}|${studentId}`)) {
+        stillOwed.set(a.id, (stillOwed.get(a.id) ?? 0) + 1)
         noteAttention(studentId, studentNameById.get(studentId) ?? 'Student', a.classroomId, `has not submitted "${a.title}"`, 2)
       }
     }
@@ -299,7 +303,8 @@ export async function GET() {
       feedback: s.feedback,
       completedAt: s.completedAt,
     })),
-    upcomingAssignments: upcomingAssignments.map((a) => ({
+    // Past ones stay only while a student still owes them.
+    upcomingAssignments: upcomingAssignments.filter((a) => !a.dueDate || a.dueDate >= now || stillOwed.has(a.id)).slice(0, 10).map((a) => ({
       id: a.id,
       title: a.title,
       isDemo: demoClassIds.has(a.classroom.id),
@@ -308,7 +313,7 @@ export async function GET() {
       dueDate: a.dueDate,
       totalStudents: a._count.submissions,
       completedCount: a.submissions.length,
-      isOverdue: a.dueDate ? a.dueDate < now : false,
+      isOverdue: stillOwed.has(a.id),
     })),
     upcomingCompetitions: upcomingCompetitions.map((c) => ({
       ...c,
