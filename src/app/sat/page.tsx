@@ -6,21 +6,13 @@ import { courseJsonLd } from '@/lib/jsonld'
 import CourseHero from '@/components/CourseHero'
 import BluebookPromptCard from '@/components/BluebookPromptCard'
 import { GuideLinks } from '@/components/SatGuideParts'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'SAT Prep | Free Digital SAT Practice',
-  description:
-    'Free Digital SAT prep: a 30-minute diagnostic that builds your study plan, full-length adaptive practice tests, a question bank, interactive lessons, and a companion for your Bluebook score reports.',
-  alternates: {
-    canonical: 'https://www.studymondo.com/sat',
-  },
-  openGraph: {
-    title: 'SAT Prep | Free Digital SAT Practice',
-    description:
-      'Master the Digital SAT with full-length practice tests, diagnostic assessments, 35+ topic quizzes, and personalized score predictions.',
-    url: 'https://www.studymondo.com/sat',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('sat')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -325,6 +317,7 @@ export default function SATLandingPage() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="sat" />
     </div>
   )
 }

@@ -17,6 +17,7 @@ import { courseDiagnosticForHref } from '@/lib/student-courses'
 import { courseJsonLd } from '@/lib/jsonld'
 import { courseHubPaths } from '@/data/course-metadata'
 import CourseToolGrid from '@/components/CourseToolGrid'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 export type HubIconName =
   | 'lessons'
@@ -619,6 +620,7 @@ export function CourseHub(props: CourseHubProps) {
           </div>
         </section>
       )}
+      <CourseLandingGuide course={props.courseSlug} />
     </div>
   )
 }

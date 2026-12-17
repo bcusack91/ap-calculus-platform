@@ -6,21 +6,13 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'AP US Government | Free Practice & Review',
-  description:
-    'Comprehensive AP US Government preparation with interactive lessons, practice exams, and study plans — free for all students.',
-  alternates: {
-    canonical: 'https://www.studymondo.com/ap-us-government',
-  },
-  openGraph: {
-    title: 'AP US Government | Free Practice & Review',
-    description:
-      'Interactive lessons covering the Constitution, civil liberties, political parties, voting, and all AP Gov units.',
-    url: 'https://www.studymondo.com/ap-us-government',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-us-government')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -288,6 +280,7 @@ export default function ApUsGovernmentHub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-us-government" />
     </div>
   )
 }

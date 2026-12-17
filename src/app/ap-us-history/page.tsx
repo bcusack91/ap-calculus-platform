@@ -6,21 +6,13 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'AP US History | Free Practice & Review',
-  description:
-    'Comprehensive APUSH preparation with interactive lessons, practice exams, FRQ practice, and study plans — free for all students.',
-  alternates: {
-    canonical: 'https://www.studymondo.com/ap-us-history',
-  },
-  openGraph: {
-    title: 'AP US History | Free Practice & Review',
-    description:
-      'From colonial America to the modern era — interactive lessons covering every APUSH period with DBQ and LEQ practice.',
-    url: 'https://www.studymondo.com/ap-us-history',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-us-history')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -288,6 +280,7 @@ export default function ApUsHistoryHub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-us-history" />
     </div>
   )
 }

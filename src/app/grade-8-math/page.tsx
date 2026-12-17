@@ -1,18 +1,12 @@
 import type { Metadata } from 'next'
 import { CourseHub, type HubFeature, type HubUnit } from '@/components/CourseHub'
 import { InArticleAd } from '@/components/ad-banner'
+import { courseLandingMetadata } from '@/lib/course-landing'
 
-export const metadata: Metadata = {
-  title: 'Grade 8 Math | Free 8th Grade Math Practice & Review',
-  description:
-    'Comprehensive 8th grade math preparation with interactive lessons, diagnostic tests, flashcards, and daily questions. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/grade-8-math' },
-  openGraph: {
-    title: 'Grade 8 Math | Free 8th Grade Math Practice & Review',
-    description: 'Master 8th grade math with interactive lessons, diagnostics, and daily practice.',
-    url: 'https://www.studymondo.com/grade-8-math',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('grade-8-math')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features: HubFeature[] = [
   {

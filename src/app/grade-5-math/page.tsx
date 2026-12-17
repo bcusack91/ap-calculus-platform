@@ -1,18 +1,12 @@
 import type { Metadata } from 'next'
 import { CourseHub, type HubFeature, type HubUnit } from '@/components/CourseHub'
 import { InArticleAd } from '@/components/ad-banner'
+import { courseLandingMetadata } from '@/lib/course-landing'
 
-export const metadata: Metadata = {
-  title: 'Grade 5 Math | Free 5th Grade Math Practice',
-  description:
-    'Comprehensive 5th grade math practice with interactive lessons and flashcards covering place value, fractions, volume, and coordinates. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/grade-5-math' },
-  openGraph: {
-    title: 'Grade 5 Math | Free 5th Grade Math Practice',
-    description: 'Master 5th grade math with interactive lessons and flashcards.',
-    url: 'https://www.studymondo.com/grade-5-math',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('grade-5-math')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features: HubFeature[] = [
   {

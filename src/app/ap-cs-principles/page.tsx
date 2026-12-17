@@ -6,21 +6,13 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'AP CS Principles | Free Practice & Review',
-  description:
-    'Master AP Computer Science Principles with interactive lessons, practice exams, and study plans — free for all students.',
-  alternates: {
-    canonical: 'https://www.studymondo.com/ap-cs-principles',
-  },
-  openGraph: {
-    title: 'AP CS Principles | Free Practice & Review',
-    description:
-      'Interactive lessons on computing, data, algorithms, the internet, and the impact of technology on society.',
-    url: 'https://www.studymondo.com/ap-cs-principles',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-cs-principles')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -277,6 +269,7 @@ export default function ApCsPrinciplesHub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-cs-principles" />
     </div>
   )
 }

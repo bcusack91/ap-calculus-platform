@@ -5,18 +5,13 @@ import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'Organic Chemistry 2 | Free OChem 2 Practice & Score Predictor',
-  description:
-    'Master Organic Chemistry 2 — second-semester organic. Aromatics & EAS/NAS, pericyclic reactions, full carbonyl & acyl substitution, enolates (aldol/Claisen/Michael/Robinson), amines, biomolecules, advanced 2D NMR, and retrosynthesis. Includes a 1–5 AP-equivalent score predictor.',
-  alternates: { canonical: 'https://www.studymondo.com/organic-chemistry-2' },
-  openGraph: {
-    title: 'Organic Chemistry 2',
-    description: 'AP-equivalent rigor across the full second-semester organic curriculum, with a 1–5 score predictor.',
-    url: 'https://www.studymondo.com/organic-chemistry-2',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('organic-chemistry-2')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   { title: 'Interactive Lessons', description: 'Step-by-step coverage of all OChem 2 topics including pericyclic reactions, aldol/Claisen, Michael/Robinson, NAS, phenols, advanced 2D NMR, and retrosynthesis.', href: '/courses/organic-chemistry-2', stats: '6 units · 17 topics', color: 'from-emerald-500 to-teal-500', icon: '📗' },
@@ -134,6 +129,7 @@ export default function OrganicChemistry2Hub() {
           </ul>
         </div>
       </section>
+      <CourseLandingGuide course="organic-chemistry-2" />
     </div>
   )
 }

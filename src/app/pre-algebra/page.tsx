@@ -1,18 +1,12 @@
 import type { Metadata } from 'next'
 import { CourseHub, type HubFeature, type HubUnit } from '@/components/CourseHub'
 import { InArticleAd } from '@/components/ad-banner'
+import { courseLandingMetadata } from '@/lib/course-landing'
 
-export const metadata: Metadata = {
-  title: 'Pre-Algebra | Free Pre-Algebra Practice & Review',
-  description:
-    'Comprehensive Pre-Algebra preparation with interactive lessons, diagnostic tests, flashcards, and daily questions. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/pre-algebra' },
-  openGraph: {
-    title: 'Pre-Algebra | Free Pre-Algebra Practice & Review',
-    description: 'Master Pre-Algebra with interactive lessons, diagnostics, and daily practice.',
-    url: 'https://www.studymondo.com/pre-algebra',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('pre-algebra')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features: HubFeature[] = [
   {

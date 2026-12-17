@@ -6,21 +6,13 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'AP Computer Science A | Free Practice & Review',
-  description:
-    'Master AP Computer Science A with interactive Java lessons, coding practice, and study plans — free for all students.',
-  alternates: {
-    canonical: 'https://www.studymondo.com/ap-computer-science-a',
-  },
-  openGraph: {
-    title: 'AP Computer Science A | Free Practice & Review',
-    description:
-      'Interactive lessons on Java programming — variables, control flow, arrays, OOP, inheritance, and algorithms.',
-    url: 'https://www.studymondo.com/ap-computer-science-a',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-computer-science-a')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -288,6 +280,7 @@ export default function ApComputerScienceAHub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-computer-science-a" />
     </div>
   )
 }

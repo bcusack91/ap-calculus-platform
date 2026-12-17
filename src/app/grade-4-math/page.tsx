@@ -1,18 +1,12 @@
 import type { Metadata } from 'next'
 import { CourseHub, type HubFeature, type HubUnit } from '@/components/CourseHub'
 import { InArticleAd } from '@/components/ad-banner'
+import { courseLandingMetadata } from '@/lib/course-landing'
 
-export const metadata: Metadata = {
-  title: 'Grade 4 Math | Free 4th Grade Math Practice',
-  description:
-    'Comprehensive 4th grade math practice with interactive lessons and flashcards covering multiplication, division, fractions, and decimals. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/grade-4-math' },
-  openGraph: {
-    title: 'Grade 4 Math | Free 4th Grade Math Practice',
-    description: 'Master 4th grade math with interactive lessons and flashcards.',
-    url: 'https://www.studymondo.com/grade-4-math',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('grade-4-math')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features: HubFeature[] = [
   {

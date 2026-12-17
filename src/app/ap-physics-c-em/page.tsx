@@ -6,18 +6,13 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'AP Physics C: Electricity & Magnetism | Free Practice & Review',
-  description:
-    'Comprehensive AP Physics C: E&M preparation with diagnostic tests, FRQ practice, daily questions, score prediction, and competitive challenges. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/ap-physics-c-em' },
-  openGraph: {
-    title: 'AP Physics C: E&M | Free Practice & Review',
-    description: 'Master AP Physics C: E&M with diagnostics, FRQ practice, and daily questions.',
-    url: 'https://www.studymondo.com/ap-physics-c-em',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-physics-c-em')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -285,6 +280,7 @@ export default function APPhysicsCEMHub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-physics-c-em" />
     </div>
   )
 }

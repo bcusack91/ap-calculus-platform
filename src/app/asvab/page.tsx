@@ -2,21 +2,15 @@ import type { Metadata } from 'next'
 import { CourseHub, type HubFeature, type HubUnit, type HubUnitColor } from '@/components/CourseHub'
 import { InArticleAd } from '@/components/ad-banner'
 import { ASVAB_CATEGORIES, ASVAB_TOPIC_TITLES } from '@/lib/course-includes'
+import { courseLandingMetadata } from '@/lib/course-landing'
 
 // Facts on this page stay qualitative until asvab-pipeline/ASVAB-FACTS.md is
 // final: every timing, item count, scoring rule and branch minimum quoted on
 // the site must come from that file (PLAN.md).
-export const metadata: Metadata = {
-  title: 'ASVAB Prep | Free ASVAB Practice Tests, AFQT Calculator & Lessons',
-  description:
-    'Free ASVAB prep for all ten CAT-ASVAB subtests: interactive lessons, a diagnostic, practice tests, an AFQT calculator, daily questions, flashcards and competitive matches. Built around the four AFQT subtests.',
-  alternates: { canonical: 'https://www.studymondo.com/asvab' },
-  openGraph: {
-    title: 'ASVAB Prep | Free ASVAB Practice Tests, AFQT Calculator & Lessons',
-    description: 'Prepare for every ASVAB subtest with lessons, practice tests, an AFQT calculator and daily questions.',
-    url: 'https://www.studymondo.com/asvab',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('asvab')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features: HubFeature[] = [
   {

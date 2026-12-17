@@ -7,21 +7,13 @@ import { courseJsonLd } from '@/lib/jsonld'
 import CourseHero from '@/components/CourseHero'
 import ActScoreLogCard from '@/components/act/ActScoreLogCard'
 import MistakeLogChip from '@/components/MistakeLogChip'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'ACT Prep | Free ACT Practice & Review',
-  description:
-    'Comprehensive ACT preparation with practice questions, interactive lessons, daily questions, and study tools. Free for all students.',
-  alternates: {
-    canonical: 'https://www.studymondo.com/act',
-  },
-  openGraph: {
-    title: 'ACT Prep | Free ACT Practice & Review',
-    description:
-      'Master the ACT with practice questions across all 4 sections, interactive lessons, and study tools.',
-    url: 'https://www.studymondo.com/act',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('act')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -330,6 +322,7 @@ export default function ACTLandingPage() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="act" />
     </div>
   )
 }

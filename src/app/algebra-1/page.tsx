@@ -1,18 +1,12 @@
 import type { Metadata } from 'next'
 import { CourseHub, type HubFeature, type HubUnit } from '@/components/CourseHub'
 import { InArticleAd } from '@/components/ad-banner'
+import { courseLandingMetadata } from '@/lib/course-landing'
 
-export const metadata: Metadata = {
-  title: 'Algebra 1 | Free Algebra 1 Practice & Review',
-  description:
-    'Comprehensive Algebra 1 preparation with interactive lessons, diagnostic tests, flashcards, and daily questions. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/algebra-1' },
-  openGraph: {
-    title: 'Algebra 1 | Free Algebra 1 Practice & Review',
-    description: 'Master Algebra 1 with interactive lessons, diagnostics, and daily practice.',
-    url: 'https://www.studymondo.com/algebra-1',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('algebra-1')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features: HubFeature[] = [
   {

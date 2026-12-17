@@ -11,6 +11,14 @@
  * exam hard, who tends to take it, and how the platform's coverage is
  * tailored — written in distinct prose so no two pages share opening
  * sentences or sentence structures.
+ *
+ * Rules for this copy (rewritten Dec 2026 after an accuracy pass):
+ *  - Exam facts must match the page's own "About the exam" panel, which is
+ *    checked against AP Central for the coming May exam.
+ *  - Say only what the site has: lessons with exit quizzes, unit tests,
+ *    free-response practice with rubrics, practice exams, flashcards, a
+ *    diagnostic. No invented drills, modules or statistics.
+ *  - No em dashes.
  */
 
 export interface CourseLandingIntro {
@@ -21,181 +29,188 @@ export interface CourseLandingIntro {
 }
 
 export const courseLandingIntros: Record<string, CourseLandingIntro> = {
-  'ap-calculus-ab': {
-    headline: 'Built around the eight units that actually move your AP Calculus AB score.',
+  "ap-calculus-ab": {
+    headline: "Limits, derivatives and integrals, taught in the order the exam tests them.",
     paragraphs: [
-      "AP Calculus AB hinges on three big ideas — limits, derivatives, and integrals — but the score breakdown is dominated by Units 4 and 5 (analytical applications of derivatives and contextual rates of change). Our coverage front-loads those units with worked examples drawn directly from released CB free-response prompts, so the first time you see 'a particle moves along the x-axis…' you've already done it twice.",
-      "Most students lose points on AP Calc AB not because they can't compute a derivative, but because they can't translate an English-language scenario into the right setup. Every interactive lesson here ends with a translation drill: a short word problem, the model setup, and a step-by-step rubric so you can self-grade against the AP scoring guide.",
+      "AP Calculus AB has eight units, and almost all of them come back to three ideas: limits, derivatives and integrals. The exam is 42 multiple-choice questions and 6 free-response questions, split into calculator and no-calculator parts, so you need to be able to work both by hand and with a graphing calculator.",
+      "Most points are lost on setup, not arithmetic: turning a sentence about a tank, a particle or a rate into the right derivative or integral. The lessons here work through those setups step by step, each one ends with an exit quiz, and the free-response practice comes with scoring rubrics so you can see where a reader would give credit.",
     ],
   },
-  'ap-calculus-bc': {
-    headline: 'Everything in AB plus the BC-only topics that students consistently underprepare for.',
+  "ap-calculus-bc": {
+    headline: "Everything in AB, plus series, parametric and polar.",
     paragraphs: [
-      "AP Calculus BC reuses the entire AB curriculum and then adds parametric/polar calculus, sequences and series, and Taylor polynomials — and historically the BC-only units account for roughly 40% of the FRQ section. Our BC track marks every BC-only topic clearly so you can skip review of material you already know and focus on series convergence tests, Lagrange error bounds, and polar area integrals.",
-      "We pay particular attention to the alternating series remainder and Lagrange error bound questions, which appear almost every year and are where strong AB students lose points moving up to BC. Each interactive lesson includes a 'common pitfall' callout drawn from real AP examiner feedback.",
+      "AP Calculus BC covers every AP Calculus AB topic and adds more: extra integration techniques, improper integrals, Euler's method, logistic growth, arc length, parametric and polar functions, and infinite series. You also get an AB subscore, so the AB material still counts.",
+      "This course lists the AB lessons and the BC-only lessons together, unit by unit, so you can skip what you already know and spend your time on the new material. Series is the unit most students find hardest: convergence tests, Taylor polynomials and error bounds each have their own lesson and practice.",
     ],
   },
-  'ap-physics-1': {
-    headline: 'Algebra-based, conceptually heavy, and notorious for the lowest AP pass rate.',
+  "ap-physics-1": {
+    headline: "Algebra-based physics where the explanation matters as much as the number.",
     paragraphs: [
-      "AP Physics 1 has historically had one of the toughest curves of any AP exam — fewer than 10% of students score a 5 — largely because the FRQs reward verbal reasoning and free-body diagrams over plug-and-chug calculation. Our lessons treat every problem as a reasoning exercise first: identify the system, draw the FBD, write the conservation statement, and only then reach for an equation.",
-      "The 2024 redesign re-emphasised fluid mechanics and rotational motion. We've updated Units 5 and 7 to match the current course framework and added FRQ practice for the new experimental design and qualitative-quantitative translation question types.",
+      "AP Physics 1 uses only algebra and basic trigonometry, yet only about 8% of students score a 5. The reason is the style of question: you are asked to explain, compare, sketch a graph or design an experiment far more often than you are asked to plug numbers into a formula.",
+      "The course covers kinematics, forces, energy, momentum, rotation, oscillations and fluids. The lessons here treat each problem as reasoning first (choose the system, draw the forces, decide what is conserved) and equations second. The exam is 42 multiple-choice questions in 85 minutes and 4 free-response questions in 95 minutes.",
     ],
   },
-  'ap-physics-2': {
-    headline: 'Where Physics 1 reasoning meets fluids, thermodynamics, E&M, and modern physics.',
+  "ap-physics-2": {
+    headline: "The second algebra-based course: heat, electricity, magnetism, light and modern physics.",
     paragraphs: [
-      "AP Physics 2 is conceptually broader than AP Physics 1 — the same algebra-based math, but applied across seven topic areas including thermal physics, fluid statics and dynamics, geometric and physical optics, and a brief introduction to quantum and nuclear phenomena. Many students walk in expecting Physics 1 with circuits and find a dramatically wider conceptual surface.",
-      "Our coverage emphasises the experimental-design FRQ that appears every year and the 'paragraph-length response' that asks students to argue from microscopic mechanisms to macroscopic outcomes — both areas where exam scores cluster well below 50% credit.",
+      "AP Physics 2 keeps the algebra-based math of AP Physics 1 and applies it to a wider set of topics: thermodynamics, electric force, field and potential, circuits, magnetism and induction, geometric optics, waves and physical optics, and modern physics.",
+      "Because the topics are so different from one another, the hard part is keeping the models straight. Each unit here has its own lessons, flashcards and unit test, and the free-response practice includes experimental design and written explanations, which every exam asks for. The exam is 42 multiple-choice questions and 4 free-response questions in 3 hours.",
     ],
   },
-  'ap-physics-c-mechanics': {
-    headline: 'Calculus-based mechanics for students aiming at engineering and physics majors.',
+  "ap-physics-c-mechanics": {
+    headline: "Calculus-based mechanics for students headed toward engineering and physics.",
     paragraphs: [
-      "AP Physics C: Mechanics is the calculus-based analogue of Physics 1's mechanics half — same conceptual vocabulary, but with derivatives and integrals replacing kinematic equations. The exam is short (35 MCQs and 3 FRQs in 90 minutes) but dense, and FRQs frequently chain together kinematics, energy, momentum, and rotation in a single multi-part scenario.",
-      "We treat the rotational mechanics and angular momentum unit as the make-or-break section: it accounts for ~25% of points and trips up students who never built strong intuition for moment of inertia integrals. Every rotation lesson includes a parallel translational analogue so you can see the symmetry directly.",
+      "AP Physics C: Mechanics covers the same ground as the mechanics in AP Physics 1 (kinematics, forces, energy, momentum, rotation, oscillations) with calculus. Velocity is a derivative, work is an integral, and many problems expect you to set up and solve a differential equation.",
+      "The exam is 42 multiple-choice questions in 85 minutes and 4 free-response questions in 95 minutes. Free-response questions often chain several ideas in one scenario, for example energy, momentum and rotation in the same problem. Rotation gets extra attention in these lessons because moment of inertia and angular momentum are where students lose the most points.",
     ],
   },
-  'ap-physics-c-em': {
-    headline: 'Calculus-based electromagnetism — small audience, narrow margin between scores.',
+  "ap-physics-c-em": {
+    headline: "Calculus-based electricity and magnetism: fields, circuits and induction.",
     paragraphs: [
-      "AP Physics C: E&M is one of the smallest AP exam populations and one of the most demanding. The course assumes confident multivariable-adjacent calculus (line integrals, surface integrals, gradient/divergence/curl in plain language) and applies it across electrostatics, conductors and dielectrics, circuits, magnetism, and electromagnetic induction.",
-      "We lean heavily into Gauss's Law and Ampère's Law symmetry choices — picking the right Gaussian surface or Amperian loop is the difference between a 1-line solution and an unsolvable integral. Each lesson walks through the symmetry decision explicitly before any math.",
+      "AP Physics C: Electricity and Magnetism is usually taken after Mechanics. It covers electrostatics and Gauss's law, electric potential, conductors and capacitors, circuits, magnetic fields, and electromagnetic induction, all with calculus.",
+      "The key skill is choosing the right symmetry. Picking a good Gaussian surface or Amperian loop turns a hard integral into a one-line answer, so the lessons show that choice before any math. The exam is 42 multiple-choice questions in 85 minutes and 4 free-response questions in 95 minutes.",
     ],
   },
-  'ap-chemistry': {
-    headline: 'Reaction-mechanism reasoning, equilibrium, and acid-base — the three FRQ pillars.',
+  "ap-chemistry": {
+    headline: "Nine units, from atomic structure to electrochemistry, with a long free-response section.",
     paragraphs: [
-      "AP Chemistry FRQs reward students who can write a coherent mechanistic explanation, not just balance equations. Roughly half of the 7 FRQs every year touch equilibrium (Units 7-8) or acid-base (Unit 8), and we've structured our coverage so that buffer chemistry and Le Chatelier's principle get more practice problems than any other topic.",
-      "We also include a dedicated module on the 'particulate-level diagram' question type, which appears on nearly every recent FRQ section and asks students to redraw a molecular-level picture after a stated change. This is one of the highest-leverage skills for moving from a 3 to a 4.",
+      "The AP Chemistry exam is 60 multiple-choice questions in 90 minutes and 7 free-response questions in 105 minutes: 3 long and 4 short. A calculator is allowed on both sections, and the free-response questions expect you to explain your reasoning in words, not only to calculate.",
+      "Equilibrium and acids and bases carry a large share of the exam and build on everything before them, so weak stoichiometry or bonding shows up there. The lessons here go unit by unit with an exit quiz after each one, and there are unit tests, free-response practice with rubrics and a full-length practice exam for when you finish.",
     ],
   },
-  'ap-biology': {
-    headline: 'Eight units, four big ideas, and a heavy emphasis on data analysis.',
+  "ap-biology": {
+    headline: "Eight units, with as much data analysis as memorizing.",
     paragraphs: [
-      "Modern AP Biology has shifted away from memorisation toward experimental design, data interpretation, and quantitative reasoning. Roughly 40% of MCQs are now data-grounded and ask students to draw conclusions from a chart or experiment they've never seen, which is why our lessons pair every concept with a small data set and a guided 'claim-evidence-reasoning' walkthrough.",
-      "We prioritise Units 3 (Cellular Energetics) and 6 (Gene Expression) because together they account for ~40% of the exam and are where students with weaker biochemistry backgrounds tend to lose the most ground. Every lesson in those units links back to the four AP Big Ideas explicitly.",
+      "AP Biology asks you to read graphs, interpret experiments and explain results as often as it asks you to recall facts. The exam is 60 multiple-choice questions in 90 minutes and 6 free-response questions in 90 minutes (2 long and 4 short).",
+      "The course runs from the chemistry of life and cell structure through energetics, cell communication, heredity, gene expression, natural selection and ecology. Each lesson here ends with an exit quiz, and the unit tests and free-response practice use the same kinds of data sets and experiment descriptions the exam does.",
     ],
   },
-  'ap-statistics': {
-    headline: 'A reasoning exam with formulas — the FRQs are graded almost entirely on writing.',
+  "ap-statistics": {
+    headline: "A writing exam with numbers: the explanation earns the points.",
     paragraphs: [
-      "AP Statistics is graded less on whether you reach the correct numerical answer and more on whether you state assumptions, name the procedure, communicate the conclusion in context, and link the conclusion back to the original question. Many students with strong math instincts under-score because they never wrote a complete inferential conclusion.",
-      "Our practice FRQs are scored against the official AP rubric line-by-line, with every 'state, plan, do, conclude' step called out separately so you can see exactly which sub-step would be marked partial credit by a real reader.",
+      "AP Statistics is scored less on the final number and more on whether you checked the conditions, named the procedure and stated a conclusion in context. Students who are strong at math often lose points by skipping those sentences.",
+      "The course was revised for the May 2027 exam. The exam is now 42 multiple-choice questions with four answer choices and 4 free-response questions worth 10 points each, taken digitally. The lessons, unit tests and practice exam here follow the revised course.",
     ],
   },
-  'ap-psychology': {
-    headline: 'Vocabulary-dense, but the FRQs reward applied reasoning across units.',
+  "ap-psychology": {
+    headline: "Five units, a lot of vocabulary, and two free-response questions built on research.",
     paragraphs: [
-      "AP Psychology covers nine units of dense vocabulary, but the FRQ section consistently asks students to apply terms across units — pairing a developmental concept with a learning concept and a social concept in a single applied scenario. We've built our flashcard decks around this cross-unit application pattern rather than within-unit definition drills.",
-      "The 2024 redesign tightened the experimental design and statistics expectations. Our Unit 0 ('Scientific Foundations of Psychology') matches the new framework and includes the operational-definition and confounding-variable practice that increasingly appears in MCQs.",
+      "AP Psychology covers the biological bases of behavior, cognition, development and learning, social psychology and personality, and mental and physical health. The exam is 75 multiple-choice questions in 90 minutes and 2 free-response questions in 70 minutes.",
+      "The two free-response questions are an Article Analysis Question and an Evidence-Based Question. Both ask you to read research and apply terms to it, so knowing a definition is not enough. The flashcards here cover the vocabulary, and the lessons and practice questions ask you to apply each term to a scenario.",
     ],
   },
-  'ap-human-geography': {
-    headline: "Often a 9th- or 10th-grader's first AP — taught here without assuming prior AP experience.",
+  "ap-human-geography": {
+    headline: "Often a student's first AP course, taught here without assuming any background.",
     paragraphs: [
-      "AP Human Geography is one of the most commonly chosen first AP exams, and the curriculum assumes essentially no prior geography or social-science background. Our lessons take that seriously: every model (von Thünen, Christaller, Rostow, demographic transition) is introduced with a real-world example before any abstract diagram.",
-      "Roughly 30% of FRQ points come from spatial-thinking questions that ask students to compare two regions, and another ~20% from the demographic transition / population pyramid family. We weight practice toward those two FRQ archetypes accordingly.",
+      "AP Human Geography is one of the most common first AP exams. It covers population and migration, culture, political geography, agriculture, cities, and industry and development. The exam is 60 multiple-choice questions in 60 minutes and 3 free-response questions in 75 minutes.",
+      "The course is built on models, such as the demographic transition and von Thunen's model of land use. Each lesson here introduces a model with a real place before the diagram, because the free-response questions ask you to apply models to maps, tables and photos you have not seen before.",
     ],
   },
-  'ap-us-government': {
-    headline: 'Foundational documents and required Supreme Court cases — the spine of the exam.',
+  "ap-us-government": {
+    headline: "Required documents and Supreme Court cases, applied to new situations.",
     paragraphs: [
-      "AP U.S. Government and Politics is built around 9 required Supreme Court cases and 9 foundational documents that students are expected to apply to novel scenarios on the FRQ. Our coverage devotes a full lesson to each required case with the holding, reasoning, and a comparable 'apply-it' scenario — because the SCOTUS Comparison FRQ explicitly asks for that comparison.",
-      "We also build out the Argumentative Essay FRQ separately. This is the highest-point-value question on the exam and the one where students most often write strong content but lose points for not naming a specific document or providing a clear thesis statement.",
+      "AP US Government and Politics is built around a set of required foundational documents and Supreme Court cases. The exam is 55 multiple-choice questions in 80 minutes and 4 free-response questions in 100 minutes: Concept Application, Quantitative Analysis, SCOTUS Comparison and an Argument Essay.",
+      "Knowing what a case decided is only the start. The SCOTUS Comparison question gives you a case you have not studied and asks you to compare it with a required one, and the Argument Essay expects you to cite required documents by name. The lessons here cover each unit, and the free-response practice follows the four question types.",
     ],
   },
-  'ap-us-history': {
-    headline: 'Nine periods, three FRQ types, and a DBQ that rewards specific evidence over breadth.',
+  "ap-us-history": {
+    headline: "Nine periods, from 1491 to the present, and a lot of writing.",
     paragraphs: [
-      "APUSH covers nearly 500 years of history across 9 periods, but the AP exam concentrates on Periods 3-8 (1754-1980) — over 80% of FRQ stimulus material comes from that range. Our period-by-period lessons reflect this weighting rather than giving equal time to every era.",
-      "The DBQ is the largest single point-source on the exam. Our DBQ practice library includes scoring against the official 7-point rubric, with separate drills for each rubric row (thesis, contextualization, evidence beyond the documents, sourcing, and complexity).",
+      "The AP US History exam is 55 multiple-choice questions, 3 short-answer questions, a document-based question (DBQ) with 7 documents, and a long essay. More than half of your score comes from writing.",
+      "The lessons here go period by period, and each ends with an exit quiz. The free-response practice covers the short-answer, DBQ and long essay formats with scoring rubrics, so you can check your thesis, your use of evidence and your context against what a reader looks for.",
     ],
   },
-  'ap-world-history': {
-    headline: 'Starting at 1200 CE — broader chronology, tighter time limits than APUSH.',
+  "ap-world-history": {
+    headline: "World history from 1200 to the present, organized around comparison and change over time.",
     paragraphs: [
-      "AP World History: Modern starts in 1200 CE and asks students to compare societies across continents using AP-specific reasoning processes (causation, comparison, continuity-and-change-over-time). Most students underestimate how much of the FRQ section depends on naming the correct reasoning process and applying it explicitly.",
-      "Our lessons highlight 'connection points' across regions — for example, the Columbian Exchange links Units 4 and 5, and the Industrial Revolution links Units 5 and 6 — because the LEQ and DBQ both reward cross-regional comparison over single-region depth.",
+      "AP World History: Modern starts around 1200 and runs to the present in nine units. The exam has the same shape as AP US History: 55 multiple-choice questions, 3 short-answer questions, a document-based question and a long essay.",
+      "The essays reward comparison across regions and explaining change over time more than detail about a single place. The lessons here follow the nine units, and the free-response practice comes with scoring rubrics for each question type.",
     ],
   },
-  'ap-macroeconomics': {
-    headline: 'Graphs first, definitions second — every FRQ is a graph manipulation in disguise.',
+  "ap-macroeconomics": {
+    headline: "The whole economy: output, prices, policy and trade, mostly through graphs.",
     paragraphs: [
-      "Roughly 90% of AP Macroeconomics FRQ points are awarded for correctly drawing and shifting graphs (AD-AS, money market, loanable funds, foreign exchange) in response to a stated shock. Students who can verbally describe the policy mechanism but can't draw the graph correctly consistently score 1-2 points below their conceptual understanding.",
-      "We treat each graph as a procedural skill: every lesson includes a blank-graph drill where the only task is to reproduce the diagram from scratch under a 60-second timer, which is roughly the pace of the actual FRQ.",
+      "AP Macroeconomics is 60 multiple-choice questions in 70 minutes and 3 free-response questions in 60 minutes (1 long and 2 short). Most free-response points come from drawing a correctly labeled graph and showing how it shifts.",
+      "The graphs to know are aggregate demand and supply, the money market, loanable funds, the Phillips curve and foreign exchange. The lessons here teach each one in the unit where it first appears, and the free-response practice asks you to draw and shift them the way the exam does.",
     ],
   },
-  'ap-microeconomics': {
-    headline: 'Perfect competition vs. monopoly — the comparative analysis at the heart of every FRQ.',
+  "ap-microeconomics": {
+    headline: "Individual markets and firms: supply, demand, costs and market structures.",
     paragraphs: [
-      "AP Microeconomics rewards students who can draw and label the four firm-level graphs (perfect competition long-run, perfect competition short-run, monopoly, monopolistic competition) with the correct shaded regions for profit, deadweight loss, and consumer/producer surplus. Almost every long FRQ is a variation on these four diagrams.",
-      "Our practice library focuses on the elasticity / tax-incidence family of questions, which has appeared on every recent exam and asks students to predict who bears more of a tax based on relative elasticities — a topic many students learn definitionally but never see modeled to scoring rubric standards.",
+      "AP Microeconomics is 60 multiple-choice questions in 70 minutes and 3 free-response questions in 60 minutes (1 long and 2 short). The long question is nearly always built on a firm's cost and revenue graph.",
+      "You need to draw and label the graphs for perfect competition, monopoly and monopolistic competition, and to show profit, loss and deadweight loss on each. The lessons here build those graphs one curve at a time, and the unit tests and free-response practice check that you can read and draw them.",
     ],
   },
-  'ap-english-language': {
-    headline: 'Three essays, one MCQ section, all built on the same rhetorical analysis vocabulary.',
+  "ap-english-language": {
+    headline: "Three essays and a reading section, all about how writers make an argument.",
     paragraphs: [
-      "AP English Language and Composition is one of the most consistently graded AP exams: every essay is scored on a 6-point analytic rubric that breaks cleanly into thesis (1 pt), evidence and commentary (4 pts), and sophistication (1 pt). Students who learn the rubric explicitly tend to gain a full point on each essay within a few weeks.",
-      "We focus practice on the synthesis essay (where students integrate 6+ source documents into a single argument) because it has the largest gap between average student performance and a 5-level response, and because the synthesis structure transfers directly to college first-year writing.",
+      "The AP English Language exam is 45 multiple-choice questions in 60 minutes and 3 essays in 2 hours 15 minutes: synthesis, rhetorical analysis and argument. Each essay is scored out of 6 points: 1 for the thesis, 4 for evidence and commentary, and 1 for sophistication.",
+      "Because the rubric is the same every year, learning it is the fastest way to improve. The lessons here cover claims, evidence, reasoning and style, and the free-response practice lets you score your own essays against the rubric row by row.",
     ],
   },
-  'ap-english-literature': {
-    headline: 'Close reading of poetry, prose, and a third literary work of your own choosing.',
+  "ap-english-literature": {
+    headline: "Close reading of poetry and prose, and an essay on a book you choose.",
     paragraphs: [
-      "AP English Literature and Composition asks students to write three essays in two hours: a poetry analysis, a prose fiction analysis, and a 'literary argument' on a free-choice work. The third essay is where many students underperform because they default to plot summary instead of an argument supported by specific textual evidence.",
-      "Our literary-analysis lessons build a working vocabulary of techniques (diction, syntax, imagery, point of view, structure, figurative language) and then drill the move from 'I noticed X' to 'X creates Y effect, which advances theme Z' — the rhetorical move the AP rubric most consistently rewards.",
+      "The AP English Literature exam is 55 multiple-choice questions in 60 minutes and 3 essays in 2 hours: a poetry analysis, a prose fiction analysis and a literary argument about a work of your choice.",
+      "The most common mistake on all three essays is summarizing the plot. The lessons here build the vocabulary of technique (diction, imagery, structure, point of view) and practice the step the rubric rewards: saying what a choice does and how it supports a reading of the whole work.",
     ],
   },
-  'ap-environmental-science': {
-    headline: 'Quantitative reasoning and current-event environmental issues — both heavily tested.',
+  "ap-environmental-science": {
+    headline: "Nine units linking ecology, energy, pollution and policy, with real calculations.",
     paragraphs: [
-      "AP Environmental Science is the only AP science exam without a separate calculator section, but FRQs frequently require numerical answers (population growth rates, half-lives, energy efficiency). Students lose points for skipping unit conversions or for not showing setup before the answer — both rubric requirements.",
-      "Our coverage emphasises the 'data analysis' FRQ that has appeared on every recent exam and asks students to read a graph, identify a trend, and propose a mitigation strategy. The mitigation step is where many strong students under-score by listing generic interventions instead of one specific to the data shown.",
+      "The AP Environmental Science exam is 80 multiple-choice questions in 90 minutes and 3 free-response questions in 70 minutes. The three questions ask you to design an investigation, to analyze data and propose a solution, and to solve a problem with calculations.",
+      "Points are often lost on showing work and units in the calculation question, and on proposing a solution that is too general. The lessons here go unit by unit, and the free-response practice follows the three question types with scoring rubrics.",
     ],
   },
-  'ap-african-american-studies': {
-    headline: 'A new AP course (full launch 2024-25) with a 4-unit, 4-FRQ structure.',
+  "ap-african-american-studies": {
+    headline: "Four units built on primary sources, plus an individual project.",
     paragraphs: [
-      "AP African American Studies is one of the College Board's newest courses and follows a different structure from older APs: 4 units (Origins of the African Diaspora; Freedom, Enslavement, and Resistance; The Practice of Freedom; Movements and Debates) and a project-based component. The exam itself is shorter than most APs and weights document analysis heavily.",
-      "Our lessons emphasise the primary-source document set that anchors the course — speeches, letters, photographs, and visual art — and the source-analysis FRQ that asks students to identify the historical context, audience, and purpose of an unfamiliar document.",
+      "AP African American Studies has four units: Origins of the African Diaspora; Freedom, Enslavement and Resistance; The Practice of Freedom; and Movements and Debates. The exam is 60 multiple-choice questions, 3 short-answer questions and a document-based question, and an individual student project counts toward the score.",
+      "The course is built around sources: texts, images, maps and data. The lessons here follow the four units, and the practice questions ask you to read a source for its context, audience and purpose, which is what the exam asks.",
     ],
   },
-  'ap-computer-science-a': {
-    headline: 'Java syntax, object-oriented design, and a rigorous focus on tracing code by hand.',
+  "ap-computer-science-a": {
+    headline: "Java programming, with as much code reading as code writing.",
     paragraphs: [
-      "AP Computer Science A is taught and tested in Java and asks students to read code as much as to write it — roughly half of MCQs are 'what does this code print?' or 'what is the value of x after this loop?' problems. Students who only practice writing code from scratch consistently underperform on the MCQ section.",
-      "Our coverage devotes equal time to tracing exercises and to the FRQ method-implementation problems. We also include the array-of-objects and 2D-array problem types that appear on essentially every released exam and form the spine of the longest FRQs.",
+      "AP Computer Science A is taught in Java. The exam is 42 multiple-choice questions in 90 minutes and 4 free-response questions in 90 minutes: Methods and Control Structures, Class Design, Data Analysis with ArrayList, and 2D Array.",
+      "Many multiple-choice questions ask what a piece of code prints or what a variable holds after a loop, so tracing code by hand is a skill of its own. The lessons here pair each topic with tracing practice, and the free-response practice follows the four question types.",
     ],
   },
-  'ap-cs-principles': {
-    headline: 'A breadth-first computing course with a Create Performance Task, not a traditional exam-only structure.',
+  "ap-cs-principles": {
+    headline: "A broad first course in computing, with a project that counts for 30% of the score.",
     paragraphs: [
-      "AP Computer Science Principles is structured very differently from CSA: students complete a Create Performance Task (a programming project submitted by April 30) that contributes ~30% of the AP score, plus a 70-question MCQ exam in early May. Many students focus on the exam and underprepare for the CPT — leaving easy points on the table.",
-      "Our coverage is split clearly between the Big Ideas (data, algorithms, programming, computer systems and networks, impact of computing) and a separate CPT preparation track that walks through the written response prompts and the program-purpose / development-process expectations.",
+      "AP Computer Science Principles has two parts: the Create Performance Task, a program you write in class and answer written questions about on exam day (30% of the score), and a 70-question multiple-choice exam (70%).",
+      "The multiple-choice questions cover algorithms and programming, data, the internet, and the impact of computing, and they use the exam's own pseudocode. The lessons and practice questions here use that pseudocode so it is familiar before test day.",
     ],
   },
-  'organic-chemistry': {
-    headline: 'College-level orgo — built for pre-med, pre-pharm, and chem majors.',
+  "organic-chemistry-1": {
+    headline: "First-semester organic chemistry, taught through mechanisms.",
     paragraphs: [
-      "Organic chemistry is rarely failed because students can't memorise reactions; it's failed because students can't predict products from new reactant combinations. Our lessons emphasise mechanism-based reasoning: every reaction is taught as a sequence of arrow-pushing steps from nucleophile to electrophile, with the rate-determining step explicitly called out.",
-      "We map every reaction in our problem library to the underlying mechanism class (SN1, SN2, E1, E2, electrophilic addition, electrophilic aromatic substitution, etc.) so you build pattern recognition rather than memorising a table of named reactions in isolation.",
+      "Organic Chemistry 1 covers structure and bonding, stereochemistry, substitution and elimination (SN1, SN2, E1, E2), the reactions of alkenes and alkynes, alcohols, and spectroscopy.",
+      "Memorizing reactions one at a time does not work for long. The lessons here teach each reaction as a sequence of electron-pushing steps, so you can predict the product of a combination you have not seen before. Each lesson ends with an exit quiz, and there are unit tests and a practice exam.",
     ],
   },
-  // 'sat' intro removed (owner request, Aug 2026): the SAT page now leads
-  // with the personalized study plan (SATStudyPlan) instead of course copy.
-  'act': {
-    headline: 'Pace-driven, content-broad — speed is the main differentiator on every section.',
+  "organic-chemistry-2": {
+    headline: "Second-semester organic chemistry: aromatics, carbonyls and synthesis.",
     paragraphs: [
-      "The ACT consistently rewards pace over depth: each section gives roughly 30-60 seconds per question, which is significantly less than the SAT. Students who score below their potential almost always run out of time on Reading or Science before they run out of correct answers, so our prep weights timing drills as heavily as content review.",
-      "Our Science section coverage focuses on the three passage types (Data Representation, Research Summaries, Conflicting Viewpoints) rather than on biology/chemistry/physics content — because the ACT Science section is fundamentally a reading-graphs-and-tables test that uses scientific contexts as window dressing.",
+      "Organic Chemistry 2 covers aromatic compounds and their substitution reactions, aldehydes and ketones, carboxylic acids and their derivatives, enolate chemistry, amines and biomolecules.",
+      "Most of the semester is carbonyl chemistry, and the same few mechanisms appear again and again in new forms. The lessons here group reactions by mechanism and finish with multi-step synthesis problems. Each lesson ends with an exit quiz, and there are unit tests and a practice exam.",
     ],
   },
-  'mcat': {
-    headline: 'Six-and-a-half hours, four sections, and a critical-reasoning section that often decides the score.',
+  "act": {
+    headline: "Four choices per question, and timing that rewards steady pacing.",
     paragraphs: [
-      "The MCAT is unlike any undergraduate exam in length and pacing: 230 questions over 7 hours 30 minutes (with breaks), and the CARS (Critical Analysis and Reasoning Skills) section is widely regarded as the hardest to improve on because it doesn't reward content knowledge at all — only careful reading.",
-      "Our coverage is organised around AAMC's content-category outline and weights practice toward the highest-frequency topics: amino acids and protein structure, enzyme kinetics, acid-base chemistry, and the social-science content (psychology and sociology vocabulary) that anchors the entire fourth section.",
+      "On the current ACT, English is 50 questions in 35 minutes, Math is 45 questions in 50 minutes and Reading is 36 questions in 40 minutes. Science (40 questions in 40 minutes) and Writing are optional, and the composite score is the average of English, Math and Reading.",
+      "Most students who score below what they are capable of run out of time before they run out of knowledge. The lessons here cover the content for each section, and the practice tests are timed the way the real test is. The Science section is mostly reading graphs, tables and experiment summaries, and the Science lessons teach it that way.",
     ],
   },
+  "mcat": {
+    headline: "Four sections, 230 questions, and one section that tests reading alone.",
+    paragraphs: [
+      "The MCAT has four sections: Chemical and Physical Foundations, Critical Analysis and Reasoning Skills (CARS), Biological and Biochemical Foundations, and Psychological, Social and Biological Foundations. It is 230 questions, and the test day lasts about seven and a half hours with breaks.",
+      "The three science sections reward knowing the content well enough to apply it to a passage about an unfamiliar experiment. CARS needs no outside knowledge at all, only careful reading, which is why it is the slowest to improve. The course here follows the AAMC content outline topic by topic.",
+    ],
+  },
+  // No 'sat' entry (owner request, Aug 2026): the SAT page leads with the
+  // personalized study plan (SATStudyPlan) instead of course copy.
 }

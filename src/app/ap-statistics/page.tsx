@@ -6,18 +6,13 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'AP Statistics | Free AP Stats Practice & Review',
-  description:
-    'Comprehensive AP Statistics preparation with interactive lessons, diagnostic tests, flashcards, daily questions, and competitive challenges. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/ap-statistics' },
-  openGraph: {
-    title: 'AP Statistics | Free AP Stats Practice & Review',
-    description: 'Master AP Statistics with interactive lessons, diagnostics, and daily practice.',
-    url: 'https://www.studymondo.com/ap-statistics',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-statistics')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -252,6 +247,7 @@ export default function APStatisticsHub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-statistics" />
     </div>
   )
 }

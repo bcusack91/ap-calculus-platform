@@ -6,18 +6,13 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'AP Physics 2 | Free AP Physics 2 Practice & Review',
-  description:
-    'Comprehensive AP Physics 2 preparation with 126+ interactive lessons, flashcards, daily questions, and competitive challenges. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/ap-physics-2' },
-  openGraph: {
-    title: 'AP Physics 2 | Free AP Physics 2 Practice & Review',
-    description: 'Master AP Physics 2 with 126+ interactive lessons, diagnostics, and daily practice.',
-    url: 'https://www.studymondo.com/ap-physics-2',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-physics-2')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -254,6 +249,7 @@ export default function APPhysics2Hub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-physics-2" />
     </div>
   )
 }

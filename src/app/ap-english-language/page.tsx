@@ -6,21 +6,13 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'AP English Language | Free Practice & Review',
-  description:
-    'Comprehensive AP English Language preparation with rhetoric lessons, argument practice, and study plans — free for all students.',
-  alternates: {
-    canonical: 'https://www.studymondo.com/ap-english-language',
-  },
-  openGraph: {
-    title: 'AP English Language | Free Practice & Review',
-    description:
-      'Interactive lessons on rhetorical analysis, argumentation, synthesis, and persuasive writing techniques.',
-    url: 'https://www.studymondo.com/ap-english-language',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-english-language')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -323,6 +315,7 @@ export default function ApEnglishLanguageHub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-english-language" />
     </div>
   )
 }

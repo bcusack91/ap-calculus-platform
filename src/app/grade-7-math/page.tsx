@@ -1,18 +1,12 @@
 import type { Metadata } from 'next'
 import { CourseHub, type HubFeature, type HubUnit } from '@/components/CourseHub'
 import { InArticleAd } from '@/components/ad-banner'
+import { courseLandingMetadata } from '@/lib/course-landing'
 
-export const metadata: Metadata = {
-  title: 'Grade 7 Math | Free 7th Grade Math Practice',
-  description:
-    'Comprehensive 7th grade math practice with interactive lessons and flashcards covering rational numbers, proportions, and percents. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/grade-7-math' },
-  openGraph: {
-    title: 'Grade 7 Math | Free 7th Grade Math Practice',
-    description: 'Master 7th grade math with interactive lessons and flashcards.',
-    url: 'https://www.studymondo.com/grade-7-math',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('grade-7-math')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features: HubFeature[] = [
   {

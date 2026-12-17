@@ -6,21 +6,13 @@ import McatToolGroups from '@/components/mcat/McatToolGroups'
 import { McatHubTop, SignedOutOnly } from '@/components/mcat/McatAudience'
 import { courseJsonLd } from '@/lib/jsonld'
 import CourseHero from '@/components/CourseHero'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'MCAT Prep | Free MCAT Practice & Review',
-  description:
-    'Comprehensive MCAT preparation with practice questions, diagnostic assessments, interactive lessons, study plans, and daily questions. Free for all students.',
-  alternates: {
-    canonical: 'https://www.studymondo.com/mcat',
-  },
-  openGraph: {
-    title: 'MCAT Prep | Free MCAT Practice & Review',
-    description:
-      'Master the MCAT with a free diagnostic, a study plan built from it, lessons and flashcards for every topic, and practice across all 4 sections.',
-    url: 'https://www.studymondo.com/mcat',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('mcat')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const sections = [
   {
@@ -227,6 +219,7 @@ export default function MCATLandingPage() {
         </div>
       </section>
       </SignedOutOnly>
+      <CourseLandingGuide course="mcat" />
     </div>
   )
 }

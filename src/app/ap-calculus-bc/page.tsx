@@ -9,23 +9,18 @@ import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
 import { AP_CALCULUS_BC_UNIT_TESTS_CONFIG } from '@/data/unit-tests/ap-calculus-bc'
 import { variantCountFor } from '@/lib/unit-tests/engine'
 import { apCalcBCFRQs } from '@/data/ap-calc-bc-frq/questions'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 // Counts come from the data the linked pages serve, so the copy cannot drift.
 const UNIT_COUNT = AP_CALCULUS_BC_UNIT_TESTS_CONFIG.units.length
 const UNIT_TEST_VARIANTS = variantCountFor(AP_CALCULUS_BC_UNIT_TESTS_CONFIG)
 const FRQ_COUNT = apCalcBCFRQs.length
 
-export const metadata: Metadata = {
-  title: 'AP Calculus BC | Free AP Calc BC Practice & Review',
-  description:
-    `Comprehensive AP Calculus BC preparation with interactive lessons for all ${UNIT_COUNT} CED units (every AB topic plus the BC-only content), diagnostic tests, flashcards, daily questions, and competitive challenges. Free for all students.`,
-  alternates: { canonical: 'https://www.studymondo.com/ap-calculus-bc' },
-  openGraph: {
-    title: 'AP Calculus BC | Free AP Calc BC Practice & Review',
-    description: `Master AP Calculus BC with interactive lessons for all ${UNIT_COUNT} units, diagnostics, and daily practice.`,
-    url: 'https://www.studymondo.com/ap-calculus-bc',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-calculus-bc')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -248,6 +243,7 @@ export default function APCalculusBCHub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-calculus-bc" />
     </div>
   )
 }

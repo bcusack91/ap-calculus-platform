@@ -6,21 +6,13 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'AP African American Studies | Free Practice & Review',
-  description:
-    'Master AP African American Studies with interactive lessons, diagnostic tests, practice, and study plans — free for all students.',
-  alternates: {
-    canonical: 'https://www.studymondo.com/ap-african-american-studies',
-  },
-  openGraph: {
-    title: 'AP African American Studies | Free Practice & Review',
-    description:
-      'Interactive lessons covering African origins, the diaspora, resistance, cultural movements, and contemporary issues.',
-    url: 'https://www.studymondo.com/ap-african-american-studies',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-african-american-studies')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -288,6 +280,7 @@ export default function ApAfricanAmericanStudiesHub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-african-american-studies" />
     </div>
   )
 }

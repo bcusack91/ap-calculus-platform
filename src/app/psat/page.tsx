@@ -4,13 +4,13 @@ import { InArticleAd } from '@/components/ad-banner'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import { courseJsonLd } from '@/lib/jsonld'
 import CourseHero from '@/components/CourseHero'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'PSAT/NMSQT Prep | Free Practice & Study Tools',
-  description:
-    'Free PSAT/NMSQT prep. Full-length practice test, diagnostic, reading practice, daily questions, and study plans. PSAT prep is SAT prep — build your score early.',
-  alternates: { canonical: 'https://www.studymondo.com/psat' },
-}
+export const metadata: Metadata = courseLandingMetadata('psat')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 // PSAT tests the same Reading & Writing and Math skills as the Digital SAT, so
 // PSAT prep funnels into the (shared) SAT tools rather than duplicating them.
@@ -169,6 +169,7 @@ export default function PsatHubPage() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="psat" />
     </div>
   )
 }

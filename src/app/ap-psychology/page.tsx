@@ -6,18 +6,13 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'AP Psychology | Free AP Psych Practice & Review',
-  description:
-    'Comprehensive AP Psychology preparation with 161+ interactive lessons, diagnostic tests, flashcards, daily questions, and competitive challenges. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/ap-psychology' },
-  openGraph: {
-    title: 'AP Psychology | Free AP Psych Practice & Review',
-    description: 'Master AP Psychology with 161+ interactive lessons, diagnostics, and daily practice.',
-    url: 'https://www.studymondo.com/ap-psychology',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-psychology')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -131,10 +126,10 @@ const features = [
 ]
 
 const units = [
-  { title: 'Unit 1–2: Scientific Foundations & Biological Bases', topics: ['History & Approaches', 'Research Methods', 'The Brain & Nervous System', 'Neurotransmitters & Hormones', 'Genetics & Behavior'], color: 'pink' },
-  { title: 'Unit 3–4: Sensation, Perception & Learning', topics: ['Vision & Hearing', 'Other Senses', 'Gestalt Principles', 'Classical Conditioning', 'Operant Conditioning', 'Observational Learning'], color: 'blue' },
-  { title: 'Unit 5–6: Cognition & Development', topics: ['Memory Models', 'Thinking & Problem Solving', 'Language Development', 'Developmental Psychology', 'Piaget & Erikson'], color: 'purple' },
-  { title: 'Unit 7–9: Motivation, Personality & Clinical', topics: ['Motivation & Emotion', 'Personality Theories', 'Psychological Disorders', 'Treatment & Therapy', 'Social Psychology'], color: 'green' },
+  { title: 'Unit 1: Biological Bases of Behavior', topics: ['Heredity & Environment', 'The Brain & Nervous System', 'Neurotransmitters & Hormones', 'Sleep', 'Sensation'], color: 'pink' },
+  { title: 'Unit 2: Cognition', topics: ['Perception', 'Thinking & Problem Solving', 'Intelligence', 'Encoding & Storing Memories', 'Retrieval & Forgetting'], color: 'blue' },
+  { title: 'Units 3–4: Development, Learning, Social Psychology & Personality', topics: ['Lifespan Development', 'Classical & Operant Conditioning', 'Observational Learning', 'Attitudes & Group Behavior', 'Personality Theories', 'Motivation & Emotion'], color: 'purple' },
+  { title: 'Unit 5: Mental and Physical Health', topics: ['Stress & Health', 'Psychological Disorders', 'Treatment & Therapy', 'Positive Psychology'], color: 'green' },
 ]
 
 const unitColors: Record<string, string> = {
@@ -240,6 +235,7 @@ export default function APPsychologyHub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-psychology" />
     </div>
   )
 }

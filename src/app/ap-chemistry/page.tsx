@@ -6,18 +6,13 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'AP Chemistry | Free AP Chem Practice & Review',
-  description:
-    'Comprehensive AP Chemistry preparation with 245+ interactive lessons, diagnostic tests, flashcards, daily questions, and competitive challenges. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/ap-chemistry' },
-  openGraph: {
-    title: 'AP Chemistry | Free AP Chem Practice & Review',
-    description: 'Master AP Chemistry with 245+ interactive lessons, diagnostics, and daily practice.',
-    url: 'https://www.studymondo.com/ap-chemistry',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-chemistry')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   {
@@ -266,6 +261,7 @@ export default function APChemistryHub() {
           </div>
         </div>
       </section>
+      <CourseLandingGuide course="ap-chemistry" />
     </div>
   )
 }

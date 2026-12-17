@@ -5,18 +5,13 @@ import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
+import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLandingGuide from '@/components/CourseLandingGuide'
 
-export const metadata: Metadata = {
-  title: 'Organic Chemistry 1 | Free OChem 1 Practice & Score Predictor',
-  description:
-    'Master Organic Chemistry 1 — first-semester organic. Structure & bonding, stereochemistry, SN1/SN2/E1/E2, alkene/alkyne/radical reactions, alcohols, IR/MS/NMR. Includes a 1–5 AP-equivalent score predictor.',
-  alternates: { canonical: 'https://www.studymondo.com/organic-chemistry-1' },
-  openGraph: {
-    title: 'Organic Chemistry 1',
-    description: 'AP-equivalent rigor across the full first-semester organic curriculum, with a 1–5 score predictor.',
-    url: 'https://www.studymondo.com/organic-chemistry-1',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('organic-chemistry-1')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features = [
   { title: 'Interactive Lessons', description: 'Step-by-step coverage of all 13 OChem 1 topics with mechanism walkthroughs and worked examples.', href: '/courses/organic-chemistry-1', stats: '5 units · 13 topics', color: 'from-lime-500 to-emerald-500', icon: '📘' },
@@ -133,6 +128,7 @@ export default function OrganicChemistry1Hub() {
           </ul>
         </div>
       </section>
+      <CourseLandingGuide course="organic-chemistry-1" />
     </div>
   )
 }

@@ -2,18 +2,12 @@ import type { Metadata } from 'next'
 import { CourseHub, type HubFeature, type HubUnit } from '@/components/CourseHub'
 import { InArticleAd } from '@/components/ad-banner'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
+import { courseLandingMetadata } from '@/lib/course-landing'
 
-export const metadata: Metadata = {
-  title: 'AP Precalculus | Free AP Precalc Practice & Review',
-  description:
-    'Comprehensive AP Precalculus preparation with interactive lessons, diagnostic tests, flashcards, daily questions, and competitive challenges. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/ap-precalculus' },
-  openGraph: {
-    title: 'AP Precalculus | Free AP Precalc Practice & Review',
-    description: 'Master AP Precalculus with interactive lessons, diagnostics, and daily practice.',
-    url: 'https://www.studymondo.com/ap-precalculus',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('ap-precalculus')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features: HubFeature[] = [
   {

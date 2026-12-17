@@ -1,18 +1,12 @@
 import type { Metadata } from 'next'
 import { CourseHub, type HubFeature, type HubUnit } from '@/components/CourseHub'
 import { InArticleAd } from '@/components/ad-banner'
+import { courseLandingMetadata } from '@/lib/course-landing'
 
-export const metadata: Metadata = {
-  title: 'Geometry | Free Geometry Practice & Review',
-  description:
-    'Comprehensive Geometry preparation with interactive lessons, diagnostic tests, flashcards, and daily questions. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/geometry' },
-  openGraph: {
-    title: 'Geometry | Free Geometry Practice & Review',
-    description: 'Master Geometry with interactive lessons, diagnostics, and daily practice.',
-    url: 'https://www.studymondo.com/geometry',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('geometry')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features: HubFeature[] = [
   {

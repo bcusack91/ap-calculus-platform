@@ -1,18 +1,12 @@
 import type { Metadata } from 'next'
 import { CourseHub, type HubFeature, type HubUnit } from '@/components/CourseHub'
 import { InArticleAd } from '@/components/ad-banner'
+import { courseLandingMetadata } from '@/lib/course-landing'
 
-export const metadata: Metadata = {
-  title: 'Grade 6 Math | Free 6th Grade Math Practice',
-  description:
-    'Comprehensive 6th grade math practice with interactive lessons and flashcards covering ratios, rates, integers, and geometry. Free for all students.',
-  alternates: { canonical: 'https://www.studymondo.com/grade-6-math' },
-  openGraph: {
-    title: 'Grade 6 Math | Free 6th Grade Math Practice',
-    description: 'Master 6th grade math with interactive lessons and flashcards.',
-    url: 'https://www.studymondo.com/grade-6-math',
-  },
-}
+export const metadata: Metadata = courseLandingMetadata('grade-6-math')
+
+// The lesson list below reads the database; refresh it hourly.
+export const revalidate = 3600
 
 const features: HubFeature[] = [
   {
