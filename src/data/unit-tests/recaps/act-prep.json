@@ -1,203 +1,4 @@
 {
- "act-algebra-equations-act": {
-  "title": "Equations, inequalities and key math facts",
-  "lessons": [
-   "act-algebra-equations-act",
-   "act-linear-equations-inequalities-act",
-   "act-quadratics-polynomials-act"
-  ],
-  "points": [
-   "Undo operations in reverse order, and do the same thing to both sides. Flip an inequality when you multiply or divide by a negative.",
-   "For quadratics, set one side to 0, then factor or use $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.",
-   "$|A| < k$ means $-k < A < k$. $|A| > k$ splits into two separate answers.",
-   "Exponents: multiply powers by adding, take a power of a power by multiplying. To compare $4^x$ and $8^x$, use the same base.",
-   "Perpendicular slopes are negative reciprocals."
-  ],
-  "example": {
-   "problem": "Solve $|2x - 5| \\geq 9$.",
-   "solution": "1. \"Greater than\" gives two cases.\n2. First case: $2x - 5 \\geq 9$, so $2x \\geq 14$ and $x \\geq 7$.\n3. Second case: $2x - 5 \\leq -9$, so $2x \\leq -4$ and $x \\leq -2$.\n4. Answer: $x \\leq -2$ or $x \\geq 7$.\n5. Check $x = 8$: $|11| = 11$, which is at least 9."
-  },
-  "watchOut": "Reread what is being asked. Many wrong choices are the value of x when the question wants 2x or another expression."
- },
- "act-coordinate-geometry-act": {
-  "title": "Coordinate geometry",
-  "lessons": [
-   "act-coordinate-geometry-act",
-   "act-lines-coordinate-plane-act"
-  ],
-  "points": [
-   "Slope is $\\frac{y_2 - y_1}{x_2 - x_1}$. Subtract in the same order on the top and the bottom.",
-   "Distance is $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$, which is the Pythagorean theorem.",
-   "The midpoint is the average of the x values and the average of the y values.",
-   "In $y = mx + b$, m is the slope and b is where the line crosses the y-axis.",
-   "Parallel lines have equal slopes. For perpendicular lines, flip the slope and change its sign."
-  ],
-  "example": {
-   "problem": "Find the slope and the length of the segment from $(1, -2)$ to $(7, 6)$.",
-   "solution": "1. Change in y: $6 - (-2) = 8$. Change in x: $7 - 1 = 6$.\n2. Slope: $\\frac{8}{6} = \\frac{4}{3}$.\n3. Length: $\\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$."
-  },
-  "watchOut": "Subtracting a negative adds. Put negative coordinates in parentheses before you subtract."
- },
- "act-plane-geometry-act": {
-  "title": "Plane geometry",
-  "lessons": [
-   "act-plane-geometry-act",
-   "act-angles-triangles-polygons-act",
-   "act-circles-area-volume-act"
-  ],
-  "points": [
-   "The angles of a triangle add to 180°. The angles of an n-sided polygon add to $180(n - 2)$ degrees.",
-   "In a right triangle, $a^2 + b^2 = c^2$, where c is the side across from the right angle. Know 3-4-5 and 5-12-13 and their multiples.",
-   "For a circle, area is $\\pi r^2$ and circumference is $2\\pi r$.",
-   "Triangle area is $\\frac{1}{2}bh$, where the height meets the base at a right angle.",
-   "If you are given an area, find the missing length first."
-  ],
-  "example": {
-   "problem": "A circle has circumference $12\\pi$. A square has sides equal to the circle's radius. What is the area of the square?",
-   "solution": "1. $2\\pi r = 12\\pi$, so $r = 6$.\n2. The square has sides of 6.\n3. Its area is $6^2 = 36$ square units."
-  },
-  "watchOut": "Do not mix up radius and diameter, or area and circumference. Write down r first, then use the formula you need."
- },
- "act-intermediate-algebra-act": {
-  "title": "Intermediate algebra",
-  "lessons": [
-   "act-intermediate-algebra-act",
-   "act-functions-act",
-   "act-exponentials-logarithms-act"
-  ],
-  "points": [
-   "To find $f(a)$, replace every x with a, in parentheses.",
-   "$\\log_b(x) = y$ means $b^y = x$. The base raised to the answer gives the number inside.",
-   "For $x^2 + bx + c = 0$, the two solutions add to $-b$ and multiply to $c$.",
-   "If a quadratic with rational coefficients has the solution $3 + \\sqrt{2}$, it also has $3 - \\sqrt{2}$.",
-   "For $f(g(x))$, work from the inside out."
-  ],
-  "example": {
-   "problem": "If $f(x) = x^2 - 4x$ and $g(x) = \\log_3(x)$, what is $f(g(9))$?",
-   "solution": "1. Start inside: $g(9) = \\log_3(9)$. Since $3^2 = 9$, $g(9) = 2$.\n2. Now $f(2) = 2^2 - 4(2)$.\n3. That is $4 - 8 = -4$."
-  },
-  "watchOut": "Use parentheses with negatives: $(-1)^2$ is 1, but $-1^2$ is $-1$. This one slip causes many wrong answers."
- },
- "act-trigonometry-act": {
-  "title": "Trigonometry",
-  "lessons": [
-   "act-trigonometry-act",
-   "act-right-triangle-trig-act",
-   "act-unit-circle-trig-graphs-act"
-  ],
-  "points": [
-   "Sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, tangent is opposite over adjacent.",
-   "A 30-60-90 triangle has sides $x$, $x\\sqrt{3}$, $2x$. A 45-45-90 triangle has sides $x$, $x$, $x\\sqrt{2}$.",
-   "So $\\sin 30° = \\frac{1}{2}$, $\\cos 30° = \\frac{\\sqrt{3}}{2}$ and $\\tan 45° = 1$.",
-   "If you know one ratio, draw the triangle, find the third side, then read off the others.",
-   "$\\sin^2\\theta + \\cos^2\\theta = 1$ for every angle."
-  ],
-  "example": {
-   "problem": "In a right triangle, $\\cos A = \\frac{7}{25}$. What is $\\tan A$?",
-   "solution": "1. Adjacent is 7 and hypotenuse is 25.\n2. Opposite: $\\sqrt{25^2 - 7^2} = \\sqrt{576} = 24$.\n3. $\\tan A = \\frac{24}{7}$."
-  },
-  "watchOut": "Label opposite and adjacent from the angle in the question. They switch when you move to the other acute angle."
- },
- "act-statistics-probability-act": {
-  "title": "Statistics and probability",
-  "lessons": [
-   "act-statistics-probability-act",
-   "act-statistics-data-act",
-   "act-counting-probability-act"
-  ],
-  "points": [
-   "Mean times the number of items gives the total. Find totals first in any problem with a missing or added value.",
-   "The median is the middle value after you sort. With an even count, average the middle two.",
-   "Probability is the number of ways you want over the number of ways possible.",
-   "For independent events, multiply. For \"exactly 2 of 3,\" count every order that works.",
-   "\"At least one\" is easiest as 1 minus the chance of none."
-  ],
-  "example": {
-   "problem": "A bag has 4 red and 6 blue marbles. Two are drawn without replacement. What is the probability of at least one red?",
-   "solution": "1. Find the chance of no red, meaning both are blue.\n2. First blue: $\\frac{6}{10}$. Second blue: $\\frac{5}{9}$.\n3. Both blue: $\\frac{30}{90} = \\frac{1}{3}$.\n4. At least one red: $1 - \\frac{1}{3} = \\frac{2}{3}$."
-  },
-  "watchOut": "You cannot average two averages when the groups have different sizes. Go back to the totals."
- },
- "act-pre-algebra-basics-act": {
-  "title": "Pre-algebra basics",
-  "lessons": [
-   "act-pre-algebra-basics-act",
-   "act-numbers-fractions-percents-act",
-   "act-ratios-rates-proportions-act"
-  ],
-  "points": [
-   "Distribute to every term: $3(2x - 4) = 6x - 12$. Then combine like terms.",
-   "For the least common multiple, take each prime the most times it appears in either number. For the greatest common factor, take only the primes they share.",
-   "A 20% discount means multiply by 0.80. A 5% tax means multiply by 1.05. Multiply the factors instead of adding the percents.",
-   "To undo a percent change, divide by the factor.",
-   "Percent change is the change divided by the original."
-  ],
-  "example": {
-   "problem": "A \\$40 game is marked up 10%, then sold at 25% off. What is the final price, and what single percent change is that?",
-   "solution": "1. Markup: $40 \\times 1.10 = 44$.\n2. Discount: $44 \\times 0.75 = 33$. The price is \\$33.\n3. Change: $33 - 40 = -7$.\n4. $-7 \\div 40 = -0.175$, so it is a 17.5% decrease, not 15%."
-  },
-  "watchOut": "Percents apply to the current amount, not the starting one, so a 10% rise and a 25% cut do not make a 15% cut."
- },
- "act-science-data-act": {
-  "title": "Data representation",
-  "lessons": [
-   "act-science-data-act",
-   "act-science-tables-graphs-act",
-   "act-science-trends-predictions-act"
-  ],
-  "points": [
-   "Before anything else, read the axis labels, units and key.",
-   "Describe the trend in words: as one goes up, the other goes up, goes down, or rises and then falls.",
-   "Between two data points, estimate. Beyond the last point, continue the trend.",
-   "Percent change is the change divided by the starting value.",
-   "For a median, sort first. A steep part of a curve means fast change, and a flat part means little change."
-  ],
-  "example": {
-   "problem": "A plant is 8 cm tall on day 0, 14 cm on day 4, and 20 cm on day 8. Estimate its height on day 6 and on day 10.",
-   "solution": "1. It grows 6 cm every 4 days, which is 1.5 cm a day.\n2. Day 6 is halfway between day 4 and day 8: $14 + 3 = 17$ cm.\n3. Day 10 is 2 days past day 8: $20 + 3 = 23$ cm, if the trend continues."
-  },
-  "watchOut": "Many misses come from reading the wrong line or axis. Put your finger on the label before you read the value."
- },
- "act-science-experiments-act": {
-  "title": "Research summaries",
-  "lessons": [
-   "act-science-experiments-act",
-   "act-science-experimental-design-act",
-   "act-science-research-summaries-act"
-  ],
-  "points": [
-   "The independent variable is what the scientists change. The dependent variable is what they measure.",
-   "Everything else should stay the same, so that only one cause is possible.",
-   "The control group does not get the treatment. It is the baseline for comparison.",
-   "Repeating trials shows that a result is reliable and not just luck.",
-   "To compare two experiments, find what was different between them. That is usually what the question is about."
-  ],
-  "example": {
-   "problem": "Salt is added to four cups of ice (0, 5, 10 and 15 g), and the melting time is recorded. Name the two variables, the control and two things to keep the same.",
-   "solution": "1. Changed on purpose: the mass of salt, so it is independent.\n2. Measured: melting time, so it is dependent.\n3. Control: the cup with 0 g of salt.\n4. Keep the same: the amount of ice and the room temperature."
-  },
-  "watchOut": "If two things changed between groups, you cannot say which one caused the result. Look for a second difference before you accept a conclusion."
- },
- "act-science-reasoning-act": {
-  "title": "Scientific reasoning and conflicting viewpoints",
-  "lessons": [
-   "act-science-reasoning-act",
-   "act-science-conflicting-viewpoints-act",
-   "act-science-evaluating-hypotheses-act"
-  ],
-  "points": [
-   "Sum up each scientist's view in one line. Evidence weakens a view when it shows something that view says should not happen.",
-   "Evidence that both views predict does not help you choose between them.",
-   "Correlation is not causation. Look for another cause that could explain both.",
-   "Precise means the results are close together. Accurate means they are close to the true value.",
-   "Some questions use basic science, such as half-life, pH or energy forms. After each half-life, half of what was left remains."
-  ],
-  "example": {
-   "problem": "Scientist 1 says frogs vanished because the pond warmed. Scientist 2 blames a fungus. A cool pond nearby has the fungus, and its frogs vanished too. Whom does this help?",
-   "solution": "1. Scientist 1 predicts that frogs in a cool pond survive. They did not.\n2. Scientist 2 predicts that frogs vanish wherever the fungus is. They did.\n3. So the finding supports Scientist 2 and weakens Scientist 1."
-  },
-  "watchOut": "Judge each claim by that scientist's own reasoning, not by what you believe. The question asks what the view predicts."
- },
  "act-english-sentence-structure-act": {
   "title": "Sentence structure",
   "lessons": [
@@ -526,5 +327,532 @@
    "solution": "1. Find the line: a third of the jobs, a tenth of the people.\n2. The choice takes the number from one fact and attaches it to the other.\n3. One wrong match is enough to rule it out."
   },
   "watchOut": "Rereading the whole passage for every question costs the most time. Use your paragraph notes to go straight to the right lines."
+ },
+ "act-numbers-fractions-percents-act": {
+  "title": "Numbers, fractions and percents",
+  "lessons": [
+   "act-numbers-fractions-percents-act",
+   "act-ratios-rates-proportions-act"
+  ],
+  "points": [
+   "Use the least common multiple for \"when do they happen together again\" and the greatest common factor for \"largest equal groups\" or \"largest square tiles.\"",
+   "Add and subtract fractions with a common denominator. To divide, multiply by the reciprocal: $\\frac{3}{4} \\div \\frac{2}{5} = \\frac{3}{4} \\cdot \\frac{5}{2}$.",
+   "Percent change is the change divided by the original amount.",
+   "Turn each percent change into a multiplier: up 5% is 1.05, down 30% is 0.70. Then multiply them in a row."
+  ],
+  "example": {
+   "problem": "A price goes up 40% and later goes down 40%. The final price is what percent of the original?",
+   "solution": "1. Up 40% is 1.40. Down 40% is 0.60.\n2. $1.40 \\times 0.60 = 0.84$.\n3. The final price is 84% of the original."
+  },
+  "watchOut": "Equal percent changes up and down do not cancel. The second percent is taken from a different amount."
+ },
+ "act-ratios-rates-proportions-act": {
+  "title": "Ratios, rates and proportions",
+  "lessons": [
+   "act-ratios-rates-proportions-act",
+   "act-numbers-fractions-percents-act"
+  ],
+  "points": [
+   "A ratio of $3 : 5$ has 8 parts in all. Find the size of one part first, then multiply.",
+   "In a proportion, keep the same units in the same places. Then cross multiply.",
+   "Average speed is total distance divided by total time. It is not the average of the two speeds.",
+   "For work, add rates: a job done in 40 hours is $\\frac{1}{40}$ of the job per hour.",
+   "If y varies inversely with x, then $xy$ stays the same. On a map, lengths use the scale once and areas use it twice."
+  ],
+  "example": {
+   "problem": "Jo bikes 12 miles at 8 miles per hour and returns at 24 miles per hour. What is the average speed for the whole trip?",
+   "solution": "1. Time out: $12 \\div 8 = 1.5$ hours. Time back: $12 \\div 24 = 0.5$ hour.\n2. Total: 24 miles in 2 hours.\n3. Average speed: $24 \\div 2 = 12$ miles per hour, not 16."
+  },
+  "watchOut": "Check the units in the question before you choose. Minutes, hours, feet, and yards get mixed on purpose."
+ },
+ "act-exponents-roots-act": {
+  "title": "Exponents, roots and scientific notation",
+  "lessons": [
+   "act-exponents-roots-act",
+   "act-rational-radical-expressions-act"
+  ],
+  "points": [
+   "With the same base, multiply by adding exponents, divide by subtracting, and raise a power to a power by multiplying.",
+   "A negative exponent means a reciprocal: $x^{-2} = \\frac{1}{x^2}$. A fraction exponent means a root: $x^{3/4} = (\\sqrt[4]{x})^3$.",
+   "Pull perfect squares out of a root: $\\sqrt{75} = 5\\sqrt{3}$. Only like roots add.",
+   "If the bases differ, rewrite them with the same base: $4^{10} = 2^{20}$.",
+   "In scientific notation, the first number is at least 1 and less than 10."
+  ],
+  "example": {
+   "problem": "What is $\\sqrt{75} - \\sqrt{12}$?",
+   "solution": "1. $\\sqrt{75} = \\sqrt{25 \\cdot 3} = 5\\sqrt{3}$.\n2. $\\sqrt{12} = \\sqrt{4 \\cdot 3} = 2\\sqrt{3}$.\n3. $5\\sqrt{3} - 2\\sqrt{3} = 3\\sqrt{3}$."
+  },
+  "watchOut": "$-2^4$ is $-16$, but $(-2)^4$ is 16. And $\\sqrt{a + b}$ is not $\\sqrt{a} + \\sqrt{b}$."
+ },
+ "act-linear-equations-inequalities-act": {
+  "title": "Linear equations and inequalities",
+  "lessons": [
+   "act-linear-equations-inequalities-act",
+   "act-systems-word-problems-act"
+  ],
+  "points": [
+   "Clear parentheses and fractions first. Then put the variable terms on one side and the numbers on the other.",
+   "Flip the inequality sign when you multiply or divide by a negative number.",
+   "If the variable cancels, a true statement means infinitely many solutions and a false one means none.",
+   "$|A| < k$ means $-k < A < k$. $|A| > k$ splits into two answers.",
+   "To solve for a letter that appears twice, collect its terms on one side and factor it out."
+  ],
+  "example": {
+   "problem": "Solve $6 - 2(x + 1) \\ge 3x - 11$.",
+   "solution": "1. Distribute: $6 - 2x - 2 \\ge 3x - 11$, so $4 - 2x \\ge 3x - 11$.\n2. Add 11 and add $2x$: $15 \\ge 5x$.\n3. Divide by 5: $x \\le 3$."
+  },
+  "watchOut": "Check what the question wants. It may ask for $4x - 1$, or for how many integers work, not for x itself."
+ },
+ "act-systems-word-problems-act": {
+  "title": "Systems and linear word problems",
+  "lessons": [
+   "act-systems-word-problems-act",
+   "act-linear-equations-inequalities-act"
+  ],
+  "points": [
+   "Name each unknown, then write one equation for each fact. Tickets or coins usually give a count equation and a value equation.",
+   "Add or subtract the equations to make a variable disappear. If the question asks for $x + y$, look for a way to get it directly.",
+   "Same slope and different intercepts: no solution. The same line: infinitely many.",
+   "For mixtures, write an equation for the pure ingredient: percent times amount, before and after.",
+   "For ages, change everyone by the same number of years."
+  ],
+  "example": {
+   "problem": "A 12-ounce drink is 25% juice. How many ounces of pure juice make it 40% juice?",
+   "solution": "1. Juice now: $0.25 \\times 12 = 3$ ounces. Add x ounces.\n2. Juice after equals 40% of the new total: $3 + x = 0.40(12 + x)$.\n3. $3 + x = 4.8 + 0.4x$, so $0.6x = 1.8$ and $x = 3$."
+  },
+  "watchOut": "When you add something to a mixture, the total changes too. Do not take the new percent of the old amount."
+ },
+ "act-lines-coordinate-plane-act": {
+  "title": "Lines and the coordinate plane",
+  "lessons": [
+   "act-lines-coordinate-plane-act",
+   "act-linear-equations-inequalities-act"
+  ],
+  "points": [
+   "Slope is $\\frac{y_2 - y_1}{x_2 - x_1}$. In $y = mx + b$, m is the slope and b is where the line crosses the y-axis.",
+   "Parallel lines have equal slopes. Perpendicular slopes are opposite reciprocals, such as 3 and $-\\frac{1}{3}$.",
+   "A midpoint averages the x-values and averages the y-values.",
+   "Distance comes from the Pythagorean theorem, using the change in x and the change in y as the legs.",
+   "A strict inequality ($<$ or $>$) has a dashed line. Test a point to see which side to shade."
+  ],
+  "example": {
+   "problem": "A line is perpendicular to $5x + 2y = 8$. What is its slope?",
+   "solution": "1. Solve for y: $y = -\\frac{5}{2}x + 4$, so this line has slope $-\\frac{5}{2}$.\n2. Flip it and change the sign.\n3. The perpendicular slope is $\\frac{2}{5}$."
+  },
+  "watchOut": "Solve for y before you read the slope. In $2x - 6y = 9$, the slope is $\\frac{1}{3}$, not 2 or $-6$."
+ },
+ "act-quadratics-polynomials-act": {
+  "title": "Quadratics and polynomials",
+  "lessons": [
+   "act-quadratics-polynomials-act",
+   "act-functions-act"
+  ],
+  "points": [
+   "Set the equation equal to 0 before you factor. Each factor then gives one solution.",
+   "If it will not factor, use $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.",
+   "The discriminant $b^2 - 4ac$ counts real solutions: positive gives 2, zero gives 1, negative gives none.",
+   "Know $(a + b)^2 = a^2 + 2ab + b^2$ and $a^2 - b^2 = (a + b)(a - b)$.",
+   "If $(x - c)$ is a factor, putting in c gives 0. Otherwise it gives the remainder."
+  ],
+  "example": {
+   "problem": "What is the remainder when $x^3 + 4x^2 - 2x + 1$ is divided by $(x + 3)$?",
+   "solution": "1. $(x + 3)$ is $(x - (-3))$, so put in $-3$.\n2. $(-3)^3 + 4(-3)^2 - 2(-3) + 1 = -27 + 36 + 6 + 1$.\n3. The remainder is 16."
+  },
+  "watchOut": "$(3x - 5)^2$ is not $9x^2 + 25$. Do not forget the middle term, $-30x$."
+ },
+ "act-functions-act": {
+  "title": "Functions",
+  "lessons": [
+   "act-functions-act",
+   "act-quadratics-polynomials-act"
+  ],
+  "points": [
+   "To find $f(a)$, replace every x with a, in parentheses. Do the same when the input is an expression such as $x - 1$.",
+   "For $f(g(x))$, work from the inside out.",
+   "For an inverse, $f^{-1}(b)$ is the input that gives b. Set $f(x) = b$ and solve.",
+   "The domain leaves out inputs that make a denominator 0 or put a negative number under a square root.",
+   "$f(x - 3) + 2$ moves the graph right 3 and up 2. Inside the parentheses, the shift is opposite to the sign."
+  ],
+  "example": {
+   "problem": "If $f(x) = 2x^2 - 3$, what is $f(x - 1)$?",
+   "solution": "1. Replace x with $(x - 1)$: $2(x - 1)^2 - 3$.\n2. Expand: $2(x^2 - 2x + 1) - 3$.\n3. Simplify: $2x^2 - 4x - 1$."
+  },
+  "watchOut": "For a piecewise function, check which rule covers your input. An answer that falls outside its rule does not count."
+ },
+ "act-rational-radical-expressions-act": {
+  "title": "Rational and radical expressions",
+  "lessons": [
+   "act-rational-radical-expressions-act",
+   "act-quadratics-polynomials-act"
+  ],
+  "points": [
+   "Factor the top and bottom first. You may cancel whole factors, never single terms.",
+   "Add fractions with a common denominator. Divide by multiplying by the reciprocal.",
+   "An expression is undefined where its original denominator is 0, even if that factor cancels later.",
+   "To solve a radical equation, get the root alone, square both sides, then check every answer.",
+   "To clear a root from a denominator such as $\\sqrt{7} - 1$, multiply the top and bottom by $\\sqrt{7} + 1$."
+  ],
+  "example": {
+   "problem": "Solve $\\sqrt{x + 6} = -x$.",
+   "solution": "1. Square both sides: $x + 6 = x^2$, so $x^2 - x - 6 = 0$.\n2. Factor: $(x - 3)(x + 2) = 0$, so $x = 3$ or $x = -2$.\n3. Check. For 3: $\\sqrt{9} = 3$, not $-3$. For $-2$: $\\sqrt{4} = 2$, which works. Only $-2$ is a solution."
+  },
+  "watchOut": "Squaring can create false answers. Put each one back into the original equation."
+ },
+ "act-exponentials-logarithms-act": {
+  "title": "Exponentials and logarithms",
+  "lessons": [
+   "act-exponentials-logarithms-act",
+   "act-exponents-roots-act"
+  ],
+  "points": [
+   "Growth by a percent: start $\\times (1 + r)^t$. Decay uses $(1 - r)$. So 0.88 means losing 12% each time.",
+   "If something doubles every 20 years, the exponent is $\\frac{t}{20}$.",
+   "$\\log_b(x) = y$ means $b^y = x$.",
+   "Logs of products add, logs of quotients subtract, and $\\log(x^n) = n\\log(x)$.",
+   "To solve for an exponent, write both sides with the same base and set the exponents equal."
+  ],
+  "example": {
+   "problem": "Solve $25^x = 125^{x - 2}$.",
+   "solution": "1. Use base 5: $5^{2x} = 5^{3(x - 2)}$.\n2. Set the exponents equal: $2x = 3x - 6$.\n3. $x = 6$."
+  },
+  "watchOut": "$\\log(a + b)$ is not $\\log(a) + \\log(b)$. Only a product inside the log splits into a sum."
+ },
+ "act-sequences-matrices-complex-act": {
+  "title": "Sequences, matrices, complex numbers and vectors",
+  "lessons": [
+   "act-sequences-matrices-complex-act",
+   "act-exponentials-logarithms-act"
+  ],
+  "points": [
+   "Arithmetic: add d each time, so term n is $a_1 + (n - 1)d$. Geometric: multiply by r, so term n is $a_1 r^{n-1}$.",
+   "An arithmetic sum is the number of terms times the average of the first and last.",
+   "A matrix product needs the columns of the first to equal the rows of the second. Multiply rows by columns.",
+   "The determinant of a 2 by 2 matrix with rows a, b and c, d is $ad - bc$.",
+   "$i^2 = -1$, and powers of i repeat every 4. A vector $\\langle a, b \\rangle$ has length $\\sqrt{a^2 + b^2}$."
+  ],
+  "example": {
+   "problem": "What is $(5 - i)(2 + 3i)$?",
+   "solution": "1. Multiply: $10 + 15i - 2i - 3i^2$.\n2. Since $i^2 = -1$, $-3i^2 = 3$.\n3. The result is $13 + 13i$."
+  },
+  "watchOut": "Term 25 is 24 steps after term 1. Using n instead of $n - 1$ is the usual mistake."
+ },
+ "act-angles-triangles-polygons-act": {
+  "title": "Angles, triangles and polygons",
+  "lessons": [
+   "act-angles-triangles-polygons-act",
+   "act-right-triangle-trig-act"
+  ],
+  "points": [
+   "Straight angles add to 180°, vertical angles are equal, and parallel lines make equal corresponding and alternate angles.",
+   "An outside angle of a triangle equals the two far inside angles added together.",
+   "Angles in an n-sided polygon add to $180(n - 2)$ degrees. Outside angles always add to 360°.",
+   "Side ratios: 30-60-90 is $x, x\\sqrt{3}, 2x$, and 45-45-90 is $x, x, x\\sqrt{2}$.",
+   "Similar triangles have matching sides in the same ratio. A third side is less than the sum of the other two and more than their difference."
+  ],
+  "example": {
+   "problem": "DE is parallel to BC, with D on AB and E on AC. If AD = 6, DB = 4, and DE = 9, find BC.",
+   "solution": "1. Triangles ADE and ABC are similar.\n2. The whole side AB is $6 + 4 = 10$, so the ratio is $\\frac{10}{6}$.\n3. $BC = 9 \\cdot \\frac{10}{6} = 15$."
+  },
+  "watchOut": "In nested triangles, use the whole side (10), not the leftover piece (4)."
+ },
+ "act-circles-area-volume-act": {
+  "title": "Circles, area and volume",
+  "lessons": [
+   "act-circles-area-volume-act",
+   "act-angles-triangles-polygons-act"
+  ],
+  "points": [
+   "A circle has area $\\pi r^2$ and circumference $2\\pi r$. Check whether you were given the radius or the diameter.",
+   "An arc or a sector is a fraction of the circle: $\\frac{\\text{angle}}{360}$ times the circumference or the area.",
+   "A radius meets a tangent at 90°. A triangle drawn on a diameter has a right angle on the circle.",
+   "For a border or a shaded region, find the big area and subtract the small one.",
+   "$(x - h)^2 + (y - k)^2 = r^2$ has center $(h, k)$. If lengths scale by k, areas scale by $k^2$ and volumes by $k^3$."
+  ],
+  "example": {
+   "problem": "What is the radius of the circle $x^2 + y^2 + 10x - 4y - 7 = 0$?",
+   "solution": "1. Group: $(x^2 + 10x) + (y^2 - 4y) = 7$.\n2. Complete the squares by adding 25 and 4 to both sides: $(x + 5)^2 + (y - 2)^2 = 36$.\n3. $r^2 = 36$, so the radius is 6."
+  },
+  "watchOut": "A border adds its width on both sides. A 1.5-inch border makes a picture 3 inches wider and 3 inches taller."
+ },
+ "act-right-triangle-trig-act": {
+  "title": "Right-triangle trigonometry",
+  "lessons": [
+   "act-right-triangle-trig-act",
+   "act-unit-circle-trig-graphs-act"
+  ],
+  "points": [
+   "Sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent.",
+   "Draw the triangle and label the sides from the angle you are using. Opposite and adjacent switch for the other angle.",
+   "If you know one ratio, find the third side with the Pythagorean theorem.",
+   "$\\sin x = \\cos(90° - x)$.",
+   "Without a right angle, use the Law of Sines with a matching side and angle, or the Law of Cosines with two sides and the angle between them."
+  ],
+  "example": {
+   "problem": "From a window 64 feet up, the angle of depression to a hydrant is 38°. How far is the hydrant from the building?",
+   "solution": "1. The angle of depression equals the angle at the hydrant, 38°.\n2. From there, 64 is opposite and the distance d is adjacent: $\\tan 38° = \\frac{64}{d}$.\n3. $d = \\frac{64}{\\tan 38°}$ feet."
+  },
+  "watchOut": "If eyes are above the ground, add that height at the end. The triangle starts at eye level."
+ },
+ "act-unit-circle-trig-graphs-act": {
+  "title": "Unit circle, trig graphs and identities",
+  "lessons": [
+   "act-unit-circle-trig-graphs-act",
+   "act-right-triangle-trig-act"
+  ],
+  "points": [
+   "Multiply degrees by $\\frac{\\pi}{180}$ to get radians.",
+   "On the unit circle, cosine is x and sine is y. All are positive in Quadrant I, only sine in II, only tangent in III, only cosine in IV.",
+   "Find the reference angle for the size, then use the quadrant for the sign.",
+   "$\\sin^2\\theta + \\cos^2\\theta = 1$. Secant, cosecant, and cotangent flip cosine, sine, and tangent.",
+   "In $y = A\\sin(Bx) + D$, the height from the middle is $|A|$, the period is $\\frac{2\\pi}{B}$, and the middle line is $y = D$."
+  ],
+  "example": {
+   "problem": "What is $\\cos \\frac{3\\pi}{4}$?",
+   "solution": "1. $\\frac{3\\pi}{4}$ is 135°, in Quadrant II. Its reference angle is 45°.\n2. $\\cos 45° = \\frac{\\sqrt{2}}{2}$.\n3. Cosine is negative in Quadrant II, so the answer is $-\\frac{\\sqrt{2}}{2}$."
+  },
+  "watchOut": "In $\\cos\\left(3x - \\frac{\\pi}{2}\\right)$, the shift is $\\frac{\\pi}{6}$, not $\\frac{\\pi}{2}$. Factor out the 3 first."
+ },
+ "act-statistics-data-act": {
+  "title": "Statistics and data",
+  "lessons": [
+   "act-statistics-data-act",
+   "act-counting-probability-act"
+  ],
+  "points": [
+   "Mean times how many gives the total. Most average questions are easier with totals.",
+   "Put the numbers in order before you find the median. With an even count, average the two in the middle.",
+   "One extreme value pulls the mean but barely moves the median.",
+   "In a frequency table, count each value as many times as its frequency.",
+   "In a box plot, each part holds about a quarter of the data. The box itself (the interquartile range) holds the middle half."
+  ],
+  "example": {
+   "problem": "The mean of 4 scores is 85. What fifth score makes the mean 88?",
+   "solution": "1. Total so far: $4 \\times 85 = 340$.\n2. Total needed: $5 \\times 88 = 440$.\n3. The fifth score is $440 - 340 = 100$."
+  },
+  "watchOut": "You cannot average two averages unless the groups are the same size. Add the totals and divide by everyone."
+ },
+ "act-counting-probability-act": {
+  "title": "Counting and probability",
+  "lessons": [
+   "act-counting-probability-act",
+   "act-statistics-data-act"
+  ],
+  "points": [
+   "Multiply the number of choices at each step.",
+   "If order matters (captain, then co-captain), count the choices in order. If it does not (a group), divide by the number of orders.",
+   "Probability is the outcomes you want over all outcomes. \"And\" for independent events means multiply.",
+   "For \"A or B,\" add and then subtract the overlap.",
+   "\"At least one\" is easiest as 1 minus the probability of none."
+  ],
+  "example": {
+   "problem": "Ten batteries include 4 dead ones. You take two without putting any back. What is the probability that the first is dead and the second is good?",
+   "solution": "1. First is dead: $\\frac{4}{10}$.\n2. Now 9 are left, and 6 are good: $\\frac{6}{9}$.\n3. Multiply: $\\frac{4}{10} \\cdot \\frac{6}{9} = \\frac{24}{90} = \\frac{4}{15}$."
+  },
+  "watchOut": "Without replacement, both the top and the bottom can change on the second pick."
+ },
+ "act-math-pacing-strategy-act": {
+  "title": "Math strategy and pacing",
+  "lessons": [
+   "act-math-pacing-strategy-act",
+   "act-linear-equations-inequalities-act"
+  ],
+  "points": [
+   "Read the last line first, so you know exactly what to find. It may be $3m + 2$, not m.",
+   "If the choices are numbers, try them in the problem. Start with a middle one.",
+   "If the choices have letters, pick easy numbers for the letters and see which choice matches.",
+   "Estimate and cross out choices that are far too big or too small.",
+   "You have a little over a minute a question. Skip long ones, come back, and leave nothing blank."
+  ],
+  "example": {
+   "problem": "A machine fills b bottles every m minutes. Which gives the hours to fill n bottles: $\\frac{nm}{60b}$ or $\\frac{60nb}{m}$?",
+   "solution": "1. Pick numbers: $b = 10$, $m = 5$, $n = 120$.\n2. 120 bottles is 12 batches, or 60 minutes, which is 1 hour.\n3. $\\frac{120 \\cdot 5}{60 \\cdot 10} = 1$. $\\frac{nm}{60b}$ matches. The other one gives 14,400."
+  },
+  "watchOut": "When you pick numbers, avoid 0, 1, and any number already in the problem. They can make several choices match."
+ },
+ "act-science-tables-graphs-act": {
+  "title": "Reading tables and graphs",
+  "lessons": [
+   "act-science-tables-graphs-act",
+   "act-science-trends-predictions-act"
+  ],
+  "points": [
+   "Read the title, the labels, and the units before any numbers. Check the key for symbols and line styles.",
+   "Find the row or the x-value first, then move across or up to the number you need.",
+   "With two y-axes, make sure you use the axis that belongs to that line.",
+   "\"Total so far\" columns keep adding up. For one time period, subtract the earlier total from the later one.",
+   "If a question gives several conditions, check them one at a time and cross out rows."
+  ],
+  "example": {
+   "problem": "A table lists total eggs hatched: 3 by Day 1, 11 by Day 2, 24 by Day 3, 38 by Day 4. How many hatched from the end of Day 2 to the end of Day 4?",
+   "solution": "1. These are totals, so each one includes the days before it.\n2. Subtract: $38 - 11 = 27$ eggs.\n3. Adding 24 and 38 would count the same eggs twice."
+  },
+  "watchOut": "Axes are sometimes switched or turned over, such as depth with 0 at the top. Check which way the numbers grow."
+ },
+ "act-science-trends-predictions-act": {
+  "title": "Trends and predictions",
+  "lessons": [
+   "act-science-trends-predictions-act",
+   "act-science-tables-graphs-act"
+  ],
+  "points": [
+   "Follow the variable in the question from low to high, even if the table lists it from high to low.",
+   "Say the whole pattern: \"increases, then decreases\" is different from \"increases only.\"",
+   "To see the effect of one variable, compare only rows where the others are the same.",
+   "Between two listed values, estimate by how far along you are.",
+   "Past the last value, continue the pattern, but respect limits. A percent of seeds sprouted cannot pass 100%."
+  ],
+  "example": {
+   "problem": "An alloy melts at 287°C with 20% tin and at 267°C with 30% tin. About how much tin melts at 277°C?",
+   "solution": "1. 277 is halfway between 287 and 267.\n2. So the tin is about halfway between 20% and 30%.\n3. About 25%."
+  },
+  "watchOut": "Look at how fast the numbers change, not just which way. Gains that keep getting smaller mean the curve is leveling off."
+ },
+ "act-science-combining-figures-act": {
+  "title": "Combining several figures",
+  "lessons": [
+   "act-science-combining-figures-act",
+   "act-science-tables-graphs-act"
+  ],
+  "points": [
+   "Find what the two figures share, such as a site name or soil nitrogen. That is the bridge between them.",
+   "Start with the value the question gives. Use the first figure to get the shared value, then take it to the second.",
+   "Rows may be listed in a different order in each table. Match by name, not by position.",
+   "To find a trend across two tables, rewrite the pairs in order from low to high."
+  ],
+  "example": {
+   "problem": "Table 1: 4 kg of fertilizer gives 31 ppm of soil nitrogen. Table 2: 31 ppm of nitrogen goes with 2.9 mg/g of chlorophyll. How much chlorophyll goes with 4 kg of fertilizer?",
+   "solution": "1. The shared variable is soil nitrogen.\n2. Table 1 takes 4 kg to 31 ppm.\n3. Table 2 takes 31 ppm to 2.9 mg/g."
+  },
+  "watchOut": "Write down the middle value before you change figures. Most wrong answers come from reading the second table with the first number."
+ },
+ "act-science-experimental-design-act": {
+  "title": "Experimental design",
+  "lessons": [
+   "act-science-experimental-design-act",
+   "act-science-research-summaries-act"
+  ],
+  "points": [
+   "The independent variable is what the researcher changes or chooses. The dependent variable is what gets measured.",
+   "Everything else should stay the same, so that only one thing can explain the result.",
+   "A control is the group without the treatment. A fake treatment (such as the liquid with no medicine) shows what the treatment adds.",
+   "To test one variable, compare two trials that differ only in that variable."
+  ],
+  "example": {
+   "problem": "Group 1 has a gland removed, Group 2 has the same surgery but keeps the gland, and Group 3 has no surgery. Which two groups show the effect of losing the gland?",
+   "solution": "1. The groups should differ only in the gland.\n2. Groups 1 and 2 both had surgery.\n3. Compare Groups 1 and 2. Comparing Groups 1 and 3 mixes in the effect of surgery."
+  },
+  "watchOut": "The independent variable is not always on the x-axis. Ask what the researcher set, not where it is drawn."
+ },
+ "act-science-research-summaries-act": {
+  "title": "Research summaries",
+  "lessons": [
+   "act-science-research-summaries-act",
+   "act-science-experimental-design-act"
+  ],
+  "points": [
+   "For each experiment, note in a few words what was changed, what was kept the same, and what was measured.",
+   "Ask how each experiment differs from the one before it. That is usually the point of the next one.",
+   "An experiment can only answer questions about a variable it changed.",
+   "Trials in different experiments match when every condition is the same. Those trials should give about the same result."
+  ],
+  "example": {
+   "problem": "Grass cut soil loss in an experiment where every trial used a 10° slope. Can you conclude that grass works on slopes of any steepness?",
+   "solution": "1. What was changed? The soil cover.\n2. What stayed the same? The slope, 10°.\n3. No. Grass was tested at only one slope, so steeper slopes are unknown."
+  },
+  "watchOut": "The details in parentheses, such as \"lamp at 10 cm,\" tell you the fixed conditions. Read them before you compare experiments."
+ },
+ "act-science-conflicting-viewpoints-act": {
+  "title": "Conflicting viewpoints",
+  "lessons": [
+   "act-science-conflicting-viewpoints-act",
+   "act-science-evaluating-hypotheses-act"
+  ],
+  "points": [
+   "Sum up each view in one line: what is the cause, and how does it work?",
+   "Note where the views agree. They often accept the same event and explain it differently.",
+   "Use only what each scientist says, even if you know another explanation.",
+   "For new evidence, ask what each view predicts. It supports a view if it matches the prediction, and weakens it if it goes against it.",
+   "One finding can fit more than one view, or none."
+  ],
+  "example": {
+   "problem": "Student 1: the tip of a seedling senses light and makes the stem bend. Student 2: light warms one side of the stem, and that makes it bend. A seedling with its tip cut off still bends. Whom does this support?",
+   "solution": "1. Student 1 predicts no bending without a tip, so this weakens Student 1.\n2. Student 2 does not need the tip, so bending fits.\n3. It supports Student 2 only."
+  },
+  "watchOut": "Keep the names straight. Many wrong answers give one scientist's idea to the other."
+ },
+ "act-science-evaluating-hypotheses-act": {
+  "title": "Evaluating hypotheses and conclusions",
+  "lessons": [
+   "act-science-evaluating-hypotheses-act",
+   "act-science-conflicting-viewpoints-act"
+  ],
+  "points": [
+   "Restate the hypothesis as a prediction: \"If it is right, the numbers should go up.\" Then look at the numbers.",
+   "Check all the data. One part of the range may fit while another does not.",
+   "For yes or no questions, the reason must be true and must also explain the yes or no.",
+   "A conclusion should stay within what was tested: the same species, range, and conditions.",
+   "Two things that rise together may both come from a third cause."
+  ],
+  "example": {
+   "problem": "Growth was 12 at pH 4, 30 at pH 5, 55 at pH 6, 48 at pH 7, and 20 at pH 8. Is \"growth increases as pH rises from 4 to 8\" supported?",
+   "solution": "1. Prediction: every step should go up.\n2. From pH 6 to pH 8, growth fell from 55 to 20.\n3. No. It rises only up to pH 6."
+  },
+  "watchOut": "A result that fits a hypothesis supports it. It does not prove it, and it says nothing about values no one tested."
+ },
+ "act-science-background-knowledge-act": {
+  "title": "Science background knowledge",
+  "lessons": [
+   "act-science-background-knowledge-act",
+   "act-science-math-units-act"
+  ],
+  "points": [
+   "Cells: chloroplasts make sugar with light, mitochondria release energy, and ribosomes build proteins. DNA is copied to mRNA, then read to make protein.",
+   "Crossing Aa with Aa gives about 1 in 4 that show the recessive trait.",
+   "Water moves toward the side with more dissolved material. About 10% of energy passes to each next level of a food chain.",
+   "While a pure substance melts or boils, its temperature stays flat.",
+   "Density is mass over volume. Mass is conserved in a sealed container. Below pH 7 is acidic."
+  ],
+  "example": {
+   "problem": "A substance stays at 45°C while it melts and at 120°C while it boils. What state is it in at 80°C?",
+   "solution": "1. At 45°C the solid becomes a liquid.\n2. At 120°C the liquid becomes a gas.\n3. 80°C is between them, so it is entirely liquid."
+  },
+  "watchOut": "Only a few questions need outside facts. Look in the passage first, and use what you know when it is not there."
+ },
+ "act-science-math-units-act": {
+  "title": "Science math and units",
+  "lessons": [
+   "act-science-math-units-act",
+   "act-numbers-fractions-percents-act"
+  ],
+  "points": [
+   "Kilo means 1,000, centi means one hundredth, and milli means one thousandth. Put everything in the same unit before you compare.",
+   "In scientific notation, compare the powers of 10 first, then the front numbers.",
+   "Use the units to set up a rate: mL per second means mL divided by seconds.",
+   "Percent change is the change divided by the starting value for that period.",
+   "There is no calculator on the science section, so round and estimate."
+  ],
+  "example": {
+   "problem": "A block of ice goes from 200 g at 10 minutes to 160 g at 20 minutes. By what percent did it decrease in that time?",
+   "solution": "1. Change: $200 - 160 = 40$ g.\n2. The starting value for this period is 200 g.\n3. $40 \\div 200 = 0.20$, or 20%."
+  },
+  "watchOut": "Rows in one table can use different units. 410 mm, 38 cm, and 0.45 m are all close in size."
+ },
+ "act-science-pacing-strategy-act": {
+  "title": "Science strategy and pacing",
+  "lessons": [
+   "act-science-pacing-strategy-act",
+   "act-science-tables-graphs-act"
+  ],
+  "points": [
+   "Skim the passage for what was changed and what was measured, then go to the questions. Most answers are in the figures.",
+   "Let the question tell you where to look: \"Table 2,\" \"Experiment 1,\" or the name of a variable.",
+   "Read the arguments in full only for the passage with two or more viewpoints.",
+   "You have about a minute a question. If one needs several steps, mark a guess and come back."
+  ],
+  "example": {
+   "problem": "A question asks for the resistance of a wire 2 m long and 1.0 mm wide. Table 1 changes the length. Table 2 says \"wires of length 2 m\" and lists widths. Where do you look?",
+   "solution": "1. You need a table that lists width.\n2. Table 2 does, and its title already sets the length at 2 m.\n3. Go to the 1.0 mm row in Table 2 and read the resistance."
+  },
+  "watchOut": "Do not get stuck on unfamiliar words. You can usually treat a strange term as a label and follow its numbers."
  }
 }

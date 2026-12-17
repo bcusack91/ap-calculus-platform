@@ -57,7 +57,7 @@ describe('versions', () => {
       const added = new Set(c.pool.filter((q) => q.addedIn).map((q) => q.question))
       const before = { ...c, pool: c.pool.filter((q) => !q.addedIn) }
       for (const u of c.units) {
-        if (!unitPool(before, u.id).length) continue // replaced outright: ACT English and Reading
+        if (!unitPool(before, u.id).length) continue // replaced outright: ACT
         const old = generateShownUnitTest(c, u.id, 3, 1)
         expect(old.questions.some((q) => added.has(q.question))).toBe(false)
         expect(old).toEqual(generateShownUnitTest(before, u.id, 3, 1))
@@ -83,9 +83,9 @@ describe('layout 1, frozen', () => {
   })
 })
 
-describe('ACT English and Reading', () => {
+describe('ACT', () => {
   const act = new Map(CONFIGS).get('act-prep')!
-  it.each(['english', 'reading'])('%s: the nine rebuilt topics, 14 questions each, in every version a spread of topics', (id) => {
+  it.each(['english', 'math', 'reading', 'science'])('%s: every rebuilt topic, 14 questions each, in every version a spread of topics', (id) => {
     const pool = unitPool(act, id)
     const topics = ACT_REBUILD_TOPICS.filter((t) => t.section === id).map((t) => t.slug)
     expect([...new Set(pool.map((q) => q.topicSlug))].sort()).toEqual([...topics].sort())
@@ -99,7 +99,7 @@ describe('ACT English and Reading', () => {
     }
   })
   it('an attempt on the old questions marks nothing as seen', () => {
-    expect(seenQuestions(act, [took(1, { unitId: 'english', layout: 1 })]).size).toBe(0)
+    expect(seenQuestions(act, [took(1, { unitId: 'math', layout: 1 })]).size).toBe(0)
   })
 })
 
